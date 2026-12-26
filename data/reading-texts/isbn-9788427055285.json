@@ -4,43 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soyoung Park presenta Snowglobe. La cúpula de hielo: 1 (MatchStories) como ciencia ficción y novela juvenil. Quien busca una historia juvenil extensa tiene aquí 456 páginas y el número 1 en el título.",
+      "texto": "Desde 14 años, primer tomo distópico para quien quiere supervivencia convertida en espectáculo. Chobahm, de dieciséis, entra en Snowglobe suplantando a la estrella Ko Haeri tras su muerte.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Snowglobe. La cúpula de hielo: 1 (MatchStories) se ofrece en tapa blanda y en Kindle, dos opciones para la obra de Soyoung Park. Ediciones Martínez Roca fija la versión impresa en 456 páginas, en castellano y con fecha de 29 de abril de 2026. El ISBN registrado es 9788427055285.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con recomendación desde 14 años, aparecen muerte repentina, trabajo en condiciones inhumanas y violencia sutil constante. La manipulación del reality y la suplantación de identidad cargan la tensión emocional.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fuera de la cúpula se trabaja para generar energía y se miran emisiones de dentro. Dentro, Chobahm descubre conspiraciones y un misterio sobre Haeri, entre participar en el juego o cambiar reglas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de Martínez Roca, traducida por Carlos Abreu Fetter. Llega avalada por el Premio Changbi de Literatura Juvenil de Corea y por su recorrido en inglés.",
+      "evidencias": [
+        "edicion",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de instrucciones para el fin del mundo: 365 (Gran Angular), de César Mallorquí, también remite a un escenario extremo desde el título. Soyoung Park lo concreta en una cúpula de hielo, frente al fin del mundo de aquel manual.",
+      "texto": "Yon Vol. 1 encierra el conflicto en un internado de señoritas donde aislarse es el peor castigo. Snowglobe amplía el encierro a una ciudad cúpula televisada, con desigualdad energética entre dentro y fuera.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491825227"
+        "isbn-9791388484070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a3c0a8686faada1",
+  "encargo": 2,
+  "fuente_hash": "4caa26557ab10b75",
   "origen": "meta-web"
 }

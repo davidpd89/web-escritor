@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles y juveniles interesados en conocer el universo desde una perspectiva científica. Su planteamiento como guía del cosmos encaja menos con quienes buscan una aventura de ficción ambientada en el espacio.",
+      "texto": "A partir de los 9 años, sirve a quien quiere entender cómo sabemos lo que hay más allá de las nubes. Recorre sondas solares, alunizajes y materia oscura sin quedarse en la foto bonita.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 224 páginas dedicadas al conocimiento del cosmos. La rigidez de las cubiertas favorece su conservación como libro de consulta doméstica y protege el volumen durante las consultas repetidas.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 224 páginas en tapa dura y 892 gramos, pide mesa o atril más que paseo. La traducción de Yolanda Casamayor ordena un volumen pensado para consultas largas desde los 9 años.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Observar las estrellas. Una guía completa de las 88 constelaciones (DIVULGACIÓN) comparte temática astronómica y la participación de Sara Gillingham. Mientras ese libro se centra en las constelaciones, la obra firmada junto a Isabel Thomas aborda el cosmos desde una perspectiva más general.",
+      "texto": "Con Observar las estrellas comparte la mano de Sara Gillingham, pero cambia el rumbo: allí mandan las 88 constelaciones visibles y aquí la evolución del cosmos. Curiosonautas va más al chispazo breve, mientras este guía el método científico.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416407859"
+        "isbn-9781806077090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "500121a74afdfe71",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cd62eb24c4b8a349",
+  "origen": "gemini-web"
 }

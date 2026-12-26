@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dentro de la literatura infantil, este volumen de J.K. Rowling combina fantasía y aventuras en una lectura de 656 páginas. Salamandra lo incorpora a su selección de clásicos para el público infantil.",
+      "texto": "Cuarto volumen con ilustraciones de Xavier Bonet, pensado para lectores más jóvenes que afrontan el torneo. Harry es escogido en Halloween pese a que solo pueden participar alumnos mayores de diecisiete años.",
       "evidencias": [
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Xavier Bonet pertenecen a la colección de Harry Potter destinada a los lectores infantiles, diferenciada de la colección de ediciones ilustradas interactivas. Este volumen de J.K. Rowling reúne 656 páginas en castellano y fue publicado por Salamandra el 10 de julio de 2025 con encuadernación en tapa dura.",
+      "texto": "Salamandra lo da en tapa dura grande, con guardas impresas e ilustraciones al inicio de cada capítulo. Xavier Bonet aporta varias ilustraciones dobles de escenas y una representación propia del mundo mágico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad marcada es a partir de 7 años, aunque son 656 páginas y 976 g. El apoyo de Xavier Bonet ayuda visualmente, pero la extensión sigue siendo de novela larga para leer por tandas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formato_edicion",
-        "afines_catalogo"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pertenece a la misma colección ilustrada que Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2): La edición perfecta para los lectores más jóvenes. Ambos títulos comparten ilustrador y público infantil, pero corresponden a novelas diferentes de J.K. Rowling.",
+      "texto": "Harry Potter y la Orden del Fénix con ilustraciones de Xavier Bonet continúa esta misma edición en el quinto volumen. El cáliz de fuego se queda en el Torneo de los Tres Magos, con dragones y magos tenebrosos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419275813"
+        "isbn-9788419275844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bb5a0d7a5062525",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "72f19204ef42e0b4",
+  "origen": "meta-web"
 }

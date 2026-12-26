@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicornios bebés y fantasía infantil marcan el arranque firmado por Vanesa Pérez-Sauquillo y Luisa Lovera. Quien busque aventuras sin magia o una novela juvenil encontrará un tono más infantil.",
+      "texto": "A partir de 4 años, Nora recibe de su tía Nubes una llave mágica hacia Lilibel. Es el tomo 1 de 4 de Baby Unicorns, con criaturas traviesas a las que cuidar y cuyo poder proteger.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda resultan ligeras para manos infantiles y para leer en casa. Kindle sirve si se prefiere llevarlo en una tableta o en el móvil de un adulto.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 128 páginas y los capítulos sitúan la aventura de Nora más allá de un álbum breve para esa edad. Vanesa Pérez-Sauquillo y Luisa Lovera abren serie, así que el descubrimiento de Lilibel funciona como primera entrega.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Baby Unicorns 2 - Nora y Chispas: Unidas por la magia continúa el mundo de unicornios y magia con Vanesa Pérez-Sauquillo. Baby Unicorns 1 - Un mundo lleno de unicornios bebés es el punto de entrada, como indica el número del título.",
+      "texto": "Baby Unicorns 2 - Nora y Chispas continúa con Nora y la magia ya conocida por quien leyó el inicio. Este primer tomo se centra en la carta, la llave y el primer contacto con los unicornios bebés.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419868756"
@@ -34,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3895a2c1a4c31c78",
+  "encargo": 2,
+  "fuente_hash": "ad695fb9d171acfd",
   "origen": "meta-web"
 }

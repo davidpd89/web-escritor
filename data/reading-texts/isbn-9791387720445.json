@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791387720445",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte de audaces, de Omar Jerez, se presenta como ensayo en 100 páginas de Ediciones Whitby. Quien busca un ensayo breve con la muerte y los audaces en el título tiene aquí esa combinación, publicada el 13 de noviembre de 2025. Su brevedad lo separa de un tratado extenso sobre el mismo asunto.",
+      "texto": "Relato de frontera en 1897, dirigido a seguidores del western crepuscular que prefieren persecuciones secas. Aiden Miller cruza hacia México tras un atraco fallido en San Francisco. Conviene a quien busca polvo, trenes y ajuste de cuentas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Whitby edita Muerte de audaces, de Omar Jerez, solo en tapa blanda y en castellano. Son 100 páginas, con publicación editorial el 13 de noviembre de 2025. No aparecen Kindle ni audiolibro entre los formatos disponibles para este ensayo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la extinción del forajido, la deuda de sangre y el acoso de Edward y Bonnie Davis con pulso de crónica de acción. Omar Jerez privilegia el choque de lealtades sobre la reconstrucción sociológica. El tono mezcla tiro limpio y cansancio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conciencia y más allá: Una investigación que desafía lo que sabemos de la vida y la muerte (No ficción) también pone la muerte en el centro, pero como investigación sobre conciencia. Halloween: La muerte sale de fiesta: 21 la traslada a Halloween y a una fiesta.",
+      "texto": "El mundo de los Bach comparte el interés por estirpes marcadas por un legado, pero cambia el tiroteo fronterizo por una genealogía musical. Del planeta al universo abandona la persecución para ofrecer una escena puntual de mesa y memoria.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466673853",
-        "isbn-9788417645304"
+        "isbn-9791387964245",
+        "isbn-9791388234583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efab36411d2a3f0a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f8aa4c1e8a12e66e",
+  "origen": "gemini-web"
 }

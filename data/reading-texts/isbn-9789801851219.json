@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teresita del Sagrado Corazón de Jesús Guerrero Huesca firma Deziderat (Deseo Máximo), una obra extensa de 558 páginas. Su clasificación editorial la sitúa entre aventuras y ciencia ficción.",
+      "texto": "Destinado a lectores atraídos por prosa recargada y fantasía sombría: el volumen reúne 558 páginas bajo Colección Dorada Editorial. Exige tolerancia a un registro retórico denso antes que a la acción lineal.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "558 páginas aparecen en tapa blanda y también en Kindle. Con esa extensión, la diferencia práctica está entre el volumen impreso de Deziderat (Deseo Máximo) y su versión en Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Un cielo de tres lunas y una entidad en disputa alteran el equilibrio de Shamaran y el destino humano. El conflicto gira en torno a un ritual entre deseo y ruina más que a una pesquisa clásica.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "257: Camino a la Inmortalidad comparte el terreno de la ficción especulativa que sugiere su título. Deziderat (Deseo Máximo) se diferencia por el deseo máximo que acompaña a su título principal.",
+      "texto": "Con Eleusis comparte la especulación sobre sociedades bajo presión teocrática y desgarro, pero aquí domina la alegoría gótica sobre el relato coral. Cambia respecto a 257: Camino a la Inmortalidad, más centrado en la longevidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798951264879"
+        "isbn-9798951264879",
+        "isbn-9791388206795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d332a56583047bb9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ba3ab7fffbb88a63",
+  "origen": "gemini-web"
 }

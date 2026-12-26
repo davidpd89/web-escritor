@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Papá y Mamá son geniales! es el reclamo de este pack de Beascoa con dos libros de Bluey en tapa dura. Está planteado para regalar el Día del Padre y el Día de la Madre, incluye póster de regalo y se presenta dentro de Cuentos infantiles.",
+      "texto": "A partir de 4 años, interesa a familias que buscan lecturas sobre el cariño hacia padres y madres. Cada cuento destaca una relación distinta: los juegos y aventuras con Bandit y las habilidades y cuidados de Chilli. La propuesta resulta especialmente pertinente para compartir en las celebraciones dedicadas a ambos progenitores.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Puede reservarse un cuento para cada celebración familiar o leer ambos seguidos para comparar cómo Bluey y Bingo describen a sus padres. Las ilustraciones ayudan a reconocer los juegos y actividades que comparten. El póster de doble cara permite prolongar el contacto con los personajes después de la lectura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El pack se recomienda desde los 4 años y contiene dos cuentos ilustrados a color en tapa dura. Sus medidas son de 21.4 × 2 × 21.1 cm y el conjunto pesa 518 g. La edición incorpora un póster de doble cara, por lo que combina lectura familiar con un elemento adicional para conservar o exponer.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Pack - ¡A la playa! ¡A la piscina! Dos libros de Bluey para disfrutar del verano: ¡Con tatuajes de regalo! (Cuentos infantiles) también junta dos libros, pero orientados al verano y con tatuajes. Este pack se organiza alrededor de Papá y Mamá y añade un póster.",
+      "texto": "El pack de playa y piscina comparte la presentación de dos cuentos con un obsequio, pero cambia el homenaje a los padres por aventuras veraniegas y sustituye el póster por tatuajes. El pack navideño ¡Diversión sin fin con Bluey! propone lectura, búsqueda y juego, mientras este volumen se concentra en el cariño hacia Bandit y Chilli.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
-      "enlaces": [
-        "isbn-9788448874308"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86f7a52ade3354a0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9c3a03dedbb374b6",
+  "origen": "copilot-web"
 }

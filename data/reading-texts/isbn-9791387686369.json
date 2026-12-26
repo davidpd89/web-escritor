@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tami Harel firma ¡Y yo más! (INFANTIL JUVENIL) dentro de la franja infantil y familiar que marca Editorial Kókinos. Con 22 páginas en castellano, responde a quienes buscan una lectura breve vinculada a la crianza cotidiana.",
+      "texto": "Entre los 3 y los 6 años, especialmente para pequeños que viven situaciones de rivalidad entre hermanos. Las comparaciones entre los protagonistas permiten reconocer los celos, las ganas de destacar y la posibilidad de encontrar seguridad en el afecto mutuo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego gira en torno a un libro de cartón de 22 páginas publicado por Editorial Kókinos el 2026-04-08. Su extensión reducida permite recorrerlo de principio a fin en sesiones cortas en voz alta.",
+      "texto": "Durante la lectura compartida, los niños pueden repartirse los papeles de los hermanos y reproducir sus comparaciones. Las escenas de miedo y reconciliación permiten introducir preguntas sobre cuándo necesitan ayuda o qué cualidades admiran en las personas cercanas.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única opción registrada para ¡Y yo más! (INFANTIL JUVENIL), presentada como libro de cartón por Editorial Kókinos. Reúne 22 páginas en español según la ficha del ISBN 9791387686369.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 22 páginas de cartón, con bordes redondeados y letras mayúsculas, se ajustan a la etapa comprendida entre los 3 y los 6 años. El colorido de las ilustraciones y los intercambios breves entre personajes facilitan la participación durante la lectura acompañada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Draquis y Mipis: ¡Qué jaleo en el bosque! también concede importancia a la figura del hermano mayor, mediante un personaje que vive en el bosque. ¡Y yo más! concentra la atención en las comparaciones cotidianas entre dos hermanos y su transformación en muestras de cariño.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399316803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98e81485bacfeac1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e3faf85fe3df973d",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva Rasano plantea Los sonidos del lobo (Eva Rasano) para el tramo infantil bajo el sello de Editorial Kókinos. Sus 44 páginas en castellano se sitúan entre los relatos breves orientados a primeros lectores.",
+      "texto": "Para pequeños lectores de 0 a 3 años que empiezan a reconocer sonidos y expresar emociones. El personaje del lobo facilita la participación mediante gestos, primeras sílabas y acciones familiares que pueden reproducirse durante la lectura compartida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Como libro de cartón de Editorial Kókinos, se presta a explorar el título y la escucha compartida de las 44 páginas. La edición en español salió el 2026-04-08 con el ISBN 9791387686277.",
+      "texto": "Cada onomatopeya puede convertirse en un juego de imitación entre el adulto y el niño. Las imágenes permiten relacionar los sonidos con acciones reconocibles, mientras que la disposición alfabética introduce progresivamente distintas letras y expresiones.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Únicamente figura en Tapa dura, con la mención de libro de cartón en la ficha de Editorial Kókinos. Aporta 44 páginas en castellano, una extensión mayor que los libros de cartón más breves del mismo sello.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 0 y los 3 años, las onomatopeyas y los dibujos de colores permiten explorar el lenguaje antes de dominar la lectura. El volumen tiene 44 páginas, encuadernación en tapa dura y unas dimensiones cuadradas de 16 centímetros por lado.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Explora, bebé! Mira, mira comparte la atención al descubrimiento temprano del entorno mediante imágenes. Los sonidos del lobo introduce una dimensión expresiva diferente: reproducir ruidos, acompañarlos con movimientos y reconocer emociones cotidianas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788469646632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dbd1f009d212c0e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "0bfefafa9ce309d2",
+  "origen": "chatgpt-web"
 }

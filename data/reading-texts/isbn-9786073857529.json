@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carolina Concha escribe romance juvenil en 432 páginas, una extensión que pide constancia lectora. No es la opción para quien busque una historia breve ni para quien evite el romance como centro.",
+      "texto": "Romance juvenil desde 14 años articulado en dos épocas. Mila y Diego se conocen en Viña del Mar en 1992 y vuelven a cruzarse casi dos décadas después. Conviene a quienes disfrutan de historias de reencuentro con fricción.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "432 páginas en tapa blanda forman un libro para leer por sesiones, fácil de prestar entre lectoras y lectores jóvenes. Al no constar formato digital, la lectura queda ligada al ejemplar físico.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 14 años por su enfoque de romance juvenil con desengaño amoroso y distancia prolongada. No plantea amenazas físicas, sino desgaste emocional y orgullo. Funciona mejor para lectores habituados a dramas sentimentales.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La memoria de un vínculo intenso choca con la vida construida tras la separación. El conflicto mide si el magnetismo inicial resiste el paso del tiempo. Resulta útil si atrae el contraste entre juventud y madurez.",
+      "evidencias": [
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi reflejo en tu mirada / My Reflection in Your Eyes (ETERNIDAD), de Carolina Concha, comparte autora con ¿Qué ves cuando me miras? / What Do You See When You Look at Me?. Esa coincidencia facilita comparar estilo y temas dentro de su romance juvenil.",
+      "texto": "A diferencia de Mi reflejo en tu mirada, centrada en una huida de la fama, aquí el nudo es la deuda pendiente de una pareja. Con Ojalá fueras tú comparte el peso de la mirada pública, pero prioriza la cronología partida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073867054"
+        "isbn-9786073867054",
+        "isbn-9788414064160"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6deccf3a5e69d81d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6e2d740102d6987",
+  "origen": "gemini-web"
 }

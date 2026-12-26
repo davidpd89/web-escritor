@@ -4,45 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un campamento da título a El campamento (Bestseller), misterio juvenil de Blue Jeans en Booket. Sus 480 páginas lo dejan en una extensión media dentro de la narrativa juvenil citada.",
+      "texto": "Interesa a lectores juveniles desde 14 años de thriller cerrado sin móviles. Diez jóvenes prometedores compiten en Pirineos por ser mano derecha de Fernando Godoy, millonario organizador.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket sacó El campamento (Bestseller) el 16 de marzo de 2022 como libro de bolsillo de 480 páginas en castellano. Además de esa tapa blanda con ISBN 9788408254966, constan Kindle y audiolibro para la historia de Blue Jeans.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años, con coordinadores desaparecidos y un chico muerto en circunstancias extrañas. Aislamiento sin comunicación exterior y competencia por único puesto elevan tensión.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
-        "edicion",
-        "numero_paginas",
-        "isbn13",
-        "formatos_disponibles",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Autora bestseller, instagrammer, cantante, atleta, criminólogo, influencer, creadora de app, gamer, predicador y actriz conviven. Formación idílica se rompe cuando desaparecen coordinadores y muere un candidato.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La chica invisible comparte con El campamento (Bestseller) la firma de Blue Jeans y la ausencia de número en el título. El puzle de cristal: 2, en cambio, marca orden de serie en su propio título.",
+      "texto": "Mentira sigue a Xenia, presionada por notas para entrar en Medicina con rendimiento en bajada. El campamento cambia presión escolar por selección millonaria en Pirineos, aislamiento y muerte.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408205692",
-        "isbn-9788408184782"
+        "isbn-9788468315775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eebb298af75d0edb",
+  "encargo": 2,
+  "fuente_hash": "46ed4322f205aa5d",
   "origen": "meta-web"
 }

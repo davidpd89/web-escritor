@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren textos breves y variados en un mismo volumen de Sergio Roldán, de 236 páginas, para leer a saltos. No encaja con quien quiera seguir una única trama larga de principio a fin sin cambios de registro.",
+      "texto": "Miscelánea de 236 páginas en tapa blanda o Kindle, pensada para quienes disfruten de piezas breves entre el cuento, el poema y la máxima. Sergio Roldán publica este volumen en Libros para el Infinito.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Tablero se presta a abrir por cualquier página y marcar textos sueltos. En Kindle, las 236 páginas viajan en el móvil para leer piezas breves en trayectos cortos.",
+      "modulo": "encaje_documentado",
+      "texto": "El tablero funciona como metáfora de prueba, refugio o travesía donde cada fragmento intenta sostenerse más allá de la lógica. Propone una lectura salteada con vocación moral y simbólica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Antología Mundial de poesía y narrativa: 2026, de Leo Zelada, por juntar poesía y narrativa. La diferencia es la autoría: Tablero es de Sergio Roldán y el otro título se presenta como antología mundial.",
+      "texto": "Frente a El corazón de cuarzo, más volcado en leyendas y grietas íntimas, aquí el juego se abre al aforismo y al pulso de travesía. Cambia el calendario escolar de Cuentos y poemas para un año cualquiera por una arquitectura de piezas sueltas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399134087"
+        "isbn-9791387883447",
+        "isbn-9788410904583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "597e3a999cff7f31",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7838c445e299b2e6",
+  "origen": "gemini-web"
 }

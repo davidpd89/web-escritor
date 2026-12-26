@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de narrativa y relatos de Bernardo Pérez de Buerres Ramírez que aceptan un volumen largo. Entre Libros y Sombras: Novo Codex Editions suma 352 páginas, así que pide constancia y no se termina en una tarde. No encaja con quien busca poesía breve ni con quien prefiere una novela juvenil corta.",
+      "texto": "Un pueblo aislado de las redes sociales sirve de escenario a una novela sobre tradición, secretos y cambio cultural. Recomendada de 17 a 18 años, interesa a lectores de narrativa reflexiva con personajes que ocultan aspectos de su pasado. La marcha de los jóvenes y el peso de las costumbres condicionan las relaciones entre quienes permanecen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, así que las 352 páginas se leen en papel y conviene apoyar el libro en sesiones largas. Cabe en una mochila, pero no es un tomo de bolsillo para llevar a diario sin notar el peso. Para subrayar y volver a relatos concretos el papel ayuda; para viajar ligero resulta voluminoso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja de 17 a 18 años corresponde a esta novela de conflictos sociales y psicológicos. Sus habitantes viven separados de la cultura digital y mantienen relaciones atravesadas por secretos, tensiones y aislamiento. El contenido delicado procede de la soledad comunitaria y de las contradicciones entre conocimiento, ambición y convivencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ausencia de redes sociales y la emigración de los jóvenes han convertido una pequeña localidad en una comunidad apartada. Sus habitantes conservan costumbres y lecturas, pero también conflictos que permanecen ocultos. Bernardo Pérez de Buerres Ramírez utiliza ese contraste para examinar la relación entre cultura, progreso tecnológico y vínculos humanos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Bernardo Pérez de Buerres Ramírez, con Palabras en Sinfonía: Casi Poesía y Relatos, donde el título mezcla casi poesía y relatos. Entre Libros y Sombras: Novo Codex Editions no anuncia poesía en el título y suma 352 páginas, así que plantea una lectura más extensa. También se acerca a Casi Poesía: Rutas, Vivencias y Tradiciones.: Novo Codex Editions por autoría, pero ese título subraya rutas y tradiciones.",
+      "texto": "El Síndrome de Hamelín también cuestiona las consecuencias sociales de la tecnología, aunque analiza la influencia de los algoritmos y las figuras digitales. Entre Libros y Sombras plantea el extremo contrario: una comunidad que vive sin redes sociales. Casi Poesía: Rutas, Vivencias y Tradiciones comparte la atención a las costumbres, pero mediante recuerdos y textos breves.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798397217422",
-        "isbn-9798988971177",
-        "isbn-9798993187211",
-        "isbn-9798988971139"
+        "isbn-9798988971139",
+        "isbn-9798988971153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6b929af57a98ece",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bfadd63aa5ee34d1",
+  "origen": "copilot-web"
 }

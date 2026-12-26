@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen el fútbol y quieren conocer la trayectoria de Kylian Mbappé en un libro de tiempo libre. Quien no tenga interés por el fútbol ni por las biografías de deportistas encontrará poco que le retenga.",
+      "texto": "Kylian Mbappé protagoniza una biografía futbolística recomendada desde los 7 años. La narración relaciona su capacidad goleadora con el fichaje por el Paris Saint-Germain y su papel en la victoria de Francia en el Mundial de 2018, dos momentos centrales de su carrera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas resultan manejables para llevar al colegio, al entrenamiento o de viaje. En Kindle se lleva entero en el móvil y permite leerlo sin cargar con el ejemplar físico.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años puede leerse esta historia de Kylian Mbappé, presentada en 192 páginas. Su extensión permite recorrer el fichaje por el Paris Saint-Germain, su etapa junto a Neymar y la conquista del Mundial de 2018, con una narración centrada en acontecimientos deportivos concretos.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Supercracks del fútbol. Lamine Yamal comparte autores, Matt y Tom Oldfield, y serie con este título, aunque cambia de protagonista. Leyendas de la F1. Fernando Alonso también retrata a un deportista, pero pertenece a otra serie y a otro deporte.",
+      "texto": "Supercracks del fútbol. Lamine Yamal comparte el formato de biografía infantil y el interés por jugadores que destacaron desde jóvenes. Mbappé tiene como episodio central el Mundial de 2018; Lamine Yamal, su formación en el F. C. Barcelona y su participación en la Eurocopa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408311348",
-        "isbn-9788410043817"
+        "isbn-9788408311348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "714f3e89f0bb5f34",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a0aafb7445a7d93c",
+  "origen": "copilot-web"
 }

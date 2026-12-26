@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una aproximación breve a los clásicos narrativos de H. P. Lovecraft tienen en La llamada de Cthulhu un volumen de 96 páginas. Austral Editorial lo publica dentro de su oferta de relatos clásicos.",
+      "texto": "La llamada de Cthulhu interesa a lectores de terror que quieran conocer el origen del ciclo de horror cósmico de Lovecraft. Francis Thurston investiga documentos heredados del profesor Angell sobre sueños, alteraciones mentales y una figura monstruosa. El misterio avanza mediante testimonios y descubrimientos sucesivos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un archivo académico reúne indicios de fenómenos que parecen conectados con un culto anterior a la humanidad. Francis Thurston reconstruye las pesquisas de su tío y descubre una amenaza que desborda las explicaciones habituales. La narración utiliza documentos, sueños y objetos arqueológicos para desarrollar el miedo a lo desconocido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llamada de Cthulhu y El color que cayó del cielo (Ficción Kids) incluye el mismo título narrativo junto a otro relato de H. P. Lovecraft. La edición de Austral Editorial presenta La llamada de Cthulhu en un volumen de 96 páginas.",
+      "texto": "Los mitos de Cthulhu reúne varias historias del universo de criaturas primigenias creado por Lovecraft. La llamada de Cthulhu presenta el relato que inauguró ese ciclo y concentra la investigación en los documentos del profesor Angell y la amenaza asociada a Cthulhu.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427251670"
+        "isbn-9791387752415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acab031e8e372db9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "58f5af8132c7395d",
+  "origen": "copilot-web"
 }

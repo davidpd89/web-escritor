@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en dinosaurios y en libros breves de cartón para mirar acompañado. No encaja con quien busca un relato con principio y desenlace, porque son 10 páginas centradas en el tema del título.",
+      "texto": "Pensado para prelectores de 2 años en adelante: Roger Priddy plantea contrastes visuales entre dinosaurios amistosos o aterradores y con rayas o manchas. La serie Primeras travesías busca ese primer contacto manipulativo con el libro.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "categorias"
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega pasando las páginas de cartón y buscando dinosaurios en cada una, nombrándolos o contándolos en voz alta. Sus 10 páginas hacen que la ronda sea corta y se pueda repetir cambiando la consigna, por ejemplo buscar el más grande.",
+      "texto": "Tirar de la lengüeta activa ilustraciones en acetato que cambian el aspecto del dinosaurio para comparar opuestos. El juego consiste en elegir cuál gusta más entre las dos opciones que muestra cada lámina.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, como libro de cartón de Océano Travesía. Para 10 páginas, ese formato sirve para agarrarlo, pasarlo y guardarlo en una estantería infantil sin necesidad de una edición en pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "Diez páginas en tapa dura y un bloque compacto de 1,8 × 1,8 × 10,7 cm sostienen el manejo de manos pequeñas desde los 2 años. Los 400 g dan peso suficiente para que la pieza no se mueva al tirar de las pestañas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Coche rojo, coche verde (Primeras Travesías), también de Roger Priddy. Ambos comparten serie y autoría según los títulos, pero este se organiza alrededor de dinosaurios y el otro, alrededor de coches y colores.",
+      "texto": "Comparte mecánica de lengüetas y acetatos con Coche rojo, coche verde, también de Roger Priddy, centrado en los opuestos. Cambia el repertorio de imágenes: aquí mandan los dinosaurios en lugar de los vehículos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9786075840628"
@@ -46,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8da7543c8d76e025",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a494e108e8476d52",
+  "origen": "gemini-web"
 }

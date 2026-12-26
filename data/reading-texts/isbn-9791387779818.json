@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de manga Josei que empiecen una serie, porque el título lo identifica como nº 01/04. No encaja con quien busque tomo único, ya que Ami Uozumi firma una entrega numerada de 176 páginas.",
+      "texto": "Interesa a lectores de manga cotidiano que prefieren adultos, piso compartido y un gato. Ami Uozumi presenta a Akari, librera de más de 40 años, Kanoko, empleada de clínica, y Jin, de tienda de diseño interior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el tomo de 176 páginas se guarda junto a los siguientes de la serie. En Kindle, se lee en pantalla y ocupa menos espacio si se siguen las cuatro entregas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación es 14 años para 176 páginas tranquilas de convivencia. Akari ha vivido siempre en Kumamoto y comparte piso por primera vez; lo anómalo para ella es disfrutar esa nueva rutina con Mikazuki.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tres adultos un poco perdidos comparten casa sin ser familia ni pareja, unidos por Mikazuki. Para Akari, salir de su vida normal en Kumamoto convierte lo cotidiano en avance lento hacia realizarse.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Vidas en Luna creciente nº 02/04: 2 (Manga Josei), de Ami Uozumi, continuación directa por numeración y autoría. Frente a ese segundo tomo, Vidas en luna creciente nº 01/04: 1 (Manga Josei) es el punto de entrada.",
+      "texto": "Vidas en Luna creciente nº 02/04 suma a Fû y Gii y agita las relaciones de Akari, Kanoko y Jin. El primer tomo, en cambio, se queda en formar la casa y en el vínculo inicial con Mikazuki.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387918231"
@@ -35,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ee595ff7b0479f9",
+  "encargo": 2,
+  "fuente_hash": "9206c6a48ef3a24d",
   "origen": "meta-web"
 }

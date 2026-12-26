@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vinland Saga nº 29 (Manga Seinen), de Makoto Yukimura, se orienta a lectores de manga interesados en aventuras y ambientaciones históricas. Su identificación como seinen apunta a un público adulto, mientras que su numeración lo hace menos adecuado para quien busca una historia independiente con la que iniciarse sin entregas anteriores.",
+      "texto": "Interesa a lectores que han llegado con Thorfinn hasta Vinland y buscan el cierre de la serie. Makoto Yukimura lo pone ante un país en paz amenazado por disonancias con los nativos, epidemia y belicistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vinland Saga nº 29 (Manga Seinen) cuenta con 288 páginas en tapa blanda, publicadas por Planeta Cómic. El formato físico permite recorrer las páginas del manga sin pantalla y conservar el volumen junto a otros de la colección. La edición está en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación es 14 años para 288 páginas de Escandinavia vikinga del siglo XI. Pesan venganza y esclavitud pasadas, una epidemia con estragos y el estallido final tras fracasar las negociaciones.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Thorfinn declara su retirada ante el jefe nativo y propone evitar la guerra en Vinland. La calma dura poco: un acontecimiento sin precedentes empuja a los partidarios de combatir y rompe el acuerdo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El guerrero del antifaz: Edición 80º aniversario vol. 03 comparte con Vinland Saga nº 29 (Manga Seinen) el interés por las aventuras narradas en viñetas. La diferencia está en la tradición editorial y la autoría: el primero pertenece a Manuel Gago y el segundo es un manga de Makoto Yukimura. Ambos títulos identifican entregas numeradas.",
+      "texto": "Issak 17 sitúa a un guerrero japonés en un conflicto europeo del siglo XVII, con captura de Lorenzo como meta. Vinland Saga cierra en el siglo XI preguntando qué es un verdadero guerrero tras venganza y esclavitud.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388074141"
+        "isbn-9788467982572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f8530f07ec9a14f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b158ab663667ee2b",
+  "origen": "meta-web"
 }

@@ -1,45 +1,37 @@
 {
   "id": "isbn-9788410391673",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nina Sweet titula Vicio una novela de romance publicada por Titania. Sus 384 páginas desarrollan esa palabra única del título.",
+      "texto": "El suspense romántico ambientado en ambientes nocturnos adultos puede atraer a lectores que disfrutan de las identidades secretas. Una inspectora infiltrada y un criminólogo investigan varias muertes relacionadas con un club de intercambio de parejas mientras intentan gestionar su atracción mutua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Titania publica Vicio en tapa blanda, con 384 páginas. No figura edición en Kindle para Nina Sweet.",
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de unas muertes sospechosas en Marbella obliga a dos personajes con intereses convergentes a ocultarse información personal. El desconocimiento de sus verdaderas identidades alimenta tanto la tensión criminal como el conflicto sentimental, al convertir la atracción en una dificultad añadida.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cicatrices, de Eva Mayro, comparte un título breve y corporal con Vicio, de Nina Sweet. Cada tarde a las ocho, de Víctor M. del Pozo, se diferencia por fijar una hora en el título frente al vicio de Nina Sweet.",
+      "texto": "Amor Eterno nº 03 desarrolla una búsqueda sentimental mediante una narración que combina emoción e intriga. Vicio sitúa esa convivencia entre tensión afectiva y suspense en un contexto policial contemporáneo, con dos investigadores cuya atracción complica la resolución de varios asesinatos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412957297",
-        "isbn-9791387973131"
+        "isbn-9791388103483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4756fac7dd47adbf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8c465df50bb205d6",
+  "origen": "chatgpt-web"
 }

@@ -4,36 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las rosas del sur (Best Seller | Ficción) interesa a lectores adultos que buscan literatura de viajes relacionada con la historia y el arte. Julio Llamazares firma una obra que también se vincula editorialmente con el ensayo y la narrativa contemporánea, por lo que reúne referencias de varios ámbitos literarios.",
+      "texto": "Interesa a lectores de viajes y arquitectura que quieren cerrar el recorrido catedralicio de Llamazares. Este volumen va de Madrid a Canarias por Extremadura, Levante, Andalucía y Baleares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Setenta y cinco catedrales se leen como espejos de personas y paisaje a través del tiempo. La mirada humanista, con ironía y crítica, atiende a turismo, devoción, curiosidad y costumbre.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 696 páginas de Las rosas del sur (Best Seller | Ficción) se presentan en tapa blanda, dentro de la edición de bolsillo de Penguin Bolsillo. El volumen de Julio Llamazares está publicado en castellano y lleva fecha editorial del 2019-09-12.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Las rosas de piedra (Best Seller | Ficción) comparte con Las rosas del sur (Best Seller | Ficción) la autoría de Julio Llamazares y la relación entre viajes y arte. Sus títulos distinguen dos referencias: la piedra en el primero y el sur en el segundo; ambos pertenecen al ámbito de la literatura de viajes.",
+      "texto": "Las rosas de piedra se ocupa de las catedrales del norte tras más de dieciséis años de visitas y leyendas. Las rosas del sur concluye diez años después el proyecto de setenta y cinco catedrales, de Madrid a Canarias e islas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -43,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "859075063e56fc02",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "913c23983d89e661",
+  "origen": "meta-web"
 }

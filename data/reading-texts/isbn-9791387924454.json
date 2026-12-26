@@ -4,37 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un oscuro olvido (Lo más visto) se dirige a lectores juveniles que buscan combinar elementos fantásticos y relaciones románticas dentro de una misma novela. Encaja menos con quienes prefieren la fantasía sin componente sentimental o el romance desarrollado exclusivamente en entornos realistas.",
+      "texto": "Desde los 16 años, Un oscuro olvido interesa a lectores de romantasy con pactos feéricos y amores difíciles. Emeline Lark debe negociar con el Rey del Bosque para recuperar a su abuelo, mientras Hawthorne Fell intenta detenerla. El precio de ese acuerdo y una maldición convierten la atracción entre ambos en una alianza arriesgada.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, la novela presenta desapariciones, amenazas sobrenaturales y una maldición que pone en peligro a sus personajes. Emeline entrega su voz para liberar a su abuelo y queda atrapada en un entorno feérico hostil. La intimidación ejercida por Hawthorne y la pérdida de autonomía forman parte de la tensión emocional.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 464 páginas de la edición en tapa blanda permiten abordar una lectura extensa en papel con una cubierta flexible. Este formato facilita alternar sesiones de lectura en casa y fuera de ella, aunque el volumen requiere más espacio que una novela corta.",
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda del abuelo de Emeline Lark conduce a un bosque gobernado por fuerzas feéricas. El intercambio de su voz por la libertad familiar introduce un conflicto entre sacrificio y supervivencia. Hawthorne Fell pasa de obstaculizar la búsqueda a convertirse en un aliado necesario, mientras una maldición amenaza el mundo del Rey del Bosque.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Un oscuro olvido cuenta con una primera edición limitada de cantos pintados y traducción de Elena Macian Masip. El volumen de Montena reúne 464 páginas y presenta la historia de Emeline Lark y el Rey del Bosque. El acabado decorativo de los cantos distingue esta tirada de las presentaciones ordinarias.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rebel Witch (Crimson Moth. Libro 2) (Best Seller | Ficción) comparte con Un oscuro olvido (Lo más visto) la autoría de Kristen Ciccarelli. La diferencia relevante al elegir entre ambos es que el título de Rebel Witch lo identifica como el n.º 2 de Crimson Moth, mientras que Un oscuro olvido (Lo más visto) combina fantasía y romance juvenil.",
+      "texto": "Un oscuro olvido comparte con Heartless Hunter el romance entre personajes enfrentados por fuerzas sobrenaturales. Heartless Hunter sitúa el conflicto entre una bruja perseguida y un cazador; Un oscuro olvido lo desarrolla mediante una maldición feérica y un pacto con el Rey del Bosque. La tensión amorosa se vincula en ambos casos con el peligro de confiar en otra persona.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387871307"
+        "isbn-9791387871291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5521980eb6b59bff",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "df8629dbdb35df7d",
+  "origen": "copilot-web"
 }

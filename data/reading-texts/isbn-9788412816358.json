@@ -1,45 +1,39 @@
 {
   "id": "isbn-9788412816358",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuerpo blanco: 39 es un libro de poesía donde una imagen corporal y el número 39 componen el título. Ultramarinos Editorial lo clasifica en poesía, sin anunciar antología ni selección de varios autores en la cubierta. La firma aparece reducida a unas iniciales en la ficha de autoría.",
+      "texto": "Monólogo poético de 100 páginas en clave de terror psicológico, dirigido a lectores de lírica sombría y tensión dramática. Atrae a quienes ya siguen la línea de L. T. en Ultramarinos Editorial.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ultramarinos Editorial ofrece Cuerpo blanco: 39 en castellano, en tapa blanda y con 100 páginas. Su ISBN es 9788412816358 y la fecha de publicación indicada es 2026-02-11. No consta Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Un alcalde recién estrenado se encierra en un hotel frente al volcán y despliega un discurso asfixiante ante su acompañante. El conflicto gira en torno a nombrar el mal y el desgaste del amor.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "37, de Alicia Savaxe, reduce el título a un número, mientras Cuerpo blanco: 39 combina una imagen corporal con el 39. A la deriva (Eria), de Bartolomé Ferrando, usa en cambio la expresión a la deriva como centro del título.",
+      "texto": "A diferencia de El rito, abandona la elegía fragmentaria de infancia para sostener un cerco verbal nocturno. Con La temperatura de la igualdad comparte la pregunta por la identidad, pero con clima de amenaza.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399166828",
-        "isbn-9791387753757"
+        "isbn-9791387751609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa04098a3e4fe728",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a2d98ab796489600",
+  "origen": "gemini-web"
 }

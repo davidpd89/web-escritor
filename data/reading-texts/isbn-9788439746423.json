@@ -1,44 +1,37 @@
 {
   "id": "isbn-9788439746423",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laia Jufresa firma Wishbone, una obra de narrativa contemporánea de 424 páginas. Esa extensión la sitúa entre las novelas largas actuales en castellano.",
+      "texto": "La narración en orden temporal inverso atraerá a lectores interesados en reconstruir relaciones personales. Las conexiones entre Tor Sima y Vica Luft adquieren significado a medida que la historia retrocede y revela las circunstancias que han marcado sus vidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "424 páginas en tapa blanda conviven con versiones en Kindle y en audiolibro. Wishbone es así el título con más formatos disponibles de esta selección de Laia Jufresa.",
+      "modulo": "encaje_documentado",
+      "texto": "El museo dedicado al color en Oaxaca y la maternidad en solitario en Edimburgo establecen dos experiencias vitales diferentes. La novela examina cómo las necesidades económicas, las aspiraciones artísticas y las pérdidas afectivas condicionan los vínculos que cada persona construye.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cometas en el cielo / The Kite Runner, de Khaled Hosseini, es otra novela contemporánea muy difundida con título bilingüe. Wishbone, de Laia Jufresa, mantiene en cambio un título breve en inglés y 424 páginas.",
+      "texto": "A media luz comparte la exploración de los afectos y el deseo durante la vida adulta. Wishbone amplía esa preocupación hacia la maternidad, la amistad y las familias elegidas mediante una estructura retrospectiva que conecta experiencias separadas geográficamente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786073865692"
+        "isbn-9788426433688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb722996e73bbafc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a9779c898fc95e8b",
+  "origen": "chatgpt-web"
 }

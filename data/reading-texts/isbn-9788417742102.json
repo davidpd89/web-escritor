@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que continúan con Pippi tras el primer volumen la reencuentran independiente y divertida en 128 páginas. Vive sola con caballo y mono, compra caramelos y juguetes con monedas de oro y no deja que un abusón gane.",
+      "texto": "Volumen de 8 años en adelante dentro de la serie Pippi para lectores que disfrutan de su desafío constante a las normas. Traducido por Ulla Ljungström y Esther Rubio Muñoz, figura como nº 708 en Libros de acción y aventura para niños el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "traduccion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 128 páginas y 240 g en 14 × 21 cm se adaptan a lectores desde 8 años que buscan un ritmo ligero. Editorial Kókinos lo ofrece solo en tapa dura.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pippi Calzaslargas presenta en 1945 a la niña más fuerte del mundo en Villa Villekulla. Pippi se embarca continúa con esa misma base de caballo, mono y maleta de oro, en un volumen algo más breve.",
+      "texto": "En relación con Pippi en los mares del sur, comparte el repertorio de travesuras de Astrid Lindgren con una extensión algo más contenida. Frente a Pippi Calzaslargas, asume ya la familiaridad con el reparto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788417742119",
         "isbn-9788417742096"
       ]
     }
@@ -25,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "35a934f1dab810a4",
-  "origen": "meta-web"
+  "fuente_hash": "0d4fa1df7bd7a886",
+  "origen": "gemini-web"
 }

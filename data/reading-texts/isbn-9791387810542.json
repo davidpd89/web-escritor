@@ -1,42 +1,39 @@
 {
   "id": "isbn-9791387810542",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel escarlata (Serie Mindf*ck #3) está dirigido a lectores que buscan una combinación de romance y thriller en una obra perteneciente a una serie. El título lo identifica como el n.º 3 de Mindf*ck y tiene 240 páginas. No encaja con quien prefiera una novela presentada como independiente o busque exclusivamente romance sin elementos de misterio.",
+      "texto": "Como tercera novela de Mindf*ck, interesa a lectores que buscan relaciones sentimentales atravesadas por secretos peligrosos. La perspectiva íntima de una protagonista vengativa permite examinar la distancia entre su comportamiento real y la imagen vulnerable que proyecta ante su pareja.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ángel escarlata (Serie Mindf*ck #3) se ofrece en tapa dura y Kindle. La edición física de Contraluz tiene 240 páginas y permite conservar esta entrega como volumen de colección. Kindle resulta una alternativa para leerla en formato digital, especialmente cuando se quiere evitar transportar el libro en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "El vínculo con Logan Bennett despierta en la protagonista deseos incompatibles con su compromiso de vengarse. La tensión procede de mantener una relación afectiva mientras oculta su verdadera naturaleza y contempla la violencia como respuesta ante cualquier amenaza contra su pareja.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ángel escarlata (Serie Mindf*ck #3) comparte autoría y pertenencia a Mindf*ck con Mentiras (Serie Mindf*ck #4), de S.T. Abby. Los títulos identifican entregas diferentes: el primero señala el n.º 3 y el segundo el n.º 4. Para quien quiera reunir la serie, la distinción permite localizar cada volumen sin confundirlos.",
+      "texto": "Mentiras (Serie Mindf*ck #4) continúa la historia iniciada en los volúmenes anteriores, y Rojo sangre (Serie Mindf*ck #5) la concluye. Ángel escarlata desarrolla una etapa intermedia en la que adquiere especial importancia la contradicción entre el deseo de intimidad y la necesidad de ocultarse.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387810580",
         "isbn-9791387810566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3c013adf70ec99c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "953d979ad669fd7b",
+  "origen": "chatgpt-web"
 }

@@ -4,43 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores infantiles de fantasía y aventuras encuentran en este volumen de J.K. Rowling una lectura de 880 páginas. Forma parte de la selección de clásicos infantiles de Salamandra.",
+      "texto": "Quinto volumen ilustrado por Xavier Bonet: interesa a lectores jóvenes que necesitan apoyo visual en una novela larga. Una orden secreta se reúne en Grimmauld Place mientras el ministerio persigue a Dumbledore.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 7 años, pero alcanza 880 páginas y 1250 g en tapa dura. Voldemort está cerca, muchos niegan su regreso y la campaña contra Dumbledore añade presión política a la aventura.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La resistencia se organiza dentro y fuera de Hogwarts: orden secreta en Grimmauld Place y alianza escolar a favor del director. El conflicto combina negación oficial, persecución y defensa de lo justo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet ilustra esta versión de la novela de J.K. Rowling destinada al público infantil, diferenciada de las ediciones conmemorativas del 20º aniversario. Salamandra publicó el volumen en castellano el 6 de noviembre de 2025, con 880 páginas y encuadernación en tapa dura.",
+      "texto": "Xavier Bonet ilustra por primera vez la saga como artista nacional, con cubiertas nuevas y guardas impresas. Hay ilustraciones al inicio de cada capítulo y varias dobles de escenas en formato grande.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "afines_catalogo"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte obra con Harry Potter y la Orden del Fénix – Gryffindor (Harry Potter [edición del 20º aniversario] 5). Ambas versiones contienen la misma novela de J.K. Rowling, pero pertenecen a colecciones editoriales diferentes: una dedicada al aniversario y otra ilustrada por Xavier Bonet.",
+      "texto": "Harry Potter y el cáliz de fuego con ilustraciones de Xavier Bonet es el cuarto volumen de la misma línea. La Orden del Fénix continúa después del Torneo de los Tres Magos, ya con el ministerio contra Dumbledore.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418174605",
-        "isbn-9788478887422"
+        "isbn-9788419275837",
+        "isbn-9788466393669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67776c22c0e414c3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "03859eb4f4936d72",
+  "origen": "meta-web"
 }

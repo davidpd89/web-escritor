@@ -4,22 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las preguntas sobre jugadores históricos, récords y mundiales están dirigidas a niños aficionados al fútbol. El estuche reúne 24 ejemplares surtidos con tarjetas de preguntas y respuestas. La actividad puede realizarse individualmente o en grupo y permite comprobar conocimientos sobre ligas y competiciones.",
+      "texto": "Desde los 7 años, quien presume de saber fútbol puede probarse con tarjetas de preguntas y respuestas. Entran jugadores legendarios, récords, ligas del planeta y mundiales con su historia. Se juega solo o con amigos, y fallar sirve para aprender la respuesta.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El estuche con 24 ejemplares surtidos se plantea desde los 7 años como colección de tarjetas, no como lectura seguida. Mide 21 × 24 × 33 cm, tamaño de caja para guardar el juego completo. Las preguntas de fútbol se sacan por rondas, en solitario o en grupo.",
       "evidencias": [
         "titulo",
+        "edad_recomendada",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Busca y encuentra los dinosaurios también plantea un juego de observación y reconocimiento, pero utiliza imágenes de animales prehistóricos. Aprendo a dibujar propone actividades guiadas de creación artística. Fútbol Másters sustituye esas tareas por preguntas sobre jugadores, récords, ligas y mundiales.",
+      "texto": "Busca y encuentra los dinosaurios pide localizar dinosaurios en un libro de cartón con mucho lío. Fútbol Másters cambia la búsqueda visual por tarjetas de preguntas sobre ligas, récords y mundiales. Uno se juega mirando y el otro respondiendo de memoria.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342296",
         "isbn-9791370346270"
       ]
     }
@@ -27,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "091333f7cb36f6c0",
-  "origen": "copilot-web"
+  "fuente_hash": "86dcb54b4e2852f3",
+  "origen": "meta-web"
 }

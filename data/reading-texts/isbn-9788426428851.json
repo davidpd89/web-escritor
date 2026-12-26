@@ -4,35 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mafalda protagoniza La vida según Mafalda, de Quino, en un volumen de 168 páginas. Su extensión supera la de los tomos temáticos breves de La pequeña filosofía de Mafalda.",
+      "texto": "Lectores interesados en la filosofía cotidiana de Mafalda tienen una recopilación de 168 páginas. Ella y sus amigos preguntan por vida moderna, trabajo, futuro y qué querrán ser de mayores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La vida según Mafalda se identifica como Tapa blanda · Lumen, con 168 páginas y fecha 2024-09-26. No hay Kindle ni audiolibro entre los formatos disponibles, solo ese impreso en castellano. Su referencia es 9788426428851.",
+      "modulo": "encaje_documentado",
+      "texto": "Juegos, calles, colegio y vacaciones sirven de escenario a interrogantes sobre estar vivo. El tono rebelde y divertido evita tratado: cada pregunta nace de una escena ordinaria y queda resonando.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un aire de familia (La pequeña filosofía de Mafalda) es un tomo temático de Quino, más acotado por su título. La vida según Mafalda, con 168 páginas, plantea un recorrido más amplio por Mafalda.",
+      "texto": "Un aire de familia concentra dudas en padres, trabajo y envejecimiento dentro de casa. La vida según Mafalda sale a calles, colegio y vacaciones y amplía el tema a 168 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788426432995"
@@ -41,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9adedb641913bb60",
+  "encargo": 2,
+  "fuente_hash": "14ea80667574c3b2",
   "origen": "meta-web"
 }

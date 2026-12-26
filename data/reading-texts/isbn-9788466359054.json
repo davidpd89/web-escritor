@@ -3,18 +3,26 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Lectoras de saga familiar para sentirse bien seguirán a Leena Cotton, obligada a dos meses de vacaciones y agotada en Londres. Su abuela Eileen, imparable y soltera a los setenta y nueve años en Hamleigh, irá a Londres a buscar amor durante ocho semanas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Novela de intercambio durante ocho semanas. Nieta y abuela ocupan rutinas ajenas y descubren fricciones nuevas. Pensionistas, profesor del pueblo e hípsters londinenses alteran planes.",
+      "texto": "Leena se ocupará de todo en Hamleigh entre marabuntas de pensionistas y el profesor del pueblo, insoportable pero atractivo. Eileen afrontará webs de citas e hípsters londinenses, y ambas descubrirán que vivir la vida de otra no es sencillo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo el muérdago mantiene la tensión en un hotel navideño. En tus zapatos la reparte entre Londres y Hamleigh. Piso para dos la crea compartiendo cama sin conocerse.",
+      "texto": "Bajo el muérdago enfrenta a Izzy y Lucas salvando el hotel Forest Manor en diciembre, rivalidad laboral frente a intercambio abuela nieta. Piso para dos comparte cama entre Tiffy y Leon desconocidos, sin Hamleigh, pensionistas ni webs de citas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466394444",
@@ -22,12 +30,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: empieza con una fórmula gastada («Encaja con lectores»): abre con el dato propio de este libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "faadf9d8ccc85f5e",
+  "fuente_hash": "a3f1fbca22d174ba",
   "origen": "meta-web"
 }

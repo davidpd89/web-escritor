@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de Blue Jeans que buscan misterio con romance y una novela larga de 528 páginas. El título, La última vez que pienso en ti, pone el acento en el vínculo entre personajes además de en la intriga. No encaja con quien quiere solo crimen sin componente romántico ni con quien busca una lectura breve.",
+      "texto": "Interesa a lectores juveniles desde 14 años interesados en editoriales e influencers literarios. Ángela Fletcher desaparece antes de Sant Jordi tras firmar primera novela y conocer a Arán.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee en papel un volumen de 528 páginas sin cubierta rígida. En Kindle se lleva entero en el móvil y se retoma donde se dejó.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años e incluye contenido sensible. Desaparición sin rastro de Ángela Fletcher, cadáver de escritora emergente, amor e investigación policial sostienen el riesgo emocional.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jóvenes que desean ser escritores, editoriales e influencers forman escenario del misterio barcelonés. Encuentro de película con Arán precede desaparición y hallazgo que conmociona a la ciudad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Los 15 de Fosbury porque ambos son de Blue Jeans y combinan romance y misterio juvenil. Se diferencian en el título: uno habla de pensar en ti y el otro de un grupo de 15.",
+      "texto": "Los 15 de Fosbury mezcla amor, amistad y ambición entre deportistas de academia. La última vez que pienso en ti traslada ambición a escritoras jóvenes, Sant Jordi y desaparición investigada.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408318187"
@@ -36,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d9acc65463ba753",
+  "encargo": 2,
+  "fuente_hash": "165100c7962c3d30",
   "origen": "meta-web"
 }

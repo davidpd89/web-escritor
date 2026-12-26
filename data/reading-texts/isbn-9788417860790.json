@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de la cultura escrita y los orígenes del libro en el mundo antiguo. Su enfoque ensayístico y sus 452 páginas encajan menos con quienes buscan una novela histórica o una introducción breve a la materia.",
+      "texto": "Conecta con quienes disfrutan de la no ficción que cruza crónicas antiguas, viajes y oficio lector. Irene Vallejo traza casi treinta siglos de soportes —del junco a la luz— en 452 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 452 páginas y permite alternar la lectura continuada con consultas puntuales. El papel facilita señalar pasajes, incorporar notas personales y recuperar fragmentos durante futuras relecturas.",
+      "modulo": "esta_edicion",
+      "texto": "Publicada en julio de 2026 por Ediciones Siruela en tapa blanda, Kindle y audiolibro, integra la serie de ensayo con un peso de 1050 g. Mantiene el recorrido entre la Villa de los Papiros, Sarajevo y debates sobre posverdad.",
       "evidencias": [
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Más que un inventario de bibliotecas, el centro son escribas, espías, monjas y traductores anónimos que salvaron textos. El salto de Aristófanes o Hipatia al presente sostiene una defensa coral de la memoria escrita.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manifiesto por la lectura / Manifesto for Reading comparte con este ensayo la autoría de Irene Vallejo y el interés por la cultura lectora, aunque adopta el planteamiento de un manifiesto. El infinito en un junco (edición limitada · cantos tintados): La invención de los libros en el mundo antiguo (Campaña | Edición con cantos tintados) aborda el mismo tema y se distingue por el acabado de los cantos.",
+      "texto": "Respecto a Manifiesto por la lectura, amplía el alegato en una panorámica histórica de largo aliento con escenas de batalla y taller. Con El infinito en un junco (edición limitada · cantos tintados) comparte el mismo viaje documental sin el reclamo de encuadernación especial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466393041",
@@ -36,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e7d08051e70bab8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "21849c2b3b01cdb0",
+  "origen": "gemini-web"
 }

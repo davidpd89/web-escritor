@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y aventuras y acepta una extensión de 512 páginas de William Boyd. No encaja con quien busca una lectura corta o un relato contemporáneo breve.",
+      "texto": "Indicada para quienes disfrutan de biografías ficticias de largo aliento y escenarios cambiantes. William Boyd despliega 512 páginas en Alfaguara, traducidas por Laura Martín de Dios.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 512 páginas en papel para leer en casa. En Kindle esa misma extensión se lleva en el móvil o en un lector sin cargar con el volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Desde 1799, Cashel Greville Ross atraviesa Cork, Waterloo, Zanzíbar, Sri Lanka, Pisa y Rávena entre oficios, vínculos con poetas románticos y pérdidas. El pulso combina aventura transcontinental y examen moral en 512 páginas traducidas por Laura Martín de Dios. En tapa blanda de 740 g, marcó el nº 10154 en Ficción histórica el 26 de diciembre de 2026.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La luna de Gabriel (Literaturas), de William Boyd, porque comparte autor y la colección Literaturas que figura en ambos títulos. Se diferencia en el compromiso de lectura: El romántico (Literaturas) tiene 512 páginas y se sitúa entre novela histórica y aventuras. Quien ya leyó a William Boyd puede usar esa afinidad de autoría, pero debe contar con un volumen extenso antes de empezarlo.",
+      "texto": "La luna de Gabriel mantiene el pulso de William Boyd, pero condensa el conflicto en el espionaje del siglo XX. La tierra más salvaje comparte la densidad histórica y el choque con el entorno, desde otra perspectiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410496842"
+        "isbn-9788410496842",
+        "isbn-9788426425669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2e046d15690b2c4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d816cfcb0510380d",
+  "origen": "gemini-web"
 }

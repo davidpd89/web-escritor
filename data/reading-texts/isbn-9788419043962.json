@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Henri Matisse y La tristeza del rey sitúan la lectura en el arte para público infantil. Elizabeth Amzallag-Augé firma este título de la colección El arte en juego, pensado para acercarse a un artista concreto.",
+      "texto": "A pequeños desde 6 años les recomiendo La tristeza del rey de Matisse en formas recortadas. Elizabeth Amzallag-Augé guía el juego de mirar siluetas. ¿Sol o naranja, flor o mano?, pregunta el libro.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El arte en juego marca el planteamiento: Henri Matisse: La tristeza del rey se lee como una entrada breve a esa obra. Sus 32 páginas permiten recorrerlo de una sentada y volver a las imágenes de Henri Matisse.",
+      "texto": "Imágenes, preguntas, sorpresas gráficas y juegos presentan obra del Centre Pompidou página tras página. Formas sencillas parecen desprenderse y encajar hasta organizar composición. Como estar en taller de Matisse viendo tijeretazos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cinco Tintas lo publica en tapa dura, sin otra opción entre los formatos disponibles. Son 32 páginas en castellano en esa única encuadernación de Henri Matisse: La tristeza del rey (El arte en juego).",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años, 32 páginas en tapa dura dejan tiempo a adivinar cada silueta. Jose Luis Díez Lerma traduce el texto de acompañamiento. Colección para descubrir arte actual jugando.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vasily Kandinsky: Cielo azul (El arte en juego) comparte colección y cambia el artista y la obra de referencia, de Henri Matisse a Vasily Kandinsky. Antoni Gaudí - ¡Mira qué artista! también parte de un creador concreto, aunque su título no lo integra en El arte en juego.",
+      "texto": "Vasily Kandinsky: Cielo azul juega con extrañas criaturas entre microscopio y telescopio. Henri Matisse: La tristeza del rey juega a reconocer formas recortadas que encajan. Cambia ampliar cielo por componer siluetas de colores.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419043986",
-        "isbn-9788411583152"
+        "isbn-9788419043986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d206f6c89d28624a",
+  "encargo": 2,
+  "fuente_hash": "bc51651d315f5ef7",
   "origen": "meta-web"
 }

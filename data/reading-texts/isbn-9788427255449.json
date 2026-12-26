@@ -3,32 +3,44 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de Molino de 240 páginas. Ese formato se presta a tener el libro a mano, pasar páginas y volver atrás al tomar decisiones en el relato interactivo.",
+      "modulo": "para_quien",
+      "texto": "A partir de los 16 años, se recomienda a lectores de romantasy que disfrutan participando activamente en la aventura. La resolución de acertijos ilustrados permite intervenir en el desarrollo de una historia que combina relaciones sentimentales, criaturas sobrenaturales y decisiones narrativas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial establece una edad mínima de 16 años. La aventura combina situaciones de incertidumbre, relaciones románticas y encuentros con seres sobrenaturales, además de exigir atención a las ilustraciones para resolver los enigmas que condicionan el desenlace.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encuentro entre una joven humana y un fae desencadena una aventura vinculada al misterioso origen de un colgante. Los acertijos forman parte del recorrido narrativo y permiten al lector intervenir en la búsqueda de un desenlace favorable para la protagonista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El club del Misterio 1 - Asesinato en el pueblo: Más de 70 acertijos y un caso por resolver (Inspiración), de Dr. Gareth Moore, comparte autor y planteamiento participativo, aunque su tema es un caso por resolver con acertijos y no un romantasy. El club del Misterio 2 - La coartada perfecta: Más de 70 acertijos y un caso por resolver (Inspiración), de Dr. Gareth Moore, sigue la misma línea de acertijos y caso por resolver.",
+      "texto": "El club del Misterio 2 - La coartada perfecta combina acertijos con la investigación de un caso. Reina de espadas traslada esa participación activa del lector a una aventura sentimental ambientada entre criaturas mágicas, donde resolver enigmas contribuye a determinar el final.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788403526419",
-        "isbn-9788403526426",
-        "isbn-9786073861854"
+        "isbn-9788403526426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c82a95c14544f3bc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dfe3009e4ecfdbbe",
+  "origen": "chatgpt-web"
 }

@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia interesados en el recorrido de Atapuerca a Chueca que anuncia el subtítulo. Sus 384 páginas no encajan con quien busque ficción o una lectura infantil.",
+      "texto": "Edición de 384 páginas en Editorial Planeta para quienes prefieran el formato de ensayo mayor de esta historia de la disidencia ibérica. Mikel Herrán enlaza prehistoria y actualidad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 384 páginas se manejan en papel para subrayar y volver a capítulos concretos. En Kindle, el texto se lleva en el móvil o en un lector para leer en desplazamientos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina enterramientos antiguos, crónicas y figuras fuera de la ortodoxia para desmontar lecturas retrospectivas. El enfoque combina rigor documental y tono ágil, en ficha nº 23 en Arqueología el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Sobrevivir en el Medievo: Crónica de un viajero por Spania (No Ficción), también de Mikel Herrán. La diferencia está en el arco de Atapuerca a Chueca de este título frente al Medievo que anuncia el otro.",
+      "texto": "Frente a El siglo XIV en la península ibérica, acotada a caballeros y cortes de época, aquí se extiende el arco temporal. Con Fuero Juzgo en Latín y Castellano no comparte registro divulgativo, pese al marco ibérico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320098"
+        "isbn-9791399115024",
+        "isbn-9781021288868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d027652eedc7b45",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "384cda4c1f400577",
+  "origen": "gemini-web"
 }

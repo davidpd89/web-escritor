@@ -4,35 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paloma caída: Élite plateada 2, de Dani Francis, pertenece a la romantasy y combina fantasía con romance. El título lo identifica como el n.º 2 de Élite plateada, por lo que la numeración resulta relevante para situarlo dentro de esa serie. Su clasificación editorial también lo vincula con la novela juvenil.",
+      "texto": "Paloma caída es la segunda entrega de Élite plateada y continúa la historia de Wren Darlington tras descubrirse su identidad. Interesa a lectores que siguen el conflicto entre Modos y Primarios y la relación con Cross Redden. La aparición de Grayson Blake introduce nuevas dudas afectivas mientras la protagonista intenta recuperar la confianza de sus aliados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Faeris ofrece Paloma caída: Élite plateada 2 en tapa blanda y Kindle. La edición impresa de Dani Francis tiene 704 páginas, está publicada en castellano y lleva el ISBN 9791388108143. Ambas opciones corresponden al volumen identificado con el número 2 de Élite plateada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, Paloma caída desarrolla una guerra cada vez más violenta entre Modos y Primarios. Las amenazas, las pérdidas posibles y los conflictos sentimentales de Wren aportan una carga emocional intensa. Sus 704 páginas amplían las consecuencias políticas y personales de la primera entrega, con traiciones y decisiones difíciles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Wren al grupo revolucionario no resuelve sus problemas de pertenencia: sus compañeros todavía desconfían de ella. Cross intenta intervenir desde el interior del régimen, pero sus secretos amenazan la relación. La reaparición de Grayson añade otra lealtad personal a una guerra donde las decisiones sentimentales y políticas se condicionan mutuamente.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Élite plateada (Romantasy), de Dani Francis, es la comparación directa para Paloma caída: Élite plateada 2, porque ambos títulos comparten la identificación Élite plateada y combinan fantasía y romance. La diferencia está en su presentación: Paloma caída: Élite plateada 2 incorpora un título propio y el número 2, mientras que Élite plateada (Romantasy) aparece bajo el nombre de la serie sin esa numeración.",
+      "texto": "Élite plateada presenta el origen del conflicto mediante la infiltración de Wren en una institución militar enemiga. Paloma caída continúa después de la revelación de su identidad y desarrolla las consecuencias de esa exposición. El romance con Cross Redden permanece, pero la guerra revolucionaria y la relación con Grayson Blake amplían las tensiones personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387739478"
@@ -41,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11e387fd70866ba5",
+  "encargo": 2,
+  "fuente_hash": "24f03014bb5c4387",
   "origen": "copilot-web"
 }

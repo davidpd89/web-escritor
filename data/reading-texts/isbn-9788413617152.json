@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una fiesta de patrones pertenece a Los fantasmáticos y a Shackleton Kids, con Andrea Iachini como autora. El subtítulo lo define como libro infantil para aprender matemáticas sin miedo y su extensión es de 22 páginas. Shackleton Books lo publica el 30 de marzo de 2026.",
+      "texto": "Para pequeños lectores de entre 2 y 4 años que empiezan a reconocer regularidades visuales. La preparación de una fiesta proporciona situaciones familiares con las que descubrir el funcionamiento de las series y anticipar qué elemento corresponde colocar después.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Shackleton Books edita Una fiesta de patrones en tapa dura de 22 páginas y en Kindle. El libro infantil de Andrea Iachini sobre matemáticas salió el 30 de marzo de 2026 en castellano. La opción en papel es ese volumen breve en tapa dura; la alternativa registrada es la digital.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Las ilustraciones permiten observar los elementos decorativos, reconocer su orden y completar mentalmente las secuencias. El código QR amplía la experiencia mediante contenidos animados y actividades manipulativas que pueden realizarse en familia o en el aula.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 22 páginas de cartón están concebidas para niños de 2 a 4 años. El formato cuadrado y las ilustraciones en color facilitan la manipulación del volumen y la identificación de los elementos que componen cada serie.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Enigmas de mitología, de Víctor Sabaté, comparte el planteamiento infantil de aprender mediante enigmas o patrones. Una fiesta de patrones se centra en matemáticas con Los fantasmáticos, no en mitología.",
+      "texto": "El jardín de los números comparte el aprendizaje matemático mediante aventuras protagonizadas por los fantasmáticos. Mientras aquel cuento introduce la numeración hasta el diez, Una fiesta de patrones trabaja la identificación de regularidades y la continuación de series.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387709983"
+        "isbn-9788413617268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ab8d05f662a9ab1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8374f1eb331b71fc",
+  "origen": "chatgpt-web"
 }

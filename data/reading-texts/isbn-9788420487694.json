@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mansión plagada de enigmas interesa a lectores infantiles de acertijos que llegan a tercera parte del Torreón de los enigmas. Miembros de 3S reciben invitación misteriosa y cada esquina trae reto para mentes despiertas. Son 192 páginas con humor para mantener cerebro en forma.",
+      "texto": "Interesa a niños desde los 9 años que quieren acertijos con humor y una mansión por recorrer. La Sociedad Secreta de Superlistos acepta una invitación misteriosa y encuentra un reto detrás de cada esquina.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "192 páginas en tapa blanda, también en Kindle, contienen la tercera parte iniciada con el Torreón de los enigmas. Desde los 9 años, los 201 acertijos se pueden atacar por tandas sin leerlo como novela seguida.",
+      "evidencias": [
         "numero_paginas",
-        "genero_amazon",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La isla de los misterios (Sociedad secreta de superlistos) viaja a isla extraña con 201 enigmas y nuevos personajes. La mansión de los enigmas encierra invitados en interior donde cada esquina esconde acertijo. Invitación y 201 retos se repiten; cambia recorrer isla o mansión.",
+      "texto": "La isla de los misterios lleva a la Sociedad Secreta a una isla extraña con otros 201 enigmas. Los misterios del faro cambia la mansión por un faro, manteniendo acertijos y adivinanzas para mentes despiertas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420440095"
+        "isbn-9788420440095",
+        "isbn-9788420485973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "32580769d71c4cc3",
+  "fuente_hash": "adac5834a14359a5",
   "origen": "meta-web"
 }

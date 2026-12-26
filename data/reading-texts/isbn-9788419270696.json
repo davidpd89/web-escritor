@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jose Pellon Martin firma Salvame la vida, una obra de narrativa contemporánea de 256 páginas. Cultropia la publica en castellano como título independiente, sin indicación de saga en su título.",
+      "texto": "Quienes busquen ficción contemporánea áspera sobre supervivencia y adicción con un perro como ancla. Jose Pellon Martin traza en 256 páginas el pulso de Roberto Poncela para no volver a la heroína.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cultropia registra Salvame la vida, ISBN 9788419270696, únicamente en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles. El ejemplar de Jose Pellon Martin reúne 256 páginas en castellano. Su fecha editorial es 2026-04-30.",
+      "modulo": "encaje_documentado",
+      "texto": "Un escritor santanderino golpeado por su pasado intenta sostenerse en la lealtad canina hasta que un giro cruel lo desestabiliza. La novela cruza crudeza con ironía seca en los pasajes más sombríos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "isbn13",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Apoptosis, de Ray Martín Llanes, sirve como contraste por su título de una sola palabra frente a Salvame la vida, formulado como una petición. Jose Pellon Martin y Ray Martín Llanes firman obras distintas, sin serie común indicada en ambos títulos.",
+      "texto": "Frente a Abel Sánchez, volcado en la envidia fraterna de corte clásico, aquí el conflicto íntimo se mide contra la recaída. Con Los nuevos comparte narrativa actual, aunque con un tono más descarnado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388148996"
+        "isbn-9788423370726",
+        "isbn-9788420683522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8733e8a96f23cae7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cf229b971dc96775",
+  "origen": "gemini-web"
 }

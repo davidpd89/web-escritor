@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caricia perdida (Poesía portátil), de Alfonsina Storni, encaja con quien busca poesía en formato muy breve de 72 páginas. No encaja con quien quiere narrativa extensa.",
+      "texto": "Una selección breve de versos es una buena entrada para lectores que desean acercarse por primera vez a Alfonsina Storni. Sus composiciones exploran la libertad individual, la experiencia del deseo femenino y la soledad derivada de desafiar las convenciones sociales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda con 72 páginas y en Kindle; la tapa blanda cabe en cualquier bolsillo, el Kindle lo lleva entero en el móvil para lectura en trayectos. La edición de Random House es ligera en ambos casos.",
+      "modulo": "encaje_documentado",
+      "texto": "La protesta contra las restricciones sociales alterna con expresiones de vitalidad, contemplación natural y experiencias afectivas. Esta antología concentra distintas manifestaciones de una voz poética que reclama autonomía para las mujeres sin reducir su obra a las circunstancias de su muerte.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antología poética (Austral Poesía), La caricia perdida (Poesía portátil) comparte autora y género, con dos propuestas distintas del mismo catálogo. Quien busca antología y quien busca volumen portátil tienen alternativas complementarias.",
+      "texto": "La inquietud del rosal permite conocer el comienzo de la trayectoria poética de Storni mediante su publicación inaugural. La caricia perdida ofrece una aproximación antológica más condensada, centrada en la diversidad expresiva de sus versos y en su reivindicación de la libertad femenina.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467058925"
+        "isbn-9789403916545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ba87bda614e0897",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4c7e901b101c7885",
+  "origen": "chatgpt-web"
 }

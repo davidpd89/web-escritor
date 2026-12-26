@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cristina Quintero pone el baile en el centro de La única manera de bailar / The Only Way to Dance. Su inclusión infantil y en arte y diseño lo sitúa entre los álbumes sobre expresión artística.",
+      "texto": "De 4 a 8 años, La única manera de bailar presenta la danza como una forma de expresión sin reglas únicas. Reúne estilos como el bhangra, el ballet y el breakdance, además de situaciones que van de las celebraciones familiares a las actuaciones individuales. Las ilustraciones de Eugenia Mello acompañan esa variedad de movimientos y espacios.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 4 y los 8 años, este álbum de 40 páginas combina ilustraciones y ejemplos de danzas de distintas procedencias. Su formato prácticamente cuadrado, de unos 25 cm por lado, acompaña una lectura centrada en observar movimientos, ritmos y escenarios. La variedad de situaciones facilita conversar sobre las distintas maneras de bailar.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cristina Quintero firma una edición de Vintage Espanol en tapa dura, con 40 páginas y fecha del 2026-08-18. La única manera de bailar / The Only Way to Dance consta solo en ese formato y en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "La única manera de bailar comparte con Bienvenidos a la orquesta el acercamiento infantil a las artes musicales. Bienvenidos a la orquesta explica qué es una sinfonía mediante la Sinfonía n.º 5 de Beethoven; La única manera de bailar amplía el foco hacia la expresión corporal, desde el ballet hasta el bhangra, y muestra cómo cambia según el ritmo y el entorno.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791259578662"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d097a32eaaa5248",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aa7d433dd7718170",
+  "origen": "copilot-web"
 }

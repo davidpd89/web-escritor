@@ -3,46 +3,42 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Euskadi y las víctimas del terrorismo delimitan el lector de este volumen firmado por Galo Bilbao Alberdi. Son 136 páginas sobre el papel de la Iglesia vasca en ese conflicto y en su memoria.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "La pregunta central es si la Iglesia vasca actuó como una buena samaritana frente a las víctimas del terrorismo. El enfoque se sitúa en la memoria e historia del conflicto y la violencia en Euskadi, como indica el título completo.",
+      "texto": "Silencios institucionales, cercanía discreta y tensiones internas tras los años noventa articulan este examen del papel eclesial. Los autores contraponen reproches sociales y matices de la comunidad cristiana. El tono es inquisitivo.",
       "evidencias": [
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "136 páginas en tapa blanda publica Los Libros de la Catarata, con fecha de 10 de febrero de 2026 y texto en castellano. Kindle es la otra opción disponible para ¿Una buena samaritana? La Iglesia vasca y las víctimas del terrorismo. Entre ambos formatos no aparece audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial",
-        "formatos_disponibles",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "FE armada, la: Católicos y violencia política en el siglo XX (Estudios) comparte el cruce entre catolicismo y violencia política. Aquí el foco se estrecha a la Iglesia vasca y a las víctimas del terrorismo en Euskadi.",
+      "texto": "Con La FE armada comparte el cruce entre catolicismo y violencia política, pero aquí el foco se estrecha a la respuesta ante las víctimas en Euskadi. Frente a Profesionales y vida pública, abandona la ética general por un caso histórico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788433024695",
         "isbn-9788419892768"
+      ]
+    },
+    {
+      "modulo": "para_quien",
+      "texto": "Ensayo breve de 136 páginas sobre memoria y controversia eclesial, pensado para lectores de historia reciente y ética social. Sirve en tapa blanda o Kindle para revisar debates de los años noventa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "genero_amazon"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: habla de las fuentes en vez de informar: la fuente",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "c803fff7f92e4dfe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0cd1a4dc44c7cb04",
+  "origen": "gemini-web"
 }

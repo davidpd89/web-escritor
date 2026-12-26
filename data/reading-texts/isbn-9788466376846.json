@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que quieren empezar Los años gloriosos, porque el título lo identifica como el n.º 1. Con 592 páginas, no encaja con quien busca una novela breve para terminar en pocos días.",
+      "texto": "Apertura de Los años gloriosos, pensada para lectores dispuestos a sostener 592 páginas de folletín coral entre Beirut, París y Saigón. Pierre Lemaitre sigue a los Pelletier desde 1948 con traducción de José Antonio Soriano Marco. Pide paciencia ante el enredo múltiple.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 592 páginas quedan en libro de bolsillo de Penguin Bolsillo para lectura en papel. En Kindle, el volumen largo se transporta sin peso y se retoma en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una crónica familiar de largo aliento donde la fábrica de jabones, la corrupción y los crímenes sostienen el pulso. El conflicto mezcla ambición, violencia doméstica y giros melodramáticos sin renunciar a la ironía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El silencio y la cólera (Los años gloriosos 2) (Best Seller | Ficción), de Pierre Lemaitre, identificado en el título como el n.º 2. Frente a La gran serpiente (Best Seller | Ficción), del mismo autor, este abre una serie de novela histórica.",
+      "texto": "Prepara el terreno de El silencio y la cólera presentando el origen del clan, aunque con mayor dispersión geográfica y exilio inicial. Frente a La gran serpiente, cambia el humor negro de sicaria por un fresco multigeneracional.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788466377973",
@@ -37,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5761ed9d71669f0f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c3f8cf97686a16f3",
+  "origen": "gemini-web"
 }

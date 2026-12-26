@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, lectores juveniles de cómic encuentran en 64 páginas a Phileas Fogg y Passepartout en 1872. La apuesta ante el Reform-Club de Londres es dar la vuelta al mundo en 1.920 horas.",
+      "texto": "A partir de 12 años, la apuesta de Phileas Fogg en el Reform-Club de Londres se lee aquí en cómic. Junto a Passepartout, recorre lugares lejanos en 1872 contra el reloj y los obstáculos.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Humor, aventura y heroísmo se combinan en carrera desenfrenada por lugares lejanos con obstáculos continuos. Dosier final sitúa a Julio Verne en contexto histórico, artístico, literario, económico y social.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, la carrera de Fogg y Passepartout combina humor, aventura y heroísmo sin pausa. El dosier final sitúa a Julio Verne y su obra en el contexto de su época.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dar la vuelta al mundo en 1.920 horas obliga a Fogg y Passepartout a superar obstáculos en lugares exóticos. La adaptación gráfica mantiene la apuesta del Reform-Club como motor de cada etapa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vuelta al mundo en 80 dias en Calcetín de Teatro adapta la apuesta de Fogg para escena en 160 páginas. Este cómic la dibuja en 64 con dosier, mientras Mi biblioteca Julio Verne la reúne para pequeños exploradores.",
+      "texto": "Odisea adapta en cómic el viaje de Ulises en su vuelta a Ítaca, con un héroe que busca regresar. La vuelta al mundo en 80 días sigue a Fogg y Passepartout en una carrera apostada en Londres.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491424307",
-        "isbn-9788427256972"
+        "isbn-9788408270867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0bf95d76ed209a9a",
+  "fuente_hash": "4986810360c20b2a",
   "origen": "meta-web"
 }

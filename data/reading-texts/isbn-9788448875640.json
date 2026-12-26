@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perico se cuela otra vez en el huerto del tío Gregorio, acompañado en el estuche por Benjamín, los conejitos Pelusa y el señor Raposo. Reúne cuatro cuentos de Beatrix Potter escritos e ilustrados por ella.",
+      "texto": "A partir de 4 años, se recomienda a familias que quieren introducir a los pequeños en los cuentos clásicos de animales de Beatrix Potter. El estuche reúne las aventuras de Perico, Benjamín, los conejitos Pelusa y el señor Raposo. Sus historias independientes permiten alternar personajes y descubrir el humor y las travesuras del universo de la autora.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 4 años, reúne 272 páginas distribuidas entre cuatro cuentos presentados en sus formatos originales. Los libros tienen tapa dura y sobrecubierta, y se guardan en un estuche de 11.6 × 5.5 × 16 cm. La extensión total no exige una lectura continuada, ya que cada aventura puede compartirse por separado.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuento de Jeremías Pescador ofrece una sola historia de Beatrix Potter. Esta primera biblioteca agrupa cuatro, las de Perico, Benjamín, Pelusa y el señor Raposo, en su formato original con sobrecubierta.",
+      "texto": "Cuentos completos ofrece una recopilación más amplia de relatos y poesías de Beatrix Potter en un solo volumen, mientras Mi primera biblioteca selecciona cuatro aventuras en libros independientes. El cuento de Perico el Conejo recupera una de esas historias en una edición conmemorativa de su aniversario, frente al estuche que permite conocer también a Benjamín, los conejitos Pelusa y el señor Raposo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387748487"
+        "isbn-9788448819101",
+        "isbn-9788448861872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89340ed7f05a36eb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0272489c159f928a",
+  "origen": "copilot-web"
 }

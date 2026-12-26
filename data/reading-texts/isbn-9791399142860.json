@@ -3,33 +3,47 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Eolas Ediciones Universitaria distribuye Licor De Serpiente Y Contra El Ornato en Tapa blanda, con la mención Tapa blanda (Bunko) · Eolas Ediciones Universitaria y 194 páginas. Solo consta este formato en la ficha.",
+      "modulo": "para_quien",
+      "texto": "Lectores de poesía y poética encontrarán a Mary Karr defendiendo austeridad ante el adorno poético como belleza genuina y discreta. Es ensayo cuyo prólogo es poemario y poemario cuyo epílogo es ensayo, inseparables en 194 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Como teriántropo paleolítico mitad león mitad humano, el libro es poesía acompañada de poética y poética ilustrada por poemas. Asombros y miedos cotidianos acechan a la humanidad y se exorcizan sin ornato autoevidente.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda Bunko de Eolas reúne Licor de Serpiente y Contra el Ornato, que tuvieron existencias aparte y ya son inseparables. El poemario y el ensayo se presentan como prólogo y epílogo mutuos en 194 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se empareja en el catálogo con Almendro Amargo, de Ángel Guinda y con Antología Personal (Para Oreste Macrí), de Ángel Crespo. A diferencia de una selección antológica como la de Crespo, Licor De Serpiente Y Contra El Ornato mantiene un único conjunto de 194 páginas bajo Eolas Ediciones Universitaria.",
+      "texto": "Atlas de las cosas que vibran hace que la poesía explique el universo porque todo vibra, cosmos frente a austeridad contra ornato. A todo lo que pase y se borre y se pierda homenajea a Julia Uceda ilustrada por Francisco Uceda, sin ensayo poética de Mary Karr.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399002584",
-        "isbn-9791399217889"
+        "isbn-9788419132666",
+        "isbn-9788467084702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4c109220c819771",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "88f182816e6d8568",
+  "origen": "meta-web"
 }

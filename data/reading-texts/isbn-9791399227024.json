@@ -1,46 +1,38 @@
 {
   "id": "isbn-9791399227024",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ritual, de Angela Pinaud, pertenece al ámbito del terror y aparece asociado editorialmente al misterio. Su título introduce la idea de una práctica ritual como elemento identificador de la obra, una referencia concreta para lectores adultos interesados en estas formas de narrativa.",
+      "texto": "Lectores de terror psicológico y sectas ocultas tienen una investigación familiar de 292 páginas. Angela Pinaud sigue a Julia, que desconfía de la muerte oficial de su padre entre símbolos macabros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Autopsia natural y caso cerrado chocan con ritual, profecía y regreso al pueblo adolescente. Secretos, supersticiones y acto diabólico antiguo empujan a Julia hacia fuerzas que amenazan su cordura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Apache Libros presenta Ritual en tapa blanda, con una extensión de 292 páginas. Esta edición en castellano está identificada por el ISBN 9791399227024 y tiene fecha de publicación editorial del 2026-07-01.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Duérmete: 5 (Salem) y Ritual comparten su vinculación con lecturas de terror y títulos que evocan acciones concretas. La obra de David Jasso García se identifica con el número 5 de Salem, mientras que Angela Pinaud presenta Ritual como un título independiente de esa colección.",
+      "texto": "Déjalo entrar parte de gemelas tras la muerte de su madre y una nana inquietante. Ritual vuelve diez años después de la muerte paterna, con pueblo, profecía y precio de sangre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399126273"
+        "isbn-9791387575540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cf3af1fa1eee897",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cbf430945657fe81",
+  "origen": "meta-web"
 }

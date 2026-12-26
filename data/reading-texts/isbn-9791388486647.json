@@ -1,47 +1,39 @@
 {
   "id": "isbn-9791388486647",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra desnuda pertenece a la poesía y está firmada por Ali Salem Iselmu. Su clasificación sitúa la obra entre las lecturas de creación poética, mientras que su extensión de 120 páginas permite conocer el tamaño concreto del volumen antes de elegirlo.",
+      "texto": "Conviene a lectores de poesía del exilio entre dunas, viento de arena y búsqueda del mar. Ali Salem Iselmu canta a ciudad robada y raíces perdidas en 120 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tierra desnuda, de Ali Salem Iselmu, se presenta en una edición de tapa blanda con 120 páginas. Talón de Aquiles publica el volumen en castellano, con una encuadernación impresa que reúne la obra poética bajo este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Caminante busca ocaso, oasis y pozo donde estrellas miran interior. Cada verso busca territorio en alma y morada con nostalgia, sufrimiento, belleza y dolor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando habla mi corazón y Tierra desnuda comparten su ubicación entre las obras poéticas del catálogo. El título de Ricardo Arroyo Alberto remite expresamente al corazón, mientras que el de Ali Salem Iselmu utiliza la imagen de la tierra desnuda. La luz del sol en el fondo del mar ofrece otra referencia poética construida alrededor de una imagen natural.",
+      "texto": "Raíces de niebla viaja por memoria, fe y nostalgia, niebla frente a arena, dunas y ciudad prohibida. Mi espina dorsal es un sauce recorre memoria que se desvanece y palabra que resiste.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387999254",
-        "isbn-9791387999216"
+        "isbn-9789893811160",
+        "isbn-9791399269185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fe5dfde6366a5f2",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c5d658b917f8e172",
+  "origen": "meta-web"
 }

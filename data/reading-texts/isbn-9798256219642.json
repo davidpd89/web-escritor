@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños curiosos a partir de 8 años son el público nombrado en 12 Mujeres en la Ciencia: Historias reales de científicas que cambiaron el mundo - Biografías ilustradas para niñas y niños curiosos, a partir de 8 años. Ava Reid reúne doce historias reales e ilustradas en 90 páginas, una extensión corta para leer una científica cada vez.",
+      "texto": "De 8 a 12 años, encaja con niñas y niños curiosos y con docentes que leen capítulos breves en clase. Ava Reid dedica 90 páginas a doce trayectorias completas, de Ada Lovelace a Chien-Shiung Wu.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "90 páginas en tapa blanda contienen las 12 biografías ilustradas de Ava Reid en la edición de Mountain Mill Editorial del 2026-07-29. Es el único formato disponible, así que las ilustraciones anunciadas en el título se consultan en ese volumen impreso en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "Ajustado a Primaria (8 a 12 años), su tapa blanda de 90 páginas y 132 gramos admite lectura nocturna de un capítulo diario. Incorpora retratos a página completa y guía final de lecturas.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert, amplía el recuento a cien mujeres frente a las doce científicas de Ava Reid. Ambos se dirigen a público infantil, pero uno se centra en la ciencia y el otro anuncia el mundo en general.",
+      "texto": "Se enlaza con De niños, inventos y pinceles por acercar figuras creadoras a lectores jóvenes. Cambia la amplitud: aquí se desarrollan doce capítulos de científicas como Marie Curie o Tu Youyou, frente al foco monográfico de Mario Iván Martínez.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427215023"
+        "isbn-9786073873482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4efabdb323654930",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "79203b2cd6ca9e6f",
+  "origen": "gemini-web"
 }

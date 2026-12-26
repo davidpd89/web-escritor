@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y aventuras de Andrea Frediani ambientadas en Roma. Quien busca una historia contemporánea o ajena a Roma quedará fuera de lo que propone La última batalla: Roma Caput Mundi (KING).",
+      "texto": "Cierre de saga para lectores de ficción bélica romana acostumbrados a intrigas cortesanas y campañas simultáneas. Andrea Frediani lleva a su desenlace Roma Caput Mundi tras la muerte de Constantino. Registró el nº 818 en Ficción histórica el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 576 páginas que piden lectura en casa por su extensión. Esa edición de Newton Compton Editores es la opción para quien quiere el libro en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Multiplica los frentes entre cinco herederos, usurpaciones y presiones externas hasta hacer inviable un mando único. Sus 576 páginas y 400 g sostienen un pulso coral de desgaste dinástico.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Presentación en tapa blanda de Newton Compton Editores con 13 × 3 × 19.5 cm, junto a opciones en tapa dura y Kindle. Funciona como tomo independiente de cierre dentro del catálogo del sello.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último césar: Roma Caput Mundi (KING) comparte autor, Andrea Frediani, y el marco de Roma Caput Mundi. Se diferencia en que es otro título de la misma serie, mientras La última batalla: Roma Caput Mundi (KING) ocupa el lugar que indica su propio título.",
+      "texto": "A diferencia de El último césar, cambia la disputa entre Constantino y Licinio por la fragmentación interna tras el trono. Frente a El último pretoriano, deja atrás los orígenes del ascenso para mostrar el ocaso imperial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387788254"
+        "isbn-9791387788254",
+        "isbn-9791387575359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "957b54d71da3d97d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "61cf0d6ab2ef89bb",
+  "origen": "gemini-web"
 }

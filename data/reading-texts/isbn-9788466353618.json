@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Sally Rooney en una novela de 336 páginas. No encaja con quien prefiere ensayo o historia, aunque el título ponga las conversaciones en primer plano.",
+      "texto": "Debut de Sally Rooney para quien lee diálogos de amistad, deseo y celos sin etiquetas. Francés y Bobbi recitan poemas en Dublín y conocen a Melissa y Nick. Ana García Casadesús traduce 336 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro de bolsillo y se presta o se guarda en papel. En Kindle, las 336 páginas se llevan en el móvil o en el lector sin cargar el ejemplar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "traduccion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Gente normal (edición limitada · Verano) (Campaña | Ahora por menos), de la misma autora, Sally Rooney. Se diferencia en el título y en la edición, pero comparte autoría y terreno de narrativa contemporánea.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos universitarias expareja se atraen hacia un matrimonio acomodado cercano a la cuarentena. Presentaciones, estrenos teatrales y vacaciones en la Bretaña francesa mueven conversaciones e infidelidad. Poder sobre otros e inocencia se ponen a prueba hablando.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gente normal sigue a Marianne y Connell, fascinados y sin encontrarse durante años. Conversaciones entre amigos reparte deseo entre Francés, Bobbi, Melissa y Nick en Dublín. Pareja intermitente frente a ménage à quatre conversado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466388801"
@@ -35,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cebb072071ae49b",
+  "encargo": 2,
+  "fuente_hash": "4cfc4f3f00382f35",
   "origen": "meta-web"
 }

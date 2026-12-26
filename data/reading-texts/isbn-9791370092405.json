@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 del Imperio del Otoño: El libro de las hojas caídas: Primer libro del Imperio del Otoño: 1 (Runas), de A. S. Tamaki. Sus 592 páginas abren esa secuencia de fantasía.",
+      "texto": "Primer libro del Imperio del Otoño para lectores de fantasía histórica extensa. Sen, príncipe exiliado tras revolución fallida de su padre, y Rui, campesina que lo salvó, luchan entre guerra civil y demonios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "A. S. Tamaki abre el Imperio del Otoño en tapa dura de Alianza Editorial, dentro de Runas, y también en Kindle. El impreso suma 592 páginas en castellano, así que la opción digital evita ese volumen físico de fantasía.",
+      "modulo": "encaje_documentado",
+      "texto": "Restaurar tierras y honor familiar choca con planes divinos sobre una campesina a la deriva. El imperio cae en caos mientras muertos buscan venganza y la pareja defiende clan y futuro común.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, también se anuncia como libro 1, pero de El Sendero del Guardabosques. A. S. Tamaki abre en cambio el Imperio del Otoño con 592 páginas.",
+      "texto": "La espada de Kaigen sitúa guerreros que alzan mares y empuñan hielo en límites imperiales. El libro de las hojas caídas centra exilio, honor perdido y campesina elegida por dioses en guerra civil.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410646889"
+        "isbn-9791387749088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa85b12e754b0953",
+  "encargo": 2,
+  "fuente_hash": "a59cf988c3caa300",
   "origen": "meta-web"
 }

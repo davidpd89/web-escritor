@@ -1,37 +1,34 @@
 {
   "id": "isbn-9791388545269",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 8 años, los seguidores de Eyeshield 21 tienen aquí el cierre de la serie. Resultará especialmente significativo para quienes conocen la evolución deportiva de Sena y esperan su enfrentamiento con Panther en el campeonato mundial.",
+      "texto": "Lectores de manga deportivo desde 8 años cierran la serie en el volumen 13 de 13. Riichiro Inagaki y Yusuke Murata enfrentan a estrellas japonesas con rivales estadounidenses en la final del mundial.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 8 años, la intensidad del enfrentamiento deportivo es el principal aspecto que conviene tener en cuenta. Los desafíos entre jugadores se presentan con un lenguaje combativo y una elevada carga emocional ante la proximidad de la final.",
+      "modulo": "edad_y_formato",
+      "texto": "8 años es la edad recomendada para 384 páginas de manga shonen en tapa blanda. Al ser desenlace, encaja tras los partidos previos y no como primer contacto con Sena.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El campeonato mundial convierte las rivalidades individuales en el centro del desenlace. Los duelos de Hiruma contra Clifford y de Gao y Yamato contra Don aportan distintos focos de tensión dentro de la competición entre los jugadores japoneses y estadounidenses.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eyeshield 21 nº 12/13 (Manga Shonen) desarrolla el enfrentamiento entre el Deimon y el Teikoku, con Sena buscando superar la defensa de Yamato. Esta entrega continúa la trayectoria deportiva de los personajes y lleva la competición hasta el campeonato mundial, con los jugadores japoneses frente a los estadounidenses.",
+      "texto": "Eyeshield 21 nº 12/13 arrincona al Deimon contra el Teikoku antes de recuperar ritmo, paso previo a esta final mundial. Eyeshield 21 nº 11/13 decide el camino rumbo a la Christmas Bowl.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388103698"
@@ -41,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "248e5d33113fc707",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d482c8204589cdd",
+  "origen": "meta-web"
 }

@@ -1,46 +1,38 @@
 {
   "id": "isbn-9788433949189",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las ganas de comer Oreo, de David Refoyo, es poesía en un volumen de 80 páginas publicado por La Bella Varsovia. Quien busque un poemario breve, sin la extensión de una novela, encuentra aquí esa medida cerrada. La fecha editorial registrada es 2026-03-11.",
+      "texto": "Nombrar algo como engendrarlo guía a David Refoyo para lectores de poesía sobre paternidad y herencia de palabras. En 80 páginas, afectos, idiomas y culturas se transmiten entre generaciones con lírica al límite del lenguaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "80 páginas en tapa blanda es la edición impresa de La Bella Varsovia para Las ganas de comer Oreo. También hay Kindle, de modo que la elección es entre ese impreso breve y la lectura digital del mismo título de David Refoyo.",
+      "modulo": "encaje_documentado",
+      "texto": "La melancolía no viene de una anécdota cerrada, sino de cómo pasan afectos y lenguajes de padres a hijos. Las genealogías funcionan como canales de cultura, y cada nombre crea parte de lo nombrado.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los restos permite seguir a David Refoyo en otro título suyo, frente a Las ganas de comer Oreo. Amarilla, de Marta Sanz, cambia la autoría y el título anuncia un color, no el alimento que nombra el libro de David Refoyo.",
+      "texto": "Los restos lleva a David Refoyo a la novela íntima y fraternal, con lenguaje poético pero relato y abuelo de por medio. La amante del escritor cruza amor, deseo y palabra, lejos de la paternidad y las genealogías.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412837971",
-        "isbn-9788433947727"
+        "isbn-9788419766939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28c4e9e934110d44",
+  "encargo": 2,
+  "fuente_hash": "559a769c82ab1e69",
   "origen": "meta-web"
 }

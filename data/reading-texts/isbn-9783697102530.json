@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, Lena Daenekas reúne 20 historias para leer en voz alta antes de dormir. Aparecen un topo curioso, duendes de la primavera, un gorrión valiente y una ratoncita bailarina.",
+      "texto": "Entre los 3 y los 8 años, encaja con pequeños lectores que disfrutan escuchando historias tranquilas antes de acostarse. Los animales, las estaciones y los personajes vinculados a la naturaleza protagonizan cuentos que introducen valores como la valentía, la amistad y la generosidad.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 88 páginas contienen 20 relatos breves concebidos para la lectura en voz alta. El vocabulario sencillo facilita la comprensión desde los 3 años, mientras que los consejos dirigidos a los adultos ayudan a interpretar los personajes y convertir cada cuento en un momento compartido.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "SUEÑOS MÁGICOS: cuentos cortos con valores para dormir: 20 cuentos infantiles ilustrados en MAYÚSCULA para aprender a leer y mejorar la lectura. | Para niños y niñas a partir de 5 años. también suma 20 cuentos, pero desde los 5 años y en MAYÚSCULA. Lena Daenekas empieza a partir de 3 años.",
+      "texto": "SUEÑOS MÁGICOS: cuentos cortos con valores para dormir comparte la intención de transmitir enseñanzas mediante relatos nocturnos, pero incorpora textos en mayúsculas para practicar la lectura. 5 cuentos de Mickey para ir a la cama propone ese mismo ritual familiar con personajes Disney.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781915270672"
+        "isbn-9781915270672",
+        "isbn-9788419487803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "687a6dd37dc8e9bd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e306bd9cda2a654a",
+  "origen": "chatgpt-web"
 }

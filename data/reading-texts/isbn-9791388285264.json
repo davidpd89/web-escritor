@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diáspora de la luz pone la dispersión y la luz en el título de Mamen Pérez, identificado como 394 en ITES. La editorial lo sitúa entre novela juvenil y poesía, un cruce que importa a quien busca versos con esa doble adscripción. Sus 156 páginas marcan un poemario de extensión media.",
+      "texto": "Lectores de poesía intimista desde los 16 años pueden seguir a Mamen Pérez en un viaje de luz y color. Cada sentimiento busca su longitud de onda y su tono cromático entre experiencias propias y del entorno cercano.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Olé Libros publica 156 páginas en tapa blanda. Es el único formato disponible para Diáspora de la luz: 394 (ITES).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Dieciséis años marca el umbral recomendado para Diáspora de la luz, un poemario de tono intimista. Su materia son emociones y vivencias contempladas entre luces y sombras, con la propia existencia como centro delicado de los versos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una mota suspendida en un haz sirve de imagen para pensar cómo la luz atraviesa y dispersa. El prisma ordena el libro como experiencia sinestésica, donde colores y sentimientos se corresponden y revelan una esencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Raíz: 335 (ITES) comparte colección con un número anterior y una imagen vegetal en el título. Diáspora de la luz: 394 (ITES) cambia esa raíz por dispersión y luz como motivos titulares.",
+      "texto": "A solas entiende la soledad como encuentro con lo que permanece dentro, según María Jesús Martínez Ramos. Diáspora de la luz busca ese interior mediante colores, sombras y longitudes de onda aplicadas a cada emoción.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387951740"
+        "isbn-9788410907539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6989e6f8cf3fda7",
+  "encargo": 2,
+  "fuente_hash": "538c116286cb829a",
   "origen": "meta-web"
 }

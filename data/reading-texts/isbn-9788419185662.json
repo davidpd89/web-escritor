@@ -4,35 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paradise Kiss Glamour Edition 03 lleva en su título el número 03 de la colección Glamour Edition. La obra de Ai Yazawa pertenece al cómic vinculado al romance y está editada en castellano. Su numeración permite situarla respecto a los volúmenes 01 y 02 de esta misma presentación.",
+      "texto": "Tercer tomo de Paradise Kiss pensado para lectores de manga atraídos por el diseño, la excentricidad y el giro vital de Yukari. Editorial Ivrea edita 300 páginas, nº 1108 en Cómics manga y novelas gráficas el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "mas_vendidos_amazon",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 300 páginas en tapa blanda, Paradise Kiss Glamour Edition 03 pertenece a la edición en castellano de Editorial Ivrea. Su publicación está fechada el 16 de febrero de 2022 y el ejemplar se identifica con el ISBN 9788419185662.",
+      "modulo": "encaje_documentado",
+      "texto": "La presión académica de Yukari choca con la exigencia de George y el taller del Instituto de Arte Yazawa para convertirla en modelo. El conflicto nace de aceptar una identidad ajena a los planes familiares.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paradise Kiss, Glamour Edition 02 comparte colección y autora con Paradise Kiss Glamour Edition 03. Sus títulos los identifican como los volúmenes 02 y 03, respectivamente. Paradise Kiss, Glamour Edition 04 (Español) mantiene la misma denominación Glamour Edition, pero su título señala el número 04, posterior al 03.",
+      "texto": "A diferencia de Paradise Kiss, Glamour Edition 02, que prolonga el arranque de la reedición, este tramo consolida el grupo. Con Paradise Kiss, Glamour Edition 04 comparte el formato josei, pero mantiene abierta la tensión del taller.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419096722",
@@ -42,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7310c2bf2ddbf3e7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e0f6ab60185ac56f",
+  "origen": "gemini-web"
 }

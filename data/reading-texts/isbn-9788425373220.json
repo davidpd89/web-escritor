@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan combinar romance, aventuras y ciencia ficción dentro de una historia publicada en varios volúmenes. El título lo identifica como el n.º 2 de una trilogía, por lo que responde menos a quienes prefieren comenzar una serie desde su primera entrega.",
+      "texto": "La entrega intermedia de la trilogía de Unter está destinada a lectores que conocen el inicio de la saga. Puede interesar especialmente a quienes prefieren distopías donde los escenarios de cautiverio someten a los protagonistas a enfrentamientos físicos y conflictos personales.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 360 páginas y permite reunir físicamente los volúmenes de la trilogía. Kindle resulta funcional para alternar la lectura de sus entregas en un dispositivo electrónico sin acumular ejemplares impresos.",
+      "modulo": "encaje_documentado",
+      "texto": "Una misión de liberación conduce a Nova y Adrien hacia unas instalaciones donde encuentran nuevas amenazas. La imposibilidad de escapar y la obligación de enfrentarse desde posiciones contrarias convierten la supervivencia en una prueba tanto personal como física.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Pruebas de Unter (Trilogía de Unter 1) (Ficción) y Las Pruebas de Unter: Exodus (Trilogía de Unter 3) (Ficción) pertenecen a la misma trilogía de Mia Faraday. La diferencia entre los tres títulos está en su numeración: el presente volumen se identifica como el n.º 2, entre las otras dos entregas.",
+      "texto": "Las Pruebas de Unter: Exodus presenta una sociedad exterior marcada por la separación entre privilegiados y marginados. Inferno desarrolla el tramo anterior de la misma historia en un espacio de confinamiento, donde la presión obliga a los protagonistas a luchar desde bandos enfrentados.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425373749",
-        "isbn-9788425374685"
+        "isbn-9788425374685",
+        "isbn-9788425373749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6929ceb75d2fbfed",
+  "encargo": 2,
+  "fuente_hash": "39a7c3e21e92ee56",
   "origen": "chatgpt-web"
 }

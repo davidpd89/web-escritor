@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El error es el objeto de elogio de Pino Aprile en un ensayo de 240 páginas publicado por Gatopardo Ediciones. Encaja con quien busca reflexión ensayística sobre equivocarse, con historia también entre las materias que le asigna la editorial.",
+      "texto": "Defensa irónica del tropiezo para lectores de ensayo que disfrutan releyendo hitos como el viaje de Colón o la Divina comedia. Pino Aprile aparece traducido por Atalaire, con el nº 320 en Historia social y cultural el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gatopardo Ediciones ofrece Elogio del error en tapa blanda con 240 páginas y en Kindle. No consta tapa dura ni audiolibro para esta edición.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Sostiene que mutaciones, desvíos y cálculos fallidos impulsan tanto la biología como la cultura. La argumentación discute la obsesión por la infalibilidad con tono polémico.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Elogio de la renuncia: Un ensayo sobre lo que dejamos ir para vivir, de Adam Phillips, comparte la forma de elogio ensayístico. Pino Aprile elogia el error y Adam Phillips la renuncia, dos objetos opuestos de reflexión.",
+      "texto": "Coincide con El imperio de lo sucedáneo en la sátira sobre certezas culturales convertidas en dogma. Se distancia de Ignorancia Artificial al abordar el fallo humano como motor general y no como síntoma tecnológico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410358409"
+        "isbn-9791399069457",
+        "isbn-9791387938048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9febc33f1727d5c0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c13647e5ca038c56",
+  "origen": "gemini-web"
 }

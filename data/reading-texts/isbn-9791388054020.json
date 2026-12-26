@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Justo Navarro firma Chico católico (La Cruz del Sur) en Poesía, con La Cruz del Sur como marco de colección. Sus 72 páginas y su publicación el 18 de febrero de 2026 lo sitúan como poemario breve y reciente de Editorial Pre-Textos.",
+      "texto": "Lectores de poesía narrativa encontrarán poemas que se leen como novela en 72 páginas. Justo Navarro mezcla ruina, horror, ciencia-ficción, insecto de Kafka y antenas de Cronenberg.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Pre-Textos registra Chico católico (La Cruz del Sur) solo en Tapa blanda. El ejemplar suma 72 páginas en castellano y lleva ISBN 9791388054020.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada texto es viñeta en tapiz de escenas donde personajes y lugares reales aparecen como ficción. Precisión estilística e intertextualidad vienen de traducir a T. S. Eliot, Borges y Virginia Woolf.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de 72 páginas que presenta poesía como punto de partida de Justo Navarro, conocido por novelas. Su labor traductora se refleja en sensibilidad hacia lenguaje.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acaso el grito, de María Barceló Chico, comparte con Chico católico (La Cruz del Sur) la palabra Chico, aunque en un caso es apellido y en el otro parte del título. A la deriva (Eria), de Bartolomé Ferrando, se distingue por nombrar Eria entre paréntesis.",
+      "texto": "Casa en venta también usa monólogo dramático poético, agente inmobiliario que presenta casa a comprador. Antología Personal reúne a Ángel Crespo, poeta y traductor, desde petición de Oreste Macrí en 1983.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387753757",
-        "isbn-9791399121735"
+        "isbn-9791399217889",
+        "isbn-9791388381409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b546227bd543d18",
+  "encargo": 2,
+  "fuente_hash": "028225f7232765ac",
   "origen": "meta-web"
 }

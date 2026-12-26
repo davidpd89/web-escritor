@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Controla la tormenta. Reclama tu destino resume el conflicto que anuncia Storm Breaker, de Nisha J. Tuli. Alfaguara lo publica como fantasía juvenil en la colección Sin límites, con 544 páginas.",
+      "texto": "Desde los 16 años, Storm Breaker interesa a lectores de fantasía académica con distopía y tensión romántica. Poet Graves ingresa en Amery Academy, donde las pruebas violentas y las alianzas inestables cuestionan su obediencia. Su capacidad para influir sobre las tormentas amenaza el futuro que las Casas gobernantes habían decidido para ella.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alfaguara publica Storm Breaker en tapa blanda, con 544 páginas en castellano. No consta Kindle ni audiolibro entre los formatos disponibles de esta edición Sin límites.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, la novela presenta pruebas peligrosas, amenazas contra la vida y un sistema social basado en la obediencia. Poet Graves debe afrontar alianzas cambiantes y el riesgo de que descubran su poder sobre las tormentas. La tensión romántica y la pérdida de libertad acompañan un ambiente de violencia institucional.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Poet Graves llega a Amery Academy preparada para aceptar las reglas de las Casas gobernantes. Las pruebas brutales y la aparición de un forastero la obligan a cuestionar ese orden. Su vínculo secreto con las tormentas introduce un poder que puede alterar las jerarquías, mientras sus decisiones comprometen tanto su seguridad como su libertad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Skyshade (Lightlark 3) (Sin límites) comparte colección Sin límites y se identifica como tercer volumen de Lightlark. Storm Breaker, de Nisha J. Tuli, se presenta con la tormenta y el destino en su subtítulo, sin número de serie en el título.",
+      "texto": "La tejedora del viento también relaciona una protagonista con poderes atmosféricos y una profecía capaz de alterar el destino de un reino. La diosa de la ilusión utiliza una alianza entre enemigos como conflicto central. Storm Breaker sitúa la magia y las tensiones personales dentro de una academia sometida a un régimen autoritario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419191021"
+        "isbn-9788419988935",
+        "isbn-9788419988577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b41a6848f2a6e6d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7f69bcd1b5ceb4d0",
+  "origen": "copilot-web"
 }

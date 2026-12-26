@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wynd nº 01: Libro uno: La huida del príncipe (Cómic infantil juvenil), de James Tynion Iv, Michael Dialynas, encaja con lectores de fantasía y cómic y novela gráfica que siguen series. Con 256 páginas y etiqueta de juvenil, no encaja con quien busca ensayo o biografía.",
+      "texto": "A partir de los 12 años, se recomienda a lectores aficionados a los cómics de fantasía épica y las aventuras de autodescubrimiento. Su atractivo temático reside en la combinación de magia, conspiraciones monárquicas, amistad y aceptación de una identidad perseguida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Wynd nº 01: Libro uno: La huida del príncipe (Cómic infantil juvenil), de James Tynion Iv, Michael Dialynas, está en Tapa blanda y Kindle. En tapa blanda, sus 256 páginas de Planeta Cómic permiten ver viñeta y color a tamaño completo y aguantan mejor el regalo y la relectura; en Kindle se lleva entero en el móvil y ocupa poco para leer fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 12 años. La historia aborda la persecución por motivos de origen, las amenazas de muerte y el miedo al rechazo, además de incorporar sentimientos románticos y conflictos relacionados con la aceptación personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La necesidad de esconder una ascendencia mágica desencadena una huida que termina vinculada a una conspiración de la realeza. La aventura exterior se desarrolla junto al conflicto íntimo de Wynd, obligado a reconciliarse con aquello que durante años ha necesitado ocultar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wynd nº 03: Libro 3: El Trono en el Cielo (Cómic infantil juvenil), de James Tynion Iv, Michael Dialynas, continúa la misma historia y autores, por lo que comparte universo y tono pero avanza en la trama. Wynd nº 04: El poder de la sangre: 4 (Cómic infantil juvenil), de James Tynion Iv, Michael Dialynas, también es de la misma serie y difiere al situarse más adelante en la saga.",
+      "texto": "Wynd nº 05 amplía el conflicto fantástico hasta situar a humanos, fadas y vampyros ante una posible guerra. El primer volumen presenta una escala más personal, centrada en la supervivencia de un muchacho perseguido y en el descubrimiento de sus capacidades.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411611565",
-        "isbn-9791387921859"
+        "isbn-9791388545207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0241fd81bb92a23a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "511213aa6d2478a0",
+  "origen": "chatgpt-web"
 }

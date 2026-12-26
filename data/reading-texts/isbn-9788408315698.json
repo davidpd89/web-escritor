@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un agujero negro y su interior ocupan las 80 páginas de Stephen Hawking en formato de breves respuestas. Quien no quiera divulgación científica o busque una obra larga no encaja con este volumen.",
+      "texto": "A lectores de fenómenos extremos les recomiendo entrar en un agujero negro con Stephen Hawking. Relatividad y mecánica cuántica transforman la comprensión del universo. Viajar en el tiempo entra como posibilidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Stephen Hawking plantea qué hay dentro de un agujero negro en 80 páginas, en libro de bolsillo de Booket y tapa blanda. Cabe en un bolso pequeño y permite terminarlo en pocas sesiones sin cargar un volumen de divulgación extenso. La opción digital o en audio no consta entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Bolsillo Booket de 80 páginas, capítulo esencial de Breves respuestas a las grandes preguntas. Científicos nacionales firman prólogo para acercar a Hawking. La traducción corre a cargo de David Jou.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
         "edicion",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Agujeros negros y confines de leyes profundas de la naturaleza dan el centro. Relatividad y cuántica se cruzan para acercarse a esos límites. Origen del tiempo aparece entre temas del conjunto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agujeros negros (Drakontos) comparte autor y tema con ¿Qué hay dentro de un agujero negro?: Breves respuestas, grandes preguntas (Biblioteca Stephen Hawking). Este se presenta dentro de Biblioteca Stephen Hawking y con la fórmula de breves respuestas.",
+      "texto": "¿Cómo empezó todo? pregunta por nacimiento del cosmos en volumen breve equivalente. ¿Qué hay dentro de un agujero negro? pregunta por fenómenos extremos y tiempo viajable. Cambia el origen total por el interior que desafía leyes.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491998754"
+        "isbn-9788408315711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd66b2a6145b488a",
+  "encargo": 2,
+  "fuente_hash": "a27287cd7c943209",
   "origen": "meta-web"
 }

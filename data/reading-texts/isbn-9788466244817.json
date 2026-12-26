@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere un ensayo breve sobre Drácula dentro de la serie de horror. Con 192 páginas, es lectura de una tarde para aficionados al género. No encaja con quien busca novela de vampiros o estudio académico extenso.",
+      "texto": "Apto para lectores de gótico y cine de monstruos que buscan un repaso monográfico del mito vampírico. Alberto Jiménez García reúne 192 páginas en tapa dura, y llegó al puesto 1060 en Antologías de fantasía el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura. Con 192 páginas, es ligero pero resistente para colección y regalo. No existe en tapa blanda ni en Kindle según los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La figura nacida de Bram Stoker y sus ecos históricos en Valaquia vertebran este volumen de Libsa. El enfoque recorre su magnetismo, violencia y persistencia en pesadillas colectivas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se entiende junto a Frankenstein: 2 (Laboratorio del Terror), también de Alberto Jiménez García y de la misma colección. Frente a Crímenes sin Resolver: 2 (Criminología), que trata casos reales, Drácula: Anatomía del Horror: 1 (Laboratorio del Terror) entra en anatomía del horror literario.",
+      "texto": "Comparte el taller de criaturas clásicas con Frankenstein, pero concentra la disección en el depredador aristocrático y su seducción. Frente a Asesinos en Serie, troca el registro histórico-criminal por la mitología del terror.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466244824",
-        "isbn-9788466243278"
+        "isbn-9788466242745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4be2b7677f17d08",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "74ab2bc8fcb7eb2d",
+  "origen": "gemini-web"
 }

@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noche oscura sobre Berlin coloca Berlin bajo una noche oscura ya desde el título. Campon Montaña lo firma dentro de Grandes novelas, en 304 páginas. Quien busque una novela de Grandes novelas ambientada nominalmente en Berlin tiene aquí esa referencia directa.",
+      "texto": "El Berlín Oriental de 1976 interesa a lectores de suspense histórico con conflictos médicos y vigilancia política. Martín San Román abandona Madrid después de descubrir un secreto matrimonial y causar una muerte durante una operación. Su incorporación a un equipo de trasplantes lo acerca a Anïta, una mujer vigilada por la RDA.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Maeva edita Noche oscura sobre Berlin (Grandes novelas) en tapa blanda. Campon Montaña suma 304 páginas en este volumen de Grandes novelas. La fecha de publicación registrada es 2026-08-26.",
+      "modulo": "encaje_documentado",
+      "texto": "La negligencia médica de Martín San Román desencadena una ruptura personal que lo conduce desde Madrid hasta Berlín Oriental. Allí, la investigación sobre trasplantes se cruza con la situación de Anïta ante las autoridades de la RDA. La novela combina las consecuencias de una muerte en quirófano con los riesgos de vivir bajo vigilancia estatal.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sonata sin nombre (Grandes novelas), de Beatriz O'Shea, comparte Grandes novelas y anuncia una sonata sin nombre. Noche oscura sobre Berlin (Grandes novelas), de Campon Montaña, anuncia una noche oscura sobre Berlin.",
+      "texto": "La sonata sin nombre comparte con Noche oscura sobre Berlin la combinación de relaciones personales y tensión política en una Europa dividida. Beatriz O'Shea sitúa su historia de amor y espionaje en el Madrid de posguerra. Campon Montaña traslada el conflicto a la RDA de 1976 y añade una trama relacionada con la responsabilidad médica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466685108"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d09e7db97f7d4611",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4e09f024456756bc",
+  "origen": "copilot-web"
 }

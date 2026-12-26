@@ -1,43 +1,39 @@
 {
   "id": "isbn-9791370116071",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes consultan instituciones civiles básicas disponen en Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) de un repertorio extenso. Editorial Colex S.L. concentra el texto en 426 páginas.",
+      "texto": "Conviene a civilistas y estudiantes que trabajan con el Código Civil abierto junto a apuntes o escritos. La espiral sostiene 426 páginas del texto completo español, actualizado y concordado, con índice analítico y modificaciones resaltadas para localizar el artículo sin perder la página.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda aparece como cubierta de esta edición de 426 páginas en castellano. El título añade encuadernación con espiral dentro del catálogo de Editorial Colex S.L.",
+      "modulo": "contenido_y_uso",
+      "texto": "Texto completo con concordancias, modificaciones resaltadas e índice analítico. La encuadernación en espiral facilita cotejar artículos y aplicar normas civiles sin que el volumen se cierre.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En contraste con Legislación Penitenciaria y Circulares e Instrucciones: Contiene concordancias, legislación complementaria e índice analítico (texto legal basico), de Editorial Colex S.L.., este tomo aborda el derecho civil en lugar del régimen penitenciario. Con Ley de Enjuiciamiento Civil - ENCUADERNACIÓN CON ESPIRAL: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de Editorial Colex S.L.. se separa el derecho sustantivo del cauce procesal.",
+      "texto": "Ley de Enjuiciamiento Civil comparte espiral e índice, pero regula juicios y procesos especiales. Código civil aporta la norma sustantiva completa, previa a pensar en cómo se reclama.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370115890",
         "isbn-9791370116033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62d0e6cc04a1f0c2",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "a4306a81cb6fd027",
+  "origen": "meta-web"
 }

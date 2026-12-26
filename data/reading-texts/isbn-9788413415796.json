@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragon Ball Super nº 08: 8 (Manga Shonen) está identificado como el n.º 08 de Dragon Ball Super. Akira Toriyama y Toyotarô firman esta entrega de manga juvenil, vinculada a la fantasía y las aventuras. La numeración del título permite distinguirla de los demás volúmenes de la serie.",
+      "texto": "La competición entre universos convierte el tomo 8 en una lectura para aficionados a los torneos de combate desde los 9 años. La pérdida de control de Kale y la reducción del equipo de Goku intensifican la importancia de cada enfrentamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 200 páginas de Dragon Ball Super nº 08: 8 (Manga Shonen) corresponden a la edición en tapa blanda de Planeta Cómic. También existe una versión Kindle de esta obra de Akira Toriyama y Toyotarô. La publicación impresa está en castellano y lleva fecha editorial de 2021-01-27.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado para edades de 9 años en adelante. Los combates fantásticos tienen consecuencias especialmente graves en esta entrega, puesto que la derrota puede provocar la desaparición de universos enteros y uno de los personajes pierde el dominio de sus poderes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Torneo del Poder alcanza una fase en la que desaparecen universos y disminuye el número de participantes. El descontrol de Kale agrava una competición colectiva donde los guerreros encabezados por Goku luchan por garantizar la existencia de su propio mundo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Super nº 06: 6 (Manga Shonen) comparte con Dragon Ball Super nº 08: 8 (Manga Shonen) la serie de manga, sus autores Akira Toriyama y Toyotarô y el ámbito de las aventuras fantásticas. El título del primero lo identifica como el n.º 06 y el del segundo como el n.º 08. La comparación distingue sus posiciones dentro de Dragon Ball Super.",
+      "texto": "Dragon Ball Super nº 06 introduce la celebración del Torneo del Poder, mientras que Dragon Ball Super nº 09 presenta una competición reducida a representantes de dos universos. El tomo 8 ocupa una fase intermedia marcada por eliminaciones y enfrentamientos colectivos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788413415802",
         "isbn-9788413410142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20679a58d05c874c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "56a2b00c4081ad87",
+  "origen": "chatgpt-web"
 }

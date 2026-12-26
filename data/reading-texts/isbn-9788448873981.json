@@ -4,15 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo Superpatata interesa a pequeños lectores de cómic que disfrutan de extraterrestres y villanos absurdos. Zort III, el Rey Babosa, llega a la Tierra para añadir un terrícola a su colección de seres alienígenas. La aventura es independiente y esta edición incorpora nuevo diseño y contenido adicional.",
+      "texto": "El segundo volumen sirve a niños de 4 a 8 años que prefieren invasores espaciales a ladrones de museo. Zort III, el Rey Babosa, llega a la Tierra coleccionando alienígenas y fija su atención en un terrícola como trofeo.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Zort III aterriza en un cómic de 64 páginas para lectores de 4 a 8 años. Cada página contiene seis viñetas como máximo y el álbum lleva cantos romos, un formato manejable para seguir la amenaza galáctica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Superpatata 1 - El origen de superpatata y Zort III, el rey extraterrestre presentan dos amenazas distintas para el mismo héroe. La primera historia explica cómo el Doctor Malévolo transforma al protagonista en patata; la segunda introduce a un coleccionista galáctico que pretende capturar habitantes de otros planetas. El conflicto cambia de un enfrentamiento urbano a una aventura con una nave extraterrestre.",
+      "texto": "El origen de superpatata explica cómo Supermax acabó convertido en patata tras enfrentarse al Doctor Malévolo. Aquí esa identidad ya está asentada y el conflicto viene de fuera, con la nave de Zort III y su colección de seres de otros planetas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9c2b379ab0dd58b2",
-  "origen": "copilot-web"
+  "fuente_hash": "09ce263e51b1bb04",
+  "origen": "meta-web"
 }

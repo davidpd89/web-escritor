@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien colecciona datos de Academia Unicornio tiene aquí su guía oficial en 48 páginas. Escuela, jinetes, compañeros mágicos y criaturas de Isla Unicornio se presentan para fans de Netflix.",
+      "texto": "A partir de 6 años, resulta apetecible para seguidores de la serie Academia Unicornio que buscan fichas de personajes y criaturas de Isla Unicornio. Planeta Junior publica 48 páginas en tapa dura y Kindle. Funciona como consulta rápida del mundo.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años cuadra con sus 48 páginas en tapa dura y Kindle, en el nº 36 en Ficción fantástica mágica para niños el 26 de diciembre de 2026. Mide 18 por 1 por 12 cm y pesa 788 g. Volumen compacto de consulta.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Academia Unicornio. Bajo la luna de las hadas cuenta una aventura de Isabel y Río con flores estelares. La guía mágica no narra una misión: ordena secretos y datos del mundo para consultar.",
+      "texto": "Con Academia Unicornio. Sophia encuentra su unicornio comparte el escenario de Isla Unicornio, pero aquí no hay relato lineal sino repertorio de la escuela. Frente a Academia Unicornio. El templo secreto, cambia la intriga de iniciación por datos sueltos.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408323822"
+        "isbn-9788408314660",
+        "isbn-9788408314707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "75d5cebaefc16fdd",
-  "origen": "meta-web"
+  "fuente_hash": "201822c58249b299",
+  "origen": "gemini-web"
 }

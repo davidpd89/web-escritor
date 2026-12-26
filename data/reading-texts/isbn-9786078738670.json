@@ -4,36 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un río dos riveras, de Guadalupe Rivera Marín, se sitúa entre las biografías, las memorias y el ámbito artístico. El título establece una relación entre el río y las riveras, mientras que su clasificación editorial también incorpora el ensayo y el arte. Esta combinación delimita una obra de carácter biográfico vinculada a cuestiones artísticas.",
+      "texto": "Quien busque al Diego Rivera doméstico, contado por su hija Lupe Rivera, tiene aquí un testimonio de convivencia. Enojos, excentricidades y sensibilidad aparecen desde la cercanía cotidiana, junto a las circunstancias políticas y sociales que le tocó vivir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Un río dos riveras reúne 242 páginas en tapa blanda. Editorial Atrament publica esta edición en castellano. El volumen de Guadalupe Rivera Marín lleva el ISBN 9786078738670 y tiene fecha editorial del 20 de agosto de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre padre e hija manda sobre la cronología del muralista en Un río dos riveras. El enfoque rescata rasgos solo visibles en casa y los cruza con la información ya conocida sobre el artista genial.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diego el rojo, de Guadalupe Rivera Marín, comparte con Un río dos riveras la autoría y su vinculación con las biografías y el arte. La diferencia visible está en el foco anunciado: Diego el rojo identifica a Diego mediante un calificativo, mientras que Un río dos riveras utiliza una imagen relacionada con el río y sus orillas. Ambos títulos pertenecen a la producción de Guadalupe Rivera Marín.",
+      "texto": "Diego el rojo recorre al adolescente, el amante, el pintor y el revolucionario que sentó bases del muralismo mexicano. Un río dos riveras estrecha la mirada hasta los humores y sentimientos que Guadalupe Rivera Marín conoció conviviendo con su padre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786078738663"
@@ -42,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e1916b17ed75eab",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "04a93c31f3cd64a4",
+  "origen": "meta-web"
 }

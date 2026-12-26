@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ruth (Áncora & Delfín) es una obra de narrativa contemporánea de Adriana Riva. El título se articula alrededor del nombre Ruth y pertenece a Áncora & Delfín, una identificación editorial que permite situarla dentro de esa línea de narrativa.",
+      "texto": "Atrae a quienes disfrutan de novelas articuladas en voz interior, con ironía y sin grandes peripecias. Adriana Riva despliega en 192 páginas la mirada de una viuda cercana a los ochenta que habla sin filtros. Funciona mejor en lectura pausada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ruth (Áncora & Delfín) cuenta con 192 páginas en tapa blanda. Ediciones Destino publica esta edición de Adriana Riva en castellano, con fecha de junio de 2026 y dentro de Áncora & Delfín.",
+      "modulo": "encaje_documentado",
+      "texto": "La novela parte de una mujer liberada de deberes familiares que repasa ópera, videollamadas y apetencias propias. El conflicto es íntimo: medir el margen de libertad que queda cuando ya no hay que complacer a nadie. Combina lucidez y humor seco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde el diván (Áncora & Delfín) permite comparar Ruth (Áncora & Delfín) con otra obra publicada bajo la misma identificación editorial. Irvin D. Yalom sitúa el diván como referencia de su título, mientras Adriana Riva presenta una narración contemporánea identificada con Ruth. La primera remite a un espacio concreto y la segunda a un nombre personal.",
+      "texto": "Con Basta con vivir comparte el interés por la experiencia femenina adulta, aunque aquí domina el monólogo descarado sobre la trama coral. Frente a La sombra del ciprés es alargada, abandona el peso trágico inicial por un apunte tragicómico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423363438"
+        "isbn-9788423352876",
+        "isbn-9788423371129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2eec072e90b6cb7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "936a596f23dfd2a4",
+  "origen": "gemini-web"
 }

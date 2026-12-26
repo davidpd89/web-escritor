@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El suspense psicológico y los procedimientos policíacos sitúan Talión (Autores Españoles e Iberoamericanos) entre las lecturas de misterio con contenido violento. Santiago Díaz combina estas vertientes del thriller en una novela de 448 páginas.",
+      "texto": "Talión interesa a lectores de thriller moral donde la protagonista decide impartir justicia al margen de la ley. Marta Aguilera recibe un diagnóstico que limita drásticamente su esperanza de vida y emprende una carrera contra el tiempo. La inspectora Daniela Gutiérrez intenta detenerla mientras ambas sostienen concepciones enfrentadas de la justicia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La enfermedad terminal de Marta Aguilera altera su relación con las normas y la lleva a aplicar una justicia personal. Su actividad desencadena una persecución dirigida por Daniela Gutiérrez. La novela combina la urgencia de una vida que se acaba con el conflicto entre venganza, responsabilidad y autoridad policial.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jotadé (Jotadé 1) y El amo (Jotadé 2) comparten una denominación numerada dentro de la bibliografía de Santiago Díaz. Talión (Autores Españoles e Iberoamericanos) se presenta bajo un título diferenciado de esas publicaciones.",
+      "texto": "Talión comparte con Jotadé el enfrentamiento entre conductas violentas y procedimientos policiales. Jotadé sigue a un subinspector que investiga asesinatos relacionados con posibles clanes criminales; Talión sitúa el foco en Marta Aguilera, una periodista enferma que decide ejecutar su propia idea de justicia mientras una inspectora intenta impedirlo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420479286",
         "isbn-9788410299498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fde620fcfdd52da8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e772e464a52e841a",
+  "origen": "copilot-web"
 }

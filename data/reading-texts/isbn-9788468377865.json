@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primera entrega de saga para lectoras juveniles de traición y violencia que irrumpe sin avisar. Nayara esconde móvil apagado en cajón tras viernes en baños del Parque del Laberinto, mientras Ferran, apasionado de naufragios, intuye algo terrible.",
+      "texto": "La perspectiva emocional de una adolescente tras una experiencia violenta interesará a lectores desde los 14 años. El comienzo de la saga Laberinto aborda la ruptura de la confianza y la importancia de los vínculos familiares a través de Nayara y su hermano Ferran.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La novela está recomendada a partir de los 14 años. Aborda la violencia ejercida por una persona de confianza, el aislamiento posterior a una experiencia traumática y el sufrimiento emocional de una adolescente que encuentra dificultades para afrontar lo sucedido.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Lunes por mañana contrasta rutina familiar, despertador y prisas maternas con mundo detenido de Nayara. Sueño junto a Enzo y promesas creídas se vuelve pesadilla, y lealtad de Ferran sostiene respiración tras abismo.",
+      "texto": "Un teléfono apagado y el encierro voluntario de Nayara reflejan las consecuencias de una experiencia que ha quebrado su confianza en Enzo. La preocupación de Ferran introduce el vínculo fraternal en una historia centrada en el impacto emocional de la violencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sábado organiza carrera ilegal de coches de Enzo y Leo en polígono industrial, acción externa. VERDAD saca a Eric de correccional de menores tras cuatro años de internamiento.",
+      "texto": "Sábado. Saga laberinto presenta a Enzo y Leo implicados en una carrera ilegal de coches, desplazando el conflicto hacia una conducta de riesgo. Lunes. Saga laberinto concentra la atención en las consecuencias emocionales de una traición y en la preocupación familiar por Nayara.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788468369624",
         "isbn-9788468380049"
       ]
     }
@@ -33,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "21ade116ffe35370",
-  "origen": "meta-web"
+  "fuente_hash": "61d081d66515283c",
+  "origen": "chatgpt-web"
 }

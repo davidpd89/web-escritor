@@ -4,38 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que ya leen cómic y disfrutan de la fantasía. No encaja con quien busque una novela larga sin imágenes, porque el título lo identifica como el n.º 02 y consta de 56 páginas de cómic infantil juvenil.",
+      "texto": "Segundo volumen de Los embrujos de Zora, útil para lectores que disfrutan del choque entre hechizos y rutina de aula. Judith Peignen y Ariane Delrieu articulan 56 páginas en Planeta Cómic.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
         "numero_paginas",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 56 páginas resisten la relectura y el uso en casa. En Kindle se lleva entero en el móvil o en la tableta para leerlo fuera de casa.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los embrujos de Zora nº 01: 1 (Cómic infantil juvenil), también de Judith Peignen, Ariane Delrieu, abre la serie con las mismas autoras y el mismo formato. El n.º 02 sigue la historia, mientras el n.º 01 la empieza.",
+      "texto": "Frente a Los embrujos de Zora nº 03, subraya el roce cotidiano de encajar en un colegio ordinario frente al dilema de intervenir con magia. Con Los embrujos de Zora nº 01 prolonga el arranque sin cerrar el arco de la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411612067",
         "isbn-9788491749240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76cf118f830004d8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "146a4d7662bd7b00",
+  "origen": "gemini-web"
 }

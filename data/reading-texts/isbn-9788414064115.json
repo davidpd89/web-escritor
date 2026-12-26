@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Dónde está Taylor? (Álbumes ilustrados) se presenta como álbum ilustrado infantil de 31 páginas. Sirve a quien busca ese formato breve y no a quien necesita un cuento largo solo de texto.",
+      "texto": "A partir de 8 años, encaja con seguidores infantiles de Taylor Swift que disfrutan buscar detalles. Escenas de álbumes o Eras esconden a cantante y objetos emblemáticos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Chartwell Books firma ¿Dónde está Taylor? (Álbumes ilustrados) en tapa dura de Editorial Luis Vives, con 31 páginas. Al ser álbum ilustrado infantil, la cubierta rígida ayuda a abrirlo en plano y a resistir manos pequeñas. Su brevedad lo hace manejable para llevarlo a otra casa sin cargar un libro largo.",
+      "modulo": "como_se_utiliza",
+      "texto": "Juego de búsqueda visual: localizar a Taylor y objetos de cada álbum en escenas distintas. Times Square en Nueva York y vivero de árboles de Navidad marcan dos paradas reconocibles.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 8 años, tapa dura de 31 páginas y formato ancho favorece escenas llenas para rastrear. Una página por sentada funciona; también admite competición entre dos buscadores.",
+      "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo dibujar cualquier cosa para niños: 365 animales, personajes, comida y mucho más para dibujar paso a paso, de Christopher Hart, también se dirige a niños desde lo visual. ¿Dónde está Taylor? (Álbumes ilustrados) es un álbum de 31 páginas, no un manual de dibujo paso a paso.",
+      "texto": "Mi primer cuaderno de campo también entrena observación ilustrada, pero de mundo natural para representar lo explorado. Cozy Cat. Destellos de París cambia búsqueda por colorear gatitos en Ciudad de la Luz.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498748239"
+        "isbn-9788408318514",
+        "isbn-9788408313113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f99ed93dd91f76f4",
+  "encargo": 2,
+  "fuente_hash": "ca5076b755e0d735",
   "origen": "meta-web"
 }

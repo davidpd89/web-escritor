@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alicia Martín Santos titula Hecha a sí misma y lo ubica en Aristas Gráfica, el sello gráfico citado entre paréntesis. Aristas Martínez lo incluye en cómic y novela gráfica y también en novela juvenil. Son 208 páginas.",
+      "texto": "Funciona para lectores desde los 14 años con oído para la sátira de oficina. Alicia Martín Santos retrata el Madrid de las grandes consultoras entre parodia laboral e inteligencia artificial.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aristas Martínez lo publica en tapa blanda, con 208 páginas. No consta otro formato para Hecha a sí misma (Aristas Gráfica).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El umbral desde los 14 años responde a un humor cáustico centrado en arribistas y arquetipos corporativos. No exige madurez por violencia explícita, sino por ironía sobre la ambición y las relaciones de trabajo.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Su conflicto nace del choque entre el costumbrismo madrileño y la retórica del éxito rápido. Plantea una comedia coral de cargos intermedios donde el absurdo pesa más que la intriga.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Croqueta y Empanadilla en Japón (Novela gráfica), de Ana Oncina Tortosa, nombra Japón en el título. Hecha a sí misma nombra Aristas Gráfica y a Alicia Martín Santos como autora.",
+      "texto": "Comparte el sarcasmo hacia el discurso de superación con Bienvenidos a pandemonia, aunque ancla la burla en despachos reconocibles en vez de un viaje infernal. Con COLS se parece en la mirada generacional, pero cambia la música por la empresa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411616232"
+        "isbn-9788412992472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dc7245e3a2ff140",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "48aa799abae21ba4",
+  "origen": "gemini-web"
 }

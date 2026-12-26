@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Víctor Jiménez firma un libro de 96 páginas entre poesía, ensayo y arte y diseño para lector adulto. Quien quiera una novela con trama o un manual práctico encontrará aquí otro tipo de escritura.",
+      "texto": "Aficionados al cante jondo y a la lírica de raíz popular hallan aquí 96 páginas de Víctor Jiménez en Libros de la Herida. Tapa blanda de bolsillo, con nº 1142 en Poesía española el 26 de diciembre de 2026. Breve para releer en voz alta.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "96 páginas en tapa blanda se llevan sin esfuerzo y se leen en ratos cortos, con vueltas a páginas concretas. Como regalo es un detalle ligero, más de recomendación personal que de gran tomo.",
+      "modulo": "encaje_documentado",
+      "texto": "Soleares breves con compás de taberna y memoria biográfica sostienen una lectura cercana al cancionero. Víctor Jiménez dialoga con aguadas y guardas plásticas que acompañan el ritmo. El interés descansa en el eco oral más que en la extensión.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Prólogo de Lutgardo García Díaz abre este volumen de Libros de la Herida, acompañado por doce aguadas de José Mateos y portada y guardas de Patricio Hidalgo. La edición reúne texto y pintura en formato diminuto de 12 por 16.5 cm.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Senderos entre los árboles, de Jordi Doce, comparte el espacio poético con imagen natural en el título. Underground poetry, de Andres Ramirez Pinilla, se anuncia en inglés desde el título, frente a Tiros al aire (Vivezas) de Víctor Jiménez.",
+      "texto": "Con PAISAJES / PALABRAS o los diferentes estados del tiempo comparte el vínculo entre letra cantable y memoria, aunque aquí predomina la soleá sobre el cancionero pop. Frente a Poeta en Nueva York, rebaja el surrealismo urbano hacia el pulso flamenco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412486483",
-        "isbn-9798998064043"
+        "isbn-9791387766351",
+        "isbn-9788419466242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a347da2216a1e59c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b00b30ad6b4ab813",
+  "origen": "gemini-web"
 }

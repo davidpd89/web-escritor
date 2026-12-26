@@ -4,58 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía romántica interesados en las convenciones del monster romance y las aventuras. Se aleja de los gustos de quienes buscan historias sentimentales ambientadas exclusivamente en entornos realistas.",
+      "texto": "Eidolon continúa la historia de Brishen e Ildiko con una invasión demoníaca que amenaza su matrimonio. Recomendada desde los 14 años, interesa a lectores de romantasy con conflictos entre amor y obligaciones dinásticas. La presión para que Brishen se case con una kai convierte la supervivencia de su pueblo en una amenaza para la pareja.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 14 años en adelante y la novela tiene 336 páginas. El conflicto incluye una invasión demoníaca, destrucción del reino kai, desplazamiento de supervivientes y separación de los protagonistas. La presión para romper el matrimonio de Brishen e Ildiko añade sufrimiento emocional a una historia marcada por la guerra.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela de Grace Draven pertenece al romantasy, una modalidad narrativa que combina fantasía y relaciones sentimentales. Su adscripción al monster romance sitúa el componente amoroso dentro de una ficción con seres no humanos.",
+      "texto": "Brishen debe afrontar las consecuencias de una guerra que pone en peligro la continuidad de su linaje. Sus obligaciones como príncipe chocan con el matrimonio que mantiene con Ildiko, una mujer humana. La novela combina enfrentamientos contra demonios con decisiones personales sobre lealtad, deber y permanencia de una relación entre especies diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada incorpora una encuadernación en tapa dura y cantos pintados. Publicada por Wonderbooks, reúne 336 páginas en castellano y se distingue por el tratamiento decorativo de los bordes del papel.",
+      "texto": "Eidolon se publicó el 2 de marzo de 2026 en una edición especial limitada de tapa dura y cantos pintados. La traducción al español es de Marina Bermudo y el volumen tiene 336 páginas. Recoge la continuación de la historia de Brishen e Ildiko, cuyo matrimonio se ve amenazado por la invasión del reino kai y las exigencias de preservar el linaje real.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "fecha_publicacion",
+        "edicion",
+        "traduccion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 336 páginas mediante cubiertas rígidas y proporciona estabilidad al volumen durante su conservación. Los cantos pintados añaden un componente ornamental relevante para quienes buscan una edición física de colección o regalo.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los reyes de las sombras. Eidolon: El best seller internacional de romantasy y monster romance que arrasa entre los lectores de todo el mundo (WonderFantasy) corresponde a la misma obra de Grace Draven. La diferencia de esta edición reside en su presentación especial limitada, con cubiertas rígidas y cantos pintados.",
+      "texto": "Los reyes de las sombras. Eidolon contiene la misma historia de Brishen e Ildiko, pero sin los acabados especiales de esta versión. Alas de Hierro. Edición especial limitada con cantos decorados también corresponde a una continuación de fantasía romántica presentada para coleccionistas. Esta edición de Eidolon añade tapa dura y cantos pintados a su conflicto de guerra y deber dinástico.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "formato_edicion"
+        "titulo",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788410425361"
+        "isbn-9788410425361",
+        "isbn-9788408326472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5169a817402a8307",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b971901c9a22ad51",
+  "origen": "copilot-web"
 }

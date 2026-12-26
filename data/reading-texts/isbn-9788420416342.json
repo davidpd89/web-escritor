@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Relatos que disfrutan de cuentos de fútbol y siguen a Eduardo Sacheri, autor de La vida que pensamos. Cuentos de fútbol (Hispánica). No encaja con quien busca una novela larga unitaria o un manual técnico, porque son piezas breves ligadas a Ocio y tiempo libre.",
+      "texto": "Conviene a quienes leen ficción breve sobre vínculos humanos usando el balón como excusa. Eduardo Sacheri reúne en 336 páginas piezas conocidas como Esperándolo a Tito o Me van a tener que disculpar junto a inéditos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La vida que pensamos. Cuentos de fútbol (Hispánica) suma 336 páginas y aguanta bien la relectura por cuentos sueltos. Al figurar solo Tapa blanda, no hay edición en Kindle listada para este título concreto.",
+      "modulo": "encaje_documentado",
+      "texto": "Los partidos y los vestuarios actúan como telón de fondo para examinar lealtades, derrotas, esperas y fracturas personales. En 336 páginas, Eduardo Sacheri alterna relatos ya conocidos —como Esperándolo a Tito o Me van a tener que disculpar— con piezas inéditas. La lectura avanza por escenas breves donde el deporte abre paso a lo íntimo, en rústica o Kindle de Alfaguara.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Papeles en el viento (Hispánica) comparte autor, Eduardo Sacheri, pero aquel es novela y este es libro de Relatos. Con El fútbol, de la mano / Football Hand in Hand vuelve al mismo tema del fútbol, aunque el formato y el enfoque cambian al ser relatos frente a otras propuestas del autor.",
+      "texto": "Se aproxima a Papeles en el viento por convertir el entorno futbolero en medida de amistad y resistencia. Cambia la estructura: esta antología fragmenta voces en cuentos, frente a la novela coral del mismo autor.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420403205",
-        "isbn-9786073874106"
+        "isbn-9788420403205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "419c14b7374c2012",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "29efcc91a03d0698",
+  "origen": "gemini-web"
 }

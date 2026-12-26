@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Libro Infinito: 2 (Crónicas de los objetos extraños), de Sara Molina Rogés, es aventura infantil de 112 páginas, identificada por el título como el n.º 2. Quien empiece la serie desde cero o busque lectura adulta tiene aquí una continuación infantil.",
+      "texto": "El segundo volumen de Crónicas de los objetos extraños continúa la aventura de Suyin, Rai y Bruno. Recomendado desde los 8 años, interesa a quienes siguen sus misterios y quieren conocer su primera misión frente a un enemigo. La búsqueda del Libro Infinito incorpora pistas, sueños y magia por las calles de Rivalda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "112 páginas de aventura infantil forman El Libro Infinito: 2 (Crónicas de los objetos extraños), de Sara Molina Rogés, identificado por el título como el n.º 2. Su tapa dura de MTM Editores conviene para leerlo en voz alta, prestarlo entre hermanos o guardarlo junto al anterior sin que se doble con facilidad, al ser el único formato disponible.",
+      "modulo": "como_se_utiliza",
+      "texto": "El Libro Infinito se lee como continuación de La lavadora que no lava, donde comienza la historia de la pandilla. En esta entrega, los tres amigos ya pertenecen a una organización secreta y deben recuperar un objeto antes que su adversario. Las pistas repartidas por Rivalda sostienen una aventura de seguimiento y resolución de misterios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 8 años, esta aventura ilustrada de 112 páginas presenta a tres protagonistas de nueve años. Patricia Hu Jiang firma las ilustraciones y el volumen se publica en tapa dura. Su extensión permite seguir una misión completa con personajes recurrentes, aunque la historia continúa acontecimientos de la primera entrega.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "otros_papeles",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La lavadora que no lava: 1 (Crónicas de los objetos extraños), de Sara Molina Rogés, comparte autora y serie de objetos extraños. Se diferencia en el orden de los títulos, n.º 1 frente a n.º 2, y en el objeto que nombra cada uno.",
+      "texto": "La lavadora que no lava presenta el secreto familiar que introduce a Suyin y sus amigos en estas aventuras. El Libro Infinito continúa la serie con una misión y un adversario definidos. Abril Abremundos también combina magia y peripecias infantiles, pero aquí la acción gira alrededor de una sociedad dedicada a custodiar objetos extraordinarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410407527"
@@ -41,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddd66475d4512b9d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c471a9a689b367af",
+  "origen": "copilot-web"
 }

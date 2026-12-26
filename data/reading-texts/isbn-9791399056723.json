@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Catch: El sentido: 24 (Bilingüe Mar) pertenece al ámbito de la poesía y lleva la firma de Fiona Sampson. Su título lo identifica con el número 24 de Bilingüe Mar, una referencia concreta para lectores que siguen esta colección de Editorial Ultramarina C&d.",
+      "texto": "Poemario bilingüe de lectura atenta, orientado a quienes buscan versos ligados al entorno natural y la intimidad. Fiona Sampson reúne en 190 páginas piezas que exigen cooperación activa.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "The Catch: El sentido: 24 (Bilingüe Mar) cuenta con una edición en tapa blanda de 190 páginas, publicada por Editorial Ultramarina C&d. El volumen figura en castellano y pertenece a la colección Bilingüe Mar, con el número 24 incorporado al título.",
+      "modulo": "encaje_documentado",
+      "texto": "El tránsito por escenarios naturales funciona como espejo anímico sin recurrir a la anécdota narrativa. Editorial Ultramarina C&d lo edita en tapa blanda con un peso de 505 gramos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Integrado en la serie Bilingüe Mar, cuenta con redacción de Iván Vergara y diseño de Carlos Ramírez Kobra. Ofrece un cotejo de lectura pensado para detenerse en cada imagen.",
+      "evidencias": [
+        "edicion",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Catch: El sentido: 24 (Bilingüe Mar) se relaciona con El incendio del Reichstag / Burning of Reichstag: 20 (Bilingüe Mar), de Cristián Gómez, por su pertenencia a Bilingüe Mar. La diferencia visible está en sus títulos: Fiona Sampson presenta The Catch: El sentido, mientras que Cristián Gómez identifica un acontecimiento histórico concreto, el incendio del Reichstag.",
+      "texto": "Con Sintonía poética esencial comparte el diálogo entre paisaje y emoción, pero aquí el formato bilingüe marca el ritmo de consulta. De Palabras de amor se aleja al no ser una antología canónica de siglos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412709537"
+        "isbn-9788418016042",
+        "isbn-9789560116727"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06b8380eb5143990",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9660da80c4f14e88",
+  "origen": "gemini-web"
 }

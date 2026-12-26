@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que buscan brujas y un cazador enfrentados, como anuncia el título. Sus 432 páginas y ese conflicto lo alejan de quien quiera fantasía sin romance o una lectura muy breve.",
+      "texto": "Como inicio de Crimson Moth, Heartless Hunter interesa a lectores de 16 a 17 años aficionados al romance entre enemigos. Rune aparenta pertenecer a la alta sociedad mientras rescata brujas perseguidas por la revolución. Su acercamiento a Gideon Sharpe, un cazador implacable, introduce una relación donde revelar la identidad verdadera puede resultar mortal.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Esta edición es en tapa blanda, manejable para leer sus 432 páginas fuera de casa. La cubierta flexible facilita llevarla en la mochila, aunque se resiente más que una rígida con el uso continuado.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 16 y los 17 años, Heartless Hunter combina violencia revolucionaria, persecución de brujas y amenazas de muerte. Rune arriesga su seguridad para proteger a las supervivientes de su linaje y obtener información de Gideon. El engaño sentimental y el peligro constante de ser descubierta intensifican el conflicto romántico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Polilla Carmesí actúa en secreto contra una purga de brujas mientras Rune mantiene una apariencia de joven privilegiada. Para conseguir información, establece una relación con Gideon Sharpe, fiel defensor de la revolución. La novela utiliza esa doble identidad para enfrentar el deber político con una atracción que amenaza las convicciones de ambos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Un oscuro olvido (Lo más visto), también de Kristen Ciccarelli, por compartir autoría. Este título se identifica como Libro 1 y anuncia brujas y caza; el otro se presenta desde el olvido.",
+      "texto": "Heartless Hunter precede a Rebel Witch dentro de Crimson Moth. La primera entrega desarrolla la infiltración de Rune en el entorno de Gideon y el riesgo de que descubra su identidad. Rebel Witch lleva esa tensión a una confrontación abierta por el poder político, donde los antiguos amantes deben colaborar pese a sus lealtades enfrentadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387924454"
+        "isbn-9791387871307",
+        "isbn-9791387871291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aab1cdc91eadaa61",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7964a35457ff75f9",
+  "origen": "copilot-web"
 }

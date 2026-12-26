@@ -4,35 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan un cruce entre historia del siglo XX y XXI y misterio violento tienen en Nada bueno germina: 2 (Crimen y misterio) un volumen de 528 páginas firmado por César Pérez Gellida. Booket lo publica en castellano con fecha del 29 de abril de 2026.",
+      "texto": "Sebastián Costa y Antonia Monterroso huyen hacia el Atlántico en una segunda entrega para lectores de thriller histórico violento. Veterano atracador y mujer ambiciosa se alían entre desconfianza, deseo y rastro de sangre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como fuga a través de España con hambre, epidemia y perseguidores decididos a verlos caer. La lealtad se paga con sangre y la libertad aparece como promesa siempre aplazada.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bajo tierra seca: Edición limitada a precio especial (Colección Especial), de César Pérez Gellida, este ejemplar corresponde a la edición de bolsillo de Booket y no a la tirada especial de esa novela. Con El espía (Novela), de Jorge Díaz, comparte el terreno de la ficción con trasfondo de intriga, aunque bajo otra firma y planteamiento.",
+      "texto": "Bajo tierra seca presenta a la Viuda desde incendio, desaparición e investigación de Gallardo. El pack une ese origen con esta huida, frente a leer la segunda parte ya con la pareja en marcha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423371259",
-        "isbn-9788408318675"
+        "isbn-9788423371259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cbe73fb2687f32f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "94b6a7fe196f0e07",
+  "origen": "meta-web"
 }

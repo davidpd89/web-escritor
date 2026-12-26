@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "X nº 03: 3 (Manga Shojo) exige situarse en la serie de CLAMP, porque el título lo identifica como el n.º 03. Planeta Cómic lo orienta al público juvenil en clave de fantasía y cómic.",
+      "texto": "Desde los 12 años, el tercer volumen de X interesa a lectores de manga fantástico sobre profecías y conflictos personales. Kamui regresa a Tokio después del asesinato del sacerdote del santuario Togakushi. Las palabras que dejó antes de morir y las revelaciones de Sorata lo enfrentan a un destino relacionado con la Tierra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas en tapa blanda reúne X nº 03: 3 (Manga Shojo) en la edición en castellano de Planeta Cómic. No consta otro formato disponible.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, X presenta el asesinato de un sacerdote y una amenaza sobrenatural que afecta al futuro del planeta. Kamui recibe información inquietante sobre su responsabilidad y trata de evitarla. La violencia, el duelo y la presión de una profecía constituyen los principales elementos sensibles de esta entrega.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El padre de Fûma y Kotori muere asesinado después de custodiar la Espada Sagrada en Togakushi. Sus últimas palabras dejan interrogantes para Kamui y Fûma. Cuando Sorata explica a Kamui que el futuro de la Tierra depende de él, la aparición de una persona inesperada altera todavía más sus decisiones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "X nº 02: 2 (Manga Shojo) precede a este n.º 03 dentro de la misma serie de CLAMP, mientras X nº 05: 5 (Manga Shojo) avanza hacia la batalla por el destino del mundo con Kamui. Tokyo Babylon nº 07: 7 (Manga Shojo) comparte autoría, pero su numeración pertenece a Tokyo Babylon, no a X.",
+      "texto": "Tokyo Babylon nº 07 también combina sucesos sobrenaturales con identidades ocultas, aunque sigue los exorcismos de Subaru en Tokio. X nº 05 sitúa el conflicto en la reunión de los Dragones del Cielo y de la Tierra. La tercera entrega de X se centra en el asesinato del sacerdote de Togakushi y las revelaciones sobre el destino de Kamui.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387779481",
-        "isbn-9791387918057",
-        "isbn-9791388102400"
+        "isbn-9791387779481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c08929526d76b30c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8bc46175c32eacbc",
+  "origen": "copilot-web"
 }

@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álvaro Colomer titula Ahora llega el silencio una novela de 192 páginas publicada por Montena. El silencio anunciado en el título y esa extensión contenida la sitúan para lectores jóvenes que buscan una historia breve firmada por Álvaro Colomer.",
+      "texto": "A partir de 12 años, distopía de supervivencia para lectores juveniles que prefieren ciudades en ruinas y cuenta atrás biológica. Álvaro Colomer figura en el nº 89 en Novelas juveniles de hombres lobo y mutaformas el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena lo publica en tapa blanda con 192 páginas y en Kindle. La elección queda entre esa encuadernación impresa y la lectura digital, sin audiolibro registrado.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde 12 años, gira en torno a la muerte masiva de adultos, el desamparo infantil y una condena vital antes de los veintidós años.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Seis meses después del Silencio, Astrea —a los dieciséis— intenta alterar su destino en una urbe sin tutela. El conflicto mide la voluntad de resistir frente al coste personal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aunque caminen por el valle de la muerte, de Álvaro Colomer, comparte autor con Ahora llega el silencio. Los bosques de Upsala (Hispánica) también es de Álvaro Colomer, pero su título traslada el foco a Upsala y a la colección Hispánica.",
+      "texto": "Se acerca a Los bosques de Upsala (Hispánica) en la exploración del miedo y la urgencia emocional. Cambia el marco respecto a Aunque caminen por el valle de la muerte al trasladar la tensión a una ficción especulativa juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788439732150",
@@ -38,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5f0a7e9d5353c2e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b82a6de1b26f0437",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Osa Mayor, Orión y Pegaso abren un atlas ilustrado de Davide Cenadelli para pequeños y mayores. Combina constelaciones, mitos, planetas, cometas, auroras boreales y la Luna en 80 páginas.",
+      "texto": "La observación de las estrellas interesa a niños desde los 4 años que preguntan por el cielo nocturno. El atlas combina constelaciones como Orión y Pegaso con relatos mitológicos y explicaciones sobre planetas, cometas y auroras. Las ilustraciones permiten reconocer distintos elementos del firmamento.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 80 páginas ilustradas están recomendadas desde los 4 años para explorarlas en compañía de un adulto. El gran formato facilita observar las constelaciones y los fenómenos astronómicos. El póster XXL que brilla en la oscuridad añade una actividad visual relacionada con el reconocimiento del cielo nocturno.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Observar las estrellas. Una guía completa de las 88 constelaciones (DIVULGACIÓN) se centra en observar constelaciones. Atlas de la noche añade mitos y leyendas, gran formato y un póster XXL que brilla en la oscuridad.",
+      "texto": "Atlas ilustrado con solapas también organiza conocimientos mediante imágenes y elementos interactivos, aunque recorre lugares y animales terrestres. Atlas de la noche se concentra en las constelaciones y combina astronomía con mitología. Enciclopedia del océano ofrece otra aproximación visual a un entorno natural, esta vez submarino.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416407859"
+        "isbn-9781806074983",
+        "isbn-9788410553903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2923788ca8fe5c3c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8c9b0099d7972bb0",
+  "origen": "copilot-web"
 }

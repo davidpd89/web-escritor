@@ -1,45 +1,39 @@
 {
   "id": "isbn-9788410391505",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una vez en diciembre coloca a Marta Santés en el romance de Titania con una novela de 448 páginas, fechada el 17 de marzo de 2026. El título sitúa la historia en diciembre, dato central para quien busca romance ligado a ese mes. Su extensión la separa de una lectura romántica breve de la misma autora.",
+      "texto": "Lectoras de romance histórico con fantasmas siguen a Anastasia Romanov niña que oculta ver espíritus. Dimitri, pinche de cocina del palacio, convierte amistad pura en amor prohibido adolescente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Titania ofrece Una vez en diciembre en tapa blanda y en Kindle. El impreso suma 448 páginas; la otra vía es la lectura digital de la novela de Marta Santés.",
+      "modulo": "encaje_documentado",
+      "texto": "Julio de 1918 y caída Romanov truncan vidas; años después rumores de supervivencia empujan a Dimitri a buscar mejor médium. Marta Santés mezcla Guerra Civil Rusa, secreto paranormal y reencuentro imposible en 448 páginas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las brujas de Belie, de Marta Santés, comparte autora pero se anuncia con una familia de brujas. Amor en la tormenta (Colección Titania NOVELA), de Paz Fanlo, mantiene el entorno Titania con otra firma romántica.",
+      "texto": "Las brujas de Belie presenta familia de brujas en clave sobrenatural de Marta Santés. Una vez en diciembre sitúa don de ver fantasmas en palacio Romanov y búsqueda mediante médium.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388001222",
-        "isbn-9791388058882"
+        "isbn-9791388001222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6ee1f518da00d01",
+  "encargo": 2,
+  "fuente_hash": "04c11993a95ff713",
   "origen": "meta-web"
 }

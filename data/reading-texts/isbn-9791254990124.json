@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bonaventura Di Bello explica ChatGPT para Dummies como manual de ChatGPT. Dummies marca el nivel introductorio anunciado por Bonaventura Di Bello.",
+      "texto": "Indicada para principiantes que quieren aprender a interrogar a ChatGPT sin rodeos técnicos. Bonaventura Di Bello resume usos cotidianos, académicos y laborales en 176 páginas de Hoepli Ediciones.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "176 páginas tiene ChatGPT para Dummies en tapa blanda de Hoepli Ediciones. Tapa blanda es la única presentación citada, sin Kindle ni audiolibro entre sus formatos. Bonaventura Di Bello firma ese manual, con ISBN 9791254990124. La fecha citada para esta edición es el 18 de mayo de 2023.",
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne 176 páginas de Hoepli Ediciones orientadas a formular preguntas precisas en ChatGPT para estudio, trabajo y uso diario. Sirve para acotar respuestas y evitar errores iniciales con el chatbot de OpenAI, publicado el 18 de mayo de 2023 en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "IA generativa para Dummies amplía el foco de ChatGPT a la IA generativa, también con Bonaventura Di Bello. Bonaventura Di Bello centra ChatGPT para Dummies en ChatGPT, frente al marco amplio de IA generativa para Dummies.",
+      "texto": "Respecto a ChatGPT para Dummies. Nueva edición actualizada, queda como fotografía de partida sin las ampliaciones de memoria y búsqueda. Con Escribir prompts eficaces para Dummies cede el protagonismo a los marcos de ingeniería.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791254990346"
+        "isbn-9791254990865",
+        "isbn-9791254990926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4de2183e228417e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9dc00096f4398d2e",
+  "origen": "gemini-web"
 }

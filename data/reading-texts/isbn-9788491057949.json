@@ -4,19 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de detectives que quieren el modelo previo a Sherlock Holmes. Auguste Dupin esclarece en París un doble asesinato brutal sin pistas para la policía, en una calle popular. En 208 páginas, Edgar Allan Poe plantea misterio original e inteligente que luego inspiró a Arthur Conan Doyle.",
+      "texto": "Selección de bolsillo para aficionados al misterio analítico que quieran rastrear el nacimiento de la pesquisa moderna. Penguin Clásicos entrega 208 páginas traducidas por Julio Gómez de la Serna y Diego Navarro Gonçalvez, nº 2401 en Thrillers sobrenaturales el 26 de diciembre de 2026.",
       "evidencias": [
         "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "traduccion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un doble crimen sin huellas aparentes en París bloquea la vía policial y exige la observación de Auguste Dupin. El conflicto se resuelve mediante inferencia lógica frente al desconcierto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Narraciones extraordinarias reúne la parte más conocida de Poe, nacido en Boston en 1809. Cuentos de misterio y terror ofrece trece piezas sobrenaturales; Los crímenes de la Rue Morgue se centra en deducción ante callejón sin salida.",
+      "texto": "A diferencia de Narraciones extraordinarias, de espectro antológico más amplio, este volumen destaca el vértice detectivesco. Con Cuentos de misterio y terror comparte la firma de Edgar Allan Poe, pero reduce el peso del terror puro.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788491058458",
@@ -27,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "75bf177676d8525a",
-  "origen": "meta-web"
+  "fuente_hash": "a2dea0a0ef62388d",
+  "origen": "gemini-web"
 }

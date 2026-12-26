@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tiempo de clásicos acoge La Ilíada: Volume 8, de Pau Sabaté Marqués. Infantil y novela histórica coinciden en una edición de 168 páginas.",
+      "texto": "De 8 a 11 años, se recomienda a lectores atraídos por las historias de héroes, batallas y destinos anunciados. El poema atribuido a Homero permite descubrir la tradición épica mediante las aspiraciones de Aquiles y los acontecimientos de la guerra de Troya.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Combel Editorial presenta en tapa dura La Ilíada: Volume 8 (Tiempo de clásicos), con fecha 2026-02-01. Son 168 páginas en castellano y es el único formato disponible, sin tapa blanda ni Kindle. Para seguir Tiempo de clásicos, la referencia física es ese volumen duro numerado como Volume 8.",
+      "modulo": "lecturas_afines",
+      "texto": "Alas de fuego (novela gráfica) 1 - La profecía plantea el conflicto entre los deseos individuales y un destino anunciado. La Ilíada desarrolla esa inquietud mediante la búsqueda de gloria de Aquiles, dentro de la tradición mitológica griega y del enfrentamiento bélico de Troya.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "titulo",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427223516"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "edad_y_formato: empieza con una fórmula gastada («La edición de»): abre con el dato propio de este libro",
+    "faltan módulos: edad_y_formato"
+  ],
   "version": 3,
-  "fuente_hash": "aa0cb4f65088c147",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6696be578f9a8be",
+  "origen": "chatgpt-web"
 }

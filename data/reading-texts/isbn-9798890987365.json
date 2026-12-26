@@ -3,30 +3,36 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de PRH Grupo Editorial es en tapa blanda y tiene 376 páginas, un grosor que se dobla bien para leer en sillón y permite subrayar o marcar páginas con pestañas. Para regalar a alguien que colecciona biografías conviene asumir una cubierta flexible, menos rígida en la estantería que una tapa dura.",
+      "modulo": "para_quien",
+      "texto": "Interesa a lectores de historia mexicana entre Centenario, Revolución mexicana y exilio europeo, en 376 páginas. Rafael Tovar y de Teresa sigue a Porfirio Díaz desde cumplir ochenta años el 15 de septiembre de 1910 hasta renunciar en 1911 y morir en París en 1915.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Declive personal y cambio de época se cruzan entre México y Europa: Belle Époque, fin del orden monárquico, democracia moderna y Gran Guerra. Díaz aparece como héroe, dictador, soldado, pacificador, culto cívico y fantasma en el exilio mientras su nombre cae en olvido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Adolfo Suárez: La opción más difícil (Biografías), también centrado en una figura pública y en decisiones políticas. Frente a Secretos y mentiras: Crónica sentimental de la Transición, este título se presenta desde la autoría de Rafael Tovar Y de Teresa y no como crónica de testimonios ajenos.",
+      "texto": "Adolfo Suárez examina una figura clave para la democracia española en su 50.º aniversario presidencial. De la paz al olvido mira un poder que cae: renuncia en 1911, Ypiranga y exilio europeo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430628537",
-        "isbn-9788467084269"
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "994944ab923b7225",
+  "encargo": 2,
+  "fuente_hash": "37444c97111de32f",
   "origen": "meta-web"
 }

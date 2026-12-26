@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía interesados en la serie Libros inútiles de Ángela Segovia con 116 páginas. No encaja con quien busca novela juvenil o ensayo histórico.",
+      "texto": "Subir al claro entre jaras grisáceas hasta la antigua cabaña del abuelo cuenta Ángela Segovia para lectores de escritura de paisaje y soledad. Círculo de piedras y ramas secas forman una guarida en 116 páginas con dibujos de Laura Ríos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda de Ediciones la Uña Rota, sus 116 páginas de Jara Morta: 28 (Libros inútiles) son ligeras para mochila y lectura intermitente. Se guarda sin ocupar y se abre cómoda para marcas breves.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, con miedo a estar sola en silencio tantas horas en el paisaje. Recogimiento dentro de la guarida y cuaderno de anotaciones dan el contenido delicado, sin violencia descrita.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Todo era igual y nada era lo mismo: visitas de mirar, recoger ramas secas que se traban unas con otras y advertir la guarida junto al círculo de piedras. En paralelo nace un cuaderno y aparecen poemas bajo el título de Mi paese salvaje.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Amor divino: 16 (Libros Inútiles), de Ángela Segovia, comparte autora y colección Libros inútiles con diferente entrega. Con La Curva Se Volvió Barricada: 22 (Libros Inútiles), de Ángela Segovia, mantiene poesía y sello, con distinto título y número.",
+      "texto": "Amor divino también es Ángela Segovia preguntando cómo expresar lo romántico fuera de lo comercial. La Curva Se Volvió Barricada es poemario-poliedro de nueve lados, lejos de cabaña y guarida.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb70acebc4be957e",
+  "encargo": 2,
+  "fuente_hash": "0947775f6e6fbb5f",
   "origen": "meta-web"
 }

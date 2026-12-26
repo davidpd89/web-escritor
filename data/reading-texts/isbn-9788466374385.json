@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca El Tercer País (Best Seller | Ficción), de Karina Sainz Borgo, en libro de bolsillo de 304 páginas. Encaja con lector de narrativa contemporánea en castellano de Penguin Bolsillo. No encaja con quien quiere cómic o guía práctica.",
+      "texto": "Crónica fronteriza de 304 páginas entre western y tragedia, dirigida a lectores de suspense áspero y duelo extremo. Encaja con quienes buscan un recorrido seco en bolsillo, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, libro de bolsillo de Penguin Bolsillo con 304 páginas, para El Tercer País (Best Seller | Ficción). La edición en tapa blanda pesa poco y cabe en bolso para lectura diaria. En Kindle, el mismo texto en castellano de 304 páginas para llevarlo entero en el móvil y cambiar tamaño de letra.",
+      "modulo": "encaje_documentado",
+      "texto": "Tras perder a sus gemelos en una huida de la peste, Angustias Romero se alia con Visitación Salazar en un camposanto clandestino. La amenaza de hombres armados y los juguetes sobre las tumbas sostienen el pulso.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Libro de bolsillo de Penguin Bolsillo en 12,5 × 19 cm, con 304 páginas para la novela de Karina Sainz Borgo. Reduce el peso de mesa respecto a ediciones más amplias sin alterar el arco fronterizo.",
+      "evidencias": [
+        "edicion",
+        "medidas_y_peso",
         "numero_paginas",
-        "editorial",
-        "titulo",
-        "idioma"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El Tercer País (Narrativa), de Karina Sainz Borgo, misma autora Karina Sainz Borgo y mismo título, cambia la edición de bolsillo a tapa blanda de narrativa. Con La hija de la española (Narrativa), de Karina Sainz Borgo, comparte autora y sello de narrativa contemporánea, distinta trama pero misma voz.",
+      "texto": "A diferencia de Los días del abandono, traslada el derrumbe íntimo desde la ciudad hacia un territorio sin ley. Con Nazarena comparte la densidad trágica, aunque aquí manda la intemperie armada.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426407863",
-        "isbn-9788466350426",
-        "isbn-9788426406941"
+        "isbn-9788410299429",
+        "isbn-9788466353571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ac657195a9ee20e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "98b686e4ffdacd9c",
+  "origen": "gemini-web"
 }

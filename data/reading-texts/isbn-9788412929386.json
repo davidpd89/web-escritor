@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patricia Benedicto titula La política una obra incluida en teatro y publicada por Editorial Carpe Noctem. Son 100 páginas en castellano, fechadas el 2 de marzo de 2026, para quien busca teatro con ese asunto en el título.",
+      "texto": "Pieza dramática breve de Patricia Benedicto para lectores de teatro contemporáneo con pulso narrativo. Presenta a una mandataria que ensaya su retrato oficial mientras crece la protesta en la calle.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "100 páginas en tapa blanda componen la edición de Editorial Carpe Noctem. No figura otro formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "El contraste entre el anhelo de poder absoluto y las exigencias por guerras o muertes en la costa vertebra la tensión. En 100 páginas y 505 g en tapa blanda se lee casi como un monólogo.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología de teatro / Theater Anthology, de Hugo Hiriart, comparte el teatro, pero se presenta como antología. La política, de Patricia Benedicto, anuncia un solo asunto, la política, en el título.",
+      "texto": "Con Antología de teatro comparte la escritura escénica, pero aquí se concentra en una sola figura de poder actual. Frente a Antíoco y Seleuco, abandona el drama áureo por una sátira política contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073881289"
+        "isbn-9788498168365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60b88757d915fdab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4e5acf03f4dca036",
+  "origen": "gemini-web"
 }

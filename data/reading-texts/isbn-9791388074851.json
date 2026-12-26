@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a John Wagner y Alan Grant en cómic y novela gráfica de ciencia ficción y aventuras como Juez dredd: La guerra del apocalipsis. Quien busque novela en prosa sin viñetas o una historia al margen del universo Dredd no lo encontrará aquí.",
+      "texto": "Conviene a lectores de Juez Dredd que quieran Blockmanía y La Guerra del Apocalipsis juntas. John Wagner y Alan Grant llevan una Guerra de Bloques a ataque nuclear de Mega-Este Uno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 248 páginas aguantan mejor la relectura, el préstamo y el regalo y conservan el color. Es el único formato recogido para esta edición de Albion.",
+      "modulo": "encaje_documentado",
+      "texto": "Mega-City Uno se envuelve en locura sector a sector bajo cabezas nucleares soviéticas. Dredd lidera resistencia y traslada acción a territorio enemigo para evitar un páramo radiactivo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Blockmanía y La Guerra del Apocalipsis, publicadas a comienzos de los ochenta en 2000 AD, se reúnen en tapa dura de Albion. Firman John Wagner, Alan Grant, Carlos Ezquerra, Brian Bolland y Steve Dillon.",
+      "evidencias": [
+        "sinopsis_editorial",
         "edicion",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Batman/Juez Dredd, comparte autores John Wagner y Alan Grant y el universo del personaje, pero allí hay cruce de dos franquicias y aquí el foco es Juez dredd: La guerra del apocalipsis. Respecto a Juez anderson: El fin de la infancia, mantiene autoría de Alan Grant dentro del mismo mundo, con distinta protagonista y línea argumental.",
+      "texto": "Batman/Juez Dredd enfrenta cara a cara a campeones de Gotham City y Mega-City Uno. La guerra del apocalipsis escala en cambio a guerra nuclear entre ciudades y resistencia de Dredd.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418225925",
-        "isbn-9791388074899"
+        "isbn-9788410390218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c143d307ce6d385",
+  "encargo": 2,
+  "fuente_hash": "c7d8ef25e6c6ddd1",
   "origen": "meta-web"
 }

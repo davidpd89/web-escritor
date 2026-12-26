@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El humor en formato de cómic define Lluvias de caracter débil, de Mauro Entrialgo. Sus 88 páginas se ajustan a quien busca una lectura gráfica breve, publicada en castellano. No responde a quien prefiere una novela escrita exclusivamente en prosa o un manual de aprendizaje.",
+      "texto": "Nuevo cómic de Mauro Entrialgo, 88 páginas de historietas variadas: se recomienda a seguidores de su humor absurdo y sátira. Autobiografía adolescente convive con curiosidades históricas, cultura popular, crónicas y análisis sociopolíticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lluvias de caracter débil se publica en tapa blanda, en una edición bunko de Diabolo Ediciones. Sus 88 páginas forman un volumen físico relativamente breve, que puede guardarse y consultarse junto a otros cómics. La encuadernación flexible resulta práctica para transportar el ejemplar y leerlo fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Volumen misceláneo salta de asuntos nimios a universales, ocurrencias naífs y sátiras descarnadas. Géneros aproximados se suceden sin personaje único que ordene lectura. Sirve para picotear piezas breves y reconocer registros del autor.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda Bunko de Diabolo Ediciones, 27 por 20 cm, reúne historietas en volumen nuevo. Formato grande favorece viñeta y lectura salteada de géneros diversos. Catálogo citado sitúa título junto a Tyrex, Interneteo y aparatuquis y Todo Alter Rollo.",
+      "evidencias": [
         "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No queda casi (Kili Kili) es la comparación más directa con Lluvias de caracter débil: ambos pertenecen al cómic de humor y están firmados por Mauro Entrialgo. La diferencia está en la edición y la extensión. Lluvias de caracter débil tiene 88 páginas en tapa blanda, mientras que No queda casi (Kili Kili) aparece como título afín del mismo autor, pero constituye una obra distinta.",
+      "texto": "No queda casi recopila a Herminio Bolaextra haciendo el bandarra con Miguelito por calles y chiringos. Lluvias de caracter débil dispersa mirada en autobiografía, historia truculenta y sátira sin protagonista fijo. Personaje seriado frente a miscelánea personal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387927059"
@@ -43,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cba3b2d9cf0d819b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "8e787bcfb3b72776",
+  "origen": "meta-web"
 }

@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los elegidos (Novela) encaja con quien quiere una novela larga de Nando López y puede sostener 512 páginas en la edición de Booket. Es lectura para dedicarle días, con pausa entre capítulos, no para cerrar en una tarde. No encaja con quien busca humor escolar breve, manual de supervivencia o un libro infantil fino.",
+      "texto": "La intimidad de un matrimonio construido sobre las apariencias interesará a lectores de ficción histórica y diversidad sexual. El Madrid de 1950 proporciona el contexto para examinar las renuncias personales y las dificultades de mantener una identidad privada incompatible con las expectativas sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Booket es libro de bolsillo en tapa blanda, lo que abarata el manejo de un volumen de 512 páginas frente a una tapa dura gruesa. La cubierta flexible ayuda a abrirlo, aunque sigue siendo un libro para mochila grande o lectura en casa. No constan Kindle ni audiolibro para aligerar ese peso.",
+      "modulo": "encaje_documentado",
+      "texto": "La aparente estabilidad doméstica de Asun y Santos depende de una verdad que no puede hacerse pública. La incorporación de nuevos inquilinos y la preparación de una representación teatral alteran ese equilibrio, enfrentando a los protagonistas con las consecuencias de sus decisiones sentimentales.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Dilo en voz alta y nos reímos todos: Manual (gamberro) de supervivencia en Secundaria (Humor). Se diferencia porque este título se presenta como novela y no como manual de humor escolar.",
+      "texto": "Dilo en voz alta y nos reímos todos se acerca a las relaciones humanas dentro de una institución educativa mediante situaciones humorísticas. Los elegidos incorpora el ambiente universitario desde una perspectiva histórica y dramática, vinculándolo a la necesidad de preservar las apariencias durante el franquismo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788427047587"
@@ -37,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "630b499dd3deb2e7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dbb551a66aa7e786",
+  "origen": "chatgpt-web"
 }

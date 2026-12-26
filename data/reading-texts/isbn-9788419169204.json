@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nintendo presenta en 32 páginas el libro oficial de la película Super Mario Galaxy, con Mario despegando. Quien busque una novela infantil larga o una historia sin relación con la película encontrará un álbum breve y ligado a ese estreno.",
+      "texto": "A partir de 7 años, para primeros lectores que ya leen solos. Nintendo traslada al espacio a Mario, Peach y Toad en una aventura breve ligada a Super Mario Galaxy.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Super Mario - Super Mario Galaxy: ¡Mario despega!: Libro oficial de la película, de Nintendo, tiene solo 32 páginas en tapa blanda de Montena, así que se hojea rápido, se comparte sobre una mesa y se lleva sin apenas peso. Esa cubierta flexible se dobla con facilidad si un niño lo manipula mucho o se guarda en una mochila. No hay Kindle, por lo que la lectura compartida y el paso de páginas se hacen sobre el papel.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 32 páginas en tapa blanda y el décimo puesto dentro de una serie de 34 títulos de Super Mario lo hacen manejable como salto inicial. Montena prioriza frases cortas e ilustraciones a todo color frente a una trama larga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "saga_amazon",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuento de estela (Manga), de Nintendo, comparte la autoría de Nintendo, pero se presenta como manga y no como libro de la película. El Arte de Super Mario Odyssey (VIDEOJUEGOS), de Nintendo, se centra en el arte de un videojuego, frente a Super Mario Galaxy.",
+      "texto": "A diferencia de El cuento de estela, que adopta el formato manga y se centra en el vínculo con Destello, aquí manda la acción coral. Con Aprendo a leer con cómics Disney coincide en el público inicial, pero cambia el código de viñeta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467982312",
-        "isbn-9788467942767"
+        "isbn-9788419487889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb124e93de05307d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "41b75abc118f33c5",
+  "origen": "gemini-web"
 }

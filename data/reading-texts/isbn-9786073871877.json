@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras acompañadas de humor. Sus 240 páginas plantean una lectura más extensa que la que buscan quienes todavía prefieren cuentos breves.",
+      "texto": "De 8 a 12 años, las cinco aventuras de Capitán Papa se recomiendan a niños que disfrutan del humor absurdo. El protagonista es una patata convertida en superhéroe que afronta invasiones alienígenas, retretes mecánicos y situaciones disparatadas. Los episodios breves permiten alternar acción cómica y encuentros con sus amigos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Molino reúne 240 páginas en castellano y tiene una cubierta flexible que facilita su transporte en la mochila escolar. Por su extensión, permite repartir la lectura de aventuras y humor en varias sesiones, tanto en casa como durante las vacaciones. El formato impreso también permite al lector infantil avanzar de manera autónoma sin utilizar dispositivos electrónicos y retomar la lectura con un marcapáginas.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 8 y los 12 años, El Comienzo del Caos ofrece cinco historias independientes dentro de un volumen de 240 páginas. La estructura episódica permite repartir la lectura en sesiones cortas. Sus conflictos incluyen mascotas desaparecidas, batallas de bolos y aparatos extravagantes, tratados desde el humor infantil.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitán Patata 2 - Quietecito o te dejo frito comparte autor, público infantil y combinación de aventuras y humor con El Comienzo del Caos / The Dawn of Chaos (Capitán Papa). El título de Capitán Patata lo identifica como el n.º 2 y su contenido se distribuye en cinco aventuras breves protagonizadas por un superhéroe y sus amigos.",
+      "texto": "Capitán Patata 2 - Quietecito o te dejo frito mantiene el formato de cinco aventuras cómicas protagonizadas por un superhéroe vegetal. Boni vs. Mono 3 comparte el humor descontrolado y los enfrentamientos extravagantes. El Comienzo del Caos introduce invasores alienígenas, retretes robotizados y un laberinto de mocos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427254985"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e1db1541a2f9c4c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d44cd4eae12eb2d5",
+  "origen": "copilot-web"
 }

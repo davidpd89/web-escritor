@@ -4,31 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "24 páginas ocupa El pirata Pepe y la princesa: 59 (Cuentos de ahora), de Ana María Romero Yebra, con Pepe y una princesa como pareja del título. Ediciones SM lo publicó el 17 de febrero de 2010 dentro de relatos, aventuras e infantil.",
+      "texto": "Los niños aficionados a las historias de piratas y princesas encontrarán una aventura breve de rescate. El propósito de Pepe es liberar a Brunilda, una misión claramente definida que permite mantener la atención sobre el conflicto durante una sesión de lectura compartida.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La princesa aburrida: 45 (Cuentos de ahora) comparte colección y princesa, pero sin Pepe y con el número 45 frente al 59 de este título. EPP. El pirata Pepe y la princesa recupera a la misma pareja sin la referencia a Cuentos de ahora.",
+      "texto": "La princesa aburrida presenta otro personaje femenino cuya libertad está limitada por las circunstancias que lo rodean. Su conflicto nace de las restricciones de la vida palaciega, mientras que El pirata Pepe y la princesa introduce un secuestro y una misión de rescate.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413923949",
         "isbn-9788434895416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8801c83391b742cd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "48518f69f068355c",
+  "origen": "chatgpt-web"
 }

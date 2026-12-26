@@ -4,53 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Monica Murphy firma una novela de romance juvenil identificada en el título como el n.º 1. Sus 464 páginas plantean una lectura extensa dentro de ese registro, con los besos del título como eje anunciado.",
+      "texto": "Desde 16 años, para lectoras de romance de instituto con polos opuestos obligados a colaborar. Monica Murphy enfrenta a Wren Beaumont, alumna ejemplar, con un compañero obsesionado.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Crossbooks distingue esta versión de Un millón de besos para ti con cantos tintados y tapa dura. Es la edición especial identificada en el título como n.º 1 dentro de Ficción. Su fecha es el 1 de abril de 2026 y el volumen suma 464 páginas en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde 16 años, con atracción, obsesión y propósito declarado de lograr que Wren se enamore cueste lo que cueste. El retrato de ella como reprimida a punto de explotar y superior a todos puede incomodar.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuatro formatos figuran para Monica Murphy: tapa dura, tapa blanda, Kindle y audiolibro. La opción con cantos tintados corresponde a la tapa dura de Crossbooks. Esa versión impresa es la de 464 páginas fechada el 1 de abril de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Trabajar juntos en clase revela afinidades entre Wren Beaumont, adorada y de buenas notas, y un compañero que la desprecia. Él pasa de verla mosquita muerta a obsesionarse y proponerse conquistarla sin medir medios.",
       "evidencias": [
-        "formatos_disponibles",
-        "autores",
-        "titulo",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición especial en tapa dura con cantos tintados y mensaje exclusivo de Monica Murphy para este romance de instituto. Son 464 páginas en traducción de Mariana Hernández Cruz, también disponible en tapa blanda, Kindle y audiolibro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "traduccion",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bajo mi piel: Edición con cantos tintados (Ficción), comparte la presentación con cantos tintados y el sello de ficción en el título. Se separa de Mousai 3. Sinfonía del trono mortal: Edición con cantos tintados (Ficción) porque aquel título se anuncia como tercera entrega y este como n.º 1.",
+      "texto": "Corrupt lleva enemigos que se atraen al romance oscuro adulto, con venganza y bully romance desde 16 años. Este título se queda en instituto, notas, reputación entre compañeras y trabajo escolar compartido como detonante.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788408318569",
-        "isbn-9788408321156"
+        "isbn-9788408318057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78f6b44ed2818a59",
+  "encargo": 2,
+  "fuente_hash": "0762d158ee1feffa",
   "origen": "meta-web"
 }

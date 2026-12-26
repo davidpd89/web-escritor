@@ -4,51 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres obras de Fiódor Dostoievski se reúnen en 480 páginas: Noches blancas, Memorias del subsuelo y El jugador. El anhelo frente a la realidad y las contradicciones propias recorren el conjunto.",
+      "texto": "Las tres obras de Dostoievski interesan a lectores desde los 12 años que quieran explorar conflictos psicológicos y morales. Noches blancas, Memorias del subsuelo y El jugador presentan distintas tensiones entre deseo y conducta. La selección permite comparar personajes que afrontan sus contradicciones mediante decisiones personales.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza en los 12 años, aunque las tres obras presentan conflictos psicológicos complejos. El deseo frustrado, las contradicciones personales y las conductas destructivas forman parte de su planteamiento. La extensión y la intensidad de la reflexión moral pueden exigir una lectura pausada.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Deseo, riesgo y autodestrucción conectan Noches blancas, Memorias del subsuelo y El jugador en este conjunto de clásicos. Amazon también lo sitúa en Juvenil (desde 12 años), junto a Novela y Clásicos.",
+      "texto": "Noches blancas, Memorias del subsuelo y El jugador exploran la distancia entre las aspiraciones humanas y las acciones concretas. Cada obra desarrolla una forma distinta de enfrentarse al deseo y a sus consecuencias. La reunión permite leerlas como aproximaciones complementarias a la contradicción psicológica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Molino reúne las tres obras en un volumen único en tapa dura, con cantos tintados y 480 páginas. La fecha editorial es el 2027-03-11.",
+      "texto": "Las tres obras aparecen reunidas en una edición coleccionista de tapa dura con cantos tintados. Las traducciones corresponden a Bela Martinova, Victoriano Imbert y Lydia Kúper de Velasco. El volumen de 480 páginas permite leer conjuntamente Noches blancas, Memorias del subsuelo y El jugador.",
       "evidencias": [
-        "editorial",
-        "sinopsis_editorial",
+        "titulo",
         "edicion",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lata Dostoievski: Ediciones icónicas reúne Crimen y castigo y Noches blancas en un estuche. Noches blancas, Memorias del subsuelo y El jugador: Edición coleccionista (Inolvidables) junta tres obras en un volumen único, sin Crimen y castigo.",
+      "texto": "Lata Dostoievski comparte Noches blancas con esta selección, pero la acompaña de Crimen y castigo. El volumen coleccionista incorpora Memorias del subsuelo y El jugador para ampliar la reflexión sobre deseo y contradicción. Memorias del subsuelo también dispone de una edición ilustrada individual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491058892",
         "isbn-9788430628742",
+        "isbn-9788410374201",
         "isbn-9791370093303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "039b6ec504e26861",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d921278766d97f02",
+  "origen": "copilot-web"
 }

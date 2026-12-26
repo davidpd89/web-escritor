@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sarah Adams plantea El amor no es un juego (Best Seller | Ficción) desde el romance, con el juego negado ya en el título. Es una novela de Penguin Bolsillo para quien busca romance contemporáneo.",
+      "texto": "La segunda entrega de The Cheat Sheet se recomienda a lectores de comedia romántica deportiva y segundas oportunidades. Sarah Adams combina la tensión entre antiguos enamorados con los conflictos profesionales de una agente deportiva y un matrimonio surgido de una noche impulsiva.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La relación profesional entre una agente y su antiguo novio, jugador de la NFL, establece una convivencia marcada por el resentimiento sentimental. Un matrimonio inesperado en Las Vegas complica sus acuerdos y convierte la reconciliación amorosa en un asunto con consecuencias laborales.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "400 páginas en libro de bolsillo de Penguin Bolsillo suma El amor no es un juego (Best Seller | Ficción). También está en Kindle, sin audiolibro entre los formatos de Sarah Adams aquí.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Amor en juego (Best Seller | Ficción), de Elena Armas, juega con la misma palabra que El amor no es un juego (Best Seller | Ficción) niega. Ambos comparten etiqueta editorial, pero cambian autora y planteamiento del título: afirmación en Elena Armas, negación en Sarah Adams.",
+      "texto": "Amor en juego comparte la ambientación vinculada al deporte profesional, con Adalyn Reyes volcada en los Miami Flames. El amor no es un juego traslada esa conexión entre trabajo y sentimientos al fútbol americano, incorporando una ruptura previa y un matrimonio accidental.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466374446"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19092202df4a41db",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e6e108ded9f030a8",
+  "origen": "chatgpt-web"
 }

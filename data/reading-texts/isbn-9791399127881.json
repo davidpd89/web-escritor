@@ -1,47 +1,44 @@
 {
   "id": "isbn-9791399127881",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ania Ahlborn firma Semilla, novela de terror de 240 páginas en Obscura Editorial. El título, de una sola palabra, no anuncia subgénero ni escenario, y la clasificación es directamente terror. Su extensión media lo deja lejos tanto del relato breve como de la novela extensa.",
+      "texto": "Conecta con quienes buscan terror doméstico de raíz antigua, sin tregua ni consuelo. Ania Ahlborn desarrolla 240 páginas en Obscura Editorial, con traducción de Scheherezade Surià. Figuró como nº 429 en Terror en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Obscura Editorial edita Semilla, de Ania Ahlborn, en tapa blanda con 240 páginas y también en Kindle. Es una novela de terror publicada el 2026-06-03, ISBN 9791399127881, sin audiolibro entre sus formatos. La decisión es entre el impreso de 240 páginas y la lectura digital de Semilla.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de una presencia que acechaba la cama de Jack Winter pone en peligro a su hija. Aquella huida apresurada de niño no cerró la deuda con el ser de dientes afilados. Mantuvo el nº 429 en Terror en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anda de día, que la noche es mía: Historias sobre la muerte y el más allá, de María del Roxo, anuncia historias sobre la muerte y el más allá. Semilla, de Ania Ahlborn, se presenta con un título de una sola palabra y sin ese subtítulo temático.",
+      "texto": "El retrato comparte la inquietud por un pasado que vuelve a reclamar su sitio, pero Margaret Oliphant trabaja el gótico de salón frente al acoso físico de Ania Ahlborn. Devorar al casuario lleva el legado maldito a un cuaderno rural, lejos del asedio familiar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788412386684"
+        "isbn-9788419550347",
+        "isbn-9791388495250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b94f9ae600095298",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e18583c4d81283c6",
+  "origen": "gemini-web"
 }

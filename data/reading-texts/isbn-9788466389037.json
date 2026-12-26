@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "544 páginas de Ana Lena Rivera, incluidas por Penguin Bolsillo en narrativa contemporánea, novela histórica y familia y crianza. El título no indica serie, así que se lee como novela independiente dentro de su obra familiar.",
+      "texto": "Recomendable para lectores de sagas familiares de mujeres marcadas por la Guerra Civil. Elvira y Ángela, vecinas en el Madrid de 1937, enlazan con otra generación entre amor, amistad, traición y secretos.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una saga multigeneracional nacida de una explosión cerca de la Gran Vía y de una identidad falsa. La casa de huéspedes actúa como lugar de pérdida, encuentro y supervivencia femenina.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica La casa de huéspedes (edición especial limitada Verano) (Campaña | Ahora por menos) en castellano, con 544 páginas. La fecha 2026-07-02 y el ISBN 9788466389037 concretan esta presentación de Ana Lena Rivera.",
+      "texto": "La edición especial limitada de verano en bolsillo recupera una novela de más de 250.000 ejemplares vendidos. Su atractivo es entrar en la saga familiar en formato manejable y de campaña.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las herederas de la Singer (edición limitada) (Campaña | Ahora por menos) recorre cuatro generaciones ligadas a una máquina de coser. La casa de huéspedes (edición especial limitada Verano) (Campaña | Ahora por menos) comparte autora, Ana Lena Rivera, y suma 544 páginas.",
+      "texto": "Las herederas de la Singer sigue a mujeres de una familia ligadas a una máquina de coser y un secreto de cuatro generaciones. La niña del sombrero azul homenajea a quienes salieron adelante, con otro foco histórico femenino.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466377256",
         "isbn-9788466377249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f58077c2c02d9ac6",
+  "encargo": 2,
+  "fuente_hash": "92fc22f2dfcbf704",
   "origen": "meta-web"
 }

@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para el estudio de la literatura dramática de Federico García Lorca en ESO y Bachillerato, Bodas de sangre: Edición para ESO y Bachillerato presenta la obra en una versión destinada a estos niveles educativos. El volumen publicado por Editorial Letra Minúscula tiene 116 páginas.",
+      "texto": "Bodas de sangre ofrece a estudiantes de ESO y Bachillerato una tragedia sobre el deseo y las obligaciones sociales. Federico García Lorca sitúa el enfrentamiento entre pasión, honor y venganza en un entorno andaluz. La edición incorpora explicaciones que ayudan a estudiar los símbolos y preparar comentarios de texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto de Bodas de sangre nace del enfrentamiento entre los sentimientos amorosos y las exigencias del honor familiar. La tradición y la venganza condicionan las decisiones de los personajes dentro de un escenario andaluz. Federico García Lorca utiliza esa tensión para desarrollar una tragedia sobre el deseo y sus consecuencias.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Bodas de sangre: 231 (Letras Hispánicas) permite acceder al mismo texto dramático de Federico García Lorca dentro de una colección numerada. La diferencia editorial está en que el volumen de Editorial Letra Minúscula identifica específicamente su público escolar de ESO y Bachillerato.",
+      "modulo": "esta_edicion",
+      "texto": "El prólogo y más de 100 notas explicativas preparan Bodas de sangre para su estudio en ESO y Bachillerato. Azucena Castro figura como colaboradora de esta edición. Las anotaciones aclaran vocabulario, símbolos y referencias culturales, elementos necesarios para analizar el conflicto entre pasión, tradición y honor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de Bernarda alba comparte el conflicto entre libertad individual y convenciones sociales, pero lo concentra en la autoridad doméstica y la represión femenina. La zapatera prodigiosa combina amor y enredos con elementos cómicos. Bodas de sangre desarrolla una tragedia donde la pasión se enfrenta al honor y la venganza.",
+      "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437605609"
+        "isbn-9788419237774",
+        "isbn-9788419360076",
+        "isbn-9791370093549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26fff57a652a206a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cff762eb7dc008cb",
+  "origen": "copilot-web"
 }

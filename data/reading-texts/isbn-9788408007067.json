@@ -4,25 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Booket reunió en 2012 este ensayo de Carlo M. Cipolla en libro de bolsillo de 112 páginas. Allegro ma non troppo (Divulgación) queda así como una lectura ensayística breve, en castellano y de un único autor.",
+      "texto": "Dos parodias de Carlo M. Cipolla para quien mezcla historia económica y sátira sociológica. Primero las especias en la Edad Media; después, las leyes de la estupidez con gráficos de dispersión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Fórmulas cliométricas absurdas parodian estudios sesudos sobre especias y desarrollo medieval. Un modelo matemático sociológico mide abundancia y poder de los estúpidos en la segunda parte.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Allegro ma non troppo: Leyes fundamentales de la estupidez humana (Divulgación) comparte autor y la mención Divulgación con este volumen de Booket. Historia económica de la población mundial (Libros de Historia) se separa por su colección, Libros de Historia, y por centrarse en la población mundial.",
+      "texto": "Historia económica de la población mundial sintetiza demografía y recursos desde la revolución agrícola. Allegro ma non troppo parodia ese saber con especias medievales y leyes de la estupidez.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408323761",
@@ -32,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55a68f49df8c5c7e",
+  "encargo": 2,
+  "fuente_hash": "c8a65e7915e155f0",
   "origen": "meta-web"
 }

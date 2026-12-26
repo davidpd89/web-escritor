@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blanca Ojeda reúne en Caminar sobre la tierra y otros intentos un libro de Poesía de 86 páginas. Quien busca un poemario breve en castellano encuentra aquí esa medida, sin extensión de novela.",
+      "texto": "Caminar sobre la tierra y otros intentos interesa a lectores de poesía íntima sobre memoria, pérdidas y transformaciones personales. Blanca Ojeda utiliza imágenes de cuerpos, paisajes y voces que desaparecen o regresan. Los poemas relacionan infancia, amor, viajes y muerte mediante escenas breves cargadas de recuerdos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La memoria aparece como una materia cambiante que conserva fragmentos de personas y lugares desaparecidos. Blanca Ojeda construye sus poemas mediante imágenes de agua, luz, mar y paisajes que se transforman. La lectura propone reconocer la continuidad entre lo perdido y aquello que permanece en la experiencia personal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Afectos en tierra herida, de José Escolano Gil, comparte con Caminar sobre la tierra y otros intentos la referencia a la tierra en el título. Agonía Desmedida, de Masako Satake Torena, desplaza ese eje hacia un título centrado en la agonía.",
+      "texto": "Caminar sobre la tierra y otros intentos y Agonía Desmedida exploran emociones vinculadas a la memoria y la ausencia. Blanca Ojeda trabaja con imágenes de infancia, viajes y paisajes cambiantes; Masako Satake Torena aborda amor, maternidad, soledad y heridas afectivas. Ambos utilizan una voz íntima para examinar lo que permanece después de las pérdidas.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387806521",
         "isbn-9789945964004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "330b9daa525c20bc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a7ba6b5025ef560e",
+  "origen": "copilot-web"
 }

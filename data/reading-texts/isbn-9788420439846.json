@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de novela histórica que aceptan una lectura larga, de 648 páginas, firmada por Sergio del Molino. Quien busque una novela breve o una historia juvenil encontrará aquí una extensión muy distinta.",
+      "texto": "Rosario Weiss creció junto a Goya, aprendió de él y lo acompañó hasta sus últimos días, pero quedó borrada. La novela llega a quien quiera recuperar a una artista relegada y ver cómo se construyó el mito goyesco.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una edición de Alfaguara con 648 páginas. La tapa blanda aligera un volumen tan extenso para leerlo en casa o transportarlo, pero conviene apoyarlo bien para no forzar el lomo.",
+      "modulo": "encaje_documentado",
+      "texto": "Juan Antonio Rascón llega a París en 1878 para ver las pinturas negras y recuerda su amor juvenil por Weiss. Más de un siglo después, Sergio del Molino contempla su autorretrato en el Museo del Prado y reconstruye su época.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra la España vacía vuelve sobre el ensayo de Sergio del Molino con mezcla de viajes, crónica y novela. La hija usa la ficción para reparar la historia de Rosario Weiss entre París en 1878 y el Museo del Prado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420460512",
+        "isbn-9788466379786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4e7848900579368",
+  "encargo": 2,
+  "fuente_hash": "7a62e77ee5f338e7",
   "origen": "meta-web"
 }

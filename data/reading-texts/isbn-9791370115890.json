@@ -1,43 +1,38 @@
 {
   "id": "isbn-9791370115890",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Textos legales básicos sobre materia penitenciaria orientan esta obra de Editorial Colex S.L. hacia juristas, opositores y estudiantes que consultan circulares e instrucciones. Su enfoque documental prioriza el articulado y las referencias normativas frente al comentario doctrinal extenso.",
+      "texto": "Necesario para juristas penitenciarios que no se conforman con la ley orgánica suelta. En 272 páginas suma reglamentos, reales decretos, órdenes y circulares e instrucciones internas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye Ley Orgánica 1/1979, Real Decreto 190/1996 y Reglamento Penitenciario de 1981, entre otras normas citadas. Concordancias, legislación complementaria e índice analítico ordenan ese conjunto disperso.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Doscientas setenta y dos páginas en tapa blanda componen la única presentación disponible de esta compilación de Colex. La edición aparece en castellano con publicación fechada en 2025-01-01.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparada con Código Penal y legislación complementaria: Contiene concordancias, modificaciones resaltadas, índice analítico y legislación complementaria (texto legal basico), de Editorial Colex S.L., esta obra acota el foco a la ejecución penitenciaria y a circulares en vez del derecho penal sustantivo. Respecto a Estatuto del Trabajo Autónomo y Legislación complementaria: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de Editorial Colex S.L., cambia el ámbito laboral por el régimen de centros y normas internas.",
+      "texto": "Código Penal y legislación complementaria se centra en delitos y normas penales de 2026. Legislación Penitenciaria entra después, en ejecución, reglamentos y circulares de Instituciones Penitenciarias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370115685",
         "isbn-9791370117283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07bc64b11fd81d10",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "f1875476b88b1810",
+  "origen": "meta-web"
 }

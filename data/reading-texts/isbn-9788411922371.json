@@ -3,47 +3,38 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Álgebra lineal desde una introducción, con teoría y ejercicios resueltos, define al estudiante al que se dirige Jose Manuel Casteleiro Villalba. No se anuncia como repertorio suelto de problemas: la teoría acompaña a la práctica resuelta. Ese equilibrio sirve a quien empieza la materia y necesita comprobar procedimientos.",
+      "modulo": "esta_edicion",
+      "texto": "Se trata de la segunda edición del manual, precedida por un prólogo de María Teresa Freire Rubio. Mantiene un planteamiento didáctico que combina la comprensión intuitiva de los conceptos matemáticos con su tratamiento formal mediante demostraciones y ejercicios.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Teoría primero y ejercicios resueltos después: esa es la organización que anuncia Introducción al álgebra lineal. Jose Manuel Casteleiro Villalba combina explicación y resolución para estudiar cada bloque con ejemplos ya trabajados. El uso natural es avanzar por la teoría y contrastar el método en los ejercicios resueltos.",
+      "texto": "El programa comienza con matrices y determinantes antes de introducir los espacios vectoriales, la diagonalización y las formas cuadráticas. Los ejemplos desarrollados acompañan el estudio teórico y permiten practicar procedimientos matemáticos necesarios en distintas disciplinas universitarias.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "464 páginas pueden leerse en tapa blanda o en Kindle, las dos opciones de Esic Editorial fechadas el 2026-02-03. La tapa blanda reúne teoría y ejercicios resueltos de Jose Manuel Casteleiro Villalba en un solo volumen; Kindle ofrece la misma introducción al álgebra lineal en digital. No figura audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "350 problemas de álgebra lineal: (2ª Edición), de Antonio Valdés Morales, comparte materia y práctica. Este manual añade teoría a los ejercicios resueltos, frente a un título centrado en 350 problemas.",
+      "texto": "Matemáticas aplicadas a la economía y la empresa comparte el propósito de proporcionar fundamentos matemáticos mediante ejercicios. Su orientación responde a las necesidades de las titulaciones económicas, mientras Introducción al álgebra lineal profundiza en estructuras vectoriales y procedimientos algebraicos de aplicación transversal.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410409477"
+        "isbn-9788411922715"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "e5364dc7d6094d81",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "66d8fbe0c0b1d825",
+  "origen": "chatgpt-web"
 }

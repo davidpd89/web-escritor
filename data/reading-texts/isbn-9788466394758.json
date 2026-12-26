@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en romances vinculados a la identidad profesional encontrarán en Elsa Benavides una protagonista que necesita reconciliarse con su oficio. Su conflicto nace del deseo de desprenderse de Valentina, el personaje responsable de su éxito literario.",
+      "texto": "El romance centrado en la reconstrucción personal puede interesar especialmente a lectores familiarizados con las dificultades de la creación artística. La protagonista debe revisar su relación con la escritura y afrontar las razones de su bloqueo mientras comienza una nueva etapa sentimental.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La relación entre ficción y realidad forma parte del planteamiento de esta novela romántica contemporánea. La aparición de Darío, músico procedente de París, convierte la experiencia personal de Elsa Benavides en materia de su propia historia.",
+      "texto": "Elsa Benavides pretende resolver su crisis profesional eliminando de sus novelas al personaje que le dio notoriedad. El encuentro con Darío, un músico que acaba de instalarse cerca de ella, desplaza el conflicto hacia su propia experiencia y aquello que todavía necesita comprender sobre sí misma.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica esta versión limitada dentro de la campaña Ahora por menos. La novela de Elísabet Benavent se presenta en formato de bolsillo, con 544 páginas en castellano.",
+      "texto": "Penguin Bolsillo publica el 4 de febrero de 2027 la edición limitada de Cómo (no) escribí nuestra historia. La novela de Elísabet Benavent aparece en un volumen de 544 páginas perteneciente a la campaña Ahora por menos.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "edicion",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de engañar al karma (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte el interés por las dificultades profesionales de las mujeres dedicadas a actividades creativas. Mientras Elsa Benavides atraviesa una crisis como escritora, la protagonista de aquella novela intenta desarrollar su carrera interpretativa.",
+      "texto": "El arte de engañar al karma comparte la presencia de una protagonista vinculada profesionalmente a la creación artística. Allí las dificultades nacen de la búsqueda de oportunidades como actriz, mientras Cómo (no) escribí nuestra historia examina el agotamiento creativo de una escritora que ya ha alcanzado reconocimiento.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58c9a0c98bb119d5",
+  "encargo": 2,
+  "fuente_hash": "970f65b0d81bbac8",
   "origen": "chatgpt-web"
 }

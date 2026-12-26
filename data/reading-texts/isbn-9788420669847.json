@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer teatro de Bertolt Brecht en un volumen con varias piezas nombradas en el título. No encaja con quien busca ensayo teatral, porque aquí el título lo identifica como Teatro completo, 6.",
+      "texto": "Sexto volumen del Teatro completo: se recomienda a lectores de Bertolt Brecht interesados en 1934 a 1938. Trae la pieza de la señora Carrar junto a la de los horacios y otra sobre terror y miseria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Alianza Editorial, así que la elección es entre comprarlo en papel o no comprarlo en otro soporte. Con 224 páginas y varias piezas de Bertolt Brecht reunidas, la cubierta rígida ayuda a abrirlo por una obra concreta y a consultarlo repetidas veces sin castigar el lomo. Pesa más que un bolsillo para llevar a diario, pero encaja mejor en estantería junto a otros volúmenes teatrales.",
+      "modulo": "encaje_documentado",
+      "texto": "Tres piezas de 1934 a 1938 leídas desde el teatro épico de Bertolt Brecht tras el exilio forzado por el régimen nazi. La propuesta busca alejamiento reflexivo y observación crítica, sustituyendo intensidad emocional tradicional por distanciamiento. Interesa tanto por las obras como por ver esa teoría en práctica.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Sexto volumen de Teatro completo en Biblioteca Brecht, tapa dura de Alianza Editorial, 224 páginas y traducción de Miguel Sáenz. Agrupa Los horacios y los curiacios con Terror y miseria del tercer Reich y la pieza de la señora Carrar. Se distingue por orden de serie y periodo, 1934 a 1938.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "autores",
-        "titulo"
+        "traduccion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Escritos sobre teatro (Artes escénicas) porque ambos son de Bertolt Brecht y giran en torno al teatro. Se diferencian en que este volumen reúne piezas teatrales y el otro se anuncia como escritos sobre teatro.",
+      "texto": "Vida de Galileo. Madre Coraje y sus hijos es el séptimo volumen y reduce el conjunto a dos piezas extensas de la misma serie. Este sexto trae tres obras de 1934 a 1938, entre ellas la de la señora Carrar, con un arco más fragmentado. Leerlos seguidos muestra el paso de un tomo a otro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484282129"
+        "isbn-9788420609645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "976f9166337d49db",
+  "encargo": 2,
+  "fuente_hash": "14cd63639a8f3a30",
   "origen": "meta-web"
 }

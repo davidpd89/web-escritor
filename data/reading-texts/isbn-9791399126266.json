@@ -1,42 +1,44 @@
 {
   "id": "isbn-9791399126266",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antares, de Lluís Ferrer Ferrer, encaja con lectores infantiles y juveniles que buscan aventuras y ciencia ficción en formato de cómic. Sus 72 páginas lo hacen abordable para quien empieza con la novela gráfica; no encaja con quien busque una novela extensa de ciencia ficción.",
+      "texto": "Coleccionistas adultos del petit format francés pueden recuperar a Antares, defensor de los océanos. Juan Escandell, a sus 88 años, vuelve con guion de Lluís Ferrer Ferrer en nueva aventura a color.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 72 páginas y facilita compartirlo o regalarlo. La edición de Apache Libros se lee cómodamente en papel, con las páginas a la vista para seguir la historia gráfica.",
+      "modulo": "edad_y_formato",
+      "texto": "Dieciocho años marca la recomendación, pese al hombre-pez de aventuras y al regreso para nuevas generaciones. Son 72 páginas en tapa dura de 21 por 29,7 cm, íntegramente a color por primera vez.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack, comparte con Antares el formato gráfico y el público infantil y juvenil. La diferencia está en la autoría y en la serie: el libro de Mike Maihack abre una saga, mientras Antares, de Lluís Ferrer Ferrer, se presenta como un volumen único de 72 páginas.",
+      "texto": "Pack 2 - quena y el sacramús mezcla ciencia ficción, misterios, aventuras y humor para todas las edades. Antares se recomienda desde 18 años y recupera un clásico oceánico francés de 1973 a 1989.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427222823"
+        "isbn-9791388441288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee49cb6cf862ad17",
+  "encargo": 2,
+  "fuente_hash": "02407727bcfc634c",
   "origen": "meta-web"
 }

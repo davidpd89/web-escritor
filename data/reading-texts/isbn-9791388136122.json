@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de La chica nueva, con el subtítulo El primer crush. Cassandra Calin firma esta novela gráfica de 272 páginas para público infantil y juvenil.",
+      "texto": "A partir de 10 años, cierra la duología La chica nueva (2 de 2) para quienes disfrutan del cómic autobiográfico en clave escolar. Cassandra Calin reúne 272 páginas en Ediciones Maeva, traducidas por Iris Mogollón González. Ocupó el nº 45 en Cómics de ficción para niños en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maeva Ediciones publica La chica nueva 2: El primer crush (Novela gráfica) en tapa blanda. El volumen suma 272 páginas y es el único formato disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 10 años, en tapa blanda o Kindle, con 272 páginas ilustradas tras la mudanza de Lia. Su enfoque directo sobre el primer amor, la amistad y el cuerpo encaja con lectores preadolescentes. Constó como nº 87 en Cómics y novelas gráficas en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "edicion",
-        "titulo",
+        "edad_recomendada",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica), de Gale Galligan, también parte de un cambio de colegio. La chica nueva 2: El primer crush (Novela gráfica) se centra en el primer crush y es un segundo volumen.",
+      "texto": "Empezar de cero comparte la novela gráfica sobre desarraigo escolar, aunque Gale Galligan centra el choque en la mudanza continua mientras aquí pesa el enredo de Lia con Julien. Alas de fuego desplaza el conflicto a dragones, sin el costumbrismo adolescente.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388136429"
@@ -36,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bac5d2c209fc1c4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d67aad68867f1bc6",
+  "origen": "gemini-web"
 }

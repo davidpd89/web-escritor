@@ -1,31 +1,37 @@
 {
   "id": "isbn-9791388003080",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frankman Román firma File Number. El camino legal, editado por Cartem Cómics. El camino legal del subtítulo sitúa el misterio en un recorrido jurídico, no en un caso genérico sin marco.",
+      "texto": "La inspectora Morgan Moore protagoniza una investigación criminal vinculada al universo File Number. Interesa a lectores de novela negra que siguen las consecuencias de un caso desde distintos personajes. El hallazgo de un cadáver en un motel de Lost Bay conduce hacia secretos relacionados con La sombra de Board Hills y El culto olvidado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Morgan Moore investiga una muerte en Lost Bay y encuentra indicios de una verdad ocultada durante mucho tiempo. La novela amplía el universo File Number desde una perspectiva policial y conecta con los acontecimientos de La sombra de Board Hills y El culto olvidado. Su conflicto se construye alrededor de las pruebas que aparecen y de los intereses que dificultan esclarecer el caso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "File Number 2: El culto olvidado comparte autor y serie, y su título lo identifica como el n.º 2. Frente al culto olvidado de esa entrega, El camino legal pone el acento en la vía legal.",
+      "texto": "File Number 2 comparte el universo narrativo y los misterios que conectan expedientes del pasado con delitos actuales, aunque sigue a Ardyan Longbow y su búsqueda personal. La esposa perfecta también parte de un crimen que afecta a personas influyentes. El camino legal se centra en la investigación de Morgan Moore y en las consecuencias de un asesinato en Lost Bay.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388003073"
+        "isbn-9791388003073",
+        "isbn-9791370310127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09b8f35095834f5e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6dc4d53f75bcfa0f",
+  "origen": "copilot-web"
 }

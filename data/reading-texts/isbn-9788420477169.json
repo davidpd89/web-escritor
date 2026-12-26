@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfaguara publica Las indignas (Hispánica), de Agustina Bazterrica, en 192 páginas de terror. La editorial lo incluye además en narrativa contemporánea y ciencia ficción.",
+      "texto": "A lectores de distopía cerrada tras Cadáver exquisito se lo recomendaría por su encierro religioso y su escritura a escondidas. Agustina Bazterrica sitúa mujeres confinadas en la Casa de la Hermandad Sagrada, tras apagón, guerras por agua y catástrofes ambientales, bajo Hermana Superior y un Él invisible.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una confinada escribe a escondidas noche tras noche torturas, sacrificios y ceremonias de iluminación. Fuera hubo apagón, guerras por agua y catástrofes; dentro manda la Hermana Superior y Él.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diecinueve garras y un pájaro oscuro (Hispánica), de Agustina Bazterrica, comparte autora y colección Hispánica. Las indignas (Hispánica) consta como terror con ciencia ficción en 192 páginas, mientras aquel título se asocia a relatos.",
+      "texto": "Diecinueve garras y un pájaro oscuro dispersa miedo y humor negro en diecinueve cuentos sobre amor y familia. Las indignas concentra torturas, sacrificios y ceremonias en una casa cerrada, y deja crecer amistad subrepticia entre confinadas que escriben para que alguien sepa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387846145"
@@ -30,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "559e64ac202e52f6",
+  "encargo": 2,
+  "fuente_hash": "4c5baaf6ff18bc19",
   "origen": "meta-web"
 }

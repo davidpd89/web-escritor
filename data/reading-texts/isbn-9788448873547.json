@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tercer volumen de Pandilla Paloma para niños aficionados a los cómics de detectives protagonizados por animales. La entrega reúne tres investigaciones que combinan situaciones absurdas, desapariciones y una búsqueda familiar, con el humor como elemento común de las aventuras.",
+      "texto": "Los lectores desde los 7 años aficionados a los detectives animales pueden continuar aquí la serie Pandilla Paloma. Esta tercera entrega combina investigaciones disparatadas con una preocupación más personal: la búsqueda de los familiares desaparecidos de Mensa.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los tres casos distribuyen las 224 páginas entre enigmas diferenciados, desde la desaparición de un nido hasta la identidad de Niña X. Esta organización permite avanzar por episodios y mantener el interés durante sesiones de lectura relativamente breves.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pandilla Paloma 2 - El misterio del avestruz fugado y Pandilla Paloma 4 - El misterio de la rana invisible ocupan las posiciones anterior y posterior de la colección. Esta tercera entrega distingue sus investigaciones por la desaparición de un nido de buitre y la búsqueda de la familia de Mensa.",
+      "texto": "Pandilla Paloma 2 - El misterio del avestruz fugado presenta al mismo equipo de investigadores animales ante una fuga. El misterio del ladrón de nidos desplaza la atención hacia la desaparición de un nido de buitre e incorpora una búsqueda familiar que afecta directamente a uno de los protagonistas.",
       "evidencias": [
-        "afines_catalogo",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448871796",
-        "isbn-9788448871789"
+        "isbn-9788448871796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1e134c391814c9df",
+  "fuente_hash": "fa50dd260005810b",
   "origen": "chatgpt-web"
 }

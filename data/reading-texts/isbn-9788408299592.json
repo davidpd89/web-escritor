@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Dueñas firma Por si un día volvemos (Autores Españoles e Iberoamericanos), novela histórica de 544 páginas. La extensión exige una lectura de fondo, no una novela corta de una tarde.",
+      "texto": "El pasado colonial de Orán interesa a lectores de sagas históricas sobre emigración, secretos y autonomía femenina. María Dueñas construye la trayectoria de una joven española que llega a la ciudad con el nombre de Cecilia Belmonte. Sus experiencias laborales y sentimentales se desarrollan durante tres décadas de transformaciones políticas en Argelia.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta ofrece Por si un día volvemos (Autores Españoles e Iberoamericanos) en tapa dura y en Kindle. El impreso alcanza 544 páginas; el Kindle evita cargar ese tomo en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Una joven española llega a Orán en los años veinte y oculta las verdaderas razones de su huida. Bajo la identidad de Cecilia Belmonte, trabaja en distintos oficios hasta que un delito relacionado con la tabaquera Bastos compromete su libertad. La narración sigue su recuperación de autonomía mientras el territorio atraviesa el auge y la desaparición del dominio colonial francés.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sira también sigue a una mujer que afronta decisiones personales en distintos escenarios históricos. El latido del mar utiliza una pérdida familiar como punto de partida para una narración vinculada al Mediterráneo. Por si un día volvemos desarrolla la experiencia de una emigrante española en Orán, donde la supervivencia laboral y las relaciones de poder condicionan su trayectoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408269243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1905e4b01ae44eb6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7031e298d9d20ace",
+  "origen": "copilot-web"
 }

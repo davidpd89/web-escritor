@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las comedias teatrales reunidas en Francisco de Rojas Zorrilla. Obras completas. Volumen X. Comedias** interesan a lectores de teatro y a quienes estudian textos dramáticos. Sus 624 páginas y su carácter de volumen de obras completas lo alejan de quien busca una novela breve o una lectura narrativa convencional.",
+      "texto": "Estudiosos del teatro áureo completarán a Francisco de Rojas Zorrilla con el Volumen X de Obras completas. Rafael González Cañal y Almudena García González editan cuatro comedias en 624 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Para consultar las 624 páginas de Francisco de Rojas Zorrilla. Obras completas. Volumen X. Comedias**, la opción es la tapa blanda. El ejemplar impreso facilita localizar pasajes, tomar notas y alternar entre distintas comedias durante el estudio. Por su extensión y contenido teatral, también puede conservarse como volumen de consulta en una biblioteca personal.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuatro comedias de Rojas Zorrilla se reúnen para leerlas en conjunto dentro de sus obras completas. Carlos V, una hermosura en desdicha, el marqués de Astorga y Santa Táez dan variedad de asuntos al volumen.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS) comparte con este volumen el interés por las comedias teatrales y la participación de Almudena García González. La diferencia está en el alcance anunciado: aquel reúne textos de varios ingenios, mientras Francisco de Rojas Zorrilla. Obras completas. Volumen X. Comedias** pertenece a una colección centrada en un autor.",
+      "texto": "Comedias áureas de varios ingenios Tomo III continúa ediciones críticas anotadas de autores diversos. Este Volumen X se limita a Rojas Zorrilla y a sus cuatro comedias citadas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788490447765"
@@ -36,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72be13449d3cc7e7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "13f92fc41db07667",
+  "origen": "meta-web"
 }

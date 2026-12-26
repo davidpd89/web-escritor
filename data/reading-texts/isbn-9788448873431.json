@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zoe y Alfred protagonizan cuentos para familias felices... a ratos, de Pablo Macias y Belén Gaudes. Las 72 páginas de Cuentos infantiles reúnen relatos breves para público infantil.",
+      "texto": "Apto para familias con niños de 4 a 8 años que buscan cuentos breves sobre dudas cotidianas y afecto. Pablo Macias y Belén Gaudes reúnen 72 páginas en Beascoa, con el puesto 971 en Ficción infantil sobre emociones y sentimientos el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Beascoa publica 72 páginas en tapa dura, con alternativa Kindle. Zoe y Alfred: Cuentos para familias felices... a ratos (Cuentos infantiles) mantiene así dos soportes para los mismos cuentos.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 72 páginas en tapa dura y 717 gramos encajan con lectura compartida de 4 a 8 años en un formato de 18.75 × 1.3 × 24.69 cm. El peso favorece el uso en mesa o regazo frente a un libro de bolsillo.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Estoy muy enfadado!: Cuentos para gestionar frustraciones (Emociones, valores y hábitos), de Begoña Ibarrola y Blanca Millán, centra sus cuentos en la frustración. Pablo Macias y Belén Gaudes ponen el foco en Zoe y Alfred y en familias felices... a ratos.",
+      "texto": "Se acerca a De mayor quiero ser... feliz por abordar emociones tempranas, pero lo hace a través de episodios continuados de Zoe y su peluche Alfred. Frente a Bluey. Recopilatorio de cuentos, prescinde de franquicia televisiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448854027"
+        "isbn-9788448850616",
+        "isbn-9788448872069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c89dbce8958033fd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bf7fcce4c14b0fe5",
+  "origen": "gemini-web"
 }

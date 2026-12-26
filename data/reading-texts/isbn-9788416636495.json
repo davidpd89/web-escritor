@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a quien sigue la serie Dragon Ball Super nº 03: El Plan Cero Humanos: 3 (Manga Shonen) y busca el siguiente arco. Con 208 páginas de manga shonen, no encaja con quien espere narrativa sin viñetas.",
+      "texto": "A partir de los 8 años, atraerá a lectores de manga interesados en los viajes temporales y los misterios de identidad. La aparición de un enemigo físicamente idéntico al protagonista, dispuesto a exterminar a la humanidad del futuro, añade intriga a la aventura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda mantiene las 208 páginas del tomo en castellano, con formato habitual de manga. En Kindle lleva las 208 páginas en el móvil y permite ampliar viñetas para ver detalles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a lectores desde los 8 años. El peligro principal consiste en un proyecto de exterminio de la población humana en un futuro alternativo, acompañado de situaciones de amenaza que impulsan a los protagonistas a intervenir en ese mundo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Trunks trae consigo una amenaza procedente de otra época: un individuo físicamente idéntico a Goku pretende acabar con los seres humanos. La expedición de Goku y Vegeta hacia ese futuro coincide con el creciente interés de Zamasu por el protagonista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Dragon Ball Super nº 02: 2 (Manga Shonen), que es la entrega inmediatamente anterior, Dragon Ball Super nº 03: El Plan Cero Humanos: 3 (Manga Shonen) avanza en la misma línea de Akira Toriyama, Toyotarô. Ambos son tapa blanda y comparten género de fantasía y aventuras.",
+      "texto": "Dragon Ball Super nº 04 profundiza en las acciones de Goku Black dentro del futuro de un mundo paralelo. El tomo 3 establece primero el misterio de su parecido con Goku, mientras que Dragon Ball Super nº 05 desarrolla la batalla contra Zamasu.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491468295"
+        "isbn-9788416636501",
+        "isbn-9788413410135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfca122c8c499f59",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "84c4f8c7bcf9ddf3",
+  "origen": "chatgpt-web"
 }

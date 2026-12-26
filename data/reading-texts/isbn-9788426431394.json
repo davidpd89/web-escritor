@@ -1,46 +1,39 @@
 {
   "id": "isbn-9788426431394",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor que prefieran una selección de Mafalda en 256 páginas de Quino. Quien busque la colección completa en tomos encontrará aquí un volumen único y más manejable.",
+      "texto": "Nuevos lectores que quieren una puerta amplia a Mafalda pueden usar esta selección de 256 páginas. Reúne favoritas de Quino, tiras por personaje, momentos icónicos y otras ligadas a su contexto social.",
       "evidencias": [
-        "categorias",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Lumen es el formato disponible para Lo mejor de Mafalda, de Quino, un volumen único de 256 páginas de cómic y humor. La cubierta rígida protege mejor las esquinas si se hojea a menudo, se deja en la estantería o se regala a alguien que lo va a conservar. A cambio, resulta menos ligera y menos flexible para llevarla a diario en una bolsa pequeña. Conviene cuando importa más la duración del ejemplar que la comodidad de transporte.",
+      "modulo": "encaje_documentado",
+      "texto": "La antología recorre vida cotidiana de una niña bonaerense de seis años desde 1964. Alterna familia, amigos, sacudidas lectoras y temas anticipados, con prólogo de Judith Gociol para situar el conjunto.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La vida según Mafalda, de Quino, este título se presenta como Lo mejor de Mafalda. Colección Mafalda: 11 tomos en una caja de lata blanca y dorada (edición ¡Feliz aniversario, Mafalda!), de Quino, amplía el conjunto a 11 tomos.",
+      "texto": "Lo mejor de Felipe aisla a un amigo y sus tiras memorables. Lo mejor de Mafalda abarca a toda la pandilla, contexto social y selección histórica en 256 páginas prologadas por Judith Gociol.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788426420008",
-        "isbn-9788426438188",
-        "isbn-9788426428851"
+        "isbn-9788426433824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "124264a6ba8bb3ff",
+  "encargo": 2,
+  "fuente_hash": "7e17ad62def86835",
   "origen": "meta-web"
 }

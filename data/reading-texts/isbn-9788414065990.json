@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un bosque para buscar organiza este álbum de Caroline Dall'Ava, clasificado en actividades, aprendizaje temprano y naturaleza. Con 16 páginas de cartón, Busca busca en el bosque (Álbumes ilustrados) pide mirar y señalar más que escuchar una historia larga.",
+      "texto": "Interesa a prelectores desde 2 años que buscan animales escondidos entre escenas naturales. Caroline Dall'Ava combina pop-up, texto rimado sencillo e ilustraciones coloridas en bosque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Cada página esconde un animal en algún lugar del bosque para señalar, nombrar y volver a buscar tras desplegar pop-up. Texto rimado sencillo marca ritmo mientras adulto pregunta dónde se oculta entre escenas naturales. Ilustraciones coloridas de Caroline Dall'Ava propician lectura juguetona y repetición en primeras edades.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "16 páginas en tapa dura, 15,5 por 19 centímetros, encajan en sesiones cortas desde 2 años. Pop-up grueso de 450 gramos y 3 centímetros de lomo pide manipulación acompañada para no forzar desplegables. Un animal por página evita saturar búsqueda visual de prelectores.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido), también de Caroline Dall'Ava, se apoya en sonidos de animales de compañía. Aquí, en cambio, el juego es buscar en el bosque sin que el título anuncie melodías ni sonidos.",
+      "texto": "¡Miau! Sonidos de los animales usa formato gatito y sonidos de animales de compañía, también de Caroline Dall'Ava. Busca busca en el bosque cambia sonido por pop-up, rima y animal escondido por página entre escenas naturales. Desde 2 años, elección es escuchar en casa o buscar en bosque.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
         "isbn-9788408323112"
       ]
     }
   ],
-  "descartados": [
-    "como_se_utiliza: título: «como anuncia el título» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: como_se_utiliza"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "667da38bf6bf8f58",
+  "encargo": 2,
+  "fuente_hash": "b66ea0fcc2a45e6c",
   "origen": "meta-web"
 }

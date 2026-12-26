@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poemas de amor de Andrés Amorós en un volumen breve de 104 páginas. No encaja con quien espera novela extensa o ensayo largo, porque se incluye en poesía y relatos y está pensado para lectura en ratos cortos.",
+      "texto": "Lectores no especializados de poesía amorosa encontrarán poemas introducidos y comentados en 104 páginas. Garcilaso de la Vega y San Juan de la Cruz conviven con Cristina de Pisan y John Donne.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 104 páginas en edición de Editorial Modus Operandi. El formato rígido conserva bien los poemas para la relectura y funciona como regalo compacto que se guarda en la estantería sin deformarse.",
+      "modulo": "encaje_documentado",
+      "texto": "Garcilaso de la Vega, Gutierre de Cetina, San Juan de la Cruz y Lope se alternan con Ibn-al-Zaqaq, Cristina de Pisan, Gil Vicente y John Donne. Cada poema lleva introducción y comentario para lector no especializado, de modo que el amor se lee en contextos históricos muy distintos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura, 104 páginas e ilustraciones delicadas de la artista francesa Lucie Geffré distinguen esta antología de Andrés Amorós. Es un libro breve y visual para leer y regalar, con comentarios de contexto y no aparato de edición crítica.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las cien mejores poesías taurinas: (De Gonzalo de Berceo a Joaquín Sabina) (Cultura popular), de Andrés Amorós, este Palabras de amor centra su tema en el amor y no en la tauromaquia. Ambos comparten autoría y brevedad poética, pero difieren en asunto y en antología frente a obra propia.",
+      "texto": "Se canta lo que se pierde comenta 50 poemas españoles sin limitarse al amor. Las cien mejores poesías taurinas ordena el tema taurino de Gonzalo de Berceo a Joaquín Sabina.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412913347"
+        "isbn-9788419969347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9e094c271cad0a7",
+  "encargo": 2,
+  "fuente_hash": "7d7eabbf12ab9341",
   "origen": "meta-web"
 }

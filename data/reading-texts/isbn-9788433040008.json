@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Pardo Fernández titula su libro No invadas mi conciencia: 129 (A los cuatro vientos), con la conciencia como palabra clave. A los cuatro vientos y el número 129 identifican su lugar en la colección.",
+      "texto": "Útil para profesionales de la salud mental, agentes pastorales y lectores que analizan dinámicas de sumisión en comunidades religiosas. Rafael Pardo Fernández examina en 128 páginas mecanismos de control sin rastro físico.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas tiene Desclée de Brouwer en tapa blanda para No invadas mi conciencia: 129 (A los cuatro vientos). Es el único formato recogido entre los disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Combina herramientas psicológicas, precedentes históricos y ejemplos pastorales para explicar cómo se erosiona la autonomía. Parte de la experiencia de quienes sufren dependencia o miedo dentro de estructuras de autoridad.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando la Iglesia era democrática: 87 (Biblioteca Manual Desclée), también de Rafael Pardo Fernández, comparte autor y cambia la conciencia por la Iglesia. Dogma y convicción: Comprensión psicológica del abuso espiritual (Salud Mental), de Miguel Perlado, se aproxima por lo espiritual y pone el foco en el abuso espiritual.",
+      "texto": "Dialoga con Dogma y convicción al trazar la frontera entre fe sana y coerción destructiva. Cambia el marco: este ensayo breve de Desclée de Brouwer se apoya en la historia eclesial del autor, mientras Miguel Perlado centra el foco en la clínica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433032096",
         "isbn-9788425454677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22b4d7e13141d595",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e2d83eae3d2b8adb",
+  "origen": "gemini-web"
 }

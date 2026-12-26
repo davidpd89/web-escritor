@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, para lectores de futuro con mercenarias, androides y una orden guerrera. Kim debe robar un androide de Nemetech y acaba huyendo de las dumas junto a Keyko.",
+      "texto": "Desde los 9 años, puede interesar a quienes disfrutan descubriendo civilizaciones futuristas enfrentadas a fuerzas naturales. La presencia de una orden mística y una poderosa empresa tecnológica amplía las posibilidades de una aventura protagonizada por personajes de procedencias distintas.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las persecuciones y los enfrentamientos entre poderes rivales aportan tensión a esta aventura recomendada desde los 9 años. El peligro que afronta una mercenaria tras fracasar en su encargo puede resultar intenso para menores especialmente sensibles a las amenazas físicas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tecnología y naturaleza aparecen como enemigas irreconciliables, con los Páramos y Mannawinard en la ruta. El viaje busca respuestas sobre dos poderes enfrentados que dominan los destinos.",
+      "texto": "El robo de un androide perteneciente a Nemetech desencadena una aventura que supera los intereses iniciales de Kim. La búsqueda de respuestas sobre las fuerzas enfrentadas transforma el conflicto particular en una exploración del equilibrio entre progreso tecnológico y naturaleza.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuatro lunas 4: Sombras de plata cierra una serie con una isla y un mago siniestro como destino. Aquí el viaje de Kim y Keyko atraviesa los Páramos y Mannawinard tras el robo de un androide de Nemetech.",
+      "texto": "Sombras de plata comparte la incertidumbre de unos protagonistas cuya búsqueda encuentra dificultades crecientes. En Las Hijas de Tara, esa búsqueda adquiere una dimensión ecológica y tecnológica, vinculada al enfrentamiento entre una civilización avanzada y el mundo natural.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410557703"
@@ -32,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c9103094cbfd6212",
-  "origen": "meta-web"
+  "fuente_hash": "e2c9e45e23fb2e9f",
+  "origen": "chatgpt-web"
 }

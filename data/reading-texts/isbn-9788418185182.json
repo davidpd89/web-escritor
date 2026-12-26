@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "384 páginas de misterio y aventuras separan este título de Ana Lena Rivera de sus sagas familiares más largas. Embolsillo lo publicó el 2021-03-10, sin número de serie en el título.",
+      "texto": "Gracia San Sebastián vuelve en el segundo volumen de su serie de tres como investigadora de fraudes financieros. Ana Lena Rivera la enfrenta a la muerte de Imelda y a una reputación dañada por acusar a un funcionario.",
       "evidencias": [
-        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Imelda, psicóloga desaparecida y hallada muerta, deja como sospechoso a su marido artificiero de la Guardia Civil. Él pide ayuda a Gracia, que investiga con Rafa Miralles, comisario en Oviedo, por varias capitales europeas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Parece que fue ayer se clasifica en el catálogo junto a la ficción familiar de Ana Lena Rivera. Un asesino en tu sombra entra en Misterio y thriller y se queda en 384 páginas, un cambio de género dentro de la misma autora.",
+      "texto": "La casa de huéspedes es saga familiar desde Madrid en 1937, muy alejada de la investigación contemporánea de Gracia. La niña del sombrero azul sigue a Manuela desde 1929, mientras este caso une fraude financiero, desaparición y sospecha conyugal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "genero_amazon",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425372384"
+        "isbn-9788466375375",
+        "isbn-9788466379403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e9ae4dff20700fd",
+  "encargo": 2,
+  "fuente_hash": "e0b401ffd253467e",
   "origen": "meta-web"
 }

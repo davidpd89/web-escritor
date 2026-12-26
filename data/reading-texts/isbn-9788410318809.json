@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores infantiles y a familias que buscan abordar los placeres y la intimidad mediante un cuento. Por su temática y sus 48 páginas, encaja menos con quienes buscan un manual exhaustivo de educación sexual dirigido a adultos.",
+      "texto": "A niños desde los 4 años les recomiendo a Clara descubriendo estrellitas en su cuerpo. Las siente con una magdalena, riendo con amigos o bailando en el cole. Otras, más íntimas, le despiertan preguntas.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor las 48 páginas frente al desgaste de las consultas y lecturas compartidas. Su extensión permite utilizar el ejemplar en sesiones breves de lectura familiar y retomarlo cuando surjan preguntas relacionadas con la intimidad.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 4 años, sus 48 páginas en tapa dura forman álbum de educación sexual para pequeños. Incluye guía para familia y educadores. Cristina Torrón habla de placer, cuerpo y límites con sensibilidad.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Tu cuerpo mola: Aprende a descubrirlo (Menstruita) comparte la participación de Cristina Torrón (Menstruita), pero amplía el foco hacia el conocimiento del propio cuerpo. ¡Así se hace un bebé! (mini Menstruita): Mi primer libro de educación sexual aborda específicamente la reproducción, mientras que este cuento se centra en los placeres y la intimidad.",
+      "texto": "¡Se llama vulva! nombra una parte del cuerpo como primer libro de educación sexual. Estrellitas nombra sensaciones placenteras e íntimas y por qué sentirlas en privado. Ambos son de mini Menstruita; cambia la anatomía por la intimidad y los límites.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788418318931",
-        "isbn-9788419511638"
+        "isbn-9788419511102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3abb84d7bf4f489b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "319ce07bf7e46e16",
+  "origen": "meta-web"
 }

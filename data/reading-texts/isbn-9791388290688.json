@@ -1,48 +1,46 @@
 {
   "id": "isbn-9791388290688",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Borja Iglesias Rodríguez reúne en Alambique un volumen breve de 74 páginas clasificado en relatos. La editorial lo incluye además en novela juvenil, dato que marca su público frente a un libro de cuentos para adultos.",
+      "texto": "El microrrelato es el principal atractivo para lectores que disfrutan de historias condensadas y desenlaces significativos. La variedad de registros de Alambique permite alternar situaciones realistas, especulativas y humorísticas sin mantener una trama extensa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "74 páginas en tapa blanda componen Alambique, de Borja Iglesias Rodríguez, publicado por Platero CoolBooks el 2026-09-03. Con ISBN 9791388290688 y en castellano, no consta Kindle ni tapa dura para este volumen breve.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, la colección permite acercarse a una narrativa breve que combina ternura, inquietud y observación social. Su diversidad tonal implica pasar de situaciones humorísticas a otras de carácter más perturbador o reflexivo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La concentración expresiva determina la estructura de los sesenta microrrelatos. El trabajo de depuración realizado durante años concede especial importancia a la elección de las palabras y al efecto que produce el cierre de cada pieza, favoreciendo una lectura pausada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Relatos, historias y cuentos para después de Semana Santa, de Javier Torres, anuncia piezas breves ligadas a Semana Santa, frente al título único Alambique. La última noche de Hipatia, de Eduardo Vaquerizo Rodríguez, centra su título en Hipatia y en una noche concreta.",
+      "texto": "Incredible science fiction comparte la estructura de recopilación y el interés por las situaciones especulativas. Reúne historietas de ciencia ficción, mientras que Alambique trabaja con textos narrativos mínimos y amplía sus registros hacia el realismo, la ternura y la crítica social.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388290770",
-        "isbn-9788498890303"
+        "isbn-9791387995430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bee41998f24fe31b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "78f99edc2dfc09b9",
+  "origen": "chatgpt-web"
 }

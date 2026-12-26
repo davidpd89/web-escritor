@@ -1,46 +1,42 @@
 {
   "id": "isbn-9791387709945",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ximo Abadía firma Luna y Sol para público infantil, incluido por la editorial en infantil y clasificado también en Divulgación científica. Sus 64 páginas centran el libro en Luna y Sol, con extensión breve para ese público.",
+      "texto": "Los niños desde los 8 años interesados en astronomía encontrarán explicaciones sobre el Sol y la Luna. Ximo Abadía relaciona ambos astros con fenómenos terrestres como el calor, las mareas y la alternancia del día y la noche. Las ilustraciones acompañan una aproximación científica que también incorpora la imaginación.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Zahorí Books publica Luna y Sol únicamente en Tapa dura, en castellano, con 64 páginas. El ISBN 9791387709945 y la fecha 18 de febrero de 2026 identifican esa edición de Ximo Abadía.",
+      "modulo": "edad_y_formato",
+      "texto": "Luna y Sol presenta 64 páginas ilustradas para niños desde los 8 años. Ximo Abadía firma el texto y las imágenes, centrados en explicar fenómenos naturales relacionados con ambos cuerpos celestes. La extensión permite abordar conceptos astronómicos concretos mediante una lectura visual.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "isbn13",
-        "autores"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eclipses: Cuando la luz desaparece (Mentes curiosas, curiosas mentes), de Noemí Fabra, comparte con Luna y Sol el interés por la luz y los cuerpos celestes, centrado en los eclipses. Iluminar la noche, de Arianna Squilloni y Nuria Solsona, desplaza ese interés hacia la noche.",
+      "texto": "Atlas de la noche también utiliza ilustraciones para acercar la astronomía al público infantil, pero se concentra en las constelaciones y las historias de las estrellas. Luna y Sol examina dos cuerpos celestes concretos y explica su relación con las mareas, el calor terrestre y los ciclos de luz.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387709693",
-        "isbn-9791388269165"
+        "isbn-9788410318823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aeddda896c5113c8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1fb3b135ac65210b",
+  "origen": "copilot-web"
 }

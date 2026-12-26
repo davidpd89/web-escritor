@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "400 páginas de misterio y aventuras de Alex Michaelides, en libro de bolsillo de Penguin Bolsillo desde el 2022-03-24. Su catálogo afín lo sitúa junto a La furia (Best Seller | Ficción) y Las Doncellas (edición especial limitada Verano) (Campaña | Ahora por menos), con Tapa blanda y Kindle disponibles.",
+      "texto": "La paciente silenciosa interesa a lectores de novela negra psicológica que prefieren enigmas centrados en la conducta humana. Alicia Berenson mata a su marido y permanece muda durante años. Theo Faber, psicoterapeuta forense, intenta descubrir las razones de ese silencio desde el centro de seguridad The Grove.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El asesinato cometido por Alicia Berenson plantea un misterio que no depende de identificar al autor, sino de comprender sus motivos. Theo Faber se incorpora a The Grove para investigar a la paciente, que lleva seis años sin hablar. La novela convierte el tratamiento psicológico en una exploración de secretos y posibles interpretaciones de la verdad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ante Autopsia (Doctora Kay Scarpetta 25) (edición especial película) (Best Seller | Ficción), de Patricia Cornwell, este título no se presenta como entrega numerada de serie. La furia (Best Seller | Ficción) comparte autor y misterio.",
+      "texto": "La paciente silenciosa comparte con Nunca mientas el suspense construido alrededor de verdades ocultas que pueden resultar peligrosas. Nunca mientas plantea un misterio donde conocer la verdad supone una amenaza; La paciente silenciosa concreta esa tensión en el mutismo de una pintora que ha asesinado a su marido y en la investigación de su terapeuta.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466381949",
-        "isbn-9791387871000"
+        "isbn-9788466391610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4104af16558134a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b8ee2143d025579f",
+  "origen": "copilot-web"
 }

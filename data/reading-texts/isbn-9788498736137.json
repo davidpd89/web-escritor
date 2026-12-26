@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid protagoniza Su majestad escoja. Anécdotas divertidas de Madrid, de Carlos Osorio García de Oteyza. Quien busca anécdotas madrileñas en 191 páginas encuentra ese enfoque local en el subtítulo.",
+      "texto": "A partir de 14 años, para quienes buscan episodios breves de ingenio madrileño sin aparato erudito. Carlos Osorio García de Oteyza selecciona en 191 páginas unas doscientas cincuenta historias.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "191 páginas en tapa blanda recogen las Anécdotas divertidas de Madrid de Carlos Osorio García de Oteyza en la edición de Ediciones la Libreria del 15 de junio de 2026. En castellano y con ISBN 9788498736137, no consta Kindle ni audiolibro entre sus formatos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Descarta chascarrillos envejecidos y reúne lances de reyes, artistas y vecinos pensados para comentar en grupo. Ediciones la Libreria lo edita en tapa blanda en formato cuadrado de 16 centímetros.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminando por Madrid, también de Carlos Osorio García de Oteyza, comparte autor y ciudad con Su majestad escoja. Anécdotas divertidas de Madrid. La diferencia nominal está entre caminar por Madrid y reunir anécdotas divertidas de Madrid.",
+      "texto": "Con Caminando por Madrid comparte callejero y autor, pero aquí el libro se lee como anecdotario suelto y no como itinerario de acera. De El imbécil que ganó la guerra Fría se distancia por el marco local.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498736021"
+        "isbn-9788498736021",
+        "isbn-9791399041149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "898736770a1238f5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c033dc58e8c0b075",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gabriel Allon, restaurador de arte y espía, centra la novela de misterio y thriller de Daniel Silva. Quien no quiera crimen ni espionaje, o busque una lectura infantil, no encaja con sus 400 páginas.",
+      "texto": "Un Leonardo da Vinci oculto bajo una pintura menor y robado de los Museos Vaticanos mueve a Gabriel Allon para lectores de thriller de espionaje y arte. En Venecia aparece además el cadáver de una mujer sin nombre en la laguna.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Daniel Silva publica en Harpercollins una novela de misterio y thriller de 400 páginas en tapa blanda. El ejemplar flexible se presta a leerlo en vacaciones o en trayectos, aunque ocupa más que una versión digital cuando se viaja con poco equipaje. Para regalarlo con encuadernación rígida o escucharlo mientras se camina no consta otra opción.",
+      "modulo": "encaje_documentado",
+      "texto": "Recuperar la obra exige volver a robarla, porque nadie sabe que el retrato de una joven estaba en un almacén vaticano. Restauración en Venecia y carrera frenética se cruzan con criminales que sí conocen el secreto.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Muerte en Cornualles (HARPERBOLSILLO) comparte autor, Daniel Silva, con La obra maestra: Gabriel Allon, restaurador de arte y espía legendario, debe resolver el crimen perfecto en la nueva y deslumbrante novela de ... del New York Times. La diferencia visible está en el escenario que anuncia Cornualles frente al crimen ligado al arte.",
+      "texto": "Muerte en Cornualles también pone a Gabriel Allon tras arte robado, un autorretrato de Vincent van Gogh recuperado en Londres. El amo de Santiago Díaz sigue a un secuestrador durante más de veinte años, sin museos ni Leonardo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ca6ebc1601af6c2",
+  "encargo": 2,
+  "fuente_hash": "dead037182c13537",
   "origen": "meta-web"
 }

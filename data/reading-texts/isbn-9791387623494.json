@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alberto Ciscar presenta Notas para p (Ensayo) como ensayo, ya desde el paréntesis del título. Quien lee ensayo breve en castellano tiene aquí una obra de Ediciones Carena.",
+      "texto": "Las anotaciones de Alberto Ciscar interesan a lectores de ensayo personal y escritura fragmentaria. Notas para p reúne pensamientos, gustos, pequeñas historias y teorías surgidas de estímulos cotidianos. Los objetos, sonidos y recuerdos funcionan como puntos de partida para una reflexión libre, sin una argumentación única que organice todo el volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "178 páginas componen la tapa blanda de Ediciones Carena para Notas para p (Ensayo). Kindle es la segunda vía disponible, mientras que no constan tapa dura ni audiolibro. El ISBN 9791387623494 corresponde a la edición impresa en castellano de Alberto Ciscar.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Alberto Ciscar explora cómo una imagen, un olor o una palabra pueden desencadenar ideas y recuerdos. El libro convierte anotaciones acumuladas en una colección de reflexiones y relatos breves. Su enfoque se apoya en la asociación personal de sensaciones y pensamientos, con una estructura abierta que conserva la diversidad de los materiales originales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "isbn13",
         "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve diario, comentado, de un imbécil también utiliza observaciones cotidianas y pensamiento libre, pero incorpora humor y una voz que se cuestiona a sí misma. Constelación Tecnochamánica propone una escritura más experimental, vinculada al deseo y las percepciones. Notas para p reúne impresiones, teorías y recuerdos mediante una sucesión de apuntes personales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399242911",
+        "isbn-9791388391279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fad7c1cd8d6eaa6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7a86088db541eadd",
+  "origen": "copilot-web"
 }

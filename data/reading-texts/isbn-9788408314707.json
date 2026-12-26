@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien empieza Academia Unicornio en narrativa tiene aquí tres historias fáciles de leer en 96 páginas. Templo escondido, circuito de obstáculos y libro de magia maligna se suceden sin pausa.",
+      "texto": "A partir de 6 años, resulta idóneo para quienes entran en Academia Unicornio mediante tres relatos breves de 96 páginas. Planeta Junior lo presenta como arranque accesible. Funciona bien en lectura autónoma inicial.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Pensado a partir de 6 años, su bloque de tres historias breves en 96 páginas y 177 g facilita la transición a la lectura autónoma. Las medidas de 18 × 12 cm en tapa blanda y Kindle resultan cómodas para manos pequeñas. Su ritmo episódico evita capítulos largos que frenen a quien empieza.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Academia Unicornio. El Lago Destellos repite tres historias breves con lago, visiones y amistad rota. El templo secreto pone el acento en explorar secretos y superar una prueba de habilidad.",
+      "texto": "Antecede a Academia Unicornio. El Lago Destellos manteniendo el mismo aula mágica, pero reparte la acción en tres episodios breves en vez de un arco único. Frente a Academia Unicornio. Bajo la luna de las hadas, abre el ciclo de pruebas y secretos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408314684"
+        "isbn-9788408314684",
+        "isbn-9788408323822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4ec04473d863ca3e",
-  "origen": "meta-web"
+  "fuente_hash": "fe2fc364684bfba9",
+  "origen": "gemini-web"
 }

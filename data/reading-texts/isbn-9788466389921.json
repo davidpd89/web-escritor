@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a las novelas de misterio extensas que disfrutan siguiendo series narrativas. Con 560 páginas y un título que lo identifica como el n.º 3 de la Trilogía del verdugo, resulta menos adecuado para quienes buscan una lectura breve o comenzar la trilogía.",
+      "texto": "El cierre de la Trilogía del verdugo interesa a lectores de suspense criminal con amenazas personales persistentes. Lena Mayoral investiga la desaparición de una niña en Barcelona mientras Charlie Bodman vive oculto bajo otra identidad. La presencia del asesino convierte el caso en una amenaza directa para la criminóloga.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo ofrece las 560 páginas en formato físico para quienes prefieren leer en papel. Kindle evita transportar un volumen de esa extensión y permite ajustar el tamaño de letra. El audiolibro facilita seguir la novela durante desplazamientos o mientras se realizan otras actividades.",
+      "modulo": "encaje_documentado",
+      "texto": "Lena Mayoral vuelve a enfrentarse a un caso de desaparición infantil en Barcelona. La investigación coincide con la amenaza de Charlie Bodman, conocido por ejecutar víctimas mediante garrote vil y ahora protegido por una identidad falsa. La historia relaciona el peligro criminal con una reflexión sobre los límites destructivos del amor.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El verano de los juguetes muertos (Inspector Salgado 1) (Novela de intriga) comparte autoría con La muerte blanca (Trilogía del verdugo 3) (Best Seller | Ficción) y pertenece también a la narrativa de misterio. La diferencia está en el punto de entrada: sus respectivos títulos identifican el comienzo de una serie y la tercera entrega de otra.",
+      "texto": "El verano de los juguetes muertos también desarrolla una investigación barcelonesa condicionada por el pasado del protagonista, aunque sigue al inspector Héctor Salgado. El canto de los grillos pertenece a una serie de suspense con continuidad narrativa. La muerte blanca concluye su trilogía mediante la desaparición de una niña y el regreso de Charlie Bodman.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425373442"
+        "isbn-9788425373442",
+        "isbn-9788466389891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96eec1c59cd93cf3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "edf67833daa1d786",
+  "origen": "copilot-web"
 }

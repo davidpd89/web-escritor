@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las trayectorias personales vinculadas al mundo vitivinícola y empresarial. Su orientación biográfica lo aleja de quienes buscan una novela de ficción o un manual especializado en técnicas de cultivo.",
+      "texto": "A lectores de memorias del vino les recomiendo la vida de Miguel A. Torres desde la infancia a la bodega familiar. Recorre tradición e innovación, nuevas variedades y recuperación de cepas ancestrales. También entra su vida familiar y el amor por su esposa.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La transformación de una bodega del Penedès en referente internacional se cuenta junto a desafíos y pérdidas personales. Sostenibilidad, investigación y compromiso frente al cambio climático ordenan la crónica. Familia, empresa responsable y tierra se cruzan en el relato.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 216 páginas, una extensión manejable para llevar el libro fuera de casa. El formato Kindle permite ajustar el tamaño de letra y leer desde un dispositivo electrónico sin transportar el ejemplar físico.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Una vida entre viñedos (Ensayo) comparte con El liderazgo se cocina: Diez lecciones de vida entre fogones la vinculación entre experiencia vital y actividad profesional. Mientras Miguel A. Torres aborda el ámbito vitivinícola desde una perspectiva biográfica, Adela Balderas orienta su obra hacia el liderazgo y las enseñanzas relacionadas con la cocina.",
+      "texto": "A pie de pista convierte la pasión por MotoGP y el FC Barcelona en reflexiones de negocio. Una vida entre viñedos convierte la pasión por el vino en memorias de bodega, familia y Penedès. Ambos parten de una trayectoria personal ligada a una empresa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410943827"
+        "isbn-9788498756159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30a09212937a6a96",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "09f8a2a2d1bdd552",
+  "origen": "meta-web"
 }

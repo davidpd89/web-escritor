@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores infantiles que buscan continuar la fantasía de J.K. Rowling encuentran aquí Harry Potter y el prisionero de Azkaban. Sus 384 páginas permiten situar la extensión de la lectura dentro de la literatura fantástica infantil.",
+      "texto": "Interesa a lectores desde los 7 años que siguen la saga con apoyo visual en cada capítulo. Es el tercer volumen ilustrado por Xavier Bonet, con Sirius Black fugado y dementores patrullando Hogwarts.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet firma las ilustraciones de esta versión de Harry Potter y el prisionero de Azkaban. Salamandra publicó el volumen en castellano y con encuadernación en tapa dura el 3 de octubre de 2024.",
+      "texto": "Xavier Bonet aporta cubiertas, guardas impresas, ilustraciones al inicio de capítulo y varias dobles de escenas. Salamandra lo presenta en formato grande, con traducción de Adolfo Muñoz García.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "formato_edicion"
+        "editorial",
+        "traduccion",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "384 páginas en tapa dura y 745 gramos forman un volumen vistoso para leer desde los 7 años con pausas visuales. Las ilustraciones dobles ayudan a sostener un tercer curso más oscuro sin acortar la novela.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con ilustraciones de Xavier Bonet] 4): La edición perfecta para los lectores más jóvenes comparte la propuesta ilustrada para el público infantil. Ambos volúmenes mantienen el trabajo de Xavier Bonet, aunque corresponden a entregas diferentes de Harry Potter.",
+      "texto": "Harry Potter y la cámara secreta con ilustraciones de Xavier Bonet es el paso anterior, en segundo curso. Harry Potter y el cáliz de fuego con ilustraciones de Xavier Bonet sigue después, mientras aquí mandan Azkaban, el augurio de muerte y los dementores.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419275813",
         "isbn-9788419275837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5a84ba443e2e709",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ab3cd79b59c43deb",
+  "origen": "meta-web"
 }

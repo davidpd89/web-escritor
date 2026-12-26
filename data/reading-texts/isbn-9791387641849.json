@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791387641849",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiroko Oyamada firma Jardín, clasificado en Relatos y también vinculado a narrativa contemporánea. Impedimenta le da 248 páginas, más que un relato suelto y en formato de volumen de piezas. El título de una palabra no anuncia protagonista ni escenario concreto.",
+      "texto": "La extrañeza de los espacios domésticos japoneses atraerá a lectores de relatos fantásticos de inquietud gradual. La escritura de Hiroko Oyamada encuentra motivos perturbadores en situaciones íntimas relacionadas con el embarazo, la infancia y las obligaciones familiares.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "248 páginas tiene el ejemplar impreso de Jardín que Impedimenta publica en tapa blanda. La otra opción registrada es Kindle, sin audiolibro entre los formatos disponibles. La elección queda entre el volumen en papel de Hiroko Oyamada y su lectura digital.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Las plantas y los animales intervienen en la transformación de experiencias aparentemente normales. Una salamanquesa junto a una ventana o unas flores vinculadas a la muerte introducen alteraciones perceptivas mediante un suspense discreto y progresivo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cepillar al gato, de Jane Campbell, comparte vecindad de relatos con Jardín en el catálogo. Hiroko Oyamada titula con una sola palabra, Jardín, frente a la acción concreta de cepillar al gato. Impedimenta publica su volumen en 248 páginas, dato que ayuda a situar su extensión.",
+      "texto": "A la hora de la rata comparte con Jardín la estructura de quince relatos y la atención a las experiencias íntimas. Mientras aquel recorre épocas y tradiciones mitológicas diversas, Jardín concentra su inquietud fantástica en la convivencia entre naturaleza y vida doméstica.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387641658"
+        "isbn-9791388356384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89359c33190d5b0c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2deafec89a6bb882",
+  "origen": "chatgpt-web"
 }

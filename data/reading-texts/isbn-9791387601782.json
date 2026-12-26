@@ -4,46 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casey firma Hecha de libros (VR), una novela contemporánea de 344 páginas cuyo título pone los libros en el centro. La editorial la incluye también en familia y crianza, según consta en su ficha.",
+      "texto": "Se recomienda a lectores de novela luminosa sobre librerías y familia elegida. Casey lleva a una joven marcada por abandono y pérdida hasta La Biblioteca, donde lectores solitarios se unen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hecha de libros (VR), de Casey, se reparte entre tapa blanda y Kindle en la salida de VR fechada el 2026-09-07. El papel suma 344 páginas en castellano, lleva el ISBN 9791387601782 y se clasifica en narrativa contemporánea. La alternativa digital evita el volumen impreso, sin que conste audiolibro para esta novela.",
+      "modulo": "encaje_documentado",
+      "texto": "Buscar respuestas sobre el pasado se cruza con amistades inesperadas y una directora que ve luz en quien la perdió. Pequeños gestos de bondad cambian un destino en 344 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ama de casa (Narrativa), de Maria Roig, nombra un rol doméstico frente a la identidad hecha de libros de Casey. Aquí cazaron indios, de James Galvin, sitúa su título en un lugar de caza pasado, lejos del mundo libresco anunciado aquí.",
+      "texto": "Donde hay más luz sigue a Voynich, librero anticuario cuya esposa perdió la memoria y lo olvidó. La tienda de los objetos misteriosos revela amor y pérdida desde objetos olvidados, frente a esta librería que une personas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426424785",
-        "isbn-9791399108842"
+        "isbn-9791388003394",
+        "isbn-9788408332749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f37fbfebf9cbf65",
+  "encargo": 2,
+  "fuente_hash": "83e18f8a83895f98",
   "origen": "meta-web"
 }

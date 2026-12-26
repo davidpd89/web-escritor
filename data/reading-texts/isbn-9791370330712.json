@@ -1,40 +1,40 @@
 {
   "id": "isbn-9791370330712",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Georg Simmel y en la relación entre el individuo y la libertad. Quien busque una historia narrada tiene aquí un libro de 308 páginas organizado alrededor de ese tema.",
+      "texto": "A lectores de sociología histórica y filosofía moral les brinda 308 páginas sobre el surgimiento del yo autónomo. Georg Simmel reúne en tapa blanda una reflexión densa sobre la ruptura con lo comunitario.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 308 páginas. Permite llevar El individuo y la libertad para leerlo por sesiones y subrayarlo, sin la rigidez de una edición de consulta.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Contrasta las formas colectivas medievales con el afán de distinción y autorresponsabilidad abierto en el Renacimiento italiano. Examina cómo se redefine el valor de lo singular frente a la norma.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con El individuo Contra El Estado, de Herbert Spencer, porque ambos títulos ponen al individuo en el centro. La diferencia está en el contraste elegido: Georg Simmel lo relaciona con la libertad y Herbert Spencer con El Estado.",
+      "texto": "El individuo Contra El Estado discute el poder político frente al ciudadano, mientras este ensayo rastrea la génesis cultural de la singularidad. El problema de la pena enfoca la libertad desde el derecho penal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9789563920529",
         "isbn-9789564077499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "825c91b9c467c134",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b4c46087123977d9",
+  "origen": "gemini-web"
 }

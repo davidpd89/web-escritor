@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que buscan una novela de misterio centrada en la temática criminal. Su pertenencia a Los crímenes de Fjällbacka encaja con quienes disfrutan de las colecciones policíacas, frente a quienes prefieren narrativa contemporánea ajena al delito.",
+      "texto": "Lectores nuevos en Fjällbacka entran por el volumen 1 y por el obituario que encargan a Erica Falck. Su regreso tras la muerte de sus padres coincide con la investigación de Patrik Hedström sobre Alex.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 432 páginas. Su formato compacto facilita transportar una novela de esta extensión durante los desplazamientos y conservarla en una colección que ocupe menos espacio en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Un vecino halla a Alexandra Wijkner en agua helada y con las muñecas cortadas. La duda entre suicidio y crimen crece mientras Erica y Patrik pasan de lo profesional a una relación más cercana.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen en directo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) comparte autora y colección con esta novela. El mentalista: 1 (Crimen y misterio) mantiene la temática criminal, pero presenta una diferencia de autoría al estar escrito conjuntamente por Camilla Läckberg y Henrik Fexeus.",
+      "texto": "Las hijas del frío lleva el horror a una niña encontrada en el mar por un pescador. Crimen en directo, en cambio, introduce un reality show, frente al pueblo cerrado que rodea a Alexandra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408323624",
-        "isbn-9788408268284"
+        "isbn-9788408323433",
+        "isbn-9788408323624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b068b268f1913d1c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "de67561a0c3cf3b5",
+  "origen": "meta-web"
 }

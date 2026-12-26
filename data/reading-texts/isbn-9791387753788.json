@@ -4,42 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cecilia Domínguez Luis firma un libro de poesía breve, de 46 páginas, titulado Animalia: (A la rueda, rueda) (Eria). Su extensión lo sitúa entre los poemarios cortos de Eolas Ediciones, no entre antologías extensas.",
+      "texto": "Atrae a quien busca poesía breve de aire seco y tensión inmediata. Cecilia Domínguez Luis concentra la escena en el salto de los tigres y el acecho de las hienas tras elegir presa, en una entrega de 46 páginas editada por Eolas Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Eolas Ediciones publica Animalia: (A la rueda, rueda) (Eria) en tapa blanda, con 46 páginas. No consta otra opción entre los formatos disponibles para esta edición en castellano.",
-      "evidencias": [
-        "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la deriva (Eria), de Bartolomé Ferrando, comparte con Animalia: (A la rueda, rueda) (Eria) la referencia Eria en el título. Criptofanía (Eria), de Jorge Fernández Gonzalo, también la lleva, mientras que aquí la autoría es de Cecilia Domínguez Luis.",
+      "texto": "Se acerca a A la deriva por su economía verbal y a Criptofanía por la densidad de la imagen, pero cambia el paisaje íntimo y corporal por una escena de caza animal. Frente a Iguanas en Dinamarca, renuncia a la apelación directa para sostener el golpe de la depredación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387753757",
-        "isbn-9791388299469"
+        "isbn-9791388299469",
+        "isbn-9791388299490"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49f00c38a858eac1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "611e7156a1394b1e",
+  "origen": "gemini-web"
 }

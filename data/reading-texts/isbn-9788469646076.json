@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para primeros lectores desde los 3 años que empiezan con texto rimado e ilustraciones a todo color. Único, unicornio tristón porque su magia es un follón, viaja con Cencerro al lago a pedir ayuda al Gran Mago. Combina letra ligada y mayúscula para facilitar el aprendizaje.",
+      "texto": "Dirigido a prelectores que empiezan con texto rimado y tipografías mixtas. Mar Benegas sitúa el tercer tomo de Único y Cencerro en un viaje al lago tras los desbarajustes mágicos del unicornio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 3 años encaja en tapa blanda ligera de 48 páginas y 134 gramos. Su formato estrecho de 15.5 × 0.4 × 23 cm acompaña el paso entre letra mayúscula y ligada con ilustraciones de Marisa Morea.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abril Abremundos 1 - El bosque susurrador es serie middle grade de magia, humor y aventuras. Único y Cencerro es más breve y rimado, con letra ligada y mayúscula para aprender a leer.",
+      "texto": "Único y Cencerro, 4. Lili no puede dormir conserva el dúo de amigos y el tono didáctico en verso, pero cambia el encargo junto al lago por el insomnio. Abril Abremundos 1 - El bosque susurrador eleva la extensión hacia una fantasía de tramo medio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788469646083",
         "isbn-9791387972936"
       ]
     }
@@ -25,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "90e00199a4790290",
-  "origen": "meta-web"
+  "fuente_hash": "5c994d9deaed80d3",
+  "origen": "gemini-web"
 }

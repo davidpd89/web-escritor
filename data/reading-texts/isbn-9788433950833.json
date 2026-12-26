@@ -3,28 +3,35 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Ser suficiente, para qué y para quién son los interrogantes que recorren el libro. La duda funciona como herramienta crítica frente a discursos épicos sobre aprovechar las caídas.",
+      "modulo": "para_quien",
+      "texto": "Lectores hartos de convertir cada caída en provecho encontrarán una defensa del fracaso. Juanpe Sánchez López lo plantea en 144 páginas, entre lo personal y el análisis cultural, sin ofrecer un manual de instrucciones.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Éxito, identidad y amor se examinan desde la duda como herramienta crítica. La pregunta de si queremos ser suficientes, para qué y para quién, atraviesa también el cuerpo y el acercamiento al arte.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ternura a lo bestia propone una ética ecofeminista del cuidado y la no violencia. Gran manual del fracaso comparte la revisión de valores dominantes, pero se centra en éxito, identidad y amor.",
+      "texto": "Los míos, lo primero pone el hogar en el centro de una vida en común. Ternura a lo bestia defiende cuidado y compasión desde el ecofeminismo, mientras este ensayo se detiene en fracasar bien y en medirnos con un palito recto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788432176029",
         "isbn-9788449345340"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5ff537b1377c7a33",

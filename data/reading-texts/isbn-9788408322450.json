@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Poisoner. Una mordida mortal (Ficción), de I. V. Ophelia, combina fantasía, romance y aventuras. El título introduce una amenaza mortal relacionada con una mordida, mientras que su clasificación sitúa el componente romántico dentro de una propuesta fantástica de 416 páginas.",
+      "texto": "El Londres victoriano y sus secretos venenosos interesan a lectores adultos de romance gótico con personajes moralmente ambiguos. Alina Lis prepara sustancias letales para mujeres que buscan vengarse de sus agresores. La aparición de Silas Forbes, superviviente de uno de sus venenos, convierte su actividad clandestina en un peligro personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alina Lis utiliza su botica londinense para fabricar venenos destinados a hombres que han perjudicado a otras mujeres. Su seguridad desaparece cuando Silas Forbes regresa vivo después de recibir una dosis mortal. La atracción entre ambos se desarrolla mientras ella intenta comprender su supervivencia y evitar que descubra sus secretos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Crossbooks publica The Poisoner. Una mordida mortal (Ficción) en tapa blanda y Kindle. La edición impresa de 416 páginas está escrita en castellano y ofrece el formato físico de esta obra de I. V. Ophelia, mientras que Kindle constituye su alternativa digital.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Bajo las ruinas (Ficción), de Sasha Sloan, figura entre las lecturas relacionadas con The Poisoner. Una mordida mortal (Ficción), de I. V. Ophelia. Ambos títulos anuncian situaciones amenazantes, pero el primero remite a unas ruinas y el segundo introduce una mordida mortal en una obra que combina fantasía y romance.",
+      "texto": "Las mentiras de Lena también combina magia, enemigos y deseo en una relación marcada por la venganza, aunque su protagonista es una maga capturada. Conflicto pertenece a una saga de vampiros con tensión sentimental. The Poisoner sitúa el enfrentamiento en una botica victoriana donde un hombre sobrevive a un envenenamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408322719"
+        "isbn-9788427255500",
+        "isbn-9788408316374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29749e36c68eba78",
+  "encargo": 2,
+  "fuente_hash": "11c7dd2ee1590750",
   "origen": "copilot-web"
 }

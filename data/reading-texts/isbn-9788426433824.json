@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Felipe protagoniza Lo mejor de Felipe (Los amigos de Mafalda), de Quino, en 192 páginas. Los amigos de Mafalda indica que el foco está en un personaje del grupo, no en Mafalda como centro único.",
+      "texto": "Seguidores de Felipe pueden empezar por este primer volumen dedicado a cada amigo. Quino selecciona sus tiras más recordadas en 192 páginas en tapa dura, también disponibles en Kindle.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lo mejor de Felipe (Los amigos de Mafalda) sale en tapa dura de Lumen con 192 páginas de Quino, fechado el 2026-02-12. Kindle ofrece en digital ese recopilatorio centrado en Felipe, frente al impreso en castellano de Los amigos de Mafalda. Tapa blanda y audiolibro no aparecen entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La antología ordena la lectura alrededor de un solo personaje y sus mejores momentos. Frente a tomos corales, aquí el interés está en seguir variaciones de Felipe dentro de la pandilla de Mafalda.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo mejor de Susanita (Los amigos de Mafalda), de Quino, cambia el personaje central a Susanita, mientras este volumen se titula por Felipe. Lo mejor de Mafalda pone a Mafalda en el título, frente a Los amigos de Mafalda como marco de Felipe.",
+      "texto": "Lo mejor de Susanita aplica la misma selección individual a un carácter melodramático y chismoso. Lo mejor de Felipe abre la serie y concentra el foco en uno de los amigos más queridos de las tiras.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426433602",
-        "isbn-9788426431394"
+        "isbn-9788426433602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d1e5237ac0538e9",
+  "encargo": 2,
+  "fuente_hash": "894ce49b7a46439f",
   "origen": "meta-web"
 }

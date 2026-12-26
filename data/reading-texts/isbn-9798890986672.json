@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la delincuencia organizada y las cuestiones relacionadas con el poder político desde la no ficción. Encaja menos con quienes buscan una novela policiaca protagonizada por personajes ficticios o una lectura de entretenimiento detectivesco.",
+      "texto": "Interesa a quien sigue el narcotráfico mexicano desde dentro: Diego Enrique Osorno reúne versiones de capos, sicarios, policías y soldados. Pedro Avilés, el Gitano y Guillermo González Calderoni abren una crónica de 338 páginas. La fuga de Joaquín el Chapo Guzmán cierra el arco histórico.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El surgimiento y las transformaciones del cártel se cuentan con testimonios contrapuestos, del hijo de un narcotraficante a un abogado de la mafia. Expedientes de la PGR, la DEA y el Ejército mexicano contrastan con escritos de Miguel Ángel Félix Gallardo. Badiraguato, Guerrero y San Pedro Garza García sitúan el negocio.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 338 páginas en castellano. El formato físico permite marcar pasajes, incorporar anotaciones en los márgenes y consultar distintos fragmentos durante la lectura de la obra.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Oaxaca sitiada / Oaxaca Under Siege, también de Diego Enrique Osorno, aunque cada obra aborda un asunto distinto. Cuatro fronteras: Una reinterpretación de la geopolítica europea ofrece otro acercamiento a las cuestiones de poder, desde una perspectiva geopolítica en lugar de centrarse en una organización criminal.",
+      "texto": "El traidor sigue el diario secreto del hijo del Mayo según Anabel Hernández. El cártel de Sinaloa amplía el foco a pioneros, sicarios y expedientes oficiales en crónica de Diego Enrique Osorno. Uno entra por un diario familiar y el otro por muchas voces.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786073881203",
-        "isbn-9788417951665"
+        "isbn-9788425370779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "874c88cdced47ba8",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c1e904bd815f9c61",
+  "origen": "meta-web"
 }

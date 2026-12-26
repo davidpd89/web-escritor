@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 568 páginas en Penguin Bolsillo, esta obra de Reyes Monforte encaja con lectores de biografías noveladas y reconstrucciones de época extensa. Su extensión y el peso de los vínculos con otras entregas de la autora piden margen de lectura sostenida.",
+      "texto": "La trayectoria de una cantante de ópera del siglo XIX atraerá a lectores de biografías noveladas sobre mujeres artistas. El ascenso profesional de Adelina Patti permite conocer los ambientes musicales y aristocráticos de su tiempo, así como las dificultades de ejercer su independencia personal.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Desde sus actuaciones infantiles en Nueva York hasta su cercanía con figuras de la realeza, Adelina construye una carrera internacional. La notoriedad pública y los conflictos matrimoniales enfrentan sus aspiraciones artísticas con las convenciones sociales que condicionan su libertad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Un burka por amor: La Emotive Historia De Una Espanola Atrapada En Afganistan (Best Seller | Ficción), de Reyes Monforte, centrada en Afganistán, este título se orienta hacia la historia de época y la aventura biográfica. Con Ars Magica (Best Seller | Ficción), de Nerea Riesgo coincide en el cruce entre narrativa histórica y prosa comercial, pero mantiene el foco en el catálogo de Penguin Bolsillo de Reyes Monforte.",
+      "texto": "Un lienzo en blanco también recupera la trayectoria de una mujer cuya conducta adquirió notoriedad pública. Su argumento se relaciona con el espionaje y los ambientes aristocráticos, mientras La diva reconstruye una carrera musical marcada por la fama y el cuestionamiento de la moral victoriana.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466363150",
-        "isbn-9788466394161",
-        "isbn-9788483468814"
+        "isbn-9788401037672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65bcad65d34269c5",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "27f54ef8c7921ca7",
+  "origen": "chatgpt-web"
 }

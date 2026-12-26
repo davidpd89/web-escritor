@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Diccionario Collins gem francés-español, de Varios autores, de Grijalbo en castellano con 600 páginas y edición Tapa blanda · Grijalbo. Es obra de guías y referencia para consulta; quien quiera una novela o un ensayo de opinión no está en su registro.",
+      "texto": "Diccionario pequeño Collins francés-español convendrá a estudiantes que lo llevan siempre encima en 600 páginas. Expresiones recientes, palabras clave y errores comunes se tratan exhaustivamente.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 600 páginas. Con ese volumen, en tapa blanda de Grijalbo funciona como diccionario de fondo para tener a mano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Este Collins gem francés-español de 600 páginas está totalmente puesto al día con expresiones recientes y tratamiento exhaustivo de palabras clave y errores comunes. Añade repertorio de frases útiles para comunicarse con garantías y listado de verbos irregulares para consulta rápida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diccionario Español-Francés/ Francés-Español, de Varios autores, Diccionario Collins gem francés-español coincide en autoría de Varios autores y en tema de traducción francés-español. El público es el mismo, estudiante de idiomas, cambia el título y la amplitud de entradas.",
+      "texto": "Diccionario Español-Francés/ Francés-Español se presenta como básico para viajar, con vocabulario esencial para desenvolverse en cualquier situación, frente a las 600 páginas y verbos irregulares de este Collins gem. Bloc de Sudokus 09 cambia la consulta de francés por pasatiempos, sin frases útiles ni errores comunes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788425343650"
+        "isbn-9788425343650",
+        "isbn-9789493361355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e1bbc770e0f4580",
+  "encargo": 2,
+  "fuente_hash": "3bd82a90b990cbae",
   "origen": "meta-web"
 }

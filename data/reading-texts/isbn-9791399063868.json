@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mientras dure la luz reúne la poesía de María Molina Vera en un volumen de 70 páginas de Milmadres. La editorial lo incluye en poesía y ensayo, con la luz como palabra central del título.",
+      "texto": "La despedida y la tensión entre luz y oscuridad atraviesan los poemas de María Molina Vera. Interesa a lectores de poesía elegíaca con imágenes de destrucción y resistencia. Mientras dure la luz relaciona el dolor personal con una naturaleza amenazada, utilizando el fuego, la sequía y el sol como símbolos de pérdida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los poemas combinan una voz de despedida con imágenes de agotamiento y destrucción. La tierra que pierde su capacidad de respirar y el fuego que consume la esperanza amplían el dolor íntimo hacia una dimensión colectiva. El contraste entre claridad y oscuridad permite mantener una tensión entre lo que desaparece y aquello que todavía merece ser expresado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "70 páginas en tapa blanda componen la edición de Editorial Milmadres. Los formatos disponibles no incluyen Kindle ni audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "A solas, de María Jesús Martínez Ramos, comparte la brevedad del título poético, pero anuncia soledad. Acaso el grito, de María Barceló Chico, pone el grito en el centro frente a la luz de Mientras dure la luz.",
+      "texto": "Google maps no responde también utiliza la poesía para buscar orientación entre la memoria y los afectos en un mundo incierto. Poemas para Gael comparte el contraste simbólico entre luz y oscuridad, aunque lo relaciona con el asombro y la belleza. Mientras dure la luz adopta un tono de despedida y utiliza imágenes de fuego y deterioro ambiental.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410907539",
-        "isbn-9791399121735"
+        "isbn-9791387599478",
+        "isbn-9791388356124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6a66b59729a636e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "23434771b7c50fa9",
+  "origen": "copilot-web"
 }

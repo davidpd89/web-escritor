@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para seguidores de Atsushi Ohkubo que llevan al día Fire Force y leen fantasía en formato cómic. No es para empezar la serie, porque el título lo identifica como el n.º 14 y la edición aporta 192 páginas de trama continuada.",
+      "texto": "A seguidores del manga juvenil que ya conocen la serie: este tomo sitúa el choque por el Adora Burst en un frente abierto. Los bomberos deben sostener a Inka frente a los enviados del Pastor, así que conviene llegar con el contexto previo fresco.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fire Force 14 está listado solo en tapa blanda en castellano, con 192 páginas en la edición de Norma Editorial de 2019-10-31. Esas 192 páginas siguen el estándar de la serie de Atsushi Ohkubo y encajan sin sobresalir en la estantería. No hay tapa dura ni Kindle entre los formatos disponibles, por lo que la edición es ese rústica.",
+      "modulo": "encaje_documentado",
+      "texto": "La disputa por ocho portadores del Adora Burst marca el pulso de este entrega. El conflicto se resuelve en el enfrentamiento directo de bandos, con la incógnita de quién saldrá en pie tras la refriega.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fire Force 13 comparte autor, Atsushi Ohkubo, y editorial con Fire Force 14, pero es el número inmediatamente anterior. Fire force 08 también es del mismo autor y fantasía en cómic, aunque mucho más temprano en la numeración que este 14.",
+      "texto": "Quien siga la pugna por el Adora Burst encontrará continuidad en Fire Force 13, donde arranca ese mismo escenario bélico. En cambio, Fire force 08 desplaza el foco hacia el duelo fratricida con Shô al frente de los Caballeros.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467932645",
-        "isbn-9788467937244"
+        "isbn-9788467937244",
+        "isbn-9788467932645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "017e0b37af3d4374",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d06df8fa325d0630",
+  "origen": "gemini-web"
 }

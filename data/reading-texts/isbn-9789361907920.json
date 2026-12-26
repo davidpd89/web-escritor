@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elizabeth Bennet y el señor Darcy protagonizan una relación condicionada por los prejuicios y las diferencias de clase. Interesa a lectores de romance clásico con crítica de las convenciones sociales. Jane Austen utiliza los malentendidos entre ambos para examinar las expectativas familiares, el orgullo personal y la influencia de las primeras impresiones.",
+      "texto": "A partir de 16 años, sirve a quien busca una lectura directa de la comedia romántica decimonónica sin complementos extensos. Jane Austen enfrenta el ingenio de Elizabeth Bennet con la reserva del señor Darcy.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Las obligaciones familiares y las normas sociales condicionan las decisiones sentimentales de Elizabeth Bennet. Su relación con el señor Darcy se desarrolla mediante enfrentamientos y juicios equivocados. La novela combina el conflicto amoroso con una observación de las diferencias económicas y de las expectativas impuestas a las mujeres en la sociedad del siglo XIX.",
-      "evidencias": [
+        "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, se apoya en fricciones de clase, malentendidos afectivos y expectativas familiares propias del siglo XIX. Sus 338 páginas y 431 g en tapa blanda sostienen un conflicto de costumbres sin violencia ni escenas extremas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La tensión entre expectativas familiares y orgullo personal marca cada encuentro entre protagonistas. El conflicto avanza al desmontar juicios precipitados sobre el carácter ajeno.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Jane Austen reúne Orgullo y prejuicio con Sentido y sensibilidad y Emma, ampliando la lectura a otros conflictos matrimoniales y familiares. Esta edición presenta únicamente la relación entre Elizabeth Bennet y el señor Darcy. El contraste central se establece entre las primeras impresiones de los protagonistas y las normas sociales que condicionan sus decisiones.",
+      "texto": "Frente a Estuche Jane Austen, entrega la novela aislada en lugar de integrarla en un conjunto de tres obras. Con Jane Austen comparte el núcleo argumental, pero sin el volumen gemelo de las Dashwood.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,14 +40,13 @@
       "enlaces": [
         "isbn-9788408305200",
         "isbn-9788491058304",
-        "isbn-9788491057345",
-        "isbn-9788466246187"
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7581b2219e213947",
-  "origen": "copilot-web"
+  "fuente_hash": "02a8ca6cde96ab92",
+  "origen": "gemini-web"
 }

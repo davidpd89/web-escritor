@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de romance con secreto siguen a Inés y Nacho tras un encuentro que no tendría por qué haber ocurrido. Él no deja de pensar en sus ojos verdes y va viendo que la historia de ella también es la suya.",
+      "texto": "A partir de 13 años, atrae a quienes buscan romance juvenil teñido de intriga personal. Nacho se obsesiona con los ojos verdes de Inés mientras sospecha que el cruce entre ambos responde a un pasado común.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Adecuado desde 13 años, con tensiones emocionales, mensajes y miedos ligados a un secreto que cuesta revelar. No plantea violencia explícita, sino incertidumbre afectiva y preguntas sin resolver.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Miradas, mensajes, miedos y preguntas sin respuesta hacen crecer una relación marcada por lo que Inés no cuenta. La casualidad inicial se vuelve sospecha de que había una razón para cruzarse.",
+      "texto": "Parte de un encuentro fortuito entre Inés y Nacho que pone en duda la idea del azar. El conflicto surge cuando el secreto de ella obliga a revisar la propia historia de él.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orlando se ambienta en el universo de Las Siete Hermanas, con una saga familiar detrás. Cuando nadie decide parte de una negociación, mientras Inés y Nacho avanzan entre mensajes y un secreto personal.",
+      "texto": "Comparte el cruce entre vínculo afectivo y secretos por aclarar con Cuenta atrás para salvarte, aunque allí pesa más el misterio de pueblo. Con No siempre llueve en París coincide en el tono juvenil, pero cambia el giro de mudanza por una conexión inesperada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409960958"
+        "isbn-9788427255876",
+        "isbn-9788410908185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f344adfb826afc42",
-  "origen": "meta-web"
+  "fuente_hash": "e8f299edbf6554a7",
+  "origen": "gemini-web"
 }

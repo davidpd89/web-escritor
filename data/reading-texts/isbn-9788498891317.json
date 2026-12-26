@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que buscan una novela de Arthur C. Clarke de 312 páginas. Quien prefiera otro género o una lectura mucho más breve encontrará aquí una extensión intermedia.",
+      "texto": "Retrato de obsesión técnica para quienes disfrutan con grandes obras de infraestructura. Carlos Gardini traduce este volumen de 312 páginas de Alamut centrado en las ambiciones de Vannevar Morgan. Encaja con lectores atraídos por la ingeniería del siglo XXII más que por aventuras bélicas.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, un formato pensado para conservar y releer sus 312 páginas. Para llevarlo a diario resulta menos ligero que una edición de bolsillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Tras levantar un enlace sobre Gibraltar, el protagonista persigue una conexión orbital. El conflicto gira en torno a la viabilidad física y humana de sostener semejante estructura.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cita con Rama (ed. ilustrada), también de Arthur C. Clarke, por compartir autoría y ciencia ficción. La diferencia visible está en la edición: aquella se presenta como ilustrada y esta no lleva esa indicación en el título.",
+      "texto": "Conecta con Cita con Rama en el rigor técnico, aunque ancla el desafío en la superficie del planeta y no en una intercepción astronómica. A diferencia de El fin de la infancia, pone el acento en el cálculo constructivo más que en una mutación de especie.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788445002698",
         "isbn-9788419260048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e331e86142d4628",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aca69f5359b78f44",
+  "origen": "gemini-web"
 }

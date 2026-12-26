@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance dispuestos a una novela con más recorrido, 336 páginas de Andrea Longarela. No encaja con quien busque una historia breve para terminar en una tarde ni con quien evite el romance como eje. La chica que lanzaba versos al aire anuncia además los versos en su título.",
+      "texto": "Desde 16 años, conecta con lectores juveniles que buscan romances atravesados por la incomodidad de no encajar: Blue y Jake cargan con dudas sobre quiénes son. Andrea Longarela mantiene un tono cercano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La chica que lanzaba versos al aire está en Tapa dura y en Kindle, con 336 páginas en la edición en papel de Nube de Tinta. La Tapa dura aguanta mejor la relectura y el regalo; Kindle evita cargar con el tomo y permite leer en pantalla. Son dos usos distintos para la misma novela.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado a partir de 16 años, toca el desajuste identitario y figura en listados asociados a acoso escolar y violencia juvenil. Pide sensibilidad ante conflictos de rechazo y fragilidad emocional.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un romance de formación centrado en el deseo de normalidad frente a un entorno que etiqueta. El conflicto nace de la inseguridad compartida antes que de un giro externo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con April, Adam y la trayectoria de los planetas (Ficción), de Andrea Longarela, por la misma autoría. La chica que lanzaba versos al aire se diferencia por la imagen de los versos que anuncia su título.",
+      "texto": "Frente a Todas las historias llevan tu nombre, rebaja el peso del duelo familiar para centrarse en la duda identitaria de dos jóvenes. Con Ojalá esta fuera nuestra historia de amor, cambia el horizonte de pérdida por una búsqueda de pertenencia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408201298"
+        "isbn-9788408317937",
+        "isbn-9788408310167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d419b698a7f20da2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7612b7c2470a1d57",
+  "origen": "gemini-web"
 }

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alma Obregón cuenta su maternidad real a partir de lo que nadie le contó, según el subtítulo. Es una lectura sobre esa experiencia personal, distinta de sus libros de repostería.",
+      "texto": "Crónica de 256 páginas para lectores que siguen testimonios sobre crianza y continuidad profesional sin recetario. Alma Obregón firma este relato en Editorial Planeta. Marcó el nº 20613 en Familia y relaciones el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas componen la edición de Editorial Planeta en tapa blanda. También está disponible en Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La crianza de Bruno y Lola sirve como hilo para examinar la maternidad sin idealizaciones ni abandonar el trabajo o los proyectos propios. Alma Obregón plantea una crónica directa y optimista en 256 páginas de Editorial Planeta. Ediciones en tapa blanda de 300 g y Kindle.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Disfruta de la repostería comparte la voz cercana de la autora, pero cambia el horno por la experiencia doméstica. Frente a Repostería tradicional, prescinde de fichas de cocina para sostener un diario.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408284635",
+        "isbn-9788408247005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfcaa577483b7f3d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e3e5cac4e1ebd5ff",
+  "origen": "gemini-web"
 }

@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los animales de la selva se presentan mediante un recorrido progresivo para niños pequeños que comienzan a reconocer especies. Cada página permite avanzar hacia el interior del entorno selvático y observar nuevos habitantes. La pregunta sobre cuántos animales aparecen incorpora una actividad de búsqueda y recuento.",
+      "texto": "Desde los 3 años, quien busca animales puede adentrarse en la selva página a página. Cada avance muestra más fauna que vive en ella en 14 páginas. Al terminar se cuentan cuántos animales se han visto.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El niño avanza por la selva pasando las páginas y observando los animales que encuentra. El adulto puede nombrar cada uno y proponer que se cuenten los vistos hasta ese momento. La actividad combina la exploración del escenario con la identificación visual y el recuento de sus habitantes.",
+      "texto": "Se pasan las páginas entrando cada vez más en la selva y localizando animales. Llevar la cuenta de los vistos convierte la lectura en búsqueda acumulativa. Volver atrás permite comprobar si algún animal quedó sin señalar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "A los 3 años, 14 páginas de 20,5 × 20,5 cm en tapa dura abren escenas amplias de selva para buscar. El formato cuadrado concentra animales en cada avance. La brevedad hace viable contarlos todos al final.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los unicornios comparte la estructura de exploración progresiva de Asómate y mira, pero traslada el recorrido a un reino fantástico. La selva presenta animales de un entorno natural y propone contarlos durante la lectura. Bienvenido al bosque también introduce fauna mediante páginas sucesivas, aunque concentra su recorrido en especies forestales y una sorpresa preparada por un oso.",
+      "texto": "Los unicornios adentra en el Reino de los Unicornios contando seres mágicos vistos. La selva aplica ese avance a animales reales que viven entre la vegetación. Cambia si lo contado es fantasía o fauna.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370340384",
-        "isbn-9791370341732"
+        "isbn-9791370340384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "413016e043b96b9b",
-  "origen": "copilot-web"
+  "fuente_hash": "ff4a95ee3cc56cc1",
+  "origen": "meta-web"
 }

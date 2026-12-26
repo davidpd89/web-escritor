@@ -4,36 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los libros X a XIII de Euclides de Alejandría forman Elementos X-XIII, con 384 páginas en Gredos. Quien ya ha trabajado los libros anteriores y busca el tramo final indicado en el título tiene aquí ese bloque.",
+      "texto": "Cierre crítico de los tres tomos de Euclides de Alejandría, centrado en sólidos y magnitudes irracionales. Conviene a matemáticos, filólogos o estudiantes avanzados que busquen demostraciones deductivas en 384 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 384 páginas, Elementos X-XIII de Euclides de Alejandría se presenta en castellano y en tapa dura. Gredos lo fecha el 18 de marzo de 2026 con ISBN 9791387896249, y no consta Kindle entre sus formatos.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "idioma",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Elementos V-IX, de Euclides de Alejandría, precede en numeración a Elementos X-XIII. La semejanza está en el autor y en el título Elementos; la diferencia es el tramo, V-IX frente a X-XIII.",
+      "texto": "Elementos V-IX abre el terreno aritmético y de proporciones de la misma edición crítica, mientras este volumen desplaza el esfuerzo hacia los cuerpos geométricos y la irracionalidad. El cambio para quien lee está en el grado de abstracción espacial y en el cierre del ciclo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387896232"
@@ -42,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "388e84655aefeb14",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0fea798949cafcd8",
+  "origen": "gemini-web"
 }

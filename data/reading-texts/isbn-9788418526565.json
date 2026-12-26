@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo serví al rey de Inglaterra- 2021 (Narrativa) presenta a un narrador que sirvió a un rey, según su título. Bohumil Hrabal lo desarrolla en 224 páginas de narrativa contemporánea.",
+      "texto": "Jan, aprendiz de camarero en Praga de los años treinta, quiere hotel y club de millonarios para lectores de picaresca histórica. Se casa con alemana que adora a Hitler cuando entran tropas nazis.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Datada el 2021-04-07, la edición de Galaxia Gutenberg combina tapa blanda y Kindle, sin audiolibro. Yo serví al rey de Inglaterra- 2021 (Narrativa) ocupa 224 páginas en papel, frente a la lectura digital del mismo texto.",
+      "modulo": "encaje_documentado",
+      "texto": "Éxito llega a destiempo: millonario justo cuando se implanta comunismo en su país. Aparente idiotez esconde inteligencia para sobrevivir invasión, guerra y cambio de régimen, como Svejk.",
       "evidencias": [
-        "fecha_publicacion",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Galaxia Gutenberg lo reedita en tapa blanda de 224 páginas, con traducción de Monika Zgustova. También está en Kindle, con narración en primera persona señalada por su traductora y biógrafa.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "traduccion",
         "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi gato Autícko (Narrativa) comparte autor, Bohumil Hrabal, y etiqueta (Narrativa) con Yo serví al rey de Inglaterra- 2021 (Narrativa). La diferencia está en el protagonista anunciado: el gato Autícko frente a quien sirvió al rey de Inglaterra.",
+      "texto": "Trenes rigurosamente vigilados también pone joven aprendiz, Milo ferroviario ante trenes militares alemanes. Una soledad demasiado ruidosa deja a Hanta triturando libros treinta y cinco años, sin ambición hotelera.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416734092"
+        "isbn-9788410317468",
+        "isbn-9788417971816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f09b5bc6394a33d",
+  "encargo": 2,
+  "fuente_hash": "3a0a218061589228",
   "origen": "meta-web"
 }

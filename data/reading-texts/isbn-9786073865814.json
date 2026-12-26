@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ensayo y relatos conviven en Delirium tremens, de Ignacio Solares, según su clasificación editorial. Quien siga la obra de Ignacio Solares encuentra aquí un título fechado en 2026-04-07, distinto de una novela extensa por su planteamiento en piezas de ensayo y relatos.",
+      "texto": "La experiencia del delirium tremens interesa a lectores de literatura psicológica sobre conciencia y percepción alterada. Ignacio Solares explora las alucinaciones visuales asociadas a la interrupción brusca del consumo prolongado de alcohol. El relato se concentra en cómo esas imágenes perturbadoras pueden modificar la relación de una persona con su propia existencia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "152 páginas en tapa blanda componen la edición de Penguin Random House Grupo Editorial identificada con el ISBN 9786073865814. Está en castellano y no consta en tapa dura, Kindle ni audiolibro dentro de los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Delirium tremens incluye un prólogo del doctor José Antonio Elizondo López, vinculado al Programa de Rehabilitación de Alcohólicos del Hospital Psiquiátrico del IMSS. La edición de tapa blanda reúne 152 páginas. El texto introductorio aporta una explicación clínica del síndrome que Ignacio Solares examina mediante recursos literarios.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "idioma"
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ignacio Solares utiliza las alteraciones sensoriales del delirium tremens para explorar la conciencia de una persona con alcoholismo crónico. El punto de partida médico es la aparición de síntomas tras interrumpir un consumo intenso y prolongado. La escritura se centra en las imágenes alucinatorias y en su posible significado psicológico y existencial.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madero, el otro / Madero, the Other comparte autor, Ignacio Solares, con Delirium tremens. Frente a ese título centrado en Madero, Delirium tremens se presenta en ensayo y relatos.",
+      "texto": "Madero, el otro también explora una dimensión interior que va más allá de los hechos visibles, pero se ocupa de la vida espiritual de un revolucionario. Delirium tremens desplaza esa exploración hacia la percepción alterada de una persona con alcoholismo. Las alucinaciones visuales y sus posibles significados constituyen el núcleo de la experiencia literaria.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -39,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "352dc28db9e3f5bc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f799073fcc2fc62c",
+  "origen": "copilot-web"
 }

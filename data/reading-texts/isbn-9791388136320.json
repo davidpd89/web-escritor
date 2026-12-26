@@ -1,44 +1,41 @@
 {
   "id": "isbn-9791388136320",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los crímenes situados en El Algarve constituyen el eje de Pack Crímenes en El Algarve, de Gil Ribeiro. La denominación Pack identifica una presentación conjunta vinculada al misterio, con una localización geográfica concreta que distingue esta propuesta de otras obras del género.",
+      "texto": "Cofre doble de misterio policial, indicado para quienes buscan arrancar una serie europea con volumen largo. Gil Ribeiro reúne en 688 páginas Un inspector en Fuseta y Largas sombras en Fuseta en torno a Leander Lost.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pack Crímenes en El Algarve se publica en tapa blanda, con una extensión total de 688 páginas. La edición de Maeva Ediciones está escrita en castellano y lleva fecha del 17 de junio de 2026. La denominación Pack identifica esta presentación conjunta de los crímenes ambientados en El Algarve.",
+      "modulo": "encaje_documentado",
+      "texto": "La excentricidad del inspector de Hamburgo se mide primero en Faro y luego ante el secuestro de Rhona e Imani. Ediciones Maeva lo edita en tapa blanda con traducción de Ana Guelbenzu.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "fecha_publicacion"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agua pasada: En Beresteira, nadie muere por azar, de Rodrigo Carretero, comparte con Pack Crímenes en El Algarve el interés por los crímenes asociados a una localización concreta. La diferencia está en el escenario y la presentación: Gil Ribeiro sitúa su pack en El Algarve, mientras que Rodrigo Carretero identifica Beresteira como lugar de una historia en la que las muertes se relacionan con la ausencia de azar.",
+      "texto": "Con Crimen en directo comparte el escenario costero y el misterio de temporada, pero aquí el gancho reside en la mirada singular de Leander Lost. De El manuscrito le separa el tono de thriller psicológico con seudónimo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387664978"
+        "isbn-9788408323624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f620ca42d04cd8ff",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ee6458425631d883",
+  "origen": "gemini-web"
 }

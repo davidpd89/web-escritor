@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novena aventura de Iris y Luna está pensada para niños que empiezan a leer solos y disfrutan de los animales fantásticos. Las amigas de Magia Potagia deben resolver los acertijos de una gatita esfinge para salir de una biblioteca secreta. El texto sencillo y las ilustraciones a dos tintas acompañan la resolución del misterio.",
+      "texto": "A partir de 7 años, la novena entrega de Iris Y Luna: Cuidadoras De Cachorritos Mágicos atrae a primeras lectoras de magia y mascotas: una gatita esfinge devora los acertijos de la biblioteca. Polvorón y Medianoche acompañan el encierro.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 7 años, las 128 páginas en tapa blanda sostienen una lectura progresiva con ilustraciones a dos tintas. Con 505 gramos mantiene un lomo sólido para sesiones en casa.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 8 - ¡Un reno en apuros! pertenece a la misma colección de aventuras protagonizadas por las dos amigas. Iris y Luna: cuidadoras de cachorritos mágicos 1 - ¡Un cole lleno de magia! comparte el escenario escolar; esta novena entrega traslada el conflicto a una biblioteca donde una esfinge plantea enigmas.",
+      "texto": "Con Iris y Luna: cuidadoras de cachorritos mágicos 5 - ¡La noche más mágica! comparte escuela y purpurina de cubierta, pero cambia el festejo nocturno por un enigma de sala cerrada. Frente a Iris y Luna: cuidadoras de cachorritos mágicos 4 - ¡Las criaturas del bosque!, concentra la acción en resolver pistas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387695682",
         "isbn-9791387695453",
-        "isbn-9788410269194",
-        "isbn-9788410269149",
-        "isbn-9791387695057"
+        "isbn-9788410269712",
+        "isbn-9791387695057",
+        "isbn-9791387695644",
+        "isbn-9791387695668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f25ac8476287fd27",
-  "origen": "copilot-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "aebd36c41e39f721",
+  "origen": "gemini-web"
 }

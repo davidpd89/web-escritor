@@ -1,45 +1,50 @@
 {
   "id": "isbn-9788410696303",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con los primeros lectores que están descubriendo los números en castellano y con quienes comparten la lectura en voz alta. Números (Mi primer libro de...), de Equipo Todolibro, pertenece a una colección pensada para el primer contacto con el libro. No encaja con quien busque una lectura larga, porque consta de 10 páginas.",
+      "texto": "Desde los 3 años, quien empieza con los números puede tocarlos en cartón con texturas, brillos y relieves. Son 10 páginas llamativas para reconocer cifras con la vista y con los dedos. No plantea operaciones, solo el primer contacto numérico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que aguanta el uso repetido de las manos pequeñas. Sus 10 páginas lo hacen manejable para sesiones cortas y para llevarlo en la bolsa del carrito. La edición de Todolibro lo presenta como libro de iniciación.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada número se mira y se palpa siguiendo sus relieves y zonas con brillo o textura. El cartón permite pasar las 10 páginas y volver a la cifra que se quiere repasar. La actividad es señalar, tocar y nombrar, sin escribir.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A los 3 años, 10 páginas cuadradas de 21 × 21 cm en tapa dura se manejan como cartón resistente. El tamaño amplio deja los relieves y brillos bien visibles. La brevedad encaja con sesiones cortas de reconocimiento de números.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Atlas de animales con solapas (Atlas con solapas), de Equipo Todolibro, este libro trabaja un aprendizaje más acotado, los números, en lugar del descubrimiento de animales. Frente a Blancanieves y los siete enanitos (Levanta las solapas), de Equipo Todolibro, comparte el formato manipulable, pero aquí el eje es contar y no seguir un cuento.",
+      "texto": "Si yo fuera un perro usa cartón y texturas para imaginar qué hacen los perritos. Números aplica ese tacto a las cifras, con brillos y relieves que se siguen con el dedo. Uno invita a imitar un animal y el otro a reconocer símbolos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410693111",
-        "isbn-9788410697201"
+        "isbn-9788410696426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "164e43445234d5b1",
+  "encargo": 2,
+  "fuente_hash": "8c8888fa9a9115dd",
   "origen": "meta-web"
 }

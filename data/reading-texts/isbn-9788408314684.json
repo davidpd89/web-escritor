@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien lee Academia Unicornio en historias cortas tiene aquí el segundo narrativa, de 96 páginas. Lago con magia maligna, visiones en laguna brillante y amistad rota piden solución de jinetes.",
+      "texto": "A partir de 6 años, convence a quienes se inician en Academia Unicornio con tres historias cortas de lectura sencilla. Planeta Junior edita 96 páginas en tapa blanda y Kindle. Adecuado para dar el salto a capítulos breves.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años se adapta a sus 96 páginas en tapa blanda y Kindle, en el nº 159 en Ficción fantástica mágica para niños el 26 de diciembre de 2026. Con 18 por 1 por 12 cm y 177 g, cabe en cualquier estuche.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Academia Unicornio. El templo secreto abre la narrativa con templo, obstáculos y libro maligno. El Lago Destellos mantiene tres relatos fáciles, pero gira hacia visiones y reparar una amistad.",
+      "texto": "Con Academia Unicornio. El templo secreto comparte la iniciación de jinetes en la serie, pero aquí el volumen agrupa tres episodios en torno a una laguna. Frente a Academia Unicornio. La venganza de Morticela, fragmenta el conflicto en retos más breves.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408314707"
+        "isbn-9788408314707",
+        "isbn-9788408323846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "010fb87190df2bb6",
-  "origen": "meta-web"
+  "fuente_hash": "fbc73c57a9184b87",
+  "origen": "gemini-web"
 }

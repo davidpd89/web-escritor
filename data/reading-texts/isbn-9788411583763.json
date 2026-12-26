@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 2 años, familias que buscan un libro navideño de manipulación inmediata tienen en Teresa Bellón Muñoz y Combel Editorial 10 páginas en tapa dura. Sirve para activar la curiosidad antes de abrir paquetes.",
+      "texto": "Desde los 2 años, Navidad interesa a pequeños que disfrutan moviendo elementos mientras escuchan un cuento. La preparación de los regalos de Papá Noel sirve de hilo conductor para un juego en el que las piezas reaccionan al inclinar las páginas. La participación física tiene tanto peso como la historia navideña.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cada una de las 10 páginas de tapa dura incorpora un mecanismo que desplaza las piezas al inclinar el volumen, siguiendo la preparación de los regalos de Papá Noel. El movimiento depende del ángulo con que se sostenga el libro, pensado para menores desde 2 años. Permite alternar la observación del trayecto con la respuesta física en cada lámina.",
+      "texto": "Navidad se maneja inclinando el libro para desplazar las piezas móviles de cada página. El movimiento acompaña los preparativos de los regalos de Papá Noel y permite participar sin tener que resolver instrucciones escritas. La repetición del gesto convierte la lectura en una actividad de observación y coordinación manual.",
       "evidencias": [
-        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 2 años, las 10 páginas de Navidad ofrecen una actividad breve y manipulativa. El formato cuadrado de 19 × 19 cm incorpora mecanismos que desplazan piezas al cambiar la inclinación. La extensión permite repetir el juego durante la lectura y seguir los preparativos navideños sin una narración prolongada.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Insectos comparte el mecanismo de movimiento al ladear el tomo, pero cambia la fauna diminuta por el reparto festivo. Frente a Un día de nieve, prioriza el desplazamiento de figuras sobre la observación meteorológica.",
+      "texto": "Navidad comparte con Insectos el mecanismo que desplaza piezas al inclinar las páginas, pero introduce un objetivo narrativo relacionado con los regalos de Papá Noel. En Insectos, el movimiento permite observar figuras de pequeños animales; en Navidad, acompaña una preparación con una pregunta concreta: si los regalos llegarán a tiempo. El gesto es similar, pero cambia la función del juego.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411583053",
-        "isbn-9788411583237"
+        "isbn-9788411583053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b1dc18cd9e5618e3",
-  "origen": "gemini-web"
+  "fuente_hash": "feb1fe9d55954946",
+  "origen": "copilot-web"
 }

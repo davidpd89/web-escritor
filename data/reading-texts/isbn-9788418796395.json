@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca Hogwarts reúne lecturas complementarias del universo Harry Potter para el público infantil y juvenil. El estuche de J.K. Rowling incluye Animales fantásticos y dónde encontrarlos, una obra sobre Quidditch y los cuentos de Beedle el bardo, con contenidos centrados en criaturas, deporte mágico y relatos.",
+      "texto": "Para niños desde 9 años que quieren los libros que consultarían dentro de Hogwarts. El estuche junta criaturas de Newt Scamander, historia del quidditch y cinco cuentos de Beedle el bardo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo lo ofrece en bolsillo, con prólogo de Newt y seis animales nuevos apenas conocidos. Los cuentos llegan traducidos del rúnico por Hermione Granger, con comentarios de Albus Dumbledore e ilustraciones de J.K. Rowling.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad parte de 9 años y el conjunto suma 262 páginas en tapa blanda o bolsillo. Thunderbird, puffskein, escarbatos, snitch dorada y bludgers se leen en piezas cortas, sin novela continua.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Biblioteca de Hogwarts: contiene: Animales fantásticos | Los cuentos de Beedle el bardo | Quidditch a través de los tiempos (Harry Potter) presenta las mismas tres obras complementarias que Biblioteca Hogwarts. Ambos estuches reúnen materiales sobre criaturas fantásticas, Quidditch y cuentos de Beedle el bardo; la edición de Penguin Bolsillo se identifica específicamente como libro de bolsillo.",
+      "texto": "Animales fantásticos y dónde encontrarlos por separado profundiza solo en el compendio de Newt. Animales fantásticos - ilustrado pone el peso en imágenes; el estuche añade quidditch, Wigtown Wanderers y cuentos comentados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395724"
+        "isbn-9788466395687",
+        "isbn-9788498388237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bc31eb05a331791",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "92495f7fcb006fbc",
+  "origen": "meta-web"
 }

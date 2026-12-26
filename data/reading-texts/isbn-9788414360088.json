@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores infantiles interesados en la fantasía y la música K-pop. El título lo identifica como el comienzo de una serie, por lo que encaja menos con quienes buscan historias realistas o prefieren lecturas independientes.",
+      "texto": "Primera entrega de K-pop Academy, indicada desde los 10 años para lectores atraídos por la música coreana y las aventuras fantásticas. Hana descubre que la escuela donde aspira a convertirse en idol alberga entidades que se nutren del miedo. La formación de AURA une las pruebas musicales con una lucha secreta en la que importan tanto la amistad como las habilidades de combate.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 208 páginas y ofrece una cubierta rígida para el uso frecuente o como regalo. Kindle permite llevar la lectura en un dispositivo electrónico y adaptar el tamaño de la letra a las preferencias del lector infantil.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 10 años, ofrece 208 páginas en tapa dura y versión Kindle. Incluye ilustraciones de Lucía Santos y una guía de k-pop que complementa la historia de Hana y sus compañeras. Sus dimensiones son de 14.5 × 2.1 × 21.5 cm, propias de una novela infantil que exige cierta continuidad lectora.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo narrativo y autora con K-pop Academy, 2. Maldición bajo los focos: Libro 2 (LITERATURA INFANTIL - Narrativa infantil) y K-pop Academy. El resplandor de los guardianes: Libro 4 (LITERATURA INFANTIL - Narrativa infantil). Sus títulos identifican entregas posteriores, mientras que este volumen corresponde al inicio de la serie.",
+      "texto": "Maldición bajo los focos continúa el conflicto entre música y fuerzas oscuras, pero coloca a Nari ante una actuación amenazada por una antigua maldición. El resplandor de los guardianes se centra después en Soojin y la presión de demostrar su valía, mientras Sombras en el escenario presenta la formación de AURA y las primeras rivalidades de Hana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788414360156",
@@ -37,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bbee5d91c5d7d18",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "bc771e3eb6c799e6",
+  "origen": "copilot-web"
 }

@@ -4,54 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adictos al misterio contemporáneo tienen en Nuestra casa una novela extensa de 576 páginas firmada por Louise Candlish. Su pertenencia a la narrativa contemporánea de intriga y su extensión la convierten en una lectura de largo recorrido para público adulto.",
+      "texto": "Thriller de Louise Candlish para quien teme volver y encontrar su casa vendida a otra familia. Trinity Avenue, en el sur de Londres, y Bram desaparecido abren 576 páginas. Víctor Ruiz Aldana traduce mentiras de ambos cónyuges.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias",
+        "traduccion",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una familia se muda a la vivienda comprada que la narradora nunca vendió. Cosas ausentes, exmarido Bram sin responder e hijos desaparecidos convierten hogar en enigma. Lo ocultado por él compite con lo ocultado por ella.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket lanza Nuestra casa como edición limitada a precio especial dentro de Colección Especial, en formato de libro de bolsillo y en castellano. La tirada reúne 576 páginas e ISBN 9788408319740.",
+      "texto": "Edición limitada en Colección Especial, libro de bolsillo de Booket con 576 páginas. Víctor Ruiz Aldana traduce el thriller de Trinity Avenue y Bram desaparecido. Tapa dura, tapa blanda y Kindle conviven con esta presentación limitada.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Para las 576 páginas de Nuestra casa existen tres alternativas: tapa dura, tapa blanda en libro de bolsillo de Booket y Kindle. Quienes prefieran la edición limitada a precio especial de Colección Especial tienen que acudir a la versión en tapa blanda, ya que no consta versión en audiolibro.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte sello de Colección Especial y género de intriga con No le dejes entrar: Edición limitada a precio especial (Colección Especial), de Lisa Jewell, también dentro del misterio actual en castellano. Quien busque una trama policial española puede contrastarla con La niebla y la doncella: Serie Bevilacqua y Chamorro. Edición limitada a precio especial (Colección Especial), de Lorenzo Silva.",
+      "texto": "En este edificio todos mienten guarda secretos entre buenos vecinos de Louise Candlish. Nuestra casa traslada el secreto a Trinity Avenue, casa vendida sin permiso y Bram desaparecido. Vecindario que miente frente a matrimonio que se oculta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788423369997",
-        "isbn-9788408325611"
+        "isbn-9788408334965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b9d249122f9d6ec",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "366368c110c7e6be",
+  "origen": "meta-web"
 }

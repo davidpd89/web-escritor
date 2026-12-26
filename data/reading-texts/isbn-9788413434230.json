@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pelos y plumas (Prelectores) reúne en 8 páginas de libro de tela la propuesta de Mercè Galí para prelectores en Kalandraka Editora. Quien ya lee solo o escucha cuentos largos con trama no encontrará aquí ese desarrollo, sino un objeto breve para mirar y tocar.",
+      "texto": "Los animales de la granja son el tema de este libro de tela para bebés de 0 a 2 años. Interesa para las primeras experiencias de observación y manipulación de libros. Las ilustraciones de Mercè Galí presentan animales mediante imágenes sencillas, mientras que el material lavable permite utilizarlo durante la exploración cotidiana.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El libro de tela de 8 páginas permite pasar hojas, agarrarlo y volver a empezar sin depender de lectura autónoma. Consta como tapa dura entre los formatos disponibles, una opción práctica para uso repetido con un prelector en casa o fuera de ella.",
+      "modulo": "como_se_utiliza",
+      "texto": "Pelos y plumas puede manipularse como un libro de tela durante las primeras experiencias de lectura compartida. Sus ilustraciones permiten señalar y reconocer animales de la granja con ayuda de un adulto. El tejido resistente y lavable facilita el contacto directo con las páginas, que pueden explorarse sin depender de la comprensión de un texto escrito.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja indicada es de 0 a 2 años y el libro consta de 8 páginas. Su formato de tela lavable está pensado para soportar la manipulación de los más pequeños. Las imágenes de animales y la escasa extensión permiten compartir sesiones breves de observación, identificación y contacto con el objeto.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Aletas y burbujas (Prelectores), de Mercè Galí, Pelos y plumas comparte autora y público prelector. Se diferencian en lo que anuncia cada título, pelos y plumas frente a aletas y burbujas.",
+      "texto": "Aletas y burbujas comparte el formato de tela lavable, las ocho páginas y las ilustraciones sencillas de Mercè Galí. La diferencia está en los animales representados: Aletas y burbujas se centra en especies marinas, mientras que Pelos y plumas está dedicado a la granja. Ambos permiten iniciar el reconocimiento visual de animales mediante libros manipulables.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788413434254"
@@ -37,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81e443b4aeded7ec",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "80a403bbedc056d6",
+  "origen": "copilot-web"
 }

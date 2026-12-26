@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedro Flores reúne poesía en 96 páginas dentro de Los Versos de Cordelia para lectores de poemarios breves. El título, Como si hubiera muerto una niña, avisa de un tono grave que puede no encajar con quien busque poesía ligera.",
+      "texto": "Poemario de Pedro Flores, recomendado desde 16 años, para quienes leen lírica contemporánea en diálogo con la tradición. Toma como punto de partida un libro de Carlos Sahagún de 1961.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "96 páginas en tapa blanda de Reino de Cordelia forman un volumen corto para leer y releer en papel. Es el único formato disponible, sin opción Kindle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Quienes busquen versos ligeros pueden chocar con un título fúnebre y con la gravedad del homenaje. En 96 páginas en rústica exige atención a la elipsis y al tono elegíaco.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Construye una réplica lírica sobre la forma del poema, la memoria y la épica mínima de cada día. Evita el retoricismo convencional con un giro formal reconocible.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El día en que Pippi Längstrump dejó de quererte: XXV PREMIO INTERNACIONAL DE POESÍA VICENTE NÚÑEZ (Lorca), de Pedro Flores, comparte autor y poesía. Como si hubiera muerto una niña: 111 (Los Versos de Cordelia) se distingue por pertenecer a esa colección y por sus 96 páginas.",
+      "texto": "Con El día en que Pippi Längstrump dejó de quererte comparte la voz del autor y la indagación identitaria, pero aquí el eje es el homenaje intertextual. Frente a Ahora que te has ido, abre el duelo hacia la reflexión metapoética.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387811686"
+        "isbn-9791387811686",
+        "isbn-9791388381485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03aa64ec876c8d6c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "24794a996c39bc76",
+  "origen": "gemini-web"
 }

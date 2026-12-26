@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "KKAM y 3_jokseom firman Para Dafne 1 (Distrito Manhwa), un manhwa de romance identificado por el título como el n.º 1. Quien sigue series por orden puede empezar por este volumen antes de Para Dafne 2.",
+      "texto": "A lectoras de manhwa romántico les recomiendo abrir Para Dafne, primero de tres. Dafne, ninfa devota de Artemisa, se cruza con Febo Apolo. La traducción es de Yasmine Bonjoch Luna.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Distrito Manga edita este primer volumen en tapa blanda con 288 páginas. No figura Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Un joven dios dispara dos flechas opuestas: amor para Apolo, odio para Dafne. Ella olvida cómo amar y él solo siente amor. Salvación para él, ruina para ella, con arrepentimiento en camino.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Para Dafne 2 continúa la historia de Dafne tras la cicatriz provocada por la flecha de Eros, mientras que Para Dafne 1 abre la serie. Honey lemon soda 1 (Shôjo) también inicia una serie, pero con otra protagonista y sin Apolo ni Eros en su planteamiento citado.",
+      "texto": "Para Dafne 2 parte de la cicatriz supurante que deja la flecha de Eros en Dafne. Para Dafne 1 presenta el cruce con Apolo y las dos flechas opuestas. La continuación hereda la herida; aquí se instala el amor no correspondido.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962050",
-        "isbn-9791387962203"
+        "isbn-9791387962050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f7ef2c052997806",
+  "encargo": 2,
+  "fuente_hash": "2189e68614fee6fd",
   "origen": "meta-web"
 }

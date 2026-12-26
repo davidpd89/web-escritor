@@ -4,47 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luna Lovegood protagoniza el título de este Pocket Potters de J.K. Rowling. Está clasificado en Fantasía e Infantil y juvenil, con 32 páginas.",
+      "texto": "De 7 a 8 años, atrae a primeros lectores curiosos por Luna Lovegood y sus espectrogafas. La miniguía pregunta por el snorkack de cuerno arrugado, su sombrero de león y su afición a pintar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pocket Potters - Luna Lovegood (Harry Potter) se publica en tapa dura con Salamandra, en castellano. La edición tiene 32 páginas, fecha de 26 de febrero de 2026 e ISBN 9788419868602. Esos tres datos identifican la versión disponible para elegir.",
+      "modulo": "edad_y_formato",
+      "texto": "Tiene 32 páginas en tapa dura, tamaño de lectura breve para 7 y 8 años. El formato coleccionable de Pocket Potters concentra datos de Luna, Ravenclaw y El Quisquilloso sin exigir la novela completa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Pocket Potters - Dobby: 7 (Harry Potter), este título mantiene Pocket Potters y cambia el personaje central a Luna Lovegood. Los dos llevan Harry Potter en el título y a J.K. Rowling como autora. Aquí la extensión es de 32 páginas, un dato concreto para situarlo junto al volumen de Dobby.",
+      "texto": "Pocket Potters - Profesor Dumbledore sigue la misma miniguía coleccionable para lectores de más de 7 años. Cambia el centro: Luna aporta criaturas mágicas y el sombrero rugiente frente a la figura del director.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419868596",
+        "isbn-9788419868435",
         "isbn-9788419868855",
-        "isbn-9788419868862",
         "isbn-9788419868459",
-        "isbn-9788419868435"
+        "isbn-9788419868862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bf93da89c1dc978",
+  "encargo": 2,
+  "fuente_hash": "4ac960f12c68e9bc",
   "origen": "meta-web"
 }

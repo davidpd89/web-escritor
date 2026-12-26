@@ -3,15 +3,24 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trauma, impunidad y grietas de la Transición atraviesan cuatro generaciones hasta los bisnietos. Archivos y exhumaciones ponen nombre, rostro y cuerpo a quienes se quiso borrar.",
+      "modulo": "para_quien",
+      "texto": "¿Mató tu bisabuelo al mío? interesa a lectores de historia contemporánea preocupados por la memoria del franquismo. Arnau Fernández Pasalodos parte del asesinato de Manuel Sesé Mur en 1948 y de la búsqueda familiar de sus restos. El ensayo amplía esa experiencia mediante testimonios de bisnietos que investigan la represión sufrida por sus antepasados.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La muerte de Manuel Sesé Mur y el silencio que afectó a Rosita Sesé Miralles permiten examinar las consecuencias familiares de la violencia franquista. Arnau Fernández Pasalodos incorpora búsquedas en archivos, exhumaciones y testimonios de descendientes. Su enfoque relaciona la transmisión del trauma con la impunidad y los límites de la Transición.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El águila y la sotana estudia la Iglesia durante el primer franquismo, 1936-1945. ¿Mató tu bisabuelo al mío? sigue la herencia en bisnietos que buscan archivos y exhumaciones hoy.",
+      "texto": "El águila y la sotana estudia el papel de la Iglesia católica durante el primer franquismo y su respaldo al discurso político de Franco. ¿Mató tu bisabuelo al mío? examina las consecuencias posteriores de la represión mediante historias familiares. Ambos permiten estudiar el régimen desde perspectivas distintas: sus apoyos institucionales y la memoria de sus víctimas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -21,12 +30,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ecfd759992c9570d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

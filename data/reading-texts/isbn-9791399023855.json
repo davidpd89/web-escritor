@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santander sitúa Solo con hielo - Un romance en Santander, de Adrián Abramo Penilla, como romance juvenil con ciudad nombrada. El hielo del título contrasta con ese escenario concreto de Santander. Sus 350 páginas lo alejan de una novela corta y lo acercan a una lectura juvenil extensa.",
+      "texto": "Santander bajo la lluvia junta a Edu, estudiante de Derecho, con Nico, camarero llegado de Madrid. Desde los 16 años, la convivencia forzada entre exámenes y cafés mueve a Edu a dejar de fingir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Munyx Editorial edita Solo con hielo - Un romance en Santander en tapa blanda (Bunko), con 350 páginas. Adrián Abramo Penilla aparece en esa presentación Bunko, sin Kindle, tapa dura o audiolibro entre los formatos disponibles. El dato Bunko distingue esta encuadernación de una tapa blanda sin esa mención.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años se recomienda este romance con celos, noches demasiado cercanas y familias que duelen. Edu ha sido el hijo y el novio perfectos fingiendo, y Nico arrastra un pasado roto tras huir de Madrid.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Edu se queda sin dónde ir y Nico le abre su piso, así que el roce diario sustituye al flechazo. Exámenes, cafés y celos inesperados van desmontando el horario impuesto que Edu seguía para contentar a otros.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo nuestro muérdago, de Emma Hurtado Martín, comparte el terreno romántico sugerido por su título con Solo con hielo - Un romance en Santander. Emma Hurtado Martín no nombra una ciudad, mientras Adrián Abramo Penilla sitúa el romance en Santander.",
+      "texto": "A tu lado pone el obstáculo en que Milow no puede hablar, mientras Edu sí habla pero finge ser perfecto. Todas las navidades posibles usa fantasmas del romance pasado, presente y futuro, lejos de la convivencia en Santander con Nico.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399213225"
+        "isbn-9788419831897",
+        "isbn-9791388337277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6335a80cbf410710",
+  "encargo": 2,
+  "fuente_hash": "e2245ebff3e69477",
   "origen": "meta-web"
 }

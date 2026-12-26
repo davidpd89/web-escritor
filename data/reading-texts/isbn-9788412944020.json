@@ -3,40 +3,38 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Ernesto Priego firma un cómic de 104 páginas vinculado también a la ciencia ficción. Quien busque solo texto narrativo, sin lectura gráfica, debe saber que el formato visual es central.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad mínima recomendada para esta historia de supervivencia y conflicto espacial. La destrucción de la Tierra obliga a buscar otro lugar donde mantener la especie humana. La presencia de personajes con intenciones hostiles y las tensiones con los habitantes del nuevo planeta introducen amenazas dentro de un relato que también utiliza el humor.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "104 páginas gráficas de Ernesto Priego en tapa blanda forman un volumen corto para leer completo, prestar o llevar en una mochila sin el peso de una novela larga. El formato disponible es solo papel, por lo que el tamaño de página de Desfiladero Ediciones marca cómo se ven dibujos y textos, sin ampliación en pantalla. Quien lea cómics en tableta debe contar con ese cambio de uso antes de comprarlo.",
+      "modulo": "encaje_documentado",
+      "texto": "Daniels aterriza en un planeta con condiciones atmosféricas compatibles con la vida humana, acompañado por Sally, una androide orgánica. La exploración se transforma en un conflicto cuando aparecen los primates que ya lo habitan y otros miembros de la expedición. El cómic utiliza convenciones de la aventura espacial para plantear tensiones sobre la ocupación de nuevos territorios.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Semprún: El hombre que arriesgó (MEMORIA GRAFICA), de Pepe Gálvez, Ernesto Priego, Felipe Nieto, comparte a Ernesto Priego y el terreno gráfico. El Protocolo (Panorama) se diferencia por llevar su firma en solitario en esta ficha.",
+      "texto": "La guerra de los mundos comparte la presencia de un conflicto entre especies y la amenaza sobre la supervivencia humana, pero plantea una invasión de la Tierra. El Protocolo invierte el desplazamiento: son los humanos quienes llegan a otro planeta habitado. Semprún también cuenta con dibujos de Ernesto Priego, aunque desarrolla una reconstrucción histórica en lugar de ciencia ficción.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412835601"
+        "isbn-9788408286165"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "3931a1c73ba2b7b8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89df448f0a3a02bc",
+  "origen": "copilot-web"
 }

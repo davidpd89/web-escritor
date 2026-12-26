@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los pequeños lectores interesados en el universo fantástico de Harry Potter encontrarán aquí un libro de actividades de J.K. Rowling. Sus 40 páginas combinan el interés por la fantasía infantil con los juegos de búsqueda.",
+      "texto": "Entre los 4 y los 8 años, está pensado para niños que disfrutan localizando detalles escondidos en imágenes. Los escenarios del colegio de magia y la aparición de criaturas y personajes conocidos proporcionan el contexto para desarrollar las búsquedas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad central consiste en buscar y encontrar elementos relacionados con Harry Potter. El planteamiento pertenece a los juegos de observación y localización visual dentro de la literatura infantil.",
+      "texto": "Cada escena plantea una búsqueda de elementos ocultos entre los personajes, objetos y criaturas del mundo mágico. El recorrido incluye espacios como el Gran Comedor y el Bosque Prohibido, con más de 150 objetos que deben localizarse a lo largo del libro.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 40 páginas en tapa dura están destinadas a niños de 4 a 8 años. La actividad se basa en examinar escenas detalladas y localizar elementos concretos, por lo que la observación visual constituye una parte fundamental de la experiencia.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia comparte el componente lúdico del universo creado por J.K. Rowling. Su actividad interactiva incorpora dos varitas y gira alrededor de los hechizos, mientras que este volumen se centra en los juegos de búsqueda.",
+      "texto": "El libro de hechizos y pociones y Duelo con varitas comparten la participación activa del lector dentro del universo mágico. Ambos incorporan varitas para interactuar con sus contenidos, mientras Harry Potter. Un libro de busca y encuentra centra el juego en descubrir objetos ocultos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419868800"
+        "isbn-9788419868084",
+        "isbn-9788419868800",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "961959a7828618a4",
+  "encargo": 2,
+  "fuente_hash": "34851d24fae9dd68",
   "origen": "chatgpt-web"
 }

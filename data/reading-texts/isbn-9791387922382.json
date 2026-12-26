@@ -4,43 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vilhelm Hammershøi y Hans Kirk aparecen como autores de Un lugar en el mundo (Ilustrados), de 80 páginas. Quien busca relatos en una edición Ilustrados de Nórdica Libros tiene aquí esa combinación de nombres y formato.",
+      "texto": "Desde 14 años, conviene a lectores atraídos por el cruce entre artes plásticas y ficción breve de tono reservado. Reúne 80 páginas con traducción de Eva Liébana en tapa dura o Kindle.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nórdica Libros lo ofrece en tapa dura y en Kindle, con 80 páginas en la edición impresa. Quien quiera la edición Ilustrados en papel elige la tapa dura; el Kindle es la opción digital constatada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 14 años por su ritmo lento, la contención emocional y el peso de lo enigmático en escenas cotidianas. No depende del sobresalto, sino de una atmósfera apagada y de larga maduración.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuatro piezas narrativas dialogan con cuadros simbolistas de habitaciones silenciosas y luces tenues. El interés nace de cómo las estampas danesas prolongan la inquietud pictórica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura de Nórdica Libros en 17 × 26 cm, con reproducciones de Vilhelm Hammershøi junto a relatos de Henrik Pontoppidan, Hans Kirk, Suzanne Brøgger y Peter Høeg. Combina catálogo visual y antología en un mismo volumen.",
+      "evidencias": [
+        "edicion",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Otoños dorados, de Carlos Pardos, pone los otoños dorados como imagen del título. Un lugar en el mundo (Ilustrados), de Vilhelm Hammershøi y Hans Kirk, se diferencia por presentarse como Ilustrados, por sus 80 páginas y por buscar un lugar en el mundo. Nórdica Libros lo edita en tapa dura y en Kindle.",
+      "texto": "A diferencia de Cuentos de Chéjov, ancla la selección en una exposición y en un pintor concreto del siglo XX. Con Cuentos de hadas para adultos comparte la distancia irónica, pero con anclaje realista nórdico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388386053"
+        "isbn-9789361904899",
+        "isbn-9788411367561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d91c57724c367ab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "17a8120f650fa8ac",
+  "origen": "gemini-web"
 }

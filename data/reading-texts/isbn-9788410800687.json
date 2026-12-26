@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tato, un duende aburrido, espera mientras sus amigos salen a comprarle el mejor juguete del mundo y descubren algo más divertido por el camino. Son 48 páginas de El país de las letras, centradas en juegos tradicionales y pensadas para aprender a leer.",
+      "texto": "Entre los 3 y los 5 años, está recomendado para niños que comienzan a familiarizarse con la lectura. La escritura caligráfica y las rimas acompañan una historia sobre el aburrimiento y el descubrimiento de formas tradicionales de divertirse con los amigos.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Carmen Gil escribe la historia de Tato en rima y con letra caligráfica, dos apoyos concretos para quien está aprendiendo a leer. El recorrido de los amigos en busca de un juguete introduce los juegos tradicionales como tema de esas 48 páginas.",
+      "texto": "El acompañante puede leer los versos en voz alta, señalar las palabras y animar al pequeño a reconocer las terminaciones que riman. La temática de los juegos tradicionales permite continuar la actividad fuera del libro, recuperando formas de entretenimiento compartido.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Para la etapa de 3 a 5 años, sus 48 páginas en tapa blanda ofrecen una introducción manejable a los cuentos escritos en verso. La letra caligráfica permite combinar la escucha de la historia con ejercicios informales de reconocimiento de palabras.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los papás también necesitan abrazos (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Otros álbumes) es también de Carmen Gil, pero como álbum sobre papás imperfectos. Este, en cambio, trabaja la lectura con rima, letra caligráfica y el duende Tato.",
+      "texto": "Los papás también necesitan abrazos comparte el acercamiento humorístico y afectuoso a situaciones reconocibles para los niños. Mientras ese álbum aborda las emociones familiares, Tato, ¿jugamos un rato? utiliza el entretenimiento entre amigos y la rima para favorecer el aprendizaje lector.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788469647318"
@@ -34,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a30b25c5b04ede9b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "557f20c76564a89a",
+  "origen": "chatgpt-web"
 }

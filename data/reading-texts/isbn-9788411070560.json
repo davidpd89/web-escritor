@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya sigue a Alan Parks en clave de misterio y acepta entrar en el título identificado como 2, con 432 páginas. Quien quiera empezar la secuencia desde el principio debería mirar antes el volumen anterior de la serie.",
+      "texto": "La segunda novela de Harry McCoy enfrenta al detective con asesinatos relacionados con los bajos fondos de Glasgow. Interesa a lectores de intriga policial que buscan personajes marcados por experiencias traumáticas. El caso de febrero de 1973 obliga a McCoy a investigar a una familia mafiosa mientras reaparecen recuerdos de su infancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de bolsillo de Maxi-tusquets permite leer en papel Hijos de febrero: 2, una novela de misterio de 432 páginas, sin el peso de una cubierta rígida, aunque sigue siendo un libro grueso para un bolso pequeño. Kindle conviene si se quiere llevar en el móvil, leer con poca luz o ampliar la letra, mientras que el audiolibro encaja mejor para avanzar escuchando en trayectos, paseos o mientras se hacen tareas.",
+      "modulo": "encaje_documentado",
+      "texto": "Un joven aparece asesinado en un edificio en construcción con una palabra grabada mediante un cuchillo sobre el pecho. La muerte afecta a Jake Scobie y a su hija Elaine, vinculados al crimen organizado. Mientras surgen nuevas víctimas, McCoy debe regresar mentalmente a los orfanatos y hogares de acogida donde transcurrió su adolescencia.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Enero sangriento: 1, de Alan Parks, por autoría compartida y por la numeración consecutiva de los títulos. También guarda relación con Bobby March vivirá para siempre: 3, que ocuparía el paso siguiente según ese número.",
+      "texto": "Enero sangriento presenta el primer caso de McCoy y sus conexiones con los sectores más ricos y marginales de Glasgow. Hijos de febrero profundiza en su pasado mientras investiga asesinatos ligados a una familia mafiosa. Bobby March vivirá para siempre continúa la serie con desapariciones y una sobredosis que complican la labor policial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411072236",
@@ -40,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2493d5fc264c5f87",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "389d5d606151613e",
+  "origen": "copilot-web"
 }

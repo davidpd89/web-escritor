@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo libro de Deja que ocurra cierra la relación de Leah y Axel después de tres años de separación. Está pensado para quienes hayan leído la primera entrega y quieran conocer las consecuencias del reencuentro. Leah se dispone a exponer su trabajo artístico cuando Axel reaparece, obligándola a reconsiderar un pasado que todavía influye en sus decisiones.",
+      "texto": "La conclusión de Deja que ocurra está pensada para quienes desean conocer las consecuencias de la relación iniciada en el primer libro. El reencuentro después de tres años permite explorar cómo cambian los sentimientos cuando también han evolucionado las aspiraciones individuales.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La próxima exposición artística de Leah proporciona el contexto para recuperar el contacto con Axel. La novela enfrenta los recuerdos de una relación significativa con las decisiones que exige el presente, en un momento especialmente importante para la realización profesional de la protagonista.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todo lo que nunca fuimos presenta el origen del vínculo entre Leah y Axel, mientras Todo lo que somos juntos aborda su reencuentro después de una separación prolongada. Deja que ocurra ofrece ambas etapas en un solo tomo. Todo lo que somos juntos de Biblioteca Alice Kellen corresponde al mismo desenlace en otra presentación editorial.",
+      "texto": "Todo lo que nunca fuimos constituye el punto de partida necesario para comprender la historia compartida por Leah y Axel. Todo lo que somos juntos recupera ese vínculo desde una etapa posterior, cuando la distancia temporal obliga a reconsiderar las decisiones y sentimientos anteriores.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408323310",
-        "isbn-9788408321187",
-        "isbn-9788408317074"
+        "isbn-9788408321187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ffded2c62c54e1d6",
-  "origen": "copilot-web"
+  "fuente_hash": "55cce2f2716c4e60",
+  "origen": "chatgpt-web"
 }

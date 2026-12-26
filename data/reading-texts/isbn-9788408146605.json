@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores de fantasía larga que ya conocen Reino de la Fantasía. Noveno viaje busca a reina Floridiana desaparecida con Libro de los Mil Encantamientos, Bola de Cristal y Varita Susurrante. Ruta pasa por arañas invisibles, dragones de rubí y País de las Mil Sombras en 512 páginas.",
+      "texto": "Noveno viaje al Reino de la Fantasía: conviene a seguidores de Geronimo que quieren rescate largo. La reina Floridiana desaparece con el Libro de los Mil Encantamientos, la Bola de Cristal y la Varita Susurrante.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Aunque se marca a partir de 17 años, es fantasía infantil y juvenil de 512 páginas en tapa dura. El recorrido por Arañas Invisibles, Dragones de Rubí y Mil Sombras exige lectura por etapas.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La magia del hielo en el Reino de la Fantasía anuncia reino otra vez en peligro. Rescate en el Reino de la Fantasía. Noveno viaje concreta peligro en Floridiana y tres objetos mágicos desaparecidos.",
+      "texto": "Tercer viaje al Reino de la Fantasía invita a volar sobre las alas del Dragón de la Fantasía. Este noveno viaje se organiza como rescate de Floridiana y de tres objetos mágicos desaparecidos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408321231"
+        "isbn-9788408081210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1e67cc0d6d47f6eb",
+  "fuente_hash": "57c579c47e5654c8",
   "origen": "meta-web"
 }

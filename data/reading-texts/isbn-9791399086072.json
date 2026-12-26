@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jean-François Martin firma Cien mil millones de poemas: XXV aniversario, un título que juega con una cifra imposible de poemas. Su extensión breve marca una lectura poética concentrada en pocas páginas.",
+      "texto": "Diez sonetos con versos intercambiables convierten este libro en una experiencia de poesía combinatoria. Recomendado desde los 14 años, interesa a lectores que disfrutan experimentando con la estructura de los poemas. El proyecto homenajea a Raymond Queneau y permite formar numerosas composiciones nuevas mediante la combinación de versos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Demipage ofrece Cien mil millones de poemas: XXV aniversario únicamente en tapa dura, con 38 páginas en castellano. La fecha editorial es el 2 de marzo de 2026. Quien busque tapa blanda, Kindle o audiolibro no encontrará esas opciones para esta edición de Jean-François Martin.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La propuesta está recomendada desde los 14 años y ocupa 38 páginas. Su dificultad procede de comprender cómo pueden intercambiarse versos de distintos sonetos sin perder la rima. El contenido se centra en la experimentación formal y la participación del lector, que debe reconocer la estructura poética para aprovechar las combinaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El libro utiliza diez sonetos preparados para que sus versos puedan combinarse entre sí. La propuesta retoma el procedimiento de Raymond Queneau y del Oulipo, donde las restricciones formales generan nuevas posibilidades literarias. El resultado convierte la lectura en una actividad de construcción de poemas, más que en una sucesión fija de composiciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poemas de lance (Poesía), de Pablo Montoliu Rico, comparte el terreno poético con Cien mil millones de poemas: XXV aniversario. El de Jean-François Martin se distingue por el XXV aniversario que lleva en el título.",
+      "texto": "Sonetos y Triolets también permite explorar formas poéticas definidas por reglas de composición, aunque presenta una recopilación convencional de poemas. Cien mil millones de poemas utiliza el soneto como mecanismo de creación combinatoria. La posibilidad de intercambiar versos transforma al lector en participante de la construcción del texto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387571450"
+        "isbn-9781021300713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "781ddf9d2ac1a9d7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1cd61cee63c4a1f5",
+  "origen": "copilot-web"
 }

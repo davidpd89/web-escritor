@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llegada de Chloe a la casa de Richard plantea un thriller psicológico juvenil para lectores interesados en secretos familiares y amenazas domésticas. La nueva esposa de Richard observa que su hijastra se comporta de manera hostil cuando están solas, pero él no la cree. La preocupación aumenta porque Evie, la hija pequeña, también vive en la casa.",
+      "texto": "Lectores de thriller psicológico siguen a la narradora cuando Chloe, hija de Richard, vuelve a sus vidas. Delante de su padre parece dulce, pero a solas deja claro que odia a su madrastra.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Chloe no debe quedarse sola con la pequeña Evie según la narradora, con edad indicada de 16 años. El odio oculto, la desconfianza de Richard y el duelo por la madre muerta tensan la familia.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Chloe regresa a la vida de su padre después de un distanciamiento relacionado con su nuevo matrimonio. Ante Richard aparenta aceptar a la familia, mientras su madrastra percibe una hostilidad que nadie más reconoce. Nicola Sanders construye la tensión sobre esa diferencia de comportamiento y el temor de que Evie pueda estar en peligro.",
+      "texto": "Chloe deja claro que odia a la narradora cuando están solas, pero ante Richard se transforma en la hija perfecta que él describe como dulce. Como él cree que todo está en su cabeza, ella se aferra a no dejarla sola con la pequeña Evie tras la muerte de su madre.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El divorcio y No dejes que se quede comparten el interés por las relaciones sentimentales y familiares que dejan de ser tan seguras como parecían. Freida McFadden presenta a Naomi desde una relación amorosa inicialmente satisfactoria. Nicola Sanders centra el conflicto en Chloe, cuya actitud hacia su madrastra contradice la imagen que muestra ante Richard.",
+      "texto": "El divorcio parte de Naomi viviendo una historia de amor perfecta que se tuerce. No dejes que se quede sitúa la amenaza dentro de la familia reconstituida: Chloe finge ante Richard, odia a la narradora a solas y esta teme por Evie.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -36,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ef77c7f1936fe15",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ed08873aae8233c5",
+  "origen": "meta-web"
 }

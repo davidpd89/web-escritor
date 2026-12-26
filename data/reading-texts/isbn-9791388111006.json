@@ -4,35 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Principio, medio, fin, de Valeria Luiselli, pertenece a la narrativa contemporánea para adultos. Su título remite a las partes de una narración y sitúa la estructura narrativa como referencia para quien se interese por la forma de contar historias. Feltrinelli Editores publica la obra dentro de la ficción contemporánea.",
+      "texto": "Novela de tránsito para lectores que buscan una indagación íntima sobre divorcio, paisajes volcánicos y genealogía. Valeria Luiselli sigue a una madre y su hija adolescente en Sicilia tras rastrear a la Nanna. Ocupó el nº 59 en Ficción contemporánea el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Principio, medio, fin tiene 360 páginas en tapa blanda. Feltrinelli Editores publica esta edición de Valeria Luiselli en castellano, con fecha editorial 2026-05-06. El volumen se identifica mediante el ISBN 9791388111006.",
+      "modulo": "encaje_documentado",
+      "texto": "Sustituye la trama cerrada por paseos, lecturas y excavaciones en la memoria familiar que enlazan piedras, mitos y emigración. Feltrinelli Editores reúne 360 páginas y 476 g en tapa blanda, Kindle y audiolibro, con cadencia lírica.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desierto sonoro, de Valeria Luiselli, permite comparar Principio, medio, fin con otra obra de la autora. Desierto sonoro parte de un viaje familiar desde Nueva York hacia la frontera y relaciona ese recorrido con la migración y la justicia. Principio, medio, fin anuncia desde su título una estructura narrativa, mientras Desierto sonoro presenta un desplazamiento geográfico y un conflicto moral concretos.",
+      "texto": "Frente a Desierto sonoro, cambia la carretera fronteriza por una estancia estival en Sicilia centrada en el archivo doméstico. En relación con Koljós, reduce la amplitud enciclopédica a un diálogo cercano entre dos generaciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388111099"
@@ -41,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "255193257bc904b1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "502715e49ee74e53",
+  "origen": "gemini-web"
 }

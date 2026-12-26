@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fred Uhlman firma Reencuentro, una novela histórica breve de 128 páginas. Austral Editorial la incluye en Singular Contemporánea y la publica en castellano. Esa extensión la separa de las novelas históricas de varios cientos de páginas.",
+      "texto": "Breve novela de 128 páginas para quienes buscan el impacto del nazismo en vínculos juveniles antes que grandes batallas. Fred Uhlman firma este tomo en Austral Editorial, traducido por Eduardo Goligorsky. Registró el nº 108 en Ficción militar histórica el 26 de diciembre de 2026.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa dura componen Reencuentro de Fred Uhlman en Austral Editorial. Forma parte de Singular Contemporánea y está en castellano. No aparece en tapa blanda, Kindle o audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Un colegio en Stuttgart de 1932 une a Hans Schwarz y Konradin von Hohenfels hasta que la militancia hitleriana y la huida separan sus vidas. El reencuentro tardío condensa el drama en tapa dura de 220 g.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El nazi y el peluquero comparte el horizonte alemán de persecución, pero aquí manda la elipsis íntima de la amistad frente a la sátira grotesca. Respecto a No todos los árboles mueren de pie, desplaza los secretos familiares hacia la fractura ideológica.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388032028",
+        "isbn-9791387761769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18ed03c8f1fb1e52",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "577522534d9b5e86",
+  "origen": "gemini-web"
 }

@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kawaii: 0 (LA MIRADA DE DANIEL), de Teresa Jaldón Walls, está incluido en aventuras, poesía, relatos e infantil. Babidi-bú lo publica en castellano el 30 de marzo de 2026, con solo 36 páginas. Esa brevedad y la colección LA MIRADA DE DANIEL son sus datos más identificativos.",
+      "texto": "Para niños de 4 a 6 años que disfruten inventando posibilidades a partir de objetos cotidianos. La transformación de un sencillo ovillo mediante el juego, acompañada por una narración rimada, permite explorar la imaginación y los vínculos afectivos de manera visual.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú presenta Kawaii: 0 (LA MIRADA DE DANIEL), de Teresa Jaldón Walls, en tapa dura de 36 páginas. La edición en castellano está fechada el 30 de marzo de 2026. No aparece Kindle entre los formatos, así que solo consta ese volumen infantil en tapa dura.",
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura en voz alta permite aprovechar las rimas y detenerse ante las formas que surgen del ovillo. Después, se puede invitar al niño a imaginar otras figuras que podrían crearse con un hilo y conversar sobre las emociones asociadas al juego compartido.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El cuento está destinado a la franja de 4 a 6 años y ocupa 36 páginas en tapa dura. Su combinación de rimas e imágenes inspiradas en la estética kawaii favorece una lectura acompañada en la que las transformaciones visuales tienen especial protagonismo.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuéntalo: 0 (La mirada de Daniel), de Sara Vallejo Pascual, comparte colección y numeración 0. Kawaii: 0 (LA MIRADA DE DANIEL) se distingue por su título y por la autoría de Teresa Jaldón Walls.",
+      "texto": "Bim Bam Bum comparte la atención a los vínculos afectivos durante la infancia mediante el formato de álbum. Kawaii incorpora a esa temática una narración rimada y la transformación imaginativa de un ovillo, convirtiendo un objeto sencillo en el centro del juego.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388436482"
+        "isbn-9788413434650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40cf4855b10e9342",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1d2633bf9dabea7e",
+  "origen": "chatgpt-web"
 }

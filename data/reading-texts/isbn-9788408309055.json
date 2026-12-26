@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que lee cómics de aventuras por entregas; el título lo identifica como el n.º 6. No es la opción para quien quiera conocer a los personajes desde el inicio ni para quien evite las historias seriadas.",
+      "texto": "Sexta entrega de cómic dirigida a quienes siguen los enredos de El Bosque. Jamie Smart introduce a Metal E.R.A, un robot creado por el Dr. Tartufo que aprende costumbres absurdas junto a Boni, Mono y Peque.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Destino Infantil & Juvenil, con 256 páginas. Es el formato a tener en cuenta si se compra para regalar o para completar una colección infantil que se consulta y se relee en casa, porque el lomo rígido se conserva mejor en la estantería. No consta tapa blanda para llevarlo con menos peso ni Kindle para leerlo en una pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 7 años concentra 256 páginas en un formato reducido de 18 × 1 × 12 cm y 525 gramos. Ese grosor de tapa dura hace que el lomo resulte compacto frente a otros títulos de la colección, con traducción de María Cárcamo Ramos.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Boni vs Mono 4. Boni vs. Mono y Yo-Yo, la supersónica, también de Jamie Smart y de la misma colección. Aquí el título anuncia la rebelión de las máquinas, mientras que en el otro destaca Yo-Yo.",
+      "texto": "Boni vs. Mono 5. Boni vs. Mono y la rebelión del Profesor Tejón plantea una alianza forzada contra un usurpador, en lugar del aprendizaje doméstico de Metal E.R.A. Boni vs. Mono 7. Boni vs. Mono y el caos en el multiverso lleva el elenco hacia dimensiones alternativas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408297376"
+        "isbn-9788408303978",
+        "isbn-9788408317203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6eedd144d34345a5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "13be7f63529c9225",
+  "origen": "gemini-web"
 }

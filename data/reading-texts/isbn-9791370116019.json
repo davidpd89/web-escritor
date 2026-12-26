@@ -1,44 +1,40 @@
 {
   "id": "isbn-9791370116019",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Textos legales básicos sobre legislación administrativa sitúan este volumen de Editorial Colex S.L. en la consulta jurídica y de estudio. El título reúne concordancias, modificaciones resaltadas e índice analítico para localizar disposiciones concretas.",
+      "texto": "Dirigido a administrativistas y estudiantes que quieren leyes fundamentales reunidas. La recopilación actualizada en espiral ocupa 394 páginas con concordancias e índices analíticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Trescientas noventa y cuatro páginas en tapa blanda definen la única edición listada de este repertorio de Colex. El encabezado de la obra indica encuadernación con espiral y publicación fechada en 2025-01-01 en castellano.",
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne leyes fundamentales en materia administrativa con modificaciones resaltadas. El formato en espiral y los índices sirven para profundizar en el marco vigente y cotejar preceptos abiertos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En contraste con Ley de Enjuiciamiento Civil - ENCUADERNACIÓN CON ESPIRAL: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de Editorial Colex S.L., este tomo aborda el funcionamiento administrativo en lugar del proceso civil. Frente a Estatuto del Trabajo Autónomo y Legislación complementaria: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de Editorial Colex S.L., sustituye la regulación del trabajador autónomo por fuentes jurídico-administrativas.",
+      "texto": "Código civil en espiral se limita a un código completo y concordado. Legislación administrativa recopila varias leyes fundamentales del sector público en 394 páginas, también con índices.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791370115685",
-        "isbn-9791370116033"
+        "isbn-9791370116071",
+        "isbn-9791370115500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e30395db4d36da58",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "84a73890c5887d6e",
+  "origen": "meta-web"
 }

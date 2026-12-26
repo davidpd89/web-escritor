@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Xiaolan busca trabajo para cuando deje el Palacio Interior y Lishu dice haber visto un fantasma, dos hilos para lectoras y lectores desde los 12 años. Maomao además afronta el parto de nalgas de Gyokuyou y un secuestro.",
+      "texto": "La cuarta entrega se recomienda a seguidores desde los 16 años interesados en la conexión entre los enigmas anteriores de la saga. Las investigaciones de Maomao adquieren mayor alcance cuando un supuesto fantasma, una complicación obstétrica y un secuestro convergen en una crisis política.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Destinada a lectores a partir de 16 años, incluye un embarazo de riesgo, la posibilidad de complicaciones durante el parto y el secuestro de la protagonista. Estas situaciones pueden afectar especialmente a personas sensibles a las amenazas físicas, los problemas obstétricos o la privación de libertad.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Romántica y misterio juvenil se mezclan en el Pabellón de Jade, entre baños comunitarios del harén y la llamada a Luomen. El patrón que Maomao detecta en el Palacio Interior convierte casos sueltos en crisis de la corte.",
+      "texto": "Una investigación aparentemente sobrenatural coincide con la necesidad de atender una urgencia médica dentro del palacio. El descubrimiento de conexiones entre sucesos anteriores transforma los enigmas particulares en un conflicto de alcance nacional, aumentando las consecuencias de las decisiones de Maomao.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Los diarios de la boticaria (la novela original) 3, centrado en el embarazo secreto de Gyokuyou y una delegación extranjera, este volumen avanza hasta el parto y el secuestro de Maomao. Ambos mantienen a Maomao investigando dentro del palacio.",
+      "texto": "Los diarios de la boticaria (la novela original) 1-2 (pack de lanzamiento) permite recuperar las primeras investigaciones de la protagonista y familiarizarse con la corte imperial. La cuarta novela exige mayor continuidad, pues relaciona acontecimientos previos y convierte sus conexiones en el centro de una crisis política.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791388347016"
+        "isbn-9791387962821"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77d9ae0478a5e9e1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5777407d0affcdff",
+  "origen": "chatgpt-web"
 }

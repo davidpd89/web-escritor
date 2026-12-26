@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños de 3 a 5 años que empiezan a reconocer palabras tienen en Leo solito con El Principito una lectura adaptada a sus primeros pasos. El lenguaje simplificado facilita el seguimiento del personaje. El vocabulario y las actividades finales permiten practicar la comprensión y reforzar lo aprendido.",
+      "texto": "Quienes acompañan los primeros pasos lectores desde 3 años tienen aquí una lectura breve vinculada a El Principito. El propio Antoine de Saint-Exupéry firma las ilustraciones que apoyan el texto.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura comienza con el texto simplificado de El Principito y continúa con las propuestas de aprendizaje situadas al final. El vocabulario sirve para revisar palabras y las actividades permiten comprobar su comprensión. Puede utilizarse en sesiones breves, alternando lectura autónoma y acompañamiento adulto según el progreso del niño.",
+      "texto": "Se recorre con frases cortas pensadas para descifrar en solitario y se cierra con un glosario y ejercicios. Sirve para afianzar palabras básicas sin perder el vínculo con el personaje.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Dirigido a partir de 3 años, Editorial Bruño lo edita en tapa blanda de 48 páginas y 106 g con 14,5 × 0,5 × 20 cm el 18 de mayo de 2023. Figura en el puesto nº 362 en Libros infantiles de lectura para primeros lectores el 26 de diciembre de 2026.",
+      "evidencias": [
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer Principito con pictogramas también ayuda a los pequeños a practicar la lectura, pero incorpora símbolos visuales como apoyo. El Principito para los más pequeños adapta la historia a niños de 0 a 3 años. Leo solito con El Principito se concentra en el reconocimiento de palabras y añade ejercicios y vocabulario al final.",
+      "texto": "Respecto a Mi primer Principito con pictogramas sustituye el apoyo iconográfico inicial por frases de autonomía lectora. Con El Principito para los más pequeños amplía el margen de práctica tras la etapa de cuna.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -28,7 +42,7 @@
       "enlaces": [
         "isbn-9788469663387",
         "isbn-9788469624722",
-        "isbn-9788498381498",
+        "isbn-9788419868725",
         "isbn-9788418797453",
         "isbn-9788498386707"
       ]
@@ -37,6 +51,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d7498a222a5a3e14",
-  "origen": "copilot-web"
+  "fuente_hash": "f2394b7ebea6e613",
+  "origen": "gemini-web"
 }

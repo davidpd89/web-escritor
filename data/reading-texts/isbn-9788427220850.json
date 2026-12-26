@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para niños que entran a la vez en Diario de Greg y Diario de Rowley mediante un pack. Junta Un pringao total con ¡Un chico super guay! en 480 páginas.",
+      "texto": "Greg y Rowley protagonizan las dos historias reunidas en este estuche, recomendado de 7 a 11 años. Interesa a lectores que quieren conocer las aventuras de Greg y la perspectiva de su mejor amigo. Un pringao total y ¡Un chico super guay! permiten acercarse a ambos personajes mediante dos libros del mismo universo narrativo.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Molino lo presenta en tapa dura como estuche Mejores amigos con libreta en el interior. Se distingue de comprar cada serie por separado por reunir a Greg y Rowley para regalar.",
+      "texto": "El estuche reúne Un pringao total y ¡Un chico super guay!, dos libros vinculados a las historias de Greg y su mejor amigo Rowley. Incluye una libreta como complemento y suma 480 páginas entre ambos volúmenes. La traducción es de Esteban Morán, y la presentación conjunta permite leer las dos perspectivas sin adquirir los libros por separado.",
       "evidencias": [
-        "edicion",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación comprende de 7 a 11 años y el conjunto suma 480 páginas distribuidas entre dos libros. La lectura puede organizarse por separado, comenzando por Un pringao total y continuando con ¡Un chico super guay!. La libreta incluida añade un elemento para escribir o dibujar después de conocer las historias de Greg y Rowley.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de Greg - Libros 1 y 2 también es estuche, pero sigue solo a Greg con La ley de Rodrick. Diario de Rowley 1 - ¡Un chico super guay! aisla la biografía que Rowley hace de Greg.",
+      "texto": "Diario de Greg - Libros 1 y 2 también reúne dos volúmenes, pero sigue la historia de Greg y sus problemas con Rodrick. Diario de Rowley 1 - ¡Un chico super guay! ofrece por separado la narración desde la perspectiva del mejor amigo. Mejores amigos combina ambas voces en un estuche y añade una libreta como complemento.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788427225152",
@@ -36,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1fc618378fa74247",
-  "origen": "meta-web"
+  "fuente_hash": "d543eed510ac7281",
+  "origen": "copilot-web"
 }

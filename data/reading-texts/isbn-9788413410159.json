@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores que siguen la numeración de Dragon Ball Super y llegan al nº 07. Dragon Ball Super nº 07: 7 (Manga Shonen), de Akira Toriyama, Toyotarô, con 192 páginas, no encaja con quien busque novela sin imágenes.",
+      "texto": "Entre los 10 y los 14 años, el tomo 7 encaja con lectores interesados en torneos y alianzas inesperadas. La incorporación de Freezer al grupo de Goku añade incertidumbre a una competición de la que depende la existencia de numerosos mundos.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda conserva las 192 páginas de Planeta Cómic para la colección en estantería. En Kindle permite tener las 192 páginas en el móvil y ampliar detalles de las viñetas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El intervalo recomendado comprende de los 10 a los 14 años. La historia contiene combates simultáneos entre numerosos guerreros y una amenaza de desaparición colectiva, además de situaciones de incertidumbre relacionadas con las alianzas entre participantes.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La apertura del Torneo del Poder reúne a combatientes de distintos universos en una batalla colectiva. La participación de Freezer junto a Goku y su acercamiento a Frost introducen una incógnita estratégica dentro de una competición con consecuencias existenciales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Dragon Ball Super nº 02: 2 (Manga Shonen), que es un tomo anterior de la misma serie, Dragon Ball Super nº 07: 7 (Manga Shonen) continúa con Akira Toriyama, Toyotarô. Ambos son manga shonen en tapa blanda y comparten universo.",
+      "texto": "Dragon Ball Super nº 06 presenta la convocatoria del Torneo del Poder y Dragon Ball Super nº 08 continúa la competición entre los guerreros de distintos universos. El tomo 7 desarrolla el comienzo efectivo de las batallas y la incorporación de Freezer al equipo protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491468295"
+        "isbn-9788413415796",
+        "isbn-9788413410142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "248e475a9520c6c8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c95c95e1c69b7bc6",
+  "origen": "chatgpt-web"
 }

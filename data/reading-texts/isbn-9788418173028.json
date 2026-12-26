@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y el prisionero de Azkaban pertenece a la narrativa fantástica y de aventuras destinada al público infantil. Sus 384 páginas ofrecen una referencia de extensión para los jóvenes lectores de J.K. Rowling.",
+      "texto": "Interesa a lectores de 8 a 14 años que siguen la saga en bolsillo y llegan al tercer curso. Sirius Black se ha fugado, Trelawney ve un augurio de muerte y los dementores patrullan los jardines.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Jonny Duddle es el ilustrador de la cubierta de esta versión de Harry Potter y el prisionero de Azkaban. Penguin Bolsillo publicó el texto en castellano el 4 de junio de 2020, en formato de bolsillo con encuadernación en tapa blanda.",
+      "texto": "La portada ilustrada por Jonny Duddle y el sello Penguin Bolsillo definen esta presentación manejable de la tercera novela. Traducen Adolfo Muñoz García y Nieves Martín Azofra, sin el aparato ilustrado de otras ediciones.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "384 páginas en 210 gramos y 1,7 centímetros de grosor encajan para lectores de 8 a 14 años que leen fuera de casa. El autobús noctámbulo abre un curso largo que se sostiene en formato bolsillo.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas reúne las entregas iniciales con cubiertas del mismo ilustrador. La diferencia está en el contenido: el estuche agrupa tres novelas, mientras que este volumen contiene Harry Potter y el prisionero de Azkaban.",
+      "texto": "Harry Potter y la cámara secreta con portada de Jonny Duddle es el segundo volumen previo a la fuga de Sirius Black. Harry Potter y el cáliz de fuego con portada de Jonny Duddle continúa después, en cuarta entrega de la serie.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796746",
-        "isbn-9788419275202"
+        "isbn-9788418173127",
+        "isbn-9788418173110",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b93ea453cd0d01ec",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "43b24c17a991ad86",
+  "origen": "meta-web"
 }

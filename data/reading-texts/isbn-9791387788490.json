@@ -4,32 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo del Burgo firma No mientas (KING), un misterio de 416 páginas para leer con tiempo. Encaja con quien siga novelas de tensión y acepte una extensión media-larga antes del desenlace. Quien prefiera romance, relatos breves o una lectura muy corta no encontrará aquí ese planteamiento.",
+      "texto": "Quienes disfrutan del suspense policial con plazos ajustados encontrarán una investigación marcada por anuncios de homicidios. Adriana Collante debe interpretar las comunicaciones del criminal mientras intenta evitar que sus amenazas se conviertan en nuevos delitos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No mientas (KING), de Arturo del Burgo, suma 416 páginas de misterio en tapa blanda de Newton Compton Editores. Ese único formato pide ratos largos en casa, con la ventaja de marcar capítulos y retroceder a una escena para revisar pistas. No hay Kindle ni audiolibro para avanzar en trayectos o escuchar mientras se hace otra cosa.",
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de fama del asesino convierte internet en una pieza central del conflicto. La intervención de un periodista añade una dimensión mediática a la investigación y plantea una tensión entre la exposición pública de los crímenes y la necesidad de detenerlos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Malditos, de Arturo del Burgo, comparte autoría con No mientas (KING). Quien ya leyó aquel título encuentra aquí otra novela del mismo autor, con otro nombre y otro caso por delante.",
+      "texto": "Malditos comparte el interés por los homicidios seriales y las motivaciones de sus responsables. Allí cobran importancia los rituales criminales y los secretos de una élite, mientras que No mientas sitúa la exposición pública de los asesinatos en el centro del suspense.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdf07f85604119d1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "efb0f4e7efd493f1",
+  "origen": "chatgpt-web"
 }

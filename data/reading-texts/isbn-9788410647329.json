@@ -4,16 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un anillo mágico traslada a dos amigos a otro mundo, donde una hechicera queda libre y Aslan hace surgir Narnia con una canción. Harperkids lo edita en 192 páginas como primer libro de Las crónicas de Narnia.",
+      "texto": "A partir de 10 años, quien empieza Las crónicas de Narnia por su primer libro conoce el origen de ese mundo. Dos amigos liberan a una hechicera y la canción de Aslan despierta Narnia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 10 años, sus 192 páginas cuentan la llegada a otro mundo con el anillo mágico y la amenaza de la hechicera. Es el Libro 1 de la serie, antes de El león, la bruja y el armario.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las crónicas de Narnia (libros 1 al 7, edición de lujo con cantos tintados) reúne los libros 1 al 7. Narnia: El sobrino del mago (el libro de la película) contiene solo el primer libro, con el anillo mágico y Aslan.",
+      "texto": "Las crónicas de Narnia reúne los libros 1 al 7 en edición de lujo con cantos tintados. Este volumen suelto, presentado como el libro de la película, se centra solo en El sobrino del mago y el nacimiento de Narnia.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -27,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f255897dee20676",
+  "encargo": 2,
+  "fuente_hash": "2ae7419da4154b47",
   "origen": "meta-web"
 }

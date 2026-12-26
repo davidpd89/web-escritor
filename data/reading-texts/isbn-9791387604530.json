@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María García Zambrano publica La hija como número 240 de Poesía, en 84 páginas. Quien busca un poemario breve identificado por ese título familiar puede situarlo por colección y extensión.",
+      "texto": "Poemario breve de alta exigencia emocional, indicado para lectores de lírica contemporánea sobre hospital y vínculo. María García Zambrano reúne en 84 páginas un recorrido abierto por Nichiren Daishonin y Hélène Cixous.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "84 páginas tiene La hija: 240 (Poesía), de María García Zambrano, en la edición en castellano de Vaso Roto Ediciones del 15 de junio de 2026. Su ISBN 9791387604530 se registra en tapa blanda, sin Kindle ni audiolibro en los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La dureza clínica del inicio da paso a una afirmación del afecto y la comunidad en torno a los recién nacidos. Vaso Roto Ediciones lo publica en tapa blanda con un peso de 505 gramos.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "idioma",
+        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La belleza del haiku: 36, de José María García López, anuncia el haiku en su título, frente a La hija: 240 (Poesía), de María García Zambrano. Ambos títulos se sitúan en poesía, pero uno nombra una forma, el haiku, y el otro nombra a la hija.",
+      "texto": "Con Acelerador uno comparte la escritura atravesada por el espacio médico, pero aquí el foco se desplaza hacia la maternidad neonatal. De Ariel le separa la ausencia de biografía escandalosa como clave de lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387753801"
+        "isbn-9788410212763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c47eeb49d5c39031",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "285b4313f07efdd4",
+  "origen": "gemini-web"
 }

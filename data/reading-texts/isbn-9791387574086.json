@@ -4,39 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oxford y una encuadernadora dan título a la novela de A. D. Bell, de 448 páginas, entre novela histórica y misterio. El oficio del libro y el enigma marcan el punto de partida.",
+      "texto": "Amantes de libros raros y misterio victoriano entran en Oxford en 1901 con Lilian Delaney. Aprendiz de encuadernador, halla una carta de amor, fortuna y asesinato bajo una cubierta quemada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Duomo Ediciones presenta La encuadernadora de Oxford (NEFELIBATA) en tapa blanda, con 448 páginas. Esa es la única opción recogida en formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Otros volúmenes esconden fragmentos de la misma historia y alguien más los busca. Libreros de Londres, bibliotecas privadas y archivos olvidados convierten curiosidad en juego peligroso para una mujer en oficio masculino.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Austen y el incómodo incidente en Scargrave Manor (NEFELIBATA), de Stephanie Barron, comparte colección NEFELIBATA y misterio de época, con Jane Austen como figura nombrada. Los malos muertos: 572 (Nuevos Tiempos / Policiaca), de Elisabeth Anglarill, se sitúa en clave policiaca.",
+      "texto": "Un cadáver por Navidad se sitúa en 1860 dentro de crimen y misterio de época. La encuadernadora de Oxford arranca en 1901 y hace del propio libro objeto, pista y escondite del secreto.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387574833",
-        "isbn-9791388032035"
+        "isbn-9788410206991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6d28db6b9649c5e",
+  "encargo": 2,
+  "fuente_hash": "2e58e308c3cd4b36",
   "origen": "meta-web"
 }

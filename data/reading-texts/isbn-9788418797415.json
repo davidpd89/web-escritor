@@ -1,43 +1,58 @@
 {
   "id": "isbn-9788418797415",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la Orden del Fénix, de J.K. Rowling, se sitúa por su título como el n.º 5 de Harry Potter. Con 576 páginas en edición de lujo totalmente ilustrada a color, pide haber leído antes los volúmenes previos de la serie.",
+      "texto": "Quinto curso y volumen ilustrado: encaja a partir de 10 años para quien ya sigue a Harry y quiere verlo. Dolores Umbridge vigila Hogwarts para el Ministerio mientras un grupo de alumnos aprende magia defensiva a escondidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra publica esta versión en tapa dura, con 576 páginas y marcapáginas de regalo. El rasgo que la distingue dentro de Harry Potter es la ilustración a color en edición de lujo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La marca arranca a los 10 años, con guerra cercana y Voldemort irrumpiendo en sueños de Harry. La vigilancia de Umbridge y el Departamento de Misterios cargan el curso de secretos, subterfugios y amenaza sostenida.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hogar ancestral de Sirius Black y escuela intervenida reparten el conflicto entre Orden y Ministerio. No manda una prueba única: manda resistir, organizarse en el Ejército de Dumbledore y dominar magia para fuerzas oscuras.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Jim Kay y Neil Packer firman el festín visual a color, con texto íntegro y marcapáginas de regalo. Tonks y Luna Lovegood aparecen entre escenas icónicas reproducidas en 576 páginas y 2620 g, para leer en mesa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Harry Potter y el prisionero de Azkaban (Harry Potter [edición ilustrada] 3) Español, este volumen avanza hasta el n.º 5 de Harry Potter. Ambos comparten ilustración, pero aquí Salamandra añade marcapáginas de regalo y presentación de lujo totalmente ilustrada a color.",
+      "texto": "Harry Potter y el cáliz de fuego comparte ilustración de Jim Kay y paso previo, con torneo en Hogwarts. Harry Potter y el Misterio del Príncipe continúa después, ya ilustrado por Levi Pinfold.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419275202",
-        "isbn-9788466393652",
-        "isbn-9788498388251"
+        "isbn-9788419868848",
+        "isbn-9788498389944",
+        "isbn-9788419868497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11b624c5b75856a7",
+  "encargo": 2,
+  "fuente_hash": "8caef09c40365104",
   "origen": "meta-web"
 }

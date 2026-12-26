@@ -4,52 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adolescentes interesados en la narrativa contemporánea y con adultos que desean acercarse a la obra juvenil de José Agustín. Su orientación literaria resulta menos adecuada para quienes buscan un libro infantil o una lectura de carácter informativo.",
+      "texto": "Desde 14 años, interesa a lectores jóvenes y a quienes estudian literatura mexicana de siglo XX. José Agustín retrata a Gabriel Guía, adolescente acomodado y cínico cuyos intereses verdaderos son escritura y música, con humor desencantado.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad recomendada parte de 14 años y se sitúa entre novelas juveniles de mayoría de edad. Gabriel Guía es cínico y extraviado, con furia adolescente y humor irónico; conviene si ese desencanto no choca en casa o aula.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jóvenes, su lenguaje y su furia ocupan centro de novela que inauguró ciclo mexicano. Gabriel Guía se extravía entre familia acomodada y únicos intereses verdaderos: escribir y música.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El carácter conmemorativo distingue esta edición de la obra de José Agustín. Penguin Random House Grupo Editorial publicó el volumen en abril de 2025, con 296 páginas en castellano y encuadernación en tapa blanda.",
+      "texto": "Edición conmemorativa añade fotografías inéditas y conversaciones con familiares, amistades y escritores. Recuerdos cubren Cuba, taller de Juan José Arreola, Lecumberri y publicación de novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 296 páginas adecuado para repartir la lectura en varias sesiones. Su encuadernación favorece el transporte cotidiano, mientras que el carácter conmemorativo añade un motivo para conservar el ejemplar físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El rey se acerca a su templo/ The King Approaches His Temple y La nueva música clásica / New Classical Music permiten continuar explorando la producción literaria de José Agustín. Frente a esos títulos del mismo autor, este volumen presenta una edición conmemorativa de una obra orientada al público juvenil.",
+      "texto": "El rey se acerca a su templo espeja dos novelas, rebeldía, drogas, rock y sexo libre en años setenta. La última vez que pienso en ti pone misterio en mundo editorial; La tumba concentra mirada en Gabriel Guía, escritura y música.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798890986580",
-        "isbn-9786073830430"
+        "isbn-9788408318804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dba0ce3d8e51fe7",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0b1e1f5fddd28be5",
+  "origen": "meta-web"
 }

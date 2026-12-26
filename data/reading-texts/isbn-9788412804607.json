@@ -4,22 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores jóvenes de clásicos de intercambio de identidad en tapa dura. Tom Canty y Eduardo Tudor, nacidos el mismo día en Londres, cambian ropas y vidas en 256 páginas.",
+      "texto": "Los lectores a partir de 9 años interesados en aventuras históricas encontrarán en El príncipe y el mendigo un conflicto de identidades. Tom Canty y Eduardo Tudor pertenecen a extremos opuestos de la sociedad inglesa durante el reinado de Enrique VIII. Su parecido físico permite explorar las consecuencias de intercambiar la pobreza por el poder y cuestionar los privilegios de nacimiento.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 9 años, esta versión de 256 páginas ofrece una lectura extensa de aventuras históricas. La historia alterna la experiencia de Tom Canty en el trono con las dificultades de Eduardo Tudor fuera de palacio. La traducción de Ricard Vela corresponde a esta edición y permite seguir el contraste entre dos mundos sociales a través de sus protagonistas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Tom Sawyer sigue a un muchacho travieso e imaginario cultural norteamericano. El príncipe y el mendigo (Clásicos) pone a prueba valores de dos adolescentes entre trono y banda callejera.",
+      "texto": "El príncipe y el mendigo comparte argumento con la edición de Grandes novelas de aventuras: ambas presentan a un muchacho pobre que ocupa el lugar de un príncipe. Esta versión desarrolla el intercambio a través de Tom Canty y Eduardo Tudor, con el reinado de Enrique VIII como contexto. La otra edición destaca especialmente la crítica de Twain a las jerarquías sociales.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326656",
         "isbn-9788416827947"
       ]
     }
@@ -27,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "57d4b6f8ff56f2ac",
-  "origen": "meta-web"
+  "fuente_hash": "f96e33336d41cdf8",
+  "origen": "copilot-web"
 }

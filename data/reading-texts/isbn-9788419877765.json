@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos de ensayo, con interés por lo romántico según anuncia el subtítulo. No es la opción de quien busque una novela al uso ni una lectura corta, porque alcanza las 436 páginas.",
+      "texto": "Byron, Shelley y los fantasmas de Diodati ocupan a Lorenzo Luengo para lectores de Romanticismo entre ensayo y metaficción. Un oscuro profesor francés busca un amor desaparecido entre cartas, diarios y retratos de época.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Ediciones Espuela de Plata. Con 436 páginas, conviene tratarla como libro de lectura en casa o de transporte ocasional, más que como volumen de bolsillo.",
+      "modulo": "esta_edicion",
+      "texto": "Novela, metaficción y antibiografía se mezclan en 436 páginas de Espuela de Plata, lejos de un ensayo académico al uso. Luengo llega tras editar en español los Diarios de Lord Byron y sus Obras en prosa.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Oriente geográfico y Oriente mental traen visiones fabulosas y tenebrosas a Nerval, Breton, Artaud, simbolistas y vanguardistas. Escuelas de Satán, lugares embrujados y Carcosa ordenan pesadillas de Goethe, Fuseli o Balthus.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es La biblia de los idiotas: 11 (Marelle), también de Lorenzo Luengo. La diferencia visible está en el planteamiento: El don tenebroso: Un ensayo romántico: 52 (Otros títulos) se presenta como ensayo, mientras que el otro título no anuncia ese género.",
+      "texto": "La biblia de los idiotas también abre brechas en la realidad con Lorenzo Luengo, pero en relatos de víctimas contemporáneas. Aquí el centro es Byron y Shelley en la Europa posnapoleónica, no oficinistas ni libreros acosados.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08a4984a2bf90908",
+  "encargo": 2,
+  "fuente_hash": "5b545efcd79ef8a9",
   "origen": "meta-web"
 }

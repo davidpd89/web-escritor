@@ -4,50 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hora de dormir une el momento de acostarse con la pequeña biblioteca de Pequeñas manitas. Este libro juguete de Bluey suma 48 páginas.",
+      "texto": "De 0 a 3 años, se dirige a familias que quieren incorporar pequeños cuentos a la rutina de acostarse. Las historias presentan distintas situaciones relacionadas con el descanso y la convivencia con Bluey. El conjunto permite alternar lecturas breves y manipulación de libros resistentes antes de terminar con un pequeño juego visual.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cuatro pequeños libros de cartón forman esta biblioteca de Beascoa dedicada a la hora de acostarse. La selección combina una historia de murciélagos, situaciones nocturnas con Papá y un episodio relacionado con una hamburguesería. Los volúmenes se presentan en una caja ilustrada y sus contracubiertas pueden reunirse para completar un puzle.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Pequeña biblioteca es el planteamiento de Hora de dormir, presentado como libro juguete dentro de Pequeñas manitas. Se edita en libro de cartón con 48 páginas, con el dormir como asunto que ordena el título.",
+      "texto": "Se puede escoger un librito cada noche, leerlo con el pequeño y dejar que explore sus páginas de cartón. Al reunir los volúmenes, las imágenes posteriores permiten construir un puzle. Las esquinas redondeadas y la resistencia del material facilitan la manipulación durante una actividad acompañada.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En libro de cartón sale Hora de dormir con Beascoa, registrado en tapa dura y con 48 páginas. Un único formato disponible deja fuera Kindle para esta pequeña biblioteca de Pequeñas manitas.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada abarca de 0 a 3 años y el conjunto suma 48 páginas. Los cuatro volúmenes son de cartón, con esquinas redondeadas, y se guardan en una caja de aproximadamente 10 centímetros de altura. El tamaño reducido facilita que los niños los sostengan y pasen las páginas con ayuda cuando sea necesario.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - Pequeña biblioteca (Pequeñas manitas) comparte pequeña biblioteca, sin el asunto de dormir en el título. Bluey. Libro juguete - ¿Dónde están Bluey y Bingo?: Busca y encuentra (Pequeños curiosos) propone buscar a Bluey y Bingo.",
+      "texto": "Pequeña biblioteca comparte la presentación en cuatro mini-libros de cartón y el puzle formado con las contracubiertas, pero ofrece historias de Bluey y su familia sin limitarse al descanso. Bluey y sus amigos conserva el formato manipulable y desplaza el protagonismo hacia los compañeros de Bluey, mientras Hora de dormir organiza sus relatos alrededor de la rutina nocturna.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788448867775",
-        "isbn-9788448870355",
-        "isbn-9788448870812",
-        "isbn-9788448867492",
-        "isbn-9788448870973"
+        "isbn-9788448870355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cf40560b9da6dc3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20b0854d7891d481",
+  "origen": "copilot-web"
 }

@@ -4,53 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan fantasía con componente romántico y arranque de serie hallan en La diosa de la ilusión (edición especial con cantos tintados): Las Islas Verran: Libro 1 una puerta de entrada de 528 páginas. El título lo identifica como el n.º 1 de Las Islas Verran, escrito por Madeline Taylor y publicado por Faeris.",
+      "texto": "Libro 1 de Las Islas Verran, collar que ata a Ivy Pomeroy a un rey despiadado, abre Madeline Taylor para lectores de romantasy de enemigos aliados. Asesina y amante del rey busca arma para liberarse junto a Thorne, segador de almas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, con 528 páginas, incluye papel de amante, asesina particular y mascota obediente bajo collar encantado. Atracción, secretos letales y batalla por supervivencia piden lector juvenil mayor.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alianza frágil por misma arma y rumores de poder oscuro amenazan reino e Isla de la Ilusión. Nada parece lo que es cuando libertad de Ivy depende de destruir a quien la domesticó.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta tirada de Faeris corresponde a la edición especial con cantos tintados en tapa dura y 528 páginas, con ISBN 9788419988935. Su lanzamiento figura con fecha 2026-03-05 en castellano.",
+      "texto": "Edición especial con cantos tintados en tapa dura de Faeris distingue este primer tomo. Traducción de María del Puerto Barruetabeña Diez acompaña también Kindle y audiolibro.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa dura y Kindle, la primera entrega la edición especial con cantos tintados de 528 páginas de Faeris y el acabado de cantos tintados. El formato Kindle prescinde de esa encuadernación física.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "traduccion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el reclamo de edición especial con cantos tintados con Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados, pero se sitúa en el universo de Las Islas Verran. A diferencia de El malvado y la maldita: Edición con cantos tintados: 2 (BestiesBooks), que figura como segunda entrega, aquí se abre la serie.",
+      "texto": "Starside también junta dragones, dioses, enemies to lovers y muerte con Alex Aster. Legado I. Ecos de tormenta trae cantos tintados y lucha, sin collar de Ivy ni Isla de la Muerte.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410396111",
-        "isbn-9788427055414"
+        "isbn-9791387949044",
+        "isbn-9788408312772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c7443adc7b27ed3",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "9ee2e91ad46d0e1f",
+  "origen": "meta-web"
 }

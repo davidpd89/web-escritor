@@ -4,20 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 5 años, letra MAYÚSCULA, textos cortos y vocabulario sencillo guían a primeros lectores de Gemma Brie. Animales fantásticos, ilustraciones a todo color y un aprendizaje por libro completan la propuesta.",
+      "texto": "Desde los 4 años, el segundo y último cierre de Aprende a leer con los Animolones sirve a quien empieza a descifrar frases breves. Un fallo callado por miedo a entristecer a otra persona mueve este volumen en mayúsculas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "titulo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 4 años, el lomo fino de 0,4 centímetros y 98 gramos cabe en manos pequeñas sin cansar. Las 48 páginas en tapa blanda reducen el esfuerzo inicial con vocabulario escueto y trazos grandes.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprende a leer con los Animolones 1 - Amigos nuevos abre la serie de Gemma Brie también en letra MAYÚSCULA. Aprende a leer con los Animolones 2 - Me equivoqué continúa con emociones reconocibles y un secreto que no se cuenta.",
+      "texto": "Con Amigos nuevos comparte tipografía en mayúsculas y personajes fantásticos, aunque aquí el conflicto nace de un tropiezo oculto y no del primer encuentro con el grupo. El salto de entrega mantiene el mismo tono ligero.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387949808"
@@ -26,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f21c1ed274c7a85",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ff9074fed918b01f",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para quien empieza Diario de Greg y quiere las dos primeras aventuras en estuche. Greg pasa de pasillos con grandullones a ocultar un incidente de verano que Rodrick conoce.",
+      "texto": "Los dos primeros libros de Diario de Greg están reunidos en este estuche para lectores desde los 7 años. Permite comenzar la serie y continuar inmediatamente con La ley de Rodrick. Las historias presentan los problemas escolares de Greg Heffley y un secreto de las vacaciones que su hermano conoce y puede utilizar contra él.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Diario de Greg - Mejores amigos también es estuche para regalar, pero junta Un pringao total con ¡Un chico super guay!. Diario de Greg 1 - Un pringao total añade cantos tintados y olor a queso a solo el primer libro.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años pueden leerse los dos volúmenes incluidos en este estuche, que suman 448 páginas. Un pringao total presenta las dificultades de Greg Heffley en el instituto, mientras que La ley de Rodrick desarrolla un conflicto relacionado con un secreto de las vacaciones. La división en dos libros permite seguir las primeras aventuras del personaje en orden.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Greg 1: un pringao total ofrece por separado la historia inicial que aparece en este estuche. Diario de Greg 3: ¡Esto Es El Colmo! continúa la colección después de los dos libros reunidos. El estuche permite seguir consecutivamente los comienzos de Greg en el instituto y sus conflictos con Rodrick antes de avanzar hacia la tercera entrega.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427220850",
-        "isbn-9788427251922"
+        "isbn-9788427200074",
+        "isbn-9788498672220",
+        "isbn-9788427220850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c0e896b8a82e03c5",
-  "origen": "meta-web"
+  "fuente_hash": "c0b2b43a0b8ff08d",
+  "origen": "copilot-web"
 }

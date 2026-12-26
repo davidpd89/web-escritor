@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Duodécimo tomo de la serie de Hideaki Sorachi, pensado para lectores habituados al choque entre parodia costumbrista y peleas callejeras. La llegada de una aprendiz altera a Gin y expone a Otose en Kabukichô.",
+      "texto": "El duodécimo volumen se dirige a seguidores del manga que disfrutan de los cambios bruscos entre comedia absurda y acción. La llegada de una aspirante a discípula altera las relaciones de poder del barrio, mientras las pequeñas preocupaciones cotidianas mantienen el componente humorístico.",
       "evidencias": [
         "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada desde los 12 años. El peligro que afronta Otose y las tensiones entre las fuerzas dominantes del barrio introducen situaciones amenazantes, compensadas en el planteamiento editorial por episodios cómicos relacionados con la vida diaria.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Quinientas sesenta páginas alternan una amenaza sobre el equilibrio de facciones de Edo con gags de Año Nuevo, San Valentín y bollos anpan. El conflicto mezcla tensión de barrio con sátira absurda.",
+      "texto": "La aparición de una joven que quiere seguir a Gin desencadena problemas entre los grupos que controlan Kabukichô. El volumen alterna esa crisis y el peligro que amenaza a Otose con situaciones humorísticas relacionadas con celebraciones, alimentos y costumbres cotidianas.",
       "evidencias": [
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Gintama nº 11/26 comparte el desorden coral en Edo, aunque este volumen añade el detonante de la nueva discípula. Respecto a Gintama nº 10/26, sube el volumen de la fricción entre los cuatro polos del distrito.",
+      "texto": "Gintama nº 10/26 utiliza una espada encantada y la personalidad otaku de Hijikata para combinar situaciones disparatadas con enfrentamientos. La duodécima entrega conserva esa convivencia entre acción y humor, aunque el detonante pasa a ser una nueva discípula y las rivalidades del barrio.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387920302",
-        "isbn-9791388100383"
+        "isbn-9791387920302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ea9a7984340fa10",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "adb132609d2c62ac",
+  "origen": "chatgpt-web"
 }

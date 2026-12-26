@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zoe & Axel (Serie Amores platónicos, 3) (Novela), de Ines Garber, pertenece a una serie de romance juvenil. El título identifica a Zoe y Axel como figuras centrales y señala expresamente su pertenencia a Serie Amores platónicos, con el número 3. Es una lectura vinculada a esa continuidad romántica, por lo que la posición indicada resulta relevante para seguir la serie.",
+      "texto": "La tercera entrega de Amores platónicos interesa desde los 14 años a lectores de romances de desarrollo lento. Zoe y Axel tienen gustos y temperamentos opuestos, pero comparten su comodidad con el silencio y su desconocimiento del enamoramiento. La relación se construye a partir de esas diferencias y afinidades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 448 páginas de Zoe & Axel (Serie Amores platónicos, 3) (Novela) se publican en formato de bolsillo con encuadernación de tapa blanda. Booket edita esta obra de Ines Garber en castellano, con el ISBN 9788408323303. El volumen corresponde al título identificado con el número 3 de Serie Amores platónicos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, Zoe & Axel desarrolla una historia sentimental centrada en el descubrimiento del primer amor. Sus protagonistas muestran distintas maneras de pensar y actuar, pero comparten cierta inexperiencia afectiva. La premisa disponible se concentra en la atracción y las diferencias personales, sin describir violencia ni situaciones sexuales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Zoe actúa de manera espontánea y rechaza las matemáticas, mientras Axel es reflexivo y disfruta con ellas. A pesar de esas diferencias, ambos valoran el silencio y desconocen qué significa enamorarse. El conflicto romántico se desarrolla mediante una aproximación gradual entre dos personalidades aparentemente incompatibles.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo llamarte amor 2. En susurros (Novela), de Alina Not, comparte con Zoe & Axel (Serie Amores platónicos, 3) (Novela) su relación con el romance juvenil y las narraciones identificadas mediante números. La diferencia está en su presentación: Cómo llamarte amor 2. En susurros anuncia una continuación bajo ese título, mientras que Zoe & Axel identifica a sus personajes y su pertenencia a Serie Amores platónicos.",
+      "texto": "El cielo que nos une también desarrolla una relación romántica a partir de un vínculo cercano, aunque utiliza la amistad como punto de partida. Bad Ash 2. Sin miedo pertenece igualmente al romance juvenil y destaca la intensidad de la atracción. Zoe & Axel construye su relación mediante un acercamiento lento entre dos personajes de temperamentos opuestos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408292296"
+        "isbn-9788408268383",
+        "isbn-9788408319993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fd88183a7715546",
+  "encargo": 2,
+  "fuente_hash": "5963a926f60bfed2",
   "origen": "copilot-web"
 }

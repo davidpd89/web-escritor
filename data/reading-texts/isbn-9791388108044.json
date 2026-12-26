@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heba Al-Wasity firma Weavingshaw, una novela extensa de 496 páginas publicada por Faeris. Su extensión la sitúa entre las lecturas largas, con un único título propio como centro de la obra.",
+      "texto": "La combinación de romance gótico y misterio sobrenatural atraerá a lectores de fantasía oscura desde los 14 años. La búsqueda de un fantasma, el precio de los secretos y la atracción hacia un mercader peligroso sostienen el conflicto sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Heba Al-Wasity publica Weavingshaw con Faeris en tapa blanda de 496 páginas. También está en Kindle, así que el mismo volumen extenso existe en impreso y en digital. La edición en castellano lleva fecha 2026-04-01.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de los 14 años. La historia aborda la enfermedad grave de un familiar, la amenaza de internamiento psiquiátrico y la posible pérdida de libertad de la protagonista, además de incorporar referencias a sacrificios y sangre.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La capacidad de Leena Al-Sayer para comunicarse con el mundo de los muertos convierte su secreto en una herramienta de negociación. El pacto con el Santo del Silencio desemboca en una búsqueda contrarreloj dentro de una propiedad sobrenatural que amenaza con destruirlos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viento del Norte, de Alexandria Warwick, comparte el terreno de fantasía y romance con un título centrado en el viento. Alfa, de Ali Hazelwood, se presenta con un título de una palabra, frente al nombre propio Weavingshaw de Heba Al-Wasity.",
+      "texto": "Oscura comparte la ambientación gótica y el enfrentamiento con poderes sobrenaturales, aunque continúa una historia iniciada en Anatema. Donde duermen las sombras desarrolla el componente romántico mediante el cruce de dimensiones, frente al pacto y la investigación fantasmal de Weavingshaw.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419988799",
-        "isbn-9788419988164"
+        "isbn-9788427055605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2385ef4ff4ceb4fd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c940029d5075f6ba",
+  "origen": "chatgpt-web"
 }

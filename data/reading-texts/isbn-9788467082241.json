@@ -4,19 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jack Anderson pone a Moriarty en el título de El regreso de Moriarty: 1. El título lo identifica como el n.º 1, con 480 páginas de misterio.",
+      "texto": "Inicio de la serie Los enigmas de Moriarty para aficionados al whodunit que prefieren investigar desde el lado del villano. Jack Anderson traslada al antagonista tras las cataratas de Reichenbach, con traducción de Aleix Montoto Llagostera. Alcanzó el nº 176 en Misterios de detectives tradicionales el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Espasa publica El regreso de Moriarty: 1 en tapa blanda y Kindle, sin audiolibro. La versión impresa tiene 480 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "El motor del relato es un reto póstumo que obliga a Hugo Strahm a resolver un envenenamiento y un robo en Baviera sin ser descubierto. Editorial Espasa ofrece 480 páginas en tapa blanda y Kindle, con la mirada de Clara Mendel como amenaza constante.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
@@ -24,20 +25,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Malditos, de Arturo del Burgo, se compara como otra novela de misterio del catálogo. Jack Anderson se diferencia al centrar el título en el regreso de Moriarty.",
+      "texto": "A diferencia de Sherlock Holmes Comic, invierte el arquetipo deductivo y alarga el misterio en un escenario centroeuropeo. Frente a Detectives de barrio, prescinde de la comedia costumbrista para apostar por el enigma gótico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467081428"
+        "isbn-9788466242868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "477773ccce8a9270",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "393e8b3138cf4fa8",
+  "origen": "gemini-web"
 }

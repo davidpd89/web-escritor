@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles a los que atraiga la botánica, a partir de Mamina y su aprendiz de botánica / Mamina and Her Botanical Apprentice, de Gina Jaramillo. Con 48 páginas, no sirve a quien busque una novela juvenil extensa.",
+      "texto": "De 7 a 10 años, para quien disfruta historias de abuela y nieta con plantas que curan. Gina Jaramillo convierte tés, ungüentos y remedios de Mamina en jardín de historias y duelo suave.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura grande y 48 páginas, pensada para 7 a 10 años y lectura compartida con calma. El formato álbum deja respirar saberes ancestrales, raíces y vínculo entre abuela y nieta.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mamina y su aprendiz de botánica / Mamina and Her Botanical Apprentice, de Gina Jaramillo, se publica solo en tapa dura. Con 48 páginas, la cubierta rígida facilita sujetarlo entre dos personas durante la lectura compartida y apoyarlo abierto sin que se doble. También aguanta mejor que una tapa blanda el paso de mano en mano propio de un libro infantil breve.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Peloti y el mundial / Peloti and the Soccer World Cup, de Gina Jaramillo, Mariana Anzorena, Daniel González, Rafael Igartúa, Sebastián Kohan, por compartir a Gina Jaramillo y público infantil. La diferencia está en el tema: botánica frente a un mundial de fútbol, y en la autoría única frente a cinco nombres.",
+      "texto": "Peloti y el mundial usa el fútbol y 48 selecciones para abrir geografía, historia y cultura. Comparte autora, Gina Jaramillo, pero cambia el estadio por un jardín íntimo de botánica y memoria.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9786073872706"
@@ -39,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0cb5e368fcd5ff6",
+  "encargo": 2,
+  "fuente_hash": "d51af5521dc3f747",
   "origen": "meta-web"
 }

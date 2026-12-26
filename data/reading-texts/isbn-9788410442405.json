@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nacho Carreras Ojea firma Nudos de sal (Novela) como novela de misterio y aventuras. Quien busca ficción con enigma y movimiento, sin serie indicada en el título, tiene aquí una obra autónoma.",
+      "texto": "A lectores de detective aficionado les recomiendo a Alfredo Otero, jubilado en las Rías Baixas. El cadáver de su mejor amigo aparece en una urbanización exclusiva. Nacho Carreras Ojea lo empuja a resolver el crimen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "336 páginas en tapa blanda componen Nudos de sal (Novela), de Nacho Carreras Ojea, en Roca Editorial. También hay Kindle para esta novela de misterio y aventuras. La tapa blanda es la única opción impresa disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Un año después, el policía Teo Costas es brutalmente atacado. Venganza o saber demasiado quedan como hipótesis. Alfredo cae en espiral obsesiva entre verdad y mentira, con giros y secretos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigma del retrato comparte la presencia de un enigma como motor, a juzgar por su título. Nudos de sal (Novela) añade el componente de aventuras que marca su clasificación editorial.",
+      "texto": "Este libro mata lleva un relato de misterio escolar a un crimen real en la escuela. Nudos de sal lleva a un jubilado a obsesionarse tras hallar muerto a su amigo. Ambos convierten a no profesionales en investigadores; cambia el aula por las Rías Baixas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409953790"
+        "isbn-9788427056176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93083cba05f34b42",
+  "encargo": 2,
+  "fuente_hash": "4e98fb6a7dfc45bf",
   "origen": "meta-web"
 }

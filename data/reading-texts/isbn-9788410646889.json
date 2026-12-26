@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, se presenta como fantasía juvenil de aventuras. El título lo identifica como el n.º 1 de El Sendero del Guardabosques, una referencia directa para localizar el comienzo numerado de la serie. La figura del hijo de un traidor constituye el motivo central anunciado por el título.",
+      "texto": "Desde los 12 años, El Hijo del Traidor permite empezar El Sendero del Guardabosques por su primera entrega. La serie consta de 20 libros y comienza con Lasgol, un muchacho que busca limpiar el nombre de su padre mientras se forma como defensor del reino. La escuela, las rivalidades entre alumnos y las conspiraciones políticas sostienen el conflicto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL) se ofrece en tapa dura y tapa blanda. La edición de Harpercollins identificada con el ISBN 9788410646889 corresponde a la tapa blanda, tiene 432 páginas y está publicada en castellano. La tapa dura constituye la otra opción de encuadernación.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, la historia presenta a Lasgol sometido al rechazo de su aldea por la acusación de traición contra su padre. El entrenamiento en la escuela de Guardabosques se combina con asesinatos, amenazas y conflictos políticos. La hostilidad de sus compañeros y el peligro físico aportan momentos de tensión a una aventura de formación.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de justicia para el padre de Lasgol convive con su aprendizaje en un campamento secreto del norte. La formación dura cuatro años y exige superar pruebas junto a otros aspirantes. El conflicto personal del protagonista se amplía mediante intrigas que afectan a la seguridad del reino, de modo que la aventura combina aprendizaje y conspiración.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto del rey: (El Sendero del Guardabosques, Libro 2) (JUVENIL), de Pedro Urvi, comparte con El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL) la serie El Sendero del Guardabosques y su orientación fantástica juvenil. La diferencia está en la numeración y el asunto anunciado: El Hijo del Traidor lleva el número 1, mientras que El secreto del rey lleva el número 2 y desplaza la atención hacia un secreto relacionado con el rey.",
+      "texto": "El secreto del rey continúa la trayectoria de Lasgol y sus compañeros durante el segundo año de formación, con una guerra que amenaza al reino. Acero y magia 2 también pertenece a una saga juvenil de fantasía con peligros y amistad. El Hijo del Traidor establece el origen del conflicto familiar y presenta la escuela de Guardabosques desde el principio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788410646896"
+        "isbn-9791387517229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1f0078c4e402642",
+  "encargo": 2,
+  "fuente_hash": "01e578581a4527aa",
   "origen": "copilot-web"
 }

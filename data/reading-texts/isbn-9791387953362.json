@@ -4,37 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien lee cómic de terror en forma de narraciones y acepta un tono escalofriante y perturbador, como anuncia el título. No encaja con quien evite el terror o busque una única novela gráfica larga, porque reúne relatos en 128 páginas.",
+      "texto": "El Creep presenta cinco números de relatos breves para quien busca terror en cómic sin seguir una trama larga. Reúne a firmas como Gabriel Hernández Walta, Eduardo Risso, Tradd Moore, Joshua Williamson y Ted Raimi, procedentes del cómic, el cine y la televisión.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para leer sus 128 páginas y transportarlo con facilidad. Quien lo quiera para colección debe tener en cuenta que no hay edición en tapa dura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada historia funciona como una pieza separada dentro de una antología vinculada a la serie de televisión Creepshow. Esa variedad permite cambiar de tono y de creadores en pocas páginas, con el anfitrión El Creep como hilo conductor entre entregas perturbadoras.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte a Alex Paknadel con DC contra vampiros: Guerra a tumba abierta y con Cult of the Lamb nº 01 (Novela gráfica). Se diferencia de ambos en que Creepshow: ¡¡¡Narraciones escalofriantes y perturbadoras!!! se presenta como conjunto de narraciones de terror, con Jeremy Adams y Rachel Pinnelas también en la autoría.",
+      "texto": "DC contra vampiros: Guerra a tumba abierta comparte a Alex Paknadel y el horror sobrenatural, pero se apoya en una saga vampírica continuada. Aquí, en cambio, los relatos se cierran por separado y no exigen conocer un universo previo de superhéroes.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419811011",
-        "isbn-9791388102035"
+        "isbn-9788419811011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "658780c5acfd8392",
+  "encargo": 2,
+  "fuente_hash": "dc437091c2a9f596",
   "origen": "meta-web"
 }

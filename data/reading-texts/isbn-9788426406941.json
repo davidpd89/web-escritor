@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de 200 páginas de Karina Sainz Borgo. No encaja con quien prefiere géneros como fantasía o misterio.",
+      "texto": "Debut de 200 páginas sobre desarraigo y asedio, dirigido a quienes siguen narrativa contemporánea de tensión política. Encaja con lectores que buscan la primera edición de catálogo de Karina Sainz Borgo.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro físico de 200 páginas y se presta o se regala con facilidad. En Kindle se lleva en el móvil o en un lector sin cargar el volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de Aurora Peralta y la toma del piso empujan a Adelaida a usar un salvoconducto inesperado. La trama mide cada gesto de cautela en una ciudad donde la impunidad dicta el paso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Lumen fechada en 2019, con 200 páginas y 386 g, correspondiente al estreno editorial de la novela. Se diferencia del bolsillo posterior por su presencia física de novedad.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Nazarena (Hispánica), también de Karina Sainz Borgo, por compartir autora. Este título es La hija de la española (Narrativa) y tiene 200 páginas.",
+      "texto": "Frente a Nazarena, sustituye la intriga de casa cerrada por el desamparo de una vecindad tomada. Con El Tercer País comparte el peso del duelo, aunque aquí el salvoconducto abre una huida civil.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788426407863",
         "isbn-9788410299429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f18e6454bfec6a1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c31d1ba265bf9dd4",
+  "origen": "gemini-web"
 }

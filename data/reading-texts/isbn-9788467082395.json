@@ -1,48 +1,40 @@
 {
   "id": "isbn-9788467082395",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sótano, de Roberto Leal, pertenece a la narrativa de misterio y utiliza un espacio cerrado como referencia central de su título. La obra tiene 344 páginas y está clasificada editorialmente dentro del misterio.",
+      "texto": "Apropiado para aficionados al suspense psicológico centrados en vigilancias y culpa previa. Roberto Leal construye 344 páginas en torno a Samuel y Mia, y ocupó el puesto 28 en Thrillers psicológicos el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 344 páginas de El sótano corresponden a la edición en tapa blanda de Editorial Espasa. La obra de Roberto Leal también figura en Kindle y audiolibro, con opciones de lectura digital y escucha además del volumen impreso en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Un antiguo sospechoso por la desaparición de su pareja fija su interés en una mujer casada tras recibir unas cartas. El acecho desde un sótano sostiene la tensión más allá de la pesquisa policial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El sótano, de Julio Verdú Baeza, comparte título con El sótano, de Roberto Leal, y ambos figuran entre las lecturas relacionadas con el misterio. La diferencia inmediata para quien los busca es la autoría: Roberto Leal firma la edición de Editorial Espasa de 344 páginas, mientras que Julio Verdú Baeza aparece como autor de la otra obra homónima.",
+      "texto": "Comparte el gusto por los giros oscuros con La mala hija, aunque concentra el conflicto en el seguimiento íntimo más que en un entramado familiar amplio. Frente a Los Huérfanos, rebaja el reparto coral para encerrar la amenaza en dos miradas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409958979"
+        "isbn-9788423367344",
+        "isbn-9788408324751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cbd1cbe531ab81a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "8001d40361f8d3b5",
+  "origen": "gemini-web"
 }

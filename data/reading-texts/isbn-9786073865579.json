@@ -3,30 +3,36 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única alternativa registrada es tapa blanda en Grijalbo Mondadori, con 384 páginas pensadas para subrayar o releer por tramos. No contempla edición digital ni audio dentro de los formatos disponibles.",
+      "modulo": "para_quien",
+      "texto": "Adultos que se preguntan por el sentido tras un susto encontrarán aquí a Hugo Cuesta, abogado accidentado en moto. Sin perder la conciencia, piensa en morir, quedar mutilado o sufrir secuelas.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Prólogo de José Ramón Ayllón enmarca esta edición en tapa blanda de Grijalbo Mondadori, con Viktor Frankl como referencia. Lo distintivo documentado es ese umbral: solo una cosa importa más que la vida, su sentido.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer: Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer. comparte el propósito de reflexionar sobre la vida cotidiana. Se separa de Agenda de Diario para estoicos (Ed. limitada 2027): 366 días de escritura y reflexión sobre el arte de vivir, de Ryan Holiday, Stephen Hanselman: Agenda de Diario para estoicos (Ed. en que no se plantea como agenda diaria sino como un volumen de 384 páginas.",
+      "texto": "Cómo ser un escéptico busca sentido desde Cicerón y la duda con mente abierta. Antes de irte, ¡recuerda vivir! parte de un accidente concreto, frente a los cinco pilares de A vivir también se aprende.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410121591",
-        "isbn-9788425438929"
+        "isbn-9788434441286",
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f8e0af26a47c5d1",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "1460e332e1be7cc0",
+  "origen": "meta-web"
 }

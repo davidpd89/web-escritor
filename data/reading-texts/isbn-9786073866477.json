@@ -3,32 +3,39 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial edita el libro de Vania Bachur solo en tapa blanda. Son 208 páginas en castellano, sin otro formato en la lista.",
+      "modulo": "para_quien",
+      "texto": "Vania Bachur utiliza humor, anécdotas y ejercicios para abordar las crisis personales de la vida adulta. Interesa a lectores que buscan reflexionar sobre salud mental, vínculos familiares y autoestima sin un tono académico. Los quince consejos relacionan las dificultades cotidianas con la posibilidad de cambiar hábitos y perspectivas.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Los quince consejos combinan experiencias personales con actividades de reflexión sobre bienestar emocional y relaciones familiares. El libro incorpora aportaciones de profesionales al tratar la salud mental. Los ejercicios buscan trasladar cuestiones como los límites familiares y el amor propio a decisiones concretas de la vida adulta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hasta el toto: 30 cosas por las que ya no paso, de Sara López (Sarusqui), también enumera en el título, con 30 cosas frente a los 15 consejos de Vania Bachur. Curvy, de Covadonga D'Lom, Flavita Banana, no usa esa enumeración.",
+      "texto": "Hasta el toto también utiliza un tono directo y humorístico para hablar de límites personales, pero organiza sus reflexiones alrededor de situaciones que ya no se quieren tolerar. Los 15 consejos malvados amplían el enfoque hacia la salud mental y las crisis adultas. Curvy comparte el humor ilustrado y la reivindicación de la autoestima corporal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387809102",
-        "isbn-9788426402820"
+        "isbn-9788426402820",
+        "isbn-9791387809102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f22fd8a0ce97114",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "43e23e2398683c83",
+  "origen": "copilot-web"
 }

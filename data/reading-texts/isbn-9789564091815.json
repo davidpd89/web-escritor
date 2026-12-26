@@ -1,45 +1,39 @@
 {
   "id": "isbn-9789564091815",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se me sale la oscuridad, de Sofía Argüello Sabja, es poesía en 94 páginas con la oscuridad como imagen que se escapa del yo. Quien lea poemarios breves y de título confesional encuentra aquí esa medida corta, no una antología extensa.",
+      "texto": "Conviene a lectores de poesía íntima entre prosa poética y verso libre, en 94 páginas. Sofía Argüello Sabja escribe textos como fragmentos de diario o carta nunca enviada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se me sale la oscuridad, de Sofía Argüello Sabja, puede comprarse en tapa blanda de Aguja Literaria o en Kindle. El poemario en castellano tiene 94 páginas, está clasificado como poesía y lleva fecha del 2026-08-04. La elección real es impreso blando frente a edición digital, porque no hay audiolibro para estos poemas.",
+      "modulo": "encaje_documentado",
+      "texto": "Angustia, pérdida, amor y búsqueda de sentido se cuentan desde dolor cercano. Cada texto funciona suelto como apunte íntimo, sin arco narrativo continuo que lo ordene.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las lindes del tiempo, de Ana María Romero Yebra, pone el acento poético en el tiempo. Se me sale la oscuridad lo pone en una oscuridad que sale del cuerpo, imagen más física que temporal.",
+      "texto": "Inventario del tránsito explora memoria, exilio, amor y pérdida, desplazamiento frente a diario íntimo y carta nunca enviada. Julia de Burgos cuenta en verso infancia de poeta puertorriqueña, público y forma distintos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399039962"
+        "isbn-9791399297522",
+        "isbn-9786073947244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "977da779ece89f51",
+  "encargo": 2,
+  "fuente_hash": "5317a335a2bb150f",
   "origen": "meta-web"
 }

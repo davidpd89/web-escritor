@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de relatos con fantasmas y de la narrativa de Jeanette Winterson. Sus 304 páginas reúnen piezas breves, por lo que quien busque una novela con una sola trama encontrará aquí otra estructura.",
+      "texto": "Trece relatos de terror gótico en 304 páginas, dirigidos a quienes buscan espectros adaptados a redes y pantallas. Jeanette Winterson mezcla cuento y ensayo, traducida por Laura Martín de Dios. Sirve para lecturas breves con filo conceptual.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 304 páginas se leen bien por relatos, sin necesidad de seguir un orden estricto. En Kindle se lleva entero en el móvil y permite retomar cada pieza en trayectos cortos.",
+      "modulo": "encaje_documentado",
+      "texto": "Traslada el acecho de las casonas clásicas a aplicaciones y entornos virtuales donde lo muerto sigue reclamando presencia. El conflicto difumina fronteras entre recuerdo, venganza y control.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Las naranjas no son la única fruta (Narrativa), de Jeanette Winterson, pero aquel es una novela y este es un libro de relatos. También comparte autora con Un Aladino y dos lámparas (Narrativa), de Jeanette Winterson, aunque cada título cambia de forma y de materia dentro de la obra de la autora.",
+      "texto": "Conecta con Un Aladino y dos lámparas en la especulación sobre el relato, pero privilegia el sobresalto breve sobre la alegoría larga. Frente a Las naranjas no son la única fruta, desplaza el conflicto del dogma familiar a la intromisión espectral.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426432339",
-        "isbn-9788426409195"
+        "isbn-9788426409195",
+        "isbn-9788426432339"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0dc289f4155b6a06",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c4de7c878c07207a",
+  "origen": "gemini-web"
 }

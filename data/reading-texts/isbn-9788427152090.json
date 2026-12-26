@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la religión y la espiritualidad como temas literarios. Su planteamiento poético responde a intereses distintos de los de quien busca una novela con personajes y una trama argumental.",
+      "texto": "Lectores de poesía espiritual y cultura india encuentran 103 poemas de Rabindranath Tagore. Naturaleza, trabajo, infancia, deseo, pérdida y muerte se vuelven conversación íntima con Dios.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada poema ofrece una escena breve, visual y accesible para lectura personal, oración o aula. Gitánjali permite avanzar por piezas cortas y detenerse en una imagen sin seguir una trama continua.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Mensajero contiene 164 páginas en castellano. Su extensión permite llevar el poemario durante los desplazamientos, alternar la lectura de distintas composiciones y realizar anotaciones sobre el papel.",
+      "modulo": "esta_edicion",
+      "texto": "Manuel Díaz Gárriz traduce directamente del bengalí y añade notas culturales y lingüísticas. También incluye pasajes del discurso del Premio Nobel de Literatura de Rabindranath Tagore.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Obras De Rabindranath Tagore: Mashi, Y Otros Cuentos..., de Rabindranath Tagore, aunque presenta una diferencia de género literario. Mientras aquel volumen reúne cuentos, Gitánjali (ofrenda de poemas): 45 (Litteraria) ofrece composiciones poéticas vinculadas a la espiritualidad.",
+      "texto": "El profeta, de Khalil Gibran, es una fábula espiritual en edición ilustrada. Gitánjali reparte la búsqueda en 103 poemas breves de Tagore, con notas sobre lengua y cultura india.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021174192"
+        "isbn-9788425370021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f0ce60fc3d501db",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b44737f214381993",
+  "origen": "meta-web"
 }

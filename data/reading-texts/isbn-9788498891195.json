@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una novela larga de Adrian Tchaikovsky, con 518 páginas para sostener una lectura continuada. La edición de Alamut, de 21 de febrero de 2019, apunta a quien compra para conservar y releer. No encaja con quien quiere una historia corta, un relato suelto o narrativa fuera de la ciencia ficción.",
+      "texto": "Novela fundacional de 518 páginas sobre el éxodo humano. Adrian Tchaikovsky contrapone los restos de la Tierra con un mundo ya ocupado por otra evolución. Interesa a quienes buscan especulación biológica de largo aliento.",
       "evidencias": [
-        "categorias",
-        "autores",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa dura de Alamut, publicada el 21 de febrero de 2019, con 518 páginas. Esa encuadernación aguanta mejor relectura, préstamo y estantería que una tapa blanda de igual extensión. La contrapartida es el peso: para leer en transporte cada día resulta menos cómoda que un formato ligero.",
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de un refugio habitable choca con las consecuencias imprevistas de antiguos ingenieros. El conflicto enfrenta dos lógicas de supervivencia sin árbitro neutral. Sirve si atrae la ciencia ficción dura con perspectiva histórica.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Herederos del caos: 108, también de Adrian Tchaikovsky, por autoría y por el arranque compartido del título. Este volumen se titula Herederos del tiempo y tiene 518 páginas.",
+      "texto": "A diferencia de Huérfanos de la Tierra, centrada en persecuciones tras una contienda galáctica, aquí domina el encuentro de especies en un solo planeta. Con Herederos del caos abre el arco de legados que luego se ramifica.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891447"
+        "isbn-9788498891447",
+        "isbn-9788498891416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "919cefce31385651",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bebe8e4babeae43a",
+  "origen": "gemini-web"
 }

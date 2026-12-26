@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romance, juvenil y misterio y thriller enmarcan Marfil (Enfrentados 1), de Mercedes Ron. Enfrentados 1 lo identifica en el título como inicio de serie, así que no encaja con quien prefiere una novela autoconclusiva adulta.",
+      "texto": "Marfil abre la bilogía Enfrentados y se recomienda a lectores desde los 16 años que buscan romance con suspense. Tras sufrir un secuestro en Central Park, Marfil Cortés queda bajo la protección de Sebastian Moore. La atracción entre ambos complica una situación marcada por amenazas de muerte y secretos familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura protege sus 448 páginas y se presta a guardar la serie. Kindle reduce el peso de ese volumen para leer fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, Marfil incluye un secuestro, amenazas de muerte y una protagonista que debe afrontar las consecuencias psicológicas de la violencia sufrida. El romance con su guardaespaldas añade tensión emocional a una situación de peligro continuado. Sus 448 páginas combinan intriga personal, secretos y atracción sentimental.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El secuestro de Marfil altera su autonomía y convierte la protección de Sebastian Moore en una presencia constante. Las amenazas posteriores mantienen el peligro mientras surge una relación que ambos intentan controlar. La investigación sobre el pasado de la protagonista conecta el suspense con una atracción marcada por la dependencia y la desconfianza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mercedes Ron firma también Ébano (Enfrentados 2), continuación numerada de la misma serie que Marfil (Enfrentados 1). Culpa Vuestra (Culpables 4), también de Mercedes Ron, pertenece en cambio a Culpables.",
+      "texto": "Ébano continúa directamente la historia de Marfil y Sebastian, pero desplaza el conflicto hacia las mentiras descubiertas y la posibilidad del perdón. Marfil desarrolla primero el secuestro, las amenazas y el inicio de la atracción entre ambos. Culpa Vuestra también combina romance y conflictos intensos, aunque sitúa a su pareja protagonista ante los cambios de la paternidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417671723",
         "isbn-9791387924515"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1a651f52e424b91",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3203e277806a208d",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,41 @@
 {
   "id": "isbn-9791387787806",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ganar a toda costa (Phoebe), de Elsie Silver, se clasifica como romance. La mención (Phoebe) en el título lo vincula con esa denominación compartida por otros títulos de Elsie Silver.",
+      "texto": "Abrir Gold Rush Ranch en su entrega 1 conviene a lectores de romance contemporáneo con réplicas afiladas y roce laboral. Elsie Silver sitúa la historia entre establos, traducida por María José Losada Rey.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "320 páginas en tapa blanda componen la edición de Ediciones Pàmies. Ganar a toda costa (Phoebe) consta solo en ese formato.",
+      "modulo": "encaje_documentado",
+      "texto": "Una entrenadora decidida a sacar adelante un caballo difícil choca con Vaughn Harding, dueño del rancho y de su sueldo. El tira y afloja profesional expone vulnerabilidades que amenazan sus planes.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprender a ganar (Phoebe), de Elsie Silver, comparte autora, la mención (Phoebe) y el verbo ganar en el título. Ganar a toda costa (Phoebe) añade el matiz a toda costa frente al aprender de aquel otro título.",
+      "texto": "Comparte con Ganar al límite el humor punzante y la fricción entre metas personales y atracción. Cambia el reparto respecto a Aprender a ganar al centrarse en la jefatura del rancho y no en el entorno de amistades previas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387787813",
         "isbn-9791387787837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84f1e59443b6d750",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "58bd030348efc6af",
+  "origen": "gemini-web"
 }

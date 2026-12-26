@@ -4,35 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, La ciudad infinita puede atraer a lectores de ciencia ficción juvenil interesados en sociedades con normas restrictivas. Enzo vive en un edificio-burbuja cuyos habitantes desean trasladarse a la Ciudad, aunque él se resiste. Un descubrimiento altera su decisión y lo conduce a una búsqueda peligrosa que desafía una prohibición.",
+      "texto": "La Ciudad prohibida interesa a lectores de ciencia ficción juvenil desde los 12 años. Enzo vive en un edificio-burbuja del que todos desean marcharse, pero él se resiste. El descubrimiento de un secreto transforma esa decisión en una búsqueda peligrosa de respuestas.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La prohibición de viajar a la Ciudad y el peligro que afronta Enzo sostienen esta aventura recomendada desde los 12 años. La historia incluye restricciones a la libertad, secretos y situaciones de riesgo. El conflicto se centra en la incertidumbre y en las consecuencias de desafiar las normas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El deseo colectivo de abandonar un edificio-burbuja contrasta con la negativa de Enzo a trasladarse a la Ciudad. La aparición de un secreto transforma ese desacuerdo inicial en una aventura de investigación y riesgo. La novela plantea el conflicto entre aceptar las reglas del entorno y desobedecerlas para descubrir una verdad oculta.",
+      "texto": "La ciudad infinita plantea una sociedad donde los niños viven aislados en un edificio-burbuja y desean trasladarse a una Ciudad asociada con la diversión. Enzo rechaza ese proyecto hasta que encuentra información que cambia sus planes. La búsqueda posterior enfrenta su curiosidad con una prohibición.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La línea huérfana y La ciudad infinita presentan protagonistas que descubren secretos capaces de alterar sus planes. En la primera, una correctora vuelve a investigar una muerte sospechosa dentro de una editorial. En la segunda, Enzo desafía una prohibición para obtener respuestas sobre su mundo, en una aventura de ciencia ficción dirigida a lectores juveniles.",
+      "texto": "Dan Diésel 2 comparte el protagonismo juvenil y la aventura ligada a una situación familiar difícil. La ciudad infinita desarrolla el misterio dentro de un entorno futurista con restricciones de movimiento. Una oferta muy golosa utiliza también una misión complicada, pero desde la fantasía humorística infantil.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387595685"
+        "isbn-9788426149749",
+        "isbn-9788413921433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "65d7347ac2428dad",
+  "fuente_hash": "89cbcf0ce67a6651",
   "origen": "copilot-web"
 }

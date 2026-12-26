@@ -1,44 +1,37 @@
 {
   "id": "isbn-9791387641672",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jessica Francis Keane titula su novela Fonseca, con un solo nombre propio al frente y sin subtítulo que explique el tema. Sus 246 páginas la presentan como narrativa contemporánea de extensión media publicada por Impedimenta.",
+      "texto": "Una lectura para quienes disfruten de novelas inspiradas en episodios biográficos de figuras literarias. El viaje de Penelope Fitzgerald hacia una posible herencia en México combina dificultades económicas, responsabilidades familiares e intrigas en una residencia habitada por personajes de intereses enfrentados.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Impedimenta publica Fonseca, de Jessica Francis Keane, con 246 páginas en tapa blanda. Kindle figura también entre los formatos disponibles, así que se puede elegir entre impreso y pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "La posibilidad de recibir una herencia impulsa a una futura escritora a viajar con su hijo hasta una residencia situada en el desierto mexicano. Las disputas entre sus habitantes y las dudas sobre las promesas recibidas convierten la estancia en una experiencia de transformación personal marcada por la ironía.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Física de la tristeza, de Gueorgui Gospodínov, comparte un título breve y conceptual. Fonseca, de Jessica Francis Keane, se apoya en un nombre propio, mientras que Física de la tristeza se apoya en una emoción nombrada directamente.",
+      "texto": "A media luz comparte la atención literaria a las experiencias íntimas y a las relaciones personales durante la vida adulta. Fonseca sitúa esas preocupaciones en una reconstrucción biográfica donde la maternidad, las dificultades económicas y una herencia incierta determinan el rumbo de la protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387641634"
+        "isbn-9788426433688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f7be4c630b5edaf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "05057772b3f3eafd",
+  "origen": "chatgpt-web"
 }

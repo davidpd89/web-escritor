@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "824 páginas de George R. R. Martin en Joc de Trons (Cançó de gel i foc 1) piden compromiso con una fantasía larga desde el primer volumen. Amazon lo ubica en Juvenil (desde 12 años), y la editorial añade aventuras y novela juvenil.",
+      "texto": "Lectores en catalán que empiezan Cançó de gel i foc tienen aquí Joc de Trons, primer libro de la serie de George R. R. Martin en Alfaguara. Son 824 páginas en tapa blanda, bolsillo o Kindle, antes de seguir con Xoc de Reis como segundo volumen.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "titulo",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Xoc de Reis (Cançó de gel i foc 2) (Sin límites) continúa la numeración de Cançó de gel i foc tras este 1, así que es lectura posterior, no alternativa. Fuego y Sangre (Canción de Hielo y Fuego) (edición especial serie HBO): 300 años antes de Juego de Tronos. Historia de los Targaryen (Best Seller | Ficción) retrocede a los Targaryen en lugar de abrir la serie principal.",
+      "texto": "Xoc de Reis continúa como segundo volumen de Cançó de gel i foc en catalán. Joc de Trons abre la serie en esa lengua, antes de pasar a la historia Targaryen de Fuego y Sangre en castellano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788420487083",
-        "isbn-9788466395168",
-        "isbn-9788466387866"
+        "isbn-9788466381000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d14f2a1614fe2c8",
+  "encargo": 2,
+  "fuente_hash": "deb725b662990572",
   "origen": "meta-web"
 }

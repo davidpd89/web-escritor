@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matchstories Fantasy sitúa Dulces sueños en el cruce de fantasía y romance juvenil que firma Lydia A. Benavent. Sus 448 páginas piden una lectura seguida de una historia amorosa dentro de un mundo fantástico, no una novela breve autoconclusiva de otro tono.",
+      "texto": "Desde los 14 años, resulta adecuada para aficionados al romantasy con competiciones mortales y rivalidad amorosa. La aventura de Pixy combina el rescate de una persona querida con una disputa sucesoria en el territorio habitado por las pesadillas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada a partir de los 14 años, presenta una ambientación de fantasía oscura con asesinatos, conspiraciones y pruebas potencialmente letales. La protagonista también experimenta el rechazo de su sociedad debido a una maldición que condiciona su existencia.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Martínez Roca publica las 448 páginas en tapa blanda y también en Kindle. No hay audiolibro entre los formatos de Dulces sueños, así que la elección queda entre el volumen impreso y la pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "El secuestro de Axia obliga a Pixy a desobedecer las instrucciones de su sociedad y entrar en Fosc. Allí, una competición por la sucesión del Trono de sombras enfrenta su propósito de rescate con la atracción que comienza a sentir por el príncipe Nocte.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El beso del basilisco (Matchstories Romántica Fantasy), de Lindsay Straube, Dulces sueños comparte sello Matchstories y mezcla de romance con fantasía. Feral (Matchstories Romance Paranormal), de Nira Strauss, desplaza el acento hacia lo paranormal, mientras que el título de Lydia A. Benavent se presenta como Fantasy.",
+      "texto": "Donde duermen las sombras coincide en combinar sentimientos amorosos con el acceso a otras dimensiones. Su planteamiento pertenece al romantasy contemporáneo, mientras que Dulces sueños incorpora una competición sucesoria en la capital de las pesadillas y una misión de rescate.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427055308",
-        "isbn-9788427055186"
+        "isbn-9788427055605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "954b5c1e8b4b08a8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cc56f3ad1dec2fcd",
+  "origen": "chatgpt-web"
 }

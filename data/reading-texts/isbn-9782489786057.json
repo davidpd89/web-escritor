@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "13 a 15 años y fútbol 11 definen estas 84 páginas para leer el juego como un entrenador. Los Curiosos FC y Plume acompañan presión, bloque bajo, falso nueve y transiciones en 37 historias reales con esquemas. VAR, tiros libres, porteros y grandes clubes completan esa mirada táctica.",
+      "texto": "Las decisiones tácticas del fútbol 11 interesan a jóvenes de 13 a 15 años que quieren comprender el trabajo de un entrenador. El quinto volumen explica la presión, el bloque bajo, las transiciones y el falso nueve. Los esquemas permiten interpretar situaciones de partido y relacionar las decisiones individuales con el funcionamiento colectivo.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 13 y 15 años, el contenido introduce conceptos tácticos que requieren conocer las reglas básicas del fútbol. Las explicaciones incluyen el VAR, la colocación del portero y distintas formas de organizar el equipo. No presenta una historia de ficción ni conflictos sensibles; la dificultad procede del vocabulario técnico y del análisis de jugadas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Esquemas acompañan 37 historias reales sobre porteros, tiros libres, VAR y grandes clubes. Juegos con soluciones y cuestionario para la insignia Sub-15 cierran una lectura centrada en decisiones tácticas.",
+      "texto": "La presión defensiva, las transiciones y los movimientos del falso nueve se explican mediante treinta y siete historias reales con esquemas. El volumen relaciona estos conceptos con decisiones arbitrales y acciones de los porteros. Los juegos y el cuestionario final permiten comprobar si se han entendido las situaciones tácticas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enganchados al fútbol: Sub-13 - Los detectives del fútbol: 4 investiga enigmas con lupa para 11 a 13 años. Este Sub-15 cambia la lupa por falso nueve, chuleta de Jens Lehmann y tiro flotante.",
+      "texto": "Enganchados al fútbol: Sub-13 plantea enigmas sobre reglas y competiciones mediante casos detectivescos. Enganchados al fútbol: Sub-15 avanza hacia la interpretación táctica de los partidos, con conceptos como bloque bajo y falso nueve. Ambos incluyen actividades, pero el quinto volumen exige comprender cómo se organizan y reaccionan los equipos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9782489786040",
@@ -37,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5b4b6e3dbaeb130",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bae4cf8435d8f769",
+  "origen": "copilot-web"
 }

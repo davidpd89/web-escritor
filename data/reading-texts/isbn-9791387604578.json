@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amancio Prada presenta canciones vinculadas a San Juan de la Cruz en 152 páginas. Quien se interese por poesía y espiritualidad tiene un recorrido concreto; quien evite referencias religiosas preferirá otro poemario.",
+      "texto": "Edición musicalizada para oyentes y lectores que buscan unir el verso de San Juan de la Cruz con la voz de Amancio Prada. Vaso Roto Ediciones reúne 152 páginas con ilustraciones de Víctor Ramírez. Alcanzó el nº 2133 en Poesía europea el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "otros_papeles",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amancio Prada reúne en tapa blanda las 152 páginas de Cántico espiritual y otras canciones de San Juan de la Cruz: 2 edición: 17 (Poesía). El papel facilita volver a una canción concreta, comparar textos y dejar marcas para una lectura espiritual pausada. Para regalar, su extensión media lo sitúa entre el poemario breve y el libro de consulta.",
+      "modulo": "encaje_documentado",
+      "texto": "El cruce entre repertorio iniciado en 1977 y composiciones posteriores propone una escucha atenta del misticismo. Testimonios de María Zambrano y Gerald Brenan contextualizan el alcance del proyecto. Son 152 páginas en rústica.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Segunda edición en tapa blanda fechada el 1 de abril de 2026, con prólogo de Gemma Gorga, pinturas de Víctor Ramírez y código QR a las grabaciones. Suma el corpus poético completo junto a las canciones revisadas. Pesa 260 g.",
+      "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El profeta, de Kahlil Gibran, comparte el terreno espiritual, pero no parte de San Juan de la Cruz. Cántico espiritual y otras canciones de San Juan de la Cruz: 2 edición: 17 (Poesía) se apoya en esa figura y en la autoría de Amancio Prada.",
+      "texto": "Con El profeta comparte la gravitación espiritual del verso, pero aquí el núcleo es un diálogo musical con la tradición castellana. Frente a Gitánjali, añade archivo discográfico y aparato crítico de época.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788427152090",
         "isbn-9788411191296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e30f3d5d72ce265",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "176fc02c4f324432",
+  "origen": "gemini-web"
 }

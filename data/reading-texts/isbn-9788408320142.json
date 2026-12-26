@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El romance juvenil se combina aquí con el duelo y los prejuicios familiares. Es una lectura para quienes buscan relaciones sentimentales condicionadas por heridas anteriores. Carolina intenta que su padre recupere la ilusión tras enviudar, mientras Antía desconfía de una desconocida relacionada con él. Ambas deberán revisar sus ideas sobre los demás.",
+      "texto": "El duelo por una madre y los prejuicios familiares sostienen este romance recomendado desde los 14 años. Interesa a lectores de historias donde las relaciones afectivas se desarrollan junto a conflictos domésticos. Carolina intenta ayudar a su padre a recuperar su vida social, mientras Antía desconfía de una desconocida relacionada con su hermana Vera.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad mínima recomendada para una historia que aborda la muerte de una madre y un duelo prolongado. Carolina perdió a la suya durante la adolescencia y su padre continúa afectado siete años después. También aparecen tensiones familiares, desconfianza y relaciones sentimentales entre mujeres.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Dos situaciones familiares convergen alrededor de una relación que despierta desconfianza. Carolina lleva siete años intentando convivir con la ausencia de su madre y el aislamiento de su padre. Antía, preocupada por su hermana Vera, interpreta negativamente las acciones de una joven desconocida. La novela plantea cómo el dolor y los prejuicios afectan a los vínculos.",
+      "texto": "Carolina busca una forma de sacar a su padre del aislamiento provocado por la muerte de su esposa. Antía intenta reparar antiguos conflictos con su madre y proteger a Vera, pero sus sospechas sobre otra chica condicionan sus decisiones. La historia relaciona el duelo, los prejuicios y la posibilidad de establecer nuevos vínculos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ese algo especial también propone un romance juvenil donde asumir riesgos sentimentales resulta decisivo, mientras Tú eres mi persona añade el duelo y las tensiones familiares. Solo déjate llevar desarrolla una relación durante un viaje musical por la Ruta 66; aquí el acercamiento depende de superar desconfianzas dentro del entorno cotidiano.",
+      "texto": "Ese algo especial también plantea un romance juvenil donde asumir riesgos personales tiene consecuencias afectivas. Solo déjate llevar introduce una relación secreta durante una gira musical. Tú eres mi persona concentra la tensión en dos familias marcadas por el duelo, la desconfianza y las dificultades para aceptar nuevas relaciones.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dcfb79da22de8ee9",
+  "fuente_hash": "14f84009a18b5b84",
   "origen": "copilot-web"
 }

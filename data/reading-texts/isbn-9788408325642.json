@@ -4,53 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las novelas románticas de Penelope Douglas y en historias de extensión considerable. Sus 576 páginas se alejan de lo que busca quien prefiere relatos románticos breves o lecturas centradas en otros géneros.",
+      "texto": "Novela independiente de Penelope Douglas para lectores adultos atraídos por dramas góticos de convivencia forzada y límites morales. En 576 páginas sigue a Tiernan de Haas tras la muerte de sus padres.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Traslada a una joven huérfana a una cabaña apartada en Colorado bajo la tutela de Jake Van der Berg y sus hijos Noah y Kaleb. El conflicto nace de la erosión de las normas en un entorno incomunicado.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, en formato de bolsillo y en castellano. El volumen contiene 576 páginas y presenta la obra en una edición física de tapa blanda.",
+      "texto": "Tirada limitada en bolsillo por Booket que reúne el texto completo en un volumen manejable. Funciona como variante de estantería para quienes ya conocen el título.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo permite disponer de las 576 páginas de la novela en un ejemplar pensado para la lectura física. Su presentación combina una extensión considerable con un formato que facilita llevar el libro durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Five Brothers (Ficción) y Estuche Devil's night (Corrupt, Hideaway, Kill Switch y Nightfall) (Novela). Esta edición presenta una novela romántica en un volumen de bolsillo, mientras que el estuche reúne varias obras de Penelope Douglas. Five Brothers (Ficción) ofrece otro título de la misma autora para quienes desean continuar explorando su narrativa.",
+      "texto": "Comparte con Estuche Devil's night el registro gótico y transgresor de la autora, pero aquí prescinde de la venganza serializada para centrarse en un núcleo doméstico. Frente a Five Brothers, reduce el reparto masculino a una convivencia de supervivencia.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408326113",
-        "isbn-9788408318545",
-        "isbn-9788408319955",
-        "isbn-9788408325444"
+        "isbn-9788408318545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6843bf1a3ea3970b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "7b96f923a90686e9",
+  "origen": "gemini-web"
 }

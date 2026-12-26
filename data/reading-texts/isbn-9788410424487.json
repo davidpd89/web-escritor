@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La chica del asiento 2A, de Diana Wilkinson, está orientada a lectores adultos de misterio y thriller. El título sitúa la atención en una chica identificada por el asiento 2A, mientras la clasificación editorial combina misterio y aventuras.",
+      "texto": "Aficionadas a thriller psicológico con mentira social seguirán a Jade, que odia volar y reserva el 2A. Fingirse millonaria le exige pagar también asientos contiguos de la suerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lujo, viajes y nuevas oportunidades se tuercen con encuentro fortuito y atracción inquietante. Invitación sospechosamente perfecta arrastra a secretos, obsesiones y amenazas veladas con consecuencias irreversibles.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La chica del asiento 2A puede elegirse en tapa blanda o Kindle. La edición impresa de Principal de los Libros tiene 312 páginas en castellano, mientras Kindle figura como alternativa digital de la obra de Diana Wilkinson.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Las sombras de la noche (Principar Noir), de Eva Björg, comparte con La chica del asiento 2A su vinculación con el misterio. La diferencia está en el foco anunciado: Diana Wilkinson identifica a una chica mediante un asiento concreto, mientras Eva Björg utiliza las sombras nocturnas como referencia en el título.",
+      "texto": "La mujer de la habitación 11 parte de invitación a inauguración con Laura Blacklock. La chica del asiento 2A arranca en avión y fingimiento de riqueza, frente a secretos de pueblo en Cuenta atrás para salvarte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410424456"
+        "isbn-9791388259807",
+        "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dba8f2999eaf9e0c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2ce8ef2bb56fd285",
+  "origen": "meta-web"
 }

@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Saga la Fundación: (con: Preludio a la Fundación | Hacia la Fundación | Fundación | Fundación e imperio | Segunda Fundación | Los límites de ... | Fundación y tierra) (Best Seller | Ficción), de Isaac Asimov, encaja con lectores adultos de ciencia ficción que buscan la saga reunida. No encaja con quien quiera un solo volumen breve.",
+      "texto": "Estuche integral del Ciclo de la Fundación, pensado para lectores que quieren recorrer la saga de Isaac Asimov desde sus antecedentes hasta su conclusión. Las novelas exploran la psicohistoria de Hari Seldon y los conflictos políticos que amenazan la continuidad de una civilización galáctica. Interesa a quienes prefieren ciencia ficción de gran escala con reflexión histórica y filosófica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda como libro de bolsillo de Penguin Bolsillo, con 1202 páginas en total para el estuche de la Saga la Fundación. Es un conjunto para leer por partes en casa y guardar reunidos los títulos de Isaac Asimov, más que para cargar a diario un solo volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Saga de ciencia ficción política y exploración espacial centrada en la posibilidad de anticipar el futuro colectivo. Hari Seldon desarrolla la psicohistoria mientras el Imperio Galáctico afronta crisis y luchas de poder. Los distintos volúmenes amplían el conflicto hacia guerras planetarias, límites de la predicción y preguntas sobre los orígenes humanos.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo reúne los siete volúmenes del Ciclo de la Fundación en un estuche de formato bolsillo. La edición contiene las traducciones de Albert Solé Company y José Ferrer Aleu y registra 1202 páginas. La presentación conjunta permite conservar las precuelas, la trilogía central y las continuaciones finales dentro de una misma colección.",
+      "evidencias": [
         "editorial",
-        "numero_paginas",
+        "edicion",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Los límites de la Fundación / Fundación y Tierra: 134, de Isaac Asimov, por compartir saga y autor. La diferencia es el alcance: aquí el estuche reúne Preludio a la Fundación, Fundación, Fundación e imperio y otros títulos, con 1202 páginas en total.",
+      "texto": "Los límites de la Fundación / Fundación y Tierra reúne la parte final del ciclo y permite centrarse en sus últimas investigaciones, mientras el estuche incorpora también los antecedentes y la trilogía principal. Relatos completos 2 ofrece ciencia ficción de Asimov en piezas independientes, frente a la continuidad histórica y política que estructura la Saga la Fundación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891751"
+        "isbn-9788498891751",
+        "isbn-9788498891669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8d44db5ee26b025",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "466e18373f2e31be",
+  "origen": "copilot-web"
 }

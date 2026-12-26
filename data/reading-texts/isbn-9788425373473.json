@@ -4,41 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Allen Levi pone a Theo de Golden en el centro de una novela de Ficción de 448 páginas. La lectura combina narrativa contemporánea y religión y espiritualidad según su clasificación editorial.",
+      "texto": "Los pequeños actos de generosidad en Golden interesan a lectores de ficción sobre vínculos comunitarios y amistad. Theo compra noventa y dos retratos de vecinos para entregárselos personalmente. Allen Levi construye una historia centrada en cómo esos encuentros modifican las relaciones dentro de una localidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Theo llega a Golden sin explicar su procedencia y encuentra en una cafetería una colección de retratos realizados por un artista local. Decide adquirirlos y localizar a las personas representadas. La novela utiliza cada entrega para mostrar cómo un gesto individual puede establecer relaciones y transformar la convivencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo ofrece Theo de Golden (Ficción) en tapa blanda y en Kindle, sin audiolibro. El impreso de Allen Levi alcanza 448 páginas en castellano, con fecha editorial del 17 de marzo de 2026. La elección queda entre ese volumen extenso en papel y su versión digital.",
+      "modulo": "esta_edicion",
+      "texto": "Laura Vidal Sanz firma la traducción española de Theo de Golden publicada por Grijalbo el 17 de marzo de 2026. El volumen reúne 448 páginas en tapa blanda. Esta versión permite leer en castellano la historia de los noventa y dos retratos que Theo distribuye entre los habitantes de Golden.",
       "evidencias": [
+        "traduccion",
         "titulo",
-        "autores",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gilead- rústica (Narrativa) comparte terreno narrativo con un nombre propio como título, como Theo de Golden. Encrucijadas (Best Seller | Ficción) cambia el eje a un cruce anunciado en su título.",
+      "texto": "Las gratitudes también examina cómo reconocer la ayuda recibida transforma las relaciones personales, pero se concentra en la necesidad de expresar agradecimiento. Cambiar el agua de las flores comparte el interés por los vínculos humanos y las segundas oportunidades. Theo de Golden articula esas cuestiones mediante la entrega de retratos a sus propietarios.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466375467",
-        "isbn-9791388236761"
+        "isbn-9788433980830",
+        "isbn-9791388042225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0be8a2f5d3be0718",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9f27b788e2a91f47",
+  "origen": "copilot-web"
 }

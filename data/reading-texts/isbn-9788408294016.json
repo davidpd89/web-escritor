@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Boni vs. Mono 3 está pensado para lectores desde los 7 años que disfrutan de aventuras cómicas con amenazas desmesuradas. Mono continúa intentando dominar El Bosque mientras Boni y sus amigos afrontan una ballena mecánica gigante y un cañón que dispara cerdos. El conflicto llega a poner en peligro la existencia de su mundo.",
+      "texto": "Tercera entrega de cómic orientada a quienes buscan desastres de escala exagerada. Mono eleva su ambición habitual con una ballena robot gigante y un cañón de cerdos frente a la pandilla de El Bosque.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 9 años aguanta sesiones largas con sus 256 páginas, 525 gramos y tapa dura. Con 15 × 1.9 × 22 cm y traducción de María Cárcamo Ramos, es una opción pensada para lectores que ya leen entregas extensas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Boni vs. Mono 3 comparte con Boni vs Mono 4. Boni vs. Mono y Yo-Yo, la supersónica la rivalidad entre los animales de El Bosque y los planes absurdos de Mono. La tercera entrega multiplica las amenazas con máquinas gigantes y un posible desastre apocalíptico. La cuarta incorpora a Yo-Yo, un aye-aye de velocidad extraordinaria, y nuevas travesuras relacionadas con Tartufo.",
+      "texto": "Boni vs Mono 4. Boni vs. Mono y Yo-Yo, la supersónica baja el tono apocalíptico hacia la convivencia con un recién llegado, y Estuche Boni vs. Mono 1-2 reúne el arranque de la enemistad en El Bosque.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408297376"
+        "isbn-9788408297376",
+        "isbn-9788408327219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "82820f4094d40b69",
-  "origen": "copilot-web"
+  "fuente_hash": "5abc1ba422eedb4d",
+  "origen": "gemini-web"
 }

@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zaratustra habla en Así habló Zaratustra: Un Libro Para Todos Y Para Ninguno, de Friedrich Nietzsche. Es filosofía en 560 páginas, con ese subtítulo que delimita su destinatario de forma paradójica.",
+      "texto": "Apropiado para lectores de filosofía que buscan el cruce entre alegoría, ética y prosa poética en un clásico de 560 páginas. Friedrich Nietzsche ocupa el puesto 34 en Teología y filosofía de la religión el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "560 páginas en libro de bolsillo componen Así habló Zaratustra: Un Libro Para Todos Y Para Ninguno, de Friedrich Nietzsche. Penguin Clásicos lo publicó en castellano el 2022-09-15, en tapa blanda. Aunque sea bolsillo, su extensión supera las quinientas páginas.",
+      "modulo": "esta_edicion",
+      "texto": "La introducción y el aparato de notas de Fernando Pérez-Borbujo Álvarez acompañan la traducción de Juan Carlos García Borrón en Penguin Clásicos. Sus 408 gramos en tapa blanda facilitan el estudio continuado.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "titulo",
-        "autores",
+        "traduccion",
         "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El descenso del profeta persa Zaratustra sirve para contraponer la obediencia heredada a una afirmación vital autónoma. Combina parábola, exhortación y densidad doctrinal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escritos sobre Wagner (Filosofía - Los esenciales de la Filosofía), de Friedrich Nietzsche, se centra en Wagner. El viajero y su sombra: 90 (NUEVA FONTANA), también de Friedrich Nietzsche, cambia el foco a un viajero y su sombra.",
+      "texto": "Comparte el legado del autor con Escritos sobre Wagner, pero cambia la polémica estética por una narración simbólica de largo aliento. Frente a El extranjero, abandona la sequedad existencial moderna por el tono hímnico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430994182",
-        "isbn-9788416827954"
+        "isbn-9788466356138",
+        "isbn-9788430994182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbd50b976659c3f3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8cff62a77c31bb28",
+  "origen": "gemini-web"
 }

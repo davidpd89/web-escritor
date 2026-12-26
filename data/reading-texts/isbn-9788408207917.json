@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los dinosaurios. Un libro pop-up: Un libro pop-up (Libros con solapas y lengüetas) se dirige a niños interesados en los dinosaurios y en los libros con elementos desplegables. Su formato de cartón y sus 20 páginas lo diferencian de los libros de lectura extensa o de consulta especializada.",
+      "texto": "Niños desde los 3 años fascinados por dinosaurios gigantes y pequeños recorren su historia en relieve. Peggy Nille incluye también monstruos de océanos y aires, desde los primeros dinosaurios hasta sus supervivientes.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro propone explorar los dinosaurios mediante el formato pop-up indicado en el título. Al pasar las páginas, el lector puede observar los elementos desplegables y detenerse en cada composición antes de continuar la exploración.",
+      "texto": "Cada apertura levanta escenas pop-up para mirar y leer como un documental en relieve. El recorrido avanza por tamaños y hábitats, de modo que el niño compara criaturas terrestres con las de mar y cielo.",
       "evidencias": [
-        "titulo",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa dura, en libro de cartón, y contiene 20 páginas. El formato físico permite desplegar los elementos pop-up durante la lectura y observar sus figuras directamente sobre las páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "Veinte páginas en tapa dura bastan para el viaje prehistórico recomendado desde los 3 años. El formato pop-up concentra la información en imágenes desplegables, pensado para mirar con un adulto o señalar animales.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los 12 meses del año. Un libro pop-up (Libros con solapas y lengüetas) comparte con Los dinosaurios. Un libro pop-up: Un libro pop-up (Libros con solapas y lengüetas) la autoría de Peggy Nille y el formato desplegable. La diferencia está en el tema: uno aborda los meses del año y el otro se centra en los dinosaurios.",
+      "texto": "Los 12 meses del año usa el mismo pop-up de Peggy Nille para recorrer estaciones y clima. Los dinosaurios cambia el calendario por una vuelta al mundo prehistórica, con gigantes, especies pequeñas y supervivientes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408187127"
@@ -45,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5cd220ecc633326",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "83af1a0e0f9a8458",
+  "origen": "meta-web"
 }

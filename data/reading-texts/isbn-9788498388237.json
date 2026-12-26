@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animales fantásticos - ilustrado (Harry Potter) se centra en las criaturas fantásticas del universo de Harry Potter mediante una presentación ilustrada. J.K. Rowling firma este volumen de 160 páginas, dirigido a un público infantil y juvenil interesado en conocer los animales de ese mundo fantástico a través de las ilustraciones.",
+      "texto": "A partir de 10 años, para curioso de criaturas que prefiere compendio a novela de curso. Newt Scamander explica dónde vive el thunderbird, qué come el puffskein y por qué esconder brillos de escarbatos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Animales fantásticos - ilustrado (Harry Potter) tiene 160 páginas en tapa dura y se presenta como una obra ilustrada. Salamandra publicó esta edición en castellano, identificada con el ISBN 9788498388237.",
+      "modulo": "esta_edicion",
+      "texto": "Prólogo de Newt y seis animales nuevos actualizan este compendio ilustrado en tapa dura de Salamandra. Beneficios a Comic Relief y Lumos añaden motivo de compra frente a ediciones sin ese destino.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "isbn13"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "160 páginas desde 10 años en tapa dura se consultan por entradas, sin seguir una trama continua. Thunderbird, puffskein y escarbatos permiten picotear ratos cortos y volver a criaturas favoritas.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición de lujo totalmente ilustrada a color] 4): Edición de lujo totalmente ilustrada a color comparte con Animales fantásticos - ilustrado (Harry Potter) la presentación ilustrada y la autoría de J.K. Rowling. La diferencia está en el enfoque: el primero identifica una entrega numerada de Harry Potter, mientras que el segundo se centra en animales fantásticos.",
+      "texto": "Biblioteca Hogwarts junta este compendio con Quidditch a través de los tiempos y Los cuentos de Beedle el bardo. Animales fantásticos y dónde encontrarlos repite materia de Newt Scamander sin ser esta edición ilustrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419868497",
-        "isbn-9788498389944"
+        "isbn-9788466395687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22771dca1e2bebf9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f5e36a3a1b7bfba7",
+  "origen": "meta-web"
 }

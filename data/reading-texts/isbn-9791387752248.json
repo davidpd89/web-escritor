@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cozy Mystery y el título lo identifica como el n.º 3: así se presenta Escándalo en escarlata, de Vicki Delany. Quien siga esa línea de misterio encontrará una entrega numerada de 336 páginas.",
+      "texto": "Tercer volumen de Cozy Mystery para quien deduce entre libros y tazas de té. Vicki Delany pone a Gemma Doyle y su perrita Violet ante museo en llamas. Robert Falcó traduce subasta benéfica en 336 páginas.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
+        "traduccion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "336 páginas en tapa blanda forman la edición en castellano de Editorial Alma fechada el 2026-05-06. El ISBN 9791387752248 corresponde a Escándalo en escarlata (Cozy Mystery): 3 en ese único formato. No consta Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Jayne propone subasta en Salón de Té de la Señora Hudson para reconstruir museo. Kathy Lamb aparece muerta en trastienda y sospechas caen sobre Maureen. Método deductivo inspirado en Sherlock Holmes ordena sospechosos excéntricos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El manuscrito maldito (Cozy Mystery): 3 comparte etiqueta y numeración con Escándalo en escarlata. Elizabeth Penney centra su título en un manuscrito; Vicki Delany, en un escándalo marcado por el escarlata.",
+      "texto": "Muerte antes de vísperas sitúa misterio en un pequeño pueblo inglés de Richard Coles. Escándalo en escarlata lo sitúa entre Librería Sherlock Holmes, museo quemado y salón de té. Pueblo inglés general frente a librera detective con Violet.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410206922"
+        "isbn-9791387592646"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09ddc0651fdecfa6",
+  "encargo": 2,
+  "fuente_hash": "7a96282d94ae0186",
   "origen": "meta-web"
 }

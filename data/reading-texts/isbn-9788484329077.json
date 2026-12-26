@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En 120 páginas, Carlo M. Cipolla presenta Allegro ma non troppo (Fuera de Colección) como ensayo y filosofía, según Editorial Crítica. La edición en castellano es de 2001 y mantiene una extensión breve para un texto ensayístico de un solo autor.",
+      "texto": "Libro breve de Carlo M. Cipolla para quien aprecia parodia dieciochesca con paradoja y absurdo. Una parte burla la historia económica sesuda y otra enuncia leyes de la estupidez humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La metodología del ridículo usa fórmulas cliométricas para llegar a relaciones causa-efecto estrafalarias. Al final queda la duda entre parodia inocente y advertencia sobre universidades e instituciones.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las leyes fundamentales de la estupidez humana comparte autor, Carlo M. Cipolla, y se presenta como ensayo. Allegro ma non troppo (Fuera de Colección) se diferencia por aparecer en Fuera de Colección con Editorial Crítica y 120 páginas, frente a Historia económica de la población mundial (Libros de Historia), situada en Libros de Historia.",
+      "texto": "Las leyes fundamentales de la estupidez humana separa ese ensayo mordaz de Cipolla. Allegro ma non troppo lo mantiene junto a la parodia de historia económica, en un volumen breve y explosivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408323761",
-        "isbn-9788491995913",
-        "isbn-9788491991908"
+        "isbn-9788491995913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58d1fb881a3bbb87",
+  "encargo": 2,
+  "fuente_hash": "b2ecce753ed4f56a",
   "origen": "meta-web"
 }

@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viola Bowen debe diseñar un videojuego basado en sus libros favoritos junto a Jesse Andrews, su rival profesional. La novela interesa a lectores de comedia romántica que disfruten de los enfrentamientos laborales y los malentendidos sentimentales. Una estancia de trabajo en un refugio de montaña durante el invierno obliga a ambos a convivir y reconsiderar su relación.",
+      "texto": "Quienes disfrutan de comedias de enemistad forzada en entornos creativos hallan aquí el choque de Viola Bowen y Jesse Andrews. La traducción de Nerea Gilabert Giménez acompaña un encargo de videojuegos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Articula una comedia de convivencia en la que dos adversarios deben sacar adelante un videojuego basado en una saga literaria. El roce sube de tono cuando un retiro invernal los encierra bajo el mismo techo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jaque mate al amor también convierte una rivalidad en el origen de una relación sentimental, pero sus protagonistas compiten en el ajedrez. Juego de dos sitúa el conflicto en el desarrollo de videojuegos y obliga a sus personajes a trabajar juntos. La química del amor comparte el enfrentamiento profesional, aunque lo traslada a un proyecto científico de la NASA.",
+      "texto": "A diferencia de La química del amor, que sitúa el antagonismo en la órbita de la NASA, aquí el pulso se juega en un estudio de videojuegos. Frente a La teoría del amor reduce el metraje para concentrar la fricción en una escapada nevada.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387739225",
-        "isbn-9788419822185"
+        "isbn-9788419822185",
+        "isbn-9788419822192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b4be1e22dff1031e",
-  "origen": "copilot-web"
+  "fuente_hash": "41841e338e9eb142",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La constelación del Perro encaja con lectores que buscan aventuras y ciencia ficción desde una perspectiva próxima a la narrativa contemporánea. Resulta menos acorde con los gustos de quienes prefieren limitar sus lecturas a historias estrictamente realistas.",
+      "texto": "Adecuado para lectores de ciencia ficción posapocalíptica que valoran la intimidad sobre la acción masiva. Peter Heller sigue a Hig tras una epidemia en 312 páginas de Blackie Books, traducidas por Blanca Rodríguez y Marc Jiménez Buzzi. Ocupó el nº 983 en Ciencia ficción posapocalíptica en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 312 páginas en una edición de cubierta rígida, apropiada para conservar en la biblioteca personal o regalar. Kindle permite acceder a la novela desde un dispositivo compatible, ajustar el tamaño de letra y continuar la lectura durante los desplazamientos sin cargar con el volumen físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Una voz captada en la estática rompe el aislamiento de un superviviente en su Cessna del 56. Despegar sin combustible de regreso convierte la búsqueda en un choque entre esperanza y peligro humano. Figuró como nº 2099 en Literatura y ficción en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La constelación del perro / The Dog Stars comparte autor y título en español con La constelación del Perro. La diferencia visible entre ambas referencias está en la denominación bilingüe de la primera, mientras que esta edición de Peter Heller se presenta en castellano y en tapa dura.",
+      "texto": "Fauna comparte el horizonte de un futuro alterado para la especie, pero sigue a una niña en un entorno de animales evolucionados frente a la vigilia solitaria de Hig. Hasta el último suspiro apuesta por la vacuna colectiva, sin la deriva aérea de Peter Heller.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial",
-        "formato_edicion"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387748883"
+        "isbn-9791399139846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e967becf36dc198e",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2a6c4ed09821756d",
+  "origen": "gemini-web"
 }

@@ -4,52 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patricia A Mckillip firma Las bestias olvidadas de eld, fantasía de 224 páginas. El título pone el acento en unas bestias olvidadas y en eld como lugar nombrado. La colección es La otra fantasia.",
+      "texto": "Aficionados a fantasía breve y lírica encontrarán aquí a Sybel, hechicera aislada en la montaña de Eld. Bestias sabias la acompañan desde que murió su padre, lejos de guerras y pasiones humanas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Duermevela Ediciones presenta Las bestias olvidadas de eld, de Patricia A Mckillip, como edición ilustrada. La encuadernación es tapa dura dentro de La otra fantasia. Su fecha es el 23 de marzo de 2026 y suma 224 páginas en castellano. El ISBN que la distingue es 9791399052190.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura figura como formato de esta edición ilustrada de 224 páginas. No constan Kindle ni audiolibro entre las opciones recogidas. El texto está en castellano según la ficha editorial.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un desconocido con un bebé irrumpe y enreda a Sybel en hilos de los hombres. Perder serenidad la fuerza a abandonar refugio, enfrentar demonios y transformar el reino de Eldwold manteniéndose libre.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición ilustrada en tapa dura, con Almudena Martínez y traducción de Rebeca Cardeñoso, distingue este Duermevela. Son 224 páginas frente a tapa blanda y Kindle también disponibles.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "otros_papeles",
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Las brujas de Lychford (Fantasía Breve) anuncia brujas y brevedad en su propio título. Cuentos inconclusos Ilustrada por A.Lee, J.Howe,T.Nasmith (revisada) (Biblioteca J. R. R. Tolkien) también se presenta ilustrada, pero como cuentos inconclusos.",
+      "texto": "Bajo siete llaves pregunta si no todos los monstruos fueran el enemigo. Las bestias olvidadas de eld pone bestias mágicas bajo cuidado de Sybel, frente a escondite y Piedra del Ángel en El Milagro de la Ciudad Maldita.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399190267",
-        "isbn-9788445013625"
+        "isbn-9791387601768",
+        "isbn-9786310168876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4722c042fab2df94",
+  "encargo": 2,
+  "fuente_hash": "b8825189c794f153",
   "origen": "meta-web"
 }

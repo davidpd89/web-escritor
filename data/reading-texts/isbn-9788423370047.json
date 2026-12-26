@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de Ana María Matute reúne relatos de Ana María Matute en 192 páginas de Austral Editorial. La editorial lo incluye en clásicos, narrativa contemporánea y relatos, una combinación pensada para leer piezas breves en lugar de seguir una única trama novelesca.",
+      "texto": "Conviene a lectores que desean descubrir la narrativa breve de Ana María Matute mediante una selección representativa. Los cuentos proceden de cinco recopilaciones diferentes y conceden especial atención a la percepción infantil y a las experiencias de personas socialmente vulnerables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La estructura antológica permite recorrer distintas etapas de la producción cuentística de la autora sin seguir una trama continua. La infancia y la marginación funcionan como puntos de encuentro entre narraciones que examinan las consecuencias humanas de circunstancias adversas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los niños tontos es otro título breve de Ana María Matute en el catálogo, pero Cuentos de Ana María Matute se identifica expresamente como relatos. El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos) añade la referencia juvenil y a Clásicos Modernos que no aparece en esta edición de Austral Editorial.",
+      "texto": "Los niños tontos desarrolla de manera particular la sensibilidad hacia las inquietudes y experiencias infantiles. Cuentos de Ana María Matute incluye relatos procedentes de ese volumen y los combina con otras narraciones que amplían el recorrido por su producción breve.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437635712",
-        "isbn-9788467860870"
+        "isbn-9788437635712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1715fe5697997be",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2c422df24f88d8dc",
+  "origen": "chatgpt-web"
 }

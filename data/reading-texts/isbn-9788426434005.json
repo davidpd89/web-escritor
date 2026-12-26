@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todas las mujeres alteradas reúne 432 páginas de humor gráfico de Maitena sobre mujeres. Pide una lectura por piezas, con pausas entre viñetas, más que una historia única seguida de principio a fin. Quien prefiera prosa continuada o un tomo breve tendrá aquí una extensión considerable.",
+      "texto": "Integral de viñetas de Maitena en tapa dura. Agrupa toda la serie con piezas inéditas y material extra para quien ya conoce el humor de la autora. Sirve como puerta de entrada compacta a su universo gráfico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "432 páginas en tapa dura hacen de Todas las mujeres alteradas un objeto de estantería y de regalo. Esa cubierta aguanta mejor consultas repetidas y préstamos. En transporte diario, el peso y el grosor cuentan más que en un tomo ligero.",
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación reúne tiras breves de observación doméstica y emocional bajo el sello de Lumen. Su formato de 432 páginas funciona mejor a calas que de un tirón, leyendo cómo envejecen los chistes. El prólogo añade contexto sobre el trabajo de Maitena.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa dura publicada el 17 de abril de 2026 con 1250 gramos de peso. Suma historias inéditas, material adicional y un prólogo que repasa el recorrido de la serie, respaldado por la mención del Premio de Humor Gráfico Quevedos. Es un tomo de consulta y relectura.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las mujeres de mi vida, de Maitena, comparte autora, humor y mujeres en el título con Todas las mujeres alteradas. Todas las superadas, también de Maitena, mantiene esa misma autoría y cambia el foco que anuncia el título. Entre los tres, la diferencia práctica está en qué volumen de Maitena se quiere tener primero.",
+      "texto": "Frente a Las mujeres de mi vida, amplía el foco a todo el ciclo de la serie original con extras de archivo. Con Todas las superadas comparte el formato antológico de humor gráfico, aunque cambia el registro de personaje.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426431387",
@@ -38,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "505ad5d13f1ed439",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bcafa61ddc1602de",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Verbo se hizo sexo: Teresa de Jesús (NOVELA), de Ramón J. Sender, encaja con lectores adultos interesados en la novela histórica y en la ficción relacionada con figuras religiosas. El título sitúa a Teresa de Jesús en el centro de la propuesta y la obra tiene 264 páginas. Quien busque una biografía documental o un manual de historia encontrará un enfoque distinto, ya que se presenta como novela.",
+      "texto": "Interesa a lectores de ficción histórica que quieran acercarse a Teresa de Jesús desde una interpretación literaria, no biográfica. Ramón J. Sender reconstruye episodios de su vida y su actividad reformadora mediante quince capítulos. La narración relaciona las experiencias místicas con las tensiones religiosas de la España del siglo XVI.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela recorre distintas etapas de Teresa de Jesús mediante cuatro partes que avanzan desde la adolescencia hasta la santidad. Su actividad como fundadora y reformadora religiosa convive con experiencias místicas y la vigilancia del Santo Oficio. El conflicto surge entre la búsqueda espiritual individual y las instituciones que supervisan la vida religiosa.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Contraseña recupera en tapa blanda una novela publicada originalmente en 1931 por Zeus. La obra tuvo entonces una segunda edición cuya única modificación fue la cubierta y no volvió a reeditarse durante la vida de Sender. Esta publicación de 264 páginas permite acceder de nuevo a su interpretación literaria de Teresa de Jesús.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Verbo se hizo sexo: Teresa de Jesús (NOVELA) se publica en tapa blanda, con 264 páginas en castellano. La edición de Editorial Contraseña reúne la obra en un volumen físico de extensión moderada. Este formato permite leerla y conservarla en papel, además de transportarla sin la rigidez propia de una cubierta dura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El Verbo se hizo sexo: Teresa de Jesús (NOVELA) puede compararse con La aventura equinoccial de Lope de Aguirre, también de Ramón J. Sender. Ambos títulos identifican figuras históricas, aunque uno se centra en Teresa de Jesús y el otro en Lope de Aguirre. La coincidencia de autor permite explorar dos obras con referentes históricos diferentes sin confundir sus protagonistas.",
+      "texto": "La aventura equinoccial de Lope de Aguirre también utiliza una figura histórica para explorar conflictos de poder, aunque se desarrolla alrededor de una expedición y la violencia colonial. El Verbo se hizo sexo se concentra en la experiencia espiritual y la autoridad religiosa. Réquiem por un campesino español comparte la atención a la conciencia moral, pero sitúa el conflicto en la guerra civil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788423361014",
         "isbn-9788412856774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "533b54fa024266dc",
+  "encargo": 2,
+  "fuente_hash": "fac7d1beb4c92dbd",
   "origen": "copilot-web"
 }

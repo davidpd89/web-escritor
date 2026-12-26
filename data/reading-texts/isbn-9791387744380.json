@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta accesible para público infantil y juvenil que busca humor en viñetas con Los mellizos Escuadra 1. ¡Chutan balones de verdad!, de Sti. Queda lejos de quienes prefieren ensayo extenso o prosa sin ilustración.",
+      "texto": "Desde los 10 años, Los mellizos Escuadra interesa a niños aficionados al fútbol y a las historias gráficas deportivas. Jade destaca en ataque y Leo protege la portería del F.C. Guiboles. El primer volumen presenta a los hermanos como jugadores con aspiraciones internacionales y funciones complementarias dentro del equipo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 64 páginas, la edición en tapa blanda de Kómikids es breve y fácil de transportar en una mochila escolar. No dispone de versión Kindle ni audiolibro, por lo que la lectura depende del ejemplar impreso.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los mellizos Escuadra se lee siguiendo las situaciones futbolísticas de Jade y Leo, con las ilustraciones de Poyelp como apoyo visual. Los papeles de atacante y portero permiten reconocer acciones diferentes dentro de un mismo equipo. Es una lectura gráfica de temática deportiva, no un manual de ejercicios ni un juego con reglas propias.",
       "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 10 años, las 64 páginas de Los mellizos Escuadra ofrecen una lectura breve sobre el F.C. Guiboles. El formato de 14.4 × 20 cm y las ilustraciones de Poyelp acompañan una historia centrada en dos hermanos futbolistas. La extensión permite seguir sus distintas funciones en el equipo sin afrontar una novela larga.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Zipi y Zape. Futbolerías: ¡Las aventuras más futboleras de Zipi y Zape! coincide en el tebeo humorístico de aire infantil, pero cambia de autoría y época editorial. Respecto a Mundiales del Humor (Súper Humor Mortadelo 69), ofrece un volumen más corto y un humor distinto al del clásico de Francisco Ibáñez.",
+      "texto": "Los mellizos Escuadra comparte con Zipi y Zape. Futbolerías el protagonismo de dos hermanos y el fútbol como asunto principal. Zipi y Zape. Futbolerías reúne aventuras futboleras de los conocidos gemelos; Los mellizos Escuadra se centra en Jade y Leo, jugadores del F.C. Guiboles que destacan respectivamente en ataque y portería.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402431585",
         "isbn-9788402431592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c1089c914ac3035",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "428fde51eff54daa",
+  "origen": "copilot-web"
 }

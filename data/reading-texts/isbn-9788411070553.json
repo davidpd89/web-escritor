@@ -4,45 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien retoma a Almudena Grandes en novela histórica y quiere una entrega extensa de 560 páginas en libro de bolsillo. Encaja con lectores de historia y narrativa contemporánea que buscan una novela larga en castellano. No encaja con quien busca relatos breves, poesía o guía práctica.",
+      "texto": "Quinto cierre de Episodios de una guerra interminable, pensada para quienes buscan drama histórico de claustro y moralidad. Germán Velázquez regresa en 1954 al manicomio de Ciempozuelos y reencuentra a Aurora Rodríguez. Alcanzó el nº 176 en Historia el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "idioma"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, en libro de bolsillo, con 560 páginas en castellano y edición de 2022-01-12. La editorial es Maxi-Tusquets y la incluye en historia y narrativa contemporánea. Sus 560 páginas piden edición manejable para transporte y lectura en casa.",
+      "modulo": "encaje_documentado",
+      "texto": "La atracción hacia la auxiliar María Castejón choca con un entorno donde el puritanismo convierte cualquier desvió en delito. Secretos de familia y archivos clínicos tensan 560 páginas publicadas por Maxi-tusquets. Almudena Grandes arma aquí el desenlace del ciclo.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mantiene el universo de El lector de Julio Verne, de la misma autora, pero con otra historia dentro de la serie. Respecto a Estuche Episodios de una guerra interminable (MAXI), La madre de Frankenstein (MAXI) Español: 5 es un volumen individual y no el estuche completo.",
+      "texto": "Con Estuche Episodios de una guerra interminable comparte el universo de la serie, pero aísla el duelo de Ciempozuelos sin las otras cuatro novelas. Frente a El lector de Julio Verne, sustituye el despertar de un niño por el choque adulto entre médico y paciente.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483833889",
+        "isbn-9788411070959",
         "isbn-9788411077781",
-        "isbn-9788411070959"
+        "isbn-9788483833889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78ecc05b8a1d0aef",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4d6a7b89a956de54",
+  "origen": "gemini-web"
 }

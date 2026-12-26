@@ -1,44 +1,36 @@
 {
   "id": "isbn-9788419519436",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lou del Toro firma Habitar en mí, un libro de poesía de 80 páginas. El título pone el habitar en primera persona como eje del poemario.",
+      "texto": "La alternancia de poemas y microrrelatos interesa a lectores que buscan textos breves sobre las relaciones afectivas. Lou del Toro explora la vulnerabilidad, el deseo de amar libremente y las emociones que permanecen después de determinados encuentros o pérdidas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial La Calle presenta Habitar en mí en tapa blanda, en castellano. Lou del Toro suma 80 páginas en esa edición. Tapa blanda es el formato disponible para el poemario.",
+      "modulo": "encaje_documentado",
+      "texto": "Una mirada, un recuerdo persistente o un encuentro inesperado sirven como motivos para desarrollar pequeñas piezas literarias. La combinación de poesía y narración breve permite abordar la identidad y los sentimientos mediante escenas reconocibles y una expresión directa.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ciudades para habitar despacio: (Poemas) comparte el verbo habitar, aunque lo lleva a las ciudades y Habitar en mí lo vuelve hacia dentro. Con miedo, sin certezas nombra miedo e incertidumbre desde su título, un punto de partida distinto.",
+      "texto": "Cuando dejó de llover comparte la exploración íntima de las heridas sentimentales, con especial atención al desamor. Habitar en mí amplía ese territorio hacia la libertad afectiva, la identidad y la esperanza, alternando poemas con pequeñas narraciones en prosa poética.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788499737324",
-        "isbn-9788419519344"
+        "isbn-9791388007248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b064121556200a55",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c9c63467d934c0f2",
+  "origen": "chatgpt-web"
 }

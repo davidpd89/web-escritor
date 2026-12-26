@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmelo Manresa centra La vida de Martín en una vida concreta contada como novela gráfica. Son 208 páginas de cómic adulto, también clasificado junto a narrativa contemporánea. Novela Gráfica lo publicó en castellano el 16 de abril de 2026.",
+      "texto": "Martín, un empleado de banca casado de 55 años, inicia una relación sexual con Sami que altera su vida familiar. Interesa a lectores adultos de novela gráfica sobre deseo e identidad. Carmelo Manresa examina la dificultad de reconocer inclinaciones personales que contradicen una trayectoria sentimental aparentemente estable.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Martín lleva años casado con Sara y ambos tienen una hija adolescente cuando conoce a Sami, un pintor de paredes. La relación sexual entre los dos hombres introduce un conflicto entre los vínculos familiares y los deseos que Martín no había reconocido. El cómic explora fantasías, fetiches y aceptación personal desde esa contradicción.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Consumida, de Alison Bechdel, se sitúa junto a La vida de Martín en la novela gráfica de autor. Carmelo Manresa titula su obra desde Martín; Alison Bechdel lo hace con una sola palabra, Consumida.",
+      "texto": "La blusa también utiliza el cómic para explorar cambios en el deseo y la identidad dentro de una vida aparentemente estable, pero sigue a una joven universitaria. La vida de Martín sitúa ese conflicto en un matrimonio de larga duración. Outline comparte la atención a decisiones afectivas y personales, aunque se desarrolla durante el último año antes de graduarse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419940865"
+        "isbn-9788494859793",
+        "isbn-9791387740207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04b5a8fb1e3adb78",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fc288d16c20545ca",
+  "origen": "copilot-web"
 }

@@ -4,14 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pérdida de fortuna de las hermanas Dashwood interesa a lectores de clásicos románticos sobre independencia femenina y supervivencia social. Elinor y Marianne deben abandonar su hogar después de la muerte de su padre. La búsqueda de estabilidad mediante el matrimonio expone las restricciones que condicionaban el futuro de las mujeres en la Inglaterra del siglo XIX.",
+      "texto": "Clásico de costumbres para quienes leen el cortejo como cálculo de supervivencia en la Inglaterra del XIX. Jane Austen sigue a Elinor y Marianne Dashwood con traducción de Concha Cardeñoso.",
       "evidencias": [
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La pérdida repentina de fortuna deja a las hermanas con el matrimonio como principal margen de maniobra. El conflicto nace de buscar estabilidad afectiva bajo normas rígidas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Jane Austen reúne Sentido y sensibilidad con Orgullo y prejuicio, dos historias donde el matrimonio condiciona la posición social de las protagonistas. Sentido y sensibilidad concentra el conflicto en la pérdida económica de Elinor y Marianne y su necesidad de rehacer la vida. El estuche añade otra perspectiva sobre las expectativas familiares y la elección sentimental.",
+      "texto": "Frente a Lata Jane Austen, reúne la experiencia de lectura en un único título en vez de tres novelas. Con Estuche Jane Austen comparte el catálogo de la autora, pero aquí no se acompaña de su contrapartida de estantería.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -19,6 +29,7 @@
       "enlaces": [
         "isbn-9788491058304",
         "isbn-9788408305200",
+        "isbn-9788491058229",
         "isbn-9788491057345"
       ]
     }
@@ -26,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e7cbda9bd27d6429",
-  "origen": "copilot-web"
+  "fuente_hash": "e90de552a24af4b5",
+  "origen": "gemini-web"
 }

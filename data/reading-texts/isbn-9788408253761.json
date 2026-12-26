@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños primeros lectores, entrega 8 de Las Ratitas de excursión al bosque con piedra especial. Esa noche descubren un hada luminosa cuyo árbol fue talado por un cazador de hadas.",
+      "texto": "El volumen 8 de Las Ratitas interesa a niños de 7 a 9 años que disfrutan de hadas y misiones mágicas. Gisele y Claudia encuentran una piedra habitada por un hada luminosa. La necesidad de rescatar a sus compañeras introduce un conflicto relacionado con la destrucción del bosque y sus habitantes.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El bosque de las hadas luminosas se recomienda entre los 7 y los 9 años y contiene 144 páginas. La aventura ilustrada combina una excursión al bosque con la aparición de poderes sobrenaturales. El enfrentamiento con un cazador de hadas introduce una amenaza directa contra las criaturas mágicas y su entorno natural.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Ratitas 9. La cabaña embrujada también entra al bosque y halla cabaña escondida. El bosque de las hadas luminosas rescata compañeras y defiende árboles, frente a dragón en jardín en Las Ratitas 11.",
+      "texto": "Las Ratitas 11. La isla de los dragones mágicos comparte la misión de proteger criaturas fantásticas, pero sitúa la aventura en Draxis. Las Ratitas 9. La cabaña embrujada también utiliza un bosque como escenario misterioso. El bosque de las hadas luminosas relaciona el rescate de las hadas con la conservación de su hábitat.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408283317",
         "isbn-9788408260233"
       ]
     }
@@ -25,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0f4cf275c1321785",
-  "origen": "meta-web"
+  "fuente_hash": "742b69fd6a277721",
+  "origen": "copilot-web"
 }

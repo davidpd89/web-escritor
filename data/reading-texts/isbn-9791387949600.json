@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rubén Fernández reúne leyendas terroríficas vinculadas a España en la colección Sin límites. Su clasificación juvenil y de relatos orienta la lectura hacia piezas breves de terror, no hacia una novela continuada.",
+      "texto": "Desde los 12 años, Las leyendas más terroríficas de España se recomienda a lectores de relatos sobrenaturales vinculados a lugares reales. Rubén Fernández reúne historias de apariciones, desapariciones y criaturas inquietantes. El recorrido incluye bosques, hospitales abandonados y edificios en ruinas, con leyendas conocidas y otras menos difundidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alfaguara edita Las leyendas más terroríficas de España (Sin límites) en tapa dura, con 160 páginas en castellano. Rubén Fernández firma esta edición fechada el 2026-09-03, presentada únicamente en tapa dura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, las 160 páginas reúnen leyendas pensadas para provocar miedo mediante presencias inexplicables y sucesos perturbadores. Los relatos incluyen desapariciones y seres amenazantes en escenarios como hospitales deteriorados o edificios deshabitados. El contenido puede inquietar a lectores sensibles al terror sobrenatural.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los espacios cotidianos de España adquieren una dimensión amenazante mediante historias transmitidas como leyendas. El libro combina casos populares con narraciones recuperadas del olvido y utiliza lugares concretos como origen de la inquietud. Su estructura de recopilación permite recorrer distintas manifestaciones del miedo sin depender de una única trama continuada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Leyendas de Bécquer: Ilustradas por Teresa Guzmán (Biblioteca Infantil y Juvenil) también trabaja con leyendas, aunque su título destaca las ilustraciones de Teresa Guzmán. Relatos de terror: Con espectaculares ilustraciones góticas. (Inclasificables) se acerca por el terror breve y se separa por ese componente gótico ilustrado.",
+      "texto": "Anatomía del miedo también reúne historias breves donde situaciones aparentemente normales derivan hacia lo macabro. Las leyendas más terroríficas de España se distingue por su vinculación con relatos populares y lugares españoles. Calâkô comparte el horror sobrenatural, pero desarrolla sus inquietudes alrededor de sueños y realidades difíciles de separar.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410286641",
-        "isbn-9788413615462"
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4a1fd90d317ad1f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c1c0ceba7bc64d47",
+  "origen": "copilot-web"
 }

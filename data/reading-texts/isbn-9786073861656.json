@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio interesados en la narrativa contemporánea de Élmer Mendoza. Balas de plata / Silver Bullets suma 216 páginas, algo más que una novela breve. No es la opción para quien busca poesía o un libro infantil.",
+      "texto": "Primera aparición del Zurdo Mendieta: se recomienda a quien empieza serie de Élmer Mendoza por orden. Edgar Mendieta, desconcertado por mujer que ama y en psicoanalista, investiga a Bruno Canizales, abogado prestigioso e hijo de exministro. Nuevos cadáveres llegan en solo un par de días.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nuevos cadáveres en dos días, elecciones cercanas y Pequeña Fraternidad Universal bajo sospecha. Investigación recorre antros y mansiones con humor y adrenalina hacia intereses perversos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda y tiene 216 páginas. Es práctica para llevar encima y leer en trayectos. Para conservarla como ejemplar de regalo, la cubierta flexible exige más cuidado.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La prueba del ácido / The Acid Test, de Élmer Mendoza, por compartir autor y misterio. La diferencia principal para elegir es la extensión: Balas de plata / Silver Bullets tiene 216 páginas frente a un título distinto dentro de la misma línea.",
+      "texto": "La prueba del ácido es segundo caso, con Mayra Cabral de Melo, bailarinas de cabaret y sistema judicial en deterioro. Balas de plata presenta origen: Canizales con bala de plata, elecciones cercanas y Pequeña Fraternidad Universal. Aquí humor y adrenalina recorren antros y mansiones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786073861663"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "287a558f6cf94a85",
+  "encargo": 2,
+  "fuente_hash": "9653dc342d9ee9aa",
   "origen": "meta-web"
 }

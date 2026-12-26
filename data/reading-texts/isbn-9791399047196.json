@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en las aventuras fantásticas y las novelas de extensa duración. Sus 575 páginas y su vinculación con El despertar de Osharan encajan menos con quienes buscan una lectura breve o prefieren historias realistas.",
+      "texto": "El quinto volumen de El despertar de Osharan interesa a lectores que siguen la guerra entre los pueblos de Muriath. Kishur intenta formar un ejército común mientras los Invasores amenazan las tierras del Norte. Los conflictos entre dioses, mortales y Olvidados confluyen con la maldición que afecta a Alhanna y Quiazz.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 575 páginas y presenta una cubierta flexible. Su extensión favorece una lectura repartida en varias sesiones, con la posibilidad de utilizar marcadores físicos para señalar pasajes o retomar la historia.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 15 años, El hijo de la oscuridad presenta las consecuencias de una guerra devastadora y la amenaza de nuevas batallas. Mortales e inmortales afrontan pérdidas, enfermedades y decisiones que pueden exigir sacrificios extremos. La violencia fantástica, las maldiciones y el peligro de destrucción colectiva sostienen su tono oscuro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Muriath afronta una nueva ofensiva después de una batalla que ha debilitado a todos los bandos. Kishur intenta reunir a los pueblos en un ejército común, aunque esa decisión puede enfrentarlo a su padre y desencadenar otra guerra. Al mismo tiempo, Alhanna y Quiazz deben resolver su vínculo con Zahel y la maldición de la torre, mientras los distintos conflictos convergen hacia una batalla decisiva.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las cenizas del mundo: El despertar de Osharan IV comparte autora y denominación de serie con este libro. Ambos títulos pertenecen a Eva Amuedo, aunque sus respectivas numeraciones permiten distinguir dos entregas diferentes: la IV y la V.",
+      "texto": "El hijo de la oscuridad continúa los conflictos de Las cenizas del mundo, donde los pueblos de Muriath se preparan para una guerra y Kishur afronta las decisiones de Osharan. Las cenizas del mundo desarrolla las tensiones previas entre razas y gobernantes; El hijo de la oscuridad muestra sus consecuencias y la necesidad de una alianza ante los Invasores.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29a2735aa7c50049",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3857774f8529531e",
+  "origen": "copilot-web"
 }

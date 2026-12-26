@@ -3,42 +3,48 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Abre la bilogía Gate of nightmares para lectores desde 10 años atraídos por aventuras urbanas con criaturas oníricas. Yoshinorin Matsuoka e Hiro Mashima presentan a Emma y Azel frente a desapariciones inexplicables en 192 páginas.",
+      "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde 10 años, lo que puede inquietar son las pesadillas transformadas en monstruos reales y las desapariciones que investigan Emma y Azel. El tomo tiene 192 páginas, traducción de Ruben Suárez y continuación inmediata en un segundo y último volumen.",
+      "texto": "A partir de 10 años, la premisa de pesadillas encarnadas en monstruos aporta un componente de amenaza y suspense. Resulta asumible para público juvenil acostumbrado a la fantasía de acción sin exigir lecturas previas.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "traduccion",
-        "saga_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Aquí dormir no separa del peligro: los sueños se mezclan con la realidad y las pesadillas toman cuerpo de monstruos. Emma y Azel se unen para investigar desapariciones, de modo que la aventura juvenil avanza como caso por resolver y no solo como combates sueltos.",
+      "texto": "Plantea una investigación compartida donde la frontera entre sueño y calle se agrieta y obliga a combatir entidades nacidas del miedo. El motor del tomo es establecer las reglas del mundo antes de resolver el caso.",
       "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fairy tail 100 years Quest 18 exige venir de una saga larga de Hiro Mashima y ya va por el tomo dieciocho. Gate of nightmares 1, en cambio, empieza una historia de Emma y Azel que se completa en dos volúmenes, con pesadillas hechas monstruos.",
+      "texto": "Continúa directamente en Gate of nightmares 2 con el mismo dúo y conflicto, mientras que frente a Dead rock 06 cambia el torneo de supervivencia por una pesquisa de misterio. Respecto a Fairy tail 100 years Quest, rebaja el tono épico coral a un arranque más acotado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467980172"
+        "isbn-9791043306815",
+        "isbn-9788467984910"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "729cffd03a041ef3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

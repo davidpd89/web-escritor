@@ -1,43 +1,38 @@
 {
   "id": "isbn-9791387787813",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el romance de Elsie Silver y busca una novela de 320 páginas en tapa blanda; quien no lea romance o prefiera historias autoconclusivas sin serie puede no encontrar aquí su lectura.",
+      "texto": "El segundo libro de Gold Rush Ranch resulta adecuado para aficionados adultos al romance de convivencia forzada. La intimidad digital previa entre Violet Eaton y un exsoldado reservado añade incertidumbre a una relación condicionada por secretos y heridas emocionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas resultan manejables para leer en casa y llevar en la bolsa; el ejemplar físico se guarda bien junto a otros títulos de la misma serie y se presta con facilidad.",
+      "modulo": "encaje_documentado",
+      "texto": "La proximidad doméstica transforma una relación que debía permanecer anónima en un vínculo difícil de evitar. El relato concede especial importancia a las barreras emocionales del protagonista masculino, cuyo pasado amenaza la posibilidad de establecer una relación estable con Violet.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y serie con Aprender a ganar (Phoebe) y Ganar a toda costa (Phoebe), de Elsie Silver; frente a ellos, este título mantiene el mismo universo Phoebe con otra entrega, por lo que conviene leerlo sabiendo que forma parte de esa secuencia.",
+      "texto": "Ganar siempre presenta otro interés amoroso de carácter intimidante, representado por Stefan Dalca. Ganar al límite desarrolla esa atracción hacia un hombre difícil de conocer mediante una convivencia inesperada, una identidad previamente oculta y las cicatrices emocionales de un exsoldado.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387787837",
-        "isbn-9791387787806"
+        "isbn-9791387787820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45e5e10538376892",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9fec51dc86514798",
+  "origen": "chatgpt-web"
 }

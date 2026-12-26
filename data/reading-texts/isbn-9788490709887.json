@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mónica Gutiérrez sitúa La editorial del señor Bennet entre romance y narrativa contemporánea para público adulto. Penguin Bolsillo lo incluye en Best Seller | Ficción, con 384 páginas. Salió en castellano el 16 de abril de 2026.",
+      "texto": "Interesa a lectores de comedia literaria entre libros y editoriales excéntricas. Mónica Gutiérrez pone a Beatriz al frente del negocio de Bruno Bennet en una mansión centenaria de Barcelona.",
       "evidencias": [
-        "autores",
-        "titulo",
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo edita en libro de bolsillo, recogido como tapa blanda, y también consta en Kindle. La editorial del señor Bennet (Best Seller | Ficción), de Mónica Gutiérrez, suma 384 páginas. No figura audiolibro en la lista de formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Beatriz persigue a cinco autores para que entreguen novela, lidia con manuscritos infinitos y un traductor de modales de lord. Bruno, mientras, viaja buscando un manuscrito valioso y deja la editorial en sus manos.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo lo reedita en libro de bolsillo tras el éxito de La librería del señor Livingstone. También está en tapa blanda y Kindle, con 384 páginas para lectura ligera.",
+      "evidencias": [
         "edicion",
         "formatos_disponibles",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor en juego (Best Seller | Ficción), de Elena Armas, comparte colección y terreno romántico con La editorial del señor Bennet. Mónica Gutiérrez pone el foco en una editorial y en el señor Bennet; Elena Armas, en el amor en juego.",
+      "texto": "La mansión. Tiempos gloriosos parte de una casa señorial como escenario central. La editorial del señor Bennet convierte la mansión barcelonesa en oficina de clásicos y autores improbables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466374446"
+        "isbn-9788466357210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e27db58cf78a7ac",
+  "encargo": 2,
+  "fuente_hash": "b3bc8d650fe44f80",
   "origen": "meta-web"
 }

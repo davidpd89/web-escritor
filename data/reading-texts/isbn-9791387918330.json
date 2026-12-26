@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars: La Fuerza Viva (novela) (Star Wars: Novelas), de John Jackson Miller, encaja con lectores juveniles interesados en ciencia ficción y aventuras. Sus 504 páginas plantean una lectura extensa dentro del universo Star Wars. Quien busque una obra breve o una narración realista encontrará un tipo de lectura diferente.",
+      "texto": "A partir de 12 años atrae a quienes siguen la saga High Republic y quieren ver al Consejo Jedi fuera de Coruscant. John Jackson Miller sitúa la acción en la víspera de La Amenaza Fantasma con 504 páginas. Traducción de Albert Agut Iglesias en Planeta Cómic.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Star Wars: La Fuerza Viva (novela) (Star Wars: Novelas) está disponible en tapa blanda, con 504 páginas en castellano. Planeta Cómic publicó esta edición en formato físico, que permite conservar la novela en papel. Su extensión exige tener en cuenta el volumen del libro si se pretende llevarlo habitualmente fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años encaja con el tono de aventura política, aunque plantea conflictos armados y tensiones entre facciones. El aislamiento de la Orden y el desgaste de las alianzas aportan gravedad sin caer en el terror. Es una lectura larga para lectores acostumbrados a tramas corales.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El desmantelamiento de un puesto en el planeta Kwenn lleva a Mace Windu a proponer una salida diplomática de los doce Maestros. Yoda y Qui-Gon Jinn miden el coste de abandonar la capital frente a las urgencias de la República. El choque gira en torno a la legitimidad del consejo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars: La Fuerza Viva (novela) (Star Wars: Novelas) se relaciona directamente con Star Wars Kenobi (novela) (Star Wars: Novelas), de John Jackson Miller. Ambas comparten autor, universo narrativo y vinculación con la ciencia ficción y las aventuras. Star Wars: La Fuerza Viva (novela) (Star Wars: Novelas) cuenta con 504 páginas, un dato útil para comparar su extensión con la otra obra sin confundir ambas ediciones.",
+      "texto": "Con Star Wars Kenobi coincide en el sello de John Jackson Miller y en el peso de la tradición jedi, pero aquí manda la política del Consejo en lugar del exilio. Frente a Star wars: Maestro del mal, cambia el descenso íntimo hacia el lado oscuro por una misión pública.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791387920012",
         "isbn-9788411121170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2e16d70c58617b5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4fcbbe721c25bbf7",
+  "origen": "gemini-web"
 }

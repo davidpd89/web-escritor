@@ -4,36 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guerra, paz y periodismo: 10 (Voces 5W) pone a dialogar en 146 páginas a Jon Lee Anderson y Patricia Simón sobre guerra, paz y periodismo. Revista 5w lo fechó el 2025-09-22 como número 10 de Voces 5W, con dos firmas en portada.",
+      "texto": "Un diálogo a distancia que atrae a lectores interesados en política exterior y crónica de guerra. Jon Lee Anderson y Patricia Simón repasan cinco décadas de coberturas y el empuje reaccionario global. Sus 146 páginas funcionan como conversación de fondo, no como tratado.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "autores",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "146 páginas en castellano componen el ejemplar blando de Guerra, paz y periodismo: 10 (Voces 5W) que Revista 5w fechó el 2025-09-22. El ISBN 9791399087307 identifica esa única salida impresa de Jon Lee Anderson y Patricia Simón, sin Kindle registrado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La defensa del oficio periodístico vertebra preguntas sobre sociedades democráticas y autoritarismo. En lugar de crónica lineal, el formato epistolar o de charla deja aflorar la memoria de corresponsalía. El foco se detiene en qué queda tras los frentes.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "autores",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Perder la guerra, de Jon Lee Anderson, comparte autor y el tema de la guerra con Guerra, paz y periodismo: 10 (Voces 5W). Aquí Jon Lee Anderson firma con Patricia Simón y suma paz y periodismo; Perder la guerra consta solo de Jon Lee Anderson.",
+      "texto": "A diferencia de Perder la guerra, que tira de crónica de campo sobre los talibanes desde los ochenta, aquí manda la conversación retrospectiva. Comparte el peso del oficio, pero desplaza el foco hacia la arquitectura del poder y las redes.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788433951298"
@@ -42,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5253b3cde0a9343",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "70110c7e089b5be5",
+  "origen": "gemini-web"
 }

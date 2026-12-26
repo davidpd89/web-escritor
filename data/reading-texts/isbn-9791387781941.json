@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cherry Blossoms After Winter nº 03: 3 (Manhwa), de Bamwoo, es para público juvenil lector de manhwa y romance. El título lo identifica como el n.º 03, así que no es el punto de entrada para quien aún no conoce la serie.",
+      "texto": "Tercer volumen de Cherry Blossoms After Winter, recomendado desde los 14 años para lectores que siguen la relación de Haebom y Taesung. El comienzo de la universidad y la convivencia independiente introducen nuevas presiones sobre una pareja que mantiene su vínculo en secreto. Interesa a quienes buscan romance de evolución gradual con inseguridades y celos cotidianos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, aborda la necesidad de ocultar una relación sentimental, la presión académica y las inseguridades provocadas por la atención que reciben otras personas. Haebom afronta dificultades para adaptarse a la universidad mientras intenta proteger su vínculo con Taesung. Los celos y el temor al juicio ajeno constituyen los principales elementos emocionalmente delicados.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cherry Blossoms After Winter nº 03: 3 (Manhwa), de Bamwoo, viene en tapa blanda de Planeta Cómic, en castellano y con 304 páginas. Es un tomo grueso para leer en papel con las dos manos y seguir las viñetas sin ampliar en pantalla. Al guardarlo, la tapa blanda se alinea con los demás volúmenes de la serie y ocupa menos que una edición rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "Manhwa romántico centrado en la transición de una pareja hacia la vida universitaria. Haebom y Taesung comienzan a vivir por su cuenta, pero deben mantener su relación oculta mientras afrontan nuevas exigencias y la atención de posibles pretendientes. La tensión surge del contraste entre la intimidad que han conseguido y las inseguridades que persisten fuera de casa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título más cercano es Cherry Blossoms After Winter nº 02: 2 (Manhwa), también de Bamwoo, por ser la entrega anterior de la misma serie. Cherry blossoms after winter 04 (Manhwa) continúa después, así que este tomo queda entre ambos en el orden de lectura.",
+      "texto": "Cherry Blossoms After Winter nº 02 desarrolla la recuperación de la cercanía entre Haebom y Taesung durante la secundaria, mientras este volumen muestra su relación ya establecida ante los retos universitarios. Cherry blossoms after winter 04 continúa el romance después de esta etapa, por lo que resulta la siguiente lectura para quienes quieren seguir su convivencia y evolución sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387920159",
-        "isbn-9791387779924"
+        "isbn-9791387779924",
+        "isbn-9791387920159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "939cee454d74fc1f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "694fb35edcd9de55",
+  "origen": "copilot-web"
 }

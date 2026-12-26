@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias inéditas en viñetas definen Ice Age. El cómic, de Disney, un título de 32 páginas en tapa dura clasificado entre 3 y 5 años por Amazon y a partir de 5 años en su ficha editorial. Encaja con quienes buscan humor de manada y una entrega vinculada a Ice Age: En ebullición.",
+      "texto": "A partir de 5 años, dirigida a lectores jóvenes que buscan gags rápidos de la manada sin extensión de novela gráfica larga. Disney condensa en 32 páginas tramas vinculadas a Ice Age: En ebullición. Sale por Libros Disney el 20 de enero de 2027 en tapa dura y Kindle.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "genero_amazon",
         "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ajustada desde los 5 años en tapa dura de 32 páginas y 788 g en ficha, también en Kindle. Su brevedad favorece una lectura directa de historias inéditas vinculadas a Ice Age: En ebullición. Llega por Libros Disney el 20 de enero de 2027 como cuaderno corto de humor prehistórico.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Aprendo a leer con cómics Disney - Ice Age: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), Ice Age. El cómic comparte la franquicia y el formato de cómic, pero reúne historias inéditas de 32 páginas en lugar de centrarse en la alfabetización en mayúsculas. Frente a Toy Story 5. La novela gráfica, mantiene el registro humorístico infantil con una extensión más contenida.",
+      "texto": "Comparte personajes con Aprendo a leer con cómics Disney - Ice Age, pero reduce la extensión a un cuaderno de 32 páginas. A diferencia de Agente Stitch. Tras los ladrones del sol, prioriza el gag coral sobre la investigación.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419487704",
         "isbn-9788419487889",
-        "isbn-9791387902285"
+        "isbn-9788419487704",
+        "isbn-9791387902650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c06b41504beb5a14",
+  "encargo": 2,
+  "fuente_hash": "be784de961e435d7",
   "origen": "gemini-web"
 }

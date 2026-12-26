@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas Áureas Volumen 1 identifica el inicio que anuncia el título de Alan Lapastora Tomás para lectores juveniles de fantasía y aventuras. Npq Editores presenta La caída del sol en 336 páginas, fechadas el 13 de mayo de 2026.",
+      "texto": "A partir de 16 años, atrae a lectores de fantasía juvenil que busquen dos frentes simultáneos: pesquisa urbana y asalto costero. Alan Lapastora Tomás reúne 336 páginas en Npq Editores.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial",
         "numero_paginas",
-        "fecha_publicacion"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Npq Editores ofrece La caída del sol: Crónicas Áureas Volumen 1 en tapa blanda como único formato. La edición en castellano suma 336 páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, se ajusta a público juvenil dispuesto a atentados con víctimas civiles, aldeas arrasadas y secuestros. Su tono bélico-fantástico evita el cuento amable.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cleo investiga explosiones sin pistas en Nueva Aurora mientras Freya choca con la capitana naval de Ocassus tras un raid. El conflicto cruza el enigma policial con el rescate de desaparecidos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jano y el talismán del trueno (MR Narrativa), de Damián Mollá, también presenta a un protagonista junto a un objeto con poder en el título. La caída del sol: Crónicas Áureas Volumen 1 se presenta como volumen inicial de unas crónicas.",
+      "texto": "A diferencia de Los Protectores, situada en un presente urbano de superhéroes, aquí manda el conflicto dinástico y naval. Con Acero y magia 2 comparte la aventura juvenil, pero abre el ciclo con dos frentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427054868"
+        "isbn-9788412825183",
+        "isbn-9791387517229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f2f825f93fd8b7b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0ef9cb5899a989ef",
+  "origen": "gemini-web"
 }

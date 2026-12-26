@@ -4,46 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Igualando el marcador (Novela), de Nira Strauss, pertenece al romance juvenil y utiliza una expresión relacionada con la competición como título. Su clasificación editorial combina romance y narrativa juvenil, por lo que se sitúa entre las novelas sentimentales destinadas a ese público.",
+      "texto": "Quien busque romance universitario con deporte desde 17 años tiene aquí el choque entre Trinity Henderson y Travis Watkins. Ambos chocan por el estadio Rose Bowl cuando coinciden sus planes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket publica Igualando el marcador (Novela) como libro de bolsillo en tapa blanda, con 432 páginas en castellano. Esta edición de Nira Strauss lleva el ISBN 9788408323426 y tiene fecha de publicación editorial 2026-07-15.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 17 años por situar el romance en campus universitario, citas y presión competitiva entre Trinity Henderson y Travis Watkins. El choque por el estadio Rose Bowl prioriza la rivalidad y el humor frente al drama grave. Conviene tener en cuenta su enfoque juvenil sobre relaciones e intimidad.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La carrera cinematográfica de ella y el calendario de él como quarterback tensan estas 432 páginas de Nira Strauss. Cada decisión afecta a su futuro inmediato dentro y fuera del campo.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Scarred, de Nira Strauss, comparte con Igualando el marcador (Novela) la autoría, mientras Feral (Matchstories Romance Paranormal), también de Nira Strauss, permite comparar distintas orientaciones románticas de la autora. La diferencia identificable está en el subgénero: Feral se presenta como romance paranormal, mientras Igualando el marcador está clasificada como romance juvenil.",
+      "texto": "Feral comparte la firma de Nira Strauss, pero abandona el campus y el deporte por manadas de cambiaformas. Siete días, un flechazo cambia la rivalidad por un formato coral de romance.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798164203160",
-        "isbn-9788427055186"
+        "isbn-9788410116474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ce8e84926119b6b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "dc90e2e0d1678e72",
+  "origen": "gemini-web"
 }

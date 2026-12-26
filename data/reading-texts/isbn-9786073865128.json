@@ -3,30 +3,40 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial publica Billy, el monstruo comecalcetines en tapa blanda. La edición citada tiene 80 páginas.",
+      "modulo": "para_quien",
+      "texto": "De 7 a 10 años, para quien teme a la oscuridad y necesita un monstruo amigo. Arely Oliva presenta a Billy, comecalcetines, para despertar valentía y recordar que la amistad brilla sin luz.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa blanda y 80 páginas para 7 a 10 años que empiezan a leer solos historias con fantasía. La extensión permite un arco completo de miedo y amistad sin hacerse larga.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Atrapa a ese Yeti! / Catch That Yeti, de Charlotte Habersack, también pone una criatura en el título y lo acompaña en inglés. Billy, el monstruo comecalcetines, de Arely Oliva, define a su monstruo por comer calcetines.",
+      "texto": "Eyeris y la distorsión también une valentía, amistad y trabajo en equipo ante un mundo que se distorsiona. Ese extraño angelito pregunta si un ángel puede ser vagabundo; Billy ataca el miedo a la oscuridad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073871884"
+        "isbn-9786125258212",
+        "isbn-9781965153383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "014791814995255b",
+  "encargo": 2,
+  "fuente_hash": "9064e2bec61808d7",
   "origen": "meta-web"
 }

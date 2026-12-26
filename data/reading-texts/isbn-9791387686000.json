@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores conocen a Lotta, de cuatro años, en la calle de los Alborotadores con Jonás y Mia-María. Astrid Lindgren la presenta terca, graciosa y aficionada a dulces, limonada, aventuras y abrazos, con Osito siempre cerca.",
+      "texto": "De 6 a 8 años funciona para primeros lectores que se ríen con ocurrencias tercas y enredos caseros. Lotta vive con sus hermanos, la señora Berg y su cerdito Osito en la calle de los Alborotadores. Abre los dos volúmenes que Astrid Lindgren dedicó al personaje.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 104 páginas y el tono cercano cuadran con el tramo de 6 a 8 años, aunque la protagonista tenga cuatro en la ficción. Sale únicamente en tapa dura por Editorial Kókinos, con ilustraciones de Beatrice Alemagna y traducción de Ulla Ljungström. Sus 260 g lo hacen ligero en manos pequeñas.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "editorial",
+        "otros_papeles",
+        "traduccion",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los niños de Bullerbyn 1 reparte el juego entre seis niños de tres granjas vecinas. Lotta alborota concentra el alboroto en una niña de cuatro años, sus hermanos y la vecina señora Berg, en primer volumen de dos.",
+      "texto": "Frente a El sastre de Gloucester, troca el cuento de taller y animales por el bullicio doméstico de una niña testaruda. En relación con Los niños de Bullerbyn 1, reduce el elenco a un núcleo familiar más estrecho y a travesuras de corto alcance.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387748500",
         "isbn-9791387686321"
       ]
     }
@@ -25,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5f0baabae217b770",
-  "origen": "meta-web"
+  "fuente_hash": "e32f1141821a547a",
+  "origen": "gemini-web"
 }

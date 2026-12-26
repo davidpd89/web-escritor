@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cuarta entrega de Anna Dédalus interesa a lectores juveniles de ciencia ficción, detectives y viajes temporales. Anna y su perro Bloom participan en una misión que nace de unos fósiles imposibles encontrados en Etiopía. La narración alterna secuencias gráficas, ilustraciones y anotaciones de viaje.",
+      "texto": "De 8 a 16 años, seguidores de ciencia ficción y pesquisa hallan en el cuarto volumen de Anna Dédalus detective un viaje al Pleistoceno. Miguel Ángel Giner Bou y Susanna Martín Segarra mezclan forensia y aventura.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "autores",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado entre 8 y 16 años, incluye restos con heridas mortales, asaltos armados y presión militar en las montañas de Ahmar. La urgencia geopolítica eleva el tono respecto a un misterio escolar.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Unos fósiles del Pleistoceno con heridas de bala plantean un enigma que conecta la investigación criminal con los viajes temporales. En las montañas de Ahmar, Queta Amorós investiga restos humanos cuya datación contradice la presencia de armas modernas. El proyecto estadounidense que hay detrás convierte a Anna en piloto de una misión al pasado y plantea conflictos éticos sobre la experimentación militar.",
+      "texto": "Combina cuaderno de bitácora, viñetas y thriller científico a partir de fósiles anacrónicos en Etiopía. El conflicto enfrenta el control estatal de una tecnología temporal con los vínculos de la protagonista.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fate Rewinder comparte los viajes temporales y la investigación bajo presión, pero utiliza la repetición de acontecimientos para intentar evitar una muerte. Anna en la cueva desplaza la acción al Pleistoceno mediante tecnología militar. Electric miles también mezcla ciencia ficción y misterio, aunque incorpora elementos de terror psicológico.",
+      "texto": "Frente a Batman/Flash: La chapa sustituye el cruce de superhéroes por una investigación arqueológica con salto temporal. Con Leviatán abandona el horror cerrado por una expedición híbrida entre misterio y aventura.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419949721"
+        "isbn-9788417665289",
+        "isbn-9791387962326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ff18a6b9113d4485",
-  "origen": "copilot-web"
+  "fuente_hash": "24d1fc74141fc1d3",
+  "origen": "gemini-web"
 }

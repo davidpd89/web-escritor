@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maria Parr firma una historia infantil de 224 páginas para lectores que ya sostienen una novela breve sin ilustraciones constantes. Quien busca un álbum corto o un libro de preguntas y respuestas encontrará aquí un formato distinto, más narrativo.",
+      "texto": "A partir de 9 años, resulta atractivo para quienes disfrutan de la ficción infantil con peso gráfico y voz cercana. Maria Parr, traducida por Cristina Gómez-Baggethun e ilustrada por Zuzanna Celej, firma 224 páginas en Nórdica Libros.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "traduccion",
+        "otros_papeles",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 224 páginas en tapa blanda se llevan bien en la mochila y se prestan sin miedo a estropear una cubierta rígida. En Kindle, Oskar y yo. Lo más importante ocupa poco y permite seguir leyendo en el móvil o en un lector electrónico.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 224 páginas en tapa blanda y Kindle, con 295 gramos, sostienen una lectura autónoma de aliento medio. Consta en el nº 2385 en Literatura y ficción para niños el 26 de diciembre de 2026.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "medidas_y_peso",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 cuentos cortos, Oskar y yo. Lo más importante propone una sola historia de Maria Parr en 224 páginas, no una recopilación de piezas breves. Frente a 1.100 preguntas, respuestas y curiosidades, cambia el dato suelto por una lectura continuada.",
+      "texto": "Comparte con Cuentos de dinosaurios, mamuts y otros seres prehistóricos el atractivo de las tramas accesibles, pero prescinde del marco prehistórico. Se aleja de Arta Game - Busca y encuentra al apostar por la continuidad narrativa en vez del pasatiempo visual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342135",
-        "isbn-9791370343132"
+        "isbn-9791387972165",
+        "isbn-9788412901153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbeae1c1b1820a86",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0a0a9d6415f7635b",
+  "origen": "gemini-web"
 }

@@ -1,47 +1,49 @@
 {
   "id": "isbn-9788433948984",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorie Graham titula Al 2040 un volumen de La Bella Varsovia en castellano. La fecha futura del título es la señal temática visible antes de abrirlo. Sus 200 páginas lo alejan del poemario mínimo y lo acercan a un libro poético de recorrido amplio.",
+      "texto": "La poesía de Jorie Graham interesa a quienes buscan una reflexión sobre la extinción y el futuro del planeta. La voz poética observa un mundo deteriorado desde una sala de radioterapia, mientras la enfermedad individual y la crisis ambiental se entrelazan en imágenes de costas transformadas y especies desaparecidas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Bella Varsovia fechó el 2026-01-21 Al 2040, ISBN 9788433948984, en castellano. En papel alcanza 200 páginas en tapa blanda. Kindle permite leer a Jorie Graham en pantalla, sin audiolibro registrado.",
+      "modulo": "encaje_documentado",
+      "texto": "El año 2040 funciona como destinatario de una carta poética sobre lo que la humanidad puede perder. Jorie Graham alterna paisajes vistos desde el aire con detalles mínimos, como un gusano bajo tierra, para relacionar la fragilidad del cuerpo enfermo con la destrucción ambiental. La estructura avanza mediante imágenes y preguntas.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "isbn13",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Rubén Martín firma la traducción española de los poemas de Jorie Graham. El volumen conserva una propuesta poética construida mediante cambios de escala, interrupciones y asociaciones entre imágenes. La traducción resulta especialmente relevante en una escritura donde la disposición de las frases y los desplazamientos de sentido forman parte de la lectura.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Balada de los esqueletos, de Allen Ginsberg, comparte vecindad poética con Al 2040. Jorie Graham elige una fecha como título, mientras Allen Ginsberg nombra una balada y unos esqueletos.",
+      "texto": "Cuando dejó de llover también utiliza las ruinas como imagen de una pérdida, aunque Yago Gómez Duro las vincula al desamor y Jorie Graham a la destrucción del planeta. Ciudad de amores comparte el movimiento entre observación exterior e intimidad, pero Alejandro Ordorica Saavedra sitúa ese recorrido en las calles y las emociones personales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788433929464"
+        "isbn-9786078738809",
+        "isbn-9791388007248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76e80e1959f2cf35",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4415766ec5602ae7",
+  "origen": "copilot-web"
 }

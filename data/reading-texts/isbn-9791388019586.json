@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Martín Caparrós que buscan misterio en narrativa contemporánea, en un volumen de 264 páginas. No encaja con quien prefiera fantasía o una lectura infantil, porque Todo por la patria: Una historia del Pibe Rivarola (Narrativa) se sitúa en otro registro.",
+      "texto": "El Buenos Aires de 1933 interesa a lectores de novela policial histórica con ambientes deportivos y culturales. Andrés Rivarola, periodista accidental y buscavidas, investiga la desaparición de Bernabé Ferreyra y la muerte de una joven. Martín Caparrós combina el misterio con el tango, el fútbol y las tensiones políticas de la época.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bernabé Ferreyra desaparece mientras una joven de la alta sociedad porteña muere desangrada. Andrés Rivarola intenta establecer si ambos sucesos están relacionados. Su investigación recorre cafés, librerías, espacios policiales y ambientes deportivos de Buenos Aires, con el ascenso del fascismo como trasfondo histórico.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, formato ligero para llevar y leer fuera de casa. Sus 264 páginas hacen que esta edición de Galaxia Gutenberg resulte manejable sin el peso de una encuadernación rígida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Los suicidios de Gardel (Narrativa) y Ojos que no ven (Narrativa), ambos de Martín Caparrós. Ojos que no ven (Narrativa) se diferencia porque sitúa una vidente muerta en Buenos Aires mientras en España estalla la guerra civil.",
+      "texto": "Ojos que no ven también utiliza una muerte misteriosa en Buenos Aires, pero sitúa su historia durante el comienzo de la Guerra Civil española. La iglesia condenada introduce otro conflicto urbano relacionado con intereses económicos. Todo por la patria combina una investigación criminal con el fútbol, el tango y la vida porteña de 1933.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388019838",
-        "isbn-9791388019920"
+        "isbn-9791388019920",
+        "isbn-9791388236457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06c2f62568b7770d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c3c85d5bf1ca565a",
+  "origen": "copilot-web"
 }

@@ -1,45 +1,38 @@
 {
   "id": "isbn-9791387745448",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yolanda Castaño titula La falsa autónoma: 1314 su libro de poesía de 126 páginas en Visor Libros. La figura de la falsa autónoma da el motivo central del título, acompañado por la cifra 1314. Es un poemario breve, de una sola autora.",
+      "texto": "La falsa autónoma interesa a lectores de poesía que cuestionan las condiciones materiales del trabajo creativo. Yolanda Castaño sitúa la escritura ante necesidades concretas como pagar vivienda, comida y cuidados. La reflexión asociada al libro rechaza que la satisfacción artística pueda sustituir una remuneración digna.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Visor Libros publica La falsa autónoma: 1314, de Yolanda Castaño, en tapa blanda con 126 páginas. La edición del 2026-06-03 no ofrece Kindle ni audiolibro. La lectura de estos poemas queda ligada a ese único impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "La falsa autónoma plantea la contradicción entre la consideración espiritual de la poesía y las necesidades económicas de quien escribe. El texto de Remedios Zafra cuestiona el silencio sobre el dinero en las profesiones creativas. La lectura se relaciona con la precariedad, el tiempo disponible para crear y las desigualdades que condicionan el acceso al trabajo artístico.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Baluarte: 1303, de Elvira Sastre, también lleva una cifra junto al título, 1303. Canción del agua a solas: Poesía reunida: 1296, de Vicente Gallego, se anuncia como poesía reunida, frente al título único de Yolanda Castaño.",
+      "texto": "La falsa autónoma comparte con Azca una poesía vinculada a realidades materiales y espacios cotidianos. Azca utiliza el asfalto, la ausencia y los paisajes como elementos de un poemario amoroso; La falsa autónoma desplaza la atención hacia las condiciones económicas de la creación, el trabajo remunerado y las dificultades para sostener una vida dedicada a escribir.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387745332",
-        "isbn-9791387745967"
+        "isbn-9788494853517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "288f69998e8fcc60",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3b14f8060dad1c57",
+  "origen": "copilot-web"
 }

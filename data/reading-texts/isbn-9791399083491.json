@@ -4,17 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La infancia de Jane Eyre y su camino hacia la independencia interesan a lectores de novelas románticas con conflictos sociales. El relato sigue su paso por un internado hostil antes de convertirse en institutriz en Thornfield Hall. Allí, la relación con Rochester se construye mediante conversaciones que revelan la inteligencia y firmeza de ambos personajes.",
+      "texto": "Para lectores de clásicos centrados en la formación de una protagonista que defiende su dignidad frente a la desigualdad social. Jane atraviesa una infancia marcada por el maltrato, se educa en Lowood y termina trabajando como institutriz en Thornfield Hall. Su relación con Rochester introduce una tensión sentimental vinculada a la independencia y al respeto personal.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Novela clásica de formación y romance que sigue el paso de Jane desde una infancia de humillaciones hasta una posición laboral independiente. La llegada a Thornfield Hall la enfrenta a un propietario reservado y atormentado, cuya relación con ella evoluciona mediante conversaciones y reconocimiento intelectual. El conflicto combina desigualdad social, autonomía y atracción sentimental.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Eyre, de Alfaguara Clásicos, ofrece la historia completa en una edición ilustrada. La versión de Club Victoria sigue el recorrido desde los maltratos de la señora Reed hasta la relación con Rochester, prestando atención a la formación del carácter de Jane. El profesor comparte la búsqueda de independencia económica mediante la enseñanza, pero desarrolla un conflicto sentimental entre dos mujeres desde la perspectiva masculina.",
+      "texto": "Jane Eyre de Alfaguara ofrece la misma historia en una edición íntegra e ilustrada, mientras esta publicación de Club Victoria presenta una traducción de Núria Molines Galarza. El profesor comparte el interés por una persona obligada a ganarse la vida mediante sus propios principios, aunque sigue a William Crimsworth en lugar de una institutriz que afronta maltrato y desigualdad.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419688132",
@@ -25,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1d319ab8488eed5f",
+  "fuente_hash": "f72d2bf462ac5473",
   "origen": "copilot-web"
 }

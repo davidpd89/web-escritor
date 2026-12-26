@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que leen a Daniel Silva y buscan una novela situada, según el título, en Cornualles. No encaja con quien prefiere ensayo o historia real frente a una trama de ficción.",
+      "texto": "Charlotte Blake, profesora de Historia del Arte asesinada en Cornualles, llama a Gabriel Allon para lectores de thriller con arte y espionaje. Llega de incógnito a Londres por un autorretrato robado de Vincent van Gogh ya recuperado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, en Harper Bolsillo, con 400 páginas de misterio y thriller ambientadas según el título en Cornualles. Es práctica para sesiones largas y para meterla en una bolsa sin cargar una edición rígida. Para regalo o para relectura frecuente, hay que contar con un lomo y unas cubiertas menos resistentes que los de la tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Un asesino en serie aterroriza la campiña, pero un móvil desaparecido y tres letras en un cuaderno no encajan. La Policía de Devon y Cornualles pide ayuda frente a un adversario poderoso, entre poder y codicia.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La obra maestra: Gabriel Allon, restaurador de arte y espía legendario, debe resolver el crimen perfecto en la nueva y deslumbrante novela de ... del New York Times. (HARPERCOLLINS), también de Daniel Silva. Ambas comparten autor y terreno de misterio, pero aquella nombra a Gabriel Allon en el título y esta nombra Cornualles.",
+      "texto": "La obra maestra también roba arte a Gabriel Allon, un Leonardo oculto en los Museos Vaticanos y una muerta en Venecia. Aguas muertas sigue al inspector Jimmy Perez en Shetland, con un periodista en una embarcación tradicional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410645677"
+        "isbn-9788410645677",
+        "isbn-9788410424524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b423c5ce9632369b",
+  "encargo": 2,
+  "fuente_hash": "664bdf069c5832a0",
   "origen": "meta-web"
 }

@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un verano que no se olvida es el punto de partida de la historia de Gracie Page en Un verano que no olvidaré. Son 352 páginas centradas en ese verano concreto que anuncia el título.",
+      "texto": "A partir de 13 años, librería en la costa tras suspender y romper con su novio espera a Anna para lectores juveniles de comedia romántica. Tía, presentaciones organizadas y surfista insoportable cruzan su verano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Harpercollins publica Un verano que no olvidaré en tapa blanda, con 352 páginas. Ese es el único formato disponible, sin Kindle ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 13 años y en 352 páginas, lo delicado es leve y juvenil: exámenes suspendidos, novio que rompe para irse solo a París y prácticas perdidas en un bufete prestigioso. La atracción por el surfista guapo e insoportable se plantea como comedia romántica de polos opuestos, sin contenido adulto.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Verano no planeado cambia París ajeno y bufete por trabajo entre libros junto al mar. Reconducir desastre vital pasa por organizar presentaciones y cruzarse con surfista del pueblo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último beso del verano (Ficción juvenil), de Jessica Felleman, comparte verano y ficción juvenil con Un verano que no olvidaré. Gracie Page pone el acento en un verano que no se olvida, mientras aquel título lo pone en un último beso.",
+      "texto": "Ojalá fueras tú comparte foco juvenil y atracción social, pero gira en torno a la famosa Allegra Brooks, a quien todos quieren acercarse, no a una librería costera de verano. Bajo nuestro muérdago cambia estación y conflicto: Maia pasa Navidades sola, lejos de presentaciones en librería y surfista del pueblo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427254978"
+        "isbn-9788414064160",
+        "isbn-9791399213225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "303f33883c4b6268",
+  "encargo": 2,
+  "fuente_hash": "2a4658b01bb7ec49",
   "origen": "meta-web"
 }

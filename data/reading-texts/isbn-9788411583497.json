@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a niños pequeños y familias que comparten juegos vocales y actividades relacionadas con la música. Su extensión de 16 páginas y su presentación en cartón responden a un tipo de lectura distinto del que buscan los niños interesados en historias largas.",
+      "texto": "De 0 a 3 años, interesa a familias que acompañan el día cantando. Volumen 3 reúne 8 cantinelas ilustradas por Mercè Galí, pasadas de generación en generación.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse en sesiones compartidas entre adultos y niños, acompañando la lectura con la repetición de cantinelas y juegos de voz. El libro de cartón facilita que los pequeños participen pasando las páginas durante la actividad.",
+      "texto": "QR por canción permite escuchar arreglos de Eduard Iniesta con voz de Magalí Sare mientras se miran dibujos. Cantinelas sirven para rutinas diarias: cantar, jugar y repetir melodías familiares.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición física se presenta como un libro de cartón de 16 páginas. La rigidez de este material facilita la manipulación infantil y el paso de las páginas durante las actividades compartidas en familia.",
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 3 años, tapa dura de 16 páginas y 17 por 17 centímetros resiste uso compartido. Ocho piezas breves encajan en momentos sueltos del día, sin exigir lectura seguida.",
       "evidencias": [
-        "edicion",
+        "edad_recomendada",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte equipo de autores y orientación musical infantil con Mi sol si de regazo: Volume 2 y Mi sol si de nanas: Volume 1. Los títulos distinguen sus respectivos centros de interés: las cantinelas, las actividades de regazo y las canciones de cuna.",
+      "texto": "Mi sol si de regazo también es tradición oral para pequeños, pero canciones de Cristina Losantos buscan regazo, risa y vínculo. Mi sol si de nanas, con Christian Inaraja, se reserva a dormir y cerrar día.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411583473",
@@ -47,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14ea90d126b30d2a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "588b640a6e8c7a84",
+  "origen": "meta-web"
 }

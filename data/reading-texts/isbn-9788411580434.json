@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "101 maneras de leer a todas horas (SIN COLECCION), de Timothée de Fombelle, se orienta al público infantil interesado en la lectura como actividad. El título anuncia distintas maneras de leer y destaca la posibilidad de hacerlo en diferentes momentos. La obra tiene 128 páginas.",
+      "texto": "De 6 a 9 años, niños que ya leen solos y se reconocen leyendo bajo la mesa o entre sábanas. Timothée de Fombelle y Benjamin Chaud convierten esas posturas en una celebración humorística de la lectura.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Combel Editorial publica 101 maneras de leer a todas horas (SIN COLECCION) en tapa dura. Esta edición de Timothée de Fombelle contiene 128 páginas en castellano y lleva fecha del 2023-09-15. Es la encuadernación recogida para el título.",
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 6 a 9 años encaja con un álbum de 128 páginas para hojear y comentar en voz alta. Las ilustraciones de Benjamin Chaud sostienen el humor de cada postura, también para quien aún lee con ayuda.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alma 2. La hechicera comparte autor, pero sigue a Alma buscando a Lam y a Joseph tras el oro de La Douce Amélie. Aquí no hay viaje ni búsqueda: el centro son los niños leyendo con los pies en alto.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410860582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5af80cf02096b23e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "329fc0524ba73c5c",
+  "origen": "meta-web"
 }

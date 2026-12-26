@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MUMIN 7 - La colección completa de cómics de Lars Jansson reúne cómics de Lars Jansson con Tove Jansson como coautora. Quien sigue la colección completa llega aquí al volumen identificado con el 7 en el título.",
+      "texto": "A lectores de tiras de humor familiar les recomiendo el séptimo tomo de los Mumin. Lars Jansson continuó las historias de su hermana Tove. La traducción es de Esther Cruz Santaella.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "96 páginas en tapa dura, en castellano, publica Salamandra para MUMIN 7 - La colección completa de cómics de Lars Jansson, de Tove Jansson y Lars Jansson, con fecha de publicación 2026-06-04. El Kindle ofrece la versión digital de este volumen de cómics frente al álbum impreso en tapa dura. No hay tapa blanda entre los formatos disponibles, así que en papel la única encuadernación es la tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "En el Valle de los Mumin se rebelan contra la hibernación y reciben una herencia inesperada. Deciden que las conchas marinas son más bonitas que pepitas de oro. Entusiasmo y ternura ordenan las tiras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Notas desde una isla: 62 (Tour de force) también lleva la firma de Tove Jansson, pero se sitúa en una cabaña en un islote rocoso del golfo de Finlandia. MUMIN 7 - La colección completa de cómics de Lars Jansson, en cambio, es recopilación de cómics.",
+      "texto": "Notas desde una isla cuenta la cabaña de Tove Jansson en un islote del golfo de Finlandia. MUMIN 7 reúne tiras de Lars Jansson con hibernación, herencia y conchas. Cambia la autora en su isla por los habitantes del valle en viñetas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399173185"
@@ -38,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8848f5900b10e05d",
+  "encargo": 2,
+  "fuente_hash": "d78935ac4597a81e",
   "origen": "meta-web"
 }

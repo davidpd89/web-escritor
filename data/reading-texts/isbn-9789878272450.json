@@ -1,46 +1,40 @@
 {
   "id": "isbn-9789878272450",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "456 páginas de Yuk Hui en Caja Negra colocan Máquina y soberanía en el ensayo filosófico extenso, no en una intervención breve. La editorial lo incluye en Ensayo y Filosofía, y el título une dos asuntos, máquina y soberanía, que hay que seguir a lo largo de todo el volumen. Su publicación editorial es el 1 de febrero de 2026, en castellano.",
+      "texto": "La reconsideración del poder político desde la tecnología interesa a lectores familiarizados con la filosofía contemporánea. Yuk Hui desarrolla una reflexión sobre la inteligencia artificial, la diversidad tecnológica y las formas de soberanía que pueden surgir más allá de las fronteras nacionales.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "titulo",
-        "categorias",
-        "fecha_publicacion",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Caja Negra publica Máquina y soberanía en tapa blanda, con 456 páginas. No consta otro formato entre los disponibles, así que la elección se reduce a esa edición impresa en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El pensamiento de Yuk Hui cuestiona la concepción occidental dominante de la técnica y propone reconocer distintas tradiciones de conocimiento. Desde esa perspectiva, examina la gobernanza digital, los desafíos ecológicos y la posibilidad de establecer formas de coexistencia de alcance planetario.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cancel·lar l'humà: Hem de deixar de ser humans per ser lliures? Estem condemnats a ser màquines?: 5 plantea también la relación entre humano y máquina. Máquina y soberanía desplaza el foco hacia la soberanía, mientras aquel título pregunta por dejar de ser humanos para ser libres.",
+      "texto": "Auge y caída de imperios I aborda la soberanía mediante el estudio filosófico de las estructuras imperiales. Máquina y soberanía comparte el interés por la organización del poder, pero incorpora la diversidad tecnológica y las formas de gobierno que trascienden los límites territoriales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399136265"
+        "isbn-9791399179316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4ae919d0ef4ccfc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c02d0d8062c3bf51",
+  "origen": "chatgpt-web"
 }

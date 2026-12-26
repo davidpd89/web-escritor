@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un cuento en castellano sobre compartir el protagonismo en una fiesta para manos pequeñas. Maya y Max - La fiesta de cumpleaños: Un cuento sobre compartir el protagonismo (Pequeñas manitas), de Rosalind Beardshaw, con 10 páginas, no encaja si se necesita una historia larga o con texto corrido.",
+      "texto": "Interesa a familias con niños de 0 a 3 años que hablan de celos y compartir protagonismo. Es cumpleaños de Maya, Max está un poquito celoso y puede convertirse en ayudante principal de la fiesta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de cartón de Beascoa, pensado para pasar páginas gruesas con autonomía. Sus 10 páginas sirven para señalar personajes, turnos y emociones en lecturas breves y repetidas.",
+      "texto": "Solapas se levantan, rueda gira y mecanismos y pestañas se deslizan para descubrir detalles de fiesta. Cuento interactivo en cartón permite participar tocando mientras Maya y Max resuelven celos cotidianos.",
       "evidencias": [
-        "edicion",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura. El libro de cartón resiste golpes y uso diario y mantiene la apertura completa para leer en regazo.",
+      "modulo": "edad_y_formato",
+      "texto": "Diez páginas de cartón en tapa dura para 0 a 3 años, con mecanismos y solapas desplegables. Brevedad, detalles visuales y aventura cotidiana facilitan identificación sin exigir lectura larga ni seguimiento complejo.",
       "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "edicion",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Maya y Max - Max empieza el cole: Un cuento sobre los nervios del primer día de cole (Pequeñas manitas), de Rosalind Beardshaw, comparte colección Pequeñas manitas, editorial Beascoa y 10 páginas en cartón. Difieren en situación: uno aborda el primer día de cole y el otro la gestión del protagonismo en un cumpleaños.",
+      "texto": "Maya y Max - Max empieza el cole usa mismos mecanismos y solapas ante nervios del primer día. La fiesta de cumpleaños cambia cole por celebración, celos de Max y papel de ayudante principal.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788448873134"
@@ -47,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e99af04043a9e13",
+  "encargo": 2,
+  "fuente_hash": "57f762669fd169bf",
   "origen": "meta-web"
 }

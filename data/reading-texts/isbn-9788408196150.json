@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas para compartir cada noche interesan a padres e hijos que buscan poesía infantil ilustrada antes de dormir. Patricia Benito, Defreds, Luna Miguel, Benjamín Prado, Rayden y Zahara figuran entre voces reunidas. Lirismo, simpatía y ternura ocupan 128 páginas en tapa dura.",
+      "texto": "Interesa a familias con niños desde los 5 años que quieren cerrar el día compartiendo un poema. Patricia Benito, Defreds, Luna Miguel, Benjamín Prado, Rayden y Zahara, entre otros, firman los versos.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Primera compilación infantil de representantes de nueva ola poética distingue antología Novísimos de Planeta. Ilustraciones de María Cabañas, María Hesse, Lady Desidia y Elena Pancorbo acompañan poemas nocturnos. Nómina amplia de poetas e ilustradoras hace edición de descubrimiento compartido.",
+      "texto": "Editorial Planeta reúne en tapa dura a representantes de la nueva ola poética con ilustraciones de María Hesse y Lady Desidia, entre otras. También está en Kindle, aunque el ritual nocturno pide papel compartido.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "128 páginas ilustradas permiten elegir un poema cada noche desde los 5 años sin agotar el libro. Su tamaño de 17,5 por 20 centímetros se sostiene bien para leer en la cama entre adulto y niño.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología final reúne constelación de poetas y pintores españoles e hispanoamericanos al nacer volumen de Litoral. Versos de buenas noches compila poesía infantil para padres e hijos cada noche, con ilustraciones. Una antología mira tradición amplia; la otra, ritual de dormir.",
+      "texto": "Antología final reúne poetas y pintores españoles e hispanoamericanos en un volumen ligado a Litoral, para lectores adultos. AVE FÉNIX: la tierra renace es antología solidaria por los montes de Valdeorras, no poesía de buenas noches.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412931075"
+        "isbn-9788412931075",
+        "isbn-9788412927269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8b9999b04aa53522",
+  "fuente_hash": "bffc3b6cd975e04f",
   "origen": "meta-web"
 }

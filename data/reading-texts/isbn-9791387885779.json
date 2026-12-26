@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mathland: El enigma del talismán aritmético: 1, de Pedro A. Martínez, combina fantasía, aventuras y cómic y novela gráfica en 160 páginas. El título lo identifica como el n.º 1 y el enigma gira en torno a un talismán aritmético, con las matemáticas en el centro.",
+      "texto": "Desde 11 años y como arranque de Mathland, resulta idóneo para jóvenes lectores que aceptan retos numéricos dentro de una misión. Pedro A. Martínez despliega 160 páginas en Devir, en el nº 13 en Material didáctico y consulta de matemáticas el 25 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa blanda componen la edición de Devir de Mathland: El enigma del talismán aritmético: 1, de Pedro A. Martínez. No consta en tapa dura, Kindle ni audiolibro, así que solo aparece el tomo impreso en tapa blanda.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a partir de 11 años, presenta persecuciones y un conflicto de usurpación sin crudeza explícita. Puede exigir paciencia a quien rechace cualquier mecánica de cálculo en la lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras ser expulsado de clase, Alan cruza a un reino habitado por unidades enteras amenazadas por la reina Enteralia. El conflicto gira en torno a hallar el talismán que frena el plan hostil y permite el regreso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blue exorcist 01 también abre una serie en viñetas, como Mathland: El enigma del talismán aritmético: 1. La diferencia está en el enigma aritmético de Mathland frente al exorcista de Blue exorcist 01.",
+      "texto": "Con Magical girl dandelion 01 comparte la viñeta de corte juvenil, pero aquí la amenaza se resuelve con lógica aritmética en vez de combate mágico. Frente a Crónicas de yerkh, sustituye el elenco de gremios por una misión de regreso.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467906394"
+        "isbn-9788410126596",
+        "isbn-9791370584078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b93c35cb0c1a2c1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ef1bfd5f2e646e32",
+  "origen": "gemini-web"
 }

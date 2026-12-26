@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una edición ilustrada y breve de un poema satírico de Francisco de Quevedo. Poema al pedo tiene 28 páginas y figura en poesía y humor. No encaja con quien busque novela larga.",
+      "texto": "A partir de 6 años, se recomienda a niños que ríen con poesía escatológica y clásicos breves. Francisco de Quevedo dedica poema con ironía y humor, ni más ni menos, al pedo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Álbum ilustrado en tapa dura con ilustraciones de Miguel Ángel Díez acerca autor del Siglo de Oro a primeros lectores. Veintiocho páginas dejan poema como centro, sin antología que lo diluya.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Poema al pedo solo está en Tapa dura, edición de Editorial Iglú en castellano. Con 28 páginas, es un álbum breve, resistente para manos pequeñas y para regalo. Publicado el 11 de febrero de 2026, aguanta bien el uso repetido.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años, tapa dura cuadrada de 22 por 22 centímetros y 28 páginas se lee en una sentada compartida. Humor del pedo pide adulto dispuesto a comentar ironía de Quevedo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "formatos_disponibles",
+        "medidas_y_peso",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El buscon (Serie roja(+14)), del mismo Francisco de Quevedo, este es poesía breve y aquel es novela. Comparte tono burlesco con Toda la lana es pelos: Poesía satírica, burlesca y jocosa actual, ambos de poesía satírica.",
+      "texto": "El buscon también es Quevedo, pero novela picaresca situada en Madrid para serie roja desde 14 años. Donde termina el camino reúne poemas y dibujos de Shel Silverstein, humor infantil sin Siglo de Oro.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420470269",
-        "isbn-9791388599026"
+        "isbn-9798901230138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2a7412b26b9d195",
+  "encargo": 2,
+  "fuente_hash": "d9f9a748d2452ec8",
   "origen": "meta-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien sigue la política internacional y prefiere verla como una comunidad de propietarios. Mikko pone un continente en cada planta, con caldera a punto de estallar y reuniones donde nadie se pone de acuerdo.",
+      "texto": "La geopolítica se explica mediante un edificio cuyos vecinos representan continentes. Desde los 14 años, interesa a lectores que buscan comprender conflictos internacionales mediante humor gráfico. Las disputas por los espacios comunes y las reuniones de propietarios sirven para representar intereses políticos enfrentados.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para esta interpretación gráfica de los conflictos internacionales. La obra aborda enfrentamientos políticos y tensiones entre territorios mediante una comunidad de vecinos. El humor permite representar desacuerdos complejos, aunque los asuntos tratados pertenecen a la actualidad geopolítica.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada planta del edificio representa un continente y sus habitantes discuten por recursos, responsabilidades y espacios compartidos. Las reuniones vecinales reproducen las dificultades para alcanzar acuerdos internacionales. Mikko utiliza esa comparación doméstica para explicar relaciones de poder y conflictos políticos mediante situaciones humorísticas.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Un administrador de finca recorre un edificio caótico de zonas comunes descuidadas y peleas acumuladas. Esa metáfora vecinal sirve para explicar tensiones, intereses y grandes conflictos de nuestro tiempo con humor accesible.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Corrupcionario comparte viñetas y sátira política, centrada en la corrupción española según Bernardo Vergara. La guerra de los vecinos amplía el foco a continentes que conviven por plantas y discuten como propietarios.",
+      "texto": "Corrupcionario también utiliza viñetas y humor para explicar asuntos políticos, pero se concentra en la corrupción española. Los nadie emplea la investigación gráfica para reconstruir una tragedia fronteriza concreta. La guerra de los vecinos amplía la mirada a las relaciones internacionales mediante una metáfora de convivencia doméstica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419605443",
         "isbn-9788417247003"
       ]
     }
@@ -32,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6af9e0ca823cc512",
-  "origen": "meta-web"
+  "fuente_hash": "e33a6018a9ebfdc6",
+  "origen": "copilot-web"
 }

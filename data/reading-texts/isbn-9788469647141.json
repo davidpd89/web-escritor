@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para pequeños de 3 a 5 años interesados en los animales, Mowgli ofrece una primera aproximación a la literatura de aventuras. Su convivencia con Baloo y Bagheera permite introducir cuestiones como la valentía, el aprendizaje y la búsqueda de la propia identidad mediante personajes animales.",
+      "texto": "Para niños desde los 3 años que disfrutan de las aventuras entre animales y están dando sus primeros pasos como lectores. La historia de Mowgli combina peligros y descubrimientos personales con ilustraciones, palabras en mayúsculas y ejercicios destinados a reforzar la comprensión.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Las aventuras de Mowgli pueden seguirse mediante frases escritas en mayúsculas y el apoyo visual de las ilustraciones. Después de leer, las actividades permiten comprobar qué ha entendido el niño, mientras las páginas de vocabulario sirven para familiarizarse con palabras nuevas.",
+      "texto": "La lectura puede comenzar identificando los animales representados en las ilustraciones y relacionándolos con las palabras en mayúsculas. Después, las actividades y el vocabulario permiten recuperar lo sucedido en la historia y practicar la comprensión de manera acompañada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Con 48 páginas y una presentación en tapa blanda de 14 por 20 cm, resulta manejable para niños desde los 3 años. El uso de mayúsculas y dibujos en color permite alternar la narración de un adulto con los primeros intentos de reconocimiento de palabras.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Aprender a leer con Las Fantasticotas 15. Diego y la amenaza del fuego comparte el uso de las mayúsculas como recurso para iniciarse en la lectura. Leo solito El libro de la selva introduce desde una edad más temprana un clásico literario protagonizado por un niño que crece entre animales.",
+      "texto": "Diego y la amenaza del fuego comparte el uso de mayúsculas y una aventura vinculada al entorno natural, aunque se recomienda desde los 5 años. Leo solito El libro de la selva se dirige a niños más pequeños y propone descubrir un clásico literario mediante imágenes y actividades de comprensión.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo",
-        "genero_amazon"
+        "edad_recomendada",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408317821"
@@ -33,7 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa6fb840fa833505",
-  "origen": "chatgpt-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "69e4bdd309bf62c5",
+  "origen": "chatgpt-web"
 }

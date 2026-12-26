@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mónica Pérez Sobrino firma Juegos infames, narrativa contemporánea de 224 páginas. Los juegos del título, calificados de infames, sitúan el conflicto en una dinámica de juego con carga negativa.",
+      "texto": "Amor brutal y memoria incompleta para quien busca intensidad emocional contemporánea. Paola, escritora, y Julio, director de cine, pasan del deseo incendiario a silencios y huidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa blanda de Editorial Espasa o Kindle corresponden a Juegos infames, de Mónica Pérez Sobrino. Es narrativa contemporánea en castellano, fechada el 29 de abril de 2026. No consta audiolibro para este volumen breve.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El detalle (Biblioteca Breve), de Jesús Carrasco, pertenece a Biblioteca Breve, mientras Juegos infames no anuncia colección en el título. La mejor edad (Andanzas), de Luis García Montero, plantea la edad como eje desde su título.",
+      "modulo": "encaje_documentado",
+      "texto": "Paola es escritora y Julio, director de cine brillante; lo suyo empieza como deseo incendiario y deriva en vértigo, silencios y huidas. La investigación es emocional: qué parte de los recuerdos no se ve y cómo actúa quien no sabe de dónde viene. Culpa, memoria y precio de amar a quien no sabe amarse sostienen el retrato generacional en 224 páginas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarga presenta a Daniela con marido, dos hijos y carrera conquistada en Santiago de Chile. Juegos infames se centra en Paola y Julio, pareja creativa entre escritura y cine, con un pasado que regresa con fuerza salvaje. Aquí pesan menos la vida familiar establecida y más deseo, culpa y vacíos de memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432249938",
-        "isbn-9788411077729"
+        "isbn-9791399063899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89440e244cc1f51e",
+  "encargo": 2,
+  "fuente_hash": "652cd358152666c1",
   "origen": "meta-web"
 }

@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos que prefieren piezas breves reunidas en 158 páginas. Quien busque una novela larga con una sola trama no encontrará ese formato en Allende lo breve, de Alberto Benito Fernández.",
+      "texto": "Los microrrelatos de Alberto Benito Fernández interesan a lectores de historias breves con humor y crítica social. La colección reúne personajes de edades, posiciones y comportamientos opuestos. Sus desenlaces alternan triunfos, fracasos, injusticias y situaciones cotidianas, con una escritura que busca reducir cada historia a lo esencial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Allende lo breve, de Alberto Benito Fernández, consta en tapa blanda. Sus 158 páginas hacen un volumen fácil de llevar y de leer a ratos, relato a relato, sin necesidad de seguir una única trama larga. El papel permite marcar los relatos ya leídos y volver a uno concreto sin depender de una pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Allende lo breve construye una sucesión de historias independientes mediante contrastes entre personajes y situaciones. Los relatos presentan diferencias de edad, condición social y comportamiento moral. El humor y la crítica permiten abordar injusticias, aspiraciones personales y resultados inesperados con una extensión narrativa reducida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es Aquende lo extenso. Menos es todo, también de Alberto Benito Fernández. Comparten autoría y el juego entre lo breve y lo extenso en los títulos; este se presenta como relatos.",
+      "texto": "Aquende lo extenso también explora la narrativa breve, pero organiza los textos mediante restricciones de palabras y una estructura concéntrica. Biografía del fuego se concentra en las relaciones humanas. Allende lo breve utiliza personajes contrapuestos y desenlaces variados para desarrollar humor y crítica social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388290602"
+        "isbn-9788419089625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46f630c095d770b7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "737e4898a8918663",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "896 páginas ocupan Harry Potter y la Orden del Fénix (Harry Potter 5): Harry Potter y la orden del fenix - Español, de J.K. Rowling. El título lo identifica como el n.º 5, así que su lectura presupone el recorrido anterior de Harry Potter antes de llegar a la Orden del Fénix.",
+      "texto": "Quien sigue la serie llega aquí a su quinta entrega, con Hogwarts en malos tiempos. Harry, tras el ataque a Dudley, se apoya en la orden reunida en Grimmauld Place mientras Snape le enseña a cerrar su mente a Voldemort.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra lo publicó en tapa dura el 19 de febrero de 2004, con 896 páginas en castellano. No hay otro formato para esta ficha, por lo que la elección se reduce a aceptar esa encuadernación rígida y esa extensión.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial sitúa la lectura en los 10 años, aunque el tono se endurece. Los dementores atacan a Dudley y las incursiones de Voldemort en la mente de Harry son cada vez más potentes y brutales.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto gira en torno a un regreso que muchos niegan y a una resistencia organizada en secreto. A la amenaza exterior se suma la defensa interior, porque Harry debe aprender a protegerse de Voldemort antes de que se le agote el tiempo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el misterio del príncipe (Harry Potter 6), de J.K. Rowling, continúa la numeración que aquí marca el título con el n.º 5. También se distingue de Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes, porque aquella incorpora ilustraciones de Xavier Bonet y se orienta expresamente a lectores más jóvenes.",
+      "texto": "Harry Potter y el cáliz de fuego precede a este volumen como cuarta entrega, con la serie aún en expansión. Harry Potter y el Misterio del Príncipe continúa después el arco, mientras aquí el peso recae en la orden secreta y en Grimmauld Place.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498386363",
-        "isbn-9788419275844",
-        "isbn-9788418174605"
+        "isbn-9798901230695",
+        "isbn-9788466393669",
+        "isbn-9788498386363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0095f3dd0de410fa",
+  "encargo": 2,
+  "fuente_hash": "3c2016fd61395456",
   "origen": "meta-web"
 }

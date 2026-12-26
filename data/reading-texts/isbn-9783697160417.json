@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los jóvenes interesados en aprender a pilotar aviones pueden familiarizarse con el vocabulario aeronáutico antes de recibir instrucción práctica. El aprendizaje sigue a Maya, de 15 años, y parte de situaciones cotidianas para introducir conceptos técnicos de aviación.",
+      "texto": "De 13 a 17 años, resulta apropiado para lectores que sueñan con pilotar aviones y quieren familiarizarse con la aviación. Explica los fundamentos del vuelo, los instrumentos de cabina, la meteorología y las comunicaciones aeronáuticas mediante ejemplos cotidianos y el aprendizaje de una joven aspirante a piloto.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a adolescentes de 13 a 17 años, introduce terminología aeronáutica mediante explicaciones accesibles y situaciones prácticas. Aborda cuestiones de seguridad, condiciones meteorológicas y requisitos médicos desde una perspectiva formativa, sin sustituir la enseñanza profesional de vuelo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La preparación aeronáutica combina explicaciones sobre sustentación, estabilidad, instrumentos de cabina y comunicaciones con la torre de control. Cada capítulo incorpora actividades y materiales de repaso destinados a consolidar los conocimientos previos a la formación teórica de piloto.",
+      "texto": "El aprendizaje sigue el recorrido de Maya desde su acercamiento al aeródromo hasta la cabina del avión. La combinación de explicaciones técnicas, experimentos domésticos, acertijos y situaciones hipotéticas permite adquirir vocabulario aeronáutico antes de iniciar una formación reglada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El contenido se adapta a la normativa europea de EASA y a las particularidades españolas, incluidos los exámenes de AESA y los servicios meteorológicos de AEMET. Incorpora 26 diagramas, 13 ilustraciones y material imprimible con 20 partes meteorológicos para practicar.",
+      "texto": "Adaptado a la normativa aeronáutica europea y a las particularidades españolas, el manual incorpora comunicaciones por radio en inglés y castellano, referencias a organismos nacionales y costes expresados en euros. Incluye además materiales imprimibles para practicar terminología y meteorología.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fundamentos de Navegación Aérea: 18 (Postgrado) comparte el interés por los conocimientos necesarios para desenvolverse en el entorno aeronáutico. Robert Toller desarrolla una introducción destinada a futuros alumnos de vuelo, mientras que José Antonio Calvo centra su exposición en el funcionamiento del sistema de navegación aérea.",
+      "texto": "Construcción para no técnicos comparte la intención de acercar conocimientos especializados a personas sin formación profesional previa. Mientras ese manual introduce conceptos de arquitectura e ingeniería, Antes de volar prepara al lector para comprender el lenguaje y los procedimientos básicos de la aviación.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411680486"
+        "isbn-9781967167739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3f5e7083d07f3bf",
+  "encargo": 2,
+  "fuente_hash": "45c701178f0d2723",
   "origen": "chatgpt-web"
 }

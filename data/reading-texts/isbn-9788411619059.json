@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga y romance que ya han leído la entrega anterior, pues el título lo identifica como una entrega intermedia de Manga Boys Love. No es el punto de entrada a la serie ni una novela en prosa.",
+      "texto": "Interesa a lectoras desde 14 años que siguen a Aoi y Ryota en el segundo tomo. An Momose los pone ya como pareja, con Ryota perdido al buscar trabajo tras centrar su vida en Aoi.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 178 páginas. Mantiene el formato en papel del resto de la serie para coleccionarla en orden.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 14 años como edad recomendada, aparecen besos, descubrimiento familiar y ansiedad por el futuro laboral. La hermana de Aoi los pilla besándose, así que la intimidad se cruza con vergüenza y explicación pendiente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura es de transición: confesión superada, pero rumbo personal por construir. Ryota debe dejar de definirse solo por Aoi mientras la pareja disfruta y se preocupa a partes iguales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se sitúa entre No puedo ser solo tu amigo nº 01/03: 1 (Manga Boys Love) y No puedo ser solo tu amigo nº 03/03: 3 (Manga Boys Love), ambos de An Momose. Comparte serie y autoría con los dos; su lugar es el intermedio según el título.",
+      "texto": "No puedo ser solo tu amigo nº 01/03 arranca con piso compartido y casi beso mientras Aoi duerme. Este segundo tomo ya parte de pareja formada y desplaza la tensión a trabajo, identidad y familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788411617871",
-        "isbn-9788410471795"
+        "isbn-9788411617871"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d01a7302f85334d",
+  "encargo": 2,
+  "fuente_hash": "d5e1b8a2c19eb03e",
   "origen": "meta-web"
 }

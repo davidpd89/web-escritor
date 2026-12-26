@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patrick Süskind firma El perfume, novela de 272 páginas incluida en Singular Contemporánea. Austral Editorial la presenta entre historia, misterio y novela histórica. Es un volumen cerrado de esa colección, sin numeración de serie en el título.",
+      "texto": "Novela de 272 páginas para quienes buscan thriller histórico con naturalismo irónico y un asesino guiado por el olfato. Patrick Süskind firma este clásico en Austral Editorial. Se ofrece en tapa dura, rústica, Kindle y audiolibro.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "272 páginas en tapa dura forman El perfume de Patrick Süskind en Austral Editorial. Pertenece a Singular Contemporánea y está editado en castellano. No consta tapa blanda, Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Jean-Baptiste Grenouille carece de olor propio y persigue fórmulas imposibles mediante crímenes sobre jóvenes. El ascenso social contrasta con la frialdad moral del protagonista. Seix Barral consta en la redacción.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de las hermanas Flowers, de Michelle Collins Anderson, pone el misterio y a las hermanas Flowers en el título, frente al perfume como centro nominal de Patrick Süskind. El aliento de las llamas, de Ángela Banzas, comparte la referencia sensorial del título con otro elemento, las llamas.",
+      "texto": "Con Aquitania comparte el cruce entre intriga de época y crueldad dinástica, pero aquí la pesquisa se subordina a una obsesión sensorial. Frente a Alarcón y el caso protestante, abandona el misterio local para construir una parábola europea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491298021",
-        "isbn-9788410479371"
+        "isbn-9791388290671",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b83676632746433f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5ed9510251014995",
+  "origen": "gemini-web"
 }

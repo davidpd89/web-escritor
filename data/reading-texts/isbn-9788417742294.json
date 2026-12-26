@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños más pequeños conocen a Pippi en formato álbum de 32 páginas, antes de pasar a las novelas. Astrid Lindgren la presenta independiente, imaginativa, generosa y divertida, como la niña más fuerte del mundo.",
+      "texto": "Álbum de 3 a 6 años concebido para presentar a Pippi a quienes aún no han leído sus novelas. Forma parte de la serie Pippi con ilustraciones de Ingrid Vang Nyman y traducción de Ulla Ljungström. Alcanzó el nº 115 en Clásicos infantiles el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 32 páginas y 340 g en 13 × 21 cm, resulta compacto para el tramo de 3 a 6 años y se lee de una sentada. Editorial Kókinos lo comercializa únicamente en tapa dura.",
+      "evidencias": [
         "numero_paginas",
-        "autores"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pippi no quiere hacerse mayor acerca a Pippi a primeros lectores en formato cómic. ¿Conoces a Pippi Calzaslargas? baja un paso más, a álbum para los más pequeños que aún escuchan el cuento.",
+      "texto": "Frente a Una Navidad con Pippi, no desarrolla una anécdota festiva concreta sino un retrato de presentación. Respecto a Pippi no quiere hacerse mayor, cambia el formato de cómic por el álbum ilustrado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417742577",
-        "isbn-9788417742096"
+        "isbn-9788419475787",
+        "isbn-9788417742577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "458c0b48ecb0c353",
-  "origen": "meta-web"
+  "fuente_hash": "35064d0c46d2b9a9",
+  "origen": "gemini-web"
 }

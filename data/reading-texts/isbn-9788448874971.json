@@ -4,15 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores jóvenes de cómic de humor que ya conocen a Pip y a las hadas del fondo del jardín. Huw Aaron plantea en la segunda entrega el secuestro de Palito y una misión de rescate.",
+      "texto": "Se lo recomendaría a niños de 7 a 12 años que leen primer cómic de humor con hadas malvadas del jardín. En segunda entrega, Pip rescata a Palito secuestrado entre viejos y nuevos enemigos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "272 páginas en tapa blanda o Kindle y 367 g para 7 a 12 años dan cómic largo por viñetas gamberras. Misión de rescate de Palito sostiene acción y humor sin exigir novela en prosa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Super Princesa Unicornio nº 02 también es segunda entrega gráfica con heroína fuerte y tono divertido. Cómic Moztruos 1 abre otra serie con un amigo espacial, sin hadas malvadas ni rescate en el jardín.",
+      "texto": "Super Princesa Unicornio comparte segunda entrega gráfica, pero superheroína adorable frente a hadas malvadas. Cómic Moztruos sigue a Mumus tras suspender examen de asustar, monstruo escolar distinto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2315244d796d345",
+  "encargo": 2,
+  "fuente_hash": "6d3cb51f86c05871",
   "origen": "meta-web"
 }

@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "512 páginas hacen de Canciones que cantan los muertos: 32 el tomo más extenso de este grupo de George R. R. Martin. Ediciones Gigamesh lo incluye en aventuras y ensayo dentro de su libro de bolsillo.",
+      "texto": "Sexta entrega de seis antologías para lectores de Martin entre terror y ciencia ficción. Incluye Los reyes de la arena, En la Casa del Verme, Nómadas nocturnos y Recuerdos de Melody.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kenny Dorchester queda paralizado cuando el mono mastica su tostada, le pasa la cola por debajo del sobaco y le quita el vaso de leche en un abrir y cerrar de ojos. El tratamiento del mono abre la sexta antología, con texto de Algis Budrys sobre George R. R. Martin.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El caballero de los Siete Reinos (Canción de Hielo y Fuego) (Best Seller | Ficción) comparte a George R. R. Martin, pero nombra Canción de Hielo y Fuego en su título. Canciones que cantan los muertos: 32, en cambio, lleva numeración 32 y fecha 2022-02-02.",
+      "texto": "Canciones de sombras y estrellas es la tercera antología e incluye La noche de los vampiros. Canciones que cantan los muertos es la sexta, con 512 páginas y novelas cortas como En la Casa del Verme.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788466392679"
+        "isbn-9788417507565"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d30758f217c93f1",
+  "encargo": 2,
+  "fuente_hash": "3dae10c6fceb2218",
   "origen": "meta-web"
 }

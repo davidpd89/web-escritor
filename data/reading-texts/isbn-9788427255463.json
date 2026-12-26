@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para niños que quieren inventar historias y cómics en páginas pautadas con bocadillos en blanco. Incluye ilustraciones originales y material nuevo para contar gustos y dejar constancia de su vida.",
+      "texto": "Monta tu propio diario permite a los seguidores de Diario de Greg crear sus propias historias desde los 7 años. Está pensado para niños que disfrutan escribiendo, dibujando cómics y registrando experiencias personales. Incluye ilustraciones originales, material nuevo y espacios preparados para completar con textos y dibujos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los niños desde los 7 años encuentran en sus 224 páginas un cuaderno que alterna material de Diario de Greg con espacios de creación. Las páginas pautadas facilitan escribir experiencias y los bocadillos vacíos permiten inventar diálogos de cómic. La extensión responde a su uso progresivo como diario personal, no a una historia que deba leerse de principio a fin.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de Greg 1: un pringao total se lee como aventura de Greg, sin bocadillos para completar. Calendario de Greg 2019 cambia diario personal por organizar meses y marcar días favoritos.",
+      "texto": "Diario de Greg 21 - Montando un pollo presenta nuevas peripecias de Greg Heffley en el instituto, mientras que Monta tu propio diario cambia la lectura por la participación directa. En lugar de seguir únicamente las experiencias del personaje, ofrece espacios para inventar historietas, expresar preferencias y dejar constancia de acontecimientos propios.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427214668",
-        "isbn-9788498672220"
+        "isbn-9788427255951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4c047fe5d114d6dc",
-  "origen": "meta-web"
+  "fuente_hash": "6cf627d511035ea2",
+  "origen": "copilot-web"
 }

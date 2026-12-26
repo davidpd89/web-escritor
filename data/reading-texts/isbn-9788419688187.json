@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cazadores de leyendas 1 - El Dragón de Sierra Morena: Tú decides la aventura (Jóvenes lectores), de Carlos G. Gurpegui, encaja con lectores jóvenes que disfrutan de las aventuras con misterio y de decidir el rumbo de la historia. Quien prefiera una narración lineal sin elecciones puede encontrarlo menos cómodo, porque el título anuncia que el lector decide la aventura.",
+      "texto": "Desde 9 años, convence a quienes prefieren tomar decisiones en vez de leer una historia lineal. Carlos G. Gurpegui plantea un verano en Sierra Morena tras un dragón junto a una abuela cazadora de mitos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se manejan con facilidad y se prestan a volver atrás para probar otra decisión. Es la única presentación disponible, pensada para leer y releer eligiendo caminos distintos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como partida de rol ligera: se prepara un dado, se definen rasgos del personaje y se eligen rutas con varios finales. La lectura avanza saltando según las decisiones tomadas en cada tramo.",
       "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 240 páginas y 418 g en tapa blanda o Kindle sostienen recorridos largos sin resultar un bloque cerrado. A partir de 9 años encaja la gestión de reglas y alternativas frente a una aventura guiada.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Messengers, 1. Un paquete con trampa: Libro 1 (Narrativa) comparte autor, Carlos G. Gurpegui, y lectura juvenil con paquetes mágicos, mientras Cazadores de leyendas 1 - El Dragón de Sierra Morena: Tú decides la aventura (Jóvenes lectores) gira en torno a leyendas y a decisiones del lector. El primero abre otra serie; el segundo invita a intervenir en la aventura.",
+      "texto": "Con Abre el misterio 1 coincide en el juego de pistas y el humor infantil, pero aquí manda el dado y la búsqueda de un dragón. Frente a Magic Messengers, 2, el foco pasa del reparto de paquetes a una expedición ramificada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388493003"
+        "isbn-9788427256644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b3d22ab181d81c7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "663f13721214b00f",
+  "origen": "gemini-web"
 }

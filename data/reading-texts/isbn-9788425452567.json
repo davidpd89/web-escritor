@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los estudiantes de humanidades y los lectores interesados en el pensamiento de Martin Heidegger encontrarán un volumen centrado en sus conferencias de Bremen de 1949. Sus 152 páginas permiten abordar este conjunto de textos filosóficos en una extensión acotada.",
+      "texto": "Interesa a estudiantes de humanidades que buscan introducción accesible al último Heidegger sin tratado extenso. Cuatro conferencias pronunciadas en Bremen en 1949, en traducción de Jesús Adrián Escudero, analizan mercancía, sociedad industrial y técnica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "traduccion",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Consecuencias de cultura de mercancía y riesgos de sociedad industrial se piensan desde papel de técnica. Ontología relacional novedosa abre diálogo renovado y anticipa ensayos clave del pensamiento tardío heideggeriano.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Estudios sobre mística medieval: 118 (El Árbol del Paraíso) la presentación del pensamiento de Martin Heidegger mediante conferencias, aunque este último recoge intervenciones dedicadas a la tradición mística y al neoplatonismo. Correspondencia 1922-1976 ofrece otra aproximación al filósofo a través de su intercambio de cartas con Hans Georg Gadamer.",
+      "texto": "Estudios sobre mística medieval reúne Los fundamentos filosóficos de la mística medieval, de 1918-1919, y Agustín y el neoplatonismo, de 1921. Mirada en lo que es pasa a Bremen, 1949: mercancía, industria y técnica del Heidegger tardío.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425455278",
         "isbn-9791388289101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9df01c6533c8389b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "da5a9410eee039f1",
+  "origen": "meta-web"
 }

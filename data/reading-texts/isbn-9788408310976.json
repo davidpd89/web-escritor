@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con hogares que buscan un libro para regalar a la abuela y leer con niños muy pequeños. No encaja con quien busca una historia larga con trama, porque No hay ninguna abuela como tú (Libros para regalar) es un libro de cartón de 20 páginas.",
+      "texto": "Desde los 3 años, No hay ninguna abuela como tú permite expresar cariño y agradecimiento a las abuelas. Los protagonistas son animales que aparecen acompañados por sus mayores en escenas de cuidado y complicidad. Los versos y las acuarelas convierten el vínculo familiar en el centro de una lectura compartida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón de Timun Mas Infantil, pensado para manos pequeñas y lectura compartida en voz alta. Sus 20 páginas permiten señalar, nombrar y repetir, y aguanta el uso repetido como objeto de regalo.",
+      "texto": "Los textos rimados de No hay ninguna abuela como tú están pensados para leerse en voz alta y compartir las ilustraciones. Las escenas de animales permiten conversar sobre los cuidados y momentos vividos con las abuelas. También puede entregarse como muestra de afecto, ya que el cuento está concebido expresamente para ellas.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No hay ninguna abuela como tú (Libros para regalar) está solo en Tapa dura como libro de cartón de Timun Mas Infantil, con 20 páginas. Ese cartón rígido aguanta golpes, mordidas y manos pequeñas y mantiene el color para la lectura compartida. Al ser de 20 páginas, cabe en bolso y sirve como regalo de familia y crianza sin ocupar.",
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación empieza a los 3 años y el cuento consta de 20 páginas resistentes, con esquinas redondeadas para facilitar su manipulación. Las ilustraciones en acuarela acompañan versos breves. La cubierta incorpora detalles dorados y una encuadernación concebida para conservar el libro como recuerdo familiar.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y formato de libro de cartón con No hay ninguna mamá como tú (Libros para regalar), de Jess Racklyeft, dentro del mismo listado de afines. Cambia la figura celebrada: aquí la abuela, allí la mamá, manteniendo el propósito de regalo breve para primera infancia.",
+      "texto": "No hay ninguna mamá como tú comparte la estructura de versos y escenas de animales que representan el cuidado familiar. La diferencia está en la persona homenajeada: aquel libro se centra en la madre y No hay ninguna abuela como tú en la abuela. Ambos están concebidos para leer juntos y expresar agradecimiento mediante un cuento ilustrado.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "formato_edicion",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408310983"
@@ -48,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "510071bd80f418ec",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d180ee75f0dfe1b3",
+  "origen": "copilot-web"
 }

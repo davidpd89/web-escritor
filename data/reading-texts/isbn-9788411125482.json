@@ -4,15 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo tomo de Llegando a ti interesa a lectores de romances escolares donde la amistad se ve amenazada por rumores. Sawako empieza a relacionarse con sus compañeros tras sentarse junto a Kazehaya, pero aparecen acusaciones sobre Yano y Yoshida. La historia examina cómo los malentendidos afectan a una adolescente que intenta integrarse.",
+      "texto": "Para lectoras desde 9 años del segundo Llegando a ti, con Sawako ya sentada junto a Kazehaya. Empieza a intimar con Yano y Yoshida, y unos rumores terribles la señalan como autora.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Se marca desde 9 años y suma 192 páginas en tapa blanda de 11,1 por 17,7 cm y 206 g, segundo tomo de Llegando a ti. Sawako, junto a Kazehaya tras el cambio de asientos, intimida menos con Yano y Yoshida justo cuando corren rumores que la culpan.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Llegando a ti nº 24/30 muestra a Sawako integrada en las actividades de su último festival escolar, mientras el segundo tomo presenta sus primeros acercamientos a los compañeros. Llegando a ti nº 25/30 desarrolla decisiones sentimentales y universitarias posteriores. El volumen 2 se centra en los rumores que amenazan las amistades recién construidas con Yano y Yoshida.",
+      "texto": "Llegando a ti nº 24/30 vive el último festival escolar del grupo. Llegando a ti nº 25/30 pregunta por la Universidad de Educación tras palabras de Kazehaya; este segundo tomo aún pelea por entrar en la clase.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ad514f5f726bfdc8",
-  "origen": "copilot-web"
+  "fuente_hash": "d0ca2ac1001dbcc4",
+  "origen": "meta-web"
 }

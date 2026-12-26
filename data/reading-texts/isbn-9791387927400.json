@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moscú aparece en el título de este cómic de Alfonso Zapico, vinculado a poder y política. Sus 200 páginas en Sillón Orejero lo sitúan para quien lee novela gráfica con trasfondo político.",
+      "texto": "Interesa a lectores de cómic documental que buscan entender fracturas políticas a partir de un encuentro real. Alfonso Zapico parte de la charla en Irún entre Eduardo Madina y Fermin Muguruza en 200 páginas de Astiberri Ediciones.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Astiberri Ediciones publica Los puentes de Moscú (Sillón Orejero) en tapa blanda. El volumen suma 200 páginas en castellano y es el único formato recogido aquí.",
+      "modulo": "encaje_documentado",
+      "texto": "Usa los bocetos de una entrevista para abrir el abanico hacia varias generaciones marcadas por la violencia en Euskadi. El conflicto gira en torno a cómo tender puentes sobre silencios duros.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Café Budapest (Sillón Orejero) comparte autor, Alfonso Zapico, y colección con Los puentes de Moscú (Sillón Orejero). Ramón Rubial, también de Alfonso Zapico, cambia el foco urbano del título por el nombre de una persona.",
+      "texto": "Con Café Budapest comparte el dibujo atento a las cicatrices históricas, pero aquí el foco es el presente vasco y no el exilio centroeuropeo. Frente a La ruta Joyce, cambia el cuaderno literario por la crónica de mesa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410332867",
-        "isbn-9788418309885"
+        "isbn-9788415163428",
+        "isbn-9788410332867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c9989a9aa4b8714",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "02c03a36401ca890",
+  "origen": "gemini-web"
 }

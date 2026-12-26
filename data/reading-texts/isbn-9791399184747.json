@@ -3,19 +3,29 @@
   "familia": "infantil",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "A partir de 5 años, El secreto en el río se recomienda a pequeños lectores interesados en los animales y la naturaleza. El relato utiliza una aventura entre amigos para presentar el manglar y al tapir desde una mirada de descubrimiento. Está inspirado en una historia real y pertenece a la colección Natura en letras.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "edad_y_formato",
-      "texto": "A partir de los 5 años, las 46 páginas de El secreto en el río ofrecen una historia infantil ambientada entre las raíces del manglar. Carla Tabora firma también las ilustraciones y el volumen se presenta en tapa dura. La extensión permite compartir la lectura con un adulto, mientras el tapir mágico introduce una forma imaginativa de acercarse a la naturaleza.",
+      "texto": "Desde los 5 años, las 46 páginas de El secreto en el río permiten una lectura compartida con tiempo para observar sus ilustraciones. El formato de tapa dura, de 21,5 × 30,5 cm, ofrece espacio para acompañar visualmente el recorrido por el manglar. Carla Tabora firma tanto el texto como las ilustraciones.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "otros_papeles",
+        "medidas_y_peso",
         "formatos_disponibles",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La letra B desaparece también utiliza un recurso imaginativo para introducir aprendizajes infantiles, pero se centra en las letras y los colores. Mochi y sus amigos comparte la presencia de una criatura extraordinaria y la amistad como punto de partida. El secreto en el río sitúa esa experiencia en un manglar y relaciona el encuentro con un tapir mágico con la observación de la naturaleza.",
+      "texto": "La letra B desaparece también pertenece a la obra infantil de Carla Tabora, pero utiliza un poema sobre letras que desaparecen como punto de partida. El secreto en el río cambia el juego lingüístico por una aventura naturalista centrada en el manglar y el tapir. La diferencia principal está entre explorar el lenguaje y observar el mundo animal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,10 +35,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "102bad2f02ff6c3f",

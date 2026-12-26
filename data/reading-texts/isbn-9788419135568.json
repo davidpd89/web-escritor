@@ -1,46 +1,48 @@
 {
   "id": "isbn-9788419135568",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zorro busca amigo, de Enrico Lorenzi, pone en el título la búsqueda de amistad de su protagonista, un zorro. Con 48 páginas, Pijama Books lo incluye entre sus títulos infantiles y lo publica en castellano el 2026-03-18, en un volumen breve sin numeración de serie.",
+      "texto": "A partir de 4 años, acompaña a niños desvelados a la hora de acostarse con una historia breve sobre compañía. Enrico Lorenzi escribe e ilustra 48 páginas en tapa dura dentro de Pijama Books.",
       "evidencias": [
         "titulo",
         "autores",
+        "edad_recomendada",
+        "otros_papeles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "categorias",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pijama Books presenta Zorro busca amigo en tapa dura, con 48 páginas. Enrico Lorenzi firma esta única presentación recogida entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 48 páginas en tapa dura y 460 gramos sostienen una lectura reposada antes de apagar la luz. Consta en el nº 1845 en Libros infantiles sobre la amistad el 26 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall'Ava, comparte la idea de buscar que anuncia Zorro busca amigo. La diferencia está en el objeto: un amigo para el zorro de Enrico Lorenzi frente a la búsqueda en el bosque del título de Caroline Dall'Ava.",
+      "texto": "Se acerca a La casa y el jardín de Maisy en la sencillez de rutinas cotidianas, pero enfoca la noche y el chocolate compartido. Se aleja de Catninja 7 al renunciar a la acción superheroica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414065990"
+        "isbn-9788410559424",
+        "isbn-9788411583404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "091132eac21345a6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1830fab2e331d260",
+  "origen": "gemini-web"
 }

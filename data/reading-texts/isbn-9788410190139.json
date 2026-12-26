@@ -4,40 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que quieren misterio y risas en cómic, como anuncia el paréntesis del título. El título lo identifica con 1 y tiene 208 páginas; no encaja con quien prefiera álbumes muy breves.",
+      "texto": "Puerta de entrada a la serie de Mango y Zas: pensada para quienes buscan viñetas gamberras en 208 páginas a color. Con traducción de Mariola Cortés-Cros, abre el catálogo de casos con dos enigmas simultáneos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace llevaderas sus 208 páginas para leer en casa o llevar en la mochila. En cómic, el papel ayuda a seguir las viñetas y a volver a una escena sin cambiar de dispositivo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Va antes de InvestiGators 2 - De cabeza al váter (Misterios y risas) y de InvestiGators 3 - Hasta luego, cocodrilo (Misterios y risas), de John Patrick Green. Comparten autor y tono anunciado de misterios y risas; aquí el título presenta a los agentes con muchos dientes.",
+      "texto": "Frente a InvestiGators 2 - De cabeza al váter, que concentra el desastre en los desagües de la ciudad, aquí se reparte la intriga entre Ocarino Mostacho y unos científicos. Comparte reparto con InvestiGators 4 - Hormigas contra robots, pero sin el desgaste de entregas posteriores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410489455",
-        "isbn-9788410489165",
         "isbn-9798890988461",
+        "isbn-9788410489172",
+        "isbn-9788410489455",
         "isbn-9798890988478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea1b3aa90b4a2564",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4d2097375bd680af",
+  "origen": "gemini-web"
 }

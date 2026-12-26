@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novena entrega de las aventuras de Aubrey y Maturin interesa a los aficionados al espionaje naval histórico. La estancia en Malta durante las reparaciones de la Surprise permite conocer las costumbres de los oficiales de Marina en la época de Nelson.",
+      "texto": "A partir de 16 años, recomendable para aficionados a la Marina de época con intriga diplomática. Patrick O'Brian sitúa en 432 páginas a Aubrey y Maturin, en traducción de Aleida Lama Montes de Oca.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcada desde los 16 años, sostiene la tensión mediante vigilancia de inteligencia, traiciones encubiertas y códigos militares. La densidad histórica exige paciencia en el detalle.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La amistad con la señora Fielding introduce un conflicto de espionaje en el que las relaciones personales adquieren importancia estratégica. El lector conoce su vinculación con los servicios franceses, mientras Aubrey y Maturin ignoran el peligro que supone confiar en ella.",
+      "texto": "Mientras La Surprise espera reparaciones en Malta, la cercanía con la señora Fielding introduce la duda sobre un posible espionaje francés. El conflicto mezcla camaradería y cautela.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misión en Jonia comparte el escenario mediterráneo y las operaciones navales contra los intereses franceses. Aquella aventura gira alrededor del bloqueo de Tolón y las dificultades de comandar el Worcester; El puerto de la traición traslada buena parte del peligro a tierra firme, entre los círculos sociales de Malta.",
+      "texto": "Comparte con El sitio de Calais el rigor bélico y la recreación de época, pero cambia las campañas terrestres por el puerto y el contraespionaje. A diferencia de La batalla del grial (II), traslada el foco a la era naval.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435065634"
+        "isbn-9788435065603",
+        "isbn-9788435065658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5e4d4d019d076b92",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3c3975662b665315",
+  "origen": "gemini-web"
 }

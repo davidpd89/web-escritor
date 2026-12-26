@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca aforismos de Benjamín Prado, porque Pura lógica anuncia 500 aforismos. Son 144 páginas para leer a saltos, subrayar y volver a una pieza concreta. Quien prefiera una historia seguida o un ensayo largo encontrará textos breves y separados.",
+      "texto": "Aficionados al aforismo tienen 500 piezas breves de Benjamín Prado reunidas en 144 páginas. Hiperión añade un epílogo de Julio César Galán, útil para situar esta faceta frente a sus novelas y poemarios. Se lee a saltos, sentencia a sentencia, sin seguir una trama ni un argumento continuo.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "otros_papeles",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Hiperión de 2012. Con 144 páginas y 500 aforismos anunciados, el papel facilita abrir por cualquier sitio y marcar páginas. No consta otro formato entre los disponibles para quien lea en pantalla.",
+      "modulo": "esta_edicion",
+      "texto": "El epílogo de Julio César Galán acompaña en Hiperión esta recopilación de 500 aforismos de Prado. La unidad no es el capítulo ni el poema, sino la frase breve que se sucede por centenares. Frente a Ecuador, Iceberg o Marea humana, aquí manda la pieza mínima y autónoma.",
       "evidencias": [
-        "formatos_disponibles",
+        "otros_papeles",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La lógica anunciada en el título se trabaja mediante aforismos, no como tratado ni ensayo seguido. Prado, autor de Iceberg, Marea humana y novelas como Raro, condensa observación y paradoja en pocas líneas. Cada pieza pide una pausa breve antes de pasar a la siguiente de las 500.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Acuerdo verbal. Poesía completa (1986-2014): 999 porque ambos son de Benjamín Prado. La diferencia está en la forma: aquí el título anuncia 500 aforismos en 144 páginas. Quien busque su poesía reunida debe mirar el afín; quien busque piezas breves, este.",
+      "texto": "Ya no es tarde desarrolla amor, celebración y denuncia social en poemas que se leen en secuencia. Acuerdo verbal reúne ocho poemarios de Prado entre 1986 y 2014, con una visión de conjunto. Pura lógica, en cambio, fragmenta la lectura en 500 aforismos independientes y un epílogo de Julio César Galán.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9788498952995"
+        "isbn-9788498958973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bac4c4b5129a702",
+  "encargo": 2,
+  "fuente_hash": "bae9e14a9b41f90e",
   "origen": "meta-web"
 }

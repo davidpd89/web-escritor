@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a niños y niñas a partir de 3 años que empiezan con las Hermanas Kawai. La caja de Roser Macià incluye los libros 1 y 2 de la colección. Lila, Dalia y Nube viajan a Kawailandia al pintar un libro mágico.",
+      "texto": "A partir de 3 años, niños que colorean y siguen a Lila, Dalia y Nube reciben los dos primeros títulos. Al pintar en un libro mágico, las tres hermanas viajan a Kawailandia.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se leen las aventuras de Lila, Dalia y Nube y después se colorea la bolsa de tela con los rotuladores incluidos. En la historia, pintar un libro mágico las lleva a Kawailandia, mundo de color y criaturas adorables. La bolsa queda como objeto propio tras la lectura.",
+      "texto": "La caja trae una bolsa de tela y rotuladores de colores para pintarla y decorarla. La lectura de Lila, Dalia y Nube en Kawailandia se combina así con colorear la propia bolsa.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 3 años, la caja reúne los libros 1 y 2 en 96 páginas junto a bolsa y rotuladores. El tamaño grande responde a ese conjunto para leer las aventuras en Kawailandia y colorear.",
+      "evidencias": [
+        "edad_recomendada",
+        "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hermanas Kawai, 4. Hechizo en Valle Cuento, de Roser Macià, continúa la colección ya avanzada. Esta caja empieza por los dos primeros títulos y añade bolsa de tela para pintar con rotuladores. Sirve para conocer a Lila, Dalia y Nube desde el inicio.",
+      "texto": "Hermanas Kawai, 6. Misterio en el Laberinto Encantado continúa las aventuras de las tres hermanas y el libro mágico. Esta caja vuelve al inicio, con los dos primeros títulos, bolsa de tela y rotuladores.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788469646267"
+        "isbn-9788469646977"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8d43266d5948be90",
+  "fuente_hash": "adb88b1ed962c062",
   "origen": "meta-web"
 }

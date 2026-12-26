@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El maestro y Margarita (13/20), de Mijaíl Bulgákov, encaja con quien busca un clásico extenso en castellano. Sus 520 páginas piden una lectura pausada, y quien busque una novela breve o ligera encontrará aquí otra propuesta.",
+      "texto": "La llegada del Diablo a Moscú interesa a lectores de fantasía satírica y literatura rusa del siglo XX. Mijaíl Bulgákov combina las intervenciones de un gato parlante con la historia de un escritor perseguido y una mujer dispuesta a pactar con fuerzas sobrenaturales por amor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El maestro y Margarita entrelaza las alteraciones provocadas por una comitiva diabólica en Moscú con una relación amorosa amenazada. El humor absurdo permite retratar burócratas, funcionarios y artistas de la sociedad soviética, mientras los elementos sobrenaturales ponen a prueba las decisiones de sus protagonistas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 520 páginas quedan en una edición sólida para conservar y releer. En Kindle se lleva entero en el móvil, y el audiolibro permite escucharlo sin tener el libro en las manos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El maestro y Margarita (nueva traducción) (Edición conmemorativa) (Contemporánea | Narrativa), de Mijaíl Bulgákov, es otra edición del mismo texto, útil para comparar traducciones. Los huevos fatales (Contemporánea | Narrativa), de Mijaíl Bulgákov, comparte autor y época, con otra historia del mismo escritor.",
+      "texto": "Los huevos fatales también utiliza el absurdo y la fantasía para criticar la sociedad soviética, pero parte de un experimento científico descontrolado. El maestro y Margarita introduce al Diablo y una relación amorosa sobrenatural. Noches Blancas comparte el interés por el amor, aunque desde una narración realista.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466387767",
+        "isbn-9791387752552",
         "isbn-9788466378185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edc672f47f0eaa37",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5a4937542ac96124",
+  "origen": "copilot-web"
 }

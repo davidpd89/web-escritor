@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mireia Cosano plantea El amor y otras malas decisiones para lectoras y lectores juveniles interesados en el amor y en decisiones que salen mal. Nube de Tinta lo sitúa en romance y novela juvenil, con una extensión breve de 200 páginas.",
+      "texto": "Entre 16 y 17 años, encaja con quienes buscan comedias románticas de tropiezos afectivos y grupo de amigas. Mireia Cosano sigue a Sonia entre Madrid y Barcelona en 200 páginas de Nube de Tinta.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
+        "numero_paginas",
         "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El amor y otras malas decisiones, de Mireia Cosano, se ofrece en tapa blanda y en Kindle, sin audiolibro listado. Nube de Tinta firma el impreso de 200 páginas, fechado el 2026-07-02. El ISBN 9788419514912 corresponde a esa edición en castellano, mientras el Kindle queda como versión digital de la misma novela juvenil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada de 16 a 17 años, gira en torno a vínculos inestables, rupturas dolorosas y sesiones terapéuticas. Quienes esperen un romance lineal sin desgaste emocional notarán el vaivén constante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa contrapone la lucidez del grupo —Sara, Lidia y Nuria— con la atracción por amores destinados a estallar. El conflicto surge de repetir decisiones impulsivas pese a saber el coste.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a 31 días para enamorarte, abandona el formato epistolar estival para centrarse en el caos cotidiano con amigas. Con Yo, tú y un quizás comparte la atracción inconveniente, pero aquí pesa más el humor autocrítico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408278672",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eac2909a826de0b1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "69bf357cb14c6c17",
+  "origen": "gemini-web"
 }

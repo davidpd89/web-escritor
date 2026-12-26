@@ -1,39 +1,31 @@
 {
   "id": "isbn-9791399246902",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan terror con elementos de fantasía, en castellano y en una sola novela de 338 páginas de Fran Moreno. La edición es de Suseya Ediciones y se publicó el 2026-07-06, así que quien sigue a este autor la encontrará en su línea más oscura. No encaja con quien evite el horror como eje de la lectura ni con quien busque fantasía sin tensión ni amenaza.",
+      "texto": "Novela de terror frontal para lectores que busquen persecución sin tregua y enclaves opresivos. Fran Moreno sigue la huida de Syra hasta la aldea abandonada de Roggar en 338 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Suseya Ediciones, así que no hay alternativa en Kindle ni en audiolibro entre los formatos disponibles. Sus 338 páginas en castellano lo hacen manejable para leer en casa y llevarlo en la mochila. Quien prefiera leer en el móvil o escuchar la historia tendrá que esperar a otro formato o elegir otro libro.",
+      "modulo": "encaje_documentado",
+      "texto": "La sensación de refugio fallido tras una pérdida irreparable sostiene este título de Suseya Ediciones. El conflicto se apoya en la amenaza constante más que en el misterio deductivo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y terreno con Motel Discordia, de Fran Moreno, aunque El horror acecha se presenta como título independiente. Frente a Motel Penumbra, de Fran Moreno, ofrece otra historia del mismo autor dentro de terror y fantasía.",
+      "texto": "Motel Discordia y Motel Penumbra comparten la firma de Fran Moreno y el cerco de espacios aislados, pero cambian el bosque y la aldea por hospedajes. En compañía de monstruos abandona la novela lineal por un repertorio de criaturas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399038156",
@@ -43,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "629d34db27382a88",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0dcf7f5bc78d0e21",
+  "origen": "gemini-web"
 }

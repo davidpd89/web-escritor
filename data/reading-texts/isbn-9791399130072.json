@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores de literatura dramática y a quienes desean acercarse a la producción teatral de Bertolt Brecht mediante una obra individual. Su género encaja menos con quienes prefieren la estructura narrativa de una novela convencional.",
+      "texto": "Sátira musical en el Londres victoriano: se recomienda a lectores de teatro que entran por primera vez en Bertolt Brecht. Peachum controla la mendicidad y Mackie Messer el robo, hasta que un matrimonio cruza ambos negocios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición de 176 páginas en castellano, adecuada para conservar la obra en una biblioteca teatral o entregarla como regalo. La rigidez de la cubierta proporciona mayor protección al volumen durante las consultas y relecturas.",
+      "modulo": "encaje_documentado",
+      "texto": "Crimen organizado como empresa próspera, con canciones y traición por dinero. Nadie queda inocente cuando Polly se casa con Mackie y se enfrentan intereses familiares y delictivos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa dura por el 70º aniversario de la muerte de Brecht, traducida por Miguel Sáenz. Katja Spitzer la ilustra profusamente, rasgo que la distingue de una edición teatral solo textual.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Teatro completo (Bibliotheca AVREA) amplía la lectura a un conjunto de obras dramáticas de Bertolt Brecht, frente al volumen dedicado a una pieza concreta. Escritos sobre teatro (Artes escénicas) permite acercarse al mismo autor desde sus textos sobre la disciplina teatral en lugar de hacerlo mediante una obra dramática.",
+      "texto": "Vida de Galileo. Madre Coraje y sus hijos reúne dos piezas en un volumen de teatro completo de Bertolt Brecht. Esta ópera es una sola obra musical satírica, con mendigos y gánsteres cantando en el Londres victoriano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437630434",
-        "isbn-9788484282129"
+        "isbn-9788437630434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "905a0b298e6990c1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1092d433b595dee2",
+  "origen": "meta-web"
 }

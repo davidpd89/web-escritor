@@ -1,34 +1,48 @@
 {
   "id": "isbn-9791388234361",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio (Narrativa), de Alivel, pertenece a la ficción fantástica. Su título sitúa un misterio como referencia central, mientras que la clasificación de fantasía lo relaciona con ese tipo de narrativa. La obra se presenta como una publicación de ficción de Npq Editores.",
+      "texto": "Pensado desde 18 años para quien busca una fábula breve de tono afectivo sobre la simultaneidad. Alivel dedica 196 páginas a personificar el espacio y el tiempo en un juego de complicidad.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El misterio (Narrativa) tiene 196 páginas en tapa blanda. Npq Editores publica esta edición de Alivel en castellano, identificada con el ISBN 9791388234361. El volumen corresponde a una obra clasificada como fantasía y presentada bajo el título El misterio.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado a partir de 18 años, el relato gira en torno a un vínculo amoroso y lúdico entre el espacio y el tiempo. Su exigencia es conceptual, más próxima a la metáfora que al sobresalto.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El aquí y el ahora actúan como pareja protagonista en una fantasía de ritmo sereno. No hay carrera contra el reloj ni batalla campal, sino un diálogo simbólico entre presencia y duración.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guarda parentesco con Clave para un Amor por el tratamiento literario del vínculo amoroso. Cambia el registro: este volumen apuesta por la alegoría cósmica de Alivel, sin el realismo clásico de Adolfo Bioy Casares.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "idioma",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789500305419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "397c7e188365e1a3",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bce9db0d9bab961d",
+  "origen": "gemini-web"
 }

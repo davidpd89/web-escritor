@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pep Brocal firma Anatomía de un esqueleto (Sillón Orejero), cómic con humor de 256 páginas. La colección Sillón Orejero es la referencia para situarlo junto a otros títulos de Astiberri Ediciones.",
+      "texto": "Un dibujante muerto regresa convertido en esqueleto para recuperar el cómic que dejó sin publicar. Interesa a lectores adultos de humor fantástico y sátira sobre el mundo editorial. Pep Brocal utiliza la negociación del protagonista con la Muerte para examinar la relación entre creación artística, reconocimiento y trascendencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Anatomía de un esqueleto (Sillón Orejero), de Pep Brocal, se publica en Astiberri Ediciones en tapa dura y en castellano. Las 256 páginas lo convierten en un cómic extenso dentro de Sillón Orejero, clasificado en Humor y Cómic y novela gráfica. La fecha editorial es 2026-03-05.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte accidental de un historietista deja en peligro un proyecto que ninguna de las siete editoriales consultadas había aceptado. El protagonista consigue regresar temporalmente al mundo con la condición de enseñar sus páginas a la Muerte. La aventura combina una investigación sobre lo ocurrido con una reflexión humorística acerca del trabajo creativo y sus dificultades editoriales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último libro de Calvin y Hobbes (Sillón Orejero), de Bill Watterson, comparte colección con Anatomía de un esqueleto (Sillón Orejero). Se diferencian en autor y en protagonistas nombrados, Calvin y Hobbes frente a un esqueleto.",
+      "texto": "COLS - La cara B también presenta a una protagonista que intenta encontrar su lugar en un entorno creativo, aunque se desarrolla alrededor de la música y la vida cotidiana. Anatomía de un esqueleto traslada las dificultades profesionales al mundo del cómic. La muerte del dibujante convierte la recuperación de una obra inédita en una aventura sobrenatural.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387927165"
+        "isbn-9791399121605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab6fad8b23256592",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fcbd2df17bdf8b72",
+  "origen": "copilot-web"
 }

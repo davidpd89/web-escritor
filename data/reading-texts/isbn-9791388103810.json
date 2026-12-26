@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años según la clasificación juvenil, Rinsetsu es exiliada por una profecía y luego casada a los 11 años con el emperador Ranei. Quien empiece la serie encontrará confinamiento lejos del palacio imperial y regreso a la capital.",
+      "texto": "Primer tomo de La leyenda de las flores de nieve, orientado desde los 12 años a quienes buscan intriga palaciega. Kazuno Seta y Kikune Tsuzuki construyen 168 páginas en torno a Rinsetsu, traducidas por Mónica Rodríguez Rodríguez.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 12 años, aborda un matrimonio infantil y años de aislamiento por mandato estatal. El peso dramático reside en la frialdad política más que en la acción.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "168 páginas de Kazuno Seta y Kikune Tsuzuki abren una historia de profecías, templo a las afueras de la capital y palacio de las consortes. El nº 01/05 presenta a Rinsetsu y a Ranei desde el exilio infantil.",
+      "texto": "Sigue el retorno de Rinsetsu al palacio de las consortes tras haber sido apartada por dos augurios. La tensión nace de la distancia con el emperador Ranei.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "After God 8 (Shônen), de Sumi Eno, sitúa el peligro en la capital en su octavo tomo. La leyenda de las flores de nieve nº 01/05 se diferencia por empezar con la profecía sobre Rinsetsu y su matrimonio con Ranei.",
+      "texto": "Comparte con After God 8 la atmósfera de amenaza en la capital, aunque cambia la batalla abierta por la intriga cortesana. Frente a Diario de guerra: Saga of Tanya the evil, ocupa el puesto 148 de Manga shōjo en diciembre de 2026.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9791387962647"
+        "isbn-9791387962647",
+        "isbn-9788419811837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd2d7c8aea10ec6d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cafd7f33e761cff7",
+  "origen": "gemini-web"
 }

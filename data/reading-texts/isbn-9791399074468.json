@@ -1,30 +1,38 @@
 {
   "id": "isbn-9791399074468",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tu libreta es el subtítulo de Vívete: Tu libreta (VIVIR MÁS (Y MEJOR)), de María Aranzadi, y marca su uso como cuaderno personal. Forma parte de VIVIR MÁS (Y MEJOR) y lo publica Yonki Books.",
+      "texto": "Las personas afectadas por la codependencia o el desgaste de cuidar a familiares con adicciones encontrarán una libreta de reflexión personal. María Aranzadi parte de su experiencia acompañando a familias y propone ejercicios breves. Los espacios para escribir permiten dedicar atención a las propias necesidades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Vívete combina frases cortas, actividades sencillas y páginas destinadas a escribir. Puede utilizarse para registrar pensamientos y trabajar el autocuidado durante situaciones de agotamiento emocional. Su planteamiento no establece una secuencia rígida de instrucciones, sino que ofrece espacios para la reflexión individual.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desata tu vida: Las 7 reglas que nadie te enseñó para vivir tu mejor vida posible se presenta organizado en 7 reglas. Vívete: Tu libreta (VIVIR MÁS (Y MEJOR)) se anuncia como libreta, de modo que el formato de trabajo personal lo distingue de un libro de reglas.",
+      "texto": "Heridas emocionales también se ocupa del sufrimiento personal y de la recuperación tras experiencias difíciles, pero desarrolla una explicación sobre cómo afrontar el pasado. Vívete utiliza el formato de libreta con ejercicios y espacios de escritura, especialmente para situaciones de codependencia y sobrecarga del cuidado.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409914067"
+        "isbn-9788490705896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2c9c6db492c18ee",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8fa43f3bb80d3b9b",
+  "origen": "copilot-web"
 }

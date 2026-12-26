@@ -4,46 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bibliomanía, de Gustave Flaubert, se presenta en esta edición como una lectura infantil vinculada a las aventuras. El título sitúa la relación con los libros en el centro de la propuesta y Diego PUN Ediciones la incorpora a su catálogo infantil en castellano.",
+      "texto": "Entre 7 y 10 años, quien ama los libros puede conocer a Giacomo, devorado por poseer ejemplares raros y únicos. Saru Hernández ilustra el deseo y la ambición de Gustave Flaubert en 64 páginas. Javier Santillán Fraile traduce esta historia breve e intensa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial",
-        "idioma"
+        "otros_papeles",
+        "autores",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bibliomanía ofrece tres formatos: tapa dura, tapa blanda y Kindle. La edición de Diego PUN Ediciones tiene 64 páginas y está encuadernada en tapa dura; también se comercializa en rústica y en versión digital, con Gustave Flaubert como autor.",
+      "modulo": "esta_edicion",
+      "texto": "Diego PUN Ediciones presenta Bibliomanía ilustrada en tapa dura, con Saru Hernández expandiendo la narración. Javier Santillán Fraile traduce a Gustave Flaubert en 64 páginas también en tapa blanda y Kindle. Cada sombra de Giacomo se intensifica visualmente.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "formato_edicion",
         "editorial",
-        "autores"
+        "edicion",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 10 años, 64 páginas en tapa dura se leen como álbum intenso sobre Giacomo y sus libros raros. La brevedad concentra obsesión, ambición y precio del fanatismo sin novela larga. Las ilustraciones de Saru Hernández sostienen a lectores aún visuales.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conservadores que no conservan nada: Carta abierta dirigida al ayuntamiento de Ruan (FUERA DE COLECCIÓN) comparte con Bibliomanía la autoría de Gustave Flaubert y la atención a asuntos culturales. La primera obra se identifica expresamente como una carta abierta al ayuntamiento de Ruan, mientras que Bibliomanía se presenta en una edición infantil vinculada a las aventuras y al interés por los libros.",
+      "texto": "Madame Bovary sigue a Emma casada con Charles entre sueños románticos y deudas. Bibliomanía concentra a Gustave Flaubert en Giacomo y su obsesión por libros raros ilustrada por Saru Hernández. Una novela de insatisfacción frente a un relato breve de fanatismo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9788419943477"
+        "isbn-9791387788353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e08e0a594107d7ae",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4946dc6d0f4db80d",
+  "origen": "meta-web"
 }

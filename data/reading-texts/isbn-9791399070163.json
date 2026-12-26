@@ -4,43 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Greta García firma Muere, papá: 1, un cómic juvenil con humor y arte y diseño. El título lo identifica como el n.º 1, dato útil si se busca empezar por el primer volumen.",
+      "texto": "Greta García convierte sus temores sobre la muerte de su padre en un libro ilustrado por él mismo. Interesa a lectores adultos de humor negro y relatos sobre relaciones familiares difíciles. La colaboración con José Toro introduce una tensión entre experiencia real y personaje literario que la autora reconoce incluso en su propia identidad.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Muere, papá: 1 se vende en la edición de Editorial Tránsito en tapa dura y en castellano. Son 120 páginas para el n.º 1 de Greta García, un tomo corto dentro del cómic juvenil con Humor. La fecha editorial es 2026-03-04, dato útil para distinguir esta edición de entregas posteriores.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad mínima recomendada, aunque el tratamiento del trauma familiar y la fantasía sobre la muerte del padre lo acercan a un público adulto. El humor es deliberadamente incómodo y utiliza imágenes de enfermedad, deterioro físico y pérdida. La relación entre padre e hija se presenta mediante una mezcla de afecto, temor y provocación.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Greta García propone escribir un libro sobre la muerte de su padre, que participa como ilustrador. La idea comienza como una forma de enfrentarse a sus temores, pero termina despertando dudas sobre las consecuencias emocionales del proyecto. El relato juega con la confusión entre persona y personaje para explorar la intimidad familiar mediante humor macabro.",
+      "evidencias": [
         "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los dibujos de José Toro acompañan los textos de su hija, Greta García, en las 120 páginas de Muere, papá. El libro se presenta en tapa dura y está ilustrado por el propio padre sobre cuya muerte fantasea la autora. La colaboración forma parte del juego entre la experiencia familiar y su transformación en ficción.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas",
-        "autores",
-        "categorias",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viñetas 10: Robots RAM & ROM, de Salmarina, también se apoya en personajes dibujados, dos robotitos con emociones humanas. Muere, papá: 1 se diferencia por presentarse como n.º 1 y por el humor que marca su clasificación.",
+      "texto": "Protocolo del cuerpo y otras ceremonias del bajo vientre también utiliza la provocación para abordar experiencias corporales y asuntos que suelen mantenerse en silencio. Crecer es bonito combina humor gráfico con observaciones personales, aunque adopta un tono diferente. Muere, papá dirige esa mirada hacia el trauma familiar y la imaginación de la muerte paterna.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410929845"
+        "isbn-9791399253696",
+        "isbn-9791388220555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8be34b04ddaa8c86",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd3a6ffb115f3a17",
+  "origen": "copilot-web"
 }

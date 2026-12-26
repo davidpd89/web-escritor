@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los crímenes de Chopin: 1 se identifica en el título como el n.º 1, punto de entrada a esa numeración de Blue Jeans. Editorial Planeta lo publicó el 25 de mayo de 2022 con 512 páginas de enigma para adolescentes, con Chopin como referente anunciado desde la cubierta.",
+      "texto": "Primer volumen de Los crímenes de Chopin para lectores juveniles desde 14 años. Robos en Sevilla firmados con partitura derivan en cadáver y sospecha sobre Niko, pianista polaco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "512 páginas en castellano componen la tapa blanda de Editorial Planeta de Los crímenes de Chopin: 1, ISBN 9788408257417. Kindle y audiolibro completan las opciones, de modo que los crímenes anunciados en el título también se pueden escuchar.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es desde 14 años, con robos, cadáver en vivienda y joven que sobrevive delinquiendo. Sospecha de asesinato, filtración periodística y amor incipiente marcan el contenido.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "formato_edicion",
-        "editorial",
-        "titulo",
-        "isbn13",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Niko pide ayuda a detective Celia Mayo y conoce a Triana mientras Blanca Sanz recibe filtración. Investigación policial, periodismo y calles de Sevilla invitan a adivinar culpable.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La última melodía de Chopin: Edición limitada a precio especial (Colección Especial) comparte Chopin en el título con Los crímenes de Chopin: 1. Una influencer muerta en París cambia ese referente por París y una influencer, siempre con Blue Jeans como autor.",
+      "texto": "El campamento encierra diez jóvenes con una muerte extraña lejos de ciudad. Los crímenes de Chopin abre serie en Sevilla con robos firmados, pianista sospechoso y detective privada.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408303268",
-        "isbn-9788408286219"
+        "isbn-9788408254966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80cb1278e0e1503c",
+  "encargo": 2,
+  "fuente_hash": "588839c5569ce42c",
   "origen": "meta-web"
 }

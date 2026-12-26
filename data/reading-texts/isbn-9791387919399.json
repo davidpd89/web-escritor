@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thrawn protagoniza este integral de Star Wars: Cómics Tomo Marvel firmado por Jody Houser. Su encaje está en la lectura juvenil de cómic y novela gráfica, dentro de ese tomo Marvel.",
+      "texto": "La trayectoria militar de Thrawn interesará a aficionados a Star Wars desde los 12 años que prefieran las intrigas imperiales. Su ascenso profesional y la colaboración forzada con Darth Vader permiten explorar la competencia por el poder desde dentro del Imperio.",
       "evidencias": [
         "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic reúne Star Wars: Thrawn (Integral) (Star Wars: Cómics Tomo Marvel) en tapa dura de 256 páginas. Kindle figura como alternativa a ese volumen impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de lectura comienza a los 12 años. El argumento incorpora rivalidades militares, conflictos de poder y misiones peligrosas protagonizadas por personajes despiadados, dentro de un escenario de enfrentamientos propios de la ciencia ficción.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El ascenso de Thrawn dentro de la estructura imperial convive con rivalidades profesionales y secretos institucionales. La obligación de colaborar con Darth Vader amplía el conflicto hacia una alianza militar condicionada por su competencia por el reconocimiento del Emperador.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Yoda (Star Wars: Cómics Tomo Marvel), de Cavan Scott, Marc Guggenheim, comparte colección con Star Wars: Thrawn (Integral) (Star Wars: Cómics Tomo Marvel). La diferencia inmediata está en el personaje del título, Yoda frente a Thrawn.",
+      "texto": "Star Wars Thrawn nº 01 ofrece en formato manga una aproximación al origen del estratega militar. Este integral amplía el recorrido por su trayectoria mediante el ascenso en la jerarquía imperial y las misiones compartidas con Darth Vader, incluyendo antecedentes de su relación.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788411611879"
+        "isbn-9791388103216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eda9fe167553940c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3a5c77722dccb4f8",
+  "origen": "chatgpt-web"
 }

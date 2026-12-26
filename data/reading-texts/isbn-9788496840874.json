@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Borbon de cristal,el (Actual), de José María Zavala, combina Borbon, cristal y Actual en su título. Altera lo clasifica en biografías y memorias, historia y ensayo, con fecha editorial 2009-10-01.",
+      "texto": "Aproximación biográfica a Alfonso de Borbón y Battenberg, indicada para lectores de historia dinástica y crónica de segunda mano. José María Zavala reúne material con prólogo de Luis María Anson. Resulta próxima a quien busca piezas de librería de lance.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "440 páginas forman Borbon de cristal,el (Actual) en tapa blanda. Altera publica esta edición en castellano.",
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de Ediciones Áltera con prólogo de Luis María Anson, láminas y ficha de ejemplar usado. El registro señala 440 páginas y 590 g en una referencia de archivo. Conserva la traza documental de su procedencia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La entrada gira en torno a la figura del Príncipe de Asturias y su rastro impreso, con apoyo iconográfico. José María Zavala trabaja desde la crónica regia más que desde el ensayo académico. El interés reside en el documento y su contexto.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pasiones regias: De los Saboya a los Borbones, las intrigas palaciegas más desconocidas y escandalosas de la Historia (Obras diversas) comparte autor y el apellido Borbones en su subtítulo, con intrigas palaciegas como asunto. Borbon de cristal,el (Actual) usa en cambio la imagen del cristal en un título breve.",
+      "texto": "Infantas comparte el territorio borbónico de José María Zavala, pero cambia la biografía individual por un recorrido coral de veinte figuras femeninas. Bastardos y Borbones mantiene la dinastía, aunque enfoca los linajes ocultos y el escándalo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401042102"
+        "isbn-9788401346521",
+        "isbn-9788499893648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07729880a7cdfbdd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f98cc2d67e9b354",
+  "origen": "gemini-web"
 }

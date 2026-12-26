@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores que conocen a Simba, Timón y Pumba leen poco texto a todo color. El cachorro de Mufasa y Sarabi nace en las Tierras del Reino y crecerá hasta convertirse en rey.",
+      "texto": "Cofre lúdico para niños de 3 a 4 años que combinan cuentos cortos con dramatización de figuras. Disney adapta el nacimiento de Simba y el entorno de Mufasa y Sarabi a un formato manipulable.",
       "evidencias": [
+        "edad_recomendada",
+        "autores",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Tras leer el cuento de 12 páginas, las figuritas se mueven sobre el tapete gigante. Así se imagina cómo sigue la aventura de Simba en la sabana, jugando con los personajes fuera del texto.",
+      "texto": "Combina una lectura corta con texto adaptado e ilustraciones a todo color y una fase de juego libre sobre el tapete con las figuritas de Simba, Timón y Pumba. En sus 12 páginas de tapa dura sirve para recrear escenas de las Tierras del Reino tras cerrar el cuento.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 3 a 4 años encaja por su tapa dura de 12 páginas y 636 gramos, condicionada por los accesorios. Sus 20.3 × 4.2 × 25.4 cm ocupan más como caja de juego que como libro de estante.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frozen. Voy a leer: Un cuento para leer solo se lee sin piezas, con Anna y Elsa en textos cortos. Libroaventuras añade figuritas y tapete para continuar la historia de Simba jugando.",
+      "texto": "Ice Age. Libroaventuras mantiene el mismo cruce entre cuento breve y figuras para escenificar, aunque cambia la sabana por otro reparto animal. Frozen. Voy a leer prescinde del tapete y el juego de mesa para centrarse en la lectura autónoma.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387902315",
         "isbn-9791387901462"
       ]
     }
@@ -32,6 +48,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5e8140230dd858e0",
-  "origen": "meta-web"
+  "fuente_hash": "b2f8a40d0696611f",
+  "origen": "gemini-web"
 }

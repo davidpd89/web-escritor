@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Humor negro y thriller doméstico coinciden en 320 páginas de Freida McFadden en Suma de Letras. Quien busca ese cruce dentro del misterio encuentra aquí la variante con humor de la autora.",
+      "texto": "Gustará a lectores de thriller doméstico con humor negro y una protagonista que pasa del consejo a la revancha. Debbie Mullen escribía para mujeres de Nueva Inglaterra mientras su empleo, sus hijas y su marido se descontrolaban.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Años escuchando a esposas ignoradas o maltratadas dejan a Debbie harta de ser sensata. Perder el trabajo, vigilar el móvil de su marido y notar rarezas en sus hijas empujan su decisión de ajustar cuentas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Divorcio / The Divorce, de Freida McFadden, se presenta como thriller sin el humor negro señalado en este libro. Nunca mientas (Best Seller | Ficción) comparte autora y 320 páginas, frente a la edición en Suma de Letras.",
+      "texto": "Tras la puerta gira sobre secretos y culpa ligados a un padre asesino, un pasado más criminal que el de Debbie. La compañera hace resonar ecos del pasado con consecuencias mortales, frente a la revancha cotidiana de la columnista.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466391610",
-        "isbn-9798890989451"
+        "isbn-9788466389730",
+        "isbn-9791388163555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a60c860c339263a0",
+  "encargo": 2,
+  "fuente_hash": "c59cfb9bda624571",
   "origen": "meta-web"
 }

@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Investigators: Agentes Con Muchos Dientes / Investigators está dirigido a lectores infantiles que disfrutan de los misterios contados mediante viñetas y acompañados de humor. Responde a gustos distintos de quienes prefieren relatos exclusivamente en prosa o historias de suspense con un tono serio.",
+      "texto": "Desde 7 años, encaja con primeros lectores de cómic gamberro: John Patrick Green arranca el ciclo en 208 páginas a color. Traducido por Mariola Cortés-Cros, alcanzó el nº 72 en Cómics de humor para niños el 25 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disfrutar de las viñetas sobre papel y recorrer las 208 páginas de la edición impresa. El formato Kindle facilita llevar el cómic en un dispositivo compatible, aunque una pantalla amplia favorece la lectura de los detalles gráficos.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 7 años, el volumen reúne 208 páginas ilustradas a todo color con un formato de viñetas detectivescas. La edición en tapa blanda acompaña el inicio de la serie de Mango y Zas.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "InvestiGators 2 - De cabeza al váter (Misterios y risas) e InvestiGators 4 - Hormigas contra robots (Misterios y risas) comparten autoría y temática de misterio y humor con Investigators: Agentes Con Muchos Dientes / Investigators. Sus títulos los identifican como las entregas n.º 2 y n.º 4, respectivamente, con situaciones diferentes.",
+      "texto": "Comparte dúo protagonista y gag detectivesco con InvestiGators 2 - De cabeza al váter, aunque este título abre el doble caso de Ocarino Mostacho. Frente a InvestiGators 4 - Hormigas contra robots, presenta el primer despliegue de artilugios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410489455",
@@ -38,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "455ddb0c959c3881",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "7fac8001eeb1a5e6",
+  "origen": "gemini-web"
 }

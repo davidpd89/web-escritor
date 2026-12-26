@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fair Catch: Un pase al corazón: 2 (Novela) pertenece al romance y utiliza una referencia deportiva en su título. Kandi Steiner firma esta novela, cuyo título la identifica como el n.º 2 y relaciona el lenguaje del deporte con una historia sentimental.",
+      "texto": "Desde los 16 años, los lectores de romance deportivo encontrarán una historia de rivalidad y convivencia universitaria. La protagonista debe defender su autonomía dentro de un equipo masculino de fútbol americano mientras afronta una relación marcada por el resentimiento y la atracción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fair Catch: Un pase al corazón: 2 (Novela) se presenta en una edición de bolsillo de 352 páginas y tapa blanda. Booket publica el libro de Kandi Steiner en castellano, con fecha de junio de 2026.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La orientación editorial sitúa la lectura a partir de los 16 años. La convivencia entre los protagonistas incorpora tensión sexual, enfrentamientos personales y comportamientos protectores que ella percibe como obstáculos para su independencia dentro del entorno deportivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Compartir alojamiento por decisión del entrenador obliga a dos antiguos conocidos a afrontar una relación conflictiva. La competición universitaria añade presión a una dinámica sentimental en la que el deseo creciente convive con el resentimiento y la necesidad de demostrar independencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una carta de amor imposible: Libro reversible (Ficción) comparte con Fair Catch: Un pase al corazón: 2 (Novela) el interés por las relaciones sentimentales. Kandi Steiner presenta la primera como un libro reversible centrado nominalmente en una carta de amor, mientras la segunda utiliza una referencia deportiva y lleva una numeración en el título.",
+      "texto": "Por favor, no te vayas/Please Don't Go comparte la ambientación deportiva universitaria y el desarrollo de una relación sentimental en ese entorno. Fair Catch incorpora un conflicto de convivencia obligada entre jugadores, agravado por las dificultades de competir siendo la única mujer del equipo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408318743"
+        "isbn-9781668267035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cf37712ccda0c3f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2b3e02aac8573a61",
+  "origen": "chatgpt-web"
 }

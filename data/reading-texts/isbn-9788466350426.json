@@ -4,42 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca La hija de la española (Best Seller | Ficción), de Karina Sainz Borgo, en libro de bolsillo de 224 páginas. Encaja con lector de narrativa contemporánea en castellano que prefiere edición económica. No encaja con quien quiere cómic o poesía.",
+      "texto": "Lectores de ficción dramática sobre desarraigo y supervivencia hallan aquí 224 páginas de Karina Sainz Borgo en Penguin Bolsillo. Disponible en tapa blanda, bolsillo, Kindle y audiolibro. Relato seco de urgencia.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda de Penguin Bolsillo, 224 páginas en formato bolsillo para llevar a cualquier parte. En Kindle, el mismo texto en castellano para lectura en móvil y cambio de tamaño de letra.",
+      "modulo": "encaje_documentado",
+      "texto": "Tras el entierro de su madre y la toma de su casa, Adelaida halla en la muerte de su vecina un salvoconducto. Karina Sainz Borgo construye el conflicto como un cerco de hostilidad. La huida pesa más que la intriga.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición de bolsillo de Penguin Bolsillo con 224 páginas y 162 g, respaldada por el recorrido internacional de la novela en veintiséis idiomas. Mantiene un formato ligero frente a ediciones de mayor porte.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La hija de la española (Narrativa), de Karina Sainz Borgo, misma autora y mismo tema, es la misma obra en otra edición. Con El Tercer País (Narrativa), de Karina Sainz Borgo, comparte autora y tono de narrativa contemporánea, cambia la trama pero mantiene el público.",
+      "texto": "Con El Tercer País comparte la voz de Karina Sainz Borgo ante entornos hostiles, pero aquí el detonante es el despojo inmediato tras un duelo. Frente a Altasangre, cambia el gótico caribeño por un realismo áspero.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788426406941",
         "isbn-9788466374385",
-        "isbn-9788426407863"
+        "isbn-9780063514218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f10dc2b1eaac362e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6e7ff7e9241e72a",
+  "origen": "gemini-web"
 }

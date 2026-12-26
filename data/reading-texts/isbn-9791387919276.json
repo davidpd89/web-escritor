@@ -4,37 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Timothy Zahn firma Heredero del Imperio dentro de Star Wars: Novelas. Edición de luxe y novela quedan declaradas en el título.",
+      "texto": "A partir de 9 años, para fans de Star Wars que quieren la novela que relanzó el fenómeno editorial. Timothy Zahn sitúa a Leia, Han Solo y Luke cinco años tras la Estrella de la Muerte.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica 464 páginas en tapa dura. Star Wars. Heredero del Imperio no lista Kindle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 9 años. Hay guerra galáctica, flota imperial y amenaza del Gran Almirante Thrawn contra la Nueva República, sin que se detallen escenas delicadas concretas.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Leia y Han esperan gemelos y Luke encabeza nuevos caballeros Jedi mientras la galaxia cura heridas. Thrawn reúne restos imperiales y dos descubrimientos vitales contra la Alianza Rebelde.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición de lujo en estuche limitado, con nueva portada y cinta de tela para marcar páginas. El volumen va en tapa dura, con cantos tintados, traducción de Jaume Muñoz Cunill y 464 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. High Republic III: El ojo de la oscuridad (novela) (Star Wars: Novelas) comparte Star Wars: Novelas con Heredero del Imperio. George Mann nombra High Republic III; Timothy Zahn nombra al heredero del Imperio.",
+      "texto": "Star Wars. La princesa y el sinvergüenza pone amor y aventuras galácticas en primer plano. Honor entre ladrones va de espionaje y sacar a una espía rebelde; aquí Thrawn amenaza a la Nueva República.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411617147"
+        "isbn-9788411611589",
+        "isbn-9791388102356",
+        "isbn-9791388100253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27df1345da4f101c",
+  "encargo": 2,
+  "fuente_hash": "c71a582f58f60d1a",
   "origen": "meta-web"
 }

@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ediciones Cátedra publica Los niños tontos, de Ana María Matute, en 104 páginas. Su clasificación reúne narrativa contemporánea, novela juvenil y relatos en una misma edición en castellano.",
+      "texto": "La cercanía entre cuento y poesía atraerá a lectores interesados en las posibilidades expresivas de la ficción breve. Estas narraciones prestan atención a los niños diferentes, a su capacidad imaginativa y a las dificultades que encuentran para sentirse comprendidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El calificativo que da nombre al volumen adquiere un sentido contrario al habitual. Los cuentos presentan la imaginación como una forma de percibir aquello que permanece fuera del alcance de los personajes incapaces de comprender la sensibilidad ajena.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Ana María Matute aparece junto a Los niños tontos entre las lecturas de la misma autora. Aquí Ediciones Cátedra lo adscribe expresamente a relatos y novela juvenil, con 104 páginas.",
+      "texto": "El Libro de Ana María Matute relaciona la producción literaria de la escritora con su trayectoria personal mediante una antología biográfica. Los niños tontos permite explorar directamente una faceta concreta de esa escritura: la representación poética de la infancia incomprendida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423370047"
+        "isbn-9788418187797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "408d20be4fd1b039",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5ca754ce91f75475",
+  "origen": "chatgpt-web"
 }

@@ -1,46 +1,37 @@
 {
   "id": "isbn-9791370117467",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El derecho laboral es la materia de Vademecum | LABORAL: Vademecum práctico laboral 2026, de Editorial Colex S.L. Su orientación práctica y sus 1082 páginas lo sitúan entre las obras de consulta jurídica para adultos que trabajan o estudian esta especialidad.",
+      "texto": "Laboralistas y graduados sociales que resuelven consultas de 2026 tienen 1082 páginas prácticas. Contrato de trabajo, despido, jornada y salario abren el recorrido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Colex presenta Vademecum | LABORAL: Vademecum práctico laboral 2026 en tapa blanda, con 1082 páginas en castellano. Es una edición publicada el 2026-01-01 que reúne en un único volumen el vademécum práctico laboral correspondiente a 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Seguridad Social, RETA y prestaciones se suman a procedimiento e infracciones. El enfoque práctico ordena la materia por problemas habituales de la relación laboral.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vademecum | ADMINISTRATIVO: Vademecum práctico administrativo 2026 y Vademecum | CONCURSAL: Vademecum práctico concursal 2026 comparten con Vademecum | LABORAL: Vademecum práctico laboral 2026 el carácter práctico, el año y la autoría de Editorial Colex S.L. La diferencia está en la especialidad jurídica: administrativo, concursal o laboral, respectivamente.",
+      "texto": "Vademecum | CONCURSAL desglosa la Ley Concursal con reformas de la Ley 16/2022 y la Ley Orgánica 1/2025. Vademecum | LABORAL mantiene el formato 2026 para despido, salario y Seguridad Social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370118808",
         "isbn-9791370117146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "518003a55ddf91d1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bac64c3759e787aa",
+  "origen": "meta-web"
 }

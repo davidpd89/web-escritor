@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una publicación mítica y centenaria es el objeto de CEOE Fundación Ortega-Marañón en Revista de Occidente. Interesa a quien sigue la historia de las revistas culturales y su trayectoria a lo largo de un siglo.",
+      "texto": "Crónica de 264 páginas para lectores interesados en redes editoriales, filosofía y debates europeos desde 1923. CEOE Fundación Ortega-Marañón traza el siglo de la cabecera en tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Revista de Occidente: Historia de una publicación mítica y centenaria llega el 19 de mayo de 2026 en tapa blanda de Almuzara, con 264 páginas en castellano. CEOE Fundación Ortega-Marañón firma un volumen impreso sin Kindle ni audiolibro en esta ficha.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Estudia cómo convivieron ciencia, literatura y política en una revista concebida para minorías influyentes. El tratamiento vincula biografías intelectuales con censura, guerra y transición democrática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El canon Formentor: Una historia de la literatura (Fuera de colección) también reconstruye una institución literaria, pero su objeto es el canon y no una revista. La RAE para lectores curiosos: Historias, secretos y curiosidades de la Real Academia y de quienes cuidan y ordenan nuestra lengua (Ensayo) se centra en la Real Academia, mientras este libro sigue a Revista de Occidente.",
+      "texto": "Con Mediodía comparte el estudio de revistas culturales españolas de entreguerras, pero abarca un arco centenario y transatlántico. Difiere de La mirada del otro al centrarse en la arquitectura de una publicación concreta antes que en imágenes acumuladas de España.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433950512",
-        "isbn-9791370202682"
+        "isbn-9788416247806",
+        "isbn-9788419026354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "547daa2a45b10cbf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0b31f48cb4a376d0",
+  "origen": "gemini-web"
 }

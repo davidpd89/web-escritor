@@ -1,48 +1,37 @@
 {
   "id": "isbn-9788412682045",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Darío Vilas titula su misterio Una cara conocida: 23 y lo desarrolla en 256 páginas. Insólita Editorial lo presenta como novela de misterio centrada en esa cara conocida del título.",
+      "texto": "Lectores de suspense con fantasmas modernos seguirán a Jaime Carou obsesionado con una chica desaparecida en Vigo. Veinte años después del cadáver, su abuela Amelia, enferma terminal, le empuja a identificar al asesino contrarreloj.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Insólita Editorial dejó Una cara conocida: 23 en tapa blanda el 2023-10-16, sin otra opción registrada. Darío Vilas desarrolla el misterio en 256 páginas en castellano. El ISBN 9788412682045 identifica esa presentación impresa.",
+      "modulo": "encaje_documentado",
+      "texto": "Carteles con el rostro de una chica desaparecida inician una obsesión que el hallazgo del cadáver no cierra. Cuentas pendientes y rostros en el recuerdo funcionan como fantasmas sin resolver.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una cara conocida: 32, de Darío Vilas Couselo, repite el título Una cara conocida con otro número frente al 23 de Darío Vilas. Las guerras secretas: 28, de Esteban Bentancour, desplaza el foco hacia guerras secretas.",
+      "texto": "Una cara conocida: 32 retoma a Jaime y Amelia poniendo el acento en duelo de mujeres sin justicia. Misterio S.A. 1 - Los fantasmas no existen lleva misterio y fantasmas a serie juvenil de aventura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399063417",
-        "isbn-9788412682076"
+        "isbn-9791387695552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb484358aacbe651",
+  "encargo": 2,
+  "fuente_hash": "325d0682e280e314",
   "origen": "meta-web"
 }

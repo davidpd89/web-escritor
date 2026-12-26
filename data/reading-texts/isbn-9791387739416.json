@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 y suma fantasía, romance y novela juvenil en 448 páginas. Quien empiece una serie desde cero o evite lo fantástico debería mirar antes el orden de lectura.",
+      "texto": "El segundo y último volumen de La caída del cielo interesa a lectores desde los 14 años que ya conocen la historia de Carmen. La misión continúa en la Alhambra, donde las revelaciones sobre Aleph desencadenan nuevas alianzas, una búsqueda de armas celestiales y el intento de rescatar a su familia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Todos los demonios del Cielo: La caída del cielo: Libro 2 (Romantasy) se vende en tapa dura de Tubolsillo con 448 páginas, formato pensado para aguantar relecturas de una serie juvenil de fantasía y romance. La cubierta rígida también lo hace más presentable como regalo y más estable en la estantería junto a otros tomos. No hay Kindle ni audiolibro, así que quien lea solo en pantalla tendrá que pasar al papel para seguir el libro 2.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La traición de Aleph y el asesinato de Dancaire introducen conflictos violentos en esta novela recomendada desde los 14 años. También aparecen familiares encarcelados, amenazas de guerra y enfrentamientos contra señores del Infierno. El romance incluye sentimientos de odio, desconfianza y pérdida.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Carmen descubre secretos que transforman su relación con Aleph y la obligan a reconsiderar sus alianzas. Para enfrentarse a Luzbel necesita reunir las armas de los arcángeles y recuperar la confianza de los Guardianes. La narración entrelaza el rescate familiar con una guerra sobrenatural inminente.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los cinco besos de la luna, de Miriam Mosquera, comparte autoría y el cruce entre amor y fantasía. Todos los demonios del Cielo: La caída del cielo: Libro 2 (Romantasy) se diferencia porque su título marca continuación, mientras el otro no anuncia número.",
+      "texto": "Los cinco besos de la luna comparte la combinación de romance, divinidades y enfrentamientos entre reinos, aunque desarrolla una historia independiente basada en una maldición amorosa. Todos los demonios del Cielo cierra una bilogía centrada en Carmen y sus conflictos con ángeles y demonios.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388108068"
@@ -38,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37fcd06721cc0aad",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ae61506ed30d8f8",
+  "origen": "copilot-web"
 }

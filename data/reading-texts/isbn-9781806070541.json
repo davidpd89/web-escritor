@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas ilustrado del mundo está pensado para el público infantil interesado en conocer el mundo mediante un atlas ilustrado. Sus 48 páginas ofrecen una extensión breve dentro de los libros de consulta. Por su planteamiento, responde mejor a quien busca información geográfica que a quien prefiere una historia de ficción con personajes y argumento.",
+      "texto": "De 5 a 8 años, Atlas ilustrado del mundo se recomienda a niños que empiezan a explorar mapas y continentes. Las ilustraciones muestran personas, animales y lugares de distintas regiones. El contenido permite observar detalles y conversar sobre las diferencias geográficas y culturales sin depender de explicaciones extensas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 48 páginas de Atlas ilustrado del mundo se presentan en tapa dura, publicada por Ediciones Usborne. Este formato permite conservar el volumen como libro de consulta y volver a sus páginas durante distintas sesiones de lectura. Su extensión también facilita manejarlo como un atlas infantil de tamaño contenido en número de páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 5 y los 8 años, las 48 páginas de Atlas ilustrado del mundo ofrecen una primera aproximación visual a la geografía. El formato de tapa dura mide 24,4 × 31,1 cm y proporciona espacio para examinar mapas detallados. Su extensión facilita una lectura compartida por continentes, con tiempo para identificar animales, culturas y lugares.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas de animales con solapas (Atlas con solapas) comparte con Atlas ilustrado del mundo el formato conceptual de atlas infantil, pero concentra su temática en los animales e incorpora solapas. El libro de Tom Mumbray plantea una consulta más general sobre el mundo. La diferencia principal está entre explorar un tema concreto mediante elementos desplegables y acudir a un atlas ilustrado de alcance geográfico.",
+      "texto": "Atlas ilustrado con solapas también introduce edificios, animales y lugares del mundo, pero incorpora elementos desplegables que convierten la consulta en un juego manipulativo. Atlas ilustrado del mundo utiliza mapas ilustrados para observar y comentar detalles. Mi primer atlas del mundo comparte la exploración de continentes y culturas mediante un formato interactivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410693111"
+        "isbn-9781806074983",
+        "isbn-9788408321361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42f13161df630460",
+  "encargo": 2,
+  "fuente_hash": "0b7a3747a4714606",
   "origen": "copilot-web"
 }

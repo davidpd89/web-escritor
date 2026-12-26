@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animales propone decorar figuras de un tigre, una vaca y un panda mediante pequeñas estampaciones. Interesa a niños que disfrutan de las manualidades con huellas y quieren experimentar con formas impresas. El libro explica cómo utilizar una patata para crear motivos como estrellas, alas y gotas de agua.",
+      "texto": "Desde 3 años, animales para completar con huellas: se recomienda a niños de 3 a 5 años que empiezan manualidades guiadas. Pelaje del tigre, manchas de vaca y bambú del panda se decoran estampando. Patata sirve para estrellas, alas o gotas y crear dibujos propios.",
       "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "48 páginas en tapa blanda de 17 por 25 cm, para actividades de 3 a 5 años. Cada animal pide estampar formas concretas, de estrellas a gotas de agua, con huellas y patata. Formato amplio facilita manos pequeñas y sesiones cortas supervisadas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - En la granja comparte con Animales la decoración de dibujos mediante huellas y estampaciones realizadas con patatas. En la granja se centra en establos, ovejas, cerdos y tractores; Animales utiliza el pelaje del tigre, las manchas de la vaca y el bambú del panda. Susaeta - Dinosaurios aplica el mismo procedimiento a criaturas prehistóricas.",
+      "texto": "Susaeta - Dinosaurios decora cabeza de tricerátops, alas de pterodáctilo y espinas de espinosaurio con huellas. Animales cambia prehistoria por tigre, vaca y panda con bambú, más reconocibles a los 3 años. Ambos enseñan estampar con patata formas distintas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9791370340797",
         "isbn-9791370340780"
       ]
     }
@@ -25,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "deba7cb0154ef768",
-  "origen": "copilot-web"
+  "fuente_hash": "4eea2d93663a9d08",
+  "origen": "meta-web"
 }

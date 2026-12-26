@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores infantiles jugadores de Minecraft que quieren explorar biomas con mapa previo. Ocho guías expertos recorren Mundo superior, Inframundo y End en 176 páginas en tapa dura metalizada.",
+      "texto": "Desde 8 años, resulta útil para jugadores que consultan mapas, criaturas y riesgos por entorno antes de construir o avanzar. Mojang AB reúne la guía con traducción de Raúl Sastre.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "autores",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 176 páginas en tapa dura y 450 g, sostiene un uso de consulta reiterada a partir de 8 años. Publicado el 18 de noviembre de 2026, su tamaño facilita alternar lectura y partida.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft oficial: Atrapa al creeper es aventura de busca y encuentra. Minecraft Oficial: Enciclopedia de los exploradores destaca bloques, secretos, estructuras, criaturas, riesgos y recompensas de todos los biomas.",
+      "texto": "Con Minecraft oficial: Retos de supervivencia 2 comparte el apoyo técnico al juego, pero aquí predomina el atlas de biomas sobre las pruebas de resistencia. Frente a Atrapa al creeper, cambia la dinámica de búsqueda por un repertorio enciclopédico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410645622",
-        "isbn-9788410645844",
         "isbn-9788410645776",
+        "isbn-9788410645844",
         "isbn-9788410645530"
       ]
     }
@@ -28,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f5307b651a212d57",
-  "origen": "meta-web"
+  "fuente_hash": "b8a741bbaae4c8c0",
+  "origen": "gemini-web"
 }

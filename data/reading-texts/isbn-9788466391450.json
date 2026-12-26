@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alex Michaelides aparece aquí con 336 páginas de misterio que la editorial clasifica también en narrativa contemporánea y aventuras. Su clasificación como thriller violento y ficción literaria lo separa de La furia (Best Seller | Ficción) dentro de su propio catálogo afín.",
+      "texto": "Las Doncellas interesa a lectores de thriller psicológico con crímenes rituales y secretos universitarios. Mariana investiga varios asesinatos en Cambridge mientras intenta superar la muerte de su pareja. Un grupo de estudiantes vinculado al profesor Fosca y unas referencias al griego clásico orientan sus sospechas.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La muerte violenta de Tara lleva a Mariana hasta Cambridge, donde descubre un círculo exclusivo de alumnas dirigido por Fosca. Una postal con versos griegos y nuevos cadáveres sugieren una relación entre los asesinatos y antiguos rituales. La investigación se entrelaza con el duelo de Mariana y sus dificultades para afrontar el pasado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "336 páginas y fecha 2026-06-04 identifican esta presentación en libro de bolsillo de Penguin Bolsillo. La novela de Alex Michaelides consta también en Kindle y Audiolibro.",
+      "texto": "Las Doncellas se presenta en una edición especial limitada de verano, publicada en formato de bolsillo. Incluye la traducción de Laura Martín de Dios y Laura Manero Jiménez. Sus 336 páginas reúnen la investigación de Mariana sobre los asesinatos de Cambridge, con esta presentación editorial diferenciada por su carácter limitado.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion",
-        "editorial",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En comparación con La furia (Best Seller | Ficción), comparte autor y misterio. Pack Alex Michaelides (contiene: La paciente silenciosa | La furia | Las Doncellas) (Best Seller | Ficción) reúne los tres títulos en un solo conjunto.",
+      "texto": "Las Doncellas comparte con La paciente silenciosa el interés por investigaciones donde la psicología resulta decisiva. La paciente silenciosa se centra en una pintora que deja de hablar tras matar a su marido; Las Doncellas traslada el misterio a Cambridge, con asesinatos vinculados a un grupo universitario y referencias a la cultura clásica.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466387880",
-        "isbn-9788466381949",
-        "isbn-9788466382748"
+        "isbn-9788466351935",
+        "isbn-9788466387880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f7a2f6a9eadc6d7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "95264209d0f40052",
+  "origen": "copilot-web"
 }

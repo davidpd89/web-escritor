@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren reunir en un solo estuche Por quién doblan las campanas, El viejo y el mar y Adiós a las armas, tres títulos de Ernest Hemingway. Es una compra para quien empieza con el autor o quiere tenerlos juntos en formato de bolsillo, no para quien ya posee alguno de esos volúmenes y solo busca el que le falta. Tampoco encaja con un lector infantil ni con quien prefiera una sola novela suelta.",
+      "texto": "Quien quiere empezar una biblioteca de Ernest Hemingway reúne tres novelas esenciales en un estuche. Robert Jordan vuela un puente, un pescador cubano desafía a un pez gigantesco y Frederic Henry conduce ambulancias en el frente italiano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda como libro de bolsillo, un formato pensado para guardar el conjunto y sacar cada volumen por separado. Resulta práctico para regalar a quien empieza con Ernest Hemingway.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Robert Jordan y María, el viejo ante un pez gigantesco y Frederic Henry con Catherine Barkley forman el trío. Amor y muerte se repiten en puente, golfo y ambulancias de la Primera Guerra Mundial.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Fiesta: El sol también se levanta (Narrativa) comparte autoría, pero es una sola novela. Este estuche se diferencia porque contiene Por quién doblan las campanas, El viejo y el mar y Adiós a las armas.",
+      "texto": "Fiesta: El sol también se levanta añade expatriados en París y corridas de toros, con prólogo de Amor Towles. The Old Man The Sea aísla la lucha marina; el estuche suma dos frentes bélicos a ese relato del golfo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426432544",
-        "isbn-9788499089980"
+        "isbn-9789361901782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14e383cf639b64b2",
+  "encargo": 2,
+  "fuente_hash": "b7080b8064b8b8ec",
   "origen": "meta-web"
 }

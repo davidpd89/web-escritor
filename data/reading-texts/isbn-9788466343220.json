@@ -4,32 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere toda la Odisea junta sin buscar tomo a tomo. Una odisea espacial: La saga completa de Arthur C. Clarke, con 1112 páginas, encaja con lectores de Ciencia ficción que ya conocen el primer libro, no con quien busque relato corto.",
+      "texto": "Integral de 1112 páginas para quien busca seguir un arco evolutivo de milenios. Reúne en tapa blanda de Penguin Bolsillo los cuatro títulos del ciclo desde los orígenes hasta el salto orbital en un solo tomo. Su peso de 975 gramos pide sesiones largas de lectura continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 1112 páginas pesan para bolso pero reúnen saga completa en un volumen; en Kindle permite llevar las cuatro novelas en el móvil y saltar entre partes. Edición de Penguin Bolsillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Un monolito oscuro actúa como detonante en distintas épocas de expansión y cálculo, desde los primeros pasos humanos hasta la conquista del espacio. El conflicto cruza autonomía de máquinas y límites de comprensión ante inteligencias ajenas. Plantea preguntas de identidad y lugar en el cosmos mediante intriga y especulación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El fin de la infancia (Ciencia Ficción), ambos son de Arthur C. Clarke y de Ciencia ficción, pero Una odisea espacial: La saga completa (Best Seller | Ficción) reúne en un solo volumen de 1112 páginas varias novelas de la misma saga, mientras el otro es una novela independiente dentro del mismo género.",
+      "texto": "Comparte la escala metafísica de El fin de la infancia, pero despliega su argumento en cuatro entregas encadenadas en lugar de una novela breve. Frente a Rama II, prioriza hitos de época sobre la convivencia en una sola expedición.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788445002698"
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5239a6f56519e8e0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "af7da2b060e7befd",
+  "origen": "gemini-web"
 }

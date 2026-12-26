@@ -4,38 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El 7 del título sitúa Harry Potter y las reliquias de la muerte - Gryffindor, de J.K. Rowling, al final de Harry Potter. Sus 736 páginas piden seguir la serie en orden antes de llegar a este volumen Gryffindor.",
+      "texto": "Para lectores de 9 a 12 años que cierran la serie identificándose con Gryffindor. Harry sigue la pista de las Reliquias de la Muerte desde secretos de Albus Dumbledore hasta la batalla final.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gryffindor da nombre a esta tapa dura de Salamandra, fechada el 2022-11-24. Sus 736 páginas corresponden a la edición del 20º aniversario señalada en el título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El tramo marcado va de 9 a 12 años y son 736 páginas y 998 g en tapa dura. Amigos valerosos perecerán y el Señor Tenebroso lleva el clímax a guerra abierta en Hogwarts.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Valor, coraje y audacia de Gryffindor no son adorno de cubierta: enmarcan sacrificios y decisiones de Harry. Las Reliquias compiten con la misión previa y obligan a elegir qué poder buscar.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Levi Pinfold diseña cubiertas e ilustraciones interiores nuevas para el veinte aniversario, con material extra de Gryffindor. Salamandra mantiene traducción de Gemma Rovira Ortega en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el misterio del príncipe (Harry Potter 6) precede en numeración a Harry Potter y las reliquias de la muerte - Gryffindor (Harry Potter (edición del 20º aniversario) 7). La diferencia visible está en la presentación Gryffindor y del 20º aniversario frente al título numerado sin esa marca.",
+      "texto": "Harry Potter y la Orden del Fénix – Gryffindor aplica el mismo homenaje a la casa en el quinto volumen. Harry Potter y el cáliz de fuego con portada de Jonny Duddle es cuarta entrega; este cierra serie y aniversario a la vez.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498386363"
+        "isbn-9788418174605",
+        "isbn-9788466393669",
+        "isbn-9788419275844",
+        "isbn-9788419868497",
+        "isbn-9788478887422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ead0e84493388548",
+  "encargo": 2,
+  "fuente_hash": "206880886ee4273e",
   "origen": "meta-web"
 }

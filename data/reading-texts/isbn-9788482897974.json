@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que busca un relato breve sobre querer ser la dragona, de Susana Peix Cruz. No encaja con quien espera una novela juvenil larga, porque tiene 48 páginas.",
+      "texto": "Para niños de 6 a 9 años que empiezan a leer solos y discuten repartos de juego. Martina quiere ser dragona frente a Max, conflicto cercano sobre amistad y respeto. Tipografía adaptada e ilustraciones de Marta Montañá facilitan autonomía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de Edicións Do Cumio, en castellano y con 48 páginas de Susana Peix Cruz. Ese formato se lleva sin cargar peso en la mochila y permite leerlo entero en una sesión corta, en casa o fuera. Si va a circular mucho entre varios niños, la tapa blanda se desgasta antes en esquinas y lomo que una cubierta rígida.",
+      "modulo": "como_se_utiliza",
+      "texto": "Diseño claro y tipografía adaptada invitan a lectura autónoma sin perder hilo entre Martina y Max. Adulto puede pausar en conflicto por ser dragona y preguntar cómo comprender al otro. Colección LEEMOS busca acceso inclusivo a primeros lectores.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "48 páginas en tapa blanda encajan entre 6 y 9 años como cuento ilustrado extenso. Medida de 25 por 18 centímetros da aire a ilustraciones a todo color. Texto accesible sostiene empatía y autoestima sin exigir novela infantil.",
+      "evidencias": [
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
         "formatos_disponibles",
+        "edad_recomendada",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Los abrazos mágicos (Lemos), también de Susana Peix Cruz. Coinciden en autoría y extensión infantil breve; se diferencian en el motivo del título, la dragona frente a los abrazos.",
+      "texto": "Los abrazos mágicos pone afecto y emociones en centro, sin disputa por un papel imaginado. Quiero ser la dragona convierte juego de Martina y Max en prueba de respeto mutuo. Ambos comparten lectura inclusiva y educación emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788482897943"
@@ -41,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6555a35b114ed943",
+  "encargo": 2,
+  "fuente_hash": "7849ad397252cd82",
   "origen": "meta-web"
 }

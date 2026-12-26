@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Monte Perdido es el centro de Los Conquistadores Del Monte Perdido: 23 (Caballos del viento), de Josep Maria Guilera. La obra se vincula con los viajes y las actividades de ocio relacionadas con este entorno montañoso. El título la identifica como el n.º 23 de Caballos del viento, una referencia relevante para quienes siguen esa colección.",
+      "texto": "Crónica de montaña desde 14 años para interesados en los orígenes del excursionismo pirenaico. Josep Maria Guilera examina mitos, pastoreo y ascensiones en torno al Monte Perdido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Los Conquistadores Del Monte Perdido: 23 (Caballos del viento) tiene 160 páginas en tapa blanda. Tushita Edicions publica esta edición en castellano, con el ISBN 9791399244861. El volumen de Josep Maria Guilera pertenece a la colección Caballos del viento y está dedicado a Monte Perdido.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Tushita Edicions publica esta entrega en tapa blanda el 9 de julio de 2026, rescatada tras más de medio siglo a partir de correcciones manuscritas y prólogo de Joaquim Casal Fàbrega. Reúne 160 páginas dedicadas al macizo.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos), de Gorka Lopez Calleja, comparte con Los Conquistadores Del Monte Perdido: 23 (Caballos del viento) el interés por los entornos montañosos y las ascensiones. El primero anuncia una selección de ascensiones en el Pirineo oriental; el segundo concentra su referencia geográfica en Monte Perdido y pertenece a Caballos del viento.",
+      "texto": "35 ascensiones mas bellas. Pirineo oriental comparte el escenario montañoso, pero funciona como selección de rutas actuales en vez de rescate histórico. España en moto cambia el senderismo por itinerarios de carretera.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788482169699"
+        "isbn-9788482169699",
+        "isbn-9788408324812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bad60fe63c203292",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "147abec204208e80",
+  "origen": "gemini-web"
 }

@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La injusticia centra este volumen de La pequeña filosofía de Mafalda, de Quino. Son 40 páginas de cómic en castellano, con ese tema como eje del título.",
+      "texto": "Lectores atraídos por la Mafalda más interrogadora encontrarán su tema central. Las 40 páginas giran sobre preguntas que desbordan a quienes la rodean y sobre no delegar la justicia en adultos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada situación convierte una desigualdad cotidiana en pregunta difícil de esquivar. La sopa queda como excepción doméstica; el verdadero adversario es una injusticia repetida y la pasividad de los mayores.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lumen lo publica en tapa blanda, con 40 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles para La injusticia.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Guerra y paz (La pequeña filosofía de Mafalda) comparte serie, autor Quino y planteamiento temático por volumen. Aquí el asunto anunciado es la injusticia; allí, la guerra y la paz.",
+      "texto": "¡Así va el mundo! pregunta quién se encarga de que todo funcione cuando las cosas van mal. La injusticia estrecha esa inquietud hasta la justicia delegada en adultos que, según Mafalda, nunca entienden.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426433954"
+        "isbn-9788426433060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5b398b7b1886de9",
+  "encargo": 2,
+  "fuente_hash": "32ce57bf359f3a4c",
   "origen": "meta-web"
 }

@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cincuenta y cinco enigmas repartidos en ciento veintiocho páginas para aficionados a los acertijos geográficos y al true crime sin trama larga. Malla Books propone rastrear escondites en siete urbes, entre ellas Madrid, Bankok, Sídney y Río de Janeiro.",
+      "texto": "Los mapas de siete ciudades interesan a lectores desde los 12 años que disfrutan resolviendo enigmas criminales. Cada caso exige localizar el escondite de un asesino mediante pistas visuales y deducción. La dificultad cambia según la ciudad y permite avanzar desde ejercicios sencillos hasta investigaciones más complejas.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza en los 12 años y corresponde a un juego de lógica con temática criminal. Los casos giran alrededor de asesinos y rutas de huida, aunque la actividad descrita consiste en interpretar mapas. La referencia constante a delitos puede incomodar a lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El planteamiento funciona como cuaderno de deducción cartográfica, con niveles que escalan desde el tanteo hasta el reto Mastermind. Cada ciudad exige cruzar monumentos y rutas de huida antes que seguir a un detective fijo.",
+      "texto": "CrimeMaps plantea investigaciones distribuidas entre Madrid, Ámsterdam, El Cairo, Bankok, Sídney, Los Ángeles y Río de Janeiro. Los mapas ilustrados contienen la información necesaria para deducir dónde se oculta el culpable. La progresión por niveles convierte la observación urbana en un ejercicio de razonamiento.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con ¿Dónde está el asesino? comparte la mecánica de cazar un culpable por el mapa, aunque aquí la escala se organiza en siete urbes concretas. Respecto a Julián no fue, sustituye el sudoku judicial por la lectura visual de planos.",
+      "texto": "Inspectora Altamira - Quién es Gato? también propone casos que deben resolverse mediante razonamiento lógico. CRIMEMAPS añade mapas de ciudades y rutas de huida como elementos centrales. Murdle: Muchos más crímenes por resolver comparte el formato de acertijos criminales, pero organiza sus desafíos sin depender de recorridos urbanos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783697164125",
-        "isbn-9788425376924"
+        "isbn-9791370535902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ffcef5c46a3162c",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "5ef8071d716f4d5d",
+  "origen": "copilot-web"
 }

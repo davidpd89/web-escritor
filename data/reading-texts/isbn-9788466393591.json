@@ -3,30 +3,37 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Oscuridad sin sombras es el segundo caso de Ander Crespo y continúa la trilogía policial ambientada en Bilbao. Interesa a lectores de investigaciones donde el crimen se relaciona con el poder político. La muerte sospechosa de un antiguo compañero coincide con asesinatos rituales y desapariciones que podrían implicar a una figura del Gobierno vasco.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Asesinatos rituales y desapariciones de mujeres vinculadas a culto ponen contra cuerdas a Gobierno vasco. Grupo 4 investiga en paralelo muerte de excompañero y político relevante implicado.",
+      "texto": "El verano de 2022 sitúa a Ander Crespo ante dos investigaciones relacionadas con versiones oficiales poco convincentes y violencia organizada. Un culto aparece vinculado a mujeres desaparecidas, mientras un político relevante queda bajo sospecha. El conflicto enfrenta la búsqueda de justicia con posibles mecanismos de encubrimiento y con las heridas personales del equipo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "MalaEspera lleva la persecución hasta la mina Malaespera, en Bilbao, y reabre la desaparición de la madre de Ander, vista por última vez en 1987. Oscuridad sin sombras se centra antes en el verano de 2022, con asesinatos rituales, un culto siniestro y un político del Gobierno vasco posiblemente implicado.",
+      "texto": "Solsticio de invierno introduce a Ander Crespo mediante la persecución de un asesino en serie cuyos crímenes remiten a desapariciones antiguas. Oscuridad sin sombras amplía el conflicto hacia rituales, corrupción y posibles responsabilidades políticas. MalaEspera continúa la saga con el regreso del inspector, por lo que este segundo volumen ocupa el tramo intermedio de su recorrido.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788466393607",
         "isbn-9791387512996"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3ce9c709c26cf46a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

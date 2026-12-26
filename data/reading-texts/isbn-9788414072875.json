@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles de distopía que ya conocen la primera parte de las brujas de Venecia. Diecinueve años después, Carolina busca antídoto contra el virus de la mariposa tras desaparecer su padre.",
+      "texto": "A partir de 16 años, seguidores de distopías alegóricas hallan aquí el regreso de Carolina diecinueve años después del primer arco. Sébastien Perez y Marco Mazzoni construyen una misión sanitaria bajo control estatal.",
       "evidencias": [
+        "edad_recomendada",
+        "autores",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado desde 16 años, expone un orden totalitario ligado al rebrote de un virus y la exclusión de quienes no son inmunes. La desaparición paterna y el choque con las brujas sostienen un clima áspero.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Solo niños inmunes tienen derecho a vivir bajo el régimen totalitario surgido con la pandemia. Fábula fantástica y alegoría política se mezclan en la misión de Carolina contra las brujas.",
+      "texto": "Cruza fábula fantástica y relato posapocalíptico en torno a una cura perseguida en secreto. El conflicto enfrenta la obediencia impuesta por la epidemia con la iniciativa individual.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nano Machine une nanotecnología y artes marciales en una academia demoníaca. Las Brujas de Venecia cambia academia por pandemia, inmunidad infantil y un antídoto perseguido por Carolina.",
+      "texto": "Respecto a Los Vampiros traslada el imaginario sombrío a una trama de supervivencia epidémica con protagonista. Con Nano Machine nº 01 cambia las artes marciales tecnológicas por una alegoría veneciana de cuarentena.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788414075043",
         "isbn-9791388102509"
       ]
     }
@@ -31,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c30e445868901ab8",
-  "origen": "meta-web"
+  "fuente_hash": "03e8b7dfe1158b82",
+  "origen": "gemini-web"
 }

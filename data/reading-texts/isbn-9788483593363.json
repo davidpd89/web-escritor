@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El terror cósmico es la vertiente del género en la que se sitúa La sombra sobre innsmouth (Clásicos), para lectores interesados en esta faceta de H. P. Lovecraft. Calambur Editorial publica la obra en castellano dentro de un volumen de 224 páginas.",
+      "texto": "Innsmouth ofrece a lectores de terror cósmico una historia construida alrededor del aislamiento y los secretos de una población costera. H. P. Lovecraft transforma la curiosidad de un visitante en una experiencia de amenaza creciente. La decadencia del pueblo y el comportamiento de sus habitantes sostienen la inquietud.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un viajero llega a Innsmouth y encuentra calles desiertas, edificios deteriorados y vecinos que evitan responder a sus preguntas. La exploración revela indicios de una herencia antigua vinculada a supersticiones y transformaciones inquietantes. El relato convierte la investigación del lugar en una amenaza para el propio visitante.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de H. P. Lovecraft permite acercarse a la narrativa del escritor mediante una selección de cuentos, mientras que La sombra sobre innsmouth (Clásicos) individualiza una obra. Dagón y otros relatos presenta igualmente una selección articulada alrededor de un relato identificado en su título.",
+      "texto": "En las montañas de la locura también relaciona la exploración de un lugar aislado con el descubrimiento de horrores antiguos, pero utiliza una expedición científica a la Antártida. La sombra sobre Innsmouth sitúa el misterio en una población habitada y desarrolla el miedo mediante sus secretos y su decadencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445020616",
-        "isbn-9788445019856"
+        "isbn-9788491058991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20764a7d5dbff800",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d315b9dce039ef75",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El penúltimo volumen de Eyeshield 21 interesa especialmente a quienes llevan siguiendo la competición del Deimon. Reúne los momentos decisivos de la Christmas Bowl y sitúa a Sena ante el desafío técnico de superar la defensa de Yamato.",
+      "texto": "A partir de 8 años, interesa a lectores de manga deportivo que siguen al Deimon en la Christmas Bowl. Es el tomo 12 de 13 de Eyeshield, así que pide haber leído los anteriores para situar a Sena y Yamato.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de 8 años, con un partido contra el Teikoku marcado por la presión de remontar. El conflicto es deportivo, entre los Devil Bats y la fortaleza de Yamato, sin contenido delicado señalado.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La remontada frente al Teikoku sostiene la tensión de este manga deportivo. El desarrollo del encuentro concede importancia tanto a la capacidad individual para improvisar nuevas jugadas como a la reacción colectiva de los Devil Bats ante un marcador desfavorable.",
+      "texto": "Sena prueba una técnica nueva cuando el Deimon va muy por detrás del Teikoku. La lectura se centra en si esa jugada basta para iniciar la contraofensiva y cambiar el desenlace de la Christmas Bowl.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eyeshield 21 n? 11/13 (Manga Shonen) presenta el enfrentamiento que conduce a la Christmas Bowl y comparte con esta entrega la competición del Deimon. Eyeshield 21 nº 13/13 (Manga Shonen) traslada después la rivalidad al campeonato mundial, con jugadores japoneses y estadounidenses.",
+      "texto": "Eyeshield 21 nº 11/13 deja el partido decisivo rumbo a la Christmas Bowl en su clímax, mientras este volumen entra ya en la remontada ante el Teikoku. Eyeshield 21 nº 13/13 cambia ese rival por los fieros rivales estadounidenses en la víspera de la gran final del mundial.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388101144",
         "isbn-9791388545269"
       ]
     }
@@ -34,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bf2e398b75a5b50e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0293397974c8035c",
+  "origen": "meta-web"
 }

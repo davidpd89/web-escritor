@@ -4,37 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidoras de Inma Rubiales que ya conocen a Logan y Leah tienen edición especial de 576 páginas. Él se cierra tras pérdida, ella se refugia en libros y comunidad lectora de internet sin sentirse protagonista.",
+      "texto": "A partir de 16 años, interesa a seguidores de Inma Rubiales que quieran el contraste entre un joven endurecido y una lectora retraída. Sus 576 páginas alcanzan el nº 19 en Novelas de amor contemporáneas para jóvenes el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, se adapta a público juvenil habituado a duelos previos y vínculos de fricción. La extensión de 576 páginas pide paciencia con el ritmo emocional.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Logan acepta ser malo de la historia y Leah trata de evitar a chicos como él. Que ella no sea tipo buscado por Logan explica por qué lo suyo funciona entre defensas opuestas.",
+      "texto": "La coraza de Logan tras una pérdida choca con el refugio digital y libresco de Leah. El conflicto reside en la desconfianza mutua antes de que el trato cotidiano abra grietas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ilustraciones interiores a color, 3 capítulos inéditos de presente, futuro y pasado, y anotaciones de proceso creativo distinguen esta tapa dura. Sobrecubierta ilustrada completa presentación especial frente a tapa blanda y Kindle.",
+      "texto": "Añade ilustraciones interiores a color, tres capítulos inéditos y notas del proceso creativo en tapa dura con sobrecubierta. Editorial Planeta la sitúa dentro de Enamórate con Inma Rubiales.",
       "evidencias": [
         "sinopsis_editorial",
         "edicion",
-        "formatos_disponibles"
+        "editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un amigo gratis va de ilusión, primer amor y decir cosas a tiempo en instituto. El arte de ser nosotros especial añade capítulos inéditos y anotaciones a Logan hermético y Leah lectora en internet.",
+      "texto": "A diferencia de Un amigo gratis, de arranque más luminoso, aquí pesa más la herida previa de Logan. Con Hasta que nos quedemos sin estrellas comparte el formato especial de Inma Rubiales, pero ahonda en el choque de caracteres.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788408326632",
         "isbn-9788408319917"
       ]
     }
@@ -42,6 +56,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7d4c346085f98dc7",
-  "origen": "meta-web"
+  "fuente_hash": "d67ee3a5e2e017b6",
+  "origen": "gemini-web"
 }

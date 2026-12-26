@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trafalgar abre Episodios Nacionales, 1 / Primera serie, según el propio título de Benito Pérez Galdós, así que marca el arranque de esa serie. Alianza Editorial lo reúne en Biblioteca Pérez Galdós con 184 páginas, una novela sobre el pasado español en extensión breve.",
+      "texto": "Apertura de Episodios Nacionales, pensada para lectores que entren en el ciclo histórico de Benito Pérez Galdós desde una mirada de aprendizaje. Alianza Editorial reúne 184 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alianza Editorial presenta Trafalgar: Episodios Nacionales, 1 / Primera serie (El libro de bolsillo - Bibliotecas de autor - Biblioteca Pérez Galdós - Episodios Nacionales) en tapa dura de 184 páginas. También consta tapa blanda entre los formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "El azar sitúa a Gabriel de Araceli en el combate marítimo, ofreciendo perfiles de marinos y familias gaditanas. Funciona como pórtico de aventuras antes que como tratado bélico.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tristana (El libro de bolsillo - Bibliotecas de autor - Biblioteca Pérez Galdós) comparte Biblioteca Pérez Galdós con Trafalgar: Episodios Nacionales, 1 / Primera serie (El libro de bolsillo - Bibliotecas de autor - Biblioteca Pérez Galdós - Episodios Nacionales). La diferencia visible es que Trafalgar añade Episodios Nacionales y Primera serie en el título.",
+      "texto": "Frente a Episodios Nacionales: La Guerra de la Independencia, que agrupa varios tramos del ciclo, este tomo aísla el arranque. Con Episodios nacionales. Cuarta serie comparte cabecera, pero con otro horizonte político.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388282188",
         "isbn-9788491819622",
-        "isbn-9788420660967"
+        "isbn-9788423341641"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6860b8333be427b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9acb6880032a2fb2",
+  "origen": "gemini-web"
 }

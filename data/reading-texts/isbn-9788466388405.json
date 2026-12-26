@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de misterio de Georges Simenon dentro de Las novelas de Maigret. Quien busque una novela sin misterio encontrará aquí una propuesta distinta, con 168 páginas en libro de bolsillo.",
+      "texto": "Quien disfrute de investigaciones sin cierre tranquilizador sigue aquí el relato retrospectivo de Adrien Josset. El comisario expone ante el Dr. Pardon un caso que dejó dudas irresueltas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 168 páginas lo hacen un libro de bolsillo fácil de llevar y de terminar en pocos días. En Kindle se lleva entero en el móvil para leer en trayectos sin cargar con el ejemplar físico.",
+      "modulo": "encaje_documentado",
+      "texto": "La distancia entre la condena social y la falta de certeza articula estas 168 páginas. El conflicto gira en torno a la incapacidad de demostrar culpabilidad tras la muerte de una esposa.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, serie y editorial con Maigret se divierte (Las novelas de Maigret) (Best Seller | Ficción), también de Georges Simenon, por lo que repite investigador y tipo de caso. Frente a Maigret y el ladrón perezoso (Las novelas de Maigret) (Best Seller | Ficción), del mismo autor, cambia el caso concreto, así que permite seguir la serie sin repetir la misma investigación.",
+      "texto": "Maigret y el ladrón perezoso comparte la atmósfera de desconfianza, pero cambia el expediente conyugal por un ajuste de cuentas en el Bois de Boulogne. Maigret y la buena gente resuelve la intriga en caliente en vez de evocación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466388399",
+        "isbn-9788466388436",
         "isbn-9788466388429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4b6438274adfea7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f7b9b9cf61247288",
+  "origen": "gemini-web"
 }

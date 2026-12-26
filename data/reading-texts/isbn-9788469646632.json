@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños de 0 a 3 años tienen aquí un imaginario interactivo de Rebecca Weerasekera, clasificado de 0 a 2 años en aprendizaje temprano. Son 14 páginas para participar de forma activa mientras se explora el mundo.",
+      "texto": "Para niños de 2 años en adelante que empiezan a identificar estímulos visuales, este imaginario propone una exploración activa. Los colores contrastados, el espejo y las piezas manipulables ofrecen oportunidades para señalar, observar y compartir descubrimientos con un adulto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El espejo sirve para mirarse, las texturas se palpan y los mecanismos se manipulan sin dificultad entre colores llamativos. Mirar los contrastes estimula vista, atención y observación en cada página.",
+      "texto": "Conviene recorrer las páginas sin prisa, dejando que el pequeño elija qué imágenes observar y qué elementos accionar. El acompañante puede nombrar colores, señalar diferencias y utilizar el espejo para jugar con el reconocimiento del propio rostro.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Pensado especialmente para la etapa comprendida entre los 2 y los 3 años, reúne 14 páginas en tapa dura. Su formato amplio permite detenerse en los estímulos visuales y dedicar unos minutos a cada actividad sin necesidad de completar el libro de una vez.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "¡Explora, bebé! Toca, toca (Castellano - A PARTIR DE 0 AÑOS - IMAGINARIOS (PRIMEROS DICCIONARIOS VISUALES) - Mis primeros...) es el título hermano de Rebecca Weerasekera para 0 a 3 años. Ambos comparten espejo y texturas, con este centrado en mirar.",
+      "texto": "¡Explora, bebé! Toca, toca comparte la finalidad de estimular el descubrimiento del mundo durante los primeros años. Los títulos permiten orientar el juego hacia experiencias complementarias: prestar atención a lo que se observa y explorar las sensaciones que ofrecen los elementos manipulables.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -33,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6c5e4dcfb02a03c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "55fd2dccc2b42f4c",
+  "origen": "chatgpt-web"
 }

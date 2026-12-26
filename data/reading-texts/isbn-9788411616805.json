@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga y ciencia ficción; el título lo identifica como el n.º 01 de Planeta Manga: Alfa. Quien busque una novela sin viñetas encontrará otro formato.",
+      "texto": "El primer volumen de Alfa se recomienda desde los 12 años a lectores de manga de ciencia ficción y acción. Emina Himesama sitúa la historia en Sky’s Crater, una ciudad futurista donde la estabilidad de Riama desaparece tras conocer a Elian. La ruptura familiar y el desastre urbano impulsan una aventura que continúa en entregas posteriores.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Planeta Cómic, con 208 páginas. Es un tomo manejable para llevar en la mochila y leer de una sentada o por partes.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, Alfa presenta una historia de ciencia ficción juvenil con situaciones de peligro. La destrucción de Sky’s Crater y la separación de Riama y su madre constituyen los principales elementos delicados. El conflicto incluye incertidumbre familiar y amenazas en un entorno urbano que pierde su estabilidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sky’s Crater aparece inicialmente como una ciudad organizada del año 2090, acorde con la vida metódica de Riama. La llegada de Elian a su escuela coincide con una crisis que destruye esa normalidad y separa a la protagonista de su madre. El manga combina un escenario futurista con una búsqueda familiar que sostiene el misterio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su continuación es Planeta Manga: Alfa nº 02: 2 (Universo Planeta Manga), de Emina Himesama, con la misma autoría. Frente a ese segundo tomo, este funciona como punto de entrada: presenta el universo antes de avanzar la numeración. Quien ya tenga el nº 02 encontrará aquí el inicio que le falta.",
+      "texto": "Planeta Manga: Alfa nº 02 continúa directamente la búsqueda iniciada por Riama y amplía el misterio en Sky’s Crater. Planeta Manga: Alfa nº 03 prosigue la investigación entre las ruinas de la ciudad. Alfa nº 01 presenta el origen del conflicto, la relación inicial con Elian y la separación familiar que desencadena las siguientes entregas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387781620"
+        "isbn-9791387781620",
+        "isbn-9791388618079",
+        "isbn-9788411404402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10d40f4811b22e9b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5c5397b51f3fff98",
+  "origen": "copilot-web"
 }

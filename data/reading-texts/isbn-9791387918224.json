@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras yuri de verano agridulce: el tomo 4 revela la enfermedad de Kaori tras desmayarse. Shizuku acude al hospital y escucha la propuesta de dejar de fingir que son novias.",
+      "texto": "Cuarto tomo de Un amor de tinta y espuma, recomendado desde 12 años para quienes siguen el giro dramático entre Shizuku y Kaori. Yuama condensa 164 páginas de tensión hospitalaria, traducidas por María Reimondo Saá. Exige conocer los tomos previos.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años resulta legible, si bien el desmayo repentino y el rechazo en el hospital introducen un golpe afectivo brusco. Quien busque romance ligero notará mayor carga dramática.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El parque donde habían quedado con Ruri se rompe por el desmayo de Kaori y Shizuku descubre en el hospital que su novia está enferma. La declaración de dejar de fingir que son novias cambia el juego amoroso en angustia y duda sobre seguir.",
+      "texto": "Un colapso físico en el parque rompe la ambigüedad del juego previo y obliga a encarar la fragilidad de la pareja. El conflicto gira en torno a la distancia impuesta por la enfermedad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un amor de tinta y espuma nº 03/06 reanuda el juego tras confrontar Shizuku a Kaori y abrirle su corazón en conversación sincera. Este tomo 4, de 164 páginas, introduce enfermedad descubierta, hospital y ruptura propuesta que pone a prueba esa sinceridad.",
+      "texto": "Sigue el hilo directo de Un amor de tinta y espuma nº 03/06, pero cambia la confesión esperanzada por la ruptura clínica. Frente a Un amor de tinta y espuma nº 05/06, ocupa el umbral de crisis antes de la reconstrucción del vínculo.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387780401"
+        "isbn-9791387780401",
+        "isbn-9791387919924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "204a1c9ed641f21f",
-  "origen": "meta-web"
+  "fuente_hash": "92d3cdc27c84c1f3",
+  "origen": "gemini-web"
 }

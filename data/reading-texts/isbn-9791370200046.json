@@ -1,31 +1,39 @@
 {
   "id": "isbn-9791370200046",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toni Cruz reúne lo que no estaba en un libro de historia de los mundiales. El planteamiento apunta a quien ya conoce la historia mundialista y busca episodios fuera del relato habitual.",
+      "texto": "Recorrido de 376 páginas para aficionados al fútbol que prefieren despachos, renuncias y tensiones diplomáticas antes que crónicas de partido. Toni Cruz reúne episodios de México 70, Argentina 1978 y México 86 en tapa blanda o Kindle.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Eso no estaba en mi libro de historia de los mundiales suma 376 páginas en tapa blanda de Almuzara, en castellano y con fecha de 19 de mayo de 2026. Toni Cruz queda así en un impreso extenso, sin Kindle ni audiolibro en esta ficha.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo los Mundiales han servido de caja de resonancia para conflictos estatales, prensa y memoria popular. El enfoque privilegia el episodio lateral y la paradoja histórica frente al almanaque estadístico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 366 historias del fútbol mundial comparte el gusto por el dato breve y la cultura futbolística, pero acota el foco a la Copa del Mundo. Cambia respecto a El gran libro de los mundiales de fútbol al priorizar fricciones políticas sobre panorámica de torneo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387709624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "142b0429b80989eb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2d032b8e8be99750",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Melike Günyüz centra El pequeño lapicero en un lapicero pequeño, en un álbum infantil de 32 páginas. Esa brevedad lo hace una lectura corta frente a novelas infantiles por capítulos.",
+      "texto": "De 6 a 12 años, conviene a lectores sensibles a fábulas sobre reutilización: Melike Günyüz condensa 32 páginas con ilustraciones de Shima Zarei. Traducido por Astor García Fernández, aborda el regreso a la creación.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
         "numero_paginas",
-        "categorias"
+        "otros_papeles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Melike Günyüz firma las 32 páginas que La Maleta Ediciones publica en tapa dura el 2026-09-01. El pequeño lapicero sale en castellano y sin versión en tapa blanda, Kindle o audiolibro.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre 6 y 12 años, los 350 g y la tapa dura de 21 × 26 cm sostienen una lectura breve y apaisada. Su extensión de 32 páginas admite lectura autónoma inicial o compartida.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "edad_recomendada",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pequeño narval (Acaríciame y verás...) comparte el protagonismo de un personaje pequeño y el formato de álbum infantil. El pequeño lapicero se diferencia porque su protagonista es un lapicero, no un animal.",
+      "texto": "Enlaza con En Un tarro de Cristal por la ternura hacia la memoria y el afecto, aunque aquí el protagonista es un útil escolar gastado. Frente a La lectora de mentes, prescinde del misterio juvenil de mayor extensión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370343057"
+        "isbn-9788467943375",
+        "isbn-9788468353593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c4545f92802f6c0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "240ea68a0bbd4fa9",
+  "origen": "gemini-web"
 }

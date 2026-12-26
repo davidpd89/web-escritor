@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que leen cuentos con humor en 29 páginas de Vivim del Cuentu encajan con este título, que el título lo identifica como el n.º 5. Quien busca lectura larga o cuentos sin giro humorístico no.",
+      "texto": "A partir de 4 años, número 5 de Cuentos desexplicados se recomienda a niños que discuten gustos de ropa. Emperador de Zurcebotones reta a diseñadores para desfile anual y Lulú Canesú acierta sin imponer su gusto.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "29 páginas en tapa blanda hacen un cuento breve para leer en casa o llevar en la mochila. El extravagante traje del Emperador: 5 (Cuentos desexplicados) consta solo en tapa blanda.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 4 años, tapa blanda de 29 páginas y 24 por 24 centímetros se lee en una sentada compartida. Concurso de diseñadores, desfile y reacción de súbditos dan tres momentos claros para opinar.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Cuatro Cerditos: 4 (Cuentos desexplicados) y El extravagante traje del Emperador: 5 (Cuentos desexplicados) comparten autor, Vivim del Cuentu, y colección, con numeración seguida en el título. Cambia el cuento de referencia: cerditos frente a Emperador. Este tiene 29 páginas, así que ambos apuntan a lectura infantil breve y no a un álbum extenso.",
+      "texto": "Los Cuatro Cerditos también reescribe cuento con humor, sumando cuarto hermano viajero y Caperucita Forzuda. La Bella Despierta cambia desfile por noches sin sueño tras beso que despertó a Bella Durmiente.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414067178"
+        "isbn-9788414067178",
+        "isbn-9788414067192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a653e93093743752",
+  "encargo": 2,
+  "fuente_hash": "8230171e5da2ec51",
   "origen": "meta-web"
 }

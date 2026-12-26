@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, lectoras de romance con folclore seguirán a Lexie en un pueblo de Nueva Inglaterra famoso por sus pozas. Chester parece perfecto hasta que cinco bañistas despiertan como pájaros.",
+      "texto": "A partir de 12 años, seduce a quienes buscan un romance juvenil teñido de leyenda. E. Lockhart traslada en 352 páginas a Lexie hasta un pueblo de Nueva Inglaterra, traducida por Victoria Simó Perales.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Ajustada a lectores desde los 12 años, combina atracción juvenil con un giro sobrenatural. El despertar de cinco personajes convertidos en pájaros tras bañarse en aguas termales puede inquietar a quienes prefieren realismo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El coming of age mezcla mudanza, atracción inmediata y leyendas termales que nadie toma en serio. Una mañana gélida convierte el baño habitual en transformación y pérdida.",
+      "texto": "Propone un relato de iniciación donde la promesa de empezar de cero choca con advertencias locales. Cuando Chester y otros cuatro vecinos cruzan el umbral de las pozas, el mito deja de ser un cuento para asustar.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Este libro puede matar hace soñar a Roxie con vivir dentro de una novela romántica. Lexie ya vive el romance con Chester, pero las termas lo transforman en pájaro junto a otros cuatro.",
+      "texto": "Se aproxima a Muerto hasta el anochecer en el cruce entre deseo y criaturas extrañas, aunque aquí manda la melancolía de pueblo y no el terror urbano. Frente a Este libro puede matar, figura en el puesto 768 de Novelas juveniles sobre la familia en diciembre de 2026.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9791387512460"
+        "isbn-9791387512460",
+        "isbn-9788466359764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8aee1a9bb5d530ff",
-  "origen": "meta-web"
+  "fuente_hash": "503895603d30d140",
+  "origen": "gemini-web"
 }

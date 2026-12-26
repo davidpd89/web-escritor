@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del cuento y quiere la producción breve completa de Juan José Millás en 736 páginas. No encaja con quien espere una novela larga con un único argumento, porque el volumen reúne cuentos.",
+      "texto": "A quien quiera recorrer los cuentos completos de Millás le recomiendo este volumen de personajes desorientados y lúcidos. Solitarios, dobles y náufragos domésticos habitan una realidad que se vuelve extraña.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, que hace manejables las 736 páginas en lecturas por sesiones. Permite abrir el libro por cualquier cuento y dejarlo marcado sin depender de una pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Una grieta apenas visible basta para que lo cotidiano revele su envés inquietante. Identidad, cuerpo, deseo, infancia, culpa, enfermedad y muerte se cruzan en la vida familiar y sentimental.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y formato de colección con Articuentos completos: Edición ampliada (Hispánica), de Juan José Millás, así que ambos volúmenes cubren facetas distintas de su obra breve. Se diferencia de Ese imbécil va a escribir una novela (Hispánica), de Juan José Millás, que sigue la estructura de una novela.",
+      "texto": "Articuentos completos trabaja desde la noticia y el aspecto corriente que se desvía. Una vocación imposible ordena los cuentos en torno a dobles, solitarios, identidad y enfermedad.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420477985",
-        "isbn-9788410496873"
+        "isbn-9788420477985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1748450f1527011a",
+  "encargo": 2,
+  "fuente_hash": "7feb4fae600f82ff",
   "origen": "meta-web"
 }

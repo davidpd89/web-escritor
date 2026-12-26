@@ -1,49 +1,41 @@
 {
   "id": "isbn-9788468379135",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Esplendor de los Mares, de Paloma Bordons, se incluye en infantil con 252 páginas, lejos del cuento breve para primeros lectores. Esa extensión pide ya sostener una historia larga, con los mares como referencia central del título. Edebé lo publica en castellano el 25 de marzo de 2026.",
+      "texto": "A partir de los 10 años, los lectores aficionados a las aventuras familiares encontrarán una historia ambientada en un transatlántico. El contraste entre las expectativas de unas vacaciones tranquilas y los imprevistos del crucero aporta incertidumbre a la narración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "252 páginas en tapa blanda forman El Esplendor de los Mares, de Paloma Bordons, en Edebé. Es el único formato disponible, en castellano, para esta lectura infantil extensa. Su publicación editorial es el 25 de marzo de 2026.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 252 páginas corresponden a una narración infantil recomendada desde los 10 años, centrada en una travesía marítima durante las vacaciones navideñas. Está disponible en tapa blanda y audiolibro, dos formatos que permiten elegir entre la lectura del texto y la escucha de la historia.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rory y el tesoro bajo el hielo: 3, de Josan Hatero e Isabel Sanjust, comparte el terreno infantil y una imagen de aventura bajo el hielo. El Esplendor de los Mares cambia el tesoro y el hielo por los mares como escenario anunciado.",
+      "texto": "Los compis 3 Consumir sin moderación sitúa su propuesta alrededor de una experiencia cotidiana como el comedor. El Esplendor de los Mares también parte de una situación reconocible para el público infantil, pero convierte unas vacaciones familiares en una aventura desarrollada a bordo de un barco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788468377018"
+        "isbn-9791387744335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e5d1e94ad2abb18",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "75ef95b62104f1ec",
+  "origen": "chatgpt-web"
 }

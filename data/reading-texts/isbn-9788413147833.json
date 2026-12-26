@@ -4,34 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica larga, de 728 páginas, firmada por Alberto Caliani. Quien prefiera novelas breves o de época contemporánea encontrará aquí una lectura mucho más extensa.",
+      "texto": "Resulta indicada para quienes buscan epopeya romana con conspiraciones en la retaguardia. Alberto Caliani arma 728 páginas en Penguin Bolsillo, situadas en el nº 211 en Ficción política en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo edita El puño del emperador (Best Seller | Ficción) en tapa blanda y en Kindle, con fecha de 2023-10-19. La tapa blanda tiene 728 páginas, así que es un volumen grueso para leer en casa, con un punto fijo y un marcapáginas a mano. El Kindle resuelve ese peso en viajes y trayectos, porque la novela histórica de Alberto Caliani cabe entera en el móvil y permite avanzar capítulo a capítulo sin cargar el libro.",
+      "modulo": "encaje_documentado",
+      "texto": "Una conjura y una cadena de asesinatos amenazan a Marco Aurelio en 171 d.C. mientras diez legiones marchan al norte. En Carnuntum, el general Jano Convector y la sármata Tamura miden desconfianzas que pueden alterar la paz. Marcó el nº 499 en Historia antigua en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Siempre vienen de noche: Los crímenes del Monasterio de Piedra (Histórica), de Alberto Caliani. Ambos son de Alberto Caliani y comparten la novela histórica, pero El puño del emperador (Best Seller | Ficción) tiene 728 páginas y el otro se centra en crímenes en el Monasterio de Piedra.",
+      "texto": "Siempre vienen de noche comparte el gusto por los giros y el rigor ambiental del autor, aunque cambia la campaña germana por un enigma en el siglo XVI. M. 1 - El hijo del siglo aborda el poder político con tono documental, lejos de la ficción bélica antigua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466678209"
@@ -40,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6e71a18b7d44062",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "890b69ac6f2050cf",
+  "origen": "gemini-web"
 }

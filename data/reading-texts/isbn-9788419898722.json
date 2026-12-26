@@ -4,34 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 3 años, El gran festín - Un cuento para aprender a comer de todo, de Vanessa Howl, aborda la alimentación saludable y variada mediante un álbum ilustrado. El libro pertenece a Cuentos con valores y el título lo identifica como el n.º 8, con una orientación hacia el aprendizaje de hábitos alimentarios.",
+      "texto": "Desde los 3 años, niños que rechazan alimentos nuevos encuentran en Vera una flamenca cercana. Su cambio al probar sabores distintos da pie a hablar en familia de comer variado sin miedo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El gran festín - Un cuento para aprender a comer de todo se publica en tapa dura, con 36 páginas y presentación de álbum ilustrado. Editorial el Pirata edita esta obra de Vanessa Howl en castellano, con fecha del 25 de marzo de 2026.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 36 páginas y álbum ilustrado en tapa dura, la lectura se comparte en pocos minutos. Las ilustraciones expresivas de Pablo Pino sostienen el relato para quien aún no lee solo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las rabietas reales: Un cuento tierno para aprender a gestionar la frustración. En letra MAYÚSCULA/DE PALO. Para niños y niñas a partir de 3 años: 7 (Cuentos con valores), de Sandra Alonso, comparte con El gran festín - Un cuento para aprender a comer de todo el enfoque educativo para niños desde los 3 años. Sandra Alonso aborda la gestión de la frustración mediante un cuento en mayúsculas, mientras Vanessa Howl trabaja la alimentación variada a través de un álbum ilustrado.",
+      "texto": "Las rabietas reales también parte de un conflicto cotidiano desde los 3 años, pero se centra en la frustración de una princesa y un príncipe. Aquí el aprendizaje pasa por la comida y los sabores que Vera se atreve a probar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
         "isbn-9788419898180"
@@ -40,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0c116443845c84c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4598bf96e6885039",
+  "origen": "meta-web"
 }

@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que buscan Cómic y novela gráfica de Fantasía y Humor con Equipo Unicuerno, 3. La guerra de los dientes (BOKATA BOOKS - Humor). No encaja con quien evita el formato cómic o las historias de la colección Equipo Unicuerno en tono de humor.",
+      "texto": "A partir de los 6 años, esta tercera aventura puede divertir a niños aficionados a los dinosaurios y los superhéroes disparatados. Un concurso de castillos de arena acaba enfrentando al equipo con criaturas prehistóricas que combinan rasgos de dinosaurio y hada.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 96 páginas resisten mejor el uso repetido y el préstamo entre manos pequeñas. En Kindle permite llevar el mismo Equipo Unicuerno, 3. La guerra de los dientes (BOKATA BOOKS - Humor) en el móvil para lecturas cortas fuera de casa.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 96 páginas en tapa dura están destinadas a lectores desde los 6 años. Los chistes construidos mediante imágenes y las situaciones físicas disparatadas permiten seguir buena parte de la acción visualmente, tanto durante la lectura individual como en compañía de un adulto.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Equipo Unicuerno, 1. El ataque del kril (BOKATA BOOKS - Humor), de Alexis Frederick-Frost, comparte autor, colección y tono de Humor en Cómic y novela gráfica, pero el título lo identifica como el n.º 3 y continúa la serie. Con Equipo Unicuerno, 2. La venganza del unicornio (BOKATA BOOKS - Humor), también de Alexis Frederick-Frost, la diferencia está en el episodio concreto, manteniendo el mismo universo y formato.",
+      "texto": "La venganza del unicornio comparte la presencia de criaturas prehistóricas y situaciones fantásticas disparatadas. Mientras aquella reúne animales, robots gigantes y medusas voladoras, La guerra de los dientes concentra el conflicto en unas hadas jurásicas que reclaman un enorme diente.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388034350",
         "isbn-9791388034367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e351302c8fff2c55",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "397bb6174448903e",
+  "origen": "chatgpt-web"
 }

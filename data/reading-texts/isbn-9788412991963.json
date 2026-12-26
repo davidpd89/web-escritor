@@ -4,46 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heidi (Peques), de Johanna Spyri, presenta un clásico de la literatura infantil dentro de la línea Peques. La edición de Tutifruti Editorial tiene 144 páginas, una extensión concreta para valorar el nivel de lectura del público infantil. El título conserva el nombre de Heidi y añade la identificación de la colección.",
+      "texto": "Interesa a niños de 6 a 12 años que entren en Heidi como primeros lectores sin enfrentarse aún a clásico íntegro. Johanna Spyri la lleva con abuelo gruñón en Alpes suizos, a correr con cabras entre flores del prado, antes de tía y traslado a Fráncfort.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tutifruti Editorial publica Heidi (Peques) en tapa dura, con 144 páginas en castellano. La edición tiene fecha del 2026-07-29 y pertenece a la línea Peques indicada en el título. La encuadernación y la extensión corresponden a esta presentación de la obra de Johanna Spyri.",
+      "modulo": "esta_edicion",
+      "texto": "Jeanne Willis adapta y Briony May Smith ilustra edición en tapa dura con estampación brillante en cubierta. Adaptación cuidada acerca clásico a nuevos lectores sin perder Fráncfort ni nostalgia montañesa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
+        "otros_papeles",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La extraña librería (Peques), de Yuko Higuchi, comparte con Heidi (Peques) su identificación dentro de Peques, aunque sitúa el interés de la lectura en una librería, mientras que Heidi conserva el título del clásico de Johanna Spyri. El tigre que vino a tomar el té / The tiger who came to tea (PEQUES), de Judith Kerr, ofrece otra lectura de la misma línea, diferenciada por su título bilingüe y su historia centrada en la visita de un tigre.",
+      "modulo": "edad_y_formato",
+      "texto": "6 a 12 años es rango documentado para 144 páginas ilustradas en tapa dura, formato grande de regalo y hora de dormir. Adaptación permite avanzar por episodios de montaña, Fráncfort y niña enferma, con apoyo visual para lectores que aún se cansan con texto seguido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín secreto es clásico juvenil donde naturaleza cobra vida, jardín frente a Alpes, cabras y traslado a Fráncfort. El Rey León sigue a Simba obligado a alejarse de hogar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412991949",
-        "isbn-9788412906356"
+        "isbn-9788491058489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "129c3d885ec37ccc",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4d49e2419f48828b",
+  "origen": "meta-web"
 }

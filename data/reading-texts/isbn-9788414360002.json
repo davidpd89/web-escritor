@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del fútbol, las aventuras y los misterios en su tiempo libre. Sus 272 páginas sostienen una historia más larga que un cuento. No encaja con quien no disfrute del fútbol o busque un misterio sin deporte.",
+      "texto": "Desde los 10 años, resultará atractiva para lectores aficionados al fútbol y las investigaciones con numerosos sospechosos. Diez Espada destaca por su capacidad deductiva antes que por su rendimiento deportivo, una particularidad que convierte la recuperación del trofeo en su gran oportunidad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 272 páginas se llevan bien en la mochila y se leen en casa o en el colegio. En Kindle se lleva entero en el móvil para seguir la historia fuera. La tapa blanda conviene a quien prefiera el papel para una lectura larga.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 272 páginas en tapa blanda plantean una lectura más extensa para niños que ya tienen cierta soltura lectora. La sucesión de pistas, personajes sospechosos y situaciones humorísticas permite mantener una investigación prolongada, acompañada por las ilustraciones de Ángel Drawin.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Detective Flory en el misterio de los juegos perdidos (WOOOBOOKS) en que ambos proponen un misterio para lectores infantiles. Se diferencia en que El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil), de Angela Cervantes, gira en torno al fútbol y al robo de la Copa del Mundial. El otro se centra en los juegos perdidos, sin el marco futbolero.",
+      "texto": "Pequeño Sherlock: El caso de la liga más caótica también vincula el fútbol con la resolución de misterios y propone una participación directa mediante enigmas. El robo de la Copa del Mundial desarrolla una investigación novelada más amplia, con varios sospechosos y escenarios repartidos por Miami.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388436581"
+        "isbn-9788414359716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d322688e2e69c8ea",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "139e826e425db94c",
+  "origen": "chatgpt-web"
 }

@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inteligencia artificial y física se dan la mano en el planteamiento de Jorge Bravo Abad. Quien busque divulgación científica breve tiene 128 páginas; quien necesite un manual técnico de programación encontrará otro nivel.",
+      "texto": "Ensayo breve de 128 páginas sobre el cruce entre física y aprendizaje automático. Jorge Bravo Abad conecta partículas, estadística y modelos computacionales. Conviene a lectores con base universitaria o afinidad por la ciencia fundamental.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Inteligencia artificial y física: Un viaje compartido de descubrimientos: 16 (Física y ciencia para todos), de Jorge Bravo Abad, tiene 128 páginas en Tapa blanda de Los Libros de la Catarata. Es divulgación científica corta para llevar en el bolso y terminar en pocos trayectos; al no ofrecerse en digital, quien subraye en pantalla tendrá que pasar las marcas al papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen rastrea cómo las leyes físicas inspiran algoritmos y cómo el análisis masivo acelera descubrimientos. Evita el catálogo de herramientas puntuales para centrarse en principios compartidos. Los Libros de la Catarata edita el ejemplar de 220 gramos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "categorias"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ciencia 5.0: Ciencia exponencial en la era de la IA (Ciencia Hoy), también de Jorge Bravo Abad, comparte autor e interés por la IA. Este otro título cruza IA con física, como indica Inteligencia artificial y física: Un viaje compartido de descubrimientos: 16 (Física y ciencia para todos).",
+      "texto": "Frente a Ciencia 5.0, de espectro multidisciplinar y mayor extensión, aquí el foco se estrecha en la arquitectura física del cómputo. Con Fundamentos del aprendizaje automático comparte el terreno algorítmico, pero prescinde del manual matemático.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788436851502"
+        "isbn-9788436851502",
+        "isbn-9783565944484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18265e58f7cbf539",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "99014953a92ec611",
+  "origen": "gemini-web"
 }

@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conflicto continúa Crónicas vampíricas como n.º 2 según su título, justo después de Despertar. L. J. Smith mantiene Fantasía, Romantasy, Romance y Juvenil en 240 páginas en castellano, la entrega más corta entre Despertar, Conflicto y Furia por paginación.",
+      "texto": "Tras leer Despertar, los seguidores del romance vampírico pueden continuar con una entrega de mayor tensión sentimental. La dificultad de Stefan para controlar sus impulsos y las aspiraciones amorosas de Damon complican una relación amenazada también por sucesos inexplicables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket publica Conflicto como libro de bolsillo de 240 páginas, con Kindle y audiolibro también disponibles. L. J. Smith no figura en tapa dura para esta entrega de Crónicas vampíricas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los ataques, las desapariciones y los impulsos relacionados con la sangre son elementos que conviene considerar en lectores sensibles. La recomendación comienza a los 14 años y acompaña una historia donde los sentimientos amorosos están asociados a situaciones de amenaza.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El vínculo sentimental ya establecido entre Elena y Stefan queda sometido a presiones internas y externas. Los incidentes inexplicables del pueblo añaden una línea de suspense a los secretos y las decisiones afectivas que condicionan la relación entre los protagonistas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Despertar (Crónicas Vampíricas, 1) (Novela) abre la serie que Conflicto continúa como n.º 2 según su título. L. J. Smith mantiene el marco vampírico, con Despertar como arranque y Conflicto como paso siguiente.",
+      "texto": "Despertar precede a Conflicto en el orden de lectura, mientras que Furia constituye su continuación directa. Este segundo volumen desarrolla la relación amorosa establecida entre Elena y Stefan y añade una sucesión de incidentes inquietantes que complican el conflicto sentimental.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408316329"
@@ -41,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce851c0646d0d3ef",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cf47dcc124bf96ad",
+  "origen": "chatgpt-web"
 }

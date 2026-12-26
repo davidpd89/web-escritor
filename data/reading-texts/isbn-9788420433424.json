@@ -3,34 +3,41 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Agustina Bazterrica aparece en Alfaguara con 256 páginas incluidas en fantasía, narrativa contemporánea y ciencia ficción. Mapa de las lenguas e Hispánica enmarcan el volumen, fechado el 10 de abril de 2018.",
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se apoya en recepción crítica citada de Juan José Millás y New York Times Book Review. Es puerta de entrada breve, 256 páginas, a su universo distópico.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "titulo",
-        "fecha_publicacion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Mapa de las lenguas en tapa blanda de Alfaguara mantiene edición de 2018 frente a cantos pintados posteriores. También circula en Kindle y audiolibro para quien alterna formatos.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las indignas (Hispánica) y Diecinueve garras y un pájaro oscuro (Hispánica) comparten autora, Agustina Bazterrica, y colección Hispánica. Si sintieras bajo los pies las estructuras mayores (Mapa de las lenguas) (Hispánica), de Roberto Chuit Roganovich, comparte Mapa de las lenguas con otro autor.",
+      "texto": "Las indignas traslada la perturbación a culto y encierro femenino tras apagón. Cadáver exquisito queda como origen del fenómeno, con premio Clarín citado en su afín.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420477169",
-        "isbn-9791387846145",
-        "isbn-9791387846503"
+        "isbn-9788420477169"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: empieza con una fórmula gastada («Encaja con lectores»): abre con el dato propio de este libro",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "0fd6ff3d2e634367",
+  "encargo": 2,
+  "fuente_hash": "754d7f6fb8d02111",
   "origen": "meta-web"
 }

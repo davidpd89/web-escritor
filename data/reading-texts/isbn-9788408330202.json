@@ -4,19 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para niñas y niños pequeños que buscan un cuento breve con magia reconocible y sin complicaciones. Una tarde de compras y helados se tuerce cuando las Trix tienden una emboscada y Flora cobra protagonismo ante un monstruo.",
+      "texto": "A partir de 6 años, conviene a niños que siguen a Bloom, Flora y las Winx contra las malvadas Trix. Un tranquilo día de helados y compras se tuerce con una trampa y un monstruo, y la magia de Flora puede ser la clave.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 32 páginas de cuento encajan desde los 6 años para leer la trampa de las Trix de una sentada. La magia de Flora aparece como posible clave frente al monstruo que amenaza a las hadas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Winx Club: Vuelve la magia —¡A todo volumen!— mantiene extensión mínima y reparto coral, pero cambia la música por una emboscada con monstruo. En Winx Club: Vuelve la magia —Un hada nueva en Alfea— el relato sube a noventa y seis páginas para narrar el ingreso en la escuela.",
+      "texto": "Winx Club: Vuelve la magia. ¡A todo volumen! pone en peligro el primer concierto de Musa. Una magia especial parte de helados y compras y centra la salida en Flora, no en la música.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -28,7 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7d759060dd02135",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "ff71dee491dd4d7a",
+  "origen": "meta-web"
 }

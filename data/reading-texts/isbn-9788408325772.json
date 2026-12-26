@@ -4,53 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rut Nieves firma Cree en ti dentro de la Colección Especial de Booket. Quien ya conoce ese título y busca esta edición limitada a precio especial encuentra aquí esa versión concreta.",
+      "texto": "Quien busque un relato de ruptura personal centrado en revisar mandatos tempranos tiene aquí el testimonio de Rut Nieves. La autora abandona la arquitectura y su entorno habitual para instalarse en los bosques de la Selva Negra. Allí examina cómo las primeras creencias condicionaron treinta años de decisiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Colección Especial acoge esta salida de Cree en ti, de Rut Nieves, anunciada como edición limitada a precio especial. Booket la fecha el 2026-08-26 y la presenta en libro de bolsillo. El ISBN 9788408325772 identifica esta versión concreta frente a otras salidas del mismo título.",
+      "texto": "Esta entrega de Booket llega en edición limitada de bolsillo con 256 páginas y un peso contenido de 188 gramos. Frente a otras propuestas de crecimiento personal, destaca por su presentación compacta dentro del catálogo de la colección. También figura disponible en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
         "edicion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas en libro de bolsillo componen la opción de Booket para Cree en ti, registrada en tapa blanda. Es la edición limitada a precio especial de Colección Especial, fechada el 2026-08-26. Quien busca Kindle o audiolibro no los tiene entre los formatos citados para el ISBN 9788408325772.",
-      "evidencias": [
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13"
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todo se puede entrenar: Edición limitada a precio especial (Colección Especial), de Toni Nadal Homar, comparte colección y tipo de edición limitada. Cree en ti es el título de Rut Nieves dentro de esa misma Colección Especial.",
+      "texto": "Cronica de un hombre que volvio de si mismo comparte el uso de un quiebre biográfico como detonante, aunque aquí el giro nace de una retirada voluntaria y no de una enfermedad. Cómo ser un estoico sustituye la confesión íntima por una aplicación práctica de máximas filosóficas clásicas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413445458"
+        "isbn-9791370204402",
+        "isbn-9788408331582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cd6a43890e2d699",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3c312f1e76d7fe15",
+  "origen": "gemini-web"
 }

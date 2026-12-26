@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una combinación de terror y ciencia ficción en una lectura extensa. Sus 544 páginas y su pertenencia a una secuencia numerada pueden resultar menos adecuadas para quienes prefieren historias breves e independientes.",
+      "texto": "Tercera entrega de Los caminantes para seguidores de la serie que ya conocen al grupo de Carranque y quieren ver qué ocurre tras sus murallas. Carlos Sisí traslada la búsqueda del Necrosum hasta la Alhambra de Granada. Alcanzó el nº 51 en Zombis, vampiros y hombres lobo el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle permite llevar las 544 páginas sin ocupar espacio físico y ajustar el tamaño de letra durante sesiones prolongadas. La tapa blanda favorece la conservación de la colección en papel, mientras que el audiolibro permite repartir la escucha entre distintos momentos del día.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea el choque entre la promesa de refugio institucional y una amenaza interior que supera lo vivido hasta entonces. Minotauro publica 544 páginas y 522 g en tapa blanda, Kindle y audiolibro, con ritmo de supervivencia coral.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los caminantes nº 02/06 Necrópolis: 2 (Biblioteca Carlos Sisí) comparte autor y colección con esta obra. La diferencia relevante para el orden de lectura está en la numeración: el título de Necrópolis lo identifica como el n.º 02/06 y el de Hades Nebula como el n.º 03/06.",
+      "texto": "Frente a Los caminantes nº 02/06 Necrópolis, cambia el asedio urbano en tierras malagueñas por la prueba en un recinto fortificado. En relación con Apocalipsis Z. Los días oscuros, comparte el tono de supervivencia ibérica pero avanza en el arco del Necrosum.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445022351"
+        "isbn-9788445022351",
+        "isbn-9788445022771",
+        "isbn-9788408176596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "839443b6cf9eb867",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "51b96bb4d6106713",
+  "origen": "gemini-web"
 }

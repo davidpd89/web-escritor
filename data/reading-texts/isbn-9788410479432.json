@@ -1,46 +1,30 @@
 {
   "id": "isbn-9788410479432",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oscuro tormento, de Moruena Estríngana, encaja con quien lee romance en castellano y busca una novela larga, de 476 páginas. Quien prefiera historias breves encontrará aquí una lectura de varios días.",
+      "texto": "Interesa a lectoras de romance oscuro con amigos de toda la vida separados por el padre de Dillon, que exige que Irais lo odie para seguir viva. Tras la muerte paterna, Dillon hereda un imperio oscuro y el prometido de Irais cae en sus redes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Oscuro tormento, de Moruena Estríngana, está en tapa blanda de Ediciones Kiwi, en castellano. Sus 476 páginas son las de una novela de romance larga, pensada para leer en casa con calma y avanzar capítulo a capítulo durante varios días. La edición en papel conviene para quien prefiere marcar páginas y releer escenas. En Kindle, el mismo texto de 476 páginas se lleva entero en el móvil o en el lector, lo que aligera el peso de una novela tan extensa fuera de casa.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Quemando el hielo, de Moruena Estríngana, Oscuro tormento comparte autora y romance en castellano. Se diferencia en la historia: Quemando el hielo se presenta con el encuentro tras perderlo todo, mientras Oscuro tormento es otra novela de Moruena Estríngana, con 476 páginas.",
+      "texto": "Quemando el hielo parte de perderlo todo para encontrarse, sin imperio oscuro ni odio impuesto para salvar a Irais. Six-step hacia ti enciende a dos rivales sobre la pista, lejos de Dillon, de la última voluntad de su padre y de recuperar a Irais.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326946"
+        "isbn-9788408326946",
+        "isbn-9788408331087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d66e594b236e86d",
+  "encargo": 2,
+  "fuente_hash": "ac002f7a10752500",
   "origen": "meta-web"
 }

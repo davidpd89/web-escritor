@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien trabaja con mensajes comerciales y soporta rondas de correcciones ajenas. Gonzalo González parte del letrero de Chuíto para revisar treinta años de publicidad, agencias y campañas.",
+      "texto": "Aquí se vende pescado frito interesa a profesionales de publicidad, marketing y comunicación que trabajan con mensajes comerciales. Gonzalo Gonzalez parte de las correcciones interminables al letrero de Chuíto para examinar cómo se pierde una idea entre opiniones. Sus recuerdos de agencias y campañas aportan situaciones concretas del oficio.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El asunto central es cómo un mensaje capta atención y permanece en la memoria. Se aborda desde casos reconocibles: jingles, clientes que piden agrandar el logo y campañas que exigen más que traducir palabras.",
+      "modulo": "esta_edicion",
+      "texto": "Aquí se vende pescado frito se publica en tapa blanda, con 104 páginas dedicadas a experiencias y reflexiones publicitarias. La extensión permite recorrer el cuento de Chuíto y los ejemplos profesionales de Gonzalo Gonzalez en un volumen breve. El enfoque combina anécdotas de agencias con cuestiones sobre la claridad y la permanencia de los mensajes.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El letrero de Chuíto sirve para estudiar cómo las intervenciones sucesivas pueden deshacer un mensaje sencillo. Gonzalo Gonzalez incorpora jingles recordados durante años, peticiones de clientes y dificultades para trasladar campañas entre distintos contextos. Su enfoque procede de más de treinta años en publicidad y combina observación profesional con humor cotidiano.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El negociador también convierte la experiencia profesional en consejos para negocios y vida, aunque se centra en negociar. Vende tu casa como un héroe, en cambio, ofrece un método paso a paso para una venta concreta.",
+      "texto": "El negociador también reúne aprendizajes profesionales aplicables a las relaciones comerciales, aunque se centra en negociar dentro y fuera de los negocios. Aquí se vende pescado frito examina una fase distinta: conseguir que un mensaje sea claro y memorable. El cuento de Chuíto permite observar los problemas que aparecen cuando demasiadas opiniones alteran una propuesta.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789689739951",
         "isbn-9788425371981"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: empieza con una fórmula gastada («La edición de»): abre con el dato propio de este libro",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6e4ddcaa22f04de7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

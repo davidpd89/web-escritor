@@ -3,30 +3,38 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Edición breve de 192 páginas para lectores que prefieran el costado más sentimental y folletinesco de Benito Pérez Galdós. Mestas Ediciones la reúne en Selección Clásicos Universales.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "El idilio nace de una necesidad compartida: él, ciego, conoce sobre todo el interior de ella. Cuando recupera la vista, la apariencia y el rango irrumpen y quiebran el futuro que ambos imaginaban.",
+      "texto": "La dependencia mutua entre Nela y Pablo sostiene una ilusión frágil que se quiebra al recuperarse la vista. El relato prioriza la emoción sobre el ensayo moral.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fortunata y Jacinta también cruza amor y extracción social, pero con dos mujeres y una arquitectura mucho más amplia. Doña Perfecta desplaza el choque a Orbajosa, donde el matrimonio pactado choca con la autoridad de la tía.",
+      "texto": "A diferencia de Tristana, más centrada en el retrato psicológico burgués, aquí predomina el contraste de cuna y afecto. Con La casa de Bernarda alba comparte tragedia rural, pero en molde dramático.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370311766"
+        "isbn-9788419237774",
+        "isbn-9788420660967"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: empieza con una fórmula gastada («Encaja con quien»): abre con el dato propio de este libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "58e6fd1bedca37bf",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

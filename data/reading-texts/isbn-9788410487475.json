@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La grande: 3 (Biblioteca Juan José Saer), de Juan José Saer, pertenece a la narrativa contemporánea y tiene 455 páginas. Se orienta a lectores que buscan una novela extensa dentro de ese género. Su longitud puede resultar menos adecuada para quien prefiera obras breves o lecturas que puedan completarse en pocas sesiones.",
+      "texto": "Recomendable para conocedores del ciclo de Juan José Saer que busquen su cierre póstumo en clave irónica. Gutiérrez y Nula recorren en 455 páginas el recuerdo del precisionismo en Santa Fe. Pide familiaridad con el tono del autor.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 455 páginas se publican en tapa blanda bajo el sello Rayo Verde Editorial. La grande: 3 (Biblioteca Juan José Saer) ofrece así una edición física para lectura continuada y conservación en papel. El número de páginas supone un volumen considerable para transportar habitualmente, aunque la encuadernación flexible facilita su manejo.",
+      "modulo": "encaje_documentado",
+      "texto": "Un paseo por la ciudad a partir de un manuscrito ajeno desencadena el examen de una corriente artística de los noventa. El conflicto surge entre la pretensión de resumir una vida y la opacidad de la memoria.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La grande: 3 (Biblioteca Juan José Saer) puede compararse con El limonero real: 4 (Biblioteca Juan José Saer) y Glosa: 5 (Biblioteca Juan José Saer). Los tres títulos comparten autor, Juan José Saer, y pertenecen a la misma colección. Sus números identifican los volúmenes dentro de Biblioteca Juan José Saer, pero no establecen por sí solos una secuencia argumental.",
+      "texto": "Con Glosa comparte el paseo dialógico y el humor seco, pero este volumen amplía el marco hacia una recapitulación póstuma más extensa. Respecto a Lo imborrable, desplaza el proyecto editorial hacia la historia de una vanguardia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410487413",
-        "isbn-9788410487420"
+        "isbn-9788410487284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "705e6527bfe40718",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cba4af67d3d19fa0",
+  "origen": "gemini-web"
 }

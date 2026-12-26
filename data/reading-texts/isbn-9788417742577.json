@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores se acercan a Pippi en formato cómic de 32 páginas, dentro de una colección pensada para ellos. Espíritu independiente, imaginativo, generoso y divertido define a la niña más fuerte del mundo en este volumen breve.",
+      "texto": "Tomo en viñetas de 3 a 6 años para acercar a los más pequeños al personaje de la serie Pippi sin capítulos densos. Astrid Lindgren conserva el pulso descarado de la protagonista con traducción de Ulla Ljungström. Marcó el nº 455 en Clásicos infantiles el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "traduccion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 32 páginas y 200 g en 17.5 × 21.5 cm encajan con la franja de 3 a 6 años y con manos pequeñas. Editorial Kókinos lo publica solo en tapa dura con ilustraciones de Ingrid Vang Nyman, sin versión electrónica.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pippi Calzaslargas vive sola en Villa Villekulla con caballo y mono en novela más extensa. Pippi no quiere hacerse mayor reduce el encuentro a cómic de 32 páginas para primeros lectores que empiezan con el personaje.",
+      "texto": "A diferencia de ¿Conoces a Pippi Calzaslargas?, opta por la secuencia de cómic en lugar del álbum introductorio. Frente a Pippi Calzaslargas, prescinde de la novela larga para ofrecer una entrada inmediata.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788417742294",
         "isbn-9788417742096"
       ]
     }
@@ -26,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "586509773041db10",
-  "origen": "meta-web"
+  "fuente_hash": "ee3da7e48b1d467c",
+  "origen": "gemini-web"
 }

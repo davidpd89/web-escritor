@@ -4,35 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "336 páginas de misterio y aventuras firma Ann Cleeves en Huesos rojos. Principal de los Libros lo publica en castellano con fecha editorial del 24 de noviembre de 2025, para quien busca una novela extensa de misterio.",
+      "texto": "Lectores de novela negra insular y silencios comunitarios van a Whalsay con Jimmy Perez. Una arqueóloga halla huesos humanos y luego una anciana muere de un disparo de escopeta.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Principal de los Libros ofrece Huesos rojos en tapa blanda y en Kindle. La edición impresa tiene 336 páginas, frente a la versión digital del mismo título de Ann Cleeves.",
+      "modulo": "encaje_documentado",
+      "texto": "Lo que parece accidente de caza destapa rencores familiares, recuerdos de guerra y heridas abiertas. Niebla y brisa marina envuelven rumores viejos en una comunidad que se defiende callando.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Destello azul, de Ann Cleeves, comparte autora con Huesos rojos y también se presenta con un título breve centrado en una imagen. Huesos rojos se diferencia por la referencia a los huesos y por sus 336 páginas.",
+      "texto": "Destello azul incomunica Fair Isle por temporales y deja a Perez investigando solo. Huesos rojos parte de excavaciones y sospechas antiguas, con pasado bélico pesando sobre Whalsay.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -42,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e866441030baea2e",
+  "encargo": 2,
+  "fuente_hash": "e64f3307da5c58a3",
   "origen": "meta-web"
 }

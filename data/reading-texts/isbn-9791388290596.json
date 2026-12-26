@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De árboles y metal reúne poesía de William C. Rilley en 66 páginas. Los árboles y el metal del título marcan su imaginería de partida.",
+      "texto": "Desde los 15 años, encaja con lectores de verso libre introspectivo: William C. Rilley arma 66 páginas en tres tramos. El recorrido contrasta arraigo vegetal y desgaste urbano con un tono elegíaco.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero CoolBooks edita De árboles y metal en tapa blanda. Son 66 páginas en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Apto a partir de 15 años, no contiene violencia explícita sino melancolía, pérdida y desencanto urbano. Su lectura pide disposición hacia la metáfora sostenida.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sustituciones, Adaptaciones y Renaceres ordenan un tránsito desde la intemperie moderna hacia la memoria compartida. El conflicto reside en el choque simbólico entre bosque y metal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La periferia del olvido, de Jesús Coria, pone el acento en el olvido, mientras De árboles y metal nombra árboles y metal. De puño, letra y corazón, de Ana Montes, orienta su título hacia la escritura y el corazón.",
+      "texto": "Comparte con Rosaleda & otros falsos hálitos la indagación lírica sobre ausencia y tiempo, aunque allí pesa más el retrato íntimo que el contraste urbano. Cambia respecto a De entre sonidos, más atento al umbral entre ruido y silencio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388290800",
-        "isbn-9791388290657"
+        "isbn-9789709575118",
+        "isbn-9791387806569"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26b678fa6d5921b2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1c069b565ada896e",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Miguel Espinosa Sarmiento estudia el Real Colegio De Artillería (1764-1868) Y La Formación Cristiana en 132 páginas. El periodo 1764-1868 y la formación cristiana delimitan un interés histórico muy concreto.",
+      "texto": "La formación religiosa del Real Colegio de Artillería interesa a investigadores de educación militar e historia española. José Miguel Espinosa Sarmiento estudia su trayectoria entre 1764 y 1868 mediante distintas etapas institucionales. El volumen incorpora un prólogo de Germán Rueda sobre enseñanza y religión en el siglo XIX.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Germán Rueda firma el prólogo sobre educación y religión españolas del siglo XIX que precede al estudio de José Miguel Espinosa Sarmiento. Ediciones 19 presenta el volumen en tapa blanda de formato Bunko y 132 páginas. El contenido divide la historia del Real Colegio de Artillería en cuatro periodos comprendidos entre 1764 y 1868.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
+        "editorial",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "José Miguel Espinosa Sarmiento publica en Ediciones 19 Real Colegio De Artillería (1764-1868) Y La Formación Cristiana en tapa blanda. Son 132 páginas en castellano, con publicación editorial el 17 de marzo de 2026. No consta Kindle ni tapa dura para ese estudio del periodo 1764-1868.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El Real Colegio de Artillería se estudia desde su fundación en 1764 hasta 1868, con atención a la formación cristiana. La investigación distingue cuatro periodos: 1764-1790, 1791-1813, 1814-1823 y 1830-1868. El prólogo de Germán Rueda relaciona la trayectoria del centro con la enseñanza media y superior y la religión durante el siglo XIX.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia de la moral cristiana: Escritura, tradición y reflexión teológica (Astrolabio Religión) comparte el terreno cristiano, pero sin un colegio de artillería concreto. Concisa historia de la Iglesia (CIENCIA Y FE), de Pedro Xavier Solís Cuadra, amplía el foco a la Iglesia.",
+      "texto": "Historia de la moral cristiana también estudia la transmisión de enseñanzas religiosas, pero desarrolla sus fundamentos teológicos. Concisa historia de la Iglesia relaciona religión y sociedad mediante un recorrido institucional más amplio. Real Colegio de Artillería examina esa conexión dentro de un centro concreto de formación militar.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788431341008",
@@ -38,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12a7cda6520daef7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d73e1bfcfbca0177",
+  "origen": "copilot-web"
 }

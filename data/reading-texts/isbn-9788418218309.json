@@ -4,35 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La narrativa de Bohumil Hrabal encuentra aquí un título de interés para quienes buscan conocer su producción literaria en castellano. El propio título introduce la imagen de una pequeña ciudad vinculada a la percepción del tiempo.",
+      "texto": "Ciudad pequeña alrededor de fábrica de cerveza, padre encargado y tío Pepin trabajador, cuenta Bohumil Hrabal para lectores de historia vista desde barra americana. Nazis, tanques soviéticos y comunismo pasan sin cambiar a Pepin.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen de Bohumil Hrabal publicado por Galaxia Gutenberg en octubre de 2020 reúne 176 páginas en castellano. La indicación «Rústica» del título comercial corresponde a una encuadernación en tapa blanda. El ISBN 9788418218309 permite identificar esta presentación concreta de la obra.",
+      "modulo": "encaje_documentado",
+      "texto": "Apenas nada ocurre y sin embargo conquistadores y liberadores atraviesan la ciudad. Pepin sigue bebiendo cerveza y explicando higiene sexual a chicas mientras régimen lo cambia todo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Personajes en un paisaje de infancia (Narrativa) presenta una afinidad temática sugerida por las referencias al entorno y al tiempo presentes en ambos títulos de Bohumil Hrabal. Mientras aquel alude expresamente a la infancia, este sitúa una pequeña ciudad en el centro de su planteamiento titular.",
+      "texto": "Personajes en un paisaje de infancia también administra fábrica de cerveza, con Francin, Maryka y tío Pepin en casa. Yo serví al rey de Inglaterra sigue a Jan camarero en Praga, queriendo ser millonario.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418807053"
@@ -41,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f39b1f9426b90da",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f44bec639b7e08ca",
+  "origen": "meta-web"
 }

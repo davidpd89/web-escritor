@@ -4,20 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomiendo esta novela a quien entra en Orwell por Winston y Julia en Londres, no por la fábula animal. Pista Aérea Uno, Hermano Mayor en carteles, helicópteros policiales y Policía del Pensamiento cercan su amor, su cuestionamiento del Partido y la amenaza de la Habitación 101.",
+      "texto": "Clásico distópico a partir de 17 años para quienes buscan el texto de George Orwell en un volumen de 400 páginas con traducción de Juan Pascual Martínez Fernández. Se publica en Austral Editorial con opciones en tapa dura, tapa blanda y audiolibro. El 26 de diciembre de 2026 figuraba como nº 11 en Ficción sobre distopía en Amazon.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 17 años encaja por el tratamiento de la presión psicológica, la vigilancia total y la persecución sobre el vínculo de Winston y Julia. La Policía del Pensamiento y dispositivos como la Habitación 101 imprimen un desenlace severo. No es una lectura de evasión ligera pese a su brevedad de 300 gramos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Contrapone el vínculo secreto de Winston y Julia a la maquinaria de Pista Aérea Uno y la Habitación 101. Con 300 gramos y 18 × 1 × 12 cm, mantiene un pulso tenso de principio a fin.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984. La novela gráfica lleva a Winston y Julia a viñetas en versión gráfica oficial. Rebelión en la granja: Novela gráfica dibuja animales iguales con algunos más iguales que otros, sin Habitación 101.",
+      "texto": "Estuche 1984 + Rebelión en la granja reúne dos registros complementarios de la vigilancia y el poder, mientras Rebelión en la granja: Novela gráfica ofrece una lectura más rápida en viñetas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466352062",
+        "isbn-9788445022917",
         "isbn-9791388454004",
         "isbn-9791387952877"
       ]
@@ -26,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "14388e7ae4695eca",
-  "origen": "meta-web"
+  "fuente_hash": "f99e992f51b0a648",
+  "origen": "gemini-web"
 }

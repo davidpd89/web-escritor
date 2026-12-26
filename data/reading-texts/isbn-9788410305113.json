@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige principalmente a lectores juveniles aficionados al manga shônen, la fantasía y las aventuras. El título lo identifica como el n.º 5, por lo que encaja menos con quienes buscan una lectura independiente o quieren iniciarse en la serie desde el principio.",
+      "texto": "Quienes siguen Tougen Anki encontrarán en su quinto volumen la resolución del arco de Nerima. Resulta especialmente pertinente para lectores interesados en la evolución de los poderes de Shiki y en las consecuencias de su enfrentamiento con Mikado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 376 páginas en un volumen físico que puede incorporarse a la colección. Kindle permite llevar el manga en un dispositivo compatible sin ocupar espacio en la estantería, aunque el tamaño de la pantalla condiciona la visualización de las viñetas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 16 años en adelante, en consonancia con la intensidad del conflicto entre demonios y cazadores. Los ataques sucesivos y la alteración inesperada que experimenta Shiki durante el combate aportan tensión y peligro físico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El despertar del poder de Enki, el Kishin de la llama, modifica las condiciones del enfrentamiento. La acción adquiere una dimensión de incertidumbre cuando las capacidades sobrenaturales de Shiki introducen un cambio inesperado en el desarrollo de la batalla.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tougen Anki: La leyenda de la sangre maldita 4 (Shônen): La leyenda de la sangre maldita y Tougen Anki: La leyenda de la sangre maldita 6 (Shônen): La leyenda de la sangre maldita pertenecen a la misma serie de Yura Urushibara. La numeración de sus títulos sitúa ambos volúmenes inmediatamente antes y después de este, respectivamente, dentro de la secuencia de lectura.",
+      "texto": "Blue exorcist comparte el conflicto entre los poderes demoníacos y quienes se enfrentan a ellos. Rin Okumura debe decidir cómo relacionarse con su naturaleza, mientras que esta entrega de Tougen Anki concentra la tensión en el despertar de una capacidad sobrenatural durante el combate.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410305007",
@@ -35,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28bcdaf2ee710149",
+  "encargo": 2,
+  "fuente_hash": "1924c842d3fa734b",
   "origen": "chatgpt-web"
 }

@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que están aprendiendo a leer con apoyo de imágenes y textos breves. No encaja con lectores que ya leen con soltura ni con quien busque una novela larga, porque es una novela gráfica corta.",
+      "texto": "Desde los 5 años, los niños que empiezan a leer de forma autónoma pueden acercarse a esta aventura gráfica sobre los colores. La experimentación con el rojo, el azul y el amarillo introduce un aprendizaje artístico dentro de una situación cotidiana y divertida.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para pasar las páginas y mirar las viñetas con calma. Sus 64 páginas lo hacen manejable para llevarlo en la mochila y leerlo en sesiones cortas.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 64 páginas en tapa blanda ofrecen una extensión contenida para lectores desde los cinco años. El formato de novela gráfica, con ilustraciones de Liliana Fortuny Arnella, acompaña el proceso de alfabetización mediante una historia vinculada al descubrimiento creativo.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rob&Ot 6: ¿Qué compramos? — Una novela gráfica para aprender a leer: Volume 6 comparte autor, serie y planteamiento para primeros lectores, con otra aventura cotidiana. Pack Rob&Ot (1 y 2) — La novela gráfica para aprender a leer reúne los dos primeros volúmenes, frente a este séptimo, que se lee como una entrega suelta.",
+      "texto": "Rob&Ot 8. De excursión mantiene la combinación de aprendizaje y situaciones cotidianas, pero introduce la preparación del equipaje para una salida. Rob&Ot 7: Pintamos dedica su aventura a descubrir las posibilidades creativas que surgen al combinar diferentes colores.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411583749",
-        "isbn-9788411583275"
+        "isbn-9788411583664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb62422d3abb5188",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bfe7ca1e6586ada9",
+  "origen": "chatgpt-web"
 }

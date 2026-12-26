@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reimp! nº 07/20: 7 (Manga Seinen) pertenece a una serie de manga de Naoko Matsuda identificada como seinen. El título señala que se trata del número 7 de 20, un dato relevante para quien sigue la colección y quiere localizar este volumen concreto.",
+      "texto": "Desde 14 años, interesa a lectores de manga interesados en los entresijos de publicar y vender tebeos. Naoko Matsuda entrega el séptimo tomo de Reimp! en 192 páginas de Planeta Cómic.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "saga_amazon",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic presenta el número 7 de Reimp! en tapa blanda, con 192 páginas en castellano. Esta edición conserva en su título la identificación Manga Seinen y la numeración 07/20, que permite distinguirla de otros volúmenes de la serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado a partir de 14 años, el volumen prescinde de acción sobrenatural y centra la presión en plazos, orgullo y fracasos. Puede resultar árido para quien busque fantasía o comedia ligera.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Trata la publicación como una carrera coral entre editores noveles y libreros. El conflicto nace de sostener estrategias y emociones compartidas para que un título funcione en tienda.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creo que nuestro hijo es gay nº 05: 5 (Manga Seinen) y Reimp! nº 07/20: 7 (Manga Seinen) comparten la identificación Manga Seinen y su pertenencia a series numeradas. El título de Okura remite a una cuestión familiar relacionada con la identidad, mientras que el de Naoko Matsuda se identifica por su numeración dentro de Reimp!.",
+      "texto": "Frente a Yuru Camp nº 03, cambia la calma de la acampada por el vértigo de oficina y distribución. Con Polina 4º edición comparte el amor por el medio, pero aquí predomina el drama de equipo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411612272"
+        "isbn-9788419790583",
+        "isbn-9788411129039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "606022d01319f532",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f87eff1e2bf1770c",
+  "origen": "gemini-web"
 }

@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan una novela de misterio y aventuras en la colección Gran Angular, con la firma de Alba Quintas Garciandia. Sus 152 páginas y su edición en tapa blanda la sitúan entre las novelas juveniles breves de Ediciones SM. No encaja con quien busca narrativa contemporánea adulta o una novela larga.",
+      "texto": "Juvenil de 14 a 17 años con pesquisa contra reloj. Alba Quintas Garciandia sitúa al inspector Ramos tras la pista de Blanca tras la fiesta de la Encina. Conviene a lectores de intriga breve en 152 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Ediciones SM. Ese formato resulta práctico para llevar La cuarta vida de Blanca Cuervo: 421 (Gran Angular) en la mochila y leerlo en el colegio o en casa. Sus 152 páginas lo convierten en un volumen ligero y fácil de manejar.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autora y colección con El silencio de la princesa Midas: 417 (Gran Angular), de Alba Quintas Garciandia, por lo que quien disfruta de una puede probar la otra dentro del mismo sello juvenil. Lady Marian (TBR), de la misma autora, se separa por su título y su planteamiento, aunque mantiene la voz de Alba Quintas Garciandia. Entre ambas, la primera ofrece la comparación más cercana por pertenecer a Gran Angular.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "De 14 a 17 años encaja con un caso marcado por desapariciones, mentiras y sospechas delictivas. El relato gira en torno a la cuenta atrás policial y a los secretos de la Trastienda. Funciona en público acostumbrado a thrillers adolescentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La desaparición de Blanca activa cabos sueltos alrededor de la Trastienda, el dinero y Mauro. El conflicto enfrenta el ritmo de la pesquisa con un rastro difuso. Encaja si atrae el misterio urbano de lectura rápida.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Lady Marian, apoyada en un entorno virtual decadente, aquí la incógnita ocurre en el circuito local y policial. Con El silencio de la princesa Midas comparte el impacto del crimen, pero cambia el duelo familiar por la cuenta atrás.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419621375",
@@ -42,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2906af70b88b7e1e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ddd7d319ddb7155",
+  "origen": "gemini-web"
 }

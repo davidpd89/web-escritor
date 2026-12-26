@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susanita protagoniza esta selección de Quino de 192 páginas, pensada para quien sigue a Los amigos de Mafalda personaje a personaje. Quien prefiera a Mafalda como centro o busque una narración larga sin viñetas tendrá que mirar otro tomo.",
+      "texto": "Lectores que disfrutan especialmente con Susanita disponen de una selección centrada en ella. Las 192 páginas en tapa dura reúnen su lado melodramático, chismoso, maternal y egocéntrico bajo la sátira de Quino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 192 páginas, la tapa dura aguanta mejor la relectura y el regalo. Kindle permite llevar la selección de Susanita en el móvil y leerla a ratos sin cargar el tomo.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada tira pone a prueba un modelo de mujer altivo y envidioso sin volverlo simple caricatura amable. La risa funciona como espejo incómodo: Susanita exagera gestos reconocibles y obliga a mirarse de reojo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo mejor de Felipe (Los amigos de Mafalda) comparte autor, Quino, y planteamiento de selección por personaje, pero cambia a Susanita por Felipe. La vida según Mafalda desplaza el foco hacia Mafalda, mientras aquí el peso recae en su amiga.",
+      "texto": "Lo mejor de Felipe recopila tiras memorables de otro integrante de la pandilla en idéntico planteamiento por personaje. Lo mejor de Susanita cambia timidez y ensoñación por melodrama, chisme y maternidad posesiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426428851",
         "isbn-9788426433824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c016c1569b3da3c0",
+  "encargo": 2,
+  "fuente_hash": "be5f5b0f744c015c",
   "origen": "meta-web"
 }

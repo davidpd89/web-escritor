@@ -4,26 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia universal de la infamia (Contemporánea | Narrativa) pertenece a la narrativa breve de Jorge Luis Borges. La editorial la vincula con los relatos y la narrativa contemporánea, y esta edición de Penguin Bolsillo cuenta con 144 páginas. Su extensión permite identificarla como un volumen breve dentro de la producción del autor.",
+      "texto": "Para quien entra en Jorge Luis Borges por relatos breves de infames y juego de falsear historias ajenas. Lazarus Morell, Tom Castro, la viuda Ching y Kotsuké no Suké ocupan 144 páginas antes de Hombre de la esquina rosada y Etcétera.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "genero_amazon"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Falsear y tergiversar historias ajenas es el procedimiento declarado por el tímido que no se animó a cuentos. Ladrones, rufianes, piratas y traidores se siguen de Hombre de la esquina rosada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia universal de la infamia (Contemporánea | Narrativa) puede ponerse junto a Cuentos completos (edición especial en tapa dura), de Jorge Luis Borges. Ambos pertenecen a su narrativa breve, pero Cuentos completos reúne todos sus cuentos, mientras que Historia universal de la infamia es un título concreto, publicado en esta edición de Penguin Bolsillo con 144 páginas.",
+      "texto": "Cuentos completos reúne todos los relatos de Borges en tapa dura. Historia universal de la infamia selecciona infames falseados en 144 páginas de bolsillo, con Etcétera como testimonio lector.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788466392297"
@@ -32,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5db9c6360b22001a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "801d983a6bf52b4c",
+  "origen": "meta-web"
 }

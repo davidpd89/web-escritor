@@ -4,44 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guerra de Audrey (novela gráfica), de Salva Rubio y Loreto Aroca, une a Audrey y la guerra en formato de novela gráfica. Austral Editorial lo clasifica también en Biografías y memorias, con 144 páginas fechadas el 2026-02-11.",
+      "texto": "La infancia de Audrey Hepburn bajo la ocupación nazi interesa a lectores de biografías ilustradas e historia del cine. Salva Rubio y Loreto Aroca reconstruyen sus años en los Países Bajos, donde sufrió hambre y bombardeos. La narración muestra una etapa anterior a su carrera cinematográfica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa blanda de Austral Editorial, ISBN 9788413419435, componen La guerra de Audrey (novela gráfica). No se anuncia tapa dura ni Kindle para la edición en castellano de Salva Rubio y Loreto Aroca.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "titulo",
-        "idioma",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "La guerra de Audrey sitúa la adolescencia de la futura actriz entre 1939 y los años de ocupación alemana. El traslado desde Gran Bretaña a los Países Bajos termina convirtiéndose en una experiencia de supervivencia. El relato contrapone las privaciones de la guerra con las aspiraciones personales que Audrey mantiene durante ese periodo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La bibliotecaria de Auschwitz (novela gráfica), de Antonio Iturbe, Salva Rubio y Loreto Aroca, comparte novela gráfica y a Salva Rubio y Loreto Aroca. La guerra de Audrey (novela gráfica) pone a Audrey en el título, frente a la bibliotecaria de Auschwitz del otro.",
+      "texto": "La guerra de Audrey, publicada por Planeta Cómic, presenta la misma etapa biográfica de Audrey Hepburn y los mismos autores. Ambas versiones narran su infancia durante la ocupación nazi de los Países Bajos. La edición de Austral contiene 144 páginas, mientras que la de Planeta Cómic tiene 152.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788411618007",
-        "isbn-9788408298717"
+        "isbn-9788411618007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36a5188306a07606",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fff4652be5a9a2b1",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis Javier Larraya Ruiz reúne cuentos fantásticos del último templario en 105 páginas para quien prefiere piezas breves. El título lo identifica como el n.º 1, así que quien evite empezar una trilogía debe tenerlo en cuenta.",
+      "texto": "Para lectores de relatos fantásticos interesados en aventuras vinculadas al imaginario templario. Jibik reúne ocho historias que comienzan con el encuentro con Bertican de Castilla, presentado como el último templario. Es una entrada adecuada a la trilogía para quienes prefieren episodios independientes frente a una novela extensa de argumento único.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Jibik: Los cuentos fantásticos del último templario: 1 (Trilogía el templario) tiene 105 páginas en tapa dura, único formato disponible. La cubierta rígida protege un volumen breve que puede regalarse o guardarse junto a las siguientes entregas de la trilogía. Quien busque leer cuentos en pantalla no encontrará esa opción en esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Colección de fantasía histórica y legendaria organizada en ocho aventuras. El encuentro con Bertican de Castilla introduce un universo asociado al último templario, desarrollado mediante episodios de imaginación fantástica. El libro inicia una trilogía de relatos y propone una lectura fragmentada, con distintas situaciones dentro de un mismo marco narrativo.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El soplo del zigurat: Los cuentos fantásticos del último templario: 2 (Trilogía el templario), de Luis Javier Larraya Ruiz, continúa la misma serie de cuentos. Jibik: Los cuentos fantásticos del último templario: 1 (Trilogía el templario) ocupa el lugar anterior dentro de esa trilogía.",
+      "texto": "El soplo del zigurat continúa la trilogía de cuentos del último templario y mantiene su orientación hacia las aventuras fantásticas. ¡Fuego! también recurre a episodios históricos, pero adopta el formato de ensayo sobre combates españoles en América y Filipinas, mientras Jibik utiliza la imaginación legendaria para construir relatos de ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399155259"
@@ -35,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8c9dc51139e8ea6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f1da943860f02aa3",
+  "origen": "copilot-web"
 }

@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de los diamantes, de Esther de los Reyes, pertenece a la narrativa contemporánea y utiliza una casa vinculada a los diamantes como referencia principal de su título. Su presentación sitúa la obra dentro de la ficción narrativa. La combinación de un espacio doméstico y un objeto de valor constituye el rasgo concreto que permite identificarla.",
+      "texto": "Apropiada para lectores de dramas familiares centrados en cuentas pendientes tras una ausencia larga. Esther de los Reyes arma 238 páginas en Platero Editorial, con nº 36101 en Ficción contemporánea en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 238 páginas de La casa de los diamantes se publican en tapa blanda bajo el sello Platero Editorial. Esta edición en castellano de la obra de Esther de los Reyes lleva el ISBN 9791388290534. El volumen corresponde al título publicado el 2026-06-01.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de su padre obliga a Érica Solís a volver al pueblo donde fue repudiada quince años atrás. Su paso por Casa Diamante, el encuentro con Mario y el peso de su carrera teatral tensan el regreso. Ocupó el nº 36101 en Ficción contemporánea en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pecado I: Mea culpa, de Abel Verdugo Segura, comparte con La casa de los diamantes, de Esther de los Reyes, su pertenencia a la ficción contemporánea. La diferencia reconocible está en el motivo del título: El pecado I: Mea culpa introduce la culpa personal, mientras que La casa de los diamantes toma como referencia una casa y los diamantes. El primero incorpora además una numeración.",
+      "texto": "El pecado I: Mea culpa comparte el conflicto de filiación y herida familiar, aunque Abel Verdugo Segura gira en torno a un chef tiránico frente al regreso actoral de Érica Solís. Al final de las voces opta por una polifonía fragmentaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788419132826",
         "isbn-9791388290541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cfde45684300b0c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6fae237d37dbb4f5",
+  "origen": "gemini-web"
 }

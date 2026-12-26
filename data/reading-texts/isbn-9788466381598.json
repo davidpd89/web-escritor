@@ -4,33 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Walter Isaacson firma Elon Musk (Best Seller | Ficción), una biografía de 736 páginas. La extensión lo sitúa entre las lecturas biográficas largas, centradas en la figura de Elon Musk.",
+      "texto": "Dirigido a lectores de biografías empresariales interesados en las contradicciones personales de los grandes innovadores. El seguimiento directo de Elon Musk permite relacionar sus experiencias infantiles, su tolerancia al riesgo y sus decisiones en diferentes industrias tecnológicas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo publica Elon Musk (Best Seller | Ficción) como libro de bolsillo en tapa blanda. Son 736 páginas en castellano, sin Kindle entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Walter Isaacson examina la relación entre las experiencias familiares de Musk, su personalidad y su manera de dirigir empresas. Combina la observación de reuniones y fábricas con entrevistas a personas de su entorno para abordar tanto sus logros tecnológicos como sus comportamientos destructivos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Steve Jobs (Best Seller), de Walter Isaacson, comparte autor y enfoque biográfico con Elon Musk (Best Seller | Ficción). La diferencia está en la persona biografiada, Elon Musk frente a Steve Jobs.",
+      "texto": "Steve Jobs ofrece otra biografía empresarial elaborada con la colaboración directa de su protagonista. Elon Musk comparte ese acceso personal al biografiado, pero amplía el recorrido hacia los vehículos eléctricos, la exploración espacial y las decisiones relacionadas con Twitter.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788499897318"
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f02fb6cc6db758f8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f929406f6a1466da",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores infantiles que siguen las aventuras fantásticas de J.K. Rowling encuentran aquí una versión ilustrada cuya numeración identifica el tercer volumen de Harry Potter. La extensión de 336 páginas permite combinar la lectura de la novela con el acompañamiento de las ilustraciones.",
+      "texto": "Tercero ilustrado, de 9 a 12 años: para quien sigue la serie y quiere ver dementores y Sirius Black. Ron y Hermione acompañan a Harry frente a un fugado de Azkaban que buscaría venganza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Salamandra publicó esta versión ilustrada en castellano el 29 de noviembre de 2017. Su encuadernación en tapa dura y su presentación ilustrada distinguen este volumen de las versiones identificadas únicamente por la ilustración de cubierta.",
+      "texto": "Pinceles, lápices y píxeles de Jim Kay, medalla Kate Greenaway, acompañan texto íntegro traducido por Adolfo Muñoz García. Tapa dura de Salamandra para mirar escenas, no solo avanzar capítulos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "traduccion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "336 páginas de 9 a 12 años, en formato grande de tapa dura, piden lectura en casa con pausas visuales. Dementores que roban felicidad y recuerdos hermosos marcan el techo emocional del tomo.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una alternativa interactiva de la misma novela es Harry Potter y el prisionero de Azkaban (edición MinaLima) (Harry Potter [ediciones ilustradas interactivas] 3): Un precioso libro regalo profusamente ... y repleto de mágicas sorpresas interactivas. Ambas versiones corresponden a la tercera entrega de J.K. Rowling, aunque la de MinaLima incorpora elementos interactivos.",
+      "texto": "Harry Potter y el cáliz de fuego ilustrado por Jim Kay continúa a torneo y dragones. Harry Potter y el prisionero de Azkaban en edición MinaLima cambia pintura por sorpresas interactivas de papel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419275202",
-        "isbn-9788418173028"
+        "isbn-9788498389944",
+        "isbn-9788418173028",
+        "isbn-9788419275202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5706bd777234376",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "21098e3f79217f7e",
+  "origen": "meta-web"
 }

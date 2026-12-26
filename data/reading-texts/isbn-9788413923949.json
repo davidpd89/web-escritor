@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una princesa entra en el título EPP. El pirata Pepe y la princesa, infantil de 32 páginas de Ana María Romero Yebra clasificado también en aventuras. Ediciones SM lo publicó el 7 de abril de 2022.",
+      "texto": "La combinación de rimas y mayúsculas favorece el acercamiento de los primeros lectores a las aventuras de piratas. La misión de liberar a Brunilda de quienes la mantienen secuestrada ofrece un objetivo narrativo concreto que facilita seguir el conflicto durante la lectura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pirata Pepe y la princesa: 59 (Cuentos de ahora) repite la pareja de Pepe y la princesa, pero con el número 59 y la colección Cuentos de ahora. EPP. Nuevas aventuras de pirata Pepe deja fuera a la princesa del título y subraya que las aventuras son nuevas.",
+      "texto": "El pirata Pepe y la tortuga comparte la estructura de una aventura rimada centrada en ayudar a otro personaje. El rescate animal realizado en familia contrasta con la misión de liberar a una princesa secuestrada, que introduce elementos propios de los cuentos tradicionales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467539233",
-        "isbn-9788413923932"
+        "isbn-9788411209939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df225186d1eecd79",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c050109328dd626b",
+  "origen": "chatgpt-web"
 }

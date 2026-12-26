@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Señor Kafka: y otros cuentos (Otras Latitudes) anuncia cuentos de Bohumil Hrabal y se clasifica como relatos. Son 160 páginas en castellano para quien quiera piezas breves reunidas, con el señor Kafka del título como primera referencia.",
+      "texto": "Cuentos inéditos en castellano, escritos sobre todo en los años cincuenta, reúne Bohumil Hrabal para lectores de relatos bajo estalinismo checo. Hombres y mujeres atrapados anhelan humor y escape metafísico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dentro de Otras Latitudes, Nórdica Libros lo ofrece en tapa blanda y en Kindle. La fecha de publicación citada para esta edición es 2023-09-18, con esas dos opciones de lectura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años y en 160 páginas, lo delicado es histórico y político: cuentos de los años cincuenta bajo estalinistas checos que revolucionaban la sociedad con experimentos sociales y políticos. Hombres y mujeres atrapados en una pesadilla inquietante anhelan humor y escape metafísico, sin que la edad venga por violencia explícita descrita.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Relatos inéditos en castellano, escritos principalmente en la década de 1950 y traducidos por Patricia Gonzalo de Jesús, que capturan una época de experimentos estalinistas desde personajes atrapados. La lectura propuesta es breve y por piezas: pesadilla social frente a deseo de un mundo donde reinen humor y escape metafísico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Evangelio esquizofrénico (Escalones) comparte autor, Bohumil Hrabal, con Señor Kafka: y otros cuentos (Otras Latitudes). Se diferencian en la forma anunciada: otros cuentos en un caso y un evangelio esquizofrénico en el otro.",
+      "texto": "Asesinatos rituales también vuelve a Hrabal temprano, pero en poemas de fuerza verbal y picaresca. Evangelio esquizofrénico presenta al tío Pepin contra opresión, en textos irreverentes.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788419738639",
         "isbn-9788494888113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e114ccbb8cf9959",
+  "encargo": 2,
+  "fuente_hash": "f2cfbc88490e9722",
   "origen": "meta-web"
 }

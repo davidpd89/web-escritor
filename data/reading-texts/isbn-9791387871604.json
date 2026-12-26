@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, para quien viene del primer volumen y quiere el reencuentro de Axlin y Xein. La biblioteca, los monstruos dentro de los muros y las familias aristocráticas marcan este segundo tomo.",
+      "texto": "Para lectores desde los 12 años, la segunda entrega de Guardianes de la Ciudadela combina fantasía e intriga urbana. Interesa especialmente a quienes disfrutan de investigaciones que descubren secretos institucionales y complican las relaciones entre personajes conocidos.",
       "evidencias": [
-        "genero_amazon",
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja recomendada comienza a los 12 años. La aparición de monstruos dentro de una ciudad protegida, los enfrentamientos entre personajes cercanos y las obligaciones de guardar información delicada generan situaciones de peligro e incertidumbre emocional.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La tensión nace de secretos opuestos: Axlin investiga en la biblioteca y Xein oculta conocimientos por lealtad a la Guardia. Dex y la ciudad vieja añaden un frente social al de los monstruos.",
+      "texto": "La biblioteca y la Guardia representan dos vías diferentes de acceso al conocimiento sobre las criaturas. La investigación de Axlin entra en conflicto con las obligaciones de Xein, mientras las disputas aristocráticas incorporan nuevas dificultades dentro de la ciudad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El bestiario de Axlin establece el escenario de una sociedad amenazada por monstruos. El secreto de Xein desarrolla ese peligro dentro de la propia Ciudadela y añade un conflicto de confianza relacionado con la información que uno de los protagonistas debe mantener oculta.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387871598"
+      ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: «quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5c3d43d61221536d",
-  "origen": "meta-web"
+  "fuente_hash": "42e6bd82799517e2",
+  "origen": "chatgpt-web"
 }

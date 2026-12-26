@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Scott McCloud firma El escultor (Novela gráfica), una obra en viñetas de 488 páginas vinculada al terror. Quien busca una novela gráfica extensa de un solo autor tiene aquí esa extensión y ese registro.",
+      "texto": "David Smith obtiene un poder artístico extraordinario a cambio de conservar únicamente 200 días de vida. Interesa a lectores de novela gráfica adulta sobre creación, amor y mortalidad. Scott McCloud enfrenta al escultor con la dificultad de elegir qué obra realizar cuando el tiempo se agota y aparece una relación sentimental inesperada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un pacto con la Muerte permite a David Smith modelar cualquier forma directamente con las manos. La capacidad transforma su relación con el arte, pero el plazo de 200 días convierte cada decisión creativa en una renuncia. La aparición de una posible pareja introduce otro conflicto entre dedicar el tiempo restante a su obra o a los vínculos humanos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo publica en tapa blanda con 488 páginas y también en Kindle. La elección es entre ese volumen impreso en castellano y la versión Kindle de El escultor (Novela gráfica).",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El país donde el dragón hace llover nº 01: 1 (Manhwa), de Summer, El escultor (Novela gráfica) se presenta como novela gráfica de Scott McCloud y no como manhwa numerado. Ambos comparten lectura en viñetas, pero este título no lleva número de entrega en su nombre.",
+      "texto": "Castillos en el mar comparte el conflicto de una muerte anunciada que condiciona las decisiones personales. El escultor relaciona esa amenaza con la creación artística y un amor que aparece cuando apenas queda tiempo. Corazón oscuro también trabaja la soledad y los vínculos afectivos, pero incorpora una historia de venganza como elemento central.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387920722"
+        "isbn-9788417247041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9010866385d15db",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8892778ee50ff0b5",
+  "origen": "copilot-web"
 }

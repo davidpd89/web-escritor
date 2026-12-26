@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores infantiles de Ajax en tercer volumen: gato no quiere abrir ojos ante idea de que adorada dueña quiera deshacerse de él. Fizz y Snow lo someten a entrenamiento intensivo para recuperar instintos felinos.",
+      "texto": "La tercera aventura de Ajax interesa a lectores de cómic humorístico desde los 6 años. El gato sigue confiando en su dueña pese a sus intentos de deshacerse de él, mientras Fizz y Snow lo someten a un entrenamiento para recuperar sus habilidades felinas.",
       "evidencias": [
         "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Ajax 3 está recomendado desde los 6 años y contiene 64 páginas de cómic. Los dibujos de Diane Le Feyer acompañan una historia breve sobre un gato que debe aprender a defenderse de los problemas domésticos con ayuda de otros animales.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La terrible Adèle Extra 2 convierte exclusión de cumpleaños de Jade en planes diabólicos. Ajax 3 cambia travesura escolar por gato que entrena con Fizz y Snow para recuperar instintos felinos.",
+      "texto": "La terrible Adèle Extra 2. El cumpleaños de Jade comparte el humor de situaciones disparatadas y planes contra otros personajes. Ajax 3 traslada ese tipo de conflicto al punto de vista de un gato que intenta sobrevivir a las decisiones de su dueña.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387744151",
         "isbn-9791387744267"
       ]
     }
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e3d8ee80ef630fb9",
-  "origen": "meta-web"
+  "fuente_hash": "c92e6e6c7f328db9",
+  "origen": "copilot-web"
 }

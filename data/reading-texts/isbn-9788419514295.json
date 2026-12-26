@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo del cine ofrece un escenario para jóvenes lectores interesados en el amor y la búsqueda de identidad. Las distintas ambiciones profesionales de Juniper y Kai permiten explorar las dificultades de establecer una relación cuando la carrera artística condiciona la vida personal.",
+      "texto": "Interesa a lectores desde los 12 años que siguen a John Green por historias de amor centradas en personajes. Juniper quiere dejar de ser niña estrella y Kai se adentra en recuerdos oscuros para actuar.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recuerdos oscuros, fama que estalla en lo bueno y en lo malo y una línea fina entre vida pública y privada marcan la lectura desde los 12 años. Confiar en alguien se vuelve el centro emocional.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El rodaje de una película biográfica sobre Andy Warhol sitúa el conflicto sentimental dentro de la industria cinematográfica. La exposición pública y las exigencias de la interpretación introducen preguntas sobre la autenticidad, la intimidad y la confianza entre los protagonistas.",
+      "texto": "Protagonizar la película biográfica de Andy Warhol pone a Juniper y Kai ante el salto a la fama y al enamoramiento. Tras los focos, descubrir quiénes son pesa tanto como la carrera.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo la misma estrella comparte con esta novela el protagonismo de una relación amorosa y su importancia en el desarrollo personal. Un final, de Hollywood incorpora las presiones de la fama cinematográfica y la dificultad de preservar una identidad propia ante el público.",
+      "texto": "Bajo la misma estrella es la novela que catapultó a John Green, sin rodaje ni niña estrella. Mil veces hasta siempre sigue a Aza con claridad desgarradora, frente a este amor entre actores de Hollywood.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466335362"
+        "isbn-9788466335362",
+        "isbn-9788415594918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e83608267d26ee65",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c8124e205dc20b12",
+  "origen": "meta-web"
 }

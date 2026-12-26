@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía y las aventuras en formato manga. Quien busque una novela en prosa o una historia autoconclusiva en un solo volumen encontrará otro tipo de lectura, pues este es el primer volumen.",
+      "texto": "Tomo 1 de Ichi the Witch, indicado para quien busca un arranque de acción fantástica. Sigue a un cazador de montaña que irrumpe en un duelo entre brujas y criaturas mágicas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para leer sus 200 páginas y continuar la serie. Su tamaño lo hace cómodo para llevar en la mochila y leer en trayectos cortos.",
+      "modulo": "encaje_documentado",
+      "texto": "Su premisa invierte las reglas habituales de las brujas al meter en el conflicto a un cazador sin vínculo previo con la magia. En 200 páginas alterna combates en zonas fronterizas, pruebas impuestas por los mágidos y el giro de lógica que abre la serie. Funciona mejor para quien disfrute de sistemas de poder en construcción que para un misterio cerrado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Ichi the Witch 04: 4, de Osamu Nishi, Shiro Usazaki, este volumen es el punto de entrada a la misma serie y a los mismos autores. Frente a Iruma-Kun, En el Instituto Demoniaco 19, de Osamu Nishi, comparte autor y tono de aventuras, pero aquí la historia empieza desde el primer volumen.",
+      "texto": "Frente a Iruma-Kun, en el Instituto Demoniaco 19, abandona el enredo escolar para centrarse en la cacería directa. Con La última bruja comparte magia y aventura, aunque con otro ritmo de serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467980820",
-        "isbn-9791388450389"
+        "isbn-9791388450389",
+        "isbn-9788491749233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d18b41f244d4f66b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2eee3f1ed76c9c23",
+  "origen": "gemini-web"
 }

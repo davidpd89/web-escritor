@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Imperio Final permite comenzar la Trilogía Original Mistborn desde su primera novela. Sus 680 páginas corresponden a una entrega de fantasía de aventuras cuya continuación se desarrolla en El Pozo de la Ascensión y El Héroe de las Eras.",
+      "texto": "Ceniza, niebla y emperador inmortal sitúan a lectores que empiezan Mistborn en bolsillo amplio de formatos. Ladrona callejera y genio del crimen preparan revuelta aprendiendo poder de brumas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las brumas gobiernan la noche y el lord Legislador, emperador inmortal, domina un mundo de ceniza y niebla tras el fracaso de un héroe anterior. Una revuelta nueva se cimenta en la treta definitiva, con un genio del crimen y una joven ladrona callejera que aprende el poder de los nacidos de la bruma. Es primer libro de trilogía: plantea golpe, aprendizaje y esperanza contra un dominio absoluto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mistborn - Trilogía original (edición especial limitada): (contiene: Nacidos de la Bruma | El Pozo de la Ascensión | El Héroe de las Eras): 1;2;3 (Campaña | Edición con cantos tintados) incluye la misma novela junto con sus dos continuaciones. El volumen de Penguin Bolsillo publicado en 2024 contiene únicamente la primera entrega.",
+      "texto": "El Héroe de las Eras ilustrado cierra la trilogía original y solo cobra sentido tras este inicio y El Pozo de la Ascensión. Mistborn trilogía original especial en estuche reúne los tres con cantos tintados para leerlos seguidos. Este volumen suelto, con traducción de Rafael Marín Trechera y varios formatos, permite probar El Imperio Final sin comprar el conjunto.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "traduccion",
+        "formatos_disponibles"
       ],
       "enlaces": [
+        "isbn-9788418037290",
         "isbn-9788490708910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "102060ae93f298c1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cf2d026db7e694e5",
+  "origen": "meta-web"
 }

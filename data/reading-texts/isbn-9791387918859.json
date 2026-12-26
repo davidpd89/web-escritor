@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras de manga josei que prefieren historias de amor entre familia, amigas y amantes. Fumi Yoshinaga reúne relatos en época actual, periodo Meiji, años 70 y posguerra en 224 páginas.",
+      "texto": "A partir de 14 años, 224 páginas de Fumi Yoshinaga se recomiendan a lectoras de manga josei por historias. Época actual, periodo Meiji, años 70 y posguerra exploran familia, amantes y amigos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 14 años para beso entre compañeras, matrimonio concertado, enfermedad terminal y secreto de soldado desmovilizado. Amor en relaciones distintas exige leer matices por época.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cada época cambia el vínculo: una madre descubre el beso de su hija, dos estudiantes se separan por matrimonio concertado y una mujer enferma conoce a un niño vecino. En posguerra, un soldado desmovilizado regenta un puesto con su antiguo superior y oculta un secreto.",
+      "texto": "Colección de historias reutiliza nombres Tamaki y Amane en tiempos separados: secundaria actual, estudiantes Meiji, niño en bloque años 70, puesto en mercado negro posguerra. Cada vínculo redefine qué es amor.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ooku: Los Aposentos Privados, vol. 10 cierra un drama épico de ciencia ficción e historia japonesa sobre roles de género. Tamaki y Amane reduce la escala a relatos íntimos en cuatro épocas distintas. Ooku: Los Aposentos Privados, vol. 9 mantiene esa ambición histórica seriada.",
+      "texto": "Ooku: Los Aposentos Privados, vol. 10 también cuestiona roles de género en Japón, pero como drama épico con ciencia ficción y más de 200 años de historia. Volumen 9 mantiene esa escala larga frente a relatos breves.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399277777",
-        "isbn-9788418739989"
+        "isbn-9791399277777"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e332eaa31843e346",
+  "fuente_hash": "31cb877d9310e3ac",
   "origen": "meta-web"
 }

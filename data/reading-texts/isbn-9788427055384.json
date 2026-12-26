@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Erya y Laura Campos firman La última luna (Matchstories Fantasy), novela juvenil de ciencia ficción y romance de 384 páginas. La luna del título y la marca Matchstories Fantasy sitúan la historia en un marco fantástico juvenil.",
+      "texto": "A lectores juveniles desde los 14 años les recomiendo a Izz huyendo del Alto Comisionado con unos informes. Nil, saqueador lunar, tiene la misión de capturarla sin preguntas. Sus caminos se cruzan en el Desierto Polar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La última luna (Matchstories Fantasy), de Erya y Laura Campos, se puede leer en tapa blanda o en Kindle en Ediciones Martínez Roca desde el 2026-06-10. La edición impresa tiene 384 páginas en castellano. El audiolibro no está entre los formatos disponibles para esta novela juvenil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, la caída de la Luna dejó franjas habitables entre frío extremo y calor abrasador. Criaturas peligrosas acechan y Nil carga la muerte de su hermano. La persecución de Izz sostiene la tensión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Izz desafía al Alto Comisionado con informes capaces de cambiar el destino de la nación. Nil debe capturarla y, al cruzarse en el Desierto Polar, lo que creían saber se resquebraja. Poder y verdad se enfrentan en un mundo dividido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Luna 174: 60 (Luna roja), de Clara Duarte, también pone la luna en el título, con numeración 174 y colección Luna roja. La sexta facción 1 - La sexta facción (Veronica Roth), de Veronica Roth, se diferencia por anunciar una facción y un primer volumen.",
+      "texto": "Conectada al peligro sigue a Rebecca, que robó el chip más peligroso del planeta por amor. La última luna pone a Izz a huir con informes y a Nil a capturarla tras la caída de la Luna. En ambos casos un objeto o documento perseguido mueve la huida.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427257672",
-        "isbn-9788424665265"
+        "isbn-9788410904132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "611346d333f24d71",
+  "encargo": 2,
+  "fuente_hash": "2ba00ec664c57971",
   "origen": "meta-web"
 }

@@ -4,24 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El matrimonio como obligación social articula esta novela de Jane Austen publicada originalmente en 1813. Interesa a lectores de clásicos románticos con crítica de las costumbres y conflictos familiares. La presión de una madre por casar a sus hijas, las diferencias de carácter y el oportunismo de un clérigo sostienen buena parte de las relaciones entre personajes.",
+      "texto": "Atrae a lectores interesados en la comedia de costumbres inglesa y en el retrato irónico del cortejo. Jane Austen construye el relato alrededor de las hermanas y los cálculos matrimoniales de su entorno. Sus 448 páginas desarrollan una trama con diálogos y caracteres de época.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Tony Tanner, profesor de la Universidad de Cambridge, firma la introducción recuperada para esta edición de Penguin Clásicos. La traducción corresponde a Ana Rodríguez. El volumen incorpora una cronología de Jane Austen y el estudio introductorio de Tanner sobre su narrativa, materiales que acompañan el texto de Orgullo y prejuicio publicado originalmente en 1813.",
+      "modulo": "encaje_documentado",
+      "texto": "La trama enfrenta primeras impresiones erróneas con las expectativas económicas y sociales de 1813. El conflicto surge entre la vanidad, el oportunismo de secundarios y la rectificación moral de los protagonistas. Es una lectura de observación psicológica sostenida.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sentido y sensibilidad también examina las expectativas matrimoniales de la sociedad inglesa, pero lo hace mediante las experiencias sentimentales de dos hermanas. Orgullo y prejuicio amplía el conflicto a una familia preocupada por conseguir matrimonios ventajosos para sus hijas. Persuasión aborda otra situación: el reencuentro con un amor rechazado años atrás.",
+      "texto": "Con Sentido y sensibilidad comparte el ingenio social y el escrutinio del noviazgo, aunque allí pesa más el contraste entre temperamentos opuestos. Frente a Persuasión, este título ofrece un arranque más ágil y menos marcado por la melancolía de una segunda oportunidad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -32,9 +31,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: habla de las fuentes en vez de informar: la fuente",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "83e7d936bce2addc",
-  "origen": "copilot-web"
+  "fuente_hash": "86a42fc7f7584676",
+  "origen": "gemini-web"
 }

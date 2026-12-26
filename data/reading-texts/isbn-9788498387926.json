@@ -4,43 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts) se presenta como un volumen de esa biblioteca, centrado en el Quidditch que nombra el título. J.K. Rowling firma 104 páginas para lectores juveniles de fantasía familiarizados con Hogwarts.",
+      "texto": "Los aficionados al quidditch que quieren conocer sus orígenes y peculiaridades tienen aquí un manual deportivo ficticio. Explica cuestiones tan específicas como la procedencia de la snitch dorada o el funcionamiento de las bludgers.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra publicó esta versión en castellano el 16 de marzo de 2017, con tapa dura como único formato disponible. Son 104 páginas para Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts), de J.K. Rowling.",
+      "modulo": "encaje_documentado",
+      "texto": "El quidditch recibe el tratamiento de un deporte con historia, marcas y tradiciones propias. Las referencias a los uniformes de los Wigtown Wanderers y a las hazañas de Roderick Plumpton construyen una crónica deportiva dentro de un universo fantástico.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alicia Dellepiane Rawson firma la traducción al español de este volumen. La edición limitada reproduce el supuesto ejemplar que consultan los estudiantes en la biblioteca del Colegio Hogwarts, manteniendo su carácter de documento perteneciente al mundo mágico.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) comparte con este título esa procedencia de la biblioteca de Hogwarts y la firma de J.K. Rowling. La diferencia está en el objeto: aquí manda el Quidditch nombrado en el título, mientras que aquel se anuncia como cuentos. Harry Potter y el prisionero de Azkaban (Harry Potter 3), en cambio, sí se identifica como el n.º 3 de la serie.",
+      "texto": "Animales fantásticos y dónde encontrarlos comparte el planteamiento de un libro perteneciente a la biblioteca de Hogwarts, aunque su contenido se centra en las criaturas mágicas. Los cuentos de Beedle el bardo completa ese recorrido cultural mediante relatos tradicionales, en lugar de curiosidades deportivas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498387933",
-        "isbn-9788498386332"
+        "isbn-9788466395724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c63cd15c697e3f4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dbf5c01d328a7124",
+  "origen": "chatgpt-web"
 }

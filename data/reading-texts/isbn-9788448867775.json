@@ -4,53 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeña biblioteca define este libro juguete de Bluey dentro de Pequeñas manitas, publicado por Beascoa el 18 de abril de 2024. Cuenta con 48 páginas en castellano y se diferencia de un cuento único por su planteamiento de pequeña biblioteca.",
+      "texto": "De 1 a 3 años, se recomienda para iniciar el contacto con libros pequeños y resistentes. Las historias presentan a Bluey, Bingo, Chilli y Bandit mediante situaciones familiares. La colección permite combinar la lectura acompañada con la exploración física de los volúmenes y un juego de composición de imágenes.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Bluey, Bingo, Chilli y Bandit protagonizan los cuatro mini-libros de cartón reunidos en esta caja ilustrada de Beascoa. Los volúmenes tienen páginas resistentes y esquinas redondeadas para facilitar su manipulación. Las imágenes de las contracubiertas pueden colocarse juntas para formar un puzle, de modo que la colección combina pequeñas historias familiares con una actividad de composición visual.",
+      "evidencias": [
+        "edicion",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Como pequeña biblioteca se usa Pequeña biblioteca, presentado como libro juguete de Pequeñas manitas y no como historia única. Su edición en libro de cartón suma 48 páginas, dato que marca su extensión frente a un álbum breve.",
+      "texto": "Se elige uno de los libritos, se observa con el niño y se pasa de página mientras se nombran los personajes. Cuando se han explorado todos, las imágenes de las contracubiertas pueden ordenarse para resolver el puzle. La caja sirve para guardar los volúmenes y mantener reunido el conjunto.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de cartón es la presentación de Beascoa para Pequeña biblioteca, registrada también en tapa dura. Con 48 páginas y un único formato disponible, no hay Kindle para este libro juguete de Pequeñas manitas.",
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado de 1 a 3 años, aunque su formato de cartón también permite introducirlo antes mediante lectura acompañada. El conjunto contiene 48 páginas distribuidas en cuatro libros pequeños, resistentes y con esquinas redondeadas. La caja mide 9.6 × 5.1 × 9.9 cm y facilita guardar los volúmenes después de utilizarlos.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial",
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (Pequeñas manitas) comparte pequeña biblioteca y añade a los amigos en el título. Bluey. Libro juguete - ¿Dónde está Bluey?: Busca y encuentra (Pequeños curiosos) se orienta en cambio a buscar y encontrar.",
+      "texto": "Bluey y sus amigos mantiene el formato de mini-biblioteca con puzle, pero cambia las historias de la familia Pastor por las de sus compañeros. Hora de dormir utiliza la misma idea de colección y concentra sus relatos en la preparación para acostarse, mientras esta Pequeña biblioteca ofrece una presentación general de la familia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448872823",
         "isbn-9788448870355",
-        "isbn-9788448870812",
-        "isbn-9788448867492",
-        "isbn-9788448870973"
+        "isbn-9788448872823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2db3265b5f80d671",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "de2494ecd91c49ae",
+  "origen": "copilot-web"
 }

@@ -4,52 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca novela histórica de corte adulto tiene en Vardo (ed. especial limitada con cantos pintados): La isla de las mujeres una propuesta escrita por Kiran Millwood Hargrave. El subtítulo apunta a una comunidad femenina en una isla, en un texto de 336 páginas.",
+      "texto": "A lectores de novela histórica de mujeres les recomiendo Vardø tras la tempestad de Nochebuena de 1617. Mueren los hombres pescando y Maren pierde padre, hermano y prometido. Dieciocho meses después llega el comisario Absalom Cornet.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las mujeres sostienen la aldea hasta que las autoridades conocen su gobierno anómalo. Ursa, esposa de Absalom, descubre en Maren a una mujer independiente. Para él, la isla guarda un mal oscuro que erradicar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Atico de los Libros publica el 2026-06-08 esta edición especial limitada con cantos pintados en castellano. El volumen se presenta en tapa dura, con ISBN 9791387592936 y 336 páginas.",
+      "texto": "Es edición especial limitada con cantos pintados, en tapa dura. La traducción es de Aitana Vega Casiano. Kiran Millwood Hargrave parte de hechos reales de la isla noruega de Vardø.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Únicamente figura el ejemplar de tapa dura publicado por Atico de los Libros, con 336 páginas. Al tratarse de una edición especial limitada con cantos pintados, el formato impreso es el rasgo central del lanzamiento.",
-      "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "traduccion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la presentación con cantos decorados con La catedral del mar (edición especial con cantos pintados): 1 (Campaña | Edición con cantos tintados), de Ildefonso Falcones, y con Los asesinos del emperador. Edición especial con cantos decorados, de Santiago Posteguillo. Frente a esa primera entrega de la Trilogía de Trajano, el libro de Kiran Millwood Hargrave se presenta como volumen independiente.",
+      "texto": "Las herederas de la Singer sigue a mujeres de una familia y un secreto guardado cuatro generaciones. Vardo concentra a las mujeres en una isla tras morir los hombres en 1617. Ambos ponen a mujeres sosteniendo un mundo; cambia la saga familiar por la aldea vigilada.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466388177",
-        "isbn-9788408326779"
+        "isbn-9788466377249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af9609a64dd73f4f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "738e5be323cbb086",
+  "origen": "meta-web"
 }

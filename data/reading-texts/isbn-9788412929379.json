@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Óscar Sotillos firma En los bosques de la rabia, número 24 de Narrativa, en Editorial Carpe Noctem. La editorial lo sitúa en narrativa contemporánea y novela juvenil, con una extensión de 100 páginas.",
+      "texto": "La rivalidad entre un guardabosque y un periodista sostiene esta novela breve sobre el origen de la violencia. Interesa a lectores de ficción psicológica centrada en el resentimiento y la necesidad de reconocimiento. Yago ayuda a Víctor con un reportaje sobre el oso pardo cantábrico, pero el éxito público del trabajo altera su relación.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "100 páginas en tapa blanda es la única presentación registrada de En los bosques de la rabia, con ISBN 9788412929379. La edición en castellano se publicó el 2 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad mínima recomendada para esta narración de 100 páginas. La historia aborda la rabia, el miedo al juicio ajeno y la frustración de sentirse ignorado. La tensión entre Yago y Víctor aumenta cuando la atención mediática se concentra en uno de ellos, introduciendo un conflicto psicológico relacionado con la violencia.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Yago y Víctor colaboran en un artículo sobre el oso pardo cantábrico que termina atrayendo a un equipo de televisión. La exposición pública beneficia a Víctor y acentúa el sentimiento de invisibilidad de Yago. La novela utiliza esa desigualdad de reconocimiento para explorar cómo la frustración y el aislamiento pueden transformarse en hostilidad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Beatles. Una novela: Hubo un tiempo en que el presente tuvo la mejor banda sonora de la historia. plantea su historia desde esa banda sonora del presente. En los bosques de la rabia se identifica por el número 24 de Narrativa y por sus 100 páginas.",
+      "texto": "Dime, niña bonita también presenta relaciones humanas dañadas por conflictos familiares y sentimientos difíciles de expresar, aunque se centra en una joven y su entorno doméstico. En los bosques de la rabia desarrolla una tensión entre dos hombres vinculados por un trabajo compartido. El reconocimiento público de uno y la invisibilidad del otro alimentan su enfrentamiento.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419509468"
+        "isbn-9791387605964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "183bc502e0912840",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a490f6f3e5f7f9c9",
+  "origen": "copilot-web"
 }

@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Captive: Moriría por ti: 3 (Romántica), de Sarah Rivens, está clasificada como romance juvenil y su título plantea una declaración de sacrificio amoroso. El título lo identifica como el n.º 3 de Captive, por lo que su posición resulta relevante para seguir las entregas de la serie.",
+      "texto": "Como cierre de la trilogía Captive, este tomo retoma a Asher y Ella un año después de la ruptura para lectores desde 16 años. El regreso reabre cuentas pendientes y orgullo acumulado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket presenta Captive: Moriría por ti: 3 (Romántica) como libro de bolsillo en tapa blanda, con 624 páginas en castellano. Esta edición de Sarah Rivens lleva el ISBN 9788427055445 y tiene fecha de publicación editorial 2026-07-15.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 16 años por su tono de romance oscuro y el rencor explícito entre Asher y Ella un año después de la ruptura. El conflicto gira en torno a heridas abiertas, provocación y represalias. Resulta más áspero que un romance juvenil convencional por su carga emocional.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La negativa a perdonar y el temor a mostrar vulnerabilidad sostienen estas 624 páginas traducidas por Alicia Botella Juan y María Brotons. El desenlace mide si ambos aceptan el choque.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Captive: Solo queda el rencor: 2 (Romántica), de Sarah Rivens, comparte serie y orientación romántica con Captive: Moriría por ti: 3 (Romántica). Los títulos identifican las entregas como el n.º 2 y el n.º 3, respectivamente; además, el primero destaca el rencor, mientras el segundo sitúa el sacrificio amoroso en su subtítulo.",
+      "texto": "Captive: Solo queda el rencor es su antecedente inmediato y centra el duelo en una desaparición y en un entorno de mafia. Sigue lloviendo abandona el romance oscuro para tratar reencuentros desde un registro más lírico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055452"
+        "isbn-9788408307976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7577de6296f52c1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ca366c66d0132da7",
+  "origen": "gemini-web"
 }

@@ -1,47 +1,39 @@
 {
   "id": "isbn-9789564077949",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los monopolios constituyen el objeto de estudio de Monopolios, de Jean Pierre Delilez. La obra se sitúa en la intersección del derecho y la economía, por lo que interesa a lectores adultos que buscan una aproximación a esta forma de concentración del mercado desde ambas disciplinas.",
+      "texto": "Interesa a lectores de economía política y derecho privado que estudian el monopolio en el modo de producción capitalista. En 142 páginas, los capitalistas como clase detentan medios de producción y la explotación del trabajo sostiene la acumulación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Monopolios se publica en tapa blanda, con 142 páginas en castellano. Ediciones Olejnik presenta esta obra de Jean Pierre Delilez en una edición identificada como Bunko, fechada el 16 de octubre de 2026 y con el ISBN 9789564077949.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La detentación social de medios de producción solo se revela en la socialización de la producción, distinta de la detentación individual soporte de apropiación privada. La socialización del capital concilió durante un período producción socializada y apropiación privada de resultados de explotación.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "edicion",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No llores más: Los oscuros secretos de Johnson & Johnson (Ensayo), de Gardiner Harris, comparte con Monopolios el interés por cuestiones relacionadas con las empresas y sus efectos sociales. El primero identifica a Johnson & Johnson como objeto de investigación, mientras que Jean Pierre Delilez centra su obra en los monopolios desde un ámbito vinculado al derecho y la economía.",
+      "texto": "Generación inquilina ve vivienda como activo financiero y sistema rentista por poseer. No llores más desvela prácticas engañosas de Johnson & Johnson durante décadas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791399105988",
         "isbn-9791399230017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c44537578878fabb",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2494f0b8df3f4b6d",
+  "origen": "meta-web"
 }

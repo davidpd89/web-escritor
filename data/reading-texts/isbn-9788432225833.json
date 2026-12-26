@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plenilunio nombra la luna llena en el título de Antonio Muñoz Molina, dentro de la Biblioteca A. Muñoz Molina. Booket la incluye en narrativa contemporánea y la edición suma 448 páginas.",
+      "texto": "Ciudad de provincias y crimen horrible atraerán a lectores de thriller con indagación moral. Inspector obsesionado busca señal de maldad en mirada del asesino entre población y secretos ajenos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un inspector llegado a una ciudad de provincias busca al asesino de un crimen horrible creyendo detectar una señal de maldad en su mirada. Alrededor, varios personajes roen secretos propios mientras ficción y educación se plantean como contrapunto al rostro más siniestro.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El invierno en Lisboa (Biblioteca A. Muñoz Molina) nombra Lisboa en el título, mientras Plenilunio nombra la luna llena. Sefarad (Biblioteca A. Muñoz Molina) comparte colección, con un título de una sola palabra distinta.",
+      "texto": "El invierno en Lisboa pone un amor peligroso entre tugurios donde se inventó el jazz, persecución muy distinta a la del inspector obsesionado. El verano de Cervantes recorre una vida leyendo Don Quijote, lejos del crimen provinciano y de los secretos que rodean al protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432225826",
-        "isbn-9788432232329"
+        "isbn-9788432251504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95d36be869304f7d",
+  "encargo": 2,
+  "fuente_hash": "4d41c04671b6ffc7",
   "origen": "meta-web"
 }

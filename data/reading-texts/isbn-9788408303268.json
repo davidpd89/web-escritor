@@ -4,49 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blue Jeans sitúa La última melodía de Chopin: Edición limitada a precio especial (Colección Especial) en narrativa juvenil con misterio. Sus 528 páginas lo colocan entre las novelas juveniles extensas de Blue Jeans.",
+      "texto": "A partir de 15 años, para lectores de thriller juvenil que siguen casos con varios frentes abiertos. Blue Jeans cruza una detective desaparecida, una periodista herida y muertes sospechosas en Sevilla.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Booket presenta esta versión como Edición limitada a precio especial dentro de Colección Especial. La publicación editorial corresponde a 2025 y el volumen impreso tiene 528 páginas.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "528 páginas en tapa blanda, Kindle y audiolibro son las tres vías para La última melodía de Chopin: Edición limitada a precio especial (Colección Especial). El audiolibro permite escuchar la novela de Blue Jeans; Kindle y tapa blanda mantienen la lectura del texto.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación empieza a los 15 años y sus 528 páginas exigen constancia. Hay desaparición, accidente de helicóptero, lesiones y muertes sospechosas, con peligro constante para jóvenes y periodistas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Varias investigaciones avanzan en paralelo mientras una llamada anónima reaviva la esperanza de hallar viva a Celia Mayo. La policía no da con culpables y cada giro desplaza la sospecha sobre Sevilla.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición limitada de colección especial en tapa blanda, con 528 páginas para un thriller juvenil desde 15 años. También consta en bolsillo, Kindle y audiolibro, útil si se prefiere escuchar la investigación.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El campamento (Bestseller), de Blue Jeans, comparte autor y público juvenil con misterio, pero cambia el escenario que anuncia el título. La chica invisible, también de Blue Jeans, centra la intriga en una chica frente a la melodía de Chopin de este título.",
+      "texto": "El campamento encierra a diez jóvenes con una muerte extraña en un espacio cerrado. La última vez que pienso en ti traslada el misterio al mundo editorial; aquí la amenaza se extiende por Sevilla.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408254966",
-        "isbn-9788408184782"
+        "isbn-9788408318804",
+        "isbn-9788408254966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1e9578c8cbd0a36",
+  "encargo": 2,
+  "fuente_hash": "d3dbe21fc31839b5",
   "origen": "meta-web"
 }

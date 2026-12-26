@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomb Raider King nº 01: 1 (Manhwa) encaja con lectores juveniles que disfrutan de las aventuras fantásticas contadas mediante viñetas. Se aleja de los gustos de quienes prefieren la fantasía narrada exclusivamente en prosa o las historias centradas en el romance.",
+      "texto": "A partir de los 12 años, los lectores de manhwa fantástico pueden iniciarse en esta aventura de exploración sobrenatural. El primer tomo introduce un sistema de reliquias capaces de otorgar poderes y un protagonista que dispone de información privilegiada sobre acontecimientos futuros.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza en los 12 años. Aunque la aventura fantástica constituye el atractivo principal, su premisa incluye traición, peligro de muerte y motivaciones relacionadas con la venganza, elementos que pueden resultar intensos para lectores especialmente sensibles.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 276 páginas en tapa blanda permiten leer este manhwa en papel y conservarlo como parte de una colección. La cubierta flexible resulta práctica para quienes acostumbran a llevar sus lecturas fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "La aparición de tumbas que albergan objetos sobrenaturales establece las reglas de un mundo competitivo. El desplazamiento temporal del protagonista introduce un componente estratégico: su conocimiento anticipado de los acontecimientos puede modificar su posición dentro de ese nuevo escenario.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tomb Raider King nº 02 comparte con este volumen el título principal y la participación de SAN.G en la autoría. La diferencia para el lector está en el orden de lectura, pues los respectivos títulos identifican la primera y la segunda entrega.",
+      "texto": "Tomb Raider King nº 02 continúa la aventura iniciada en este volumen y concede especial importancia al ingenio del protagonista frente a sus adversarios. Lector omnisciente 04 ofrece otra propuesta de webtoon centrada en la acción y las situaciones de gran intensidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791388101458"
+        "isbn-9791388101458",
+        "isbn-9791387919580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdacd616274ad14e",
+  "encargo": 2,
+  "fuente_hash": "f311d63857d3f4d6",
   "origen": "chatgpt-web"
 }

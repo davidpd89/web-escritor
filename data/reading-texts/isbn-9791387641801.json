@@ -1,44 +1,40 @@
 {
   "id": "isbn-9791387641801",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rumena Bužarovska titula Toni, a secas, su obra de narrativa contemporánea publicada por Impedimenta. Esa brevedad del título contrasta con las 256 páginas del volumen en castellano. La fecha editorial asignada es 2026-05-11.",
+      "texto": "Retrato satírico de un cincuentón engreído que encaja con lectores de comedia negra sin concesiones. Rumena Bužarovska sitúa la debacle en Skopie, con traducción de Krasimir Tasev y el nº 1835 en Ficción contemporánea el 26 de diciembre de 2026.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Impedimenta edita Toni en tapa blanda y en castellano. Son 256 páginas en el único formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Una cadena de percances domésticos, vacaciones fallidas y pérdidas erosiona la coartada de seductor de Toni. La cercanía con su conciencia expone cómo la arrogancia choca con el desgaste físico y afectivo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Física de la tristeza, de Gueorgui Gospodínov, anuncia la tristeza ya en el título. Toni, en cambio, se limita a un nombre propio, Toni, como reclamo principal de Rumena Bužarovska.",
+      "texto": "Comparte con Conspiranoia el humor áspero aplicado a personajes que pierden pie ante su propio entorno. Se separa de La casa de la alegría al sustituir el drama social decimonónico por la farsa cáustica del ego.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387641634"
+        "isbn-9788412943566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0249cbb0df7a3bb6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "335090a3e3573ed3",
+  "origen": "gemini-web"
 }

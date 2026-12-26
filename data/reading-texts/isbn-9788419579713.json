@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras, fantasía y narrativa contemporánea que disfrutan de Todo el diablo. Nada de adornos de Amparo Montejano. Quien busque una novela larga o una historia sin elementos fantásticos encontrará otra lectura más adecuada.",
+      "texto": "Un físico de Oxford intenta modificar las dimensiones del espacio mediante un experimento que desencadena una cadena de crímenes. Interesa a lectores de ciencia ficción con intriga psicológica y consecuencias éticas de la investigación. Amparo Montejano relaciona la ambición científica con conflictos personales y una amenaza para la humanidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El protagonista organiza su vida alrededor de un proyecto destinado a alterar la tridimensionalidad espacial. Conforme avanza la investigación, aparecen crímenes que transforman su entorno y ponen en peligro el futuro colectivo. La novela vincula el desarrollo científico con el fracaso, la evasión psicológica y las decisiones destructivas de sus personajes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 156 páginas que se leen en dos o tres sesiones y se llevan con facilidad en el bolso. La versión de Malas Artes, con aventuras, fantasía y narrativa contemporánea, se presta a la lectura en casa o fuera sin un volumen aparatoso. Quien busque leer en el móvil o escuchar el libro no encontrará aquí esa opción.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Dioses pequeños comparte autora y mezcla de fantasía y terror de Amparo Montejano, aunque con una extensión más breve. Hijos de Érebo: 5 (Serie Ciencia Ficción) también es de Amparo Montejano, pero se sitúa en la ciencia ficción y en el relato.",
+      "texto": "Dioses pequeños también introduce fuerzas extraordinarias en una vida marcada por el sufrimiento, pero sigue una petición de ayuda al Más Allá. Todo el diablo utiliza un experimento científico como origen de una amenaza criminal. Hijos de Érebo comparte la combinación de oscuridad y transformación, aunque desarrolla otra historia dentro de la ciencia ficción.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786072683525",
@@ -39,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acb28bb2b8ce0ec0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "32f0101c813ede06",
+  "origen": "copilot-web"
 }

@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lisboa y el invierno dan título a esta novela de Antonio Muñoz Molina en la Biblioteca A. Muñoz Molina. Booket la sitúa en narrativa contemporánea y Amazon en Novela > Romántica y erótica, en 240 páginas.",
+      "texto": "Interesa a lectores de amor peligroso e intriga criminal entre Lisboa, Madrid y San Sebastián, con el jazz envolviendo tugurios y persecuciones. El pianista Santiago Biralbo se enamora de Lucrecia, su marido Bruce Malcolm los persigue y Toussaints Morton trafica con cuadros y libros antiguos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Toussaints Morton, traficante de cuadros y libros antiguos, participa en persecución criminal. Tugurios donde se inventó jazz y homenaje a cine negro americano enredan intriga con ritmo meticuloso.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Epílogo de Antonio Muñoz Molina acompaña el bolsillo Booket de 240 páginas. La novela obtuvo el Premio Nacional de Literatura en 1988 y el Premio de la Crítica, con Santiago Biralbo y Lucrecia entre Lisboa y Madrid.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Plenilunio (Biblioteca A. Muñoz Molina) comparte colección y autor, pero su título no nombra una ciudad como Lisboa. La noche de los tiempos (Biblioteca A. Muñoz Molina) también es de esa biblioteca, con un título centrado en los tiempos y no en una estación.",
+      "texto": "Beltenebros sitúa trayectoria de Antonio Muñoz Molina como referencia cultural española. Plenilunio trasciende género, frente a Biralbo, Lucrecia y tugurios de jazz entre tres ciudades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432225833",
-        "isbn-9788432232862"
+        "isbn-9788437621456",
+        "isbn-9788432225833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d964f9a7d8af46d",
+  "encargo": 2,
+  "fuente_hash": "1ea133e2d154c597",
   "origen": "meta-web"
 }

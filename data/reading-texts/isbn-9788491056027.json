@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La independencia de Jane frente a una relación amorosa complicada interesa a lectores de romance clásico y psicología de personajes. La protagonista supera una infancia de privaciones y trabaja como institutriz de Adèle. Su vínculo con Edward Rochester se ve alterado por un secreto que enfrenta sus sentimientos con sus convicciones.",
+      "texto": "Para lectores que quieren acercarse a Jane Eyre mediante una edición con estudio introductorio. La novela sigue a una huérfana que supera una infancia adversa y trabaja como institutriz antes de enamorarse de Rochester. Su interés reside en una protagonista que defiende su autonomía mientras descubre que el hombre al que ama oculta un secreto decisivo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Clásico romántico y de formación personal centrado en una mujer que busca independencia económica y afectiva. Jane consigue trabajar como institutriz y establece una relación con Edward Rochester, pero un secreto amenaza la confianza entre ambos. La narración enfrenta el deseo amoroso con la necesidad de conservar la propia dignidad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La traducción de Toni Hill y el estudio introductorio de Stevie Davies distinguen esta edición icónica de Jane Eyre. Davies, novelista e historiadora, aporta un contexto crítico para la lectura de la obra. El volumen pertenece a Penguin Clásicos y presenta la novela en formato de bolsillo de 600 páginas.",
+      "texto": "La edición icónica de Penguin Clásicos incorpora una introducción de Stevie Davies y la traducción de Toni Hill. Se presenta en formato de bolsillo, con 600 páginas y unas dimensiones de 12.7 × 3 × 19 cm. El estudio introductorio proporciona contexto literario antes de abordar la historia de Jane y Rochester.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edicion",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Eyre, de Club Victoria, desarrolla la infancia de la protagonista bajo el maltrato de la señora Reed y su posterior trabajo como institutriz. La edición icónica conserva ese conflicto entre autonomía y amor, pero incorpora una traducción de Toni Hill y un estudio introductorio de Stevie Davies. El profesor aborda también la independencia personal mediante un personaje masculino que trabaja como docente.",
+      "texto": "Jane Eyre de Club Victoria ofrece la misma historia de superación y romance, pero esta edición incorpora una introducción de Stevie Davies y la traducción de Toni Hill. El profesor también presenta a un protagonista que debe mantenerse mediante su trabajo, aunque cambia el conflicto sentimental de Jane por la trayectoria de William Crimsworth.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399083491",
@@ -35,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "42ebd6dcb290a6af",
+  "fuente_hash": "3707ec2d2bdc2221",
   "origen": "copilot-web"
 }

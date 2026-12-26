@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Varios Autores, AA.VV firman Anatomia de lo invisible, volumen de terror de 156 páginas. Apache Libros lo publica en castellano como obra colectiva, no como novela de un solo autor.",
+      "texto": "Para lectores de terror que prefieren testimonios, reflexiones y grises a sustos cerrados con explicación final. Relatos de casas encantadas y contactos imposibles cruzan lo racional y lo sobrenatural en 156 páginas, para escépticos o creyentes.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Apache Libros presenta Anatomia de lo invisible en tapa blanda. Son 156 páginas y no consta otro formato para esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta sitúa lo inexplicable en un abanico de grises entre blanco y negro, donde lo vivido es real para quien lo siente. Casas encantadas y contactos imposibles abren puertas sin imponer una verdad igual para todos, entre miedo y fe.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cthulhu 34, de Varios autores, también es obra de varios autores y lleva el número 34 en el título. Anatomia de lo invisible, de Varios Autores, AA.VV, suma 156 páginas y nombra lo invisible, no a Cthulhu. Ambas referencias son colectivas, pero una se identifica por Cthulhu y la otra por lo invisible.",
+      "texto": "Anatomía del miedo reúne más de 80 cuentos donde la normalidad se desmorona ante lo macabro. Anatomia de lo invisible baja a relatos, testimonios y reflexiones sobre casas encantadas y contactos imposibles.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387995454"
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f827f1247bb1139a",
+  "encargo": 2,
+  "fuente_hash": "852e235a1f1fa824",
   "origen": "meta-web"
 }

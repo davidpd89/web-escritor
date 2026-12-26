@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las ciudades oscuras. Libro 01 pertenece al cómic y la novela gráfica, con SCHUITEN y PEETERS como autores. El título lo identifica como el n.º 01, una referencia para quienes buscan una entrega numerada de esta obra publicada por Norma Editorial.",
+      "texto": "Aficionados a la BD europea de arquitectura ilusoria tienen el primer tomo de una integral en cuatro. Benoît Peeters y François Schuiten reúnen desde 1982 literatura fantástica, geografía imaginaria y cómic en 328 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El ISBN 9788467983593 corresponde a una edición de Las ciudades oscuras. Libro 01 encuadernada en tapa dura. Norma Editorial publica este volumen de 328 páginas en castellano, con fecha editorial del 19 de junio de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "El archivista cierra un volumen que también pasa por Pâhry y sus misterios. Antes, Urbicande sufre una fiebre y Samaris se recorre desde sus murallas: cuatro piezas para explorar ciudades inventadas con rigor visual.",
       "evidencias": [
-        "isbn13",
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo), de Xavier Dorison y Thimothee Montaigne, comparte con Las ciudades oscuras. Libro 01 su presentación como narrativa gráfica identificada por entregas. La primera obra sitúa su conflicto en un naufragio, mientras que el título de SCHUITEN y PEETERS pone el foco en unas ciudades oscuras.",
+      "texto": "Gung HO. Edición integral sitúa a la humanidad tras un colapso global, bajada en la cadena alimentaria. Five Nights At Freddy's. La novela gráfica 1 adapta una novela de terror; aquí mandan urbes imaginarias y dibujo arquitectónico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467981971"
+        "isbn-9788419449733",
+        "isbn-9788467982602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "520c7670c938937b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cc231ce8ef4c1c65",
+  "origen": "meta-web"
 }

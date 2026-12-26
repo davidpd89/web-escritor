@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores jóvenes que siguen a Lola Vendetta y quieren una novela gráfica en castellano sobre el amor romántico. Sus 232 páginas permiten una lectura completa sin ser una obra extensa. Quien no conozca al personaje puede empezar aquí, porque el título lo identifica como el n.º 1.",
+      "texto": "Desde los 14 años, esta primera parte de Katanazo al amor romántico interesa a lectores de cómic sobre trauma y recuperación. Lola Vendetta afronta las consecuencias de una separación y una experiencia de abuso que había mantenido oculta. La historia utiliza su proceso de reconstrucción para examinar cómo el pasado condiciona la identidad presente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 232 páginas y para releer viñetas concretas. La edición de Planeta Cómic en castellano se lleva bien en la mochila. Al haber un único formato, la elección es esa edición en papel.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial comienza a los 14 años, pero el conflicto incluye abuso, sufrimiento psicológico y recuerdos traumáticos. Lola Vendetta atraviesa una crisis personal después de una separación y de una pandemia. El tratamiento de heridas emocionales prolongadas puede resultar delicado para lectores sensibles a las experiencias de maltrato.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El pasado de Lola Vendetta contiene una experiencia de abuso que ha condicionado su desarrollo personal. Una separación y otros cambios recientes la obligan a reconsiderar cómo se relaciona consigo misma. La narración gráfica convierte la recuperación de recuerdos y el aprendizaje de nuevas herramientas emocionales en el núcleo de su conflicto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y protagonista con Lola Vendetta. Una habitación propia con wifi (Lumen Gráfica), también de Raquel Riba Rossy, pero este volumen abre la historia del Katanazo al amor romántico. Frente a Voces que cuentan (novela gráfica): Una antología, que reúne a muchas autoras, aquí toda la historia es de Raquel Riba Rossy.",
+      "texto": "Katanazo al amor romántico. Parte II continúa el tratamiento del maltrato mediante la aparición de otra posible víctima del mismo agresor. Lola Vendetta. Una habitación propia con wifi explora el agotamiento personal y una transformación ecofeminista. Esta primera parte se concentra en reconocer una experiencia de abuso silenciada y comenzar la recuperación.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788426407658",
         "isbn-9791387780999",
-        "isbn-9788413415123"
+        "isbn-9788426407658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50a5a660e71f8845",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5a796ff05349290a",
+  "origen": "copilot-web"
 }

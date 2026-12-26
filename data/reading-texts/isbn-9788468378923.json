@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pierdomenico Baccalario presenta Investigato. La comadreja del domingo como número 8 de Lectura fácil. Quien busca misterio infantil en una pieza corta, dentro de esa serie numerada, encuentra aquí ese caso.",
+      "texto": "A partir de los 3 años, los lectores infantiles de misterios encuentran un caso detectivesco con una muerte sospechosa. Investigato examina el fallecimiento del arquitecto Gallón, aplastado por un enorme huevo de piedra. Las deudas y enemistades de la víctima proporcionan distintas líneas de investigación para identificar al responsable.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "48 páginas en tapa dura forman la presentación de Edebé en castellano. Investigato. La comadreja del domingo: 8 (Lectura fácil) consta solo con esa encuadernación.",
+      "modulo": "edad_y_formato",
+      "texto": "Investigato. La comadreja del domingo reúne 48 páginas en tapa dura y está recomendado desde los 3 años. La colección utiliza el formato de lectura fácil, pero este caso parte de un homicidio. La muerte del arquitecto Gallón y la búsqueda de posibles sospechosos introducen un contenido que puede inquietar a niños sensibles.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Investigato. El efecto mariposa: 7 (Lectura fácil), de Pierdomenico Baccalario, es el número anterior de la misma serie. Comparte autor, colección y brevedad infantil; cambia el caso anunciado, el efecto mariposa frente a la comadreja del domingo.",
+      "texto": "Investigato. El efecto mariposa también utiliza una investigación con animales, pero presenta una acusación injusta relacionada con un robo. Cirilo, el dragón detective reúne cinco misterios protagonizados por otro investigador fantástico. La comadreja del domingo desarrolla un homicidio y concentra las sospechas en las deudas y enemistades del arquitecto Gallón.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788468378893"
@@ -36,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf94698dbe39125f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "95e388ca934e8bb1",
+  "origen": "copilot-web"
 }

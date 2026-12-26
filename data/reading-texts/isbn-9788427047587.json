@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Secundaria que buscan reírse de lo que les pasa en clase con Dilo en voz alta y nos reímos todos: Manual (gamberro) de supervivencia en Secundaria (Humor), de Nando López. Su enfoque es Humor, no novela con trama seguida, por lo que no encaja con quien espera ficción narrativa.",
+      "texto": "Los profesores de instituto, las familias y los estudiantes de secundaria son los destinatarios naturales de este humor. Las correcciones interminables, las notas inesperadas y la participación de los padres en las tareas escolares ofrecen situaciones reconocibles desde perspectivas diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 256 páginas se llevan fácil en la mochila y se prestan en el patio. En Kindle se lee entero en el móvil y permite subrayar los trucos para releer antes de un examen.",
+      "modulo": "encaje_documentado",
+      "texto": "El contraste irónico con una educación finlandesa supuestamente impecable establece el punto de partida del humor. Las exageraciones sobre las responsabilidades docentes y las contradicciones del alumnado sirven para retratar la convivencia escolar sin perder de vista el valor de enseñar.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Booket publicó en formato de bolsillo este conjunto de anécdotas escolares el 17 de septiembre de 2020. Su presentación compacta acompaña un contenido organizado alrededor de situaciones cotidianas del instituto, adecuado para una lectura repartida en distintos momentos.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡En casa me lo sabía!: Manual (gamberro) para sobrevivir a los exámenes (Humor), de Nando López comparte autor, Nando López, y tono gamberro de manual, pero se centra en exámenes en vez de en Secundaria en general. Los elegidos (Novela), de Nando López, del mismo autor, cambia de registro a narrativa larga.",
+      "texto": "¡En casa me lo sabía! comparte la mirada humorística sobre las dificultades que experimentan estudiantes, profesores y familias. Dilo en voz alta y nos reímos todos amplía el repertorio de situaciones más allá de los exámenes para retratar el funcionamiento cotidiano del instituto.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427048614",
-        "isbn-9788423367290",
-        "isbn-9788423363094"
+        "isbn-9788427048614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5ca354825c1713d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6370d2d6b299a7e",
+  "origen": "chatgpt-web"
 }

@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela histórica y cómic y novela gráfica definen 36-39: Malos tiempos: Edición total, de Carlos Giménez. Edición total e historia en cómic lo alejan de quien busca una novela histórica solo en prosa.",
+      "texto": "Integral de cuatro álbumes para lectores interesados en la memoria civil del Madrid asediado durante la Guerra Civil. Carlos Giménez reúne 268 páginas con un tono sobrio y cercano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato de 36-39: Malos tiempos: Edición total, de Carlos Giménez, con 268 páginas de Reservoir Books. Tapa dura protege esta edición total de cómic histórico, aguanta relecturas de las planchas y se presta a conservarla en estantería. Reservoir Books lo edita en papel rígido, menos manejable para llevar a diario que un bolsillo, pero más adecuado para guardar la obra completa.",
+      "modulo": "encaje_documentado",
+      "texto": "Recoge estampas de supervivencia donde el hambre, el miedo, los rencores y la solidaridad pesan tanto como la cronología bélica. El conflicto nace de sostener la dignidad en calles marcadas por la escasez.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carlos Giménez firma también Primer amor y otros romances (Best Seller | Ficción), centrado en romances según su título. 36-39: Malos tiempos: Edición total remite en cambio a unos años y a malos tiempos.",
+      "texto": "Dialoga con España una, grande y libre en el fresco histórico de posguerra, pero aquí el foco se estrecha al cerco de la capital y a sus vecinos. Frente a Paseo conmigo mismo, abandona el ensayo metaliterario para centrarse en la crónica coral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466349994"
+        "isbn-9791387740702",
+        "isbn-9791387740016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef17bd9088c6dfc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "90cdd40548eeda1e",
+  "origen": "gemini-web"
 }

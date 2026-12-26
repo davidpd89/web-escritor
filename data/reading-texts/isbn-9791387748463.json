@@ -4,16 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ladrón que roba objetos dentro de cuadros interesa a lectores infantiles de Perro Apestoso y Gatochato en misterio con humor. Pase al Museo del Louvre aparece en cubo de basura y abre visita a cuadros y esculturas. Salvar joyas de Historia del Arte ocupa 104 páginas.",
+      "texto": "A partir de 7 años, pase al Museo del Louvre hallado en cubo de basura lleva a Perro Apestoso y Gatochato para lectores infantiles de misterio con humor. Ladrón misterioso roba objetos valiosos dentro de los cuadros.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 7 años y franja de 6 a 8, tapa dura ilustrada de 104 páginas por Marc Boutavant, con traducción de Jan Martí. Extensión de capítulo breve sostiene enigma de joyas de Historia del Arte sin novela larga.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles",
+        "numero_paginas",
+        "otros_papeles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Perro Apestoso en la prehistoria quiere conocer antepasados y saber de dónde viene. En el Museo del Louvre resuelve enigma de ladrón imposible dentro de cuadros con Gatochato. Origen y pasado remoto frente a robo de arte en museo.",
+      "texto": "Perro Apestoso en la prehistoria también sigue a Colas Gutman, buscando antepasados en vez de ladrones en cuadros. Hermanas Coscorrón pone abuelitas investigadoras ante caca de perro abandonada, con Anna Cabeza.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
@@ -26,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e9c00edb5f92608f",
+  "fuente_hash": "4702259bd808b77a",
   "origen": "meta-web"
 }

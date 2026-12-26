@@ -3,44 +3,34 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Los trucos de los ricos: 92 trucos para multiplicar tu dinero, proteger tu patrimonio y reducir tus impuestos legalmente (Empresa y Talento) se centra en la gestión del dinero, la protección patrimonial y la fiscalidad. Juan Haro reúne 92 trucos relacionados con esos objetivos, combinando economía y cuestiones legales.",
+      "modulo": "contenido_y_uso",
+      "texto": "Sus 92 trucos cubren creación de sociedades, vulnerabilidad del patrimonio, herramientas de inversión y ahorro en la declaración de la renta. En 320 páginas sirve como mapa inicial de la serie antes de pasar al volumen de inmuebles y rentas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket publica Los trucos de los ricos: 92 trucos para multiplicar tu dinero, proteger tu patrimonio y reducir tus impuestos legalmente (Empresa y Talento) en formato de bolsillo y tapa blanda. Esta edición en castellano tiene 320 páginas, lleva el ISBN 9788423439218 y está fechada el 2025-06-25.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formato_edicion",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los trucos de los ricos 2ª parte: 92 trucos para comprar inmuebles, crear tu propio patrimonio y vivir de las rentas (Empresa y Talento) continúa la línea temática de Los trucos de los ricos: 92 trucos para multiplicar tu dinero, proteger tu patrimonio y reducir tus impuestos legalmente (Empresa y Talento). Ambos son de Juan Haro, pero el primero se concentra en los inmuebles y las rentas, mientras que el segundo abarca la multiplicación del dinero, la protección patrimonial y los impuestos.",
+      "texto": "Los trucos de los ricos 2ª parte aplica el enfoque a inmuebles y rentas pasivas. Protege tu patrimonio después de los 50 ordena testamento y jubilación; este volumen es la base general.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423440658"
+        "isbn-9788423440658",
+        "isbn-9783692961033"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "f536c2fcb3de02bc",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "8d6fc3b12cb4cd03",
+  "origen": "meta-web"
 }

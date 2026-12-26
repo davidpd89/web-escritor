@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela romántica que buscan comenzar una serie, cuyo título identifica este volumen como el primero. Sus 400 páginas se alejan de lo que busca quien prefiere relatos amorosos breves o historias de otros géneros.",
+      "texto": "Primer volumen de Vancouver Storm, pensado para seguidores del romance deportivo con convivencia forzada y réplicas ácidas. Stephanie Archer desarrolla en 400 páginas el roce entre una asistente musical y Jamie Streicher, traducido por María Cárcamo Ramos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda facilita el transporte durante los desplazamientos cotidianos. Sus 400 páginas permiten distribuir la lectura en varias sesiones sin recurrir a un dispositivo electrónico.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 17 años responde al tono abiertamente erótico y a los conflictos sentimentales adultos de la serie. Sus 400 páginas en formatos como tapa blanda o bolsillo sostienen una lectura extensa.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa junta bajo el mismo techo a una compositora recelosa y a un jugador gruñón que reaviva su impulso creativo. El conflicto nace del temor a repetir una ruptura tras bajar la guardia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Falso amor (Vancouver Storm, 2) (Novela) y Cómplices (Vancouver Storm, 3) (Novela) comparten autora y serie con este libro. La diferencia está en la numeración de sus títulos, que sitúa este volumen antes que los otros dos dentro de Vancouver Storm.",
+      "texto": "Con Falso amor comparte vestuario y tensión romántica, pero aquí el detonante es la convivencia laboral y no un noviazgo fingido. Frente a Más que rivales, cambia la rivalidad entre estrellas por el choque con el entorno del equipo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408322030",
-        "isbn-9788408321989"
+        "isbn-9788408321989",
+        "isbn-9791388147982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1552701edee52c84",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f8e263cecf1b5fda",
+  "origen": "gemini-web"
 }

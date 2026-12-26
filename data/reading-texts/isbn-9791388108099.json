@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sara Hashem abre El trono calcinado con La heredera de Jasad: El trono calcinado libro 1. Faeris lo incluye en fantasía, romance y novela juvenil, con 552 páginas para el arranque de la serie.",
+      "texto": "Primer volumen de una fantasía juvenil con magia prohibida. Sara Hashem sitúa a Sylvia en un reino arrasado donde ocultar su identidad es cuestión de supervivencia, y el pacto forzado con el heredero rival añade tensión romántica.",
       "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "552 páginas en tapa blanda tiene La heredera de Jasad: El trono calcinado libro 1 en Faeris. Kindle figura junto a esa tapa blanda entre los formatos disponibles en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre 14 y 18 años encaja por el tono de persecución y supervivencia. La masacre de un reino, la caza de rebeldes y el trato mortal con quien destruyó a su gente pueden resultar duros para lectores más jóvenes.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto gira en torno a competir en las pruebas del Alcalah mientras se oculta el linaje real. La traducción de Alicia Botella Juan sostiene una trama donde el odio inicial hacia Arin amenaza con volverse lealtad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La corona de Jasad: El trono calcinado libro 2, de Sara Hashem, continúa La heredera de Jasad: El trono calcinado libro 1 dentro de El trono calcinado. La heredera del primer título da paso a la corona en el segundo, con Jasad como lugar común.",
+      "texto": "La corona de Jasad retoma el mismo mundo y el coste de volver a casa, aunque aquí el peso está en el pacto inicial bajo amenaza. Reino de magia oscura comparte el tropo de negociar con un rival peligroso, pero desplaza el foco hacia una condena distinta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388108488"
@@ -39,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87f5176c448914b6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a9144a3787515d33",
+  "origen": "gemini-web"
 }

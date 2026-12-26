@@ -1,46 +1,38 @@
 {
   "id": "isbn-9791388519314",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "21 de Marzo, de Natalia Andreea Iurian, pertenece al género poético y toma una fecha concreta como título. Su identificación mediante un día y un mes proporciona la referencia temporal que distingue esta obra. Talón de Aquiles publica el poemario en castellano.",
+      "texto": "Conecta con lectores de poesía confesional que recorren el duelo tras un afecto no correspondido. Natalia Andreea Iurian despliega en 76 páginas un tránsito desde la herida hacia la recomposición.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 76 páginas de 21 de Marzo se presentan en tapa blanda. Talón de Aquiles publica esta edición en castellano. El formato corresponde a un volumen de poesía de Natalia Andreea Iurian.",
+      "modulo": "encaje_documentado",
+      "texto": "Organiza la lectura como un vaivén emocional entre el apego, el reproche y la retirada. Su conflicto es interno: soltar un vínculo que no libera sin cerrar la voz poética.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bitácora de un instante, de Miguel Ángel Guinea Cabrera, permite comparar 21 de Marzo con otra obra cuyo título delimita una referencia temporal. La diferencia está en esa delimitación: 21 de Marzo señala una fecha concreta, mientras que Bitácora de un instante concentra su referencia en un momento sin fecha. Ambos títulos relacionan la escritura con una unidad de tiempo.",
+      "texto": "Comparte con Despedidas el territorio de la ruptura y la soledad en verso. Cambia el cierre: aquí el recorrido busca desprenderse del daño y volver sobre uno mismo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387650452"
+        "isbn-9791387604639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f6cc72e0284f586",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "550db8ffab8ed060",
+  "origen": "gemini-web"
 }

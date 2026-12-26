@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El terror y la ciencia ficción confluyen en Soñarán en el jardín/ They Will Dream in the Garden (MAPA DE LAS LENGUAS), de Gabriela Damián Miravete. Sus 192 páginas corresponden a una obra vinculada también al relato, orientada a lectores adultos de narrativa especulativa. Quien busque una novela romántica realista encontrará aquí otros géneros y expectativas de lectura.",
+      "texto": "Adecuado para lectores de narrativa breve especulativa con mirada crítica sobre el apocalipsis, reúne 192 páginas. Gabriela Damián Miravete sale en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una docena de piezas enlazan conjuros, máquinas y presencias naturales para desactivar el fatalismo. La premisa rompe la jerarquía humana. El conflicto gira en torno a inventar porvenir.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 192 páginas, Soñarán en el jardín/ They Will Dream in the Garden (MAPA DE LAS LENGUAS) se presenta en tapa blanda. Esta edición de Penguin Random House Grupo Editorial reúne la lectura en un volumen físico de extensión moderada. Su tamaño textual permite organizar la lectura en sesiones breves sin depender de una pantalla.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Soñarán en el jardín (Mapa de las lenguas) (Hispánica) comparte autora y título principal con Soñarán en el jardín/ They Will Dream in the Garden (MAPA DE LAS LENGUAS), de Gabriela Damián Miravete. La segunda se identifica por su título bilingüe y su edición de 192 páginas. La semejanza de títulos permite relacionarlas, pero no demuestra que ambas publicaciones tengan idéntico contenido.",
+      "texto": "Soñarán en el jardín (Mapa de las lenguas) (Hispánica) recoge el mismo ciclo de cuentos, mientras Nómadas nocturnos apuesta por el relato de género con mayor peso de terror clásico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387846527"
+        "isbn-9791387846527",
+        "isbn-9788417507411"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42a2bd92b8b10869",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b35111f7d534b527",
+  "origen": "gemini-web"
 }

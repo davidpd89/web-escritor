@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que empiezan con libros ilustrados de fantasía y con familias que buscan una lectura corta para compartir. Con 40 páginas, no encaja con quien busque una novela juvenil larga ni una historia con capítulos extensos.",
+      "texto": "A niños de 8 a 12 años les recomiendo este cuento de un rey que prohíbe juguetes y juegos. Un zapatero y los suyos se alían con un juglar y un mago contra esa prohibición. Juntos buscan devolver la risa al reino.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 40 páginas aguantan bien la lectura repetida y el uso en casa o en el aula. El formato de Babidi-bú lo hace cómodo de sostener para manos pequeñas y fácil de guardar en la estantería infantil.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee siguiendo cómo el rey, sin hijos y con riquezas, envidia risas, cariño y felicidad ajenos. La cooperación de zapatero, niñas, juglar y mago permite hablar de esperanza y familia. Las ilustraciones son de Cristina Méndez.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 8 a 12 años, sus 40 páginas en tapa dura cuentan la prohibición de juguetes y la respuesta del reino. El formato breve deja la historia en una sentada compartida. Amor, cooperación y esperanza quedan como valores explícitos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lucas y la puerta escondida: 0 (Triceratops) comparte el formato breve y el público de primeros lectores, aunque su título apunta a una puerta y a un mundo por descubrir distinto del de El país de la alegría: 0 (LA CASITA ESDRÚJULA). Frente a Los Once 10. El brazalete dorado (Superhéroes Roberto Santiago), este libro de Luciano Méndez y Luciano Méndez Sánchez se dirige a lectores más pequeños y a lecturas más cortas.",
+      "texto": "Las hermanas de la Isla mágica sigue a Sara y Clara entre juegos y naturaleza en una isla. El país de la alegría pone los juegos prohibidos por un rey sin hijos. Ambos defienden jugar; cambia la isla por el reino que debe recuperar la risa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408311072",
-        "isbn-9791388150449"
+        "isbn-9791388537332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d65156718d6ec35e",
+  "encargo": 2,
+  "fuente_hash": "ca38162f20fdc567",
   "origen": "meta-web"
 }

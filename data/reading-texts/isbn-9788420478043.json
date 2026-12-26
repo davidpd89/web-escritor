@@ -4,51 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores de poesía interesados en el tratamiento literario del amor y en la obra de Mario Benedetti. Su condición de antología permite leer poemas por separado; responde menos a quienes buscan una narración continua con personajes y argumento.",
+      "texto": "Quienes buscan poemas de acceso directo sobre el enamoramiento, el desgaste y el cuerpo hallan aquí un panorama amplio. Mario Benedetti ocupa el nº 3 en Poesía del siglo XX el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El recorrido agrupa etapas distintas del vínculo amoroso con un lenguaje coloquial y cercano. Cada poema funciona como estación de un mismo clima sentimental.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta antología de Mario Benedetti incorpora una selección y un prólogo de Elvira Sastre, según indica su título. Alfaguara la publicó en tapa blanda el 17 de marzo de 2026, con 232 páginas en castellano, dentro de la colección Hispánica.",
+      "texto": "Presenta una selección y un prólogo firmados por Elvira Sastre en tapa blanda de Alfaguara. Salió a la venta el 17 de marzo de 2026 dentro de la colección Hispánica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "otros_papeles",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta antología de 232 páginas. Su encuadernación permite llevar el volumen para leer poemas sueltos o consultar la selección y el prólogo de Elvira Sastre, sin necesidad de seguir una lectura lineal.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vivir adrede / To Live Purposely permite continuar con Mario Benedetti desde otro título de su bibliografía. Poemas de amor. Antología: Selección y prólogo de Elvira Sastre (Hispánica) se diferencia por reunir poesía amorosa escogida y presentada por Elvira Sastre, en lugar de ofrecerse como una obra independiente sin esa indicación editorial.",
+      "texto": "Conecta con El amor, las mujeres y la vida en el cruce entre ternura y erotismo dentro del repertorio amoroso. Difiere de Biografía para encontrarme por su vocación antológica y temática frente al rescate inédito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786287897403"
+        "isbn-9788410496446",
+        "isbn-9788466389341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4e88f50494c67e9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b746e438453b3d46",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a niños que leen chistes sueltos y comparten en voz alta. Primer volumen morrocotudo reúne 500 piezas en 272 páginas de tapa blanda, sin aventura continuada ni orden obligatorio. Sirve para ratos cortos y para quien pide humor directo de Geronimo Stilton.",
+      "texto": "Primer recopilatorio morrocotudo: gusta a niños desde 6 años que leen chistes sueltos y los cuentan después. Reúne 500 chistes de Geronimo Stilton en un volumen especial, sin trama que seguir ni orden obligatorio entre una página y otra.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tiene 272 páginas en tapa blanda de 13 por 21 cm y 342 g, para lectores desde los 6 años. Los 500 chistes se prestan a tandas cortas en voz alta y a volver por favoritos, porque ningún chiste depende del capítulo anterior.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los chistes más morrocotudos 4. ¡Especial animales! anuncia nueva entrega de la serie. Los chistes más morrocotudos: 1 reúne 500 chistes generales en volumen inicial de 272 páginas.",
+      "texto": "Muchos más chistes morrocotudos es la tercera entrega y reta a leer sin reírse ni un poquito. Este primer volumen presenta la fórmula con 500 chistes reunidos como volumen de culto.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408167310"
+        "isbn-9788408290179",
+        "isbn-9788408273448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7dbd549f84666695",
+  "fuente_hash": "410e1d8168e0b9b3",
   "origen": "meta-web"
 }

@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, para quien cierra Guardianes de la Ciudadela con Rox, Xein y Axlin. Son 704 páginas de última entrega, con una aldea perdida al oeste y la Última Frontera.",
+      "texto": "El cierre de Guardianes de la Ciudadela está pensado para lectores desde los 12 años que conocen las entregas anteriores. Las expediciones, las revelaciones y los conflictos internos amplían las consecuencias de las decisiones tomadas por sus protagonistas.",
       "evidencias": [
-        "genero_amazon",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 12 años, contiene situaciones de supervivencia extrema y expediciones con riesgo de muerte. El desplazamiento de personas en busca de refugio y las predicciones sobre la destrucción del mundo conocido añaden una dimensión inquietante al conflicto.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El conflicto se reparte entre supervivientes que buscan refugio y la Senda del Manantial dentro de la Ciudadela. Las revelaciones afectan a la relación de los protagonistas y a la salvación de su mundo.",
+      "texto": "La narración distribuye el conflicto entre una expedición hacia el oeste, una misión de rescate y las transformaciones internas de la Ciudadela. Las revelaciones que afectan a los protagonistas conectan sus relaciones personales con la posibilidad de preservar su mundo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto de Xein (Guardianes de la Ciudadela 2) mantiene el conflicto dentro de la Ciudadela y de sus muros. Este cierre lo abre a la región del oeste, a los supervivientes que buscan refugio y a la Senda del Manantial.",
+      "texto": "El bestiario de Axlin introduce un universo amenazado por criaturas monstruosas, mientras que El secreto de Xein desarrolla el distanciamiento entre sus protagonistas. La misión de Rox recupera esos conflictos y los integra en el desenlace colectivo de la trilogía.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9791387871598",
         "isbn-9788419169785"
       ]
     }
@@ -34,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "51cffafabdb4e7a7",
-  "origen": "meta-web"
+  "fuente_hash": "87019b7bea953f34",
+  "origen": "chatgpt-web"
 }

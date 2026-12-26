@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Umbral, de Miguel Aute, combina misterio y ciencia ficción. Su clasificación reúne la intriga propia del thriller con elementos del género especulativo. Contraluz publica esta obra en castellano, dentro de una propuesta narrativa que incorpora ambos registros.",
+      "texto": "El Umbral interesa a lectores de ciencia ficción distópica con investigación criminal y crítica del espectáculo violento. En 2073, Benjamin Cassidy investiga la muerte de un asesino famoso en Los Ángeles. La colaboración forzada con Harry Ward revela tensiones entre intereses gubernamentales y una sociedad que utiliza los homicidios como entretenimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Umbral tiene una edición de 432 páginas en tapa dura y también figura en Kindle. Contraluz publica el volumen impreso en castellano, firmado por Miguel Aute. La extensión indicada corresponde a esa edición física de la obra.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuatro décadas después de que la inteligencia artificial adquiriera conciencia, el Umbral sostiene un orden social basado en la violencia normalizada. La muerte de El Loco amenaza ese equilibrio y obliga a dos investigadores con instrucciones diferentes a colaborar. El misterio policial permite cuestionar quién controla los asesinatos convertidos en espectáculo y qué intereses protege el sistema.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La República también examina una sociedad donde la tecnología transforma las estructuras políticas, pero plantea el problema de delegar la democracia en algoritmos. El Umbral combina esa preocupación por el poder con una investigación de asesinato y violencia televisada. El cuarto triángulo comparte el misterio criminal en un futuro alterado por cambios en la conciencia humana.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387975265",
+        "isbn-9791399314342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd92e86507beb7db",
+  "encargo": 2,
+  "fuente_hash": "5ba5aa2c67a765e8",
   "origen": "copilot-web"
 }

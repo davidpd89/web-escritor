@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una primera aproximación a la historia de España en formato ilustrado, La historia de España en 25 historias de Javier Alonso López ofrece 320 páginas de no ficción pensada para lectura compartida. Quien prefiera novela histórica con trama ficticia no encontrará ese enfoque aquí.",
+      "texto": "De 7 a 14 años, sirve a lectores que prefieren episodios breves antes que un manual cronológico denso. Javier Alonso López reúne 25 relatos desde los primeros pobladores hasta figuras actuales.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es Tapa blanda de Montena con 320 páginas, manejable para llevar a clase y para consulta en casa. Ese soporte permite volver a las ilustraciones y subrayar sin depender de pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 320 páginas y 517 g en tapa blanda, Kindle o audiolibro dan recorrido para leer a sorbos. La franja de 7 a 14 años absorbe mejor las referencias históricas que un público infantil más inicial.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, La historia de España en 25 historias de Javier Alonso López comparte formato de no ficción ilustrada para primeros lectores. Este título se centra en España en 25 episodios, mientras el otro recorre hitos de alcance mundial.",
+      "texto": "Con Hicieron historia comparte el retrato de figuras y episodios españoles, aunque aquí la selección abarca épocas y escenas más variadas. Frente a Los vikingos, que organiza el pasado mediante juegos y un abuelo guía, este volumen apuesta por relatos independientes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9788413617176",
+        "isbn-9791388328107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f89fe210965d9d4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "637693cd314190ec",
+  "origen": "gemini-web"
 }

@@ -4,39 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan de la fantasía y las aventuras narradas mediante viñetas. El título identifica esta entrega como el segundo volumen, por lo que responde mejor a quienes desean continuar la colección que a quienes buscan iniciarla.",
+      "texto": "El segundo volumen suma a Lauro, guerrero conocido por Albus en viajes anteriores. Interesa a quien ya vio el arranque y quiere ver cómo una pequeña variación mueve el futuro previsto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 192 páginas de cómic y permite seguir la narración visual en soporte impreso. Su encuadernación facilita tanto el transporte del ejemplar como su incorporación a una colección de volúmenes físicos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Albus quiere derrotar al rey demonio antes de que otro se convierta en él y salvar también a una chica. La fantasía de bucles se apoya en encuentros repetidos que ya no salen igual.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Albus cambia el mundo vol.1 y Albus cambia el mundo vol. 3 comparten colección y autoría con esta entrega de Akihisa Maki y Miki Yatsubo. La diferencia reside en la posición que identifica cada título dentro de la numeración, lo que permite establecer el orden de lectura.",
+      "texto": "Albus cambia el mundo abre en su primer volumen con la paz tardía tras vencer al rey demonio, mientras este segundo introduce a Lauro. El tercero desplaza el foco al reencuentro con la hechicera Gina.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791388055898",
-        "isbn-9791388055478"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89452f1cb515290b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "cae5855a4c28380b",
+  "origen": "meta-web"
 }

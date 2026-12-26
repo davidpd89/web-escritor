@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores juveniles desde los 12 años leen la novela de Dumbo en 336 páginas. El circo ambulante de los hermanos Medici, de forzudos a sirenas, cambia con un elefante de talento único.",
+      "texto": "Novelización juvenil para lectores atraídos por el drama de carpa y los dilemas de explotación comercial. El relato gira en torno a la compañía de los hermanos Medici y la oferta de V. A. Vandevere.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El poderoso V. A. Vandevere ofrece una propuesta tentadora a Dumbo y sus cuidadores. El conflicto está en que no es oro todo lo que reluce tras llamar la atención del empresario.",
-      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Un regalo mágico. Un giro inesperado plantea que Mirabel y sus hermanas deban marcharse de Encanto. Dumbo se queda en el circo de los Medici, entre sirenas, forzudos y la oferta de Vandevere.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años encaja por el conflicto de intereses entre cuidadores y empresarios ambiciosos. La desconfianza hacia promesas vistosas y el riesgo para los animales marcan el tono.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Desarrolla en 336 páginas el contraste entre un circo modesto y un espectáculo de gran escala. Traducido por Marta García Madera, prioriza el choque de lealtades sobre la fantasía desbordada.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un regalo mágico. Un giro inesperado plantea una bifurcación familiar en clave fantástica, lejos del realismo circense de este tomo. Gatto traslada el foco a una aventura urbana en Venecia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387902636"
@@ -34,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "41d6eb2a9736ffd8",
-  "origen": "meta-web"
+  "fuente_hash": "b718f4a5780f277e",
+  "origen": "gemini-web"
 }

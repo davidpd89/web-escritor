@@ -4,46 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "280 páginas de ensayo firma Éric Sadin bajo la imagen El desierto de nosotros mismos. Quien siga el ensayo contemporáneo y esa metáfora del desierto aplicada a nosotros mismos tiene aquí el planteamiento completo. Caja Negra lo publica en castellano con fecha 2026-04-01.",
+      "texto": "Dirigido a lectores interesados en las consecuencias culturales y filosóficas de la inteligencia artificial generativa. Éric Sadin cuestiona que la producción automatizada de textos e imágenes pueda considerarse una simple mejora tecnológica. Su preocupación central es la pérdida de autonomía creativa y de diferencias reconocibles entre expresión humana y cálculo.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Caja Negra edita a Éric Sadin en tapa blanda, con 280 páginas en castellano. El ISBN 9789878272498 identifica El desierto de nosotros mismos, fechado el 2026-04-01. Kindle y audiolibro no constan entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo analiza la delegación de facultades intelectuales en sistemas capaces de generar lenguaje, imágenes y símbolos. Desde una posición crítica, examina la estandarización expresiva y la dificultad creciente para distinguir una experiencia humana de un resultado algorítmico. El debate tecnológico se plantea como una cuestión antropológica.",
       "evidencias": [
-        "editorial",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "titulo",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, se sitúa en el pensamiento político posfundacional. El desierto de nosotros mismos, de Éric Sadin, parte de la metáfora del desierto interior colectivo.",
+      "texto": "El posthumanismo comparte la preocupación por las consecuencias éticas y sociales de la inteligencia artificial, aunque aborda el avance tecnológico desde un marco más amplio. El desierto de nosotros mismos se concentra en la delegación del pensamiento y la creación. La Ilustración oscura examina otra transformación contemporánea, centrada en las ideas políticas neorreaccionarias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425454059"
+        "isbn-9788430629459",
+        "isbn-9788448049645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "965adb49248ebe80",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6a66cdbbeac073e1",
+  "origen": "copilot-web"
 }

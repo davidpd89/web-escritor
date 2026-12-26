@@ -3,34 +3,36 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial edita Fire Force 11 en tapa blanda como único formato, con 192 páginas en castellano. Atsushi Ohkubo es el autor y la publicación data del 2019-07-26. Esa tapa blanda es la opción para el tomo 11.",
+      "modulo": "para_quien",
+      "texto": "A quienes siguen el misterio de fondo de la serie: aquí sale a la luz lo ocurrido en el incendio de hace doce años. Shinra arrastra secuelas del choque con Shô y encarar a Burns exige conocer las lealtades previas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El careo con el comandante Burns convierte las heridas físicas en un ajuste de cuentas con el pasado. Más que una escaramuza aislada, el conflicto gira en torno a qué cambia cuando cae la coartada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fire force 08 precede a Fire Force 11 en la serie de Atsushi Ohkubo. Fire Force 20 se sitúa bastante después, con una numeración mayor que la de este tomo 11.",
+      "texto": "Conecta con Fire Force 15 por las dudas sobre la Iglesia y su vínculo con el Pastor, aunque allí pesa más la pesquisa doctrinal. Frente a Fire force 08, centrada en el choque de espadas con Shô, aquí domina la revelación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467944822",
-        "isbn-9788467932645"
+        "isbn-9788467932645",
+        "isbn-9788467937268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1feca46c15183218",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8619eeaf6eac93c8",
+  "origen": "gemini-web"
 }

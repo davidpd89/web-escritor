@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alexandria Warwick firma El viento del Sur dentro de una secuencia de títulos cardinales que incluye El viento del Norte y El viento del Oeste. Quien sigue ese conjunto de fantasía y romance juvenil tiene aquí el volumen del Sur, con 528 páginas.",
+      "texto": "Atraerá a lectoras desde 14 años de romantasy autoconclusivo con dioses y segundas oportunidades. Alexandria Warwick mezcla La Bella Durmiente con Teseo y el Minotauro en torno a Sarai y Notos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada son 14 años, con una princesa condenada a un sueño mortal a los veinticinco. Hay deseo contenido, un prometido con secretos oscuros y un laberinto peligroso en palacio.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Faeris publica El viento del Sur, de Alexandria Warwick, en tapa blanda y en Kindle, en castellano, con ISBN 9791388108167 para la edición impresa. Esa edición suma 528 páginas y tiene fecha editorial de 2026-06-25, así que el papel es un tomo extenso frente a la lectura en Kindle del mismo título. No se recoge audiolibro entre los formatos disponibles, y la tapa blanda es la única encuadernación impresa anunciada por Faeris.",
+      "modulo": "encaje_documentado",
+      "texto": "Sarai finge estar prometida con Notos, antiguo dueño de su corazón, para investigar al príncipe Balior. La cuenta atrás de su maldición convierte cada distracción romántica en riesgo para Ammara.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "isbn13",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viento del Este, de Alexandria Warwick, se presenta como romantasy autoconclusivo con Rapunzel, Psique y Cupido y unos juegos mortales. El viento del Sur comparte autora y serie cardinal, pero su título no anuncia ese cruce concreto de cuento y mito.",
+      "texto": "El viento del Este mezcla Rapunzel con el mito de Psique y Cupido en unos juegos mortales entre una mortal y un dios. Este volumen cambia el cuento por La Bella Durmiente y Teseo y el Minotauro: Sarai finge un compromiso con Notos para investigar a Balior y su laberinto de palacio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388108433"
@@ -42,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9335abd6a5687c9",
+  "encargo": 2,
+  "fuente_hash": "414e23e1b17b3599",
   "origen": "meta-web"
 }

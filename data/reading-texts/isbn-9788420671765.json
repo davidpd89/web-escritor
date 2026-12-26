@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bernarda Alba encabeza un drama de mujeres en los pueblos de España, según consta en el propio título completo. Forma parte de Biblioteca García Lorca con el número 19 y suma 208 páginas en Alianza Editorial.",
+      "texto": "El encierro impuesto por Bernarda Alba sostiene una tragedia para lectores interesados en el poder familiar y la represión. Sus cinco hijas deben guardar ocho años de luto tras la muerte del segundo marido de Bernarda. La aparición de Pepe el Romano convierte los deseos ocultos en un enfrentamiento entre hermanas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bernarda establece un régimen doméstico basado en la obediencia y el control de las apariencias. El compromiso de Pepe el Romano con la hija mayor desencadena celos y rivalidades entre las hermanas. La tragedia enfrenta la autoridad materna con el deseo de libertad y muestra las consecuencias de mantener los conflictos en secreto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Doña Rosita La Soltera (Lorca) pone a otra mujer, Rosita, en el centro del título, frente a Bernarda Alba y su casa. El público. El sueño de la vida (El libro de bolsillo - Bibliotecas de autor - Biblioteca García Lorca) comparte biblioteca de autor, pero reúne dos títulos distintos.",
+      "texto": "La casa de Bernarda Alba de la colección Urgentes comparte el mismo conflicto entre libertad personal y autoridad social. Bodas de sangre también desarrolla una tragedia donde el deseo entra en conflicto con las obligaciones familiares. En Bernarda Alba, la tensión se concentra en el encierro doméstico y la rivalidad entre hermanas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491045618",
-        "isbn-9788481516425"
+        "isbn-9791370094300",
+        "isbn-9791370093549",
+        "isbn-9788421825488",
+        "isbn-9788437622453",
+        "isbn-9798255119790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "020905f6a9ecae1c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "166e39ae06a6c647",
+  "origen": "copilot-web"
 }

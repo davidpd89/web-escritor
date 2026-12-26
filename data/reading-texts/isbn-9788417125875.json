@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la obra de Alison Bechdel en formato largo, Lo indispensable de Unas lesbianas de cuidado (Reservoir Gráfica) encaja por sus 416 páginas en tapa blanda dentro de Cómic y novela gráfica. No encaja con quien busca novela solo textual o una obra breve, porque es un volumen extenso de Penguin Random House.",
+      "texto": "Las tiras de Unas lesbianas de cuidado interesan a lectores adultos de cómic social y humor político LGBTQ+. Alison Bechdel sigue a una comunidad de personajes que trabajan, forman parejas, crían hijos y participan en debates ideológicos, mezclando situaciones domésticas con conflictos colectivos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda entre los formatos disponibles, con 416 páginas en la edición de Penguin Random House. Ese tamaño pide lectura en mesa y conserva bien las páginas a doble viñeta.",
+      "modulo": "encaje_documentado",
+      "texto": "Lo indispensable de Unas lesbianas de cuidado presenta una narración seriada sobre amistades, relaciones amorosas y activismo dentro de una comunidad mayoritariamente lésbica. Los personajes afrontan cambios laborales, conflictos familiares y discusiones políticas. El humor permite conectar asuntos íntimos con debates sociales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta recopilación selecciona material procedente de los once volúmenes originales de Unas lesbianas de cuidado y añade sesenta tiras que no habían aparecido antes en formato libro. Reúne trabajos publicados en prensa gay y lésbica estadounidense desde los años ochenta hasta 2008.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Fun home (edición coleccionista): Una familia tragicómica (Reservoir Gráfica), comparte autora, Alison Bechdel, y sello Reservoir Gráfica, pero uno es antología de tiras y el otro memoria familiar. Frente a El secreto de la fuerza sobrehumana (Reservoir Gráfica), mantiene el cómic autobiográfico de Alison Bechdel con otro enfoque temático dentro del mismo catálogo.",
+      "texto": "Consumida comparte el humor político y la representación de comunidades de mujeres, pero desarrolla una ficción gráfica contemporánea. Lo indispensable de Unas lesbianas de cuidado reúne tiras publicadas durante décadas y permite seguir la evolución de sus personajes. Fun home utiliza la autobiografía familiar en lugar de una narración coral.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418052125",
-        "isbn-9791387740818"
+        "isbn-9791387740818",
+        "isbn-9788419940865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7c259d0681f736f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5b6c1bf4df26216b",
+  "origen": "copilot-web"
 }

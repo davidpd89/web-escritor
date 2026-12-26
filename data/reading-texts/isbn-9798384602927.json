@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dinosaurios peligrosos y sonidos para oír palabras marcan este National geographic kids de PI Kids. Está pensado para público infantil que escucha mientras mira un libro de 11 páginas.",
+      "texto": "Niños desde los 3 años que nombran dinosaurios verán y oirán diez especies. Entre ellas aparecen el tricerátops, el velocirráptor y el tiranosaurio rex.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Con 30 botones se oyen palabras y sonidos vinculados a los dinosaurios peligrosos. El uso combina pulsar botones y recorrer las 11 páginas del libro sonoro.",
+      "texto": "Treinta botones activan palabras y sonidos mientras se pasan las páginas. El juego consiste en reconocer cada dinosaurio y escuchar su nombre o su sonido asociado.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "PI Kids lo edita en tapa dura, con 11 páginas y formato Apple sound book. No consta otro formato para este título de National Geographic.",
+      "modulo": "edad_y_formato",
+      "texto": "Once páginas en 30 × 28 cm dejan sitio a los 30 botones laterales. El uso sonoro se plantea desde los 3 años, con National Geographic como marca del volumen.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "medidas_y_peso",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "National geographic kids - tesoro de cuentos con sonidos - libro con 39 botones de sonidos y cuentos de animales de todo el mundo - PI kids también usa botones, 39 frente a 30. La diferencia está en el contenido: cuentos de animales frente a dinosaurios peligrosos con palabras y sonidos.",
+      "texto": "National geographic kids - tesoro de cuentos con sonidos amplía el juego a animales de todo el mundo con 39 botones. Este título se limita a 10 dinosaurios y a oír palabras y sonidos de ese pasado.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -45,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06cc9c52418707c3",
+  "encargo": 2,
+  "fuente_hash": "76e6eb7b7c5fbeb6",
   "origen": "meta-web"
 }

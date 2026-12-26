@@ -4,14 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a niños desde los 3 años en primeros pasos lectores que prefieren animales a villanos. Spider-Man busca vacas perdidas, patitos escapados, un gallo alto y una oveja atrapada.",
+      "texto": "Desde 3 años, quienes buscan primeros relatos con personajes familiares encuentran aquí a Spider-Man resolviendo apuros rurales. Vacas, patitos, un gallo y una oveja estructuran un rescate inmediato.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado a partir de 3 años, llega en tapa dura de 32 páginas y 216 g con 18 × 12 × 18 cm el 1 de abril de 2026 en Libros Disney. Ocupa el puesto nº 3448 en Libros de acción y aventura para niños el 26 de diciembre de 2026.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "editorial",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pequeña Biblioteca Disney. Iron Man construye un robot comparte colección de primeros pasos, pero sigue unas instrucciones para fabricar algo. Spider-Man. Cuentos de 3 minutos para ir a dormir reúne relatos nocturnos; este rescata vacas, patitos, un gallo y una oveja en la granja.",
+      "texto": "Junto a Pequeña Biblioteca Disney. Iron Man construye un robot comparte formato de iniciación, pero sustituye el taller mecánico por un rescate de corral. Frente a Spider-Man. Cuentos de 3 minutos para ir a dormir ofrece una sola escena de lectura directa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0681884fe7dbecc9",
-  "origen": "meta-web"
+  "fuente_hash": "c68c6e2c1a894a35",
+  "origen": "gemini-web"
 }

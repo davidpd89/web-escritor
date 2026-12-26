@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 4 años, puede interesar a niños que disfrutan de aventuras ilustradas sobre personajes que buscan su lugar. El viaje de Mio, un robot con componentes deteriorados y un origen desconocido, permite abordar el temor al rechazo y la aceptación de las diferencias personales.",
+      "texto": "De 4 a 8 años, quienes prefieren álbumes ilustrados con peso emocional siguen aquí el viaje de un robot averiado. Joe Todd-Stanton construye el recorrido de Mio desde un vertedero olvidado hacia una idea de valía propia. La traducción de Antonio Díaz acompaña un relato centrado en no encajar.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Cuarenta páginas en tapa dura, con 23 por 27 centímetros y 438 gramos, encajan en la recomendación de 4 a 8 años. El formato deja espacio a las escenas de taller y chatarra sin exigir tramos largos de lectura. Su brevedad facilita volver sobre las láminas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hermanos Tremending y el efecto mariposa comparte con El robot perdido la utilización de elementos científicos y tecnológicos como punto de partida de una aventura. Los hermanos afrontan las consecuencias de un experimento que altera el espacio y el tiempo, mientras Mio emprende una búsqueda relacionada con su identidad y su necesidad de pertenencia.",
+      "texto": "Respecto a Alicia en el país de las maravillas, conserva el trazo de Joe Todd-Stanton pero sustituye la fantasía literaria heredada por una fábula sobre piezas defectuosas. Con El gran viaje comparte la idea de trayecto, aunque aquí el motor es la reparación personal. No busca el ritmo de aventura de El Ruso.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408249290"
+        "isbn-9791387834845",
+        "isbn-9788410553521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "90123c0a15527fbf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5d1e596dc744d411",
+  "origen": "gemini-web"
 }

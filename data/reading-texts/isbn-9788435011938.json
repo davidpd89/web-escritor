@@ -4,21 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela breve y meditativa tienen aquí a Leopoldo Borges, geólogo y poeta enfermo. Compra una capilla ruinosa en el desierto del Namib para esperar el final y revisar fracasos y remordimientos familiares.",
+      "texto": "Lectores adultos de narrativa contemporánea acompañan a Leopoldo Borges, geólogo y poeta con un mal incurable. Compra una capilla ruinosa en el desierto del Namib para esperar el final en soledad.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Leopoldo Borges afronta un mal incurable y remordimientos familiares, con edad indicada de 18 años. La muerte, el aislamiento en el Namib y la búsqueda de amparo marcan el contenido delicado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "El Namib no ofrece silencio: un sismo nocturno abre un descenso bajo la iglesia y llega un viajero inesperado. La lectura se mueve entre destino, azar y la pregunta de si la muerte cierra o abre un diálogo.",
+      "texto": "Un sismo nocturno abre un descenso a los cimientos de la capilla del Namib. La llegada de un viajero empuja a Leopoldo a cuestionar destino, azar y si la muerte cierra todo diálogo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vidas y muertes de Abel Chivukuvuku sigue a un antiguo miembro de la UNITA en clave histórica angoleña. Todo sobre Dios reduce el escenario a una capilla en el Namib y a la espera íntima de Leopoldo Borges.",
+      "texto": "Vidas y muertes de Abel Chivukuvuku sigue a un antiguo miembro de UNITA en Angola. Todo sobre Dios se aleja de esa trayectoria política y encierra a un poeta enfermo en una capilla del Namib.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "62b4515ae1fe87e9",
+  "fuente_hash": "658957ddd7ea1bca",
   "origen": "meta-web"
 }

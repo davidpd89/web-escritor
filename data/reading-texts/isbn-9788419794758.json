@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quién es quién en Canarias, de Martín Alonso Fernández, se centra en las personas vinculadas a Canarias. Su clasificación temática relaciona las biografías con la economía y el poder político. El enfoque anunciado por el título es el de una obra sobre quiénes son esas personas, dentro de un ámbito geográfico delimitado.",
+      "texto": "Compendio de Martín Alonso Fernández, recomendado desde 15 años, para quienes siguen la política, la empresa y la cultura de las Islas. Recoge perfiles originados en Atlántico Hoy con voluntad crítica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cruza trayectorias, redes de influencia y contexto socioeconómico sin limitarse a semblanzas oficiales. En 328 páginas ofrece un mapa de consulta para interpretar quién marca agenda en el Archipiélago.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A toda máquina: China y la gran carrera por el futuro, de Dan Wang, comparte con Quién es quién en Canarias su relación temática con la economía y la actualidad. La diferencia principal es el objeto de atención: Martín Alonso Fernández se centra en quién es quién en Canarias, mientras que Dan Wang sitúa a China y su carrera por el futuro en el centro del libro. También cambia el alcance geográfico, de Canarias a China.",
+      "texto": "Con La España de dos pisos comparte el interés por las élites y la estratificación, pero baja al detalle nominativo del territorio canario. Frente a Reyes, jefes, ases y dioses, sustituye la tesis antropológica por la galería periodística.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410424470"
+        "isbn-9788410944367",
+        "isbn-9791387600617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "612417c737830edd",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "80f892a7ae889e2e",
+  "origen": "gemini-web"
 }

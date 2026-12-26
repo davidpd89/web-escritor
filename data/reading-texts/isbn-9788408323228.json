@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un éxito a fuego lento se identifica en el título como el n.º 2 de La flor de la sal, de Tabea Bach. Quien ya leyó el volumen inicial sigue aquí la serie en una novela de 408 páginas.",
+      "texto": "Segunda entrega para lectoras de saga rural y romántica ambientada en La Palma, en 408 páginas de Tabea Bach. La chef Julia ya tiene restaurante propio, la comunidad empieza a aceptarla y su relación con Álvaro es un refugio sereno antes del conflicto turístico.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta presenta este segundo volumen en tapa blanda, con 408 páginas. No aparece Kindle entre los formatos disponibles para esta entrega.",
+      "modulo": "encaje_documentado",
+      "texto": "El Mesón Flor de Sal funciona y Julia siente que pertenece a La Palma, pero un ambicioso proyecto turístico amenaza restaurante, jardín de sal y futuro de la isla. Defender las salinas y lo construido puede poner en riesgo su historia con Álvaro, entre amor, comunidad y valentía.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La flor de la sal. El sabor de un nuevo comienzo: 1 es el inicio de la misma serie de Tabea Bach. Un éxito a fuego lento se diferencia por su lugar posterior y por desplazar el foco del nuevo comienzo al éxito a fuego lento.",
+      "texto": "La flor de la sal. El sabor de un nuevo comienzo abre la serie con una isla que impone su compás. Un éxito a fuego lento pasa del comienzo a quedarse, proteger salinas y sostener comunidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408306207"
@@ -35,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b24ca61bb8a76823",
+  "encargo": 2,
+  "fuente_hash": "e7a28535bb773574",
   "origen": "meta-web"
 }

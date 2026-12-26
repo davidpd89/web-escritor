@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Petróleo mexicano, compañías extranjeras y más de medio siglo de saqueo del subsuelo ocupan 688 páginas de Francisco Martín Moreno. Espías, diputados corruptos, clérigos, abogados, notarios y guardias blancas pueblan esa historia oficial cuestionada.",
+      "texto": "México negro interesa a lectores de novela histórica sobre corrupción, espionaje y poder económico. Francisco Martín Moreno reconstruye mediante la ficción las maniobras de empresas extranjeras para controlar el petróleo mexicano. La historia abarca más de medio siglo y reúne a políticos, diplomáticos, religiosos y empresarios implicados en su explotación.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Chapopoteras donde afloraba el petróleo despiertan la codicia de grandes potencias en una nación mayoritariamente pobre. Diplomáticos que son hombres de negocios y mexicanos vendidos a petroleras extranjeras mueven la novela política.",
+      "texto": "El petróleo mexicano desencadena una lucha por la riqueza del subsuelo entre intereses nacionales y potencias extranjeras. La novela presenta una red de sobornos, espionaje y abusos sostenida durante décadas. Su enfoque combina intriga política y revisión crítica de la historia oficial mediante personajes vinculados a las compañías petroleras.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -21,20 +21,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 Mitos de la historia de México 1 comparte autor, Francisco Martín Moreno, y materia mexicana. México negro (edición 40 aniversario) es novela de 688 páginas sobre petróleo y poder.",
+      "texto": "100 Mitos de la historia de México comparte con México negro la revisión crítica de los relatos históricos establecidos. México ante Dios examina la influencia del clero católico en el siglo XIX mexicano. En México negro, Francisco Martín Moreno traslada esa mirada crítica a una ficción sobre el petróleo, la corrupción y los intereses extranjeros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786073848442"
+        "isbn-9786073848442",
+        "isbn-9786073863742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "ee634e9f8e796140",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

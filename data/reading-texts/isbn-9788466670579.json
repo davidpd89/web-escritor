@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ediciones B publicó en 2022 esta novela histórica de Andrea D. Morales, también incluida en narrativa contemporánea. Tiene 472 páginas y formatos en tapa dura, tapa blanda y Kindle.",
+      "texto": "Los últimos años del reino nazarí interesarán a lectores que buscan conocer los acontecimientos históricos desde perspectivas femeninas. La trayectoria de Morayma combina las responsabilidades de una esposa del sultán con las pérdidas personales provocadas por las decisiones políticas.",
       "evidencias": [
-        "editorial",
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El matrimonio de Morayma y Boabdil constituye el núcleo de una narración donde la intimidad familiar depende de la estabilidad del reino. El avance del asedio granadino y las disputas palaciegas convierten los afectos de la protagonista en elementos condicionados por intereses dinásticos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La biblioteca de Córdoba (Histórica) comparte autora y colección, pero pone Córdoba en el centro del título. La Guerra de las dos rosas. Estirpe (EDICION BESTSELLER), de Conn Iggulden, desplaza el conflicto a las dos rosas.",
+      "texto": "La duquesa bastarda y La última Sultana permiten acercarse a diferentes periodos de la historia medieval peninsular. La primera se remonta al siglo XIII, mientras la segunda concentra su atención en el desenlace del reino granadino y las consecuencias familiares de su desaparición.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466680400",
-        "isbn-9788417128180"
+        "isbn-9788466684255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "907e2ac6f08ee9de",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "616baf0ae7818482",
+  "origen": "chatgpt-web"
 }

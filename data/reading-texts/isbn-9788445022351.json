@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Sisí sitúa Necrópolis como entrega 02/06 de Los caminantes en Biblioteca Carlos Sisí. Quien sigue la saga debe leerla tras la primera parte; quien busca terror seriado entra en una historia ya empezada.",
+      "texto": "Segundo volumen de Los caminantes para quienes retomaron el brote de 2009 y quieren seguir la fractura entre el campamento y su líder. Carlos Sisí separa a Juan Aranda de Carranque tres meses después del inicio. Marcó el nº 31 en Zombis, vampiros y hombres lobo el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Minotauro ofrece tapa blanda de 496 páginas, Kindle y audiolibro. Con esa extensión, el audiolibro es la opción que cambia de verdad el modo de seguir Necrópolis frente a las dos lecturas en texto.",
+      "modulo": "encaje_documentado",
+      "texto": "Enfrenta una tregua frágil alentada por el doctor Rodríguez con el peligro de que el asentamiento se vuelva una necrópolis. Minotauro edita 496 páginas y 513 g en tapa blanda, Kindle y audiolibro, alternando ruta solitaria y cerco.",
       "evidencias": [
+        "sinopsis_editorial",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los caminantes nº 03/06 Hades Nebula: 3 (Biblioteca Carlos Sisí), de Carlos Sisí, continúa directamente después de Necrópolis. Frente a Cuentos de Ciencia Ficción: 2, de Howard Phillips Lovecraft, aquí manda la continuidad de una saga larga.",
+      "texto": "A diferencia de Los caminantes nº 03/06 Hades Nebula, se detiene en el desgaste de Carranque antes del traslado a la Alhambra. Frente a Necrosum, conserva el pulso de calle y asedio frente al cierre definitivo del ciclo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788445022375",
-        "isbn-9788412917857"
+        "isbn-9788445022771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c1f64a1ff29a9d5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fe3b62e01ac86111",
+  "origen": "gemini-web"
 }

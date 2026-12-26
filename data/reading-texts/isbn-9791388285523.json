@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De esta orilla a la otra, de Francisco José Cruz Pérez, es una obra de poesía cuyo título introduce la imagen del tránsito entre dos orillas. Forma parte de ITES, identificada en el título con el número 383, y se sitúa entre las publicaciones poéticas de Olé Libros.",
+      "texto": "A partir de 16 años, la poesía de Francisco José Cruz Pérez interesa a lectores atentos a la precisión formal. Cada composición desarrolla una experiencia autónoma mediante un lenguaje depurado y estructuras rigurosas. La valoración de Fabio Morábito destaca su claridad y una comprensión humana enriquecida por el paso del tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 80 páginas, De esta orilla a la otra se publica en tapa blanda dentro de la colección ITES de Olé Libros. Esta edición en castellano está identificada con el ISBN 9791388285523 y tiene fecha de publicación editorial 2026-07-13.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, De esta orilla a la otra propone una lectura poética que exige atención al lenguaje y a la forma. Los poemas condensan experiencias completas y reflexiones vinculadas a la madurez. La descripción disponible destaca la exigencia expresiva y la profundidad humana, sin identificar escenas violentas ni contenido sexual.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Francisco José Cruz Pérez construye poemas concebidos como unidades independientes, sin subordinarlos a una secuencia temática uniforme. La escritura busca expresar cada experiencia dentro de una forma precisa. El resultado propone una lectura detenida, centrada en la relación entre disciplina verbal, claridad y conocimiento adquirido con los años.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diáspora de la luz: 394 (ITES), de Mamen Pérez, comparte con De esta orilla a la otra: 383 (ITES) su pertenencia a la colección ITES. Ambos títulos utilizan imágenes relacionadas con el desplazamiento, pero Francisco José Cruz Pérez plantea el paso entre orillas, mientras Mamen Pérez introduce la dispersión de la luz.",
+      "texto": "En la noche mediante también concede importancia a la precisión verbal de cada poema, aunque su presentación destaca especialmente la musicalidad. Diario bizantino reúne una trayectoria poética completa en edición bilingüe. De esta orilla a la otra se caracteriza por composiciones autónomas y una construcción formal rigurosa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388285264"
+        "isbn-9791388032653",
+        "isbn-9791388054525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0e6d3ac60b57e85",
+  "encargo": 2,
+  "fuente_hash": "7105189a6104b038",
   "origen": "copilot-web"
 }

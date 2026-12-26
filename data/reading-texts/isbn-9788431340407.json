@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a lectores interesados en el cruce entre historia, derecho y política con una extensión contenida de 220 páginas. Quienes busquen narrativa de ficción o una panorámica ajena al marco jurídico-institucional no encontrarán aquí su terreno.",
+      "texto": "Volumen de 220 páginas para mayores de 18 años interesados en historia constitucional y fuentes de la Transición. Sirve a juristas e historiadores que buscan actas y voces reunidas de un seminario de 1997.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda encaja con una lectura directa de 220 páginas, fácil de transportar en mochila o cartera. Para un regalo solemne o conservación de archivo pesa menos que una edición cartoné, aunque cumple bien para consulta frecuente.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tramitación de la ley de 1976 y balances retrospectivos sobre la arquitectura democrática española. Adrián Magaldi Fernández contextualiza intervenciones de testigos con distancia historiográfica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guarda afinidad con El arte de perder: Alfonso Osorio, una biografía en transición (Política y Sociedad en la Historia de España), de Adrián Magaldi Fernández por el mismo autor y el interés en la transición política. Se separa de esa obra por su extensión más breve y por el foco puesto en el instrumento legal más que en el retrato biográfico.",
+      "texto": "Frente a El arte de perder, centra el foco en un texto normativo y sus debates antes que en el itinerario vital de un dirigente. Con Travesías biográficas comparte el interés documental, pero con eje legislativo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425919374"
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcf3cc9016fd38ca",
+  "encargo": 2,
+  "fuente_hash": "c64291eaa1a6ae26",
   "origen": "gemini-web"
 }

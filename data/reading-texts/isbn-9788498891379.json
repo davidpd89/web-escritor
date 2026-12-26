@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memoria de tinieblas: 102, de Eduardo Vaquerizo Rodríguez, combina fantasía y ciencia ficción. Su clasificación reúne ambos géneros de ficción especulativa y el título incorpora el número 102, dentro de la producción del autor publicada por Alamut.",
+      "texto": "A lectores de historia alternativa imperial se lo recomendaría por Alonso García de Castañeda, conjurado de alma dividida. Eduardo Vaquerizo Rodríguez refundó imperio con don Juan de Austria tras desaparición de Felipe II.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 408 páginas de Memoria de tinieblas: 102 corresponden a una edición en tapa dura de Alamut. El libro está publicado en castellano y lleva fecha editorial del 30 de septiembre de 2021.",
+      "modulo": "encaje_documentado",
+      "texto": "Asesinato de sabio de materiales emisivos puede acabar guerra de trincheras contra imperio otomano. Regresa Adelmón, revolucionario morisco y amigo de infancia, mientras directorado francés prepara expedición contra Columbias libres.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Danza de tinieblas: 90 comparte con Memoria de tinieblas: 102 la autoría de Eduardo Vaquerizo Rodríguez, la presencia de las tinieblas en el título y su vinculación con la ciencia ficción. La diferencia está en la amplitud de géneros: Danza de tinieblas: 90 se clasifica como ciencia ficción, mientras que Memoria de tinieblas: 102 incorpora también la fantasía.",
+      "texto": "Danza de tinieblas parte de Felipe II muerto antes de Lepanto y Juan de Austria en trono. Memoria de tinieblas sigue siglos de conjurados, guerra otomana y alianza inédita para defender Nueva Borgoña.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788498891249"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00e76bd95307b913",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f6586f33240f8f58",
+  "origen": "meta-web"
 }

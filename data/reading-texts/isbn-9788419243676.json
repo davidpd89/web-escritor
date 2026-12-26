@@ -4,32 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de Pilar Tena de 354 páginas, dentro de Tierras de la Nieve Roja según indica el título. No encaja con quien busque un libro infantil, relatos breves o una lectura de pocas páginas para terminar en una tarde. Tampoco es la opción de quien prefiera fantasía, misterio o novela histórica frente a la narrativa contemporánea.",
+      "texto": "Los ojos de la diosa interesa a lectores de ficción política sobre corrupción y relaciones de poder. Lita Tejero trabaja en Nueva York para Spain’92, una fundación vinculada a las conmemoraciones del Quinto Centenario. Su participación en los preparativos la acerca a intereses empresariales y políticos que alteran el sentido inicial del proyecto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los ojos de la diosa: 72 (Tierras de la Nieve Roja), de Pilar Tena, solo consta en tapa blanda en la edición de Tres Hermanas. Sus 354 páginas dan un volumen de grosor medio, apto para leer en casa y para llevar de viaje en una maleta o mochila amplia. Al no figurar Kindle ni audiolibro, quien lo quiera escuchar o leer en el móvil tendrá que contar con el ejemplar en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La preparación de los actos de 1992 proporciona un escenario institucional donde las apariencias públicas ocultan disputas privadas. Lita Tejero comienza su trabajo con entusiasmo, pero las gestiones de la fundación revelan tensiones que escapan a su control. La intriga se construye alrededor de la distancia entre la celebración oficial y los intereses que la sostienen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es Luciana: 78 (Tierras de la Nieve Roja), también de Pilar Tena y de la misma colección indicada en el título. Comparten autoría y colección; cambia el título y la numeración, 72 frente a 78.",
+      "texto": "Luciana también desarrolla una historia personal atravesada por secretos y relaciones de poder, pero sitúa su conflicto en una familia del Dublín de los años sesenta. Los ojos de la diosa traslada esas tensiones a una fundación vinculada a los actos de 1992 en Estados Unidos. Ambas muestran cómo una protagonista descubre intereses ocultos dentro de su entorno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419243799"
@@ -38,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bea5efdb87e6a30",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "54944b82d95ce399",
+  "origen": "copilot-web"
 }

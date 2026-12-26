@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras de comedia romántica caótica con bombero, embarazo y mentira a los padres. El estudio fotográfico que comparten dos amigas en zona antigua arde y cambia la rutina de una de ellas.",
+      "texto": "La comedia romántica de Ana y Rodrigo interesa a lectores que disfrutan de los enredos sentimentales con humor adulto. El incendio de un estudio fotográfico madrileño desencadena una relación complicada por un embarazo y una mentira familiar. Nekane, amiga y compañera de trabajo de Ana, interviene en las decisiones que multiplican los malentendidos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ana y Nekane trabajan juntas en un estudio de fotografía situado en el casco antiguo de Madrid. La aparición de Rodrigo, un bombero, altera la vida sentimental de Ana, mientras un embarazo y una falsedad dirigida a sus padres complican la situación. El conflicto se desarrolla como una sucesión de malentendidos que mezclan deseo, amistad y responsabilidades personales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tapa dura de Editorial Espasa y 432 páginas distinguen la nueva edición de lujo en Biblioteca Megan Maxwell. Consta también en tapa blanda, Kindle y audiolibro.",
+      "texto": "Melocotón loco reaparece en una edición especial de lujo de tapa dura, integrada en Biblioteca Megan Maxwell. Esta presentación de Editorial Espasa, publicada el 15 de abril de 2026, reúne 432 páginas. La distinción documentada respecto a otras presentaciones es su condición de edición especial, no una ampliación o revisión del contenido.",
       "evidencias": [
         "titulo",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las ranas también se enamoran se anuncia como romance internacional en edición especial. Melocotón loco se anuncia como comedia dulce y caótica, con incendio, bombero, embarazo y enredos por una mentira.",
+      "texto": "Las ranas también se enamoran comparte el interés por la química romántica, pero desarrolla una relación de alcance internacional. Hola, ¿te acuerdas de mí? se presenta como una historia más personal e íntima. Melocotón loco sitúa el romance en Madrid y utiliza el embarazo, la amistad entre Ana y Nekane y las mentiras familiares para construir una comedia de enredos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467081657"
+        "isbn-9788467081657",
+        "isbn-9788467081640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "695ba232a512286d",
-  "origen": "meta-web"
+  "fuente_hash": "cc60eaeae1546b90",
+  "origen": "copilot-web"
 }

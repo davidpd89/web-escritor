@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Morcillo Jareño convierte al padre millennial en centro de Mi padre es un Millennial (Infantil). Con 202 páginas y clasificación juvenil, la relación padre e hijo sostiene la lectura.",
+      "texto": "Lectores de 11 a 16 años reconocerán a Álex, de catorce, castigado sin videojuegos y con sueño de ser DJ. Un proyecto escolar lo lleva a investigar la adolescencia de su padre entre los 90 y principios de los 2000.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "202 páginas en tapa dura forman Mi padre es un Millennial (Infantil), de Jorge Morcillo Jareño, en Erizo Blanco. La edición en castellano tiene fecha editorial del 2 de febrero de 2026 y se clasifica en Juvenil y Narrativa juvenil. Tapa blanda, Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Álex discute con su padre por el fútbol, los videojuegos y su sueño de DJ, sin contenido delicado señalado. El tramo de 11 a 16 años encaja con un protagonista de catorce y un conflicto familiar cotidiano.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un trabajo de clase convierte la brecha entre Álex y su padre en investigación sobre discman, walkman y videoclubes. Los sistemas de 16 bits con gráficos pixelados sirven para entender una adolescencia sin móviles ni redes.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Proyecto Karón apuesta por ciencia ficción al estilo Ready Player One. Mi padre es un Millennial usa también videojuegos, pero los de 16 bits, para acercar a Álex a la juventud de su padre.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445014769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2902a9c7cecfd5e",
+  "encargo": 2,
+  "fuente_hash": "0ab3309b6420c311",
   "origen": "meta-web"
 }

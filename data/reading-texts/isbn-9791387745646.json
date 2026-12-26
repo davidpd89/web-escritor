@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario Sabina: 37, de Pablo L.T. Noval, se presenta como una obra de referencia vinculada a Sabina. Su clasificación en guías y referencia, junto con su inclusión editorial en ensayo y arte y diseño, la sitúa entre las publicaciones de consulta relacionadas con la cultura y la creación artística.",
+      "texto": "Obra de consulta por entradas para seguidores del repertorio de Joaquín Sabina que quieran rastrear citas y guiños. Pablo L.T. Noval recorre su discografía antes de desglosar más de cuatrocientos términos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Visor Libros presenta Diccionario Sabina: 37 en una edición de tapa blanda de 162 páginas. El volumen de Pablo L.T. Noval está publicado en castellano, lleva el ISBN 9791387745646 y tiene fecha de publicación editorial 2026-07-08.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El cruce entre versos, historia y lecturas subyacentes ordena estas 162 páginas de Visor Libros. Permite tanto la lectura seguida como el picoteo puntual para localizar el origen de una referencia.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Universo de BTS, de Saumya Malik, comparte con Diccionario Sabina: 37 el interés por una referencia concreta del ámbito cultural. La diferencia está en la presentación: Pablo L.T. Noval utiliza la estructura anunciada de un diccionario centrado en Sabina, mientras Saumya Malik propone una aproximación al universo de BTS.",
+      "texto": "El Universo de BTS comparte la vocación de repertorio para fans, pero gira hacia anécdotas, citas y trivias de un grupo pop. 75 años de estrenos de cine cambia la canción por el inventario cartelero de Madrid.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388177118"
@@ -42,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6387340e8996fbd9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "87a0b86136ba7d10",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen series de cómic y novela gráfica y quieren continuar una historia ya empezada. El título lo identifica como el n.º 3, así que no es el punto de entrada para quien no haya leído los números anteriores.",
+      "texto": "Lectores adultos de manga romántico con premisa fantástica llegan aquí a un centro de investigación muy peculiar. Se estudia por qué hay personas que nacen como tenedores o pasteles, con ensayos clínicos y fármacos que suprimen el gusto del tenedor.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cooperar por su futuro obliga a los protagonistas a someterse a pruebas sobre su propia naturaleza. El conflicto mezcla el laboratorio, la pérdida del sentido del gusto y unos sentimientos mutuos que quedan expuestos cuando el cuerpo deja de responder como antes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, el formato habitual para seguir una serie de 220 páginas número a número. Esa edición de Panini España se lee con comodidad y se guarda junto a los demás volúmenes de la colección.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Love from the tip of the tongue n.1, de An Momose, es el inicio de la misma serie de An Momose, así que sirve para empezar desde el principio. Love from the tip OF the tongue n.3, de An Momose, continúa esa serie en su tercer número, con 220 páginas.",
+      "texto": "Love from the tip of the tongue es la entrega anterior de esta misma historia de tenedores y pasteles, necesaria para seguir los ensayos. No puedo ser solo tu amigo, de An Momose, cambia el laboratorio por un romance boys love entre amigos, sin fármacos ni gusto suprimido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370137205"
+        "isbn-9788411617871",
+        "isbn-9788411619059",
+        "isbn-9788410471795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06ca1255ef756c13",
+  "encargo": 2,
+  "fuente_hash": "6e0365c6806fdc11",
   "origen": "meta-web"
 }

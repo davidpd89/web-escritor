@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance en castellano que buscan una novela de Iñigo Aguas y aceptan una extensión larga, de 488 páginas, en la edición de Crossbooks. El título, La teoría del odio (Ficción), sitúa el conflicto en el odio, así que no encaja con quien busque no ficción, una historia breve para una tarde o un romance navideño de relatos. Tampoco encaja con quien prefiera leer en otro idioma, porque esta edición es en castellano.",
+      "texto": "Encaja desde los 16 años entre quienes buscan romance LGBTQ+ con suspense y protagonistas de entornos económicos opuestos. La posición privilegiada de Alastair contrasta con la necesidad urgente de Cody de conseguir dinero para escapar de una amenaza personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda y en Kindle, en edición de Crossbooks. El papel suma 488 páginas para leer y prestar; el Kindle reduce el peso cuando se lee fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza en los 16 años. La trama incluye referencias a un intento de asesinato, amenazas relacionadas con la salida de prisión de un agresor y situaciones de peligro físico, además de componentes propios del romance erótico.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La inminente liberación del agresor de Cody establece una cuenta atrás que condiciona sus decisiones. Su encuentro con Alastair, cuya posición empresarial depende de mantener el control de su vida, convierte las diferencias económicas y personales en parte del conflicto romántico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Cómo matar a un cisne 1 (Titania fresh), de Iñigo Aguas, cuyo título lo identifica como el n.º 1. También se compara con 10 citas a ciegas (Ficción), de Ashley Elston, con autoría distinta y otro planteamiento de citas en el título.",
+      "texto": "Amor y otros delitos también sitúa el peligro criminal dentro de una premisa sentimental. Allí la protagonista ocupa el centro de las sospechas, mientras que esta novela desarrolla la relación entre un heredero millonario y un joven amenazado por alguien que intentó asesinarlo.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410391680",
-        "isbn-9788408234401"
+        "isbn-9788408334859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8348583f232585f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9500b2b6576bf650",
+  "origen": "chatgpt-web"
 }

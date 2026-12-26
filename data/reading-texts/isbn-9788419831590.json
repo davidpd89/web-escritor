@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance en una novela de 336 páginas de Mai M. Moreno. Quien prefiera otro género o una lectura infantil encontrará aquí una propuesta distinta, señalada también como Romántica en el título.",
+      "texto": "Desde los 14 años, Entre líneas interesa a lectores de romances juveniles sobre amistades rotas y reencuentros. Dan comparte versiones musicales en TikTok mientras duda de su futuro profesional, y Hannah intenta distanciarse de sus recuerdos. La música conecta sus experiencias y devuelve importancia a una separación que ninguno ha terminado de comprender.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre líneas (Romántica), de Mai M. Moreno, puede leerse en tapa blanda o en Kindle, y la elección depende sobre todo de dónde se vaya a leer. La tapa blanda de Fandom Books da el ejemplar en papel de 336 páginas para leer en casa, prestarlo o guardarlo en la estantería. El Kindle evita cargar con ese volumen y permite llevarlo en el móvil para ratos cortos fuera de casa o alternarlo con otros libros sin llevarlos encima.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 14 años y el conflicto se centra en una ruptura afectiva sin explicaciones. Dan arrastra incertidumbre sobre su futuro después de graduarse, mientras Hannah evita establecer vínculos duraderos por recuerdos dolorosos. La nostalgia, el sentimiento de abandono y las dificultades para afrontar el pasado constituyen los principales elementos sensibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dan y Hannah fueron amigos cercanos hasta que ella desapareció de su vida cuatro años atrás. El reencuentro durante una fiesta de verano reabre preguntas sobre aquella separación y sobre las decisiones que ambos han tomado desde entonces. La música, las canciones y las palabras no expresadas articulan una historia de sentimientos pendientes y búsqueda de identidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Mi primer amor (Love Army 1) (Wattpad), de Elsa M.R., por el romance dirigido a público juvenil. Se diferencia en la autoría, Mai M. Moreno, y en que el título Entre líneas (Romántica) no lo identifica como parte numerada de una serie.",
+      "texto": "Mi primer amor también vincula música, amistad y sentimientos juveniles, pero sitúa su historia en el entorno del k-pop y Seúl. Seguimos siendo tú y yo continúa esa serie con nuevos conflictos románticos relacionados con la música. Entre líneas desarrolla un reencuentro después de cuatro años de separación y utiliza las canciones como vínculo con el pasado compartido.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788417671761",
         "isbn-9788417671471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d7c45a113ee870e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f2a4b7f4c598f349",
+  "origen": "copilot-web"
 }

@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee manga y busca empezar una serie breve, porque el título lo identifica como el n.º 01/03. Quien prefiera una historia cerrada en un solo tomo tendrá que continuar con los siguientes volúmenes de Shou Harusono.",
+      "texto": "El primer volumen de ¡Brilla en el escenario! interesa a lectores desde los 14 años que buscan historias sobre cambios personales y actividades escolares. Asahi Oniwa acaba de llegar a un instituto y se incorpora al Club de Teatro después de conocer a Imari. La escasez de miembros y una actuación cercana convierten su decisión en una prueba de confianza.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de 200 páginas pensada para llevar y leer por tomos. No hay opción digital en los formatos disponibles, así que la lectura es en papel.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, la historia aborda las inseguridades de Asahi al comenzar en un instituto y participar en una actividad desconocida. Su admiración por Imari influye en la decisión de entrar en el Club de Teatro. La obligación de actuar en apenas un mes introduce presión escénica y dudas sobre las propias capacidades.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Asahi Oniwa conoce a Imari durante la presentación de actividades de su nuevo instituto y decide visitar el Club de Teatro. La falta de integrantes obliga al grupo a preparar una actuación en un plazo breve. El conflicto combina la admiración por un estudiante mayor con el temor de Asahi a haber elegido una actividad para la que todavía no está preparado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es ¡Brilla en el escenario! nº 02/03: 2 (Manga Josei), también de Shou Harusono, porque continúa la misma serie. Frente a este primer tomo, ese segundo volumen presupone haber leído el inicio.",
+      "texto": "El segundo tomo de ¡Brilla en el escenario! continúa las actividades teatrales con una representación para el festival cultural y las consecuencias de las críticas recibidas. El tercero incorpora una audición y los últimos momentos compartidos con los estudiantes mayores. Esta primera entrega presenta a Asahi, su admiración por Imari y las dificultades de incorporarse a un club con pocos integrantes y una actuación próxima.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791387781590"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cee7bf65ac91b84",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a35cb519278a19bb",
+  "origen": "copilot-web"
 }

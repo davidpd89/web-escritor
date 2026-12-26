@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diamante vive con su familia en el Londres victoriano y tapa con heno los agujeros tras su cama para frenar el aire frío. Ese gesto provoca la visita del Viento del Norte, convertido en una hermosa dama, y una amistad ligada al bien, la generosidad y el destino.",
+      "texto": "Desde los 12 años, se recomienda a lectores de fantasía clásica que disfruten de aventuras con significado moral. La amistad entre un niño de origen humilde y una personificación del viento permite explorar la bondad y el destino mediante situaciones extraordinarias.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ático de los Libros presenta Más allá del viento del norte el 30 de noviembre de 2026 como edición limitada en tapa dura con cantos pintados. Son 400 páginas de George MacDonald, mentor de Lewis Carroll.",
+      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta tirada limitada de la novela de George MacDonald. Incorpora las ilustraciones de Arthur Hughes y la traducción de Joan Eloi Roca, elementos relevantes para quienes buscan una presentación de colección.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "fecha_publicacion",
-        "numero_paginas",
         "autores",
+        "edicion",
+        "otros_papeles",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Recomendada desde los 12 años, sus 400 páginas permiten abordar una aventura fantástica de extensión considerable. La encuadernación rígida y las ilustraciones acompañan una lectura que puede repartirse en varias sesiones, tanto individuales como compartidas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "edicion",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La princesa y los trasgos: 39 (Las Tres Edades) y Lilith comparten autoría de George MacDonald con esta historia de Diamante. Tercer viaje al Reino de la Fantasía, de Geronimo Stilton, anuncia en cambio un viaje con el Dragón de la Fantasía, lejos del Londres victoriano de partida.",
+      "texto": "La princesa y los trasgos comparte el protagonismo infantil dentro de un entorno fantástico, aunque parte de la vida de una princesa en un castillo. Más allá del viento del norte comienza en la precariedad del Londres victoriano y convierte el encuentro con el viento en una aventura de aprendizaje moral.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788478447343",
-        "isbn-9788412726244",
-        "isbn-9788408081210"
+        "isbn-9788478447343"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5dceab477156ccc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6139f4f6779075f7",
+  "origen": "chatgpt-web"
 }

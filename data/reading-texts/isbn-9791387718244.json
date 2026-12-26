@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Linda Bondestam cuenta Vengavá: La historia de un robot valiente en 88 páginas. Álbumes lo incluye en fantasía, ciencia ficción, infantil y familia y crianza. El robot valiente del subtítulo es el protagonista anunciado para público infantil.",
+      "texto": "Desde los 5 años, se recomienda a niños interesados en los robots y las historias sobre la ayuda a los demás. Linda Bondestam utiliza un personaje artificial de carácter amable para introducir preguntas sobre la tecnología, la convivencia y las consecuencias de los conflictos humanos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vengavá: La historia de un robot valiente suma 88 páginas en tapa dura con Álbumes. No consta Kindle ni audiolibro entre los formatos disponibles. La publicación editorial en castellano es del 16 de febrero de 2026.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 88 páginas en tapa dura, el álbum presenta una extensión considerable para su edad inicial recomendada de 5 años. Las ilustraciones de Linda Bondestam acompañan cuestiones como la automatización y la guerra, que pueden comentarse con un adulto durante la lectura.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles",
+        "edad_recomendada",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El robot perdido: Un álbum ilustrado sobre la identidad, la autoestima y el valor de lo diferente: 14 (Àlbums Locomotora), de Joe Todd-Stanton, comparte el robot protagonista. Vengavá: La historia de un robot valiente se diferencia por subrayar la valentía en el subtítulo.",
+      "texto": "Doraemon nº 08/15 comparte la presencia de un robot cercano a los seres humanos y capaz de despertar simpatía. Las aventuras del gato robótico privilegian la diversión, mientras Vengavá utiliza su protagonista para examinar las consecuencias sociales y ambientales del progreso tecnológico.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387883157"
+        "isbn-9791388103957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "577e37782c69332f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a88196b5b32c4136",
+  "origen": "chatgpt-web"
 }

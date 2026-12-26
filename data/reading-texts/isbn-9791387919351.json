@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien empieza a dibujar anime y quiere construir personajes desde la figura humana encuentra aquí una guía de iniciación. El recorrido sigue pasos claros para entender cómo se levanta un cuerpo antes de darle rasgos propios.",
+      "texto": "Quien empieza a dibujar anime y tiene 9 años o más trabaja aquí la figura humana. La guía recorre los pasos para construir personajes propios de forma clara y sencilla.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La referencia es 9 años para un manual de dibujo sin contenido delicado señalado. El aprendizaje se concentra en la base corporal del personaje de anime y en crear figuras propias.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La figura humana ordena todo el aprendizaje, como base previa a cualquier personaje de anime. La lectura es práctica y progresiva, centrada en comprender proporciones y construcción corporal con explicaciones sencillas.",
+      "texto": "La figura humana actúa como base de cualquier personaje de anime. El recorrido es paso a paso, orientado a comprender proporciones y construcción antes de inventar personajes completos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo dibujar manga trabaja también la figura humana para crear personajes, con un enfoque paso a paso muy cercano. La diferencia está en el término de partida, anime frente a manga, y en que aquel volumen insiste más en trucos y creatividad.",
+      "texto": "Cómo dibujar manga nº 02 también parte de dominar la figura humana para crear personajes. La diferencia está en el foco nombrado, anime frente a manga, con explicaciones y trucos en ambos casos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387919337"
@@ -31,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "440079c62ee21df6",
+  "fuente_hash": "1e1226a938234ef4",
   "origen": "meta-web"
 }

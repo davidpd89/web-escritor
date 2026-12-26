@@ -1,42 +1,45 @@
 {
   "id": "isbn-9788419213600",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ellas (Ciencia), de Xulio Gutiérrez, condensa su propuesta infantil en 36 páginas. Quien busque ciencia para primeros lectores y una lectura corta tiene aquí esa medida. No sirve a quien necesite un libro extenso para varias sesiones largas.",
+      "texto": "A partir de 7 años, resulta idóneo para lectores curiosos por la conducta animal que prefieran casos reales antes que fábulas. Xulio Gutiérrez repasa en 36 páginas el papel de las hembras en dieciséis especies, desde bisontes europeos hasta orcas y bonobos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "36 páginas en tapa dura de Kalandraka Editora protegen un libro infantil breve pensado para hojear muchas veces. La cubierta rígida ayuda a conservarlo en una estantería infantil y a entregarlo como regalo. Es el formato disponible para Ellas (Ciencia).",
+      "modulo": "edad_y_formato",
+      "texto": "Publicado en tapa dura por Kalandraka Editora con 390 g, ofrece un pliego breve y manejable para la franja desde 7 años. Las láminas de Lucía Cobo equilibran precisión naturalista y metáfora, con presencia en el nº 3187 en Libros de naturaleza, libros para niños el 26 de diciembre de 2026.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "otros_papeles",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason, ambos títulos nombran la ciencia. Ellas (Ciencia) es de Xulio Gutiérrez y no anuncia un tema corporal en su título.",
+      "texto": "Frente a ¨que Pasa en un Hormiguero?, centrado en la organización de una colonia concreta, aquí se contrastan estrategias de supervivencia en dieciséis grupos distintos. Con Aprende ciencia con Mon. Las estaciones comparte el interés divulgativo, pero cambia el ciclo climático por retratos de matriarcado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408294825"
+        "isbn-9788408295709",
+        "isbn-9788491428961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0ce7243d281e65b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a10c6ac39a366885",
+  "origen": "gemini-web"
 }

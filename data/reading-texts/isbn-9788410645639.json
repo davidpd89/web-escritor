@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Rueda escribe No me llames traidor, una novela de misterio y thriller de 448 páginas editada por Harpercollins. Encaja con quien acepta una lectura larga centrada en la tensión y en la idea de traición que anuncia el título. Queda lejos de quien busca un libro infantil, una historia breve para terminar en una sentada o un ensayo sin trama.",
+      "texto": "Beto Romero, agente español acusado de vender secretos a Rusia, se cuenta en tres versiones para lectores de novela de espionaje. Él niega ser traidor desde la cárcel mientras el servicio secreto lo señala como agente doble.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Harpercollins ofrece No me llames traidor únicamente en tapa blanda, pese a sus 448 páginas. Eso significa cargar con el volumen completo si se lee fuera de casa, a cambio de poder prestarlo o dejarlo en la mesilla sin depender de un aparato. La lectura en móvil y la escucha en audiolibro no están entre las alternativas registradas.",
+      "modulo": "encaje_documentado",
+      "texto": "La versión de Beto, la oficial con documentos y la de un periodista se contradicen puerta a puerta. Operaciones encubiertas y caza de brujas ponen en jaque la seguridad nacional y la línea entre héroe y traidor.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Líneas rojas: Espionaje, lealtades, traiciones y engaños: una de las operaciones más peligrosas de Mikel Lejarza (No ficción) comparte autor, Fernando Rueda, y el terreno de las traiciones. Se diferencia porque su título lo marca como no ficción, frente a No me llames traidor.",
+      "texto": "Líneas rojas también sigue infiltrados españoles con Fernando Rueda, pero en no ficción sobre Mikel Lejarza y una banda mafiosa. El mentiroso abre la trilogía de Illumbe de Mikel Santiago, lejos de Rusia y Beto Romero.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410197282"
+        "isbn-9788410197282",
+        "isbn-9788410381544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc8e02c72767bffa",
+  "encargo": 2,
+  "fuente_hash": "725780684f22c325",
   "origen": "meta-web"
 }

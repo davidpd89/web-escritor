@@ -4,54 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonia Hodgson firma The Raven Scholar, novela épica de fantasía de 672 páginas. El título se mantiene en inglés en la edición en castellano. Esa extensión marca una lectura larga dentro del género anunciado.",
+      "texto": "Lectores desde 15 años de fantasía épica con asesinato encontrarán aquí el tomo 1 de Eternal Path Trilogy. Siete aspirantes marcados por animal sagrado compiten tras abdicar el emperador Bersun.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 15 años, con un aspirante muerto antes del desenlace y amenaza de muerte para Neema Kraa. Intrigas, ambición y fuerzas oscuras ponen en riesgo también la caída de todo un imperio.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Guerreros, estrategas y mentes brillantes se enfrentan en pleno verano y un octavo contendiente aparece empezadas las pruebas. Erudita excéntrica, Neema investiga y podría acabar en el trono sin desearlo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Oz Editorial presenta The Raven Scholar, de Antonia Hodgson, como edición especial limitada con cantos pintados. La encuadernación indicada es tapa dura. Su fecha es el 23 de marzo de 2026 y suma 672 páginas en castellano. El ISBN de esta versión limitada es 9788418431227.",
+      "texto": "Tapa dura limitada con cantos pintados y traducción de Claudia Casanova distinguen esta edición de Oz Editorial. Son 672 páginas para conservar el inicio de trilogía, sin formato blando citado.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "autores",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato recogido para The Raven Scholar. El volumen especial con cantos pintados de Antonia Hodgson llega a 672 páginas. No figuran Kindle, tapa blanda ni audiolibro entre las opciones. Esa única versión impresa lleva el ISBN 9788418431227.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "isbn13"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Herederas de sombras (edición especial con cantos pintados): Tres hermanas. Tres legados (Ficción crossover) comparte los cantos pintados y anuncia tres hermanas. Sight Unseen. Bajo el mismo hechizo: Edición con cantos tintados pone el hechizo en primer plano.",
+      "texto": "Gravespell mezcla dark academia, magia y romance enemies to lovers con sospechas. The Raven Scholar pone sucesión imperial y crimen entre aspirantes, frente a tres hermanas y legados en Herederas de sombras.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427250833",
-        "isbn-9788408318729"
+        "isbn-9788427250833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70691ccf71e92980",
+  "encargo": 2,
+  "fuente_hash": "5d126d685cf5805a",
   "origen": "meta-web"
 }

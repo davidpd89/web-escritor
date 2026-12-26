@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes disfruten de la narrativa breve decimonónica tienen en Pequeñas almas un volumen de 304 páginas sobre infancias marcadas por la carencia. Matilde Serao reúne piezas como La florista, Juegos y Los desplazados.",
+      "texto": "A partir de 18 años, quienes leen narrativa breve de época hallarán diez estampas de Matilde Serao sobre la Italia de finales del siglo XIX. La mendicidad de la vendedora en La florista o el desarraigo de Los desplazados sostienen el tono.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado desde los 18 años, el conjunto expone miseria, explotación infantil y fatalismo sin suavizar el golpe. Piezas como Perdición o La florista pueden resultar duras para quien busque estampas costumbristas amables.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El contraste entre la dureza material de finales del siglo XIX en Italia y la vitalidad infantil sostiene estas diez piezas. Cada relato observa cómo sobreviven y miran el mundo personajes expuestos a la calle y al destino.",
+      "texto": "Reúne piezas cortas de registro realista donde el asombro cotidiano convive con la estrechez material. El conflicto no gira en torno a una trama única, sino a cómo sobrevive cada menor ante un entorno cerrado.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la hora de la rata se emparenta con Pequeñas almas por el formato de conjunto de relatos atentos a la vulnerabilidad y al tiempo. A diferencia de esa recopilación de Nelson Loranca, aquí el marco es la Italia del siglo XIX.",
+      "texto": "Frente a El despertar y otros relatos, el foco abandona la burguesía para retratar la calle pobre napolitana con mirada coral. Con Cuentos completos cambia el ingenio esteticista por una crónica social mucho más áspera.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388356384"
+        "isbn-9788408309543",
+        "isbn-9791370093167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74aee3f4abc5527c",
+  "encargo": 2,
+  "fuente_hash": "ce95e5bb63c84982",
   "origen": "gemini-web"
 }

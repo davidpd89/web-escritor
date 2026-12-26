@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Más cuentos de 5 minutos reúne 6 cuentos en 1 solo libro de Bluey, dentro de Cuentos infantiles. Sus 160 páginas y la fecha del 20 de noviembre de 2025 lo sitúan como recopilatorio amplio frente a los cuentos únicos de la misma colección.",
+      "texto": "Desde los 4 años, conviene a familias que prefieren historias independientes para sesiones cortas de lectura. La recopilación alterna juegos, visitas y situaciones domésticas protagonizadas por Bluey y su entorno. Su estructura permite escoger un episodio sin tener que recordar una trama anterior y facilita mantener una rutina de cuentos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas tiene el recopilatorio impreso en tapa dura de Beascoa. La alternativa disponible es Kindle.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se puede seleccionar una historia para leer antes de acostarse o aprovechar un momento breve del día. La colección incluye La Doctora, La Garra, Clases de Natación, Unicorsio, La Pelota de Yoga y Mariposas. Como los relatos son independientes, también permite alternar los favoritos y comentar los distintos juegos que aparecen.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Está recomendado a partir de 4 años y reúne 160 páginas en tapa dura, con alternativa Kindle. Aunque el volumen es extenso para esa edad, contiene 6 cuentos concebidos para sesiones de unos 5 minutos. Las ilustraciones a color y la posibilidad de leer cada historia por separado hacen que no sea necesario abordar todo el libro seguido.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Un cuento - Con amor de Bluey (Cuentos infantiles) ofrece un cuento único frente a los 6 cuentos reunidos aquí. Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (Pequeñas manitas) se diferencia por su planteamiento de libro juguete.",
+      "texto": "A dormir comparte los personajes y las situaciones familiares, pero desarrolla una historia centrada en el descanso, frente a la variedad temática de esta recopilación. Abuelitas también utiliza el juego cotidiano como motor del relato, aunque se concentra en una única discusión divertida sobre lo que pueden hacer las abuelas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448865108",
-        "isbn-9788448869991",
-        "isbn-9788448870355",
-        "isbn-9788448870812"
+        "isbn-9788448865108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00c4f4f0051992d8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "74845cc63ce95391",
+  "origen": "copilot-web"
 }

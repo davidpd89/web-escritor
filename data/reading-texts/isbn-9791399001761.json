@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zamora concentra los 50 lugares mágicos que reúnen Alberto Hernández Valle y Eduardo Cabrero Alonso. 50 lugares mágicos de Zamora: 38 (viajar) se ordena como selección de lugares de una provincia concreta.",
+      "texto": "Viajeros de escapada corta que buscan mitos y ermitas antes que monumentos canónicos hallan aquí una brújula provincial. Alberto Hernández Valle y Eduardo Cabrero Alonso reúnen 240 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "240 páginas en castellano dedican Alberto Hernández Valle y Eduardo Cabrero Alonso a 50 lugares mágicos de Zamora: 38 (viajar). Cydonia lo edita en tapa blanda con fecha 2026-03-19. El 38 de viajar y los 50 lugares de Zamora identifican esta guía frente a otros destinos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Relaciona bosques, ríos y enclaves olvidados con relatos de brujas, tesoros y apariciones en una edición de 320 gramos. Publicada por Ediciones Cydonia, privilegia la memoria oral sobre el itinerario técnico.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "medidas_y_peso",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sintoniza con León de leyenda en el rastreo de prodigios comarcales, aunque acota el mapa a la provincia zamorana. Difiere de Peregrinación de Shikoku al proponer paradas dispersas en lugar de un camino espiritual continuo.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388299445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a67375c8be5e0e03",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2819f35c7495a202",
+  "origen": "gemini-web"
 }

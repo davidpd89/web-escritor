@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los asesinatos en la Costa del Sol constituyen el eje del pack de Mari Jungstedt, pensado para lectores adultos interesados en el misterio criminal. La referencia a la serie Málaga sitúa la propuesta en un escenario español concreto, mientras que el título vincula a su autora con la novela nórdica.",
+      "texto": "Seguidores de la novela nórdica trasladada a Málaga empiezan aquí con Héctor Correa y Lisa Hagel. El pack reúne las dos primeras novelas de la serie, entre Ronda, la Costa del Sol y Suecia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El ISBN 9791388136092 corresponde a un volumen de 680 páginas en tapa blanda, publicado por Ediciones Maeva. Esta presentación en castellano tiene fecha editorial del 2026-07-01 y se identifica en los datos de edición como Tapa blanda · Maeva Ediciones.",
+      "modulo": "encaje_documentado",
+      "texto": "Florián Vega se queda haciendo fotos en el Puente Nuevo de Ronda y aparece destrozado en un barranco, caso asignado a Héctor Correa en Málaga. La segunda novela suma una pareja asesinada con flechas en un jacuzzi al norte de Suecia, con Lisa Hagel junto a Correa.",
       "evidencias": [
-        "isbn13",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Ediciones Maeva agrupa en tapa blanda las dos primeras novelas de la serie Málaga de Mari Jungstedt, Antes de que lleguen las nubes y En el lado oscuro de la luna. La traducción de Carmen Montes Cano reúne ambos casos de Correa y Hagel en 680 páginas.",
+      "evidencias": [
         "editorial",
-        "edicion",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agua pasada: En Beresteira, nadie muere por azar comparte con el pack de Mari Jungstedt el interés por las muertes vinculadas a un lugar concreto. La diferencia está en la localización anunciada: Beresteira en el libro de Rodrigo Carretero y la Costa del Sol en la serie Málaga.",
+      "texto": "El Mentalista abre la colaboración de Camilla Läckberg y Henrik Fexeus en clave de thriller. Este pack sitúa la investigación en Málaga y Ronda, con Correa y la profesora sueca Lisa Hagel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387664978"
+        "isbn-9788408268284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14fd9ccf7b176efa",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cc40e3bee4a14c07",
+  "origen": "meta-web"
 }

@@ -4,51 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y narrativa contemporánea que siguen a Carley Fortune y quieren la edición especial película. No encaja con quien busca un ensayo sobre cine ni con quien evita las historias centradas en relación sentimental.",
+      "texto": "Todos nuestros veranos interesa a lectores de romances construidos entre recuerdos adolescentes y reencuentros adultos. La relación de Percy y Sam se desarrolla durante seis veranos en Barry's Bay y queda marcada por una ruptura. El regreso de ella, más de una década después, convierte los errores del pasado en el principal obstáculo sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Barry's Bay funciona como punto de unión entre dos etapas de la vida de Percy y Sam. La novela alterna el peso de una amistad que se transformó en amor con las consecuencias de decisiones que siguen sin resolverse. El conflicto gira alrededor de la responsabilidad personal y la posibilidad de reconstruir una relación después de una separación prolongada.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se identifica como edición especial película de Todos nuestros veranos (edición especial película) (Best Seller | Ficción), en libro de bolsillo de Penguin Bolsillo. Consta de 336 páginas en castellano y fecha de publicación editorial de 2026-06-04.",
+      "texto": "Todos nuestros veranos se presenta en una edición especial película, publicada en formato de bolsillo y traducida por María del Mar López Gil. La novela de Carley Fortune también inspiró la serie Todos nuestros años de Prime. Esta presentación permite identificar una versión concreta de la historia de Percy y Sam, cuyo reencuentro transcurre en Barry's Bay.",
       "evidencias": [
         "titulo",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 336 páginas en libro de bolsillo. Ese tamaño facilita llevarlo en bolso y compartirlo tras el visionado vinculado a la edición especial película.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "traduccion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y línea con Esta vez será diferente (Best Seller | Ficción) y con Te veo en el lago (Best Seller | Ficción), ambos y centrados en romance. Todos nuestros veranos (edición especial película) (Best Seller | Ficción) se distingue por presentarse como edición especial película, mientras los otros dos mantienen la edición estándar dentro de narrativa contemporánea.",
+      "texto": "Un verano dorado comparte Barry's Bay y el entorno de los Florek, aunque cambia el reencuentro entre Percy y Sam por la relación entre Alice y Charlie. Esta vez será diferente también utiliza visitas estivales repetidas, pero su conflicto nace de una atracción que los protagonistas intentan contener, no de una amistad adolescente interrumpida.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147111",
-        "isbn-9788410381377"
+        "isbn-9791387871581",
+        "isbn-9791388147111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54d507ddb2f14b9e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a48d97f7eafc2c26",
+  "origen": "copilot-web"
 }

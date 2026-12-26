@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Naturalezas muertas con minerales: 8 (Ucronía) encaja con quien busca relatos de fantasía y ciencia ficción de Lola Robles para leer por piezas en 164 páginas. No encaja con quien prefiera una novela larga y continua o una lectura infantil.",
+      "texto": "Trece cuentos de 164 páginas que cruzan lo insólito con lo cotidiano, indicados para lectores de narrativa especulativa breve. Conviene a quienes ya conocen la firma de Lola Robles en Kaótica Libros.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda encaja con un libro de relatos de 164 páginas que se abre por una pieza concreta y se lleva sin cargar una edición rígida. Si se va a consultar a menudo, conviene proteger la cubierta flexible para que no se doble en el bolso.",
+      "modulo": "encaje_documentado",
+      "texto": "Fenómenos invisibles y lazos con el entorno irrumpen en escenas de apariencia cercana sin resolver el misterio. El interés reside en la empatía hacia los personajes frente a lo inexplicable.",
       "evidencias": [
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación por autora es La rosa de las nieblas, de Lola Robles, útil para seguir con la misma firma después de este libro. Naturalezas muertas con minerales: 8 (Ucronía) se presenta como relatos de fantasía y ciencia ficción, así que sirve para decidir si se prefiere leer por piezas o pasar a otro título de la autora.",
+      "texto": "Frente a La rosa de las nieblas, fragmenta la especulación en estampas cortas en vez de una misión sostenida. Con Historias Imposibles comparte el umbral poroso de lo real, aunque aquí asoma el costumbrismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412931426"
+        "isbn-9788412931426",
+        "isbn-9788412760057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca2c3115aba2080f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "063accfedbf3bd78",
+  "origen": "gemini-web"
 }

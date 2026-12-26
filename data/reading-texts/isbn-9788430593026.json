@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "176 páginas en tapa dura reúnen Federico Garcia Lorca Para Niños, de Federico García Lorca, en Tikal-susaeta. La editorial lo incluye en poesía e infantil, con publicación del 1 de enero de 2002.",
+      "texto": "Los niños que comienzan a leer versos pueden conocer a Federico García Lorca mediante poemas sobre animales, juegos y naturaleza. La antología combina composiciones sencillas con otras de mayor elaboración. Sus capítulos temáticos permiten elegir lecturas según los intereses infantiles sin seguir un orden narrativo.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Los poemas están agrupados en apartados dedicados a canciones, animales, paisajes, juegos, amores y leyendas. Esa organización permite seleccionar un tema y leer varias composiciones relacionadas. Las ilustraciones acompañan los versos y facilitan compartir la lectura en voz alta con niños que todavía no leen de forma autónoma.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poemas para niños chicos (Miau) nombra poemas y niños chicos en el propio título, también con Federico García Lorca. Mi primer libro de poemas (LITERATURA INFANTIL - Sopa de Libros) reparte la autoría entre Juan Ramón Jiménez, Federico García Lorca y Rafael Alberti.",
+      "texto": "Federico García Lorca para niños y jóvenes también reúne poemas relacionados con la sensibilidad infantil, pero sin la misma organización temática descrita aquí. Mi primer libro de poemas incorpora además textos de Juan Ramón Jiménez y Rafael Alberti. Federico Garcia Lorca para Niños se concentra en un solo autor y distribuye sus versos por asuntos.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418753169",
+        "isbn-9788479607135",
         "isbn-9788420777634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0371edb18eee1aa8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2009e2331a3f9151",
+  "origen": "copilot-web"
 }

@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ochocientas sesenta y cinco páginas para lectores pacientes de ficción clásica interesados en dotes, apellidos y orgullo de clase. Frances Burney condiciona la fortuna de Cecilia Beverley a que su marido adopte el apellido de ella.",
+      "texto": "Una novela para lectores de clásicos que disfrutan de los conflictos matrimoniales condicionados por las convenciones sociales. Frances Burney convierte una cláusula hereditaria relacionada con el apellido familiar en el origen de una confrontación entre intereses económicos, sentimientos y orgullo aristocrático.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edición está recomendada a partir de los 18 años. Entre sus cuestiones delicadas figuran la presión familiar sobre las decisiones matrimoniales, la subordinación de los intereses femeninos y las consecuencias económicas de enfrentarse a las convenciones patriarcales.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela plantea un pulso jurídico y moral entre la herencia femenina y la resistencia aristocrática de los Delvile. El conflicto tensa el matrimonio hasta convertir el nombre familiar en barrera insalvable.",
+      "texto": "Cecilia puede conservar su fortuna si permanece soltera o consigue que su futuro marido adopte su apellido. Su relación con Mortimer tropieza con el orgullo de una familia aristocrática que considera su nombre irrenunciable, dando lugar a una novela de conflicto moral y crítica social.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Persuasión comparte el escrutinio del cortejo y las conveniencias de época, pero aquí la cláusula del apellido pesa más que el reencuentro íntimo. En Un día para sopas, pan y gatos el asunto se ciñe a escenas cotidianas breves, lejos del enredo dinástico.",
+      "texto": "Persuasión ofrece otro conflicto sentimental dentro de la literatura clásica, planteado a partir del posible reencuentro con un antiguo amor. Cecilia sitúa el obstáculo matrimonial en una condición económica y familiar que obliga a sus protagonistas a enfrentarse a las exigencias de su entorno.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370094447",
-        "isbn-9791388287145"
+        "isbn-9791370094447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c8214471987c60f",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "6989e94f3f4f5c00",
+  "origen": "chatgpt-web"
 }

@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Ursula K. Le Guin y busca fantasía, ciencia ficción y relatos en castellano. Con 280 páginas en tapa blanda de Minotauro, Las llaves del aire (Biblioteca Ursula K. Le Guin) se lee por piezas, por lo que no encaja con quien quiere una novela única de trama larga continuada.",
+      "texto": "Lectores de Ursula K. Le Guin que prefieren cuentos a novelas hallan relatos escritos entre los ochenta y mediados de los noventa. Lo extraño aparece en gestos comunes y casas familiares, entre realismo, magia y surrealismo.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 280 páginas, un tamaño manejable para leer por piezas. Ese soporte de Minotauro permite llevarlo en mochila y retomar cada relato sin peso extra.",
+      "modulo": "encaje_documentado",
+      "texto": "Deseo, pérdida, memoria y resistencia marcan a personajes de existencia aparentemente corriente. Cada historia abre lo ordinario hacia zonas secretas, con fragilidad y fortaleza de vivir como fondo común.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La mano izquierda de la oscuridad (Singular Contemporánea) comparte autora, Ursula K. Le Guin, y los ámbitos de fantasía y ciencia ficción, pero uno es recopilación de relatos y el otro novela. Frente a El lugar del comienzo (Biblioteca Ursula K. Le Guin), ambos están en la misma biblioteca, con distinta extensión y estructura.",
+      "texto": "La mano izquierda de la oscuridad es una de las novelas capitales de Ursula K. Le Guin. Las llaves del aire reparte su mirada en relatos breves y cotidianos, finalistas del Premio Pulitzer de Ficción en 1997.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445020203",
-        "isbn-9788445022023"
+        "isbn-9788445020203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72a4a2167b2e9c0a",
+  "encargo": 2,
+  "fuente_hash": "7aad152789453f5c",
   "origen": "meta-web"
 }

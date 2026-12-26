@@ -4,40 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último sueño (Best Seller | Ficción) pertenece a la narrativa breve de Pedro Almodóvar. La obra figura entre los relatos y la narrativa contemporánea, y cuenta con una edición de bolsillo de 208 páginas publicada por Penguin Bolsillo.",
+      "texto": "Seguidores de Pedro Almodóvar que buscan su escritura encuentran un autorretrato en doce relatos. El volumen se presenta como su libro más personal y revela su pasión secreta por escribir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El último sueño (Best Seller | Ficción) puede adquirirse en tapa blanda o Kindle. La edición de bolsillo de Penguin Bolsillo tiene 208 páginas en castellano y está identificada con el ISBN 9788466391627.",
+      "modulo": "encaje_documentado",
+      "texto": "Doce relatos componen un autorretrato de Pedro Almodóvar presentado como su libro más personal, articulado alrededor de su pasión secreta por la escritura. No es una novela continua: cada pieza suma una mirada sobre sí mismo en 208 páginas de bolsillo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El hombre que solo escribía en los aviones y El último sueño (Best Seller | Ficción) comparten la autoría de Pedro Almodóvar y su vinculación con la narrativa contemporánea. El primero desarrolla una novela sobre la relación entre lectura y escritura, mientras que El último sueño pertenece al ámbito de los relatos y cuenta con una edición de bolsillo de 208 páginas.",
+      "texto": "El hombre que solo escribía en los aviones se presenta como primera novela de Pedro Almodóvar, libre e insólita. El último sueño reúne doce relatos de autorretrato en 208 páginas de bolsillo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
         "afines_catalogo",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas"
       ],
       "enlaces": [
@@ -47,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eeab9eee0d17ac77",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "06dea57d1f945a31",
+  "origen": "meta-web"
 }

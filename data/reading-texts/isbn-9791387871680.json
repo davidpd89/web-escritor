@@ -4,52 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan una novela romántica contemporánea y con quienes ya conocen la narrativa de Ariana Godoy. Por su orientación sentimental, responde menos a los intereses de quienes prefieren historias centradas en aventuras, investigaciones criminales o conflictos históricos.",
+      "texto": "Desde los 16 años, Sigue mi voz interesa a lectores de romance juvenil centrado en la salud mental y la autoestima. Klara desarrolla sentimientos por alguien a quien conoce únicamente a través de un programa de radio. La relación sirve para explorar la aceptación personal y la recuperación de la confianza en uno mismo.",
       "evidencias": [
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, la historia trata dificultades de salud mental, inseguridad personal y problemas de autoestima. Klara encuentra en un programa de radio una conexión afectiva que influye en su manera de relacionarse consigo misma. El peso emocional procede de los obstáculos personales y del proceso de recuperación.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La voz de un programa de radio constituye el origen de una relación que cuestiona cuánto necesita conocerse a alguien para enamorarse. Klara afronta esa experiencia mientras intenta recuperar su bienestar emocional. El romance se desarrolla junto a una reflexión sobre la autoestima, la salud mental y la necesidad de aceptarse.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de verano incorpora una revisión del texto realizada por Ariana Godoy. Penguin Bolsillo la publica en castellano, con 336 páginas y encuadernación de bolsillo, el 6 de mayo de 2026.",
+      "texto": "Sigue mi voz aparece en una edición limitada de verano, revisada por Ariana Godoy y publicada en formato de bolsillo. Esta presentación reúne en 336 páginas la historia de Klara y su vínculo con un programa de radio. La revisión de la autora y el carácter limitado de la edición son sus rasgos distintivos documentados.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo en tapa blanda facilita llevar las 336 páginas de la novela durante las vacaciones o los desplazamientos cotidianos. Esta presentación permite disponer del texto revisado por la autora en una edición física de encuadernación flexible.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Mi amor de Wattpad (Ficción) y Mi final de Wattpad (Ficción) permiten continuar leyendo a Ariana Godoy con títulos distintos. Frente a estas dos obras, la edición de verano presenta una particularidad editorial: incorpora una revisión realizada por la propia autora y se publica en formato de bolsillo.",
+      "texto": "Sigue mi voz comparte con Mi final de Wattpad el interés por las inseguridades dentro de las relaciones amorosas juveniles. Mi final de Wattpad desarrolla las dudas de Jules ante su relación con Evan y los sentimientos de Shane; Sigue mi voz aborda la conexión emocional de Klara con una persona a la que solo ha escuchado, vinculándola con su autoestima.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo",
-        "edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408253426",
         "isbn-9788408277101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8584d0048ea303a1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6915b8697c6e9b3d",
+  "origen": "copilot-web"
 }

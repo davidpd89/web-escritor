@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chavales aficionados a los creadores digitales y a las historias de humor encuentran en DeiK el segundo de los dos libros de la saga GoDeiK. Con 176 páginas y formato interactivo, encaja con quienes disfrutan eligiendo portales y resolviendo puzles para perseguir a Pablito o a Kira.",
+      "texto": "Para niños desde 10 años que quieren decidir a quién perseguir primero. Pablito transforma gente en patatas y Kira hace desaparecer con un hechizo, con Mr. Hámster como ayuda dudosa.",
       "evidencias": [
-        "autores",
-        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El arranque es a los 10 años, con 176 páginas en tapa dura y 410 g, segundo GoDeiK de Destino Infantil & Juvenil. Ciudades hinchables, laboratorios mágicos, puzles y portales se leen del derecho y del revés según se persiga a Pablito, que convierte en patatas, o a Kira.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "saga_amazon",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a GoDeik1. GoDeik y la gema maldita, centrado en el enfrentamiento con Mr. Hámster, aquí el conflicto gira en torno a amigos convertidos en villanos. Con Estuche GoDeiK 1 + GoDeiK 2 comparte personajes y mecánica interactiva, pero este tomo se lee por separado.",
+      "texto": "Estuche GoDeiK 1 + GoDeiK 2 junta esta persecución con la misión anterior contra Mr. Hámster. Animalize 21 3. Animalize 21 y el misterioso show de teatro abre telón con Team Fantasy; aquí se elige portal entre Pablito y Kira.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408328131",
         "isbn-9788408328476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7748a689089c20d5",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2448c5cfc56b4c70",
+  "origen": "meta-web"
 }

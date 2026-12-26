@@ -3,32 +3,35 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El análisis cuestiona el relato de agravios históricos continuados que ETA y la izquierda abertzale emplearon para defender sus objetivos políticos. Los autores identifican mitos, descontextualizaciones y usos interesados de los acontecimientos. El enfoque contrapone esas construcciones al rigor historiográfico.",
+      "modulo": "para_quien",
+      "texto": "Interesa a lectores de historia contemporánea que desean comprender la utilización política de las interpretaciones del pasado. Los autores examinan cómo ETA construyó una explicación histórica de sus reivindicaciones y recurrió a ella para intentar legitimar la violencia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra estudia la relación entre las reivindicaciones de autodeterminación y la construcción de una narrativa histórica de agravios. Desde una perspectiva historiográfica crítica, examina la descontextualización de acontecimientos y la utilización de mitos al servicio de intereses políticos contemporáneos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Una buena samaritana? La Iglesia vasca y las víctimas del terrorismo también examina el conflicto relacionado con ETA, pero atiende al papel de la Iglesia ante las víctimas. ¿Cómo se justifica la violencia? estudia los argumentos históricos utilizados para legitimar el terrorismo. ETA: La memoria de los detalles se acerca, en cambio, a las experiencias personales y cotidianas.",
+      "texto": "ETA: La memoria de los detalles aborda las consecuencias humanas del terrorismo mediante recuerdos y experiencias cotidianas. ¿Cómo se justifica la violencia? ofrece una perspectiva complementaria al concentrarse en los mecanismos de interpretación histórica utilizados para legitimar esa violencia.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410675391",
         "isbn-9788477685456"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: habla de las fuentes en vez de informar: la fuente",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "390a59d897734fc5",
-  "origen": "copilot-web"
+  "origen": "chatgpt-web"
 }

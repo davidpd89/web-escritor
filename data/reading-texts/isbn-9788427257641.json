@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El traidor de almas abre la serie Canción de almas perdidas y está dirigido a lectores juveniles de fantasía con varios protagonistas y conflictos entre reinos. Hugo Covelo sitúa la historia en el Novoeste, donde una corrupción afecta a las almas tras mil años de paz. Siete desconocidos quedan vinculados a una amenaza que puede desencadenar otra guerra.",
+      "texto": "Lectores de 16 años de fantasía épica entran en el Novoeste tras mil años de paz. Una corrupción silenciosa se extiende entre las almas y siete desconocidos ven converger sus destinos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Una joven camina hacia su ejecución por un crimen que no recuerda, con edad indicada de 16 años. Traiciones, rivalidades antiguas y amenaza de guerra entre reinos marcan lo delicado.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La estabilidad del Novoeste comienza a romperse cuando resurgen rivalidades políticas y secretos relacionados con su pasado. Una joven condenada por un crimen que no recuerda, un mensajero real, una princesa y un guerrero persiguen objetivos diferentes. Sus decisiones forman parte de un conflicto común que amenaza el equilibrio entre los reinos.",
+      "texto": "Mensajero real, princesa y guerrero buscan partes distintas de una misma verdad en el Novoeste. Los mil años de calma se construyeron sobre secretos que alguien ha empezado a desenterrar.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Iberia Mítica 1 y El traidor de almas comparten una fantasía construida alrededor de reinos, alianzas y amenazas de guerra. Rodrigo Jociles Ferrer sitúa su historia en una antigua Edad del Bronce, con Tarsis como potencia destacada. Hugo Covelo presenta el Novoeste, donde siete personajes se ven implicados en una corrupción de las almas y secretos políticos.",
+      "texto": "El caballero de los Siete Reinos reúne precuelas de Canción de Hielo y Fuego. El traidor de almas abre en cambio el Novoeste, con corrupción de almas y siete destinos que convergen.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388241413"
+        "isbn-9788466392679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e66d2f892c0f55fd",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4a8784326f24bbe3",
+  "origen": "meta-web"
 }

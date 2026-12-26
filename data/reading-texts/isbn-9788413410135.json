@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para lectores que siguen la serie en orden y llegan al tomo 5 de Dragon Ball Super. Dragon Ball Super nº 05: 5 (Manga Shonen), de Akira Toriyama, Toyotarô, con 192 páginas, no encaja con quien busque punto de entrada sin conocer lo anterior.",
+      "texto": "Las transformaciones y técnicas de combate ocupan un lugar destacado para lectores desde los 9 años. El tomo 5 enfrenta a Goku y Trunks con adversarios cuyas capacidades obligan a modificar la estrategia durante una batalla especialmente exigente.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda conserva las 192 páginas del tomo de Editorial Planeta, ligero para llevar. En Kindle permite tener las 192 páginas en el móvil y ajustar brillo para leer viñetas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda la lectura a partir de los 9 años. La entrega contiene violencia fantástica, contraataques y enfrentamientos físicos en los que los personajes intentan derrotar definitivamente a sus enemigos mediante transformaciones y técnicas extraordinarias.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La transformación de Goku en supersaiyano Blue no basta para resolver el enfrentamiento contra Zamasu. El fracaso de una técnica de Beerus y la separación de los adversarios tras deshacerse su unión Pothara abren una nueva oportunidad para Trunks.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Dragon Ball Super nº 02: 2 (Manga Shonen), de la misma autoría, Dragon Ball Super nº 05: 5 (Manga Shonen) mantiene el formato manga shonen pero avanza en la colección. Ambos son tapa blanda y comparten autores Akira Toriyama, Toyotarô.",
+      "texto": "Dragon Ball Super nº 04 proporciona el contexto de la identidad de Goku Black y sus acciones en un futuro paralelo. El tomo 5 desarrolla el enfrentamiento directo contra esa amenaza, antes de que Dragon Ball Super nº 06 introduzca el Torneo del Poder.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491468295"
+        "isbn-9788416636501",
+        "isbn-9788413410142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1881e9124021cd60",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3cb449fba6d2b094",
+  "origen": "chatgpt-web"
 }

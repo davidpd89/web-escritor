@@ -4,46 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "También esto pasará: 755 (Compactos), de Milena Busquets, pertenece a la narrativa contemporánea para adultos. El título identifica una publicación de la colección Compactos de Editorial Anagrama, vinculada a la ficción literaria de Milena Busquets.",
+      "texto": "A lectores de novela íntima de duelo les recomiendo a Blanca en un verano en Cadaqués tras morir su madre. La novela arranca y se cierra en un cementerio. Sexo, amigas, hijos y hombres importantes reafirman la vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "También esto pasará: 755 (Compactos) se presenta como libro de bolsillo de 176 páginas, con encuadernación de tapa blanda. Editorial Anagrama publica esta edición en castellano, fechada en enero de 2021. La identificación 755 (Compactos) forma parte del título y distingue esta presentación editorial de También esto pasará.",
+      "modulo": "encaje_documentado",
+      "texto": "El cuento chino que la madre contó a Blanca tras morir su padre da la frase que ordena la novela. Dolor y pena pasan como euforia y felicidad. La luz mediterránea de Cadaqués baña el recuerdo de lo vivido.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "También esto pasará, de Milena Busquets, es la comparación directa de También esto pasará: 755 (Compactos), porque ambas publicaciones corresponden a la misma obra. La diferencia está en la edición: También esto pasará: 755 (Compactos) pertenece a la colección Compactos y se presenta como libro de bolsillo, mientras que También esto pasará figura como una edición en tapa blanda de Editorial Anagrama.",
+      "texto": "Las gratitudes trata de dar las gracias a quienes nos han ayudado en la vida. También esto pasará trata de perder a la madre y seguir viviendo en Cadaqués entre amigas e hijos. Ambos miran vínculos cercanos; cambia gratitud por duelo y reafirmación.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788433980830",
         "isbn-9788433997883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d839d919796c27c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "40612141f058daff",
+  "origen": "meta-web"
 }

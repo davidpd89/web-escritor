@@ -4,47 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan del romance contemporáneo y de las historias que nacieron en Wattpad. No encaja con quien busque un romance adulto o una novela alejada del mundo juvenil.",
+      "texto": "Para lectores desde los 16 años, Sigue mi voz combina una relación amorosa poco convencional con dificultades de autoestima. Klara escucha diariamente un programa de radio y desarrolla sentimientos por una persona que nunca ha visto. La novela relaciona esa conexión con la salud mental y el proceso de recuperar la confianza personal.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años por una historia que concede bastante peso a la salud mental y las inseguridades personales. Klara afronta dificultades relacionadas con la aceptación de sí misma mientras experimenta una conexión romántica a través de la radio. El tratamiento emocional de la autoestima puede resultar sensible.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El programa Sigue Mi Voz permite desarrollar una historia romántica basada inicialmente en la escucha y no en el contacto visual. Klara encuentra en esa experiencia una forma de replantearse sus sentimientos y su relación consigo misma. La narración combina el enamoramiento con cuestiones de bienestar psicológico y superación personal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición revisada por la autora de Sigue mi voz, publicada por Montena en la colección Wattpad. La revisión de Ariana Godoy la distingue de la versión original publicada en la plataforma.",
+      "texto": "Sigue mi voz se presenta en una edición revisada por Ariana Godoy y publicada por Montena. Esta versión de 336 páginas conserva la historia de Klara y su relación emocional con un programa de radio. La revisión de la autora es el rasgo editorial que la distingue dentro de las presentaciones disponibles de la novela.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas se llevan con facilidad y se prestan bien a la lectura seguida. En Kindle se lee entero en el móvil, y en audiolibro permite seguir la historia sin tener el libro en las manos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Black & Blue: No debí retarlo comparte la autoría de Ariana Godoy y el romance juvenil, pero con otros personajes y otra trama. Mi amor de Wattpad también es de Ariana Godoy y parte del mismo origen en Wattpad, aunque es una historia distinta de Sigue mi voz.",
+      "texto": "Sigue mi voz comparte con El mapa de los anhelos una orientación emocional centrada en el bienestar personal. El mapa de los anhelos se presenta como una novela reconfortante; Sigue mi voz concreta esa dimensión en la autoestima de Klara y en una relación que comienza escuchando una voz por la radio. El romance acompaña su proceso de aceptación.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387724153",
-        "isbn-9788408253426"
+        "isbn-9788408321521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b335ae620ee34380",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ef14f102414234ca",
+  "origen": "copilot-web"
 }

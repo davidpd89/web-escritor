@@ -3,43 +3,30 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "La poda en vaso tradicional es la técnica específica que estudia Poda en vaso tradicional (Enología, Viticultura), de José Hidalgo Togores. El manual pertenece al ámbito de la viticultura y se centra en una modalidad concreta de poda, dentro de la formación relacionada con el cultivo de la vid.",
+      "modulo": "contenido_y_uso",
+      "texto": "Sus seis capítulos cubren la estructura de la vid, el comportamiento de las cepas antiguas, la formación de plantas, los métodos de poda y la recuperación de viñedos en vaso. También estudian las enfermedades fúngicas de la madera. Sirve como referencia técnica para aplicar una poda respetuosa con la longevidad de las plantas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Poda en vaso tradicional (Enología, Viticultura) se presenta en un volumen de 202 páginas con encuadernación de tapa blanda. Ediciones Mundi-prensa publica esta edición en castellano, fechada el 26 de enero de 2026 e identificada con el ISBN 9788419934529.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bioagroquímicos para una agricultura sostenible comparte con Poda en vaso tradicional (Enología, Viticultura) su vinculación con las prácticas agrícolas. Simón Navarro García, Ginés Navarro García y Gabriel Pérez Lucas centran su obra en los bioagroquímicos y la sostenibilidad agrícola, mientras que José Hidalgo Togores delimita su manual a una técnica de poda utilizada en viticultura.",
+      "texto": "Estudios culturales ecológicos también se ocupa de la relación entre actividad humana y territorio ibérico, aunque analiza las presas desde una perspectiva cultural y ambiental. Poda en vaso tradicional se centra en una práctica agrícola concreta: conservar cepas adaptadas a la sequía mediante técnicas de conducción y corte. Su utilidad es directamente vitícola.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419934543"
+        "isbn-9788410676824"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "d9c6adbb97f8b86e",
+  "encargo": 2,
+  "fuente_hash": "640160525de4c78b",
   "origen": "copilot-web"
 }

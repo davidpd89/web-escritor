@@ -4,15 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores juveniles empiezan Hopeless con Sky, de diecisiete años y sin sentimientos románticos previos. Dean Holder, chico malo ingenioso y sensible, sabe de ella más de lo que sospecha.",
+      "texto": "Hopeless. Tocando el cielo abre la serie Hopeless y se recomienda a lectores de romance juvenil con secretos personales. Sky, de diecisiete años, descubre una atracción desconocida al conocer a Dean Holder. La relación se complica porque él posee información sobre su pasado que puede cambiar la forma en que ella entiende su propia vida.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La dificultad de Sky para experimentar sentimientos románticos cambia cuando conoce a Dean Holder. Sin embargo, la atracción inicial conduce hacia secretos que él conoce y ella ignora. El conflicto combina descubrimiento sentimental y reconstrucción de una identidad marcada por acontecimientos anteriores, con consecuencias que amenazan la confianza entre ambos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Primer amor presenta almas gemelas y primer amor sin serie anunciada en su presentación. Hopeless. Tocando el cielo es primer volumen de Hopeless: Sky conoce a Dean, surge química innegable y la verdad abre abismos oscuros del pasado.",
+      "texto": "Primer amor también desarrolla una relación sentimental intensa durante la juventud, pero presenta el vínculo desde la idea de las almas gemelas. Hopeless. Tocando el cielo incorpora secretos sobre el pasado de Sky que condicionan su relación con Dean. Confesiones comparte el conflicto entre amor, verdad y mentiras, aunque plantea la decisión de arriesgarlo todo por una relación.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -22,12 +29,9 @@
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: repite otro bloque",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2ab71d9d50862ee8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

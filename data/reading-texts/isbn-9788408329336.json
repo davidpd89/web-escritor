@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños lectores de álbum ilustrado conocen a Héctor, nacido en un vertedero de una chispa y una regadera. Su corazón de bolita de plata y sus 32 páginas lo sitúan entre objetos olvidados.",
+      "texto": "A partir de 3 años, convence a familias que buscan relatos breves sobre valorar lo descartado y cuidar el entorno. Andrea Longarela firma en 32 páginas la figura de Héctor, editada por Destino Infantil & Juvenil el 20 de enero de 2027. Alcanza el nº 78 en Libros sobre el aprendizaje de reciclaje y vida ecológica para niños el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Adecuado desde los 3 años en tapa dura de 32 páginas y 788 g declarados en ficha, también en Kindle. Su extensión mínima permite una lectura compartida de principio a fin.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Te espero en el fin del mundo cambia el álbum de Héctor por el amor de Vi y Levi contra distancia y sueños. Hijas del nuevo mundo cierra una trilogía de fantasía romántica, lejos del vertedero y los tesoros entre basura.",
+      "texto": "Se aparta de Te espero en el fin del mundo y de Hijas del nuevo mundo al abandonar el romance y la fantasía juvenil por una fábula de vertedero. Frente a Cuando despierten las flores, reduce el conflicto a la transformación simbólica de objetos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419688286"
+        "isbn-9788419688286",
+        "isbn-9788408320197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "36806d7804bf9c60",
-  "origen": "meta-web"
+  "fuente_hash": "d1f3faf2840b1e0c",
+  "origen": "gemini-web"
 }

@@ -1,45 +1,38 @@
 {
   "id": "isbn-9791387601690",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Morgan Elizabeth firma Princesa Pasajera, un título que combina princesa y pasajera en una misma figura. Quien busque una lectura articulada en torno a esa protagonista tiene aquí 376 páginas de Vera. La publicación está fechada el 23 de marzo de 2026.",
+      "texto": "La convivencia entre una reina de belleza y su guardaespaldas atraerá a lectores de comedia romántica. El recorrido por cincuenta estados introduce una relación marcada por las provocaciones, el contraste de temperamentos y las restricciones profesionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vera publica Princesa Pasajera únicamente en tapa blanda y en castellano. El libro suma 376 páginas y no figura en tapa dura, Kindle ni audiolibro entre los formatos disponibles. Su fecha editorial indicada es el 23 de marzo de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Ava debe cumplir los compromisos de un concurso de belleza durante una gira de tres meses. Su carácter aventurero choca con las obligaciones contractuales y con Jaime, responsable de garantizar que respete unas normas que ella disfruta poniendo a prueba.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corazón indomable, de Nerea Cabaleiro, comparte el foco romántico sugerido por su título, centrado en un corazón que no se doma. Princesa Pasajera, de Morgan Elizabeth, se diferencia por colocar a una princesa pasajera como imagen central. En un caso manda el corazón y en el otro, la condición de pasajera.",
+      "texto": "Para nadar hay que mojarse. Segunda ola también sitúa las relaciones personales dentro de una etapa vital marcada por cambios importantes. Allí el punto de partida es la recuperación tras una hospitalización prolongada, mientras Princesa Pasajera utiliza los viajes y la convivencia profesional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410479395"
+        "isbn-9788419879790",
+        "isbn-9788419879776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "377ceb5c8c0d9058",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "146dbca6d9d24c1f",
+  "origen": "chatgpt-web"
 }

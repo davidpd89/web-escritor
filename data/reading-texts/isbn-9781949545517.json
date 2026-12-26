@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que siguen a L.E. Coleman y buscan una novela de 312 páginas como El Sueño Dorado. No encaja con quien evita los relatos de aventuras y fantasía, porque la editorial lo sitúa en aventuras, fantasía, relatos.",
+      "texto": "La segunda entrega de Isabels Bridges interesa a lectores de fantasía romántica que continúan los misterios de Paradoja. Isabel Hearn descubre conexiones entre su pasado y el Sistema de Universos mientras despiertan fuerzas olvidadas. Las revelaciones ponen a prueba sus alianzas y convierten la búsqueda de identidad en una amenaza para distintos mundos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Después de los sucesos de Paradoja, Isabel Hearn investiga secretos que afectan a su identidad y al funcionamiento del Sistema de Universos. La aparición de amenazas antiguas cuestiona sus relaciones y su comprensión del pasado. Cada descubrimiento aumenta el peligro y vincula sus decisiones personales con el destino de numerosas realidades.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El Sueño Dorado ofrece 312 páginas manejables para lectura continuada y para llevar en mochila. Solo figura Tapa blanda, sin edición en tapa dura, Kindle o audiolibro para este título de Coleman House Publishing.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El heredero comparte autoría con El Sueño Dorado, ambos de L.E. Coleman, y mantiene el mismo universo de fantasía con otro protagonista. La Gran Guerra también es de L.E. Coleman y amplía el foco hacia el conflicto bélico dentro de esa fantasía, mientras El Sueño Dorado se centra en un arco distinto.",
+      "texto": "Paradoja introduce la vida de Isabel Hearn en Londres y su descubrimiento de una realidad oculta. La Gran Guerra desarrolla posteriormente el conflicto abierto entre fuerzas que amenazan el Sistema de Universos. El Sueño Dorado ocupa una etapa intermedia centrada en revelar secretos y preparar decisiones de consecuencias cada vez mayores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781949545593",
-        "isbn-9781949545555"
+        "isbn-9781949545555",
+        "isbn-9781949545487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e5d122a807707ab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "25c3c92b7220bbc5",
+  "origen": "copilot-web"
 }

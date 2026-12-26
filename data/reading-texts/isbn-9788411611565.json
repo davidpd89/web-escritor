@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic de fantasía y aventuras, de James Tynion Iv y Michael Dialynas. El título lo identifica como el n.º 03 y suma 240 páginas. No encaja con quien busque empezar por el primer libro o leer solo texto.",
+      "texto": "La tercera entrega de Wynd encaja con lectores desde los 12 años aficionados a las expediciones fantásticas. El desplazamiento por territorios marítimos y boscosos combina descubrimientos, amenazas y relaciones personales sometidas a la presión de una guerra próxima.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Wynd nº 03: Libro 3: El Trono en el Cielo (Cómic infantil juvenil), de James Tynion Iv y Michael Dialynas, se lee en tapa blanda de Planeta Cómic. Sus 240 páginas forman un tomo grueso para seguir las viñetas en casa y colocarlo junto a los números anteriores y posteriores de Wynd. Si se lleva en la mochila, la cubierta flexible ocupa menos que una rígida, pero las esquinas necesitan una funda o una carpeta para no doblarse.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 12 años, el lector puede encontrar situaciones de peligro, traiciones y deseos de venganza. La posibilidad de una guerra entre distintos pueblos añade tensión a una aventura donde también tienen cabida la amistad y los sentimientos amorosos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda del Trono en el Cielo convierte el viaje en una misión con consecuencias colectivas. Wynd debe afrontar responsabilidades crecientes mientras las amenazas exteriores y la incertidumbre sobre sus aliados ponen a prueba la cohesión del grupo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Wynd nº 01: Libro uno: La huida del príncipe (Cómic infantil juvenil), de James Tynion Iv y Michael Dialynas. Comparten serie y autoría. La diferencia es el lugar en la serie: este título se identifica como el n.º 03.",
+      "texto": "Wynd nº 05 lleva hasta sus últimas consecuencias la rivalidad entre los pueblos de este universo fantástico. El Trono en el Cielo concede mayor protagonismo al viaje de los héroes y a la posibilidad de encontrar una salida pacífica antes del enfrentamiento definitivo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788491749189"
+        "isbn-9791388545207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f585a9f98bd0f589",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "540fc62b31ce9917",
+  "origen": "chatgpt-web"
 }

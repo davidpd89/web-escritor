@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un libro breve de Rut Muñoz, de 112 páginas. No encaja con quien espera una novela con trama continuada ni con quien busca lectura infantil, porque el propio título lo sitúa en poesía.",
+      "texto": "La simbología taurina llevada al límite corporal define este poemario de Rut Muñoz. Convoca a lectores de poesía contemporánea dispuestos a sostener imágenes duras sobre la herida, la entrega y la ceguera del lance, en 112 páginas sin concesiones.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda de Salto de Página sirve para subrayar y llevarlo en el bolso; el Kindle permite leer sus 112 páginas en el móvil o en un lector electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Del amor y la amistad, de Francisco José Guillem Lanuza, y con Ciudad de amores, de Alejandro Ordorica Saavedra, por el terreno poético y amoroso que sugieren sus títulos. Se diferencia en la autoría, Rut Muñoz, y en un título, La suerte de matar (Poesía), que apunta a matar frente al amor y la amistad de los otros.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada tercio del ruedo sirve como metáfora de la exposición afectiva y del vértigo ante lo irreversible. El conflicto no gira en torno a la crónica de plaza, sino a qué queda de un cuerpo cuando acepta el engaño y el choque; alcanzó el puesto nº 105 en Tauromaquia y rodeo el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del amor y la amistad busca una cercanía amable con el lector, mientras aquí predomina la fricción descarnada del cuerpo frente al peligro. Con Ciudad de amores comparte el cruce entre espacio exterior y pulso íntimo, pero la voz de Muñoz tensa el poema hacia la confrontación.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388206580",
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f53c43d7cb4cfe35",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2dec6257104164bc",
+  "origen": "gemini-web"
 }

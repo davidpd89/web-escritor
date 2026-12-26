@@ -4,39 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen manhwa de romance y cómic y novela gráfica en castellano. True beauty 10, de YAONGYI, el título lo identifica como el n.º 10, y no encaja con quien busca novela solo en texto.",
+      "texto": "La décima entrega de True beauty interesa a seguidores del romance entre Jugyeong y Seojun. El conflicto adquiere una dimensión pública al crecer la popularidad de él, introduciendo las dificultades de mantener una relación bajo la atención de sus admiradoras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda entre los formatos disponibles. Con 296 páginas, es un tomo de Norma Editorial para lectura y colección en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Un programa de televisión transforma la posición social de Seojun y condiciona su comportamiento sentimental. La discreción de la pareja adquiere importancia porque su relación puede interferir con las expectativas profesionales asociadas al debut del joven.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie y autoría con True beauty 07: 7, de YAONGYI, que es otro tomo del mismo relato. Respecto a A Business Proposal nº 08: 8 (Manhwa), de Narak, Perilla, Haehwa, mantiene el formato manhwa romántico pero cambia de historia y de autores.",
+      "texto": "True beauty desarrolla en un volumen anterior las dudas de Jugyeong acerca de su relación con Seojun. Esta entrega prolonga aquel conflicto sentimental, pero añade una presión externa más concreta: las exigencias de imagen derivadas de la creciente fama del joven.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9788467980653",
-        "isbn-9791387781552"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbfa96fdeab3b66a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9464ffa69a855016",
+  "origen": "chatgpt-web"
 }

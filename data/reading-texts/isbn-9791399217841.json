@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y sigue a Ángel Crespo, con interés por una obra breve de 195 páginas. No encaja con quien busca novela o ensayo, porque Llama Y La Ceniza. La se incluye en poesía.",
+      "texto": "Lectores de poesía contemplativa encuentran una antología de Manuel Neila, nacido en Hervás en 1950, donde naturaleza, infancia y amor se cruzan con arte y creación. Javier Lostalé subraya su conocimiento del zen: silencio, aceptación de las cosas y paso del mundo físico por el alma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La naturaleza cristaliza lo nombrado y da dimensión cósmica al amor en los poemas seleccionados. El mundo físico pasa por el alma, entre meditación, silencio y transcurso de acontecimientos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Javier Lostalé firma el prólogo y José Luis García Martín el texto de solapa de esta antología de Manuel Neila. Olifante la publica en tapa blanda con 195 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda dentro de los formatos disponibles, en la edición de Olifante. Ediciones de Poesia con 195 páginas. Ese formato resulta cómodo para lectura pausada y para tenerlo a mano.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antología Personal (Para Oreste Macrí), de Ángel Crespo, comparte autoría y género, pero Llama Y La Ceniza. La es un título concreto y no una antología. Con El aire Es De Los Dioses, de Ángel Crespo, mantiene el mismo autor y la poesía como ámbito, con poemas diferentes.",
+      "texto": "Antología poética presenta a Alfonsina Storni como autora anticipada a su tiempo, en la colección Austral Poesía. La llama y la ceniza selecciona a Manuel Neila con prólogo de Javier Lostalé y un hilo de naturaleza, infancia, amor y silencio zen que orienta la lectura.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399217889",
-        "isbn-9788485815036"
+        "isbn-9788408216605",
+        "isbn-9788467058925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8acf00398114728",
+  "encargo": 2,
+  "fuente_hash": "e9d49313e83a9e0a",
   "origen": "meta-web"
 }

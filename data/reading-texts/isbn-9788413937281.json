@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colección Maestros del Fantástico IX: La isla del Doctor Moreau se orienta a lectores adultos de ficción fantástica clásica. El título identifica una isla y al Doctor Moreau como referencias centrales, mientras que su clasificación editorial combina los clásicos con el terror.",
+      "texto": "Noveno Maestros del Fantástico, novela de H. G. Wells de 1895: se recomienda a coleccionistas de clásicos fantásticos en tapa dura ilustrada. Edward Prendick llega tras naufragio a isla de vivisección, leyes impuestas y bestias humanizadas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Aventura en Pacífico se vuelve alegoría sobre jugar a ser Dios, darwinismo e identidad humana. Moreau fuerza evolución con bisturí y doctrina para erradicar instinto, pero selva y criaturas rebeldes resquebrajan civilización frágil. Dolor como método centra conflicto moral.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Colección Maestros del Fantástico IX: La isla del Doctor Moreau tiene 300 páginas en tapa dura. RBA Coleccionables publicó esta edición en castellano el 20 de marzo de 2025. La numeración IX figura en el título y permite identificar el volumen dentro de Maestros del Fantástico.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La sombra sobre Innsmouth (Maestros del fantástico) comparte con Colección Maestros del Fantástico IX: La isla del Doctor Moreau su pertenencia a Maestros del fantástico y su referencia a un lugar concreto. La primera identifica Innsmouth como escenario anunciado, mientras que la segunda sitúa una isla y al Doctor Moreau en el centro de su título.",
+      "texto": "La peste escarlata imagina humanidad diezmada por virus y memoria que se apaga en 2073. La isla del Doctor Moreau encierra experimento en isla, con animales convertidos y rebelión contra creador. Una mira derrumbe social; otra, límites de fabricar humanidad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413938561"
+        "isbn-9788413937267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7e29c697d3f74e8",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4d696a3e44d0f7e7",
+  "origen": "meta-web"
 }

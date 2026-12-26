@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asato Asato abre 86 -eighty six- con este primer volumen de Sekai Editorial, fechado el 2026-08-28. Su orientación juvenil y de ciencia ficción lo convierte en el punto de entrada antes del segundo volumen.",
+      "texto": "86 -eighty six- Vol. 1 abre una historia de ciencia ficción militar para lectores juveniles interesados en distopías bélicas. La República de San Magnolia presenta su guerra contra la Legión como un conflicto sin víctimas. La realidad del sector ochenta y seis revela que jóvenes marginados pilotan las armas supuestamente autónomas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "200 páginas en tapa blanda componen este primer volumen de Asato Asato en Sekai Editorial y en castellano. No consta Kindle ni audiolibro, así que quien empieza 86 -eighty six- lo hace en esa edición impresa de 200 páginas.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La guerra entre San Magnolia y el Imperio de Giad se sostiene sobre una mentira institucional: los drones propios necesitan pilotos humanos. Los Eighty-Six, excluidos de los distritos protegidos, son enviados al combate mientras el Gobierno niega sus muertes. El conflicto relaciona tecnología militar, discriminación y deshumanización de los soldados.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "86 -eighty six- Vol. 2: - continúa la numeración de este primer volumen de Asato Asato. Karl se diferencia porque presenta a Magda, una mansión heredada y a Karl como androide tras la muerte de su padre.",
+      "texto": "86 -eighty six- Vol. 2 continúa la historia después de la separación de Lena y Shin, con la llegada de su unidad a la Federación de Giad. El primer volumen establece la guerra de drones y la situación de los Eighty-Six. Star Wars: Reinado del imperio también presenta un contexto de dominación militar, pero pertenece a otro universo narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399264593",
-        "isbn-9791388003691"
+        "isbn-9791388100642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a50fffbf7078b022",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d2c652a4af32ff1a",
+  "origen": "copilot-web"
 }

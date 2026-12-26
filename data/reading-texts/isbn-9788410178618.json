@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Llucia Ramis firma Un metro cuadrado: 363, de 256 páginas, entre biografía y ensayo. Quien busque escritura personal con reflexión tiene ese cruce; quien espere una novela de trama cerrada encontrará otro formato.",
+      "texto": "Interesará a quienes busquen comprender el problema de la vivienda desde una perspectiva personal y social. La experiencia de la autora como inquilina sirve para examinar la precariedad residencial, las transformaciones de los barrios y el significado de disponer de un hogar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Un metro cuadrado: 363, de Llucia Ramis, se publica en tapa blanda con 256 páginas de Libros del Asteroide. La extensión media permite leerlo en pocos días y, a la vez, marcar pasajes propios de un texto entre biografía y ensayo. Para regalar, el ejemplar físico tiene presencia sin convertirse en un tomo pesado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo relaciona las dificultades para acceder a una vivienda estable con los cambios económicos y sociales que experimentan los barrios. La investigación parte de la experiencia individual del alquiler para reflexionar sobre la precariedad y la transformación de los espacios residenciales por el turismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Examen de mi padre (Mapa de las lenguas) (Hispánica), de Jorge Volpi, también mira hacia lo personal desde el título. Un metro cuadrado: 363 cambia la autoría a Llucia Ramis y el centro a ese metro cuadrado.",
+      "texto": "Examen de mi padre ofrece otra aproximación literaria construida desde una perspectiva íntima. Un metro cuadrado emplea esa dimensión personal para desarrollar una investigación de alcance social, centrada específicamente en las dificultades residenciales y en la transformación de los barrios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788420431420"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54fc2e20a381e356",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4cd2450feac40db6",
+  "origen": "chatgpt-web"
 }

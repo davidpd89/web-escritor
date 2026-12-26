@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a bebés desde los 0 años y a familias que buscan incorporar el juego a los primeros contactos con los libros. Su carácter manipulativo responde a una etapa anterior a la lectura autónoma de textos extensos.",
+      "texto": "A partir de 2 años, resulta idóneo para acompañar los primeros despertares con una mecánica táctil simple. Rob Abbott y la ilustradora Katie Saunders firman 14 páginas en Editorial Bruño, traducidas por Equipo Bruño.",
       "evidencias": [
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
+        "numero_paginas",
+        "editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad combina la exploración táctil de las páginas con el movimiento de una rueda incorporada al libro. Durante la lectura compartida, el adulto puede mostrar al bebé cómo girarla y acompañar sus intentos de manipulación. El volumen tiene 14 páginas, está encuadernado en tapa dura y se dirige a niños desde los 0 años, por lo que su uso no requiere que sepan leer.",
+      "texto": "Cada doble página propone girar la rueda integrada para localizar a los animales dormidos de León. Las frases breves en mayúsculas facilitan la lectura compartida y el giro manual.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 14 páginas y una rueda manipulativa. La cubierta rígida proporciona soporte durante el juego compartido y permite conservar el componente físico que forma parte de la experiencia de lectura.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 2 años, en tapa dura con 14 páginas resistentes pensadas para manos pequeñas. Constó como nº 574 en Libros de las estaciones para niños y bebés en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, edad de iniciación y propuesta manipulativa con ¡Buenos días, Perrito!: ¡Con una rueda mágica! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros). Ambos incorporan una rueda de juego y se distinguen por el animal que protagoniza cada título.",
+      "texto": "¡Buenos días, Perrito! replica exactamente la misma rueda y dinámica de Rob Abbott, pero cambia la sabana por entornos de ciudad y granja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788469645895"
@@ -42,6 +47,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e2fd11877170165",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "4f8023b5142e35d2",
+  "origen": "gemini-web"
 }

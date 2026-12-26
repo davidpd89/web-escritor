@@ -1,53 +1,51 @@
 {
   "id": "isbn-9788415906070",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alberto Conejero firma La piedra oscura como número 30 de Teatro, en Ediciones Antígona. Sus 114 páginas corresponden a la Edición especial 10º Aniversario, dato a tener en cuenta si ya se tiene otra edición.",
+      "texto": "Pieza de Alberto Conejero para quien lee memoria como justicia en una habitación cerrada. Dos desconocidos comparten cuenta atrás en un hospital militar cerca de Santander. Federico y los manuscritos custodiados ocupan 114 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rafael Rodríguez Rapún, secretario de la Barraca y compañero de Federico García Lorca, inspira el secreto. Remordimientos y custodia de documentos sostienen la noche hasta un posible amanecer mortal. Olvidados en cunetas piden redención y preguntas sobre el pasado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial 10º Aniversario es la marca que distingue este La piedra oscura de Alberto Conejero. Ediciones Antígona lo fecha el 10 de diciembre de 2023 y lo numera como 30 de Teatro, con 114 páginas.",
+      "texto": "Edición especial 10º Aniversario en Ediciones Antígona, con redacción de Isaac Juncos Cianca. Ian Gibson colabora en un volumen de 114 páginas en tapa blanda. La pieza se presenta sola, sin Ushuaia ni En mitad de tanto fuego.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La piedra oscura en su Edición especial 10º Aniversario tiene 114 páginas en tapa blanda de Ediciones Antígona. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
+        "otros_papeles",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "afines_catalogo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany y Juan Mayorga, comparte colección Teatro. La piedra oscura: Edición especial 10º Aniversario: 30 (Teatro) es obra de Alberto Conejero en solitario.",
+      "texto": "Sonetos del amor oscuro reúne poemas que Federico García Lorca escribía al ser fusilado y dibujos suyos. La piedra oscura pone a Rapún custodiando manuscritos en un hospital cerca de Santander. Poesía del autor frente a teatro sobre su compañero.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410060739"
+        "isbn-9788412932836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a50c79b82dafb3a2",
+  "encargo": 2,
+  "fuente_hash": "b9bdf6ecfaa7aec8",
   "origen": "meta-web"
 }

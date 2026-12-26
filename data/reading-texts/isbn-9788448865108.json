@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abuelitas pone a la abuela en el centro de un cuento de Bluey identificado como el 3 dentro de Cuentos infantiles, con una historia anunciada como tierna y divertida en el subtítulo. Sus 24 páginas lo dejan como lectura infantil muy breve, distinta de un recopilatorio, y Beascoa lo publicó el 31 de agosto de 2023.",
+      "texto": "De 2 a 5 años, se recomienda para compartir una historia humorística sobre los abuelos y los juegos de imitación. Bluey y Bingo discrepan acerca de si las abuelas pueden realizar un baile moderno y recurren a Nana para resolverlo. El conflicto resulta cercano a los niños porque nace de una discusión pequeña dentro de un juego familiar.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Beascoa ofrece Abuelitas en tapa dura y también en Kindle. La versión impresa de referencia tiene 24 páginas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se puede leer en familia y detenerse cuando las hermanas expresan opiniones distintas sobre las habilidades de las abuelas. La llamada a Nana permite comentar cómo comprobar una afirmación antes de darla por cierta. El baile mencionado en el cuento también ofrece una oportunidad para prolongar la lectura mediante el movimiento.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 2 a 5 años, reúne una historia ilustrada de 24 páginas sobre el juego de las abuelitas y las diferencias de opinión entre Bluey y Bingo. Se publica en tapa dura y Kindle, con unas dimensiones físicas de 21 × 0.8 × 21.2 cm. Su extensión breve permite compartir el cuento y detenerse en las ilustraciones sin exigir una sesión prolongada.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Un cuento - Con amor de Bluey (Cuentos infantiles) mantiene el cuento único de la misma colección, mientras Abuelitas se orienta a la abuela. Bluey. Un cuento - A dormir (Cuentos infantiles) cambia ese foco familiar por el momento de dormir que anuncia su título.",
+      "texto": "A dormir comparte la vida familiar como escenario, pero aborda la independencia nocturna mediante una experiencia soñada. Con amor de Bluey también se centra en las relaciones afectivas, aunque adopta un tono más íntimo; Abuelitas construye su humor alrededor de una discrepancia y de la intervención de Nana.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448869991",
-        "isbn-9788448865115"
+        "isbn-9788448869991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f632b978455b9a4d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "93ccfd3fb68bb503",
+  "origen": "copilot-web"
 }

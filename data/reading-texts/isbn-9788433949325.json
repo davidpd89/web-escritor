@@ -1,46 +1,38 @@
 {
   "id": "isbn-9788433949325",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía de Andrés Neuman en un libro corto, de 80 páginas, para leer por piezas y volver a ellas. Vengo de ver es una edición de 2026, dato relevante frente a títulos anteriores del autor. No encaja con quien prefiera narrativa continuada o un poemario extenso.",
+      "texto": "Lectores de poesía visionaria y colectiva encontrarán aquí a Andrés Neuman en 80 páginas sincopadas. Aullidos, memoria y deseo preguntan cómo defender la ternura en una realidad a menudo monstruosa.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La Bella Varsovia conviene a quien quiera tener Vengo de ver en papel, hojear sus 80 páginas y volver a un poema concreto con marcapáginas. Kindle conviene a quien lea poesía en el móvil o en un lector, en ratos cortos y sin llevar el ejemplar físico. Al tratarse de un libro breve de Andrés Neuman, el peso apenas decide entre ambos formatos. Decide más si se prefiere subrayar y releer en papel o llevarlo siempre en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Impulsos de extinción y de amor se cantan como mito de origen contemporáneo. El viaje va del seísmo a la delicadeza y de la furia a la fiesta, hasta una respuesta amorosa frente a la destrucción compartida.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bariloche (Hispánica), de Andrés Neuman, comparte autoría con Vengo de ver. Se diferencian en que este último se presenta como poesía, mientras que el título afín no anuncia ese género.",
+      "texto": "Barbarismos redefine palabras en casi mil entradas breves y satíricas. Vengo de ver es poemario continuo y musical, frente a Bariloche, novela de Demetrio Rota, basurero en Buenos Aires que arma rompecabezas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788483932001",
         "isbn-9788420403663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "434a7c98c0e59594",
+  "encargo": 2,
+  "fuente_hash": "50d71984dcb3979c",
   "origen": "meta-web"
 }

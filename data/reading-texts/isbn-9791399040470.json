@@ -4,34 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía de Nima Yushij se presenta en forma de antología en ¡Oíd humanos!: Antología: 47. El título anuncia una selección de textos poéticos y utiliza una apelación directa a los seres humanos. Su identificación con el número 47 permite distinguir este volumen dentro de su serie editorial.",
+      "texto": "Los poemas de Nima Yushij combinan paisajes rurales persas con una visión crítica de la sociedad moderna. Interesan a lectores de poesía simbólica y de tradiciones literarias alejadas de las convenciones occidentales. La presencia del tabarí, los animales y la vegetación de Mazandarán acompaña una escritura de repeticiones y significados abiertos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Oíd humanos!: Antología: 47 reúne 132 páginas en tapa blanda. Ediciones del Oriente y del Mediterráneo publica esta edición en castellano de la antología de Nima Yushij. El volumen está identificado con el ISBN 9791399040470.",
+      "modulo": "encaje_documentado",
+      "texto": "Los paisajes rurales de Mazandarán proporcionan imágenes que Nima Yushij transforma en comentarios sobre una sociedad urbana agresiva. El poeta utiliza símbolos ambiguos, reiteraciones y cambios bruscos de registro. Sus composiciones evitan las conclusiones cerradas y dejan abiertas las relaciones entre la naturaleza, las mitologías locales y la experiencia contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología de la poesía taiwanesa contemporánea (Ediciones Especiales), de Luisa Shu-Ying Chang y Luisa Cheng-Fan Chen, comparte con ¡Oíd humanos!: Antología: 47 la presentación de poesía mediante una antología. La diferencia está en el alcance anunciado: el libro de Nima Yushij reúne poesía de un autor concreto, mientras que el otro título delimita su selección por la poesía taiwanesa contemporánea. Ambos permiten acceder a textos poéticos mediante una selección editorial.",
+      "texto": "Antología de la poesía taiwanesa contemporánea también permite conocer una tradición poética vinculada a transformaciones sociales y culturales, aunque reúne varias voces. ¡Oíd humanos! concentra el recorrido en Nima Yushij y en su relación con el paisaje de Mazandarán. Su escritura utiliza repeticiones y símbolos menos explícitos que los habituales en la poesía occidental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387745615"
@@ -40,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f453442a8786e21c",
+  "encargo": 2,
+  "fuente_hash": "bb6acf9a7a936cc7",
   "origen": "copilot-web"
 }

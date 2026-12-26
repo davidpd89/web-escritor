@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Montoliu Rico reúne Poemas de lance (Poesía) en 72 páginas, clasificado también en novela juvenil y poesía por Loto Azul. La extensión breve y el plural poemas marcan una lectura por piezas, distinta de seguir una trama novelesca.",
+      "texto": "Para lectores desde 16 años de poesía cotidiana hecha de idas y venidas. Pablo Montoliu Rico recoge inquietudes, paisajes que interpelan y personas que sacuden existencia. Dudas y reflexiones diarias marcan tono íntimo en 72 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "72 páginas en tapa blanda forman Poemas de lance (Poesía), de Pablo Montoliu Rico, en Loto Azul. Publicado el 13 de marzo de 2026 en castellano, no tiene Kindle ni tapa dura entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, sin contenido señalado como delicado en evidencias. Inquietudes, dudas y sacudidas existenciales piden madurez emocional más que cautela temática. Extensión breve permite lectura por pausas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propuesta es diálogo constante con entorno convertido en poemas de días y vidas. Paisajes, personas que llegan y preguntas sin cerrar sostienen movimiento interior. No hay trama: hay emociones cotidianas buscando forma verbal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como la vida: 110 (Los Versos de Cordelia), de Alicia Mariño Espuelas, se compara como poemario breve con Poemas de lance (Poesía). Cambian colección y autoría, de Los Versos de Cordelia a Editorial Loto Azul.",
+      "texto": "A solas explora estar solo sin vacío, encuentro con lo que permanece dentro. Bosque sin frontera nace lentamente en oscuridad, imagen más cerrada y nocturna. Poemas de lance se abre a paisajes, personas y dudas de cada día.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387599430"
+        "isbn-9788410907539",
+        "isbn-9791399276794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ec2df42ced28ca1",
+  "encargo": 2,
+  "fuente_hash": "9b45a293e9b04aec",
   "origen": "meta-web"
 }

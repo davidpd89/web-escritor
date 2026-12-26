@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en explorar el Cosmere de Brandon Sanderson encuentran en Elantris una novela de fantasía y aventuras. También responde al interés por coleccionar las publicaciones especiales de este universo narrativo.",
+      "texto": "Elantris interesa a lectores de fantasía épica que disfrutan de sistemas mágicos y conflictos políticos entre reinos. Raoden sufre una transformación que lo obliga a vivir en una ciudad degradada, mientras Sarene afronta intrigas en Arelon. La intervención religiosa de Fjordell añade una lucha de poder a la investigación del misterio que afecta a Elantris.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La antigua ciudad mágica de Elantris se ha convertido en refugio de personas sometidas a una transformación que las deja en un estado de existencia incompleta. Raoden debe afrontar esa condición mientras Sarene intenta desenvolverse en la política de Arelon. Un sacerdote de Fjordell aprovecha las tensiones entre reinos para extender su influencia religiosa y política.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen esta publicación especial limitada de Elantris. Penguin Bolsillo reúne la novela en un volumen de 800 páginas, encuadernado en tapa dura y publicado en castellano.",
+      "texto": "Elantris se presenta en una edición especial limitada de tapa dura con cantos tintados. Incluye un prefacio de Dan Wells, un prólogo de Miquel Barceló y un epílogo de Brandon Sanderson sobre su relación con el Cosmere. También incorpora una versión ampliada de Ars Arcanum, con explicaciones adicionales sobre el sistema mágico.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Hombre Iluminado: Una novela del Cosmere comparte con Elantris el universo fantástico de Brandon Sanderson. Para quienes coleccionan obras del Cosmere, Elantris ofrece una presentación especial limitada de 800 páginas con cantos tintados.",
+      "texto": "Mistborn - Trilogía original también desarrolla conflictos épicos y sistemas mágicos dentro del Cosmere, pero reúne tres novelas en un estuche. Estuche Wax & Wayne continúa otra etapa de ese universo mediante cuatro libros. Elantris presenta un conflicto centrado en una ciudad transformada, una alianza matrimonial frustrada y disputas religiosas entre reinos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419260123"
+        "isbn-9788490708910",
+        "isbn-9791388147012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "909a20cdaa1764f1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ff862faac0383d30",
+  "origen": "copilot-web"
 }

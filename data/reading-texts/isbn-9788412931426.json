@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La rosa de las nieblas encaja con quien busca aventuras y ciencia ficción de Lola Robles en una obra de 298 páginas para leer durante varios días. No encaja con quien prefiera relatos breves para sesiones sueltas o una lectura infantil.",
+      "texto": "Expedición de 298 páginas a un mundo de destierro, pensada para seguidores de ciencia ficción planetaria con fricción política. Sirve a quienes buscan un viaje duro en tapa blanda o Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, así que la elección es entre papel ligero para casa y pantalla para llevar sus 298 páginas en el móvil o en un lector. El Kindle conviene si se lee en trayectos o de viaje; la tapa blanda, si se prefiere prestar el ejemplar o guardarlo en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Yolen, Érik, Sebeok y Jane aterrizan en Niflheim, bajo una estrella roja, donde los niflúngars sostienen clanes en guerra. El dilema enfrenta el cumplimiento del encargo con la desconfianza hacia facciones locales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación por autoría es Naturalezas muertas con minerales: 8 (Ucronía), de Lola Robles, para quien quiera seguir con la misma autora. La rosa de las nieblas se presenta como aventuras y ciencia ficción en 298 páginas, un dato que ayuda a decidir frente a otro título de la misma firma.",
+      "texto": "A diferencia de Naturalezas muertas con minerales, apuesta por una travesía continua en un solo planeta en lugar de trece piezas. Con Cazadores de leyendas comparte el desplazamiento especulativo, pero aquí pesa la supervivencia bélica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399004656"
+        "isbn-9791399004656",
+        "isbn-9791388074110"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "173216c20cc8f3bb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9e6a4f61fbb89548",
+  "origen": "gemini-web"
 }

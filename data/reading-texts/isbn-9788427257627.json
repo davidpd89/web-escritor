@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles desde 12 años que empiezan saga distópica en su número 1 de 2. Beatrice Prior elige entre cinco facciones, piensa dejar Abnegación por Osadía y entra en mira de rebelión clandestina. Esta edición especial limitada suma cantos tintados a 608 páginas.",
+      "texto": "Primer volumen de La sexta facción, recomendado desde los 14 años para lectores de distopías juveniles sobre identidad y decisiones irreversibles. Beatrice Prior debe elegir su lugar dentro de una sociedad dividida en facciones, pero una tragedia altera sus planes y la aproxima a una rebelión clandestina. La relación con un joven de identidad enigmática añade tensión sentimental al conflicto político.",
       "evidencias": [
-        "genero_amazon",
         "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Abandonar Abnegación por Osadía, dejar atrás a la familia y una Ceremonia de Elección marcada por tragedia ponen a Beatrice en mira de rebelión clandestina. Un chico conocido por un número guarda secretos peligrosos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, presenta una sociedad que condiciona el futuro de sus habitantes mediante decisiones obligatorias. La protagonista afronta una tragedia, la posibilidad de separarse de su familia y el peligro de involucrarse en una rebelión secreta. La presión institucional, las amenazas y los secretos personales pueden resultar intensos para lectores sensibles a la violencia política o a la pérdida de vínculos familiares.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Distopía juvenil construida alrededor de una elección social que determina la identidad y el destino individual. Beatrice pretende abandonar Abnegación para ingresar en Osadía, pero un acontecimiento trágico la conduce hacia una resistencia clandestina. El conflicto enfrenta la libertad personal con las reglas del sistema y se complica mediante una relación marcada por secretos compartidos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Cantos tintados y tapa dura con sobrecubierta distinguen esta edición especial limitada de 608 páginas. Recoge el arranque de Beatrice entre cinco facciones, también disponible en Kindle y audiolibro.",
+      "texto": "La edición especial limitada de Molino incorpora tapa dura con sobrecubierta y cantos tintados. Reúne 608 páginas y utiliza las traducciones de Pilar Ramírez Tello y Manuel de los Reyes García Campos. Su presentación física la distingue de las alternativas en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
         "titulo",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
+        "traduccion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Divergente 2 - Insurgente convierte la elección en sacrificio dentro de la misma historia de facciones. La sexta facción 1 se queda en la decisión inicial de Beatrice y la tragedia de su Ceremonia.",
+      "texto": "Divergente plantea igualmente una elección que determina las relaciones y la posición social de la protagonista, por lo que ofrece un punto de comparación directo con la decisión de Beatrice. Insurgente desplaza ese conflicto hacia el sacrificio y las consecuencias posteriores, mientras La sexta facción introduce una variación marcada por la tragedia durante la ceremonia y la aparición de una rebelión clandestina.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147944",
         "isbn-9791388147999"
       ]
     }
@@ -48,6 +55,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f320289275f940cf",
-  "origen": "meta-web"
+  "fuente_hash": "6f29a6ac59396380",
+  "origen": "copilot-web"
 }

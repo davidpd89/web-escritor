@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes leen aventuras fantásticas infantiles de J.K. Rowling tienen en Harry Potter y la cámara secreta una lectura de 320 páginas. La obra pertenece también al ámbito de los clásicos de la literatura infantil.",
+      "texto": "Para niños de 9 a 12 años en el segundo curso, con Dobby advirtiendo y Ron rescatando en coche volador. Harry oye susurros en pasillos vacíos y empiezan ataques con alumnos petrificados.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Salamandra publicó el 6 de junio de 2024 esta versión de Harry Potter y la cámara secreta ilustrada por Xavier Bonet. La presentación combina el texto en castellano con una encuadernación en tapa dura.",
+      "texto": "Xavier Bonet ilustra cubiertas, guardas, inicios de capítulo y escenas dobles en formato grande de Salamandra. La traducción corre a cargo de Adolfo Munoz Garcia y Nieves Martin Azofra.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "formato_edicion"
+        "editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja indicada es de 9 a 12 años y son 320 páginas en tapa dura o blanda. El peor cumpleaños, Dobby y los Dursley se siguen con apoyo visual antes de que los susurros oscurezcan Hogwarts.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el prisionero de Azkaban (edición MinaLima) (Harry Potter [ediciones ilustradas interactivas] 3): Un precioso libro regalo profusamente ... y repleto de mágicas sorpresas interactivas comparte el planteamiento ilustrado de las novelas de Harry Potter. Además de tratarse de otra entrega, incorpora elementos interactivos que distinguen su propuesta editorial de la versión con ilustraciones de Xavier Bonet.",
+      "texto": "Harry Potter y la cámara secreta sin ilustrador en el título es el segundo volumen clásico. Harry Potter y la piedra filosofal ilustrada por Bonet vuelve a cartas y Hagrid; este mantiene dibujos y sube el peligro con petrificados.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419275202",
-        "isbn-9788418173028"
+        "isbn-9788498386325",
+        "isbn-9788419275806",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d9582d0987bedfb",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1f86eba98b8fe914",
+  "origen": "meta-web"
 }

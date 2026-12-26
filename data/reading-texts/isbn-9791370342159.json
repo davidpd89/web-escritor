@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Humpty Dumpty y sus amigos protagonizan una colección de rimas para niños que comienzan a escuchar poesía infantil. Las ilustraciones acompañan los versos y permiten reconocer a los personajes. El álbum de 24 páginas está concebido para lecturas breves en voz alta.",
+      "texto": "Con 3 años, quien repite rimas puede conocer a Humpty Dumpty y a sus amigos en verso. Cada rima viene acompañada de ilustraciones en un álbum de 24 páginas. La lectura en voz alta y la repetición marcan su uso principal.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "El álbum de 26 × 26,5 cm en tapa blanda muestra bien las ilustraciones desde los 3 años. Sus 24 páginas acumulan varias rimas de Humpty Dumpty y sus amigos. El gran tamaño favorece señalar personajes mientras se recita.",
+      "evidencias": [
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La granja de Pepito comparte las rimas y las ilustraciones, pero sitúa a sus personajes en un entorno rural. Animales de la granja también utiliza versos para presentar animales, aunque en un libro de cartón con asa. Humpty Dumpty y otras rimas organiza la lectura alrededor de sus personajes ilustrados.",
+      "texto": "La granja de Pepito reúne rimas ilustradas alrededor de Pepito y sus amigos de la granja. Humpty Dumpty y otras rimas pone al personaje clásico y su círculo en el centro. Ambos se leen en verso, cambia el escenario que acompaña a las rimas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342166",
-        "isbn-9791370342968"
+        "isbn-9791370342166"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0ca3c1edd99765cc",
-  "origen": "copilot-web"
+  "fuente_hash": "4878f35d8f36b0cc",
+  "origen": "meta-web"
 }

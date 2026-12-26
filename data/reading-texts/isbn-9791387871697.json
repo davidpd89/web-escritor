@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fleur. Mi desesperada decisión (DARKS 0) (Best Seller | Ficción), de Ariana Godoy, encaja con lectores juveniles a quienes atraen las aventuras con misterio y romance. Quien busque narrativa para adultos o un relato sin componente romántico no encontrará aquí ese planteamiento.",
+      "texto": "Quien busque un thriller juvenil desde 16 años centrado en una superviviente encuentra aquí el caso de Fleur Dupont. Tras la matanza de sus padres y su hermana, intenta reconstruir lo ocurrido sin recuerdos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En libro de bolsillo, sus 336 páginas se llevan en la mochila y se leen en trayectos cortos. El tamaño manejable facilita retomarlo entre clases o en el autobús sin cargar con un volumen pesado.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 16 años por la violencia de un asesinato familiar y el desconcierto de la única superviviente. El relato gira en torno al duelo y a las lagunas de memoria tras el ataque.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de un culpable a sangre fría impulsa estas 336 páginas de Penguin Bolsillo. Funciona como precuela de Heist y apoya el suspense en preguntas sin resolver sobre la noche del crimen.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título lo identifica como el n.º 0 de DARKS, por lo que Heist. Cazar o ser cazado (edición revisada por la autora) (DARKS 1) (Best Seller | Ficción), de Ariana Godoy, continúa la misma serie con la misma autora. Mi amor de Wattpad (Ficción), de Ariana Godoy, también es de Ariana Godoy, pero queda fuera de DARKS y sirve para comparar otra de sus historias.",
+      "texto": "Heist. Cazar o ser cazado prolonga el mismo entramado, pero desplaza el foco a un pueblo vigilado por sus costumbres. Sigue mi voz abandona el enigma criminal para concentrarse en la radio y la autoestima.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408253426",
-        "isbn-9791387871734"
+        "isbn-9791387871734",
+        "isbn-9791387871680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaa7f7169ef15ca5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "03c2ad342e649c74",
+  "origen": "gemini-web"
 }

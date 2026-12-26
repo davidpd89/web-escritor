@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gaudí es el centro de El Arte de Gaudí: 11, de Juan Eduardo Cirlot, publicado por Vaso Roto Ediciones el 1 de marzo de 2026. Quien busque arte y diseño en torno a ese nombre tiene aquí un volumen de 168 páginas en castellano.",
+      "texto": "Los textos de Juan Eduardo Cirlot sobre Antoni Gaudí se reúnen cronológicamente desde 1949 hasta 1966. Interesa a estudiosos de arquitectura, simbolismo y crítica artística. La selección permite observar cómo Cirlot pasó de interpretaciones próximas al surrealismo hacia el informalismo y las explicaciones simbólicas de la obra del arquitecto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La arquitectura de Gaudí se examina mediante las interpretaciones que Juan Eduardo Cirlot elaboró durante distintas etapas de su trayectoria intelectual. La organización cronológica muestra cambios desde el interés por la imagen hasta la atención a la materia y al símbolo. El análisis presenta a Gaudí como un creador que transforma la tradición arquitectónica y anticipa desarrollos artísticos posteriores.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vaso Roto Ediciones ofrece El Arte de Gaudí: 11, de Juan Eduardo Cirlot, en tapa blanda con 168 páginas y también en Kindle. La edición en castellano está fechada el 1 de marzo de 2026, así que la elección queda entre ese impreso de 168 páginas y la versión Kindle.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Gaudí. La Sagrada Familia y el éxtasis comparte a Gaudí como centro, pero su título apunta a La Sagrada Familia. El Arte de Gaudí: 11, de Juan Eduardo Cirlot, plantea el acercamiento desde el arte en general.",
+      "texto": "Antoni Gaudí, vida y obra también estudia al arquitecto, aunque reconstruye su trayectoria mediante una biografía. Antoni Gaudí - ¡Mira qué artista! presenta sus edificios desde una aproximación visual. El Arte de Gaudí reúne interpretaciones críticas de Juan Eduardo Cirlot y permite seguir la evolución de su pensamiento sobre el arquitecto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387969332"
+        "isbn-9788411583152",
+        "isbn-9791387833732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "985a37d9f4263414",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b66813245ef1b0c0",
+  "origen": "copilot-web"
 }

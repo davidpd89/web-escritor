@@ -4,44 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea de Regina Rodríguez Sirvent que aceptan una novela de 480 páginas y quieren una lectura larga en Penguin Bolsillo. También encaja con quien ya leyó Palomitas de madrugada y busca otro título de la misma autora. No encaja con quien necesita una lectura muy breve, relatos sueltos o un ensayo.",
+      "texto": "Rita Racons viaja a Atlanta para trabajar como au-pair en una comedia sobre independencia y diferencias culturales. Interesa a lectores que disfrutan de protagonistas desordenadas enfrentadas a entornos familiares exigentes. La convivencia con los tres hijos de los Bookland contrapone sus expectativas intelectuales con la espontaneidad de Rita.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda como libro de bolsillo de Penguin Bolsillo, Las bragas al sol reúne 480 páginas de Regina Rodríguez Sirvent en papel, útil para subrayar, prestar y dejar en la mesilla pese al grosor. El Kindle elimina ese peso y permite llevar la novela en el móvil o en un lector durante viajes largos o trayectos diarios. Para conservar y compartir el ejemplar, papel; para cargar poco equipaje, Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Animada por su abuela, Rita se traslada a Estados Unidos con la intención de mejorar su inglés y trabajar durante un año. La familia Bookland espera una cuidadora capaz de responder a las inquietudes intelectuales de sus hijos. El contraste entre esas exigencias y la personalidad improvisadora de Rita sostiene el humor de la novela.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación clara es Palomitas de madrugada, de Regina Rodríguez Sirvent, porque comparte autora y se sitúa también como narrativa contemporánea en el catálogo. Se diferencian en el título y en la imagen cotidiana que cada uno pone delante, las bragas al sol frente a las palomitas de madrugada. Quien ya leyó uno puede usar el otro para seguir con la misma voz sin cambiar de autora.",
+      "texto": "Palomitas de madrugada continúa la trayectoria de Rita ocho años después de su estancia en Atlanta, cuando intenta escribir y encontrar estabilidad en Barcelona. El vuelo de la cometa también presenta un encuentro transformador entre mujeres y una niña, pero se desarrolla en India. Las bragas al sol utiliza la convivencia con una familia estadounidense como motor de su comedia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419835864"
+        "isbn-9788419835864",
+        "isbn-9788466380362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a825693775fc45db",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f1c9c059654e37d3",
+  "origen": "copilot-web"
 }

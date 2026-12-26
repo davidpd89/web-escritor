@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cepillado de dientes se presenta como una habilidad que los niños pueden ensayar con ayuda de un conejito. El libro incorpora un cepillo para practicar mientras se siguen sus explicaciones. Su planteamiento relaciona la higiene diaria con la adquisición progresiva de autonomía personal.",
+      "texto": "A partir de 2 años, quien empieza la rutina del baño puede imitar al conejito de Sylvia Takken cepillándose los dientes. El libro incluye un cepillo para coger y practicar el gesto mientras se pasan las páginas. Son 12 páginas de una sola acción cotidiana, repetible cada día.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El cepillo incluido permite reproducir los movimientos que enseña el conejito durante la lectura. El niño sigue sus consejos y practica el gesto de cepillarse los dientes con el accesorio del libro. La actividad puede repetirse para familiarizarse con una rutina de higiene que después realizará por sí mismo.",
+      "texto": "Se toma el cepillo que viene con el libro y se ensaya el movimiento siguiendo al conejito. La lectura acompaña la imitación, no una explicación larga sobre higiene. Al terminar las 12 páginas se puede volver al principio y repetir la rutina completa.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 2 años, la tapa dura y las 12 páginas de 19 × 23 cm resisten el manejo diario. El tamaño deja sitio al conejito ilustrado por Sylvia Takken y al cepillo incluido. La brevedad concentra la atención en cepillarse, sin añadir otras rutinas.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ya sé atarme los cordones también enseña una tarea de autonomía personal mediante un objeto incorporado al libro, aunque se centra en hacer nudos. Ya sé leer la hora conserva al conejito como guía, pero trabaja una habilidad relacionada con la interpretación de las manecillas del reloj.",
+      "texto": "Ya sé leer la hora mantiene al conejito como guía, pero la práctica es girar manecillas de reloj. Ya sé cepillarme los dientes se queda en el baño, con cepillo incluido para imitar el gesto. La serie cambia la rutina, no el personaje que acompaña el aprendizaje.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370343828",
         "isbn-9791370343811"
       ]
     }
@@ -32,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "968d435c1f21db18",
-  "origen": "copilot-web"
+  "fuente_hash": "7256a2d697e94fdd",
+  "origen": "meta-web"
 }

@@ -4,20 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Alcarria aparece dos veces en el título de Camilo José Cela: Viaje a la Alcarria seguido de Nuevo viaje a La Alcarria. El volumen suma 448 páginas y Penguin Bolsillo lo clasifica también en viajes.",
+      "texto": "Alcarria en 1948 y repetición en 1986 en Rolls Royce: se recomienda a lectores de viaje rural español comparado. Camilo José Cela consideró el primero su libro más sencillo, inmediato y directo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Renovar literatura de viajes con prosa castellana modelo contrasta con estilo de madurez lúdico y jocoso casi cuarenta años después. Mismo territorio, condiciones muy distintas y popularidad en cima cambian la mirada.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Judíos, moros y cristianos y otros escritos de viaje (Contemporánea | Narrativa) es la comparación más cercana por su referencia explícita a escritos de viaje. Aquí, sin embargo, el recorrido queda fijado en La Alcarria y en su nuevo viaje.",
+      "texto": "Judíos, moros y cristianos y otros escritos de viaje recorre Castilla la Vieja y el Pirineo catalán en dos libros de viajes de Camilo José Cela. Viaje a la Alcarria se queda en una comarca rural en 1948 y la revisita en Rolls Royce en 1986.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466342469"
@@ -26,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c278e113bf0893a5",
+  "encargo": 2,
+  "fuente_hash": "e4a32dc4258c1bcf",
   "origen": "meta-web"
 }

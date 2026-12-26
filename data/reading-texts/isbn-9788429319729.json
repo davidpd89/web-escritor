@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Parabolas De Jesus dan nombre a Fuerza Sanadora De Las Parabolas De Jesus: 290 (Pozo de Siquem), de Anselm Grün. Editorial SAL Terrae lo incluye en religión y espiritualidad y la edición consta de 176 páginas.",
+      "texto": "Apropiado para quienes leen los Evangelios buscando claves de asimilación ante golpes vitales. Anselm Grün comenta parábolas y encuentros en 176 páginas, traducido por Isidro Arias Pérez. Lectura devocional pausada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
         "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lee dichos y relatos de curación bíblicos como vías para elaborar adversidades y fortalecer la autonomía. Vincula exégesis y experiencia personal. Enfoque terapéutico-espiritual.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sigo a tu lado: También al final de tu vida: 283 (Pozo de Siquem), de Anselm Grün, comparte autor y colección con Fuerza Sanadora De Las Parabolas De Jesus: 290 (Pozo de Siquem). El contraste está entre el final de tu vida y las Parabolas De Jesus como asuntos nombrados en cada título.",
+      "texto": "Frente a Palabras Duras en la Biblia, privilegia escenas de acogida y relato antes que provocaciones textuales. Con Espiritualidad Desde abajo comparte el horizonte de madurez, pero aquí el eje es evangélico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788429319231"
+        "isbn-9788427713376",
+        "isbn-9788429325416"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: «2011-12-01» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "d69fd69393f6b2f6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6be719df01075a5",
+  "origen": "gemini-web"
 }

@@ -1,46 +1,39 @@
 {
   "id": "isbn-9791387686260",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magimagen, de Lucie Albon, está clasificado en infantil y juvenil y se presenta como libro de cartón de Editorial Kókinos. Esa combinación de cartón y 24 páginas lo sitúa en los primeros libros infantiles. Está editado en castellano.",
+      "texto": "Un espejo colocado entre las páginas transforma animales y convierte este álbum en un juego visual para niños. Lucie Albon utiliza peces, gatos, orugas y mariposas para mostrar semejanzas inesperadas. Los dibujos de collage y el texto poético acompañan una actividad relacionada con la curiosidad y la superación de temores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Kókinos lo edita como libro de cartón, con 24 páginas, recogido en tapa dura entre los formatos disponibles. Esa combinación marca una edición breve y resistente en su soporte.",
+      "modulo": "como_se_utiliza",
+      "texto": "El espejo se coloca entre dos páginas para completar una imagen y producir la transformación de un animal en otro. Los niños pueden probar distintas posiciones y observar cómo cambian las figuras. El juego permite reconocer criaturas como el pez, el pulpo o la rana, mientras el texto acompaña las imágenes con referencias a la confianza y la adaptación.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Libro sonoro (Hervé Tullet), de Hervé Tullet, comparte el juego visual y material para niños pequeños. Magimagen se presenta como libro de cartón de Lucie Albon, mientras aquel título destaca los sonidos creados con la voz de Hervé Tullet.",
+      "texto": "Animales: Explora y aprende también utiliza elementos móviles para convertir la observación de animales en una actividad, pero recurre a figuras desplegables. Los sonidos del lobo propone imitar gestos y sonidos en familia. Magimagen utiliza un espejo para modificar ilustraciones y encontrar semejanzas entre especies diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387686529"
+        "isbn-9791387686277",
+        "isbn-9788428575133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52aa60b05e3ac749",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "22681051bf1d7a30",
+  "origen": "copilot-web"
 }

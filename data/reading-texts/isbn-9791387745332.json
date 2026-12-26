@@ -1,46 +1,41 @@
 {
   "id": "isbn-9791387745332",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "122 páginas de poesía de Elvira Sastre componen Baluarte: 1303. Quien busque narrativa larga o ensayo encontrará poemas, no una historia en prosa continuada.",
+      "texto": "Los poemas amorosos de Baluarte interesan a lectores de poesía sentimental con elementos narrativos. Elvira Sastre combina pasión, reflexión y aforismos, de manera que los textos sugieren una historia que se desarrolla entre poemas. También incorpora posiciones personales ante cuestiones sociales, ampliando el contenido más allá de las relaciones afectivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Elvira Sastre publica Baluarte: 1303 en tapa blanda de Visor Libros, con 122 páginas de poesía. El ejemplar ligero se lleva para leer un poema, marcarlo y releerlo sin el peso de una tapa dura. No hay Kindle entre los formatos disponibles, por lo que la lectura en el móvil queda fuera.",
+      "modulo": "encaje_documentado",
+      "texto": "Baluarte reúne poemas que construyen una continuidad narrativa sin adoptar la estructura de una novela. Elvira Sastre alterna textos amorosos, reflexiones breves y expresiones de compromiso con causas que considera justas. La lectura permite seguir una evolución emocional mediante piezas independientes que mantienen conexiones entre sí.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En defensa de la memoria (Sin límites), de Elvira Sastre, comparte autoría con Baluarte: 1303. Frente a las 122 páginas de poesía de Baluarte: 1303, aquel título se mueve entre memorias, ensayo y poesía.",
+      "texto": "Días sin ti también examina el amor y las pérdidas, pero utiliza una novela sobre una abuela y su nieto para desarrollar dos historias sentimentales. En defensa de la memoria combina textos personales con fotografías analógicas. Baluarte concentra la expresión emocional en poemas y aforismos conectados por una continuidad narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788432234958",
         "isbn-9788410190849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3150fccbc45de64f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "88169e344da37d1e",
+  "origen": "copilot-web"
 }

@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colección Salem acoge Estrellas de sangre: 7 (Colección Salem), de Tania Huelga Bardo. Su lugar en misterio y el número del título orientan a quien sigue esa colección de Apache Libros.",
+      "texto": "Novela negra de 187 páginas para aficionados al suspense rural con protagonista herida por un caso anterior. Tania Huelga Bardo sitúa la pesquisa en tapa blanda, en el nº 5716 en Thrillers psicológicos el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "9791399195675 corresponde a Estrellas de sangre: 7 (Colección Salem), de Tania Huelga Bardo, publicado por Apache Libros el 15 de mayo de 2026. El volumen en castellano suma 187 páginas y consta solo en tapa blanda, sin Kindle ni audiolibro registrados. Seguir Colección Salem con este título de misterio exige el ejemplar impreso.",
-      "evidencias": [
-        "isbn13",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras hallarse un segundo cuerpo en Tineo similar al de Gijón, la inspectora Águeda Rubio se apoya en Lea, una joven cuya intuición roza a las víctimas. El conflicto cruza la caza del culpable con el desgaste emocional de ambas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donde nunca nos encuentren (Salem), de Dioni Arroyo y Javier Rauela, comparte Salem con Estrellas de sangre: 7 (Colección Salem). Tania Huelga Bardo firma este volumen numerado, mientras Dioni Arroyo y Javier Rauela firman el otro título de Salem.",
+      "texto": "Con El pacto de las sombras comparte el peso del paisaje húmedo y el vínculo entre inspectora y entorno local, pero añade el componente psíquico de Lea. Se aparta de 0047. Lo que el río se lleva al concentrar la trama en dos embalses y una alianza íntima.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399022087"
+        "isbn-9788401036293",
+        "isbn-9788410909106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f06d0398785420a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fe7354698bf65fa7",
+  "origen": "gemini-web"
 }

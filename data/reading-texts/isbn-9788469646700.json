@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 0 años plantea este libro manipulativo de Editorial Bruño, pensado para la etapa de 0 a 2 años. Sirve para acompañar rutinas básicas y el juego compartido con adultos mediante una dragona que come y duerme. Quienes busquen una narración larga con capítulos o texto denso no lo encontrarán en sus 12 páginas.",
+      "texto": "Desde los 2 años, se recomienda a pequeños lectores que disfrutan cuidando muñecos y reproduciendo rutinas familiares. La adopción imaginaria de una dragona permite practicar acciones como alimentarla, acompañarla durante el día y prepararla para dormir mediante una historia interactiva.",
       "evidencias": [
-        "genero_amazon",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Solapas y una pieza extraíble y reversible permiten sacar a la dragona, darle de comer, pasearla y acostarla. El juego gira en torno a imitar cuidados cotidianos como tostar nubes o preparar un flambeado de helado.",
+      "texto": "El juego comienza al elegir un nombre para la dragona y extraer su figura del libro. A través de las solapas y las situaciones propuestas, el niño puede representar sus cuidados cotidianos, utilizar ambos lados de la pieza e incorporar nuevas acciones a la rutina del personaje.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 12 páginas en tapa dura presentan actividades manipulativas recomendadas desde los 2 años. La figura reversible y las solapas permiten alternar la observación con acciones sencillas de juego simbólico, especialmente apropiadas para compartir la lectura con un adulto.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Cuida de tu fantasma: ¡Saca a tu fantasma y juega con él!, de Varios autores comparte la mecánica de cuidar a una criatura con pieza manipulativa, aunque aquí el foco recae en una dragona. Nina y Leo, 1. Veo, veo... ¿Qué hay en casa?: ¡Con dos figuras para montar y jugar! (Castellano - A PARTIR DE 3 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR, JUGAR Y PINTAR), POP-UPS - Otros libros), de Varios autores se orienta a partir de 3 años y suma figuras para montar.",
+      "texto": "Cuida de tu fantasma propone una experiencia semejante de adopción imaginaria, alimentación y paseo de una criatura fantástica. Cuida de tu dragona introduce particularidades humorísticas relacionadas con el fuego y las preferencias culinarias de su protagonista dentro de esa misma dinámica de cuidados.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "genero_amazon"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788469646878",
         "isbn-9788469646694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be9652c991a279ae",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "03aafee2fd0540a6",
+  "origen": "chatgpt-web"
 }

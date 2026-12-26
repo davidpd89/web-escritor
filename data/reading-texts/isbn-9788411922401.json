@@ -3,40 +3,37 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Oscar F. Bustinza Sanchez analiza El impacto de la ventaja competitiva: Su efecto en la estrategia y en la inversión en crecimiento (Libros profesionales de empresa). El foco está en estrategia e inversión en crecimiento dentro de Libros profesionales de empresa.",
+      "modulo": "esta_edicion",
+      "texto": "Edición con prólogo de Julio E. Tudela Hernández y ejemplos de empresas y mercados desarrollados con Python reproducibles. Recorre Fisher, Lynch, Buffett, Greenwald, Dorsey y O’Neil en partes sucesivas.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Esic Editorial publica El impacto de la ventaja competitiva en castellano, en tapa blanda con 192 páginas y también en Kindle. Su ISBN es 9788411922401 y la fecha de publicación indicada es 2026-02-11. El audiolibro no aparece entre los formatos disponibles de este título de Libros profesionales de empresa.",
+      "modulo": "contenido_y_uso",
+      "texto": "Métodos para identificar y cuantificar ventaja competitiva, fosos de castillo en palabras de Warren Buffett, sirven para seleccionar inversiones. Análisis fundamental cualitativo-cuantitativo se aplica a estrategia y beneficios protegidos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dirección de proyectos: Integrando modelos ágiles e inteligencia artificial (Libros profesionales de empresa), de Francisco Javier Llamazares Robles y Jose Ramon Romero Roldan, comparte colección, pero trata proyectos e inteligencia artificial. El impacto de la ventaja competitiva se centra en estrategia e inversión en crecimiento.",
+      "texto": "Dirección estratégica también usa casos reales actuales, Tesla, Pfizer-Biontech, Iberdrola o Grifols, en 24 casos prácticos. Acelera tu funnel b2b con IA se va a captación, conversión y retención de clientes.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411922364"
+        "isbn-9788411922784"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "271f09d1b4dac539",
+  "encargo": 2,
+  "fuente_hash": "773219a1f0e042bf",
   "origen": "meta-web"
 }

@@ -1,40 +1,41 @@
 {
   "id": "isbn-9788469646519",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 8 años se anuncia Ideafix y los irreductibles, 9. Un montón de frescos, dentro de ASTÉRIX. El título lo identifica como el n.º 9, dato importante para quien sigue el orden de Ideafix y los irreductibles en Editorial Bruño.",
+      "texto": "Niños de 8 años que conocen Astérix pueden seguir aquí a Ideafix como protagonista en Lutecia. No hace falta haber leído los álbumes originales para entrar en sus tres líos con los romanos.",
       "evidencias": [
-        "titulo",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "72 páginas en tapa blanda componen el tomo de Editorial Bruño identificado como el 9 de Ideafix y los irreductibles. Es el único formato disponible en castellano para Un montón de frescos.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 8 años marcan el punto de entrada y las 72 páginas se reparten en tres aventuras breves. Devórix, Picarina, Turbina y Vuelonoctúrnix forman una banda fácil de seguir en lectura solitaria o compartida.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los normandos. Edición especial, de René Goscinny, pone el foco en Astérix y los normandos. Un montón de frescos desplaza el protagonismo a Ideafix y los irreductibles en su entrega identificada como 9.",
+      "texto": "Astérix y los normandos pone a los normandos a aprender el miedo, mientras Ideafix defiende en Lutecia un carro-cantina y a un artista callejero. Lucky Luke en Canadá desplaza la broma al caballo Jolly Jumper enamorado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469646472"
+        "isbn-9788469646472",
+        "isbn-9788416086276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f15c816714b9fea",
+  "encargo": 2,
+  "fuente_hash": "887f7e351d81c766",
   "origen": "meta-web"
 }

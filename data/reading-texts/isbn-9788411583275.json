@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que aprenden a leer con novela gráfica y con quien busca una historia breve de Rob&Ot. No encaja con quien espera una novela larga sin apoyo visual, porque son 64 páginas y el título lo identifica como el n.º 6.",
+      "texto": "Entre los 5 y los 8 años, interesa a pequeños lectores que disfrutan de aventuras relacionadas con experiencias reconocibles. La visita al supermercado permite descubrir cuestiones prácticas sobre las compras mediante los errores y descubrimientos de los protagonistas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rob&Ot 6: ¿Qué compramos? — Una novela gráfica para aprender a leer: Volume 6 se ofrece en tapa blanda de Combel Editorial, así que la decisión es de uso en papel y no entre pantalla o audio. Sus 64 páginas lo hacen ligero para la mochila y manejable para primeros lectores que hojean, vuelven atrás y releen viñetas. Para regalar o guardar junto a otros tomos de Jaume Copons Ramon, esa brevedad ayuda a que no pese como un álbum grueso.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 64 páginas y encuadernación en tapa blanda, esta novela gráfica está destinada a la etapa inicial del aprendizaje lector. La edad recomendada abarca de los cinco a los ocho años y su argumento parte de una actividad familiar fácilmente reconocible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Rob&Ot 7: Pintamos — Una novela gráfica para aprender a leer en autor, Jaume Copons Ramon, y en planteamiento para primeros lectores, pero cambia la actividad del título. Bitmax 18: ¿Quién quiere a Evo? - La Novela Gráfica para Primeros Lectores (Bitmax & Co.): Volume 18 también es de Jaume Copons Ramon, aunque presenta otros personajes.",
+      "texto": "Rob&Ot 8. De excursión comparte el aprendizaje práctico mediante la preparación de una actividad habitual. Mientras aquella aventura gira alrededor de los objetos necesarios para una salida, Rob&Ot 6: ¿Qué compramos? utiliza los carritos y la lista de productos para introducir la organización de las compras.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411583299",
-        "isbn-9788411583626"
+        "isbn-9788411583664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea8797eff16f6e96",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "35654c8db6742f8b",
+  "origen": "chatgpt-web"
 }

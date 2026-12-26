@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "640 páginas de romance juvenil reúne Fabricante de lágrimas: Un fenómeno bestseller internacional (Best Seller | Ficción), de Erin Doom. Penguin Bolsillo lo incluye en romance, novela juvenil y narrativa contemporánea.",
+      "texto": "La convivencia de Nica y Rigel interesa a lectores de romance juvenil oscuro desde los 17 años. Ambos proceden del mismo orfanato y son acogidos por una familia, pero sus diferencias dificultan la relación. Una leyenda sobre el origen de los miedos añade una dimensión inquietante al conflicto afectivo.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo presenta Fabricante de lágrimas: Un fenómeno bestseller internacional (Best Seller | Ficción) en libro de bolsillo, con 640 páginas. También consta en Kindle. No figura audiolibro entre los formatos de Erin Doom.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El pasado de Nica y Rigel en un orfanato introduce experiencias de abandono y conflictos emocionales en esta novela recomendada desde los 17 años. La convivencia entre ambos resulta difícil y aparece una figura legendaria relacionada con el miedo y la angustia. El tono combina romance y oscuridad psicológica.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fabricante de lágrimas enfrenta el deseo de Nica de formar parte de una familia con la presencia de Rigel, otro joven marcado por el mismo orfanato. La adopción compartida obliga a ambos a convivir mientras una antigua leyenda adquiere importancia en sus vidas. El conflicto mezcla vínculos afectivos y temores del pasado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, comparte la línea Best Seller | Ficción. Fabricante de lágrimas: Un fenómeno bestseller internacional (Best Seller | Ficción) suma 640 páginas en Penguin Bolsillo.",
+      "texto": "Bad Ash 5. Suelo sagrado 2 comparte el interés por las relaciones sentimentales juveniles y sus conflictos emocionales, aunque pertenece al desenlace de una serie. Fabricante de lágrimas presenta una historia centrada en la adopción, la convivencia y una leyenda oscura.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387871673"
+        "isbn-9788408279518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b784ab6914437c48",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1ae862fc6412572b",
+  "origen": "copilot-web"
 }

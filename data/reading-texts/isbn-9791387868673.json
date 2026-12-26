@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatro mujeres protagonizan Las alas de la mariposa - Una historia de cuatro mujeres, de superáción y valentía, de Elena Casañ Aparicio. El subtítulo anuncia superación y valentía como ejes.",
+      "texto": "Recomendado desde 16 años para lectores de drama coral centrados en la emancipación personal. Elena Casañ Aparicio reúne a cuatro amigas cuyo presente queda sacudido por pérdidas y retornos.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Npq Editores presenta Las alas de la mariposa - Una historia de cuatro mujeres, de superáción y valentía en tapa blanda (bunko) de 234 páginas, en castellano. La fecha editorial es el 3 de marzo de 2026. Elena Casañ Aparicio no consta en Kindle, audiolibro ni tapa dura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Quienes busquen tramas ligeras pueden encontrar denso su tono de duelo y ruptura con entornos opresivos. En 234 páginas en rústica insiste en el giro vital sin rebajar el conflicto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tres de las protagonistas intentan dejar atrás una etapa previa que reaparece con fuerza en su nueva vida. El conflicto gira en torno a reclamar margen propio frente a lo que pesa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "CARTAS MARCADAS - Una historia de amor y memoria, de Emilia Bolinches, anuncia amor y memoria. Las alas de la mariposa - Una historia de cuatro mujeres, de superáción y valentía pone a cuatro mujeres en el centro.",
+      "texto": "Con Alto perfil comparte el retrato coral de cuatro mujeres, pero aquí el foco se aleja de las tramas de poder para centrarse en el cambio íntimo. Frente a Años de vida, prescinde del marco bélico familiar para sostener una metáfora de metamorfosis.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412984477"
+        "isbn-9791388226533",
+        "isbn-9788416461837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfaaa337b221c13c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ff85bc8807e7cfcc",
+  "origen": "gemini-web"
 }

@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alba de tinieblas, de Eduardo Vaquerizo Rodríguez, pertenece a la ciencia ficción juvenil. Su orientación combina una propuesta de ficción especulativa con la clasificación de novela juvenil, dentro de la producción del autor publicada por Alamut.",
+      "texto": "A lectores de ucronía castellana se lo recomendaría por Villalar comunero triunfante y Castilla tolerante en 1573. Eduardo Vaquerizo Rodríguez convive cristianos, judíos y moriscos con humanismo arraigado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Muerte de Felipe II en caza abre guerra sucesoria entre infante don Carlos y don Juan de Austria. Tercios, cruzada norteña y mercenarios papales con artefactos de Leonardo da Vinci chocan en Toledo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alba de tinieblas cuenta con una edición de 456 páginas en tapa dura, publicada por Alamut. Es un volumen de ciencia ficción juvenil de Eduardo Vaquerizo Rodríguez, en castellano, con fecha editorial del 13 de abril de 2018. Su extensión y encuadernación permiten identificar esta edición concreta entre las obras del autor.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La última noche de Hipatia comparte con Alba de tinieblas la autoría de Eduardo Vaquerizo Rodríguez, la ciencia ficción y la orientación juvenil. La diferencia identificable está en el punto de partida anunciado: La última noche de Hipatia incorpora una figura histórica en su título, mientras que Alba de tinieblas utiliza una referencia a la oscuridad sin identificar un personaje concreto.",
+      "texto": "Danza de tinieblas lleva imperio alternativo a Madrid sucio siglos después. Alba de tinieblas se queda en 1573, con guerra oculta de inquisidores, alquimistas y conjurados por alma imperial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498890303"
+        "isbn-9788498891249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee7ae73ff05df38",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a8e54c36e1f4c6bd",
+  "origen": "meta-web"
 }

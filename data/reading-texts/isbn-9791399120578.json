@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de romance contemporáneo que aceptan una novela de 288 páginas de Laura Alonso. No encaja con quien busque otro género o una lectura mucho más corta, porque el planteamiento editorial es el del romance actual.",
+      "texto": "Interesa a lectoras que no buscan final feliz sino dejar de conformarse aunque signifique quedarse sola. Pandora cree en lo sentido en la piel, distingue hombres que encienden y hombres que sostienen, y duda de que alguno sepa querer bien. Son 288 páginas de Laura Alonso en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de Romantic Ediciones, con 288 páginas en castellano. Ese formato sirve para leer en papel, prestar el ejemplar o regalarlo sin depender de un dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "Deseo que consume y ternura que calma convierten placer en posible trampa silenciosa para Pandora. Beso puede salvar o romper, y elegir deja de ser entre dos personas para ser entre romperse o mirarse de frente. Historia se presenta no como amor, sino como atreverse a no fallarse otra vez.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guarda relación con 10 citas a ciegas (Ficción), de Ashley Elston, porque ambos títulos ponen las citas en primer plano dentro del romance. Se diferencia en la autoría, Laura Alonso frente a Ashley Elston, y en el número que anuncia cada título, 25 frente a 10.",
+      "texto": "Tan cerca de ti pone guardaespaldas y escritora convencida de no necesitar protección, tensión de cercanía impuesta. 25 citas y un café centra a Pandora entre deseo, ternura y conformismo, sin pareja protectora como eje. Amor criminal se anuncia para lectoras que esperaban romance oscuro, tono más extremo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408234401"
+        "isbn-9788466372183",
+        "isbn-9791370313227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9628266ecefd9a19",
+  "encargo": 2,
+  "fuente_hash": "ecd872d975065cc4",
   "origen": "meta-web"
 }

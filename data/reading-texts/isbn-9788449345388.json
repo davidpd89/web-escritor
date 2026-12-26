@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un millón de cuartos propios: Ensayo para un tiempo ajeno (Ciencias Humanas y Sociales), de Tamara Tenenbaum, pertenece al ensayo filosófico y social. El título introduce la idea de los cuartos propios y la relaciona con un tiempo ajeno. Su clasificación incorpora filosofía y política, lo que sitúa la reflexión dentro de las ciencias humanas y sociales.",
+      "texto": "La relectura feminista de Virginia Woolf interesa a lectores de ensayo cultural y crítica social contemporánea. Tamara Tenenbaum parte de su trabajo como traductora de Un cuarto propio para examinar el empleo precario, las relaciones amorosas y la desigualdad. Su argumentación combina referencias literarias, filosofía y cultura popular.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket ofrece Un millón de cuartos propios: Ensayo para un tiempo ajeno (Ciencias Humanas y Sociales) en tapa blanda, Kindle y audiolibro. La edición impresa es un libro de bolsillo de 256 páginas en castellano, con ISBN 9788449345388. Kindle proporciona la versión digital de lectura y el audiolibro permite acceder al contenido en formato sonoro.",
+      "modulo": "esta_edicion",
+      "texto": "Un millón de cuartos propios aparece en formato de bolsillo bajo el sello Booket, con fecha del 15 de abril de 2026. Sus 256 páginas recogen el ensayo surgido del encargo de traducir Un cuarto propio que recibió Tamara Tenenbaum en 2022. La presentación documentada corresponde a una edición de bolsillo, sin indicación de materiales adicionales.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Virginia Woolf proporciona el punto de partida para pensar la libertad material y las posibilidades de vivir de otra manera en el siglo XXI. Tamara Tenenbaum relaciona el trabajo, el dinero, el amor en tiempos de Tinder y el peso de la tradición. Su perspectiva feminista también examina el resentimiento político y el valor social de la belleza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Infocracia: La digitalización y la crisis de la democracia (Pensamiento), de Byung-Chul Han, comparte con Un millón de cuartos propios: Ensayo para un tiempo ajeno (Ciencias Humanas y Sociales) su orientación hacia la reflexión filosófica y política contemporánea. La diferencia está en el asunto anunciado: Byung-Chul Han examina la digitalización y la crisis democrática, mientras que Tamara Tenenbaum plantea una reflexión alrededor de los cuartos propios y la experiencia de un tiempo ajeno.",
+      "texto": "La libertad política también reflexiona sobre la relación entre igualdad y libertad, aunque plantea el problema desde la teoría del poder. Contra la Ilustración oscura examina el futuro humano mediante Marx, Nietzsche y el transhumanismo. Un millón de cuartos propios construye su crítica del presente a partir de Virginia Woolf y de experiencias laborales, afectivas y culturales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430624898"
+        "isbn-9781956760682",
+        "isbn-9791387833367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "857854197476bde8",
+  "encargo": 2,
+  "fuente_hash": "87c7dc54e651cb32",
   "origen": "copilot-web"
 }

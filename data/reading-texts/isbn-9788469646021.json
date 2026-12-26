@@ -4,18 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, tercero de Isla Casita para niños que disfrutan casas-personaje. Mila Mansión, Tito Torre, Manu Monet y Dora Dorada van a playa en verano, entre castillos, cometa y baño, mientras Marina Molina no puede llegar y necesita idea de Mila.",
+      "texto": "Para niños desde los 3 años que disfrutan de cuentos sobre la amistad y las pequeñas aventuras cotidianas. Las casas animadas de Isla Casita protagonizan una excursión veraniega que permite hablar de cómo ayudar a quienes tienen dificultades para participar en los planes del grupo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 32 páginas, las cubiertas rígidas y el formato cuadrado de 25 centímetros favorecen la lectura compartida durante la etapa preescolar. Las imágenes a todo color permiten reconocer las actividades playeras y comprender el problema de Marina antes de dominar la lectura escrita.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Isla Casita, 4. ¡Feliz Navidad, Paco! cambia verano por Navidad con mismos habitantes peculiares. Marina quiere ir a la playa se centra en Marina Molina, casa mayor que no puede llegar hasta arena.",
+      "texto": "Isla Casita, 4. ¡Feliz Navidad, Paco! comparte el universo imaginativo de las casas que se comportan como personas, pero introduce una ambientación navideña. Marina quiere ir a la playa utiliza las actividades veraniegas para abordar la solidaridad con las personas mayores.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788469646038"
@@ -25,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4bd06675f4449098",
-  "origen": "meta-web"
+  "fuente_hash": "d63ca3e136f15314",
+  "origen": "chatgpt-web"
 }

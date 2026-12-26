@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camilo José Cela firma Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37, una novela de 296 páginas incluida en narrativa contemporánea. Su extensión y el prólogo de Agustín Fernández Mallo la sitúan como lectura de autor para adultos, no como título juvenil de serie.",
+      "texto": "Quien lee al Cela novelista tardío tiene aquí una obra señalada como su última gran novela. Recibió el Premio Nacional de Narrativa en 1984 y se relee treinta años después por su modernidad radical. Son 296 páginas de ficción bélica con prólogo de Agustín Fernández Mallo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
+        "titulo",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La conmoción que produce al releerla tres décadas después del premio de 1984 marca su propuesta. No se presenta como novela de época cerrada, sino como texto de modernidad radical que gana fuerza con el tiempo. Ese desfase entre aparición y lectura actual guía el acercamiento.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Agustín Fernández Mallo aporta el prólogo que identifica esta entrega numerada como 37 dentro de su título completo. Ediciones del Viento la publicó el 23 de noviembre de 2015 en castellano, con 296 páginas.",
+      "texto": "Agustín Fernández Mallo firma el prólogo que acompaña a Mazurca para dos muertos en Ediciones del Viento. La edición en tapa blanda suma 296 páginas y también se ofrece en audiolibro para escucharla. El prólogo sitúa la relectura de una novela premiada en 1984.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a La familia de Pascual Duarte, de Camilo José Cela, comparte autor y catalogación como novela, pero Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37 se distingue por incorporar ese prólogo en el propio título. Frente a Madera de boj: 1 (Contemporánea), también de Camilo José Cela, el número 37 marca otra posición editorial distinta del 1 de aquel volumen.",
+      "texto": "La familia de Pascual Duarte es la primera novela de Cela y un hito de la posguerra. Mazurca para dos muertos se sitúa en el extremo contrario, como última gran novela y Premio Nacional en 1984. Leerlas juntas muestra el arco entre el arranque tremendista y la modernidad tardía.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423307326",
-        "isbn-9788423917129"
+        "isbn-9788466349314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f9a8ed6ccd4a5b4",
+  "encargo": 2,
+  "fuente_hash": "b97ee6c4b0b5b129",
   "origen": "meta-web"
 }

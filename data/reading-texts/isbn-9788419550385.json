@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emilia da Silva aparece en la Colección Pulpas con el número 56 y una novela contemporánea de 320 páginas. El título Quizás tenga forma de banana plantea una imagen cotidiana como punto de partida, sin marco de saga.",
+      "texto": "Lectores adultos de diario íntimo con humor siguen a una narradora encerrada con dos amigos. Emilia da Silva registra casi sesenta días de comidas, sitar con N y encuentros sexuales con F.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con ISBN 9788419550385 y fecha 2026-09-01, Aristas Martínez lo saca solo en tapa blanda. El volumen de Emilia da Silva reúne 320 páginas en castellano dentro de Colección Pulpas, sin alternativa Kindle registrada para el número 56.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación es para 18 años, por los encuentros sexuales con F y el peso del cuerpo y el deseo. También aparecen lucha política, arcadas ante un desayuno antes compartido y un encierro prolongado.",
       "evidencias": [
-        "isbn13",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un piso de ciudad y un diario obsesivo ordenan el caos mientras el mundo conocido se desdibuja. Lo real se contrapone a la fabulación y la narradora se pregunta quién es cuando desea.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajos fondos: 15 (centellas), de Can Xue, también se presenta con número de colección, 15 frente al 56 de Emilia da Silva. El atentado, de Francisco Cassinello Martínez, nombra un hecho violento concreto, mientras Quizás tenga forma de banana: 56 (Colección Pulpas) parte de una comparación doméstica.",
+      "texto": "El cuarto de atrás, de Carmen Martín Gaite, mezcla suspense, memorias y misterio de la escritura en una noche lluviosa. Quizás tenga forma de banana estira el diario a casi sesenta días de encierro, sexo y sitar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419550231",
-        "isbn-9791399299915"
+        "isbn-9788418245886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "597bfe6f0f34c0d1",
+  "encargo": 2,
+  "fuente_hash": "da607c98f1148c1a",
   "origen": "meta-web"
 }

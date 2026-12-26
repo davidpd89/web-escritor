@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie Áncora & Delfín de Alicia Giménez Bartlett y quiere Un barco cargado de arroz: 6 (Áncora & Delfín). Con 448 páginas en tapa blanda dentro de misterio, no encaja con quien busca una primera entrega o una novela fuera del género de misterio.",
+      "texto": "Sexto caso de Petra Delicado y Fermín Garzón: conviene a lectores de procedimental clásico que ya conocen la pareja. El hallazgo de un indigente en el parque de la Ciutadella abre 448 páginas de pesquisa urbana en edición rediseñada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Un barco cargado de arroz: 6 (Áncora & Delfín) de Alicia Giménez Bartlett se ofrece en tapa blanda, con 448 páginas en edición de Ediciones Destino. El volumen en tapa blanda aguanta la lectura larga y el préstamo, sin edición Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Lo que parece un golpe callejero contra un sin techo termina tirando de hilos que escalan muy arriba. El motor es la obstinación de dos agentes por dar identidad a quien nadie reclama.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Muertos de papel: 4 (Áncora & Delfín), de Alicia Giménez Bartlett, comparte autora y colección Áncora & Delfín, pero Un barco cargado de arroz: 6 (Áncora & Delfín) es el n.º 6 y no el 4. Frente a Serpientes en el paraíso: 5 (Áncora & Delfín), de Alicia Giménez Bartlett, mantiene serie y género, cambiando solo la entrega dentro de la numeración.",
+      "texto": "Con Serpientes en el paraíso comparte el rediseño de serie y el tándem investigador, aunque allí cambia el escenario del caso. Respecto a La sombra de la sirena, la intriga se ancla en la crónica barcelonesa más que en el aislamiento nórdico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423370399",
-        "isbn-9788423370412"
+        "isbn-9788423370412",
+        "isbn-9788408329015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4846f50127d3fb9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d75b8eb3223f7a17",
+  "origen": "gemini-web"
 }

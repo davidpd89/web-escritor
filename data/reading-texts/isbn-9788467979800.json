@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kiyohiko Azuma llega a ¡Yotsuba! 16 con un cómic de humor de orientación juvenil. El número del título indica una serie larga, no un primer tomo de ¡Yotsuba!. La lectura pide familiaridad previa con las entregas anteriores.",
+      "texto": "Como entrega 16 de Yotsuba!, está pensado para quienes siguen la evolución diaria de la niña y su entorno. Kiyohiko Azuma ofrece 256 páginas en tapa blanda alrededor de su antesala escolar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas reúne ¡Yotsuba! 16, de Kiyohiko Azuma, publicado por Norma Editorial el 6 de marzo de 2026. Es una edición en castellano de cómic y novela gráfica con humor. La única encuadernación disponible es la tapa blanda.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
         "sinopsis_editorial",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El hombre y el gato 03: 3, de Umi Sakurai, comparte el cómic seriado con un animal en el título. ¡Yotsuba! 16 se diferencia por su numeración más alta y por la autoría de Kiyohiko Azuma.",
+      "modulo": "encaje_documentado",
+      "texto": "Pequeños ensayos físicos y visitas previas a primaria ordenan la rutina de una protagonista inquieta frente a adultos estables. La premisa prescinde de trama épica. El conflicto nace del contraste entre curiosidad y norma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Keroro 31 basa su comedia en planes absurdos de invasión, mientras este tomo observa el paso de las estaciones en casa. Grand Blue Dreaming nº 11 apunta a un humor universitario de excursión.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467946482"
+        "isbn-9788411616621",
+        "isbn-9788467985115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d862f52902664868",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd3122d502181813",
+  "origen": "gemini-web"
 }

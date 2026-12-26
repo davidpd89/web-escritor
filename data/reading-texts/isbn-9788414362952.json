@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuela protagoniza una historia infantil para lectores que disfrutan del humor macabro y los misterios poco convencionales. Su padre trabaja como sepulturero y ella vive entre lápidas, donde empiezan a desaparecer objetos y hasta el cadáver de la señora Virtudes. Las situaciones absurdas y los pequeños sustos conviven con la amistad y las relaciones familiares.",
+      "texto": "Lectores desde los 10 años que ríen con sustos y misterios en lugares raros siguen a Manuela en un cementerio. Vive allí porque su padre es sepulturero y salta a la comba atada a una lápida.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "104 páginas en tapa dura, también en Kindle, encajan desde los 10 años en pocas sesiones. La desaparición de tarta, manta, cuerda y cadáver de la señora Virtudes mantiene el avance.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El fune y Levísima comparten protagonistas infantiles acostumbrados a convivir con la muerte desde un entorno familiar poco habitual. En El fune, el protagonista crece entre ataúdes porque su padre dirige una funeraria; Manuela vive en un cementerio donde trabaja el suyo. Levísima añade una investigación sobre extrañas desapariciones y un humor que transforma los elementos funerarios en situaciones disparatadas.",
+      "texto": "Hay que salvar a Carmelo parte de un cerdo traído por error por los Reyes Magos a Valentín. El fune crece entre ataúdes y coronas en la funeraria de su padre, sin cementerio habitado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788469888889",
         "isbn-9791399020182"
       ]
     }
@@ -24,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6c7a14028f497151",
-  "origen": "copilot-web"
+  "fuente_hash": "a02630ad61f0770a",
+  "origen": "meta-web"
 }

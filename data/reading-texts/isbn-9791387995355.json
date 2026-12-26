@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vivo cantando, de Miguel Martínez, se incluye en cómic y novela gráfica. La edición alcanza 272 páginas.",
+      "texto": "Pensada para aficionados a la música televisiva que disfrutan saltando entre crónicas y escuchas paralelas. Miguel Martínez despliega 272 páginas en tapa dura con Diabolo Ediciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "272 páginas tiene la edición de Diabolo Ediciones en tapa dura. No hay Kindle ni tapa blanda entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Siete décadas de certamen se recorren como un itinerario ramificado lleno de vestuarios, idiomas raros y fallos de emisión. Invita a combinar cada capítulo con reproducción de audio en vez de seguir un orden rígido.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paranoidland (NOVELA GRAFICA HUMOR) reúne a Miguel Martínez entre varios autores y se anuncia como humor, mientras Vivo cantando firma solo Miguel Martínez. La autoría compartida marca la diferencia.",
+      "texto": "Diccionario Sabina comparte el diálogo con canciones que marcan biografías, pero acota la consulta a un repertorio de autor frente al archivo festivalero de Miguel Martínez. Bienvenidos a la orquesta propone una iniciación sinfónica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788416400980"
+        "isbn-9791387745646"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3455ec6250048f40",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "abf4d183bbc56a51",
+  "origen": "gemini-web"
 }

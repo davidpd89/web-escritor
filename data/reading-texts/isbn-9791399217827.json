@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amantes de poesía breve con aves como símbolo seguirán el cambio del mirlo habitual por el lúgano. Fernando Sarria lo convierte en metáfora de vida y afirmación en el paisaje, con prólogo de Joaquín Sánchez Vallés.",
+      "texto": "Vuelo del Lugano interesa a lectores de poesía que buscan una relación simbólica entre naturaleza e identidad. Fernando Sarria sustituye el mirlo habitual de sus versos por el lúgano, convertido en imagen de la existencia y la afirmación personal. El paisaje adquiere así un papel central en la expresión de la voz poética.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El lúgano funciona como una figura de identificación entre el poeta y el entorno natural. Su presencia modifica el repertorio de aves que Fernando Sarria había utilizado anteriormente. El poemario construye su sentido alrededor de esa sustitución simbólica y de la relación entre la experiencia vital y el paisaje.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Almendro Amargo, de Ángel Guinda, aparece en el catálogo sin descripción de su contenido. Vuelo del Lugano sí documenta su eje: el lúgano como metáfora vital frente al mirlo habitual de Fernando Sarria.",
+      "texto": "Almendro Amargo y Vida Ávida, de Ángel Guinda, son otras referencias de lectura poética. Vuelo del Lugano desarrolla una propuesta centrada en el simbolismo de las aves, con el lúgano como representación de la existencia y la identidad del poeta. La relación entre esa figura y el paisaje constituye el elemento que define este poemario.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399002584"
+        "isbn-9791399002584",
+        "isbn-9791399002539"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cb3a7c3e8d26c6db",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

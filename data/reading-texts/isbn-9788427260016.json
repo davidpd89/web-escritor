@@ -4,16 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tercera entrega de Las aventuras de Pérez en 96 páginas para lectores que empiezan a leer solos. Margarita del Mazo envía a Pérez y Nuez a Londres tras un diente centenario entre hechizos y cuervos.",
+      "texto": "A partir de 7 años, el cierre de Aventuras De Pérez, Las acompaña a quienes ya leen solos y buscan viajes cortos: Pérez y Nuez cruzan a Londres tras un diente centenario. Cuervos y hechizos convierten el encargo en persecución.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Desde 7 años, las 96 páginas en tapa blanda ofrecen un tramo manejable para ganar soltura lectora. Sus 505 gramos le dan cuerpo firme sin exigir estantería aparte.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Pérez 2 - Misión México conserva la pareja protagonista y el viaje temático, pero cambia el escenario y el enigma. Tíos y Tías abandona la misión de aventuras para centrarse en un vínculo familiar.",
+      "texto": "Con Las aventuras de Pérez 2 - Misión México conserva dupla y encargo viajero, pero cambia el escenario festivo por un pulso con el Hada de los Dientes en Inglaterra. Frente a Tíos y Tías, abandona el álbum afectivo por una trama de misión.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,7 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5cceb2349cec15b",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "65d0a1d4325deea9",
+  "origen": "gemini-web"
 }

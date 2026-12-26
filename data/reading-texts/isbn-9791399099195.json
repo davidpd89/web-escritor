@@ -1,46 +1,37 @@
 {
   "id": "isbn-9791399099195",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Valero Gómez titula Noche entreabierta: 57 un libro de poesía de 68 páginas. Quien busca un poemario breve organizado en torno a esa noche entreabierta tiene extensión e imagen central antes de abrirlo. El 57 del título lo distingue dentro de la propuesta de Averso Poesía.",
+      "texto": "Lectores de poesía joven y desgarradora encontrarán aquí a Manuel Valero Gómez en 68 páginas. Un poema inicial programático abre tres secciones y una coda sobre miserias humanas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Averso Poesía publica Noche entreabierta: 57 en tapa blanda y en castellano, con 68 páginas. Manuel Valero Gómez queda en ese impreso breve como único formato disponible, sin Kindle ni audiolibro en la lista. La decisión se limita a ese volumen corto en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Espacios vitales diversos se agrupan con cohesión estructural y argumental poco frecuente. Verso libre acompasado, ritmo interior e imágenes poderosas sostienen una comunicación eficaz y dramática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la noche comparte la noche del título, pero sin el entreabierta ni el 57 de Manuel Valero Gómez. 100 poemas para matar el tiempo anuncia 100 poemas y una finalidad temporal distinta.",
+      "texto": "Gitánjali reúne 103 poemas de Tagore en conversación íntima con Dios desde naturaleza e infancia. Noche entreabierta es poemario actual y unitario, frente a antología de José Emilio Pacheco sobre tiempo y memoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560116741",
-        "isbn-9791370332082"
+        "isbn-9788427152090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0636faff7d7f2b9",
+  "encargo": 2,
+  "fuente_hash": "2450e939b139705a",
   "origen": "meta-web"
 }

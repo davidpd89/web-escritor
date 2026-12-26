@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miriam Mosquera y Myriam Seco Álvarez llevan a Manuela Jones a Mérida en Manuela Jones 4 - El archivo secreto de Mérida (Ficción Kids). El título lo identifica como el 4 y la etiqueta Ficción Kids marca su público infantil.",
+      "texto": "Para lectoras y lectores de 9 a 12 años que siguen a Manuela Jones en cuarta aventura. Fin de semana en Mérida se convierte en búsqueda del Archivo Secreto de Emerita Augusta antes de magnate inmobiliario.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "176 páginas suma la edición de Molino en tapa dura, también en Kindle. La tapa dura impresa es el formato físico recogido para Manuela Jones 4 - El archivo secreto de Mérida (Ficción Kids).",
-      "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento setenta y seis páginas en tapa dura o Kindle, con ilustraciones a página completa y ritmo frenético. Datos contrastados y asesoramiento de Myriam Seco añaden aprendizaje arqueológico sin frenar intriga middle grade.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black 2 - El amuleto perdido, de Juan Gómez-Jurado, Bárbara Montes, también pone a una protagonista con nombre y apellido en una serie numerada. El de Miriam Mosquera y Myriam Seco Álvarez es el 4 y se sitúa en Mérida, frente al amuleto perdido del afín.",
+      "texto": "Amanda Black 1 - Una herencia peligrosa abre serie infantil de herencia y peligro. Todos los demonios del Cielo va a romantasy con Alhambra e Infierno; Manuela Jones mezcla museo, mellizo J.J., sin wifi y patrimonio romano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418054327"
+        "isbn-9791387739416",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d998cc6d0deb4cb1",
+  "encargo": 2,
+  "fuente_hash": "4da931497f498d59",
   "origen": "meta-web"
 }

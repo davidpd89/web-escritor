@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El apagón pertenece a la literatura infantil y cuenta con 40 páginas, una extensión que permite leerlo en sesiones breves. La obra de Luis Amavisca y Francesc Rovira se orienta al público infantil, no a quien busca una novela extensa para adultos.",
+      "texto": "De 3 a 8 años, familias que buscan historias de convivencia sin pantallas encuentran aquí una tarde compartida. Un corte eléctrico deja a oscuras el bloque de Paula, su perrita, su padre y vecinos como Saida y Felipe. Sin televisor ni ordenador, el juego ocupa el hueco que deja la luz.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El apagón se presenta en tapa dura, con 40 páginas en castellano. Esta edición de Nubeocho permite conservar el libro en formato físico y consultarlo repetidamente, sin depender de un dispositivo electrónico. Por su extensión, también resulta manejable para compartir la lectura.",
+      "modulo": "edad_y_formato",
+      "texto": "Cuarenta páginas en tapa dura, con 499 gramos y un formato apaisado de 33,78 por 19,81 centímetros, se ajustan a la franja de 3 a 8 años. El ancho del libro favorece la lectura conjunta en el sofá. Su extensión breve permite terminarlo en una sola sesión.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Princesas de hoy en día comparte con El apagón la autoría de Luis Amavisca. La diferencia está en la firma: El apagón reúne a Luis Amavisca y Francesc Rovira, mientras que Princesas de hoy en día incorpora también a Dolores Brown y Sonja Wimmer. Es una comparación basada en la autoría, no en una coincidencia temática.",
+      "texto": "Con Princesas de hoy en día comparte la firma de Luis Amavisca y una mirada cotidiana dirigida a la infancia. Cambia el juego de identidades ocultas por un suceso doméstico repentino que reúne a todo el edificio. La tensión nace aquí de la falta de electricidad, no de un secreto personal.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388132025"
@@ -38,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7b36da781ea2666",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1bff8115ec35e77e",
+  "origen": "gemini-web"
 }

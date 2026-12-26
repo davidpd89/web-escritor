@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comer en familia con MasterChef, de Shine y RTVE, se orienta a quienes buscan contenidos de cocina vinculados a las comidas familiares. Sus 264 páginas lo sitúan entre los libros de consulta culinaria de cierta extensión, mientras que su planteamiento se aleja de quienes prefieren una novela o una lectura exclusivamente narrativa.",
+      "texto": "Útil para hogares que buscan resolver desayunos, picoteos y cenas sin técnicas de alta cocina ni tiempos largos. Shine y RTVE organizan en 264 páginas platos pensados para todas las edades bajo el sello de Editorial Espasa. En tapa dura o Kindle, resulta práctico para quien cocina a diario con margen para improvisar.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Comer en familia con MasterChef puede elegirse en tapa dura o Kindle. La edición física de Editorial Espasa reúne 264 páginas y permite mantener el volumen como libro de consulta en la cocina; Kindle facilita llevar el contenido en un dispositivo compatible y consultarlo sin transportar el ejemplar impreso.",
+      "modulo": "contenido_y_uso",
+      "texto": "Cubre comidas improvisadas, celebraciones, desayunos pausados y cenas caseras de ejecución directa para reuniones familiares. Funciona como fondo de despensa y consulta rápida más que como manual de emplatado o concurso. Reúne 264 páginas editadas por Editorial Espasa en tapa dura y Kindle.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Biblia de MasterChef. Las recetas: Todas las recetas que necesitas para cocinar como el mejor comparte con Comer en familia con MasterChef la autoría de Shine y RTVE y su vinculación con MasterChef. La diferencia está en el enfoque anunciado: el primero presenta un recetario de alcance general, mientras que el segundo centra su propuesta en comer en familia.",
+      "texto": "Se acerca a Chef de caravana en la vocación de platos sencillos para compartir. Cambia el anclaje: este recetario de Editorial Espasa se apoya en la marca del concurso, lejos de Amanda Laporte.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467077650"
+        "isbn-9788418007118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdca4535b830524a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "4ca3ea22bb7b5290",
+  "origen": "gemini-web"
 }

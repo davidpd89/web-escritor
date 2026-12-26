@@ -4,20 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños pequeños que disfrutan tocando el cuento mientras se lo leen, de día o antes de dormir. Hansel, Gretel y la bruja aparecen en 24 páginas en tapa dura, con 8 pop ups, narración inmersiva e ilustraciones alegres y coloridas.",
+      "texto": "Interesa a familias con niños de 1 a 3 años que quieren un clásico para mirar y tocar, no solo escuchar. Hansel, Gretel y la bruja aparecen en ocho pop ups con ilustraciones alegres y coloridas.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "24 páginas en tapa dura y formato casi cuadrado acogen los ocho desplegables para niños de 1 a 3 años. Pesa 788 gramos, así que encaja mejor apoyado y compartido que en manos pequeñas durante mucho rato.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "medidas_y_peso",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aladín y la lámpara maravillosa: 8 mágicos pop ups usa el mismo formato desplegable para otro cuento clásico. Aquí el peligro es la bruja y la aventura la viven dos hermanos, Hansel y Gretel, en ilustraciones alegres y coloridas.",
+      "texto": "Aladín y la lámpara maravillosa comparte los ocho pop ups y el cuento clásico adaptado a los más pequeños. Cambia el bosque y la bruja por Aladín y el Genio, con el mismo juego de desplegar escenas en cada apertura.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788428573955"
@@ -27,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "65343afe349bddcf",
+  "fuente_hash": "4e2324b09aebeddb",
   "origen": "meta-web"
 }

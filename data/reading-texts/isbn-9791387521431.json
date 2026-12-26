@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hombre de la ola es una obra de poesía de José Miguel Gómez Acosta publicada por Abada Editores. Sus 168 páginas corresponden a un libro de creación poética para lectores adultos interesados en este género y en la obra del autor.",
+      "texto": "Se recomienda a lectores de poesía que disfrutan superposición de tiempos, lugares y nombres. Una pintura de Edgar Ende abre paso a paisaje islandés, medusas, Nueva York, Albaicín y Cabo de Gata.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Abada Editores publica El hombre de la ola en tapa blanda, con una extensión de 168 páginas. Esta edición en castellano está fechada el 29 de abril de 2026 y tiene como identificador el ISBN 9791387521431.",
+      "modulo": "encaje_documentado",
+      "texto": "Casa que ya no existe, muerte de Gurdjieff, tormentas y estaciones se cruzan con lenguaje legal antiguo y astrofísica actual. Sofi Oksanen y Johannes Ockeghem coinciden por nombre en un mapa de luces del norte y de cine.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las antípodas de un hombre (Rara Avis), de Santiago Vicente Gómez, comparte con El hombre de la ola su clasificación poética y la referencia a un hombre en el título. La diferencia está en su identificación editorial: Las antípodas de un hombre pertenece a Rara Avis, mientras que El hombre de la ola aparece publicado por Abada Editores y firmado por José Miguel Gómez Acosta.",
+      "texto": "Advenir nombra lo que sucede y lo que está por llegar, en un gesto poético concentrado. El hombre de la ola dispersa la mirada por monasterio de Vaalam, Glastenbury, patios de Viana y pintores citados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399087536"
+        "isbn-9788410212749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91df02ac7c63e380",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e45d3c8debff37a7",
+  "origen": "meta-web"
 }

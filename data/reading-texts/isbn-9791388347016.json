@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, Maomao vuelve al Palacio Interior para cuidar en secreto a Gyokuyou, embarazada y favorita del emperador. Quien siga sus casos con Jinshi encontrará aquí una delegación extranjera y una cacería fuera de la corte.",
+      "texto": "La tercera novela está indicada para lectores desde los 16 años que ya conocen las investigaciones cortesanas de Maomao. El regreso de la boticaria al Palacio Interior combina secretos relacionados con un embarazo, una petición diplomática insólita y nuevos peligros compartidos con Jinshi.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 16 años, aborda cuestiones reproductivas dentro de un entorno donde la posición política de una consorte condiciona su seguridad. La necesidad de ocultar información delicada y los peligros surgidos durante una cacería introducen situaciones de amenaza y tensión personal.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Misterio juvenil de corte: un embarazo que debe ocultarse se cruza con la búsqueda de una cortesana de belleza legendaria. La tensión pasa del Palacio Interior a una cacería donde Maomao y Jinshi quedan expuestos.",
+      "texto": "Los asuntos médicos y diplomáticos se entrecruzan en una investigación condicionada por las jerarquías imperiales. La búsqueda de una cortesana y la protección de un embarazo secreto amplían los conflictos palaciegos, mientras una salida de caza traslada parte del peligro fuera de ese entorno.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los diarios de la boticaria (la novela original) 1, donde Maomao es secuestrada y vendida como sirvienta al palacio imperial, aquí ya trabaja junto a Jinshi dentro de la corte. Los diarios de la boticaria (la novela original) 2 la sitúa como doncella personal de Jinshi tras ser despedida.",
+      "texto": "Los diarios de la boticaria (la novela original) 1 presenta la incorporación forzada de Maomao al palacio imperial. La tercera entrega desarrolla una etapa posterior, en la que sus responsabilidades médicas y su colaboración con Jinshi la involucran en secretos de mayor relevancia cortesana.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387962821",
-        "isbn-9791387962838"
+        "isbn-9791387962821"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7dd4a27629017e9a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4eddcde7c9c1d79c",
+  "origen": "chatgpt-web"
 }

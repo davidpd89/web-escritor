@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La hora del abejorro: 34 (Libros inútiles), de Ángela Segovia, encaja con quien lee poesía en castellano y sigue la obra de la autora. Sus 96 páginas se prestan a la lectura por fragmentos. Quien busque una novela juvenil con trama continua no encontrará esa estructura.",
+      "texto": "Huevo de cáscara finísima y blanda que al cascar no contiene nada abre Ángela Segovia para lectores de poesía breve e inquietante. Noventa y seis páginas ilustradas por Laura Ríos Villar dan bienvenida a ese vacío.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevar y leer en ratos breves. Con 96 páginas, resulta ligero y manejable. Sirve para leer en casa o fuera sin cargar con un volumen pesado.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, la imagen central es cascar un huevo de cáscara blanda y finísima y descubrir que dentro no hay nada. El vacío se deshace entre los dedos; lo delicado es esa nada misteriosa, en 96 páginas ilustradas por Laura Ríos Villar.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pregunta directa al lector y bienvenida al huevo fijan lectura como entrar en cáscara sin interior. Título La hora del abejorro contrasta con vacío anunciado en sinopsis.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jara Morta: 28 (Libros inútiles) comparte con La hora del abejorro: 34 (Libros inútiles) la autoría de Ángela Segovia y la poesía en castellano. Ambos forman parte de la misma colección. Cada uno es un volumen distinto de la serie, con su propio número y título.",
+      "texto": "¿Te duele? también es poesía de Ángela Segovia, premiada en 2009 y más breve, con 64 páginas. Amor divino indaga en los sentimientos frente a la cultura pop, lejos del huevo vacío.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418782305"
+        "isbn-9788495710512",
+        "isbn-9788495291660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a75f88ffca3ef9e2",
+  "encargo": 2,
+  "fuente_hash": "9be01fc8c6285f88",
   "origen": "meta-web"
 }

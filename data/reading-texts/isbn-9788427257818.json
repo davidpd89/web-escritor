@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarenta páginas pensadas para lectura compartida en familia, especialmente con niñas pequeñas o para obsequios vinculados a la paternidad. Gregory E. Lang combina rima sencilla y escenas de animales para sostener un diálogo cariñoso.",
+      "texto": "Desde los 4 años, recomendado para niñas y padres que buscan una lectura compartida sobre su relación familiar. Las escenas protagonizadas por animales y los versos presentan distintas formas de acompañamiento paterno, con especial atención al respeto por la personalidad de cada hija.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El álbum de 40 páginas en tapa dura está recomendado a partir de los 4 años. La narración rimada y las ilustraciones de animales favorecen la lectura en voz alta y permiten detenerse en las escenas para conversar sobre las muestras de cariño dentro de la familia.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores",
-        "genero_amazon",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Querido nieto comparte la métrica rimada y la ternura animal de Lang, pero reorienta la dedicatoria hacia la relación paterno-filial. En Tíos y Tías el afecto se abre a la familia extensa, sin el eje de acompañamiento del padre.",
+      "texto": "Querido nieto utiliza igualmente versos e ilustraciones de animales para expresar el afecto entre generaciones. Mientras aquel álbum celebra la relación de los abuelos con sus nietos, Querida hija, papá está contigo se centra en el acompañamiento de un padre durante el crecimiento de su hija.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427256620",
-        "isbn-9788410438491"
+        "isbn-9788427256620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f786daf3e717fe6e",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "1e1ef7f555f57731",
+  "origen": "chatgpt-web"
 }

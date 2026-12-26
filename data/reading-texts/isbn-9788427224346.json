@@ -4,45 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gruñón - Gruñón recién exprimido (Serres), de Suzanne Lang, pertenece al ámbito del cómic infantil con humor y elementos relacionados con la autoayuda. El título mantiene a Gruñón como figura central y la colección Serres identifica esta edición.",
+      "texto": "Para niños de 4 a 9 años que se reconocen en necesitar silencio y no obtenerlo, en cómic de humor con animales. Jim Pancé sale a su paseo semanal por la jungla a escuchar sonidos tranquilos y Norman arrastra a casi todos, dejando solo su naranja antiestrés como defensa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee como cómic breve de mal día: Jim aprieta su naranja antiestrés mientras el paseo se vuelve alocado. Max Lang ilustra la invasión animal y Gemma Rovira Ortega traduce los gruñidos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja va de 4 a 9 años, con 88 páginas en tapa dura o Kindle y 272 g. Da para lectura compartida con pausas en cada animal que se suma al paseo de Jim y Norman.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gruñón - Gruñón recién exprimido (Serres) se presenta en tapa dura, con 88 páginas en castellano. Molino publicó esta edición de Suzanne Lang en febrero de 2022. La encuadernación rígida corresponde al formato identificado para este volumen de la colección Serres.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Max Miau 1 - El superhéroe gatuno comparte con Gruñón - Gruñón recién exprimido (Serres) el protagonismo de personajes identificados por nombres expresivos dentro del cómic infantil. La obra de John Gallagher presenta a Max Miau como superhéroe, mientras que el título de Suzanne Lang gira alrededor de Gruñón y se vincula editorialmente con el humor y la autoayuda.",
+      "texto": "Gruñón - Gruñón: Libro de cartón baja al mono gruñón a formato para manos pequeñas. Avni 2. ¡Un superamigo! trae a Bambú, Cara y Kyle; Jim Pancé se distingue por defender su silencio con una naranja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427232488"
+        "isbn-9788418215414"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf16b0ef8f62311b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "297a15188623c77a",
+  "origen": "meta-web"
 }

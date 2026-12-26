@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Epicuro es el autor clásico de El jardín de la felicidad: Obras y fragmentos (Quintaesencia), un volumen de filosofía centrado en la felicidad. Quien quiere leer sus obras y fragmentos reunidos, y no un ensayo sobre él, tiene aquí esa recopilación.",
+      "texto": "Volumen filosófico para lectores que busquen la obra conservada de Epicuro con lectura guiada. Editorial Ariel reúne 256 páginas en Quintaesencia, nº 216 en Filosofía occidental el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Ariel ofrece 256 páginas en tapa blanda y también versión en Kindle. La elección es entre el volumen impreso de Quintaesencia y el texto digital, sin audiolibro.",
+      "modulo": "esta_edicion",
+      "texto": "Reúne obras y fragmentos de Epicuro en tapa blanda de 300 gramos y 256 páginas, disponible también en Kindle. Editorial Ariel la publica en 2026 dentro de Quintaesencia con una nueva traducción anotada.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
+        "edicion",
+        "medidas_y_peso",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Plantea la filosofía como práctica serena sin dioses, centrada en la amistad, la razón y la armonía natural. El enfoque filológico busca despejar lecturas deformadas del hedonismo antiguo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Arte de la Felicidad / The Art of Happiness, de Epicuro, comparte autor y el tema de la felicidad. El jardín de la felicidad: Obras y fragmentos (Quintaesencia) se presenta en cambio como reunión de obras y fragmentos dentro de Quintaesencia.",
+      "texto": "Frente a El Arte de la Felicidad, centrado en máximas breves, este volumen articula obras y fragmentos en un conjunto más amplio. Con Breve geografía mítica de España comparte el catálogo de su coautor, pero cambia el mito por la ética.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786073874397"
+        "isbn-9786073874397",
+        "isbn-9791370092948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fbac40ab770e759",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4516652c2fe07b04",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ÉRIC (Saga Mentira): 6 (BIBLIOTECA CARE SANTOS) pertenece a la narrativa juvenil de Care Santos. El título identifica la obra con la Saga Mentira y lleva el número 6 dentro de BIBLIOTECA CARE SANTOS, una distinción editorial relevante para reconocer esta entrega.",
+      "texto": "El sexto volumen de Mentira está pensado para lectores adolescentes que siguen la evolución de la saga. Su planteamiento invita a reflexionar sobre la distancia entre los proyectos personales y los acontecimientos inesperados que pueden modificar una trayectoria vital.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "ÉRIC (Saga Mentira): 6 (BIBLIOTECA CARE SANTOS) tiene 224 páginas en tapa blanda. Edebé publicó esta edición en castellano en 2024, con ISBN 9788468370026. La presentación corresponde a BIBLIOTECA CARE SANTOS y conserva la identificación Saga Mentira en el título.",
+      "modulo": "encaje_documentado",
+      "texto": "La incertidumbre ante el porvenir constituye el punto de partida de esta entrega. La novela cuestiona la confianza con la que las personas imaginan su vida futura y plantea el contraste entre las expectativas construidas y el curso imprevisible de los acontecimientos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ÉRIC (Saga Mentira): 6 (BIBLIOTECA CARE SANTOS) se relaciona directamente con Mentira: 71 por su vinculación nominal con Mentira y por la autoría de Care Santos. La diferencia visible está en la identificación editorial: ÉRIC figura expresamente dentro de Saga Mentira y BIBLIOTECA CARE SANTOS, mientras que Mentira: 71 lleva otra numeración.",
+      "texto": "Los Medina plantea hasta qué punto la pertenencia a una familia condiciona el destino de sus integrantes. Éric comparte esa preocupación por el control de la propia trayectoria, aunque su premisa concede mayor importancia a la imposibilidad de anticipar el futuro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788468315775"
+        "isbn-9788468363424"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 14 años en adelante. El planteamiento aborda la incertidumbre ante el futuro y el contraste entre las expectativas personales y los acontecimientos imprevistos, cuestiones vinculadas a la construcción de los proyectos vitales durante la adolescencia.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94703ea496ac6772",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "890d5ea0154b2e11",
+  "origen": "chatgpt-web"
 }

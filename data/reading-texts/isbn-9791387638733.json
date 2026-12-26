@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tipcionario, de Fernando Analfavetto, reúne 420 páginas presentadas como novela juvenil y humor. Quien busque una lectura juvenil larga, con el juego verbal que sugiere el título, encuentra aquí ese planteamiento.",
+      "texto": "Las 6.713 definiciones absurdas de Tipcionario interesan a lectores desde los 12 años que disfrutan de juegos de palabras. Fernando Analfavetto recupera el humor verbal asociado a Tip mediante dobles sentidos, expresiones inventadas y definiciones deliberadamente disparatadas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El humor absurdo y los dobles sentidos lingüísticos son el contenido principal de este libro recomendado desde los 12 años. Sus 420 páginas reúnen miles de definiciones inventadas, por lo que parte del efecto cómico depende de reconocer significados y asociaciones entre palabras.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tipcionario suma 420 páginas en tapa blanda de Esstudio Ediciones, en castellano y con fecha editorial del 14 de mayo de 2026. Fernando Analfavetto firma esta edición única en papel, sin Kindle ni audiolibro en los formatos disponibles. El grosor de 420 páginas marca la diferencia frente a una lectura juvenil breve.",
+      "modulo": "encaje_documentado",
+      "texto": "Tipcionario transforma el formato de diccionario en una sucesión de definiciones imposibles. Fernando Analfavetto construye 6.713 entradas mediante asociaciones inesperadas y significados alterados, como homenaje al humor de Tip. La estructura permite leer fragmentos independientes sin seguir una narración continua.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cámara acorazada (Grandes Lectores), de Fernando Lalana, se diferencia de Tipcionario porque su título apunta a una cámara acorazada y no a un juego con las palabras. A doce pasos de ti (ROMANTICA), de Carmen Amil, se anuncia como romántica, mientras Tipcionario se clasifica en humor.",
+      "texto": "Allegro ma non troppo también utiliza el humor para examinar comportamientos humanos, aunque desarrolla una reflexión sobre la estupidez. Tipcionario se concentra en el juego verbal y las definiciones absurdas. 111 cosas que podrías hacer en lugar de depilarte comparte el tono desenfadado y la estructura fragmentaria.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399124552",
-        "isbn-9788410860124"
+        "isbn-9788408323761",
+        "isbn-9788427235144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb37b6b2330b7f5f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ee3dcdc84a64a17",
+  "origen": "copilot-web"
 }

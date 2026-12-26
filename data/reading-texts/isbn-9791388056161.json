@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charlotte Wood firma El retiro: 370, novela contemporánea de 288 páginas publicada por Libros del Asteroide. El 370 que acompaña al título lo identifica dentro de la numeración de la editorial y evita confundirlo con otro retiro. El asunto queda anunciado por una sola palabra, retiro, sin subtítulo que lo explique.",
+      "texto": "El retiro interesa a lectores de narrativa introspectiva que prefieren los conflictos interiores a la acción constante. Charlotte Wood sigue a una mujer que abandona Sídney para convivir temporalmente con una comunidad religiosa rural. Las tareas repetitivas y el silencio modifican su relación con el pasado, mientras las obligaciones exteriores amenazan su nueva tranquilidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros del Asteroide edita El retiro: 370, de Charlotte Wood, en tapa blanda y en castellano. Son 288 páginas, con fecha de publicación 2026-09-07. No consta Kindle ni audiolibro junto a esta edición impresa.",
+      "modulo": "encaje_documentado",
+      "texto": "La estancia de una mujer no creyente entre religiosas australianas permite explorar el agotamiento, la memoria y el perdón. El ritmo cotidiano de la comunidad transforma su percepción del tiempo y favorece la revisión de experiencias dolorosas. La tensión surge cuando esa vida apartada entra en conflicto con una realidad exterior que continúa reclamando su atención.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "August: 360, de Christa Wolf, comparte la numeración en el título con El retiro: 370, pero con el 360. Dormida: 372, de Honor Jones, se sitúa en el 372 y cambia el retiro por el estado de dormida.",
+      "texto": "Qué hacemos con los domingos por la tarde también reflexiona sobre las incertidumbres de la vida adulta, pero utiliza apuntes con humor para examinar sus contradicciones. El retiro convierte esas inquietudes en una ficción contemplativa situada en una comunidad religiosa australiana. La protagonista busca comprender su pasado mediante el silencio, la rutina y el alejamiento temporal de su familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410178991",
-        "isbn-9788410178960"
+        "isbn-9791388056215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca9b8ebd0e8ecc62",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "07c946a0c0ce1100",
+  "origen": "copilot-web"
 }

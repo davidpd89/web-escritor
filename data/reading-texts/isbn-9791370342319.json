@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Origami para niños (Figuras con papel), de Mar Benegas, reúne 126 páginas de actividades y manualidades infantiles. Susaeta Ediciones lo coloca en tiempo libre, con figuras de papel como centro y no una historia.",
+      "texto": "Desde 7 años, convoca a lectores con ganas de armar adornos y personajes: la ballena Malena, el tigre rugidor y el pulpo Federico conviven con flores y barcos piratas. El enfoque mezcla juego manual y ambientación de cuarto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "genero_amazon",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 7 años, sus 126 páginas en tapa blanda y 593 gramos requieren mesa despejada para cortar y pegar. Las dimensiones de 23.5 × 2.2 × 27.6 cm favorecen seguir pasos con holgura.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Origami de animales (Figuras con papel) comparte colección y técnica, centrada en animales frente al planteamiento general para niños de este volumen. Aprender a leer con... Los Detectives Zoopencos 12. El vampiro sin dientes: En letra MAYÚSCULA para aprender a leer (libros para niños a partir de 5 años). Elige tu propia historia es lectura, no manualidad con papel.",
+      "texto": "Con Origami de animales comparte técnica y trazo de Cristina De Cos-Estrada, pero amplía el catálogo hacia objetos decorativos y embarcaciones. Frente a Los Detectives Zoopencos 12. El vampiro sin dientes, sustituye la intriga en mayúsculas por taller de papel.",
       "evidencias": [
         "afines_catalogo",
+        "otros_papeles",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342326",
-        "isbn-9788408324386"
+        "isbn-9791370342326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "054d1e171c6c7de2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5983b8122764ad40",
+  "origen": "gemini-web"
 }

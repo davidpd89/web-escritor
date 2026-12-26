@@ -4,45 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana de las tejas verdes (edición especial conmemorativa) (Ediciones Conmemorativas) se dirige a lectores de literatura clásica infantil y juvenil, incluidos quienes buscan obras para compartir en familia. Sus 712 páginas la alejan de las lecturas infantiles breves y de los primeros libros de aprendizaje autónomo.",
+      "texto": "A lectores de 7 a 17 años que entran en un clásico juvenil les recomiendo a Ana Shirley llegando a Avonlea. Su imaginación provoca desastres y su desparpajo conquista a quienes la rodean. Aventura, humor y emoción sostienen el relato.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La presentación conmemorativa de Penguin Clásicos distingue esta edición por su encuadernación en tapa dura. El volumen contiene 712 páginas en castellano y forma parte de la colección Ediciones Conmemorativas.",
+      "texto": "Es edición especial conmemorativa en Penguin Clásicos, también en bolsillo. Las ilustraciones son de Manuela Murillo. Lucy Maud Montgomery firma el clásico de literatura juvenil de Ana en Avonlea.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "otros_papeles",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para las 712 páginas de Ana de las tejas verdes (edición especial conmemorativa) (Ediciones Conmemorativas). Resulta adecuada para conservar el volumen, regalarlo o releerlo, aunque su extensión hace menos cómodo transportarlo que un libro infantil breve.",
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 17 años, sus 712 páginas piden un lector ya acostumbrado a novelas largas. Hay tapa dura, tapa blanda y audiolibro para elegir ritmo. La llegada a Avonlea y los sueños de Ana dan materia para leer por partes.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Leo solito Ana, la de Tejas Verdes (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros) comparte con Ana de las tejas verdes (edición especial conmemorativa) (Ediciones Conmemorativas) la autoría de Lucy Maud Montgomery. La primera incorpora también a Laura Vila y se presenta como lectura didáctica desde los 3 años; la edición conmemorativa pertenece a Penguin Clásicos y tiene 712 páginas.",
+      "texto": "Leo solito Ana, la de Tejas Verdes se dirige a partir de 3 años como libro didáctico. Ana de las tejas verdes en esta edición conmemorativa suma 712 páginas para lectores mayores. Cambia la primera lectura guiada por el clásico completo ilustrado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "otros_papeles"
       ],
       "enlaces": [
         "isbn-9788469647158"
@@ -51,6 +47,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "248e17f98f16fae9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d17233028618f97d",
+  "origen": "meta-web"
 }

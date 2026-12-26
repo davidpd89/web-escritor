@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Guirao firma Las aguas de la noche, número 205 de Narrativa Contemporánea en Editorial Pre-Textos. Son 256 páginas de narrativa contemporánea en castellano, con la noche del título como imagen central.",
+      "texto": "Novela póstuma de José Guirao para lectores abiertos a montajes fragmentarios sin cierre lineal. Cruza cartas, diarios, fotos y expedientes en torno a una biblioteca familiar y sus ramificaciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda forman la edición de Editorial Pre-Textos. Las aguas de la noche no figura en Kindle ni en audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Más que una intriga cerrada, propone asomarse a los cruces entre biografía, artes, ingeniería y minería que deja un proyecto inconcluso. En 256 páginas avanza como un cauce que se abre en deltas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una noche de 1947 (Narrativa), de Ángeles González-Sinde, también coloca la noche en el título, pero la fecha en 1947. Las aguas de la noche, de José Guirao, no añade año y se presenta como volumen 205 de Narrativa Contemporánea.",
+      "texto": "Con Al final de las voces comparte la arquitectura fragmentaria y la sospecha ante una verdad única, pero aquí pesa más el archivo íntimo que el enigma coral. Frente a Últimas tardes con Teresa, abandona el relato de costumbres compacto por el mosaico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426434302"
+        "isbn-9788426428974",
+        "isbn-9788419132826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e62a05640856451c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e3878d33d1b9ed73",
+  "origen": "gemini-web"
 }

@@ -1,46 +1,41 @@
 {
   "id": "isbn-9788419555519",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pepe Serra formula Yo no soy creativo en primera persona, y Experimenta lo incluye en arte y diseño. Quien busque un título sobre creatividad formulado como negación, y no como manual de técnicas, encuentra aquí ese planteamiento ya en la cubierta.",
+      "texto": "Ensayo breve de 118 páginas para quienes desconfían de su propia capacidad creativa tras años de rutina. Pepe Serra cuestiona la etiqueta de no creador en un volumen de Experimenta.",
       "evidencias": [
         "autores",
-        "titulo",
         "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la renuncia a crear como un síntoma cultural aprendido más que como un límite natural. El enfoque es reivindicativo y directo, sin detenerse en recetarios técnicos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Experimenta publica Yo no soy creativo, de Pepe Serra, en castellano y en tapa blanda, con 118 páginas, el 29 de abril de 2026. No consta Kindle ni audiolibro, así que la única vía registrada es ese volumen breve en papel.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "100 historias breves sobre diseño, de Cristóbal Páez, anuncia cien piezas breves centradas en el diseño, mientras que GERMINAL: Diseño de Guerrilla, de Felipe Ibáñez, nombra el diseño de guerrilla en el subtítulo. Yo no soy creativo, de Pepe Serra, se diferencia de ambos porque su título es una frase en primera persona sobre la creatividad y no lleva la palabra diseño.",
+      "texto": "Frente a EXPERIMENTA 104, volcado en reimaginar el diseño bajo desgaste, este título actúa como tesis de partida. Con EXPERIMENTA 105 comparte sensibilidad hacia el uso, pero con menor peso de revista monográfica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419555588",
-        "isbn-9788419555601"
+        "isbn-9788419555625",
+        "isbn-9788419555670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f101ee1b61a2ffa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f2ac6f2492e82e06",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía de Mario Benedetti que buscan un volumen breve, de 112 páginas. Quien prefiera narrativa larga o una antología extensa encontrará aquí una extensión mucho más contenida.",
+      "texto": "Volumen breve de 112 páginas indicado para seguidores de Mario Benedetti que valoran su registro más recogido. Reúne los motivos de soledad, pérdida y memoria que dejó preparados para imprenta.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Biografía para encontrarme (Hispánica), de Mario Benedetti, solo consta en tapa blanda de Alfaguara, en castellano. Con 112 páginas de poesía, es un volumen fino para bolso, mesilla o trayecto corto, y permite abrirlo por un poema sin manejar una antología gruesa. No consta Kindle, así que quien prefiera leer en pantalla no encuentra esa alternativa entre los formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como balance íntimo en torno a paisajes marinos, madrugadas inciertas, nostalgia y ausencias, en 112 páginas de lectura recogida. No busca ampliar el catálogo de consignas sino depurar su mapa emocional en tapa blanda, bolsillo o Kindle. Pesa 206 gramos en edición física y reúne el material que el autor dejó listo para imprenta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "sinopsis_editorial",
+        "genero_amazon",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Poemas de amor. Antología: Selección y prólogo de Elvira Sastre (Hispánica), también de Mario Benedetti. La diferencia visible está en el planteamiento: aquel se anuncia como antología de poemas de amor y este lleva por título Biografía para encontrarme (Hispánica).",
+      "texto": "Con El amor, las mujeres y la vida comparte la dicción reconocible del escritor, pero reduce el foco a una despedida más contenida. Difiere de Poemas de amor. Antología por su origen póstumo frente a una selección temática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466389341",
         "isbn-9788420478043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df806648435f7a96",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2b6717d4465573a5",
+  "origen": "gemini-web"
 }

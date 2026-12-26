@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un castillo heredado por el abuelo Torcuato acoge las vacaciones en la nieve de la familia Stilton. Las huellas extrañas y los ruidos de pisadas plantean la duda de si hay fantasmas en 128 páginas.",
+      "texto": "Interesa a niños desde 6 años que leen a Geronimo Stilton en aventuras breves con misterio. Abuelo Torcuato invita a familia a castillo heredado en nieve, con huellas extrañas y ruidos de pisadas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento veintiocho páginas en tapa blanda o Kindle para 6 años en adelante. Vacaciones, mansión por repasar y posible fantasma dan enigma accesible para primeros lectores autónomos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Querías vacaciones, Stilton?: Geronimo Stilton 19 comparte las vacaciones como punto de partida con Geronimo Stilton. El gran libro del Reino de la Fantasía traslada a Geronimo al Reino de la Fantasía en alas del Fénix, lejos del castillo en la nieve.",
+      "texto": "Tras la pista del yeti busca a profesor Voltio desaparecido en Himalaya. ¡Ay, ay, ay, qué aventura en Hawái! persigue robo de collar valioso; Sorpresa en la nieve encierra misterio en castillo familiar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408212881",
-        "isbn-9788408132004"
+        "isbn-9788408173502",
+        "isbn-9788408224921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a7280ef01424109",
+  "encargo": 2,
+  "fuente_hash": "059c0c8cbdd72bac",
   "origen": "meta-web"
 }

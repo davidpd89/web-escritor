@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee relatos y quiere recorrer la obra breve de Juan José Millás en un solo volumen de 896 páginas. No encaja con quien busque una novela continua, porque se trata de una edición ampliada de articuentos.",
+      "texto": "A lectores de piezas breves entre periodismo y literatura les recomiendo estos Articuentos completos en edición ampliada. Millás parte de noticias y gestos mínimos para desviar lo cotidiano hacia lo cómico o inquietante.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que soporta mejor las 896 páginas y la consulta por piezas sueltas. Sirve para leer un articuento cada vez y retomar el volumen días después sin perder el hilo.",
+      "modulo": "encaje_documentado",
+      "texto": "Una cuenta corriente parece un órgano, un hotel guarda espectros y un objeto doméstico piensa. Cada texto breve toma la actualidad o la vida corriente y revela su fondo de síntoma.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con Una vocación imposible. Cuentos completos (Hispánica), de Juan José Millás, otro volumen de cuentos del mismo autor. Se diferencia de Ese imbécil va a escribir una novela (Hispánica), de Juan José Millás, que se organiza como novela y no como colección de piezas breves.",
+      "texto": "Una vocación imposible reúne los cuentos completos, con solitarios, dobles y náufragos domésticos. Articuentos completos nace más pegado a la noticia, el gesto mínimo y la actualidad desviada.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420477992",
-        "isbn-9788410496873"
+        "isbn-9788420477992"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22a5083b80cf7f74",
+  "encargo": 2,
+  "fuente_hash": "28c06b516adfaa37",
   "origen": "meta-web"
 }

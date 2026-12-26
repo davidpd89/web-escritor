@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los gustos de quienes buscan una novela de misterio protagonizada por un personaje recurrente y prefieren libros que puedan terminar en pocas sesiones. Con 168 páginas, se ajusta menos a las preferencias de quienes disfrutan de historias muy extensas o buscan otros géneros, como el romance.",
+      "texto": "Dentro de Las novelas de Maigret, este título atrae a quienes prefieren intrigas cerradas en círculos vetustos. El comisario indaga la muerte de un diplomático anciano rodeado de aristócratas con cuentas pendientes.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 168 páginas en tapa blanda forman un volumen de bolsillo en castellano que resulta fácil de transportar. Este formato permite reunir varias novelas de la misma serie en una estantería sin dedicar demasiado espacio a cada ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "Los silencios acumulados durante décadas sostienen estas 168 páginas traducidas por Salvador Bordoy. Más que rastrear pistas físicas, la pesquisa mide qué rivalidad justificó un homicidio bajo apariencia tranquila.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "titulo"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maigret y el ladrón perezoso (Las novelas de Maigret) (Best Seller | Ficción) y Una confesión de Maigret (Las novelas de Maigret) (Best Seller | Ficción) pertenecen a la misma serie de Georges Simenon. Comparten personaje central, pero sus títulos sitúan el interés narrativo en asuntos distintos: un ladrón y una confesión, respectivamente, frente al protagonismo temático de los ancianos en este volumen.",
+      "texto": "Maigret y el ladrón perezoso conserva la firma de Georges Simenon y el método del comisario, pero gira hacia el afecto por un delincuente en París. Maigret y la buena gente cambia los salones aristocráticos por un piso burgués y su rutina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466388429",
-        "isbn-9788466388405"
+        "isbn-9788466388436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "938ee6c0944bb840",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "97eda25c0d6620e7",
+  "origen": "gemini-web"
 }

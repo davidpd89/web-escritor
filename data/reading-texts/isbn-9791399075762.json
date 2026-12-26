@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniel Gascón y Herman Melville aparecen unidos en una crónica de un cansancio colectivo de 208 páginas. Encaja en ensayo y filosofía para adultos, no en quien quiera solo ficción breve.",
+      "texto": "Quien lee ensayo cultural sobre el agotamiento contemporáneo tiene aquí el cruce de Daniel Gascón y Herman Melville. El volumen reúne análisis del presente y la obra del escribiente para pensar el repliegue actual. Editorial Rosamerón ofrece el título en tapa blanda y Kindle.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle permite llevar Los nuevos Bartleby: Crónica de un cansancio colectivo en el móvil; la tapa blanda facilita anotar sus 208 páginas. Editorial Rosamerón ofrece ambas opciones.",
+      "modulo": "esta_edicion",
+      "texto": "Traducción de Francisco Soria respalda esta entrega de Editorial Rosamerón, que suma el texto de Herman Melville al comentario del presente. Leer el relato clásico junto al ensayo permite contrastar la negativa original con la fatiga laboral actual.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
+        "autores",
         "editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Oficina, teletrabajo, burnout, inteligencia artificial y desgaste institucional sirven para leer la negativa mínima de Bartleby. Daniel Gascón toma ese gesto como prisma político y cultural sobre la movilidad social incumplida. El tono examina el retraimiento sin convertirlo en consigna.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La era de la farfolla (Serie ENDEBATE), de Daniel Gascón, comparte autor con Los nuevos Bartleby: Crónica de un cansancio colectivo. Este último suma además a Herman Melville en la autoría y el cansancio colectivo en el subtítulo.",
+      "texto": "Con La era de la farfolla comparte la mirada crítica de Daniel Gascón sobre el debate público, aunque aquí el eje es el cansancio laboral. Frente a El paraíso de los solteros y el Tártaro de las doncellas, desplaza el contraste de clases hacia la oficina contemporánea.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388092602"
+        "isbn-9791388092602",
+        "isbn-9791370311780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0802f4bc467d3f0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3fbe808e17529283",
+  "origen": "gemini-web"
 }

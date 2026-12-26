@@ -4,52 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, Jane Eyre plantea una historia sobre independencia personal, amor y resistencia a las normas sociales. La protagonista llega a Thornfield y conoce al señor Rochester, cuya relación con ella introduce secretos y conflictos vinculados a la moral victoriana. La novela de Charlotte Brontë combina ese vínculo sentimental con la defensa de la autonomía femenina.",
+      "texto": "La independencia de Jane Eyre interesa a lectores desde los 12 años que buscan clásicos sobre amor y autonomía personal. Charlotte Brontë enfrenta a su protagonista con el rechazo familiar, los secretos de Thornfield y las convenciones victorianas. El romance plantea un conflicto entre los sentimientos y el derecho a decidir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza en los 12 años, aunque la novela incluye orfandad, rechazo y relaciones condicionadas por desigualdades sociales. Jane afronta secretos y restricciones que afectan a su libertad. La presión moral y las experiencias de adversidad pueden resultar emocionalmente exigentes para lectores jóvenes.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El conflicto de Jane Eyre enfrenta el deseo de decidir su propio futuro con las restricciones sociales de la época victoriana. Su relación con el señor Rochester en Thornfield articula una novela de Charlotte Brontë donde el romance convive con secretos y cuestiones religiosas y de género. Amazon la sitúa dentro de la ficción literaria juvenil.",
+      "texto": "Jane Eyre intenta conservar su independencia pese a las circunstancias que limitan sus opciones. Su relación con Rochester introduce sentimientos y secretos que ponen a prueba sus principios. La novela utiliza el conflicto romántico para cuestionar las normas sociales, religiosas y de género de la época victoriana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La sobrecubierta troquelada y el prólogo de Cristian Olivé identifican esta versión de Jane Eyre dentro de La biblioteca de los libros prohibidos. Molino la publica en castellano con 600 páginas y la presenta como una edición especial vinculada a la recuperación de obras que fueron censuradas o cuestionadas.",
+      "texto": "Jane Eyre incorpora una sobrecubierta troquelada y un prólogo de Cristian Olivé dentro de La biblioteca de los libros prohibidos. La traducción corresponde a Toni Hill. Esta presentación destaca la recepción polémica de la novela y las críticas que recibió por cuestionar la moral victoriana.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos comparte la historia de amor, independencia y superación de la protagonista. La edición de Molino se diferencia por su sobrecubierta troquelada, el prólogo de Cristian Olivé y su pertenencia a La biblioteca de los libros prohibidos, que pone el foco en la censura de la obra.",
+      "texto": "Jane Eyre de la colección Grandes Autores de la Literatura Gredos comparte la historia de independencia y amor de la protagonista. Esta edición incorpora un prólogo de Cristian Olivé y una sobrecubierta troquelada. El profesor también presenta un personaje obligado a sostenerse por sus propios medios.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370483005",
+        "isbn-9791370310493",
         "isbn-9791399083491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dddb7aba1e9a4c4a",
+  "encargo": 2,
+  "fuente_hash": "eb25dd410046f627",
   "origen": "copilot-web"
 }

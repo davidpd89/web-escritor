@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "FCOO03 identifica el manual de Almudena Carmona Ruiz y Natalia López Ligero sobre inserción laboral. También trata la sensibilización medioambiental y en la igualdad de género, según su título completo.",
+      "texto": "Destinado a alumnado de formación profesional y cursos de empleabilidad que necesitan el módulo FCOO03. Almudena Carmona Ruiz y Natalia López Ligero reúnen 84 páginas en IC Editorial. Material conciso para consulta normativa y preparación.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "FCOO03 se presenta en 84 páginas en tapa blanda de IC Editorial. Almudena Carmona Ruiz y Natalia López Ligero firman esta edición en castellano sobre inserción laboral, sensibilización medioambiental e igualdad de género.",
+      "modulo": "contenido_y_uso",
+      "texto": "Agrupa búsqueda de empleo, entrevistas, planes de negocio, buenas prácticas ambientales y conciliación con actualización legislativa hasta 2024. Sirve para programar sesiones y repasar requisitos legales de igualdad y protección. Opera como temario de apoyo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "COM_A_3005_01. Técnicas de comunicación con el cliente. COM_C_002_3B, de Natalia López Ligero, comparte autora y formato de código formativo. Su asunto es la comunicación con el cliente, no la inserción laboral ni la igualdad de género.",
+      "texto": "Con COM_A_3005_01. Técnicas de comunicación con el cliente comparte la estructura por objetivos formativos de Natalia López Ligero, pero aquí el foco abarca empleabilidad transversal y normativas. Frente a COM_A_3005_02, amplía más allá del trato comercial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370274238"
+        "isbn-9791370274238",
+        "isbn-9791370274252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a7431581617654a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d8713364947205ee",
+  "origen": "gemini-web"
 }

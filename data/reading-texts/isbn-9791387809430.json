@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aplicación cotidiana del estoicismo es el eje de No tomes decisiones con el reloj de otro: Manual estoico para el día a día (GROU). La vida estoica firma esta propuesta para lectores adultos interesados en relacionar la filosofía estoica con sus decisiones personales y su forma de organizar el día a día.",
+      "texto": "Manual práctico de 192 páginas para quien quiera aplicar principios estoicos mediante escritura diaria. La vida estoica reúne pautas de serenidad, gestión de ansiedad y criterio ante el ruido externo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena publica No tomes decisiones con el reloj de otro: Manual estoico para el día a día (GROU) en tapa blanda, con 192 páginas. Esta edición en castellano tiene fecha del 30 de abril de 2026 y se identifica con el ISBN 9791387809430.",
+      "modulo": "contenido_y_uso",
+      "texto": "Integra referencias clásicas con propuestas de journaling y ejercicios orientados a separar lo controlable de lo ajeno. Sirve como cuaderno de consulta gradual más que como historia de la filosofía.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer, comparte con No tomes decisiones con el reloj de otro: Manual estoico para el día a día (GROU) la aplicación de ideas filosóficas a la vida cotidiana. La diferencia está en el método anunciado: Arthur Schopenhauer presenta cincuenta reglas, mientras que La vida estoica adopta el enfoque de un manual estoico sobre las decisiones diarias.",
+      "texto": "A diferencia de Ideario, centrado en máximas breves de Séneca, este volumen añade pautas de registro personal. Frente a Arte de ser feliz, prioriza el ejercicio rutinario sobre el catálogo de reglas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425438929"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e732c17b6dc2c88d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e4d0771309e723fd",
+  "origen": "gemini-web"
 }

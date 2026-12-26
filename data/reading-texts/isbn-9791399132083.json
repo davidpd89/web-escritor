@@ -1,41 +1,39 @@
 {
   "id": "isbn-9791399132083",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jordi Costa plantea en 186 páginas una reflexión ensayística a partir de dejar de querer ser maestro. Quien busque una guía práctica de aula encontrará un enfoque más personal y argumentativo que técnico.",
+      "texto": "Especialmente pertinente para docentes que se cuestionan su vocación y el funcionamiento de la escuela. El autor utiliza episodios cotidianos para examinar qué aprende un maestro de su trabajo. La combinación de testimonio y reflexión permite reconocer tensiones entre las expectativas profesionales y la realidad educativa.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "186 páginas en tapa blanda es el formato recogido para Ya no quiero ser maestro: 5 (Ensayo). Su extensión breve facilita llevarlo encima y releer pasajes sin cargar un volumen grueso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo examina el desgaste de la vocación docente y las dudas sobre la finalidad de enseñar. En lugar de desarrollar una teoría educativa sistemática, parte de pequeñas experiencias escolares. Cada episodio abre una reflexión sobre las prácticas de enseñanza y su relación con la vida.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector) se acerca por el tono reflexivo sobre la experiencia. Aquí, en cambio, el punto de partida concreto es la docencia, como anuncia el título de Jordi Costa.",
+      "texto": "Bartleby y yo comparte el interés por construir una mirada personal mediante retratos, aunque se sitúa en Nueva York. Días Ajenos: Otoño · Invierno se presenta como otra lectura de carácter personal. Ya no quiero ser maestro organiza sus observaciones alrededor de una profesión concreta y del cuestionamiento de la educación.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410415836"
+        "isbn-9788420477480",
+        "isbn-9788412011548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee43b86a6c1ab0f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f5f455e86cabe629",
+  "origen": "copilot-web"
 }

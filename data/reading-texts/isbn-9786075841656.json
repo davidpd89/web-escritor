@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "40 páginas en Los Álbumes hacen de Al abrigo (Los Álbumes), de Adrien Parlange, una lectura infantil breve en formato álbum. Océano Travesía lo clasifica en infantil y juvenil y también en infantil, con el estar al abrigo como idea del título.",
+      "texto": "Una sombra compartida por una niña y varios animales sostiene este álbum recomendado desde los 3 años. Interesa para lecturas acompañadas sobre convivencia y respeto del espacio común. Adrien Parlange utiliza pocas palabras y la llegada sucesiva de una serpiente, un zorro, un conejo y un erizo para mostrar cómo cambia el refugio durante el día.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Océano Travesía edita Al abrigo (Los Álbumes), de Adrien Parlange, en Tapa dura de 40 páginas, en castellano, el 11 de marzo de 2026. No hay Tapa blanda ni Kindle para este álbum infantil breve.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 3 años puede compartirse este álbum de 40 páginas, construido con escaso texto y una secuencia visual que avanza con el paso de las horas. La aparición gradual de animales permite observar los cambios en una misma escena. Las tintas especiales y la costura visible del lomo forman parte de la presentación de esta edición.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Busca busca en el bosque (Álbumes ilustrados) propone buscar en el bosque, mientras Al abrigo (Los Álbumes) se titula por estar al abrigo. Coche rojo, coche verde (Primeras Travesías) nombra colores y coches frente a esa idea de resguardo.",
+      "texto": "El cofre lleno de palabras también parte de un descubrimiento sencillo para desarrollar una historia ilustrada, aunque utiliza un objeto encontrado por Óscar. Al abrigo concentra la atención en un único espacio que cambia con cada visitante. Su lectura depende especialmente de observar cómo la niña y los animales se acomodan bajo la misma sombra.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786075840628",
-        "isbn-9788414065990"
+        "isbn-9788426149497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba0b5a01bf6a7582",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ce952e95267a72b5",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,38 @@
 {
   "id": "isbn-9788433949653",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vida insecta encaja con lectores interesados en la poesía y en volúmenes literarios de extensión reducida. Sus 72 páginas permiten una lectura pausada y discontinua, diferente de la experiencia que busca quien prefiere una novela con una trama sostenida.",
+      "texto": "Los insectos como reflejo de la experiencia humana interesan a lectores de poesía simbólica y corporal. Cristina Sánchez-Andrade utiliza moscas, polillas y mariposas para explorar rutinas, miedos y transformaciones personales, relacionando la vida doméstica con procesos naturales de cambio y descomposición.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 72 páginas que facilita la relectura y las anotaciones sobre el papel. La edición Kindle permite consultar la obra desde un lector electrónico o un dispositivo móvil, además de ajustar el tamaño del texto.",
+      "modulo": "encaje_documentado",
+      "texto": "Vida insecta construye un conjunto de poemas donde la existencia de los insectos sirve para pensar la fragilidad humana. Las repeticiones cotidianas, el miedo y el dolor aparecen mediante imágenes de metamorfosis y descomposición. Las referencias a William Blake y Alejandra Pizarnik amplían esa reflexión sobre identidad y transformación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vida insecta comparte autoría con Las lagartijas huelen a hierba, también de Cristina Sánchez-Andrade. Ambas obras presentan referencias a animales en sus títulos, mientras que Vida insecta se distingue por su presentación como un volumen de poesía de 72 páginas.",
+      "texto": "Algo referente al alma también reflexiona sobre la existencia y la condición humana, aunque desde una meditación más general. Vida insecta utiliza imágenes entomológicas para abordar esas cuestiones. Bajo el silencio de las palabras desgastadas comparte la atención a los cambios de la conciencia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410234055"
+        "isbn-9791388122132",
+        "isbn-9791388356087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c07a96da85f62b8f",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "4ff8c847c9ba0636",
+  "origen": "copilot-web"
 }

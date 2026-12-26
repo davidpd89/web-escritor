@@ -1,48 +1,40 @@
 {
   "id": "isbn-9788418504891",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús Aguado reúne en Carta al padre: 34 un libro de poesía organizado alrededor de la figura paterna nombrada en el título. El número 34 forma parte de esa identificación editorial de Candaya.",
+      "texto": "Poemario de 104 páginas sobre vínculos paternos no resueltos, indicado para lectores de lírica confesional y memoria familiar. Sirve en tapa blanda o Kindle para una lectura pausada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Candaya registra Carta al padre: 34, de Jesús Aguado, como un poemario en castellano de 104 páginas en tapa blanda. La ficha de edición lo fecha el 2026-02-09 y le asigna el ISBN 9788418504891. Kindle y audiolibro no aparecen entre los formatos disponibles, así que la elección se reduce a ese volumen impreso de poesía.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un diálogo poético sin ajuste de cuentas para revisar herencias familiares, exclusión y silencios arrastrados. El conflicto gira entre aceptar el distanciamiento y abrir una vía de reconciliación con la memoria.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esperanza de vida: 35, de Ana Gorría, también lleva un número tras el título, como Carta al padre: 34. A solas, de María Jesús Martínez Ramos, plantea en cambio una situación de soledad desde su propio título, sin la referencia al padre de Jesús Aguado.",
+      "texto": "A diferencia de Animales que flotan lejos de casa, ancla el extravío en una genealogía concreta antes que en el desarraigo errante. Con Calma desinquieta comparte el pulso autobiográfico, pero con foco filial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410907539",
-        "isbn-9788418504976"
+        "isbn-9791388299421",
+        "isbn-9791388036637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d024b6e5098c2652",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eb7988e798909d90",
+  "origen": "gemini-web"
 }

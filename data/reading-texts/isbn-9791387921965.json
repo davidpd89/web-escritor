@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en la fantasía contada mediante imágenes y texto. Sus 288 páginas se ajustan a quienes buscan una novela gráfica extensa, pero no a quienes prefieren una narración exclusivamente en prosa.",
+      "texto": "La adaptación gráfica está destinada tanto a aficionados a Terramar como a nuevos lectores de fantasía de aprendizaje. La juventud del hechicero Ged permite explorar las consecuencias de la ambición y el proceso de asumir responsabilidades mediante una narración apoyada en ilustraciones detalladas.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 288 páginas de narrativa gráfica en castellano. La encuadernación rígida protege el volumen durante las consultas y relecturas, además de favorecer su conservación dentro de una colección de cómics.",
+      "modulo": "encaje_documentado",
+      "texto": "El aprendizaje de la magia adquiere una dimensión moral cuando la curiosidad y la ambición del protagonista liberan una amenaza. Las pruebas sobrenaturales acompañan un proceso de maduración en el que reparar las consecuencias de los propios actos resulta tan importante como adquirir conocimientos.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Fred Fordham transforma por primera vez la novela de Ursula K. Le Guin en una adaptación gráfica que conserva la historia original. Esta presentación en tapa dura incorpora 288 páginas y cuenta con traducción de Juan Pascual Martínez, ofreciendo una interpretación visual del universo fantástico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con El libro de los gatos y el empleo de imágenes como parte de la experiencia lectora. Mientras ese volumen reúne composiciones poéticas, reflexiones y dibujos sobre gatos, Un mago de Terramar (Novela gráfica) desarrolla una narración fantástica con participación de Fred Fordham.",
+      "texto": "El lugar del comienzo comparte la atención al tránsito hacia la madurez mediante una narración de carácter fabulístico. Un mago de Terramar concreta ese aprendizaje en la formación de un hechicero y las consecuencias de sus errores, incorporando además los recursos visuales de la novela gráfica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388306297"
+        "isbn-9788445022023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86787e92d21b1a99",
+  "encargo": 2,
+  "fuente_hash": "1c1b563be5356ad9",
   "origen": "chatgpt-web"
 }

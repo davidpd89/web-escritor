@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viento del Oeste, de Alexandria Warwick, suma 560 páginas de fantasía y romance en Faeris. La editorial lo adscribe también a novela juvenil y a romantasy, con el Oeste como marca frente a los demás vientos. Es una entrega extensa dentro de ese conjunto de puntos cardinales.",
+      "texto": "Interesa a lectoras de romantasy oscuro basado en la balada escocesa de Tam Lin. Brielle, acólita de abadía que forja hierro, conoce a Céfiro y entra en Infra, de raíces ennegrecidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 14 años, con 560 páginas y voto de no tocar a un hombre. La fe de Brielle choca con su atracción por Céfiro, seductor desconocido de ojos verdes en Infra.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "560 páginas en tapa blanda componen la edición impresa de El viento del Oeste, de Alexandria Warwick, en Faeris. Está en castellano, fechada el 2025-06-12 y registrada con el ISBN 9788419988669. Junto a ella consta una versión en Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "La abadía de Thornbrook, donde Brielle forja hierro y estudia el Texto para ser acólita, choca con Infra y su podredumbre de raíces ennegrecidas. Su voto de no tocar a un hombre y no dar la espalda al Padre se tensa ante Céfiro, desconocido de ojos verdes que trae la primavera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viento del Norte y El viento del Sur, de Alexandria Warwick, rodean a El viento del Oeste dentro de la misma serie de puntos cardinales. La diferencia inmediata está en el viento elegido para cada título.",
+      "texto": "El viento del Este une a mortal y dios en juegos mortales con Rapunzel y Psique y Cupido. El viento del Oeste se centra en fe, voto sagrado y Tam Lin, con Brielle entre abadía e Infra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419988164",
-        "isbn-9791388108167"
+        "isbn-9791388108433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1434dfd1f5b21c44",
+  "encargo": 2,
+  "fuente_hash": "1589822999f04060",
   "origen": "meta-web"
 }

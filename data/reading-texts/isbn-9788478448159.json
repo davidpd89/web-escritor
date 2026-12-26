@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores jóvenes que entran en filosofía occidental mediante narración, en 584 páginas de Jostein Gaarder. Una joven conoce su identidad mientras descubre capacidad humana de hacer preguntas, con rigor y amenidad.",
+      "texto": "Desde los 15 años, El mundo de Sofía introduce la filosofía occidental mediante una historia de descubrimiento personal. Interesa a lectores que quieren conocer las principales preguntas filosóficas sin empezar por un manual académico. La protagonista aprende a interrogarse sobre su identidad mientras recorre distintas ideas y corrientes de pensamiento.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 15 años y corresponde a una novela de 584 páginas con contenido filosófico. La protagonista reflexiona sobre su identidad y sobre cuestiones fundamentales del pensamiento humano. La dificultad principal procede de las ideas y preguntas que desarrolla, no de contenidos violentos o sexuales descritos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Divulgación novelada de conjunto: la historia de la filosofía occidental se cuenta siguiendo identidad y preguntas de una joven. Rigor y amenidad se combinan en un recorrido narrativo, no en un manual seco.",
+      "texto": "El aprendizaje filosófico avanza junto al descubrimiento de la identidad de una joven protagonista. Jostein Gaarder integra conceptos de la tradición occidental en una narración que utiliza las preguntas como motor de conocimiento. La historia permite relacionar las ideas filosóficas con las inquietudes personales de quien las estudia.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El gato que cuidaba las bibliotecas homenajea literatura tras El gato que amaba los libros, sin recorrido por filosofía occidental. Divergente 3 - Leal plantea elección que transforma, frente a preguntas e identidad de Sofía.",
+      "texto": "El gato que cuidaba las bibliotecas también relaciona una historia de ficción con el valor de los libros y el conocimiento. Porcus combina una protagonista joven con un descubrimiento que abre una investigación en los Alpes. El mundo de Sofía utiliza el desarrollo personal de su protagonista para recorrer la historia de la filosofía.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147951",
         "isbn-9788466379601"
       ]
     }
@@ -34,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ca1c74feeca53b0d",
-  "origen": "meta-web"
+  "fuente_hash": "5979586cfb1827f4",
+  "origen": "copilot-web"
 }

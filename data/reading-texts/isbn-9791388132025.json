@@ -4,32 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis Amavisca, Dolores Brown y Sonja Wimmer firman un libro infantil de 48 páginas sobre princesas de hoy en día. Quien busque cuentos largos para lectores autónomos encontrará un formato breve.",
+      "texto": "Entre los 4 y los 8 años, Princesas de hoy en día presenta niñas y mujeres que construyen sus propios caminos sin ajustarse a los cuentos tradicionales. Interesa a familias que quieran hablar de identidad y autoestima. Sus diecisiete historias muestran protagonistas con aficiones, aspiraciones y formas de ser diferentes.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Princesas de hoy en día tiene 48 páginas en tapa dura de Nubeocho, adecuada para lectura compartida con público infantil. La cubierta rígida protege el ejemplar si se abre a menudo, se lleva en la mochila o se regala. Es el único formato disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "De 4 a 8 años, los diecisiete microrrelatos ilustrados permiten compartir historias breves sobre niñas y mujeres actuales. Las 48 páginas ofrecen situaciones independientes que pueden leerse por separado. Los dibujos de Sonja Wimmer acompañan una revisión del imaginario de las princesas desde experiencias cotidianas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El apagón, de Luis Amavisca y Francesc Rovira, comparte a Luis Amavisca en la autoría infantil. Princesas de hoy en día suma a Dolores Brown y Sonja Wimmer y gira en torno a princesas.",
+      "texto": "El apagón también presenta una historia infantil vinculada a relaciones familiares, pero se centra en Paula, su perrita y su padre. Princesas de hoy en día reúne diecisiete relatos independientes sobre niñas y mujeres que no responden al modelo tradicional de princesa. Su estructura permite abordar distintas formas de autonomía e identidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387834982"
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcb42f77c3d9e75e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "23d6e461473b29c5",
+  "origen": "copilot-web"
 }

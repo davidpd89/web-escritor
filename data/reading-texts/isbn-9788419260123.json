@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Hombre Iluminado amplía las opciones de lectura para quienes siguen las novelas de fantasía del Cosmere. Brandon Sanderson presenta esta historia de aventuras en un volumen de 544 páginas publicado por Nova.",
+      "texto": "El Hombre Iluminado interesa a lectores del Cosmere que buscan una aventura de supervivencia entre planetas. Nómada huye de la Brigada Nocturna y llega a un mundo donde un tirano amenaza con esclavizar a sus habitantes. La necesidad de escapar entra en conflicto con la posibilidad de ayudar a los rebeldes, bajo un amanecer capaz de fundir la roca.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nómada lleva años desplazándose entre mundos para evitar que la Brigada Nocturna lo alcance. Su llegada a un planeta amenazado por temperaturas extremas lo implica en una lucha entre un gobernante autoritario y una resistencia. La barrera del idioma y la necesidad de reunir poder para marcharse convierten la huida en un dilema sobre responsabilidad y supervivencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trenza del mar Esmeralda: Una novela del Cosmere comparte con El Hombre Iluminado su pertenencia al mismo universo narrativo. En cambio, El camino de los reyes (El Archivo de las Tormentas 1) corresponde al comienzo de una serie numerada, una estructura editorial distinta de la presentación individual de El Hombre Iluminado.",
+      "texto": "Yumi y el pintor de pesadillas también pertenece al Cosmere y se presenta como una novela independiente dentro de ese universo. Trenza del mar Esmeralda desarrolla una aventura de tono más ligero, vinculada a la tradición de los relatos fantásticos. El Hombre Iluminado utiliza una persecución entre planetas y una rebelión contra la esclavitud para construir su conflicto.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418037818",
-        "isbn-9788466657662"
+        "isbn-9791387871239",
+        "isbn-9788418037818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f47e177ba73e2f3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "ec0c6fd18a707ad8",
+  "origen": "copilot-web"
 }

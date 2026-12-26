@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El séptimo volumen de The Fable interesa a lectores de manga seinen que disfrutan del contraste entre acción criminal y humor cotidiano. Su protagonista, un sicario conocido en los bajos fondos japoneses, intenta comportarse como un ciudadano corriente. La dificultad de abandonar sus antiguas circunstancias sostiene el conflicto de esta entrega.",
+      "texto": "El séptimo volumen de The Fable continúa los intentos de un sicario por llevar una existencia corriente. Interesa a lectores de manga seinen que conocen la serie y disfrutan del contraste entre violencia criminal y humor cotidiano. El protagonista sigue tratando de adaptarse a una vida legal mientras su pasado dificulta cada nuevo comienzo.",
       "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial comienza en los 14 años, pero la historia gira alrededor de un asesino profesional y su relación con los bajos fondos japoneses. La combinación de acción criminal y humor puede incluir situaciones violentas. Por el contexto delictivo y su clasificación como seinen, corresponde principalmente a lectores adultos.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La contradicción entre la violencia profesional y las normas de convivencia sostiene el humor de The Fable 7. Katsuhisa Minami utiliza los obstáculos que encuentra su protagonista para combinar situaciones cómicas con acción. El conflicto permite explorar cómo una reputación peligrosa condiciona las relaciones personales y dificulta cualquier intento de cambiar de vida.",
+      "texto": "The Fable intenta comportarse como un ciudadano ordinario después de haber sido uno de los sicarios más temidos de su entorno. La dificultad de mantener esa nueva identidad sostiene el conflicto del séptimo volumen. El humor surge del contraste entre sus capacidades violentas y las exigencias de una convivencia aparentemente normal.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Fable, 9 y The Fable, 7 presentan distintas etapas de la vida de un sicario relacionado con los bajos fondos japoneses. El séptimo volumen se centra en sus dificultades para comportarse como un ciudadano corriente. El noveno continúa después de una experiencia de supervivencia en la montaña y desarrolla su relación con Kuro, un personaje que desea convertirse en su discípulo.",
+      "texto": "The Fable 9 presenta al sicario y a Kuro de regreso a la ciudad tras una experiencia de supervivencia en la montaña. El séptimo volumen se centra en los intentos del protagonista de llevar una vida corriente pese a su pasado criminal. The Fable 10 incorpora una organización dedicada a los secuestros en Tahei, que acaba involucrando a Satô.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
-      "enlaces": [
-        "isbn-9782811699192"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ca5245e07ab2ccfd",
+  "fuente_hash": "c0afec20a252cbc8",
   "origen": "copilot-web"
 }

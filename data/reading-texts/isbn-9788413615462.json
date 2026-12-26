@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucia Regazzoli reúne Relatos de terror con ilustraciones góticas en la colección Inclasificables. Shackleton Books lo incluye en relatos, terror, narrativa contemporánea y novela juvenil.",
+      "texto": "Desde los 13 años, encaja con lectores interesados en descubrir los clásicos del terror mediante versiones abreviadas. La selección incluye Carmilla, Drácula y Otra vuelta de tuerca, entre otras historias acompañadas por ilustraciones de estética gótica.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 13 años. Las historias seleccionadas buscan provocar inquietud y están acompañadas por ilustraciones de estética gótica, un componente que conviene considerar en lectores especialmente sensibles a las imágenes perturbadoras o a las narraciones de miedo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Shackleton Books publica Relatos de terror, de Lucia Regazzoli, en tapa dura de 160 páginas, con ilustraciones góticas anunciadas en el título. La edición en castellano, dentro de Inclasificables, salió el 30 de marzo de 2026. No hay Kindle registrado; el volumen ilustrado en tapa dura es el único formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación presenta ocho historias clásicas de terror en versiones de extensión reducida. Títulos como Frankenstein, El retrato de Dorian Gray y El fantasma de la ópera conforman una selección en la que las ilustraciones góticas refuerzan la atmósfera inquietante.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las leyendas más terroríficas de España (Sin límites), de Rubén Fernández, comparte el terror y el formato breve de leyendas o relatos. Relatos de terror se distingue por las ilustraciones góticas anunciadas en su título.",
+      "texto": "Cuentos góticos ofrece otra aproximación colectiva a los clásicos del miedo e incluye textos de algunos escritores presentes en esta recopilación. Relatos de terror se distingue por adaptar ocho historias a una extensión reducida y acompañarlas con ilustraciones góticas.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387949600"
+        "isbn-9788414073575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cfb575429c495fe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4fa39cd12a4099dc",
+  "origen": "chatgpt-web"
 }

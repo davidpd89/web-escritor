@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras y novela histórica que aceptan una lectura larga de Alexandre Dumas: 768 páginas en una edición ilustrada. Es un libro para avanzar por sesiones y conservar en la estantería. No encaja con quien busque una versión breve, una novela contemporánea o lectura infantil.",
+      "texto": "Interesa a lectores de novela histórica que quieren el texto íntegro de los mosqueteros en 768 páginas. Pendenciero, astuto y leal, el mosquetero al servicio del Rey sostiene amistad resumida en todos para uno.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Plutón Ediciones, una cubierta que sostiene mejor las 768 páginas y protege el lomo al abrirlo. Sirve para relectura, consulta y regalo. Para llevar a diario resulta pesado, y al no constar en Kindle no hay opción ligera en pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con El conde de Montecristo (Clásicos ilustrados) por compartir autor y presentación ilustrada. Se diferencia de El tulipán negro, también de Alexandre Dumas pero con otro título y otro asunto.",
+      "modulo": "encaje_documentado",
+      "texto": "Aventuras de compañeros fieles y arquetipo francés del mosquetero ordenan una lectura larga de capa y espada. Cortesía con damas, valor y lealtad conviven con pendencias constantes al servicio del Rey.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Maurice Leloir ilustra esta edición íntegra de Plutón Ediciones, traducida por Marie Mersoye. Tapa dura de 13,5 por 18,5 cm, 768 páginas, 760 g y marcapáginas de hilo para lectura continuada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "traduccion",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El conde de Montecristo comparte autor y folletín, pero gira a venganza de Edmond Dantès. El tulipán negro se traslada a Holanda de 1672 y Haarlem, lejos de mosqueteros del Rey.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418395574",
@@ -38,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "869ad9dba698f22b",
+  "encargo": 2,
+  "fuente_hash": "98997af2b20df08e",
   "origen": "meta-web"
 }

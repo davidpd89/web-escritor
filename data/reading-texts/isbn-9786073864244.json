@@ -3,31 +3,36 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo Mondadori ofrece tapa dura y tapa blanda para esta edición especial. La referencia de 200 páginas corresponde a la edición en tapa dura recogida en edición.",
+      "modulo": "para_quien",
+      "texto": "Quien tiene una idea o ya opera un negocio encontrará aquí 10 pasos de Arturo Elías Ayub. Mercado, cliente ideal, ventas, marketing, análisis de resultados, equipos y ética empresarial ordenan el plan.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Anécdotas divertidas y realismo ante fracasos acompañan la guía de plan de negocios. Éxito estratégico y pasión encendida se presentan como sostén cuando emprender exige aguantar muchos tropiezos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El negociador: Consejos para triunfar en la vida y en los negocios (Crecimiento personal) comparte autor, Arturo Elías Ayub, pero cambia emprendedor por negociador. El arte de hacer preguntas: El método socrático para triunfar en la vida y en los negocios (Crecimiento personal) se apoya en el método socrático.",
+      "texto": "El negociador cuenta vida y negociación desde la tienda paterna en Correo Mayor y los Pumas. El emprendedor baja a pasos de mercado, cliente ideal y ventas, mientras De la idea al negocio enumera pasos y factores para convertir una idea en empresa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425371981",
-        "isbn-9788425374470"
+        "isbn-9786316719065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "853fd7c1b014a23f",
+  "encargo": 2,
+  "fuente_hash": "3759d05c9c8572ce",
   "origen": "meta-web"
 }

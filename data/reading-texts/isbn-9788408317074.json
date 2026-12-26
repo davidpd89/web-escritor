@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las dos novelas de Deja que ocurra se presentan juntas en un volumen de 744 páginas. Es una opción para lectores de romance emocional que quieran conocer la historia completa de Leah y Axel. La muerte de los padres de ella y su traslado a casa del amigo de su hermano desencadenan una convivencia marcada por el duelo y una atracción que Leah mantenía oculta.",
+      "texto": "Reunir las dos novelas de Deja que ocurra permite recomendar este volumen a lectores que prefieren completar una historia sentimental sin interrupciones. La relación entre Leah y Axel parte de una pérdida familiar que modifica tanto sus vínculos afectivos como sus expectativas personales.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La convivencia entre Leah y el amigo de su hermano sitúa el romance dentro de una relación marcada inicialmente por el cuidado. Los sentimientos que ella mantiene en secreto complican ese equilibrio, mientras el abandono de la pintura refleja las consecuencias emocionales de su pérdida.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Publicada el 29 de abril de 2026 para coincidir con el estreno cinematográfico de Todo lo que nunca fuimos, esta edición especial reúne las dos partes de Deja que ocurra en un solo tomo de tapa dura. Incorpora una cubierta rediseñada y cantos decorados, frente a las presentaciones de las novelas en volúmenes separados.",
+      "texto": "Publicada el 29 de abril de 2026 con motivo del estreno de la película Todo lo que nunca fuimos, esta edición reúne ambas novelas en 744 páginas. La encuadernación en tapa dura, el nuevo diseño de cubierta y los cantos decorados distinguen esta presentación de la bilogía.",
       "evidencias": [
         "fecha_publicacion",
+        "numero_paginas",
         "edicion",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Todo lo que nunca fuimos + Todo lo que somos juntos también permite leer la bilogía completa, pero distribuye las novelas en un estuche. Deja que ocurra las integra en un único volumen con acabados decorativos. Todo lo que nunca fuimos ofrece únicamente el inicio de la relación entre Leah y Axel, sin incluir su continuación.",
+      "texto": "Estuche Todo lo que nunca fuimos + Todo lo que somos juntos contiene las mismas dos novelas y permite seguir íntegramente la relación de sus protagonistas. La diferencia es material: el estuche conserva los libros separados, mientras que Deja que ocurra los integra en un único tomo.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408327523",
-        "isbn-9788408321187",
-        "isbn-9788408323327",
-        "isbn-9788408321194"
+        "isbn-9788408321187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3d1d95858dd512c2",
-  "origen": "copilot-web"
+  "fuente_hash": "046bbb0aa5553c0c",
+  "origen": "chatgpt-web"
 }

@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en el baloncesto y las rivalidades deportivas. Su temática resulta menos adecuada para quienes prefieren historias alejadas de la competición o buscan aprender mediante un manual de entrenamiento.",
+      "texto": "Cuarta entrega para lectores desde 9 años de Enzo Brown y Guardianes del aro. Pablo Lolaso los lleva a campamento intensivo tras Olimpiadas escolares. Capitana contraria parece dispuesta a todo para ganar.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura de Ediciones B con ilustraciones de David Garrido para Enzo y equipo. Historia unisex de baloncesto para alejarse del fútbol se destaca. Narración rebelde y divertida marca salto a juvenil.",
+      "evidencias": [
+        "edicion",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 192 páginas en una encuadernación rígida que protege el interior frente al uso frecuente. Es un formato pensado para conservar el ejemplar en la biblioteca infantil, releerlo o entregarlo como regalo.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde 9 años, 192 páginas encajan entre literatura infantil y juvenil. Tres días de entrenamientos y veladas nocturnas dan ritmo de campamento. Padres de Yen no le dejan ir y crean problema.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enzo Brown: loco por el basket 5 - La cancha es de todos comparte protagonista, autor y temática deportiva con este volumen de Pablo Lolaso. Los títulos los identifican como los números 5 y 4, respectivamente, y distinguen sus planteamientos: las experiencias alrededor de la cancha frente a la aparición de una nueva rival.",
+      "texto": "Enzo Brown: loco por el basket 5 sigue tras mejor campamento con más sorpresas. Enzo Brown: loco por el basket 4 vive campamento, premio secreto y rival capitana. Cambia después del campamento por competir dentro de él.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387994563"
@@ -34,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cf5b7fa87ea72fb",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1ca869ea298d052c",
+  "origen": "meta-web"
 }

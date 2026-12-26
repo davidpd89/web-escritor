@@ -4,34 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poema del Cante Jondo y Romancero gitano van juntos en este volumen de 320 páginas de Federico García Lorca. La referencia Centenario Generación del 27 y la clasificación en Poesía lo orientan a leer dos libros poéticos en un solo tomo de Ediciones Cátedra.",
+      "texto": "La reunión de Poema del Cante Jondo y Romancero gitano interesa a lectores que quieren estudiar conjuntamente dos poemarios de Federico García Lorca. El volumen pertenece a la colección Centenario de la generación del 27. Sus 320 páginas permiten consultar ambas obras dentro de una misma edición.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Poema del Cante Jondo y Romancero gitano aparecen reunidos como dos obras poéticas vinculadas a la tradición cultural andaluza. La edición forma parte de una colección centrada en la Generación del 27. Su organización permite leer ambos poemarios de manera sucesiva y relacionarlos dentro de la producción de Federico García Lorca.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romancero gitano: 53 se centra en uno de los dos títulos reunidos aquí, mientras Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) los presenta juntos. Poeta en Nueva York: 260 (Centenario Generación del 27) conserva la misma referencia de colección, pero cambia el libro poético de Federico García Lorca.",
+      "texto": "Poeta en Nueva York presenta otro poemario de Federico García Lorca dentro de la misma colección dedicada a la Generación del 27. Romancero gitano, en su edición especial con cantos tintados, ofrece una presentación individual de uno de los textos. Este volumen reúne el Romancero con Poema del Cante Jondo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788437607252",
-        "isbn-9788466388207",
-        "isbn-9788446035350",
-        "isbn-9788410903425"
+        "isbn-9791370093525",
+        "isbn-9791370094171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6eca2f496dd2041",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2ed07a3615c91c0a",
+  "origen": "copilot-web"
 }

@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para lectores de Diario de Greg que prefieren desastre familiar en vacaciones. Greg Heffley convive con tropecientos familiares en una casa diminuta de playa y calor a tope.",
+      "texto": "La decimonovena aventura de Greg Heffley reúne a su familia en una casa de playa durante el verano. Recomendada de 10 a 12 años, interesa a seguidores del humor doméstico de Diario de Greg. El calor, la falta de espacio y el secreto de las albóndigas de la abuela convierten las vacaciones en una sucesión de conflictos familiares.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los lectores de 10 a 12 años pueden continuar la serie con este volumen de 224 páginas. La trama se desarrolla durante unas vacaciones familiares y combina problemas de convivencia con un misterio culinario. Su extensión es la habitual de estas entregas y permite seguir una historia centrada en Greg, sus parientes y una estancia veraniega complicada.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de Greg 20 - Aguafiestas cambia casa de playa y albóndigas por invitación a una fiesta. Diario de Greg 18 - Descerebrados traslada el desastre al posible cierre del instituto.",
+      "texto": "Diario de Greg 20 - Aguafiestas mantiene las reuniones familiares como fuente de humor, pero las organiza alrededor de un cumpleaños. Diario de Greg 18 - Descerebrados traslada el conflicto al posible cierre del instituto. En su salsa desarrolla sus situaciones cómicas durante unas vacaciones de verano, con una casa abarrotada y un secreto gastronómico familiar.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427234314",
         "isbn-9788427249530",
+        "isbn-9788427234314",
         "isbn-9788427240285"
       ]
     }
@@ -26,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0d3c7592dc629543",
-  "origen": "meta-web"
+  "fuente_hash": "b297151b64fb2a17",
+  "origen": "copilot-web"
 }

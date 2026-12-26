@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia de Córdoba y en la figura de Antonio Cruz Conde como alcalde que cambió la ciudad. Quien busque una guía turística actual o una novela sobre Córdoba no encontrará aquí ese enfoque.",
+      "texto": "Conviene a quienes rastrean la transformación urbana de Córdoba tras la posguerra a través de crónicas. Francisco Solano Márquez arma un mosaico de 372 páginas con memoria municipal.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 372 páginas permiten una lectura seguida en casa o en desplazamientos sin el peso de un volumen de gran formato. Es la única presentación recogida, así que la decisión pasa por quedarse con ese ejemplar físico.",
+      "modulo": "esta_edicion",
+      "texto": "Presentada en tapa blanda por Almuzara, reúne cerca de un centenar de artículos temáticos más un epílogo. Incorpora fotografías de época que muestran el cambio de servicios, hoteles y accesos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina el periodo 1951-1960 apoyándose en el diario Córdoba y en el trabajo de los cronistas locales. El relato atiende tanto a monumentos recuperados como a la vida cotidiana tras el racionamiento.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Corredera de Córdoba: De coso taurino, patíbulo y mercado a gran bar (Arte y patrimonio), de Francisco Solano Márquez, comparte autor y ciudad con La Córdoba de Antonio Cruz Conde: El alcalde que cambió la ciudad (Andalucía). La primera se centra en un lugar concreto de Córdoba; la segunda, en la trayectoria del alcalde que cambió la ciudad.",
+      "texto": "Con La Corredera de Córdoba comparte el archivo callejero y el afecto por la ciudad, aunque aquí manda la etapa de gobierno. Frente a El secuestro de Di Stéfano, prescinde del suceso puntual para seguir un decenio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370205911"
+        "isbn-9791370205911",
+        "isbn-9788410476462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efd50def2480a510",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "72d33300293d456e",
+  "origen": "gemini-web"
 }

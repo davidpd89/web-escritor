@@ -3,32 +3,36 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "272 páginas en tapa blanda en castellano edita Penguin Random House Grupo Editorial el 2026-07-21. Es la única presentación recogida para John Sellars y Justin Stead, sin Kindle ni audiolibro asociados.",
+      "modulo": "para_quien",
+      "texto": "Los directivos y responsables de equipos interesados en fundamentar sus decisiones en principios éticos constituyen su público natural. La aplicación empresarial del estoicismo ofrece herramientas conceptuales para afrontar la competencia, la incertidumbre y las presiones asociadas al ejercicio del liderazgo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La paciencia, el dominio de las propias reacciones y la virtud sirven como fundamentos de una propuesta de gestión empresarial. Las enseñanzas de Marco Aurelio, Cicerón y Séneca se trasladan a situaciones contemporáneas en las que resulta necesario actuar con criterio bajo presión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El líder estoico: Lecciones de sabiduría para triunfar en los negocios y en la vida (Liderazgo y gestión), de John Sellars, Justin Stead, comparte autores y tema. Esta edición se presenta como El líder estoico / The Stoic Leader con subtítulo en inglés.",
+      "texto": "La identidad del líder y su formación ética según Tomás de Aquino comparte la preocupación por los fundamentos morales del liderazgo. El líder estoico aborda esa cuestión desde otra tradición filosófica, con especial atención a la serenidad, la paciencia y la respuesta ante circunstancias adversas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387513238"
+        "isbn-9791387513238",
+        "isbn-9788431341121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c157460bef7372bc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c3d65a37dfe292de",
+  "origen": "chatgpt-web"
 }

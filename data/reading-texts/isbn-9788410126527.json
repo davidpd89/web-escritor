@@ -4,51 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título Los siete caballeros del reino Marronnier 7 (Edición especial) identifica esta entrega como la número 7 de la serie de Iwamoto Nao. Su clasificación combina cómic y novela gráfica con fantasía, aventuras y narrativa juvenil, y sitúa el reino Marronnier como referencia central de la obra.",
+      "texto": "Séptimo volumen de Los siete caballeros del reino Marronnier para quien sigue a Hambriento tras el País Comidabundante. Espíritus del pasado manipulan al Rey y ciudadanos para hacerse con su poder como Árbol del Mundo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras pasar por el País Comidabundante, Hambriento queda en peligro porque espíritus del pasado manipulan al Rey y a sus ciudadanos. Buscan hacerse con su poder como Árbol del Mundo y la cocinera Colette también queda expuesta, en un giro de su historia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La denominación Edición especial forma parte del título de Los siete caballeros del reino Marronnier 7 (Edición especial). Fandogamia Editorial, C.b. publica esta versión en castellano el 16 de julio de 2026, con el ISBN 9788410126527. El título la identifica como el n.º 7.",
+      "texto": "Edición especial en tapa blanda con traducción de Meritxell Sans, traductora también de La librera calavera Honda-san y País del Oro País del Agua. Fandogamia publica este séptimo volumen de 192 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Los siete caballeros del reino Marronnier 7 (Edición especial) se presenta en un volumen de 192 páginas con tapa blanda. Esta publicación de Fandogamia Editorial, C.b. corresponde a la obra de Iwamoto Nao y está editada en castellano.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma"
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los siete caballeros del reino Marronnier 9 (Ed. especial) es la comparación más directa para Los siete caballeros del reino Marronnier 7 (Edición especial): ambos títulos pertenecen a la misma serie de Iwamoto Nao y se presentan como ediciones especiales. La diferencia identificable es la numeración: uno lleva el 9 y el otro el 7, lo que permite distinguir ambas entregas.",
+      "texto": "Los siete caballeros del reino Marronnier 8 ataca a Hambriento y Colette cocina con ayuda del Fuego del Hogar. Este séptimo volumen prepara ese peligro con espíritus manipulando al Rey en el País Comidabundante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410126787"
+        "isbn-9788410126534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a1ae702b9683a84",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "be07b4bcedafb971",
+  "origen": "meta-web"
 }

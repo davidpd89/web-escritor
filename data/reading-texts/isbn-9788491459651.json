@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "PRIMEROS LECTORES y solo 4 páginas sitúan ¿Quién es mi cachorro? entre los libros para compartir con los más pequeños. La vaca, el toro, la gata y el gato introducen la pregunta por sus crías con animales familiares.",
+      "texto": "Entre 1 y 3 años, los niños pueden empezar a reconocer las crías de animales familiares mediante preguntas sencillas. La vaca, el toro, los gatos y otros animales sirven para relacionar adultos y descendientes. La repetición facilita que el pequeño anticipe respuestas y participe en la lectura compartida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cada página plantea quién es la cría y pide observar quién aparece antes de completar la respuesta. La estructura repetitiva permite mirar, nombrar y anticipar, también con el elefante, el león o el ciervo.",
+      "texto": "Cada página plantea una pregunta sobre la cría de un animal. El adulto puede nombrar a los progenitores, dejar que el niño anticipe la respuesta y abrir la página para comprobarla. La repetición del procedimiento permite practicar vocabulario, observación y reconocimiento de familias animales sin necesidad de saber leer.",
       "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las cuatro páginas de tapa dura están destinadas a niños de 1 a 3 años que empiezan a identificar animales y sus nombres. El formato breve permite repetir las preguntas y detenerse en cada ilustración. Las imágenes de CHIARA FIORENTINO acompañan un juego de observación y vocabulario compartido con un adulto.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Quién hay en la madriguera? (PRIMEROS LECTORES), de Dami Editore, usa la misma pregunta y sorpresa página a página. Allí se busca qué animal vive bajo tierra, mientras que ¿Quién es mi cachorro? pregunta por la cría de cada animal.",
+      "texto": "¿Quién hay en la madriguera? utiliza preguntas y descubrimientos visuales para identificar animales en sus refugios. ¿Quién es mi cachorro? mantiene esa dinámica, pero se concentra en reconocer las crías de distintas especies. Ambos están pensados para compartir con niños pequeños mediante observación, anticipación y repetición.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "972b2ee3e7737d7f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ee737ea1818cf33a",
+  "origen": "copilot-web"
 }

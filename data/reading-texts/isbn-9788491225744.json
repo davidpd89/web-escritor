@@ -4,16 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pisco y Visco protagonizan una aventura espacial breve para lectores infantiles que disfrutan de los planes disparatados. Visco aspira a gobernar el cosmos y Pisco espera conseguir alguna autoridad por el camino. Ambos cuentan con Ja, una inteligencia artificial que participa en sus estrategias, aunque sus aspiraciones de conquista dejan espacio para los errores y el humor.",
+      "texto": "De 6 a 8 años, primer tomo para peques que ríen con planes imposibles. Pisco y Visco quieren conquistar cualquier planeta con ayuda de Ja, su IA, y Visco sueña con mandar en el cosmos.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sesenta y cuatro páginas en tapa blanda encajan como lectura breve para esa franja. Al abrir serie de dos, deja la conquista planetaria planteada sin exigir una novela larga de una sentada.",
+      "evidencias": [
         "numero_paginas",
-        "genero_amazon"
+        "formatos_disponibles",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escuadrón K 1 también parte de un grupo con una identidad extraordinaria, aunque su premisa se centra en una formación musical famosa. Secreto de bruja 4 comparte el uso de elementos fantásticos y planes entre personajes, pero desarrolla un misterio de magia negra en el reino de las hadas. Pisco y Visco. Planeta Mozzarella utiliza la ambición de conquistar mundos como motor de una comedia espacial.",
+      "texto": "Secreto de bruja 4 mezcla misterio, amistad y magia en un bosque de hadas. Pisco y Visco cambian hechizos por ambición cósmica y una IA, con humor de mando y conquista más que de enigma.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c51037e28f4c142c",
-  "origen": "copilot-web"
+  "fuente_hash": "86c1a1cdb958472f",
+  "origen": "meta-web"
 }

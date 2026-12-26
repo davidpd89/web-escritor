@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ulrich Hub titula Prohibido tirarse de bomba un libro infantil de 80 páginas, editado en castellano por Takatuka. La prohibición del título marca el conflicto visible y la fecha recogida es 2026-04-30.",
+      "texto": "De 8 a 10 años, amistad a prueba para lectores que ya conocen a pato cojo y gallina ciega. En una piscina de patos, ella no puede entrar y él finge no conocerla.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "80 páginas reúne la tapa dura en castellano de Takatuka para Prohibido tirarse de bomba. Su ISBN 9791387718305 corresponde a esa encuadernación rígida fechada el 2026-04-30, única opción disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "Ochenta páginas ilustradas en tapa dura hacen una lectura de vacaciones manejable. El conflicto es social y claro: buscar aceptación de los congéneres frente a cuidar a la amiga excluida.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "editorial",
-        "titulo",
-        "isbn13",
-        "fecha_publicacion"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aggie y el fantasma: Un álbum ilustrado sobre la convivencia y aprender a compartir (Àlbums Locomotora), de Matthew Forsythe, se presenta como álbum ilustrado sobre convivencia, frente a la prohibición de tirarse de bomba. Del revés 2. Voy a leer: Un cuento para leer solo, de Disney, se anuncia como cuento para leer solo y lleva el 2 en el título.",
+      "texto": "La aventura de hacer amigos sigue a Sara, imaginativa y acostumbrada a jugar sola. Aquí la amistad ya existe y se resiente por una norma de piscina, con fiesta final y salto de bomba en juego.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387883249",
-        "isbn-9791387901479"
+        "isbn-9791388537189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54d089b618afcd29",
+  "encargo": 2,
+  "fuente_hash": "23f93cb5a421cfb1",
   "origen": "meta-web"
 }

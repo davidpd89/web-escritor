@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el cómic de fantasía y ya conocen a Wynd. El título lo identifica como el n.º 04, así que quien empieza aquí entra en mitad de la serie y no en su primer volumen.",
+      "texto": "El cuarto volumen de Wynd está recomendado para lectores desde los 12 años que ya conocen la saga. Resultará especialmente atractivo para quienes disfrutan de aventuras fantásticas donde la separación de los protagonistas y las rivalidades entre pueblos complican la resolución del conflicto.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 200 páginas se manejan bien como lectura de cómic y se guardan junto a los demás volúmenes. En Kindle, ese mismo volumen se lleva en el móvil para leerlo fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de edad comienza a los 12 años. El cautiverio de varios personajes, la amenaza de un enfrentamiento armado y los planes de Zedra relacionados con su hermano fallecido introducen elementos inquietantes dentro de la aventura.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La dispersión de los héroes obliga a seguir varios frentes de un conflicto cada vez más difícil de evitar. Mientras algunos permanecen prisioneros, otros esperan el enfrentamiento entre humanos y fadas, bajo la amenaza de una intervención sobrenatural.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wynd nº 01: Libro uno: La huida del príncipe (Cómic infantil juvenil) es el punto de partida de la misma serie de James Tynion Iv y Michael Dialynas, mientras este cuarto volumen continúa la historia. Wynd nº 03: Libro 3: El Trono en el Cielo (Cómic infantil juvenil) queda justo antes, así que sirve para retomar el hilo sin saltar entregas.",
+      "texto": "Wynd nº 05 prolonga las tensiones entre humanos, fadas y vampyros hasta el desenlace de la saga. El poder de la sangre prepara esa resolución mediante el cautiverio de sus protagonistas y las maniobras de una general que pretende obtener ventaja antes del enfrentamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788491749189",
-        "isbn-9788411611565"
+        "isbn-9791388545207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7ea3966119741a1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c190b185a971477c",
+  "origen": "chatgpt-web"
 }

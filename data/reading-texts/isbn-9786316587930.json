@@ -1,45 +1,37 @@
 {
   "id": "isbn-9786316587930",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los huérfanos de Rainshadow, de Naomi Ishiguro, es fantasía de 576 páginas. Esa extensión marca una lectura larga, centrada en Rainshadow y en sus huérfanos desde el propio título.",
+      "texto": "Los huérfanos de Rainshadow abre una saga de fantasía urbana con elementos de ciencia ficción y crimen organizado. Interesa a lectores de historias corales sobre familias elegidas y resistencia frente al poder. Toshiko, Jun y Mei buscan vengar a Reiko mientras una perla de dragón altera el equilibrio criminal de Rainshadow City.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los huérfanos de Rainshadow, de Naomi Ishiguro, tiene dos vías con Umbriel: tapa blanda y Kindle. El impreso suma 576 páginas en castellano, una extensión que hace del volumen en tapa blanda la opción voluminosa frente a la lectura digital. No hay audiolibro entre los formatos disponibles para esas 576 páginas de fantasía.",
+      "modulo": "encaje_documentado",
+      "texto": "Rainshadow City reúne personajes enfrentados a distintas formas de dominación: una familia perseguida por criminales, un heredero imperial y un inmigrante obligado a trabajar para una banda. El robo de una perla de dragón conecta sus destinos durante dos días. La novela combina magia, tecnología de inspiración cyberpunk y conflictos de lealtad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ciudad fracturada, de Kate Golden, pone el conflicto en una ciudad, mientras Los huérfanos de Rainshadow lo pone en un grupo de huérfanos. El invernadero encantado, de Sarah Beth Durst, anuncia un espacio encantado; aquí el nombre propio que ordena el mundo es Rainshadow.",
+      "texto": "Los huérfanos de Rainshadow comparte con Esquirlas de jade el interés por familias vinculadas a conflictos de poder y códigos de lealtad. Esquirlas de jade desarrolla una saga sobre honor, sangre y jade; Los huérfanos de Rainshadow presenta una familia elegida que combate a una organización criminal en una ciudad donde conviven magia y elementos cyberpunk.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387749217",
-        "isbn-9791387749194"
+        "isbn-9791399063400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c00cbb8827566d1b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e77f5d0a78195eb0",
+  "origen": "copilot-web"
 }

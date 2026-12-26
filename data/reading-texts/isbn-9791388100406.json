@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 02/02: Escápate conmigo nº 02/02: 2 (Manga Yuri), de Shouichi Taguchi. Quien ya leyó la primera parte y busca el cierre en dos volúmenes tiene aquí 296 páginas juveniles.",
+      "texto": "Cierre en dos volúmenes para lectores de manga yuri cotidiano y ligero. Shouichi Taguchi sigue a una mangaka presionada por entregas y a su compañera desempleada buscando disfrutar el día a día.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "296 páginas en tapa blanda forman Escápate conmigo nº 02/02: 2 (Manga Yuri) en Planeta Cómic. Es el único formato disponible para esta segunda parte.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años marca la recomendación para este romance entre chicas en 296 páginas. El contenido delicado documentado es la presión laboral por fechas de entrega y la huida de la realidad.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa es doméstica: trabajar con plazos frente a querer escaparse a disfrutar. La compañera desempleada ayuda a convertir esa evasión en plan compartido, sin gran conflicto externo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escápate conmigo nº 01/02: 1 (Manga Yuri), de Shouichi Taguchi, precede a Escápate conmigo nº 02/02: 2 (Manga Yuri). Ambos son Manga Yuri del mismo autor; el afín es el inicio y este volumen es la segunda parte.",
+      "texto": "Café Liebe, en su volumen 12, hace que Nene cuente a Sumika planes tramados con Yoko y dé por fin un paso adelante. Escápate conmigo cierra en cambio en dos volúmenes: una mangaka presionada por entregas y su compañera desempleada buscan disfrutar el día a día y huir de la realidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387918958"
+        "isbn-9791387921880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78a3b0c82c57ffe4",
+  "encargo": 2,
+  "fuente_hash": "d7a327bfca2521b7",
   "origen": "meta-web"
 }

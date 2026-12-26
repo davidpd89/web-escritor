@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance de Rina Kent que sigan esta serie, ya que el título lo identifica como el n.º 4. Quien empiece por aquí sin conocer los anteriores encontrará una entrega avanzada de 480 páginas.",
+      "texto": "Cuarta entrega de Legado de Dioses orientada a quienes disfrutan del pulso calculador entre un artista manipulador y una heredera dispuesta a devolver golpes. Montena edita 480 páginas traducidas por Patricia Mora, nº 8 en Romance gótico el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, más ligera para leer sus 480 páginas en papel. No figura una versión para pantalla entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Una represalia familiar que parecía zanjada abre una partida de represalias mutuas con Landon King. La tensión depende de quién cede primero cuando la amenaza se vuelve recíproca.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con God of Malice (Legado de Dioses 1): Un dark romance universitario (Lo más visto) por compartir autora y serie, aunque aquel título lleva un número anterior. God of fury (Legado de Dioses 5) (Lo más visto) continúa la numeración después de este.",
+      "texto": "Frente a God of fury, más volcada en la sangre entre clanes, aquí el duelo se juega en el campus y el chantaje. Con Estuche Del trono comparte el gusto por la pareja tóxica, pero inserta la intriga en el tramo final de la saga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791387724580",
-        "isbn-9791387924713"
+        "isbn-9788415955566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7004c1c5190992b9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6ccefb563798386f",
+  "origen": "gemini-web"
 }

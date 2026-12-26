@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alexandria Warwick abre con El viento del Norte (Romantasy) una historia de fantasía y romance de 544 páginas. Quien no lea romance o busque una novela corta y realista encontrará aquí extensión y un mundo de fantasía.",
+      "texto": "Edición Tubolsillo de El viento del Norte: interesa a lectoras de romantasy de matrimonio con dios oscuro. Wren vive en Grisura helada mientras la Sombra se debilita y el Rey Escarcha debe elegir novia.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El viento del Norte (Romantasy), de Alexandria Warwick, se ofrece en tapa dura de Tubolsillo con 544 páginas, un tomo con presencia para regalar y conservar junto a otros de la autora. Esa misma extensión hace que pese al transportarlo y que leerlo resulte más cómodo apoyado que de pie o en trayectos. Sin Kindle entre los formatos, quien acostumbre a leer novelas largas en el móvil tendrá que pasar al papel para este título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 14 años, con 544 páginas y padres muertos en el pasado de Wren. La mujer mortal cautiva al otro lado de la barrera y unida en matrimonio al Rey Escarcha marca el riesgo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Trescientos años de hielo en Grisura dependen de una barrera que cae día a día. El pacto matrimonial con el Viento del Norte convierte la supervivencia del reino en elección de novia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viento del Sur, de Alexandria Warwick, continúa el juego de puntos cardinales con la misma autora. El viento del Este, de Alexandria Warwick, se apoya en Rapunzel y en Psique y Cupido, mientras este título se presenta como El viento del Norte (Romantasy).",
+      "texto": "El viento del Este mezcla Rapunzel con Psique y Cupido en juegos mortales entre mortal y dios. El viento del Norte se apoya en hielo, barrera de la Sombra y matrimonio con el Rey Escarcha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388108433",
-        "isbn-9791388108167"
+        "isbn-9791388108433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d87359bcfd2b46ac",
+  "encargo": 2,
+  "fuente_hash": "d8b6f5543fe45eef",
   "origen": "meta-web"
 }

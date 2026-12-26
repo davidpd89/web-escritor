@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a niños aficionados a animales que prefieren chistes cortos a historia seguida. Cuarta entrega recopila más de 500 piezas nuevas sobre animales, reunidas por Geronimo y compañía. Son 224 páginas en tapa blanda para leer a saltos o compartir.",
+      "texto": "Especial animales de chistes morrocotudos: gusta a niños de 7 a 9 años que eligen por tema y no por historia. Geronimo y compañía recopilan más de 500 chistes nuevos solo de animales, en una entrega de consulta y humor para contar en grupo.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tiene 224 páginas en tapa blanda para el tramo de 7 a 9 años. Al limitarse a animales, los más de 500 chistes se pueden buscar por gusto sin leer el volumen entero.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los chistes más morrocotudos: 1 reúne mejores chistes generales en volumen inicial. Los chistes más morrocotudos 4. ¡Especial animales! limita recopilación a animales, con más de 500 nuevos.",
+      "texto": "Los chistes más morrocotudos reúne una selección general de 500 chistes de Geronimo en 272 páginas. El especial animales estrecha el foco a la fauna con más de 500 nuevos en 224, así que cambia variedad temática por especialización para quien solo quiere animales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788408262633"
@@ -28,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b8eb34ebed95dd7c",
+  "fuente_hash": "08245c9e029a5bc2",
   "origen": "meta-web"
 }

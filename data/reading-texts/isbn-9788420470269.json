@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 14 años, El buscon (Serie roja(+14)), de Francisco de Quevedo, se presenta como una lectura juvenil de un clásico literario. Su inclusión en Serie roja(+14) identifica el público de esta edición de Santillana Educación, que reúne la obra en 232 páginas.",
+      "texto": "Para lectores desde 14 años que se acerquen a novela picaresca en clase. Francisco de Quevedo llega en Serie roja con prólogo de Benjamín Prado y estudio de Juan Luis Rodríguez Bravo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El buscon (Serie roja(+14)) figura en tapa dura, tapa blanda, Kindle y audiolibro. La edición de Santillana Educación descrita en esta ficha tiene 232 páginas en tapa blanda y está publicada en castellano; esa extensión corresponde a esta edición concreta, no necesariamente a las demás versiones.",
+      "modulo": "encaje_documentado",
+      "texto": "Historia de la vida del Buscón se presenta como novela picaresca para libros juveniles. Lectura pide acompañamiento escolar más que consumo rápido, por lengua y época de Quevedo, 1580-1645.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Prólogo de Benjamín Prado y estudio de Juan Luis Rodríguez Bravo distinguen volumen de Serie roja. Encuadernación en tapa blanda ilustrada apunta a uso escolar y juvenil, no a edición crítica desnuda.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poema al pedo, de Francisco de Quevedo, permite comparar dos obras del mismo autor con formas literarias distintas. El buscon (Serie roja(+14)) pertenece a la narrativa clásica presentada para lectores juveniles, mientras que Poema al pedo anuncia expresamente una composición poética; la diferencia principal está en el tipo de texto.",
+      "texto": "Poema al pedo recoge poema irónico de Quevedo en álbum ilustrado por Miguel Ángel Díez, entrada breve y visual. Recetario de infortunios imagina a Quevedo traduciendo texto de Séneca; El buscón exige seguir novela picaresca completa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418488764"
+        "isbn-9788418488764",
+        "isbn-9791387789497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb077a4f139e74e4",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "20ea1ef29205165c",
+  "origen": "meta-web"
 }

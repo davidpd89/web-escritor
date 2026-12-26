@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alejandro Jodorowsky firma Los hijos del Topo (edición integral), clasificado en cómic y novela gráfica y fantasía. La edición integral suma 240 páginas.",
+      "texto": "La rivalidad entre Caín y Abel prolonga el universo de El Topo mediante un western de violencia y simbolismo religioso. Interesa a lectores adultos de cómic surrealista y narraciones filosóficas. Alejandro Jodorowsky utiliza la venganza de Caín contra su hermano para desarrollar una historia de ritos, misticismo y consecuencias destructivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Reservoir Books ofrece Los hijos del Topo (edición integral) en tapa dura y en Kindle. La tapa dura consta de 240 páginas y tiene fecha del 26 de febrero de 2026. El ISBN 9788410352407 identifica la edición en castellano de Alejandro Jodorowsky.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El Incal (Integral) comparte a Alejandro Jodorowsky y suma a MOEBIUS, también en edición integral. La casta de los Metabarones mantiene a Alejandro Jodorowsky con Juan Giménez y cambia la familia del título.",
+      "modulo": "encaje_documentado",
+      "texto": "El pasado de El Topo condiciona a sus dos hijos, nacidos de mujeres diferentes. Caín considera que su padre merece castigo y dirige su resentimiento contra Abel, provocando violencia a su alrededor. La trilogía utiliza el escenario del oeste para relacionar venganza familiar, transformación espiritual y una visión surrealista de la moralidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casta de los Metabarones también presenta una saga familiar marcada por violencia, herencia y destino, aunque se desarrolla en un universo de ciencia ficción. Incal final comparte el simbolismo filosófico y las imágenes extraordinarias de Jodorowsky. Los hijos del Topo traslada esas preocupaciones a un western donde la venganza enfrenta a dos hermanos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788416709298",
+        "isbn-9788418897559",
         "isbn-9788418052187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1a4f027e27ba791",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5f8dc1379e930649",
+  "origen": "copilot-web"
 }

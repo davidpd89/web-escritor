@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela juvenil y romance son las dos etiquetas editoriales de Corazón indomable, de Nerea Cabaleiro. Sus 480 páginas sitúan la lectura en una novela extensa dentro de ese cruce, publicada por Young Kiwi.",
+      "texto": "Desde los 16 años, interesa a lectores de romance ambientado en ranchos que prefieren conflictos sentimentales ligados a una historia compartida. Kimberly tiene una vida estable en Hollow Creek Mountain hasta que Nicholas regresa después de ocho años de ausencia. La tensión nace del resentimiento de ella y del empeño de él por reparar una ruptura que nunca quedó resuelta.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Young Kiwi ofrece Corazón indomable en tapa blanda, con 480 páginas, y también en Kindle. Entre ambas opciones cambia el soporte, no la extensión impresa de referencia ni la editorial.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 16 años, aborda abandono sentimental, resentimiento y dificultades para recuperar la confianza. Kimberly mantiene una relación de pareja cuando reaparece Nicholas, responsable de una antigua herida emocional. El conflicto puede resultar incómodo para lectores sensibles a las relaciones marcadas por el daño pasado y la insistencia en obtener perdón.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Romance contemporáneo de segunda oportunidad ambientado en un pueblo de montaña vinculado a la ganadería y los rodeos. Kimberly trabaja entrenando caballos y ha construido una vida satisfactoria, pero el regreso de Nicholas reabre una ruptura de juventud. El conflicto enfrenta el deseo de reconciliación con el resentimiento y con los compromisos actuales de la protagonista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Overlap. Más que una carrera, también de Nerea Cabaleiro, pone el conflicto en dos pilotos y una escudería que disputan la victoria. Corazón indomable se presenta como novela juvenil y romance, sin ese escenario de competición automovilística en sus datos editoriales.",
+      "texto": "Morder el polvo comparte la ambientación romántica del Oeste y la atracción condicionada por obstáculos personales, mientras Corazón indomable sitúa el conflicto en un reencuentro después de una ruptura dolorosa. El eco de tu nombre también trabaja con heridas antiguas y deseo renovado en un pueblo pequeño, pero aquí los rodeos y el negocio ecuestre forman parte central de la vida de Kimberly.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788410140790"
+        "isbn-9788419131805",
+        "isbn-9791370174675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b33c8d70f2e93920",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cef9cb9f0f04392e",
+  "origen": "copilot-web"
 }

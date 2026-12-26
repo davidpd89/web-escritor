@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cozy Cat. Pequeñas alegrías: Feel Good Coloring Books (Varios) es un libro para colorear de Planeta Junior. Estudio PE S.A.C. firma un volumen infantil y juvenil vinculado a arte y diseño.",
+      "texto": "A partir de 12 años, atrae a aficionados al dibujo suave que buscan un descanso visual con gatitos y espacios recogidos. Estudio PE S.A.C. reúne 48 páginas en Feel-Good Coloring Books sin exigir texto ni hilo argumental.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias"
+        "numero_paginas",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pequeñas alegrías se reconoce por el ISBN 9788408313120 y por la firma de Estudio PE S.A.C. en Planeta Junior. El cuaderno de Feel Good Coloring Books (Varios) salió el 2026-01-14 en tapa blanda, con 48 páginas en castellano. No consta una versión Kindle para colorear en pantalla ni un audiolibro asociado.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada lámina se rellena con lápices o rotuladores y puede separarse gracias al microperforado para archivarla o regalarla. Su medida de 18 × 12 cm y 230 g facilita apoyarlo sobre un escritorio estrecho.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 12 años cuadra con sus 48 páginas en tapa blanda y 230 g, un bloque breve para completar en ratos sueltos. El tamaño de 18 × 12 cm reduce el área de detalle frente a cuadernos amplios.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cozy Cat. Días felices: Feel Good Coloring Books (Varios), de Estudio PE S.A.C., comparte serie y planteamiento para colorear, con otro subtítulo. Mimos y meriendas. Cozy coloring (Varios), de Varios autores, cambia el foco hacia mimos y meriendas.",
+      "texto": "Con Cozy Cat. Días felices comparte láminas microperforadas y ternura felina, pero este volumen prioriza pequeñas escenas acogedoras. Frente a Cozy Cat. Destellos de París, cambia los monumentos de viaje por un clima casero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408321392",
-        "isbn-9788408306955"
+        "isbn-9788408313113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a1cc835ef241185",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "47cf8a4fed007330",
+  "origen": "gemini-web"
 }

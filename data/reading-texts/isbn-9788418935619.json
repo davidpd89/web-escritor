@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la poesía de Ada Salas y quiere Arqueologías: 1765 (La Cruz del Sur). No encaja si se busca narrativa juvenil o cómic, porque son 100 páginas de poesía editadas por Editorial Pre-Textos.",
+      "texto": "Las imágenes del cuerpo, la piedra y lo sagrado interesan a lectores de poesía simbólica y contemplativa. Ada Salas utiliza una expresión condensada para relacionar la respiración, la soledad y la presencia de otra persona con espacios de resonancia espiritual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Editorial Pre-Textos, con 100 páginas de Arqueologías: 1765 (La Cruz del Sur). Al pertenecer a La Cruz del Sur, es un poemario de extensión media que se presta a lectura pausada, marcado y relectura, con formato manejable para llevar.",
+      "modulo": "encaje_documentado",
+      "texto": "Arqueologías propone una lectura poética basada en imágenes materiales y referencias espirituales. El cuerpo, los muros, la luz y la respiración aparecen relacionados con la intimidad y la compañía. La concentración del lenguaje exige atender a las asociaciones entre elementos más que a una narración lineal.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Arqueologías se publicó el 8 de junio de 2022 en la colección La Cruz del Sur de Editorial Pre-Textos. Este volumen de 100 páginas presenta los poemas de Ada Salas en tapa blanda, dentro de su trayectoria posterior a Descendimiento y Criba.",
+      "evidencias": [
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
+        "edicion",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo está El Pirata Número 2, de Ada Salas, que comparte autora y género poético pero como título independiente más breve. Frente a Gramática locura (La Cruz del Sur), también de Ada Salas, Arqueologías: 1765 mantiene la línea de La Cruz del Sur con otra propuesta temática.",
+      "texto": "Como si nunca nada reúne poemas de distintas etapas de Ada Salas, mientras que Arqueologías concentra la lectura en imágenes del cuerpo, la luz y lo sagrado. Gramática locura pertenece a su misma trayectoria poética y ofrece otra vía para acercarse a su escritura.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498524857",
-        "isbn-9791388054297"
+        "isbn-9791388054297",
+        "isbn-9788412885422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f40de1426061a04",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e319cfa145f13e8e",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nightbane llega después del inicio de Lightlark, pues el título lo identifica como el n.º 2. Alex Aster mantiene la serie en Sin límites y Alfaguara la sitúa en novela juvenil.",
+      "texto": "Nightbane ocupa el segundo lugar en Lightlark y continúa las consecuencias de la victoria de Isla Crown. Desde los 16 años, interesa a lectores de romantasy con secretos sobre el origen del poder y conflictos de gobierno. Isla debe afrontar la desconfianza de otros soberanos mientras sus sentimientos amenazan sus obligaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, Nightbane presenta amenazas de muerte, traiciones sentimentales y conflictos entre gobernantes. Isla debe enfrentarse a la hostilidad de quienes cuestionan su legitimidad y a secretos relacionados con sus poderes. La presión política y la atracción hacia una persona que la traicionó intensifican la tensión emocional.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "512 páginas suma Nightbane (Lightlark 2) (Sin límites), publicado por Alfaguara el 2023-11-23. Consta en tapa blanda, Kindle y audiolibro, sin tapa dura entre los formatos citados.",
+      "modulo": "encaje_documentado",
+      "texto": "Tras romper las maldiciones de los seis reinos, Isla Crown descubre que su victoria no garantiza la aceptación de los demás gobernantes. El origen desconocido de sus poderes y una traición anterior dificultan sus decisiones. La novela contrapone las responsabilidades de una soberana con una atracción sentimental que puede comprometer la seguridad de su pueblo.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lightlark (Lightlark 1) (Sin límites) es el paso previo a este n.º 2 dentro de la misma serie de Alex Aster. Skyshade (Lightlark 3) (Sin límites) marca el siguiente número tras Nightbane.",
+      "texto": "Nightbane continúa Lightlark, donde Isla participa en una competición mortal para liberar a los seis reinos de sus maldiciones. La primera entrega desarrolla las alianzas y traiciones del Centenario; Nightbane examina las consecuencias de la victoria, la legitimidad de Isla y los secretos que rodean sus poderes.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419191755",
-        "isbn-9788419191021"
+        "isbn-9788419191755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04d35533e84186f7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d0b53aa2b1d5117b",
+  "origen": "copilot-web"
 }

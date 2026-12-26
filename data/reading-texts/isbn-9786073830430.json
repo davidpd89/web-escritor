@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo sobre arte que quieren ocuparse de la nueva música clásica, tema declarado en el título de José Agustín. Sus 416 páginas piden lectura pausada y no convienen a quien busca una novela suya, una guía breve de audición o lectura juvenil.",
+      "texto": "Atrae a lectores de rock que quieran crítica escrita desde época. José Agustín examina revolución de años cincuenta, Beatles en sesenta y experimentación hippie con mirada personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda para un volumen de 416 páginas pensado para lectura en casa y consulta. No hay Kindle entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Edición integral reúne versiones de 1968 y 1985, revisada y complementada. Alberto Blanco prologa volumen, útil para comparar entusiasmo inicial y permanencia posterior de rock.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rock se entiende como vehículo de expresión artística y alto poder cultural. Crítica-crónica sigue de rock ’n’ roll a movimiento hippie y a quienes vinieron después.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La tumba (Edición conmemorativa) / The Tomb (Commemorative Edition), también de José Agustín. Comparten autoría; este título trata de música clásica y el otro se presenta como edición conmemorativa de La tumba.",
+      "texto": "1966. El año del nacimiento del rock concentra transformación musical en un solo año. El rey se acerca a su templo noveliza rebeldía juvenil; aquí José Agustín la analiza en ensayo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073851794"
+        "isbn-9786073842242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "424c7fb7e75fb3a6",
+  "encargo": 2,
+  "fuente_hash": "8458f080a8830b80",
   "origen": "meta-web"
 }

@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un oso da título a El oso bipolar, de Federico Cacciapaglia, dentro del cómic infantil con humor y aventuras. Sus 112 páginas lo alejan del álbum de pocas hojas y lo acercan a una lectura por entregas o capítulos.",
+      "texto": "Lector recomendado: desde 10 años, quien sigue a Fred, último oso polar, engañando a la Muerte. Dice ser oso bipolar rumbo al Polo Sur con pingüinos mientras recorre continentes dañados. Cambio climático, duelo y esperanza se mezclan con humor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con fecha 2026-09-01, Cómic pone en circulación 112 páginas en tapa blanda y en castellano. Para El oso bipolar no aparecen tapa dura, Kindle ni audiolibro como formatos alternativos.",
+      "modulo": "edad_y_formato",
+      "texto": "112 páginas en tapa blanda grande encajan desde 10 años como cómic de viaje por ecosistemas. Fred escapa de lista de extinción y observa acción humana en continentes. Traducción de Patric de San Pedro acompaña dibujo de Federico Cacciapaglia.",
       "evidencias": [
-        "fecha_publicacion",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Max Miau 1 - El superhéroe gatuno comparte el protagonismo animal y el tono de cómic infantil. El oso bipolar se diferencia por su oso protagonista y por no presentarse como superhéroe.",
+      "texto": "Lucky luke 1 Jesse James enfrenta forajido del Oeste en aventura cómica de persecución. La pandilla 1964-1976 busca paz entre Caimanes y Pandilla. Aquí Muerte, extinción y pingüinos convierten huida polar en viaje climático.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427232488"
+        "isbn-9791399214031",
+        "isbn-9788410390935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6b7453c8d43eded",
+  "encargo": 2,
+  "fuente_hash": "6985a7fb5bb81e5c",
   "origen": "meta-web"
 }

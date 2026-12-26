@@ -1,53 +1,41 @@
 {
   "id": "isbn-9788411583367",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "6 páginas de tela definen ¡Meec!, de Georgette, en Combel Editorial. La editorial lo incluye en infantil y su extensión mínima lo separa de un cuento ilustrado al uso, con historia desarrollada en decenas de páginas. La fecha editorial es el 2 de febrero de 2026, en castellano.",
+      "modulo": "como_se_utiliza",
+      "texto": "La nariz de la cubierta hace ruido al tocarla y las páginas de tela se manipulan sin romperse. Las onomatopeyas acompañan acciones cotidianas del bebé, del tap, tap del tigre al ñam, ñam del osito.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Combel Editorial describe ¡Meec! como libro de tela, mientras los formatos disponibles lo registran como tapa dura. En ambos datos coinciden las 6 páginas y la edición en castellano de Georgette. Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "¡Meec! marca de 0 a 3 años y se resuelve en 6 páginas de tela de formato pequeño. El peso ligero y las formas grandes encajan con bebés que agarran, aprietan la nariz sonora y miran colores.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diez ardillitas anuncia desde el título diez ardillitas, con número y animales explícitos para contar o seguir. ¡Meec!, de Georgette, se presenta en cambio como libro de tela infantil de 6 páginas y una sola exclamación como título. La diferencia práctica está entre un título animal numerado y un objeto de tela brevísimo.",
+      "texto": "Mi pequeño girasol también es un libro de tela interactivo y multisensorial, con forma de girasol. ¡Meec! cambia la forma por una nariz que suena y onomatopeyas de acciones diarias del bebé.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "edicion",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411583534"
+        "isbn-9788468377414"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "c4973d5f11f67d21",
+  "encargo": 2,
+  "fuente_hash": "82c7b998f3ec031c",
   "origen": "meta-web"
 }

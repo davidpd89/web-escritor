@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Choi Jin-young titula Hambre: La prueba de Gu: 115 (Sensibles a las Letras) su novela. Gu y su prueba quedan en el centro del título, con el número 115 de la colección.",
+      "texto": "Quien lee narrativa coreana dura encontrará en Dam y Gu, veinteañeros de Seúl, amor y precariedad sin concesiones. Tras el asesinato de Gu por cobradores, Dam decide devorar su cadáver para protegerlo de sus enemigos.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas en tapa blanda componen Hambre: La prueba de Gu: 115 (Sensibles a las Letras). Hoja de Lata ofrece en castellano a Choi Jin-young solo en esa presentación.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Dam presencia cómo matan a Gu en la calle y después lava y devora su cuerpo pedazo a pedazo. La recomendación marca 16 años, aunque el canibalismo ritual y la violencia de los cobradores piden lector adulto.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Seúl y su competencia despiadada enmarcan una historia de amor entre Dam y Gu marcada por trabajo extenuante y deudas. La premisa convierte el duelo en un ritual bárbaro para enterrar al amado dentro del propio cuerpo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al norte: 118 (Sensibles a las Letras), de Unai Sordo Calvo, comparte colección y numeración cercana, 118 frente a 115. Choi Jin-young pone el hambre y la prueba de Gu donde aquel título pone el norte.",
+      "texto": "Al norte sigue a Xabier desde Eibar hasta un centro logístico de Holanda controlado por un algoritmo. Hambre también habla de explotación laboral, pero en Seúl y con Dam devorando a Gu tras su asesinato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387554286"
@@ -37,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de6227c0976c353c",
+  "encargo": 2,
+  "fuente_hash": "25da2700f6d3a4be",
   "origen": "meta-web"
 }

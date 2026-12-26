@@ -4,19 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños aficionados a las aventuras humorísticas de Lola tienen en esta segunda entrega una nueva situación reconocible. Las limitaciones de altura para disfrutar de un parque acuático despiertan la imaginación de la protagonista, que se propone alcanzar las dimensiones de un gigante.",
+      "texto": "Los lectores desde los 6 años que disfrutan del humor fantástico pueden continuar aquí las aventuras de Lola. La dificultad de acceder a determinadas atracciones de un parque acuático introduce un problema cercano a la infancia mediante una solución deliberadamente exagerada.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La idea de alcanzar una estatura gigantesca ofrece un conflicto concreto para lectores que empiezan a desenvolverse solos. Con 96 páginas, este segundo volumen de UN POCO LOLA mantiene una extensión manejable dentro de una serie compuesta por 4 entregas.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas",
+        "saga_amazon",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un poco Lola. Más miedosa que un caballero traslada las dificultades de la protagonista a otra actividad recreativa: las acrobacias sobre una cama elástica. Ambos episodios parten de obstáculos relacionados con el juego, aunque aquí el problema es la estatura y allí es el miedo.",
+      "texto": "Un poco Lola. Más miedosa que un caballero también parte de las dificultades que encuentra la protagonista durante una actividad recreativa. La cama elástica introduce el miedo a realizar volteretas, mientras que los toboganes plantean un obstáculo relacionado con la estatura.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788468379296"
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "117f893295a26d70",
+  "fuente_hash": "121e5c2b3ec646c2",
   "origen": "chatgpt-web"
 }

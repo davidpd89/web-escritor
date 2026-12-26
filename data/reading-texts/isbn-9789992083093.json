@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Norah Hoult titula No había ventanas una novela de narrativa contemporánea de 336 páginas. Quien busca narrativa contemporánea en una edición de Trotalibros encuentra aquí ese título y esa extensión.",
+      "texto": "La pérdida progresiva de memoria de Claire Temple se desarrolla en un Londres sometido a los bombardeos del Blitz. Interesa a lectores de novelas psicológicas sobre vejez, identidad y aislamiento. Norah Hoult contrapone el pasado de una escritora conocida con un presente en el que su casa y sus relaciones resultan cada vez menos reconocibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Trotalibros publica No había ventanas en tapa dura y en Kindle. La edición impresa en castellano tiene 336 páginas; el Kindle es la opción digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Claire Temple vive rodeada de objetos y recuerdos de una época en la que disfrutaba de reconocimiento social y literario. La demencia altera su percepción de la casa, las personas y el paso del tiempo. La novela utiliza el aislamiento de la protagonista durante los bombardeos de Londres para explorar la fragilidad de la memoria y de la identidad personal.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aquí cazaron indios comparte terreno de narrativa contemporánea con No había ventanas. No había ventanas se diferencia por la negación de su título, centrada en las ventanas, frente a la escena de caza que anuncia Aquí cazaron indios.",
+      "texto": "Crisis también desarrolla una transformación profunda de la identidad, aunque se centra en la pérdida de la fe y la aceptación del deseo personal. No había ventanas examina una desintegración distinta: la memoria de una anciana que deja de reconocer su mundo. El Londres del Blitz intensifica su aislamiento y la distancia entre pasado y presente.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399108842"
+        "isbn-9791387799281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f193a28f73688028",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0007c4272a45bb43",
+  "origen": "copilot-web"
 }

@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Burnout y Los Bloqueos aparecen en Fluir. Como superar el Burnout y Los Bloqueos: 319 (El Pozo de Siquén), de Anselm Grün. Editorial SAL Terrae lo incluye en religión y espiritualidad, con 184 páginas.",
+      "texto": "Pensado para profesionales quemados o bloqueados que buscan prácticas simbólicas para recuperar el pulso. Anselm Grün reúne 184 páginas con traducción de Isidro Arias Pérez. Enfoque de acompañamiento.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emociones Como Fuente De Energia: Caminos para sanar las heridas del alma: 410 (El Pozo de Siquén), de Anselm Grün, comparte colección con Fluir. Como superar el Burnout y Los Bloqueos: 319 (El Pozo de Siquén). Una nombra las heridas del alma y la otra el Burnout y Los Bloqueos, con números 410 y 319.",
+      "texto": "A diferencia de De la felicidad en las pequeñas cosas, ataca el hastío del trabajo rutinario mediante imágenes y gestos concretos. Con Emociones Como Fuente de Energia comparte la salida del bloqueo, pero aquí manda el burnout.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788429328714"
+        "isbn-9788429328714",
+        "isbn-9788499886695"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: «2013-09-01» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "b93aaa572adda3dc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3516bdb85d521382",
+  "origen": "gemini-web"
 }

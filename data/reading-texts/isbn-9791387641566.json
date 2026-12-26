@@ -4,44 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cien noches de Hero, de Isabel Greenberg, combina fantasía y romance mediante el lenguaje del cómic y la novela gráfica. El título sitúa a Hero en el centro de una referencia temporal de cien noches, mientras que su clasificación temática vincula la obra con la fantasía romántica.",
+      "texto": "Reedición en cómic para lectores que disfrutan de fábulas encadenadas, brujas y relatos contados a escondidas. Isabel Greenberg despliega 224 páginas en El Chico Amarillo, traducidas por Unai Velasco Quintela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Chico Amarillo publica Las cien noches de Hero en tapa blanda, con 224 páginas en castellano. Esta edición de la novela gráfica de Isabel Greenberg lleva el ISBN 9791387641566 y tiene fecha de publicación editorial del 2026-06-29.",
+      "modulo": "encaje_documentado",
+      "texto": "Reúne traiciones, Ligas de Narradoras Secretas, bailes nocturnos y arpas encantadas bajo el hilo de la invención compartida. El conflicto gira en torno a sostener el afecto y la lealtad frente a figuras opresivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Castillos en el mar, volumen 2 comparte con Las cien noches de Hero su vinculación con la narrativa gráfica y el uso de imágenes de carácter fantástico en sus títulos. Wendy Martin presenta una obra identificada como volumen 2 y asociada a castillos en el mar, mientras que Isabel Greenberg sitúa a Hero y sus cien noches en el centro de su propuesta.",
+      "texto": "Frente a The Remarried Empress n? 02, cambia el drama palaciego lineal por un mosaico de cuentos con hermanas y prodigios. Con Marie Curie y su hijas comparte la presencia de Greenberg, pero aquí manda la ficción ilustrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388034633"
+        "isbn-9788467943368",
+        "isbn-9791388100635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "429e2ec9c1f7187d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0ea162fe2b636501",
+  "origen": "gemini-web"
 }

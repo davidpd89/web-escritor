@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatro líneas temporales y estilo Stridentpunk definen la propuesta de Ricardo Pedregal para quien lee fantasía, aventuras y ciencia ficción. Quien prefiera una trama lineal y realista tendrá aquí el obstáculo contrario, con ese cruce de tiempos en primer plano.",
+      "texto": "Ficción híbrida de Ricardo Pedregal para amantes del juego verbal, la sátira local y los saltos temporales. Sigue a Karbisch, aficionado al periodismo de humor, entre 1955 y 1988 en el entorno de Xalapa y su identidad estridentista. En 328 páginas combina microhistoria, modismos regionales y guiños a la Carrera Espacial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "328 páginas en tapa dura de Editorial Letra Minúscula dan un ejemplar sólido para conservar y regalar. No figura edición digital, así que la lectura en móvil no es una alternativa en esta ficha.",
+      "modulo": "encaje_documentado",
+      "texto": "Un perro fuera de lo común y una caja negra indescifrable disparan un recorrido por cuatro líneas temporales y referencias de los sesenta y ochenta. En 328 páginas mezcla crónica burlesca, fantasía baja y crítica cultural. El conflicto avanza entre bromas, hallazgos anacrónicos y evolución urbana.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El sueño de los dioses, abandona la épica de fantasía clásica para apostar por el guiño vanguardista y la microhistoria. Con Estación Catorce coincide en el cruce especulativo, aunque aquí pesa más la parodia periodística.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445000199",
+        "isbn-9788412682052"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1599b7f548608780",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "17e1fcf154401c50",
+  "origen": "gemini-web"
 }

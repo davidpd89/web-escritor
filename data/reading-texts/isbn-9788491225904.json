@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 14 años que disfrutan de aventuras de ciencia ficción con romance. Maite Carranza y Julia Prats Carranza abren Tierras de LAC con 400 páginas y un primer volumen. No encaja con quien busque un relato contemporáneo sin elementos especulativos.",
+      "texto": "Interesa a lectoras desde 14 años de distopía juvenil con sociedad cerrada y huida. Maite Carranza y Julia Prats Carranza presentan Tierras de LAC, con lit, wur sumisos, zan infatigables y cuatro jóvenes unidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato resistente para una lectura larga de 400 páginas. Se puede llevar en la mochila y marcar el punto donde quedó la trama. La edición es de Santillana Educación.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 14 años como edad recomendada, hay selección de embriones, castas creadas, secretos, muertes y silencios. La sociedad no admite disidencia y los hógul amenazan desde bosques del este.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Abre serie con mitología de plaga, treinta familias en cordillera Azul y dios LAC. Hacme, Senda, Ror y Kajo huyen hacia delante cuando el Pájaro de Fuego rompe un equilibrio cruel.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Pruebas de Unter (Trilogía de Unter 1) (Ficción) comparte la estructura de primera entrega de una trilogía y el público juvenil, aunque con otro mundo. Épocas del Orion: La Huida también ofrece ciencia ficción juvenil, pero con otra autoría y otro universo. Tierras de LAC 1. El Pájaro de Fuego se distingue por unir ciencia ficción, aventuras y romance.",
+      "texto": "Las Pruebas de Unter se compara con competición mortal entre academia y juegos. Tierras de LAC pone el peso en castas diseñadas, religión de LAC y fronteras que nadie puede traspasar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425373749",
-        "isbn-9781304985637"
+        "isbn-9788425373749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3003c1448c500bfc",
+  "encargo": 2,
+  "fuente_hash": "2321682f7a09e908",
   "origen": "meta-web"
 }

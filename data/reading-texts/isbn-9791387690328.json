@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una obra de 192 páginas de Luisa Etxenike y Antonia Lassa. Quien busque una novela extensa o literatura infantil no encontrará aquí esa extensión ni ese público.",
+      "texto": "Pesquisa forense de Emilia Castro Urrutia tras hallar un cadáver sin dedo índice en San Sebastián. Interesa a seguidores del policíaco que prefieran tramas de 192 páginas con ritmo seco y ramificaciones estatales.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 192 páginas, manejable para transportar y leer a diario. Es la edición de Nocturna Ediciones en castellano, sin otro formato entre los disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El hallazgo en el cementerio de Polloe abre un patrón de amputaciones que enlaza marginalidad, violencia y afectos rotos. En Ficción contemporánea ocupó el puesto nº 11637 el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, por su cercanía en el catálogo de narrativa. Se diferencia en la autoría compartida de Luisa Etxenike y Antonia Lassa y en sus 192 páginas en tapa blanda.",
+      "texto": "Las madres apuesta por la escalada de terror serial de gran formato, mientras esta entrega mantiene un perímetro de 192 páginas. Con Un barco cargado de arroz coincide en el peso del oficio policial, aunque aquí el duelo pesa tanto como el enigma.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388058615"
+        "isbn-9788466382687",
+        "isbn-9788423370436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b60e94081ef2db8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "473f165c24be7a4d",
+  "origen": "gemini-web"
 }

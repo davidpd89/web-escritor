@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vecinos en prácticas interesa a lectores juveniles de comedia romántica ambientada en la universidad. Kate comparte vivienda con Hugo, su mejor amigo y amor secreto, e intenta olvidarlo acercándose a Marcos. Las tensiones entre vecinos y una rivalidad sentimental sostienen los enredos de la historia.",
+      "texto": "Interesa a lectores desde los 14 años que disfrutan comedias románticas universitarias de enredo vecinal. Kate vive con Hugo, de quien está enamorada, y usa a Marcos, el vecino chef, para olvidarlo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Enamoramientos cruzados, convivencia con el mejor amigo y rivalidad entre Marcos y Emma marcan el tono desde los 14 años. El conflicto es sentimental y humorístico, con corazones que pueden romperse en el edificio.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La convivencia de Kate con Hugo mantiene vivo un enamoramiento que ella intenta superar mediante su acercamiento a Marcos, estudiante de cocina. La mala relación de este con Emma introduce otra tensión sentimental en el edificio. La novela combina amistades, atracciones cruzadas y situaciones incómodas propias de una comedia universitaria.",
+      "texto": "Un plan para olvidar a Hugo se complica con la atracción entre vecinos que se cruzan sin parar. La lectura propone enredo coral en un edificio, donde cada pareja posible desordena a las demás.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sin reglas comparte con Vecinos en prácticas el romance juvenil construido sobre relaciones inicialmente conflictivas. En Sin reglas, dos capitanes deportivos deben colaborar pese a su rivalidad; Vecinos en prácticas utiliza la convivencia universitaria, los sentimientos ocultos y las tensiones entre residentes para desarrollar el enredo sentimental.",
+      "texto": "Diana, la promesa de quererse se centra en amistad y autoestima escolar, sin convivencia universitaria. Bad Ash 1. Saltan chispas abre una trilogía romántica, mientras esta historia se cierra en torno a Kate, Hugo, Marcos y Emma.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427258808"
+        "isbn-9788408243274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2852de97eb33ddd1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bcb1b384dea155b7",
+  "origen": "meta-web"
 }

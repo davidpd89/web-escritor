@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resident Evil death Island ED. Cartone (Manga) lleva las firmas de CAPCOM, Death Island Film Partners y ZINO. Es manga vinculado por su título a Resident Evil, con 240 páginas en castellano.",
+      "texto": "Para fans de Resident Evil que quieren la película Death Island en manga oficial. Leon, Chris y Jill investigan un posible brote con respuestas en Alcatraz.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Misiones separadas convergen en San Francisco y derivan hacia la isla prisión de Alcatraz convertida en trampa mortal. El equipo más fuerte afronta en 240 páginas personajes carismáticos de la saga y brote por aclarar.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial lo edita en tapa dura, sin otra opción en los formatos disponibles. El volumen suma 240 páginas y se identifica en el título como ED. Cartone (Manga).",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Animales humanos nº 01: 1 (Manga Seinen), de Takuya Okada, comparte el terreno del manga, pero se identifica como Manga Seinen y como nº 01. Resident Evil death Island ED. Cartone (Manga) se distingue por nombrar Resident Evil y a CAPCOM entre sus autores.",
+      "texto": "El caso de Charles Dexter Ward adapta terror lovecraftiano y desaparición de un joven rico en Providence. Death Island cambia misterio gótico por acción de franquicia, brote en San Francisco y equipo armado en Alcatraz.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387779429"
+        "isbn-9791388545115",
+        "isbn-9791388545108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd2dff8ca1b62215",
+  "encargo": 2,
+  "fuente_hash": "970f33f5a9faea64",
   "origen": "meta-web"
 }

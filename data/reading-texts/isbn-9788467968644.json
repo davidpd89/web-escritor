@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Espiritus malevolos. Mononogatari 10, de ONIGUNSOU, y busca continuar la serie en cómic. El título lo identifica como el n.º 10, así que no es un punto de entrada para quien no conoce los volúmenes anteriores.",
+      "texto": "Entrega de Espíritus Malevolos: Mononogatari para lectores ya familiarizados con Botan y Hyôma. El choque estalla cuando Kokutan Yachimata amenaza los objetos ceremoniales que cuidan de ella.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 194 páginas. Ese formato resulta manejable para leer el volumen seguido y guardarlo junto al resto de la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "La entrega de Espíritus Malevolos: Mononogatari tensa la convivencia de Botan y Hyôma cuando Kokutan Yachimata amenaza los objetos ceremoniales. Sus 194 páginas en tapa blanda reparten el peso entre lealtades domésticas, jerarquías de los Saenome y choque sobrenatural. Conviene a quien siga la dinámica de facciones de la serie más que a quien busque un episodio autoconclusivo.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A returner's Magic should BE special 06: 6, de WOOKJAKGA, USONAN, que presenta otra entrega numerada de magia, Espiritus malevolos. Mononogatari 10, de ONIGUNSOU, continúa su propia serie. Cada uno pide seguir el orden de su colección, sin mezclar sus mundos ni sus personajes.",
+      "texto": "A diferencia de Dan da dan 19, que mezcla comedia absurda y ocultismo veloz, aquí pesa más la carga ceremonial. Frente a Chainsaw man 21, el conflicto nace de vínculos heredados más que del gore.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467981827"
+        "isbn-9788467981483",
+        "isbn-9788467982114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b5aee02b78c7bab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3ac6d25c6a24c2a8",
+  "origen": "gemini-web"
 }

@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Ortega Marcos titula Poliquetos este libro de Poesía. Adonáis, publicado por Ediciones Rialp en castellano. Con 62 páginas, es el volumen más breve entre los de poesía citados en su entorno de catálogo. La editorial lo incluye únicamente en poesía.",
+      "texto": "Poemario de Jorge Ortega Marcos, accésit del Premio Adonáis 2025, para lectores que buscan métrica contenida con filo social. Toma el nombre de anélidos marinos como metáfora de supervivencia.",
       "evidencias": [
         "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "62 páginas en tapa blanda es la única presentación registrada de Poliquetos, con ISBN 9788432173387. La edición en castellano se publicó el 2 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura para este poemario breve.",
+      "modulo": "encaje_documentado",
+      "texto": "Enlaza recuerdos de infancia y conciencia de clase con un habla llana y reiteraciones rítmicas. En 62 páginas y 63 g en rústica plantea una mirada áspera sobre lo cotidiano.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "isbn13",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La litosfera del duelo comparte el cruce entre vocación científica y lírica, pero aquí el eje es la tenacidad de clase. Frente a Me he fumado la vida, prioriza una pieza breve y reciente sobre una antología de trayectoria.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788490022955",
+        "isbn-9791387745356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85eed1632d4de460",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "62346544e1f95b0c",
+  "origen": "gemini-web"
 }

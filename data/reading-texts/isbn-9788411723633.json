@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crear valor para todos y construir empresas duraderas es la propuesta que anuncia Charles G. Koch. Ediciones Obelisco lo incluye en economía, con 336 páginas en la colección Éxito.",
+      "texto": "Tratado de 336 páginas sobre gobernanza y cultura de empresa. Charles G. Koch expone criterios de gestión apoyados en el recorrido de Koch Industries. Resulta útil para directivos y emprendedores interesados en modelos de largo plazo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "336 páginas en tapa blanda forman la única presentación registrada por Ediciones Obelisco. El beneficio que importa consta en castellano, dentro de Éxito y con fecha 2026-04-20. Charles G. Koch firma el ISBN 9788411723633.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque enlaza rentabilidad, incentivos y liderazgo con una estructura de principios normativos. Propone pautas para alinear equipos e innovación sin renunciar a criterios éticos declarados. Ediciones Obelisco lo publica en tapa blanda.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "autores",
-        "isbn13"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Construye un negocio atómico, centrada en sistemas de arranque rápido, aquí pesa la arquitectura de una corporación consolidada. Con El líder que no tenía cargo comparte el énfasis en valores, pero sustituye la parábola por doctrina de gestión.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073880336",
+        "isbn-9788466373807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "986f588be0ece946",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b0af3eda784c937a",
+  "origen": "gemini-web"
 }

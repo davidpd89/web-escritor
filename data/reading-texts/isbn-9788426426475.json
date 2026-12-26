@@ -1,43 +1,38 @@
 {
   "id": "isbn-9788426426475",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Universo Mafalda encaja con quien busque cómic y ensayo en un volumen de Quino de 256 páginas, publicado en 2024. La referencia a Mafalda en el título orienta a quien quiera acercarse a ese mundo desde un libro amplio, no desde una entrega breve. Quien prefiera solo texto narrativo, una novela o una lectura de pocas páginas encontrará una propuesta gráfica y más extensa.",
+      "texto": "Estudiosos de Mafalda que quieren contexto y no solo tiras encontrarán declaraciones, fotografías y análisis. Las 256 páginas explican personajes, temas y ambiente histórico y social del sesenta aniversario.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, en edición de Lumen, con 256 páginas. Esa cubierta conviene para conservarlo, regalarlo o consultarlo sin que se deteriore con el uso. Para leer en pantalla, la lista de formatos recoge únicamente el volumen físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque cruza biografía y época: Felipe nace de la infancia de Quino y la sopa simboliza imposiciones. Psicoanálisis, medios, tensión entre Estados Unidos y Unión Soviética, espacio, Vietnam y derechos humanos sitúan las tiras.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La vida según Mafalda y con Guerra y paz (La pequeña filosofía de Mafalda), de Quino. Comparten autoría y referencia a Mafalda; Universo Mafalda presenta el conjunto con ese título.",
+      "texto": "Colección Mafalda entrega los once tomos de tiras en caja de aniversario. Universo Mafalda no sustituye esa lectura: añade fotos, declaraciones, análisis temático y contexto para entender cómo surgieron personajes y asuntos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426433954",
-        "isbn-9788426428851"
+        "isbn-9788426420008",
+        "isbn-9788426438188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28966b0a9d83d473",
+  "encargo": 2,
+  "fuente_hash": "3b4de60c4c6e5f14",
   "origen": "meta-web"
 }

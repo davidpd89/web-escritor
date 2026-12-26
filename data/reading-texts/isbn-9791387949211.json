@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animales de poder 3 - Una prueba muy salvaje (Jóvenes lectores), de María Frisa y Juana Cortés, pertenece a una propuesta infantil de fantasía y aventuras. El título lo identifica como el n.º 3 y anuncia una prueba vinculada al mundo animal. Su orientación hacia jóvenes lectores permite situarlo dentro de la lectura infantil de aventuras fantásticas.",
+      "texto": "A partir de 9 años, cierre de Animales de poder para lectores que disfrutan de enredos insulares, pruebas y chistes de clase. María Frisa y Juana Cortés alcanzan el nº 1205 en Ficción sobre animales para niños el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Señalada a partir de 9 años, reúne 176 páginas en tapa dura de Alfaguara con 422 g, ilustraciones, anotaciones y un test. Cuenta con edición Kindle para acompañar la lectura en cualquier lugar.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Animales de poder 3 - Una prueba muy salvaje (Jóvenes lectores) tiene 176 páginas en tapa dura. Alfaguara publica esta edición en castellano, firmada por María Frisa y Juana Cortés. La encuadernación corresponde al volumen identificado con el número 3 en el título.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "MÁGICAS 3 - La leyenda del unicornio alado: (Libros para niñas de 7, 8 y 9 años) (Jóvenes lectores), de María Lozano Cano, comparte con Animales de poder 3 - Una prueba muy salvaje (Jóvenes lectores) la fantasía infantil vinculada a criaturas extraordinarias. La diferencia está en el motivo anunciado: María Lozano Cano presenta la leyenda de un unicornio alado, mientras que María Frisa y Juana Cortés sitúan una prueba relacionada con animales en el centro del título.",
+      "texto": "Conecta con La Casa de los Espejos en el gusto por los enigmas juveniles y el trabajo en equipo. Se aparta de Iris y Luna en Magic Land 2 - El secreto del unicornio de las nieves por su tono más gamberro y el formato de prueba académica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388277153"
+        "isbn-9791387695705",
+        "isbn-9788484417934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42bde73f5d413509",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e2fe6e4f63e3dad4",
+  "origen": "gemini-web"
 }

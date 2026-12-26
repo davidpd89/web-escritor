@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la novela y en la lectura crítica, en especial en la obra de Mariano Baquero Goyanes. El estudio de Patricia Teresa López Ruiz ofrece claves de lectura en 388 páginas. No encaja con quien busca una novela, un relato o una introducción breve.",
+      "texto": "Atrae a investigadores de narratología que echan en falta teoría de la novela en el siglo XXI. Patricia Teresa López Ruiz reconstruye el pensamiento de Mariano Baquero Goyanes y su evolución.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de Visor Libros, adecuada para la consulta y la lectura con notas. Sus 388 páginas se manejan mejor en mesa que como lectura de bolsillo. No hay otra opción de formato para este título.",
+      "modulo": "esta_edicion",
+      "texto": "Es el número 311 de Biblioteca Filológica Hispana, en tapa blanda de Visor Libros. Maneja monografías, artículos, prólogos, reseñas y textos divulgativos, también los menos conocidos del autor.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "edicion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Definición de la novela, perspectivismo, tiempo, descripción, diálogo y estructuras ocupan el análisis. El enfoque sigue a un discípulo de Menéndez Pelayo y Ortega ante la llegada del estructuralismo francés.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mariano Baquero Goyanes ante la novela: Trayectoria vital y académica: 310 (Biblioteca Filológica Hispana), de Patricia Teresa López Ruiz, complementa este volumen desde la vida y la trayectoria académica del autor estudiado. Este libro, en cambio, se centra en las claves de una lectura de la novela. Leer ambos permite pasar del contexto biográfico al análisis.",
+      "texto": "Trayectoria vital y académica recorre cátedra, archivos y biblioteca particular de Baquero Goyanes. Claves de una lectura se centra en sus ideas sobre la novela, el perspectivismo y el diálogo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387745103"
@@ -38,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef06926991125c4a",
+  "encargo": 2,
+  "fuente_hash": "0b74acbc3c2d247f",
   "origen": "meta-web"
 }

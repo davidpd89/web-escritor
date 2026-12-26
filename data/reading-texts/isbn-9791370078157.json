@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791370078157",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colección Mundo Manganime: Guardianes de la noche: VI se dirige a lectores interesados en Guardianes de la noche y en las aventuras en formato de cómic. El título lo identifica como el n.º VI de Mundo Manganime, colección de RBA Coleccionables España que reúne publicaciones dedicadas a distintas obras.",
+      "texto": "Fans del manga de murallas y revelaciones encuentran una guía centrada en Eren, Mikasa y Armin. Isayama Hajime se aborda por sus grandes arcos, hilos entrelazados y preguntas sobre libertad, identidad e historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Colección Mundo Manganime: Guardianes de la noche: VI cuenta con 144 páginas encuadernadas en tapa dura. RBA Coleccionables publicó esta edición en castellano el 2026-04-01. Su ISBN 9791370078157 identifica el volumen dedicado a Guardianes de la noche dentro de Mundo Manganime.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La construcción del universo cercado y las motivaciones de Eren, Mikasa y Armin sostienen el análisis. El simbolismo de cada giro y el impacto en la industria del anime completan el enfoque de especialistas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección Mundo Manganime: Ataque a los titanes: V comparte con Colección Mundo Manganime: Guardianes de la noche: VI su pertenencia a Mundo Manganime y la autoría de RBA Coleccionables España. La diferencia está en la obra protagonista: Ataque a los titanes aparece identificado con V y Guardianes de la noche con VI. Ambos títulos permiten distinguir publicaciones dedicadas a series diferentes dentro de la colección.",
+      "texto": "Ataque a los titanes es el volumen vecino de la colección sobre ese mismo mundo de murallas. Detective Conan cambia la épica de supervivencia por misterio de detalles, y Jujutsu Kaisen por acción oscura del shōnen moderno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370078164",
-        "isbn-9791370078188",
-        "isbn-9791370078140"
+        "isbn-9791370078140",
+        "isbn-9791370482183",
+        "isbn-9791370482213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40730de748236908",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "69d6513927c414ea",
+  "origen": "meta-web"
 }

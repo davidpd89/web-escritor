@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen series por tomos, en el volumen que el título lo identifica como el n.º 10 de Riichiro Inagaki. No encaja con quien busque empezar desde el principio o prefiera una obra autoconclusiva.",
+      "texto": "Tomo 10 de 11, contra Gokitsugu rey de las telecomunicaciones, sigue Riichiro Inagaki para lectores de Trillion Game y apuestas empresariales. Haru y Gaku se alían con una operadora importante y contraatacan con un billón de yenes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 200 páginas en castellano. Es el formato para leer en papel y colocar con el resto de tomos; no figura Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Alianza telefónica contra industria dominante convierte negocio en duelo de estrategia. El billón de yenes apostado marca escala del contraataque antes del tomo final.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Eyeshield 21 nº 10/13 (Manga Shonen), que comparte autor, Riichiro Inagaki, aunque allí firma también Yusuke Murata. Eyeshield 21 nº 12/13 (Manga Shonen) gira en torno a un partido entre el Teikoku y el Deimon, un planteamiento deportivo distinto al que sugiere el título Trillion Game 10.",
+      "texto": "Eyeshield 21 también es de Riichiro Inagaki, pero fútbol americano rumbo a Christmas Bowl con Yusuke Murata. Su tomo 12 pone al Deimon contra Teikoku, lejos de operadoras y billón de yenes.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388101144",
         "isbn-9791387919825",
-        "isbn-9791388103698"
+        "isbn-9791388103698",
+        "isbn-9791388545269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb898f3b355381aa",
+  "encargo": 2,
+  "fuente_hash": "6cf3b4bb8ae54b41",
   "origen": "meta-web"
 }

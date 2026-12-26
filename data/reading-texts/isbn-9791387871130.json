@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos novelas de Inma Aguilera vienen juntas en este estuche: La dama de La Cartuja y La pintora de la luz. Sirve a quien quiere leer la saga La Cartuja en orden sin comprar cada volumen por separado.",
+      "texto": "Para lectores de sagas históricas que quieran seguir completa la historia familiar vinculada a la fábrica de La Cartuja. El estuche reúne dos novelas ambientadas en Sevilla a comienzos del siglo XX. Los secretos de Trinidad y su relación con la cerámica conectan una investigación sobre el pasado con nuevos desafíos personales y profesionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche ofrece una lectura continuada de dos novelas históricas relacionadas por una protagonista y un legado familiar. La primera comienza con la llegada de una joven británica y un objeto que puede revelar un secreto. La segunda retoma su historia nueve años después, cuando una carta la obliga a regresar a Sevilla y enfrentarse a una nueva etapa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La dama de La Cartuja (La Cartuja 1) (Best Seller | Ficción) es solo el primer volumen, mientras este estuche añade La pintora de la luz. La hija del joyero, también de Inma Aguilera, empieza en Málaga, 1867, fuera de La Cartuja.",
+      "texto": "La dama de La Cartuja presenta el misterio familiar que abre la serie, mientras que La pintora de la luz continúa la trayectoria de Trinidad en 1911. El Estuche Saga La Cartuja permite leer ambos conflictos de forma consecutiva. Frente a los volúmenes individuales, reúne el descubrimiento inicial del pasado y las consecuencias posteriores de ese vínculo.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387652814",
-        "isbn-9791387652883",
-        "isbn-9788466685016"
+        "isbn-9791387652883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cad32fd4dc49e7ff",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fc8bdac72132de7b",
+  "origen": "copilot-web"
 }

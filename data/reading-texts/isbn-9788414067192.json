@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que leen cuentos breves de fantasía en 28 páginas de Vivim del Cuentu encajan con el título que lo identifica como el n.º 6. Quien busca novela infantil larga o lectura sin cuento clásico no.",
+      "texto": "A partir de 4 años, número 6 de Cuentos desexplicados se recomienda a niños que conocen Bella Durmiente y su beso. Aquí no concilia sueño, aburre noches, despierta a príncipe y prueba doctores y remedios sin éxito.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vivim del Cuentu presenta La Bella Despierta: 6 (Cuentos desexplicados) en 28 páginas y solo en tapa blanda. Es un cuento ligero para casa, colegio o mochila, pensado para una sesión corta de lectura compartida. No consta Kindle para verlo en pantalla ni tapa dura que resista mejor el uso infantil diario. Con manipulación frecuente, la cubierta flexible será lo primero en doblarse.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 4 años, tapa blanda de 28 páginas y formato cuadrado se lee de una sentada. Doctores, remedios fallidos y propuesta de niños del reino dan pausas para comentar insomnio.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El extravagante traje del Emperador: 5 (Cuentos desexplicados), comparte autor, Vivim del Cuentu, y colección. Se separa en el cuento elegido, Bella Despierta frente a Emperador.",
+      "texto": "El extravagante traje del Emperador también retuerce cuento conocido, con emperador de Zurcebotones buscando traje para desfile. Los Cuatro Cerditos convierte hermanos en antigua banda musical retirada a casas de paja, madera y ladrillo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414067185"
+        "isbn-9788414067185",
+        "isbn-9788414067178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db19d14bee700886",
+  "encargo": 2,
+  "fuente_hash": "fa173f9e14724bf1",
   "origen": "meta-web"
 }

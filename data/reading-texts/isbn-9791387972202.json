@@ -4,37 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen a Arta Game y quieren una aventura situada en Japón. Quien no conozca al autor ni busque aventuras puede perderse parte del juego, porque el libro parte de su universo.",
+      "texto": "A partir de 7 años, desvío festivo de Arta - Máximo aventuras para niños atraídos por retos absurdos, videojuegos y guiños nipones. Marca el nº 15 en Ficción infantil sobre la amistad el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato que aguanta el uso repetido de sus 160 páginas y se presta al regalo. Su tamaño lo hace más cómodo para leer en casa que para llevarlo a todas partes.",
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como lectura ligera de escapada para comentar pruebas disparatadas —como carreras con gyozas o duelos de sumo— en voz alta. Sus escenas breves encajan en tardes de ocio entre partidas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Indicada a partir de 7 años, suma 160 páginas en tapa dura de Montena con 406 g y medidas de 15.7 × 2.2 × 23.6 cm. Integra Arta - Máximo aventuras con el nº 15 en Ficción infantil sobre la amistad el 26 de diciembre de 2026 y también dispone de Kindle.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "editorial",
+        "medidas_y_peso",
+        "saga_amazon",
+        "mas_vendidos_amazon",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y serie con Arta Game. Máximo aventuras 3 - en México (Lo más visto), de Arta Game, aunque cambia el destino de la aventura. Frente a Arta Game 1 - ARTA en el apocalipsis máximo (Lo más visto), de Arta Game, este volumen traslada la acción a Japón en lugar de abrir la serie.",
+      "texto": "Comparte con Arta Game. Máximo aventuras 3 - en México la estructura de viaje temático con pruebas locales. Cambia el tono respecto a Arta Game 1 - ARTA en el apocalipsis máximo al priorizar la comedia de feria sobre la supervivencia.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387973162",
-        "isbn-9788419085726",
         "isbn-9791387972172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f59fa3dee2364e8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "df3f2f403ba76a89",
+  "origen": "gemini-web"
 }

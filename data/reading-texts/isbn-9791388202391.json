@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El barro dorado: Balada de manises, de José Andrés Muniain Hernández, vincula la narrativa histórica con una referencia artística y territorial a Manises. Su título presenta el barro como elemento central y utiliza la denominación balada, mientras que la clasificación editorial relaciona la obra con la historia, la novela histórica y el arte.",
+      "texto": "Desde 16 años, interesa a lectores de ficción histórica ligados a oficios y memoria valenciana. José Andrés Muniain Hernández recorre siete siglos en 90 páginas de Editorial Cuadranta.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Cuadranta publica El barro dorado: Balada de manises en tapa blanda, con 90 páginas en castellano. El volumen está identificado con el ISBN 9791388202391 y tiene fecha de publicación editorial del 2026-06-29.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada a partir de 16 años, privilegia el canto lírico y la evocación de talleres frente a la acción bélica. Puede resultar lenta para quien espere conflictos políticos de alto voltaje.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un trovador navarro enlaza alfareros mudéjares, reflejo metálico y la Cabalgata de la Cerámica hasta 2021. El conflicto reside en sostener la permanencia del barro frente al paso del tiempo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marilyn Monroe y las estrellas de Hollywood (Mujeres que nos inspiran 2) (Best Seller | Ficción) comparte con El barro dorado: Balada de manises la relación entre narrativa y manifestaciones artísticas. La obra de Nadja Beinert y Claudia Beinert se centra en Marilyn Monroe y el mundo de Hollywood, mientras que José Andrés Muniain Hernández vincula su título al barro y a Manises.",
+      "texto": "Respecto a Lacombe Lucien, cambia el retrato moral de posguerra por una crónica artesanal de larga duración. Con Marilyn Monroe y las estrellas de Hollywood comparte el gusto biográfico, pero aquí manda un pueblo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466370127"
+        "isbn-9788466370127",
+        "isbn-9788433980113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2c3895aee2f0666",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ba86dbd3a34555fb",
+  "origen": "gemini-web"
 }

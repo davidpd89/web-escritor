@@ -3,43 +3,30 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Sueños de fuego: (Definitivo) (Hamelin), de Eduardo Vaquerizo Rodríguez, pertenece a la fantasía y se presenta bajo la denominación Hamelin. El título incorpora también la indicación Definitivo, que identifica esta publicación de Cazador de Ratas dentro de la producción fantástica del autor.",
+      "modulo": "encaje_documentado",
+      "texto": "Madre, padre y hermano que toca narices forman familia corriente hasta regreso del tío. Pregunta central es qué misterios encierra su vida y por qué se le creyó muerto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sueños de fuego: (Definitivo) (Hamelin) cuenta con 253 páginas en tapa blanda, publicadas por Cazador de Ratas. La edición está en castellano y lleva fecha editorial del 15 de octubre de 2018.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memoria de tinieblas: 102 comparte con Sueños de fuego: (Definitivo) (Hamelin) la autoría de Eduardo Vaquerizo Rodríguez y su vinculación con la fantasía. La diferencia está en la clasificación y presentación: Memoria de tinieblas: 102 combina fantasía y ciencia ficción, mientras que Sueños de fuego: (Definitivo) (Hamelin) se identifica únicamente con la fantasía y lleva la denominación Hamelin.",
+      "texto": "Danza de tinieblas cambia imperio con Juan de Austria y Madrid de hollín. Sueños de fuego cambia casa de Sergio con tío reaparecido, en escala doméstica y fantástica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891379"
+        "isbn-9788498891249"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: «quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "8eaa6ca3f17c6fba",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1b08b8aae612f437",
+  "origen": "meta-web"
 }

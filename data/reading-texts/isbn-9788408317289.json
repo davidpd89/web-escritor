@@ -4,52 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un thriller de Manel Loureiro, con intriga sostenida y lectura de largo aliento. No encaja con quien quiere romance o comedia ligera, porque Cuando la tormenta pase: Edición limitada a precio especial (Colección Especial) está incluida por la editorial en misterio.",
+      "texto": "Thriller de Manel Loureiro para quien lee encierro insular sin comunicación exterior. Roberto Lobeira queda atrapado en Ons, costa atlántica gallega, por una tormenta. Fardo en la orilla y ofrenda sangrienta ocupan 480 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Contenido del fardo suelta décadas de rencor, celos, cuentas y sed de venganza entre pocos habitantes. Presencia acechante deja mensaje sangriento en puerta de Lobeira. Sobrevivir hasta que pase la tormenta se vuelve única salida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición limitada a precio especial (Colección Especial), en libro de bolsillo de Booket. Consta de 480 páginas y fecha de publicación editorial 2026-05-06, datos que la distinguen por colección y por formato de bolsillo.",
+      "texto": "Edición limitada en Colección Especial, libro de bolsillo de Booket con 480 páginas. Manel Loureiro se ofrece también en tapa dura, tapa blanda y Kindle. Ons, Roberto Lobeira y tormenta gallega distinguen esta presentación.",
       "evidencias": [
         "titulo",
         "edicion",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En este catálogo se ofrece en tapa blanda, en formato libro de bolsillo de Booket. Con 480 páginas y edición en castellano, resulta más ligero para llevar en mochila y leer por capítulos largos sin atril. El bolsillo facilita el transporte diario frente a una tapa dura de igual extensión.",
-      "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Antes de que todo cambie (Autores Españoles e Iberoamericanos), de Manel Loureiro, por autor y por pertenecer al misterio. Respecto a La ladrona de huesos (Crimen y misterio), de Manel Loureiro, ambos comparten autor y género, pero esta edición de Cuando la tormenta pase se presenta dentro de la Colección Especial en bolsillo.",
+      "texto": "La ladrona de huesos obliga a Laura sin memoria a robar reliquias del Apóstol en Santiago. Cuando la tormenta pase encierra a Roberto Lobeira en Ons con fardo y ofrenda sangrienta. Robo imposible itinerante frente a isla cerrada por tormenta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408319962",
         "isbn-9788408272151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b553f4feb8553eb",
+  "encargo": 2,
+  "fuente_hash": "c5c94c6c55ebfa82",
   "origen": "meta-web"
 }

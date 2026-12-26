@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "468 páginas en tapa dura y edición multilingüe sitúan el trabajo de Giulia Baratta en una lectura especializada y extensa. Scienze e Lettere lo publica dentro de ARMARIOLVM, con fecha editorial del 7 de diciembre de 2026. Ensayo, historia y arte y diseño son las tres adscripciones que la editorial le asigna en castellano.",
+      "texto": "Interesa a lectores de arqueología y epigrafía que trabajan con cerámica romana y prerromana. Giulia Baratta reúne contribuciones sobre textos trazados en barro antes de la cocción y quién los escribía.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Palabras en el barro y textos escritos ante cocturam sobre producciones cerámicas forman el núcleo nombrado en el título de Giulia Baratta. Instrumenta inscripta X abre esa denominación y ARMARIOLVM la cierra entre paréntesis, con Ediz. multilingue indicada. Son 468 páginas en tapa dura de Scienze e Lettere, clasificadas en ensayo, historia y arte y diseño.",
+      "texto": "Alfabetización, producción, comunicación y vida cotidiana se leen desde grafitos en ánforas, lucernas, tejas y ladrillos. El enfoque cruza arqueología, epigrafía, lingüística y paleografía en casos hispánicos e itálicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpo y máquina sigue cómo la modernidad quiso mecanizar el cuerpo, de La Mettrie al robot de Čapek. Instrumenta inscripta X mira marcas mínimas en arcilla para reconstruir escritura y gestos antiguos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798901510803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "436c3dba96b136db",
+  "encargo": 2,
+  "fuente_hash": "917c1e7361f8f252",
   "origen": "meta-web"
 }

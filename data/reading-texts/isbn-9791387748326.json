@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que quieren escribir durante las vacaciones y guardar lo que hacen cada día, porque Mi diario de verano Blackie Books, de Comité Blackie, está pensado para completar sus 176 páginas. No encaja con quien busque una novela para leer seguida, ya que su uso es escribir y registrar actividades.",
+      "texto": "De 6 a 12 años, encaja con niñas y niños que disfruten anotando planes, dibujos y rankings estivales. Comité Blackie edita 176 páginas con ilustraciones de Cristobal Fortúnez, nº 7383 en Libros de actividades para niños el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "otros_papeles",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 176 páginas en la mochila o la maleta de vacaciones. Esa encuadernación facilita abrirlo en cualquier sitio y escribir en él durante los días fuera de casa.",
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como bitácora diaria para rellenar con textos breves, recortes, crucigramas y listas de canciones o videojuegos. Mezcla consignas de escritura con espacios libres para pegar fotos del verano.",
       "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 176 páginas, 300 gramos y tapa blanda se adaptan a la franja de 6 a 12 años con margen cómodo para pintar. El volumen de Blackie Books pide lápices o rotuladores que no traspasen.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Kakebo Blackie Books 2027. EL ORIGINAL.: El método japonés para aprender a ahorrar, de Cinta Arribas, Raül Sànchez-Serrano, Comité Blackie, comparte el formato de cuaderno para anotar y la firma del Comité Blackie. El diario se centra en recordar las vacaciones, mientras que el Kakebo se centra en anotar gastos y ahorro.",
+      "texto": "A diferencia de Kakebo Blackie Books 2027, orientado al presupuesto doméstico, este cuaderno canaliza el ocio vacacional. Con Mi perro. Libro de recuerdos comparte la lógica de álbum participativo, pero concentra el registro en unas vacaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388154171"
+        "isbn-9788408325314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a55ed3e8767eeb28",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "56f8d81b49cf2fd1",
+  "origen": "gemini-web"
 }

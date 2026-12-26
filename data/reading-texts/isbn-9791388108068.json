@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miriam Mosquera reúne fantasía, romance y público juvenil en 528 páginas, una extensión para lectores pacientes. Quien quiera realismo contemporáneo o terminar en pocas sesiones puede quedarse a mitad de camino.",
+      "texto": "La maldición que convierte cada beso en un peligro mortal interesa a lectores de romantasy desde los 14 años. Miriam Mosquera construye un reino dividido entre noche y día, con meigas, dioses enfrentados y una protagonista obligada a casarse con el monarca al que pretende derrotar.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los besos pueden provocar la muerte en esta fantasía romántica recomendada desde los 14 años. La historia incluye guerra, amenazas de asesinato, un matrimonio impuesto y una maldición que castiga las relaciones amorosas. El conflicto combina violencia fantástica y tensión afectiva.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los cinco besos de la luna, de Miriam Mosquera, llega a 528 páginas, y ahí el Kindle cambia el uso diario: se lee en el móvil sin cargar un tomo grueso de fantasía y romance juvenil. La tapa blanda de Faeris conviene si se quiere tenerlo en la estantería, prestarlo o leerlo en casa con el libro abierto sobre las piernas. Para sesiones largas fuera, digital; para conservar y compartir el ejemplar, papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Navia abandona su refugio entre meigas para infiltrarse en una capital ocupada y enfrentarse al rey Silas. La misión termina vinculándola mediante matrimonio al enemigo que debe destruir. El folclore gallego sostiene un mundo dividido entre dos divinidades, donde enamorarse tiene consecuencias mortales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todos los demonios del Cielo: La caída del cielo: Libro 2 (Romantasy), de Miriam Mosquera, comparte autoría y mezcla de amor y fantasía. Los cinco besos de la luna no se presenta como libro 2, así que no exige ese orden previo según su título.",
+      "texto": "Todos los demonios del Cielo también combina enfrentamientos sobrenaturales, relaciones afectivas y una misión contra poderes superiores. Los cinco besos de la luna cambia ese conflicto por una maldición ligada al contacto amoroso y un reino inspirado en el folclore gallego.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387739416"
@@ -39,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca2428ca687a519b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d2e954801c960ddd",
+  "origen": "copilot-web"
 }

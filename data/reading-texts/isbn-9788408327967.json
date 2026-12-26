@@ -4,15 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El número 2 de 3 en Zodiac Academy exige haber pasado por el primer choque con los cuatro Herederos Celestiales. Darcy y Tory Vega ya no buscan resistir a la vista, sino desarmar a sus enemigos desde las sombras.",
+      "texto": "Segunda entrega de Zodiac Academy, recomendada desde los 16 años para lectores que ya conocen el enfrentamiento entre las gemelas Vega y los Herederos Celestiales. El conflicto abandona la resistencia abierta y se convierte en una estrategia de represalias encubiertas. Interesa a quienes buscan fantasía académica con relaciones hostiles, tensión romántica progresiva y protagonistas dispuestas a devolver el daño recibido.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, presenta intimidación persistente, deseos de venganza y relaciones construidas desde una desigualdad de poder. La combinación de bully romance, enemies to lovers y fantasía oscura puede resultar incómoda para quienes rechazan la crueldad entre posibles intereses románticos. También aparecen amenazas y enfrentamientos mágicos en un entorno académico competitivo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Magia elemental, vampiros y dragones sostienen una fantasía urbana de academia con enemies to lovers extremo. El centro no es una batalla abierta: es una venganza silenciosa contra los chicos más poderosos de Zodiac Academy.",
+      "texto": "Fantasía urbana de academia mágica con un conflicto de represalias y supervivencia social. Darcy y Tory deciden responder a los abusos de los Herederos mediante acciones difíciles de atribuirles, mientras las rivalidades se entrecruzan con la atracción y la magia elemental. La tensión procede tanto del riesgo de ser descubiertas como de las relaciones de poder que dominan la institución.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -20,23 +29,27 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Caroline Peckham y Susanne Valenti aparecen en Crossbooks con cantos tintados y tapa dura para esta segunda entrega de 592 páginas. La fecha consignada es 2026-11-25 y el relato se sitúa tras el intento de doblegar a las gemelas.",
+      "texto": "Los cantos tintados distinguen esta edición especial en tapa dura publicada por Crossbooks. La traducción española corresponde a María Cárcamo Ramos y el volumen contiene 592 páginas. Frente a las alternativas en tapa blanda, Kindle y audiolibro, esta presentación prioriza el acabado físico y la continuidad estética de las ediciones especiales de Zodiac Academy.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
+        "edicion",
+        "editorial",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Zodiac Academy 1. El despertar. Edición especial precede a esta entrega, en la que Darcy y Tory Vega preparan su respuesta contra los cuatro Herederos Celestiales desde las sombras. Zodiac Academy 3. El Ajuste. Edición especial: Edición con cantos tintados (Ficción) continúa la saga después de este plan de venganza silenciosa.",
+      "texto": "El despertar introduce la situación de las gemelas Vega y su vulnerabilidad inicial, mientras Despiadados transforma esa posición en una ofensiva calculada contra los Herederos. El Ajuste continúa la misma serie después de esta escalada, por lo que interesa a quien quiera seguir las consecuencias de una rivalidad cada vez más peligrosa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788408324317",
         "isbn-9788408332336",
         "isbn-9788408324294"
       ]
@@ -44,6 +57,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d3d269454d282f5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eaba6a1779e57e34",
+  "origen": "copilot-web"
 }

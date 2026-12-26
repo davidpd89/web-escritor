@@ -4,34 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de Aitana Castaño y Alfonso Zapico en 224 páginas. No encaja con quien quiera lectura infantil o una historia breve de humor, porque Las madrinas: 58 figura en novela histórica.",
+      "texto": "Las madrinas interesa a lectores de ficción histórica sobre mujeres trabajadoras y resistencia durante el franquismo. Gloria Montes abandona una cuenca minera en huelga durante los años sesenta, embarazada y rechazada por su familia. Su recorrido hacia Madrid se sostiene en redes de ayuda femenina y encuentros vinculados a la oposición a la dictadura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Pez de Plata en castellano, con 224 páginas de Aitana Castaño y Alfonso Zapico. Es un volumen manejable para leer en papel, llevarlo encima y guardarlo sin que ocupe como una edición rígida. No hay opción en pantalla en esta ficha, así que Las madrinas: 58 se lee en físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Gloria Montes sale de su entorno minero con documentación falsa y una dirección en Bruselas como única referencia. La ayuda de otras mujeres modifica su camino y la conduce a un Madrid marcado por la actividad clandestina. La novela reúne historias de solidaridad, amores ocultos y memoria política alrededor de una protagonista que busca rehacer su vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Carboneras: 26, de Aitana Castaño y Alfonso Zapico, las mismas dos autorías que firman Las madrinas: 58. Coinciden también en presentarse con un número tras el título, 58 frente a 26. Se diferencian en el asunto que anuncia cada nombre, madrinas frente a carboneras, y este volumen suma 224 páginas en tapa blanda.",
+      "texto": "Las madrinas y Carboneras comparten la atención a las mujeres de las cuencas mineras y sus formas de resistencia. Las madrinas sigue a Gloria Montes fuera de su comunidad, hacia un Madrid de oposición política; Carboneras reconstruye la vida cotidiana y las luchas de las trabajadoras del carbón asturiano. Ambas relacionan solidaridad femenina y conflicto social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -41,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "772ea502051d98e0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "541df55bece861a0",
+  "origen": "copilot-web"
 }

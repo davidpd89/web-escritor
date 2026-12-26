@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan ficción literaria con una dimensión social y elementos de misterio constituyen el público de Limpia (Narrativa). La novela de Alia Trabucco Zerán combina ambos intereses dentro de la narrativa contemporánea.",
+      "texto": "Siete años limpiando y criando a una niña ansiosa cuya muerte se conoce al comienzo cuenta Estela para lectores de novela social tensa. Deja a su madre en el sur por casa familiar en Santiago de Chile.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gota a gota crece tensión como tragedia griega con perra callejera, ratas, confesión del señor, Carlos, veneno y pistola. Desenlace inevitable se anuncia desde muerte inicial de la niña.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La resta / The Remainder (Narrativa) y Limpia (Narrativa) pertenecen a la producción de ficción de Alia Trabucco Zerán. La particularidad de Limpia (Narrativa) dentro de esa trayectoria es su combinación de novela social y misterio, que permite distinguir su enfoque de la vertiente ensayística representada por Las homicidas (Ensayo).",
+      "texto": "La resta también es de Alia Trabucco Zerán, con hijos de exmilitantes llevando cuerpo de Ingrid a Chile. Las homicidas ensaya crímenes de cuatro chilenas, lejos de Estela y casa santiaguina.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788426426154",
@@ -30,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccc487cb2bf30f52",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "b5e01bdf59274bc6",
+  "origen": "meta-web"
 }

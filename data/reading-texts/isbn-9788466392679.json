@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien sigue Canción de Hielo y Fuego tiene aquí El caballero de los Siete Reinos (Canción de Hielo y Fuego) (Best Seller | Ficción), de George R. R. Martin. La editorial lo sitúa entre aventuras y fantasía, en un volumen de 448 páginas.",
+      "texto": "Precuelas para lectores de Poniente que prefieren caballero errante y escudero antes que guerra de tronos. Ser Duncan el Alto y Egg recorren los Siete Reinos un siglo antes de Juego de tronos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Duncan sobresale en estatura, no en experiencia, y Egg debe ocultar su verdadera identidad. Enemigos poderosos, intrigas palaciegas y hazañas convierten a dos compañeros insólitos en héroes.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Nueva edición en bolsillo de las tres primeras precuelas oficiales, con más de 160 ilustraciones de Gary Gianni y traducción de Jofre Homedes Beutnagel. En 448 páginas sigue a Ser Duncan el Alto y a Egg por Poniente un siglo antes de Juego de tronos.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "traduccion",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Canción de hielo y fuego: Contiene: Juego de tronos | Choque de reyes | Tormenta de espadas | Festín de cuervos | Danza de dragones (Best Seller | Ficción) reúne cinco novelas del mismo autor. El caballero de los Siete Reinos (Canción de Hielo y Fuego) (Best Seller | Ficción) es un solo volumen de 448 páginas.",
+      "texto": "Fuego y Sangre cuenta 300 años antes de Juego de Tronos la historia de los Targaryen. El caballero de los Siete Reinos baja a Duncan y Egg, un siglo antes, entre caballería y peligro.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466393225",
+        "isbn-9788466381000",
         "isbn-9788466387866"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdc0078d801be857",
+  "encargo": 2,
+  "fuente_hash": "c824b8f1349c2c0e",
   "origen": "meta-web"
 }

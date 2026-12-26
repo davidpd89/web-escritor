@@ -4,40 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bluey y sus amigos. Pequeña biblioteca se presenta como libro juguete dentro de Pequeñas manitas. Sus 48 páginas superan la extensión de un cuento único breve de Bluey.",
+      "texto": "De 0 a 3 años, es una introducción manipulable a los amigos de Bluey para quienes empiezan a familiarizarse con los libros. Las historias presentan a Snickers, Coco, Honey, Chloe, Lucky, Mackenzie, Indy y Rusty. El formato favorece reconocer personajes y compartir pequeñas lecturas sin exigir atención prolongada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Beascoa lo publica en tapa dura como único formato disponible. El volumen de Bluey y sus amigos. Pequeña biblioteca tiene 48 páginas.",
+      "modulo": "esta_edicion",
+      "texto": "Beascoa presenta esta colección en una caja ilustrada que contiene cuatro mini-libros de cartón. A diferencia de una edición centrada únicamente en Bluey y su familia, aquí las historias corresponden a sus amigos. Las contracubiertas están diseñadas para formar un puzle al reunir los volúmenes.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Los mini-libros pueden sacarse de la caja y explorarse por separado, reconociendo a los distintos amigos de Bluey. Después de leerlos, se colocan las contracubiertas juntas para completar el puzle. Las páginas resistentes y las esquinas redondeadas facilitan que los pequeños participen en la manipulación.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 3 años, ofrece 48 páginas repartidas entre cuatro mini-libros de cartón. Sus páginas resistentes y esquinas redondeadas facilitan la manipulación durante las primeras experiencias lectoras. La caja mide 9.7 × 5.1 × 9.9 cm, por lo que los volúmenes resultan manejables y pueden guardarse juntos después de completar el puzle.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - Hora de dormir. Pequeña biblioteca (Pequeñas manitas) comparte línea y formato de pequeña biblioteca, con el dormir como asunto anunciado. Bluey. Libro juguete - ¿Dónde está Bluey?: Busca y encuentra (Pequeños curiosos) cambia la propuesta a buscar y encontrar.",
+      "texto": "Pequeña biblioteca comparte el formato de cuatro mini-libros de cartón y el puzle formado con las contracubiertas, pero dedica sus historias a Bluey y su familia. Hora de dormir conserva esa estructura y la orienta hacia los momentos previos al descanso, mientras Bluey y sus amigos presenta a Snickers, Coco, Honey y otros compañeros de la protagonista.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788448872823",
-        "isbn-9788448867775",
-        "isbn-9788448870812",
-        "isbn-9788448867492",
-        "isbn-9788448870973"
+        "isbn-9788448872823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d451752a56132cff",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7e427a536e620e1b",
+  "origen": "copilot-web"
 }

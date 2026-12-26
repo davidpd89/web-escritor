@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "456 páginas de Elvira Lindo en Biblioteca Breve piden un lector adulto de narrativa contemporánea. Quien busque lectura infantil con humor encontrará otro registro y otra extensión.",
+      "texto": "Los aficionados al columnismo literario encontrarán una crónica social construida con artículos publicados entre 2006 y 2011. Elvira Lindo reúne observaciones escritas desde Madrid y Nueva York que combinan la curiosidad por las personas con la interpretación de los cambios culturales.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "456 páginas en tapa blanda de Seix Barral dan un volumen grueso para leer en casa y marcar pasajes de Elvira Lindo. Kindle aligera mucho ese peso en tren o viaje y permite llevar Don de gentes (Biblioteca Breve) en el móvil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La exposición pública de la intimidad, el individualismo y la nostalgia aparecen como síntomas de una sociedad cambiante. Las columnas relacionan estas tendencias con manifestaciones culturales y comportamientos personales, atendiendo a sus contradicciones mediante la ironía y la empatía.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manolito Gafotas (edición especial), de Elvira Lindo, es infantil y se sitúa en Carabanchel (Alto). Don de gentes (Biblioteca Breve) comparte autora, pero suma 456 páginas y se incluye en narrativa contemporánea.",
+      "texto": "Manolito Gafotas comparte la atención a las peculiaridades humanas y a las relaciones que conforman el entorno cotidiano. Su protagonista ofrece una interpretación infantil y ficticia de cuanto observa, mientras que Don de gentes reúne reflexiones periodísticas sobre una época concreta.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788432251481"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60ad87ed057fed5d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0f3b442e70085a16",
+  "origen": "chatgpt-web"
 }

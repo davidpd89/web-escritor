@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "72 páginas de poesía firma Ana María Romero Yebra en Las lindes del tiempo, publicado por Editorial/revista Literaria Anfora Nova. Quien la conoce por Cuarto de juguetes: 6 (Abril) encuentra aquí un libro clasificado solo como poesía, sin marca infantil.",
+      "texto": "La reflexión poética sobre el envejecimiento y los recuerdos puede interesar a lectores de poesía íntima y accesible. Ana María Romero Yebra emplea situaciones domésticas, experiencias afectivas y referencias naturales para explorar las transformaciones que acompañan al transcurso de los años.",
       "evidencias": [
-        "numero_paginas",
-        "genero_amazon",
         "autores",
-        "titulo",
-        "editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Antología doméstica, Inventario íntimo y Las huellas transparentes organizan el poemario en tres partes. La estructura reúne reflexiones sobre las etapas vitales, las ausencias y la memoria mediante un lenguaje sencillo que convierte experiencias ordinarias en materia poética.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuarto de juguetes: 6 (Abril) plantea qué secretos esconde un cuarto de juguetes, un punto de partida infantil y doméstico. Las lindes del tiempo, con 72 páginas y clasificación de poesía, se separa de ese escenario y también de El Caracol Felipe y otros cuentos (Esquimal), anunciado como cuentos.",
+      "texto": "El Caracol Felipe y otros cuentos comparte el empleo de la poesía como vehículo de expresión accesible. Su destinatario es el lector infantil desde los seis años, mientras que Las lindes del tiempo dirige la reflexión lírica hacia la madurez, los recuerdos y la conciencia de la muerte.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418488573",
-        "isbn-9788418488849"
+        "isbn-9788418488573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f98e85ee35b45b66",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bc7f796bd3cfefb2",
+  "origen": "chatgpt-web"
 }

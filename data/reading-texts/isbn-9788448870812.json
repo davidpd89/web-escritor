@@ -4,51 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeñas manitas nombra en el título a quien va dirigido este libro juguete de Bluey, en libro de cartón de Beascoa. Con 10 páginas y desplegables pop-up, no sirve para quien ya lee cuentos largos por su cuenta.",
+      "texto": "Para pequeños atraídos por libros que cambian físicamente al abrir sus páginas. Las escenas desplegables presentan a Bluey, su familia y sus amigos en lugares conocidos de la serie, convirtiendo el descubrimiento visual en el principal atractivo. Conviene especialmente a quienes disfrutan señalando personajes y anticipando qué aparecerá después.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Abrir cada una de las 10 páginas despliega el pop-up y convierte la mirada en sorpresa visual. Conviene acompañar la apertura y el cierre para cuidar los desplegables de cartón y enseñar a pasar página sin tirar.",
+      "texto": "Se abre cada página con cuidado para desplegar los personajes y observar las escenas del arroyo, la piscina o el patio. El adulto puede preguntar quién aparece y qué actividad está realizando. La mecánica depende de los elementos móviles, por lo que es preferible acompañar la manipulación para evitar que se deterioren.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "10 páginas en libro de cartón, catalogado en tapa dura, aguantan manos pequeñas mejor que un álbum fino. Es el único formato disponible de Beascoa, para manipular y mirar en casa, no para llevar como cuento de mochila.",
+      "modulo": "edad_y_formato",
+      "texto": "El libro está dirigido a pequeños de 0 a 3 años, aunque también se propone para lectores a partir de 4 años. Contiene 10 páginas en tapa dura, con un tamaño de 26.7 × 3 × 27 cm. Los elementos desplegables convierten cada apertura en un descubrimiento visual y aconsejan acompañar la manipulación para proteger las piezas.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "editorial"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - ¿Dónde está Bluey? (edición en español): Busca y encuentra (Pequeños curiosos) pide buscar en las ilustraciones. El gran libro Pop-up apuesta en cambio por desplegar escenas al abrir.",
+      "texto": "Bluey y sus amigos comparte el interés por reconocer personajes, pero los presenta mediante mini-libros de cartón y un puzle en lugar de figuras emergentes. ¿Dónde están Bluey y Bingo? transforma la observación en una búsqueda dentro de escenarios ilustrados, mientras el Pop-up apuesta por la sorpresa física al pasar las páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448872823",
-        "isbn-9788448867775",
-        "isbn-9788448870355",
-        "isbn-9788448867492",
-        "isbn-9788448870973"
+        "isbn-9788448870355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c22c8846513bb27c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dc94137aabbf6bc7",
+  "origen": "copilot-web"
 }

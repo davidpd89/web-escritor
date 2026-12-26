@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de 6 a 8 años que quieren misiones más largas empiezan aquí la línea Misiones especiales. Dejan el valle de Blim rumbo a Karibú, con capítulos breves y cómic pese a las 192 páginas.",
+      "texto": "La primera misión especial de Magic Animals lleva a los protagonistas fuera del valle de Blim. Recomendada desde los 6 años, interesa a lectores que quieren ampliar el universo de la serie con una aventura más extensa. Abi, Éric, Cloe, Yuna y Nico viajan a Karibú para enfrentarse a una amenaza mágica relacionada con una acacia dorada.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Formato más grande en tapa dura, con más páginas y nuevos Magic Animals: león, serpiente y elefante acompañan la senda. Ilustraciones de Carles Dalmau y Nil López mantienen narración y cómic a todo color.",
+      "texto": "La senda de los volcanes inaugura Misiones especiales con un formato de mayor tamaño y tapa dura. Sus 192 páginas superan la extensión de las aventuras habituales y mantienen capítulos breves, letra grande e ilustraciones a color. Carles Dalmau y Nil López aportan dibujos y secuencias de cómic para acompañar la exploración de Karibú.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion"
+        "numero_paginas",
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 6 años puede abordarse esta aventura de 192 páginas, concebida para primeros lectores. La narración utiliza capítulos cortos y páginas ilustradas que facilitan seguir un viaje más largo que los habituales de Magic Animals. La salida del valle de Blim introduce nuevos escenarios y personajes, manteniendo el lenguaje adaptado a lectores infantiles.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals. Misiones especiales 2. El templo escondido arranca con plantas ajenas apareciendo en Blim. La senda de los volcanes sale antes a Karibú por la acacia dorada soñada y la maga que amenaza ese mundo.",
+      "texto": "Magic Animals. Misiones especiales 2. El templo escondido continúa esta línea de aventuras en territorios desconocidos, con nuevas alteraciones del equilibrio natural. Magic Animals 1. El poder del amuleto introduce el universo y las transformaciones de los protagonistas. La senda de los volcanes amplía ese mundo mediante una misión en Karibú y una amenaza contra sus habitantes.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408326427"
+        "isbn-9788408326427",
+        "isbn-9788408271833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2b7c010652b64be4",
-  "origen": "meta-web"
+  "fuente_hash": "42ea7d583c2e80d9",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea en castellano y sigue la obra de Juan José Saer. Sus 279 páginas lo hacen abordable para una lectura continuada. No encaja con quien busque fantasía, poesía o literatura infantil, porque la editorial lo incluye en narrativa contemporánea.",
+      "texto": "Dirigida a lectores atraídos por la metaficción conversacional y los relatos que se corrigen sobre la marcha. Juan José Saer despliega en 279 páginas el paseo de Leto y el Matemático. Exige atención a las variantes de una misma noche.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Rayo Verde Editorial. Ese formato resulta práctico para leer sus 279 páginas y para colocarlo junto a otros volúmenes de la Biblioteca Juan José Saer. No hay opción en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se relaciona directamente con El limonero real: 4 (Biblioteca Juan José Saer), de Juan José Saer, por compartir autor y colección. También se acerca a La grande: 3 (Biblioteca Juan José Saer), de Juan José Saer, por la misma autoría y la misma biblioteca. La diferencia entre los tres está en el número de la colección y en el texto de cada volumen.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 13 años aparece indicada en el catálogo, pero la novela trata violencia, locura, exilio y muerte mediante versiones contradictorias. Sus 279 páginas en tapa blanda piden madurez lectora para seguir el desdoblamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos ausentes intentan reconstruir el cumpleaños de Jorge Washington Noriega a partir de rumores y anécdotas cruzadas. El conflicto gira en torno a la imposibilidad de fijar un testimonio único sobre el pasado.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Lo imborrable comparte la red de personajes recurrentes de Saer, pero aquí el núcleo es un diálogo especulativo y no una empresa cultural. Frente a El limonero real, cambia el rito familiar por la disputa de versiones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410487413",
-        "isbn-9788410487475"
+        "isbn-9788410487284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa55d7528cc13975",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d825efd986ab3313",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para bebés y para adultos que les muestran libros de tela en los primeros contactos con la lectura. Mi pequeño girasol. Libro de tela (LIBROS PARA BEBÉS), de Susie Brooks, tiene 6 páginas, por lo que no encaja con niños que ya siguen cuentos con texto e historia.",
+      "texto": "De 0 a 3 años, este girasol de tela está destinado a bebés que descubren los libros mediante los sentidos. Las superficies textiles, el sonajero y las imágenes de colores intensos permiten combinar la exploración manual con los primeros encuentros con el lenguaje rimado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Edebé es un libro de tela, aunque el formato disponible figura como tapa dura. Sus 6 páginas están pensadas para manipularlas con manos pequeñas y mirarlas de cerca, no para una lectura seguida en pantalla.",
+      "modulo": "esta_edicion",
+      "texto": "La presentación textil reproduce la forma de un girasol e incorpora tejidos de diferentes texturas y un sonajero. Las ilustraciones de Emma Schmid y la traducción del Equipo Edebé acompañan una propuesta concebida para la manipulación durante la primera infancia.",
       "evidencias": [
         "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El adulto puede recitar las rimas mientras el bebé observa los dibujos y explora las distintas superficies del girasol. Alternar el sonido del sonajero con momentos de exploración táctil permite incorporar diferentes estímulos durante una misma sesión de juego compartido.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 6 páginas textiles corresponden a una propuesta para bebés y niños de hasta 3 años. La extensión reducida permite centrar cada encuentro en la manipulación del objeto, la percepción de los colores y el descubrimiento de los estímulos sonoros.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con MI MANZANITA. Libro de tela. (LIBROS PARA BEBÉS), de Susie Brooks, por compartir autora, formato de tela y público de bebés. Cambia el motivo central que anuncia el título: un girasol frente a una manzanita.",
+      "texto": "MI MANZANITA. Libro de tela. (LIBROS PARA BEBÉS) comparte el planteamiento interactivo y multisensorial de este girasol. Ambos acercan los libros a la primera infancia mediante la exploración de objetos textiles, aunque presentan siluetas diferentes: una fruta y una flor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788468377407"
@@ -37,6 +50,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe71fb68fb48ae77",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f51c4de7a7199681",
+  "origen": "chatgpt-web"
 }

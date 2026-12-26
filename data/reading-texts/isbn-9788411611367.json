@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El séptimo tomo de Dragon Quest interesa a lectores que siguen los conflictos familiares y las batallas de Dai. Barán afirma ser su padre después de haber arrebatado recuerdos a sus amigos, que intentan mantenerlo protegido. La llegada de los Maestros Dragontinos provoca una ofensiva y lleva a Popp a enfrentarse solo a los enemigos.",
+      "texto": "Séptimo volumen de Dragon Quest The Adventure of Dai: conviene a lectores de shōnen desde 8 años. Barán afirma ser padre de Dai, roba recuerdos a sus amigos y lanza a los Maestros Dragontinos.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada parte de 8 años, con 272 páginas en tapa blanda. Encerrar a Dai para protegerlo, la ofensiva de Barán y Popp desafiando solo a los Maestros Dragontinos suben la violencia.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Barán, comandante de la legión dragontina, pretende recuperar a Dai y sostiene que existe un vínculo paterno entre ambos. Los compañeros de Dai lo encierran para protegerlo después de perder sus recuerdos. La intervención de tres subordinados de Barán y la decisión de Popp de combatir sin ayuda enfrentan la lealtad entre amigos con una amenaza familiar.",
+      "texto": "El conflicto mezcla paternidad reclamada y rescate: los amigos encierran a Dai y Barán responde con ofensiva. Popp rompe el plan al ir solo contra los tres subordinados dragontinos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Quest The Adventure of Dai nº 09 continúa las aventuras del protagonista y desplaza el conflicto hacia la búsqueda de una espada y un torneo. Dragon Quest: The Adventure OF Dai amplía después la escala de la guerra mediante una alianza de reinos. El séptimo tomo concentra la tensión en Barán, su supuesta paternidad y el enfrentamiento de Popp con los Maestros Dragontinos.",
+      "texto": "Dragon Quest The Adventure of Dai nº 06 se presenta como regreso del shonen clásico con los discípulos de Aván. El séptimo volumen gira ya sobre Barán, los recuerdos robados y la pelea imprudente de Popp.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f82abe1ad3fa8e56",
-  "origen": "copilot-web"
+  "fuente_hash": "446088bbe59f800a",
+  "origen": "meta-web"
 }

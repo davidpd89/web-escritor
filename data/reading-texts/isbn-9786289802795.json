@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trece poemas sobreviven del periodo 1994-1996 de Hernán Urbina Joiro en Ciudad de México. Quien siga sus Poemarios de Hernán Urbina Joiro encuentra aquí su etapa junto a la lectura de Octavio Paz.",
+      "texto": "La etapa mexicana de Hernán Urbina Joiro interesa a lectores de poesía latinoamericana y de trayectorias literarias personales. Los poemas permiten acercarse a un periodo creativo marcado por el encuentro con la escritura de Octavio Paz y la recuperación de la actividad periodística.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Ciudad de México marca estos versos breves, de 36 páginas, escritos tras descubrir a Octavio Paz. Bolero y Rimas del Valle de Anáhuac registran la vida mexicana del autor colombiano.",
-      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Proa a mi neblina: Poesía 1991-1993 (Poemarios de Hernán Urbina Joiro) precede en fechas y fue escrito en Bogotá. Rimas del Valle de Anáhuac cambia de ciudad y de etapa, con Ciudad de México y Octavio Paz como referencias.",
+      "modulo": "encaje_documentado",
+      "texto": "La pérdida de los borradores escritos en servilletas explica el carácter fragmentario del conjunto conservado. Bolero y Rimas del Valle de Anáhuac forman parte de un corpus reducido que recoge las experiencias mexicanas del poeta durante una etapa concreta de su producción.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El componente biográfico de estos versos encuentra continuidad en Navegante en las alturas y Proa a mi neblina. Aquellos poemarios pertenecen a etapas de escritura en Bogotá, mientras que Rimas del Valle de Anáhuac recoge la experiencia posterior del poeta en Ciudad de México.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9786289802733",
         "isbn-9786289802771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "708e5ecbab6685ad",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "218f69b1b446ef44",
+  "origen": "chatgpt-web"
 }

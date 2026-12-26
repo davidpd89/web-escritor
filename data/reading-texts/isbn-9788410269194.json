@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El primer libro de Iris y Luna interesa a niños que empiezan a leer solos y disfrutan de animales fantásticos. Las protagonistas estudian el cuidado de criaturas mágicas en Magia Potagia, pese a tener gustos muy diferentes. Un misterio relacionado con los bebés de unicornio del bosque pone a prueba su colaboración.",
+      "texto": "Primer volumen de la colección para niños que arrancan en la lectura autónoma con misterio ligero. Presenta a Iris y Luna junto a sus cachorritos mágicos ante un suceso extraño con crías de unicornio en la escuela Magia Potagia.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 8 años funciona en tapa blanda de 128 páginas y 204 gramos, con edición Kindle. Sus 13.97 × 1.02 × 20.07 cm permiten leer capítulos seguidos sin fatiga.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 2 continúa la vida en Magia Potagia mediante un concurso de pociones y la desaparición de lobeznos. Iris y Luna: cuidadoras de cachorritos mágicos 4 desarrolla otra búsqueda de criaturas en el bosque. Un cole lleno de magia presenta primero la amistad de las protagonistas y su responsabilidad con los bebés de unicornio.",
+      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 2 - ¡Pociones a montones! añade un certamen de aula a la investigación animal. Iris y Luna: cuidadoras de cachorritos mágicos 3 - ¡Un cumpleaños muy dulce! centra el episodio en la repostería y un dragón.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410269149",
+        "isbn-9788410269712",
         "isbn-9791387695057",
         "isbn-9791387695453",
-        "isbn-9791387695644",
-        "isbn-9788410269712"
+        "isbn-9791387695644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0a76af9dde73879d",
-  "origen": "copilot-web"
+  "fuente_hash": "5f5142693d037e21",
+  "origen": "gemini-web"
 }

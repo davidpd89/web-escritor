@@ -4,14 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con peques que se inician en superhéroes Marvel y ya responden preguntas sobre lo leído. Gwen juega al minigolf con su madre, capitana Stacy, cuando desaparecen las bolas.",
+      "texto": "A partir de 3 años, quienes inician a los más pequeños en Marvel hallan aquí un caso breve con Gwen y la capitana Stacy. El robo de bolas en el minigolf activa una pesquisa sencilla.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Marcado desde 3 años, Libros Disney lo publica en tapa dura de 32 páginas y 219 g el 1 de abril de 2026, disponible también en Kindle. Se sitúa en el puesto nº 3664 en Libros de fantasía y ciencia ficción para niños el 26 de diciembre de 2026.",
+      "evidencias": [
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spidey y su superequipo. Misión contra Rhino: Cuento también trae cuestionario, pero Rhino roba dinero en Nueva York. Spidey y su superequipo. ¡Vamos, dinopoderes!: Cuento cambia misterio de minigolf por dinosaurios.",
+      "texto": "Frente a Spidey y su superequipo. Misión contra Rhino rebaja el enfrentamiento callejero a un enigma lúdico en el campo de golf. Con Spidey y su superequipo. ¡Vamos, dinopoderes! prescinde de transformaciones para centrarse en la deducción.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "39e3abaacbb0d8c9",
-  "origen": "meta-web"
+  "fuente_hash": "165dea74ccf3b8c2",
+  "origen": "gemini-web"
 }

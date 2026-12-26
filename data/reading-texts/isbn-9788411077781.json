@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica y de Almudena Grandes, en una edición de bolsillo de 416 páginas. No encaja con quien busque una lectura breve o ajena al marco de Episodios de una guerra interminable que indica el título.",
+      "texto": "Quienes busquen novela de aprendizaje en la posguerra rural donde la mirada infantil cuestiona lealtades heredadas. Almudena Grandes sitúa en 416 páginas el verano de 1947 de Nino, hijo de guardia civil, en la Sierra Sur de Jaén.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, como libro de bolsillo de Maxi-tusquets. Sus 416 páginas se transportan mejor en ese formato para leer fuera de casa que en una edición grande de estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "El vínculo con Pepe el Portugués y las clases en el cortijo de las Rubias tensan la relación del niño con su entorno. Maxi-tusquets publica esta entrega en tapa blanda y bolsillo (353 g), con el nº 54 en Historia del siglo XX y XXI el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El lector de Julio Verne, también de Almudena Grandes, porque comparten título principal y autoría. Frente a La madre de Frankenstein (MAXI) Español: 5, de Almudena Grandes, esta edición se presenta ligada a Episodios de una guerra interminable.",
+      "texto": "Frente a La madre de Frankenstein, centrada en un internado psiquiátrico de posguerra, aquí el conflicto se desplaza al monte y la casa cuartel. Respecto a Estuche Episodios de una guerra interminable, aísla una sola pieza del ciclo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483833889",
-        "isbn-9788411070553"
+        "isbn-9788411070959"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9da2974ed4f4824",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "495e29f5a1cd6382",
+  "origen": "gemini-web"
 }

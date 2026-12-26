@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hombre que hablaba con la ciudad (Una habitación propia), de Martín D. Torres, se presenta como una obra de misterio cuyo título sitúa la relación entre un hombre y la ciudad en el centro del planteamiento. La clasificación editorial también la vincula con la narrativa contemporánea. El volumen pertenece a Una habitación propia.",
+      "texto": "Se recomienda a lectores de misterio breve, 84 páginas, con ciudad que habla a un periodista roto. Martín D. Torres sitúa a Carlos Navarro entre botellas vacías y recuerdos en Las Palmas de Gran Canaria.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La voz urbana conduce a secretos enterrados, crímenes olvidados y verdades ocultas bajo la ciudad. Lo que parece síntoma de decadencia o enfermedad psiquiátrica adquiere realidad y precio en revelaciones.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El hombre que hablaba con la ciudad (Una habitación propia) tiene 84 páginas en tapa blanda. Talón de Aquiles publica esta edición en castellano. La extensión corresponde a un volumen breve de la colección Una habitación propia.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El otro lado (Una habitación propia), de Elsa M. González, comparte con El hombre que hablaba con la ciudad (Una habitación propia) su pertenencia a Una habitación propia. La diferencia está en el planteamiento anunciado: El hombre que hablaba con la ciudad sitúa una relación singular con el espacio urbano en el título, mientras que El otro lado introduce la idea de una realidad situada al otro lado de un límite. Ambos utilizan títulos que plantean una incógnita inicial.",
+      "texto": "El asesino que murió de viejo sitúa ambición y secretos en Valladolid de finales de los años 60, época distinta a esta voz urbana actual. Cuando cierro los ojos pregunta qué se descubre haber hecho al despertar.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388486944"
+        "isbn-9786076806685",
+        "isbn-9791387673437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8bdff4c0458ccac",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ba15b372b313daf3",
+  "origen": "meta-web"
 }

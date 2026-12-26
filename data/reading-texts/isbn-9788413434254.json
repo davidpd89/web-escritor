@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aletas y burbujas (Prelectores), de Mercè Galí, está pensado para prelectores: 8 páginas en libro de tela de Kalandraka Editora. Un niño que ya sigue cuentos con texto y busca una historia desarrollada se quedará corto con este formato de manipulación y mirada.",
+      "texto": "Las especies del océano protagonizan este libro de tela concebido para bebés de 0 a 2 años. Interesa a familias que buscan primeras lecturas visuales relacionadas con animales marinos. Mercè Galí utiliza ilustraciones sencillas y elementos vegetales para presentar escenas submarinas que pueden observarse y señalarse durante la lectura compartida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "8 páginas en libro de tela aguantan mejor el agarre, el paso de hojas y el uso repetido propio de un prelector que un papel fino. El formato consta como tapa dura, pensado para manipularlo en el suelo, en el regazo o durante el baño de imágenes compartido.",
+      "modulo": "como_se_utiliza",
+      "texto": "Aletas y burbujas se utiliza mediante la observación de imágenes y la manipulación de sus páginas textiles. Un adulto puede señalar los animales marinos y nombrarlos mientras el bebé explora el libro. La tela resistente y lavable permite repetir la actividad, y la caja de cartón sirve para guardarlo después de cada uso.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 2 años es la edad recomendada para este volumen de 8 páginas. El material textil lavable y las ilustraciones de formas sencillas responden a las necesidades de los prelectores. Su brevedad permite observar cada escena con calma y utilizar el libro como objeto de exploración sensorial.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pelos y plumas (Prelectores), de Mercè Galí, comparte autora, línea de prelectores y planteamiento breve con Aletas y burbujas (Prelectores). La diferencia está en lo que nombra cada título: pelos y plumas frente a aletas y burbujas, dos focos distintos para mirar y señalar.",
+      "texto": "Pelos y plumas utiliza el mismo formato de tela y está pensado para la misma etapa de prelectura. Ambos libros emplean imágenes sencillas de Mercè Galí y materiales resistentes. Aletas y burbujas presenta animales del océano, mientras que Pelos y plumas traslada el reconocimiento visual a las especies de granja.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413434230"
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f255d38a06b7829d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b72b7789e6c799e3",
+  "origen": "copilot-web"
 }

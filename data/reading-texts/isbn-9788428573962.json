@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en la granja y en libros con pop ups para aprender y jugar, en un volumen breve de 20 páginas de David Hawcock. Granja: 10 pop ups (Aprender, jugar y descubrir) anuncia diez elementos desplegables, un dato clave para quien busca interacción visual. No encaja con quien busque una lectura larga, un cuento extenso o un libro para adultos.",
+      "texto": "De 3 a 10 años, sirve a lectores que quieren observar establos, cultivos, maquinaria y rutinas rurales en relieve. David Hawcock reparte la visita en diez pop-ups con lenguaje claro y directo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa dura, adecuada para proteger 20 páginas con pop ups. Ese formato aguanta mejor el manejo repetido y se guarda bien en una estantería infantil.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada lámina alza animales, establos y paisajes para describir el trabajo en el campo desde dentro. En tapa dura de 20 páginas y 788 g, funciona como apoyo visual antes o después de conversar sobre oficios.",
       "evidencias": [
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 20 páginas, tapa dura y 788 g, tiene cuerpo de álbum de mesa más que de bolsillo. La franja de 3 a 10 años abarca tanto la curiosidad visual inicial como la lectura de rótulos sencillos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría, serie y pop ups con Camiones: 10 pop ups (Aprender, jugar y descubrir), de David Hawcock. Se diferencia porque este título se centra en la granja y aquel en camiones.",
+      "texto": "Con Camiones: 10 pop ups comparte el sistema de diez relieves, pero sustituye emergencias urbanas por ciclos agrícolas. Frente a Construye tu Dragón gigante en 3D, apuesta por escenas de observación en vez de ensamblaje.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788428573979"
+        "isbn-9788428573979",
+        "isbn-9788428569293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcf4b36636e08f98",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "80d13bc80ec1f4cd",
+  "origen": "gemini-web"
 }

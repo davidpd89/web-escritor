@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un dios en la tierra, de Santiago Pérez Viso, se sitúa en la ficción fantástica con una orientación juvenil señalada por la editorial. La obra también aparece relacionada con la ciencia ficción, por lo que reúne referencias a ambos ámbitos narrativos.",
+      "texto": "Desde 12 años, convoca a seguidores de fantasía épica con tramas de poder y mitos cuestionados. Santiago Pérez Viso sitúa la crisis del Trebonet en 274 páginas de Platero Editorial.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platero Ediciones presenta Un dios en la tierra en tapa blanda, con una extensión de 274 páginas. Esta publicación en castellano de Santiago Pérez Viso está identificada mediante el ISBN 9791388290558.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 12 años, incorpora escasez de alimentos, amenazas en la sombra y disputas crueles. Quienes busquen aventura luminosa sin desgaste político encontrarán un tono más áspero.",
       "evidencias": [
-        "edicion",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía con tintes de ciencia ficción donde el culto a Gorgun Walatir deja de sostener las demarcas del Trebonet. La tensión crece entre hambruna, bestias en la sombra e intriga política por el origen de ese poder.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El guardián de Chamberí: Relatos de terror y misterio comparte con Un dios en la tierra la participación de Santiago Pérez Viso. La diferencia está en su presentación narrativa: el primero reúne relatos de terror y misterio firmados por varios autores, mientras que Un dios en la tierra aparece como una obra individual vinculada a la fantasía y la ciencia ficción.",
+      "texto": "Frente a Bienvenidos a C.A.S.A., cambia la utopía vigilada por una teocracia ancestral en crisis. Con El secreto de la diosa y las estrellas oscuras comparte el peso de secretos ocultos, pero amplía la escala a reinos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387643645"
+        "isbn-9791388003226",
+        "isbn-9791387805951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8f748e2b1835d9c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0fdc6801d333884c",
+  "origen": "gemini-web"
 }

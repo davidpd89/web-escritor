@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carissa Broadbent abre con La serpiente y las alas de la noche (Edición Deluxe): 1 una secuencia de fantasía y romance. El título lo identifica como el n.º 1, dato clave antes de seguir con los volúmenes posteriores.",
+      "texto": "El primer volumen de Reinos de Nyaxia abre una fantasía romántica de competición mortal. Desde los 16 años, interesa a lectores de vampiros, rivalidades y alianzas sentimentales peligrosas. Oraya es humana y debe enfrentarse a adversarios sobrenaturales en el Kejari, mientras su relación con Raihn amenaza las lealtades familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta presenta esta Edición Deluxe en tapa dura. Son 576 páginas en castellano, sin otro formato recogido para La serpiente y las alas de la noche (Edición Deluxe): 1.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad mínima recomendada para esta historia de vampiros. El Kejari enfrenta a sus participantes en pruebas donde pueden morir, con violencia, amenazas y enemigos descritos como sanguinarios. También aparecen tensiones románticas y conflictos de lealtad familiar, especialmente en la relación entre Oraya y Raihn.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Kejari reúne a vampiros que compiten bajo la protección de Nyaxia, pero Oraya participa como única humana. Su supervivencia exige colaborar con Raihn, adversario vinculado a los enemigos de su padre adoptivo. La competición y la atracción entre ambos avanzan juntas, mientras nuevas amenazas cuestionan las certezas de Oraya sobre su hogar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las cenizas y el rey maldito (Edición Deluxe): 2, de Carissa Broadbent, continúa la numeración tras este primer volumen. Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada, de Rebecca Yarros, pertenece en cambio a Empíreo y a otra autora.",
+      "texto": "Las cenizas y el rey maldito continúa la historia iniciada en La serpiente y las alas de la noche, dentro de Reinos de Nyaxia. El pájaro y el corazón de piedra ocupa el tercer lugar de la serie y mantiene su universo vampírico. Este primer volumen introduce el Kejari y el conflicto entre Oraya y Raihn.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408303633",
+        "isbn-9788408314288",
         "isbn-9788408323594",
-        "isbn-9788408310129"
+        "isbn-9788408331490"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b78fefa920c7a024",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "884cbec73a7e8734",
+  "origen": "copilot-web"
 }

@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viaje interesa a lectores adultos que aceptan comenzar una novela sin información previa sobre su argumento. Eloy Moreno y Ediciones B han optado por reservar la historia para que cada persona forme su propia interpretación. La lectura comprende 432 páginas y está planteada sin una presentación anticipada de personajes o conflictos.",
+      "texto": "El viaje interesa a lectores adultos que disfrutan formando su propia interpretación sin conocer previamente el argumento. Eloy Moreno ha optado por mantener la historia en reserva para evitar que una presentación anticipada condicione la respuesta emocional de quien la lee.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "edad_recomendada"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El viaje plantea una relación con el lector basada en evitar explicaciones previas sobre la historia. La decisión de no adelantar acontecimientos pretende preservar las reacciones individuales ante lo narrado. El planteamiento concede importancia a la interpretación personal y al encuentro directo con el texto, sin orientar de antemano su lectura hacia un conflicto concreto.",
+      "texto": "El silencio previo a la lectura forma parte del planteamiento de El viaje. La novela concede especial importancia a la sensibilidad individual y deja que cada lector determine el significado de la historia sin recibir de antemano una interpretación de sus acontecimientos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando era divertido comparte la narrativa de Eloy Moreno y su interés por experiencias personales, mientras que El viaje reserva deliberadamente su argumento. El estuche Eloy Moreno reúne varias novelas del autor con conflictos relacionados con cambios vitales y verdades difíciles. Aquí la particularidad es comenzar sin una descripción que anticipe la historia.",
+      "texto": "Espinas en el aire también introduce un elemento de incertidumbre, aunque proporciona una situación concreta: Agatha Collins formula una pregunta a una radio antigua. El viaje lleva más lejos la reserva inicial y mantiene ocultos los acontecimientos que originan su historia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788413148779"
+        "isbn-9788491296027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "be8ae0d3a40fe113",
-  "origen": "copilot-web"
+  "origen": "chatgpt-web"
 }

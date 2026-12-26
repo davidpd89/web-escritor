@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Séptimo libro de Aventura Total, con Lía, Ulises, Urbe y Roxlo buscando a los padres de Urbe en Blastofia. Primeras lecturas lo ubica en 128 páginas, con el Libro de Eternia y el Diario de Ulises como partes añadidas.",
+      "texto": "El séptimo libro de Aventura Total continúa las misiones de Lía y Ulises para niños desde los 7 años. La búsqueda de los padres de Urbe conduce a una mina submarina de Eternia. La historia combina rescate, criaturas marinas y humor, con personajes y conflictos establecidos en entregas anteriores.",
       "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 128 páginas están recomendadas desde los 7 años y corresponden a una aventura continua dentro de Aventura Total. El volumen incorpora El Libro de Eternia, con información sobre lugares y criaturas, y El Diario de Ulises, que recupera los acontecimientos desde su perspectiva. Ambos complementos amplían la lectura de la misión principal.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aventura Total 6 - Reina Runa (Primeras lecturas) es el volumen anterior de Òscar Julve y Jaume Copons, centrado en la reina Runa. Este continúa hacia las minas de blastofio y el mensaje en eterniano antiguo.",
+      "texto": "Aventura Total 6 - Reina Runa precede directamente a esta misión y permite seguir el conflicto con la gobernante de Eternia. Blastofia continúa la aventura mediante un rescate en una mina submarina. Bitmax 18 también desarrolla una búsqueda relacionada con un personaje desaparecido, aunque utiliza otro universo y un formato de novela gráfica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788448873950"
+        "isbn-9788448873950",
+        "isbn-9788411583299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cef029b9ae28b9b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7e6a750c2250668b",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno de faros, de Jazmina Barrera, Araiz Mesanza, reúne 136 páginas en torno a los faros, publicadas por Libros del Zorro Rojo. Su forma de cuaderno invita a leer por partes y detenerse en cada faro. Quien busque una guía práctica de rutas o una novela encontrará un texto más reflexivo.",
+      "texto": "Quien lee ensayo íntimo y literatura marítima encontrará aquí faros recorridos como lugares de memoria. Jazmina Barrera mezcla viajes, lecturas y recuerdos, y Antonio Muñoz Molina subraya ese cruce entre faros reales, apagados e imaginados.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Araiz Mesanza acompaña el texto con imágenes difusas y húmedas, más sugerentes que descriptivas. Libros del Zorro Rojo lo publica el 11 de febrero de 2026 en 136 páginas, con esa luz tratada también como búsqueda visual.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "136 páginas en tapa blanda de Libros del Zorro Rojo se llevan bien de viaje y se leen en papel sin cargar un volumen grande. Permite marcar páginas y volver a un faro concreto. No hay versión para pantalla disponible.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Identidad, pérdida y construcción de la memoria se piensan desde arquitecturas que orientan frente al tiempo. El enfoque es fragmentario y personal, no un inventario: cada faro funciona como anclaje emocional y símbolo literario.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La reina de espadas (Narrativa), de Jazmina Barrera, comparte una de las firmas y se presenta como narrativa. Atlas de Xochimilco, de Jazmina Barrera, también es suya, aunque cambia el lugar y el enfoque anunciados.",
+      "texto": "La reina de espadas también parte de una obsesión de Jazmina Barrera, pero recrea la vida de Elena Garro en clave narrativa. Atlas de Xochimilco se centra en un territorio concreto y su tragedia, mientras aquí el recorrido salta entre costas y lecturas.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426430779",
@@ -36,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b982e0c4c68d5376",
+  "encargo": 2,
+  "fuente_hash": "f513470b8db92b6d",
   "origen": "meta-web"
 }

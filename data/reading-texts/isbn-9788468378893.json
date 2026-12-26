@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El efecto mariposa da título al número 7 de Investigato, en Lectura fácil, de Pierdomenico Baccalario. Quien sigue esa serie infantil de misterio y quiere el volumen 7 encuentra aquí esa entrega.",
+      "texto": "Desde los 3 años, los pequeños aficionados a los misterios pueden seguir una investigación protagonizada por Investigato. El detective es acusado de colaborar con una banda de pandas después de aceptar un maletín de Al Capón. La señorita Chinche y Gataoscura intervienen para ayudarlo a demostrar que ha sido víctima de una trampa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Edebé lo presenta en castellano con 48 páginas y tapa dura. Investigato. El efecto mariposa: 7 (Lectura fácil) no consta en otro formato en esta ficha.",
+      "modulo": "edad_y_formato",
+      "texto": "Investigato. El efecto mariposa está recomendado desde los 3 años y tiene 48 páginas en tapa dura. Pertenece a una colección de lectura fácil y desarrolla un misterio centrado en una acusación de robo. La presencia de animales detectives y la ayuda entre personajes acompañan una trama de investigación breve.",
       "evidencias": [
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Investigato. La comadreja del domingo: 8 (Lectura fácil), de Pierdomenico Baccalario, continúa la numeración de la serie. Comparte autor y colección Lectura fácil; se diferencia en el caso, la comadreja del domingo frente al efecto mariposa.",
+      "texto": "Investigato. La comadreja del domingo también presenta una investigación del mismo detective, pero parte de la muerte de un arquitecto. Pequeño Sherlock utiliza enigmas que el lector puede resolver junto a sus protagonistas. El efecto mariposa desarrolla una acusación falsa relacionada con un robo bancario y la necesidad de encontrar pruebas para desmontarla.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468378923"
+        "isbn-9788468378923",
+        "isbn-9788414359716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54c274e2db6f236d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c246d1b49204e29b",
+  "origen": "copilot-web"
 }

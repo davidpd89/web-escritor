@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Equipo Unicuerno, 2. La venganza del unicornio, de Alexis Frederick-Frost, encaja con lectores que buscan humor y aventuras en cómic. Sus 96 páginas lo hacen manejable para lecturas cortas, y quien no disfrute del humor en viñetas encontrará poco aquí.",
+      "texto": "Segunda entrega de cómic infantil centrada en los celos por el protagonismo. Raina, Shu, Nando y Lanitas chocan con la llegada de Johnny Unicornio, un recién llegado brillante que ante el público convierte la misión en un escaparate.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas resisten mejor el uso repetido y el préstamo entre lectores. En Kindle se lleva entero en el móvil para leer fuera de casa.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años encaja por su extensión breve de 96 páginas. La edición en tapa dura de 345 gramos y 15 × 21.5 cm ofrece un volumen ligero para releer viñetas en poco tiempo.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Equipo Unicuerno, 1. El ataque del kril (BOKATA BOOKS - Humor), de Alexis Frederick-Frost, comparte autor, equipo y tono humorístico, y sirve para empezar la serie. Equipo Unicuerno, 3. La guerra de los dientes (BOKATA BOOKS - Humor), del mismo autor, continúa con el mismo grupo en otra aventura.",
+      "texto": "Equipo Unicuerno, 1. El ataque del kril presenta el origen del grupo y el deshielo de Lanitas, mientras aquí el conflicto nace del ego y el escaparate. Equipo Unicuerno, 3. La guerra de los dientes conserva la comedia coral de Playa Estropajo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388034350",
@@ -36,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0a6fc102f434c10",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd18c41069b87dfd",
+  "origen": "gemini-web"
 }

@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Outline, de Michèle Fischels, pertenece al cómic y la novela gráfica, con una clasificación que también incluye narrativa juvenil y contemporánea. Sus 208 páginas corresponden a una obra dirigida al público juvenil que busca narrativa desarrollada mediante el lenguaje del cómic.",
+      "texto": "Lectores desde 14 años ante el fin del instituto reconocerán a Ben, Clara y Andreas en su último curso. Michèle Fischels dibuja silencios, distancia y preguntas sobre estudiar o irse de casa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reservoir Books publica Outline en tapa blanda, con 208 páginas en castellano. La obra de Michèle Fischels también aparece en formato Kindle, por lo que el catálogo recoge tanto la edición impresa como una alternativa digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de 14 años acompaña amores que se resquebrajan y amistades que se transforman sin explicaciones. No hay violencia señalada; lo delicado es nombrar emociones cuando el futuro irrumpe.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ben quiere exprimir instantes con Clara antes de que el tiempo los separe, mientras Andreas ya se distanció. Trazo elegante y paleta melancólica convierten la duda adolescente en materia narrativa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Outline puede compararse con Moheeb en el aparcamiento, de Clara Lodewick, dentro de una selección de narrativa gráfica. La diferencia identificable está en el enfoque de sus títulos: Outline utiliza un término abstracto, mientras que Moheeb en el aparcamiento sitúa a Moheeb en un espacio concreto.",
+      "texto": "Moheeb en el aparcamiento sigue a un adolescente refugiado en un centro de acogida. El iglú pregunta si un pasado enterrado cambia el presente; Outline se queda en el umbral de graduarse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419393760"
+        "isbn-9788419393760",
+        "isbn-9788418347986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbd9acc9887a7476",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2cc8750ec581ae17",
+  "origen": "meta-web"
 }

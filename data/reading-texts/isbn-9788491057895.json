@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título El largo adiós (Philip Marlowe 6): Ediciones icónicas identifica esta novela de Raymond Chandler como el n.º 6 de Philip Marlowe. Su clasificación como misterio la sitúa entre las lecturas de investigación criminal, con una referencia de serie que permite reconocer su posición antes de elegirla.",
+      "texto": "Sexta novela de Philip Marlowe, publicada en 1953, para lectores que entren en Raymond Chandler por amistad y lealtad más que por enigma puro. Terry Lennox, veterano con esposa multimillonaria asesinada, pide ayuda para llegar a Tijuana y compromete al detective.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Marlowe lleva a Lennox al aeropuerto de Tijuana y se vuelve cómplice tras asesinato de hija de Harlan Potter, magnate de prensa. Suicidio en México con confesión cierra caso sin escándalo, pero detective convencido de inocencia busca demostrarlo antes de más víctimas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 440 páginas de El largo adiós (Philip Marlowe 6): Ediciones icónicas se presentan en un libro de bolsillo de Penguin Clásicos. La encuadernación es de tapa blanda y el texto está en castellano; esta edición se identifica mediante el ISBN 9788491057895.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Estudio en escarlata: Ediciones icónicas y El largo adiós (Philip Marlowe 6): Ediciones icónicas comparten el ámbito del misterio y su pertenencia a Ediciones icónicas. La diferencia está en sus referencias narrativas: el libro de Raymond Chandler identifica expresamente a Philip Marlowe y el n.º 6, mientras que el de Sir Arthur Conan Doyle se presenta como Estudio en escarlata.",
+      "texto": "Violetas de marzo abre serie de Bernie Gunther de Philip Kerr como thriller histórico. El largo adiós presenta Marlowe ya en sexta entrega, entre Los Ángeles, prensa poderosa, Tijuana y México, con caso cerrado que sigue oliendo mal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491057888"
+        "isbn-9791370310578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e87de26a040496eb",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a0880460740efdf8",
+  "origen": "meta-web"
 }

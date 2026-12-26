@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amanda Black 5 - El tañido sepulcral (Juan Gómez-Jurado y Bárbara Montes), de Juan Gómez-Jurado y Bárbara Montes, encaja con lectores infantiles que disfrutan de la fantasía con aventuras y misterio en 208 páginas. Quien busque una novela para adultos encontrará aquí un tono y un público distintos.",
+      "texto": "Desde los 10 hasta los 12 años, la quinta entrega puede atraer a aficionados al suspense sobrenatural y las historias de zombis. Amanda debe investigar una amenaza que se extiende por distintas ciudades mientras afronta las responsabilidades asociadas a su condición de elegida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 208 páginas para la lectura repetida y el regalo. En Kindle se lleva entero en el móvil, y el audiolibro sirve para escucharlo en trayectos.",
+      "modulo": "edad_y_formato",
+      "texto": "La orientación de edad abarca de los 10 a los 12 años. Las 208 páginas incluyen ilustraciones de David G. Forés y situaciones inquietantes relacionadas con aparentes muertos vivientes y ciudades aisladas, en formatos de tapa dura, Kindle y audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "otros_papeles",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y serie con Amanda Black 1 - Una herencia peligrosa, aunque esta quinta entrega plantea un caso distinto. Frente a Amanda Black 2 - El amuleto perdido, cambia el enigma central y se mantiene la mezcla de fantasía y aventuras.",
+      "texto": "Amanda Black 4 - La Campana de Jade constituye la entrega inmediatamente anterior y comparte con esta aventura la importancia de la campana. El tañido sepulcral desarrolla las consecuencias sobrenaturales de su sonido mediante una crisis que afecta a poblaciones enteras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788417921378",
-        "isbn-9788418054327"
+        "isbn-9788418688270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "653a0d0bea4ab6ad",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5d3a97a7b76f8ba1",
+  "origen": "chatgpt-web"
 }

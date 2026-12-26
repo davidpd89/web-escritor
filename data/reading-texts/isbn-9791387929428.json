@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Domingo Barbolla Camarero presenta a un monje errante en camino hacia la contemplación. La obra se sitúa en religión y espiritualidad y suma 160 páginas. Editorial Sindéresis la publica en castellano.",
+      "texto": "Resulta cercano a lectores de espiritualidad cristiana que buscan meditación en clave simbólica más que un tratado doctrinal. Domingo Barbolla Camarero escribe desde la figura de un prior que pierde sus muros. Pide una lectura pausada y receptiva.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Sindéresis edita El monje errante en tapa blanda con 160 páginas. Está en castellano, con fecha de 2026-01-05. No aparece Kindle ni audiolibro para el libro de Domingo Barbolla Camarero.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El texto gira en torno a la salida de una abadía digital tras un incendio onírico y al tránsito hacia la libertad interior. Sostiene el hilo mediante imágenes de amapolas, caminos y presencia divina. Prioriza el testimonio contemplativo sobre la argumentación académica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Camino a la libertad comparte la palabra camino en el título. El monje errante: camino hacia la contemplación precisa ese camino como contemplación y lo encarna en un monje errante.",
+      "texto": "A diferencia de 2050: Perspectivas para la Iglesia, no diagnostica el futuro institucional ni el debate eclesial global. Se aproxima a Carmen Hernández. Notas biográficas en su vocación religiosa, aunque prescinde del relato biográfico. Con Conociendo el que Te Guía difiere en el tono de voz y en la forma.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781365989513"
+        "isbn-9788413686349",
+        "isbn-9788422022046",
+        "isbn-9781735252957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4d7a06693e9bebe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b5e64e6cb7b68cc4",
+  "origen": "gemini-web"
 }

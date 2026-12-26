@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie Devil's Night de Penelope Douglas y quiere cerrar el arco. Nightfall (Devil's Night, 4) (Novela) tiene 736 páginas y está catalogado en romance; no encaja con quien no haya leído las entregas previas o busque otro género.",
+      "texto": "Cuarto tomo de Devil's Night para lectores desde 16 años que buscan el desenlace de la serie de Penelope Douglas. Sus 736 páginas encierra el choque entre Will Grayson y Emory en la mansión de Blackchurch.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda entre los formatos disponibles. Con 736 páginas en libro de bolsillo de Booket, es una edición voluminosa que ocupa bastante en bolso; su formato físico está pensado para lectura en casa y para conservar la entrega.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Señalado a partir de 16 años, trata encierro, rencor por grabaciones pasadas y escenas eróticas de tono gótico. La propia cubierta advierte de un planteamiento provocador y sin concesiones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "edicion"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sitúa a cinco retenidos sin escapatoria en una finca aislada donde una deuda del instituto vuelve a cobrarse. El conflicto surge de desconfiar de cada movimiento premeditado dentro del recinto.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título lo identifica como el n.º 4 de la serie, frente a Kill Switch (Devil's night 3) (Novela), de Penelope Douglas, que es la entrega inmediatamente anterior. Comparado con Estuche Devil's night (Corrupt, Hideaway, Kill Switch y Nightfall) (Novela), de Penelope Douglas, aquel reúne los cuatro títulos y este es solo Nightfall.",
+      "texto": "Toma el relevo directo de Kill Switch dentro de la misma escalada punitiva, pero concentra el tablero en el encierro de Blackchurch. Respecto a Credence, cambia el aislamiento familiar en montañas por un internado de represalias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326113",
-        "isbn-9788408319955"
+        "isbn-9788408319955",
+        "isbn-9788408325642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "139de78526b60399",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bf3757ea0289e7e7",
+  "origen": "gemini-web"
 }

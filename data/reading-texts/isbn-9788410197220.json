@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía que ya siguen la serie, porque el título lo identifica como el n.º 3. No es el punto de entrada más claro para quien empieza desde cero ni para quien busca una novela independiente de 384 páginas.",
+      "texto": "El tercer volumen de La era de huesos continúa el ascenso de Paige Mahoney al poder criminal de Londres. Recomendado desde los 12 años, interesa a lectores que siguen esta serie de fantasía distópica. La aparición de Senshield introduce una amenaza tecnológica contra la comunidad clarividente.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en libro de bolsillo, así que sus 384 páginas se leen en papel y caben mejor en una mochila que una edición grande. No hay Kindle entre los formatos disponibles para llevarlo en el móvil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años se recomienda esta entrega, marcada por las consecuencias de una batalla sangrienta y las luchas por el control del inframundo londinense. Paige Mahoney debe afrontar enemigos que buscan vengarse y una tecnología capaz de poner en peligro a los clarividentes. La violencia y la persecución sostienen su tono oscuro.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Paige Mahoney gobierna una población criminal después de romper con Jaxon Hall y sobrevivir a un enfrentamiento violento. Su nueva posición exige controlar alianzas y amenazas internas. La introducción de Senshield transforma el conflicto político en una lucha por la supervivencia de quienes poseen capacidades clarividentes.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Jorge Rizzo Tortuero firma la traducción de esta edición de bolsillo de La canción del mañana. El volumen contiene 384 páginas y corresponde a la tercera entrega de La era de huesos. Su formato permite continuar la historia de Paige Mahoney en una presentación más compacta que otras ediciones de mayor tamaño.",
+      "evidencias": [
+        "traduccion",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El Priorato del Naranjo (edición limitada) (Campaña Ahora por menos), de Samantha Shannon, porque comparte autora con este libro. Se diferencia en que este título se identifica como el n.º 3 de La Era de Huesos, mientras que el afín se presenta como edición limitada.",
+      "texto": "El Priorato del Naranjo también combina amenazas políticas, poderes extraordinarios y protagonistas que deben proteger a otros. La canción del mañana sitúa esos conflictos en el Londres criminal de una distopía tecnológica, mientras El Priorato del Naranjo desarrolla una fantasía épica de reinos enfrentados y dragones.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410197428"
@@ -35,6 +52,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee01894bd00c0354",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "57fc702da2e7ab3b",
+  "origen": "copilot-web"
 }

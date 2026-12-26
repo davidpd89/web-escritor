@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan la novela de Inma Pelegrín en una edición de 224 páginas de Lumen Press. Es una extensión contenida para leer en varias sesiones sin enfrentarse a un volumen largo. No encaja con quien espera un libro infantil, una guía práctica o una obra extensa para semanas de lectura.",
+      "texto": "Relato de iniciación áspero para quienes buscan misterio rural y tensión doméstica sin artificio policial. Inma Pelegrín firma 224 páginas en Lumen Press, en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fosca (Premio Lumen 2025) / Gloomy está en tapa blanda en Lumen Press. Con 224 páginas, se lleva fuera de casa sin cargar una cubierta dura y se guarda con facilidad en una estantería. Para regalar resulta ligero; para leer en el móvil no hay Kindle entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Tras una noche de verano que quiebra la casa de Gabi y su perra Sombra, el niño rastrea culpas entre los suyos. Con 249 g, figuró en el nº 279 en Ficción rural y de ciudades pequeñas el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Fosca (Premio Lumen 2025) (Narrativa), de Inma Pelegrín, por ser la referencia más cercana en título y autoría. La diferencia está en la edición y en el añadido Gloomy del título.",
+      "texto": "Fosca (Premio Lumen 2025) (Narrativa) corresponde a otra presentación de la misma novela de Inma Pelegrín. Limpia comparte el pulso de suspenso social y doméstico, con otro escenario y voz.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426431448"
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98fbe7b62990dfdc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "071c940fdab85462",
+  "origen": "gemini-web"
 }

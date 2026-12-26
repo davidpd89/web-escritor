@@ -1,46 +1,37 @@
 {
   "id": "isbn-9791387601706",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosa Lucas pone al señor Walker en el centro de Domando al señor Walker, una novela romántica de 424 páginas. El verbo domando anticipa una relación de resistencia con ese personaje nombrado.",
+      "texto": "Jefe frío y empleada caótica tras comprarse su empresa tecnológica de Londres sitúan a Rosa Lucas para lectores de romance de oficina. Charlie Kane, ingeniera informática de humor afilado, queda bajo Danny Walker, multimillonario y mejor amigo de su hermano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rosa Lucas aparece en Vera con una sola presentación impresa de Domando al señor Walker. Son 424 páginas en tapa blanda y en castellano, sin Kindle ni audiolibro entre los formatos disponibles. La fecha editorial registrada es el 2 de marzo de 2026 y el ISBN, 9791387601706.",
+      "modulo": "encaje_documentado",
+      "texto": "Años atrás Charlie intentó flirtear con Danny y fue rechazada de forma humillante; ahora despedirla o mantener distancias choca con una tensión que amenaza la oficina. Él controla poder y dinero con corazón blindado, ella reaparece como error del pasado irresistible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "sinopsis_editorial",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Convénceme (Phoebe), de Sara Cate, comparte el imperativo dirigido a otra persona que también sugiere Domando al señor Walker. Rosa Lucas nombra directamente al señor Walker, mientras Sara Cate deja el destinatario fuera del título.",
+      "texto": "Juego de mentiras también pone el romance bajo una regla fingida, fingir una relación, frente a la jerarquía laboral de aquí. El método Charlie comparte nombre de protagonista y doble vida, pero su fórmula de uno más dos cambia el triángulo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387787578"
+        "isbn-9788419702838",
+        "isbn-9788410425538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36f14478f13914a9",
+  "encargo": 2,
+  "fuente_hash": "68276060838a0a0e",
   "origen": "meta-web"
 }

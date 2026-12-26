@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieran mitología contada con humor e ilustraciones manga, en 224 páginas de Andrea Pau. Quien busque una versión clásica y solemne de esos relatos encontrará aquí el enfoque contrario ya desde el título.",
+      "texto": "Especialmente indicado para adolescentes que quieran descubrir la mitología griega mediante el humor y las ilustraciones manga. Sus dieciséis historias permiten acercarse a las aventuras de Hércules, Perseo o Ícaro desde una interpretación desenfadada de los personajes clásicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un libro con ilustraciones manga y facilita hojearlo y volver a las imágenes. Con 224 páginas, funciona bien como ejemplar para guardar o regalar a un lector juvenil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los 14 años, aborda episodios mitológicos protagonizados por divinidades vengativas y personajes impulsivos. La presentación humorística convive con conflictos relacionados con la venganza, las relaciones amorosas tóxicas y las consecuencias de decisiones temerarias.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación transforma dieciséis mitos griegos en relatos de tono irreverente acompañados por imágenes de estética manga. Las disputas entre divinidades, las pruebas heroicas y los comportamientos contradictorios de sus protagonistas proporcionan el material para una reinterpretación humorística.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuentos de hadas para adultos: 1 (Narrativa), Mitología (nada) clásica: Con ilustraciones manga. (Inclasificables) se dirige a un público juvenil y apoya el relato en ilustraciones manga. Frente a La vida de Violet (Narrativa), la diferencia está en el asunto mitológico y en el tono de humor.",
+      "texto": "Cuentos de hadas para adultos también altera las convenciones de las narraciones tradicionales mediante personajes fantásticos y situaciones inesperadas. Mitología (nada) clásica dirige esa irreverencia hacia los relatos griegos y añade un componente visual inspirado en el manga.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411367561",
-        "isbn-9788426434197"
+        "isbn-9788411367561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71c329c0651f8b20",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9c6b9f219f93e5eb",
+  "origen": "chatgpt-web"
 }

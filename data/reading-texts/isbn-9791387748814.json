@@ -1,44 +1,41 @@
 {
   "id": "isbn-9791387748814",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julen Azcona publica Cara de nube en Blackie Books como narrativa contemporánea. Son 352 páginas, una extensión media para una novela actual en castellano.",
+      "texto": "Novela coral de Julen Azcona para lectores de ficción contemporánea atraídos por secretos de infancia y reencuentros incómodos. En 352 páginas reúne a Markel y tres antiguos compañeros en el norte.",
       "evidencias": [
         "autores",
-        "titulo",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Blackie Books lo edita en tapa dura de 352 páginas y también en Kindle. Cara de nube no consta en tapa blanda ni en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Condiciona una beca artística en una casa solariega a levantar un montaje compartido sobre un episodio callado. El conflicto reside en confrontar la crueldad lúdica del pasado para sacar adelante la obra.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El orden natural del mundo, de Ben Brooks, comparte con Cara de nube un título de imagen amplia y abstracta. Julen Azcona lo concreta en un rostro y una nube, mientras Ben Brooks habla del mundo.",
+      "texto": "Dialoga con El niño que fuimos en el peso de las heridas infantiles, pero aquí el detonante es un encargo creativo en grupo y no la orfandad. Frente a Cosamala, cambia el crimen histórico por una memoria íntima en clave de misterio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388154591"
+        "isbn-9788432251436",
+        "isbn-9786073869799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a7882ee77e8d2f0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "87c8f13504dcf8b0",
+  "origen": "gemini-web"
 }

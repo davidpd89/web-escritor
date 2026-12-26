@@ -4,34 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thriller psicológico de 328 páginas firmado por Alex Michaelides, en libro de bolsillo de Penguin Bolsillo y clasificado por la editorial en misterio. Su catálogo afín lo sitúa junto a La paciente silenciosa (Best Seller | Ficción) y Las Doncellas (edición especial limitada Verano) (Campaña | Ahora por menos). Consta en Tapa blanda y Kindle, con fecha editorial 2025-07-17.",
+      "texto": "La furia interesa a lectores de thriller psicológico con sospechosos atrapados en un espacio aislado. Lana Farrar invita a sus amistades a una isla griega, donde un temporal impide la salida y resurgen antiguos resentimientos. La desaparición de una persona transforma la convivencia en una sucesión de engaños y venganzas.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
-        "autores",
-        "edicion",
-        "editorial",
-        "sinopsis_editorial",
-        "afines_catalogo",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La reunión organizada por Lana Farrar en su isla privada comienza como una escapada entre amigos y termina marcada por una desaparición. El viento que impide abandonar el lugar obliga a convivir a personas con conflictos pendientes. La novela utiliza el aislamiento y las relaciones deterioradas para desarrollar un misterio de engaños y posibles venganzas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a La paciente silenciosa (Best Seller | Ficción), comparte autor y misterio, con clasificación psicológica específica en este título. ADN (Jack Stapleton y Laurie Montgomery 5) (Best Seller | Ficción), de Robin Cook, aporta en cambio una serie numerada.",
+      "texto": "La furia comparte con La paciente silenciosa la investigación de comportamientos extremos vinculados a secretos personales. La paciente silenciosa se centra en el silencio de una mujer tras un asesinato; La furia reúne a antiguos amigos en una isla griega donde el aislamiento hace aflorar rivalidades. Ambas incluyen referencias al hospital The Grove.",
       "evidencias": [
-        "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466351935",
-        "isbn-9788483462485"
+        "isbn-9788466351935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b12e7cf8b0916c6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b39811ef9364eb4f",
+  "origen": "copilot-web"
 }

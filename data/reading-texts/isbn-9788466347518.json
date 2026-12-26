@@ -4,33 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sapiens. De animales a dioses ocupa el primer lugar de una serie de tres libros de Yuval Noah Harari, según la ficha de Amazon. Su enfoque es la historia de la humanidad, tratada desde la ciencia, la historia y el ensayo. Esta edición de Penguin Bolsillo tiene 496 páginas.",
+      "texto": "Primer volumen de Sapiens para lectores que quieren un mapa único de cómo la biología, la moneda y los relatos colectivos moldearon nuestra especie. Yuval Noah Harari cuenta con traducción de Joandomènec Ros i Aragonès y el nº 1 en Biología el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
         "saga_amazon",
+        "autores",
         "sinopsis_editorial",
+        "traduccion",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Bolsillo de Penguin Bolsillo de 496 páginas, 340 g y medidas de 12.6 × 2.7 × 19 cm, traducido por Joandomènec Ros i Aragonès. Abre Sapiens como tomo 1 de 3 y figura en el nº 1 en Biología el 26 de diciembre de 2026, también disponible en tapa blanda, Kindle y audiolibro.",
+      "evidencias": [
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso",
+        "traduccion",
+        "saga_amazon",
+        "mas_vendidos_amazon",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ordena la trayectoria humana en torno a los giros cognitivo, agrícola y científico para discutir burocracia, imperios y felicidad. Cruza datos de biología, antropología y economía.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sapiens (edición limitada): Breve historia de la humanidad (Campaña Ahora por menos) comparte con este volumen la obra histórica de Yuval Noah Harari, pero corresponde a otra edición. Sapiens. Una historia gráfica 1 - El nacimiento de la humanidad ofrece una aproximación gráfica a ese mismo ámbito, con David Vandermeulen y Daniel Casanave junto a Harari.",
+      "texto": "Comparte con Homo Deus (edición limitada · Verano) la ambición panorámica y el estilo divulgativo de su autor. Difiere de Nexus al centrarse en los cimientos evolutivos y no en la arquitectura de las redes informativas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466380461",
-        "isbn-9788418006814"
+        "isbn-9788466391658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0eb9664bd4dfa94",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0726fe03836dbec4",
+  "origen": "gemini-web"
 }

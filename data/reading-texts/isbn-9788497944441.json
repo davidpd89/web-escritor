@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obras completas de Sherlock Holmes reúne en un solo volumen la obra de Arthur Conan Doyle sobre Sherlock Holmes. Sus 1712 páginas responden a quien quiere el conjunto, no un caso suelto.",
+      "texto": "A partir de 10 años, esta recopilación interesa a lectores que desean disponer de las aventuras de Sherlock Holmes en un único volumen. Reúne novelas y relatos del detective creados por Arthur Conan Doyle. Su extensión de 1712 páginas favorece la lectura por entregas y la consulta de investigaciones concretas.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Edimat Libros publica 1712 páginas en tapa dura. La otra opción citada es Kindle, sin tapa blanda ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 10 años, aunque las 1712 páginas pueden exigir una lectura prolongada. Se trata de ficción detectivesca centrada en investigaciones criminales. Los asesinatos y situaciones de peligro propios del género pueden resultar delicados para lectores infantiles especialmente sensibles.",
       "evidencias": [
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen reúne la producción narrativa dedicada a Sherlock Holmes, formada por novelas y numerosos relatos. Su interés reside en seguir al mismo detective a través de investigaciones diferentes. La estructura recopilatoria permite alternar lecturas independientes con un recorrido completo por el personaje.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Sherlock Holmes (Clasicos) acota la lectura a las aventuras, frente a las obras completas de este volumen. Estudio en escarlata (Biblioteca Sherlock Holmes) nombra un título concreto dentro de Biblioteca Sherlock Holmes.",
+      "texto": "Escándalo en Bohemia presenta una investigación individual que comienza con la visita de un hombre enmascarado. El pack Sherlock Holmes Obras Completas también reúne todas las aventuras, pero las distribuye en libros de bolsillo. Obras completas de Sherlock Holmes concentra el recorrido detectivesco en un volumen extenso de tapa dura.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408255093",
-        "isbn-9791399119756"
+        "isbn-9791370310066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e7b128780c79638",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "606a6c4b3a438cbc",
+  "origen": "copilot-web"
 }

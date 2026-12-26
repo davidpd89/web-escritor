@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mensaje: 1 abre la referencia a Clásicos de la literatura portuguesa desde el cómic y la novela gráfica, con Ricardo Belo de Morais. También se clasifica en poesía, una doble adscripción que define su lectura. Son 64 páginas, extensión breve para ese cruce entre clásico portugués y viñeta.",
+      "texto": "La adaptación gráfica de Fernando Pessoa resulta recomendable para lectores interesados en la poesía y el simbolismo histórico. Su tratamiento de las leyendas portuguesas permite acercarse al pensamiento del escritor mediante un lenguaje narrativo que combina imágenes, mitología y memoria nacional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las expediciones marítimas, los héroes legendarios y la figura del rey Sebastián construyen un recorrido simbólico por el pasado portugués. La narración gráfica utiliza estos motivos para explorar la formación de una identidad colectiva y las aspiraciones espirituales de un pueblo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Flores del Mal, de Charles Baudelaire, acerca otro clásico poético al lector de Mensaje. Ricardo Belo de Morais trabaja desde la literatura portuguesa; Baudelaire queda identificado por sus flores del mal.",
+      "texto": "Como si nunca hubieran sido también emplea el lenguaje del cómic con una intención lírica. Mientras sus páginas denuncian la tragedia de los refugiados en el Mediterráneo, Mensaje utiliza la expresión poética y visual para examinar los mitos históricos de Portugal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781387887804"
+        "isbn-9788417511036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e5efffdc0ce6654",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a65997f0f80e009e",
+  "origen": "chatgpt-web"
 }

@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños y niñas interesados en el manga que buscan entretenimiento fuera de las pantallas. Su finalidad recreativa lo distingue de los libros infantiles centrados en contenidos curriculares.",
+      "texto": "A partir de 6 años, convence a pequeños aficionados al cómic japonés que quieran practicar trazos y rompecabezas en papel. Luke Clover y Mapy Hernández firman 160 páginas, nº 5958 en Libros de humor para niños el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 160 páginas y permite disfrutar del entretenimiento propuesto sin utilizar dispositivos electrónicos. El soporte físico facilita su uso durante desplazamientos y momentos de ocio.",
+      "modulo": "como_se_utiliza",
+      "texto": "Alterna pruebas sobre títulos conocidos, crucigramas, chistes y ejercicios de dibujo o papiroflexia. Funciona como cuaderno de apoyo en trayectos o descansos fuera de las pantallas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 160 páginas, 220 gramos y tapa blanda encajan con la franja desde los 6 años sin exigir mesa fija. El volumen de Destino Infantil & Juvenil mantiene un tamaño compacto para llevar.",
+      "evidencias": [
         "numero_paginas",
-        "titulo"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Libro Antiaburrimiento: Especial Manga / The Anti-Boredom Activity Book. Manga Edition comparte la temática manga y la autoría de Luke Clover. La diferencia está en la presentación del título en español e inglés y en la participación de Mapy Hernández en la obra de Destino Infantil & Juvenil.",
+      "texto": "Frente a El libro antiaburrimiento. Especial videojuegos, volcado en enigmas de consola y mundos digitales, este tomo traslada los retos al dibujo y la cultura manga. Conserva la misma mecánica de pasatiempos de Luke Clover y Mapy Hernández.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788408271864",
         "isbn-9786073950060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c012df4e56f473c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "2767a7db5a62c1de",
+  "origen": "gemini-web"
 }

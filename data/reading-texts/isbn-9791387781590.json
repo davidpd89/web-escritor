@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien ya sigue esta serie de manga, porque el título lo identifica como el n.º 02/03. No encaja como primera lectura si se busca empezar desde el principio o un tomo autoconclusivo.",
+      "texto": "La segunda entrega de ¡Brilla en el escenario! interesa a jóvenes desde los 14 años que disfrutan de historias sobre teatro escolar. Asahi y sus compañeros deben preparar otra representación después del Encuentro Regional. Las opiniones recibidas sobre su trabajo afectan especialmente a Botan, responsable del guion, y añaden tensión a la organización del grupo.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda con 178 páginas, un tomo manejable para continuar la colección en papel. Los formatos disponibles no incluyen versión digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada desde los 14 años y presenta conflictos habituales de un grupo artístico escolar. La presión de preparar una obra en un mes y el disgusto de Botan ante las encuestas del Encuentro Regional introducen frustración e inseguridad. El contenido delicado se relaciona con las críticas y las expectativas sobre el rendimiento personal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Club de Teatro debe organizar una representación para el festival cultural poco después de terminar su participación en el Encuentro Regional. El plazo de un mes obliga a decidir qué obra preparar y cómo repartir el trabajo. La lectura de las encuestas por parte de Botan introduce un conflicto entre la valoración externa y la confianza del grupo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con ¡Brilla en el escenario! nº 01/03: 1 (Manga Josei), de Shou Harusono, que es el arranque de la serie. También se acerca a ¡Brilla en el escenario! nº 03/03: 3 (Manga Josei), que queda como continuación posterior.",
+      "texto": "El primer tomo de ¡Brilla en el escenario! presenta la llegada de Asahi al Club de Teatro y su preocupación por actuar con escasa preparación. El tercero desarrolla una audición y la despedida de los estudiantes de último curso. Esta segunda entrega se concentra en las críticas recibidas durante el Encuentro Regional y en el plazo de un mes para preparar una función destinada al festival cultural.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791387779368",
-        "isbn-9791387919238"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e2c1ec8acec9ec3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9a769e72b198b218",
+  "origen": "copilot-web"
 }

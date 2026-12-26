@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gusao continúa The Dangerous Convenience Store y el título lo identifica como el n.º 06, con romance y formato manhwa. Quien no haya leído las entregas anteriores entra en la serie por un punto avanzado.",
+      "texto": "Tomo 6 de 6, lectoras del romance BL coreano cerrarán historia de Gunwoo y Euijoon en 272 páginas. A partir de 14 años, Gunwoo espera reencuentro mientras Euijoon lo aleja con corazón cerrado con llave.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edad_recomendada",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 14 años para un cierre romántico adulto de 272 páginas, final de serie. Dolor de tres años, espera en silencio y valor para caminar hacia felicidad marcan sensibilidad emocional.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "272 páginas en tapa blanda dan un tomo grueso para leer en casa apoyado en la mesa. Sin Kindle en los formatos, las viñetas se disfrutan solo en el ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Gunwoo esperó reencuentro mientras Euijoon lo alejaba; como hace tres años, se queda a su lado en silencio. Comprender que dolor venía de amor verdadero permite caminar paso a paso.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A Business Proposal nº 08: 8 (Manhwa) también es manhwa seriado, pero de Narak, Perilla y Haehwa. The Dangerous Convenience Store nº 06: 6 (Manhwa) mantiene en cambio la autoría de Gusao y su propia serie.",
+      "texto": "The Dangerous Convenience Store nº 05 deja a Euijoon tres años después de desaparición de Gunwoo, antes de este cierre. Cherry Blossoms After Winter nº 01 empieza otro manhwa coreano romántico desde el inicio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387781552"
+        "isbn-9791387781538",
+        "isbn-9788411619585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a03e3245164960ca",
+  "encargo": 2,
+  "fuente_hash": "936f81482afca963",
   "origen": "meta-web"
 }

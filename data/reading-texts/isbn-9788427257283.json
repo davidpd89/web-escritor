@@ -4,20 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segunda entrega de Abre el misterio para lectores infantiles que prefieren decidir el rumbo de una pesquisa en 200 páginas. Carlos G. Gurpegui sitúa la trama en las Patiolimpiadas junto a Pepe, Guille, Lis y Lola.",
+      "texto": "A partir de 9 años, convence a quienes disfrutan resolviendo casos en medio de una competición escolar. La agencia De Pista en Pista investiga irregularidades en las Patiolimpiadas con Pepe, Guille, Lis y Lola.",
       "evidencias": [
-        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 200 páginas en tapa blanda y 505 g piden lectura pausada para ir abriendo capítulos sellados. La franja desde 9 años encaja con el seguimiento de pistas y el orden de decisiones.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abre el misterio 1 - El robo de las croquetas comparte el equipo de agencia y el formato de enigmas encadenados, pero arranca con un hurto gastronómico. Cazadores de leyendas 1 - El Dragón de Sierra Morena mantiene la elección del lector en un marco legendario distinto.",
+      "texto": "Con Abre el misterio 1 comparte equipo investigador y mecánica de enigmas, aunque allí el foco es una desaparición culinaria. En Cazadores de leyendas 1 el lector decide la aventura con un tono más legendario, manteniendo la autoría de Carlos G. Gurpegui.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788427256644",
@@ -27,7 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58caf7d7b4681aee",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "4575227dfcd12f82",
+  "origen": "gemini-web"
 }

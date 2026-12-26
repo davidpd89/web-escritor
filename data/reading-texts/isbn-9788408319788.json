@@ -4,53 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Invocación llega como cuarta entrega de Crónicas Vampíricas según su título, después de las tres anteriores de la serie. L. J. Smith lo sitúa entre Fantasía, Romantasy, Romance y Juvenil, con 256 páginas en castellano.",
+      "texto": "Quienes hayan seguido las tres entregas anteriores de Crónicas Vampíricas encontrarán aquí una nueva amenaza sobrenatural. El protagonismo de Bonnie y la necesidad de recuperar la colaboración entre los hermanos Salvatore aportan continuidad a los conflictos de la saga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los sueños amenazantes y la aparición de una presencia maligna intensifican el componente sobrenatural de esta novela recomendada desde los 14 años. La posibilidad de perder a personas importantes y el resurgimiento de antiguas rivalidades añaden tensión emocional.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bonnie adquiere una responsabilidad decisiva cuando recibe una advertencia de Elena mientras duerme. El regreso de Stefan plantea un conflicto doble: detener la amenaza que acecha al pueblo y superar las diferencias personales que dificultan la cooperación entre los hermanos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Colección Especial y precio especial identifican esta tirada limitada de Invocación, cuarta entrega de Crónicas Vampíricas. Booket la publica como libro de bolsillo de 256 páginas en castellano.",
+      "texto": "Gemma Gallart firma la traducción de esta edición limitada de Invocación, publicada el 6 de mayo de 2026. Booket presenta el cuarto volumen de Crónicas Vampíricas en una edición de bolsillo que consta de 256 páginas.",
       "evidencias": [
+        "traduccion",
         "titulo",
-        "editorial",
+        "fecha_publicacion",
         "edicion",
         "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket ofrece Invocación en libro de bolsillo de 256 páginas, además de Kindle y audiolibro. L. J. Smith no tiene tapa dura entre los formatos disponibles de Crónicas Vampíricas en esta edición.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Furia (Crónicas vampíricas, 3) (Novela) precede en numeración a Invocación, cuyo título lo identifica como el n.º 4 de Crónicas Vampíricas. L. J. Smith mantiene la misma serie vampírica, con Furia como entrega anterior e Invocación en Colección Especial.",
+      "texto": "Furia es la entrega inmediatamente anterior a Invocación dentro de Crónicas Vampíricas. Conviene completar primero ese tercer volumen para seguir la continuidad de los personajes y llegar al nuevo conflicto sobrenatural que obliga a Bonnie a solicitar el regreso de Stefan.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408317982"
+        "isbn-9788408316374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9d5c6b330c5f2b2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "92628db1c6b27105",
+  "origen": "chatgpt-web"
 }

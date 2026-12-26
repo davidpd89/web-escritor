@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wanda y Peter Parker como hermanos es la hipótesis de ¿Qué pasaría si Wanda y Peter Parker fueran hermanos?: Narrativa (Marvel. Narrativa juvenil). Seanan McGuire y Marvel firman esta narrativa juvenil de aventuras.",
+      "texto": "Desde 14 años, encaja con seguidores de Marvel que buscan variantes familiares antes que continuidad canónica. Seanan McGuire imagina en 384 páginas a Wanda y Peter Parker criados bajo el mismo techo en Queens.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros Disney publica ¿Qué pasaría si Wanda y Peter Parker fueran hermanos?: Narrativa (Marvel. Narrativa juvenil), de Seanan McGuire y Marvel, en tapa blanda. Son 384 páginas en castellano, con fecha editorial del 22 de julio de 2026 e ISBN 9788410362536. Kindle y audiolibro no acompañan a esta novela juvenil sobre Wanda y Peter Parker como hermanos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 14 años, mezcla acción urbana con duelo familiar, sospecha y referencias explícitas a sangre. El golpe emocional pesa tanto como los combates cuando una tragedia deja a Wanda sola y a Peter sumido en su propio luto. Conviene tenerlo en cuenta si se busca fantasía juvenil ligera sin pérdidas duras.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Parte de una ucronía doméstica en Queens donde los poderes de Wanda estallan junto a su hermano adoptivo y bajo la tutela del Doctor Strange. El conflicto se tensa tras un encuentro con Pietro que quiebra su historia conocida y obliga a elegir entre el hogar y una verdad distinta. Son 384 páginas de Seanan McGuire y Marvel, con traducción de Clara María González García.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "autores",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Qué pasaría si el Doctor Doom dominara el Multiverso? también parte de una hipótesis, centrada en el Doctor Doom y el Multiverso. Spider-Man. Cuentos de 5 minutos. Listo para la acción reduce el formato a cuentos de 5 minutos.",
+      "texto": "Dialoga con ¿Qué pasaría si el Doctor Doom dominara el Multiverso? por reescribir piezas conocidas del catálogo. Cambia el tono: esta novela de Libros Disney apuesta por el drama familiar, frente al giro de poder de Marvel.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362697",
-        "isbn-9788416914609"
+        "isbn-9788410362697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e00e832bc1743b1b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "01e7da84ccb66b08",
+  "origen": "gemini-web"
 }

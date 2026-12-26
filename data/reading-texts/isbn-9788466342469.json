@@ -4,23 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Judíos, moros y cristianos y otros escritos de viaje (Contemporánea | Narrativa) suma 720 páginas de Camilo José Cela en Penguin Bolsillo. La editorial lo incluye en historia y viajes, y Amazon lo sitúa en Ocio y viajes > Viajes > Guías turisticas.",
+      "texto": "Interesa a lectores de Camilo José Cela que siguen su vagabundaje por Segovia, Ávila y el Pirineo catalán. Reúne Judíos, moros y cristianos, de 1956, y Viaje al Pirineo de Lérida, de 1965, más piezas sobre Guadarrama, Madrid y Barcelona. Son 720 páginas para leer por territorios, no de una sentada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "autores",
-        "editorial",
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Segovia y Ávila en un libro, El Pallars Sobirà, el Valle de Arán y Ribagorza en el otro, ordenan el recorrido a pie. Cela atiende a paisajes y personas, pero también a los modismos de Castilla la Vieja y del Pirineo catalán. El enfoque convierte el viaje en documento histórico, humano y lingüístico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viaje a la Alcarria seguido de Nuevo viaje a La Alcarria (Contemporánea | Narrativa) nombra un territorio concreto, La Alcarria, en su propio título de catálogo. Judíos, moros y cristianos y otros escritos de viaje (Contemporánea | Narrativa) anuncia en cambio varios escritos de viaje reunidos en 720 páginas.",
+      "texto": "Viaje a la Alcarria seguido de Nuevo viaje a La Alcarria concentra la España rural en un territorio y su regreso posterior. Judíos, moros y cristianos y otros escritos de viaje amplía el mapa a Castilla la Vieja, el Pirineo, Guadarrama, Madrid y Barcelona. Aquí manda la suma de rutas y épocas, de 1952 a 1970.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466349307"
@@ -29,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ced2f47f52816bb",
+  "encargo": 2,
+  "fuente_hash": "46e689adf9d0b488",
   "origen": "meta-web"
 }

@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres misterios con animales detectives ofrecen una lectura para niños aficionados al humor y las aventuras. Rock, Rizos, Piruetas, Mensa y GranPapada investigan un nido desaparecido y la identidad de Niña X. La búsqueda de la familia de Mensa añade un conflicto personal a las peripecias del equipo.",
+      "texto": "Recomendado para niños de 7 años en adelante que disfrutan descubriendo pistas y resolviendo misterios con personajes animales. La tercera aventura de Pandilla Paloma incorpora, junto a sus investigaciones humorísticas, la incertidumbre de Mensa respecto al paradero de su familia.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Pandilla Paloma 1 - El misterio de las migas de pan también presenta tres casos protagonizados por el mismo equipo, pero se ocupa de desapariciones de comida y murciélagos. El misterio del ladrón de nidos incorpora la búsqueda familiar de Mensa. Los dos combinan investigaciones insólitas con humor protagonizado por aves.",
+      "modulo": "edad_y_formato",
+      "texto": "El volumen de 224 páginas ofrece tres investigaciones que pueden leerse de manera sucesiva. La desaparición del nido de buitre y las preguntas alrededor de Niña X permiten establecer metas de lectura concretas para niños que están consolidando su autonomía lectora.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pandilla Paloma 4 - El misterio de la rana invisible continúa la reinterpretación humorística del comportamiento de las palomas como actividad detectivesca. La tercera entrega concede especial importancia a los orígenes familiares de Mensa, además de presentar dos enigmas que requieren la intervención del equipo.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448873554"
+        "isbn-9788448871789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "019dfe644508d694",
-  "origen": "copilot-web"
+  "fuente_hash": "cb3988a9e79a378c",
+  "origen": "chatgpt-web"
 }

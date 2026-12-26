@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Francisco Ferrándiz firma El juicio del agua (Novela histórica), novela de ambientación histórica y aventuras publicada por Grijalbo. Sus 672 páginas exigen una lectura adulta de largo recorrido. La fecha editorial es el 22 de julio de 2026.",
+      "texto": "Atrae a lectores de intrigas feudales y grandes frescos medievales con venganza contenida. Juan Francisco Ferrándiz despliega en 672 páginas el destino de Robert de Tramontana y Blanca tras 1170.",
       "evidencias": [
         "autores",
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo ofrece El juicio del agua (Novela histórica) en tapa blanda y en Kindle. La edición impresa de Juan Francisco Ferrándiz suma 672 páginas en castellano. Audiolibro no figura junto a esos dos formatos del 22 de julio de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Una inmersión en agua helada marca a dos familias rivales y empuja al perdedor hacia el estudio jurídico en Barcelona y Bolonia. El conflicto mezcla pleitos, memoria afectiva y un manuscrito antiguo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Lonja de la Seda (Novela histórica), también de Juan Francisco Ferrándiz, traslada el foco a la Lonja de la Seda. El elefante de marfil (Novela histórica), de Nerea Riesco, cambia de autoría manteniendo la novela histórica.",
+      "texto": "Se enlaza con La Lonja de la Seda por situar el pulso moral en ciudades catalanas y levantinas de Grijalbo. Cambia el siglo y el oficio: aquí pesa el jurista del XII, frente al cantero de la Valencia del XV.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425371684",
-        "isbn-9788425374593"
+        "isbn-9788425371684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17da5db22ab1788a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c9d03f530e5c0c5a",
+  "origen": "gemini-web"
 }

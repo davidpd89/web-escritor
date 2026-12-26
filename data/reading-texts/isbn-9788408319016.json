@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen las aventuras de Los Once y disfrutan del cómic con superhéroes y fútbol. El título lo identifica como el n.º 11, así que conviene haber leído antes la serie. Quien busque una historia autoconclusiva o fuera del universo de Roberto Santiago y Eduardo de los Santos Molina encontrará aquí una continuación, no un punto de partida.",
+      "texto": "A partir de los 9 años, se recomienda a lectores aficionados al fútbol que ya conocen las aventuras de Los Once. Esta undécima entrega combina la rivalidad deportiva con una conspiración contra los mutantes y las dificultades emocionales de una posible mudanza familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas resultan manejables para llevarlo al colegio o leerlo en casa. En Kindle se lleva entero en el móvil y ocupa menos espacio en la mochila. La elección depende de si se prefiere pasar las páginas en papel o leer en pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 336 páginas ofrecen una aventura extensa para niños desde los 9 años acostumbrados a seguir historias por entregas. Disponible en tapa blanda y Kindle, combina los conflictos propios de un equipo escolar con amenazas fantásticas de mayor alcance.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Once 10. El brazalete dorado (Superhéroes Roberto Santiago) es la entrega anterior y comparte autores y equipo protagonista con este volumen. Los Once 9. La jugadora que invocaba la tormenta (Superhéroes Roberto Santiago) pertenece a la misma serie y mantiene la mezcla de aventuras y superhéroes para quien siga el orden.",
+      "texto": "El brazalete dorado recoge las consecuencias de un torneo anterior y presenta una reliquia vinculada a Moctezuma. El gol número once devuelve el protagonismo a la competición escolar, aunque incorpora amenazas políticas y experimentos dirigidos contra los mutantes.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408299479",
         "isbn-9788408311072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0243a68aed6e8b3c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1b32346a9eb84bef",
+  "origen": "chatgpt-web"
 }

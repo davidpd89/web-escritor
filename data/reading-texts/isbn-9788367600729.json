@@ -4,17 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños que se fijan en puertas, motores traseros y formas de coches clásicos tienen una página por vehículo. Ford Mustang, Volkswagen Escarabajo, Jaguar E-Type y DeLorean se presentan con relatos breves e ilustración a página completa.",
+      "texto": "De 3 a 8 años, gustará a pequeños aficionados a los coches que sienten curiosidad por sus formas y mecanismos. Modelos como el Ford Mustang y el Volkswagen Escarabajo permiten introducir la historia del automóvil mediante características visuales fáciles de reconocer.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Cómo dibujar cualquier cosa para niños propone 365 motivos paso a paso desde los 5 años. Este libro se mira y se lee: cada clásico, del Citroën DS en un café parisino al Land Rover Defender, ocupa historia e ilustración enfrentadas.",
+      "modulo": "edad_y_formato",
+      "texto": "Cada automóvil dispone de una página narrativa y otra enfrentada con un dibujo de gran tamaño. Esta distribución, a lo largo de 32 páginas, facilita que los niños observen detalles como las puertas, la carrocería o la posición del motor durante la lectura acompañada.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo dibujar cualquier cosa para niños comparte el interés por la observación de formas mediante ilustraciones. Su finalidad es enseñar a reproducir figuras siguiendo instrucciones gráficas, mientras que El pequeño libro de los coches legendarios utiliza dibujos a lápiz para conocer automóviles históricos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788498748239"
@@ -24,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b83991559e3983c7",
-  "origen": "meta-web"
+  "fuente_hash": "af848dcbd5caf2b8",
+  "origen": "chatgpt-web"
 }

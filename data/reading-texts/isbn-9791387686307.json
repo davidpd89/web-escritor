@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarenta páginas sitúan La gran aventura jamás contada (Loes Riphagen) en la lectura infantil breve de aventuras. Loes Riphagen firma una propuesta incluida por Editorial Kókinos en infantil.",
+      "texto": "Álbum de 3 a 6 años para pequeños lectores que disfrutan de mudanzas disparatadas tras perder su refugio. Loes Riphagen guía a Gusano y a sus compañeros cuando alguien levanta su piedra, con traducción de Sven Tuytens. Marcó el nº 1638 en Libros infantiles sobre la amistad el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Kókinos registra La gran aventura jamás contada (Loes Riphagen) como Tapa dura · Editorial Kókinos, con ISBN 9791387686307. Son 40 páginas en castellano para un título incluido en infantil y aventuras. La fecha editorial es el 6 de mayo de 2026 y no hay Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 40 páginas y 460 g en 22 × 1 × 27 cm se adaptan al tramo de 3 a 6 años y a la lectura en compañía. Editorial Kókinos lo publica solo en tapa dura, sin edición electrónica.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "isbn13",
         "numero_paginas",
-        "categorias",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Coco y Nina - El guante perdido, prescinde de solapas mecánicas para sostener un trayecto continuo de grupo. Frente a Feti y el plástico indestructible, cambia los superpoderes de viñeta por el humor de travesía.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410255425",
+        "isbn-9788448875572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b6f4821e6b42531",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b534767862974529",
+  "origen": "gemini-web"
 }

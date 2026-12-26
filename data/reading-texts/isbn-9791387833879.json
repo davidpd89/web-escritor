@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La épica germánica medieval define el público de El cantar de los nibelungos: El gran poema épico de la literatura germánica medieval (Clásicos). Sus 496 páginas y su condición de poema épico lo orientan hacia lectores adultos interesados en los clásicos y la literatura medieval. No responde a la búsqueda de una novela fantástica contemporánea, aunque comparte con la fantasía el interés por los relatos épicos.",
+      "texto": "Lectores de épica medieval que quieren Sigfrido, Crimilda, Brunilda y Atila tienen 496 páginas anotadas. Xavier Roca-Ferrer acerca una venganza de veinticinco años hasta la extinción de una raza.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 496 páginas, El cantar de los nibelungos: El gran poema épico de la literatura germánica medieval (Clásicos) se presenta en tapa blanda de Arpa Editores. El formato reúne el poema épico en un volumen físico que puede consultarse durante una lectura prolongada. Su extensión conviene tenerla en cuenta si se busca transportarlo habitualmente.",
+      "modulo": "encaje_documentado",
+      "texto": "Honor pagado con sangre y venganza sin perdón mueven esta máquina infernal de crimen. Herencia germánica y escandinava de migraciones bárbaras, se compara con el Poema del Mio Cid y el Cantar de Roldán.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción de Xavier Roca-Ferrer va en prosa y profusamente anotada, con introducción y comentarios críticos. Más de treinta manuscritos respaldan una versión pensada para el lector contemporáneo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cantar De Los Nibelungos (Narrativa), de Teresa Ballesteros, es la comparación más directa por compartir la referencia a los nibelungos. El cantar de los nibelungos: El gran poema épico de la literatura germánica medieval (Clásicos), de Xavier Roca-Ferrer, se presenta expresamente como poema épico medieval y tiene 496 páginas. La otra obra se identifica como narrativa, una diferencia de presentación que conviene considerar al elegir entre ambas.",
+      "texto": "Orlando furioso, de Ludovico Ariosto, se sitúa entre las cumbres literarias del Renacimiento. El cantar de los nibelungos es anterior en espíritu épico oral, sombrío y trágico, con crimen y venganza encadenados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483591130"
+        "isbn-9788483591130",
+        "isbn-9788467050486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b028e310c3fd8d4",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6f3065af25ebe751",
+  "origen": "meta-web"
 }

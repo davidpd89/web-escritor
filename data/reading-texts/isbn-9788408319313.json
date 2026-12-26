@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julie Soto inicia la Trilogía Evermore con Rose in chains, en 592 páginas de fantasía y romance. Crossbooks lo incluye en fantasía, romance y novela juvenil, como primer volumen antes de cualquier continuación.",
+      "texto": "Primer volumen de Trilogía Evermore desde los 16 años para quien lee romantasy de enemigos a amantes. Julie Soto captura a Briony Rosewood, princesa de Eversun, y la subasta a Toven Hearst. María Cárcamo Ramos traduce 592 páginas.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "traduccion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, guerra perdida, héroe muerto, captura y subasta de Briony pueden resultar duros. Despojo de magia y horrores en Bomard conviven con pasión que desafía reglas. Secretos de la familia Hearst sostienen esperanza y rebelión.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Eversun pierde ante Bomard y su princesa pasa a manos del enemigo Toven Hearst. Secretos familiares hacen pensar que ese enemigo puede ser única esperanza. Rebelión latente y pasión prohibida tiran en direcciones opuestas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) repite esta primera entrega en bolsillo, con la frase de romper las cadenas. Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción) es un segundo volumen, mientras Evermore empieza aquí.",
+      "texto": "Riftborne ofrece slow-burn, enemies to lovers y secretos que destruyen imperios. Rose in chains subasta a Briony Rosewood a Toven Hearst tras caer Eversun ante Bomard. Imperios en secreto frente a princesa capturada y sin magia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408331551",
-        "isbn-9788408322832"
+        "isbn-9791387949280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d026716276007fb6",
+  "encargo": 2,
+  "fuente_hash": "c0dfc80376a18b56",
   "origen": "meta-web"
 }

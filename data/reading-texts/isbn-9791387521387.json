@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Papiro de Derveni (Clásicos de la Literatura), de Alberto Bernabé y Valeria Piano, se sitúa en el estudio de un texto clásico relacionado con la filosofía y la religión. Su enfoque combina el interés por el pensamiento filosófico con las cuestiones religiosas asociadas al Papiro de Derveni. La obra pertenece a Clásicos de la Literatura.",
+      "texto": "Hallado en 1962 en Derveni, el libro extenso conservado más antiguo de Europa espera a lectores de pensamiento griego órfico. Alberto Bernabé y Valeria Piano explican plegarias, sacrificios y oráculos atribuidos a Orfeo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 536 páginas de Papiro de Derveni (Clásicos de la Literatura) se presentan en tapa blanda. Abada Editores publica esta edición en castellano de Alberto Bernabé y Valeria Piano. El volumen lleva el ISBN 9791387521387.",
+      "modulo": "esta_edicion",
+      "texto": "Edición bilingüe con traducción de Alberto Bernabé y Valeria Piano y comentario integral en 536 páginas de Abada. Desde 2015 el documento forma parte del Programa Memoria del Mundo de la UNESCO.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "traduccion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Explicar el rito desde punto de vista religioso-filosófico, no describirlo, mueve al autor antiguo. Cuestiones de siglos VI al IV a.C. iluminan tradición órfica frente a la ideología inaugurada por Homero.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Catolicismo romano y forma política: Römischer katholizismus und politische form (Clásicos - Clásicos del Pensamiento), de Carl Schmitt, comparte con Papiro de Derveni (Clásicos de la Literatura) el interés por las relaciones entre pensamiento y religión. La diferencia está en el objeto de estudio: Alberto Bernabé y Valeria Piano se ocupan del Papiro de Derveni, mientras que Carl Schmitt aborda el catolicismo romano y su relación con la forma política.",
+      "texto": "Las confesiones también es testimonio espiritual influyente, cristiano y de Agustín de Hipona en edición Lux. Catolicismo romano y forma política sigue a Carl Schmitt entre teología y filosofía política, lejos de Orfeo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430952045"
+        "isbn-9788430952045",
+        "isbn-9788428575928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c80e1402441dd1c4",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2167cd9fffaffcbd",
+  "origen": "meta-web"
 }

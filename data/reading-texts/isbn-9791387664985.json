@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Victoria Grace Elliott firma Conviértete en mi estrella: Un retelling del Fantasma de la Ópera (MAEVARed), una relectura juvenil del Fantasma de la Ópera. Quien busca romance contado en viñetas y una historia cerrada en 240 páginas tiene aquí esa combinación.",
+      "texto": "Novela gráfica juvenil para lectores que busquen romance de instituto con guiños a El fantasma de la ópera. Victoria Grace Elliott sitúa en 240 páginas a Erika entre recortes pop y ensayos teatrales.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Maeva publica Conviértete en mi estrella: Un retelling del Fantasma de la Ópera (MAEVARed) en tapa blanda. Son 240 páginas en ese formato, sin alternativa en tapa dura, Kindle o audiolibro entre los disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, con inseguridad social, ansiedad y dudas sobre el afecto correspondido en un instituto nuevo. La traducción de Cristina Zuil sostiene un tono luminoso sin dramatismo extremo a lo largo de 240 páginas. Conviene a lectores juveniles habituados a dramas escolares centrados en la autoestima.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Relee el mito operístico en clave escolar cuando Christian acepta protagonizar la obra escrita por Erika y sus recortes pop dan paso a un vínculo incierto. Victoria Grace Elliott articula en Ediciones Maeva una novela gráfica de 240 páginas sobre creación y afecto. El conflicto nace del temor a no merecer un vínculo sincero.",
+      "evidencias": [
+        "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 04/07: 4 (Manga Shojo), de Ai Yazawa, forma parte de una serie numerada, mientras Conviértete en mi estrella: Un retelling del Fantasma de la Ópera (MAEVARed) se presenta como retelling unitario. La nobleza de las flores, vol. 21 también remite a una entrega avanzada, frente al arranque sin numeración de Victoria Grace Elliott.",
+      "texto": "A diferencia de Nuestros días felices, vol. 2, situada en el tránsito universitario de una pareja asentada, aquí manda el tanteo del primer romance. Con Mirándote de perfil, vol.06 comparte timidez escolar, pero con otro formato de serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387780364",
-        "isbn-9791388495380"
+        "isbn-9791388495335",
+        "isbn-9791388495434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9fcf61925998db2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9e95002b8c24d670",
+  "origen": "gemini-web"
 }

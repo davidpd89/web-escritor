@@ -1,43 +1,38 @@
 {
   "id": "isbn-9791387787837",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprender a ganar (Phoebe) encaja con lectores de narrativa romántica y quienes buscan ampliar sus lecturas de Elsie Silver. Por su género, responde menos a los intereses de quienes prefieren historias centradas en la investigación criminal o el suspense.",
+      "texto": "El cuarto y último volumen de Gold Rush Ranch interesa a lectores adultos de romances condicionados por lealtades personales. La atracción hacia Nadia Dalca plantea un conflicto especialmente delicado por la amistad que une al protagonista con el hermano de ella.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Aprender a ganar (Phoebe) reúne 320 páginas en castellano. Su encuadernación flexible resulta práctica para quienes acostumbran a llevar sus lecturas fuera de casa o prefieren ocupar menos espacio en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "La narración en primera persona concede protagonismo a las contradicciones del hombre enamorado. El deseo sexual se enfrenta a su sentido de la amistad y al temor de perjudicar una relación personal que considera fundamental, creando una tensión basada en la culpa y la contención.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ganar a toda costa (Phoebe) y Powerless: Sin control: La saga Chestnut Springs: Libro 3 (Novela romántica) comparten autora con Aprender a ganar (Phoebe). El primero presenta una denominación editorial similar, mientras que el título del segundo lo identifica como el n.º 3 de una saga romántica.",
+      "texto": "Ganar al límite comparte una perspectiva masculina que expresa abiertamente la atracción física hacia una mujer. Allí interviene el desconocimiento de la identidad del narrador por parte de Violet Eaton; en Aprender a ganar, el obstáculo sentimental nace precisamente de los vínculos personales existentes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387787806",
-        "isbn-9791387739317"
+        "isbn-9791387787813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44d380cbb19f83ae",
+  "encargo": 2,
+  "fuente_hash": "ac8d8ed5f3fefbad",
   "origen": "chatgpt-web"
 }

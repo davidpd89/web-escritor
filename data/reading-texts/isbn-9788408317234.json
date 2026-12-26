@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Strawberry Moon. Coloring book (Libros ilustrados), de Laia López, encaja con público juvenil que busca un libro ilustrado para colorear. No es una novela para seguir una trama, sino un cuaderno de actividad de 96 páginas.",
+      "texto": "Desde los 12 años, Diana, Eiden e Isla vuelven en blanco y negro para quien ya conoce Strawberry Moon. También sirve de entrada pintando el campus y el mar, eligiendo colores y luces de cada escenario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Strawberry Moon. Coloring book (Libros ilustrados), de Laia López, viene en tapa blanda de Destino Infantil & Juvenil, con 96 páginas en castellano. Al ser un libro para colorear, el papel es el soporte de trabajo: se abre sobre la mesa, se apoya la mano y se colorea página a página. La tapa blanda lo hace ligero para llevarlo con los lápices y usarlo fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad marcada empieza en los 12 años para colorear ilustraciones de Laia López. No hay trama nueva que seguir: el trabajo está en decidir matices sobre el campus, el mar y los lugares de la bilogía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las ilustraciones icónicas se convierten en lienzo abierto, así que la lectura es manual y visual. Cada página pide completar el mundo de Diana, Eiden e Isla con color, en lugar de avanzar una historia escrita.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Laia López con Royalty witches 01. La esencia de la Aurora (Nuevo pvp): 1, escrito con Alena Pons. La diferencia está en el uso: Strawberry Moon. Coloring book (Libros ilustrados) se presenta como coloring book, mientras que aquel título se identifica como el n.º 1 de una serie.",
+      "texto": "Royalty witches comparte a Laia López y un mundo juvenil de fantasía, pero allí Emma, Kibibi y Lilith protagonizan una novela de acción. Taylor Swift: Un diario swiftie también es para completar, aunque gira sobre eras musicales y no sobre colorear.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467971675"
+        "isbn-9788419688422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaefecb8b78c0778",
+  "encargo": 2,
+  "fuente_hash": "cc48855f95f60e2f",
   "origen": "meta-web"
 }

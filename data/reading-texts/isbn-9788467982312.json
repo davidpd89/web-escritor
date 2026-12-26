@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nintendo firma El cuento de estela (Manga), de 112 páginas, para quien lee historias en viñetas y prefiere un tomo manejable. Quien busque solo texto, sin dibujos, o una novela larga tendrá que elegir otro libro.",
+      "texto": "A seguidores de Super Mario Galaxy que quieran leer el relato de Estela. Nintendo lleva a 112 páginas en tapa dura la historia de una joven y Destello vinculada al universo del juego.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El cuento de estela (Manga), de Nintendo, suma 112 páginas en tapa dura de Norma Editorial, una cubierta que aguanta mejor el uso repetido, el préstamo y el paso de manos que una flexible. El tomo se abre bien para seguir las viñetas y se guarda en la estantería sin deformarse tanto. Sin Kindle, quien lea manga en el móvil tendrá que quedarse con este ejemplar físico para seguir el cuento.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Super Mario - Super Mario Galaxy: ¡Mario despega!: Libro oficial de la película, de Nintendo, comparte autoría con El cuento de estela (Manga), pero no se presenta como manga. El Arte de Super Mario Odyssey (VIDEOJUEGOS), de Nintendo, pone el acento en el arte, mientras este título se anuncia como un cuento.",
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como extensión narrativa del videojuego para quienes ya conocen el lore de los Destellos. Norma Editorial lo presenta como objeto de lectura secuencial, más cercano a un cuento ilustrado largo que a una guía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Super Mario - Super Mario Galaxy: ¡Mario despega!, cambia la aventura coral de rescate por un cuento íntimo en formato manga. De Minecraft 09 le separa el tono de batalla contra jefes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419169204",
-        "isbn-9788467942767"
+        "isbn-9788467985375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8a15e163a0a2fa2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4e516457b2757665",
+  "origen": "gemini-web"
 }

@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Situaciones extremas centran Este libro es tu plan B: Manual de supervivencia para situaciones extremas, escrito por Paula Pozanco. Publicado por Bruguera el 2026-09-10, responde a consultas prácticas sobre supervivencia y tiempo libre.",
+      "texto": "Este libro es tu plan B interesa a quienes quieren prepararse para emergencias y aprender técnicas básicas de supervivencia. Paula Pozanco combina la planificación de una mochila de 72 horas con recursos para obtener agua, encender fuego y construir refugios. También aborda las decisiones bajo presión cuando fallan los servicios habituales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Este libro es tu plan B: Manual de supervivencia para situaciones extremas. Esta edición de Bruguera en castellano cuenta con 256 páginas y corresponde al ISBN 9788402431493.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los cortes de suministro, los desastres naturales y la pérdida de acceso a recursos esenciales organizan el enfoque de Paula Pozanco. La preparación material se combina con el control del pánico y la improvisación. El bushcraft aporta técnicas de fuego, refugio y manejo de herramientas para desenvolverse fuera de un entorno equipado.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de supervivencia urbana comparte el enfoque de supervivencia, aunque acota el escenario al ámbito urbano frente a las situaciones extremas de Paula Pozanco. En contraste con Cómo hablar con tu gato: Entiende cómo piensa y se comporta para mejorar vuestra relación (Autoconocimiento), el volumen de Bruguera no gira en torno a la convivencia con mascotas.",
+      "texto": "Manual de supervivencia urbana comparte el interés por afrontar emergencias cuando dejan de funcionar los servicios básicos. La diferencia está en el alcance: Samuel Santamaría se centra en crisis dentro de las ciudades, mientras Este libro es tu plan B incorpora supervivencia en la naturaleza, construcción de refugios y utilización de hachas y cuchillos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408319290",
-        "isbn-9788411191807"
+        "isbn-9788408319290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f5c98365a22a6aa",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "b8e243cab1898e5e",
+  "origen": "copilot-web"
 }

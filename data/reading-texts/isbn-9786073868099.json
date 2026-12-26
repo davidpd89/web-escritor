@@ -3,32 +3,37 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial firma la edición en tapa blanda en castellano, de 160 páginas. Su fecha de publicación es el 19 de mayo de 2026 y no consta Kindle ni audiolibro para esta ficha.",
+      "modulo": "para_quien",
+      "texto": "Interesa a lectores de desarrollo personal que quieren estrategia militar aplicada a metas propias. Brian Tracy traslada principios de generales admirados a objetivos, planes simples e iniciativa sostenida.",
       "evidencias": [
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye definir objetivos con precisión, crear planes eficaces y concentrar energía en lo importante. Sirve como mapa estratégico breve, de 160 páginas, para convertir una meta lejana en pasos de conquista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Piensa en grande / Think Big: For an Extraordinary Life, de Brian Tracy, propone pensar en grande para una vida extraordinaria, un marco distinto al de guerrero. El arte de ganar/ Victory! también es de Brian Tracy y se centra en ganar, mientras que Mentalidad de guerrero para el éxito / The Warrior Mindset for Success: Essential Strategies for Achieving Your Goals lo hace en estrategias para lograr metas.",
+      "texto": "Acierta pone el acento en enfoque, claridad y concentración según su presentación. Mentalidad de guerrero para el éxito enmarca ese enfoque como estrategia de generales, con iniciativa y actitud positiva como motor.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073874410",
-        "isbn-9786073877695"
+        "isbn-9788466392938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89ed1cb267f6a8bc",
+  "encargo": 2,
+  "fuente_hash": "1c7e9a3b872922fb",
   "origen": "meta-web"
 }

@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y aventuras de Akira Toriyama y Toyotarô que ya siguen la serie. El título lo identifica como el n.º 11 y lo sitúa en Manga Shonen, así que no encaja igual como primer volumen para empezar desde cero. Sus 192 páginas tampoco encajan con quien busca una novela en prosa sin viñetas.",
+      "texto": "El tomo 11 atraerá a lectores desde los 10 años interesados en combates donde la estrategia resulta decisiva. Los poderes de Moro obligan a Goku y sus compañeros a reconsiderar sus posibilidades de victoria y buscar una técnica capaz de contrarrestarlo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como tomo físico de 192 páginas y se colecciona junto a otros volúmenes en la estantería. En Kindle se lleva en el móvil sin cargar el tomo, útil para leer fuera de casa o repasar páginas concretas. Para completar una colección encaja mejor el papel; para viajar ligero, la edición digital evita sumar tomos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada desde los 10 años. Incluye enfrentamientos fantásticos en el espacio y sobre Nuevo Namek, así como situaciones de peligro en las que los protagonistas deben abandonar temporalmente la batalla ante la superioridad enemiga.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La aparición del Gran Kaiôshin, hasta entonces oculto en Bû, modifica las fuerzas disponibles contra Moro. Sin embargo, el tercer deseo del adversario altera la situación y convierte la búsqueda de una técnica eficaz en el principal desafío de los protagonistas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se sitúa junto a Dragon Ball Super nº 03: El Plan Cero Humanos: 3 (Manga Shonen), también de Akira Toriyama y Toyotarô. Se diferencia por el número del tomo que indica cada título.",
+      "texto": "Dragon Ball Super nº 05 también plantea un enfrentamiento en el que Goku recurre a técnicas especiales, en aquella ocasión contra Zamasu. El tomo 11 traslada esa dificultad a Nuevo Namek, donde los deseos de Moro obligan a los héroes a retirarse y reconsiderar su estrategia.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788416636495"
+        "isbn-9788413410135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d922debffcd71c1b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "afe56c80d8447a02",
+  "origen": "chatgpt-web"
 }

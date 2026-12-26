@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sátira de las deudas y los negocios interesa a lectores de humor literario y obras poco conocidas de Balzac. Este falso manual comercial apareció anónimamente en 1827 y se atribuye a una colaboración con E. M. de Saint-Hilaire. Su interés reside en la ironía sobre las obligaciones económicas, no en ofrecer soluciones financieras.",
+      "texto": "Atrae a lectores de sátira decimonónica y curiosos por los textos raros de Honoré de Balzac. Rescata una pieza vinculada a 1827, inédita en España, firmada junto a E. M. de. Saint-Hilaire con ironía mercantil.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra adopta la apariencia de un manual para resolver deudas sin desembolsar dinero. Su planteamiento convierte una cuestión comercial en una broma literaria sobre las dificultades económicas. Publicada en la imprenta de Balzac, pertenece a su producción juvenil y se presenta como una pieza satírica, no como un tratado jurídico práctico.",
+      "texto": "Funciona como broma literaria disfrazada de manual de derecho comercial en diez lecciones. Su humor nace de parodiar la solvencia y los apuros de caja que el propio autor conocía de primera mano.",
       "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con El Padre Goriot en la ambición y los apuros económicos que retrata Balzac, pero sustituye el drama familiar por la broma doctrinal. Frente a La obra maestra desconocida, deja de lado el tormento artístico para burlarse de deudas y balances.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387624538"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: no nombra ningún título de afines_catalogo",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d03f263514199e6e",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terry Moore firma Parker Girls (Comic americano), un cómic vinculado al misterio y thriller. Sus 216 páginas lo sitúan como volumen amplio frente a tomos breves de serie.",
+      "texto": "Entrega de la serie Parker Girls, adecuada para lectores de intriga criminal que siguen el regreso de Katchoo y Tambi. Terry Moore arma en 216 páginas un encargo que se tuerce tras un hallazgo en la costa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "216 páginas en tapa blanda componen Parker Girls (Comic americano) en Norma Editorial. Es el único formato de los formatos disponibles y está en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Un robo tecnológico deriva en sospechas sobre el propio cliente, Zackary May, cuando aparece su esposa muerta. En tapa blanda y 505 gramos, figura en el nº 989 en Novelas gráficas educativas y de no ficción el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "idioma"
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Archivos dc watchmen, de Alan Moore y Dave Gibbons, comparte con Parker Girls (Comic americano) el cómic americano como referencia del título o la colección. Terry Moore firma en solitario aquí, frente a la autoría doble de Alan Moore y Dave Gibbons.",
+      "texto": "Dialoga con Haguremono en el pulso de bajos fondos y lealtades tensas, aunque cambia el ajuste de cuentas yakuza por un caso de agencia. Se separa de Detective stanley y el ladrón de guante verde al prescindir del costumbrismo amable.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370132880"
+        "isbn-9788468377162",
+        "isbn-9791399264586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e711ba5e9c07fc6c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eb02f438a465f381",
+  "origen": "gemini-web"
 }

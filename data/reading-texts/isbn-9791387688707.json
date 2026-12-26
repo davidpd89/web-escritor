@@ -4,43 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aitor Marín coloca Será por dinero: 567 (Nuevos Tiempos / Policiaca) en una trama policiaca donde el dinero da título al caso. Ediciones Siruela lo publica con 264 páginas para lector adulto de novela policial breve.",
+      "texto": "Pascual Cordero, detective que cumple todas las normas, sirve a quien busca novela negra con humor y esperpento. Paz Carnal lo contrata para hallar el último testamento de Ramón Glasé, magnate muerto en El Visón.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Siruela publica Será por dinero: 567 (Nuevos Tiempos / Policiaca) en tapa blanda. Aitor Marín suma 264 páginas en castellano en Nuevos Tiempos / Policiaca, con fecha del 22 de julio de 2026. Kindle y audiolibro no se suman.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de Glasé parece sobredosis accidental de viagra, pero su testamento deshereda a la familia si hay sospecha de muerte no natural. Viuda, hijos y el comisario Escombreras sabotean a Cordero.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo cazar a tu asesino pone el foco en cazar a un asesino. La intriga del funeral inconveniente (Biblioteca Breve), de Eduardo Mendoza, sitúa la intriga en un funeral, frente al dinero del título de Aitor Marín.",
+      "texto": "La intriga del funeral inconveniente devuelve al detective sin nombre de Eduardo Mendoza. Será por dinero crea a Pascual Cordero, normista compulsivo, y lo mete entre privilegiados madrileños que desprecian las reglas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410257382",
         "isbn-9788432249747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "622115364732cc40",
+  "encargo": 2,
+  "fuente_hash": "2429dc39a5371e80",
   "origen": "meta-web"
 }

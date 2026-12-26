@@ -1,49 +1,39 @@
 {
   "id": "isbn-9788498928433",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antony Beevor centra Stalingrado en el episodio histórico que nombra el título, dentro de la clasificación de historia. Editorial Crítica lo presenta como obra histórica, no como novela ambientada en Stalingrado. Sus 472 páginas delimitan un estudio extenso de ese único foco.",
+      "texto": "La reconstrucción documental de Stalingrado resulta especialmente valiosa para interesados en la historia militar y los testimonios de guerra. Antony Beevor combina archivos rusos y alemanes con entrevistas a supervivientes de ambos bandos. Su narración permite comprender tanto el desarrollo de la batalla como las experiencias individuales de quienes la vivieron.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Crítica publica Stalingrado, de Antony Beevor, en tapa blanda con 472 páginas en castellano. Kindle es la otra opción disponible, sin audiolibro, con fecha de publicación registrada de 2015-05-19. Impreso y digital recogen el mismo estudio clasificado como historia y centrado en Stalingrado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El estudio presenta Stalingrado como un episodio decisivo de la Segunda Guerra Mundial. La investigación utiliza documentación militar y recuerdos de supervivientes para reconstruir una tragedia colectiva. Su enfoque combina precisión histórica y recursos narrativos que acercan al lector al sufrimiento de los combatientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ardenas 1944: La última apuesta de Hitler, de Antony Beevor, fija otro escenario, un año y a Hitler en su título. Stalingrado concentra en cambio su foco en el lugar que da nombre al libro. La guerra civil española desplaza además a Beevor hacia el conflicto español que anuncia ese otro título.",
+      "texto": "Stalingrado, en la edición de Biblioteca Antony Beevor, aborda la misma batalla y su reconstrucción documental, pero ofrece una presentación editorial diferente. El Día D traslada la atención al desembarco y los combates de Normandía. Esta edición de Stalingrado mantiene el foco en el frente oriental y en los testimonios de sus supervivientes.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416771202",
-        "isbn-9788491998853",
-        "isbn-9788484327059"
+        "isbn-9788484327059",
+        "isbn-9788408105947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a4464438dbe1185",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b51149d694181c61",
+  "origen": "copilot-web"
 }

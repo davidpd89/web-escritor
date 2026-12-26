@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amarte hasta perder el aliento inicia una serie de manga shōjo para lectores juveniles interesados en romances universitarios. Keiko Iwashita presenta a Hibari, una estudiante de Bellas Artes que duda de su capacidad creativa. Su encuentro con Gaku, un músico de carácter impulsivo, altera su rutina.",
+      "texto": "El romance entre una estudiante de Bellas Artes y un guitarrista interesa a lectores desde los 16 años. Hibari duda de su talento como diseñadora, mientras Gaku actúa con una seguridad que contrasta con su prudencia. La relación combina atracción y cambios en la percepción personal.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, el manga presenta una relación universitaria entre personajes con temperamentos muy diferentes. Hibari experimenta inseguridad creativa y Gaku muestra una personalidad dominante. La intensidad del vínculo y las diferencias de iniciativa son los principales aspectos que conviene considerar.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Hibari estudia Bellas Artes y aspira a trabajar como diseñadora, aunque teme que sus creaciones carezcan de calidad. En un restaurante de ramen conoce a Gaku, otro universitario que toca en un grupo musical. Keiko Iwashita construye el romance alrededor del contraste entre la prudencia de ella y la espontaneidad de él.",
+      "texto": "Hibari estudia Bellas Artes y teme no alcanzar el nivel creativo que desea. Su encuentro con Gaku, músico de la misma universidad, altera sus rutinas y expectativas. El romance se construye sobre la oposición entre cautela y espontaneidad, vinculando los sentimientos con la confianza artística.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Good Morning Sunshine nº 02 y Amarte hasta perder el aliento sitúan sus relaciones sentimentales en un entorno universitario vinculado a las Bellas Artes. Makoto Taji sigue a Subaru Tosaka y Yohei Yumoto, estudiantes de Diseño y Pintura al óleo, mientras Keiko Iwashita desarrolla el acercamiento entre Hibari y el músico Gaku.",
+      "texto": "Good Morning Sunshine nº 02 también desarrolla un romance entre estudiantes universitarios de Bellas Artes. Amarte hasta perder el aliento incorpora la música y contrapone la inseguridad de Hibari con la libertad de Gaku. Hace falta más que una cara bonita para enamorarme nº 11 sitúa su relación en el instituto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388545061"
+        "isbn-9791388545061",
+        "isbn-9791388545191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b8ad9bfc07e1da9",
+  "encargo": 2,
+  "fuente_hash": "6297326f4acfb42c",
   "origen": "copilot-web"
 }

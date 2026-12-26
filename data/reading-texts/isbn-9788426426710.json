@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asesinato en la Casa Rosa (Los crímenes de Loeiro 1) (Narrativa) pertenece al misterio policial de Arantza Portabales. Su clasificación incluye mujeres detectives y procedimientos policíacos, y Lumen la presenta como una novela de misterio. El título incorpora la identificación Los crímenes de Loeiro 1.",
+      "texto": "Primera entrega de una serie policial para aficionados a los misterios donde todos los familiares pueden resultar sospechosos. La situación doméstica de Iria Santaclara añade un conflicto ético a la búsqueda del culpable, pues aceptar el encargo podría cambiar el futuro de su marido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una investigación privada sobre un fallecimiento antiguo se transforma en un caso de mayor alcance cuando aparece otra víctima. El regreso de un antiguo superior de la protagonista introduce una colaboración policial que debe desenvolverse entre intereses económicos y vínculos de parentesco.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asesinato en la Toscana: Un cozy crime con Armstrong y Oscar de protagonistas comparte con Asesinato en la Casa Rosa el misterio asociado a un asesinato. El primero identifica expresamente a Armstrong y Oscar como protagonistas y se presenta como cozy crime; el segundo pertenece a Los crímenes de Loeiro y está clasificado entre los procedimientos policíacos.",
+      "texto": "Verity. La sombra de un engaño comparte la construcción de una intriga alrededor de circunstancias inquietantes y verdades difíciles de esclarecer. Su orientación hacia el thriller psicológico contrasta con la investigación extraoficial de Iria Santaclara y las sospechas que recaen sobre una familia adinerada.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419235541"
+        "isbn-9788408333517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9256e6437eaee301",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "60861d379281249b",
+  "origen": "chatgpt-web"
 }

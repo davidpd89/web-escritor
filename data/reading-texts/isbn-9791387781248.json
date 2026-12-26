@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de manga autoconclusivo tienen a Erika, adolescente solitaria apuntada por su madre a un campamento de verano. Ana Oncina reúne Just Friends con Neko GRL, Mangaka y Not a regular day en edición integral.",
+      "texto": "Desde los 14 años, lectores de manga costumbrista que buscan relatos breves tienen aquí el tomo integral de Ana Oncina. Sigue a Erika ante un campamento estival impuesto. Suma historias cortas de la autora.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientada a partir de 14 años, gira en torno a Erika, una adolescente solitaria enviada a un campamento de verano por decisión de su madre. El roce con grupos amplios se trata desde el costumbrismo, sin violencia gráfica ni quiebres extremos. Conviene a quienes prefieren intimidad antes que épica juvenil.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Erika esperaba dedicar el verano a sus gustos tranquila y choca con muchos adolescentes en el campamento. Es primer tomo manga original de Ana Oncina, con premio Plata del International MANGA Award.",
+      "texto": "Plantea una convivencia forzada durante el verano que altera la rutina solitaria de la protagonista. El conflicto surge de adaptarse a otros sin perder el propio espacio. Recorrido íntimo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga: Just Friends comparte manga de Ana Oncina sin el integral de historias cortas añadidas. Croqueta y Empanadilla 3 cambia Erika y campamento por pareja adulta de croqueta y empanadilla.",
+      "texto": "Amplía a Planeta Manga: Just Friends con piezas breves de la misma autora en un solo volumen de 296 páginas. Frente a Croqueta y Empanadilla 3, cambia la comedia de pareja por el relato juvenil.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788413426280",
@@ -35,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "57bd746b0e6248fc",
-  "origen": "meta-web"
+  "fuente_hash": "8ebaca88a068b7bd",
+  "origen": "gemini-web"
 }

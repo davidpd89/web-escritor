@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien ya usa una IA y quiere formular mejor sus peticiones encuentra aquí técnicas de prompting adaptadas a cualquier IA. Bonaventura Di Bello pone el acento en generar prompts eficaces utilizando los metaprompts.",
+      "texto": "Resulta útil a usuarios habituales de ChatGPT o Gemini que quieren dejar atrás las fórmulas improvisadas. Bonaventura Di Bello detalla marcos de trabajo y diagnóstico en 272 páginas para Hoepli Ediciones.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Escribir prompts eficaces para Dummies reúne técnicas de prompting pensadas para cualquier IA, no para una herramienta única. El uso de metaprompts aparece como vía para construir prompts eficaces.",
+      "texto": "Combina diseño de instrucciones, metaprompts generadores y un sitio web con materiales adicionales. Sirve para construir sistemas reutilizables en tareas profesionales más que para dar un primer vistazo a la IA.",
       "evidencias": [
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Bonaventura Di Bello concentra en 272 páginas las técnicas de prompting y los metaprompts de Escribir prompts eficaces para Dummies. Hoepli Ediciones lo publica en castellano en tapa blanda, con fecha de 2026-07-02, y esa es la presentación recogida.",
-      "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "IA generativa para Dummies, de Bonaventura Di Bello, comparte la colección por el nombre, pero este libro se estrecha hasta la escritura de prompts. Frente a ese planteamiento general, aquí mandan las técnicas de prompting y los metaprompts.",
+      "texto": "A diferencia de IA generativa para Dummies, que abre el abanico de herramientas iniciales, aquí se profundiza en arquitectura de prompts. Con IA de Google & Gemini para Dummies cambia el foco del ecosistema propio por técnicas válidas entre plataformas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791254990346"
+        "isbn-9791254990346",
+        "isbn-9791254990902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32036f28b7e55cfd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "06510981a40e52ef",
+  "origen": "gemini-web"
 }

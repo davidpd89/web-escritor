@@ -4,21 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los mensajeros de la oscuridad (Serie Charlie Parker, 22) suma un volumen de la Serie Charlie Parker de John Connolly en 528 páginas. Maxi-tusquets lo incluye en misterio en libro de bolsillo.",
+      "texto": "Colleen Clark, acusada por la desaparición de su hijo de dos años, centra la entrega 22 para lectores de Parker y juicio social. Portland ya la cree culpable antes del juicio y Moxie Castin la defiende.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina manta infantil con sangre, marido desapegado, radicales de extrema derecha y vidente en busca de redención. Una vieja casa en bosques de Maine añade amenaza que desborda el caso judicial.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hijos de Eva (Serie Charlie Parker 23) (Andanzas) continúa la Serie Charlie Parker después de Los mensajeros de la oscuridad (Serie Charlie Parker, 22). La tierra de las cosas perdidas: Ilustraciones de Riki Blanco cambia a una joven madre y a una aventura posterior a El libro de las cosas perdidas.",
+      "texto": "Hijos de Eva continúa con exsoldado huido, cártel y niños secuestrados. La tierra de las cosas perdidas se inclina a viaje iniciático de una madre, frente a acusación materna y casa oculta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411078061",
@@ -28,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa45dd5a8658ff36",
+  "encargo": 2,
+  "fuente_hash": "2e09619dea6b2cc7",
   "origen": "meta-web"
 }

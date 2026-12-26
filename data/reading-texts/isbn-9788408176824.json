@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca repostería con el enfoque sana que anuncia el título de Alma Obregón. No encaja con quien quiere recetas saladas o un libro de cocina general sin dulces.",
+      "texto": "Guía de 168 páginas para quienes adaptan cupcakes, tortitas y tartas con frutas, verduras y cereales integrales. Alma Obregón reúne estas propuestas en Editorial Planeta. Incluye tapa dura y Kindle.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, útil para apoyar sus 168 páginas y consultarlas repetidamente al cocinar. Es una extensión contenida para tenerlo a mano sin el peso de un recetario voluminoso.",
+      "modulo": "contenido_y_uso",
+      "texto": "Abre con una introducción a la repostería saludable y acompaña cada receta de cupcakes, tortitas, cookies o tartas con guía de alérgenos. Prescinde de edulcorantes artificiales y ultraprocesados en 168 páginas de Editorial Planeta, con opciones infantiles en tapa dura y Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción) en la autoría de Alma Obregón y en el tema dulce. Se diferencia en el acento sana de este título frente al planteamiento general de recetas dulces del otro.",
+      "texto": "Con Objetivo: Cheesecake perfecto comparte la base dulce casera, pero aquí se antepone el criterio nutricional y el etiquetado. Frente a Cupcake Revolution, amplía el espectro hacia dietas equilibradas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408284635"
+        "isbn-9788420418681",
+        "isbn-9788416449200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "020ce05837aff28d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cebbca85a4ab3386",
+  "origen": "gemini-web"
 }

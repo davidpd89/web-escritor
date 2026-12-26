@@ -4,39 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estuche Gryffindor reúne una lectura de fantasía y aventuras de J.K. Rowling con una extensión total de 4144 páginas. Penguin Bolsillo lo incluye dentro de su oferta de literatura infantil en castellano.",
+      "texto": "Seguidores de Gryffindor que quieren las siete novelas juntas encuentran aquí su estuche limitado. La casa se presenta por su valor, coraje y audacia, con material inédito e ilustraciones originales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Está marcado de 9 a 12 años, con 4144 páginas en total y 3780 g. El conjunto pasa por alumnos petrificados, dementores capaces de sorber el alma y la batalla definitiva contra Voldemort.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne el arco completo, de Hagrid irrumpiendo a los once años a la búsqueda de horrocruxes. Cada novela conserva su conflicto, desde los susurros de la cámara secreta hasta la Profecía del misterio del príncipe.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La colección dedicada a las casas de Hogwarts presenta este estuche de Gryffindor como una edición limitada. Penguin Bolsillo lo publicó el 21 de noviembre de 2024 en formato de bolsillo y tapa blanda.",
+      "texto": "Penguin Bolsillo lo presenta como edición limitada de las casas de Hogwarts, dedicada a Gryffindor. Incluye acabados de lujo, contenido adicional e ilustraciones originales, con traducción de Alicia Dellepiane Rawson y Nieves Martín Azofra.",
       "evidencias": [
+        "editorial",
         "titulo",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su equivalente dentro de la misma colección es Estuche Harry Potter Ravenclaw (Harry Potter [ediciones de las casas de Hogwarts]) (edición limitada). Ambos presentan las novelas de J.K. Rowling en estuches de edición limitada y se distinguen por la casa de Hogwarts a la que están dedicados.",
+      "texto": "Estuche Harry Potter Ravenclaw reúne también las siete novelas en edición limitada con material inédito. La diferencia es la casa celebrada: Gryffindor por valor y audacia frente a la identidad Ravenclaw del otro estuche.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796821"
+        "isbn-9788418796821",
+        "isbn-9788418796180",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "725b31954346e968",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e9e18c2daec57df0",
+  "origen": "meta-web"
 }

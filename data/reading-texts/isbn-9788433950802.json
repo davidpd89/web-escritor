@@ -4,49 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las biografías literarias y la correspondencia personal. Su acercamiento a Giacomo Leopardi mediante las cartas encaja menos con quienes buscan exclusivamente una recopilación de poemas.",
+      "texto": "Biografía epistolar para lectores interesados en la lucidez escéptica de Giacomo Leopardi a través de cartas, poemas y recuerdos. Diego Garrido despliega el conjunto en 456 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editada en tapa blanda por Editorial Anagrama, ofrece por primera vez en español este montaje en cartas con traducción y hilo narrativo de Diego Garrido. También contextualiza su trabajo sobre el Zibaldone.",
+      "evidencias": [
+        "edicion",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La correspondencia de Giacomo Leopardi constituye el punto de partida del acercamiento biográfico de Diego Garrido. El enfoque reúne elementos de biografía, ensayo y poesía, con las cartas como eje de la obra.",
+      "texto": "Explora la tensión entre conciencia de la nada y consuelo poético como respuesta a una existencia sin garantías. El enfoque es documental y filosófico, apoyado en la propia voz del autor.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Anagrama reúne 456 páginas en castellano. Su extensión permite organizar la lectura de la obra biográfica en varias sesiones y utilizar el ejemplar físico para marcar pasajes de interés.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con ¡Adelante, Cronófobos!: Novela contra el Tiempo (1997- (Narrativas hispánicas). Mientras aquella obra pertenece a la narrativa de ficción, este libro de Diego Garrido adopta una perspectiva biográfica basada en la correspondencia de una figura literaria.",
+      "texto": "Se relaciona con ¡Adelante, Cronófobos! en la obsesión por el tiempo y la escritura como refugio, pero aquí manda el archivo de un poeta del XIX sobre la autoficción contemporánea. Frente a Vida y obra de Manuel Machado, privilegia el documento íntimo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433949257"
+        "isbn-9788433949257",
+        "isbn-9791388381447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a36dbb27b6ee72c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6255bbf9a75a2d9a",
+  "origen": "gemini-web"
 }

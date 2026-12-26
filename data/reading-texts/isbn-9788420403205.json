@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Eduardo Sacheri y busca Papeles en el viento (Hispánica) en clave de Narrativa contemporánea con trasfondo de ocio. No encaja con quien busque un ensayo técnico o un libro de reglas deportivas.",
+      "texto": "Adecuado para aficionados a comedias dramáticas de grupo donde la lealtad se pone a prueba con dinero de por medio. Eduardo Sacheri sigue en 424 páginas a Fernando, Mauricio y el Ruso tras la muerte de Alejandro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en la edición de Alfaguara, con 424 páginas publicadas el 2012-09-19. Ese volumen sostiene bien la lectura larga en papel y funciona como ejemplar para préstamo.",
+      "modulo": "encaje_documentado",
+      "texto": "Intentar recuperar trescientos mil dólares invertidos en un delantero cedido obliga a improvisar fuera del área. El conflicto cruza el duelo por Guadalupe con fisuras entre viejos amigos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vida que pensamos. Cuentos de fútbol (Hispánica), de Eduardo Sacheri, comparte autor y vínculo con el fútbol, pero en formato de cuentos. Demasiado lejos (Hispánica), de Eduardo Sacheri, también es del mismo autor en Hispánica, pero como novela independiente con otro conflicto.",
+      "texto": "Comparte con El fútbol, de la mano la afectividad barrial en torno al deporte. Cambia el dispositivo: aquí manda una trama sostenida sobre un traspaso fallido, frente a las columnas periódicas de El Gráfico.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420416342",
-        "isbn-9788420439792"
+        "isbn-9786073874106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8820d0b8a97eef9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eb6a5c614c817cbd",
+  "origen": "gemini-web"
 }

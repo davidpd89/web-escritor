@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna nos persigue 2 pertenece al cómic de fantasía y aventuras, con una numeración que identifica esta entrega dentro de la obra. El título señala el número 2, por lo que interesa distinguirlo de una entrega inicial. Daniel Warren Johnson, Riley Rossmo y Mike Spicer figuran como autores.",
+      "texto": "Lectores del primer volumen cierran la historia en este segundo de dos, con 128 páginas. Daniel Warren Johnson y Riley Rossmo ponen a Sam y Duncan tras su hija secuestrada por una fuerza misteriosa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "saga_amazon",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial publica La luna nos persigue 2 en tapa blanda, con 128 páginas. La edición está en castellano y lleva fecha del 21 de agosto de 2026. Se trata del volumen identificado con el número 2 en el título.",
+      "modulo": "encaje_documentado",
+      "texto": "Traer a la niña de vuelta a casa obliga a Sam y Duncan a hacer lo necesario frente a la fuerza que la secuestró. La conclusión de la historia se organiza como rescate, con el vínculo familiar amenazado hasta el desenlace.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Transformers (Edición Z deluxe) Libro 02 comparte con La luna nos persigue 2 la participación de Daniel Warren Johnson y la identificación de una segunda entrega. La diferencia está en la presentación: Transformers anuncia una Edición Z deluxe, mientras que La luna nos persigue 2 figura como volumen en tapa blanda. The legend OF zelda 04 a link TO the past permite otra comparación dentro de la aventura fantástica, aunque su título remite a una entrega 04.",
+      "texto": "Transformers Libro 02 sigue a Autobots recuperándose y discrepancias enemigas, conflicto bélico frente a rescate de una hija. Batman: La noche de los hombres monstruo acerca un huracán a Gotham City.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387953997",
-        "isbn-9788467901153"
+        "isbn-9791387953997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "629620d0a0bae927",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a3d643f4dce62736",
+  "origen": "meta-web"
 }

@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Marqués Moreno publica misterio en 160 páginas, como Hermandad: 142 (Narrativa). Quien busca una novela de misterio breve, frente a thrillers extensos, puede situarla por esa extensión.",
+      "texto": "Segunda entrega de Paco Ferragut, indicada desde 16 años para quienes disfrutan de intrigas rápidas con sarcasmo. Encaja con lectores que prefieren un detective apurado y secundarios excéntricos frente al noir solemne.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Loto Azul edita 160 páginas en tapa blanda, sin otros formatos consignados. Hermandad: 142 (Narrativa) queda solo en esa edición impresa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 16 años por su humor negro, contiene muertes violentas, amenazas de extorsión y ajustes de cuentas vinculados al blanqueo. La acción mezcla armas y peleas sin detenerse en el realismo forense.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de un tesorero en un aparcamiento de Valencia arrastra a Ferragut a un choque entre políticos, mafias y aliados variopintos. El conflicto avanza entre chapuzas, persecuciones y réplicas cortantes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cruz de san Isidoro, de Luis Ángel de Pablo, y La mirada indiscreta, de Ángel Burgas, aparecen como afines de misterio. Hermandad: 142 (Narrativa) se distingue por el título colectivo y por la firma de Antonio Marqués Moreno.",
+      "texto": "Frente a Causa de muerte, abandona la pericia institucional para apostar por la farsa y el apuro callejero. Con El cuerpo equivocado comparte el caso cerrado en España, pero con sátira desatada en 160 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387868130",
-        "isbn-9788410860094"
+        "isbn-9791387871925",
+        "isbn-9788425377105"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a288341de78e1b30",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0e78180cca52604b",
+  "origen": "gemini-web"
 }

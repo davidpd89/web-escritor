@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva López firma Y en mi caos, tú: 2 (Matchstories), identificado en el título como el n.º 2. Ese orden importa para quien siga la serie y quiera situar esta entrega de 328 páginas.",
+      "texto": "Para lectores desde los 16 años que disfrutan del romance de segundas oportunidades con conflictos familiares. El reencuentro entre Liam y Violet en un pueblo de Wyoming reúne sentimientos pendientes, responsabilidades difíciles y el deseo de recuperar la autonomía personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Martínez Roca publica esta entrega en tapa blanda con 328 páginas. También consta en Kindle y en audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial parte de los 16 años. Entre las situaciones delicadas figuran una relación sentimental que limita la autonomía de Violet y la presión familiar que soporta Liam por los negocios de su padre y la preocupación por su hermano.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Violet al rancho Grisley reactiva una relación que comenzó durante la infancia. Mientras ella intenta recuperar el control de su vida, Liam busca proteger a Frankie de la influencia paterna, lo que añade responsabilidades familiares al conflicto amoroso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hechos de colores (Matchstories), de Sarah Mey, comparte colección con Y en mi caos, tú: 2 (Matchstories). Cambia la autoría, Eva López frente a Sarah Mey, y este título además va numerado como segunda entrega.",
+      "texto": "La mentira que nos separa comparte el peso de las experiencias anteriores sobre el presente de sus protagonistas. Allí destaca el pasado que Iván preferiría dejar atrás, mientras que esta novela sitúa el conflicto en el reencuentro de dos amigos de infancia en Wyoming.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055209"
+        "isbn-9788409960910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23910053bc1a4f80",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4b861184b7f56fc6",
+  "origen": "chatgpt-web"
 }

@@ -3,29 +3,32 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Barcelona en 1901, entre miseria obrera y avenidas modernistas, pone a Dalmau Sala entre Emma y su mentor don Manuel Bello. Llega a quien busca novela histórica con arte, amor, revueltas sociales y venganza en una ciudad en agitación.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Dalmau vive entre familia obrera y Emma, por un lado, y mentor burgués católico, por otro. Su talento para capturar almas miserables en lienzo choca con ofertas que buscan comprar también su conciencia.",
+      "texto": "Dalmau, hijo de un anarquista ajusticiado, trabaja en el taller de cerámica de un burgués católico y conservador. La burguesía intenta comprar su obra y su conciencia, mientras su familia defiende los derechos de los trabajadores.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saga La Catedral del Mar reúne en estuche la línea medieval de Arnau y sus herederos. La catedral del mar, con cantos pintados, aísla el primer volumen; este pintor es historia independiente de 1901.",
+      "texto": "La catedral del mar también recrea Barcelona y una vida marcada por la desigualdad, pero en el siglo XIV con Arnau. El pintor de almas traslada el conflicto a 1901, al Modernismo y a un artista dividido entre dos mundos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466388177",
-        "isbn-9788466390637"
+        "isbn-9788466388177"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "74666b9ed6c88d8c",

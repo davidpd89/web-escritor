@@ -4,40 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público infantil interesado en los clásicos de fantasía y aventuras cuenta con este volumen de J.K. Rowling publicado por Salamandra. Sus 288 páginas delimitan la extensión de esta lectura en castellano.",
+      "texto": "Interesa a lectores de 9 a 12 años que empiezan la saga y a coleccionistas que buscan una piedra filosofal distinta. Harry descubre a los once años, con Hagrid, que tiene plaza en Hogwarts.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Dolores Avendaño firma la ilustración de la cubierta clásica recuperada en esta edición especial con cantos pintados. Salamandra publicó esta versión en tapa dura el 29 de mayo de 2025.",
+      "texto": "Cantos pintados con el rayo, estampación dorada y cubierta nueva distinguen esta edición especial en castellano. La portada clásica de Dolores Avendaño convive con acabados de lujo y traducción de Alicia Dellepiane Rawson.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "titulo",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "288 páginas en tapa dura y 635 gramos dan un primer tomo sólido para lectores de 9 a 12 años. Su grosor de 3,1 centímetros se apoya bien para leer por capítulos sin convertirlo en álbum ilustrado.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Contiene la misma novela que Harry Potter y la piedra filosofal (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 1) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo. Las diferencias están en la presentación: esta versión incorpora cantos pintados y una cubierta de Dolores Avendaño, mientras que la otra incluye un marcapáginas y una portada de Jonny Duddle.",
+      "texto": "Harry Potter y la cámara secreta continúa en segundo curso, con portada de Jonny Duddle y marcapáginas de regalo. Harry Potter y la piedra filosofal con ilustraciones de Xavier Bonet apuesta por imágenes interiores para lectores más jóvenes, no por cantos pintados.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466393645",
+        "isbn-9788419275806",
         "isbn-9788466393690",
-        "isbn-9788498388879",
-        "isbn-9788418174070",
-        "isbn-9788419275806"
+        "isbn-9788418796746",
+        "isbn-9788418173127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5066aa4826a2e9e2",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "03f43a8427c85b34",
+  "origen": "meta-web"
 }

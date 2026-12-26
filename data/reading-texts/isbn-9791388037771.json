@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Robolex, de Juan Manuel Sánchez, se sitúa entre la ciencia ficción y el misterio. Su título de resonancia tecnológica y su clasificación temática permiten identificarlo como una propuesta narrativa para lectores adultos interesados en la combinación de ambos géneros.",
+      "texto": "Apropiado para lectores de thrillers judiciales atraídos por los conflictos derivados de las nuevas tecnologías. Juan Manuel Sánchez combina la tensión de un proceso penal con interrogantes sobre la independencia de la justicia cuando existen intereses empresariales vinculados a la inteligencia artificial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Robolex tiene una extensión de 414 páginas y se presenta en tapa blanda. Samarcanda publicó esta edición en castellano el 16 de febrero de 2026, con Juan Manuel Sánchez como autor.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La acción se sitúa en 2040 y vincula el asesinato de un abogado con un proyecto de control tecnológico de los tribunales. La búsqueda de responsabilidades criminales adquiere una dimensión institucional al cuestionar la capacidad del sistema judicial para actuar frente a quienes pretenden manipularlo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La imitación de éxitos ya conocidos, de Malka Older, ofrece una comparación con Robolex dentro de una selección de narrativa próxima a la ciencia ficción y el misterio. El primero anuncia la imitación como asunto de su título; el segundo, firmado por Juan Manuel Sánchez, utiliza una denominación de resonancia tecnológica.",
+      "texto": "Cuanto vemos o parecemos comparte la combinación de investigación criminal y especulación sobre la inteligencia artificial. La novela de Ken Liu adopta la perspectiva de una joven hacker en un futuro tecnificado, mientras Robolex centra su conflicto en la administración de justicia y la corrupción corporativa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412661743"
+        "isbn-9791370091965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "baffe0c17947c892",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b2cd242ce88843af",
+  "origen": "chatgpt-web"
 }

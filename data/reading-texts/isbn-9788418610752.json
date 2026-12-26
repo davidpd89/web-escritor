@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 5 años, encontrar a Iron Man, Capitán América, Thor y Hulk es la tarea principal. Quince escenas llenas de detalle piden percepción visual y concentración en 48 páginas.",
+      "texto": "A partir de 5 años, conviene a pequeños lectores que disfrutan rastreando detalles en láminas cargadas de personajes. Marvel reúne en 48 páginas quince escenarios de búsqueda bajo Libros Disney, con lanzamiento en diciembre de 2026. Ocupa el nº 35 en Libros de imágenes ocultas para niños el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "genero_amazon"
+        "editorial",
+        "fecha_publicacion",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Encaja desde los 5 años en tapa dura de 21.5 × 1 × 30 cm, 48 páginas y 439 g, con amplitud suficiente para explorar rincones sin amontonar trazos. Su extensión permite repartir las escenas en sesiones breves.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marvel. ¿Dónde está Doctor Doom? (Varios), de Marvel, también es un busca y encuentra, pero persigue a Doctor Doom por trece escenarios. Los Vengadores. ¿Dónde están los Vengadores? (¿Dónde está?) reparte la búsqueda entre todo el equipo en 15 escenas.",
+      "texto": "Comparte la mecánica de rastreo en láminas con Spider-Man. ¿Dónde está Spider-Man? y Marvel. ¿Dónde está Doctor Doom?, pero centra el recorrido en el equipo principal de los Vengadores. Frente a Los Vengadores. Libroaventuras, prescinde de figuras y tapete para centrarse en la agudeza visual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788418610745",
+        "isbn-9788415343806",
         "isbn-9788410362673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a1993a7bbccbcbc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4df88994217a7fb3",
+  "origen": "gemini-web"
 }

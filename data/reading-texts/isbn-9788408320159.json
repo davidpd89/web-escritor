@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TJ Klune firma La casa en el mar más azul: 1 (Novela), título que lo identifica como el n.º 1. Booket lo incluye en fantasía, romance, narrativa contemporánea y novela juvenil.",
+      "texto": "El primer libro de La casa en el mar más azul presenta un orfanato de niños mágicos sometido a vigilancia oficial. Interesa desde los 14 años a lectores de fantasía sobre familias elegidas y superación de prejuicios. Linus Baker llega a Marsyas como inspector, pero su convivencia con los seis menores transforma su manera de entender el deber.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "496 páginas reúne la edición en libro de bolsillo de Booket de La casa en el mar más azul: 1 (Novela). También constan tapa dura, tapa blanda, Kindle y audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años marcan la edad recomendada para esta fantasía sobre menores considerados peligrosos por las autoridades. La presencia de un niño identificado como futuro Anticristo introduce referencias sobrenaturales que pueden inquietar. El conflicto principal se relaciona con la discriminación, el miedo a lo diferente y el trato institucional hacia la infancia.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Linus Baker recibe la orden de inspeccionar un centro de acogida aislado en la isla de Marsyas. Los seis residentes poseen características mágicas que han provocado su clasificación como amenazas. La novela contrapone la obediencia burocrática del protagonista con los vínculos que establece durante su estancia y las decisiones personales que surgen de esa contradicción.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En algún lugar del mar más azul: 2 (Novela), de TJ Klune, continúa la numeración tras La casa en el mar más azul: 1 (Novela). Los dos comparten autor y la expresión mar más azul en el título.",
+      "texto": "La casa en el mar más azul, en su edición especial, ofrece la misma historia de Linus Baker y los huérfanos de Marsyas. El pack La casa en el mar más azul + En algún lugar del mar más azul añade la continuación, centrada en Arthur Parnassus y el futuro de su familia. Bajo mi piel comparte la combinación de amor y aventuras, pero desarrolla una historia independiente.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320005",
-        "isbn-9788408298120"
+        "isbn-9788408321149",
+        "isbn-9788408321156",
+        "isbn-9788408298120",
+        "isbn-9788408320005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1384655ac2be43eb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e5dd42502d44387a",
+  "origen": "copilot-web"
 }

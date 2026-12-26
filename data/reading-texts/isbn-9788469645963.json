@@ -4,48 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 0 años se anuncia Vehículos superdesplegables de Sarah Lock, según su propio título. Está en MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR) y en POP-UPS, con solo 10 páginas de Editorial Bruño.",
+      "texto": "A partir de 2 años, encaja con pequeños que disfrutan levantando solapas para identificar máquinas y transportes. Sarah Lock plantea cinco adivinanzas con ilustraciones de Dawn Machell y traducción del Equipo Bruño. Sus 10 páginas exigen manos que ya abran cartón sin rasgarlo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Adivina y abre las páginas resume la mecánica de Vehículos superdesplegables: anticipar qué vehículo aparece y desplegarlo. Los POP-UPS y el carácter manipulativo se concentran en 10 páginas para tocar y jugar.",
-      "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "10 páginas en tapa dura forman la edición de Editorial Bruño en castellano para Vehículos superdesplegables de Sarah Lock. Es el único formato disponible y concentra los POP-UPS y el juego de adivina y abre las páginas. El título lo anuncia desde 0 años dentro de MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR).",
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como turno de pistas y comprobación: primero se lee el enigma de vías o espacio y luego se abren las solapas gigantes. Excavadora, autobús o camión de bomberos permiten asociar nombre y silueta en voz alta.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 2 años responde bien a su tapa dura cuadrada de 23.5 × 23.5 cm y 681 g, pensada para abrirse sobre una mesa. Las 10 páginas concentran el volumen en el despliegue de las piezas móviles.",
+      "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "titulo",
-        "autores"
+        "medidas_y_peso",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sigue con el dedo. ¿Dónde vas, Abeja? (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros) comparte edad y manipulación. Aquí se adivinan vehículos y se abren páginas superdesplegables, en lugar de seguir a una abeja con el dedo.",
+      "texto": "Con Cuida de tu fantasma comparte el juego manipulativo de solapas para edades tempranas, pero aquí el foco está en adivinar vehículos y no en cuidar un personaje. Frente a Nina y Leo, prescinde de figuras desmontables para centrarse en el despliegue oculto.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469645925"
+        "isbn-9788469646694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee099524b5c748ed",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "54c935fee5c382ca",
+  "origen": "gemini-web"
 }

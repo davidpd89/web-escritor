@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rembrandt aparece en el título de la novela de Barbara Leahy, clasificada entre romance y novela histórica. La promesa de Rembrandt (Biografías y memorias) ocupa 352 páginas en Libros de Seda.",
+      "texto": "Ámsterdam en 1642 sirve de escenario a una novela histórica sobre una viuda que entra al servicio de Rembrandt. Interesa a lectores de ficción romántica ambientada en el mundo del arte y marcada por las diferencias sociales. Barbara Leahy presenta el acercamiento entre Geertje y el pintor desde la vulnerabilidad económica de la protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros de Seda lo fecha el 12 de enero de 2026 y lo registra solo en tapa blanda. Son 352 páginas en castellano para La promesa de Rembrandt (Biografías y memorias), sin Kindle ni audiolibro consignados.",
+      "modulo": "encaje_documentado",
+      "texto": "Geertje llega a la casa de Rembrandt como niñera después de perder a su marido y quedar en una situación económica difícil. El fallecimiento de la esposa del pintor altera las relaciones domésticas y facilita un acercamiento sentimental. La novela combina reconstrucción histórica, desigualdad social y las consecuencias de una relación que despierta advertencias entre los conocidos de la protagonista.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El rumor de la caracola (Trilogía del Fuego 2) (Grandes novelas), de Sarah Lark, se anuncia como segunda entrega de una trilogía. La promesa de Rembrandt (Biografías y memorias) se presenta sin numeración de serie y con Rembrandt como referencia central del título.",
+      "texto": "Corazón de una bridgerton comparte el conflicto entre deseo sentimental y obstáculos que parecen impedir una relación. La promesa de Rembrandt sitúa esa tensión en una casa acomodada del Ámsterdam del siglo XVII, con una protagonista que trabaja como niñera. El legado de la villa de las telas también utiliza el entorno de una familia poderosa para desarrollar relaciones personales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466681216"
+        "isbn-9788410391772",
+        "isbn-9788466351386",
+        "isbn-9788466346238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86f85a9fd1a4bc4c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6247bdf198e1456",
+  "origen": "copilot-web"
 }

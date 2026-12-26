@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que quieren a Arthur C. Clarke en una edición ilustrada de 400 páginas. La extensión pide varias sesiones, así que no responde a quien busque una lectura breve para un fin de semana. Tampoco encaja con quien prefiera texto sin acompañamiento gráfico anunciado en el título.",
+      "texto": "Clásico de primer contacto para aficionados a la ingeniería cósmica contenida. En 2130, el cruce recto de un cilindro de cincuenta kilómetros activa más preguntas de método que batallas.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor una edición ilustrada de 400 páginas y facilita consultarla en casa. En Kindle se transporta sin cargar el volumen, aunque la lectura depende de pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Astrónomos e investigadores miden un objeto de giro anómalo sin certeza sobre su origen. La tensión nace de interpretar señales mudas antes de que la nave abandone el sistema solar.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Reúne cinco láminas firmadas por Gabriel Björk Stiernström en tapa dura de Nova, con 400 páginas y 662 gramos. La traducción figura anotada como MERLO, AURORA en los datos catalográficos. Publicada en marzo de 2023, añade un componente ilustrado a una novela galardonada con premios Hugo, Nebula, Locus, John W. Campbell y BSFA.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "traduccion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El fin de la infancia (Ciencia Ficción), también de Arthur C. Clarke, por compartir autoría y género. Frente a ese título, este se presenta expresamente como edición ilustrada.",
+      "texto": "Comparte la especulación de largo alcance con Las fuentes del paraíso, pero cambia la obra civil terrestre por una visita exterior. Frente a Trilogía del espacio, concentra el relato en un único encuentro en vez de una cronología de colonización.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445002698"
+        "isbn-9788498891317",
+        "isbn-9788498891645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67a5487b30739861",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6ac901fc46c6c51b",
+  "origen": "gemini-web"
 }

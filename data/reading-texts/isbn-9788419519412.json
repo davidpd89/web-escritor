@@ -1,41 +1,38 @@
 {
   "id": "isbn-9788419519412",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Alba titula El camino hacia mí mismo un relato clasificado en biografías y memorias. El título plantea un recorrido hacia sí mismo en primera persona.",
+      "texto": "La experiencia personal de Juan Alba interesa a lectores de memorias sobre identidad sexual y aceptación. El autor reconstruye recuerdos de infancia, relaciones y crisis de ansiedad para explicar su proceso de autoconocimiento. El relato se centra en la dificultad de sentirse diferente y encontrar seguridad personal.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial La Calle publica El camino hacia mí mismo en tapa blanda. El libro suma 84 páginas y no registra otro formato.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El camino hacia mí mismo presenta la construcción de la identidad como un proceso atravesado por la culpa, el miedo y la necesidad de pertenecer. Juan Alba utiliza episodios autobiográficos para abordar la soledad y la salud mental. La aceptación personal aparece como resultado de avances y retrocesos emocionales.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El camino de los gitanos (NO FICCIÓN), de Montero Glez, comparte la palabra camino y el terreno de la no ficción. El camino hacia mí mismo se diferencia porque Juan Alba orienta ese camino hacia sí mismo.",
+      "texto": "Carta al padre también utiliza el testimonio personal para explorar la culpa y las dificultades de construir una identidad propia, pero sitúa el conflicto en la relación paterna. El camino hacia mí mismo se centra en la identidad sexual, la ansiedad y el aprendizaje de la autoaceptación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467082708"
+        "isbn-9788410908239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "126f7ead444d1885",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "51a6034e9461b151",
+  "origen": "copilot-web"
 }

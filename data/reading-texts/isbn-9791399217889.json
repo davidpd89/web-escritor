@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en acercarse a la poesía de Ángel Crespo mediante una antología personal. Su planteamiento responde al interés por la obra poética de un autor, frente a la búsqueda de una novela con argumento continuo.",
+      "texto": "Estudiosos de Ángel Crespo leen aquí la selección que él mismo hizo de sus poemas para Oreste Macrí. En 1983 Macrí preparaba Poesia spagnola del Novecento y le pidió un escaparate.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de tipo bunko contiene 188 páginas. Su formato compacto facilita el transporte y permite alternar la lectura de poemas con otras actividades o volver a composiciones concretas.",
+      "modulo": "encaje_documentado",
+      "texto": "Ángel Crespo eligió sus propios poemas cuando Oreste Macrí le pidió en 1983 un escaparate para Poesia spagnola del Novecento. Esa autoselección permite ver qué quiso mostrar de sí, y las cartas con Macrí añaden la correspondencia y amistad nacidas del encargo.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Olifante recupera la selección original que Ángel Crespo preparó para Oreste Macrí y la completa con una muestra de sus cartas. Laura Dolfi actúa como editora literaria y Luis Gracia Gaspar firma el colofón, en un volumen en tapa blanda de 188 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El aire Es De Los Dioses y Llama Y La Ceniza. La comparten la autoría de Ángel Crespo con Antología Personal (Para Oreste Macrí). La diferencia reside en el planteamiento antológico de esta última, que permite acercarse al poeta mediante una selección de su producción en lugar de escoger otro título de su bibliografía.",
+      "texto": "Todos los poemas reúne en un volumen la obra completa de Joan Margarit de 1975 a 2021. Antología Personal recorta a Ángel Crespo según su propio criterio para Macrí, con cartas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788485815036",
-        "isbn-9791399217841"
+        "isbn-9788408285144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa18076a21cac1b9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6a6649a4d43caf19",
+  "origen": "meta-web"
 }

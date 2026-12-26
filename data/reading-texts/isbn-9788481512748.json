@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "64 páginas de Federico García Lorca en Editorial Comares concentran la lectura en los sonetos de Sonetos-lorca (Sin coleccion). Amazon lo coloca en Poesía y su publicación editorial es de mayo de 1996.",
+      "texto": "Los sonetos de Federico García Lorca interesan a lectores que quieren comparar distintas etapas de su poesía. La recopilación separa las composiciones amorosas de 1935 y 1936 de los sonetos juveniles, fúnebres y circunstanciales. Esa organización permite observar cambios de estilo y temática entre 1918 y 1936.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación reúne los sonetos conocidos de Federico García Lorca en dos conjuntos. El primero contiene las composiciones amorosas asociadas a Sonetos del amor oscuro. El segundo presenta cronológicamente poemas de juventud, elegías y textos escritos para circunstancias concretas, mostrando diferencias expresivas entre ambas etapas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa - Federico García Lorca reúne la poesía completa en su denominación, mientras Sonetos-lorca (Sin coleccion) se limita a los sonetos. Llanto por Ignacio Sanchez Mejias, en cambio, lleva a Ignacio Sanchez Mejias en el título, un nombre ausente de este volumen.",
+      "texto": "Sonetos del amor oscuro concentra la lectura en la vertiente amorosa de Federico García Lorca. Poesía completa amplía el recorrido a otros géneros y formas de su producción lírica. Sonetos-lorca reúne también composiciones juveniles y fúnebres, organizadas para mostrar la evolución de esta forma poética.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370330590",
-        "isbn-9789500354059"
+        "isbn-9791388236099",
+        "isbn-9791388282409",
+        "isbn-9788419124234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3309bea28f2431e6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f8b70d52b508c44e",
+  "origen": "copilot-web"
 }

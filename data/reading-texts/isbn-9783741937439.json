@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spanish painting 1 (PINTURA), de Emma Hansen, reúne 540 páginas sobre pintura española. El título lo identifica como el n.º 1, dato a tener en cuenta si se busca continuidad en PINTURA.",
+      "texto": "Estudiosos de pintura española de 1200 a 1665 disponen de más de 500 obras en 540 páginas. Emma Hansen va de románico y gótico a barroco dorado con Velázquez y Zurbarán.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Emma Hansen presenta Spanish painting 1 (PINTURA) en Konemann, ISBN 9783741937439, con fecha editorial del 17 de marzo de 2026. El volumen en castellano tiene 540 páginas en tapa dura y no consta en Kindle. El título lo identifica como el n.º 1 dentro de PINTURA, clasificado en arte y diseño. Elegirlo supone quedarse con ese único impreso de 540 páginas firmado por Emma Hansen.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Poder de Habsburgo e Iglesia condiciona temas y estilos, incluidos famosos Apocalipsis y Beatusa. Historia ricamente ilustrada subraya lenguaje variado y distinto del arte español medieval a barroco.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "American painting (PINTURA), de Daniel Kiecol, comparte la serie PINTURA con Spanish painting 1 (PINTURA) y cambia de título y de autor. Russian painting (PINTURA), también de Daniel Kiecol, ofrece otro título de la misma serie frente al de Emma Hansen.",
+      "texto": "Ilusión y persuasión explica barroco como ruptura de ilusión, emoción y persuasión. Spanish painting 1 ofrece recorrido visual de 1200 a 1665 con más de 500 obras, no solo ensayo barroco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783741937040",
-        "isbn-9783741937408"
+        "isbn-9788408327608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e6a0e7da0ba010f",
+  "encargo": 2,
+  "fuente_hash": "9af1922f23b8cf7a",
   "origen": "meta-web"
 }

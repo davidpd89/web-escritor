@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A la caza del trono (Cozy Mystery): 3, de Rhys Bown, pertenece al misterio de tipo cozy mystery. El título sitúa un trono en el centro de la intriga y lo identifica con el n.º 3. La denominación Cozy Mystery señala el tipo de relato detectivesco al que pertenece esta obra.",
+      "texto": "Tercera entrega de Rhys Bown, traducida por Nuria Salinas, para aficionados al misterio ligero de época con enredo cortesano. Sigue a Georgie entre encargos de compañía, presiones policiales y viajes a Rannoch.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 368 páginas de A la caza del trono (Cozy Mystery): 3 se presentan en tapa blanda. Editorial Alma publica esta edición en castellano de la novela de Rhys Bown. El ejemplar está identificado con el ISBN 9788410206281.",
+      "modulo": "encaje_documentado",
+      "texto": "Un malentendido lleva a la protagonista ante Scotland Yard y a una misión vinculada con el príncipe de Gales. En 368 páginas mezcla fricciones domésticas, cacerías y tensión sentimental sin perder el tono de comedia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El manuscrito maldito (Cozy Mystery): 3, de Elizabeth Penney, comparte con A la caza del trono (Cozy Mystery): 3 su identificación como cozy mystery. La diferencia está en el elemento que anuncia cada misterio: Elizabeth Penney presenta un manuscrito maldito, mientras que Rhys Bown sitúa un trono en el título de su intriga. Ambos títulos se identifican con el n.º 3.",
+      "texto": "Con El manuscrito maldito comparte el humor amable y el misterio de salón, pero traslada la intriga al espionaje de entreguerras. Frente a Cónclave, rebaja la gravedad institucional en favor del enredo de personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410206922"
+        "isbn-9788410206922",
+        "isbn-9788466352697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e7a454f8b8fe772",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "41855995eb293dd0",
+  "origen": "gemini-web"
 }

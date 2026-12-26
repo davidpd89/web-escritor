@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores juveniles desde 12 años que buscan una fantasía romántica completa en un solo estuche de 1888 páginas. Iria G. Parente y Selene M. Pascual reúnen el arco de Nathan Tabiz y el peso de su juramento como Portador.",
+      "texto": "Interesa a lectores desde los 14 años que quieren la saga Time Keeper completa en estuche. Nathan Tabiz hereda un amuleto que jamás debe usar, aunque la persona amada morirá en tres días.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Muerte de la madre, demonios tras las murallas de Daiva y una muerte anunciada en tres días pesan desde los 14 años. El juramento de no usar el amuleto choca con el primer beso y el enamoramiento.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "El relato enfrenta la cuenta atrás de tres días para la persona amada con la prohibición de usar el amuleto del tiempo. Cada activación daña al resto del mundo más allá de Daiva y tensa sus pactos con dioses, amigos y familia.",
+      "texto": "Usar el tiempo salva a uno y hace sufrir al resto del mundo: ese coste sostiene la trilogía. Nathan, Portador y celestial, debe proteger un poder codiciado mientras desea romper su palabra.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialoga con La Muerte del Tiempo por compartir universo y dilema temporal, aquí integrado en el estuche completo. Frente a Rojo y Oro, el motor dramático se concentra en un pacto personal.",
+      "texto": "La Muerte del Tiempo es la entrega final suelta de Time Keeper, sin los dos volúmenes previos del estuche. Rojo y Oro cambia el amuleto por dioses, gladiadora y libertad, con Orión y Asteria en mundos opuestos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -37,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8de6b0bf4a0bfe38",
-  "origen": "gemini-web"
+  "fuente_hash": "d07d0c7e65a311e5",
+  "origen": "meta-web"
 }

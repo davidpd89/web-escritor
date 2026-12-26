@@ -4,34 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bodas de sangre y Yerma vienen juntas en Bodas de sangre | Yerma (Teatro completo 3) (Contemporánea | Narrativa), de Federico García Lorca. Penguin Bolsillo lo publica en castellano con 160 páginas, dentro de Teatro > Géneros teatrales > Tragedia.",
+      "texto": "El tercer tomo de Teatro completo interesa a lectores que quieren estudiar juntas Bodas de sangre y Yerma. Ambas piezas de Federico García Lorca aparecen acompañadas de conferencias y charlas del autor. Los prólogos de Miguel García-Posada permiten relacionar los textos dramáticos con su contexto de creación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bodas de sangre y Yerma se reúnen en un volumen dedicado a la producción dramática de Federico García Lorca. Las conferencias y charlas incluidas permiten conocer cómo el autor explicaba sus propias obras. La lectura combina dos tragedias con materiales que amplían su interpretación dentro del conjunto teatral.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Miguel García-Posada firma los prólogos y dirige la edición de Bodas de sangre | Yerma. El libro incorpora intervenciones de Federico García Lorca relacionadas con su escritura. Es el tercer volumen de Teatro completo y ocupa el sexto lugar dentro de la Biblioteca Federico García Lorca.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bodas de sangre (Contemporánea | Narrativa) deja fuera Yerma del título, mientras este Teatro completo 3 reúne Bodas de sangre y Yerma. La casa de Bernarda Alba | Doña Rosita la soltera (Teatro completo 4) (Contemporánea | Narrativa) continúa esa numeración con otros dos títulos de Federico García Lorca.",
+      "texto": "La casa de Bernarda Alba | Doña Rosita la soltera continúa Teatro completo con otras dos piezas dramáticas de Federico García Lorca. El maleficio de la mariposa permite conocer una etapa anterior de su teatro mediante una fábula simbólica. Bodas de sangre | Yerma reúne dos tragedias en un mismo volumen.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466337878",
         "isbn-9788497933353",
-        "isbn-9788466337854",
-        "isbn-9798178049471"
+        "isbn-9788466348263"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70433deb92032dc1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b5da422ff5ab74ba",
+  "origen": "copilot-web"
 }

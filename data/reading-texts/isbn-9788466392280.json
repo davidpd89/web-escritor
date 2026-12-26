@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa clásica que disfrutan de las novelas históricas y prefieren dedicar tiempo a obras extensas. Sus 560 páginas la alejan de quienes buscan una lectura breve o un estudio documental de acontecimientos históricos.",
+      "texto": "Lectores de novela bélica con historia de amor seguirán a Robert Jordan, voluntario republicano especialista en explosivos. En la sierra de Guadarrama debe volar un puente y conoce a María, huida del bando sublevado.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El general Golz encarga destruir un puente para frenar la contraofensiva franquista durante la batalla de Segovia. Camaradería y pasión por la vida crecen bajo peligro constante en 560 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Penguin Bolsillo pertenece a su colección conmemorativa y presenta la novela en tapa dura. El volumen contiene 560 páginas en castellano y se publica en junio de 2026, con una encuadernación orientada a la conservación del ejemplar.",
+      "texto": "Edición especial conmemorativa en tapa dura de Penguin Bolsillo, con traducción de Miguel Temprano García. Se presenta como clásico bélico nacido tras cubrir Ernest Hemingway la Guerra Civil en 1937 como corresponsal.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de una novela de 560 páginas y resulta apropiada para quienes desean incorporarla a una biblioteca personal o regalarla. Por su extensión y encuadernación, el volumen está más orientado a la lectura reposada que al transporte cotidiano.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "traduccion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por quién doblan las campanas (Narrativa) corresponde a la misma novela de Ernest Hemingway presentada en otra colección. El viejo y el mar (edición especial) (Best Seller | Ediciones Conmemorativas) permite continuar con el mismo autor mediante una obra diferente que comparte la presentación editorial conmemorativa.",
+      "texto": "El viejo y el mar (edición especial) concentra la lucha en un pescador y un pez gigantesco. Fiesta (Clásicos ilustrados) busca escape entre París y San Fermín; aquí manda una misión militar con amor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426410832",
-        "isbn-9788499089980",
-        "isbn-9788466346849"
+        "isbn-9788466346849",
+        "isbn-9791387752705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f53efb82466a4c3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0be25d2bfcf2ef4b",
+  "origen": "meta-web"
 }

@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aficionados al cómic de aventuras y ciencia ficción, especialmente a quienes siguen las obras de John Wagner y Alan Grant. Su naturaleza gráfica lo diferencia de las novelas de ciencia ficción destinadas a lectores que prefieren una narración exclusivamente textual.",
+      "texto": "Johnny Alpha, niño de ojos blancos que ve a través de superficies, protagoniza su origen en Retrato de un mutante. Interesa a quien entra en Perro de estroncio por John Wagner, Alan Grant y Carlos Ezquerra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura cuenta con 200 páginas y está orientada a la lectura en soporte físico. La encuadernación rígida favorece la conservación del ejemplar dentro de una colección de cómics y permite protegerlo durante sucesivas consultas.",
+      "modulo": "encaje_documentado",
+      "texto": "En 2150 una guerra nuclear mató al 70% de la población y el Estroncio-90 multiplicó mutaciones. Los mutantes, reprimidos por humanos normales, contraatacan en 2167 con Johnny Alpha entre sus filas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Perro de estroncio vol. 4 comparte serie y autores con este pack, aunque incorpora también la participación de Chris Lowder. Batman/Juez Dredd permite acercarse a otra obra firmada por John Wagner y Alan Grant, con personajes distintos de los identificados en el título del pack.",
+      "texto": "Juez dredd: La guerra del apocalipsis defiende Mega-City Uno frente a Mega-Este Uno con ataque nuclear. Pack 2 - perro de estroncio mira las consecuencias mutantes de otra guerra y cuenta el origen de Johnny Alpha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418225925",
-        "isbn-9791388074851",
-        "isbn-9788410390942"
+        "isbn-9791388074851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "274f48160487d76e",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "db2aa183c94df350",
+  "origen": "meta-web"
 }

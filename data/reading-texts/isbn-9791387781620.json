@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores juveniles de manga y ciencia ficción que ya conocen Planeta Manga: Alfa; el título lo identifica como el n.º 02. Sin el primer tomo, el arranque puede resultar incompleto.",
+      "texto": "El segundo volumen de Alfa continúa el misterio de Riama en el escenario futurista de Sky’s Crater. Recomendado desde los 12 años, interesa a lectores juveniles de manga de acción y ciencia ficción. La búsqueda de su madre adquiere nuevas implicaciones y las relaciones entre los protagonistas cobran mayor importancia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Planeta Cómic es en tapa blanda y suma 208 páginas. Mantiene el mismo tamaño de tomo para guardarlo junto al volumen anterior.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 12 años son la edad recomendada para este manga de 208 páginas. Riama y sus compañeros afrontan una situación cada vez más peligrosa mientras investigan una desaparición familiar. El ambiente de caos, las amenazas y los sacrificios personales aportan tensión, compensada por momentos de compañerismo y apoyo mutuo.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de Riama sobre su madre deja de ser una búsqueda exclusivamente familiar y revela un conflicto de mayor alcance. Sky’s Crater aparece sumido en el desorden, mientras los protagonistas deben tomar decisiones que ponen a prueba sus vínculos. El manga combina avances en el misterio con secuencias de acción y conflictos de lealtad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se lee después de Planeta Manga: Alfa nº 01: 1 (Universo Planeta Manga), de Emina Himesama. Comparte autora y universo con ese inicio, pero este tomo continúa la numeración en el n.º 02.",
+      "texto": "Planeta Manga: Alfa nº 01 introduce el escenario futurista y el comienzo de la historia, mientras Alfa nº 02 desarrolla las consecuencias de la búsqueda de Riama. Planeta Manga: Alfa nº 03 continúa el misterio después de esta entrega. Dai Dark también mezcla acción y oscuridad, pero incorpora un humor más marcado en su aventura de ciencia ficción.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411616805"
+        "isbn-9788411616805",
+        "isbn-9791388618079",
+        "isbn-9788411404402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b5d80303e41a989",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "37fb343913b8fed3",
+  "origen": "copilot-web"
 }

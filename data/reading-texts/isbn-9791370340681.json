@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que están con los números y las tarjetas como formato de aprendizaje encajan con las 40 páginas de Maud Brougère. Quien busca cuentos o lectura larga infantil necesita otro tipo de libro.",
+      "texto": "Los niños desde los 3 años que empiezan a reconocer cifras pueden practicar con las tarjetas de Números. El material trabaja la identificación y escritura de los números del 1 al 10. Sus 80 actividades permiten repetir los ejercicios mediante juegos breves.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maud Brougère firma Números (Tarjetas) en 40 páginas y tapa blanda, único formato disponible. Ese grosor se guarda con cuadernos, se abre en una mesa pequeña y se lleva al aula o de viaje sin cargar un álbum. No hay Kindle para verlo en el móvil ni tapa dura que proteja mejor las esquinas con uso infantil repetido. Para manipularlo a diario, la cubierta flexible es la parte que más se doblará.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las 40 tarjetas de Números contienen 80 actividades para reconocer cifras y ensayar su escritura. Se pueden trabajar de forma progresiva, empezando por identificar los números y continuando con su representación escrita. El conjunto permite practicar el conteo del 1 al 10.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 40 tarjetas están pensadas para niños desde los 3 años que comienzan el aprendizaje numérico. En lugar de desarrollar una historia, presentan actividades de reconocimiento y escritura. El contenido se limita a los números del 1 al 10, una secuencia concreta para las primeras prácticas de conteo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 cuentos cortos reúne cuentos de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa, mientras Números (Tarjetas) es de Maud Brougère y se centra en los números. Uno sirve para leer historias; el otro, con 40 páginas y formato de tarjetas, apunta a reconocer cifras. Comparten público infantil y se separan en uso: narración frente a aprendizaje numérico.",
+      "texto": "Letras también propone juegos de aprendizaje temprano, pero concentra sus actividades en el reconocimiento de letras. Números utiliza 40 tarjetas y 80 ejercicios para practicar las cifras del 1 al 10, con atención tanto a identificarlas como a escribirlas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370343132"
+        "isbn-9791370343712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69f7f0ce3bffeca5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4be5a5340abfa786",
+  "origen": "copilot-web"
 }

@@ -4,37 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para fans y nuevos lectores que empiezan Diario de Greg por su primer libro. Greg, Rowley, Rodrick y Fregley aparecen en desventuras con la Maldición del Queso al fondo.",
+      "texto": "El primer Diario de Greg presenta las desventuras escolares de Greg Heffley y sirve para comenzar la serie desde los 7 años. Esta versión interesa también a quienes buscan una edición especial del volumen inicial. Conserva a personajes como Rowley, Rodrick y Fregley, pero incorpora una presentación relacionada con la Maldición del Queso.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Molino la presenta en tapa dura como edición especial bañada en queso, con cantos tintados y olor a queso. Rascar descubre el tufo, rasgo coleccionista que no cambia el primer diario.",
+      "texto": "La edición especial bañada en queso distingue este primer volumen mediante los cantos coloreados y un elemento que desprende olor a queso al rascarlo. La presentación recupera la Maldición del Queso como motivo visual y sensorial. Mantiene la traducción de Esteban Morán y ofrece una variante de colección de la historia inicial de Greg Heffley.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
+        "traduccion",
         "titulo",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La lectura está recomendada desde los 7 años y ocupa 224 páginas. Al tratarse del primer libro de Diario de Greg, permite conocer a Greg Heffley y su entorno sin haber leído entregas anteriores. La edición incorpora una particularidad sensorial relacionada con el queso, además de su presentación especial en tapa dura.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de Greg - Libros 1 y 2 reúne Un pringao total y La ley de Rodrick en estuche para regalar. Diario de Greg - ¡Atrapados en la nieve! es la sexta entrega, ya lejos del arranque con queso.",
+      "texto": "Diario de Greg 1: un pringao total contiene la misma historia inicial y permite conocer a Greg Heffley sin los añadidos de esta edición. Diario de Greg 21 - Montando un pollo continúa las peripecias escolares del personaje en una etapa posterior. La edición bañada en queso recupera el comienzo de la serie y lo presenta con acabados especiales y un elemento olfativo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788427255951",
+        "isbn-9788498672220",
         "isbn-9788427225152",
-        "isbn-9788427220850",
-        "isbn-9788427240285"
+        "isbn-9788427220850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "edb6e4fb7804be9e",
-  "origen": "meta-web"
+  "fuente_hash": "3d95d3571d86da95",
+  "origen": "copilot-web"
 }

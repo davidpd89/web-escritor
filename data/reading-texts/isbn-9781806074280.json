@@ -4,17 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi primera Biblia reúne cuarenta relatos adaptados para niños que comienzan a conocer las historias bíblicas. Las narraciones proceden del Antiguo y del Nuevo Testamento y utilizan un lenguaje accesible acompañado de ilustraciones. El volumen está concebido para la lectura compartida en familia y para presentar personajes y enseñanzas de la tradición cristiana.",
+      "texto": "De los 3 a los 6 años, resulta adecuado para niños que empiezan a conocer las historias de la Biblia. El lenguaje sencillo y las ilustraciones ayudan a presentar los personajes bíblicos y a conversar en familia sobre el significado de sus enseñanzas.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La Biblia para niños y Mi primera Biblia adaptan historias del Antiguo y del Nuevo Testamento mediante textos e ilustraciones para pequeños lectores. La primera añade juegos y actividades complementarias, mientras la segunda reúne cuarenta relatos pensados para compartir en voz alta. Ambas presentan personajes y acontecimientos bíblicos mediante una narración accesible a la infancia.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 40 relatos del Antiguo y del Nuevo Testamento permiten distribuir la lectura en sesiones independientes. Las 144 páginas ilustradas y la encuadernación en tapa dura favorecen el uso continuado del volumen para compartir diferentes episodios en voz alta.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Biblia para niños comparte la selección de historias bíblicas con textos e ilustraciones destinados a la infancia, pero añade juegos y actividades. Mi primera Biblia concede especial importancia a la narración en voz alta y al descubrimiento de los mensajes religiosos mediante la lectura familiar.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413617732"
@@ -24,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "304d30698bec925d",
-  "origen": "copilot-web"
+  "fuente_hash": "2eba1bc49f6c6946",
+  "origen": "chatgpt-web"
 }

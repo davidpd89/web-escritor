@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La carta que recibe Arys al cumplir dieciocho años interesa a lectores de ficción epistolar sobre mitología y crisis humanas. Javier Sierra construye una reflexión sobre las enfermedades, la evolución de la civilización y la capacidad de superar situaciones adversas. El vínculo entre tía y sobrina sostiene una narración de carácter íntimo.",
+      "texto": "Una carta enviada desde Atenas articula esta novela para lectores interesados en mitología y enigmas científicos. Arys recibe el mensaje al cumplir dieciocho años y conoce una interpretación inesperada de los relatos antiguos. Javier Sierra utiliza una narración epistolar breve para relacionar el origen de las enfermedades con preguntas sobre el futuro humano.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La carta que recibe Arys recupera las experiencias que compartió con su tía en el sur de Europa y les atribuye un significado inesperado. Los mitos antiguos aparecen relacionados con preguntas sobre las enfermedades, el origen de la vida y el futuro de la humanidad. Javier Sierra combina recuerdos familiares, referencias científicas y una reflexión sobre las crisis de la civilización.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Arys recibe desde Atenas una carta en la que su tía recuerda un viaje compartido por el sur de Europa y revela una interpretación de los mitos antiguos. La narración utiliza ese mensaje para relacionar las enfermedades y el origen de la vida con los cambios históricos de la humanidad. Su estructura epistolar combina recuerdos familiares y reflexión científica.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La ruta prohibida también revisa interpretaciones de acontecimientos históricos, pero organiza su contenido alrededor de distintos enigmas e investigaciones. El fuego invisible combina conocimientos antiguos y misterio mediante una búsqueda narrativa. El mensaje de Pandora concentra su reflexión en una carta familiar que conecta mitología, ciencia y futuro humano.",
+      "texto": "La ruta prohibida y otros enigmas de la historia también busca interpretaciones inesperadas del pasado, pero organiza su contenido alrededor de distintos misterios históricos. El fuego invisible comparte la idea de que un conocimiento puede transformar la realidad. El mensaje de Pandora concentra esas preguntas en una carta familiar que conecta ciencia y mitología.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788408325826",
         "isbn-9788408293880"
       ]
     }
@@ -32,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6013dc66295d05d1",
+  "fuente_hash": "682756bb0357e512",
   "origen": "copilot-web"
 }

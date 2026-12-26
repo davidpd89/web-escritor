@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yuru Camp nº 07: 7 (Manga Seinen) encaja con lectores juveniles y adultos que ya siguen el manga de Afro y quieren continuar la serie. El título lo identifica como el n.º 7, por lo que no encaja con quien busca el inicio ni con quien quiere una historia autoconclusiva.",
+      "texto": "Séptimo tomo de trece en Yuru Camp, conveniente para quienes buscan recetas de fogón y estampas de frío sin prisa. Ofrece 178 páginas y 220 gramos traducidos por Andrea Bernal Asensio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "numero_paginas",
+        "medidas_y_peso",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Planeta Cómic. Sus 178 páginas se manejan bien para leer en casa o fuera, sin versión en Kindle ni audiolibro, y conviene guardarlo en orden dentro de la serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, sin escenas sensibles ni violencia; las bajas temperaturas actúan solo como telón de fondo. Adecuado para lectores jóvenes y adultos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nadeshiko, Rin y el resto encadenan salidas breves bajo el rigor del invierno japonés. El conflicto se limita a sortear incomodidades térmicas para sostener la mesa al aire libre. Prioriza el paisaje y la cocina compartida frente al giro dramático.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Yuru Camp nº 01: 1 (Manga Seinen), de Afro, comparte autor, serie y formato manga. Yuru Camp nº 07: 7 (Manga Seinen) continúa la serie en un tomo posterior, mientras Yuru Camp nº 01: 1 (Manga Seinen) es el punto de entrada.",
+      "texto": "Comparte el pulso de crónica estacional con Yuru Camp nº 08, aunque aquí pesa más la excursión inmediata que los preparativos de Izu. A diferencia de Yuru Camp nº 05, mantiene un paso más episódico sobre paisajes variados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411409162"
+        "isbn-9788411619516",
+        "isbn-9788411403726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a8d8bb411cd9f54",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4a6b391caa9cb479",
+  "origen": "gemini-web"
 }

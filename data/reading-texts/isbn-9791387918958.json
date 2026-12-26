@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shouichi Taguchi abre Escápate conmigo nº 01/02: 1 (Manga Yuri), el título lo identifica como el n.º 01/02. Quien empieza este manga Yuri juvenil de Planeta Cómic tiene aquí la primera parte, de 296 páginas.",
+      "texto": "El primer volumen de Escápate conmigo inicia un romance yuri entre una dibujante de manga y su compañera. Recomendado desde los 14 años, interesa a lectores de historias sentimentales con humor cotidiano. La presión de una entrega profesional lleva a las protagonistas a buscar maneras de desconectar dentro y fuera de casa.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica Escápate conmigo nº 01/02: 1 (Manga Yuri) en tapa blanda. Son 296 páginas y no consta otro formato disponible.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El romance entre dos chicas está recomendado desde los 14 años y se desarrolla en un manga de 296 páginas. La presión de una entrega profesional y el agotamiento de una joven dibujante forman parte del conflicto. La relación con su compañera introduce situaciones de convivencia y búsqueda de descanso, con un enfoque centrado en los vínculos afectivos y las dificultades cotidianas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una mangaka afronta una fecha de entrega que le provoca agotamiento y necesita interrumpir su rutina. Su compañera, que no tiene empleo, participa en distintos intentos de encontrar momentos de descanso. La historia utiliza esas situaciones para desarrollar una relación afectiva y explorar la convivencia entre responsabilidades profesionales y tiempo compartido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escápate conmigo nº 02/02: 2 (Manga Yuri), de Shouichi Taguchi, es la segunda parte frente a Escápate conmigo nº 01/02: 1 (Manga Yuri). Comparten autor y Manga Yuri; cambia el orden de lectura, 02/02 después de 01/02.",
+      "texto": "Escápate conmigo nº 02/02 continúa directamente la relación de las protagonistas y completa la historia en dos volúmenes. Café Liebe también desarrolla vínculos sentimentales entre mujeres, aunque introduce conflictos relacionados con decisiones y secretos anteriores. Escápate conmigo comienza desde una convivencia marcada por el trabajo de una mangaka y la búsqueda de descanso.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791388100406"
@@ -38,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce048ad3f4050df4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0af28d1a1ae5f6ed",
+  "origen": "copilot-web"
 }

@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Märchen Crown es una serie de manga juvenil que comienza con este primer tomo, dirigido a lectores de fantasía romántica y reinterpretaciones de cuentos tradicionales. Aka Akasaka y Aoi Kujira presentan a Rapunzel, una joven que abandona su torre gracias a Mikel y empieza a cuestionar la realidad que conoce.",
+      "texto": "La reinterpretación de Rapunzel interesa a lectores desde los 16 años que buscan fantasía romántica con cuentos tradicionales alterados. Mikel introduce a la protagonista en un mundo que cuestiona sus expectativas. El conflicto examina las apariencias y las distintas maneras de entender el amor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 16 años por su planteamiento romántico y psicológico. Rapunzel ha vivido aislada y debe enfrentarse a una realidad que puede no corresponder con lo que percibe. El encierro y las dudas sobre las relaciones afectivas aportan una tensión inquietante.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Rapunzel ha vivido aislada hasta que Mikel le ofrece la posibilidad de conocer el exterior. Su llegada a la aldea introduce dudas sobre lo que percibe y sobre las intenciones de quienes la rodean. Aka Akasaka y Aoi Kujira utilizan esta situación para explorar el amor y las apariencias dentro de una fantasía inspirada en cuentos de hadas.",
+      "texto": "Rapunzel abandona su torre gracias a Mikel y comienza a descubrir el exterior. La llegada a la aldea introduce dudas sobre la realidad y las intenciones de quienes la rodean. La fantasía utiliza una historia reconocible para cuestionar las expectativas románticas y la idea de amor verdadero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El dios de la muerte no puede matar y Märchen Crown combinan elementos fantásticos con relaciones amorosas que alteran las expectativas de sus protagonistas. Mikka Mita plantea el enamoramiento de la Muerte por su víctima, mientras Aka Akasaka y Aoi Kujira reinterpretan la historia de Rapunzel a partir de su encuentro con Mikel.",
+      "texto": "El país donde el dragón hace llover nº 02 también combina romance y fantasía con intrigas relacionadas con el poder. Märchen Crown utiliza la historia de Rapunzel para examinar la confianza y las apariencias. El dios de la muerte no puede matar comparte el romance sobrenatural, aunque parte de una relación con la Muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387920395",
         "isbn-9791387962470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b5cf94bca14beb2",
+  "encargo": 2,
+  "fuente_hash": "8b92db90c5796fc2",
   "origen": "copilot-web"
 }

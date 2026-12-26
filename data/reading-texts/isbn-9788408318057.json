@@ -4,55 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corrupt. Edición especial: Edición especial con cantos tintados: 1 (Ficción) se dirige a lectores de romance que buscan una novela extensa de Penelope Douglas. Sus 560 páginas y su presentación especial la alejan de las lecturas breves y de quienes prefieren otros géneros narrativos.",
+      "texto": "Desde 16 años, para lectoras de romance oscuro con venganza, bully romance y tensión prolongada en 560 páginas. Penelope Douglas alterna a Michael Crist, hermano mayor de su exnovio, y Rika en doble tiempo y voz.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Crossbooks se distingue por la tapa dura y los cantos tintados anunciados en el título. Publicada el 1 de abril de 2026, reúne 560 páginas en castellano y se presenta como una edición especial de Corrupt, con una encuadernación diferente de la habitual tapa blanda.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado desde 16 años, incluye bully romance, enemigos que se atraen y protagonistas moralmente grises. La venganza planeada y las pesadillas anunciadas hacen delicada la relación de poder.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de Corrupt, con 560 páginas y cantos tintados. Su encuadernación rígida está orientada a conservar el ejemplar en una biblioteca personal o entregarlo como regalo, mientras que su extensión requiere contar con el volumen físico durante la lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Él la ha ignorado durante años pese a crecer ella rondando su casa, y ahora prepara represalia paciente. Ella lo observa deseando cercanía y comprobar rumores, sin saber si quiere descubrir el plan de pesadillas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición especial en tapa dura con sobrecubierta transparente, cantos tintados e ilustración interior. Añade mensaje exclusivo, firma digital y traducción de Mariona Gastó Jiménez en 560 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Credence: Edición limitada a precio especial (Colección Especial) comparte con Corrupt la autoría de Penelope Douglas y su vinculación con el romance. Estuche Devil's night (Corrupt, Hideaway, Kill Switch y Nightfall) (Novela) ofrece una presentación conjunta de varias obras, mientras que esta edición de Corrupt se centra en un único volumen de tapa dura.",
+      "texto": "Estuche Devil's night reúne Corrupt con Hideaway, Kill Switch y Nightfall para seguir cuatro títulos de la serie. Five Brothers plantea amar sin miedo; aquí mandan venganza, bully romance y moralmente grises.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325642",
         "isbn-9788408326113",
+        "isbn-9788408318545",
+        "isbn-9788408319955",
         "isbn-9788408325444"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddc6bdf2aea03634",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "62e331f548c670af",
+  "origen": "meta-web"
 }

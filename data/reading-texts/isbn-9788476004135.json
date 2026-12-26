@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "4316 páginas separan esta Obra completa: 997 (Básica de Bolsillo) de una lectura breve de Federico García Lorca. La edición de Ediciones Akal de 2008 reúne en un solo volumen materiales clasificados como historia, novela juvenil, relatos y poesía.",
+      "texto": "La obra completa de Federico García Lorca interesa a investigadores y lectores que necesitan consultar varios géneros del autor. El estuche reúne poesía, teatro y narrativa bajo la dirección de Miguel García-Posada. Sus 4316 páginas permiten trabajar el conjunto de su producción sin limitar la consulta a una selección.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche de Akal reúne la producción poética, dramática y narrativa de Federico García Lorca. La dirección de Miguel García-Posada proporciona una organización editorial común a los distintos textos. La lectura puede seguirse por géneros o utilizarse como consulta de obras concretas dentro de una recopilación extensa.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra selecta de Federico García Lorca (AUSTRAL EDICIONES ESPECIALES) plantea una selección, mientras que este tomo se presenta como Obra completa: 997 (Básica de Bolsillo). La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos) reduce el foco a una sola pieza teatral de Federico García Lorca.",
+      "texto": "Obra selecta de Federico García Lorca ofrece una recopilación de alcance más limitado. Bodas de sangre | Yerma concentra la lectura en dos piezas dramáticas y forma parte de Teatro completo. Obra completa reúne además la poesía y la narrativa del autor, con una extensión destinada a la consulta continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788467036848",
-        "isbn-9788431685034",
-        "isbn-9788469833704",
-        "isbn-9788421825488"
+        "isbn-9788497933346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5b69368b20b1fc7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "50fd8f2464cf8ae3",
+  "origen": "copilot-web"
 }

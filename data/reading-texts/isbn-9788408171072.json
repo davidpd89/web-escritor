@@ -4,48 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Empieza la ESO. ¡Sálvese quien pueda! se orienta al lector que inicia la ESO y sigue la colección Diarios. María Menéndez-Ponte Cruzat escribe el texto y Kim Amate aporta las ilustraciones citadas en el título. Las 224 páginas dan extensión de novela-diario a ese cambio de etapa.",
+      "texto": "De 11 a 12 años, acompaña a quienes afrontan el salto al instituto con humor y desconcierto. María Menéndez-Ponte Cruzat sigue en 224 páginas el primer curso de Noé y Puri en formato de diario. Las ilustraciones de Kim Amate aligeran el tránsito.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Planeta lo presenta en Diarios con ilustraciones de Kim Amate. El subtítulo ¡Sálvese quien pueda! y la referencia a la ESO distinguen este título de otros diarios escolares.",
+      "texto": "Editorial Planeta publica este ejemplar en tapa dura dentro de la serie ESO, con dibujos de Kim Amate integrados en el recorrido. Sus 404 g y 14 × 20.2 cm mantienen un porte manejable para el curso.",
       "evidencias": [
-        "titulo",
-        "editorial"
+        "editorial",
+        "edicion",
+        "saga_amazon",
+        "medidas_y_peso",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa dura y una versión Kindle componen la oferta de Editorial Planeta para Empieza la ESO. ¡Sálvese quien pueda! La impresa muestra en papel las ilustraciones de Kim Amate que acompañan el texto de María Menéndez-Ponte Cruzat dentro de Diarios. La fecha editorial registrada es 2026-06-10 y el idioma es castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "De 11 a 12 años cuadra con sus 224 páginas en tapa dura, pensadas para avanzar por entradas breves. El tamaño de 14 × 20.2 cm facilita alternar lectura escolar y ratos libres.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de un alien pringado: Atrapado en las redes, de María Menéndez-Ponte, también usa la forma de diario, pero con un alien como reclamo. Empieza la ESO. ¡Sálvese quien pueda! pone el cambio de etapa escolar en primer plano.",
+      "texto": "Con A bordo de tu curiosidad comparte el acompañamiento a mentes inquietas y la presencia gráfica de Kim Amate, pero aquí manda la crónica de patio y aula frente a la divulgación científica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387972110"
+        "isbn-9788491996484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2788117b6bb51dff",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e0a59fb7c4dad592",
+  "origen": "gemini-web"
 }

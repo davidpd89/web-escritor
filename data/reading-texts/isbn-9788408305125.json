@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, la octava aventura narrativa de Pánfilo interesa a lectores de Minecraft que siguen su formación como guerrero. Su ingreso en el Gremio de Aventureros lo enfrenta a criaturas de Herobrine protegidas por armaduras resistentes. La búsqueda de una espada encantada añade un desafío de preparación y cooperación con sus amigos.",
+      "texto": "Para lectores desde los 9 años que disfrutan de las estrategias de combate y exploración propias de Minecraft. La incorporación de Pánfilo al Gremio de Aventureros plantea un desafío donde conseguir el equipo adecuado resulta tan importante como enfrentarse a los monstruos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 224 páginas de esta entrega narrativa ofrecen una lectura más extensa para niños a partir de los 9 años. El objetivo de encantar una espada capaz de atravesar las armaduras enemigas proporciona una motivación concreta para seguir la aventura.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. Diario de un aldeano pringao. Aventurero presenta el entrenamiento de Pánfilo en Aetheria y su preparación para enfrentarse a Herobrine. Minecraft. Pequeño diario de un aldeano pringao 1 introduce al personaje como joven habitante de Minecraftia. Héroe continúa esa evolución con una misión contra monstruos acorazados en un laberinto subterráneo.",
+      "texto": "Aventurero desarrolla una etapa anterior del crecimiento de Pánfilo, marcada por el viaje hacia la capital. Héroe retoma su aspiración de convertirse en guerrero mediante una misión contra criaturas acorazadas, donde debe combinar los recursos disponibles con la ayuda de sus amigos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408269687",
         "isbn-9788408283621"
       ]
     }
@@ -27,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0ae86d31ca3b9b24",
-  "origen": "copilot-web"
+  "fuente_hash": "e66bf1996cb951e8",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Demi PRZ anuncia una escritura entre poesía y prosa y añade asesinarte como golpe final del título. Quien busque textos breves que crucen verso y prosa, en vez de una novela seguida, encuentra aquí esa mezcla declarada. Entre poesía y prosa, asesinarte se lee como un volumen corto y autónomo.",
+      "texto": "Lectores atraídos por la lírica confesional de alta temperatura y el cruce con fragmentos narrativos hallan aquí un cuaderno breve. Demi PRZ concentra 75 páginas en tapa blanda y 83 gramos.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "75 páginas en castellano reúnen Entre poesía y prosa, asesinarte, de Demi PRZ. Postdata Ediciones lo publica en tapa blanda con fecha 2026-03-19. Su brevedad encaja con esa mezcla de poesía y prosa anunciada por Demi PRZ.",
-      "evidencias": [
+        "autores",
         "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
-        "fecha_publicacion",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Convierte el desamor, la herida y la memoria en imágenes de choque y ajuste de cuentas íntimo. Editado por Postdata Ediciones, prioriza el impacto emocional sobre la arquitectura narrativa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "En silencio, un cuerpo en guerra, de Sheila Calonge, pone el cuerpo y el silencio donde Demi PRZ pone poesía, prosa y asesinarte. La belleza del haiku: 36, de José María García López, se acota al haiku como forma, frente al cruce de géneros que anuncia Entre poesía y prosa, asesinarte. Ambos títulos ayudan a situar si se busca una forma cerrada o una mezcla.",
+      "texto": "Comparte con Grietas de cristal la alternancia entre verso y prosa breve, pero endurece el tono hacia la autopsia sentimental. Se separa de Antología del recuerdo al renunciar a la evocación serena.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399177541",
-        "isbn-9791387753801"
+        "isbn-9791399099140",
+        "isbn-9786076805534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35093bc403965072",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a817ce8aff2c46d9",
+  "origen": "gemini-web"
 }

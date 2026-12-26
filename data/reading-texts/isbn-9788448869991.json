@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con amor de Bluey se anuncia como un cuento único dentro de Cuentos infantiles, no como pack ni recopilatorio. Tiene 32 páginas, edición de Beascoa del 6 de febrero de 2025 y un foco afectivo que el propio título pone por delante.",
+      "texto": "Los niños desde los 4 años que conocen a Bluey y Bingo pueden reconocer aquí una rutina familiar antes de acostarse. Mientras Bingo escucha un cuento con Mamá, Papá intenta preparar a Bluey para dormir. La historia utiliza esas situaciones cotidianas para representar distintas formas de cariño.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Kindle son las dos vías de Beascoa para Con amor de Bluey. El impreso de referencia suma 32 páginas.",
+      "modulo": "como_se_utiliza",
+      "texto": "La historia puede leerse en familia durante la rutina nocturna, siguiendo las distintas situaciones de Bluey y Bingo. Las ilustraciones permiten comentar cómo expresan el afecto los personajes. El cuento también ofrece una ocasión para hablar de la escucha y la colaboración entre padres e hijos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con amor de Bluey está recomendado desde los 4 años y contiene 32 páginas ilustradas a color. Su extensión corresponde a un cuento breve centrado en una noche familiar. El formato de tapa dura presenta la historia de Bluey, Bingo, Mamá y Papá como un álbum independiente.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Un cuento - A dormir (Cuentos infantiles) comparte el cuento único, aunque su título apunta a dormir y no al afecto que nombra Con amor de Bluey. Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (Pequeñas manitas) se aparta por presentarse como libro juguete.",
+      "texto": "Bluey. Un cuento - A dormir comparte la ambientación de la rutina nocturna y los personajes de la serie. Bluey. Un cuento - Abuelitas también trata las relaciones familiares, pero se centra en las abuelas. Con amor de Bluey relaciona el momento de acostarse con distintas expresiones de afecto entre padres e hijos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448865108",
         "isbn-9788448865115",
-        "isbn-9788448870355"
+        "isbn-9788448865108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7de8dfdf41a96348",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cb322602e14a6bc1",
+  "origen": "copilot-web"
 }

@@ -1,44 +1,37 @@
 {
   "id": "isbn-9791399144895",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Oliveros firma un ensayo de 236 páginas sobre España, según el título España para dar y contar. Encaja con quien busca lectura ensayística en castellano y no con quien espera una novela o una guía práctica de viaje.",
+      "texto": "Vinos, manjares, paisajes y monumentos guían a lectores curiosos por rincones y acontecimientos inesperados de España. Carlos Oliveros rescata patrimonio del olvido junto a genios, gestas históricas y atardeceres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "España para dar y contar, de Carlos Oliveros, llega en tapa blanda de Atticus con 236 páginas en castellano. Esa extensión cabe en una bolsa y admite subrayado y notas al margen durante la lectura. Quien prefiera conservarlo como objeto de estantería tendrá que asumir una cubierta flexible, menos rígida para guardar de pie.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La geografía española se recorre paladeando lugares y personajes únicos, no con un itinerario cerrado. Patrimonio, gestas y genialidades se mezclan para redescubrir el país desde lo inesperado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminando por Madrid, de Carlos Osorio García de Oteyza, comparte el interés por lugares de España. España para dar y contar, de Carlos Oliveros, amplía el foco al conjunto del país, mientras aquel título se centra en Madrid.",
+      "texto": "Visitas monásticas recorre 142 monasterios en 9 rutas por el patrimonio religioso. España para dar y contar abre el abanico a vinos, manjares, paisajes, monumentos y personajes de todo el país.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498736021"
+        "isbn-9788419197597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c609e06e3ecbb7e2",
+  "encargo": 2,
+  "fuente_hash": "b66b2e7f4dbdfcb8",
   "origen": "meta-web"
 }

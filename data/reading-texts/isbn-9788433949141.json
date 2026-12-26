@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de poesía que quieran recorrer la obra de Raúl Quinto entre 2002 y 2026 en un solo volumen. Sus 400 páginas lo alejan de quien busque una antología breve o narrativa.",
+      "texto": "Toda la poesía de Raúl Quinto desde Grietas en 2002 se reúne para lectores que quieren seguir su trayectoria completa. Son seis libros posteriores, poemas dispersos y un librito inédito del confinamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 400 páginas quedan en un tomo físico para consultar y releer por partes. En Kindle resulta más ligero de transportar y permite llevar el volumen completo en un dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "Lo lírico y las instalaciones discursivas que citó Luis Bagué conviven en un mecanismo sobre realidad y lenguaje. Historia, poder, identidad, horror y belleza recorren una forma depurada en transformación continua.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cuaderno de la peste de 1348 aparece por primera vez como apéndice inédito escrito en el confinamiento. La recopilación abarca Poesía 2002-2026, con los seis libros tras Grietas y una antología de dispersos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La ballena azul (NARRATIVA), del mismo Raúl Quinto, por la autoría compartida. Se diferencia porque este reúne poesía de 2002-2026 y aquel se presenta como narrativa.",
+      "texto": "La ballena azul lleva a Raúl Quinto al terror sobre desinformación y bulos. Un idioma siempre al borde de la extinción recoge su poesía completa desde 2002, con conflicto entre lenguaje y realidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412710045"
@@ -34,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0027c74dfb6d88dd",
+  "encargo": 2,
+  "fuente_hash": "732b2888699e5ce8",
   "origen": "meta-web"
 }

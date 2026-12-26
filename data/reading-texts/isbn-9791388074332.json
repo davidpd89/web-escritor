@@ -1,33 +1,31 @@
 {
   "id": "isbn-9791388074332",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el tarot vinculado al romantasy, en un manual con cartas de Ana Pérez. No encaja con quien busque una novela, porque el propio título anuncia manual y cartas.",
+      "texto": "Para coleccionistas de romantasy que quieren mazo usable para tiradas, no solo libro ilustrado de consulta. Ana Pérez reinterpreta veintidós cartas mayores con personajes, arquetipos y universos de sagas, ilustradas por Beatriz Colom.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, el formato de Plan B Publicaciones para TAROT ROMANTASY. Manual y cartas. Con 100 páginas, esa cubierta protege mejor un manual que se consulta junto a las cartas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Manual de 100 páginas guía paso a paso interpretación y tiradas para pasado, presente y futuro. Ilustraciones de Beatriz Colom cargan simbolismo de Una Corte de Rosas y Espinas, Trono de Cristal, Caraval y Alas de sangre.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El tarot del romantasy. Artbook de las cartas, también de Ana Pérez, comparte autora y tema, pero se presenta como artbook de las cartas. Aquí, en cambio, el título une manual y cartas en un mismo producto.",
+      "texto": "El tarot del romantasy es artbook guía ilustrada de cartas asociadas a personajes literarios y arquetipos emocionales. TAROT ROMANTASY añade mazo físico y manual de tiradas para lectura intuitiva, colección y exploración temporal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388074349"
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "688d9b32524ab6e1",
+  "encargo": 2,
+  "fuente_hash": "ec182557f1e4423f",
   "origen": "meta-web"
 }

@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nora Catelli escribe sobre estanterías ajenas para adultos interesados en lectura, memoria y ensayo. Quien busque una biografía cronológica completa o ficción tendrá un texto breve centrado en libros y lectores.",
+      "texto": "Lectores de ensayo literario y memoria de biblioteca hallan en estas 112 páginas el recorrido ambulante de Nora Catelli. Entre Rosario, exilios y redacciones, la lectura actúa como huella. Conviene a quien prefiere brevedad.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Estanterías ajenas (Lector&s), de Nora Catelli, ocupa 112 páginas en la edición de Ediciones Ampersand. La tapa blanda, único formato disponible, lo convierte en un volumen breve para regalar a quien lee sobre libros o para llevar en un bolso pequeño; la lectura en móvil no está entre las opciones.",
+      "modulo": "esta_edicion",
+      "texto": "Publicada en tapa blanda por Ediciones Ampersand dentro de Lector&s, esta entrega de 112 páginas (270 g) conserva el recorrido de Nora Catelli sin notas críticas ni prólogo escolar. El formato ligero de 12 × 20 cm acompaña su tono de crónica lectora. Compensa si buscas el texto directo antes que una edición anotada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edicion",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Kioscos, barcos de emigración y encargos editoriales sostienen una crítica literaria moldeada por el desplazamiento. El enfoque evita la cátedra canónica para registrar cómo los libros dejan astillas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, comparte el tono reflexivo breve. Nora Catelli pone el acento en estanterías ajenas, mientras Lispector aparece bajo su propia biblioteca de autor.",
+      "texto": "Se enlaza con La escritura invisible en el cruce entre prensa, exilio y oficio literario, pero adopta el ensayo breve en primera persona. Frente a Charles Wright Prosa - 4, no cierra un ciclo poético sino una biografía lectora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410415836"
+        "isbn-9791387604462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6da88b4bdb01c14d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c567267d35d66b2b",
+  "origen": "gemini-web"
 }

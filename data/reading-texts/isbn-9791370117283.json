@@ -4,50 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Editorial Colex S.L. reúne en este volumen el texto penal básico orientado a quienes consultan tipos delictivos y normas conexas en español. La edición de Colex, publicada en 2026, prioriza el acceso directo a concordancias y modificaciones resaltadas.",
+      "texto": "Penalistas que necesitan el Código Penal completo y actualizado en 2026 lo tienen en 448 páginas. Las modificaciones resaltadas permiten ver qué ha cambiado sin cotejar ediciones.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Concordancias, modificaciones resaltadas, índice analítico y legislación complementaria articulan las 448 páginas de este texto legal básico. Sirve para localizar remisiones entre preceptos penales y comprobar cambios recientes sin acudir a compilaciones dispersas.",
-      "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define la única edición registrada bajo el ISBN 9791370117283, con 448 páginas publicadas por Colex. No incorpora encuadernación en espiral, a diferencia de otros compendios del mismo sello.",
+      "modulo": "contenido_y_uso",
+      "texto": "Concordancias, índice analítico y amplia legislación penal complementaria rodean el texto del Código. Sirve como consulta rápida del precepto y de las normas que lo acompañan.",
       "evidencias": [
-        "formatos_disponibles",
-        "isbn13",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Estatuto del Trabajo Autónomo y Legislación complementaria: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de Editorial Colex S.L. coincide en el aparato de concordancias, pero delimita el ámbito laboral frente al derecho penal. Respecto a Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de Editorial Colex S.L., cambia tanto la rama jurídica como el tipo de lomo.",
+      "texto": "Ley General Tributaria y Reglamentos aplica concordancias y modificaciones resaltadas al ámbito tributario. Código Penal y legislación complementaria usa ese mismo aparato para delitos, penas y normas penales conexas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370115685",
-        "isbn-9791370116071"
+        "isbn-9791370115791"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb543742ba357659",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "ae7decf849a12ea3",
+  "origen": "meta-web"
 }

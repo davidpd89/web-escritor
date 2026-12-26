@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alba Navarro Francés firma una fantasía juvenil de 512 páginas titulada Hasta el final de tus días. Fandom Books la sitúa entre fantasía y romance, con una extensión propia de novela larga.",
+      "texto": "Desde los 14 años, Hasta el final de tus días interesa a lectores de fantasía romántica con dilemas morales oscuros. Rod pertenece a una familia de nigromantes capaces de manipular cadáveres y está enamorado de su amigo Bast. Su tradición mágica le exige matar precisamente a la persona que desea proteger.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fandom Books edita Hasta el final de tus días en tapa blanda y en Kindle. El impreso en castellano suma 512 páginas, frente a la versión digital en Kindle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, la historia contiene nigromancia, rituales secretos y una amenaza de asesinato contra un adolescente. Rod descubre que debe utilizar el cadáver de Bast como instrumento mágico. El conflicto incorpora miedo a perder a un ser querido, ocultación de sentimientos y presión familiar vinculada a prácticas violentas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rod oculta a Bast tanto su amor como su pertenencia a una estirpe de hechiceros que utilizan cuerpos muertos. Mientras ambos afrontan el final del instituto, la magia señala a Bast como la próxima víctima del ritual familiar. La historia enfrenta la obediencia a una tradición heredada con la posibilidad de decidir quién quiere ser.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El susurro de las estrellas, de Cristin Williams, sugiere un motivo estelar en su título. Hasta el final de tus días, de Alba Navarro Francés, plantea en cambio una duración hasta el final y se clasifica como fantasía juvenil.",
+      "texto": "El linaje olvidado también vincula el destino de sus protagonistas con la supervivencia de la magia, aunque plantea una misión colectiva. Steelborn: Hija del acero combina secretos, atracción y una tarea mortal en un contexto bélico. Hasta el final de tus días concentra el dilema en un nigromante obligado a sacrificar a su mejor amigo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419988836"
+        "isbn-9788427055995",
+        "isbn-9788419982827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6dd40070cdc43589",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1da9487c694b9df6",
+  "origen": "copilot-web"
 }

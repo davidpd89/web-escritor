@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos completos 2: 125, de Isaac Asimov, encaja con lectores adultos de ciencia ficción que prefieren piezas breves para leer a ratos. Sus 528 páginas lo hacen un volumen de fondo, así que no encaja con quien busque una única novela continuada ni una lectura corta.",
+      "texto": "Segundo volumen de Relatos completos, dirigido a lectores de ciencia ficción clásica que quieren explorar la narrativa breve de Isaac Asimov. Reúne colecciones publicadas originalmente durante los años cincuenta y recupera historias sobre exploración espacial, viajes temporales y problemas científicos. Interesa especialmente a quienes buscan conocer su producción fuera de las novelas de Fundación y robots.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, en la edición de Alamut de 528 páginas. Esa rigidez protege un volumen extenso de relatos de Isaac Asimov pensado para consultar y releer en casa, a cambio de un ejemplar pesado para llevar fuera.",
+      "modulo": "encaje_documentado",
+      "texto": "Recopilación de ciencia ficción breve organizada a partir de colecciones originales del autor. Incluye Al estilo marciano, Con la Tierra nos basta y Nueve futuros, con relatos que exploran fronteras espaciales, alteraciones temporales y consecuencias de los avances científicos. La variedad de argumentos permite una lectura por piezas independientes en lugar de una trama continuada.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alamut reúne las colecciones originales con una nueva traducción de Manuel de los Reyes García Campos y Pilar Ramírez Tello. El volumen incorpora textos introductorios escritos por Asimov y se presenta en tapa dura, con 528 páginas. Esta organización recupera tanto los relatos como el contexto que el propio autor proporcionó para sus recopilaciones.",
+      "evidencias": [
         "editorial",
+        "edicion",
+        "traduccion",
         "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Los propios dioses: 118, de Isaac Asimov, por compartir autor y terreno de ciencia ficción. Se diferencia en la forma: este se anuncia como Relatos completos 2: 125, con 528 páginas en tapa dura de Alamut, frente a una novela con título propio.",
+      "texto": "El Fin de la Eternidad comparte el interés por las consecuencias de alterar el tiempo, pero desarrolla una novela en lugar de relatos independientes. El Estuche Saga la Fundación ofrece una narración extensa sobre política e historia galáctica, mientras Relatos completos 2 permite explorar ideas científicas y humanas mediante historias de menor extensión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891577"
+        "isbn-9786287897571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dc5e8555c7aca05",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cfb0ac6875987c55",
+  "origen": "copilot-web"
 }

@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a Annie Ernaux en formato breve sobre familia y origen social. No encaja con quien quiere una novela larga de ficción, porque son 112 páginas de relato autobiográfico.",
+      "texto": "La movilidad social y sus consecuencias familiares interesarán a lectores de autobiografías con perspectiva sociológica. La distancia creciente entre un padre de origen obrero y una hija que accede a la enseñanza permite reflexionar sobre educación, pertenencia y diferencias culturales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda tiene 112 páginas en edición de Editorial Planeta en castellano, de Annie Ernaux, volumen corto de Andanzas. En Kindle mantiene las 112 páginas con letra regulable y posibilidad de llevarlo junto a otros títulos de la autora. Para trayectos cortos y lectura fragmentada, ambas versiones ofrecen el mismo texto con distinto soporte.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El acceso de la autora a la profesión docente sirve para examinar las diferencias sociales que condicionaron su relación con su padre. La reconstrucción autobiográfica relaciona los códigos culturales, los prejuicios de clase y la educación con las dificultades de mantener los vínculos familiares.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La vergüenza (Andanzas), también de Annie Ernaux, comparte autora, colección Andanzas y tono autobiográfico. El lugar, con 112 páginas, se centra en el padre y el ascenso social, mientras La vergüenza aborda un episodio distinto de la infancia.",
+      "texto": "La vergüenza comparte la exploración literaria de una experiencia familiar cuyas consecuencias persisten en la memoria. Mientras esa obra parte de un episodio doméstico perturbador, El lugar examina una separación afectiva progresiva relacionada con las diferencias educativas y sociales.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788490667828"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ed27c04e0d9fecb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "703d365fa7108a09",
+  "origen": "chatgpt-web"
 }

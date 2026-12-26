@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología poética (Austral Poesía), de Alfonsina Storni, encaja con quien busca una selección de poesía en 208 páginas en tapa dura. No encaja con quien busca novela.",
+      "texto": "Una antología escogida por la propia Alfonsina Storni interesa a lectores que buscan comprender la evolución de su escritura. El recorrido permite apreciar los cambios entre sus primeras composiciones románticas y las inquietudes renovadoras de su producción posterior.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 208 páginas y también en Kindle; la tapa dura protege la relectura y sirve para regalo, el Kindle permite llevar los poemas en el móvil. La edición de Editorial Planeta mantiene 208 páginas en ambos.",
+      "modulo": "encaje_documentado",
+      "texto": "La selección personal de Storni permite recorrer diferentes etapas de su creación desde el criterio de la propia poeta. Las composiciones alternan registros apasionados, irónicos y reflexivos, mostrando las transformaciones expresivas que experimentó su escritura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Berta García Faet firma el prólogo que acompaña esta recopilación de 180 poemas seleccionados por la propia Storni. La presentación conserva el carácter personal de la antología y añade un texto introductorio que sirve de acceso a su trayectoria literaria.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Irremediablemente (SIN COLECCION), Antología poética (Austral Poesía) comparte autora y poesía, con una antología por un lado y un título concreto por otro. La diferencia está en el recorte: selección panorámica frente a obra singular.",
+      "texto": "No perdones, corazón combina poesía y prosa en una recopilación preparada por Luna Miguel. Antología poética responde a un criterio diferente: reúne exclusivamente composiciones líricas elegidas por Storni para representar distintas etapas de su propia trayectoria.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788478399116"
+        "isbn-9788466378116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd4b9ca30bfe65b1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bd908c1123951b79",
+  "origen": "chatgpt-web"
 }

@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En la línea de fuego (Wattpad), de Carla F. Aguilar, encaja con lectores juveniles a quienes atraen el misterio, el terror y las aventuras. Quien busque una lectura breve o sin tensión no encontrará aquí ese planteamiento, porque el libro consta de 552 páginas.",
+      "texto": "Lectores desde 16 años de thriller psicológico seguirán a Jules Miller infiltrada en un hospital psiquiátrico. Debe acercarse al asesino Nolan Jenkins tras muertes sospechosas en Harpers Ferry y reunir pruebas sobre él.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 552 páginas piden lectura en casa y un hueco en la estantería. En Kindle, el mismo texto se lleva entero en el móvil y evita cargar con el volumen en los desplazamientos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad indicada para muertes sospechosas, un asesino encerrado y dudas sobre la realidad. La línea entre cordura y locura se desvanece para Jules, con abismo psicológico sostenido en 552 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La misión exige convivir con Nolan para desvelar su verdadera naturaleza, no interrogarlo desde fuera. Sucesos inexplicables contaminan la percepción de Jules y convierten la investigación en riesgo mental.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de la casa torcida, de Marta Cruces, comparte con En la línea de fuego (Wattpad) el misterio como motor de la lectura juvenil. El instituto de los muertos, de Rubén Benítez Bravo, se acerca más al terror desde un instituto, así que quien quiera más sobresalto encontrará ahí otro tono dentro de un planteamiento parecido.",
+      "texto": "La sepultura 142 mezcla fantasma, desaparición y secreto en el Madrid oscuro. Lo que solía ser Elizabeth es thriller psicológico ilustrado por capítulos; aquí la infiltración psiquiátrica concentra la tensión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412955392",
-        "isbn-9788409937332"
+        "isbn-9788414364260",
+        "isbn-9786316672766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "153bb56ce2302d72",
+  "encargo": 2,
+  "fuente_hash": "60826e1dc58aef07",
   "origen": "meta-web"
 }

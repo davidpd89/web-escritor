@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo, filosofía y arte y diseño interesados en el cine, a partir del título Apocalipsis cine y la firma de Peter Szendy. Son 166 páginas de Pólvora Editorial, una extensión ensayística contenida. Quien busque una novela o una guía práctica de cine encontrará un texto de reflexión.",
+      "texto": "Apocalipsis cine interesa a estudiosos del cine que buscan interpretar las películas de catástrofes desde la filosofía. Peter Szendy examina títulos como Melancolía, Cloverfield y Blade Runner para relacionar la destrucción del mundo con los límites del lenguaje cinematográfico. El análisis atiende al montaje, las imágenes y la representación del tiempo.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Pólvora Editorial. Sus 166 páginas se prestan a lectura seguida, subrayado y transporte fuera de casa sin el peso de una tapa dura. Si se va a consultar junto a otros ensayos de Peter Szendy, conviene cuidar el lomo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El apocalipsis se interpreta como un acontecimiento que afecta tanto al mundo representado como al propio medio cinematográfico. Szendy estudia cuentas atrás, congelaciones, sobreexposiciones y fundidos para analizar cómo las películas muestran sus mecanismos internos. El enfoque relaciona esas técnicas con la economía del tiempo y la posibilidad de un final del cine.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bajo escucha, también de Peter Szendy, por la autoría compartida y el terreno del ensayo. Se diferencia en el foco que anuncia Apocalipsis cine, centrado en el cine, frente a un título afín que remite a la escucha. Esta edición suma 166 páginas en tapa blanda.",
+      "texto": "Bajo escucha también desarrolla una lectura filosófica de obras audiovisuales, pero se centra en el espionaje y la desigualdad entre quien escucha y quien es escuchado. Apocalipsis cine examina la destrucción y los límites del lenguaje cinematográfico. El Vacío en el cine de Ozu y Antonioni comparte el análisis conceptual de películas, aunque utiliza la noción de vacío.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786079711849"
+        "isbn-9786079711849",
+        "isbn-9786630520835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b30669b2a13a8483",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "93bb9fbeb207250a",
+  "origen": "copilot-web"
 }

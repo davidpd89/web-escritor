@@ -4,36 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matar a un ruiseñor (Narrativa) pide tiempo de novela larga: 416 páginas de Harper Lee en la línea de clásicos de Lumen. La reedición de 2025 lo coloca junto a la narrativa contemporánea, no entre lecturas infantiles ni relatos sueltos.",
+      "texto": "La mirada infantil de Scout se dirige a lectores de ficción literaria interesados en los dilemas éticos y la justicia. La combinación de humor, ternura y conflicto judicial permite observar cómo se transmiten los prejuicios sociales y cómo los niños comienzan a cuestionar las convenciones adultas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9788426433152 es el código del volumen en tapa blanda que Lumen publicó en 2025. Sus 416 páginas en castellano forman la única vía de compra registrada, sin versión Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "En Maycomb, la decisión de Atticus Finch de defender a un acusado enfrenta sus principios profesionales con las convenciones de la comunidad. El conflicto judicial se entrelaza con el crecimiento de Jem y Scout, cuyo aprendizaje transforma su percepción de las relaciones humanas.",
       "evidencias": [
-        "isbn13",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ve y pon un centinela (Narrativa), de Harper Lee, comparte autoría con Matar a un ruiseñor (Narrativa). La diferencia práctica está en el tamaño: este título llega a 416 páginas frente a una lectura afín más corta.",
+      "texto": "Ve y pon un centinela prolonga la exploración literaria de los vínculos entre Jean Louise Finch, su padre y Alabama. Frente al aprendizaje moral de los dos hermanos en Matar a un ruiseñor, la otra novela recupera a la protagonista cuando ya ha alcanzado la edad adulta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788426433114"
@@ -42,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b369eb36e27582d0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2db5e3a79600332d",
+  "origen": "chatgpt-web"
 }

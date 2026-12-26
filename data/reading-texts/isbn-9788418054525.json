@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amanda Black 3 - El último minuto (Juan Gómez-Jurado y Bárbara Montes), de Juan Gómez-Jurado y Bárbara Montes, encaja con lectores infantiles que disfrutan de la fantasía con aventuras y misterio en entregas de 192 páginas. Quien busque una lectura independiente puede echar en falta el inicio, pues el título lo identifica como el n.º 3.",
+      "texto": "Entre los 9 y los 12 años, este tercer libro encaja con quienes disfrutan mezclando aventuras extraordinarias y vida escolar. La recuperación de una tablilla sumeria coincide con el baile del instituto, creando un conflicto entre las obligaciones de Amanda y sus deseos personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 192 páginas para la relectura y el regalo. En Kindle se lleva entero en el móvil, y el audiolibro permite seguir la historia sin papel.",
+      "modulo": "edad_y_formato",
+      "texto": "La novela propone 192 páginas para lectores de 9 a 12 años, con aportaciones gráficas de David G. Forés. Su combinación de situaciones escolares y misiones peligrosas puede seguirse mediante la edición en tapa dura, el formato Kindle o la narración en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y serie con Amanda Black 1 - Una herencia peligrosa, aunque aquí la trama se centra en el último minuto. Frente a Amanda Black 2 - El amuleto perdido, cambia el objeto central y se mantiene el equipo de autores.",
+      "texto": "Amanda Black 2 - El amuleto perdido comparte con El último minuto la búsqueda de una pieza de especial importancia. En esta tercera aventura, el rescate de una tablilla antigua incorpora una dificultad personal: completar la misión sin renunciar a una celebración escolar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788417921378",
         "isbn-9788418054327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94b31d2865be5c13",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ebe295cb0e911a4a",
+  "origen": "chatgpt-web"
 }

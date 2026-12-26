@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Circo de gallos: 227, de Alfonso Mateo-Sagasta, pertenece al ámbito de la novela histórica. El título introduce la imagen de un circo de gallos como referencia de la obra y la identifica con el número 227. Su clasificación como ficción histórica orienta la lectura hacia una narración vinculada a ese género.",
+      "texto": "Lectores de novela histórica del siglo XIX siguen al coronel Francisco Querol, tuberculoso y recién llegado de Cuba. Nicolás Salmerón le encarga librar Castellón de la amenaza carlista antes de un duelo de honor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Circo de gallos: 227 reúne 288 páginas en tapa blanda. La edición de Reino de Cordelia S.l. está publicada en castellano y lleva el ISBN 9791387599522. El volumen de Alfonso Mateo-Sagasta corresponde al título identificado con el número 227.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Dieciséis años es la edad recomendada ante tuberculosis, duelo, asesinato de Prim y triple guerra civil. Cubanos, carlistas y cantonalistas enfrentados al Gobierno central marcan la violencia histórica.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "isbn13",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Querol, tuberculoso y recién llegado de la guerra de Cuba, pasa la noche previa a un duelo de honor redactando el informe encargado por Nicolás Salmerón. Al hacerlo repasa la revolución del 68, el asesinato de Prim, Amadeo I, la Primera República y la triple guerra civil.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El olor de las especias (Tezontle), de Alfonso Mateo-Sagasta, comparte con Circo de gallos: 227 la autoría y una referencia temática expresada mediante imágenes concretas. El primero utiliza las especias como elemento central del título, mientras que el segundo introduce un circo de gallos y figura clasificado como novela histórica. La comparación permite distinguir ambas obras por sus respectivos motivos anunciados.",
+      "texto": "Babilonia sigue a Antígono, general de Alejandro, poniendo los ojos en la joya de Oriente que da título al libro. Circo de gallos se queda con Querol entre Castellón, la guerra de Cuba, Salmerón y un duelo de honor.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437508603"
+        "isbn-9791387787882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bde30fe47b525cd0",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "327177af12519169",
+  "origen": "meta-web"
 }

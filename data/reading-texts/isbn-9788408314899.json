@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en las aventuras y las historias relacionadas con la amistad. Sus 128 páginas permiten abordar una lectura relativamente breve, frente a las novelas de aventuras más extensas que buscan lectores acostumbrados a libros de mayor volumen.",
+      "texto": "Volumen breve de la subserie para lectores que prefieren conflictos cotidianos de equipo sin viajes lejanos. Un campeonato acuático en Ratford sirve para medir nervios y apoyo mutuo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 128 páginas, la edición en tapa blanda es un volumen ligero para llevar al colegio o leer en casa. Kindle ofrece la posibilidad de modificar el tamaño de letra y transportar el libro junto con otras lecturas digitales.",
+      "modulo": "como_se_utiliza",
+      "texto": "Alterna juegos tipográficos y escenas breves pensadas para lectura por tramos o en voz alta. Ayuda a poner en palabras los nervios antes de una competición de natación por equipos en Ratford.",
       "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años resulta ligero en tapa blanda de 128 páginas, 150 gramos y 26 × 1 × 16 cm, con opción Kindle. Traducido por Helena Aguilà, ocupa bastante menos que otros títulos de la casa.",
+      "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "medidas_y_peso",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y público infantil con El secreto de los unicornios: Especial Unicornios 2 (Tea Stilton). Esta otra aventura gira alrededor de una amenaza contra animales fantásticos, mientras que La carrera de la amistad: Vida en Ratford 53 (Tea Stilton) sitúa la amistad en el centro de su título.",
+      "texto": "El ladrón de la isla azul plantea una pesquisa criminal en grutas y acantilados, sin el eje deportivo de esta entrega. El verano de los sueños amplía la extensión y el abanico de destinos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408323969"
+        "isbn-9788408275930",
+        "isbn-9788408317913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee3f5597ce25e937",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "13e596d45361c0cb",
+  "origen": "gemini-web"
 }

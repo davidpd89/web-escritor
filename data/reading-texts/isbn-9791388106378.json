@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piet Mondrian inspira este cuento de León García López de la Osa para público infantil. Forma parte de Crispetes d'Art/Palomitas de Arte/Art Popcorn y el título lo identifica como el n.º 3.",
+      "texto": "Peques desde 3 años que miran colores y líneas antes de leer solos tienen un cuento de museo. Tres colores juguetones se unen a lienzos en blanco hasta formar obras inspiradas en Piet Mondrian.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Veinticuatro páginas en tapa blanda pequeña se leen de una sentada desde 3 años. El neoplasticismo se traduce a juego de tres colores y líneas, sin explicación teórica para esa edad.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Fiesta De Los Puntos: Un cuento inspirado en Yayoi Kusama: 2 (Crispetes d'Art/Palomitas de Arte/Art Popcorn), de Alba Puig Romañach, comparte colección y planteamiento de cuento sobre un artista. Aquí el referente es Piet Mondrian y sus tres colores, no los puntos de Yayoi Kusama.",
+      "texto": "La Fiesta de los Puntos parte de una caja de pegatinas inspirada en Yayoi Kusama. El Mapa del Tesoro usa una X en papel por Antoni Tàpies; aquí el juego visual son colores primarios y lienzo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388106385"
+        "isbn-9791388106385",
+        "isbn-9791388106392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "851142d9963b5967",
+  "encargo": 2,
+  "fuente_hash": "229a61b1e4570502",
   "origen": "meta-web"
 }

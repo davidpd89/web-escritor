@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tercera entrega de Iris y Luna interesa a primeros lectores de fantasía con cumpleaños y misterios escolares. Las amigas participan en una clase de cocina para celebrar el cumpleaños de Marco Solari. En una cafetería del bosque conocen a un pequeño dragón repostero cuyo malestar introduce una situación que deben investigar.",
+      "texto": "Tercer tomo de la serie para primeros lectores que prefieren enigmas suaves ligados a celebraciones. Iris y Luna investigan el malestar de un dragón pastelero durante el cumpleaños de Marco Solari.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 8 años encaja en tapa blanda de 128 páginas y 204 gramos, disponible en Kindle. Su formato de 14 × 1.02 × 20.12 cm equilibra párrafos cortos e ilustraciones a dos tintas.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 4 continúa la serie mediante una excursión donde varias criaturas mágicas desaparecen. Iris y Luna: cuidadoras de cachorritos mágicos 5 traslada el cuidado de animales a una fiesta nocturna. Un cumpleaños muy dulce combina cocina mágica y celebración escolar con el misterio de un dragón repostero.",
+      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 2 - ¡Pociones a montones! mezcla concurso escolar con lobatos perdidos, mientras aquí pesa más la cafetería del bosque. Iris y Luna: cuidadoras de cachorritos mágicos 4 - ¡Las criaturas del bosque! desplaza el foco a una excursión botánica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788410269149",
         "isbn-9791387695057",
         "isbn-9791387695453",
         "isbn-9791387695644",
-        "isbn-9791387695668",
-        "isbn-9791387695682"
+        "isbn-9791387695668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bd07cce872d874d8",
-  "origen": "copilot-web"
+  "fuente_hash": "d7b1fc0e2e2ea200",
+  "origen": "gemini-web"
 }

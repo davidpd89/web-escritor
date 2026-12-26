@@ -4,33 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El internet de las cosas (IoT) es el asunto central de El mundo conectado: explorando el internet de las cosas (IoT) (Informática), de José Manuel Ortega Candel. Se orienta a lectores adultos interesados en esta rama de la informática y en el estudio de los sistemas conectados. Su planteamiento temático queda delimitado por el IoT.",
+      "texto": "MQTT, CoAP, AMQP y LoRaWAN marcan el recorrido técnico de José Manuel Ortega Candel sobre IoT. Sirve a quien empieza y a profesionales que necesitan diseñar, asegurar y desplegar soluciones conectadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Paraninfo publica El mundo conectado: explorando el internet de las cosas (IoT) (Informática) en tapa blanda. Son 308 páginas en castellano, correspondientes al ISBN 9788428376259. La publicación editorial está fechada el 22 de septiembre de 2026.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fundamentos de ciberseguridad en inteligencia artificial y El mundo conectado: explorando el internet de las cosas (IoT) (Informática) comparten una orientación hacia el estudio de tecnologías informáticas. José Manuel Ortega Candel firma ambos títulos, pero sus materias son diferentes: el primero examina la seguridad de sistemas basados en inteligencia artificial, mientras que el segundo se centra en el internet de las cosas (IoT).",
+      "texto": "Fundamentos de ciberseguridad en inteligencia artificial pregunta si los sistemas están protegidos ante nuevas amenazas. Este manual aplica esa preocupación a dispositivos IoT, con Mirai, Shodan y Wireshark.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788490526163"
@@ -39,6 +24,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6daa1ce80ca37668",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b13334dbab7dda8d",
+  "origen": "meta-web"
 }

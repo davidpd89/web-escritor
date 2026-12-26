@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el duelo y la inteligencia artificial, los dos temas del título. Con 152 páginas, no es un tratado extenso ni una novela sobre la pérdida.",
+      "texto": "A partir de 18 años, resulta pertinente para quienes examinan cómo las plataformas alteran el luto y el recuerdo. José Carlos Bermejo Higuera condensa 152 páginas en Desclée de Brouwer, con nº 391 en Muerte en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Duelo e inteligencia artificial (A los cuatro vientos): 123, de José Carlos Bermejo Higuera, solo consta en tapa blanda. Sus 152 páginas permiten leerlo en sesiones cortas, llevarlo en una bolsa y releer capítulos sueltos sin manejar un tomo grueso. El papel también facilita subrayar ideas y dejar marcas para volver a ellas en una segunda lectura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cementerios virtuales, deadbots, perfiles in memoriam y códigos QR se someten a un filtro de proporción humana. El texto advierte contra asumir toda innovación digital como mejora automática en el acompañamiento del dolor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es El principio de humanizacion: 127 (A los cuatro vientos), del mismo autor, José Carlos Bermejo Higuera. Ambos comparten colección, pero este se centra en el duelo y la inteligencia artificial.",
+      "texto": "Introducción al counselling comparte la firma de José Carlos Bermejo Higuera y la ética relacional, pero ofrece un manual de escucha frente al examen tecnológico de este ensayo. El principio de humanizacion amplía el marco a la responsabilidad sanitaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788433039897"
@@ -35,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5ce9ef04b2c6ea5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "58e63e057281b370",
+  "origen": "gemini-web"
 }

@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "201 enigmas en isla extraña interesan a lectores infantiles de acertijos que siguen a Sociedad Secreta de Superlistos. Invitación a viajar convierte recorrido en pruebas de ingenio con nuevos personajes. Son 192 páginas para demostrar quién es más listo resolviendo.",
+      "texto": "Interesa a niños desde los 9 años que disfrutan acertijos encadenados con una pequeña aventura de fondo. La Sociedad Secreta de Superlistos recibe una invitación a una isla extraña con 201 enigmas por resolver.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "192 páginas en tapa blanda, también en Kindle, reparten 201 acertijos para lectores desde los 9 años. El recorrido por la isla permite avanzar por retos sueltos y retomarlo sin perder una trama compleja.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La mansión de los enigmas (Sociedad secreta de superlistos) encierra 201 acertijos tras esquinas de una mansión. La isla de los misterios saca a la 3s a viajar a isla llena de acertijos y adivinanzas. Mismo número de retos, escenario abierto frente a interior por recorrer.",
+      "texto": "Los misterios del faro traslada los 201 acertijos de la Sociedad Secreta a un faro, con el mismo reto de ingenio. La mansión de los enigmas cambia la isla por una casa llena de retos tras cada esquina.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788420485973",
         "isbn-9788420487694"
       ]
     }
@@ -26,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "81d21ca9f2b011a8",
+  "fuente_hash": "99bd91bb73008e69",
   "origen": "meta-web"
 }

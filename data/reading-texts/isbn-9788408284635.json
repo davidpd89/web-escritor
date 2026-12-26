@@ -4,51 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las recetas dulces son el centro de Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción), de Alma Obregón. Es un libro práctico de cocina centrado en la elaboración de repostería, con especial atención a conseguir resultados reproducibles, tal como plantea su título.",
+      "texto": "Recetario de 376 páginas para cocineros caseros que desconfían de hornear bizcochos, tartaletas o macarons. Alma Obregón firma este volumen en Editorial Planeta. Alcanzó el nº 5 en Pastelería el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "editorial",
+        "mas_vendidos_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Alma Obregón reúne recetas dulces en un volumen de 376 páginas dedicado a la repostería. Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción) sirve como recetario para elaborar preparaciones dulces siguiendo las propuestas de la autora.",
+      "texto": "Reúne guías de elaboración, trucos de acabado y soluciones a fallos habituales en masas dulces. Sirve como consulta de fondo en tapa blanda de 1140 g, y también se edita en Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción) puede adquirirse en tapa blanda o Kindle. La edición impresa de Editorial Planeta tiene 376 páginas y se publicó el 28 de febrero de 2024; Kindle es la alternativa digital del mismo título.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "edicion"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Galletas con Alma (Obregón) (Prácticos) comparte con Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción) la autoría de Alma Obregón y el enfoque en recetas dulces. El primero delimita su contenido a las galletas, mientras que el segundo plantea un recetario de repostería sin restringirlo a esa preparación.",
+      "texto": "Con Repostería tradicional comparte el fondo casero de la autora, pero aquí el peso recae en la técnica variada frente al recetario de memoria. Respecto a Galletas con Alma, amplía el abanico más allá de la cookie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408247005",
         "isbn-9788408318781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8bf66c997b07026",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bfbd2360a2ba2cf3",
+  "origen": "gemini-web"
 }

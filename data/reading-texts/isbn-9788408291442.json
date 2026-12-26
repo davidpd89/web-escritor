@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "6 cuentos para cultivar la autoestima forman este libro infantil de Álex Rovira y Francesc Miralles. Quien busque una novela larga o lectura para adultos no encaja con sus 128 páginas de relatos breves.",
+      "texto": "A partir de 5 años, se recomienda a niños que han tenido día malísimo y no duermen. Carla, regañada por ejercicio tardío y con padres discutiendo en cena, viaja con gato fosforescente a seis planetas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa dura de Destino Infantil & Juvenil aguantan mejor la lectura compartida y repetida de El superpoder de ser tú: 6 cuentos para cultivar la autoestima (Universo de emociones). En Kindle, los 6 cuentos se llevan en una tableta o en el móvil para leer fuera de casa. Para regalar y guardar, el papel rígido conserva mejor el volumen.",
+      "modulo": "como_se_utiliza",
+      "texto": "Seis cuentos enseñan planeta y habilidad emocional: positividad, asertividad o confianza en uno mismo. Tras cada cuento hay consejos y actividades para niños, para practicar antes de siguiente planeta.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 5 años, tapa dura de 128 páginas permite un cuento por noche con actividad breve. Ilustración de Alicia Teba y viaje espacial sostienen atención más que lección suelta.",
+      "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos para quererte mejor: Ilustraciones de Raquel Díaz Reguera (Libros ilustrados), de Álex Rovira, Francesc Miralles, comparte autoría y cuentos. El Pequeño Gurú: Aprende a estar en calma, aquí y ahora (Libros ilustrados), de Francesc Miralles, Héctor García, Marta Moreno, se centra en la calma según su título.",
+      "texto": "Cuentos para quererte mejor también cultiva autoestima con Álex Rovira y Francesc Miralles, pero en 35 historias para 7 a 11 años. El Pequeño Gurú viaja a sabiduría de India para calma, atención y confianza.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408194637",
@@ -37,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3b249ccbe712913",
+  "encargo": 2,
+  "fuente_hash": "d3f4e5fdb87f4a1d",
   "origen": "meta-web"
 }

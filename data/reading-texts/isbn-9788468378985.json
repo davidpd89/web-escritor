@@ -4,16 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro-guante de 6 páginas en tapa dura, pensado para familias que acompañan a bebés con lectura breve y manipulación táctil. Cada dedo incorpora un títere de peluche para dramatizar el texto.",
+      "texto": "Interesa a familias con bebés de 0 a 3 años que buscan leer y representar al mismo tiempo. Cada dedo del guante de tela es un títere con forma de peluche suave, acompañado por un texto sencillo. Las ilustraciones de Francesca Ferri ayudan a nombrar a cada personaje mientras se mueve la mano.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Seis páginas en libro guante de tela encajan en sesiones muy breves con bebés de 0 a 3 años. El adulto lee el texto sencillo, mueve los títeres de dedo y nombra cada peluche suave. Las ilustraciones de Francesca Ferri quedan como apoyo visual mientras la mano hace la representación.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Repite el formato de guante textil y lectura compartida de La familia conejito, pero cambia el reparto familiar por personajes de peluche variados. Al ser el único otro título de la colección en la lista, la diferencia está en el motivo de cada dedo.",
+      "texto": "La familia conejito usa el mismo guante de tela y los mismos títeres de dedo para bebés. La diferencia está en los personajes: allí forman una familia reconocible y aquí cada dedo representa un peluche suave. Ambos se leen con texto sencillo e ilustraciones tiernas, en sesiones de representación manual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7f73857280c259da",
-  "origen": "gemini-web"
+  "fuente_hash": "d6d0390083d06252",
+  "origen": "meta-web"
 }

@@ -4,38 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien prefiere un clásico en tapa dura conmemorativa tiene la novela de 1847 de Emily Brontë. Catherine y Heathcliff, el pequeño salvaje llevado a la casa solariega, protagonizan un amor trágico e imposible.",
+      "texto": "El romance trágico de Catherine y Heathcliff ofrece a lectores de clásicos una historia de pasión y resentimiento. La única novela de Emily Brontë examina cómo la incorporación de un niño abandonado transforma una familia. El conflicto afectivo se desarrolla mediante relaciones marcadas por la obsesión.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La llegada de Heathcliff a la casa de Catherine establece el origen de una relación que condiciona la vida familiar. El amor imposible se convierte en un conflicto de consecuencias duraderas. La narración gótica relaciona sentimientos intensos con comportamientos destructivos y dificultades para escapar del pasado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos firma una edición especial conmemorativa en tapa dura, con traducción revisada. Sus 416 páginas recogen la única obra de Emily Brontë sin cambiar la historia de Catherine y Heathcliff.",
+      "texto": "La edición conmemorativa de Penguin Clásicos presenta Cumbres borrascosas en tapa dura y con 416 páginas. Publicada el 5 de febrero de 2026, incorpora una traducción revisada de la novela de 1847. El volumen mantiene íntegra la historia de Catherine y Heathcliff.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Hermanas Brontë junta dos novelas de Emily y Charlotte Brontë en un solo estuche. La noche me envuelve con su oscuridad reúne poemas bilingües, frente a la prosa conmemorativa de Cumbres borrascosas.",
+      "texto": "El Estuche Hermanas Brontë reúne Cumbres borrascosas y Jane Eyre, dos novelas sobre relaciones afectivas enfrentadas a convenciones sociales. Esta edición conmemorativa se concentra exclusivamente en la historia de Catherine y Heathcliff y la presenta en un volumen de tapa dura.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
         "isbn-9788491058403",
         "isbn-9788466246217",
-        "isbn-9791387922412"
+        "isbn-9788491055266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4247c214d7a65b26",
-  "origen": "meta-web"
+  "fuente_hash": "53bce6cd89dc1c63",
+  "origen": "copilot-web"
 }

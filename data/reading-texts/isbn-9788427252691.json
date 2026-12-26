@@ -4,57 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca fantasía con componente romántico y etiqueta de ficción crossover para público juvenil tiene aquí una novela de Alba Zamora. Oscura es la llama (edición especial con cantos pintados) (Ficción crossover) combina fantasía, romantasy y romance dentro del catálogo de Molino.",
+      "texto": "Desde 14 años, Erya ha muerto cuatro veces: se recomienda a lectoras juveniles de fantasía oscura romántica. En Teryon las fénix resucitan para servir y pierden un trozo de sí mismas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años encaja por muertes repetidas, dolor creciente y dilema de amar a quien juró destruir. Nathaniel podría comprar libertad con su muerte, núcleo delicado para lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Erya ha muerto cuatro veces, cada una más dolorosa, porque en Teryon las fénix resucitan para servir, luchar y arder alimentando el corazón mágico. Romper el ciclo pasa por Nathaniel, guardián cuya muerte compraría libertad, mientras amar lo jurado destruir aviva dudas sobre lo que queda de ella.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos pintados y etiqueta Ficción crossover distinguen esta tirada de Molino frente a una publicación corriente de Oscura es la llama (edición especial con cantos pintados) (Ficción crossover). Firmada por Alba Zamora, aparece en castellano con ISBN 9788427252691 y fecha editorial 2026-05-21. Su encuadernación en tapa dura y el acabado especial la orientan a quienes coleccionan ediciones cuidadas del catálogo.",
+      "texto": "Edición especial Molino en tapa dura con cantos pintados, 432 páginas y 582 g, pensada como objeto juvenil coleccionable desde 14 años. Kindle y audiolibro ofrecen la misma historia de Erya y Nathaniel sin ese acabado físico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Una encuadernación en tapa dura concentra las 432 páginas de Oscura es la llama (edición especial con cantos pintados) (Ficción crossover), sin edición paralela en rústica ni e-book en los datos del catálogo. Molino identifica este ejemplar con el ISBN 9788427252691 y el registro editorial Tapa dura · Molino del 2026-05-21. Para quien quiera el texto de Alba Zamora en el catálogo, la compra pasa por este formato físico.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "edicion",
         "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
         "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Manual de ghosting para principiantes (edición especial con cantos pintados): Edición Con Cantos Tintados/ Sprayed Edges (Ficción crossover), de Clara Duarte, comparte el acabado de cantos pintados y el sello Ficción crossover, aunque Oscura es la llama (edición especial con cantos pintados) (Ficción crossover) se mueve en la fantasía. Si buscas otro título de ficción crossover centrado en seres mitológicos y serie numerada, tienes El despertar de la reina maldita (Dioses y monstruos 3.1) (Ficción crossover), de Amber V. Nicole.",
+      "texto": "Un edén de huesos en flor, de Libertad Delgado, se anuncia dark romantasy lírico y visceral donde amor condena y sangre inicia poder. Oscura es la llama, de Alba Zamora, concreta la condena en fénix de Teryon que pierden identidad al resucitar y en un guardián por matar o amar.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788427248229",
-        "isbn-9788427248847"
+        "isbn-9788410140462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "591e538fe3320e6c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e7e0616d0c99a760",
+  "origen": "meta-web"
 }

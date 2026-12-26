@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles y juveniles de fantasía y aventuras que ya siguen la serie, ya que el título lo identifica como el 2. Quien no haya leído el primero entrará en Criaturas imposibles 2. El rey envenenado: Gran fenómeno internacional (La isla del tiempo) con la historia empezada.",
+      "texto": "La segunda entrega de Criaturas imposibles continúa la aventura de Christopher Forrester en el Archipiélago. Desde los 12 años, interesa a lectores de fantasía con misiones de rescate y animales mitológicos. La historia incorpora una esfinge, una guarida de dragón y una nueva compañera acompañada por aves.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa dura, de Destino Infantil & Juvenil. Sus 344 páginas quedan mejor protegidas para relecturas y para pasar de unas manos a otras.",
+      "modulo": "edad_y_formato",
+      "texto": "El rey envenenado está recomendado desde los 12 años y contiene 344 páginas. La narración desarrolla una misión de rescate con encuentros peligrosos y criaturas fantásticas. Es el segundo volumen de una serie de tres, por lo que continúa el mundo del Archipiélago presentado en la primera entrega.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación natural es Criaturas imposibles: Gran fenómeno internacional: 1 (La isla del tiempo), de Katherine Rundell, el inicio de la misma serie. Comparten autoría y mundo; este tomo continúa con El rey envenenado.",
+      "texto": "Criaturas imposibles presenta el primer acceso de Christopher al Archipiélago y su misión para proteger la magia. Criaturas imposibles 3. El Intrépido continúa con un secuestro y la búsqueda de tres tesoros. El rey envenenado ocupa el tramo intermedio de la serie y desarrolla una aventura de rescate entre esfinges y dragones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408286974"
+        "isbn-9788408286974",
+        "isbn-9788408328209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbacabddc2c366b6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "640efca7b998872d",
+  "origen": "copilot-web"
 }

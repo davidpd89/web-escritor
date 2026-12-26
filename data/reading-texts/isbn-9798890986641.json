@@ -3,29 +3,40 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 288 páginas, la tapa blanda de Alfaguara se presta a lectura continuada y a llevarla fuera de casa. No hay otro formato entre los disponibles para comparar pantalla o audio.",
+      "modulo": "para_quien",
+      "texto": "Adecuado para quienes toleran el humor ácido y el cinismo sin concesiones en retratos de adolescencia descarrilada. Xavier Velasco sigue a un estudiante de casi catorce años en un instituto masculino, en 288 páginas publicadas por Alfaguara.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa contrasta la fachada familiar con travesuras extremas, pólvora y provocaciones que derivan en un callejón adulto. Disponible en tapa blanda y Kindle, con 369 gramos en edición física.",
+      "evidencias": [
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Luna llena en las rocas / Full Moon on the Rocks comparte autor, Xavier Velasco, y cercanía de catálogo. Cuando éramos estrellas suma a Gonzalo Morales junto a Xavier Velasco, así que cambia la autoría.",
+      "texto": "Comparte con Luna llena en las rocas la pulsión transgresora y la risa como defensa, aunque aquí el eje es el descalabro escolar y doméstico. Difiere de Puedo explicarlo todo al anclar el relato en la inmadurez de un internado o colegio masculino.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798890986665",
-        "isbn-9788410290907"
+        "isbn-9798890986665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09563b19cf3dc9d5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2a6f7fe9455e1414",
+  "origen": "gemini-web"
 }

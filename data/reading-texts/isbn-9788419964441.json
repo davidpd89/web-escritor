@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Sáez de Ibarra titula Trenviajeros a esta obra numerada como 52. La referencia a viajeros en tren orienta la lectura hacia ese desplazamiento colectivo que sugiere la palabra compuesta.",
+      "texto": "El tren interminable de Trenviajeros interesa a lectores desde los 14 años que disfrutan de novelas simbólicas sobre encuentros humanos. Javier Sáez de Ibarra utiliza un recorrido sin destino definido para reunir personajes marcados por el miedo, los prejuicios y la soledad. La ausencia de referencias temporales convierte el desplazamiento en una experiencia de incertidumbre.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Menoscuarto Ediciones publica Trenviajeros: 52 en tapa blanda con 184 páginas. No aparecen otros formatos para esta edición.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 14 años y la novela presenta situaciones de aislamiento, temor y desorientación. Los viajeros permanecen en un tren del que parece imposible salir, mientras el tiempo pierde sus referencias habituales. La sensación de encierro y la incertidumbre sobre el destino pueden resultar inquietantes.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un tren que atraviesa sucesivamente el día y la noche reúne a viajeros que arrastran miedos y prejuicios. Los encuentros entre desconocidos introducen conflictos personales dentro de un espacio del que no parece haber salida. La narración utiliza el movimiento continuo y la pérdida de referencias temporales para representar una huida sin destino claro.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un día de fiebre: 53, de Rubén Abella, lleva una numeración inmediata a la de Trenviajeros: 52. La diferencia visible está en el motivo del título: fiebre durante un día frente a viajeros en tren.",
+      "texto": "La conspiración contra reloj también desarrolla una búsqueda marcada por la incertidumbre, pero parte de la desaparición del padre de Isaac Turner. Puñales que matan mal utiliza el desplazamiento como elemento narrativo. Trenviajeros convierte un tren sin final aparente en escenario de encuentros donde el miedo, la soledad y los prejuicios acompañan a los pasajeros.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419964458"
+        "isbn-9788410860056",
+        "isbn-9788419519306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2b34c45b660b9ed",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f139fbe447feb28c",
+  "origen": "copilot-web"
 }

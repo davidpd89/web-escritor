@@ -1,50 +1,38 @@
 {
   "id": "isbn-9791399084801",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zoan continúa con Desde los bloques 2: 8 una serie ya numerada en el título, dentro de arte y diseño. Quien conoce Desde los bloques: 1 puede situar este volumen como el 2, también firmado por Zoan. Son 200 páginas publicadas por Ediciones Fatcap el 2025-10-16.",
+      "texto": "Desde los bloques 2 interesa a seguidores del graffiti que quieren continuar el recorrido urbano iniciado por Zoan. Esta segunda parte presenta nuevas personas y conflictos en calles, muros y trenes intervenidos. La vida nocturna y el movimiento constante sostienen una mirada vinculada a la práctica del arte callejero.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Fatcap puso en circulación el 2025-10-16 un ejemplar en tapa blanda de 200 páginas. Desde los bloques 2: 8 está en castellano y lleva el 8 tras los dos puntos del título. Para decidir basta contrastar esa extensión con el volumen anterior de Zoan, Desde los bloques: 1.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El graffiti se presenta como una actividad marcada por la noche, los desplazamientos y la confrontación con el entorno urbano. Zoan continúa su recorrido por calles y trenes mediante nuevos encuentros y experiencias. La inversión deliberada de portada y contraportada traslada al diseño del libro la idea de contradicción asociada a esta práctica artística.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "sinopsis_editorial",
-        "afines_catalogo",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde los bloques: 1, de Zoan, es el antecedente directo por título y autoría. Desde el barrio: 7, de Anteno, comparte la fórmula Desde y la numeración, pero cambia el espacio nombrado y la firma.",
+      "texto": "Desde los bloques 2 y Desde los bloques siguen la misma experiencia de graffiti urbano narrada por Zoan. El primer volumen relaciona madrugadas, alcohol y muros pintados con recuerdos personales; el segundo introduce otros rostros y conflictos sin abandonar calles y trenes. Ambos utilizan portadas invertidas como parte de su propuesta gráfica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412070187",
-        "isbn-9788494901362"
+        "isbn-9788412070187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0d669f006532df6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "09382d2741e13012",
+  "origen": "copilot-web"
 }

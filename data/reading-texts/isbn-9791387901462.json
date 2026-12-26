@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peques desde los 5 años que leen solos siguen a Anna cuando Elsa sume Arendelle en invierno eterno. Textos cortos y fáciles cuentan peligros, nuevos amigos y el amor entre hermanas.",
+      "texto": "Desde 5 años, sirve a principiantes que dan el salto a frases propias: Anna emprende la travesía por Arendelle tras el hechizo de Elsa. La colección Voy a leer dosifica el esfuerzo.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Enredados. Voy a leer: Un cuento para leer solo presenta a Rapunzel encerrada en una torre. Comparte textos cortos de Voy a leer, pero Frozen pone el conflicto en el hechizo de Elsa sobre Arendelle.",
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 5 años, las 32 páginas en tapa dura ofrecen un tramo breve, aunque los 788 gramos pesan bastante para un cubo de 18 × 12 × 18 cm. Alcanzó el nº 326 en el ranking infantil de ficción audiovisual el 26 de diciembre de 2026.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Enredados. Voy a leer comparte extensión y vocación autónoma, pero cambia el encierro en torre por un viaje invernal. Frente a Pesadilla antes de Navidad. Voy a leer, abandona el contraste festivo por el lazo fraternal.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901790"
+        "isbn-9791387901790",
+        "isbn-9791387901806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e6f1957bde5ae898",
-  "origen": "meta-web"
+  "fuente_hash": "58f15d77cc43e3a3",
+  "origen": "gemini-web"
 }

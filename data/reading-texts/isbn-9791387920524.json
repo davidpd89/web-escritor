@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Vidas en Luna creciente nº 04/04: 4 (Manga Josei) y quiere cerrar la serie de Ami Uozumi, porque el título lo identifica como el n.º 04/04. Quien no haya leído los tres volúmenes anteriores se encontrará con una historia ya en su tramo final.",
+      "texto": "Gustará a lectoras de manga josei que cierran la serie de Akari, Kanoko y Jin con sus tres gatos. Es el cuarto y último tomo, con las relaciones de los tres compañeros de piso avanzando.",
       "evidencias": [
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se leen cómodamente y se guardan junto a los demás volúmenes de la serie. En Kindle, ese mismo volumen se lleva entero en el móvil para leer fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años figuran como edad recomendada, aunque Akari pasa de 40, Kanoko de 30 y Jin tiene veintimuchos. El contenido es convivencia y amoríos adultos contados con tono entrañable.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Akari estrecha su relación con el editor Nagahama y Kanoko se acerca a la novelista Ôda. Jin confiesa lo que siente a Tsugumi mientras la convivencia con Mikazuki, Fû y Gii puede cambiar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vidas en luna creciente nº 01/04: 1 (Manga Josei), de Ami Uozumi, abre la misma serie y presenta a sus protagonistas, mientras este volumen la cierra. Quien empiece por el n.º 04/04 encontrará el desenlace sin el recorrido previo.",
+      "texto": "Vidas en Luna creciente es el tercer tomo, con la cita de Akari y Nagahama aún reciente. Este cuarto cierra la serie y mueve las tres relaciones hacia decisiones sobre seguir viviendo juntos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791387779818"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a685694a74c6375",
+  "encargo": 2,
+  "fuente_hash": "e246464cde8345ca",
   "origen": "meta-web"
 }

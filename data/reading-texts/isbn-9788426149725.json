@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Dónde está mi lápiz amarillo? pone la búsqueda de ese lápiz en el título del álbum ilustrado de Lucía Rovira. Editorial Juventud lo sitúa en infantil y en arte y diseño, con 40 páginas en castellano publicadas el 1 de marzo de 2026.",
+      "texto": "La desaparición de un lápiz amarillo lleva a Rita a buscarlo por lugares inesperados. Desde los 5 años, interesa a niños que disfrutan con aventuras imaginativas y objetos cotidianos convertidos en misterios. Lucía Rovira utiliza dibujos a dos tintas y personajes despistados para relacionar la búsqueda con el gusto de la protagonista por crear.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Juventud lo edita en tapa dura con 40 páginas. Esa tapa dura es el único formato disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 5 años marcan el inicio de la recomendación para este álbum ilustrado de 40 páginas. La historia se construye alrededor de un objeto reconocible y una sucesión de encuentros que ayudan a seguir la búsqueda. El contraste entre los trazos de lápiz y el amarillo permite identificar visualmente el elemento que Rita intenta recuperar.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Dónde está Taylor? (Álbumes ilustrados) comparte la pregunta de búsqueda en el título y el formato de álbum. Aquí lo buscado es un lápiz amarillo, según anuncia Lucía Rovira en el título.",
+      "texto": "El jardín también utiliza la experiencia de una niña para explorar el juego y la imaginación, aunque se concentra en la necesidad de dedicar tiempo a fantasear. ¿Dónde está mi lápiz amarillo? convierte la pérdida de un material de dibujo en una aventura. Su tratamiento visual a dos tintas relaciona la búsqueda con la creatividad de Rita.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788414064115"
+        "isbn-9788408260127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbf747fc283cf00c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "19fb7528623baa68",
+  "origen": "copilot-web"
 }

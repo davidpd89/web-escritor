@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elegía para un americano (Biblioteca Formentor) es una novela de Siri Hustvedt situada entre la narrativa contemporánea y la temática familiar. Su título anuncia una elegía vinculada a una figura estadounidense, dentro de una obra de 416 páginas integrada en Biblioteca Formentor.",
+      "texto": "Novela de 416 páginas para quienes busquen drama familiar con resorte de misterio tras la pérdida de un padre. Siri Hustvedt articula el hallazgo de Erik y su hermana con traducción de Cecilia Ceriani.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Elegía para un americano (Biblioteca Formentor) figura en tapa blanda y Kindle. La edición impresa de Editorial Planeta tiene 416 páginas en castellano y se publicó en octubre de 2019. Kindle ofrece la alternativa electrónica de esta novela de Siri Hustvedt.",
+      "modulo": "encaje_documentado",
+      "texto": "Una nota inquietante reabre zonas opacas del hogar y obliga a revisar cómo las grietas pasadas moldean el presente. El suspense opera desde la intimidad psicológica más que desde el giro policial.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historias de fantasmas (Biblioteca Formentor) comparte con Elegía para un americano (Biblioteca Formentor) la autoría de Siri Hustvedt y su pertenencia a Biblioteca Formentor. La diferencia está en el planteamiento anunciado por los títulos: Historias de fantasmas remite a relatos relacionados con fantasmas, mientras que Elegía para un americano adopta la forma evocada por una elegía y se vincula editorialmente a la temática familiar.",
+      "texto": "Frente a Historias de fantasmas, volcada en el testimonio real de la autora, esta obra reordena el duelo en ficción coral. Con Dugongo comparte el peso de la pérdida, aunque con otro paisaje narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432249808"
+        "isbn-9788432249808",
+        "isbn-9788417417925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71e7a2aa6044a64f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f7c7f175e92fa4f1",
+  "origen": "gemini-web"
 }

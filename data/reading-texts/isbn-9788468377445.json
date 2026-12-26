@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para bebés y para quien les lee o les deja manipular un libro de tela sobre un perrito. No encaja con niños que ya leen cuentos largos, porque consta de 3 páginas y pertenece a LIBROS PARA BEBÉS.",
+      "texto": "Se lo recomendaría a bebés de 0 a 3 años que exploran tocando, mirando y escuchando rimas. Tiene forma de perrito, textura suave de tela y un cuento rimado pensado para estimular los sentidos, la escucha y el habla.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Edebé es un libro de tela, aunque en formatos disponibles consta tapa dura. Con 3 páginas, su uso es manipularlo, mirarlo y compartirlo con el bebé, no leerlo en una pantalla.",
+      "modulo": "edad_y_formato",
+      "texto": "Con solo 3 páginas de tela, forma de perrito y 25 × 6,5 × 32 cm, funciona más como objeto para agarrar que como cuento largo. Helen Buchan ilustra esta propuesta multisensorial para 0 a 3 años, con rima y tacto suave.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara directamente con Mi primer conejito. Libro de tela (LIBROS PARA BEBÉS), también de Elephant and Bird Books. Ambos comparten formato de tela y planteamiento para bebés; cambia el animal del título, perrito frente a conejito.",
+      "texto": "Mi primer conejito repite la misma idea multisensorial en tela, pero con forma de conejito para bebés. Mi primer perrito cambia el animal y mantiene el cuento rimado, la textura suave y el estímulo de escucha y habla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788468377452"
@@ -37,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7a0bec860d714dd",
+  "encargo": 2,
+  "fuente_hash": "6452dd519876c2a3",
   "origen": "meta-web"
 }

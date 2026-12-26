@@ -4,28 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El futuro como objeto de reflexión histórica y científica centra el interés de esta obra de Yuval Noah Harari. Su planteamiento reúne ambas disciplinas en una lectura dedicada a la perspectiva del mañana.",
+      "texto": "Especulación sobre metas técnicas del siglo XXI para lectores atraídos por longevidad, algoritmos y dilemas políticos. Yuval Noah Harari cuenta con traducción de Joandomènec Ros i Aragonès y el nº 18 en Biotecnología el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publicó en mayo de 2026 una edición limitada de Homo Deus vinculada a la campaña de verano. El volumen contiene 496 páginas en castellano y se presenta en formato de bolsillo.",
+      "texto": "Tirada limitada de bolsillo en Penguin Bolsillo, con 496 páginas y traducción de Joandomènec Ros i Aragonès. Mantiene el texto de la secuela sin añadir aparato crítico nuevo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "edicion",
+        "editorial",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Interroga qué ocurre cuando hambre y pestes retroceden y el foco pasa a ingeniería genética, vigilancia y mercado laboral. El enfoque combina prospectiva científica con advertencia ética.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga con Nexus en la inquietud por la autonomía humana ante sistemas no biológicos. Se separa de Sapiens (edición limitada) al proyectar escenarios futuros en vez de reconstruir las tres revoluciones pasadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466389020",
+        "isbn-9788466380461",
+        "isbn-9788466347518",
+        "isbn-9788418006814",
+        "isbn-9788418056925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9d84aaf308143a0",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "56aec75bced29a50",
+  "origen": "gemini-web"
 }

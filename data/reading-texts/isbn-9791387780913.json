@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic, fantasía y misterio, en 256 páginas de Carles Dalmau y Fernando Llor. Quien busque solo texto, sin dibujo, encontrará un formato distinto.",
+      "texto": "Desde los 14 años, lectores de manga atraídos por el misterio sobrenatural siguen aquí a Vega y McCoy. Carles Dalmau y Fernando Llor los sitúan ante el encargo del Hotel Miramar. Reúne 256 páginas en esta entrega de Planeta Manga: Brain Rot.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "numero_paginas",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, flexible para leer un cómic de 256 páginas y llevarlo en la mochila. No consta edición digital entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada a partir de 14 años, mezcla bromas y desastres domésticos con episodios de lluvia de sangre. El tono satírico rebaja la gravedad del horror. Encaja en público juvenil acostumbrado al cómic.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un encargo desesperado para dos detectives paranormales hastiados de fraudes menores. El conflicto enfrenta su profesionalidad a fenómenos disparatados en el salón de baile. Comedia sobrenatural.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte a Carles Dalmau con Magic Animals 1. El poder del amuleto, de Susanna Isern y Carles Dalmau. También comparte a Fernando Llor con The end, de Fernando Llor y Alicia Garcia, mientras Planeta Manga: Brain Rot (Universo Planeta Manga) reúne a Carles Dalmau y Fernando Llor en 256 páginas.",
+      "texto": "Con The end comparte el humor de serie B y el desparpajo de Fernando Llor, pero cambia la tienda de cine por un hotel maldito. Frente a Magic Animals 6, sube el registro hacia el absurdo juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467985597",
-        "isbn-9788408271833"
+        "isbn-9788467985597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b6eded0aa623589",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "71c21952de0c39c3",
+  "origen": "gemini-web"
 }

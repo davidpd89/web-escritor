@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y el legado maldito pertenece al ámbito teatral de Harry Potter y se presenta dividido en dos partes. El título lo identifica como el n.º 8 de la serie, por lo que interesa a lectores que buscan continuar con esta entrega de J.K. Rowling en un formato distinto al de la novela narrativa.",
+      "texto": "Desde los 12 años, interesa a seguidores de Harry Potter dispuestos a continuar la historia mediante un texto teatral. La trama presenta al protagonista durante su vida adulta y concede especial importancia a las dificultades de su hijo para convivir con la herencia familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo publica Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos en tapa blanda, como libro de bolsillo. La edición tiene 368 páginas en castellano y fecha editorial de 2026-07-16, con ambas partes reunidas en el mismo volumen.",
+      "modulo": "esta_edicion",
+      "texto": "La publicación reúne las partes de la obra teatral escrita por Jack Thorne a partir de una historia original compartida con J.K. Rowling y John Tiffany. Penguin Bolsillo presenta el texto en 368 páginas, traducidas por Gemma Rovira Ortega.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado desde los 12 años, el volumen contiene 368 páginas de texto dramático. La estructura teatral exige seguir los acontecimientos mediante las intervenciones de los personajes y sus acciones escénicas, en lugar de la narración habitual de una novela.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los crimenes de Grindelwald: Guion original de la película: 2 (Harry Potter) es una comparación pertinente por su relación con textos concebidos para la representación dentro del universo de J.K. Rowling. El título afín identifica expresamente un guion cinematográfico, mientras que Harry Potter y el legado maldito pertenece al teatro y está dividido en dos partes.",
+      "texto": "Los crimenes de Grindelwald comparte la presentación de una historia del mundo mágico mediante un texto destinado a su representación. Aquel volumen contiene un guion cinematográfico, mientras Harry Potter y el legado maldito desarrolla sobre el escenario un conflicto entre generaciones de una familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788498389081"
@@ -40,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9c9adef785f4412",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ef032be403f74f29",
+  "origen": "chatgpt-web"
 }

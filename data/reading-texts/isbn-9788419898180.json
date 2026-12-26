@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para niños y niñas a partir de 3 años que están aprendiendo a gestionar la frustración y las rabietas. Está en letra MAYÚSCULA/DE PALO y tiene 36 páginas, un formato breve para leer acompañado. No encaja con lectores que ya buscan capítulos largos o texto en minúscula.",
+      "texto": "A partir de 3 años, ayuda a familias y aulas a poner palabras a los enfados cuando no se cumple un deseo. Sandra Alonso usa una pareja real para mostrar límites, con arte de Pam López.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "autores",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, resistente para manos pequeñas y relecturas frecuentes. Sus 36 páginas se abren bien para leer en voz alta y mirar las ilustraciones. También funciona como regalo para familias con niños y niñas a partir de 3 años.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee comentando las escenas de rabia y los juegos visuales para conversar sobre empatía y peticiones calmadas. Al final incorpora pautas orientadas a adultos para anticipar y acompañar los desbordes.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 36 páginas y 136 g en tapa dura, es un álbum ligero y fácil de manipular en grupo. Desde 3 años encaja si se apoya en la lectura compartida, con letra en mayúsculas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, Sandra Alonso, con Este Regalo Es Para Ti (Tesoros) | El mejor regalo para el hermano mayor: un cuento de parte del bebé que acaba de llegar. Ambos son cuentos infantiles para leer en familia, pero aquel trata del hermano mayor y este de gestionar la frustración a partir de 3 años.",
+      "texto": "Con Este Regalo Es para Ti comparte firma de Sandra Alonso y sensibilidad doméstica, pero cambia la bienvenida a un bebé por el aprendizaje ante la frustración. Quien busque una historia centrada en el cambio de rol familiar notará ese giro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410252622"
@@ -35,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef7ce9cbf13c1379",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5062fa91197a104a",
+  "origen": "gemini-web"
 }

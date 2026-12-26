@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charles Stross continúa Los expedientes de la Lavandería con El Memorando Fuller, identificado en el título como el 3. Insólita Editorial lo publica como ciencia ficción, con 360 páginas.",
+      "texto": "La tercera entrega de Los expedientes de la Lavandería interesa a lectores de espionaje sobrenatural con humor burocrático. Bob Howard investiga la desaparición de un documento secreto mientras aparecen zombis, agentes rusos y una secta apocalíptica. Su trabajo como informático del servicio secreto convierte los problemas laborales en amenazas mortales.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Insólita Editorial edita El Memorando Fuller en tapa blanda, con 360 páginas en castellano. No consta Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Bob Howard trabaja para una división de inteligencia que combate amenazas sobrenaturales. Cuando desaparece el Memorando Fuller, las sospechas recaen sobre Angleton y la investigación alcanza a espías rusos y seguidores de una divinidad peligrosa. La historia mezcla procedimientos de espionaje, secretos institucionales y terror cósmico con situaciones de comedia laboral.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Accelerando: 122, de Charles Stross, comparte autor con El Memorando Fuller, pero no anuncia la Lavandería en su título. Este volumen se identifica como Los expedientes de la Lavandería 3, así que se lee dentro de esa serie.",
+      "texto": "El Tercer Reino también introduce una alteración sobrenatural relacionada con la muerte, aunque plantea su misterio desde una premisa existencial. Frankenstein examina las consecuencias de desafiar los límites naturales mediante la creación de vida. El Memorando Fuller utiliza amenazas semejantes como materia de espionaje y sátira de oficina.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891621"
+        "isbn-9788433952042",
+        "isbn-9788445019795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c841c072e32f5ea9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dcd86b527fc7c7e8",
+  "origen": "copilot-web"
 }

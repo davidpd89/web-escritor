@@ -3,33 +3,37 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ser-Arte (LECTURAS DE HISTORIA DE LAS IDEAS) reúne 176 páginas en una edición de tapa blanda publicada por Abada Editores. Su extensión permite abordar el texto por sesiones y volver a los conceptos de arte y filosofía en papel; está editado en castellano.",
+      "modulo": "para_quien",
+      "texto": "La relación entre arte y belleza clásica es el problema filosófico que examina Juan Miguel Hernández León. Interesa a lectores de estética y teoría artística que buscan cuestionar las concepciones tradicionales de lo bello. Ser-Arte completa una trilogía junto con Ser-Paisaje y Ser-Arquitectura, desplazando la reflexión hacia la capacidad del arte para superar esas convenciones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo cuestiona la identificación del arte con una belleza destinada a producir tranquilidad. Juan Miguel Hernández León examina la posibilidad de entender la creación artística como una fuerza que desborda los límites de la estética clásica. La reflexión continúa las investigaciones anteriores del autor sobre paisaje y arquitectura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enredo: Cómo el arte y la filosofía nos hacen ser como somos, de Noë Alva, comparte con Ser-Arte (LECTURAS DE HISTORIA DE LAS IDEAS) el cruce entre arte y pensamiento filosófico. El primero plantea explícitamente cómo ambas disciplinas intervienen en nuestra manera de ser; la obra de Juna Miguel Hernández León se presenta dentro de las lecturas de historia de las ideas.",
+      "texto": "El enredo también pregunta qué es el arte y cómo interviene en la experiencia humana, aunque lo relaciona con la naturaleza de las personas. Alfabeto natural estudia la belleza desde el encuentro entre paisaje y ser humano. Ser-Arte concentra la discusión en la superación de la estética clásica y su concepción tranquilizadora de lo bello.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791399263213",
         "isbn-9788477747413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b375588f8c7d4050",
+  "encargo": 2,
+  "fuente_hash": "dd16dd50ab15c521",
   "origen": "copilot-web"
 }

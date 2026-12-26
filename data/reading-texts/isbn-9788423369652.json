@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer seguidas las tres novelas de J.D. Barker reunidas en el cofre: El Cuarto Mono, La quinta víctima y La sexta trampa. No encaja con quien busca un libro corto o una primera toma de contacto, porque suma 1776 páginas.",
+      "texto": "Interesa a lectores de thriller que quieren la trilogía completa de J.D. Barker en un cofre. Sam Porter persigue al Cuarto Mono a lo largo de tres novelas y 1776 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cofre Trilogía El Cuarto Mono, de J.D. Barker, solo se ofrece en tapa blanda, en edición de Ediciones Destino en castellano con fecha de publicación 2026-04-15. El cofre reúne El Cuarto Mono, La quinta víctima y La sexta trampa en 1776 páginas, así que ocupa mucho sitio y pesa más que una novela suelta. Conviene leerlo en casa y en orden, guardando los tres volúmenes juntos, en vez de llevarlo cada día fuera.",
+      "modulo": "encaje_documentado",
+      "texto": "Crímenes orquestados, pistas imposibles y revelaciones personales atrapan a Porter y su equipo. El asesino en serie Cuarto Mono sostiene un suspense oscuro y retorcido durante toda la trilogía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El pacto (Áncora & Delfín), de J.D. Barker, del mismo autor y la misma colección. El cofre reúne tres entregas de la Trilogía El Cuarto Mono, mientras que El pacto es un único título suelto.",
+      "texto": "La primera puerta escarlata abre la precuela de El Cuarto Mono para quien ya conoce la serie. Este cofre reúne el arco principal completo, desde El Cuarto Mono hasta La sexta trampa.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423369737"
+        "isbn-9788423371136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c7815d249e86b4d",
+  "encargo": 2,
+  "fuente_hash": "e4c6240494645f21",
   "origen": "meta-web"
 }

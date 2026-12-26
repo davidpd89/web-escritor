@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Del natural y otros cuentos: 9 (Bolsilibros Clásicos), de Rafael Barrett, reúne cuentos en 96 páginas. Binomio Editorial lo publica dentro de Bolsilibros Clásicos, con el número 9 en el título.",
+      "texto": "Los cuentos breves de Rafael Barrett interesan a lectores de narrativa clásica con ironía y crítica social. Esta selección recupera textos publicados después de su muerte, vinculados a su trayectoria literaria sudamericana. Los relatos combinan situaciones de apariencia onírica con observaciones realistas sobre el comportamiento humano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Binomio Editorial presenta las 96 páginas de Del natural y otros cuentos: 9 (Bolsilibros Clásicos) en tapa blanda. Rafael Barrett firma esta única presentación recogida entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Del natural y otros cuentos reúne narraciones breves de Rafael Barrett publicadas después de su muerte. Los textos combinan situaciones próximas al sueño con ironía, realismo y crítica social. La selección recupera una parte de su producción literaria desarrollada durante sus años en Paraguay, Argentina, Brasil y Uruguay.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
-        "formatos_disponibles",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Ana María Matute comparte la forma de recopilación de cuentos con Del natural y otros cuentos: 9 (Bolsilibros Clásicos). La diferencia está en la autoría y en la colección: Rafael Barrett en Bolsilibros Clásicos frente a Ana María Matute como nombre del volumen afín.",
+      "texto": "Cuentos completos de Nikolái Gógol también combina realismo y elementos próximos al absurdo, pero desarrolla su mirada sobre la sociedad rusa del siglo XIX. Cuentos completos de H. H. Munro Saki comparte el uso de la ironía. Del natural y otros cuentos añade una crítica social vinculada a la experiencia sudamericana de Barrett.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788423370047"
+        "isbn-9788483933824",
+        "isbn-9788477029793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14f2538282287e98",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8effcffa7063a576",
+  "origen": "copilot-web"
 }

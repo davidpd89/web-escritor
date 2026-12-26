@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "V de Vendetta (Grandes Novelas Gráficas de DC), de Alan Moore, encaja con quien lee cómic y novela gráfica en castellano y busca una obra de 288 páginas. No encaja con quien prefiera una novela sin viñetas o una lectura breve.",
+      "texto": "Adecuado para lectores de distopías políticas que prefieren conflictos sobre libertad y resistencia contados en viñetas. La historia presenta una Inglaterra sometida a un régimen fascista y a un control policial extremo. La figura de V permite explorar el coste individual y colectivo de enfrentarse a ese poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, V de Vendetta (Grandes Novelas Gráficas de DC) se lee con comodidad por sus 288 páginas y por el formato de la edición de ECC Ediciones. Es la única opción que aparece entre los formatos de este libro.",
+      "modulo": "encaje_documentado",
+      "texto": "La narración enfrenta la obediencia impuesta por un Estado autoritario con la rebelión de un individuo enmascarado. La pérdida de autonomía personal y la represión sostienen el conflicto. Su dimensión distópica sirve para examinar cómo el miedo y la vigilancia condicionan la identidad de los ciudadanos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Archivos dc watchmen, de Alan Moore, Dave Gibbons, V de Vendetta (Grandes Novelas Gráficas de DC) comparte la autoría de Alan Moore y la forma de cómic, pero se distingue por su edición en tapa blanda y por sus 288 páginas. La comparación ayuda a elegir entre dos obras de Alan Moore.",
+      "texto": "Tom Strong: Libro 02 también construye su acción alrededor de una amenaza extraordinaria, aunque recurre a criaturas procedentes del subsuelo. Superman: ¿Qué fue del hombre del mañana? se presenta como un relato imaginario. V de Vendetta sustituye esas premisas por una sociedad totalitaria donde la confrontación tiene consecuencias políticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370132880",
-        "isbn-9791370582005",
-        "isbn-9788416796809"
+        "isbn-9788417176143",
+        "isbn-9788410330542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b216e53d30f759fd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d967ee667a836767",
+  "origen": "copilot-web"
 }

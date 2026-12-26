@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para seguidores de Diario de Greg en el decimoquinto libro, con viaje de camping cruzando el país. Los Heffley acaban en un aparcamiento de caravanas y lluvia a cántaros.",
+      "texto": "El viaje en caravana de los Heffley centra la decimoquinta aventura de Diario de Greg. Recomendada de 9 a 12 años, interesa a lectores del humor familiar basado en planes que salen mal. Greg y sus parientes terminan en un aparcamiento para caravanas y deben afrontar una tormenta que amenaza con arruinar sus vacaciones.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada va de los 9 a los 12 años y la historia ocupa el lugar quince de Diario de Greg. La aventura se desarrolla durante un viaje familiar de camping, con un cambio de planes y lluvias intensas. Su conflicto es independiente y gira alrededor de las dificultades de los Heffley para mantener unas vacaciones agradables.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de Greg 14 - Arrasa con todo es decimocuarta entrega, anterior a este camping inundado. Diario de Greg - ¡Atrapados en la nieve! cambia caravanas y lluvia por sexta entrega con nieve.",
+      "texto": "Diario de Greg 9 - Carretera y manta también utiliza un desplazamiento familiar como escenario de las peripecias de Greg. Diario de Greg 12 - Volando voy pertenece a otra etapa de sus aventuras. Tocado y hundido concentra sus contratiempos en unas vacaciones de camping que pasan de la carretera a un aparcamiento de caravanas afectado por una tormenta.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427216747",
+        "isbn-9788427209824",
+        "isbn-9788427208742",
         "isbn-9788427240285"
       ]
     }
@@ -25,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a37633167fa7bde6",
-  "origen": "meta-web"
+  "fuente_hash": "9ea6c445cc1da6c5",
+  "origen": "copilot-web"
 }

@@ -4,51 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público juvenil que busca fantasía con componente romántico y una lectura extensa. Sus 656 páginas y su combinación de fantasía y romance lo alejan de las lecturas infantiles breves y de las novelas centradas exclusivamente en relaciones realistas.",
+      "texto": "El desenlace de La Academia, segundo de dos, corresponde a quien leyó Ocaso y sigue a Rain y Ash Blake. Rain busca entrar en el club de Alberta Novak y averiguar qué ocurrió a Maya.",
       "evidencias": [
-        "categorias",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años fijan la edad recomendada para una historia de secretos, traiciones y autodestrucción de Ash Blake. La tensión entre poder, venganza y amor sostiene un volumen extenso de 656 páginas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta entrega de Nerea Llanes aparece en la Colección Especial de Booket, en formato de bolsillo y con 656 páginas en castellano. El título la identifica como el n.º 2 de La Academia, mientras que esta presentación se distingue por su condición de edición limitada a precio especial.",
+      "modulo": "encaje_documentado",
+      "texto": "Rain deja atrás a la chica buena y teme en quién se convierte al adentrarse en el juego de poder de la Academia. Ash se hunde pese a Kane, y ambos deben elegir qué aman más.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 656 páginas en un único volumen físico, con la flexibilidad propia de un libro de bolsillo. Para quien prefiera conservar esta entrega de La Academia en papel, es el formato recogido en esta edición de Booket.",
+      "modulo": "esta_edicion",
+      "texto": "Booket lo ofrece como edición limitada de bolsillo dentro de Colección Especial, además de tapa dura, tapa blanda y Kindle. Esa presentación en bolsillo distingue esta salida del cierre de La Academia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "titulo",
-        "editorial"
+        "formatos_disponibles",
+        "saga_amazon",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Flores malditas 2. Flor del infierno comparte autora con Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), pues ambas obras son de Nerea Llanes. La primera presenta una situación vinculada al infierno, mientras que Aurora se clasifica como fantasía romántica juvenil.",
+      "texto": "Sangre de dragón abre Academia Bloodwing advirtiendo que no es una escuela, otro internado oscuro frente al club político de Alberta Novak. Flores malditas sigue a Ethel Ashbourne tras descubrir el infierno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326496"
+        "isbn-9788408333463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b9dff440fb25219",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "055ac226c1a81d90",
+  "origen": "meta-web"
 }

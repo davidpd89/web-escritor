@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lola Caracola quiere contar algo en una actividad de monstruos, pero le da vergüenza participar. Con letra mayúscula, frases rimadas e ilustraciones a todo color en 48 páginas, sirve para primeros lectores que practican lectura con humor.",
+      "texto": "A partir de 4 años, acompaña los primeros pasos de lectura en voz alta con letra mayúscula. Sally Rippin presenta en 48 páginas el apuro de Lola Caracola, con ilustraciones de Chris Kennett y traducción de Mar Benegas y Jesús Ge.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "genero_amazon"
+        "otros_papeles",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Encaja con prelectores y primeros lectores desde 4 años gracias a sus 48 páginas en tapa blanda, versos rimados y mayúsculas. La brevedad y el color sostienen la atención sin saturar.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprender a leer en la Escuela de Monstruos 26 - Nevada disparatada: En letra MAYÚSCULA (libros para niños a partir de 5 años) comparte serie, autora Sally Rippin y letra mayúscula. Un regalo bien guardado centra el conflicto en la vergüenza de Lola Caracola ante sus compañeros.",
+      "texto": "Comparte mecánica de aula y rima con Aprender a leer en la Escuela de Monstruos 26 - Nevada disparatada, pero cambia el frío por el miedo escénico de una sola alumna. Frente a Aprender a leer en la Escuela de Monstruos 25 - Magnífico y terrorífico, figura en el puesto 314 de Libros de texto en diciembre de 2026.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9791387809843"
+        "isbn-9791387809843",
+        "isbn-9791387809829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52fe08174f457702",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "839bd2ecc4a293dd",
+  "origen": "gemini-web"
 }

@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic de terror que ya siguen la serie, pues el título lo identifica como el n.º 09. La amenaza contra niños que anuncia Hay algo matando niños nº 09: 9 (Terror) puede resultar dura para quien evita ese tipo de violencia.",
+      "texto": "El pasado de Erica Slaughter interesará a seguidores del terror gráfico desde los 14 años. Esta novena entrega profundiza en su formación como cazadora de monstruos mediante una investigación que también obliga a su mentora a afrontar recuerdos dolorosos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Tapa dura de Planeta Cómic conserva mejor sus 152 páginas si se colecciona la serie en estantería. Kindle permite seguir la entrega en pantalla y llevarla junto a otros cómics sin cargar el tomo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada parte de los 14 años. Conviene tener en cuenta las desapariciones de personas, la presencia de monstruos y el deterioro emocional de una cazadora enfrentada a recuerdos perturbadores durante una investigación en un lugar aislado.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una misión en el Refugio de Montaña Valmont permite explorar los primeros años de Erica dentro de la Casa Slaughter. Las desapariciones investigadas y los recuerdos que afectan a Jessica convierten la caza de monstruos en una historia de aprendizaje y vulnerabilidad emocional.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Drácula (Edición Z deluxe), de James Tynion Iv y Martin Simmonds, y ambos se mueven en el terror en cómic. Aquí el equipo lo forman James Tynion Iv y Werther Dell'edera, y el conflicto se anuncia en torno a niños, frente al nombre propio que da título al otro volumen.",
+      "texto": "Hay algo matando niños Integral nº 01 comparte el misterio de las desapariciones, situándolo entre los menores de Archer's Peak. El depravado. Edición de lujo aborda atrocidades contra niños en Milwaukee, frente a la exploración del pasado de una cazadora de monstruos del tomo 09.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387953898"
+        "isbn-9791388545399",
+        "isbn-9788467986198"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fd0b26c7cb7f84f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd22878605b6e8d4",
+  "origen": "chatgpt-web"
 }

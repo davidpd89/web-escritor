@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "320 páginas en Austral Editorial dan forma a Luciérnagas (Contemporánea), de Ana María Matute. La clasificación editorial combina narrativa contemporánea y novela juvenil en castellano.",
+      "texto": "La perspectiva íntima de unos jóvenes durante la Guerra Civil interesará a lectores de narrativa histórica centrada en las emociones. La novela concede especial atención a los vínculos afectivos que surgen entre personas sometidas a la incertidumbre y las privaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Barcelona de los bombardeos y los refugiados determina las condiciones de existencia de los protagonistas. Frente a la destrucción de su entorno, la posibilidad de establecer relaciones afectivas proporciona una dimensión personal a la búsqueda de supervivencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los hijos muertos (Contemporánea) comparte autora, Ana María Matute, y la marca Contemporánea con Luciérnagas (Contemporánea). La diferencia documentada está en la doble adscripción de Luciérnagas (Contemporánea) a narrativa contemporánea y novela juvenil.",
+      "texto": "Los soldados lloran de noche comparte la reflexión sobre los efectos humanos de la Guerra Civil. Luciérnagas sitúa esa experiencia en una ciudad castigada por los bombardeos y concede mayor protagonismo al amor como respuesta íntima frente a la destrucción.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423348725"
+        "isbn-9788423343621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "582d2bb461ed510a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e4c6aafd94068ccc",
+  "origen": "chatgpt-web"
 }

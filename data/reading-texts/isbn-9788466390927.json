@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela breve de Margaret Atwood, con 176 páginas, y quiere conocer su relectura de Penélope. No encaja con quien busque una novela extensa o un volumen de relatos, porque se trata de una narración concentrada.",
+      "texto": "Conviene a quienes disfrutan de relecturas críticas del mito clásico. Margaret Atwood entrega en 176 páginas una versión de la Odisea donde Penélope responde desde el otro lado de la historia, traducida por Gemma Rovira Ortega.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, en edición de bolsillo, sus 176 páginas caben en un bolso y se leen en pocas sesiones. En Kindle, el mismo texto de Margaret Atwood se lleva entero en el móvil y se retoma en cualquier momento.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea revisar el regreso de Odiseo a Ítaca poniendo en primer plano el destino de doce doncellas ejecutadas. Ese giro desplaza el foco desde la épica heroica hacia una ironía punzante sobre la lealtad impuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con El cuento de la criada (Best Seller | Ficción), de Margaret Atwood, así que quien conozca esa novela encontrará otra voz narrativa de la misma escritora. Se diferencia de Los testamentos (Best Seller | Ficción), de Margaret Atwood, que continúa aquel mundo y exige conocer su antecedente.",
+      "texto": "Se emparenta con El cuento de la criada en el examen de la sumisión femenina, aunque sustituye la teocracia futura por la mitología griega. Frente a Los testamentos, aparece en el puesto 19 de Cuentos de hadas en diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9788466377478",
         "isbn-9788466377416",
-        "isbn-9788466391580"
+        "isbn-9788466377478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26bd087797ea0ced",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0a6e1438eaf3ec31",
+  "origen": "gemini-web"
 }

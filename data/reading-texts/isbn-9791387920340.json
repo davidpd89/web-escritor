@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde florecen los cerezos (Manga Yuri), de Tokuwotsumo, es un manga juvenil vinculado al romance yuri. La obra pertenece a la narrativa gráfica, por lo que desarrolla su propuesta mediante el lenguaje del cómic, con el componente romántico identificado en su clasificación.",
+      "texto": "Atraerá a lectores desde 14 años de manga yuri realista que buscan una historia de amor y duelo en 376 páginas. Tokuwotsumo sigue a Haruki, que conoció a Sakura el primer día de universidad, vivió con ella tras graduarse y cinco años después aún no ha superado su muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "genero_amazon",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para un relato donde Sakura deja de existir tras convivir con Haruki. El duelo dura cinco primaveras de cerezos en flor y se reabre al aparecer un diario de diez años que Sakura dejó a medio escribir, núcleo emocional del tomo.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica Donde florecen los cerezos (Manga Yuri) en tapa blanda, con 376 páginas en castellano. El volumen de Tokuwotsumo tiene fecha de publicación del 25 de junio de 2026 y corresponde a la edición impresa recogida para este manga.",
+      "modulo": "encaje_documentado",
+      "texto": "Haruki y Sakura se conocen en clase el primer día de universidad, se sienten cautivadas y empiezan a vivir juntas después de la graduación. La separación es definitiva porque Sakura muere, y cinco años después un diario suyo de diez años, hallado por casualidad, obliga a Haruki a volver sobre lo vivido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escápate conmigo nº 01/02: 1 (Manga Yuri), de Shouichi Taguchi, comparte con Donde florecen los cerezos (Manga Yuri) el formato narrativo del manga y el enfoque romántico yuri. La diferencia visible está en su presentación: Escápate conmigo nº 01/02: 1 (Manga Yuri) se identifica como una entrega numerada, mientras que el título de Tokuwotsumo utiliza la floración de los cerezos como referencia central y reúne 376 páginas.",
+      "texto": "Quiero comerme tu pancreas también arranca con un diario hallado, sobre convivir con una enfermedad. Aquí el diario es de Sakura, ya muerta, y Haruki lo lee cinco años después entre cerezos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387918958"
+        "isbn-9791370581602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67cf8416dc7eccd9",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2f74892995c33f34",
+  "origen": "meta-web"
 }

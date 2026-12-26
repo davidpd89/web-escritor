@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ray Candelas ambienta Hôtel Métropole (Novelas ficción) en un hotel nombrado en francés, con novela histórica y misterio. Son 392 páginas, extensión de novela larga para ese cruce de época y enigma.",
+      "texto": "Atrae a lectores de intriga histórica que disfrutan mezclando laboratorios, diplomacia y celadas en la entreguerra. Ray Candelas sitúa en 392 páginas a Matthias Maier en el Consejo Solvay de Bruselas. Combina tensión de espías con drama de época.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hôtel Métropole (Novelas ficción), de Ray Candelas, se publica en RBA Libros en tapa dura y en Kindle, con fecha 2026-06-10. La edición impresa suma 392 páginas en castellano. No hay tapa blanda ni audiolibro, por lo que quien no quiera tapa dura tiene Kindle como única alternativa.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa recluta a un físico recién doctorado para infiltrarse entre eminencias reunidas en el Hôtel Métropole mientras avanza el nazismo. El conflicto enfrenta el rigor científico con la ambición, el espionaje y un romance comprometido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con DER SANDMANN, 1936 comparte el clima asfixiante de los años treinta europeos, pero aquí el tablero es una cumbre científica en Bruselas y no la retaguardia valenciana. Frente a Las esposas del régimen, desplaza el foco hacia el espionaje atómico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419349576",
+        "isbn-9788437508474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88a311a65bd15c57",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "abd1bc245367e844",
+  "origen": "gemini-web"
 }

@@ -4,46 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seawalkers 6: En el punto de mira de la pitón, de Katja Brandis, pertenece a la fantasía infantil de aventuras. El título lo identifica como el n.º 6 de Seawalkers y presenta una pitón como elemento destacado de la historia. Su clasificación editorial también incorpora el terror, además de la fantasía y la aventura.",
+      "texto": "Para lectores desde 10 años que ya siguen a Tiago y quieren el sexto Seawalkers. La excursión a California mezcla instituto rival, San Francisco y traficantes de animales que ponen al grupo en peligro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada parte de 10 años, con 430 páginas en tapa dura. Es cierre de una serie de seis, así que encaja mejor tras conocer a Tiago, Lydia Lennox y las reglas de los metamórficos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 430 páginas de Seawalkers 6: En el punto de mira de la pitón corresponden a una edición en tapa dura. Editorial Luis Vives publica este volumen de Katja Brandis en castellano, con fecha 2026-04-15. El ISBN 9788414065334 identifica esta edición impresa.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los Cinco Reinos: El don de Foso Oscuro: 2, de Kieran Larwood, comparte con Seawalkers 6: En el punto de mira de la pitón su orientación hacia la fantasía de aventuras y la presencia de una numeración en el título. La diferencia está en el motivo fantástico anunciado: Kieran Larwood destaca un don relacionado con Foso Oscuro, mientras que Katja Brandis introduce una pitón como elemento central. Los títulos los identifican respectivamente como el n.º 2 y el n.º 6.",
+      "texto": "La Casa de los Espejos es tercera entrega de Ulysses Moore, con gemelos ante un descubrimiento importante. Seawalkers 6 llega al final de su serie y cambia misterio familiar por animales, poderes y criminales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788414074251",
-        "isbn-9788414073476"
+        "isbn-9788484417934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71209bc4c25ca4c8",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e064fb87fd36dab4",
+  "origen": "meta-web"
 }

@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Sombra del Viento: 1 (Carlos Ruiz Zafón), de Carlos Ruiz Zafón, encaja con lectores de novela histórica y de misterio y thriller que buscan una novela larga. Sus 592 páginas piden una lectura con tiempo. No encaja con quien busque una historia breve o una lectura infantil.",
+      "texto": "Las intrigas literarias entrelazadas resultan especialmente atractivas para lectores de misterio con interés por la ambientación histórica. La Barcelona de distintas épocas y una historia amorosa marcada por la tragedia aportan profundidad al enigma que rodea el descubrimiento de un libro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 592 páginas. Ese formato aguanta mejor la relectura y el uso prolongado de una novela larga. También funciona como regalo para lectores de Carlos Ruiz Zafón.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El trasfondo de la posguerra y las consecuencias de una relación amorosa trágica aportan una carga emocional considerable. Recomendada desde los 16 años, la novela desarrolla secretos y acontecimientos del pasado que proyectan sus efectos sobre la vida de los protagonistas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El hallazgo de un volumen en una biblioteca oculta desencadena una investigación que conecta distintas épocas de Barcelona. Las historias encajadas unas dentro de otras permiten combinar el suspense literario con la reconstrucción histórica y el descubrimiento de relaciones personales olvidadas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Sombra del Viento (edición con cantos tintados): 1 (Autores Españoles e Iberoamericanos), de Carlos Ruiz Zafón, es la misma obra de Carlos Ruiz Zafón en otra edición. La edición en tapa dura de Editorial Planeta se distingue por su presentación y sus 592 páginas. Marina (Austral Educación), de Carlos Ruiz Zafón, comparte autor, aunque es otro título y otra lectura.",
+      "texto": "La Sombra del Viento (edición interactiva) presenta la misma novela mediante una propuesta gráfica ilustrada por Pedro Oyarbide. Frente a esta presentación convencional, la edición conmemorativa incorpora elementos desplegables y mecanismos de papel vinculados a la experiencia visual del libro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408318323",
-        "isbn-9788408324003",
-        "isbn-9788408206880"
+        "isbn-9788408324003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e08b6d2012289405",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1b712db27ca24c5e",
+  "origen": "chatgpt-web"
 }

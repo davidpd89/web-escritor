@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores adultos de novela epistolar breve y pobreza. Makar Dévushkin, funcionario modesto, y Varvara Dobrosiólova, huérfana desprotegida, se escriben en San Petersburgo. Ternura, pudor, necesidad y sacrificio sostienen 248 páginas.",
+      "texto": "La estructura epistolar resulta adecuada para lectores de clásicos psicológicos interesados en la intimidad de los personajes. La correspondencia entre un funcionario humilde y una joven huérfana permite conocer sus preocupaciones económicas, sus afectos y las dificultades para conservar la dignidad.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Pequeños gestos revelan afectos, humillaciones, esperanzas frágiles y derrotas silenciosas. Un antiguo conocido y una salida socialmente segura amenazan el equilibrio. Dignidad, vergüenza y compasión se indagan en los márgenes.",
+      "texto": "Makar Dévushkin y Varvara Dobrosiólova mantienen mediante cartas una relación sostenida por la necesidad de apoyarse mutuamente. La posibilidad de alcanzar una posición social más segura altera ese equilibrio y enfrenta el afecto personal con las limitaciones impuestas por la pobreza.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos ofrece traducción de Raquel Marqués en edición de bolsillo. Tamara Djermanovic, catedrática en Filología Eslava, prologa la primera novela de Fiódor Dostoievski. El prólogo la sitúa entre humillados e invisibles.",
+      "texto": "El prólogo de Tamara Djermanovic contextualiza la primera novela de Dostoievski y su atención literaria hacia las personas socialmente marginadas. Penguin Clásicos incorpora este estudio introductorio a un volumen de bolsillo de 248 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion"
+        "autores",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memorias del subsuelo (Literatura Clásica Rusa) pone a un antiguo funcionario discutiendo con lectores imaginarios en Petersburgo. Pobre gente convierte cartas entre Makar y Varvara en vínculo de sacrificio. Cambia monólogo resentido por correspondencia tierna.",
+      "texto": "Memorias del subsuelo comparte el interés por la conciencia de un funcionario en el entorno urbano de Petersburgo. Su discurso dirigido a interlocutores imaginarios contrasta con el intercambio de cartas entre los protagonistas de Pobre gente, donde el afecto mutuo sostiene la narración.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -40,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abfda7cde85a4342",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "70db446e91b7870b",
+  "origen": "chatgpt-web"
 }

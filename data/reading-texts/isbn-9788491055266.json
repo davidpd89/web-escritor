@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El conflicto entre amor y libertad personal interesa a lectores de clásicos románticos con dilemas morales. Jane Eyre trabaja como institutriz de Adèle y desarrolla una relación con Edward Rochester. La existencia de la esposa de Rochester, encerrada en la casa, introduce un conflicto matrimonial que altera las decisiones de la protagonista.",
+      "texto": "Para lectores que buscan una edición de colección de Jane Eyre y valoran el conflicto entre amor y autonomía personal. La protagonista abandona una infancia difícil, trabaja como institutriz y se enamora de Rochester, cuya vida matrimonial oculta una realidad perturbadora. La historia combina formación individual, crítica de las restricciones sociales y romance.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Clásico romántico centrado en la construcción de la independencia de Jane y en una relación afectiva comprometida por un secreto. Su trabajo como institutriz la acerca a Rochester, pero el descubrimiento de que su esposa permanece encerrada en la casa transforma el conflicto sentimental. La novela enfrenta la atracción con los límites morales y la dignidad de la protagonista.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La traducción de Toni Hill Gumboa distingue esta edición especial conmemorativa de Jane Eyre, publicada en tapa dura por Penguin Clásicos. El volumen reúne 600 páginas y conserva la historia de Jane, Adèle y Edward Rochester. Su presentación pertenece a una colección concebida para recuperar clásicos literarios en ediciones conmemorativas.",
+      "texto": "La edición especial conmemorativa de Penguin Clásicos se presenta en tapa dura y está concebida como volumen de colección. Contiene 600 páginas y utiliza la traducción de Toni Hill Gumboa. Su carácter conmemorativo la distingue de las alternativas habituales en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Eyre, de Club Victoria, desarrolla la formación de la protagonista desde una infancia marcada por los abusos hasta su independencia como institutriz. La edición conmemorativa presenta ese recorrido con traducción de Toni Hill Gumboa y destaca el conflicto matrimonial que altera su relación con Rochester. El profesor comparte la tensión entre autonomía económica y sentimientos, pero utiliza un protagonista masculino.",
+      "texto": "Jane Eyre de Club Victoria comparte íntegramente el conflicto de la protagonista, pero ofrece otra traducción y una presentación editorial distinta. El profesor también sigue a una persona que necesita ganarse la vida sin ayuda, aunque cambia la experiencia de Jane como institutriz por la trayectoria de William Crimsworth.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399083491",
@@ -36,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fa9c135d0555e90c",
+  "fuente_hash": "5136e2065e7bb5ed",
   "origen": "copilot-web"
 }

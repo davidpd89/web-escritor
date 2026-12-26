@@ -4,28 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pepe protagoniza un libro infantil de 32 páginas de Ana María Romero Yebra en Ediciones SM, clasificado en aprendizaje temprano. Los animales del título marcan el tema concreto frente a otras entregas de Pepe centradas en una princesa o una tortuga.",
+      "texto": "Los prelectores y quienes empiezan a reconocer palabras encontrarán una aventura breve relacionada con la protección de los animales. La narración rimada permite acompañar las peripecias del pirata Pepe mientras se enfrenta a quienes comercian ilegalmente con ellos.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pirata Pepe y la tortuga comparte a Pepe y a Ana María Romero Yebra, pero acota el acompañante a una tortuga. El pirata Pepe y la princesa: 59 (Cuentos de ahora) también es de Ana María Romero Yebra y lo ubica en Cuentos de ahora con el número 59.",
+      "texto": "El pirata Pepe y la tortuga mantiene el protagonismo de los animales y la narración rimada destinada a las primeras lecturas. Allí la aventura gira alrededor del rescate de una tortuga lesionada; El pirata Pepe y los animales introduce un enfrentamiento directo con traficantes.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467539233",
         "isbn-9788411209939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f38bb96a05644db3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4f403efe84d1629a",
+  "origen": "chatgpt-web"
 }

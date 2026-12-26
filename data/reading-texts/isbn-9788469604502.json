@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 6 a 8 años, lectores de capítulo breve tienen 96 páginas en tapa dura sobre concurso escolar. Lista de cosas por agradecer para Día del Pavo debe convencer a jurado y ganar premio original.",
+      "texto": "Para lectores de 6 a 8 años que siguen serie Junie B. Jones en capítulos breves. Barbara Park pone concurso de lista de gracias por Día del Pavo en clase.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Edad recomendada va de 6 a 8 años, con tapa dura y traducción de Begoña Oro. Ilustraciones de Denise Brunkus acompañan lectura intermedia sin extensión intimidante.",
+      "evidencias": [
+        "edad_recomendada",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junie B. Jones de vacaciones cambia aula y concurso por tiempo fuera de clase. Junie B. Jones y el Día del Pavo concentra humor en lista colectiva de gratitud y reacción del jurado.",
+      "texto": "Junie B. Jones, jefa de cocina la imagina mandando en cocina de cole. Junie B. Jones y el amigo invisible trae Navidad y sorteo incómodo; aquí gracia está en lista para jurado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788421689707"
+        "isbn-9788421684221",
+        "isbn-9788421679074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0b411815871f066a",
+  "fuente_hash": "d154766d63dc696a",
   "origen": "meta-web"
 }

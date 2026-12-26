@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kei Urana firma Gachiakuta 14, identificado en el título con ese número dentro de la serie. Quien ya siga a Rudo en tomos anteriores es el lector al que apunta esta entrega.",
+      "texto": "En el tomo 14 de GACHIAKUTA, sirve a lectores al día de la serie que busquen continuidad de acción. Kei Urana entrega 192 páginas en tapa blanda centradas en el siguiente encargo de Rudo.",
       "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial lo edita en tapa blanda con 192 páginas. No consta Kindle ni audiolibro para Gachiakuta 14.",
+      "modulo": "encaje_documentado",
+      "texto": "Tras salvar a Amo y recabar pistas de Kuro, el protagonista rastrea a un fabricante de gargantillas vinculado a su custodia. La premisa mantiene el avance por objetivos. El conflicto surge de chocar con redes hostiles.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gachiakuta 12 (Nuevo isbn), de Kei Urana, presenta a Rudo conociendo sus raíces. Gachiakuta 14 queda después en la numeración del título, dentro de la misma serie.",
+      "texto": "Gachiakuta 12 retoma el origen del protagonista dentro del mismo reparto, mientras este volumen abre una pista concreta. Solo leveling 13 privilegia el ascenso en solitario frente al grupo de Rudo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467982305"
+        "isbn-9788467982305",
+        "isbn-9788467979701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8511996fb1c2a00a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f452483132364372",
+  "origen": "gemini-web"
 }

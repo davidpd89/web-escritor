@@ -4,17 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, Redes interesa a jóvenes que reconocen la presión de compararse con influencers. Es la segunda entrega de Invisible y centra su conflicto en una protagonista que contempla viajes, cuerpos y estilos de vida aparentemente inalcanzables. La distancia entre esas imágenes y su realidad condiciona cómo valora su propia felicidad.",
+      "texto": "Redes, segunda entrega de Invisible, interesa a adolescentes familiarizados con la cultura de los influencers. La novela permite reconocer cómo la exposición continuada a estilos de vida aparentemente extraordinarios modifica las expectativas sobre la felicidad cotidiana.",
       "evidencias": [
-        "edad_recomendada",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 12 años, el relato aborda la insatisfacción que puede producir la comparación constante con imágenes idealizadas de internet. La protagonista interpreta los viajes, la apariencia física y la ropa de los influencers como señales de una felicidad que no puede alcanzar. El contenido permite tratar la autoestima y las expectativas generadas por las redes sociales.",
+      "texto": "Desde los 12 años, Redes plantea cuestiones delicadas sobre la imagen corporal y la valoración personal. La exposición a modelos físicos y estilos de vida difíciles de alcanzar puede resultar especialmente cercana a adolescentes que sienten inseguridad respecto a su propia apariencia.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
@@ -22,15 +23,14 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La exposición continuada a publicaciones de influencers sostiene el conflicto emocional de Redes. La protagonista compara su vida con representaciones de bienestar, belleza y consumo que observa durante horas. La narración examina cómo esas imágenes modifican su percepción de la felicidad y convierten las experiencias ajenas en una medida de su propio valor.",
+      "texto": "Los likes representan una medida externa de felicidad que condiciona el bienestar de la protagonista. El conflicto surge del tiempo que dedica a observar vidas ajenas y de la distancia que percibe entre esas imágenes digitales y sus posibilidades reales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Invisible es la primera entrega de la serie y utiliza la desaparición como imagen de la necesidad de reconocimiento. Redes continúa esa preocupación mediante la comparación con las vidas que muestran los influencers. Ambas historias se relacionan con la autoestima juvenil, aunque la segunda concentra su conflicto en las expectativas creadas por las publicaciones digitales.",
+      "texto": "Invisible precede a Redes y comparte su interés por la necesidad de sentirse reconocido. La primera novela utiliza el deseo de desaparecer para expresar ese conflicto; la segunda lo traslada a un entorno digital donde la comparación con otras personas adquiere protagonismo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
@@ -43,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "669900730dd39c7a",
-  "origen": "copilot-web"
+  "origen": "chatgpt-web"
 }

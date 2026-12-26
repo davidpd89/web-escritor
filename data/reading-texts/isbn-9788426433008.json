@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Amigos para siempre! (La pequeña filosofía de Mafalda) anuncia la amistad en un Quino de 40 páginas. La pequeña filosofía de Mafalda sitúa el título en esa colección breve de Lumen.",
+      "texto": "Quienes valoran a la pandilla completa antes que a Mafalda sola tienen una entrega coral. En 40 páginas juegan, discuten, hablan del colegio y de política y reprochan la inmovilidad adulta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa blanda de Lumen es el único formato citado para ¡Amigos para siempre! (La pequeña filosofía de Mafalda). Kindle y audiolibro no constan entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La amistad funciona como familia pequeña con roles, encuentros y desencuentros. El humor surge al mezclar diversión infantil con preguntas sobre poder adulto y cambios que nadie emprende.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guerra y paz (La pequeña filosofía de Mafalda), de Quino, comparte colección, pero anuncia guerra y paz frente a la amistad de este título. ¡Bienvenidos al cole! (La pequeña filosofía de Mafalda) desplaza el foco anunciado al cole, manteniendo La pequeña filosofía de Mafalda.",
+      "texto": "¡Bienvenidos al cole! encierra al grupo entre profesores y normas escolares. ¡Amigos para siempre! abre el foco a juegos, política y reproches a adultos, manteniendo el cuaderno temático de 40 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788426433954",
         "isbn-9788426433985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "384570718db7f05c",
+  "encargo": 2,
+  "fuente_hash": "e6de139919f1f56c",
   "origen": "meta-web"
 }

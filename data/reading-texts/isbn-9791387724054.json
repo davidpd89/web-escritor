@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amor sin riendas (Lo más visto), de Hannah Cowan, se sitúa en romance y novela juvenil según Montena. La colección Lo más visto aparece en el propio título.",
+      "texto": "A partir de 16 años, convence a lectores juveniles de comedia romántica con roces de pueblo y fama musical. Hannah Cowan sitúa el choque en Cherry Peak, con traducción de Scheherezade Surià López y el nº 57 en Novelas de comedias románticas para jóvenes el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
         "sinopsis_editorial",
-        "editorial"
+        "traduccion",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "432 páginas en tapa blanda reúne Amor sin riendas (Lo más visto). Montena ofrece ese formato en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada desde 16 años, gira en torno a decepciones afectivas previas, desconfianza tras tres años de relación fallida y el temor a una partida anunciada. El conflicto transcurre en Cherry Peak, con lenguaje crudo y tensión emocional sostenida.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un intento de empezar de cero en Alberta choca con la cercanía de Brody Steele, músico de country en ascenso. Entre gestos atentos y reproches, la trama mide si ambos pueden fiarse sin repetir engaños.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Black & Blue: No debí retarlo (Lo más visto), de Ariana Godoy, comparte la colección Lo más visto con Amor sin riendas (Lo más visto). Duérmete, niña (Lo más visto), de Mia Sheridan, también lleva esa marca, con otro título y otra autora.",
+      "texto": "Coincide con El eco de tu nombre en el romance ambientado en un núcleo pequeño con heridas por cerrar. Cambia el tono respecto a En un mar de recuerdos al apostar por el tira y afloja irónico con un artista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387724153",
-        "isbn-9788410050914"
+        "isbn-9791370174675",
+        "isbn-9788468383095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b7a4e4769cbf5b3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "123a23dce490dba5",
+  "origen": "gemini-web"
 }

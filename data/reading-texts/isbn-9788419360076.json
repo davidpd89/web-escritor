@@ -4,32 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, los estudiantes interesados en los conflictos sociales y familiares del teatro de Federico García Lorca tienen una edición destinada a ESO y Bachillerato. El texto se presenta en un volumen de 80 páginas.",
+      "texto": "La zapatera prodigiosa está preparada para estudiantes de ESO y Bachillerato, con una recomendación de 13 a 18 años. Federico García Lorca combina situaciones cómicas y conflictos sentimentales en una pieza teatral. Las notas y el prólogo permiten trabajar el lenguaje dramático y comprender los enredos de la obra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La zapatera prodigiosa: 1 (Contemporánea) contiene la misma obra de Federico García Lorca en otra presentación editorial. La versión de Editorial Letra Minúscula se distingue por identificar expresamente a los estudiantes de ESO y Bachillerato como sus destinatarios.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 13 y los 18 años se sitúa la edad recomendada para esta comedia dramática de Federico García Lorca. La historia contiene conflictos sentimentales, pasión y situaciones de enredo. El tratamiento combina humor y drama, por lo que los problemas afectivos forman parte de una representación teatral con distintos registros emocionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los conflictos amorosos y los enredos sostienen una obra teatral que alterna escenas cómicas con situaciones dramáticas. Federico García Lorca utiliza esa combinación para representar las tensiones entre los personajes. La lectura permite observar cómo el diálogo y las situaciones escénicas modifican el tono de una misma historia.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las 129 notas explicativas y el prólogo convierten esta edición de La zapatera prodigiosa en material de apoyo para ESO y Bachillerato. Enrique Laguna Solís figura como colaborador. El aparato de lectura permite aclarar referencias y preparar el comentario de una obra que combina comedia y drama.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de Bernarda alba comparte el interés por los conflictos afectivos, pero desarrolla una tragedia marcada por la represión familiar en la España rural. Así que pasen cinco años incorpora sueños, máscaras y una reflexión sobre el tiempo. La zapatera prodigiosa utiliza el enredo y el humor para construir su conflicto sentimental.",
+      "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467034042"
+        "isbn-9788410909571",
+        "isbn-9788419237774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6abeafb60307dc0b",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "87c8f584d9032098",
+  "origen": "copilot-web"
 }

@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis Marigómez reúne en este volumen composiciones poéticas vinculadas al periodo 1983-2019. Conecta con lectores interesados en caligramas y en la producción de Publicaciones Universidad de León.",
+      "texto": "Interesa a estudiosos de revistas de poesía española y de su edición independiente. Luis Marigómez selecciona páginas de Veneno entre 1983 y 2019, en siete periodos hasta su cierre.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Quince años es la edad recomendada para una selección histórica de 232 páginas en tapa blanda sobre Veneno entre 1983 y 2019. El recorrido pasa por siete periodos, 192 números, seis especiales y ediciones sin cifra, sostenidos por Francisco Aliseda hasta que las circunstancias pusieron fin a la revista.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Publicaciones Universidad de León concentra las 232 páginas de Veneno: revista de poesía (1983-2019): 12 (Caligramas). Es la única presentación registrada para este ISBN en el catálogo, con fecha editorial de julio de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "La lectura es de archivo: seguir una revista sostenida por Francisco Aliseda desde su lanzamiento. Fueron 192 números, seis Venenos especiales y ediciones sin cifra antes del final.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo",
-        "isbn13",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La belleza de lo que no hay, de Luis Marigómez parte del mismo autor, pero adopta el ensayo filosófico sobre lo inexistente en lugar de la forma poética. Antología final: 282, de Varios autores reúne voces colectivas frente al recorrido monográfico de este número.",
+      "texto": "Antología de Flores Marchitas parte de la etimología de antología como colección de flores. Veneno selecciona en cambio páginas de una sola revista y ordena su existencia en siete periodos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388299353",
-        "isbn-9788412931075"
+        "isbn-9791399232486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57985eac69c76c37",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5dcff177ad3ccbaa",
+  "origen": "meta-web"
 }

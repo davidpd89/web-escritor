@@ -4,16 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noventa y seis páginas orientadas a lectores infantiles que prefieren una historia más desarrollada que un cuento de chiste rápido. Bloom entra en la academia de Alfea con poderes recién despertados y debe plantar cara a las Trix y a un rival en la sombra.",
+      "texto": "A partir de 6 años, interesa a niños que quieren empezar con Bloom desde su llegada a Alfea. Allí aprende a usar sus poderes, hace nuevas amigas y se enfrenta a las Trix y a un enemigo misterioso.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 96 páginas de narrativa, encaja desde los 6 años para quien pasa del cuento breve a capítulos. Alfea, las nuevas amigas de Bloom y el dominio de sus poderes ocupan más recorrido que un álbum.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Winx Club: Vuelve la magia. Una magia especial comparte el mismo elenco mágico, pero amplía el arco narrativo en vez de resolver un lance puntual. Respecto a Winx Club: Vuelve la magia. Todo por culpa de las Trix, funciona como puerta de entrada al colegio antes de los enredos posteriores.",
+      "texto": "Winx Club: Vuelve la magia. Una magia especial es cuento de 32 páginas con trampa de las Trix y monstruo. Un hada nueva en Alfea alarga el inicio de Bloom en la escuela y su aprendizaje mágico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,7 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67d91b71a6419aed",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "12cb07505207f9c2",
+  "origen": "meta-web"
 }

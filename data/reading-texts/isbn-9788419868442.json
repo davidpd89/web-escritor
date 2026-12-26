@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter da nombre a este Pocket Potters de J.K. Rowling, clasificado en Infantil y juvenil. Su extensión de 32 páginas lo sitúa como pieza breve centrada en ese personaje.",
+      "texto": "Niños de 7 a 8 años que aún no leen la novela pueden conocer a Harry en miniguía. Pregunta a qué edad empezó en Hogwarts, en qué posición de quidditch juega y quién le dio el mapa del merodeador.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 32 páginas, Pocket Potters - Harry Potter sale en tapa dura en Salamandra. No figuran tapa blanda, Kindle ni audiolibro entre sus formatos.",
+      "modulo": "edad_y_formato",
+      "texto": "El volumen tiene 32 páginas, poco texto e ilustraciones a todo color en tapa dura. Dragones, quidditch, códigos secretos y la varita de Ollivander caben en una lectura corta y coleccionable.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pocket Potters - Hermione Granger (Harry Potter) sigue el mismo formato de personaje único dentro de Pocket Potters. Cambia el foco, de Harry Potter a Hermione Granger, manteniendo a J.K. Rowling como autora.",
+      "texto": "Pocket Potters - Hermione Granger mantiene la miniguía para lectores de más de 7 años. Aquí el foco es Harry, su posición de quidditch y el mapa del merodeador, frente al personaje de Hermione.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419868459",
         "isbn-9788419868435",
-        "isbn-9788419868855",
         "isbn-9788419868862",
-        "isbn-9788419868602"
+        "isbn-9788419868855",
+        "isbn-9788419868596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62fbb43183bc9743",
+  "encargo": 2,
+  "fuente_hash": "2bd3f46d756629e1",
   "origen": "meta-web"
 }

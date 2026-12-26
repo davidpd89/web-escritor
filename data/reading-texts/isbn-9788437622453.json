@@ -4,32 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 288 páginas, La casa de Bernarda Alba: 43 (Letras Hispánicas) es la edición de Ediciones Cátedra de esta obra teatral de Federico García Lorca. El número 43 lo sitúa dentro de Letras Hispánicas para quien sigue esa colección.",
+      "texto": "La casa de Bernarda Alba interesa a estudiantes de 15 a 17 años que trabajan el teatro de Federico García Lorca. El volumen pertenece a Letras Hispánicas y se integra en la recuperación de obras vinculadas a la Generación del 27. Su presentación permite estudiar una pieza dramática independiente.",
       "evidencias": [
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de 15 a 17 años corresponde a una tragedia teatral de Federico García Lorca. La lectura exige interpretar las relaciones entre personajes mediante sus intervenciones escénicas. El conflicto se desarrolla a través de diálogos, una forma narrativa que requiere atender a lo que expresan y callan los personajes.",
+      "evidencias": [
+        "edad_recomendada",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El texto dramático de La casa de Bernarda Alba se presenta dentro de una colección dedicada a clásicos literarios. Su relación con la Generación del 27 permite situarlo en un movimiento cultural concreto. La edición ofrece una obra teatral de Federico García Lorca sin combinarla con otras piezas.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bodas de sangre: 231 (Letras Hispánicas) comparte colección y autor, pero es otra obra y lleva el número 231 frente al 43 de La casa de Bernarda Alba: 43 (Letras Hispánicas). La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos) mantiene la misma obra en CLÁSICOS - Clásicos Hispánicos.",
+      "texto": "Bodas de sangre comparte con La casa de Bernarda Alba su pertenencia al teatro de Federico García Lorca y dispone de otra edición en Letras Hispánicas. El público también forma parte de esa colección, pero su estudio se concentra en los símbolos del amor y del teatro. Las tres permiten recorrer distintas piezas dramáticas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788437605609",
-        "isbn-9788469833704"
+        "isbn-9791370093549",
+        "isbn-9788437606729",
+        "isbn-9788420671765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "925a228e58707226",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "155b98383224ada2",
+  "origen": "copilot-web"
 }

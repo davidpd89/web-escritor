@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "240 páginas de novela histórica componen La mariposa negra (Ficción), de Radu Paraschivescu, también incluida en narrativa contemporánea, novela juvenil e historia. La mariposa negra del título y la etiqueta Ficción distinguen esta propuesta de Omen Ediciones.",
+      "texto": "Quien disfruta novelas sobre artistas encontrará a Caravaggio entre Roma, Malta y Sicilia. Radu Paraschivescu sigue su gloria y su caída a través de pasión, duda, culpa y amor.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Omen Ediciones publica La mariposa negra (Ficción), de Radu Paraschivescu, en Tapa blanda de 240 páginas, en castellano, el 11 de marzo de 2026. No hay Kindle ni audiolibro, así que esta novela histórica se lee en ese único volumen impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 15 años para esta novela biográfica de 240 páginas. Su materia son los claroscuros de un genio indómito, con culpa y pasión como ejes del retrato.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Roma no es solo escenario: la ciudad y el pintor se explican mutuamente en una escritura descrita como visual. Malta y Sicilia amplían ese tránsito entre intensidad creativa y derrumbe personal.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pintor de almas comparte el interés por un artista y su época, en la línea de Ildefonso Falcones. Cabeza de Vaca, en cambio, desplaza el foco del taller y la ciudad al héroe histórico en acción.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413142685",
+        "isbn-9788466393102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3d6a0d59541fffa",
+  "encargo": 2,
+  "fuente_hash": "1a83b4d8d9f390fc",
   "origen": "meta-web"
 }

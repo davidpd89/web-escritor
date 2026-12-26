@@ -4,30 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hugh Howey abre trilogía con Silo nº 01/03: Wool: La primera entrega de la trilogía que ha inspirado la serie de TV.: 1 (Ciencia Ficción). Quien empieza Silo debe comenzar por esta primera entrega.",
+      "texto": "Primera entrega para lectores de distopía subterránea que llegan desde la serie de TV. Hugh Howey encierra a los últimos humanos en un silo y sigue la pregunta del sheriff Holston durante 560 páginas.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket reúne 560 páginas en libro de bolsillo en tapa blanda. No consta Kindle ni audiolibro en esta edición de Wool.",
+      "modulo": "encaje_documentado",
+      "texto": "Limpiar cámaras exteriores es pena capital y, aun así, los condenados acaban haciéndolo. Esa conducta repetida convierte imagen pixelada, vientos tóxicos y leyes del silo en misterio central.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Silo nº 02/03: Shift (Ed. Tie-in): 2 (Ciencia Ficción), de Hugh Howey, continúa directamente esta trilogía y conviene reservarlo para después. Wool es la primera entrega y además anuncia que ha inspirado la serie de TV. Shift, en cambio, se presenta como Ed. Tie-in y ocupa el segundo lugar numerado.",
+      "texto": "Silo nº 02/03: Shift explica diseño previo y elegidos que preparan la vida bajo tierra. Wool empieza dentro del encierro, con Holston preguntándose por qué los condenados limpian antes de morir.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788445021583"
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7552b1046a2f9a74",
+  "encargo": 2,
+  "fuente_hash": "8d07e8d0d8988cef",
   "origen": "meta-web"
 }

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños de 6 años interesados en huertos, árboles y biodiversidad en 40 páginas. Patricia Toral hace que Pepino, que cuida el huerto heredado de su abuela, y Clavelina respondan con un esqueje tras talar el árbol de la plaza. Sombra, oxígeno, flores y refugio para insectos están en juego.",
+      "texto": "Entre los 6 y los 14 años, interesa a lectores preocupados por los animales, las plantas y la conservación ambiental. El huerto de Pepino permite comprender la relación entre el cuidado de los árboles y la supervivencia de los organismos que dependen de ellos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La pérdida de un árbol de la plaza proporciona un ejemplo concreto para introducir cuestiones ambientales durante la lectura. Las 40 páginas, ilustradas por Patricia Toral, permiten compartir el cuento y conversar sobre las consecuencias de modificar los espacios naturales.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuento de la patata presenta una familia de granjeros con un huerto de frutas y verduras. Pepino hereda el huerto de su abuela y defiende sombra, oxígeno y refugio para insectos.",
+      "texto": "Tata, Gata y una lata comparte la idea de que una acción pequeña puede contribuir a proteger el medioambiente. Allí el punto de partida es una lata; El último níspero de invierno utiliza un esqueje para explicar las posibilidades de recuperar la vegetación y favorecer la biodiversidad.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388537516"
+        "isbn-9791399324907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e4210727b4e81449",
-  "origen": "meta-web"
+  "fuente_hash": "90cba6efda1a8183",
+  "origen": "chatgpt-web"
 }

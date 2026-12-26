@@ -1,49 +1,39 @@
 {
   "id": "isbn-9791387787851",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Phoebe y el n.º 1 del título marcan el punto de entrada de Bourbon Runaway: 1 (Phoebe), de Walker Rose. Es romance de 336 páginas publicado por Ediciones Pàmies. La fecha registrada, 2026-06-29, lo sitúa después de otras salidas de abril de 2026 del catálogo.",
+      "texto": "Bourbon Runaway abre la Serie Bourbon Canyon y atraerá a lectores de romances marcados por sentimientos prohibidos. La antigua relación de Summer Kerrigan con el hermano fallecido del protagonista convierte el acercamiento sentimental en un conflicto de lealtades familiares.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "9791387787851 es el ISBN de la salida de Ediciones Pàmies fechada el 2026-06-29. Bourbon Runaway: 1 (Phoebe) consta en tapa blanda, en castellano y con 336 páginas. Kindle y audiolibro no acompañan a Walker Rose en esta referencia.",
+      "modulo": "encaje_documentado",
+      "texto": "Una cabaña aislada por una ventisca en Montana concentra la tensión romántica entre los protagonistas. La convivencia obligada enfrenta el deseo de intimidad de ambos con sus diferentes posiciones sociales y el temor del montañés a sufrir otro abandono.",
       "evidencias": [
-        "isbn13",
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "36 días en Londres (Phoebe), de Louise Bay, sitúa su romance en Londres según el título, frente al Bourbon de Walker Rose. Bourbon Lullaby: 1 (Phoebe) mantiene autora, Bourbon y Phoebe.",
+      "texto": "Funeral en Greyfriars + Guía de Edimburgo comparte con Bourbon Runaway la relación entre el amor prohibido y la pérdida de un ser querido. En el primero, el conflicto gira alrededor de una muerte injusta y un encuentro marcado por el destino; en el segundo, pesa la lealtad hacia un hermano fallecido.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387787585",
-        "isbn-9791388504327"
+        "isbn-9788410944350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a17c4d5d65f09aac",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "36316299b59ad306",
+  "origen": "chatgpt-web"
 }

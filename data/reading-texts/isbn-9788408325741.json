@@ -4,49 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la espiritualidad, el conocimiento personal y las cuestiones relacionadas con el ego y la conciencia. Su orientación temática resulta menos afín a quienes buscan un manual académico de psicología clínica.",
+      "texto": "Quien ya siguió las propuestas espirituales de Manuel Sans Segarra encontrará aquí una extensión de su tesis sobre la continuidad tras la muerte. El volumen contrapone el apego del ego a una postura vital guiada por la Supraconciencia. Su formato de bolsillo y 240 páginas lo hacen manejable para lecturas pausadas.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Se trata de una edición limitada en libro de bolsillo publicada por Booket dentro de Colección Especial. Contiene 240 páginas en castellano y corresponde a la publicación del 26 de agosto de 2026.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda de bolsillo favorece el transporte del ejemplar durante desplazamientos y lecturas fuera de casa. Sus 240 páginas también permiten realizar anotaciones personales directamente sobre el texto.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "edicion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Esta tirada limitada de Booket reúne la firma de Manuel Sans Segarra junto a Juan Carlos Cebrián y Josep Maria Clopés en formato de bolsillo. Publicada el 26 de agosto de 2026, funciona como continuación editorial tras el recorrido de La Supraconciencia existe. Se ofrece además en tapa blanda y Kindle.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La Supraconciencia existe: Edición limitada a precio especial (Colección Especial) comparte temática y parte de la autoría. Mientras ese título pone el énfasis en la existencia de la supraconciencia, Ego y Supraconciencia: Edición limitada a precio especial (Colección Especial) incorpora expresamente el ego como otro eje de reflexión.",
+      "texto": "La Supraconciencia existe parte del mismo marco conceptual sobre la conciencia y las experiencias cercanas a la muerte, pero este título desplaza el eje hacia la fricción entre ego y angustia vital. La Humanidad en crisis amplía el tono hacia un diagnóstico colectivo más que a la formulación doctrinal inicial.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408319856"
+        "isbn-9788408319856",
+        "isbn-9788408325062",
+        "isbn-9786073950398"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ba92ef363a3b7a1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "42a86cb570ed680b",
+  "origen": "gemini-web"
 }

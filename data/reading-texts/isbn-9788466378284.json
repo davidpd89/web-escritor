@@ -4,49 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes buscan ficción de misterio vinculada a un entorno gastronómico. La combinación de taberna y enigmas lo diferencia de las historias centradas exclusivamente en investigaciones policiales o de los libros prácticos de cocina.",
+      "texto": "Puerta de entrada a la serie de Hisashi Kashiwai para lectores que prefieren pesquisas íntimas antes que crímenes violentos. Presenta a Koishi y a su padre Nagare recreando comidas ligadas a afectos pasados.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Comensales con nostalgia acuden al Kamogawa Shokudo para recuperar un plato que no logran replicar por su cuenta. La trama avanza escuchando confidencias y cruzando memoria familiar con cocina de precisión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Los misterios de la taberna Kamogawa (edición limitada · Verano) (Taberna Kamogawa 1) (Campaña Ahora por menos) pertenece a Debolsillo y se publicó el 10 de julio de 2025. Tiene 192 páginas, está escrita en castellano y se presenta como una edición limitada de verano; el título la identifica como el n.º 1 de Taberna Kamogawa.",
+      "texto": "Tirada de bolsillo de Debolsillo en 192 páginas, con traducción de Víctor Illera Kanaya. Resulta útil para quien busca el arranque de la obra en formato compacto y económico.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 192 páginas. Al tratarse de un libro de bolsillo, resulta manejable para transportarlo y permite conservarlo físicamente junto a otros títulos de Taberna Kamogawa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "titulo"
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las deliciosas historias de la taberna Kamogawa (Taberna Kamogawa 2) (Best Seller | Ficción) comparte autor y serie con este libro, pero su título lo identifica como el n.º 2. Las recetas perdidas de la taberna Kamogawa (Taberna Kamogawa 3) (Best Seller | Ficción) mantiene esa relación de autoría y escenario gastronómico, con el n.º 3 indicado en el título.",
+      "texto": "Frente a Las deliciosas historias de la taberna Kamogawa, pone más acento en el arranque del dúo y en la escucha de sobremesa. Con Lecciones de química no comparte ambientación, pero sí el cruce entre oficio cotidiano y tenacidad personal.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466390897",
-        "isbn-9788466395625"
+        "isbn-9788466389372",
+        "isbn-9788466390897"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be576b5c49fc5acc",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "de285af2ace086e3",
+  "origen": "gemini-web"
 }

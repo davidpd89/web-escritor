@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amor entre Hazel y Gus atraerá a adolescentes interesados en novelas sentimentales que combinan humor y tragedia. La experiencia del cáncer condiciona sus expectativas, pero también permite explorar la importancia de conservar deseos propios y establecer vínculos afectivos.",
+      "texto": "A partir de 12 años, Hazel y Gus, dos adolescentes con cáncer, cruzan el Atlántico hacia Amsterdam. Buscan al escritor favorito de Hazel mientras el humor convive con la tragedia.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, el cáncer de Hazel y Gus y la cercanía de la muerte atraviesan su viaje a Amsterdam. La ironía y el humor alivian una historia sobre querer a alguien en circunstancias difíciles.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La admiración de Hazel por un escritor convierte la literatura en parte del conflicto emocional de la novela. Su desplazamiento hasta Amsterdam junto a Gus reúne una búsqueda de respuestas personales, una experiencia compartida y la conciencia de que el tiempo es limitado.",
+      "texto": "El deseo de Hazel de conocer a su escritor favorito pone en marcha una aventura contrarreloj hasta Amsterdam. Ese escritor malhumorado podría ayudarles a ordenar las piezas de su puzle vital.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mil veces hasta siempre ofrece otra historia construida alrededor de las dificultades personales de una protagonista. En Bajo la misma estrella, el vínculo amoroso entre adolescentes que padecen cáncer incorpora una reflexión sobre la mortalidad y los proyectos que desean realizar.",
+      "texto": "Mentira sigue a Xenia, que quiere entrar en Medicina mientras bajan sus notas. Bajo la misma estrella une a Hazel y Gus por el cáncer y los lleva a Amsterdam tras un escritor.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415594918"
+        "isbn-9788468315775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a10bc4b6f2dc683e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c1beb5fb5fd93cec",
+  "origen": "meta-web"
 }

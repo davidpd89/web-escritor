@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Walter acepta el reto de Raúl Rodríguez y este acaba con la pierna escayolada, en una historia juvenil desde 12 años. Sara Sánchez Buendía convierte ayudarle en la Operación Pelusa.",
+      "texto": "Lectores de 12 años de humor juvenil entran en la Operación Pelusa con Walter y el narrador. Walter aceptó el reto de Raúl Rodríguez y este acabó con la pierna escayolada.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Raúl Rodríguez termina escayolado tras un reto en una novela indicada para 12 años. Walter y su amigo temen represalias y deben ayudarle para garantizar su supervivencia en el cole.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon",
-        "autores"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Walter acepta un reto de Raúl Rodríguez y el resultado es una pierna escayolada. El narrador y Walter deben ayudarle para sobrevivir en el cole, y a ese plan lo llaman Operación Pelusa. Sara Sánchez Buendía sostiene el enredo escolar durante 220 páginas sin elementos sobrenaturales.",
+      "texto": "La pierna escayolada de Raúl obliga a Walter y al narrador a idear un plan de supervivencia. Ayudar al cachas fanfarrón se convierte en la única salida frente a darse por muertos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No mires dentro del váter (Humor juvenil) pone a Niki Zas ante un retrete de teletransportación, un elemento fantástico ausente del reto de Walter. Caos adolescente (CUENTOS PARA ALARGAR-LA-VIDA) sigue a Mery entre instituto, profes y amigos.",
+      "texto": "No mires dentro del váter pone el enredo en un retrete teletransportador y una venganza entre primos. Aquí no hay invento fantástico: el lío nace de un reto escolar y una pierna escayolada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468383583",
-        "isbn-9791388436949"
+        "isbn-9788468383583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06a04603f1cf3bb4",
+  "encargo": 2,
+  "fuente_hash": "a73dfa97282f0a56",
   "origen": "meta-web"
 }

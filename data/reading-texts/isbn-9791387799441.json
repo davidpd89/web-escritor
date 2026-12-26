@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Avicena firma Poema de la medicina (Malentendido), un volumen de 240 páginas entre poesía e historia para lectores adultos. Quien busque un manual médico actual o una novela no encontrará eso en este título.",
+      "texto": "El tratado médico en verso de Avicena interesa a estudiosos de la medicina medieval y la tradición científica árabe. El texto resume conocimientos desarrollados en el Canon y fue utilizado como material de enseñanza. Su estructura poética permite conocer una forma histórica de transmitir contenidos médicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Poema de la medicina (Malentendido) se ofrece en Tapa blanda y en Kindle, con 240 páginas en ambos casos. El papel favorece la lectura pausada y Kindle permite llevarlo en el móvil.",
+      "modulo": "esta_edicion",
+      "texto": "Pilar Samanca y Najaty Suliman Jubary firman la traducción íntegra al castellano de Poema de la medicina. El Desvelo incorpora el tratado de Avicena a la colección Malentendido, después del Tratado sobre venenos y antídotos de Maimónides. El volumen de 240 páginas recupera un texto utilizado en la enseñanza médica medieval.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Tres escritos esotéricos (Clásicos - Clásicos del Pensamiento) comparte autor, Avicena, con Poema de la medicina (Malentendido), aunque su título anuncia escritos esotéricos y no un poema. Romancero de mujeres poetas de la guerra de España: (1936-1939): 5 (España en Armas - Serie Mayor), de Serge Salaün, se acerca por la poesía y se separa por autoría y tema.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Avicena utiliza la poesía didáctica árabe para condensar conocimientos de su obra médica principal, el Canon. La composición fue empleada durante años en universidades medievales cristianas. Su recepción incluye el comentario de Averroes, que la consideró una introducción al estudio de la medicina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aforismos de Hypocrates también reúne enseñanzas médicas antiguas, pero utiliza máximas acompañadas de notas y un texto sobre conservación de la salud. Tres escritos esotéricos presenta otra vertiente de Avicena mediante relatos filosóficos simbólicos. Poema de la medicina transmite conocimientos médicos mediante versos concebidos para la enseñanza.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788430949892",
-        "isbn-9788419877789"
+        "isbn-9788430949892"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45dde39b1542e75e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "820f6d3e981044d3",
+  "origen": "copilot-web"
 }

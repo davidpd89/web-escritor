@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando el café esté listo (Antes de que se enfríe el café 5) (Best Seller | Ficción), de Toshikazu Kawaguchi, encaja con quien sigue la serie de Fantasía vinculada al café y busca una entrega corta. No encaja con quien quiere empezar la saga o prefiere una novela independiente de ciencia ficción sin continuidad.",
+      "texto": "Quinto libro de Antes de que se enfríe el café para seguidores de la serie que buscan el desenlace de sus visitas en Tokio. Toshikazu Kawaguchi condensa en 224 páginas los casos de Yuki, Megumi, Ayame y Tsumugi.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Cuando el café esté listo (Antes de que se enfríe el café 5) (Best Seller | Ficción) suma 224 páginas y resulta cómodo para llevar y subrayar. En Kindle permite tener la quinta entrega junto a las anteriores en el móvil sin añadir volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Mantiene el protocolo de la silla y el café tibio para encarar divorcios, ausencias y distancias entre amigas. La tensión descansa en comprobar si volver al instante decisivo repara la relación.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Antes de que se enfríe el café: 1 (Best Seller | Ficción), que inicia la serie de Toshikazu Kawaguchi, mientras este título continúa y el título lo identifica como el n.º 5. Frente a El primer café del día (Antes de que se enfríe el café 3) (Best Seller | Ficción), mantiene el mismo autor y la línea de Fantasía, pero avanza a un momento posterior de la saga.",
+      "texto": "Toma el relevo emocional de Hasta el próximo café con idéntica mecánica temporal, pero enfoca la recta final en lazos filiales y amistades rotas. Frente a Antes de que se enfríe el café: 1, exige conocer ya las normas del local.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466364041",
-        "isbn-9788466379335"
+        "isbn-9788466376150",
+        "isbn-9788466364041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df9e50a55833e943",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "94fa06d8f3f77bc2",
+  "origen": "gemini-web"
 }

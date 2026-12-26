@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grindelwald da nombre a un guion original de la película, tal como anuncia el título completo de J.K. Rowling. El título lo identifica como el n.º 2 dentro de Harry Potter y la ficha lo clasifica entre fantasía y juvenil, con 272 páginas.",
+      "texto": "Guion original, de 9 a 12 años: para quien vio la película y quiere leer diálogos y escenas tal cual. Grindelwald escapa tras ser capturado y Albus Dumbledore pide ayuda a Newt Scamander, su ex alumno.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "272 páginas en tapa dura componen la versión en castellano de Salamandra, fechada el 28 de noviembre de 2018. No figura Kindle, audiolibro ni tapa blanda entre los formatos disponibles para este guion.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se sitúa de 9 a 12 años, con magos de sangre pura queriendo dominar a muggles como plan oculto. Amor y lealtad se ponen a prueba entre amigos y familiares en un mundo mágico dividido.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Formato de guion y segundo episodio piden conocer la captura previa de Grindelwald con ayuda de Newt. El conflicto es reclutamiento encubierto y lealtades partidas, más político que escolar.",
+      "evidencias": [
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos también se presenta dividido en partes, mientras que Los crimenes de Grindelwald: Guion original de la película: 2 (Harry Potter) se anuncia expresamente como guion de película. Harry Potter y la cámara secreta (Harry Potter 2) comparte el número 2 en el título, aunque pertenece a la serie principal de Harry Potter.",
+      "texto": "Animales fantásticos y dónde encontrarlos es compendio de Newt Scamander, para consultar criaturas. Harry Potter y el legado maldito también se lee como teatro, obra de Jack Thorne en dos partes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466393621",
-        "isbn-9788498386325"
+        "isbn-9788466395687",
+        "isbn-9788466393621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ae3f696da04cd76",
+  "encargo": 2,
+  "fuente_hash": "88699a42bbc9b71a",
   "origen": "meta-web"
 }

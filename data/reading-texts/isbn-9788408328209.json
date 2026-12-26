@@ -4,19 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, para quien ya leyó los dos primeros Criaturas imposibles y sigue la serie. Es la tercera aventura de Christopher y Anya, con Ratwin y Jacques a bordo del Intrépido.",
+      "texto": "El tercer volumen de Criaturas imposibles continúa la serie de Katherine Rundell para lectores desde los 12 años. Christopher y Anya emprenden una misión de rescate después de una emboscada en el Archipiélago. La aventura incorpora criaturas mitológicas, una carrera peligrosa y la búsqueda de tres tesoros.",
       "evidencias": [
-        "genero_amazon",
         "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El Intrépido está recomendado desde los 12 años y desarrolla su aventura en 392 páginas. La historia combina un secuestro, ataques de bandidos y enfrentamientos con criaturas peligrosas. Su extensión corresponde a una fantasía juvenil de varios desafíos, con una misión de rescate como hilo conductor.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Criaturas imposibles 2. El rey envenenado es el paso anterior de Christopher y Anya en el Archipiélago. El Intrépido continúa tras una emboscada en Glimt, con secuestro, tres tesoros por recuperar y gigantes.",
+      "texto": "Criaturas imposibles inicia el viaje al Archipiélago y presenta el mundo donde conviven humanos y seres mitológicos. Criaturas imposibles 2. El rey envenenado desarrolla otra misión de rescate relacionada con dragones y esfinges. El Intrépido amplía los peligros mediante bandidos, una emboscada y la búsqueda de tres tesoros.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788408310112",
@@ -27,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "af56f6cc4db34284",
-  "origen": "meta-web"
+  "fuente_hash": "50cbbb1bcedf7a32",
+  "origen": "copilot-web"
 }

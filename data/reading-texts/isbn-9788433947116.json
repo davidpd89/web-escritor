@@ -1,45 +1,38 @@
 {
   "id": "isbn-9788433947116",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciento veinte páginas de poesía contemporánea convienen a quienes siguen la obra de Alberto Santamaría o buscan lírica contenida. El libro se sostiene en la brevedad y en una dicción depurada.",
+      "texto": "Los espacios periféricos y las cosas ausentes articulan este poemario de Alberto Santamaría. Interesa a lectores de poesía meditativa que disfrutan con imágenes cotidianas y asociaciones inesperadas. La voz poética combina memoria, ironía y una atención persistente al presente, representado mediante lugares como los polígonos industriales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Bella Varsovia publica De las cosas pálidas en tapa blanda de 120 páginas y en edición Kindle. La tirada impresa corresponde a la fecha de 2025-09-17 en castellano, mientras que Kindle ofrece su versión electrónica.",
+      "modulo": "encaje_documentado",
+      "texto": "Los poemas exploran acontecimientos y emociones que no siempre llegan a manifestarse de forma visible. La memoria, el amor y los espacios situados en los márgenes aparecen como territorios de ausencia. El verso de Juan Gil-Albert que abre el libro orienta una reflexión sobre la necesidad de habitar el presente, con una cadencia que alterna meditación e ironía.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una distorsión narrativa, de Alberto Santamaría prolonga la voz del mismo autor, pero se desplaza hacia otro registro dentro de su trayectoria. En comparación con Amarilis, de Natalia Litvinova, este poemario ofrece un contrapunto de autoría y tono dentro de la poesía actual.",
+      "texto": "Una distorsión narrativa también pertenece a la escritura poética de Alberto Santamaría, aunque su descripción se centra en situarla dentro de su trayectoria. Barrio Venecia comparte la atención a espacios marcados por la memoria y la transformación. De las cosas pálidas utiliza esos escenarios periféricos para explorar ausencias, recuerdos y la dificultad de comprender el presente.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387745479",
-        "isbn-9788433946782"
+        "isbn-9788483812839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b4cf5268548bd2c",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "0c5ba07cedb73db3",
+  "origen": "copilot-web"
 }

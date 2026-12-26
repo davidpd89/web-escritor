@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Leonardo. El Genio Universal: 3 (Arte), de Alberto Jiménez García, centrado en biografía y arte. Con 160 páginas en tapa blanda de Libsa, es lectura de una tarde para tomar contacto con el personaje. No encaja con quien espera catálogo razonado de obras o monografía académica.",
+      "texto": "Valioso para quienes buscan un acercamiento panorámico a Leonardo da Vinci más allá de sus cuadros más célebres. Alberto Jiménez García reúne 160 páginas en tapa blanda de 1030 gramos en Libsa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda. Con 160 páginas, es ligero para llevar a clase o museo. No hay tapa dura para vitrina ni edición digital en los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La amplitud intelectual del Renacimiento vertebra este tomo ilustrado de gran formato. El enfoque evita encasillarlo en la pintura para subrayar su curiosidad transversal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Grandes genios de la historia (Grandes Personajes), también de Alberto Jiménez García, con tono divulgativo para público general. Frente a ese título que agrupa varios personajes, Leonardo. El Genio Universal: 3 (Arte) se centra en una sola figura y en arte.",
+      "texto": "Se emparenta con Grandes genios de la historia en la vocación divulgativa por las mentes creadoras, pero dedica todo el volumen a un solo perfil. Frente a Asesinos en Serie, troca la patología criminal por la excelencia renacentista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466242745",
         "isbn-9788466238816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0175bec9a9130e67",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7c7a0c74eb0086bd",
+  "origen": "gemini-web"
 }

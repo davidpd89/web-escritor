@@ -4,54 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los testamentos (edición limitada · Verano) (Campaña | Ahora por menos) encaja con lectores adultos de ciencia ficción, narrativa contemporánea y temas de poder y política interesados en la obra de Margaret Atwood. Queda menos ajustado para quienes buscan ensayo, no ficción o lecturas breves, ya que alcanza las 512 páginas.",
+      "texto": "Adecuado para lectores que quieren saber qué ocurrió tras el cierre de la furgoneta en Gilead. Reúne 512 páginas con tres voces que retoman el universo quince años después, en traducción de Eugenia Vázquez Nacarino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
+        "traduccion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Resuelve cabos sueltos de la novela anterior mediante testimonios múltiples dentro del régimen. La tensión surge al contrastar perspectivas internas que alteran la lectura del desenlace inicial.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta entrega se publica como edición limitada · Verano de Penguin Bolsillo en castellano, en formato de libro de bolsillo con tapa blanda y 512 páginas. El título identifica la edición dentro de la campaña Ahora por menos y lleva fecha de publicación editorial 2026-05-06.",
+      "texto": "Presenta un formato de bolsillo de verano con la versión de Eugenia Vázquez Nacarino. A diferencia de otros lanzamientos del catálogo, reúne esta tirada limitada en tapa blanda y bolsillo.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "idioma",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible para esta ficha es Tapa blanda, en edición de libro de bolsillo de Penguin Bolsillo. Sus 512 páginas en este formato permiten transportarlo con menos peso que una edición rígida y manejarlo con comodidad en la lectura diaria.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona directamente con El cuento de la criada (Best Seller | Ficción), de Margaret Atwood, y con Pack El cuento de la criada | Los testamentos (Best Seller | Ficción), de la misma autora, que reúne ambos títulos. Frente a 1984 (Áncora & Delfín), de George Orwell, mantiene afinidad en el eje de poder y política y ciencia ficción, pero cambia la autoría.",
+      "texto": "Comparte con El cuento de la criada el escenario represivo, pero multiplica los puntos de vista en vez de concentrarlos en una sola cautiva. Con respecto a Penélope y las doce criadas, abandona el registro mítico por el thriller político.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466377478",
-        "isbn-9788466382731",
-        "isbn-9788423365050"
+        "isbn-9788466390927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dbd4f75f496a585",
+  "encargo": 2,
+  "fuente_hash": "f8b3e1984e8aac56",
   "origen": "gemini-web"
 }

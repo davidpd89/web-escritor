@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan completar la trilogía original Mistborn tienen reunidas aquí las obras que la componen. La publicación incluye Nacidos de la Bruma, El Pozo de la Ascensión y El Héroe de las Eras, en ese orden de lectura.",
+      "texto": "Scadrial bajo ceniza y brumas, con magia de metales, reúne trilogía completa para lectores de fantasía épica y rebelión. Vin pasa de ladrona callejera a pieza clave contra el Lord Legislador y sus secuelas.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Encadena golpe contra tirano inmortal, gobierno tras la victoria y catástrofe final con profecías. Intriga política, fe, traiciones y brumas inestables hacen crecer el conflicto libro a libro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Con 2216 páginas en conjunto, la publicación especial limitada de Mistborn incorpora cantos tintados y encuadernación en tapa dura. Penguin Bolsillo publica la trilogía en castellano con estas características editoriales.",
+      "texto": "El estuche de lujo con cantos tintados reúne Nacidos de la Bruma, El Pozo de la Ascensión y El Héroe de las Eras en tapa dura. Está pensado para coleccionistas y para leer el arco completo sin buscar volúmenes sueltos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nacidos de la bruma (Trilogía Original Mistborn 1) (edición especial con cantos pintados): El Imperio Final (Campaña | Edición con cantos tintados) corresponde al inicio de la misma serie. La publicación conjunta permite continuar la historia con El Pozo de la Ascensión y concluirla con El Héroe de las Eras.",
+      "texto": "Nacidos de la bruma suelto ofrece solo el primer golpe contra el Lord Legislador. El Héroe de las Eras ilustrado cierra la trilogía por separado, mientras el estuche conserva los tres pasos seguidos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387652029",
-        "isbn-9788413143187",
         "isbn-9788418037290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af224e1b45e8efab",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e4986808d9f361a9",
+  "origen": "meta-web"
 }

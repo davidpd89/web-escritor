@@ -4,29 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen la serie y quieren misterio con risas en cómic. El título lo identifica con 4 y suma 208 páginas; no encaja con quien busque una historia autoconclusiva muy breve.",
+      "texto": "Cuarto y último volumen de InvestiGators: conviene a quienes ya siguen el enredo de Mango y Zas en 208 páginas a color. Traducido por Mariola Cortés-Cros, incorpora un relevo mecánico lleno de averías.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda mantiene manejables sus 208 páginas para mochila y para leer en cualquier sitio. Al ser cómic, el papel facilita releer viñetas y enseñárselas a otro lector sin pasar un dispositivo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se lee después de InvestiGators 3 - Hasta luego, cocodrilo (Misterios y risas), de John Patrick Green, por la numeración del título. Frente a InvestiGators 1 - Agentes con muchos dientes (Misterios y risas), aquí el conflicto anunciado es hormigas contra robots.",
+      "texto": "Con InvestiGators 3 - Hasta luego, cocodrilo comparte la amenaza de escala urbana, pero aquí el giro pasa por la sustitución de Zas por RoboZas. Frente a InvestiGators 1 - Agentes con muchos dientes, abandona la presentación del dúo para centrarse en un asedio de hormigas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410190139",
@@ -38,6 +29,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43b2dd9cb81679ae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e71ce5af504d18dc",
+  "origen": "gemini-web"
 }

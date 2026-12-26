@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que ya siguen a Sophie Jordan en esta serie. El título lo identifica como el n.º 2, así que no encaja igual con quien quiera empezar sin contexto previo.",
+      "texto": "Conviene a lectoras desde 16 años de romantasy con dragones que cierran A Fire in the Sky. Es el segundo y último volumen: Tamsyn entrena entre la manada mientras Fell está lejos, en los Crags.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 432 páginas quedan mejor protegidas para relectura y para guardar en la estantería. Es el único formato disponible y pesa más que una edición flexible equivalente.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años marcan la recomendación para entrenamientos que dejan músculos ardiendo y sangre derramada. Un enemigo quiere destruir a Tamsyn, a los dragones y toda la magia de Penterra.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un año después de pasar de enemiga de Fell a esposa por la que él se sacrificó, Tamsyn vive sola entre la manada de dragones, con Fell retenido en las nieblas de los Crags. Entrena hasta sangrar como forastera en su nuevo hogar mientras un enemigo quiere destruirla a ella, a los dragones y la magia de Penterra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Fuego en el cielo / A Fire in the Sky, de Sophie Jordan, por compartir autora y mundo de serie. Se diferencia porque La cicatriz en el hueso (A Fire in the Sky 2) (Lo más visto) se presenta como continuación numerada.",
+      "texto": "Fuego en el cielo es el inicio de la historia de Tamsyn y Fell en Penterra. Esta continuación la deja sola entre dragones, ya esposa y esperanza contra la desaparición de la magia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786073853699"
@@ -34,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "544ddcf7226c1a1b",
+  "encargo": 2,
+  "fuente_hash": "198d4911aaf8501c",
   "origen": "meta-web"
 }

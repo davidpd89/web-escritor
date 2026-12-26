@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La quinta entrega de Las Siete Hermanas se recomienda a lectores de sagas familiares interesados en la cultura gitana. La investigación de Tiggy D'Aplièse enlaza sus raíces españolas con la trayectoria de una bailaora de flamenco y las renuncias asociadas a la vocación artística.",
+      "texto": "Quinta entrega de Las Siete Hermanas, dirigida a lectores que disfrutan de sagas familiares narradas entre distintas épocas. Tiggy investiga sus raíces españolas mientras desarrolla un don heredado, y la historia de Lucía conecta el flamenco con las dificultades de la Guerra Civil. El volumen interesa especialmente por su recorrido entre Escocia, Granada, Barcelona y Nueva York.",
       "evidencias": [
         "saga_amazon",
         "sinopsis_editorial"
@@ -12,33 +12,35 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La estancia de Tiggy en una finca escocesa desencadena el descubrimiento de una capacidad heredada de sus antepasados. Su historia se entrelaza con la de Lucía Amaya-Albaycín, cuya carrera artística y experiencia del exilio plantean una elección entre las aspiraciones profesionales y los afectos.",
+      "texto": "Saga familiar con una investigación sobre los orígenes y una narración histórica paralela. El trabajo de Tiggy en una finca escocesa desencadena revelaciones sobre su ascendencia, mientras la vida de Lucía muestra el coste personal de perseguir una carrera como bailarina. Ambas trayectorias convergen en decisiones donde el amor, la identidad y la vocación entran en conflicto.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La historia de Tiggy ocupa 624 páginas en esta edición limitada de verano de Penguin Bolsillo. El formato permite incorporar a una colección de bolsillo la quinta novela de la saga, centrada en los orígenes españoles de su protagonista.",
+      "texto": "Esta edición limitada de verano pertenece a la línea de bolsillo de Penguin Bolsillo. Contiene 624 páginas y las traducciones de Ana Isabel Sánchez Díez y Matuca Fernández de Villavicencio. Su formato de 13.5 × 3.6 × 19.5 cm ofrece una alternativa compacta a otras presentaciones disponibles en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
         "titulo",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "traduccion",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hermana perla y La hermana sombra desarrollan otras historias individuales dentro del marco mitológico y astrológico de Las Siete Hermanas. La hermana luna aporta a ese conjunto una búsqueda de raíces vinculada al flamenco, la herencia gitana y las consecuencias de la Guerra Civil.",
+      "texto": "La hermana sombra comparte la búsqueda de los orígenes familiares mediante una historia situada entre épocas distintas, pero sigue a Star y una investigación que comienza en Londres. La hermana perla ocupa una posición anterior dentro de la saga y se centra en CeCe, mientras La hermana luna desplaza el recorrido hacia las raíces españolas de Tiggy y la historia del flamenco.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788466381147",
-        "isbn-9788466396486",
         "isbn-9788466387828"
       ]
     }
@@ -46,6 +48,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "75739dc81e1611ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bbe1a84dbfaee77a",
+  "origen": "copilot-web"
 }

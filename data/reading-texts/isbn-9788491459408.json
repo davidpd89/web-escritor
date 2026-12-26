@@ -4,19 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Imaginar la vida adulta sirve aquí para conversar con niños sobre sus intereses y las decisiones que podrán tomar. Molly Potter plantea preguntas sobre amistades, lugares donde vivir, profesiones y actividades que producen satisfacción. El álbum insiste en que las preferencias pueden cambiar y ofrece orientaciones para que los adultos acompañen estas conversaciones.",
+      "texto": "Álbum participativo de 5 a 8 años para explorar aficiones, oficios y modos de vivir sin exigir respuestas cerradas. Incluye pautas para que los adultos acompañen las preguntas, traducido por Julia Guma Marti.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 5 a 8 años encaja en tapa dura de 32 páginas, 374 gramos y 25 × 0.8 × 25 cm, con arte de Sarah Jennings. Su estructura abierta admite relecturas a medida que cambian los gustos.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Qué es una familia? comparte el formato de álbum participativo y el uso de preguntas para tratar asuntos personales con los pequeños. ¿Quién serás cuando seas mayor? desplaza la conversación hacia las aspiraciones, los gustos y las posibilidades de futuro. El primero explora los vínculos familiares; este permite hablar de identidad y de cómo cambian los deseos al crecer.",
+      "texto": "¿Qué es una familia? mantiene la misma estructura de preguntas y equipo artístico, centrando el diálogo en los afectos y estructuras familiares actuales en vez de en proyectos vitales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491459422"
@@ -25,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7495fb6cbf4a816",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c8aee1e30d7956d4",
+  "origen": "gemini-web"
 }

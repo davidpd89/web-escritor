@@ -4,34 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, para lectores de manga en español que siguen series por entregas. El número 5 estrena AWAKEN, de Andrea Dalia, y trae capítulo doble de ATEN, de Drawill. Amor en Píxels y Pigüi continúan dentro de la misma revista.",
+      "texto": "Lectores de manga en español encuentran el número 5 de Planeta Manga con varias series en curso. AWAKEN, de Andrea Dalia, se suma a ATEN, Amor en Píxels y Pigüi en un mismo volumen.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación marca 14 años para un conjunto de historias de revista manga. AWAKEN parte de la desaparición del Sol y una noche eterna, con Arthemus como última ciudad iluminada.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Revista antológica donde una ciudad iluminada resiste tras desaparecer el Sol. Arthemus y los Guerreros Elementales sostienen el nuevo shonen, mientras otras series avanzan en paralelo. La lectura es fragmentada: descubrimiento, continuación y espera del siguiente número.",
+      "texto": "Arthemus sobrevive protegida por los Guerreros Elementales entre luz y oscuridad. Esa premisa convive con capítulos de otras series, así que la lectura es fragmentada y de seguimiento por entregas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga nº 06 estrena Gray Paradigma, de Suneia y Ricardo Vilbor. Este número 5 presenta AWAKEN y duplica ATEN, además de seguir Amor en Píxels y Pigüi. Ambos funcionan como escaparate seriado, pero cambia la serie que se descubre.",
+      "texto": "Planeta Manga nº 06 continúa la revista con Gray Paradigma, de Suneia y Ricardo Vilbor. Planeta Manga nº 07 mantiene el formato de continuaciones, mientras este número estrena AWAKEN y trae capítulo doble de ATEN.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388100048"
+        "isbn-9791388100048",
+        "isbn-9791388102295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8393cb89029b4f61",
+  "fuente_hash": "6d5d596b588f7bd8",
   "origen": "meta-web"
 }

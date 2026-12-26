@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Gwynne cierra recorrido con dioses en el título y 560 páginas; el título lo identifica como el n.º 3 de Hermanos de sangre. Empezar por aquí sin los anteriores deja fuera el camino previo.",
+      "texto": "Última entrega de Hermanos de Sangre, pensada para lectores que ya conocen el recorrido de Varg, Elvar y Biórr. John Gwynne reúne 560 páginas en Booket, disponibles en tapa blanda y Kindle desde el 11 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La furia de los dioses llega a 560 páginas de John Gwynne en libro de bolsillo de Booket, así que la Tapa blanda reduce tamaño pero sigue pidiendo mochila, sillón y sesiones largas. Conviene a quien lee en casa y quiere completar la serie en papel; quien lea de pie en trayectos cortos cargará un volumen grueso durante muchos días.",
+      "modulo": "encaje_documentado",
+      "texto": "Combina cacerías de dragones, disputas internas de Elvar en Snakavik y el pulso de Guðvarr ante Lik-Rifa. El conflicto se resuelve en una batalla decisiva donde chocan dioses y mortales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Hermanos de sangre: Incluye La sombra de los dioses, El hambre de los dioses y La furia de los dioses (Literatura fantástica), de John Gwynne, reúne la serie completa. Este volumen suelto es solo la entrega que el título marca como n.º 3.",
+      "texto": "Frente a HDS nº 02/03 El hambre de los dioses, resuelve las tensiones abiertas en lugar de sostener el tránsito intermedio. Con Hds 3 la furia de los dioses cantos tintados comparte desenlace, pero prescinde del reclamo de edición especial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445022580"
+        "isbn-9788445022764",
+        "isbn-9788445022740"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2b51a270c3a2f17",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "296b68cda486778a",
+  "origen": "gemini-web"
 }

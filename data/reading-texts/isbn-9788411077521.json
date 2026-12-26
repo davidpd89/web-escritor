@@ -4,43 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren novelas breves, de 160 páginas, de Aki Shimazaki. Quien busque una saga larga o un thriller de acción encontrará una propuesta distinta en El viejo escritorio (Andanzas).",
+      "texto": "Quien sigue la pentalogía Niré encuentra en el cuarto título a Nobuki, hijo mediano, ante el alzhéimer de Fujiko. Su madre ya no lo reconoce y un diario guardado en el viejo escritorio cambia su vida.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El viejo escritorio (Andanzas), de Aki Shimazaki, está en tapa blanda de Tusquets Editores y en Kindle, con 160 páginas de narrativa contemporánea. La tapa blanda encaja si se quiere un ejemplar físico breve para llevar en el bolso, prestarlo o regalarlo sin el peso de una novela larga. El Kindle encaja si se prefiere leer en el móvil en esperas y trayectos cortos, porque una obra de 160 páginas se puede retomar y terminar sin cargar con el libro.",
+      "modulo": "encaje_documentado",
+      "texto": "Un tercer hijo en camino y la guitarra clásica conviven con la pérdida de memoria de Fujiko. Nobuki lee lo que ella registró al temer olvidar: recuerdos, ira y miedos soterrados contados por escrito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Luna llena (Andanzas), de Aki Shimazaki, y con Suzuran (Andanzas), de Aki Shimazaki, por compartir autora y colección. Frente a El corazón de Yamato (Narrativa), de Aki Shimazaki, El viejo escritorio (Andanzas) mantiene esa misma autoría con otro título y otra historia.",
+      "texto": "Luna llena narra a Tetsuo y Fujiko en una residencia, cuando ella deja de reconocer a su marido. El viejo escritorio pasa la mirada al hijo Nobuki y al diario donde Fujiko se cuenta antes de olvidar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426406262",
-        "isbn-9788411070713",
-        "isbn-9788411074476"
+        "isbn-9788411070713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e777579c5269a96",
+  "encargo": 2,
+  "fuente_hash": "6da8ae9404ff7d42",
   "origen": "meta-web"
 }

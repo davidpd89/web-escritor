@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catorce números, del 1 al 14 de Wonder Woman vol. 2, componen las 360 páginas de Biblioteca wonder woman 01. Panini DC inicia aquí la recopilación post-Crisis con George Perez, Greg Potter y Len Wein en los créditos. Quien busque empezar esa etapa por su primer tramo tiene reunidos esos números en tapa blanda (bunko).",
+      "texto": "El comienzo de esta recopilación interesa a lectores que quieren descubrir la reinvención de Wonder Woman realizada por George Pérez. Recupera los orígenes de Diana, su relación con los dioses olímpicos y sus primeros encuentros con personajes fundamentales de esta etapa del cómic.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
         "titulo",
-        "editorial",
-        "autores",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La reconstrucción del origen de la Princesa Amazona combina mitología olímpica y aventuras superheroicas. Su llegada a la sociedad humana permite introducir aliados, adversarios y relaciones personales mientras se establece una nueva identidad narrativa para el personaje después de la Crisis.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca wonder woman 02 continúa la misma Biblioteca con George Perez y Len Wein. Biblioteca los nuevos titanes 01 recoge DC Comics Presents 26 y The New Teen Titans 1-8, un equipo distinto a Wonder Woman.",
+      "texto": "Biblioteca los nuevos titanes 01 comparte el atractivo de recuperar los primeros episodios de una etapa superheroica clásica. Frente a la presentación de un conjunto de héroes, Biblioteca wonder woman 01 concentra su atención en el origen de Diana y en su relación con la mitología olímpica.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370582586",
         "isbn-9791370582036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1379beb6c285720e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "32fd6f2a88db14d3",
+  "origen": "chatgpt-web"
 }

@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee terror juvenil de Antonio Runa en un volumen largo, de 496 páginas. La materia de las sombras pide varias sesiones y tolerancia al género de terror. No encaja con quien evite ese tono o prefiera libros breves y cerrados en una tarde.",
+      "texto": "A partir de 14 años, encaja con aficionados al terror urbano que siguen la serie La chica gris. Isaac Zarco afronta aquí frentes cruzados en 496 páginas publicadas por Minotauro. Llegó al nº 3035 en Terror en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "autores",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 496 páginas para leer en papel. En Kindle se lleva en el móvil y en audiolibro se escucha sin leer.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años por tratar una oleada de suicidios y una amenaza que corrompe al investigador desde dentro. El cruce entre sectas, terrorismo y entidades psicosomáticas sostiene un clima opresivo. Constó como nº 16041 en Libros juveniles en Amazon el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una pesquisa policial bloqueada choca con un ensayo científico que se sale de control. El reaparición de una presencia ligada a la infancia de Zarco multiplica el riesgo del caso. Alcanzó el nº 3035 en Terror en Amazon el 26 de diciembre de 2026.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con La chica gris, de Antonio Runa, dentro del terror juvenil. La materia de las sombras tiene 496 páginas y suma audiolibro además de tapa blanda y Kindle. Esa opción de escucha lo diferencia en el uso diario.",
+      "texto": "La chica gris comparte investigador, editorial y pavor sobrenatural, pero allí el núcleo es un encargo doméstico con fantasmas frente a la escala urbana de esta entrega. El secreto de Nobuo mantiene el horror policial, sin el experimento psicosomático.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788445014752"
+        "isbn-9788445014752",
+        "isbn-9788445023945"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c51e52056b1eab40",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fc5d64d561ae0a1d",
+  "origen": "gemini-web"
 }

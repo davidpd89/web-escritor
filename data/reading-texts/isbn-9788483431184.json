@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anna Cabeza sitúa Un día de trigo (Exit) en Narrativa juvenil, con Exit entre paréntesis en el propio título. Editorial Bambú lo publicó el 29 de diciembre de 2010 en castellano. La referencia al trigo y a un solo día marca el marco temporal y temático que anuncia el título.",
+      "texto": "Los lectores de 14 a 17 años interesados en historias de iniciación encontrarán un relato de memoria y primer amor. Ramón Arcàs recuerda su juventud en Rocalba, un pueblo de los Pirineos, durante julio de 1948. Su trabajo como dibujante para un etnógrafo acompaña una experiencia de descubrimiento personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Bambú ofrece Un día de trigo (Exit) en tapa dura, con 160 páginas. Es el único formato registrado, sin Kindle ni audiolibro. Quien lo busque en digital tendrá que contar con esa limitación de esta edición de 2010.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 14 y los 17 años, Un día de trigo propone una lectura sobre los cambios emocionales de la adolescencia. Los recuerdos de Ramón incluyen las dificultades del primer enamoramiento y una revisión íntima de su juventud. El contenido documentado se centra en sentimientos personales y experiencias de aprendizaje.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Ramón Arcàs a Rocalba activa los recuerdos de un verano de 1948. Los dibujos de objetos y paisajes que realizó para un etnógrafo se relacionan con su proceso de maduración. La narración utiliza la memoria adulta para recuperar una experiencia juvenil marcada por el arte y el descubrimiento afectivo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de las lubinas. Hermanas Coscorrón, agencia de investigación: 41, de Anna Cabeza, se ordena como caso de agencia, mientras Un día de trigo (Exit) se presenta con Exit. Hermanas Coscorrón. Agencia de investigación. El misterio de la casa del terror: Hermanas Coscorrón Volume 69 mantiene ese marco de investigación en el título.",
+      "texto": "El misterio de las lubinas también presenta personajes que interpretan indicios y descubren significados ocultos, pero desarrolla una investigación detectivesca infantil. Un día de trigo utiliza los recuerdos y el dibujo para explorar el primer amor y la formación personal en un pueblo de los Pirineos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483435120",
-        "isbn-9788483439753"
+        "isbn-9788483435120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b510ed50d9df62b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bf349a07a952cb9d",
+  "origen": "copilot-web"
 }

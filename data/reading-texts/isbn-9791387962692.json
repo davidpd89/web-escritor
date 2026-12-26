@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "World Trigger 6 continúa la serie con las pruebas de ascenso de Tamakoma 2. Interesa a lectores juveniles de manga que disfrutan de combates organizados alrededor de tácticas y habilidades diferentes. Osamu y su equipo necesitan superar a dos escuadrones especializados en modalidades de lucha opuestas para avanzar hacia el rango A.",
+      "texto": "Interesa a lectores desde los 14 años que siguen World Trigger por sus batallas de escuadrón y estrategia. Es el sexto tomo: Tamakoma 2 busca ascender al rango A en las clasificatorias.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Combate a distancia contra Arafune y cuerpo a cuerpo contra Suwa sostienen la acción desde los 14 años. La violencia es de competición entre escuadrones, con la estrategia como centro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las batallas clasificatorias determinan si Osamu y sus compañeros pueden progresar dentro de la organización. Arafune domina los ataques a distancia, mientras Suwa destaca en enfrentamientos cercanos. La dificultad consiste en elaborar una estrategia capaz de responder a ambos estilos, de modo que la coordinación del equipo pesa tanto como sus capacidades individuales.",
+      "texto": "Ascender exige demostrar valía ante rivales especializados en rangos opuestos de combate. Osamu y sus compañeros deben convertir la desventaja en plan si quieren imponerse a Arafune y Suwa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "World Trigger 5 introduce nuevos adversarios, incluidos neighbors humanoides con cuernos. World Trigger 6 desplaza la atención hacia una competición interna por el rango A, donde los escuadrones rivales tienen especialidades de combate definidas. La continuidad de Osamu permite pasar de los enfrentamientos con nuevos enemigos a una prueba centrada en la estrategia colectiva.",
+      "texto": "World Trigger 5 presenta neighbors humanoides con cuernos como enemigos nuevos, antes de las clasificatorias. Akira color 01 recupera un clásico que desató la mangamanía, lejos del torneo por escuadrones.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962340"
+        "isbn-9791387962340",
+        "isbn-9788467968248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42e7e05569249cb0",
-  "origen": "copilot-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "96fb883ae605eab9",
+  "origen": "meta-web"
 }

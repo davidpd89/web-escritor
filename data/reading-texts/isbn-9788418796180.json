@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Penguin Bolsillo reúne Estuche Harry Potter: una aventura mágica, de J.K. Rowling, en libro de bolsillo en castellano. Su ubicación editorial entre clásicos, fantasía, aventuras e infantil lo sitúa para quien busca esa combinación en un estuche, no una novela suelta identificada por un número de serie.",
+      "texto": "Interesa a lectores desde los 9 años que quieren empezar Harry Potter con los tres primeros cursos reunidos. El estuche en bolsillo permite pasar de la llegada a Hogwarts a los ataques y a Sirius Black sin buscar tomos sueltos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Alumnos petrificados, susurros en pasillos vacíos y dementores capaces de sorber el alma elevan la tensión desde los 9 años. El tercer curso es el más aterrador de los tres incluidos en el estuche.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tres novelas seguidas componen el arranque completo: descubrimiento de la magia, misterio en el colegio y amenaza que patrulla los jardines. Cada curso cierra su conflicto y deja a Harry más expuesto al pasado de Voldemort.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche de lujo Harry Potter (Harry Potter [edición con la portada ilustrada por Jonny Duddle]), también de J.K. Rowling, este se presenta como una aventura mágica en Penguin Bolsillo. La diferencia visible está en el planteamiento del estuche: aquí manda el título temático y allí la edición con la portada ilustrada por Jonny Duddle.",
+      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) también reúne las tres primeras novelas, con portadas de Jonny Duddle. Pack Harry Potter - La serie completa amplía a las siete novelas, frente a este arranque de tres cursos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796487",
-        "isbn-9788418796746"
+        "isbn-9788418796746",
+        "isbn-9788418173196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b482d93d3f4cee56",
+  "encargo": 2,
+  "fuente_hash": "26ad687eae890cb9",
   "origen": "meta-web"
 }

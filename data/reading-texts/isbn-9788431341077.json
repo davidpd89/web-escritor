@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Simone Beta presenta Yo, un manuscrito: Autobiografía de la Antología Palatina (Fuera de Colección) como autobiografía de la Antología Palatina. Son 224 páginas en Fuera de Colección.",
+      "texto": "Lectores de poesía griega y libros antiguos seguirán la vida de la Antología Palatina contada por el manuscrito. Simone Beta narra casi cuatro mil epigramas reunidos a lo largo de quince siglos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Escrito en Bizancio en el siglo X, el códice llegó a Italia a principios del siglo XVI y pasó por Erasmo de Róterdam. Londres, Roma y París preceden su hogar entre Heidelberg y la Biblioteca nacional de Francia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historiar en femenino: violencias, infancias y género en la Antigüedad.: Homenaje a Maria Dolors Molas i Font: 1 (Demeter) también trabaja sobre la Antigüedad. Simone Beta lo hace desde la Antología Palatina; ese otro título lo hace desde violencias, infancias y género.",
+      "texto": "Crímenes pregonados también sigue relatos que circulan durante siglos, pero de crímenes reales e imaginario popular. Una dura maestra examina guerras europeas desde Tucídides hasta el presente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387540777"
+        "isbn-9788412856705",
+        "isbn-9788411186834"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3566f99fd52eeaf",
+  "encargo": 2,
+  "fuente_hash": "27f48eeaf28b3ea4",
   "origen": "meta-web"
 }

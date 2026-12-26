@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de infantil que empiezan con cuentos clásicos en ediciones cortas. Rapunzel (Miniclásicos con ventanas), de Equipo Todolibro, encaja con quien busca fantasía en formato de cartón; no sirve para quien necesita texto largo o versión sin adaptar.",
+      "texto": "Desde los 4 años, quien conoce los cuentos de siempre puede leer Rapunzel en mini-libro de cartón. Las ventanas invitan a mirar a través mientras avanza la historia. Son 12 páginas pequeñas, para una lectura breve y repetida.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como libro de cartón con ventanas, levantando cada ventana para avanzar en la trama. Las 12 páginas se prestan a lectura compartida, señalando y nombrando lo que aparece tras cada solapa en castellano.",
+      "texto": "Se mira por las ventanas recortadas y se pasa la página para seguir el cuento de Rapunzel. El cartón permite manipular el mini-libro sin cuidar hojas finas. La lectura se apoya en ese juego de asomarse entre escenas.",
       "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura y libro de cartón aguanta tirones y dobleces propios de manos pequeñas. Sus 12 páginas de Todolibro Ediciones facilitan llevarlo en mochila y usarlo como primer contacto con el cuento.",
+      "modulo": "edad_y_formato",
+      "texto": "A los 4 años, 12 páginas de 15,3 × 15,3 cm en tapa dura caben como mini-libro de cartón. El tamaño reducido concentra ilustración y ventana en cada escena de Rapunzel. La brevedad encaja con cuentos conocidos contados en poco espacio.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "edicion"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El flautista de Hamelín (Miniclásicos con ventanas), de Equipo Todolibro, repite autoría, editorial Todolibro y el recurso de miniclásicos con ventanas. La diferencia está en el relato que da título, manteniendo el mismo tipo de edición breve.",
+      "texto": "El flautista de Hamelín comparte colección de miniclásicos con ventanas y pueblo lleno de ratas. Rapunzel cambia el problema de Hamelín por su cuento clásico en cartón de 12 páginas. La ventana es el gesto común, varía la historia que se asoma.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788410690882"
@@ -47,6 +47,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32cee7cd95fdacd5",
+  "encargo": 2,
+  "fuente_hash": "dce5a69d4faad82f",
   "origen": "meta-web"
 }

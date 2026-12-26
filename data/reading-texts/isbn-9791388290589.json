@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Y juré mi venganza. La sombra de Bécquer, de David Alfonso González, combina misterio juvenil con una referencia literaria a Bécquer. El título introduce la venganza como conflicto y la sombra de Bécquer como elemento central de la intriga. Interesa a lectores juveniles que buscan misterios vinculados a referencias literarias.",
+      "texto": "A partir de 15 años, atrae a quienes disfrutan de pesquisas ligadas a textos románticos. David Alfonso González sitúa el caso en los Pirineos catalanes con un giro de enigma histórico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde 15 años por el arranque con un cadáver y una serie de asesinatos rituales. El vínculo con leyendas oscuras y obsesiones pasadas puede resultar denso para lectores más jóvenes.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Y juré mi venganza. La sombra de Bécquer tiene 276 páginas en tapa blanda. Platero CoolBooks publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen de David Alfonso González está identificado con el ISBN 9791388290589.",
+      "modulo": "encaje_documentado",
+      "texto": "Una nota fechada en 1860 abre una investigación donde Jesús Oliveira y Sandra Pizarro rastrean pistas literarias. La tensión surge de comprobar si los crímenes obedecen a un plan antiguo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alarcón y el caso protestante, de Adrián Fonseca, comparte con Y juré mi venganza. La sombra de Bécquer el interés por un misterio relacionado con una figura identificada mediante un nombre propio. El primero presenta expresamente un caso protestante, mientras que el segundo sitúa la venganza y la sombra de Bécquer como referencias de su intriga juvenil.",
+      "texto": "Con Rosas muertas comparte el clima cerrado de investigación local, pero aquí el enigma se apoya en referencias poéticas. Frente a Donde lloran los demonios, reduce el peso de la serie para centrarse en un caso concreto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388290671"
+        "isbn-9791387810672",
+        "isbn-9788423370894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b66f460a8ead4588",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "74f552e096d76b3a",
+  "origen": "gemini-web"
 }

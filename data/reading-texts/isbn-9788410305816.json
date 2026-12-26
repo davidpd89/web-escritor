@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de manga que buscan historias de terror con elementos de misterio. Su orientación seinen lo distingue de las propuestas infantiles y encaja menos con quienes prefieren aventuras alejadas del terror.",
+      "texto": "La segunda entrega resulta recomendable para seguidores del manga de terror que desean esclarecer el misterio de Tokiko. Las pesquisas de personajes con profesiones diferentes amplían las posibilidades de interpretar unas muertes cuya explicación continúa siendo incierta.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Distrito Manga reúne 192 páginas en castellano, una extensión que facilita llevar el volumen durante los desplazamientos. Para quienes coleccionan manga seinen en papel, permite incorporar esta entrega a la biblioteca junto a Caminando con la muerte 3 (Seinen) y Caminando con la muerte 4 (Seinen). También permite prestar el ejemplar y releerlo sin depender de un dispositivo electrónico.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las muertes sucesivas dentro de la familia Kurosu y el deterioro de la confianza entre sus miembros aportan una carga inquietante. Recomendado desde los 16 años, el manga puede resultar perturbador por su tratamiento de la muerte y la amenaza paranormal persistente.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El comportamiento aparentemente indiferente de Tokiko se convierte en el punto de encuentro de varias investigaciones independientes. Las perspectivas policial, periodística y paranormal permiten desarrollar una intriga donde las explicaciones racionales conviven con la posibilidad de fenómenos sobrenaturales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminando con la muerte 3 (Seinen) y Caminando con la muerte 4 (Seinen) pertenecen a la misma serie de ryoko. Comparten autoría y orientación seinen, aunque ocupan posiciones diferentes dentro de la colección; el último contiene el desenlace de la historia.",
+      "texto": "La última dinastía comparte la combinación de investigación criminal y amenazas aparentemente sobrenaturales. Su misterio se desarrolla alrededor de un hotel maldito, mientras que Caminando con la muerte concentra la incertidumbre en una joven relacionada con numerosas muertes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410305830",
-        "isbn-9788410305823"
+        "isbn-9788410305465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8d94e3716c7f597",
+  "encargo": 2,
+  "fuente_hash": "af7e53efd7700af5",
   "origen": "chatgpt-web"
 }

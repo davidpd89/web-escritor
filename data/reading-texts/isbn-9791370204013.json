@@ -1,45 +1,39 @@
 {
   "id": "isbn-9791370204013",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Penades titula Acropolis su libro de Sotavento, con 458 páginas. Quien busca un volumen extenso de viajes identificado por Acropolis y Sotavento puede partir de esos dos nombres.",
+      "texto": "Viajeros por Grecia clásica cerrarán trilogía de Antonio Penadés, legible en cualquier orden. Su hija adolescente y Edward Dodwell acompañan travesía tras Heródoto en obras anteriores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "458 páginas en tapa blanda forman Acropolis (Sotavento), de Antonio Penades, en la edición en castellano de Almuzara del 16 de junio de 2026. Su ISBN 9791370204013 no registra Kindle ni audiolibro, así que la elección queda en ese impreso extenso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Maratón, Salamina y Platea conducen a Atenas, acrópolis arrasada por Jerjes y expolio de lord Elgin. Dodwell, bajo dominio otomano, denuncia saqueo y restitución de mármoles por Museo Británico.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "España inédita (Nómadas), de Antonio Puente Mayor, comparte el ámbito de viajes con una referencia a España en el título. Acropolis (Sotavento), de Antonio Penades, se identifica en cambio por Acropolis y por Sotavento.",
+      "texto": "Una lección olvidada recorre escenarios de historia europea. Viaje a Tierra Santa visita lugares célebres bíblicos; Acropolis alterna viaje padre e hija con Heródoto y Dodwell.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408249771"
+        "isbn-9788490668245",
+        "isbn-9788408257509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10d7b80de104d076",
+  "encargo": 2,
+  "fuente_hash": "760f62604323d109",
   "origen": "meta-web"
 }

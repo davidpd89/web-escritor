@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción de Adrian Tchaikovsky que aceptan 432 páginas y un título centrado en el recuerdo. Es una lectura larga, para avanzar por sesiones y mantener el hilo entre personajes y tiempos. No encaja con quien busque fantasía breve, relatos sueltos o lectura infantil.",
+      "texto": "Entrega 116 de la serie fantástica de Alamut en tapa dura. La colonia nacida de la nave arca Enkidu recibe a forasteros de tecnología desconcertante. Conviene a lectores de space opera interesados en dilemas ecológicos y culturales.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, en la edición de Alamut de 432 páginas. La cubierta rígida conviene si se va a guardar junto a otros volúmenes de Adrian Tchaikovsky y a releerse. A cambio, pesa más para trayectos y no consta una opción en tapa blanda o Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Tras perder buena parte de su saber técnico, los descendientes de Heorest Holt dudan ante un auxilio exterior. El conflicto nace de la asimetría entre supervivencia inmediata y soberanía futura. Encaja si se busca especulación generacional más que combates espaciales.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Herederos del caos: 108, también de Adrian Tchaikovsky, por autoría y por compartir la primera palabra del título. Se diferencia de Herederos del tiempo en la palabra que cierra el título, recuerdo frente a tiempo.",
+      "texto": "Respecto a Herederos del tiempo, desplaza el arranque de la travesía hacia las consecuencias de asentarse y olvidar. Frente a Warhammer Día de la Ascensión, cambia la teocracia industrial por el contacto con inteligencias ajenas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891447",
-        "isbn-9788498891195"
+        "isbn-9788498891195",
+        "isbn-9788445019900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c6d23907bbd1da8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5c489ad3eec07efc",
+  "origen": "gemini-web"
 }
