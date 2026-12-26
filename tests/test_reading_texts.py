@@ -361,6 +361,24 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(texts.linked(corto, 'Técnicas de conducción trata el manejo de turismos.'), ['tec'])
         self.assertEqual(texts.linked(corto, 'Habla de las redes sociales.'), [])
         self.assertEqual(texts.linked(corto, 'Pokemon vuelve con otra región.'), [])
+        # 26/12: el nombre propio puede ir detrás del de la serie, o el número antes de los dos puntos.
+        serie = {'evidencias': {'titulo': 'K-pop Academy, 6. La canción del mañana'}, 'afines_ids': {
+            'K-pop Academy, 5. El espíritu del tigre: Libro 5 (LITERATURA INFANTIL)': 'tigre', 'Boruto: Two Blue Vortex nº 07: 7': 'boruto',
+            'Los dragones de Caos: Edición especial limitada': 'caos', 'Lamu nº 08/17': 'lamu', 'Maison Ikkoku n? 06/10 (Seinen)': 'maison',
+            'Lazos de fuego (Academia 2) Edición especial con cantos': 'lazos', 'Los caminantes nº 02/06 Necrópolis: 2': 'necro',
+            'El "procedimiento" de verificación tributaria': 'proc', '¿Cómo abrazar un cactus? Parentalidad reflexiva': 'cactus'}}
+        for cita, ids in (('Lamu se apoya en el caos.', ['lamu']), ('Maison Ikkoku ocurre en una pensión.', ['maison']),
+                          ('Lazos de fuego sigue la saga.', ['lazos']), ('Necrópolis expandía la saga.', ['necro']),
+                          ('El procedimiento de verificación tributaria mira a Venezuela.', ['proc']),
+                          ('¿Cómo abrazar un cactus? trata de adolescentes.', ['cactus'])):
+            self.assertEqual(texts.linked(serie, cita), ids, cita)
+        manga = {'evidencias': {'titulo': 'Wandance nº 06: 6 (Manga Shonen)'}, 'afines_ids': {'Wandance nº 08': 'w8'}}
+        self.assertTrue(texts.compara_tomos(manga, 'Wandance llega en su octava entrega a otra batalla.'))
+        self.assertFalse(texts.compara_tomos(manga, 'Wandance trata de baile y tartamudez.'))
+        self.assertEqual(texts.linked(serie, 'El espíritu del tigre es la entrega anterior.'), ['tigre'])
+        self.assertEqual(texts.linked(serie, 'Boruto: Two Blue Vortex nº 07 continúa la trama.'), ['boruto'])
+        self.assertEqual(texts.linked(serie, 'K-pop Academy sigue con otra canción.'), [])
+        self.assertEqual(texts.linked(serie, 'Edición especial limitada con cantos tintados.'), [])
         block = {'modulo': 'lecturas_afines', 'evidencias': [self.genre],
                  'texto': 'Quien haya seguido Diario de Greg 21, de Jeff Kinney, encontrará aquí otro diario escolar con humor y torpezas cotidianas.'}
         self.assertEqual(texts.validate_block(p, block), [])

@@ -1214,7 +1214,7 @@ def validate_block(p, x, legado=False):
     if TAXONOMY.search(plain):
         errors.append('nombra las categorías del catálogo: explica el parecido para el lector (tema, tono, público, autoría)')
     afines_de_entonces = legado and x['modulo'] == 'lecturas_afines'
-    if x['modulo'] == 'lecturas_afines' and not afines_de_entonces and not linked(p, text):
+    if x['modulo'] == 'lecturas_afines' and not afines_de_entonces and not linked(p, text) and not compara_tomos(p, text):
         errors.append('no nombra ningún título de afines_catalogo')
     cited = ' '.join(as_text(evidence[k]) for k in keys)
     if x['modulo'] == 'lecturas_afines':  # nombrar un afín trae su título y su autoría aunque no cite afines_catalogo
@@ -1307,18 +1307,42 @@ def linked(p, text):
         return exactos
     # 25/12: el encargo pide el título corto y la IA escribe «Redes» por «Redes (Invisible 2)» o «Diamante y perla» sin su
     # «01»: 7 de 8 devoluciones por no nombrar afines eran esto, y cada una cuesta un turno.
-    propio = p['evidencias'].get('titulo', '')
+    propio, text = p['evidencias'].get('titulo', ''), COMILLAS.sub('', text)
     return [i for title, i in afines.items() if any(
         re.search(rf'(?<!\w){re.escape(f)}(?!\w)', text) and f not in propio for f in formas_naturales(title))]
 
 
+def compara_tomos(p, text):
+    """El texto compara el libro con otro tomo de su serie: «Wandance continúa en su octava entrega…». Los afines de un
+    manga suelen ser sus otros tomos y se nombran por la serie, que también está en el título propio (26/12)."""
+    propio = formas_naturales(p['evidencias'].get('titulo', ''))
+    serie = {f for title in p.get('afines_ids', {}) for f in formas_naturales(title)} & propio
+    return bool(OTRO_TOMO.search(text)) and any(re.search(rf'(?<!\w){re.escape(f)}(?!\w)', text) for f in serie)
+
+
+COMILLAS = re.compile('["«»“”]')
 NUMERO_FINAL = re.compile(r'[\s.,;]*(?:n\.?[ºo°]\s*|vol(?:umen|\.)?\s*|tomo\s*|#)?\d{1,3}$', re.I)
 
 
+CORTE_DE_TITULO = re.compile(r'\s+[-–—/|]\s+|:\s+|(?<!\b[Nn]úm)\.\s+|(?<=[?!])\s+|\s*·\s*|\s+(?:\d{1,2}\.?ª\s*)?(?=[Ee]dici[oó]n\b)|'
+                             r'\s*\b(?:n[º°?]|[Nn]úm\.?|(?:vol|VOL|Vol)\.?)\s*(?:\d{1,3}(?:/\d{1,3})?|[IVX]+)(?=[\s:.]|$)[\s:.]*')
+OTRO_TOMO = re.compile(r'\b(?:tomo|volumen|entrega|episodio|n[uú]mero|parte|n[º°])s?\b', re.I)
+TRAMO_GENERICO = re.compile(r'\b(?:edici[oó]n|vol(?:umen)?|parte|libro|novela|manga|c[oó]mic|gu[ií]a|saga|serie|colecci[oó]n|tomo|cuaderno|'
+                            r'historia|aventura|actividades|años)s?\b', re.I)
+
+
 def formas_naturales(title):
-    """Cómo se nombra de viva voz: sin paréntesis, sin lo que sigue a «:», « - », « / » o un punto, y sin el número final."""
+    """Cómo se nombra de viva voz: sin paréntesis, hasta cada «:», « - », « / » o punto, y sin el número final. También el
+    tramo con nombre propio que va detrás: «K-pop Academy, 5. El espíritu del tigre: Libro 5» se cita «El espíritu del
+    tigre» (26/12), y hasta una coma si ya van tres palabras. «Edición especial» o «Segunda parte» no nombran ningún libro."""
+    title = COMILLAS.sub('', title)
     base = re.sub(r'\s*\([^)]*\)', '', title).strip()
-    formas = {base, re.split(r'\s+[-–—/]\s+|:\s', base)[0], re.split(r'\.\s', base)[0]}
+    cortes = list(CORTE_DE_TITULO.finditer(base))
+    formas = {base, *(base[:m.start()] for m in cortes)}
+    formas |= {f for m in re.finditer(r',\s', base) if (f := base[:m.start()]).count(' ') >= 2 and len(f) >= 12}
+    tramos = [base[a.end():b.start() if b else None] for a, b in zip(cortes, [*cortes[1:], None])]
+    formas |= {t for t in tramos if len(t) >= 9 and t[:1].isupper() and not TRAMO_GENERICO.search(t)}
+    formas.add(re.sub(r'(?:\s*\([^()]*\))+\s*$', '', title))  # «101 casos (asombrosos) para descifrar… (¿Quién ha sido? 3)»
     formas |= {NUMERO_FINAL.sub('', f) for f in formas}
     return {f for f in (f.strip(' .,;') for f in formas) if len(f) >= 4 and not f.isdigit()}
 
