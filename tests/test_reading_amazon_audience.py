@@ -46,6 +46,30 @@ class NodeAudienceTests(unittest.TestCase):
         # «Juvenil» no es infantil: «Historias de miedo» de raíz juvenil se queda con su terror.
         self.assertEqual(tax.node_audience(item(branch('Terror juvenil', YOUTH), branch('Miedo', YOUTH))), 'otro')
 
+    def test_la_rama_repetida_en_la_raiz_no_vota(self):
+        # 26/12: Geronimo Stilton («Infantil > Humor» + dos nombres largos en la raíz) salía como «otro» y sin materia.
+        largas = [branch('x', TOP) | {'displayName': n, 'contextFreeName': n} for n in
+                  ('Libros de humor para niños', 'Literatura y ficción para niños')]
+        stilton = item(branch('Humor', KIDS), *largas)
+        self.assertEqual(tax.node_audience(stilton), 'infantil')
+        self.assertEqual(ca.record_subjects(stilton, ['Infantil']), ['Infantil'])
+        # El shōnen está también en «Infantil > Cómics» y lleva «Manga para niños», y no por eso es infantil.
+        naruto = item(branch('Manga', KIDS), branch('Ficción', KIDS), branch('Shōnen', ADULT),
+                      TOP | {'displayName': 'Manga para niños', 'contextFreeName': 'Manga para niños', 'ancestor': TOP})
+        self.assertEqual(tax.node_audience(naruto), 'otro')
+        # A veces solo lo dice el título («One Piece nº 06 (3 en 1) (Manga Shonen)»); el Kodomo sí es infantil.
+        solo = item(branch('Manga', KIDS))
+        for sello, publico in (('Shonen', 'otro'), ('Kodomo', 'infantil')):
+            titulo = {'itemInfo': {'title': {'displayValue': f'One Piece nº 06 (Manga {sello})'}}}
+            self.assertEqual(tax.node_audience(solo | titulo), publico)
+
+    def test_la_rama_universitaria_y_el_sello_infantil_dan_materia(self):
+        uni = 'Libros universitarios y de estudios superiores > Negocios y finanzas > Emprendimiento'
+        self.assertEqual(ca.materia_de_estudio([uni], 'AGUILAR'), ['Economía'])
+        self.assertEqual(ca.materia_de_estudio(['Libros de texto'], 'BEASCOA'), ['Infantil'])
+        self.assertEqual(ca.materia_de_estudio(['Libros de texto'], 'PLAZA & JANES'), [])
+        self.assertEqual(ca.materia_de_estudio([], 'BEASCOA'), [])
+
     def test_store_branches_and_bad_shapes_do_not_count(self):
         self.assertEqual(tax.node_audience(item(branch('Cuentos', KIDS), branch('Ofertas', STORE), branch('Uuid', STORE))), 'infantil')
         for bad in (None, {}, {'browseNodeInfo': None}, {'browseNodeInfo': {'browseNodes': 'x'}}, item('x', None)):

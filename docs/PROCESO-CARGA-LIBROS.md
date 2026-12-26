@@ -97,6 +97,10 @@ Entran los libros del listado que no están en la web, en el orden de arriba.
 
 **Sinopsis pendientes** (`reading-sinopsis.yml`, cada noche): pide a todostuslibros la de todos los libros que no la tienen, sin ocupar el turno de la carga, y las guarda en `sinopsis.json` (rama `catalogo-estado`). La carga siguiente las coloca todas de golpe, también en los libros nuevos.
 
+**Categoría de Amazon → género de la web** (`to_record` en `scripts/catalogo_amazon.py`): se prueba de lo más concreto a lo más general y ningún libro con categoría de Amazon se queda sin género. Amazon repite muchas categorías con otro nombre («Libros de humor para niños» junto a «Infantil > Humor»): cuentan una sola vez. El manga shōnen, shōjo, seinen y josei no es infantil aunque Amazon lo ponga también ahí. Solo va a revisión lo que está únicamente en «Libros de texto». Medido el 26/12 con 3.000 fichas: de 147 sin género a 3.
+
+**Lo que la carga rechaza** vuelve a `pendientes.json` con su motivo («rechazado al aplicar: sin portada») y se reintenta solo.
+
 No se guarda: patrocinados, historial de navegación, entrega y garantías.
 
 Un dato que no conocemos no para nada: se apunta en `campos-nuevos.json` (y en `amazon-fichas.json`) con un ejemplo, para revisarlo a mano.

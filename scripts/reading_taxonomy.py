@@ -569,6 +569,11 @@ ADULT_EDITION = re.compile(r'\bcreacion de una obra|\berase una vez disney|\bhis
 # adultos también puede tener alguna rama infantil. Las ramas de tienda (sin «Categorías») no cuentan.
 CHILD_ROOTS = {'infantil', 'libros para ninos'}
 YOUTH_ROOTS = {'juvenil', 'libros juveniles'}
+# Amazon repite la rama con su nombre largo colgada de la raíz («Libros de humor para niños» junto a «Infantil > Humor»).
+# Contaba como rama de adultos y ganaba a «Infantil»: 139 de las 3.000 fichas de la carga del 26/12 (Geronimo Stilton…) se
+# quedaban sin materia y fuera. Es la misma rama dicha dos veces, así que no vota: tampoco como infantil, porque el
+# shōnen (Naruto, Dragon Ball) lleva siempre «Manga para niños».
+ROOT_REPEATED = re.compile(r'\b(?:ninos|infantil(?:es)?|juvenil(?:es)?|para jovenes)\b')
 
 
 def _as_dict(value) -> dict:
@@ -584,16 +589,37 @@ def node_root(node: dict) -> str | None:
             return None
         if normalize_text(parent.get('displayName') or '') == 'categorias':
             names = {normalize_text(current.get(k) or '') for k in ('displayName', 'contextFreeName')}
-            return 'infantil' if names & CHILD_ROOTS else 'juvenil' if names & YOUTH_ROOTS else 'adultos'
+            if names & CHILD_ROOTS or names & YOUTH_ROOTS:
+                return 'infantil' if names & CHILD_ROOTS else 'juvenil'
+            return None if any(map(ROOT_REPEATED.search, names)) else 'adultos'
         current = parent
     return None
+
+
+# Demografías del manga que no son para niños aunque Amazon las cuelgue también de «Infantil > Cómics» (One Piece,
+# Naruto: 212 de las 3.000 fichas del 26/12). El manga infantil lleva «Kodomo» y sigue la regla general.
+OLDER_MANGA = re.compile(r'\b(?:shonen|shojo|seinen|josei)\b')
+
+
+def _node_names(node: dict):
+    current = _as_dict(node)
+    for _ in range(64):
+        if not current:
+            return
+        yield from (normalize_text(current.get(k) or '') for k in ('displayName', 'contextFreeName'))
+        current = _as_dict(current.get('ancestor'))
 
 
 def node_audience(item: dict) -> str | None:
     """Público del artículo por mayoría de sus ramas de Amazon: «infantil» si dominan las infantiles (dos o más, o
     todas), «otro» si dominan las demás y None si empatan o no hay ramas con raíz."""
     nodes = _as_dict(_as_dict(item).get('browseNodeInfo')).get('browseNodes')
-    roots = [r for r in map(node_root, nodes if isinstance(nodes, list) else []) if r]
+    nodes = nodes if isinstance(nodes, list) else []
+    title = _as_dict(_as_dict(_as_dict(item).get('itemInfo')).get('title')).get('displayValue')
+    if OLDER_MANGA.search(normalize_text(str(title or ''))) or any(
+            OLDER_MANGA.search(name) for node in nodes for name in _node_names(node)):
+        return 'otro'
+    roots = [r for r in map(node_root, nodes) if r]
     kids = roots.count('infantil')
     others = len(roots) - kids
     if kids > others and (kids >= 2 or not others):

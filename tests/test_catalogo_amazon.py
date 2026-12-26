@@ -1391,7 +1391,7 @@ class Pendientes(unittest.TestCase):
     def test_deferred_and_rejected_candidates_go_back_to_the_queue_with_their_editions(self):
         # Los raw y candidatos del día no viajan entre runners: lo que no entra no puede quedarse solo ahí.
         deferred = {'asin': 'D1', 'isbn13': '1', 'item': {'asin': 'D1'}, 'otras_ediciones': [{'asin': 'D1K'}]}
-        rejected = {'asin': 'R1', 'isbn13': '2', 'item': {'asin': 'R1'}, 'otras_ediciones': []}
+        rejected = {'asin': 'R1', 'isbn13': '2', 'item': {'asin': 'R1'}, 'otras_ediciones': [], 'rechazo': 'sin portada'}
         with tempfile.TemporaryDirectory() as tmp:
             ca.WORK = Path(tmp)
             self.assertEqual(ca.reencolar('2026-11-06', [deferred], [rejected]), (1, 1))
@@ -1399,6 +1399,7 @@ class Pendientes(unittest.TestCase):
         self.assertEqual(sorted(pending), ['D1', 'D1K', 'R1'])
         self.assertEqual((pending['D1']['siguiente'], pending['D1']['intentos']), ('2026-11-06', 0))
         self.assertEqual((pending['R1']['siguiente'], pending['R1']['intentos']), ('2026-11-07', 1))
+        self.assertEqual(pending['R1']['motivo'], 'rechazado al aplicar: sin portada')
 
     def test_deferred_rows_keep_their_publication_date(self):
         record = {'asin': 'D1', 'isbn13': '1', 'fecha_publicacion_edicion': '2026-11-15T00:00:01Z',
