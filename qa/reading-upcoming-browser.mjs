@@ -38,6 +38,7 @@ try {
       // El paginador provisional ya dice «1» mientras se prepara la búsqueda: manda el recuento.
       && /^\s*\d/.test(document.querySelector('[data-catalogue-count]')?.innerText || '')
       // La lista anterior se queda atenuada hasta que la nueva está lista: se mide hasta que se ve la nueva.
+      && document.querySelector('[data-reading-catalogue]').dataset.catalogueReady
       && !document.querySelector('[data-reading-catalogue]').dataset.cataloguePainting, null, {timeout: 60000});
     const elapsed = Date.now() - started;
     const first = await visible(page);
