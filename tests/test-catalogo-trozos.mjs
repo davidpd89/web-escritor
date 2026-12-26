@@ -81,3 +81,40 @@ test('sin texto buscado textMatch no normaliza ninguna tarjeta', () => {
   assert.equal(textMatch(card, {q: 'quijote'}), false);
   assert.ok(calls > 0, 'con texto sí se mira la tarjeta');
 });
+
+// Pestañas al primer toque (26/12, qa/medir-pestanas-movil.mjs): con CPU 4x las 48 tarjetas de «Próximos» o «Todos»
+// esperaban su HTML (/pagina/N/) y, aunque llegaba a los 2,4 s, se pintaban a los 4,8 s: los recuentos del panel cedían
+// con scheduler.yield, cuya continuación va antes que cualquier tarea (también la respuesta de red). Aquí scheduler.yield
+// es una microtarea, que se adelanta a toda tarea como en Chrome; la «respuesta de la página» es un setTimeout.
+const renderFacetsLaterWith = (cards, root, facetTally) => {
+  const def = /\n {2}async function renderFacetsLater\(v, job\) \{[\s\S]*?\n {2}\}\n/.exec(src)?.[0];
+  assert.ok(def, 'no se encontró renderFacetsLater');
+  const behind = /\n {2}const yieldBehindPaint = /.test(src) ? line('yieldBehindPaint') : '';
+  return new Function('root', 'cards', 'facetTally', `${line('yieldTask')}\n${behind}\n${line('SLICE_MS')}\n${block('inSlices')}
+    const form = {}, facetKey = () => 'clave', holdInPlace = paint => paint(), renderFacets = () => {}, showResultsTop = () => {};
+    let facetCache = null, filterMoved = false, facetJob = 1;
+    ${def}
+    return v => renderFacetsLater(v, facetJob);`)(root, cards, facetTally);
+};
+const withSchedulerYield = async fn => {
+  const had = Object.hasOwn(globalThis, 'scheduler'), before = globalThis.scheduler;
+  globalThis.scheduler = {yield: () => Promise.resolve()};
+  try { return await fn(); } finally { if (had) globalThis.scheduler = before; else delete globalThis.scheduler; }
+};
+const tallyRun = async painting => withSchedulerYield(async () => {
+  const cards = Array.from({length: 40}, (_, i) => i), root = {dataset: painting ? {cataloguePainting: 'true'} : {}};
+  let answered = false, answeredBeforeEnd = false;
+  const tally = () => ({add: i => { busy(5); if (i === cards.length - 1) answeredBeforeEnd = answered; }, done: () => ({})});
+  const render = renderFacetsLaterWith(cards, root, tally);
+  setTimeout(() => { answered = true; }, 0); // la respuesta de /pagina/N/ que espera la pintura
+  assert.equal(await render({}), true);
+  return answeredBeforeEnd;
+});
+
+test('con tarjetas pintándose, los recuentos del panel dejan pasar la respuesta de su página', async () => {
+  assert.ok(await tallyRun(true), '40 × 5 ms de recuento no deben retener la respuesta de red hasta el final');
+});
+
+test('sin pintura pendiente, los recuentos siguen cediendo con scheduler.yield (el panel no se retrasa)', async () => {
+  assert.equal(await tallyRun(false), false, 'con scheduler.yield la continuación va antes que el temporizador');
+});

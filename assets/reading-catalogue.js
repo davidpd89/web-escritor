@@ -1163,13 +1163,18 @@ const readingOffers = (() => {
   const tallyAll = (v, key = facetKey(v)) => { if (facetCache?.key !== key) { const t = facetTally(v); for (const card of cards) t.add(card); facetCache = {key, counts: t.done()}; } return facetCache.counts; };
   // Ceder el hilo entre trozos: scheduler.yield donde existe (vuelve antes que otras tareas), si no setTimeout.
   const yieldTask = () => globalThis.scheduler?.yield ? globalThis.scheduler.yield() : new Promise(resolve => setTimeout(resolve, 0));
+  // Los recuentos del panel no pasan por delante de las tarjetas (26/12): la continuación de scheduler.yield va antes que
+  // las respuestas de red, y mientras se pintaba la vista pedida (data-catalogue-painting, esperando el HTML de su página)
+  // los 2-3 s de recuento con CPU 4x retrasaban esas 48 tarjetas hasta acabar todo el panel. Con la pintura pendiente se
+  // cede con setTimeout, en la cola normal, y la respuesta de la página entra entre trozo y trozo.
+  const yieldBehindPaint = () => root.dataset.cataloguePainting ? new Promise(resolve => setTimeout(resolve, 0)) : yieldTask();
   const SLICE_MS = 35;
   // Recorre `list` a trozos de SLICE_MS; `stale()` cierto entre trozos lo abandona (devuelve false).
-  const inSlices = async (list, fn, stale = () => false) => {
+  const inSlices = async (list, fn, stale = () => false, yieldNow = yieldTask) => {
     for (let i = 0; i < list.length;) {
       const stop = performance.now() + SLICE_MS;
       do fn(list[i], i); while (++i < list.length && performance.now() < stop);
-      if (i < list.length) { await yieldTask(); if (stale()) return false; }
+      if (i < list.length) { await yieldNow(); if (stale()) return false; }
     }
     return true;
   };
@@ -1197,7 +1202,7 @@ const readingOffers = (() => {
     const key = facetKey(v);
     if (facetCache?.key !== key) {
       const t = facetTally(v);
-      if (!await inSlices(cards, t.add, () => job !== facetJob) || job !== facetJob) return false;
+      if (!await inSlices(cards, t.add, () => job !== facetJob, yieldBehindPaint) || job !== facetJob) return false;
       facetCache = {key, counts: t.done()};
     }
     holdInPlace(() => renderFacets(v, facetCache.counts));

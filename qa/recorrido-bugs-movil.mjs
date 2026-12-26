@@ -2,10 +2,11 @@
 // Cada comprobacion es un invariante sobre el estado (no una captura): «la pestana activa <=> el listado esta en esa vista»,
 // «el chip activo <=> las tarjetas cumplen el filtro», «tras Atras el estado visual coincide con el filtrado real».
 // Emulacion por nombre (Pixel 7, iPhone 13). Base por nombre (publicada | local), sin URLs libres por CLI (regla Sonar).
-// Uso: node qa/recorrido-bugs-movil.mjs [publicada|local] [informe.json]   (exit 1 si hay fallos; QA_VERBOSO=1 traza; QA_SOLO=filtros)
+// Uso: node qa/recorrido-bugs-movil.mjs [publicada|local] [informe.json]   (exit 1 si hay fallos; QA_VERBOSO=1 traza; QA_SOLO=filtros|pestanas)
 // Falsos positivos conocidos: <details> cerrado y dialogos modales cuentan como «no visible»: se mide con
 // ancestros abiertos y solo sobre elementos del flujo principal.
 import fs from 'node:fs';
+import os from 'node:os';
 import { chromium, devices } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
 import { precioInvalido } from './lib/numero-es.mjs';
@@ -18,6 +19,10 @@ const informe = process.argv[3] ? rutaInforme(process.argv[3]) : null;
 const VERBOSO = process.env.QA_VERBOSO === '1';
 // QA_SOLO=filtros: solo «Aplicar sin recarga» y «valores sin libros» (para depurar el panel sin el recorrido entero).
 const SOLO_FILTROS = process.env.QA_SOLO === 'filtros';
+// QA_SOLO=pestanas: solo las pestañas al primer toque (medir sin el recorrido entero).
+const SOLO_PESTANAS = process.env.QA_SOLO === 'pestanas';
+// QA_JS=ruta.js: las pestañas se miden sirviendo ese reading-catalogue.js sobre la web elegida (antes/después sin desplegar).
+const JS_LOCAL = process.env.QA_JS ? fs.readFileSync(process.env.QA_JS, 'utf8') : null;
 const DISPOSITIVOS = ['Pixel 7', 'iPhone 13'];
 const AFILIADO = 'davidporto-21';
 const LISTADO = '/recomendaciones/';
@@ -55,6 +60,48 @@ const ESTADO = () => {
     chipsActivos: [...root.querySelectorAll('[data-catalogue-active] *')].map((e) => e.textContent.trim()).filter(Boolean),
   };
 };
+
+// Pestaña al primer toque (26/12): «tardo» va del toque al frame en que la vista pedida se ve pintada (pestaña aplicada,
+// recuento final, sin aviso de carga ni tarjetas a medias), medido por la propia página en cada frame. Hasta el 26/12 se
+// esperaba además a los recuentos del panel Filtrar (LISTO; cerrado en el móvil, no se ven), se sumaban 600 ms de pausa
+// y el sondeo de Playwright: con el PC cargado el mismo código daba de 4,4 a 11,2 s (25/12). La carga del PC durante
+// la medida (CPU del sistema, os.cpus) va con el resultado: por encima de CARGA_NO_FIABLE la medida no es de la web.
+// Medida con red y CPU de móvil fijas, antes y después: qa/medir-pestanas-movil.mjs.
+const PESTANA_LENTA_MS = 4000;
+const CARGA_NO_FIABLE = 0.75;
+const cpuMarca = () => os.cpus().reduce((a, c) => { const t = c.times; a.idle += t.idle; a.total += t.user + t.nice + t.sys + t.idle + t.irq; return a; }, { idle: 0, total: 0 });
+const cargaDesde = (m) => { const n = cpuMarca(), total = n.total - m.total; return total > 0 ? 1 - (n.idle - m.idle) / total : 0; };
+async function primerToque(navegador, nombreDisp, v) {
+  const ctx2 = await navegador.newContext({ ...devices[nombreDisp] });
+  if (JS_LOCAL) await ctx2.route(/\/assets\/reading-catalogue\.js(\?.*)?$/, (r) => r.fulfill({ status: 200, contentType: 'application/javascript; charset=utf-8', body: JS_LOCAL }));
+  const p2 = await ctx2.newPage();
+  await p2.addInitScript(() => { try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* sin storage */ } });
+  await p2.goto(BASE + LISTADO, { waitUntil: 'load' });
+  await p2.waitForTimeout(800); // primer toque real: sin esperar a la hidratacion completa
+  const marca = cpuMarca();
+  // La página apunta el frame en que la vista se ve pintada (rAF): ni el sondeo de Playwright ni sus pausas cuentan.
+  await p2.evaluate((x) => {
+    const w = window.__pestana = { t0: performance.now(), lista: null };
+    const pintada = () => {
+      const r = document.querySelector('[data-reading-catalogue]');
+      const vista = r && (r.querySelector('[data-filter=estado]')?.value || (r.querySelector('input[data-filter=q]')?.value.trim() ? 'todos' : 'publicados'));
+      return vista === x && !r.classList.contains('catalogue-is-loading') && !r.dataset.cataloguePainting && !/Preparando/.test(r.querySelector('[data-catalogue-count]')?.textContent || '');
+    };
+    const mira = (now) => { if (pintada()) w.lista = now; else if (now - w.t0 < 20000) requestAnimationFrame(mira); };
+    requestAnimationFrame(mira);
+  }, v);
+  // «todos» y «publicados» se alcanzan tocando el conmutador; novedades y próximos, por su enlace profundo.
+  if (v === 'todos') await p2.locator('[data-catalogue-toggle]').tap();
+  else await p2.evaluate((x) => { location.hash = 'estado=' + x; }, v);
+  // hasta 20 s a que la vista pedida se vea; el primer toque debe valer
+  await p2.waitForFunction(() => window.__pestana.lista != null, null, { timeout: 20000 }).catch(() => null);
+  const carga = cargaDesde(marca);
+  const { t0, lista } = await p2.evaluate(() => window.__pestana);
+  // El resto de comprobaciones (vista, recuento, próximos) miran el estado ya asentado, panel incluido.
+  await p2.waitForFunction(LISTO, null, { timeout: 20000 }).catch(() => null);
+  const s = await p2.evaluate(ESTADO);
+  return { ctx2, p2, s, carga, tardo: lista == null ? 20000 : Math.round(lista - t0) };
+}
 
 async function recorrer(nombreDisp) {
   const navegador = await chromium.launch();
@@ -123,7 +170,31 @@ async function recorrer(nombreDisp) {
     return s;
   };
 
+  // ---- pestañas al primer toque (QA_SOLO=pestanas: solo esto) ----
+  const pestanas = async () => {
+    for (const v of ['proximos', 'novedades', 'todos']) {
+      // Lenta con el PC cargado: se repite una vez; si sigue cargado, se anota como medida no fiable y no es bug.
+      let m = await primerToque(navegador, nombreDisp, v);
+      if (m.tardo > PESTANA_LENTA_MS && m.carga > CARGA_NO_FIABLE) { await m.ctx2.close(); m = await primerToque(navegador, nombreDisp, v); }
+      const { ctx2, p2, s, tardo, carga } = m;
+      const pc = `PC al ${Math.round(carga * 100)} %`;
+      if (VERBOSO) console.log(`   · pestana ${v}: activa en ${tardo} ms (${pc})`);
+      if (s.vista === v && tardo > PESTANA_LENTA_MS && carga > CARGA_NO_FIABLE) console.log(`  AVISO no fiable pestana-lenta-${v}: ${tardo} ms con el ${pc}`);
+      else if (s.vista === v && tardo > PESTANA_LENTA_MS) bug(`pestana-lenta-${v}`, 'baja', `la pestana «${v}» tarda ${tardo} ms en verse pintada tras el primer toque (${pc})`, `${LISTADO}, tocar «${v}» sin esperar`);
+      paso(`pestana ${v} (primer toque)`);
+      if (s.vista !== v) bug(`pestana-primer-toque-${v}`, 'alta', `al primer toque en «${v}» la pestana activa es «${s.vista}» (${s.textoRecuento}; url ${s.url})`, `${LISTADO}, tocar «${v}» sin esperar la hidratacion, en ${nombreDisp}`);
+      else if (s.total > 0 && s.n === 0) bug(`pestana-vacia-${v}`, 'alta', `pestana «${v}»: recuento ${s.total} y 0 tarjetas`, `${LISTADO} tocar ${v}`);
+      if (v === 'proximos' && s.n > 0) {
+        const hoy = await p2.evaluate(() => [...document.querySelectorAll('[data-catalogue-book]')].filter((c) => !c.hidden && c.getClientRects().length).map((c) => c.dataset.published).filter(Boolean));
+        const pasadas = hoy.filter((d) => d <= new Date().toISOString().slice(0, 10));
+        if (pasadas.length) bug('proximos-con-publicados', 'media', `«Próximos» muestra ${pasadas.length} libros ya publicados (${pasadas[0]})`, `${LISTADO}#estado=proximos`);
+      }
+      await ctx2.close();
+    }
+  };
+
   try {
+    if (SOLO_PESTANAS) { await pestanas(); return; }
     if (SOLO_FILTROS) {
       await aplicarSinRecarga(page, bug, paso, esperar, estado, nombreDisp);
       await valoresSinLibros(page, bug, paso, esperar, estado, nombreDisp);
@@ -140,33 +211,7 @@ async function recorrer(nombreDisp) {
     if (inicial.vista !== 'publicados') bug('vista-inicial', 'media', `vista inicial «${inicial.vista}»`, LISTADO);
 
     // ---- pestañas al primer toque ----
-    for (const v of ['proximos', 'novedades', 'todos']) {
-      const ctx2 = await navegador.newContext({ ...devices[nombreDisp] });
-      const p2 = await ctx2.newPage();
-      await p2.addInitScript(() => { try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* sin storage */ } });
-      await p2.goto(BASE + LISTADO, { waitUntil: 'load' });
-      await p2.waitForTimeout(800); // primer toque real: sin esperar a la hidratacion completa
-      const t0 = Date.now();
-      // «todos» y «publicados» se alcanzan tocando el conmutador; novedades y próximos, por su enlace profundo.
-      if (v === 'todos') await p2.locator('[data-catalogue-toggle]').tap();
-      else await p2.evaluate((x) => { location.hash = 'estado=' + x; }, v);
-      // hasta 15 s a que la vista pedida quede activa; el primer toque debe valer
-      await p2.waitForFunction((x) => { const r = document.querySelector('[data-reading-catalogue]'); return (r.querySelector('[data-filter=estado]')?.value || (r.querySelector('input[data-filter=q]')?.value.trim() ? 'todos' : 'publicados')) === x; }, v, { timeout: 15000 }).catch(() => null);
-      await p2.waitForFunction(LISTO, null, { timeout: 20000 }).catch(() => null);
-      await p2.waitForTimeout(600);
-      const s = await p2.evaluate(ESTADO);
-      const tardo = Date.now() - t0;
-      if (s.vista === v && tardo > 4000) bug(`pestana-lenta-${v}`, 'baja', `la pestana «${v}» tarda ${tardo} ms en activarse tras el primer toque`, `${LISTADO}, tocar «${v}» sin esperar`);
-      paso(`pestana ${v} (primer toque)`);
-      if (s.vista !== v) bug(`pestana-primer-toque-${v}`, 'alta', `al primer toque en «${v}» la pestana activa es «${s.vista}» (${s.textoRecuento}; url ${s.url})`, `${LISTADO}, tocar «${v}» sin esperar la hidratacion, en ${nombreDisp}`);
-      else if (s.total > 0 && s.n === 0) bug(`pestana-vacia-${v}`, 'alta', `pestana «${v}»: recuento ${s.total} y 0 tarjetas`, `${LISTADO} tocar ${v}`);
-      if (v === 'proximos' && s.n > 0) {
-        const hoy = await p2.evaluate(() => [...document.querySelectorAll('[data-catalogue-book]')].filter((c) => !c.hidden && c.getClientRects().length).map((c) => c.dataset.published).filter(Boolean));
-        const pasadas = hoy.filter((d) => d <= new Date().toISOString().slice(0, 10));
-        if (pasadas.length) bug('proximos-con-publicados', 'media', `«Próximos» muestra ${pasadas.length} libros ya publicados (${pasadas[0]})`, `${LISTADO}#estado=proximos`);
-      }
-      await ctx2.close();
-    }
+    await pestanas();
 
     let s;
     // ---- buscador ----
