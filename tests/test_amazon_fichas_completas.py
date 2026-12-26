@@ -70,6 +70,17 @@ class Cola(unittest.TestCase):
         fondo['9788400000002']['opiniones'] = 50
         self.assertEqual([i[-2:] for i, _ in fc.cola_de(fondo, set(), hoy, parejos)], ['10', '04', '02', '03'])
 
+    def test_del_fondo_tambien_los_muy_leidos_de_autores_que_no_estan(self):
+        def libro(autor, op, fecha='2016-09-06'):
+            return {'fecha': fecha, 'titulo': 'Novela', 'imagen': '71abc', 'precio_centimos': 900, 'opiniones': op, 'autores': [{'nombre': autor}]}
+        fondo = {'9788400000001': libro('Eva Poco', 49), '9788400000002': libro('Fernando Aramburu', 27000),
+                 '9788400000003': libro('Ana Ruiz', 3), '9788400000004': libro('Marcos Chicot', 11200, None),
+                 '9788400000005': libro('Eva Poco', 2, None), '9788400000006': libro('Leo Mar', 400)}
+        autores = {fc.author_key('Ana Ruiz'): (1, 3), fc.author_key('Leo Mar'): (3, 900)}
+        # Primero quien publica pronto; después todos por lo leídos que son, estén o no en la web.
+        self.assertEqual([i[-1] for i, _ in fc.cola_de(fondo, set(), date(2026, 12, 26), autores)], ['3', '2', '4', '6'])
+        self.assertEqual(fc.cola_de(fondo, set(), date(2026, 12, 26), {}), [])  # con bastantes leídos no se abre fondo
+
     def test_solo_lo_que_sale_en_seis_meses(self):
         fondo = {'a': {'fecha': '2027-06-26'}, 'b': {'fecha': '2027-06-27'}, 'c': {'fecha': '2079-01-02'}, 'd': {'fecha': HOY}}
         self.assertEqual([i for i, _ in fc.faltan(fondo, set(), date(2026, 12, 25))], ['d', 'a'])
