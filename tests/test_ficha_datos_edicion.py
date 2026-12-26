@@ -119,15 +119,15 @@ class FichaRenderizada(unittest.TestCase):
         self.assertIn('La edad recomendada en Amazon es a partir de 12 años.', page)
 
     def test_orden_de_la_saga_en_las_preguntas_solo_sin_huecos(self):
-        libros = [{**self.original, 'id': f's{n}', 'titulo': f'Tomo {n} (Serie [edición de lujo] {n}): Con regalo'} for n in (1, 2, 3)]
+        tomos = [{**self.original, 'id': f's{n}', 'titulo': f'Tomo {n} (Serie [edición de lujo] {n}): Con regalo'} for n in (1, 2, 3)]
         antes = m.saga_of
         try:
-            m.saga_of = lambda data, b: ('Serie', [(n, [x]) for n, x in enumerate(libros, 1)], 1)
-            pregunta, respuesta = m.saga_faq(libros[1], self.data)
+            m.saga_of = lambda data, b: ('Serie', [(n, [x]) for n, x in enumerate(tomos, 1)], 1)
+            pregunta, respuesta = m.saga_faq(tomos[1], self.data)
             self.assertEqual(pregunta, '¿En qué orden se lee la saga «Serie»?')
             self.assertEqual(respuesta, 'Tomo 2 es el libro 2 de la saga «Serie». Orden de lectura: 1. Tomo 1; 2. Tomo 2; 3. Tomo 3.')
-            m.saga_of = lambda data, b: ('Serie', [(3, [libros[1]]), (4, [libros[2]])], 0)
-            self.assertEqual(m.saga_faq(libros[1], self.data), ('¿Qué número de la saga «Serie» es Tomo 2?',
+            m.saga_of = lambda data, b: ('Serie', [(3, [tomos[1]]), (4, [tomos[2]])], 0)
+            self.assertEqual(m.saga_faq(tomos[1], self.data), ('¿Qué número de la saga «Serie» es Tomo 2?',
                                                                'Tomo 2 es el libro 3 de la saga «Serie». Después, Tomo 3 (libro 4).'))
         finally:
             m.saga_of = antes
