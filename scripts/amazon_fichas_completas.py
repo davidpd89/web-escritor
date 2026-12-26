@@ -4,8 +4,9 @@ Almacén: `completas/<ASIN>.json.gz` junto al registro de la auditoría, en el P
 ajenos: son material de trabajo y no se publican). Cada fichero guarda el bloque del extractor tal cual, así que un dato
 que hoy no se usa se puede aprovechar mañana sin volver a pedir la página.
 
-Cola: los libros del documento maestro (fondo.jsonl) que salen de hoy en adelante, o salieron en los últimos ATRAS días,
-y no están en la web. `nuevos.json` apunta cómo quedó cada uno:
+Cola: los libros del documento maestro (fondo.jsonl) que no están en la web. Primero los que salen de hoy en adelante,
+semana a semana; después los salidos en los últimos ATRAS días; al final el fondo, autor por autor (`del_fondo`).
+`nuevos.json` apunta cómo quedó cada uno:
   leido          ficha completa guardada: lista para publicar
   sin_portada    Amazon enseña su imagen gris; se relee cuando el listado diario ya traiga cubierta
   autopublicado  lo dice su editorial (KDP, Lulu…, o el propio autor) o su ISBN (978-84-09): apartado
@@ -21,11 +22,14 @@ import json
 import re
 import sys
 import time
+from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 from urllib.error import HTTPError
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from author_names import author_key, may_have_card  # noqa: E402
+from fecha_cercana import cercania  # noqa: E402
 from reading_amazon_market import edge_extract, isbn10, page_ficha, page_is_captcha, page_synopsis  # noqa: E402
 from reading_autopublicado import motivo as autopublicado  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua  # noqa: E402
@@ -33,12 +37,21 @@ from reading_taxonomy import non_reading_reason  # noqa: E402
 
 ISBN_ESPANOL = ('97884', '97913')  # solo ordena la lectura: si un libro entra lo dicen su idioma y su editorial
 PUBLICAR_CADA = 3600     # segundos entre subidas de las fichas listas
-ATRAS = 7               # días hacia atrás que aún se dan de alta
+ATRAS = 7               # días hacia atrás que se leen antes que el fondo
+TANDA = 16              # fichas por petición con el lector ligero
+# Libros leídos que esperan a la carga: con estos no se abre más fondo, y no se suben más. Son unos 4 KB cada uno y la
+# rama pública los guarda en un solo fichero; una noche publica entre 1.000 y 3.000.
+LISTOS_MAX = 3000
+# Días que espera un leído a la carga. Después no ocupa sitio de otro y su ficha se vuelve a leer: a las preventas les
+# falta la encuadernación o llevan una categoría provisional («Libros de texto»). 26/12: 52 de 207 rechazados, por eso.
+CADUCA_LISTO = 7
 RELEER_ESPERA = 1       # días entre lecturas de una ficha incompleta o con error
+RELEER_FONDO = 90       # un libro que salió hace más de FONDO_DIAS ya no va a cambiar de ficha
+FONDO_DIAS = 60
 RELEER_SIN_EDITORIAL = 7  # una preventa la recibe más tarde; si nunca llega, suele ser autopublicado
 SIN_EDITORIAL = 'sin editorial'
 ENTRAN = ('leido', 'sin_portada')  # ya o en cuanto tengan cubierta
-REGLAS_V = 4            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
+REGLAS_V = 5            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
 # Lo que solo pinta el navegador: una lectura sin él no borra lo que ya se tenía.
 SOLO_NAVEGADOR = ('formatos', 'carruseles', 'videos')
 
@@ -128,16 +141,70 @@ def orden(isbn, fila, hoy):
 
 def faltan(fondo, en_web, hoy, atras=ATRAS):
     """[(isbn, fila)] del maestro con fecha completa desde hace `atras` días y sin publicar, en su orden de lectura."""
+    return cola_de(fondo, en_web, hoy, {}, atras)
+
+
+def cola_de(fondo, en_web, hoy, autores, atras=ATRAS):
+    """[(isbn, fila)] sin publicar, en su orden de lectura: `faltan` y, detrás, el fondo de `autores` (`del_fondo`)."""
     desde = (hoy - timedelta(days=atras)).isoformat()
-    out = []
-    for isbn in fondo:
+    cerca, viejos = [], []
+    for isbn in fondo:  # una sola vuelta: son más de 800.000 filas guardadas como texto
         if isbn in en_web:
             continue
         fila = fondo[isbn]
         fecha = str(fila.get('fecha') or '')
-        if re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha) and fecha >= desde:
-            out.append((isbn, fila))
-    return sorted(out, key=lambda x: orden(*x, hoy))
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha):
+            continue
+        if fecha >= desde:
+            cerca.append((isbn, fila))
+        elif autores and (suyo := del_fondo(isbn, fila, autores)):
+            viejos.append((suyo, isbn, fila))
+    leidos = Counter()  # opiniones de los libros de cada autor
+    for autor, _, fila in viejos:
+        leidos[autor] += int(fila.get('opiniones') or 0)
+
+    def turno(autor):
+        """Por la semana de su libro más próximo y, dentro de ella, antes los más leídos. Los que no publican, juntos."""
+        tramo, dias = autores[autor]
+        return (dias // 7 if tramo < 2 else 9999, -leidos[autor], autor)
+    viejos.sort(key=lambda x: x[2]['fecha'], reverse=True)  # dentro de cada autor, lo último primero
+    viejos.sort(key=lambda x: turno(x[0]))
+    return sorted(cerca, key=lambda x: orden(*x, hoy)) + [(i, f) for _, i, f in viejos]
+
+
+def del_fondo(isbn, fila, autores):
+    """El autor de la web al que completa un libro ya salido, o None si no se lee: en español por su ISBN, con cubierta y
+    a la venta (sin precio en el listado suele ser un descatalogado, que en la web no se podría comprar)."""
+    if not isbn.startswith(ISBN_ESPANOL) or not fila.get('precio_centimos') or not portada_real(fila.get('imagen')):
+        return None
+    suyos = [k for a in fila.get('autores') or [] if (k := author_key(a.get('nombre') or '')) in autores]
+    return min(suyos, key=lambda k: (autores[k], k)) if suyos else None
+
+
+def autores_por_cercania(libros, hoy):
+    """{clave: cercanía de su libro más próximo a hoy} de los autores con libros publicados. Ordena el fondo: primero
+    quien publica esta semana. Sin firmas colectivas ni entidades («Varios autores», «Departamento…»)."""
+    out = {}
+    for libro in libros:
+        if libro.get('estado') != 'publicado':
+            continue
+        cerca = cercania(libro.get('fecha_publicacion') or libro.get('fecha_publicacion_parcial'), hoy)
+        for nombre in libro.get('autores') or []:
+            if may_have_card(nombre):
+                clave = author_key(nombre)
+                out[clave] = min(out.get(clave, cerca), cerca)
+    return out
+
+
+def caduca(hoy):
+    """El primer día de lectura que aún cuenta como en espera de la carga."""
+    return (hoy - timedelta(days=CADUCA_LISTO)).isoformat()
+
+
+def orden_listo(fecha, hoy):
+    """Orden de subida: `cercania`, con todo el fondo (salido hace más de ATRAS días) igualado."""
+    tramo, dias = cercania(fecha, hoy)
+    return (tramo, dias) if tramo < 2 or (tramo == 2 and dias <= ATRAS) else (3, 0)
 
 
 def portada_real(imagen):
@@ -185,13 +252,15 @@ def veredicto(isbn, bloque):
 
 
 class Nuevos:
-    """Los libros que faltan en la web, uno por turno del lector con navegador."""
+    """Los libros que faltan en la web: TANDA por turno del lector ligero, o uno por turno del navegador."""
 
-    def __init__(self, lector, carpeta, fondo, arbol=dict, autores=None):
+    def __init__(self, lector, carpeta, fondo, arbol=dict, autores=None, ligero=None):
         """`lector.fetch(url, entera=True)`; `fondo()` -> {isbn: fila} del documento maestro;
         `arbol()` -> departamentos de Amazon (nodo -> nombre y padre); `autores`: amazon_autores.Lector, que lee la página
-        de los autores de estos libros (foto, biografía y todos sus libros) antes que las demás."""
-        self.lector, self.fondo, self.arbol, self.autores = lector, fondo, arbol, autores
+        de los autores de estos libros (foto, biografía y todos sus libros) antes que las demás.
+        `ligero`: amazon_edge.LectorLigero. 26/12, 31 fichas de las dos formas: el mismo estado en todas y los mismos
+        datos salvo los carruseles de relacionados; tardó 9 s, y de una en una eran unas 80 por hora."""
+        self.lector, self.fondo, self.arbol, self.autores, self.ligero = lector, fondo, arbol, autores, ligero
         self.almacen = Almacen(Path(carpeta) / 'completas')
         self.registro_ruta = Path(carpeta) / 'nuevos.json'
         try:
@@ -242,21 +311,34 @@ class Nuevos:
         dias = (hoy - date.fromisoformat(r['fecha'])).days
         if r['estado'] == 'sin_portada' and not portada_real((fila or {}).get('imagen')):
             return False
+        if r['estado'] in ('leido', 'espera') and (r.get('sale') or '9') < (hoy - timedelta(days=FONDO_DIAS)).isoformat():
+            return dias >= RELEER_FONDO
+        if r['estado'] == 'leido':  # la carga no lo quiso
+            return dias >= CADUCA_LISTO
         return r['estado'] in ('espera', 'error', 'sin_portada') and dias >= (
             RELEER_SIN_EDITORIAL if r.get('motivo') == SIN_EDITORIAL else RELEER_ESPERA)
 
-    def poner_cola(self, en_web, hoy):
+    def esperando(self, desde=''):
+        """Los leídos (el día `desde` o después) que aún no están en la web."""
+        return [isbn for isbn, r in self.registro.items() if r['estado'] == 'leido' and isbn not in self.en_web and r['fecha'] >= desde]
+
+    def poner_cola(self, en_web, hoy, libros=()):
+        """`libros`: los del catálogo. De ellos salen los autores cuyo fondo se lee, si no sobran ya leídos."""
         hoy, self.en_web = date.fromisoformat(hoy), set(en_web)
-        self.cola = [(isbn, fila) for isbn, fila in faltan(self.fondo(), en_web, hoy)
+        autores = autores_por_cercania(libros, hoy) if len(self.esperando(caduca(hoy))) < LISTOS_MAX else {}
+        self.cola = [(isbn, fila) for isbn, fila in cola_de(self.fondo(), en_web, hoy, autores)
                      if self.toca(isbn, hoy, fila) and not sobra(isbn, fila.get('titulo'))]
         return len(self.cola)
 
     def listos(self, hoy):
         """Lo que se lleva la carga: cada libro leído que aún no está en la web, con la forma de la API de Amazon."""
         from amazon_ficha_item import listo
-        fondo, arbol, libros = self.fondo(), self.arbol(), {}
-        for isbn, r in self.registro.items():
-            if r['estado'] != 'leido' or isbn in self.en_web or not (guardada := self.almacen.leer(r['asin'])):
+        fondo, arbol, libros, dia = self.fondo(), self.arbol(), {}, date.fromisoformat(hoy)
+        # Si no caben todos, los de fecha más cercana; el fondo conserva el orden en que se leyó, autor por autor.
+        vivos = set(self.esperando(caduca(dia)))
+        for isbn in sorted(self.esperando(), key=lambda i: (i not in vivos, orden_listo(self.registro[i].get('sale'), dia)))[:LISTOS_MAX]:
+            r = self.registro[isbn]
+            if not (guardada := self.almacen.leer(r['asin'])):
                 continue
             try:
                 libros[isbn] = {'leida': guardada['leida'], **listo(isbn, r['asin'], guardada['bloque'], fondo.get(isbn), arbol)}
@@ -281,7 +363,9 @@ class Nuevos:
         return bool(self.cola)
 
     def turno(self, hoy):
-        """Lee el primero de la cola. 'captcha' (el libro se queda el primero) o el estado en que queda."""
+        """Lee el primero de la cola (con `ligero`, una tanda). 'captcha' (se quedan los primeros) o el último estado."""
+        if self.ligero is not None:
+            return self._tanda(hoy)
         isbn, fila = self.cola[0]
         asin = fila.get('asin') or isbn10(isbn)
         if not asin:
@@ -299,11 +383,42 @@ class Nuevos:
         if page_is_captcha(documento):
             return 'captcha'
         self.cola.pop(0)
+        return self._leida(isbn, fila, asin, documento, hoy, entera=True)
+
+    def _tanda(self, hoy):
+        """TANDA fichas de una vez. Un freno de Amazon (control, 429 o 503) deja sus libros los primeros de la cola."""
+        from amazon_plano import con_bloque
+        van, self.cola = self.cola[:TANDA], self.cola[TANDA:]
+        urls = {isbn: f'https://www.amazon.es/dp/{asin}' for isbn, fila in van if (asin := fila.get('asin') or isbn10(isbn))}
+        try:
+            llegadas = self.ligero.varias(list(urls.values())) if urls else {}
+        except (OSError, ValueError) as exc:
+            self.cola += van
+            print(f'Nuevos: tanda sin leer ({exc})'[:200], flush=True)
+            return 'error'
+        estado, frenados = 'error', []
+        for isbn, fila in van:
+            url = urls.get(isbn)
+            llega = llegadas.get(url)
+            if url is None:
+                estado = self._apuntar(isbn, fila, None, 'error', 'sin ASIN en el maestro', hoy)
+            elif isinstance(llega, HTTPError) and llega.code not in (429, 503):
+                estado = self._apuntar(isbn, fila, asin_de(url), 'error', f'http {llega.code}', hoy)
+            elif isinstance(llega, HTTPError) or (isinstance(llega, str) and page_is_captcha(llega)):
+                frenados.append((isbn, fila))
+            elif not isinstance(llega, str):  # red o pestaña: otra vez, al final de la cola
+                self.cola.append((isbn, fila))
+            else:
+                estado = self._leida(isbn, fila, asin_de(url), con_bloque(llega, url), hoy)
+        self.cola = frenados + self.cola
+        return 'captcha' if frenados else estado
+
+    def _leida(self, isbn, fila, asin, documento, hoy, entera=False):
         bloque = edge_extract(documento)
         if not bloque.get('titulo'):
             return self._apuntar(isbn, fila, asin, 'error', 'página sin ficha', hoy)
         bloque = {**bloque, 'sinopsis': page_synopsis(documento)}  # con sus párrafos; `descripcion` va seguida
-        self.almacen.guardar(asin, bloque, hoy, entera=True)
+        self.almacen.guardar(asin, bloque, hoy, entera=entera)
         self._datos_desconocidos(asin, bloque, hoy)
         estado, motivo = veredicto(isbn, bloque)
         if estado in ENTRAN:

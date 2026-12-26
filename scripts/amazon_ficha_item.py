@@ -54,7 +54,9 @@ def listo(isbn, asin, bloque, fila=None, arbol=None):
     ficha = ficha_de(bloque)
     fila = fila or {}
     propio = formato_propio(bloque, fila)
-    contribuyentes = [{'name': c['nombre'], 'role': c.get('rol') or 'Autor'} for c in bloque.get('firma') or [] if c.get('nombre')]
+    autores = {a['nombre'] for a in ficha.get('autores_amazon') or []}  # «Autor Ilustrador» también lo es: lo decide page_ficha
+    contribuyentes = [{'name': c['nombre'], 'role': 'Autor' if c['nombre'].strip() in autores else c.get('rol') or 'Autor'}
+                      for c in bloque.get('firma') or [] if c.get('nombre')]
     comun = {'title': {'displayValue': bloque.get('titulo') or ''},
              'byLineInfo': {'contributors': contribuyentes, 'manufacturer': {'displayValue': ficha.get('editorial') or ''}}}
     idiomas = [{'displayValue': i.strip(), 'type': 'Publicado'} for i in (ficha.get('idioma') or '').split(',') if i.strip()]

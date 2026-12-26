@@ -897,8 +897,8 @@ RECIENTE_DIAS = 30
 
 
 def urgencia(b, hoy=None):
-    """(grupo, cercanía) para ordenar de mayor a menor: 2 = por salir o salido en los últimos RECIENTE_DIAS (antes cuanto
-    más cerca de hoy), 1 = anterior (antes lo más nuevo), 0 = próximo o reciente aún sin sinopsis, -1 = anterior y aún sin
+    """(grupo, cercanía) para ordenar de mayor a menor: 2 = por salir (antes cuanto más cerca de hoy) y,
+    detrás, salido en los últimos RECIENTE_DIAS, 1 = anterior (antes lo más nuevo), 0 = próximo o reciente aún sin sinopsis, -1 = anterior y aún sin
     sinopsis: la carga trae miles por noche y escribir la ficha antes obligaba a rehacerla al llegar. Los próximos sin
     sinopsis van detrás desde el 25/12: sin nada propio que citar, el contrato de calidad devolvía lotes de 4 de 20. No vale
     source_text(): incluye `descripcion_breve`, la frase de plantilla que tienen todos los libros. 24/12 (David): «siempre presente y futuro lo más importante y
@@ -913,7 +913,7 @@ def urgencia(b, hoy=None):
     # Las entradas del relevo (preparar_relevo) llevan el dato ya calculado en vez de las sinopsis.
     real = b['sinopsis_real'] if 'sinopsis_real' in b else catalogue.has_real_synopsis(b)
     if dias >= -RECIENTE_DIAS:
-        return (2 if real else 0), -abs(dias)
+        return (2 if real else 0), (-dias if dias >= 0 else dias - 10 ** 5)  # todo lo por salir, antes que lo salido
     return (1 if real else -1), dias
 
 

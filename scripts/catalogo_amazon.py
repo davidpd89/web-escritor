@@ -1911,14 +1911,15 @@ def pending_creation_path():
     return WORK / 'pendientes-creacion.json'
 
 
-def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_authors=None):
-    """Altas de esta pasada: primero novedades y preventas (de 60 días atrás a 6 meses vista), de la fecha más
-    cercana a hoy a la más lejana, y en una primera vuelta un libro por día y género (el más vendido): así cada día
-    de la página de novedades tiene de todo antes de que un género llene el cupo. Hasta el 07/11 iba de la fecha
-    más lejana a la más cercana y las preventas de mayo pasaban delante de los libros de esta semana. Después el
-    fondo, del más vendido en Amazon al menos (sin ranking, al final y por fecha). El resto se aplaza (vuelve a la
-    cola de pendientes). Para que el fondo no espere para siempre detrás de las novedades, una cuarta parte del
-    cupo es de los que llevan aplazados desde antes (`waiting`: ASIN → primer día en cola)."""
+def priorizar(candidates, day, limit, known_authors=None, novelty_authors=None):
+    """Altas de esta pasada, en el orden de David (26/12): presente y futuro semana a semana desde hoy, después lo salido
+    en los últimos FRESH_BACK días (también por semanas, la última primero) y al final el fondo, autor por autor.
+    Dentro de cada semana, en una primera vuelta un libro por día y género (el más vendido): así cada día de la página
+    de novedades tiene de todo antes de que un género llene el cupo. El resto se aplaza (vuelve a la cola de pendientes).
+
+    Hasta el 26/12 la distancia a hoy era absoluta (lo salido ayer pasaba delante de lo de pasado mañana), la vuelta por
+    género recorría los seis meses antes de acabar esta semana y una cuarta parte del cupo era de los que más llevaban
+    aplazados, casi siempre fondo."""
     from author_names import author_key
     today = date.fromisoformat(day)
     limit = max(0, limit)   # un cupo negativo recortaría por el final con [:-n] y se llevaría casi todo
@@ -1930,27 +1931,25 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_
         seen_isbn.add(isbn)
         unique.append(record)
     candidates = unique
-    waiting, since = waiting or {}, {}
-    for record in candidates:
-        days = [waiting[a] for a in record_asins(record) if a in waiting and waiting[a] < day]
-        if days:
-            since[id(record)] = min(days)
-    window = ((today - timedelta(days=FRESH_BACK)).isoformat(), (today + timedelta(days=FRESH_AHEAD)).isoformat())
+
+    def days_to(record):
+        published = dia_valido(record.get('fecha_publicacion_edicion'))   # fecha imposible (2026-11-31): no es novedad
+        return (date.fromisoformat(published) - today).days if published else None
 
     def is_fresh(record):
-        published = dia_valido(record.get('fecha_publicacion_edicion'))   # fecha imposible (2026-11-31): no es novedad
-        return bool(published) and window[0] <= published <= window[1]
+        days = days_to(record)
+        return days is not None and days >= -FRESH_BACK
 
     def closeness(record):
-        published = record['fecha_publicacion_edicion']
-        distance = abs((date.fromisoformat(dia_valido(published)) - today).days) if dia_valido(published) else 999
-        return (distance, [-ord(c) for c in published], sales_rank(record))
-    fresh = sorted((r for r in candidates if is_fresh(r)), key=closeness)
-    firsts, rest, slots = [], [], set()
+        days = days_to(record)
+        return (0, days // 7, days) if days >= 0 else (1, (-days - 1) // 7, -days)
+    fresh = sorted((r for r in candidates if is_fresh(r)), key=lambda r: (closeness(r), sales_rank(r)))
+    slots, turn = set(), {}   # 0: el más vendido de su día y género; 1: los demás de esa semana
     for record in fresh:
-        slot = (record['fecha_publicacion_edicion'][:10], ((record.get('materias') or [''])[0]))
-        (rest if slot in slots else firsts).append(record)
+        slot = (days_to(record), ((record.get('materias') or [''])[0]))
+        turn[id(record)] = int(slot in slots)
         slots.add(slot)
+    fresh.sort(key=lambda r: (closeness(r)[:2], turn[id(r)]))
     old_books = [r for r in candidates if not is_fresh(r)]
 
     # Fondo por autor (13/12): autores en orden de su libro más vendido y todos sus libros juntos, para ir
@@ -1971,7 +1970,7 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_
     near = {}
     for r in candidates:
         if is_fresh(r):
-            distance = closeness(r)[0]
+            distance = abs(days_to(r))
             for a in r.get('autores') or []:
                 near[author_key(a)] = min(near.get(author_key(a), distance), distance)
     for a, distance in dict(novelty_authors or {}).items():
@@ -1986,10 +1985,7 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_
         return (1 if names & known_names else 2), 0
     backlist = sorted(old_books, key=lambda r: (tier(r), best.get(author_of(r), sales_rank(r)), author_of(r), sales_rank(r),
                                                 [-ord(c) for c in r.get('fecha_publicacion_edicion') or '']))
-    ordered = sorted(firsts, key=closeness) + rest + backlist
-    oldest = sorted((r for r in ordered if id(r) in since), key=lambda r: since[id(r)])[:limit // 4]
-    first = {id(r) for r in oldest}
-    ordered = oldest + [r for r in ordered if id(r) not in first]
+    ordered = fresh + backlist
     return ordered[:limit], ordered[limit:]
 
 
@@ -2554,7 +2550,7 @@ def main(argv=None):
         if args.fase in ('aplicar', 'todo'):
             pool = read_json(WORK / f'candidatos-{args.dia}.json')
             previous = result['resueltos']
-            candidates, deferred = priorizar(pool, args.dia, limit, {a: r.get('primera', args.dia) for a, r in previous.items()},
+            candidates, deferred = priorizar(pool, args.dia, limit,
                                             [a['nombre'] for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])]
                                             + [a['nombre'] for a in autores_vendidos([])],   # su fondo, con los de ficha
                                             {a['nombre']: a['distancia'] for a in autores_de_novedades(catalogue['libros'], [], args.dia)})
