@@ -187,6 +187,16 @@ class AmazonAuditTests(unittest.TestCase):
         records['despues'] = {'fecha': '2026-12-25', 'estado': 'ok', 'ficha_v': 1}
         self.assertEqual({b['id'] for b in audit.due({'libros': books}, records, now)}, {'antes', 'con-idiomas'})
 
+    def test_el_registro_publicado_va_a_un_libro_por_linea(self):
+        leidos = {'isbn-2': {'estado': 'ok', 'ficha': {'migas': ['Libros', 'Ficción']}}, 'isbn-1': {'estado': 'sin'}}
+        with tempfile.TemporaryDirectory() as tmp:
+            for caso in (leidos, {}):
+                ruta = Path(tmp) / 'data/registro.json'
+                audit.write_registro(ruta, 'Nota «x»', caso)
+                texto = ruta.read_text(encoding='utf-8')
+                self.assertEqual(json.loads(texto), {'nota': 'Nota «x»', 'libros': caso})
+                self.assertEqual([l[:8] for l in texto.splitlines() if l.startswith('"isbn')], [f'"{i}"' for i in sorted(caso)])
+
     def test_altas_en_pausa_vale_para_el_lector_y_para_la_carga(self):
         with tempfile.TemporaryDirectory() as tmp:
             (Path(tmp) / 'data').mkdir()

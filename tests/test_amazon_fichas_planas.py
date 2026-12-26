@@ -201,6 +201,12 @@ class HiloTest(unittest.TestCase):
         self.assertEqual(vistas['a'], {'fecha': '2026-12-20', 'estado': 'ok', 'asin': 'X', 'sinopsis_v': 2, 'precios_v': 2, 'resumen': True})
         self.assertEqual(sorted(planas.publicables(vistas)), ['b'])
 
+    def test_una_lectura_que_no_llego_a_main_se_vuelve_a_leer(self):
+        registro = {i: {'fecha': '2026-12-25', 'estado': 'ok', 'ficha_v': 1, 'resumen': True} for i in 'abc'}
+        f = self.crear(None, [], registro)
+        f.actualizar({}, {'a': {'fecha': '2026-12-23'}, 'b': {'fecha': '2026-12-25', 'ficha_v': 1}, 'd': {'fecha': '2026-12-20'}})
+        self.assertEqual(sorted(f.vistas()), ['b', 'c'])  # c aún no está en main: no se sabe
+
     def test_releida_el_mismo_dia_con_extractor_nuevo_sigue_por_publicar(self):
         f = self.crear(None, [], {'a': {'fecha': '2026-12-25', 'estado': 'ok', 'ficha_v': 1, 'ficha': {'paginas': 9}}})
         f.actualizar({}, {'a': {'fecha': '2026-12-25'}})
