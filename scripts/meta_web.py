@@ -300,6 +300,20 @@ def cerrar_edge(puerto, navegador=None, espera_s=10, dormir=time.sleep, abierto=
     return not abierto(puerto)
 
 
+def cerrar_guardando(puerto, cerrar=cerrar_edge, matar=matar_perfil):
+    """Cierra el Edge del puerto como lo haría una persona, para que guarde sus cookies; a la fuerza solo si no puede.
+
+    26/12: el carril mataba el Edge al acabar cada turno. Google renueva las cookies cada pocos minutos y con la vieja
+    guardada acabó cerrando la sesión de Gemini, que solo se recupera con la contraseña."""
+    try:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as pw:
+            return cerrar(puerto, pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=15000))
+    except Exception:  # noqa: BLE001 - Edge colgado o ya cerrado
+        matar(puerto)
+        return False
+
+
 class Vigilante:
     """Durante un lote sondea el Edge; si no contesta VIGILA_FALLOS veces seguidas cierra su perfil. Una llamada de
     Playwright contra un Edge colgado no tiene plazo propio y se queda esperando para siempre (probado el 11/12 con el

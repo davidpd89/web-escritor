@@ -278,7 +278,7 @@ def test_al_acabar_el_turno_copilot_conserva_su_edge_y_los_demas_no(monkeypatch,
     monkeypatch.setattr(cu.subprocess, 'Popen', lambda *a, **k: FalsoProceso(0))
     monkeypatch.setattr(cu, 'esperar_hijo', lambda hijo, plazo: 0)
     monkeypatch.setattr(cu.meta_web, 'vaciar_pestanas', lambda puerto: hecho.append(('vacia', puerto)))
-    monkeypatch.setattr(cu.meta_web, 'matar_perfil', lambda puerto: hecho.append(('cierra', puerto)))
+    monkeypatch.setattr(cu.meta_web, 'cerrar_guardando', lambda puerto: hecho.append(('cierra', puerto)))
     for ia in cu.IAS:
         assert cu.turno(ia, tmp_path, 1) == 0
     assert hecho == [('cierra', 9239), ('cierra', 9267), ('vacia', 9264)]

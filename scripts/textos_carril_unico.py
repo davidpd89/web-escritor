@@ -163,7 +163,7 @@ def turno(ia, out, horas):
         if ia.conservar:
             meta_web.vaciar_pestanas(ia.puerto)
         elif ia.perfil is not None:
-            meta_web.matar_perfil(ia.puerto)
+            meta_web.cerrar_guardando(ia.puerto)
         if previo is None:
             os.environ.pop('META_EDGE_PROFILE', None)
         else:
