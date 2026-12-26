@@ -43,6 +43,10 @@ class SinHuecos(unittest.TestCase):
             self.assertIs(rt.autor_si_vacio(self.args(), 'out'), False)
         self.assertEqual(ficha.call_count, 1)
 
+    def test_con_autores_por_hacer_no_se_duerme_diez_minutos(self):
+        self.assertEqual(rt.espera_vacia(self.args()), 60)
+        self.assertEqual(rt.espera_vacia(types.SimpleNamespace()), 600)
+
     def test_el_carril_unico_lo_pide(self):
         cu = cargar('textos_carril_unico_sin_huecos', 'textos_carril_unico.py')
         ia = types.SimpleNamespace(nombre='meta', proveedor='meta', puerto=9239, lote=20)
