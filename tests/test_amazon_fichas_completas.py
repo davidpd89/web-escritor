@@ -70,6 +70,10 @@ class Cola(unittest.TestCase):
         fondo['9788400000002']['opiniones'] = 50
         self.assertEqual([i[-2:] for i, _ in fc.cola_de(fondo, set(), hoy, parejos)], ['10', '04', '02', '03'])
 
+    def test_una_fecha_de_relleno_no_es_una_proxima_aparicion(self):
+        fondo = {'a': {'fecha': '2027-12-25'}, 'b': {'fecha': '2027-12-26'}, 'c': {'fecha': '2079-01-02'}, 'd': {'fecha': HOY}}
+        self.assertEqual([i for i, _ in fc.faltan(fondo, set(), date(2026, 12, 25))], ['d', 'a'])
+
     def test_con_bastantes_leidos_sin_publicar_no_se_abre_mas_fondo(self):
         libros = [{'estado': 'publicado', 'autores': ['Ana Ruiz'], 'fecha_publicacion': HOY}]
         fondo = {'9788400000001': {'fecha': '2015-01-01', 'titulo': 'Uno', 'imagen': '71abc', 'precio_centimos': 900, 'autores': [{'nombre': 'Ana Ruiz'}]}}

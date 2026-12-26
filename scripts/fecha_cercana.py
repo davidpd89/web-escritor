@@ -6,7 +6,9 @@ al final lo que no tiene fecha legible (vacía, `None`, texto roto). Acepta fech
 from __future__ import annotations
 
 from calendar import monthrange
-from datetime import date
+from datetime import date, timedelta
+
+LEJOS = 365  # días: más allá, la fecha de Amazon suele ser de relleno (2030-01-01, 2078-12-31, 2079-01-02)
 
 
 def periodo(fecha):
@@ -40,6 +42,12 @@ def cercania(fecha, hoy):
         dias = (inicio - hoy).days
         return (0 if dias <= 2 else 1, dias)
     return (2, (hoy - fin).days)
+
+
+def lejana(fecha, hoy):
+    """¿Sale a más de LEJOS días? No se da por próxima aparición: entra cuando se acerque o Amazon la corrija."""
+    tramo = periodo(fecha)
+    return bool(tramo) and tramo[0] > hoy + timedelta(days=LEJOS)
 
 
 def de_libro(book, hoy):

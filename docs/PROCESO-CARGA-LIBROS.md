@@ -91,6 +91,8 @@ Entran los libros del listado que no están en la web, en el orden de arriba.
 
 **Ritmo:** 3 de cada 4 turnos del lector son para los libros que faltan, 16 por turno; el resto, para listados, autores y actualizaciones.
 
+**Fecha a más de un año:** no se lee ni se publica hasta que se acerque. Amazon pone 2030, 2078 o 2079 cuando no sabe la fecha.
+
 **Si la carga no quiere un libro leído:** a los 7 días se vuelve a leer su ficha. A muchas preventas Amazon les pone más tarde la encuadernación o la categoría buena («Libros de texto» suele ser provisional). Del fondo, a los 90 días.
 
 **Sinopsis pendientes** (`reading-sinopsis.yml`, cada noche): pide a todostuslibros la de todos los libros que no la tienen, sin ocupar el turno de la carga, y las guarda en `sinopsis.json` (rama `catalogo-estado`). La carga siguiente las coloca todas de golpe, también en los libros nuevos.
