@@ -4,46 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil desde 12 años en Montena, Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados se sitúa en fantasía y ciencia ficción, ficción literaria y romántica. La obra de Nía Blanco reúne 528 páginas y figura en los apartados editoriales de aventuras, fantasía, romance y novela juvenil. Quien busque una historia breve o centrada fuera de esos cruces encontrará un volumen extenso.",
+      "texto": "Desde los 16 años, los lectores de romantasy oscura pueden comenzar Piel de cuervo con la historia de venganza de Lhyss. La protagonista entra disfrazada en el Abismo para averiguar quién es el Príncipe Cuervo. Las pruebas mortales, los secretos y una relación amorosa que amenaza sus objetivos sostienen el conflicto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad recomendada para esta fantasía de 528 páginas con monstruos, amenazas de muerte y deseos de venganza. Lhyss participa en una misión peligrosa relacionada con el asesinato de su hermana. La violencia del entorno, las identidades falsas y la tensión romántica introducen situaciones de riesgo y conflicto emocional.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lhyss se infiltra entre sus enemigos para identificar al Príncipe Cuervo y castigar a los responsables de la pérdida de su hermana. El Abismo convierte esa búsqueda en una prueba de supervivencia entre criaturas y participantes que ocultan información. La aparición del amor amenaza con alterar una estrategia construida durante cinco años de resentimiento.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Montena publicó el 2025-05-08 esta tirada en castellano de Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados con cantos tintados y 528 páginas. Frente a otras versiones del catálogo, Nía Blanco aparece vinculada a una continuación, Sangre de cuervo (Serie Infinita). Su ficha reúne formato impreso y digital en Tapa dura y Kindle.",
+      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial de Piel de cuervo. El volumen conserva la historia de Lhyss y su infiltración en el Abismo, con una presentación física orientada a quienes coleccionan ediciones de fantasía. La decoración de los bordes es su característica editorial específica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sangre de cuervo (Serie Infinita), de Nía Blanco comparte autoría y continuidad con Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados, al proponer regresar a su mundo. Los reyes de las sombras. Eidolon (edición especial limitada en tapa dura con cantos pintados): El best seller internacional de romantasy y monster ... los lectores de todo el mundo (WonderFantasy) coincide en el reclamo de cantos pintados, pero se aleja por su firma y enfoque de romantasy. En la lectura comparada, el vínculo con Nía Blanco marca el salto directo de trama.",
+      "texto": "El libro de Azrael comparte con Piel de cuervo la fantasía romántica protagonizada por una figura femenina moralmente conflictiva. La historia de Nía Blanco se concreta en la venganza de Lhyss y su infiltración en el Abismo. Los reyes de las sombras. Eidolon también combina amor y amenazas sobrenaturales, pero desde un matrimonio ya establecido.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387972639",
+        "isbn-9788427257894",
         "isbn-9788410425378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9230567974c802bf",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "4d4e1a75cab2331e",
+  "origen": "copilot-web"
 }

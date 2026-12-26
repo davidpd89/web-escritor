@@ -3,8 +3,18 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Lectores adultos de relatos de viaje largos tienen el tomo 1 de Estelle Ohanian en 542 páginas. Las reseñas citadas lo describen como historia humana e inspiradora que invita a bajar un cambio.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "Las reseñas citadas lo presentan como historia humana e inspiradora, no solo relato de viaje. Bajar un cambio y animarse resume el enfoque lento que anuncia la velocidad del título.",
+      "texto": "El viaje se presenta menos como itinerario que como historia humana real, según las opiniones recogidas de lectores de Francia, Canadá y EE. UU. El acento cae en animarse y bajar un cambio durante la vuelta al mundo.",
       "evidencias": [
         "sinopsis_editorial",
         "titulo"
@@ -12,22 +22,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por el Pirineo oscense a caballo crónica la travesía ecuestre realizada del 17 al 23 de septiembre de 1994. La Vuelta al Mundo a 50 km/h amplía escala a 542 páginas y las reseñas citadas la describen como historia humana e inspiradora que anima a bajar un cambio.",
+      "texto": "Por el Pirineo oscense a caballo crónica una travesía ecuestre del 17 al 23 de septiembre de 1994, mucho más acotada. Impresiones de Viaje... recupera a Alexandre Dumas, frente a este tomo 1 contemporáneo de vuelta al mundo.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9781021276650",
         "isbn-9788488688866"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: subtítulo: «subtítulo» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2f0aa2cbaaf9eb4a",

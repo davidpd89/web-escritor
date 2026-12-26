@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ahora que estamos juntos (Ficción) es una novela juvenil de Roc Casagran Casañas vinculada también a la ficción histórica. Su título sitúa la unión entre personas como referencia temática, dentro de una obra de 208 páginas. La clasificación juvenil y su componente histórico definen su orientación narrativa.",
+      "texto": "A partir de 14 años, quien lee novela juvenil histórica sigue a Tòfol separado de su gemelo Tian. Roc Casagran Casañas lo cuenta como un relato dirigido al hermano ausente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ahora que estamos juntos (Ficción) figura en tapa blanda y Kindle. La edición impresa de Editorial Planeta contiene 208 páginas en castellano y se publicó en octubre de 2019. Kindle constituye la alternativa electrónica de esta novela de Roc Casagran Casañas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación parte de los 14 años para una historia de Guerra Civil con separación familiar y exilio. La lucha y la pérdida de inocencia de Tòfol pueden resultar duras para lectores más pequeños.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tòfol y Tian quedan alejados cuando estalla la guerra en España, y ese alejamiento ordena el relato. La vida de Tòfol se cuenta hacia su gemelo, entre exilio, inocencia y amor fraterno.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La ladrona de libros / The Book Thief: Edición 20º Aniversario / 20th Anniversary Edition: Edición 20º Aniversario / 20th Anniversary Edition comparte con Ahora que estamos juntos (Ficción) su relación con la narrativa juvenil de trasfondo histórico. Markus Zusak presenta una obra identificada mediante una protagonista ladrona de libros, mientras que Roc Casagran Casañas centra su título en la unión entre personas.",
+      "texto": "Vuelo hacia la libertad se centra en Ana Frank y en detalles poco conocidos de su vida. La caligrafía secreta se traslada a 1789, mientras aquí el conflicto es la Guerra Civil española entre gemelos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798890986016"
+        "isbn-9788419873835",
+        "isbn-9788491079781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5640a53d9364b4f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "732d92ef92fea949",
+  "origen": "meta-web"
 }

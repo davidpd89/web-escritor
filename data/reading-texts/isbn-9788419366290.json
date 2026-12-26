@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores aprendices desde 7 años que llegan al tercer libro de Colegio de poderes secretos. Un bebé con poderes extraordinarios aparece en el colegio y abre un misterio temporal.",
+      "texto": "Entre 8 y 10 años, los lectores intrigados por los viajes temporales pueden acercarse a este misterio escolar. La aparición de un bebé con capacidades extraordinarias introduce preguntas sobre el espacio y el tiempo dentro de un entorno mágico conocido.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Colegio de poderes secretos 5 - El laberinto mágico llega dos entregas después en la colección. El viajero del tiempo se centra en un bebé poderoso y en descubrir el misterio con amigos y mascotas.",
+      "modulo": "edad_y_formato",
+      "texto": "El misterio temporal de Axel y sus compañeros está contado mediante un lenguaje adaptado a quienes comienzan a leer historias extensas. Las imágenes en color acompañan las 128 páginas y proporcionan apoyo visual durante la aventura.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El conjuro mágico y El Gran Torneo permiten seguir las aventuras de Colegio de poderes secretos inmediatamente antes y después de esta entrega. El viajero del tiempo aporta a ese universo escolar un enigma relacionado con fenómenos espaciales y temporales.",
+      "evidencias": [
+        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419688378"
+        "isbn-9788419191984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "88f8d364c306eb52",
-  "origen": "meta-web"
+  "fuente_hash": "81ef43a382258a30",
+  "origen": "chatgpt-web"
 }

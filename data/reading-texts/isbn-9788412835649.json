@@ -1,48 +1,52 @@
 {
   "id": "isbn-9788412835649",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adrián Esbilla reúne en Noir 80 un trabajo clasificado en arte y diseño y ensayo. Quien se acerca por el noir y por ese 80 del título tiene aquí 318 páginas de Desfiladero Ediciones. La fecha editorial es el 2025-10-20.",
+      "texto": "A partir de 16 años, conviene a cinéfilos interesados en cómo se transformó el cine negro en los años ochenta. Adrián Esbilla recorre industrias de Francia, Hong Kong, Argentina y España en 318 páginas.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Desfiladero Ediciones publicó el 2025-10-20 Noir 80 en tapa blanda. Adrián Esbilla suma 318 páginas en castellano. Quien decide por volumen tiene un ensayo impreso de 318 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Desfiladero Ediciones reúne en tapa blanda un prólogo de Andreu Martín, apéndice sobre novela negra e índices de películas y nombres. Las imágenes y citas de realizadores completan este recorrido de 318 páginas.",
       "evidencias": [
+        "edicion",
         "editorial",
-        "fecha_publicacion",
-        "titulo",
         "formatos_disponibles",
-        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la caída de la censura, el cinéma du look y el heroic bloodshed desde una perspectiva comparada. El enfoque cruza historia de festivales, revistas especializadas y estética de género.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "NOIR 80. Cine negro 1980-1989: De entre los muertos: 4 (Moviola), de Carlos Aguilar, comparte el 80 y explicita el cine negro de 1980-1989 en su título. American western en españa (Moviola), de Carlos Aguilar, comparte Moviola, pero nombra el western y españa frente al noir de Adrián Esbilla.",
+      "texto": "Frente a La música indie, centrada en el tránsito de escena a fenómeno pop del siglo XXI, aquí manda el archivo genérico de una década. Comparte con Cuando éramos estrellas la memoria ochentera, pero prioriza el análisis cinematográfico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412514599",
-        "isbn-9788412835656"
+        "isbn-9788411004862",
+        "isbn-9788410290907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d57fb69300f1d76b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "23ae9bc9b9efda8a",
+  "origen": "gemini-web"
 }

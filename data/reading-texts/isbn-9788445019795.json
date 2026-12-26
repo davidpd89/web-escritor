@@ -1,45 +1,59 @@
 {
   "id": "isbn-9788445019795",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror que eligen Frankenstein (Tomás Hijo), de Mary Shelley, Tomás Hijo. Quien busque una lectura infantil o un relato contemporáneo sin ese componente encontrará una edición de 280 páginas.",
+      "texto": "Clásico gótico de 280 páginas en tapa dura, pensado para lectores de Mary Shelley que busquen una relectura ilustrada por Tomás Hijo. Minotauro edita este volumen con traducción de José C. Vales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Frankenstein (Tomás Hijo), de Mary Shelley, Tomás Hijo, está en tapa dura en la edición de Minotauro, con 280 páginas. La cubierta rígida protege mejor el ejemplar al prestarlo, releerlo o guardarlo durante años en la estantería. Para regalo, ese formato se presenta como libro de conservación, no como lectura de bolsillo para llevar a diario.",
+      "modulo": "encaje_documentado",
+      "texto": "El experimento de Víctor Frankenstein desata una persecución recíproca hasta los confines helados tras el rechazo de su creación. En 280 páginas en tapa dura por Minotauro, Mary Shelley cruza horror científico con tragedia sobre el abandono. Prioriza el duelo moral sobre el sobresalto episódico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Reúne ilustraciones de Tomás Hijo y cantos tintados en tapa dura de 280 páginas y 698 g por Minotauro. Conserva la traducción de José C. Vales para el texto completo en un formato de 18 × 12 cm. Destaca por su acabado material frente a ediciones de lectura corriente.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Frankenstein o el moderno Prometeo, de Mary Shelley, por compartir título y autoría principal. Frente a Drácula (Tomás Hijo), de Bram Stoker, Tomás Hijo, cambia la obra y se mantiene Tomás Hijo en el título.",
+      "texto": "Frente a Drácula, comparte el tratamiento visual de Tomás Hijo, pero cambia el depredador aristocrático por el duelo entre creador y criatura. Se aparta de Frankenstein (Novela gráfica) por sostener la prosa íntegra de la novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410043985",
-        "isbn-9788491058069",
-        "isbn-9788445019702"
+        "isbn-9788410043985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dae98c97d6439ca8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "613f995ab0c7eb6f",
+  "origen": "gemini-web"
 }

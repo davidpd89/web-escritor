@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Es mi cumple! (Primeros cuentos), de Anna Canyelles y Agustin Comotto, es un cuento infantil de 24 páginas sobre un cumpleaños. Pertenece a Primeros cuentos, pensado para primeros lectores según la colección.",
+      "texto": "De 4 a 7 años, para niños que viven su cumpleaños entre juegos de disfraces y ganas de reunirse con los suyos. Anna Canyelles y Agustin Comotto firman en Editorial Planeta una historia breve de afecto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "24 páginas en tapa blanda forman ¡Es mi cumple! (Primeros cuentos), de Anna Canyelles y Agustin Comotto, publicado por Editorial Planeta en 2016. Al pertenecer a Primeros cuentos y ser infantil, el impreso breve en castellano es la única opción, sin Kindle ni audiolibro. La historia del cumpleaños se lee, por tanto, en ese cuento corto de Editorial Planeta.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 24 páginas en tapa blanda y 113 gramos, su cuadrado de 22 centímetros encaja con la franja de 4 a 7 años para lectura compartida. El volumen admite manoseo frecuente sin cansar en una sola sesión.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
         "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "idioma"
+        "medidas_y_peso",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ratoncito Pérez: 67 (Tradiciones), de Anna Canyelles, comparte autora y público infantil, con una tradición como tema frente al cumpleaños. Los Reyes Magos: 117 (Álbumes ilustrados), también de Anna Canyelles, se presenta como álbum ilustrado sobre los Reyes Magos.",
+      "texto": "Se emparenta con El ratoncito Pérez en el pulso de cuento breve vinculado a celebraciones, aunque aquel gira en torno a una tradición distinta. ¡Es mi cumple! centra el juego en los disfraces de pirata o monstruo y el cierre familiar.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788424637941",
-        "isbn-9788424665616"
+        "isbn-9788424637941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4a74e07a95961bd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b4a7c1f9c63da26f",
+  "origen": "gemini-web"
 }

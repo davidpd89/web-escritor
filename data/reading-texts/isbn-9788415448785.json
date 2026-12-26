@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias de la NBA (para niños) señala en el propio título a lectores infantiles interesados en la NBA. Iván Libreros Fernández lo firma dentro de Baloncesto para leer, en Ediciones JC.",
+      "texto": "Desde 12 años, aficionados a NBA leen relatos de LeBron, Irving, Durant, Nowitzki y Petrovic. Pete Maravich, inclasificable, completa historia donde gloria y fracaso van de la mano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas componen la edición de Ediciones JC en tapa blanda. Es el único formato listado para Historias de la NBA (para niños) (Baloncesto para leer).",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica desde 12 años, con fracaso junto a gloria en sueños de canasta. Genios como Maravich o Petrovic aparecen sin contenido delicado señalado, en 192 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Relatos enseñan historia del baloncesto a través de NBA y sus genios. Cada historia cruza magia, sueño, gloria y fracaso, de LeBron y Durant a Nowitzki y Maravich.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La NBA de los setenta (Baloncesto para leer) acota su tema a una década concreta de la NBA. Los Bad Boys de la NBA (Baloncesto para leer) se centra en un equipo señalado en el título, frente a las historias para niños de Iván Libreros Fernández.",
+      "texto": "Los mejores años del All Star recorre fiesta NBA entre 1980 y 2003. Historias de la NBA amplía marco a LeBron, Irving, Durant, Petrovic y Maravich para lectores desde 12 años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788415448907",
-        "isbn-9788415448716"
+        "isbn-9788415448846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8fdd8e597effdc7",
+  "encargo": 2,
+  "fuente_hash": "d71f73a0af168652",
   "origen": "meta-web"
 }

@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puerta de entrada a Los embrujos de Zora para primeros lectores de cómic que buscan humor amable y convivencia. Judith Peignen y Ariane Delrieu presentan 56 páginas en Planeta Cómic.",
+      "texto": "Arranque de la serie Los embrujos de Zora, indicado para lectores jóvenes que quieren conocer el mundo de esta bruja de doce años. Su abuela Babouchka la empuja a mezclarse con chicos sin poderes en un instituto, pese a que ella prefiere hechizar.",
       "evidencias": [
         "saga_amazon",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Orientado a partir de 9 años, suma 56 páginas en tapa dura y edición Kindle, con formato de 21,8 por 29,5 centímetros. Traducido por Albert Agut Iglesias, su peso de 501 gramos encaja mejor en una mesa o estantería que en un bolsillo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Los embrujos de Zora nº 02 comparte el contraste entre la azotea y el instituto, pero aquí se establecen los personajes y el tono pedagógico. Frente a Los embrujos de Zora nº 04, carece del misterio de secuestro.",
+      "texto": "Los embrujos de Zora 02 retoma el mismo escondite en las alturas de París y la tensión con Babouchka, pero ya parte de los roces instalados. Los embrujos de Zora 04 tira del hilo de los misterios tras el debut.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9788411408028",
-        "isbn-9788411618472"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6b50d19899ee5c23",
+  "fuente_hash": "dba877b8721c2f03",
   "origen": "gemini-web"
 }

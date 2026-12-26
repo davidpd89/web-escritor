@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "136 páginas bastan para esta edición de Alianza Editorial de La invención de Morel, situada entre ciencia ficción y clásicos. La colección El Libro De Bolsillo - Bibliotecas De Autor - Biblioteca Bioy Casares la orienta a quien quiere leer a Adolfo Bioy Casares en un tomo único y corto.",
+      "texto": "Quienes prefieren ediciones de bolsillo con marco crítico tienen aquí una vía directa. Adolfo Bioy Casares plantea un vínculo amoroso entre figuras separadas por tiempos y espacios rivales.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "titulo",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Lo que parece alucinación o símbolo se resuelve mediante un único postulado fantástico no sobrenatural. Sus 136 páginas en tapa blanda sostienen un enigma de percepción.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Abre el volumen un prólogo de Jorge Luis Borges que discute los pormenores de la trama. Integra la colección de bolsillo de Alianza Editorial en 136 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La invención de Morel; El gran Serafín (Letras Hispánicas) añade un segundo título de Adolfo Bioy Casares, mientras que esta edición se limita a La invención de Morel. Clave Para Un Amor (Biblioteca Clasica Y Contemporanea) cambia el eje hacia el romance dentro de la fantasía.",
+      "texto": "Con Diario de la Guerra del Cerdo comparte el rigor conceptual, aunque aquí domina el romance espectral y allí el conflicto colectivo. Frente a Antología de la literatura fantástica, concentra la atención en una sola trama cerrada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437603391",
-        "isbn-9789500305419"
+        "isbn-9788435017947",
+        "isbn-9788466360296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66a2d3aa1cf1992f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "676a302497999aa9",
+  "origen": "gemini-web"
 }

@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y humor interesados en Rius, centro del título El Ja-já de Rius / Rius's Ha-Ha de Luis Gantús. Sus 168 páginas gráficas no encajan con quien busca una novela solo en texto ni con quien espera un ensayo biográfico extenso.",
+      "texto": "Dirigido a seguidores de la caricatura política y el chiste gráfico que busquen materiales recuperados de Rius. Luis Gantús coordina 168 páginas en gran formato y ofrece una cala de archivo. Requiere familiaridad con su ironía.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda de Grijalbo, en castellano, para las 168 páginas de El Ja-já de Rius / Rius's Ha-Ha de Luis Gantús. En papel se hojea con comodidad y se ve cada página completa, algo importante en un libro gráfico de humor. No figura Kindle, opción menos práctica cuando hay que ampliar viñetas o seguir la composición de página en una pantalla pequeña.",
+      "modulo": "encaje_documentado",
+      "texto": "Presenta dibujos inéditos acompañados de textos introductorios de Sergio Aragonés y Ariel Rosales. La propuesta se sostiene en el golpe visual y el comentario cultural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El tercer mundial de Trino / Trino's Third World Cup, de Trino, dentro del humor gráfico. Se diferencian en autoría y en el referente del título, Rius frente al mundial.",
+      "texto": "Las mujeres de mi vida comparte el humor gráfico de observación cotidiana, pero se centra en retratos de género y pareja. Zipi y Zape. Futbolerías traslada la viñeta a la comedia infantil.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073866828"
+        "isbn-9788426431387",
+        "isbn-9788402431592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4036e4e2ba7f1329",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f53761131f94c799",
+  "origen": "gemini-web"
 }

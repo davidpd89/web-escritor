@@ -1,44 +1,43 @@
 {
   "id": "isbn-9788445018347",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jordan Peele firma Ahí fuera gritando (Terror), incluido en ensayo y terror. Quien busque terror firmado por Jordan Peele y con ese cruce ensayístico tiene aquí la referencia.",
+      "texto": "Antología de 388 páginas para lectores de terror contemporáneo que busquen voces diversas y fricción histórica. Traducida por Manuel Mata, figuró en el nº 6778 en Terror el 26 de diciembre de 2026. Reúne relatos de extensión y registros distintos.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "traduccion",
+        "numero_paginas",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ahí fuera gritando (Terror) sale en Minotauro con tapa dura. Son 388 páginas, con publicación el 2024-10-16 y texto en castellano. No hay tapa blanda ni otro soporte entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Compilada por Jordan Peele y traducida por Manuel Mata, alterna carreteras varadas en Alabama, venganzas demoníacas, inteligencias artificiales y espíritus igbo. Reúne voces como P. Djèlí Clark, N. K. Jemisin, Nnedi Okorafor y Rebecca Roanhorse en 388 páginas. Cada relato usa el terror para tensar memoria, raza y poder.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "autores",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dagón y otros relatos, de Tomás Hijo y H. P. Lovecraft, anuncia relatos en el propio título. Ahí fuera gritando (Terror), de Jordan Peele, se diferencia por su clasificación también en ensayo.",
+      "texto": "Cuentos de terror reúne motivos clásicos de monstruos y fantasmas, pero prescinde del anclaje racial y político de esta selección. Cuentos del averno enfoca el relato breve en amenazas infernales tradicionales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445019856"
+        "isbn-9791387952891",
+        "isbn-9788410907812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31d205659f23ffb4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1dca2f9ca83be887",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "César Vallejo reúne su obra en Poesía Completa (Biblioteca de Clásicos Contemporáneos), dentro de Biblioteca de Clásicos Contemporáneos. La condición de poesía completa lo diferencia de un poemario suelto.",
+      "texto": "Los lectores de César Vallejo que desean estudiar toda su poesía encontrarán una recopilación de amplio alcance. Incluye composiciones publicadas, textos póstumos, poemas en prosa y piezas aparecidas en periódicos. Las variantes de obras conocidas permiten observar cómo el poeta revisaba sus escritos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Pre-Textos sacó Poesía Completa (Biblioteca de Clásicos Contemporáneos) en tapa dura el 31 de diciembre de 2025. Son 448 páginas en castellano con la poesía completa de César Vallejo. Los formatos disponibles no incluyen Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "La poesía de César Vallejo se presenta como un conjunto que permite seguir tanto los textos conocidos como materiales menos difundidos. La incorporación de composiciones inéditas en vida del autor y versiones alternativas favorece una lectura atenta a su evolución creativa. Es una recopilación concebida también para la consulta y el estudio literario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Poesía Completa incorpora un apéndice con distintas redacciones de Los heraldos negros, La cena miserable y otros poemas. También recoge Batallas de España, antecedente de España, aparta de mí este cáliz. Carlos Fernández y Valentino Gianuzzi figuran como redactores de este volumen publicado en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El rayo que no cesa (Clásicos contemporáneos) comparte el marco de clásicos contemporáneos con Poesía Completa (Biblioteca de Clásicos Contemporáneos). La diferencia es de alcance: un título concreto frente a la poesía completa de César Vallejo.",
+      "texto": "Poesía Completa y Canción del agua a solas reúnen la producción poética de un autor en un solo volumen. La recopilación de César Vallejo añade textos dispersos, composiciones póstumas y variantes de poemas; la de Vicente Gallego presenta su poesía reunida y puesta al día. Ambas facilitan una lectura de conjunto de sus respectivas trayectorias.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467082104",
-        "isbn-9788466360395"
+        "isbn-9791387745967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62dfd0fe1bfe5ca9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89cc3148ed8c3a29",
+  "origen": "copilot-web"
 }

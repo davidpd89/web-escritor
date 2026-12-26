@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores juveniles desde 12 años en contexto escolar tienen aquí material didáctico de Camila Paz junto al diario. Ocho personas se ocultaron en Ámsterdam desde junio de 1942 hasta agosto de 1944 huyendo del Holocausto.",
+      "texto": "A partir de 12 años, estudiantes, docentes y lectores jóvenes encuentran aquí un acompañamiento guiado del testimonio. Suma 448 páginas en Penguin Bolsillo con traducción de Diego J. Puls y Neus Nueno Cobas.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Sentimientos de Anne y horror de la barbarie nazi se trabajan con apoyo de una docente de lenguas clásicas y literatura. Camila Paz lleva más de quince años coordinando grupos de lectura crítica y de escritura.",
+      "texto": "El encierro en la buhardilla desde junio de 1942 hasta agosto de 1944 se aborda con apoyo didáctico de Camila Paz. Combina la voz de Anne Frank con herramientas de lectura crítica y escritura.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El diario de Anne Frank en primera versión incluye pasajes omitidos sobre cuerpo, sexualidad y madre, sin material escolar. El diario de Anne Frank en novela gráfica acerca el testimonio con imágenes, otra vía para lectores jóvenes.",
+      "texto": "Frente a El diario de Anne Frank (novela gráfica), mantiene el texto escrito en prosa y añade aparato escolar. Con El diario de Anne Frank. Primera versión de la autora difiere en su orientación pedagógica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788441444782",
         "isbn-9788410206984",
         "isbn-9788466358460"
       ]
@@ -33,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8de0eaa9c205d1b4",
-  "origen": "meta-web"
+  "fuente_hash": "df912c411c07897a",
+  "origen": "gemini-web"
 }

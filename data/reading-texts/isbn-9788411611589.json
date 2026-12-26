@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars. La princesa y el sinvergüenza (novela) (Star Wars: Novelas), de Beth Revis, se orienta a lectores de ciencia ficción que buscan una historia con componentes románticos y de aventuras. El título sitúa la obra dentro de Star Wars: Novelas y presenta a la princesa y el sinvergüenza como figuras centrales. Su clasificación reúne romance, aventuras y ciencia ficción.",
+      "texto": "El matrimonio de Han y Leia interesa a lectores de Star Wars desde los 9 años que buscan una historia romántica con acción espacial. Beth Revis sitúa la novela después de la derrota del Imperio. La relación de la pareja se desarrolla mientras los restos imperiales amenazan la estabilidad de la galaxia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Star Wars. La princesa y el sinvergüenza (novela) (Star Wars: Novelas) tiene 472 páginas en tapa blanda. Planeta Cómic publica esta edición en castellano, con fecha editorial de 2024-04-10. La encuadernación corresponde al volumen firmado por Beth Revis.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 9 años, aunque la novela desarrolla conflictos políticos y sentimentales durante 472 páginas. Los protagonistas afrontan amenazas militares y situaciones de peligro relacionadas con los supervivientes del Imperio. También aparecen tensiones personales vinculadas al pasado familiar de Leia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La derrota del Imperio permite a Han y Leia casarse, pero su viaje de bodas en el Halcyon adquiere consecuencias políticas. Los remanentes imperiales siguen controlando determinados planetas y amenazan la paz. La novela relaciona la consolidación del matrimonio con la necesidad de actuar juntos ante nuevos conflictos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Estrellas Perdidas nº 03/03 (manga): 3 (Star Wars: Manga) comparte con Star Wars. La princesa y el sinvergüenza (novela) (Star Wars: Novelas) el universo de Star Wars. La diferencia principal está en la presentación narrativa: la obra de Beth Revis pertenece a Star Wars: Novelas, mientras que Estrellas Perdidas aparece identificada como manga y lleva una numeración propia.",
+      "texto": "Conectada al peligro también combina una relación amorosa con una amenaza tecnológica que pone en riesgo a sus protagonistas. La princesa y el sinvergüenza traslada ese equilibrio al universo Star Wars y a las consecuencias de la derrota imperial. Las Pruebas de Unter comparte la presencia de aventuras peligrosas, pero organiza su conflicto alrededor de pruebas competitivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411121330"
+        "isbn-9788425373749",
+        "isbn-9788410904132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db24eeb3495ed955",
+  "encargo": 2,
+  "fuente_hash": "5bd24228e5a5e7d1",
   "origen": "copilot-web"
 }

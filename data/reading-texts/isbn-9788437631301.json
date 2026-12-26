@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera seguir, en 336 páginas, la lenta conquista de un derecho por las mujeres en España que anuncia el título. El feminismo en España: La lenta conquista de un derecho (La historia de ...), de Anna Caballé, es una edición de 2013. No encaja con quien busque ficción, una síntesis de pocas páginas o un enfoque centrado solo en la actualidad.",
+      "texto": "Anna Caballé recorre evolución y protagonistas del feminismo en España para quien quiere el panorama completo. Pregunta si fue parasitario de movimientos europeos y americanos o tuvo singularidad propia.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, adecuada para leer por etapas, subrayar y consultar en papel un texto de 336 páginas. El ejemplar se transporta mejor que uno en tapa dura, aunque sigue siendo un volumen de estudio. No hay formato digital entre los disponibles para buscar nombres o fechas en pantalla.",
+      "modulo": "esta_edicion",
+      "texto": "Ediciones Cátedra publica en tapa blanda estas 336 páginas de Anna Caballé, sin aparato crítico obligatorio. El relato busca leerse seguido, con estado de la cuestión sobre feminismo hispánico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cómo cambió la vida de las mujeres y el funcionamiento social, su presente y su futuro ordenan las preguntas. Preservar el legado feminista español es la apuesta final de Anna Caballé.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Concepción Arenal: La caminante y su sombra (Españoles Eminentes), de Anna Caballé, comparte autoría con El feminismo en España: La lenta conquista de un derecho (La historia de ...). La diferencia es el foco: una figura concreta frente a un proceso histórico más amplio.",
+      "texto": "Concepción Arenal: La caminante y su sombra se estrecha en la madre del feminismo español. La españolidad de Ceuta y melilla pasa a seis siglos de soberanía en África, sin feminismo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788430619283"
@@ -35,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04efba491fea03af",
+  "encargo": 2,
+  "fuente_hash": "0c624148fdfdc3d0",
   "origen": "meta-web"
 }

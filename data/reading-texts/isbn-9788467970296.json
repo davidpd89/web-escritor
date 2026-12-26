@@ -3,29 +3,38 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial publica Harry Potter / animales fantasticos: El libro de cocina oficial del mundo magico: 1 en tapa dura. El volumen suma 224 páginas y no consta en tapa blanda.",
+      "modulo": "para_quien",
+      "texto": "Fans cocineros de Harry Potter y Animales fantásticos tienen más de 80 recetas ordenadas por geografía. El recorrido va de Privet Drive y Hogwarts a Nueva York y París, con banquetes del Gran Comedor.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Dulces de Honeydukes y bollería de la panadería de Kowalski conviven con platos británicos, estadounidenses y franceses. Sirve para montar banquetes de película y buscar recetas ligadas a Hermione Granger o Newt Scamander.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro oficial de cocina de final Fantasy XIV online, de Victoria Rosenthal, coincide en libro oficial de cocina vinculado a un universo de ficción. Harry Potter / animales fantasticos: El libro de cocina oficial del mundo magico: 1 se ancla en cambio en ese mundo magico nombrado en el título.",
+      "texto": "Harry Potter. Manualidades mágicas también lleva el Mundo Mágico a casa, pero con proyectos creativos. El libro de cocina oficial del mundo magico se usa en la cocina, entre Gran Comedor, Honeydukes y Kowalski.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788410031012"
+        "isbn-9788467944013",
+        "isbn-9788467944471",
+        "isbn-9788448049157"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bbe58c2874371b8",
+  "encargo": 2,
+  "fuente_hash": "739be62fd27fe2af",
   "origen": "meta-web"
 }

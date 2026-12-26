@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que buscan una novela de 416 páginas. No encaja con quien prefiere historias realistas sin magia o lecturas cortas para terminar en una sesión.",
+      "texto": "Aficionados a la fantasía romántica con dúos obligados hallarán en Allison Saft la Cacería de Medialuna. Traducida por Graciela Romero Saldaña, reúne 416 páginas en tapa blanda y 456 gramos.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "traduccion",
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda, práctica para llevar un libro de 416 páginas en la mochila. Su flexibilidad ayuda en lecturas prolongadas, aunque exige más cuidado que una cubierta rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "Margaret Welty necesita un alquimista para perseguir al hala y Weston Winters acepta el trato para probar su valía ante Evelyn Welty. El conflicto cruza rivalidades de facción con un vínculo que desborda el cálculo inicial.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Una marea oscura y letal (Umbriel narrativa), también de Allison Saft. Se diferencia por la edición de Minotauro y por su presentación como Una magia salvaje (Allison Saft) (Fantasía), con la misma autoría.",
+      "texto": "Una marea oscura y letal comparte el pulso romántico y el mundo fantástico de Allison Saft, pero cambia el escenario de cacería por un entorno de nixes. Donde nace la noche (Romantasy) eleva la apuesta hacia un choque frontal con la muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410085428"
+        "isbn-9788410085428",
+        "isbn-9788445018798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d6886745b4a2b43",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "80dfdd9be4325df1",
+  "origen": "gemini-web"
 }

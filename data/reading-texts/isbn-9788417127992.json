@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El oso Ale está nublado (Diviértete aprendiendo) es una lectura infantil centrada en el oso Ale, cuyo estado se describe mediante la imagen de un cielo nublado. Ilaria Bresciani firma este título de la colección Diviértete aprendiendo, publicada por Gribaudo Kids.",
+      "texto": "Entre los 3 y los 6 años, este cuento se dirige a pequeños lectores que necesitan aprender a expresar sus preocupaciones. El oso Ale descubre una nube sobre su cabeza que aumenta de tamaño conforme crecen sus inquietudes, convirtiendo una emoción difícil de explicar en algo reconocible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 24 páginas de El oso Ale está nublado (Diviértete aprendiendo) se presentan en tapa dura. Gribaudo Kids publicó esta edición en castellano el 2021-06-09, con ISBN 9788417127992. La encuadernación y la extensión corresponden a un volumen infantil breve.",
+      "modulo": "edad_y_formato",
+      "texto": "El cuento consta de 24 páginas y está recomendado para niños de 3 a 6 años. Su planteamiento educativo utiliza la nube que acompaña al oso Ale para representar las preocupaciones infantiles y favorecer la expresión verbal de aquello que les sucede.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El príncipe y el mendigo (Clásicos) comparte con El oso Ale está nublado (Diviértete aprendiendo) su presencia entre las lecturas infantiles y juveniles del catálogo. El primero identifica a un príncipe y un mendigo como figuras de su relato, mientras que el segundo se centra en el oso Ale y pertenece a Diviértete aprendiendo.",
+      "texto": "Ciar y el miedo a la oscuridad comparte con El oso Ale está nublado el tratamiento de los temores durante la infancia. El primero aborda una preocupación concreta relacionada con la hora de dormir, mientras el segundo representa mediante una nube el crecimiento de las inquietudes cotidianas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412804607"
+        "isbn-9788409876440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a30e9ea38696c073",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "09ad82566c2359e5",
+  "origen": "chatgpt-web"
 }

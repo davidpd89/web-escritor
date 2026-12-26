@@ -3,41 +3,54 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura se apoya en recepción crítica citada de Juan José Millás y New York Times Book Review. Es puerta de entrada breve, 256 páginas, a su universo distópico.",
+      "modulo": "para_quien",
+      "texto": "La combinación de ficción literaria, distopía y fantasía oscura puede interesar a lectores que busquen narraciones inquietantes. Cadáver exquisito pertenece a la obra de Agustina Bazterrica y ha alcanzado difusión internacional mediante traducciones a más de treinta idiomas. Su orientación resulta más cercana a la literatura perturbadora que a la fantasía de aventuras.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cadáver exquisito se sitúa entre la ficción literaria y la fantasía oscura, con una recepción especialmente destacada entre lectores de distopías. Esa combinación apunta a una experiencia narrativa inquietante, aunque los datos disponibles no permiten precisar su premisa ni el conflicto central. Su amplia circulación internacional constituye otro rasgo de la obra.",
+      "evidencias": [
+        "genero_amazon",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Mapa de las lenguas en tapa blanda de Alfaguara mantiene edición de 2018 frente a cantos pintados posteriores. También circula en Kindle y audiolibro para quien alterna formatos.",
+      "texto": "Alfaguara publicó Cadáver exquisito el 10 de abril de 2018 dentro de la colección Mapa de las lenguas. Esta presentación consta de 256 páginas en tapa blanda y tiene unas dimensiones de 15,2 × 22,9 centímetros. La obra también está disponible en formato Kindle y audiolibro, dos opciones para quienes prefieran la lectura digital o la escucha.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
         "fecha_publicacion",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las indignas traslada la perturbación a culto y encierro femenino tras apagón. Cadáver exquisito queda como origen del fenómeno, con premio Clarín citado en su afín.",
+      "texto": "Las indignas ofrece otra novela de Agustina Bazterrica, mientras que Diecinueve garras y un pájaro oscuro amplía las posibilidades de explorar su narrativa. Cadáver exquisito combina ficción literaria y fantasía oscura, con especial atractivo para lectores de distopías. Frente a Murdoku, centrado en resolver ochenta acertijos de lógica criminal, propone una experiencia de ficción narrativa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9788420477169"
+        "isbn-9788420477169",
+        "isbn-9791387846145"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: empieza con una fórmula gastada («Encaja con lectores»): abre con el dato propio de este libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "754d7f6fb8d02111",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ya conocen Los Miserables de Victor Hugo y quieren seguir con el volumen 2. Con 390 páginas, no encaja con quien busque empezar la obra desde el primer volumen.",
+      "texto": "Quienes ya conocen el arranque de la novela de Victor Hugo hallan en Legare Street Press un segundo tomo de 390 páginas en tapa blanda. Pesa 544 g y reúne el seguimiento de Jean Valjean y Cosette.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se vende en tapa blanda, en la edición de Legare Street Press en castellano publicada el 2023-07-18. Con 390 páginas, este volumen 2 de Victor Hugo se lee en varios días y conviene tener a mano el volumen anterior para no perder la trama. El ejemplar físico entra en una bolsa y permite retomar la lectura en casa o fuera sin depender de batería.",
+      "modulo": "encaje_documentado",
+      "texto": "Prolonga el recorrido de Jean Valjean y Cosette incorporando nuevos personajes en un arco de novela decimonónica. El conflicto mantiene la tensión moral y el tono de crónica universal.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y obra con Los miserables, de Victor Hugo. Los Miserables, Volume 2... se distingue por ser el volumen 2, mientras Los miserables presenta la obra completa en una edición distinta.",
+      "texto": "A diferencia de Nuestra señora de París, centrado en una catedral y su microcosmos, aquí el seguimiento se reparte entre biografías cruzadas. Con El Amigo Chirel comparte el pulso de novela social clásica, pero cambia el entorno hispano por el gran melodrama francés.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399290882"
+        "isbn-9788497945721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d0dd18ab2eb63f7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c64433b5d5ff7333",
+  "origen": "gemini-web"
 }

@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Batman/Elmer Fudd, de Tom King, se orienta a lectores de cómic interesados en una obra que reúne expresamente a Batman y Elmer Fudd. La combinación de ambos nombres constituye la característica central de este título, publicado dentro del ámbito del cómic y la novela gráfica.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Batman/Elmer Fudd se presenta en tapa dura y tiene 48 páginas, una extensión breve dentro de los cómics de Tom King. ECC Ediciones publicó esta versión en castellano en enero de 2018. El volumen reúne a Batman y Elmer Fudd bajo un único título, con una encuadernación rígida y un contenido más reducido que el de una recopilación extensa.",
+      "texto": "Atrae a quienes disfruten del choque entre la gravedad de Gotham y el elenco de Looney Tunes. Tom King reúne 48 páginas en tapa dura por ECC Ediciones, con Byron Vaughns y Lee Weeks.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La disputa por Silver St. Cloud enfrenta a Elmer Fudd con Batman y suma un complemento de caza con Bugs Bunny. Propone un giro breve de contraste genérico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman/ The Flash – Edición cartoné (Renacimiento), 1 solo libro con 2 comics comparte con Batman/Elmer Fudd la presencia de Batman junto a otro personaje. Tom King participa en ambas obras, pero la primera reúne a Batman y The Flash en una recopilación de 2 cómics, mientras que Batman/Elmer Fudd presenta la combinación de Batman con Elmer Fudd bajo un título único.",
+      "texto": "Frente a Joker/Batman: La carta ganadora, anclada en un duelo policial sombrío, aquí manda el juego de contraste con la animación clásica. Comparte con Batman/Catwoman el triángulo sentimental, pero resuelto en clave de cruce lúdico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417206031"
+        "isbn-9788410330078",
+        "isbn-9788410330399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0473f74dd7e1b25",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3f1a51900d762d50",
+  "origen": "gemini-web"
 }

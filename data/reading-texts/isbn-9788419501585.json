@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan misterio y aventuras en un colegio, con Arta Game y Máximo Squad, en un volumen de 160 páginas identificado en el título como el n.º 1. Quien prefiera una historia sin colegio, o una lectura más larga y sin ese punto de arranque de serie, encontrará aquí una propuesta distinta.",
+      "texto": "La franja de 8 a 11 años encuentra aquí una investigación escolar en la que cada elección puede modificar la aventura. La búsqueda de un supuesto fantasma combina el misterio de permanecer en el colegio durante la noche con la participación directa del lector.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Montena es en tapa dura, con 160 páginas, así que aguanta mejor las relecturas, el préstamo entre hermanos o el uso en el colegio. También es el formato disponible para regalar y para que quede visible en la estantería infantil junto a los siguientes misterios.",
+      "modulo": "edad_y_formato",
+      "texto": "El formato interactivo distribuye la investigación en diferentes posibilidades narrativas dentro de sus 160 páginas. Los objetivos relacionados con la llave del sótano y la búsqueda del fantasma ofrecen referencias concretas para seguir la historia y experimentar con otros desenlaces.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Continúa con Arta Máximo Squad 2 - Misterio en el maldito campamento (Lo más visto), de Arta Game y Máximo Squad, cambiando el colegio por el campamento. Arta Máximo Squad 3 - Misterio en el maldito parque de atracciones (Lo más visto) traslada el misterio a otro escenario.",
+      "texto": "Misterio en el maldito campamento traslada las investigaciones de la Máximo Squad a un entorno diferente. La leyenda escolar sobre un fantasma se sustituye por la existencia de un tesoro escondido, manteniendo el protagonismo del grupo ante un enigma que necesita resolver.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419501929",
-        "isbn-9788419746412"
+        "isbn-9788419501929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "badb08423cfe93aa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8e8bb12fa381155c",
+  "origen": "chatgpt-web"
 }

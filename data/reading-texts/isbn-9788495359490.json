@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "552 páginas ocupan El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig, en Editorial Acantilado. Las memorias de un europeo del título definen una lectura extensa, publicada el 12 de septiembre de 2012.",
+      "texto": "Memorias de 552 páginas para lectores que quieran entender el derrumbe de la Europa central desde una biografía de primera mano. Stefan Zweig repasa su formación y su desarraigo entre guerras, en traducción de Joan Fontcuberta Gel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Entrelaza el itinerario personal del escritor con la disolución de un orden cultural que creyó estable. El enfoque combina nostalgia civilizatoria y lucidez ante el exilio. Funciona como crónica moral de la primera mitad del siglo XX.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Magallanes, de Stefan Zweig, este libro parte de las memorias de un europeo y no de un solo nombre propio. María Estuardo: 263 centra su título en María Estuardo, frente al mundo de ayer de este volumen.",
+      "texto": "Frente a Momentos estelares de la humanidad, que recorta instantes ajenos en miniaturas, aquí el eje es la continuidad de una sola vida golpeada por el siglo. Conserva la prosa de Stefan Zweig, con mayor peso autobiográfico.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788494966859",
-        "isbn-9788415689294"
+        "isbn-9788495359926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cefe00b2e16a903",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "156bf1cbe199b808",
+  "origen": "gemini-web"
 }

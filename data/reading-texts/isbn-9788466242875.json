@@ -4,41 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita resolver dudas de sinónimos, antónimos y parónimos en castellano y quiere una obra de consulta rápida. Diccionario Básico de Sinónimos, Antónimos y Parónimos: 1, de Equipo Editorial, está incluido en guías y referencia y no encaja con quien busca traducción o mitología.",
+      "texto": "Interesa a lectores que quieren dominar mejor el español distinguiendo palabras que significan lo mismo. El volumen de 448 páginas añade las que expresan ideas opuestas y las semejantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 448 páginas en la edición de Libsa, se maneja bien como libro de mesa para consulta y anotaciones. Al figurar solo Tapa blanda, no hay versión para llevar entero en el móvil ni escucha.",
-      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diccionario Básico de Español-Francés e Francés-Español: 3, de Equipo Editorial, comparte autor y editorial Libsa pero aquel traduce entre español y francés y este trabaja significados afines dentro del castellano. Con Diccionario Básico de Español-Inglés e Inglés-Español: 4, de Equipo Editorial, la diferencia es el par de idiomas frente al enfoque en sinónimos, antónimos y parónimos.",
+      "texto": "Diccionario Básico de Español-Inglés e Inglés-Español busca el término exacto para traducir y comunicarse. Diccionario Básico de Español-Francés e Francés-Español añade etimología y ortografía en francés y español.",
       "evidencias": [
-        "autores",
-        "editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466242899",
-        "isbn-9788466242905"
+        "isbn-9788466242905",
+        "isbn-9788466242899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdcf96cd1354f44f",
+  "encargo": 2,
+  "fuente_hash": "1b789edbad091756",
   "origen": "meta-web"
 }

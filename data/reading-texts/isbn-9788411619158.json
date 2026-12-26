@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flores de piedra nº 04/05 (Novela gráfica), de Hisashi Sakaguchi, encaja con quien ya sigue esta serie gráfica de fondo histórico. El título lo identifica como el n.º 04/05 y el volumen suma 280 páginas, así que presupone lecturas anteriores. No encaja como primer tomo, ni con quien prefiera prosa sin dibujo o historias cerradas en un solo libro.",
+      "texto": "Cuarto tomo de cinco para quien sigue Flores de piedra desde el asedio partisano. Krilo está entre los cercados con 40.000 refugiados, mientras Tito busca cruzar el río Neretva bajo ataque de la Luftwaffe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 280 páginas ilustradas quedan protegidas para releer y coleccionar. Pesa más que un tomo flexible, pero se conserva mejor.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 14 años. Hay cerco militar, ataque aéreo sobre un puente en ruinas y persecución de Iván por la inteligencia alemana, en plena Segunda Guerra Mundial.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El coronel Meissner y las potencias del Eje aprietan el cerco mientras Iván busca a Moltovich, tesorero del antiguo Reino de Yugoslavia. La huida colectiva y la misión solitaria avanzan en paralelo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Flores de piedra nº 02/05: 2 (Manga Seinen), del mismo Hisashi Sakaguchi y anterior en la numeración que anuncia el título. Ikkyu Núm. 01: 1 comparte autor, pero cambia de serie y de personaje anunciado. Para seguir Flores de piedra conviene respetar el orden numérico antes que saltar a Ikkyu.",
+      "texto": "Ikkyu también es obra de Hisashi Sakaguchi y mira a la historia japonesa desde una biografía. Flores de piedra se desplaza a Yugoslavia, con partisanos, refugiados y el cruce del Neretva como eje bélico.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411612777",
-        "isbn-9791370520427"
+        "isbn-9791370520427",
+        "isbn-9791370520434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "983efc3986dc907a",
+  "encargo": 2,
+  "fuente_hash": "6ae670a85eaeedce",
   "origen": "meta-web"
 }

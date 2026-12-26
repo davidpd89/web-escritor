@@ -4,46 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coraline (edición ilustrada) encaja con lectores infantiles que buscan fantasía con elementos de terror y aventuras. La combinación de estos géneros permite distinguirla de las lecturas infantiles centradas únicamente en el humor o las situaciones cotidianas. Sus 176 páginas ofrecen una extensión contenida, aunque la presencia del terror puede resultar incómoda para lectores sensibles a ese género.",
+      "texto": "Niños de 9 a 12 años que toleren terror fantástico seguirán a Coraline tras la decimocuarta puerta. Neil Gaiman plantea otra casa con otra madre y otro padre que quieren retenerla.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Coraline (edición ilustrada) es una edición en tapa dura publicada por Salamandra el 14 de octubre de 2021. Cuenta con 176 páginas en castellano y acredita a Neil Gaiman y Aurélie Neyret. Su principal rasgo distintivo es la presentación ilustrada indicada en el título, combinada con una encuadernación de tapa dura.",
+      "texto": "Aurélie Neyret ilustra esta edición de Salamandra traducida por Raquel Vázquez. El formato grande de 176 páginas da peso visual a la casa parecida, los espejos y las almas perdidas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "traduccion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Coraline (edición ilustrada) puede elegirse en tapa dura, Kindle o audiolibro según la forma de lectura. La tapa dura corresponde a la edición ilustrada de Salamandra, con 176 páginas, y permite conservar el volumen físico. Kindle facilita la lectura en dispositivos compatibles, mientras que el audiolibro permite escuchar la obra sin depender de la lectura en pantalla o papel.",
+      "modulo": "edad_y_formato",
+      "texto": "Coraline encaja entre los 9 y los 12 años por su mudanza, sus catorce puertas y su pasadizo secreto. Sus 176 páginas ilustradas sostienen una lectura autónoma con escenas escalofriantes.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coraline (edición ilustrada) puede compararse con Biblioteca vertigo the sandman 02. casa de muñecas por la autoría compartida de Neil Gaiman. También tiene un vínculo con Los diarios de Cereza 1 - El zoo petrificado, en el que participa Aurélie Neyret. La diferencia está en el enfoque identificado para Coraline (edición ilustrada): combina fantasía, terror y aventuras dentro de una obra dirigida al público infantil.",
+      "texto": "Los diarios de Cereza 1 - El zoo petrificado comparte ilustradora, Aurélie Neyret, pero Cereza tiene 10 años y sueña con escribir. Biblioteca vertigo the sandman 02. Casa de muñecas es Neil Gaiman en cómic adulto de Sandman 9-16.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370582050",
@@ -53,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b687b1f51ac8f044",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ff88ab9db00f68f6",
+  "origen": "meta-web"
 }

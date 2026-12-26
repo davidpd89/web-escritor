@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Jordi Sierra i Fabra y Carlos Romeu Muller en cómic y novela gráfica juvenil; menos con quien busca novela larga sin viñetas. ¡Qué fuerte! (Biblioteca Planeta) cuenta con 176 páginas y se lee como cómic, no como narrativa extensa.",
+      "texto": "Para lectores a partir de 14 años en edad del pavo, Jordi Sierra i Fabra y Carlos Romeu Muller dan pistas y consejos. Sortear diálogos difíciles con familia, profes y carrozas usando vista, labia y morro centra el cómic.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años encaja por vivencias diarias peliagudas con familia y profesores que se quieren evitar. El tono busca salirte con la tuya surfeando situaciones, más picaresco que normativo para adolescentes.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pistas, consejos y soluciones para adolescencia se presentan como modo de evitar diálogos desagradables. Chico o chica encuentra salidas con labia ante familia, profes y carrozas en 176 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 176 páginas manejables para llevar a clase o guardar en mochila. La edición de Planeta Cómic en tapa blanda facilita la lectura visual sin depender de pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El asesinato de la profesora de lengua (LECTURAS TOP - Juvenil) y con El asesinato del profesor de matemáticas (LECTURAS TOP - Juvenil), ambos de Jordi Sierra i Fabra en el catálogo. ¡Qué fuerte! (Biblioteca Planeta) se distingue al estar firmada junto a Carlos Romeu Muller y presentarse como cómic, mientras los otros dos son lecturas juveniles en prosa.",
+      "texto": "Gasolina en las venas pone a Paco, 15 años, en barrio de hermanos y traidores, novela dura frente a consejos. La escritora invisible sigue a Carolina becaria en cadena de radio, ya en trabajo adulto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414362839",
-        "isbn-9788414362846"
+        "isbn-9788414073452",
+        "isbn-9791399213232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09969ff039d0e35c",
+  "encargo": 2,
+  "fuente_hash": "861d231c29fb26a2",
   "origen": "meta-web"
 }

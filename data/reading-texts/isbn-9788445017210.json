@@ -4,42 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gustará a lectores juveniles y coleccionistas de Tolkien que quieren El hobbit con arte del propio autor. Bilbo sale de su agujero con Gandalf y enanos hacia el tesoro de Smaug.",
+      "texto": "Desde los 10 años, El hobbit ofrece una aventura fantástica a lectores interesados en dragones, viajes y tesoros. Bilbo abandona su hogar junto a Gandalf y varios enanos para participar en una expedición relacionada con las riquezas de Smaug. La historia funciona como antecedente narrativo de El Señor de los Anillos.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El hobbit está recomendado a partir de los 10 años y presenta peligros propios de una aventura fantástica. La expedición de Bilbo implica enfrentarse a un dragón descrito como especialmente peligroso y participar en una conspiración para conseguir su tesoro. Sus 448 páginas requieren cierta soltura lectora, aunque la obra nació como un relato para los hijos de Tolkien.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Preludio de El Señor de los Anillos, cuento clásico publicado en 1937 y escrito para sus hijos, mezcla comodidad hobbit y conspiración enana. Dragón enorme y peligroso marca el objetivo del viaje.",
+      "texto": "Bilbo pasa de la tranquilidad de su agujero hobbit a una expedición organizada por Gandalf y un grupo de enanos. El objetivo de recuperar el tesoro de Smaug introduce el peligro y rompe su existencia habitual. La novela combina el viaje fantástico con el contraste entre la comodidad del protagonista y las exigencias de una aventura extraordinaria.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Más de 50 bocetos, dibujos, pinturas y mapas de Tolkien se reproducen por primera vez reunidos, con texto completo a dos colores. Estampaciones, cinta, taco pintado y dos mapas a color completan 448 páginas.",
+      "texto": "El hobbit incorpora más de 50 ilustraciones originales de J. R. R. Tolkien, incluidos bocetos y mapas que no habían aparecido juntos en el libro. El texto completo está impreso a dos tintas y la edición añade dos mapas en color. La tapa dura incluye estampaciones, cinta de lectura y cantos pintados.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Comunidad del Anillo. Ilustrado por Alan Lee (NE revisada) abre la aventura épica posterior con ilustración de Alan Lee. El hobbit vuelve antes, con Bilbo, Gandalf, enanos y dragón Smaug, en cuento publicado en 1937. Aquí ilustra el propio Tolkien, con más de 50 piezas y texto a dos colores.",
+      "texto": "El hobbit y El Señor de los Anillos pertenecen al mismo universo fantástico, pero ofrecen recorridos narrativos diferentes. La aventura de Bilbo parte de una expedición para recuperar el tesoro de Smaug; El Señor de los Anillos continúa el mundo presentado por Tolkien mediante una narración épica más extensa. Ambas obras cuentan con ediciones ilustradas.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445017319"
+        "isbn-9788445018538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "54a5973117738e00",
-  "origen": "meta-web"
+  "fuente_hash": "66f7a3fb19a56cf3",
+  "origen": "copilot-web"
 }

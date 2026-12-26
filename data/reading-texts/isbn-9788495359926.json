@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catorce miniaturas históricas dan forma a las 312 páginas de Stefan Zweig en Editorial Acantilado. Ensayo e historia son los ámbitos editoriales, con publicación del 18 de julio de 2012 y solo tapa blanda. La estructura en catorce piezas lo diferencia de Américo Vespucio: Relato de un error histórico: 94, centrado en Américo Vespucio.",
+      "texto": "Catorce estampas en 312 páginas para lectores que prefieran la historia articulada en episodios de alto voltaje. Stefan Zweig abarca desde Constantinopla en 1453 hasta 1917, traducido por Berta Vias Mahou. Permite lecturas sueltas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "autores",
-        "editorial",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Selecciona hitos dispares —imperios, partituras, indultos y revoluciones— para mostrar cómo un instante condiciona décadas. El tratamiento privilegia el drama humano antes que el exhaustivo aparato de archivo. Encadena escenas breves centradas en el giro.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Américo Vespucio: Relato de un error histórico: 94 se concentra en Américo Vespucio, frente a las catorce miniaturas de este volumen. Momentos estelares de la humanidad (NO FICCIÓN) comparte autor, Stefan Zweig, y parte principal del nombre.",
+      "texto": "Frente a El mundo de ayer, que sostiene una memoria continua de época, aquí el relato se fragmenta en golpes aislados. Comparte el talento de Stefan Zweig para el retrato, con estructura de antología.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788441442030",
-        "isbn-9788419990211",
-        "isbn-9788418933530",
-        "isbn-9788417346508"
+        "isbn-9788495359490"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22052d570421b6ba",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ee9739dd18f43267",
+  "origen": "gemini-web"
 }

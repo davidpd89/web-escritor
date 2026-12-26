@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cada seis meses interesa a lectores juveniles de romances fantásticos donde el amor desafía las reglas de la realidad. Hana conoce a Ro durante un verano que termina con una desaparición inexplicable. Cuando despierta el 31 de agosto, descubre que nadie recuerda a la chica de la que se ha enamorado, lo que convierte su relación en un misterio sobre la existencia y la memoria.",
+      "texto": "Desde 14 años, para lectoras de amor de verano que desaparece de la memoria de todos menos una. Hana, medio coreana y repartidora del wok familiar, conoce a Ro entre pelea y piano electrónico.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La desaparición de Ro borra cualquier rastro de su existencia y elimina los recuerdos que los demás conservaban de ella. Cada seis meses plantea un romance atravesado por una anomalía que convierte a Hana en la única testigo de una relación compartida. El contraste entre un verano cotidiano y la pérdida absoluta de Ro sostiene el misterio sobre la memoria y la identidad.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desaparición inexplicable de Ro, a quien nadie recuerda salvo Hana, se trata con delicadeza desde 14 años. No hay terror gráfico: duele despertar tras 31 de agosto y comprobar que todo rastro de ella se borró.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Existir solo seis meses al año convierte romance normal y torpe en pregunta por permanencia. Supermercado, baño sucio y ocho plantas con nombre anclan lo fantástico en lo cutre cotidiano.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de ghosting para principiantes y Cada seis meses presentan relaciones amorosas alteradas por fenómenos sobrenaturales. En la primera, Angie muere y permanece como fantasma en el piso de Delia. En la segunda, Ro desaparece de la realidad y de la memoria ajena, dejando a Hana como única persona capaz de recordar su relación.",
+      "texto": "Manual de ghosting para principiantes deja a Angie como fantasma tras caer por escaleras. Cada seis meses borra a Ro del mundo y deja a Hana sola recordándola.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cbb37fa817b89842",
-  "origen": "copilot-web"
+  "fuente_hash": "13d355e58d2c61b5",
+  "origen": "meta-web"
 }

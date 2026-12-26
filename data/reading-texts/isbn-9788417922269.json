@@ -4,52 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en The Crazy Haacks y en las propuestas de entretenimiento relacionadas con el juego. Su extensión de 16 páginas responde mejor a la búsqueda de una actividad breve que a la de una novela infantil extensa.",
+      "texto": "Para niños desde 7 años que sigan a The Crazy Haacks y prefieran competir con cartas a leer una historia. Cada jugador intenta ser el primero en llegar al millón de suscriptores acumulando cartas de éxito y haciendo crecer su canal hasta el botón de oro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La publicación de The Crazy Haacks está concebida como una propuesta de juego infantil en castellano, más cercana al entretenimiento que a la lectura narrativa. Sus 16 páginas permiten reservarla para momentos breves de ocio, como una tarde en casa, un desplazamiento o una pausa entre actividades. Su reducida extensión también permite que un adulto acompañe al pequeño durante su utilización sin dedicar una sesión prolongada.",
+      "texto": "Se juega bien cada carta para acumular éxito y avanzar hacia el millón de suscriptores antes que los contrincantes. Las cartas de fail se lanzan a los rivales para que se queden sin internet o su vídeo se vea borroso, frenando su canal mientras crece el propio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Montena tiene 16 páginas, por lo que su volumen es considerablemente menor que el de un libro infantil convencional. El soporte impreso permite pasar las páginas y compartir la publicación durante el juego sin recurrir a pantallas. Su escaso grosor facilita guardarla en una mochila, aunque la cubierta flexible ofrece menos protección frente a dobleces que una encuadernación rígida.",
+      "modulo": "edad_y_formato",
+      "texto": "Dieciséis páginas en formato juego desde 7 años sirven para partida de cartas, no lectura seguida. Suscriptores, internet y botón de oro se entienden sin conocer canal en detalle.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la finalidad recreativa con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores). Mientras este último propone resolver enigmas breves, la publicación de The Crazy Haacks presenta una propuesta de juego vinculada a sus creadores.",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos propone enigmas para detectives. Cookids junta cartas para formar galletas y superar retos de cocina, frente a cartas fail y millón de suscriptores.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419982919"
+        "isbn-9788419982919",
+        "isbn-9788448045784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02314ec65e685cb3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c3a989a49071f29f",
+  "origen": "meta-web"
 }

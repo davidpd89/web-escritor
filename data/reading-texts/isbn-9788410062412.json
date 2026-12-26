@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores jóvenes que siguen a Fátima Navarro Mena tienen aquí El círculo de las perlas en su 2ª edición. El círculo y las perlas del título marcan el motivo central que anuncia la obra de Platero Editorial.",
+      "texto": "Desde los 15 años, quien lee fantasía de misión y grupo dispar sigue a Ulker Dolpac, criminal famoso, en 322 páginas. Debe cruzar mar Áureo hasta Itnass por un objeto valioso, con arquera, ladrón, asesino, guerrera, general y erudito, mientras Dalan investiga asesinatos en Amarist.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fátima Navarro Mena aparece en Platero Ediciones con El círculo de las perlas (2ª edición), fechado el 2025-04-24. Esta segunda edición en castellano suma 322 páginas, va en tapa blanda y lleva el ISBN 9788410062412. Kindle y audiolibro no figuran como alternativas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 15 años para una misión a Itnass, imperio regido por gobernador cruel y sanguinario. Hay asesino letal entre acompañantes y asesinato de monjas y una joven investigado en Amarist por Dalan, guardia del conde Ribeden, con crimen cada vez más oscuro.",
       "evidencias": [
-        "autores",
-        "edicion",
-        "titulo",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Arquera infalible, ladrón astuto, guerrera misteriosa, general rudo y noble erudito acompañan a Ulker. En paralelo, Dalan sirve al conde Ribeden y el crimen se vuelve oscuro y enrevesado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paty Centella y el círculo de las hadas (Astor Jr), de Antonio Sánchez-Escalonilla, también pone un círculo en el título, el de las hadas. El círculo de las perlas (2ª edición), de Fátima Navarro Mena, lo forma con perlas.",
+      "texto": "Starside (Starside 1) anuncia dragones, dioses, enemies to lovers y muerte en su arranque de serie. El círculo de las perlas reparte peligro entre mar Áureo, Itnass de gobernador sanguinario y asesinato de monjas en Amarist, con romance añadido a aventuras y grupo dispar.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413685786"
+        "isbn-9791387949044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c082c5165603416",
+  "encargo": 2,
+  "fuente_hash": "2eea34d99d0c6837",
   "origen": "meta-web"
 }

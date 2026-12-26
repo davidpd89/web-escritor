@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nuevo Teatro Crítico De Emilia Pardo Bazán... se sitúa en el ámbito del ensayo y la historia, según la clasificación editorial. Es una lectura vinculada a la producción no narrativa de Emilia Pardo Bazán, publicada en esta edición de Legare Street Press con 292 páginas.",
+      "texto": "Ensayos críticos de Emilia Pardo Bazán interesan a lectores de literatura española e internacional. Recorre desde Cervantes hasta Tolstoi en colección del siglo XIX de 292 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Emilia Pardo Bazán examina literatura española e internacional en ensayos críticos que van de Cervantes a Tolstoi. El recorrido de 292 páginas funciona como historia literaria a través de juicios de una autora del siglo XIX, no como repertorio de relatos.",
+      "evidencias": [
         "autores",
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo de feminismo (Serie Great Ideas) permite comparar otra obra de Emilia Pardo Bazán con Nuevo Teatro Crítico De Emilia Pardo Bazán... Ambos títulos remiten a su producción escrita, pero el primero identifica expresamente el feminismo como asunto central, mientras que el segundo se presenta editorialmente como ensayo e historia.",
+      "texto": "Sud-Exprés y otros relatos reúne ocho cuentos ferroviarios de Emilia Pardo Bazán con intriga y humor. Nuevo Teatro Crítico cambia ficción por ensayos sobre literatura española e internacional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788430629152"
+        "isbn-9791399280838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "548c083093e7b2e4",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "45f0bf3bffa4f799",
+  "origen": "meta-web"
 }

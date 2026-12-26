@@ -1,46 +1,39 @@
 {
   "id": "isbn-9788418504839",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álex Chico escribe Geografía escrita: 18 en 296 páginas entre ensayo, poesía y viajes. Quien busque desplazamiento contado con mirada literaria encuentra aquí ese cruce, no una guía práctica.",
+      "texto": "El Buenos Aires de Roberto Arlt y la Lisboa de Pessoa interesarán a lectores de ensayo y geografía literaria. Álex Chico recorre territorios vinculados a escritores para estudiar cómo influyen los lugares en la escritura y la memoria. El itinerario incluye también espacios históricos como el cementerio de Yuste y Auschwitz.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Geografía escrita: 18, de Álex Chico, salió en tapa blanda de Candaya el 2025-07-15. Son 296 páginas en castellano entre ensayo y viajes, sin otra presentación en los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre territorio y literatura organiza un recorrido que pasa por Berlín, Paraguay, Quito y Guayaquil. Álex Chico conecta escritores y paisajes con recuerdos personales y experiencias históricas. Su enfoque entiende el viaje como desplazamiento físico y también como una forma de recuperar lugares mediante la lectura y la imaginación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de viajar sin moverse del sitio: Atlas de viajes reales e imaginarios (Paisaje mini), de Hilario J. Rodríguez, plantea el viaje desde el atlas y lo imaginario. La vida entremedias: Un diario balcánico, de Marc Casals, adopta en cambio forma de diario y territorio balcánico.",
+      "texto": "Regiones imaginarias comparte con Geografía escrita la exploración de lugares relacionados con la literatura. El primero busca sobre el terreno escenarios nacidos en los libros, mientras Álex Chico estudia ciudades y territorios reales vinculados a autores como Pessoa y Roberto Arlt. La memoria personal tiene mayor presencia en este último recorrido.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387687229",
-        "isbn-9791399128451"
+        "isbn-9788412433920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "392103f2c0747adc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8af34923aaea453e",
+  "origen": "copilot-web"
 }

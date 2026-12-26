@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos de Roald Dahl que quieren una recopilación amplia para leer cuento a cuento durante semanas. Cuentos completos, en Alfaguara, suma 936 páginas, extensión de volumen de referencia en casa. No encaja con quien busca un libro infantil breve ni con quien quiere terminarlo en pocas sesiones.",
+      "texto": "Compendio integral para seguidores del cuento mordaz y los giros secos de Roald Dahl. Reúne 936 páginas con traducción de Carmelina Payá y participación de Elvira Lindo. Alfaguara lo edita en tapa blanda, bolsillo, Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
+        "traduccion",
+        "otros_papeles",
+        "sinopsis_editorial",
         "editorial",
-        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alternar fantasía sombría con realismo filoso define un repertorio que ha atraído a cineastas como Steven Spielberg y Quentin Tarantino. El conflicto suele descansar en trampas morales y desenlaces imprevistos. Su densidad invita a lecturas espaciadas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Alfaguara, así que sus 936 páginas forman un volumen grueso pensado sobre todo para leer en casa. En papel se puede abrir por un relato concreto y marcar favoritos. No consta Kindle ni audiolibro para llevar esa recopilación en el móvil.",
+      "modulo": "esta_edicion",
+      "texto": "Primera reunión en un solo tomo que incorpora inéditos en español bajo traducción de Carmelina Payá. Alfaguara presenta la tapa blanda de 936 páginas con 15.21 × 5.74 × 23.98 cm y 1380 g. Dispone además de bolsillo, Kindle y audiolibro.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Juan y la habichuela mágica, de Roald Dahl, por compartir autor. Se diferencia porque Cuentos completos reúne relatos en 936 páginas y aquel título se centra en Juan y la habichuela.",
+      "texto": "A diferencia de Las riquísimas recetas repulsivas de Roald Dahl, enfocada en cocina infantil, aquí domina la narrativa breve para adultos. Se aparta de Juan y la habichuela mágica por su amplitud antológica y su filo irónico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419688217",
         "isbn-9791388277030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "845cd639aaa1135d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c368b6939acaaba7",
+  "origen": "gemini-web"
 }

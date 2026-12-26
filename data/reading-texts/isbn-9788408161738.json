@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta primera aventura espacial puede atraer a lectores infantiles interesados en misiones de rescate y protagonistas jóvenes. Milo y Lina Graf deben atravesar territorios peligrosos para recuperar a sus padres, capturados por las fuerzas imperiales, en una narración de 96 páginas.",
+      "texto": "De 7 a 9 años, La huida interesa a niños que quieren iniciarse en las aventuras espaciales de Star Wars mediante una novela breve. Milo y Lina Graf emprenden un viaje para rescatar a sus padres, secuestrados por fuerzas imperiales. Sus 96 páginas ofrecen un conflicto familiar directo dentro de un escenario de ciencia ficción.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas",
-        "genero_amazon"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Milo y Lina Graf protagonizan una aventura de 96 páginas en tapa blanda, recomendada para lectores de 7 a 9 años. El volumen mide 13 × 19 centímetros y presenta una narración breve centrada en el rescate de sus padres. La extensión permite seguir una misión espacial sin afrontar una novela de gran tamaño.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Transformers / regreso al futuro: 1 comparte con Star Wars. Aventuras en el espacio salvaje. La huida la presencia de peligros vinculados a fuerzas enemigas. El primero introduce una máquina temporal que despierta el interés de los Decepticons, mientras el segundo desarrolla una misión espacial de rescate familiar.",
+      "texto": "Star Wars. The High Republic: Tormenta Creciente también desarrolla una aventura espacial con amenazas galácticas, pero presenta un conflicto político y militar más amplio. Star Wars. The High Republic nº 02 utiliza el formato de cómic para narrar combates jedi. La huida concentra su historia en dos hermanos que buscan rescatar a sus padres.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467948011"
+        "isbn-9788411121354",
+        "isbn-9788411121156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "19ab79e406827d24",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b0ed902e5f337e20",
+  "origen": "copilot-web"
 }

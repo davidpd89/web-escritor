@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sammy 1976-1978 encaja con quien busque cómic de aventuras y humor firmado por Berck y Raoul Cauvin. Sus 160 páginas dan para una lectura gráfica completa, con el tramo de años indicado en el propio título. Quien prefiera una novela solo en texto o un ensayo encontrará un formato visual muy distinto.",
+      "texto": "Los aficionados al cómic humorístico de aventuras encontrarán tres misiones protagonizadas por los guardaespaldas Sammy y Jack. Sus encargos incluyen proteger una explotación petrolífera, infiltrarse entre delincuentes disfrazados de vampiros y defender a un magnate de su sobrino.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, en edición de Fuera Borda de 2023, con 160 páginas. En un cómic, esa cubierta ayuda a proteger las páginas al guardarlo, prestarlo o regalarlo. Si se busca leer en tableta o móvil, la lista de formatos recoge únicamente el volumen físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Los encargos profesionales de los protagonistas desembocan en situaciones disparatadas relacionadas con robos, ambiciones económicas y disputas hereditarias. La estructura reúne aventuras diferenciadas y añade materiales complementarios dedicados a la trayectoria gráfica de Berck.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Sammy 1978-1981, de Raoul Cauvin, porque continúa el tramo de años que marca Sammy 1976-1978. También se acerca a Casacas azules 2011 - 2013 por la presencia de Raoul Cauvin en la autoría. La diferencia práctica está en el personaje y el periodo que anuncia cada título, además de la firma compartida de Berck en este volumen.",
+      "texto": "Casacas azules 2011 - 2013 comparte el recurso de encomendar misiones complicadas a una pareja de protagonistas. Allí los personajes deben conseguir caballos mediante una operación militar encubierta, mientras que Sammy desarrolla sus enredos alrededor de encargos de protección e infiltración.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419740694",
-        "isbn-9788410390188"
+        "isbn-9788419740694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "310c05d7003c1739",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7b062e351cd19079",
+  "origen": "chatgpt-web"
 }

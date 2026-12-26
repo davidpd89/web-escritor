@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nuevo desorden mundial (Cómic | Novela gráfica), de Pablo Ríos, encaja con quien busca cómic y novela gráfica sobre poder y política en clave de humor y con 128 páginas. No encaja con quien quiere narrativa sin viñetas.",
+      "texto": "La sátira de dirigentes internacionales atraerá a lectores interesados en la política que prefieran la caricatura al análisis institucional. Pablo Ríos observa comparecencias, discursos y declaraciones de figuras como Trump, Putin, Merkel y Rajoy. El humor nace de exagerar sus comportamientos públicos y exponer las contradicciones de quienes ejercen el poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa dura con 128 páginas, que protege mejor la relectura y el regalo, y también en Kindle para llevarlo en el móvil. La edición de Sapristi en tapa dura aporta cuerpo al dibujo, mientras el Kindle aligera el transporte.",
+      "modulo": "encaje_documentado",
+      "texto": "Los principales mandatarios de la época protagonizan una crónica gráfica construida a partir de sus intervenciones públicas. La pregunta sobre si los ciudadanos merecen a sus gobernantes introduce una mirada irónica hacia el poder. La caricatura convierte gestos, declaraciones y actitudes políticas en situaciones ridículas, sin limitarse a un único país.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con Corrupcionario: Diccionario en viñetas de corrupción española (Random Cómics), Nuevo desorden mundial (Cómic | Novela gráfica) comparte el uso de viñetas para tratar política española y el tono satírico. La diferencia está en el enfoque: diccionario frente a relato gráfico unitario de 128 páginas.",
+      "texto": "Corrupcionario también utiliza viñetas para cuestionar la vida política, pero concentra su crítica en la corrupción española y adopta una estructura de diccionario. Nuevo desorden mundial amplía el escenario a dirigentes internacionales y basa sus caricaturas en discursos y apariciones públicas. Ambos ofrecen humor político, con distinto alcance geográfico y enfoque.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788417247003"
@@ -37,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8af1e7c4984e2763",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "74cc5ae9a1e0f80f",
+  "origen": "copilot-web"
 }

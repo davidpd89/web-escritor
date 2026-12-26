@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chusita Fashion Fever firma Esto no es un libro de sexo (No ficción juvenil), dirigido al público juvenil según su colección. Sus 160 páginas tratan el sexo desde la no ficción juvenil que anuncia el subtítulo.",
+      "texto": "Jóvenes de 16 a 17 años que buscan respuestas francas sobre sexualidad y relaciones hallarán 160 páginas en Molino. Chusita Fashion Fever combina consulta directa con ilustraciones de María Llovet.",
       "evidencias": [
         "autores",
+        "edad_recomendada",
+        "editorial",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Molino ofrece Esto no es un libro de sexo (No ficción juvenil) en tapa blanda de 160 páginas y en Kindle. La elección queda entre el ejemplar impreso de Molino y la edición digital.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Responde dudas prácticas —anticoncepción, orientación, anatomía y placer— mediante viñetas y tono desenfadado. El enfoque evita el sermón y prioriza la conversación abierta.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De todo un Paco presenta... ¿Por qué Spiderman es pobre? (y otras movidas con capa): Manual de bolsillo para superhéroes (No ficción juvenil), de Paco Hernández, comparte No ficción juvenil con Esto no es un libro de sexo (No ficción juvenil). Su tema de superhéroes se aleja del sexo que trata Chusita Fashion Fever.",
+      "texto": "Comparte vocación de consulta juvenil sin solemnidad con De todo un Paco presenta... ¿Por qué Spiderman es pobre?, centrado en cultura pop. Esto no es un libro de sexo lleva ese registro a la intimidad y el cuerpo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788427238145"
@@ -37,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e43e6b2bec6fa445",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "67a7834007ada49b",
+  "origen": "gemini-web"
 }

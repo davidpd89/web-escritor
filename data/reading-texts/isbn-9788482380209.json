@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cydno de Mytilene es el autor que consta en Canciones lesbianas (Sin coleccion), clasificado en Poesía y también en romance por Libsa. La edición suma 160 páginas y fecha de 1 de febrero de 2000.",
+      "texto": "Dirigido a lectores de poesía breve y curiosos por ediciones de catálogo que busquen 160 páginas en tapa blanda. Libsa reúne piezas atribuidas a Cydno de Mytilene en un volumen ligero de 159 g y 10,92 × 18,42 cm. Conviene si se quiere un recorrido conciso sin aparato crítico extenso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Articula composiciones líricas asociadas a Agata Afrodita con ilustraciones y medidas de 20 × 12 cm en su referencia editorial. Plantea una lectura fragmentaria y recogida, centrada en el pulso breve antes que en una secuencia narrativa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la deriva (Eria), de Bartolomé Ferrando, aparece junto a Canciones lesbianas (Sin coleccion) en el catálogo afín. La diferencia visible está en la autoría, Cydno de Mytilene frente a Bartolomé Ferrando, y en la marca Sin coleccion de Libsa.",
+      "texto": "Canciones de una perdida aborda la caída y el desengaño desde una voz lírica moderna, mientras este tomo reúne breves piezas de estirpe clásica. Ana Cecilia gira en torno a un amor inaccesible, frente a una selección de 160 páginas con ilustraciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387753757"
+        "isbn-9791399242935",
+        "isbn-9780557047512",
+        "isbn-9781409227274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8061f19b9e25c379",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c229347d5c65e11a",
+  "origen": "gemini-web"
 }

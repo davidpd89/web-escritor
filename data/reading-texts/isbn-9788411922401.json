@@ -3,35 +3,42 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Edición con prólogo de Julio E. Tudela Hernández y ejemplos de empresas y mercados desarrollados con Python reproducibles. Recorre Fisher, Lynch, Buffett, Greenwald, Dorsey y O’Neil en partes sucesivas.",
+      "modulo": "para_quien",
+      "texto": "Inversores en crecimiento que confunden crecer rápido con invertir bien tienen aquí el criterio central. Oscar F. Bustinza Sanchez lo aplica a Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia y Tesla, las 7 Magníficas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Julio E. Tudela Hernández firma el prólogo de esta edición de Esic Editorial del 11 de febrero de 2026. Los ejemplos de empresas y mercados se desarrollan con Python para poder reproducir los análisis.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Métodos para identificar y cuantificar ventaja competitiva, fosos de castillo en palabras de Warren Buffett, sirven para seleccionar inversiones. Análisis fundamental cualitativo-cuantitativo se aplica a estrategia y beneficios protegidos.",
+      "texto": "Philip Fisher, Peter Lynch, Warren Buffett, Bruce Greenwald, Pat Dorsey y William J. O’Neil estructuran las partes del recorrido. Sirve para identificar y cuantificar fosos competitivos y trasladar ese juicio a la selección de inversiones.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dirección estratégica también usa casos reales actuales, Tesla, Pfizer-Biontech, Iberdrola o Grifols, en 24 casos prácticos. Acelera tu funnel b2b con IA se va a captación, conversión y retención de clientes.",
+      "texto": "Dirección estratégica trabaja con 24 casos prácticos de empresas como Tesla o Pfizer-Biontech, con un planteamiento más amplio de gestión. Aquí el hilo es único, la ventaja competitiva, y se lee desde autores clásicos de la inversión en crecimiento.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411922784"
+        "isbn-9788433031921"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "773219a1f0e042bf",

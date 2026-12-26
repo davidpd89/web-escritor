@@ -1,48 +1,48 @@
 {
   "id": "isbn-9788412837681",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Henri Meschonnic une rima y vida en La rima y la vida, publicado por Mármol-izquierdo. Las 420 páginas indican un desarrollo extenso de esa relación, con fecha 2025-09-23. Quien busque un ensayo breve sobre la rima encuentra aquí, en cambio, un volumen de esa extensión.",
+      "texto": "La rima y la vida interesa a investigadores de lingüística y traducción que desean estudiar la relación entre lenguaje y creación. Henri Meschonnic cuestiona las teorías que separan lengua y discurso. Su propuesta vincula el pensamiento con la actividad poética y sitúa la traducción en el centro del problema.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mármol-izquierdo edita La rima y la vida, de Henri Meschonnic, en tapa blanda. Son 420 páginas en castellano, con fecha 2025-09-23. Los formatos disponibles recogen solo esa edición impresa de 420 páginas.",
+      "modulo": "esta_edicion",
+      "texto": "La rima y la vida presenta el ensayo de Henri Meschonnic traducido por LUIS DEL MÁRMOL. El volumen contiene 420 páginas dedicadas a la teoría del lenguaje, la traducción y la creación poética. Se publica en tapa blanda bajo el sello Mármol-izquierdo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La traducción aparece como una cuestión inseparable de cualquier teoría del lenguaje. Henri Meschonnic cuestiona la división entre lengua y discurso y entiende la creación poética como una forma de pensamiento. El ensayo propone reconsiderar cómo surgen las ideas cuando el lenguaje se aborda desde esa actividad creadora.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compasión: Historia de un sentimiento, de Antonio Prete, toma un sentimiento como objeto histórico. El efecto Nabokov: Leyendo en el Final de Partida, de Sigi Jöttkandt, se ancla en Nabokov, mientras Henri Meschonnic parte de la rima.",
+      "texto": "La rima y la vida y Leer con cuidado reflexionan sobre cómo interpretamos distintas formas de expresión. Henri Meschonnic estudia la traducción y la relación entre lengua, discurso y poética; Éric Méchoulan amplía la lectura a imágenes, grabaciones y situaciones. Ambos examinan el sentido más allá de una comprensión limitada del texto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399156638",
-        "isbn-9791399156645"
+        "isbn-9788412538762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02cf485aeeb4d9b9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0fb186f050be7a63",
+  "origen": "copilot-web"
 }

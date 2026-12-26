@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para prelectores y primeros lectores que buscan álbum breve de 34 páginas como Un reino perfecto. No encaja con quien quiere antología poética extensa, porque es cuento infantil ilustrado.",
+      "texto": "De 5 a 9 años, Un reino perfecto interesa a niños que empiezan a comprender la exclusión mediante cuentos simbólicos. El rey Cuadrado IV impone restricciones a determinadas figuras geométricas. Cuadrados, rombos, rectángulos y triángulos permiten representar la desigualdad y la búsqueda colectiva de libertad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 34 páginas, Un reino perfecto se abre bien en regazo y pesa poco. En Kindle, también disponible, esas 34 páginas se ven en móvil y se llevan a cualquier sitio para lectura corta.",
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 5 a 9 años corresponde a un cuento breve de 34 páginas protagonizado por figuras geométricas. La prohibición impuesta por Cuadrado IV introduce un conflicto sobre discriminación y encierro. La representación mediante cuadrados, rombos y triángulos permite trabajar simultáneamente formas y convivencia.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Todo es canción: antología poética, de Alma Flor Ada, ambos son infantil de la misma autora en castellano, pero Un reino perfecto es álbum de relato breve y el otro antología poética. Frente a Pio Peep! Traditional Spanish Nursery Rhymes: Bilingual English-Spanish, comparte autora Alma Flor Ada, aunque uno es cuento breve y otro recopilación bilingüe de nanas.",
+      "texto": "Todo es canción comparte con Un reino perfecto la utilización de recursos literarios para trabajar conceptos educativos. La antología de Alma Flor Ada emplea poemas sobre números, animales y vocabulario; Un reino perfecto construye una historia sobre figuras geométricas y exclusión. El cuento añade un conflicto narrativo sobre libertad y desigualdad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780688160197",
         "isbn-9781631139581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcf7d445ae2ec7ae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8299de0976d2e8ef",
+  "origen": "copilot-web"
 }

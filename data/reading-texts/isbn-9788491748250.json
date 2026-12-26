@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores infantiles que siguen Capitán Tsubasa en su tomo 8 de 21 y buscan la final. Nankatsu abre el marcador ante Meiwa, aunque Tsubasa, Misaki y Wakabayashi se lesionan.",
+      "texto": "Desde 8 años, este volumen 8 de 21 es para quien avanza en orden y aún no ha llegado a los tomos 11 y 12. Yoichi Takahashi concentra en 336 páginas la final juvenil entre Nankatsu y Meiwa, con su equipo en grave aprieto.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "medidas_y_peso",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ocho años en adelante pueden con sus 336 páginas en tapa blanda o Kindle, en formato manga de 12,8 por 18 cm y 408 g. La extensión se sostiene en ataques en ambas áreas, marcador del Nankatsu y lesiones de Tsubasa, Misaki y Wakabayashi.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitán Tsubasa, 3 presenta el Campeonato Nacional con un partido de ensueño entre los dos equipos juveniles. Aquí ese duelo ya es final por la cima de Japón: ataques en ambas áreas, marcador abierto y tres lesionados dejan al conjunto en grave aprieto en 336 páginas.",
+      "texto": "Capitán Tsubasa nº 11/21 adelanta tres volúmenes y mantiene los nervios del partido entre magos del balón. Capitán Tsubasa, 3 ofrece el mismo cruce Nankatsu-Meiwa como partido de ensueño del Campeonato Nacional en otra edición shônen.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491748281",
         "isbn-9791043309878"
       ]
     }
@@ -26,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8fef6757ba0b368f",
+  "fuente_hash": "320e8cd89ede3406",
   "origen": "meta-web"
 }

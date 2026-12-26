@@ -4,43 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bohumil Hrabal, Igiaba Scego y Zadie Smith comparten autoría en La Ciudad (Ilustrados), de 128 páginas. Nórdica Libros lo incluye en narrativa contemporánea y novela juvenil. La ciudad como tema nominal y la condición de ilustrado marcan su propuesta frente a un libro de un solo autor.",
+      "texto": "Atractiva desde los 14 años para lectores de relatos breves que valoren el cruce entre prosa cosmopolita y estampa pintada. Reúne 128 páginas con traducciones de varios responsables y ocupó el nº 34080 en Ficción contemporánea el 26 de diciembre de 2026. Funciona por piezas sueltas.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
+        "traduccion",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nórdica Libros ofrece La Ciudad (Ilustrados) en tapa dura y también en Kindle. El impreso tiene 128 páginas; el título advierte de que es ilustrado, un rasgo ligado a esa presentación en papel. La salida en castellano es del 2024-10-28, con ISBN 9788410200104.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada a partir de 14 años, recorre tensiones cotidianas en metrópolis de distintos continentes sin violencia gráfica. La variedad de voces exige adaptarse a cambios bruscos de registro.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Conecta piezas de firmas como Zadie Smith o Bohumil Hrabal en torno a la experiencia de habitar grandes núcleos urbanos. El interés reside en el contraste de miradas más que en una trama común.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editada en tapa dura por Nórdica Libros, destaca por las acuarelas pintadas en escenarios reales por Leticia Ruifernández. Su formato de 19 × 2 × 12 cm prioriza el objeto ilustrado.",
+      "evidencias": [
+        "edicion",
         "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Señor Kafka: y otros cuentos (Otras Latitudes), de Bohumil Hrabal, comparte a uno de los autores de La Ciudad (Ilustrados). La diferencia está en la autoría compartida con Igiaba Scego y Zadie Smith y en el eje urbano del título.",
+      "texto": "Señor Kafka comparte la voz de Bohumil Hrabal y el cuento breve, pero concentra la lectura en un solo autor. Sobre la belleza desarrolla una novela coral de campus y familia sin formato de antología ilustrada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419320797"
+        "isbn-9788419320797",
+        "isbn-9788466377218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "724356fae104bcec",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3499cbb50116c662",
+  "origen": "gemini-web"
 }

@@ -1,34 +1,28 @@
 {
   "id": "isbn-9789568992743",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte de un peluquero, de Mario Valdivia, encaja con quien sigue misterio y thriller en novela de 314 páginas. No encaja con quien busque ensayo o infantil, porque su editorial lo incluye en misterio y su extensión es de novela adulta en tapa blanda.",
+      "texto": "Quienes prefieran novelas policíacas centradas en delitos aparentemente menores encontrarán una investigación del comisario Morante. El asesinato de un peluquero anciano amenaza con perderse entre los numerosos asuntos pendientes de la policía. La historia parte de esa escasa atención inicial para plantear un misterio criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Muerte de un peluquero está en tapa blanda y también en Kindle, con 314 páginas. La blanda sirve para lectura lineal y préstamo, mientras el Kindle permite llevarla en el móvil y ajustar tipografía. Ambos formatos cubren uso doméstico y movilidad sin necesidad de tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte violenta de un viejo peluquero llega a manos del comisario Morante en medio de una agenda policial saturada. El caso parece destinado a pasar inadvertido, lo que introduce una tensión entre la gravedad del crimen y la escasa atención que recibe. La novela utiliza ese contraste como punto de partida de su intriga.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El canal del ministro, Muerte de un peluquero, de Mario Valdivia, comparte autoría de Mario Valdivia y tono de misterio y thriller. Se diferencian en caso y extensión, uno centrado en un ministro y otro en un peluquero, con tramas independientes. Ambos se dirigen a lector adulto de novela negra.",
+      "texto": "El canal del ministro recupera a Oscar Morante y su equipo mediante un suceso que reactiva un pasado oculto. Muerte de un peluquero se concentra inicialmente en un asesinato que apenas destaca entre las obligaciones policiales. La primera plantea el peso de hechos anteriores; la segunda convierte la posible desatención de una víctima en el motor del misterio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789568992491"
@@ -37,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42bd5f0c26fbeb52",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "46b7b87e29086911",
+  "origen": "copilot-web"
 }

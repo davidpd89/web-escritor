@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Exigirá lectores de Dickens dispuestos a 1072 páginas contra el sistema judicial inglés. Esther Summerson comparte narración con un narrador anónimo que complementa y cuestiona su perspectiva.",
+      "texto": "Lectores de novelas extensas con distintas perspectivas narrativas encontrarán aquí una historia de misterio y conflictos judiciales. Esther Summerson comparte la narración con una voz anónima que complementa y, en ocasiones, cuestiona su interpretación de los acontecimientos.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "G. K. Chesterton introduce, Juan Camargo edita y Alberto Reyes traduce buscando fidelidad. Ese trío acompaña una novela de misterio y crítica a indiferencia social estricta.",
+      "modulo": "encaje_documentado",
+      "texto": "La intriga se desarrolla junto a una denuncia de la indiferencia social y de las deficiencias judiciales. La alternancia narrativa introduce diferencias de percepción que complementan o ponen en duda la interpretación de los acontecimientos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Casa desolada eterniza un pleito en Tribunal de la Cancillería de Londres neblinoso. Historia de dos ciudades pone Londres y París ante Revolución Francesa, fuera de juzgados ingleses.",
+      "modulo": "esta_edicion",
+      "texto": "Penguin Clásicos incorpora la traducción de Alberto Reyes, el trabajo editorial de Juan Camargo y una introducción de G. K. Chesterton. Estos materiales acompañan una novela de 1072 páginas presentada en formato de bolsillo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa desolada es otra edición de la misma novela, centrada en un litigio interminable. Historia de dos ciudades ofrece una aproximación diferente a los conflictos colectivos: desplaza la atención desde las deficiencias del sistema judicial hacia las consecuencias de la Revolución francesa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788416995905",
@@ -33,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1b5c5aa159f9d714",
-  "origen": "meta-web"
+  "fuente_hash": "7f47a3d81943c63d",
+  "origen": "chatgpt-web"
 }

@@ -4,46 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Batir las alas, de Carolina Calleja Martínez, es un poemario de 90 páginas en La Consentida Editorial. Quien busca poesía breve en castellano, con las alas como imagen del título, tiene extensión y editorial para decidir.",
+      "texto": "Interesa a lectoras de poesía breve sobre salir de una jaula. Carolina Calleja Martínez nombra en 90 páginas quién la encierra, cuándo y por qué, hasta que la niña termina y habla la mujer que empieza a batir las alas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encierro se dice desde dentro, con preguntas concretas sobre quién encierra y por qué, antes de abrirse a la mujer adulta. La jaula no es solo metáfora de tristeza: marca el punto donde la niña se acaba y empieza una voz propia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Batir las alas, de Carolina Calleja Martínez, está solo en tapa blanda de La Consentida Editorial. El poemario en castellano suma 90 páginas, lleva ISBN 9788410212039 y fecha 2024-03-25. Sin Kindle registrado, la opción es ese impreso breve de poesía.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Yo he visto el mundo con mis ojos miopes (Poesía), de Ana Martínez Pérez, pone la mirada en el título frente a las alas de Batir las alas. A solas, de María Jesús Martínez Ramos, reduce el título a una situación de soledad.",
+      "texto": "Aquello de lo que nunca pudimos hablar recorre caminos del amor y emociones extremas. A Nostalgia Dolores y todos mis amores se presenta como secreto entre amantes, frente a esta salida de la jaula.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410212756",
-        "isbn-9788410907539"
+        "isbn-9798218063627",
+        "isbn-9781329858305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "890db977de007204",
+  "encargo": 2,
+  "fuente_hash": "87ba3f174b976735",
   "origen": "meta-web"
 }

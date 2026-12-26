@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cafés parisinos de los años veinte y fiestas de San Fermín reúnen a jóvenes expatriados marcados por la Primera Guerra Mundial. Ernest Hemingway sigue a esa generación perdida entre viajes, amor y placeres, en 272 páginas de Editorial Alma.",
+      "texto": "Los expatriados de Fiesta interesan a lectores de novelas sobre el desencanto posterior a la Primera Guerra Mundial. Ernest Hemingway sitúa a sus personajes entre el París de los años veinte y las celebraciones de San Fermín. La aparente despreocupación de sus encuentros contrasta con la soledad y las heridas emocionales que arrastran.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Fiesta (Clásicos ilustrados) combina conversaciones ligeras, fiestas y encuentros amorosos con frustración, soledad y desilusión persistentes. Esa tensión entre placer y amargura define la novela de Ernest Hemingway sobre expatriados en París y San Fermín.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un grupo de jóvenes intenta compensar su desilusión mediante viajes, relaciones amorosas y celebraciones. Los escenarios de París y San Fermín permiten contraponer la actividad social con el malestar interior de los personajes. La narración utiliza conversaciones y encuentros cotidianos para mostrar las consecuencias emocionales de la guerra.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Fiesta: El sol también se levanta (Narrativa) es la misma historia de Ernest Hemingway en otra presentación, frente a esta de Clásicos ilustrados. El viejo y el mar (edición escolar) (Contemporánea | Narrativa) cambia París y San Fermín por otra obra del autor en edición escolar.",
+      "texto": "Fiesta: El sol también se levanta presenta la misma novela de Hemingway en otra edición, con una traducción contemporánea y prólogo de Amor Towles. Fiesta, de Editorial Alma, incorpora traducción de Javier Calvo e ilustraciones de Rui Ricardo. Ambas permiten leer la historia de los expatriados en París, pero ofrecen tratamientos editoriales distintos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "traduccion",
+        "otros_papeles",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788426432544",
-        "isbn-9788499089980"
+        "isbn-9788426432544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "4b9d3accb6c0a020",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

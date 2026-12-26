@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un cómic de Antonio Altarriba y Luis Royo en castellano con edición en tapa dura. Con 175 páginas y clasificación en fantasía y ciencia ficción, no encaja con quien espere una novela solo en texto o una historia infantil.",
+      "texto": "Luis Royo como autor de cómic, junto a Antonio Altarriba, atrae a quien conoce su ilustración fantástica. Son historias, imágenes seriadas y relatos ilustrados, no una sola aventura continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mundos fantásticos sirven para hablar de libertad, diferencia y origen de la angustia. El paso silencioso del tiempo recorre las piezas como constante, por encima de cada aventura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, El paso del tiempo ofrece 175 páginas con encuadernación de Norma Editorial pensada para álbum gráfico. No figura en Kindle ni audiolibro entre los formatos disponibles, así que la lectura y el regalo se hacen en papel.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autores y formato gráfico con Cuerpos del delito 1: Por el humo se sabe donde está el fuego (Aventúrate), de Antonio Altarriba, Sergio García, en la línea de cómic. El paso del tiempo, de Antonio Altarriba, Luis Royo, con 175 páginas, se diferencia por su inclusión en fantasía y ciencia ficción y por su edición de Norma Editorial.",
+      "texto": "El ala rota sigue una vida concreta, la de Petra, marcada por la muerte de su madre al nacer. El paso del tiempo reúne piezas fantásticas breves unidas por un tema, no por un personaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416507719"
+        "isbn-9788467985047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8fff114f737e69c",
+  "encargo": 2,
+  "fuente_hash": "21448b961d6bf35d",
   "origen": "meta-web"
 }

@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "RITUAL se anuncia como un grimorio y ocupa el número 5 de Fnord. Lo firman Damien Wayne Echols y Lorri Davis en 258 páginas.",
+      "texto": "Quinto tomo de Fnord para principiantes que quieren incorporar rituales cotidianos en 258 páginas. Damien Wayne Echols y Lorri Davis firman un repertorio traducido por Hugo Camacho y Sofía Barker Tejeda. Sirve para probar ejercicios breves sin exigir trayectoria previa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "258 páginas en tapa blanda forman la presentación de Orciny Press para RITUAL: Un grimorio imprescindible: 5 (Fnord). Salió en castellano el 2024-08-07, firmado por Damien Wayne Echols y Lorri Davis. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Traduce conceptos de alta magia a gestos habituales y hábitos de atención diaria. El enfoque prioriza la aplicación constante sobre la erudición teórica. Orciny Press lo publica en tapa blanda.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "titulo",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ÁNGELES Y ARCÁNGELES: Una guía para practicantes de magia: 4 (Fnord) es el volumen anterior y se define como guía para practicantes. Este número 5 se define como grimorio y suma a Lorri Davis junto a Damien Wayne Echols.",
+      "texto": "Con ÁNGELES Y ARCÁNGELES comparte el marco de trabajo ritual, pero este volumen baja la barrera de entrada hacia la rutina diaria. Frente a ALTA MAGIA, deja el relato de reclusión para centrarse en pautas compartidas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412837223"
+        "isbn-9788412837223",
+        "isbn-9788412604283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9af4726a5adc0255",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a61e52f7bb27b4e8",
+  "origen": "gemini-web"
 }

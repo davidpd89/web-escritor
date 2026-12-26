@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fuero Juzgo En Latín Y Castellano: Cotejado Con Los Más Antiguos Y Preciosos Códices, de Real Academia Española (Madrid), encaja con quien compara el texto en latín y castellano y coteja códices antiguos. Sus 492 páginas sirven para el estudio filológico y jurídico. No encaja con quien busque derecho actual.",
+      "texto": "Leyes visigodas en latín y castellano para lectores de derecho medieval español. Real Academia Española coteja códices antiguos y preciosos del siglo VII, con notas de expertos en 492 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda en esta edición. Con 492 páginas, es un volumen de mesa para cotejar pasajes en latín y castellano. La tapa blanda permite tenerlo abierto junto a otras fuentes.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Fuero Juzgo... presenta el mismo texto en una edición distinta, sin el cotejo bilingüe que da título a esta. La edición en latín y castellano de Real Academia Española (Madrid) permite comparar ambas versiones y los códices cotejados. Quien solo necesite el texto sin cotejo puede trabajar con la otra edición.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Administración y justicia del Reino de los Visigodos en la península ibérica se leen en disposiciones bilingües. Notas y comentarios ayudan a entender significado jurídico medieval sin quedarse solo en latín.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fuero Juzgo, en la otra edición citada, resume leyes visigodas de administración y justicia en 488 páginas. Fuero Juzgo en Latín y Castellano añade cotejo de códices y doble versión con notas expertas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021291004"
@@ -35,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17a61ccd97c08002",
+  "encargo": 2,
+  "fuente_hash": "34e5761041607651",
   "origen": "meta-web"
 }

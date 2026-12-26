@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca álbum breve de humor para leer en voz alta. ¡Qué risa de huesos! (Clásicos contemporáneos), de Allan Ahlberg, tiene 32 páginas; no encaja con quien espera capítulo largo o novela.",
+      "texto": "Niños de 3 a 6 años que prefieren esqueletos simpáticos a miedo seguirán a un hombre, un niño y un perro. Salen de noche a pasear y asustar gente, pero se divierten jugando, cantando y atemorizándose unos a otros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 32 páginas de ¡Qué risa de huesos! (Clásicos contemporáneos) aguantan el uso repetido y el paso de manos. Al estar solo en tapa dura, no hay alternativa en tapa blanda, Kindle o audiolibro para este título.",
+      "modulo": "edad_y_formato",
+      "texto": "Huesos descoyuntados de la mascota arman un lío cómico y melódico cuando los dos esqueletos despistados intentan reconstruirla. Son 32 páginas en tapa dura, con canto y repetición nocturna que encajan de 3 a 6 años para leer en voz alta.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Soñar con dinosaurios (Clásicos contemporáneos), de Allan Ahlberg, ¡Qué risa de huesos! (Clásicos contemporáneos) comparte autor y colección con distinto motivo de humor. Frente a Noche de golpes (Clásicos contemporáneos), de Allan Ahlberg, mantiene álbum en tapa dura dentro de la misma serie.",
+      "texto": "Soñar con dinosaurios persigue en sueños a los esqueletos con osamentas originales. Noche de golpes los hace chocar una y otra vez, frente a este paseo inicial y el lío al reconstruir al perro.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413433752",
@@ -37,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7d65b37d417cd4e",
+  "encargo": 2,
+  "fuente_hash": "87618f7a6132af32",
   "origen": "meta-web"
 }

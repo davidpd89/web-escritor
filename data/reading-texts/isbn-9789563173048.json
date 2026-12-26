@@ -1,46 +1,42 @@
 {
   "id": "isbn-9789563173048",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcelo Novoa publica LP: Códex final como poemario de 62 páginas. La referencia a LP y a códex en el título lo distingue de poemarios titulados por un tema amoroso o paisajístico.",
+      "texto": "Lectores atentos a la poesía testimonial de raíz generacional hallarán 62 páginas en Mago Editores. Marcelo Novoa evoca el tránsito de los años ochenta desde una mirada de época.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "62 páginas en tapa blanda forman LP: Códex final, de Marcelo Novoa, en la edición de Mago Editores de 2016. Al ser poesía en un volumen tan breve, el impreso es un poemario corto completo, sin edición en Kindle ni audiolibro entre las opciones. La compra se limita a ese ejemplar en castellano de Mago Editores.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula el recuerdo de quienes entraron en la década con dieciséis años y cerraron su etapa formativa como profesionales. La brevedad del volumen favorece una lectura de trazo seco.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, anuncia cantidad de poemas en el título frente al códex de Marcelo Novoa. Al irse la luz (POESIA), de José Manuel García Gil, comparte el poemario breve como forma, con otro autor.",
+      "texto": "Contrasta con 100 poemas para matar el tiempo en estructura, ya que aquel reparte el libro en piezas numeradas. LP: Códex final se apoya en el testimonio de promoción y el cierre unitario.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789560116741",
-        "isbn-9788412885439"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d1a5c0fafd441ca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "76696ad10f80fc33",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que empiezan con el abecedario en inglés y español a través del arte popular mexicano. Sus 32 páginas piden lectura acompañada, así que no encaja con quien busque una lectura autónoma larga.",
+      "texto": "Niños de 5 a 6 años que empiezan con letras en español e inglés tienen un ABC de animales de Oaxaca. Cynthia Weill y K. B. Basseches usan fotografías de tallas a mano de colores brillantes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Cada letra se practica mirando un animal tallado y repitiendo su sonido en español y en inglés. La lectura compartida con adultos convierte la selección peculiar de animales en juego de alfabetización bilingüe.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 32 páginas se manejan bien para mirar las imágenes y repasar las letras con un adulto. Es la única opción disponible y conviene a quien lo use como primer libro de conceptos.",
+      "modulo": "edad_y_formato",
+      "texto": "El tramo de 5 a 6 años encaja con 32 páginas en tapa blanda y formato cuadrado, manejable para leer acompañado. Forma parte de First Concepts in Mexican Folk Art y cada letra lleva la fotografía de un animal tallado a mano en Oaxaca, México.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría, serie y enfoque bilingüe con Opuestos: Mexican Folk Art Opposites in English and Spanish (First Concepts in Mexican Folk Art), de Cynthia Weill. Abecedarios: Mexican Folk Art ABCs in English and Spanish (First Concepts in Mexican Folk Art) trabaja el abecedario, mientras el otro trabaja los opuestos.",
+      "texto": "Opuestos enseña contrarios en dos lenguas con animales pintados a mano de Oaxaca. Abecedarios usa esos mismos animales tallados para fijar letras y sonidos, no parejas de opuestos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781947627680"
@@ -34,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44528530069f2621",
+  "encargo": 2,
+  "fuente_hash": "61935523cc0f7130",
   "origen": "meta-web"
 }

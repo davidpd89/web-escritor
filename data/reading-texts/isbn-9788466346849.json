@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien quiere el clásico en 160 páginas y varios formatos, incluido audiolibro, seguirá al viejo pescador cubano abandonado por la suerte. Su batalla sin tregua con un pez gigantesco ocupa las aguas del golfo.",
+      "texto": "El enfrentamiento de un pescador cubano con un pez gigantesco interesa a lectores de narrativa breve sobre resistencia. Ernest Hemingway concentra la historia en una lucha prolongada en aguas del golfo. La sencillez del lenguaje y la atención al esfuerzo permiten interpretar el conflicto como una reflexión sobre la dignidad y la derrota.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un pescador cubano atraviesa una etapa de mala fortuna cuando se enfrenta a una captura extraordinaria. La lucha exige resistencia física y determinación en un entorno marítimo. Hemingway utiliza esta situación para examinar los límites del esfuerzo individual y la relación entre el ser humano y la naturaleza.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial en tapa dura de Penguin Bolsillo con traducción de Miguel Temprano García. Recuerda que se escribió en 1952 por encargo de la revista Life y obtuvo el Premio Pulitzer en 1953.",
+      "texto": "La traducción de Miguel Temprano García distingue esta edición especial de El viejo y el mar. El relato fue escrito en 1952 y recibió el Premio Pulitzer en 1953. Esta publicación de tapa dura reúne en 160 páginas la historia del pescador cubano que afronta una lucha prolongada con un pez gigantesco.",
       "evidencias": [
+        "sinopsis_editorial",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por quién doblan las campanas amplía amor y muerte a la Guerra Civil y un puente. The Old Man The Sea ofrece la lucha marina en 72 páginas; esta edición suma traducción señalada y tapa dura conmemorativa.",
+      "texto": "Por quién doblan las campanas comparte con El viejo y el mar la atención de Hemingway a personajes sometidos a situaciones extremas. Robert Jordan afronta una misión militar durante la Guerra Civil española; el pescador de El viejo y el mar lucha contra una captura extraordinaria. La segunda historia concentra el conflicto en una experiencia individual más breve.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "edicion"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788426410832",
-        "isbn-9789361901782"
+        "isbn-9788426410832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "81c62e1b489ddca9",
-  "origen": "meta-web"
+  "fuente_hash": "659d2c6682566bec",
+  "origen": "copilot-web"
 }

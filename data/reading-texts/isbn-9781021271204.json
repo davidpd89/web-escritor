@@ -3,32 +3,41 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "520 páginas en tapa blanda reúne Poesía, Obras Escogidas De Vicente Medina: Ed. Notablemente Cor. Por El Autor Y Aumentada Con 60 Nuevas Composiciones. Legare Street Press lo publicó el 2023-07-18 en castellano y es el único formato disponible.",
+      "modulo": "para_quien",
+      "texto": "Lectores de Vicente Medina que busquen su poesía escogida en versión revisada por él. La edición, notablemente corregida por el autor, suma 60 composiciones nuevas a una amplia selección en 520 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La selección de obras destacadas se amplía con 60 composiciones que no estaban en ediciones anteriores. Al estar notablemente corregida por Vicente Medina, la lectura es de versión autoral revisada y aumentada, en un tomo de 520 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "20 poemas para ser leídos en el tranvía; anuncia veinte poemas, una selección breve frente a estas obras escogidas con 60 nuevas composiciones. Antología, poesias; precedida de la historia de mis libros, de Rubén Darío, añade historia de sus libros antes de la antología.",
+      "texto": "Romancero gitano recorre paisajes y tradiciones con denuncia de injusticias en Federico García Lorca. Poesía, Obras Escogidas de Vicente Medina ofrece selección corregida y 60 composiciones nuevas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021176967",
-        "isbn-9781021259479"
+        "isbn-9788466388207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a737526e3445049",
+  "encargo": 2,
+  "fuente_hash": "72611acabc6c3c2c",
   "origen": "meta-web"
 }

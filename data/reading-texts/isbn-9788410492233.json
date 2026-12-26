@@ -4,28 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela gráfica y terror que buscan a Nosferatu en viñetas. No encaja con quien prefiera solo texto o una lectura infantil.",
+      "texto": "Quien busca terror gótico en novela gráfica sigue a Hutter hasta Transilvania. El empleado inmobiliario de Wisborg negocia propiedades del conde Orlok y descubre a un vampiro sediento de sangre.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nosferatu: 1 (Novela gráfica) está en tapa dura, formato que protege mejor sus 120 páginas y las viñetas al abrirlo repetidas veces. Se conserva bien en estantería junto a otros cómics y se presta menos a dobleces en esquinas. Para regalar a un lector de terror gráfico, la tapa dura da una presentación más sólida.",
+      "modulo": "encaje_documentado",
+      "texto": "La pesadilla se extiende con muerte y peste negra por Europa y golpea a la esposa de Hutter y a Wisborg. Diego Olmos traslada al cómic al icónico personaje en 120 páginas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Drácula, de Bram Stocker, por el imaginario vampírico que sugiere el título Nosferatu. Se diferencia en el formato: novela gráfica de Diego Olmos frente a la obra firmada por Bram Stocker.",
+      "texto": "Drácula ofrece el clásico de Bram Stoker en edición ilustrada de Tomás Hijo. Nosferatu cambia de conde y de medio: Orlok, Hutter y Wisborg se cuentan como novela gráfica de Diego Olmos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399090185"
@@ -34,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65fa768889968ec4",
+  "encargo": 2,
+  "fuente_hash": "f72c9af8a96f6cb0",
   "origen": "meta-web"
 }

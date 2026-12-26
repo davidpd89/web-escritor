@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La noche más clara, de Marc Parera, apareció el 2025-03-24 en Editorial Dos Bigotes. Quien busca una novela en castellano de ese autor, con la noche como palabra central del título y sin marca de colección, encuentra aquí esa opción.",
+      "texto": "Lectoras de novela breve sobre duelo y deseo nocturno siguen a Damià por Barcelona en 112 páginas. Estudiante que cuida a su abuela de día, se prostituye de noche tras morir su padre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Dos Bigotes ofrece tapa blanda y Kindle para La noche más clara. La edición impresa suma 112 páginas.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Con la noche a cuestas (Narrativa), de Manuel Ferrand, comparte la palabra noche con La noche más clara. Cuántas noches son esta noche, de Juan Domingo Aguilar, también pone las noches en el título, con otro autor.",
+      "modulo": "encaje_documentado",
+      "texto": "Vida bifurcada entre universidad, abuela y fantasías de desconocidos expone violencia y sordidez barcelonesa. Meses y estaciones llevan a sospechar ciudad tan vacía como Damià, entre sexo, amor y soledad.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La noche será negra y blanca hace viajar a Andrea a Denver tras llamada de padre ausente diez años. La noche más clara invierte padre muerto, abuela cuidada y prostitución nocturna en Barcelona.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419188762",
-        "isbn-9788410234086"
+        "isbn-9788412421590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3636fd2fe876c832",
+  "encargo": 2,
+  "fuente_hash": "85ddcbbba1e2736f",
   "origen": "meta-web"
 }

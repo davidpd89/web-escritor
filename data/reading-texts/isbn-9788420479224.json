@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere empezar En busca del tiempo perdido por su primer volumen, en una lectura extensa de 520 páginas. Quien busque una novela breve, o una lectura juvenil, encontrará otra extensión y otro público.",
+      "texto": "Primera entrega de siete, para quien empieza En busca del tiempo perdido por el principio y acepta digresiones largas. Infancia del narrador, diálogos agudos y Charles Swann ocupan 520 páginas publicadas por primera vez en 1913.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 520 páginas en casa o en desplazamientos. Su extensión pide una lectura continuada, más que una lectura de una sentada.",
+      "modulo": "encaje_documentado",
+      "texto": "Arte, memoria, naturaleza humana y Tiempo se apuntan ya en este arranque. La evocación infantil convive con retrato social y estilo proustiano de gran aliento.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Nueva traducción de Mercedes López-Ballesteros, apadrinada por Javier Marías según la editorial. Se presenta exacta y fiel, en tapa blanda Alfaguara de 520 páginas, también en Kindle.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas), del mismo autor, que continúa la serie. El título lo identifica como el n.º 1, así que precede a ese segundo volumen en el orden de lectura.",
+      "texto": "A la sombra de las muchachas en flor continúa con Gilberte, Balbec, Albertine y el Grand-Hôtel tras intimar con los Swann. Por el camino de Swann es el arranque de 1913, centrado en infancia, digresiones y Charles Swann.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410299290",
-        "isbn-9788466360999"
+        "isbn-9788410299290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07bbead882e76fdd",
+  "encargo": 2,
+  "fuente_hash": "126b8f6297b9981a",
   "origen": "meta-web"
 }

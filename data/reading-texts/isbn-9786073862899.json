@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dentro de la narrativa infantil, reúne elementos de fantasía, aventuras y temática religiosa. Sus 192 páginas ofrecen una lectura de Rick Riordan perteneciente al ciclo de Magnus Chase.",
+      "texto": "Magnus Chase y los nueve mundos reúne nueve relatos protagonizados por los compañeros de Magnus. Recomendado de 10 a 14 años, amplía las aventuras de Asgard mientras el protagonista visita a su prima Annabeth. Mallory Keen y Alex Fierro ocupan parte del protagonismo en escenarios como Niflheim y la tierra de los gigantes.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 10 a 14 años es la franja recomendada para este volumen de 192 páginas. Las nueve historias permiten leer aventuras separadas dentro del universo de Magnus Chase. Su estructura es distinta de la narración continua de las novelas principales y reparte la atención entre personajes secundarios y distintos territorios mitológicos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pertenece al mismo universo narrativo que El barco de los muertos / The Ship of the Dead: 3 (Serie Magnus Chase y los Dioses de Asgard / Magnus Chase and the Gods of Asgard Series). Ambos títulos comparten serie, pero presentan una numeración consecutiva que sitúa este volumen después del anterior.",
+      "texto": "El barco de los muertos y El martillo de Thor desarrollan misiones extensas protagonizadas por Magnus Chase y sus compañeros. Magnus Chase y los nueve mundos cambia esa estructura por relatos individuales. Las aventuras de Mallory Keen en Niflheim y Alex Fierro entre gigantes permiten conocer episodios de personajes que acompañan al protagonista de la serie.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073862882"
+        "isbn-9786073862882",
+        "isbn-9786073862875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c190858ca9d9ca1d",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "1c4f9c248ae9c220",
+  "origen": "copilot-web"
 }

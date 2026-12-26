@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hojas rojas: 2 (Centellas), de Can Xue, encaja con lectores que buscan relatos en castellano para leer por entregas. Sus 176 páginas permiten lecturas breves y retomar el libro sin esfuerzo. Quien busque una novela larga con una sola trama encontrará aquí otro formato.",
+      "texto": "Interesa a quien busca relatos chinos surrealistas cercanos a Kafka o Borges. Can Xue pone a hombres y mujeres al límite de la paranoia, con viento, sauces, urracas y azaleas tomando la palabra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Aristas Martínez presenta Hojas rojas: 2 (Centellas), de Can Xue, en 176 páginas. Al ser la única opción entre los formatos disponibles, la decisión pasa por este ejemplar en papel, que se guarda en la estantería y se lleva en el bolso o la mochila. Su extensión permite leer un relato en cada rato y retomar el libro sin seguir una novela larga.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 16 años para relatos donde hombres y mujeres viven al límite de la paranoia. Pájaros de nieve, viento, sauces, urracas, azaleas, hombres sombra y bichos del subsuelo pueblan un paisaje orgánico entre memoria y silencio, en traducción de Belén Cuadra Mora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La selección recoge relatos capitales de Can Xue, candidata citada al Premio Nobel de Literatura. Pájaros de nieve sobrevuelan cielos excéntricos que iluminan fuerzas que dan forma a la realidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Al otro lado: 10 (Centellas), de Can Xue, este libro comparte autora y colección, aunque tiene 176 páginas y una extensión distinta. Con Bajos fondos: 15 (centellas), de Can Xue, comparte autora y colección, aunque cada volumen presenta contenidos distintos. Quien quiera seguir la colección encontrará aquí una entrega breve.",
+      "texto": "Bajos fondos sigue una sola fábula con la rata Wei Qi desahuciada y subsistiendo entre chabolas. Hojas rojas reúne relatos capitales sueltos de Can Xue, con paranoia, pájaros de nieve, azaleas y hombres sombra, y su nombre se relaciona con Kafka o Borges.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419550132",
         "isbn-9788419550231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d1ffaa5aed46096",
+  "encargo": 2,
+  "fuente_hash": "a1faad93fd2b4d9b",
   "origen": "meta-web"
 }

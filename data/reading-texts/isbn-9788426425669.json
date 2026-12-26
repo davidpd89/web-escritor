@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras que buscan una novela de Lauren Groff de 264 páginas. No encaja con quien busque una novela contemporánea urbana, porque la obra se sitúa en la novela histórica.",
+      "texto": "La huida de una sirvienta en el siglo XVII interesa a lectores adultos de aventuras históricas con perspectiva feminista. Lauren Groff sitúa la supervivencia en el territorio norteamericano anterior a su colonización completa. La protagonista debe reconsiderar sus creencias mientras aprende a desenvolverse fuera del asentamiento inglés.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La tierra más salvaje (Narrativa), de Lauren Groff, ofrece 264 páginas en la edición de Lumen, la más corta de sus novelas aquí recogidas y fácil de terminar en pocos días. Al ser el único formato recogido, es la opción para quien quiera una lectura de aventuras que se lleve en la mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "Una joven sin nombre abandona un asentamiento colonial para escapar de un acontecimiento traumático. La naturaleza se convierte tanto en amenaza como en posibilidad de independencia. La novela relaciona la supervivencia física con el cuestionamiento de las normas religiosas y sociales que habían organizado su vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Matrix (Narrativa), de Lauren Groff, comparte autora y editorial en narrativa. Se diferencia en que La tierra más salvaje (Narrativa) y Matrix (Narrativa) son dos novelas distintas de la misma autora, cada una con su propio argumento y ambientación.",
+      "texto": "Matrix también presenta una protagonista femenina que debe reconstruir su posición en un entorno hostil. La tierra más salvaje traslada ese conflicto a una huida por territorio norteamericano en el siglo XVII. El juicio del agua comparte la ambientación histórica y la presión de las creencias sobre las decisiones individuales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426488909"
+        "isbn-9788425376597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd53347d8f7db794",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f9f628840ba36646",
+  "origen": "copilot-web"
 }

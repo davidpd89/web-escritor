@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título identifica Instituto de los vengadores 1 - ¡Empiezan las clases! (Ficción Kids) como el n.º 1 de una propuesta infantil ambientada en un instituto. Preeti Chhibber combina el comienzo de las clases con fantasía y aventuras, de modo que el contexto escolar constituye el punto de partida anunciado. Pertenece a Ficción Kids y se presenta como una historia para público infantil.",
+      "texto": "De 9 a 11 años, este primer volumen ilustrado de Preeti Chhibber encaja con quienes disfrutan de aulas de superhéroes. Kamala Khan pasa de actuar por libre a entrenar bajo vigilancia de los Vengadores. Sus 176 páginas combinan humor escolar y acción ágil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Instituto de los vengadores 1 - ¡Empiezan las clases! (Ficción Kids) cuenta con 176 páginas en tapa dura. Molino publicó esta edición en castellano el 2020-11-19, con Preeti Chhibber como autora. El ISBN 9788427220898 identifica este volumen de fantasía y aventuras infantiles dentro de Ficción Kids.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se presta a lecturas en sesiones cortas, alternando viñetas y diálogos con la traducción de Raúl García Campos e ilustraciones de James Lancett. Sirve tanto para lectores autónomos como para compartir en voz alta tras el colegio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "traduccion",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura y Kindle en 176 páginas ajustan bien la extensión a la franja de 9 a 11 años. El ritmo visual evita densidades excesivas y mantiene el interés sin exigir hábito previo de novelas largas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias",
-        "isbn13"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Amanda Black 4 coincide en el protagonismo juvenil con habilidades extraordinarias y enredos de pandilla, pero aquí manda el marco de academia vigilada. Frente a Anna Kadabra, reduce el misterio esotérico para priorizar el choque torpe de novatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418688270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28f4f102b691148f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "550564d3ee5634b7",
+  "origen": "gemini-web"
 }

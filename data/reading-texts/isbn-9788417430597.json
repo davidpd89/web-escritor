@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de hadas (Clásicos ilustrados), de Charles Perrault, encaja con quien quiere releer clásicos de fantasía en formato relatos breves. No encaja con quien busca una novela actual de fantasía larga, porque son 160 páginas de cuentos tradicionales.",
+      "texto": "Lectores de clásicos ilustrados hallarán a Charles Perrault junto a hermanos Grimm y Hans Christian Andersen como pilar occidental. Tradición oral y antiguas leyendas inauguran género de cuentos de hadas en 160 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos de hadas (Clásicos ilustrados), de Charles Perrault, está en tapa dura en la edición de Editorial Alma. Con 160 páginas, el cartoné protege la ilustración y la costura del lomo. Es un formato pensado para estar en estantería a la vista y para abrirlo en plano sin que se combe.",
+      "modulo": "encaje_documentado",
+      "texto": "Fantasía mezcla tradición oral con recopilación de leyendas y enseñanzas valiosas para decenas de generaciones. Lectura se plantea como placer y frescura de cuentos que sobrevivieron al paso del tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Cuentos completos (El libro de bolsillo - Literatura), de Charles Perrault, Cuentos de hadas (Clásicos ilustrados) ofrece una selección más corta del mismo autor. El primero apunta a recopilación exhaustiva en bolsillo; este, a edición ilustrada en tapa dura.",
+      "texto": "Historias crueles devuelve a Caperucita Roja sin censura, desnudándose y entrando en cama. Barba Azul concentra un cuento oscuro en álbum de Gabriel Pacheco, frente a colección ilustrada de Perrault.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491043799"
+        "isbn-9781648000157",
+        "isbn-9788414023372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5056fb7adba995e7",
+  "encargo": 2,
+  "fuente_hash": "1b8e9272f6ca2b0f",
   "origen": "meta-web"
 }

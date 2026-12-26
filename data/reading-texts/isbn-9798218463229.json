@@ -1,43 +1,42 @@
 {
   "id": "isbn-9798218463229",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Cruz reúne poesía bajo el título Cine Fractal (07) (Poesía), publicado por New Aleph el 2024-07-15. Son 180 páginas, una extensión amplia para un poemario. El cine y lo fractal del título marcan el imaginario anunciado antes de abrirlo.",
+      "texto": "Para lectores de poesía premiada que buscan edición ampliada con libro completo incluido. Cine Fractal suma Lazarus, Premio Internacional Manuel Acuña, en 180 páginas de David Cruz.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "New Aleph lo edita en tapa blanda y suma 180 páginas. Es el único formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Segunda edición ampliada reúne poemario principal y Lazarus completo, Premio Internacional Manuel Acuña. Versos de pasos repetidos y mantra marcan retorno obsesivo sobre una figura en 180 páginas.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor y filosofía, de Gerardo Mora Pérez, pone dos sustantivos abstractos en el título. Cine Fractal (07) (Poesía) pone el cine y lo fractal, con la indicación Poesía entre paréntesis.",
+      "texto": "Credo del ardor trae 78 páginas y Premio Nacional de Poesía José Hierro de 2019. Cine Fractal llega a 180 páginas en segunda edición ampliada de David Cruz. Incluye Lazarus completo, Premio Internacional Manuel Acuña, dentro del volumen.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781387112449"
+        "isbn-9788416731091"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b1bbd47f95bea29",
+  "encargo": 2,
+  "fuente_hash": "bfa68b85b41fa1e5",
   "origen": "meta-web"
 }

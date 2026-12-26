@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren humor vinculado a narrativa contemporánea, con 216 páginas de Rodrigo Muñoz Avia. No encaja con quien busca un manual de psiquiatría o psicología ni con lectores infantiles o juveniles.",
+      "texto": "Interesa a lectores de novela cómica sobre felicidad puesta en duda por un psiquiatra cuñado. Rodrigo Muñoz Avia sigue a Rodrigo Montalvo, placido en chalet gigante, en 216 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Psicólogos, psiquiatras, hipnotizadores y curanderos saquean cartera de Montalvo con soluciones desternillantes. Vivir contentos y hacer felices a demás se propone frente a estar bien de la cabeza.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 216 páginas, formato que equilibra lectura en casa y transporte. La edición de Alfaguara en tapa blanda funciona bien para lectura seguida y para dejar marcas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara directamente con Cactus (Hispánica), de Rodrigo Muñoz Avia, con el que comparte autor, editorial y tono de narrativa contemporánea con humor, pero cambia de historia. Frente a El dilema (Hispánica), del mismo autor, la coincidencia es de voz narrativa, mientras que Psiquiatras, psicólogos y otros enfermos centra su tema en el ámbito de psiquiatras y psicólogos.",
+      "texto": "Cactus busca sentido de la vida en un cactus, objeto mínimo frente a consultas de psicólogos e hipnotizadores. El dilema se anuncia por humor para hacer tolerable la vida, sin cuñado psiquiatra que siembre duda.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420402451",
         "isbn-9791387975326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6be1fe73ba82e0ec",
+  "encargo": 2,
+  "fuente_hash": "cbd2b585773251cf",
   "origen": "meta-web"
 }

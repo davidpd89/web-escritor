@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Copperfield interesa a lectores de novelas extensas de formación personal y retratos de la sociedad victoriana. Charles Dickens sigue la trayectoria del protagonista mediante personajes como Betsey Trotwood, Micawber y Uriah Heep. La narración incorpora experiencias inspiradas en la propia vida del autor y combina situaciones dramáticas con humor.",
+      "texto": "Para lectores de Dickens autobiográfico dispuestos a 1024 páginas de villanos y excéntricos. Murdstone, Peggotty, Betsey Trotwood, Micawber y Uriah Heep cruzan camino de David.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La trayectoria de David Copperfield se construye a través de encuentros con personajes que condicionan su desarrollo personal. Mr. Murdstone, Peggotty y Betsey Trotwood representan distintas influencias en su vida. Dickens utiliza experiencias autobiográficas y episodios tragicómicos para desarrollar una narración sobre crecimiento y relaciones humanas.",
+      "texto": "Épica y exuberancia tragicómica siguen formación de David entre salvadores y villanos. Experiencia propia de Dickens inspira obra que él consideraba su más querida.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "David Copperfield se presenta en una edición conmemorativa de tapa dura vinculada al aniversario de la muerte de Charles Dickens. El volumen conserva una extensión de 1024 páginas y recupera una novela inspirada parcialmente en las experiencias del autor. Su presentación está concebida como edición especial de colección.",
+      "texto": "Penguin Clásicos publica tapa dura conmemorativa a ciento cincuenta años de muerte del autor. Texto sobre obra y autor de G. K. Chesterton acompaña edición especial de permanencia.",
       "evidencias": [
+        "editorial",
         "sinopsis_editorial",
-        "edicion",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casa desolada comparte con David Copperfield el interés de Charles Dickens por los conflictos humanos y sus consecuencias sociales. Canción de Navidad también incorpora personajes enfrentados a decisiones morales, pero desarrolla un relato más breve. David Copperfield sigue una trayectoria de formación personal mediante numerosos encuentros y episodios tragicómicos.",
+      "texto": "Canción de Navidad ofrece clásico navideño especial con cantos tintados en lectura breve. David Copperfield exige 1024 páginas autobiográficas de formación, excéntricos y momentos tragicómicos.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370313258",
-        "isbn-9788416995905"
+        "isbn-9791370313258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "ebe7571697d6c80a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

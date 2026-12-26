@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela extensa para lectores dispuestos a sostener un recorrido largo de 1004 páginas. Al tratarse de un ejemplar de segunda mano de Lumen, puede conservar marcas o anotaciones de quien lo leyó antes.",
+      "texto": "Para lectores dispuestos a novela de 1004 páginas en tapa blanda Lumen. Traducción de Aurora Echevarría traslada A little life de Hanya Yanagihara a colección Narrativa. También existe Kindle y audiolibro si extensión en papel intimida.",
       "evidencias": [
         "numero_paginas",
-        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Ejemplar de segunda mano de 23 cm en tapa blanda ilustrada con 1004 páginas y 505 g. La propia descripción advierte de posibles señales de uso previo, un dato útil antes de elegirlo como regalo o lectura limpia.",
-      "evidencias": [
         "sinopsis_editorial",
-        "medidas_y_peso",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Traducción de Aurora Echevarría bajo el sello Lumen, en encuadernación ilustrada de tapa blanda. A diferencia de reimpresiones nuevas, este ejemplar de segunda mano puede incluir anotaciones o señales previas.",
+      "modulo": "encaje_documentado",
+      "texto": "Extensión de 1004 páginas marca lectura larga de narrativa contemporánea en tapa blanda ilustrada. Título original A little life y traducción de Echevarría identifican esta versión mexicana.",
       "evidencias": [
-        "sinopsis_editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Lumen Narrativa ofrece tapa blanda de 23 cm, también Kindle y audiolibro. Ejemplar descrito es segunda mano y puede traer marcas de anterior propietario. Traducción de Aurora Echevarría y título original A little life identifican versión.",
+      "evidencias": [
         "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Tan poca vida reúne el mismo universo de Hanya Yanagihara con material adicional pensado para coleccionistas. Este ejemplar prescinde del estuche y añade la huella de un lector anterior.",
+      "texto": "Estuche Tan poca vida añade material inédito de autora en presentación exclusiva. Tan poca vida en tapa blanda Lumen se queda en texto traducido de 1004 páginas. Coleccionismo con extras frente a lectura directa en papel, Kindle o audio.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788426431301",
-        "isbn-9788426438164"
+        "isbn-9788426438164",
+        "isbn-9788426431301"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "0437981040760bde",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

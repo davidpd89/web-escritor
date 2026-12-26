@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes redactan textos comerciales o gestionan una tienda en línea hallan en Copywriting para principiantes una guía práctica de Armin Gräb sobre escritura persuasiva. Sus 60 páginas reúnen tres muestras, ejercicios y un autotest para empezar desde cero.",
-      "evidencias": [
-        "genero_amazon",
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El estudio del público objetivo y la precisión descriptiva articulan esta introducción al marketing en línea y por correo electrónico. Armin Gräb plantea el tono de voz y la llamada a la acción como herramientas de trabajo verificables.",
+      "texto": "Manual introductorio de 60 páginas para quienes gestionan una tienda propia o empiezan en redacción comercial y necesitan estructura. Armin Gräb ordena titulares, correo electrónico y llamadas a la acción con ejemplos.",
       "evidencias": [
         "sinopsis_editorial",
+        "numero_paginas",
         "autores",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo definir audiencia, investigar producto y ajustar el tono antes de escribir textos de venta. El enfoque es operativo y de taller, apoyado en tres muestras, ejercicios y un autotest final.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de GST/HST sin miedo, centrado en fiscalidad para pequeños negocios en Canadá, este título se concentra en redacción comercial y conversión. También se aparta de IA para CEOs sin tiempo por centrarse en escritura persuasiva más que en dirección tecnológica.",
+      "texto": "En contraste con Manual Práctico del IVA, no resuelve normativa fiscal sino construcción de mensaje y empatía comercial. Se aparta de Diseño de Organizaciones al centrarse en la pieza de campaña y no en la arquitectura interna.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781066071609",
-        "isbn-9791388422171"
+        "isbn-9788494975295",
+        "isbn-9788433030931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "4f36cedd1c23d8f3",
   "origen": "gemini-web"
 }

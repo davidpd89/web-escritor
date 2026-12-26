@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen el romance y la narrativa contemporánea de Eleanor Rigby. El título lo identifica como el n.º 2 de Juntos y revueltos, así que conviene a quien quiera seguir la serie en orden.",
+      "texto": "La segunda entrega de Juntos y revueltos interesa a lectores de romances entre vecinos con humor y malentendidos. Eli observa desde su ventana a Óscar Casanovas, recién llegado al edificio, pero su timidez dificulta cualquier acercamiento. La curiosidad de la comunidad por la orientación sexual de Óscar alimenta las situaciones cómicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, en formato de libro de bolsillo, sus 464 páginas se llevan bien para leer fuera de casa. Es la única opción disponible y conviene a quien avance por capítulos en ratos libres.",
+      "modulo": "encaje_documentado",
+      "texto": "Eli desea conocer a Óscar, pero interpreta su distancia y sus propias inseguridades como obstáculos difíciles de superar. La incertidumbre sobre las preferencias del nuevo inquilino también moviliza los rumores del edificio. Un acuerdo entre ambos permite explorar la diferencia entre la atracción imaginada y el trato personal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y serie con Bajo el mismo techo (Juntos y revueltos 3) (Best Seller | Ficción), de Eleanor Rigby. Desde mi ventana (Juntos y revueltos 2) (Best Seller | Ficción) es el segundo volumen, mientras el otro es el tercero de la misma serie.",
+      "texto": "Bajo el mismo techo continúa las historias románticas de la comunidad de Julio Cortázar, con una pareja distinta y un conflicto más enfrentado. Mientras Eli necesita superar su timidez para acercarse a Óscar, Susana y Elliot deben convivir pese a sus prejuicios. Las dos novelas utilizan el cotilleo vecinal como parte del humor.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788413145891"
@@ -35,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1305ea721a7b4701",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c28c1743863b4c7",
+  "origen": "copilot-web"
 }

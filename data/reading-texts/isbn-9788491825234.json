@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles de tecno-thriller que quieran empezar Crónicas del parásito por su primer volumen. Una amenaza inteligente espía, usa a su huésped y convierte también la historia de amor en peligro.",
+      "texto": "Primera novela de Crónicas del parásito, para adolescentes de 14 a 18 años interesados en amenazas tecnológicas. Añade una dimensión sentimental al enfrentamiento contra una inteligencia peligrosa cuya naturaleza resulta difícil de identificar.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Adecuada para la franja de 14 a 18 años indicada por la editorial. La vigilancia constante, la utilización de otras personas y la posibilidad de morir a manos de una entidad desconocida constituyen sus principales elementos inquietantes.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El parásito no mata a quien lo alberga porque se alimenta de él y depende de él; por eso se oculta mientras observa todo lo que hace y dice. Esa lógica sostiene un thriller donde nada es lo que parece y unos pocos deben enfrentarse a un poder aterrador sin verlo.",
+      "texto": "El suspense nace de la existencia de un organismo inteligente que aprovecha a otros seres para mantenerse oculto. La dificultad de reconocer al enemigo condiciona tanto la supervivencia de los personajes como el desarrollo de una historia de amor en circunstancias extremas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hora zulú ya nombra a Miyazaki como asesino apoderado de internet y lleva a la batalla final. Aquí la amenaza aún se presenta como presencia oculta que observa todo lo que haces y dices.",
+      "texto": "Manual de instrucciones para el fin del mundo continúa el conflicto y permite profundizar en la identidad del parásito, Miyazaki. La estrategia del parásito concentra su intriga en el descubrimiento inicial de una amenaza aparentemente invisible.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
+        "saga_amazon",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413181257"
+        "isbn-9788491825227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2b2847392382f549",
-  "origen": "meta-web"
+  "fuente_hash": "1514424e1976fec5",
+  "origen": "chatgpt-web"
 }

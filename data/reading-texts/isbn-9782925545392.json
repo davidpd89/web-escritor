@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Muñoz escribe para quien escribe y teme que detectores algorítmicos pongan en duda su autoría. El volumen es el número 1 de CICLO DE LOS ANTICRISTOS: fantasías satíricas de ayer y hoy.",
+      "texto": "El primer título de Ciclo de los anticristos interesa a escritores, editores y lectores preocupados por la autoría en tiempos de inteligencia artificial. Su ensayo satírico cuestiona los detectores automáticos y la sospecha sobre los textos humanos. También ofrece reflexiones prácticas sobre el proceso creativo y su documentación.",
       "evidencias": [
-        "autores",
+        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
-        "saga_amazon"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Pascal convive con el Coyote de ACME en un ensayo satírico sobre automatización, vigilancia y pérdida del aura. También incluye autopsia filológica de «El juego de Toledo», memes-resúmenes y una ficha de transparencia para editores y jurados.",
+      "texto": "La obra examina cómo la automatización modifica la percepción del trabajo literario y amenaza el reconocimiento de la voz individual. Combina sátira, referencias filosóficas, análisis textual y crítica cultural. Su enfoque contrapone la escritura artesanal con las facilidades y los mecanismos de control asociados a los algoritmos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon",
-        "otros_papeles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Qué tal el adulting? Fatal, gracias, también de Juan Muñoz, parte de pareja, trabajo y ghosting. El anticristo es la IA: (Y está entre nosotros) (Ciclo de los anticristos: Fantasías satíricas de ayer y hoy.) cambia ese terreno íntimo por autoría, algoritmos e Inquisición Digital.",
+      "texto": "¿Qué tal el adulting? Fatal, gracias comparte el humor crítico aplicado a experiencias contemporáneas, pero se ocupa de las expectativas y frustraciones de la vida adulta. El anticristo es la IA dirige esa ironía hacia la escritura y la tecnología. Su interés principal está en la autenticidad creativa y la vigilancia algorítmica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788402431905"
@@ -35,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "4ca619c7027197d2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

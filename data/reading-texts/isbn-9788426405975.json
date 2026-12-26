@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de un carpintero: El método noruego de hacer las cosas bien (Ensayo), de Ole Thorstensen, encaja con quien disfruta de ensayo sobre oficio y tiempo libre vinculado a carpintería. No encaja con quien busca novela de ficción o manual técnico de normativa.",
+      "texto": "A través de la reforma de un loft en 240 páginas, convoca a lectores interesados en oficios manuales y procesos de obra. Ole Thorstensen cuenta con traducción de Carmen Montes Cano.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 240 páginas, de Lumen, resulta cómodo para leer en taller y subrayar métodos. Al ser la única presentación, concentra el texto completo en un volumen manejable.",
+      "modulo": "esta_edicion",
+      "texto": "El volumen de Lumen en tapa blanda mide 15,4 por 22,8 centímetros y pesa 340 gramos, respaldado por el nº 1016 en Mantenimiento del hogar y la vivienda el 26 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edicion",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Del presupuesto inicial a la entrega, detalla ajustes técnicos, imprevistos y negociación con clientes como pie para pensar en la perseverancia. Treinta años de oficio sostienen el tono medido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo), de Diego Guerrero, ambos son ensayos que parten de un oficio manual. El de Ole Thorstensen se centra en carpintería con método noruego y 240 páginas, mientras el de Guerrero se centra en cocina desde la experiencia personal.",
+      "texto": "Matar un bar comparte la mirada afectuosa sobre espacios y oficios cotidianos, pero gira hacia la crónica de hostelería en crisis. Leer a Anthony Bourdain desplaza la atención del taller hacia el periodismo gastronómico.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408327172"
+        "isbn-9788408330172",
+        "isbn-9788419483690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6efeb0057bf2dcca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "66de71ce2bce98a3",
+  "origen": "gemini-web"
 }

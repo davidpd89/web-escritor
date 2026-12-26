@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º II de Las Crónicas del Ángel, así que su lectura se sitúa tras el volumen anterior de Marisol Sales Giménez. Quien sigue esa serie de fantasía juvenil encuentra aquí la continuación en 184 páginas.",
+      "texto": "Como segunda parte de Las crónicas del ángel, interesa a lectores que quieran seguir la evolución moral de su protagonista. Las amenazas sobrenaturales se combinan con preguntas sobre su identidad y los límites que está dispuesto a cruzar para defender a sus allegados.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pensada para adolescentes de 12 a 16 años, esta entrega introduce dilemas relacionados con la violencia entre amigos. Aparecen amenazas de venganza, referencias demoníacas y la posibilidad de tener que matar a una persona cercana para sobrevivir.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El enfrentamiento fantástico adquiere una dimensión moral cuando Ángel debe considerar la posibilidad de atacar a su mejor amigo. La búsqueda de respuestas sobre su propia identidad transcurre bajo las amenazas de antiguas compañeras y enemigas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La noche roja: Las crónicas del ángel I (Las Crónicas del Ángel / The Angel Chron) comparte serie y autora, Marisol Sales Giménez, y precede a este volumen. El retorno: Las crónicas del ángel III (Las Crónicas del Ángel / The Angel Chron) continúa después, por lo que el orden entre los tres marca la diferencia principal.",
+      "texto": "El retorno prolonga la incertidumbre afectiva de Las crónicas del ángel mediante el miedo a perder a una persona importante. La vindicta plantea ese conflicto desde una situación más concreta: la posibilidad de enfrentarse al mejor amigo del protagonista en defensa propia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412955354",
-        "isbn-9788412955330"
+        "isbn-9788412955354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "986ce7df294e9cb3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "920ae4bbf5fcdd9a",
+  "origen": "chatgpt-web"
 }

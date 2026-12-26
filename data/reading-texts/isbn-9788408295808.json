@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para niños que van al médico y para quien les acompaña en esa preparación, según plantea La jirafa va al médico (Un libro para entender mi día a día), de Sue Graves. Quien busque un cuento largo de aventuras encontrará solo 32 páginas centradas en una situación cotidiana.",
+      "texto": "Desde los 4 años, la jirafa ayuda a comprender el miedo que puede provocar una visita al médico. Su dolor de garganta desencadena una preocupación que el abuelo intenta aliviar mediante un cuento. La historia permite hablar con los pequeños sobre las consultas médicas y anticipar una experiencia que puede generar nerviosismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La jirafa va al médico (Un libro para entender mi día a día), de Sue Graves, consta solo en tapa dura en Planeta Junior, con 32 páginas. Ese acabado aguanta mejor las aperturas repetidas si se lee antes de una visita al médico y el niño lo manipula mientras se comenta cada página. Al ser breve, cabe en una bolsa pequeña para llevarlo a la sala de espera y volver a leerlo allí mismo.",
+      "modulo": "como_se_utiliza",
+      "texto": "La visita de la jirafa a la doctora sirve para iniciar una conversación sobre el miedo a las consultas. Tras leer cómo el abuelo consigue tranquilizarla, los adultos pueden utilizar las ideas y actividades finales para preguntar al niño qué le preocupa. El libro combina un cuento con recursos para trabajar esa experiencia cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La jirafa va al médico está recomendado desde los 4 años y tiene 32 páginas. Su extensión permite leer de principio a fin la historia del dolor de garganta, el temor a la consulta y la intervención del abuelo. Las actividades finales añaden una parte participativa que puede trabajarse después del cuento.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pequeño tigre empieza el cole (Un libro para entender mi día a día), de Sue Graves, es el título afín de la misma serie. Ambos tratan momentos del día a día infantil, pero uno se centra en el cole y este en el médico.",
+      "texto": "El pequeño tigre empieza el cole pertenece a la misma serie y también aborda una situación cotidiana que puede generar emociones intensas. Allí el protagonista afronta su primer día de escuela con ilusión; en La jirafa va al médico predomina el temor a una consulta. Ambos cuentos permiten conversar sobre experiencias infantiles concretas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788408295792"
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31631dd86b2d557b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "406d4cb817e4e2da",
+  "origen": "copilot-web"
 }

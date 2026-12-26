@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tercera entrega de Dan Diésel, para quien ya conoce Terra Prima y quiere ver a Dan solo ante una misión. Su tío Marc desaparece en Estados Unidos y él debe asumir la máscara de Vértigo entre vigilantes enmascarados.",
+      "texto": "El tercer libro de Dan Diésel interesa a lectores de 10 a 12 años aficionados a los héroes con identidades secretas. La desaparición del mentor del protagonista introduce una prueba de autonomía que exige tomar decisiones sin su protección habitual.",
       "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dan Diésel 4: El enigma de otro mundo continúa con Marc y Sara como Lizard y Orquídea ante el misterio de Yellow Rock. Aquí Dan actúa sin su tutor, investigando una desaparición de Sentinel mientras aún no controla del todo el vuelo.",
+      "modulo": "edad_y_formato",
+      "texto": "La misión de Vértigo en una ciudad desconocida se desarrolla a lo largo de 192 páginas. La combinación de desapariciones, vigilantes enmascarados y poderes todavía difíciles de dominar ofrece una trama con varios elementos que seguir a lectores infantiles experimentados.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio del Artefacto C permite conocer las circunstancias familiares que inician las aventuras de Dan Diésel. El enigma de otro mundo continúa la colección después de La máscara púrpura y desplaza la investigación hacia un posible contacto extraterrestre.",
+      "evidencias": [
+        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413927558",
         "isbn-9788413189536"
       ]
     }
@@ -25,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "40773f85cc5ec0fc",
-  "origen": "meta-web"
+  "fuente_hash": "6389f778c4c48726",
+  "origen": "chatgpt-web"
 }

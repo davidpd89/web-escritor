@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de teatro que quieren Seis personajes en busca de autor y Enrico IV de Luigi Pirandello en un mismo volumen de 184 páginas. La edición de Penguin Bolsillo reúne ambas piezas, dato útil si se estudia o se representa teatro. Quien busque una novela narrada, poesía o lectura infantil encontrará textos dramáticos.",
+      "texto": "Interesa a lectores de teatro europeo que quieran entrar en Luigi Pirandello sin obra completa, en 184 páginas de bolsillo. Seis personajes irrumpen en un ensayo buscando autor y Enrico IV usa la locura para hablar de identidad. Publicado en 1921, el primer texto allanó camino al Nobel de 1934.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Seis personajes en busca de autor | Enrico IV (Contemporánea | Narrativa) se ofrece en tapa blanda y en Kindle. En papel, sus 184 páginas se manejan bien para leer, anotar y llevar a clase o a un ensayo. En Kindle se lleva en el móvil para consultar una escena concreta sin cargar el ejemplar.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Seis personajes en busca de autor: Comedia a escenificar, de Luigi Pirandello, Felix Azzati, por compartir una pieza. Se diferencia porque Seis personajes en busca de autor | Enrico IV (Contemporánea | Narrativa) reúne también Enrico IV.",
+      "modulo": "encaje_documentado",
+      "texto": "Un grupo de personajes interrumpe el ensayo de una obra y pide autor que cuente su historia completa, con sentido y final. La representación clásica se rompe al cuestionar verdad en el arte y convenciones teatrales. Enrico IV prolonga el juego: locura, identidad y construcción de realidad dejan la ficción al descubierto.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teatro también reúne cuatro obras de Albert Camus, Calígula y Los justos entre ellas. Seis personajes en busca de autor | Enrico IV concentra metateatro e identidad en Luigi Pirandello.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021185068"
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea1cc66b28978a32",
+  "encargo": 2,
+  "fuente_hash": "841ca458d6e4de78",
   "origen": "meta-web"
 }

@@ -4,46 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic de aventuras de Vaughan en 144 páginas, en la edición de ECC Ediciones de 2024-04-24. El título, Los leones de Bagdad, sitúa a unos leones y una ciudad en el centro, así que encaja con quien busca animales protagonistas frente a superhéroes. No encaja con quien prefiere una novela en prosa, un volumen mucho más extenso o una historia infantil.",
+      "texto": "Interesa a lectores de novela gráfica sobre guerra sin héroes humanos. Brian K. Vaughan sigue a Zill y su manada, liberados cuando un bombardeo arrasa el zoológico de Bagdad en 2003.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de ECC Ediciones, de 2024-04-24, es en tapa blanda y tiene 144 páginas en castellano. Para un cómic de aventuras de Vaughan, ese formato en papel es ligero para llevar fuera de casa, leer en un trayecto y guardar en una mochila sin el volumen de una tapa dura. Si se compra para conservarlo en una estantería, prestarlo mucho o regalarlo, habrá que cuidar más las esquinas y el lomo propios de la tapa blanda.",
-      "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La supervivencia entre ruinas se mira desde animales atónitos ante la crueldad humana. El dibujo de Niko Henrichon convierte la ciudad destruida en camino peligroso para la manada.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Espectadores (Thriller), por compartir la autoría de Vaughan y ser también cómic. Se diferencia en que este título, Los leones de Bagdad, anuncia leones y una ciudad, frente al thriller que indica aquel en su propio título. También se diferencia de Paper Girls Integral nº 02/02: 2 (Ciencia ficción), donde Vaughan firma junto a Cliff Chiang y el título anuncia ciencia ficción.",
+      "texto": "Marvel must have. Lobezno: logan devuelve a Lobezno a Hiroshima tras recuperar recuerdos de su pasado. Paper Girls Tomo nº 02/06 continúa su serie en un segundo recopilatorio, frente a esta historia cerrada de leones en Bagdad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413417936",
-        "isbn-9791388101373"
+        "isbn-9791370581510",
+        "isbn-9788491730002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36a5a561527dbfe8",
+  "encargo": 2,
+  "fuente_hash": "11bfe2542095b72d",
   "origen": "meta-web"
 }

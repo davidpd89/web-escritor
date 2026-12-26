@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic que buscan fantasía y romance en 144 páginas. Quien prefiera solo texto o una historia sin componente romántico tendrá aquí una propuesta distinta.",
+      "texto": "Aconsejable para lectores jóvenes atraídos por el romance con giro siniestro. Jay Asher y Jessica Freeburg debutan en novela gráfica con la historia de Maggie, una chica sorda aislada en un pueblo boscoso.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el cómic de Jay Asher y Jessica Freeburg queda como ejemplar de 144 páginas para conservar, releer y regalar a un lector juvenil. En Kindle, la lectura de fantasía y romance se traslada al móvil o a un lector y se lleva sin cargar el volumen. La elección depende de si prima tener el objeto físico o leerlo en cualquier desplazamiento.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcada desde 12 años, la trama gira en torno al ostracismo por discapacidad y a una relación que deriva en amenaza y venganza. Quienes busquen fantasía juvenil luminosa pueden notar un clima más áspero de lo habitual.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un relato de fantasía romántica donde la ensoñación de Piper se vuelve pesadilla para Maggie. Traducida por Carlos Mayor Ortega y en 144 páginas, prioriza el giro psicológico sobre la aventura coral.",
+      "evidencias": [
         "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Castillos en el mar, volumen 2 es otra opción de Wendy Martin dentro del catálogo, frente a Jay Asher y Jessica Freeburg en este libro. El dios de la muerte no puede matar (BL) plantea en su descripción un enamoramiento, un punto de contacto romántico con un planteamiento diferente.",
+      "texto": "Comparte el peso del pacto y la fantasía gráfica con El escultor, centrada en el precio del arte y la muerte en clave adulta. Corazón oscuro sitúa el conflicto en el aislamiento rural y la deriva tóxica de un vínculo.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388034633",
-        "isbn-9791387962470"
+        "isbn-9791387919726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7df00e02c9f14c4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5d87f3cc24a50572",
+  "origen": "gemini-web"
 }

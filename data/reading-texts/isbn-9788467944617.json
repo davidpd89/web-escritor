@@ -4,28 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Krieg Machine (COMIC EUROPEO), de Pécau, Mavric, Anddronik, encaja con lectores de cómic europeo que buscan aventuras en un volumen breve. Quien busque una novela larga o un relato biográfico extenso no encontrará aquí ese formato.",
+      "texto": "Aficionados al cómic bélico con foco técnico y moral hallarán el relato de Pécau, Mavric y Anddronik. La acción se sitúa en la escuela de blindados de Paderborn en la primavera de 1945.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, con 80 páginas, un formato que protege el dibujo y se presta al regalo. Es la única presentación disponible, así que no hay que decidir entre formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "En 80 páginas en tapa dura (780 g), contrapone la fe estudiantil en el carro Tiger con el escepticismo de los instructores. El conflicto gira en torno a la derrota inminente y la ceguera ideológica.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Droga: Una historia mundial, de Pécau, OTERO, este libro se centra en Krieg Machine como aventura en cómic europeo, mientras el otro aborda una historia mundial. Ambos comparten la autoría de Pécau y el formato de cómic.",
+      "texto": "Con Droga: Una historia mundial comparte la firma de Pécau y la vocación de radiografía histórica, pero este volumen acota la mirada a una escuela de tanquistas en 1945 en lugar de trazar un panorama global.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467985948"
@@ -34,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a412e1b1adc62c7d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "61d75325b74aa21c",
+  "origen": "gemini-web"
 }

@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mateo aparece como autor de Evangelio liberado, clasificado en clásicos y religión y espiritualidad. El término liberado en el título marca el carácter de esta edición de Clásicos Liberados.",
+      "texto": "Interesa a quien quiere leer a Mateo como literatura, con Jesús en casi cada escena. La traducción de Roser Homar, directa del griego y primera realizada por una mujer, cambia el acceso al texto de hace casi 2000 años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Evangelio liberado, de Mateo, tiene 384 páginas en tapa dura y en castellano. Clásicos Liberados lo publicó el 2025-10-01 y entre los formatos disponibles figura esa edición impresa, clasificada en clásicos y religión y espiritualidad.",
+      "modulo": "encaje_documentado",
+      "texto": "Jesús ocupa el centro, pero alrededor aparecen masacres, revueltas, plagas, alimentos y enfermedades. Esa mezcla de fastos y miserias, con virtuosos y ladrones, da una lectura de época además de relato sagrado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Roser Homar firma una versión desde el griego original, la primera de una mujer. Se acompaña de textos de Jorge Luis Borges, Augusto Monterroso y Juan José Arreola, 150 ilustraciones y acceso a La vie du Christ (1906), de Alice Guy.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro del Génesis: liberado, de Javier Alonso, comparte el calificativo liberado y un texto bíblico en el título, Génesis frente a Evangelio. El libro del tao liberado, de LAOZI, mantiene liberado pero desplaza el referente al tao.",
+      "texto": "El libro del Génesis: liberado comparte el gesto de recuperar un texto bíblico como clásico popular. Aquí el foco no es el origen del mundo, sino la vida de Jesús narrada por Mateo, con aparato de Borges, Monterroso y Arreola.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418733383",
-        "isbn-9791387748623"
+        "isbn-9788418733383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba1a772d14fffd5f",
+  "encargo": 2,
+  "fuente_hash": "63eaa8fabca5121a",
   "origen": "meta-web"
 }

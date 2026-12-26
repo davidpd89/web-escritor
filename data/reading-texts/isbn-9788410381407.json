@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector juvenil que busca novela histórica breve, de 208 páginas, de J.L. Witterick, sin enfrentarse a un volumen extenso. La edición de Penguin Bolsillo lo vincula también a aventuras y familia y crianza. No encaja con quien quiera novela histórica larga para adultos o un relato situado solo en el presente.",
+      "texto": "A partir de 12 años, llega a quienes buscan historia bélica centrada en decisiones domésticas. J.L. Witterick sigue a Franciszka y a su hija Helena en Sokal tras la invasión de 1939, con traducción de Laura Rins Calahorra.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los 12 años, el relato gira bajo amenaza de muerte por ocultar a familias judías y a Vilheim. La vigilancia vecinal y la presencia de un comandante alemán sostienen una tensión constante.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es libro de bolsillo de Penguin Bolsillo, con 208 páginas fáciles de llevar a clase, de viaje o en la mochila. En Kindle se lee en el móvil sin cargar el ejemplar y se retoma donde se dejó. Para prestar o guardar en la estantería, papel; para leer fuera, pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una novela corta de 208 páginas construida sobre el cálculo cotidiano y el engaño. El conflicto nace de proteger a perseguidos y a un desertor dentro de una misma casa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ahora que estamos juntos (Ficción), de Roc Casagran Casañas, como otra novela del catálogo. Se diferencia en autoría, J.L. Witterick frente a Roc Casagran Casañas, y en su adscripción histórica y juvenil.",
+      "texto": "Comparte con Ahora que estamos juntos el desgarro de una guerra sobre la familia, aunque aquí el foco está en el ocultamiento en Sokal. Se aleja de La caligrafía secreta al prescindir del misterio aventurero del siglo XVIII.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491079781",
         "isbn-9788408214854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de3e7ccb73a17da5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f0dcff918574d70c",
+  "origen": "gemini-web"
 }

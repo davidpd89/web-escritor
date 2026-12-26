@@ -1,48 +1,42 @@
 {
   "id": "isbn-9780593696576",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shelly Anand pone a Laxmi en el centro de un álbum infantil de 32 páginas publicado por Kokila en castellano. Esa extensión corta y el nombre propio del título lo orientan a una lectura compartida breve, dentro de infantil y juvenil, sin la duración de un cuento largo por capítulos.",
+      "texto": "Para niños de 4 a 8 años que notan vello y burlas en el recreo. Laxmi, niña india-americana, escucha que sus bigotes la harían gato perfecto y empieza a ver pelo en brazos, piernas y entre cejas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de 32 páginas o Kindle: Kokila mantiene ambas vías para El mooch de Laxmi, fechadas el 2024-02-20. El impreso conserva el formato de álbum para mirar página a página, mientras que Kindle traslada esas mismas 32 páginas a pantalla, con código 9780593696576 para identificar la edición.",
+      "modulo": "edad_y_formato",
+      "texto": "Álbum grande en tapa dura, 32 páginas y 28,73 por 22,38 centímetros, para mirar ilustraciones de Nabi H. Ali. Padres ayudan a entender que el pelo crece en brazos, piernas y entre cejas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "isbn13"
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aggie y el fantasma: Un álbum ilustrado sobre la convivencia y aprender a compartir (Àlbums Locomotora), de Matthew Forsythe, comparte el terreno del álbum ilustrado con El mooch de Laxmi. El de Shelly Anand se distingue por centrar el título en Laxmi y por sus 32 páginas en Kokila.",
+      "texto": "Buenas noches, Ártico usa rimas dulces para dormir a peques y bebés. El Bosque Feliz: Buenas Calificaciones entra en bosque mágico tras malas notas, frente a esta aceptación del vello de Laxmi.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387883249"
+        "isbn-9798183041507",
+        "isbn-9783912159011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa6e2c259fe150e3",
+  "encargo": 2,
+  "fuente_hash": "a2ed76b0d18be106",
   "origen": "meta-web"
 }

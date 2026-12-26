@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "424 páginas en libro de bolsillo de Booket hacen de Ritmo lento....CCC: 14 una novela extensa de Carmen Martín Gaite. La editorial la incluye en clásicos y narrativa contemporánea, una referencia útil para lectores adultos que buscan ese fondo de catálogo.",
+      "texto": "Aficionados a la novela psicológica interesada en las relaciones entre educación, personalidad y sociedad son sus principales destinatarios. La situación de David Fuente permite cuestionar hasta qué punto la dificultad para integrarse procede del individuo o de las convenciones que regulan su entorno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La inadaptación del protagonista funciona como punto de partida para examinar las exigencias de la convivencia social. Su educación poco convencional introduce una pregunta sobre la legitimidad de las normas colectivas y el espacio que dejan para desarrollar una personalidad independiente.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entre visillos (Best Seller | Ficción), de Carmen Martín Gaite, comparte autora con Ritmo lento....CCC: 14, aunque este último se presenta con la referencia CCC: 14 y 424 páginas. El cuarto de atrás (edición limitada) (Best Seller | Ficción) añade la condición de edición limitada, ausente en la identificación de Ritmo lento....CCC: 14.",
+      "texto": "Entre visillos estudia las dificultades de la mujer para conquistar su libertad dentro de un entorno restrictivo. Ritmo lento amplía el conflicto entre autonomía y convenciones sociales mediante un protagonista cuya educación familiar pone en cuestión los criterios habituales de adaptación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466381819",
-        "isbn-9788466381802",
-        "isbn-9788418245886"
+        "isbn-9788466381802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58bcdcc45cf26f32",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "da5260755e32db96",
+  "origen": "chatgpt-web"
 }

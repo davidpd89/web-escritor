@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a seguidores de Tsubasa que quieren la final juvenil entre Nankatsu y Meiwa en un tomo grueso. El Nankatsu abre el marcador, pero las lesiones de Tsubasa, Misaki y Wakabayashi lo dejan en aprieto.",
+      "texto": "Interesa a lectores desde 8 años que siguen Capitán Tsubasa en su volumen 12 de 21. Yoichi Takahashi cuenta en 328 páginas la final entre Nankatsu y Meiwa en Japón.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ocho años en adelante tienen manga de 328 páginas en tapa blanda y Kindle, de 12,8 por 18 cm. Tsubasa, Misaki y Wakabayashi lesionados dejan al Nankatsu en aprieto tras abrir marcador.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitán Tsubasa, 3 también enfrenta a Nankatsu y Meiwa, pero al comenzar el Campeonato Nacional. Aquí es la final, con 328 páginas y tres lesionados que dejan al equipo en aprieto.",
+      "texto": "Capitán Tsubasa nº 11/21 es el paso previo inmediato, con los nervios del mismo partido de los magos del balón. Capitán Tsubasa, 3 cambia de edición y sitúa el Nankatsu contra Meiwa al arrancar el Campeonato Nacional, no en su final.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491748281",
         "isbn-9791043309878"
       ]
     }
@@ -26,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f027d44bf96eba82",
+  "fuente_hash": "2745631e0794f07e",
   "origen": "meta-web"
 }

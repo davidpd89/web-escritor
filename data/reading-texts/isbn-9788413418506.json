@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la saga de Akira Toriyama en orden y quiere el siguiente paso tras el primer tomo, el título lo identifica como el n.º 02/34. No es punto de entrada si no conoce la serie ni busca cómic fuera de fantasía y aventuras.",
+      "texto": "Entre los 8 y los 14 años, los lectores de Dragon Ball Ultimate pueden seguir aquí la primera expedición de Son Goku. Es el volumen 2 de 34 de la colección y continúa una búsqueda en la que las esferas mágicas empiezan a convertirse en objeto de disputa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 236 páginas de Dragon Ball Ultimate nº 02/34: 2 (Manga Shonen) conservan el formato de Planeta Cómic pensado para estantería. En Kindle, esa misma extensión se vuelve portátil y permite ampliar viñetas en pantalla pequeña.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El peligro de caer prisioneros de un villano introduce tensión en este manga recomendado de 8 a 14 años. También aparecen situaciones de intimidación colectiva, representadas por el temor de los habitantes de un pueblo ante una peculiar banda de conejos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El deseo de dominar el mundo convierte la búsqueda de las Bolas de Dragón en un enfrentamiento por el poder. El comportamiento inexplicable de Son Goku durante las noches de luna llena incorpora otro foco de incertidumbre que afecta directamente al grupo protagonista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Dragon Ball Color Origen nº 2/8 (Manga Shonen), de Akira Toriyama, coincide en autor y en pertenecer a Dragon Ball, pero varía la línea editorial y la presentación. Frente a Dragon Ball Super nº 02: 2 (Manga Shonen), de Akira Toriyama, Toyotarô, comparte base de Akira Toriyama pero Super incorpora a Toyotarô y avanza en cronología distinta.",
+      "texto": "Dragon Ball Color Origen nº 2/8 recoge la misma fase de la búsqueda emprendida por Son Goku, Bulma y Oolong. Su rasgo distintivo es la presentación en color, de modo que ambos volúmenes ofrecen maneras diferentes de acercarse a una etapa equivalente de la aventura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416889884",
-        "isbn-9788491468295"
+        "isbn-9788416889884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b72af09252963632",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4f5353107438543e",
+  "origen": "chatgpt-web"
 }

@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos los demás planetas, de Laura S. Maquilón, Martha Riva Palacio Obón, Isa J. González, Ana del Río y Amparo Montejano, encaja con lectores que disfrutan de los relatos breves de ciencia ficción escritos por varias voces. No encaja con quien busque una novela larga con una sola trama continuada.",
+      "texto": "Interesa a lectores de ciencia ficción feminista en relatos: cinco historias ocupan 134 páginas. Cristina Jurado, Sofía Rhei y Sue Burke seleccionan mundos inclusivos de cinco autoras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Granjas espaciales, futuros transhumanistas, presentes alternativos y naves orgánicas hacen normativo lo diferente. Identidades sexuales alternativas y realidades no binarias se proponen con el lenguaje como aliado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de 134 páginas de Kaótica Libros. Ese formato resulta cómodo para leer un relato cada vez y para llevar el libro en el bolso o la mochila.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Hijos de Érebo: 5 (Serie Ciencia Ficción), de Amparo Montejano, este libro reúne a cinco autoras en relatos breves, mientras el otro es un título de una sola autora dentro de una serie. Comparten la ciencia ficción y una de las autoras, pero difieren en autoría y en estructura.",
+      "texto": "Amor virtual con variaciones reúne ciencia ficción de Martha Riva Palacio Obón en un solo volumen. Hijos de Érebo sigue un camino de la oscuridad a la luz y de nuevo a las tinieblas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791399004632",
         "isbn-9788412831207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0ff7c61e918283a",
+  "encargo": 2,
+  "fuente_hash": "4f4ea2150f7b833e",
   "origen": "meta-web"
 }

@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que quieren misterio en cómic y una entrega identificada en el título como el n.º 01. Sus 72 páginas lo hacen breve para una sentada; no encaja con quien busque una novela larga sin dibujos.",
+      "texto": "Niños desde 6 años que empiezan Sarah Holmes verán reloj famoso adelantado inexplicablemente en Londres. Sarah, tataranieta del detective brillante, con Tobias y perro Watson busca manipulador de agujas.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege bien sus 72 páginas si se va a releer o a regalar. El Kindle sirve para llevarlo sin peso en viajes, aunque en papel las viñetas se comparten mejor entre dos lectores.",
+      "modulo": "edad_y_formato",
+      "texto": "Setenta y dos páginas de cómic en tapa dura presentan serie con intriga, acción y amistad sin exceso. Fallo mecánico aparente se convierte en primera prueba de crimen para detective infantil.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se lee antes de Sarah Holmes nº 02: Y el monstruo del West End: 2 (Cómic infantil juvenil) y de Sarah Holmes nº 03: Y el London Eye: 3 (Cómic infantil juvenil), de Inma Almansa González y Luis Ponce Segura. Comparten autoría y serie; aquí el caso se anuncia con las agujas del Big Ben.",
+      "texto": "Sarah Holmes nº 02 suelta monstruo por West End y deja sin voz a artistas de musicales. Sarah Holmes nº 01 arranca serie con Big Ben adelantado, Sarah tataranieta de detective y Watson buscando manipulador. Teatro londinense frente a reloj símbolo manipulado para plan malvado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411404228",
         "isbn-9788491749219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "753cf515b321fa6d",
+  "encargo": 2,
+  "fuente_hash": "ce9e8918bc4d519e",
   "origen": "meta-web"
 }

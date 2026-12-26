@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luces, nieve... ¡y acción! resume el episodio infantil de Ana Punset. Unicornia 14 - Luces, nieve... ¡y acción!: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) pertenece a Universo Unicornia.",
+      "texto": "Entre 8 y 10 años, decimocuarta entrega de Unicornia para lectores que disfrutan de ensayos teatrales y criaturas amables. Ana Punset y Diana Vicedo sitúan a Sara, Paula y la narradora en el Bosque Blanco. Lectura ligera.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena fecha el volumen 14 el 2025-11-27, con 128 páginas en tapa blanda. La cubierta lleva purpurina, el ISBN es 9788410395206 y no figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Ciento veintiocho páginas en tapa blanda, de 14 por 20,2 centímetros y 214 gramos, encajan entre los 8 y 10 años. Cubierta con purpurina e ilustraciones frecuentes. Extensión cómoda para lectores autónomos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "isbn13"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Unicornia 11 - Un regalo nevado: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) también remite a la nieve. Se aparta porque su centro es un regalo nevado, frente a luces, nieve... ¡y acción!",
+      "texto": "Frente a Unicornia 7 - Un palacio de hielo, cambia la excursión gélida por el ensayo de una función navideña con un Yeti. Con Unicornia 10 - Una fiesta de pijamas comparte el enredo grupal, pero aquí pesa el escenario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419975683"
+        "isbn-9788419650733",
+        "isbn-9788419975676",
+        "isbn-9788418798580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84c673f72fe24aef",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89ceccab58ff672e",
+  "origen": "gemini-web"
 }

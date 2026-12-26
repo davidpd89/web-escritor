@@ -1,47 +1,38 @@
 {
   "id": "isbn-9788412792386",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias soñadas, de Jorge Urreta, se sitúa en Misterio y thriller y ocupa 296 páginas. El título une historias y sueño, un marco distinto al de un caso policial nombrado de forma directa. Quien busca misterio en castellano, en una extensión cercana a las 296 páginas y con ese punto de partida onírico en el título, tiene aquí los datos centrales para decidir.",
+      "texto": "Aficionados al suspense sobre escritores seguirán a Carlos Díaz tras triunfar con una novela nacida de un sueño. Jorge Urreta lo envía a México a rastrear su conexión con Vicente Vega, autor de terror fallecido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "296 páginas en tapa blanda forman Historias soñadas, de Jorge Urreta, en Titanium Editorial. La edición en castellano se publicó el 2024-11-21. Entre los formatos disponibles aparece únicamente esa tapa blanda, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Un sueño vívido convierte a un escritor sin éxito en autor famoso y luego en buscador de otro éxito. El secreto mexicano sobre ese origen vuelve peligrosa la ambición y difumina qué es real.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuento sin hadas, de Mónica Munch, dialoga por el título con Historias soñadas al contraponer cuento e historias. Jorge Urreta sitúa su libro en Misterio y thriller, mientras aquel título niega las hadas propias del cuento.",
+      "texto": "El sexto mesías también mezcla aventura y terror con un escritor, Arthur Conan Doyle, en Estados Unidos. Historias soñadas pone el centro en Carlos Díaz, su sueño y el vínculo con Vicente Vega en México.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412792362"
+        "isbn-9791387641863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c3f24214e726bff",
+  "encargo": 2,
+  "fuente_hash": "5366fc05b58c9da2",
   "origen": "meta-web"
 }

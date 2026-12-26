@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía breve interesados en sonetos y antisonetos de Gustavo Geirola. No encaja con quien espere novela extensa o ensayo, porque Dedicatorias: Sonetos y antisonetos consta de 48 páginas y pertenece a poesía.",
+      "texto": "Interesa a lectores de sonetos que desconfían de la forma. Gustavo Geirola dedica 48 páginas a homenajes, recuerdos, agradecimientos o excusas, algunos apenas diciendo y con significado ajeno e irrecuperable.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 48 páginas que se leen de una sentada y se prestan con facilidad. El formato blando mantiene el precio contenido y el peso mínimo para llevar en bolsillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Algunas dedicatorias son homenaje, recuerdo, agradecimiento o excusa, y algunas apenas dicen. Cada lectura tiene cerradura propia y clave, juego con instantes de desgarrón afectivo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Los discursos lacanianos y las dramaturgias, Dedicatorias: Sonetos y antisonetos comparte autor, Gustavo Geirola, pero cambia de género: del ensayo y la psicología a la poesía. Uno analiza discursos, el otro compone dedicatorias en forma de soneto.",
+      "texto": "Introducción a la praxis teatral reúne ensayos revisados sobre creatividad e inconsciente, teoría frente a poemas dedicados. Los discursos lacanianos y las dramaturgias cruzan Amo, Universidad, Histérica y Analista.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9781944508463",
         "isbn-9781944508456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d201c261e94f5df6",
+  "encargo": 2,
+  "fuente_hash": "52538b3aa320371a",
   "origen": "meta-web"
 }

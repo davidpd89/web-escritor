@@ -4,36 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La bomba ED. Cartone: 1, de ALCANTE, BOLLÉE y RODIER, se dirige a lectores de cómic interesados en contenidos históricos. Sus 472 páginas la sitúan entre las obras gráficas de extensión considerable. No responde al formato de un ensayo histórico convencional ni al de una novela escrita únicamente en prosa.",
+      "texto": "La fabricación de la bomba atómica y su lanzamiento sobre Hiroshima en 1945 se reconstruyen en esta novela gráfica. Interesa a lectores de historia del siglo XX que buscan conocer tanto las decisiones científicas y políticas como sus consecuencias humanas. El relato incluye a Robert Oppenheimer, Harry Truman y víctimas civiles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La bomba ED. Cartone: 1 se presenta en tapa dura, con 472 páginas y edición de Norma Editorial. Este formato proporciona cubiertas rígidas para proteger el volumen durante su conservación y consulta. Por su extensión, resulta más apropiado para leerlo apoyado sobre una superficie que para sostenerlo durante desplazamientos prolongados.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La fisión nuclear marca el comienzo de una cadena de decisiones que termina con el bombardeo de Hiroshima el 6 de agosto de 1945. La narración conecta Washington y el Congo Belga con el desarrollo del arma. El enfoque combina historia científica, responsabilidad política y experiencias de quienes sufrieron sus consecuencias.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La bomba ED. Cartone: 1 tiene una comparación directa con La bomba ED. Rustica: 1, también de ALCANTE, BOLLÉE y RODIER. Los títulos identifican dos presentaciones editoriales de la misma obra: cartón y rústica. La edición de Norma Editorial aquí descrita es de tapa dura y tiene 472 páginas, un dato útil para distinguirla al elegir el ejemplar.",
+      "texto": "La bomba corresponde a otra edición de la misma novela gráfica y mantiene el recorrido desde la fisión nuclear hasta Hiroshima. Las balas de Washington también examina las consecuencias internacionales de decisiones estadounidenses, pero desde el ensayo político. Esta obra utiliza viñetas para reconstruir la fabricación del arma y sus víctimas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467962390"
@@ -42,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1afe0009222fe956",
+  "encargo": 2,
+  "fuente_hash": "cec9f686921a88af",
   "origen": "copilot-web"
 }

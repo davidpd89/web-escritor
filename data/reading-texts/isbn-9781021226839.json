@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una lectura larga de José María Vargas Vila y dispone de tiempo para una novela de 522 páginas. No encaja con quien busca una de sus novelas inéditas breves para una sola sesión.",
+      "texto": "La poesía contemplativa de temática natural y amorosa constituye el principal interés de esta colección para lectores de lírica. Las imágenes relacionadas con la belleza del entorno acompañan reflexiones sobre los sentimientos y las grandes cuestiones de la existencia humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Legare Street Press, en castellano y publicada el 2023-07-18. Con 522 páginas, es un volumen para leer en casa durante varios días, con marcapáginas y sin prisa. Quien prefiera lecturas cortas de una sentada encontrará aquí justo lo contrario: una novela larga del mismo autor.",
+      "modulo": "encaje_documentado",
+      "texto": "La observación de la naturaleza se entrelaza con la expresión de las emociones humanas. Las composiciones relacionan la percepción de la belleza con las preguntas sobre el amor y la vida mediante un lenguaje de carácter evocador.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y editorial con El alma de la raza: Novela inédita, también de José María Vargas Vila. El alma de los lirios se diferencia por su extensión de 522 páginas y por no presentarse como novela inédita, frente a la brevedad de El alma de la raza: Novela inédita.",
+      "texto": "Nora comparte con El alma de los lirios la atención concedida al amor y a la experiencia emocional. La novela desarrolla esos asuntos mediante una historia de pasión y búsqueda de libertad, mientras que la colección poética los relaciona con la contemplación de la naturaleza.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021241337"
+        "isbn-9781021241450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da950cbd1879c3a8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fef398881f650e1a",
+  "origen": "chatgpt-web"
 }

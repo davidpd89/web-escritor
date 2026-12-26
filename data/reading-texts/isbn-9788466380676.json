@@ -4,33 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos clásicos interesados en Francisco Coloane y en una lectura por piezas, no en una novela de un solo hilo. La edición de Penguin Bolsillo suma 208 páginas, suficiente para varias sesiones breves. No encaja con quien prefiera narrativa juvenil, fantasía o una historia larga y seguida.",
+      "texto": "Quien busca cuentos del fin del mundo tiene catorce piezas de Francisco Coloane. Cazadores de lobos marinos, ovejeros y prófugos de la cárcel de Ushuaia pueblan la zona más austral de Chile.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cabo de hornos (Contemporánea | Narrativa) está en tapa blanda como libro de bolsillo, fácil de llevar con sus 208 páginas en bolso o mochila pequeña. El formato favorece leer un relato, cerrar y retomar después sin perder el hilo. Para casa ocupa poco; para calle pesa menos que una edición en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Fue el primer libro de cuentos de Coloane y reúne algunos de sus textos más emblemáticos. Los destinos quedan marcados por paisajes inhóspitos, más que por giros urbanos o intimistas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Golfo de penas (Contemporánea | Narrativa), del mismo Francisco Coloane y también de relatos clásicos. Cabo de hornos (Contemporánea | Narrativa) llega a 208 páginas, así que ofrece una sesión total algo más larga que su compañero. La elección entre ambos depende más del título que se quiera leer primero que de un cambio de género o autor.",
+      "texto": "Golfo de penas comparte autor y territorio austral, con dieciocho relatos de la pampa patagónica. Cabo de hornos reúne catorce y pone en primer plano a lobos marinos, ovejeros y fugados de Ushuaia.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466380690"
@@ -39,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "916a2b467337e67c",
+  "encargo": 2,
+  "fuente_hash": "00df5618e7f44766",
   "origen": "meta-web"
 }

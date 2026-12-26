@@ -4,35 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La casa de arenas movedizas: 2 (Midian), de Carlton Mellick III, en Orciny Press, con 268 páginas y filiación en terror, aventuras y ciencia ficción. No encaja con quien espera relato infantil o manual, por tono y por el sello Midian.",
+      "texto": "Gustará a quien busca bizarro tierno y aterrador en misma mansión. Carlton Mellick III encierra a dos niños en guardería, soñando abrazar a padres que viven allí pero nunca bajan a verlos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Abrazar por primera vez a los progenitores choca con aviso de peligro mortal si abandonan su cuarto. Personajes extraños y situaciones absurdas sostienen espera infantil dentro de casa enorme.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en Tapa blanda, en edición de Orciny Press de 268 páginas. Ese formato permite llevarla en bolsa y marcar páginas sin preocuparse por una sobrecubierta delicada.",
+      "modulo": "esta_edicion",
+      "texto": "Orciny Press revisa e ilustra la novela de los dos niños encerrados en la guardería de la mansión, con dibujos de Laia Baldevey Quilez. Sale en tapa blanda y audiolibro, con colaboración de John Skipp.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caníbales de caramelandia, de Carlton Mellick III, coincide en autor y en terror y aventuras de Orciny Press, con otro enfoque distinto a La casa de arenas movedizas: 2 (Midian). Bicho hambriento, de Carlton Mellick III, también es del mismo autor y se mueve en terror, con historia independiente y sin el número de entrega que marca este título.",
+      "texto": "Bicho hambriento cambia encierro infantil y padres nunca vistos por hechizos que crean dependencia y cobran precio enorme. Caníbales de caramelandia apuesta por raza hecha de caramelo, sin guardería prohibida ni mansión compartida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412837278",
@@ -42,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3228ef5bc5b178f2",
+  "encargo": 2,
+  "fuente_hash": "a11dfd621454e19c",
   "origen": "meta-web"
 }

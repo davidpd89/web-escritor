@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 9 a 12 años marca la edad recomendada para Teo, su gato Copito y su cuaderno azul de «chispas». Lex aparece desde un viejo ordenador y lo lleva a mundos donde las palabras cobran vida.",
+      "texto": "De 9 a 12 años, esta aventura fantástica se recomienda a lectores que disfrutan de mundos imaginarios y amistades extraordinarias. Teo conoce a Lex cuando su ordenador empieza a comportarse de forma misteriosa. El recorrido por lugares donde las palabras cobran vida combina imaginación, humor y aprendizajes sobre escuchar y ayudar.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,31 +12,30 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "250 páginas para De 9 a 12 años sitúan La chispa de lex: El viaje de los sueños como lectura larga para esa franja. Mide 14.81 × 1.68 × 21.01 cm y pesa 413 g en la edición de Livensoul.",
+      "texto": "La edad recomendada comprende de 9 a 12 años y el libro tiene 250 páginas en tapa blanda. Su extensión corresponde a una aventura infantil larga, con elementos fantásticos y conflictos emocionales accesibles para esa franja. La presencia de tecnología, animales y mundos imaginarios ofrece distintos puntos de interés.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
-        "titulo",
-        "medidas_y_peso",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último baile, de Manel Rodriguez Moreno, es una novela de residencia de mayores para adultos. La chispa de lex: El viaje de los sueños, del mismo autor, sigue a Teo y Lex de 9 a 12 años entre ordenador, sueños y Copito.",
+      "texto": "El último baile comparte el interés por la amistad y los vínculos capaces de transformar una vida, pero desarrolla una novela sobre personas mayores. La chispa de lex traslada esos valores a una aventura fantástica infantil. La bruja buena del tiempo también presenta una figura femenina central, aunque su planteamiento se aleja del viaje tecnológico e imaginativo de Teo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388540073"
+        "isbn-9791388540073",
+        "isbn-9791388540035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "c27d79e568a19e12",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

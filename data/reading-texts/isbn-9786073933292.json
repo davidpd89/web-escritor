@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El inicio de Academia Valrose presenta una escuela de magia gobernada por la persona a la que Dara Rennai quiere enfrentarse. Interesa a lectores desde los 14 años que busquen fantasía académica con venganza y tensión romántica. La relación con Livier Monrae complica su objetivo porque él pertenece a la familia de la directora.",
+      "texto": "Inicio de Academia Valrose, dirigido a lectores desde 14 años que buscan fantasía oscura con tensión romántica en colegio mágico. Sigue a Dara Rennai, decidida a cobrar la muerte de su madre bajo el mando de Elgaria Monrae.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial",
-        "edad_recomendada"
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La muerte de la madre de Dara impulsa una venganza que exige afrontar misiones peligrosas y desafiar a la máxima autoridad de Valrose. La recomendación comienza en los 14 años. El relato incluye pérdida familiar, amenazas y una institución que prohíbe soñar, además de una atracción condicionada por la rivalidad entre sus protagonistas.",
+      "texto": "Recomendada a partir de 14 años, con violencia de fantasía y un pacto de venganza como eje. La amenaza sobre los sueños y el vínculo nocturno con Livier Monrae aportan inquietud emocional sin requerir madurez adulta.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,14 +22,15 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dara Rennai consigue entrar en la Academia Valrose para acercarse a Elgaria Monrae, a quien responsabiliza de la muerte de su madre. Allí conoce a Livier, heredero de la archimaga y aprendiz rompealmas capaz de soñar. La narración combina las pruebas de la formación mágica con el secreto de Dara y sus encuentros nocturnos con Livier.",
+      "texto": "La premisa infiltra a una aspirante en una escuela donde soñar está vetado y cada encargo acerca al peligro. El conflicto estalla cuando su misión choca con el heredero rompealmas que guarda el secreto del recinto.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Espada de Cenizas también combina una academia de magia con romance oscuro, mientras El Legado de la Rosa vincula la atracción entre sus protagonistas con una venganza contra la directora. La muerte vive en mí comparte el peso de una pérdida familiar, pero desarrolla sus consecuencias mediante responsabilidades económicas y personales, sin el entorno mágico de Valrose.",
+      "texto": "Frente a Espada de Cenizas, mantiene el encierro académico y el romance tenso, pero ancla el arranque en el duelo familiar de Dara. Se separa de La muerte vive en mí al trasladar la carencia económica a una conjura escolar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5dd68401ae23bbd1",
-  "origen": "copilot-web"
+  "fuente_hash": "69a3e6459c083dd0",
+  "origen": "gemini-web"
 }

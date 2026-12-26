@@ -4,56 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Josep Pla ofrece en esta antología con selección y prólogo de Xavier Febrés una puerta de entrada a su prosa para lectores de ensayo e historia. Sus 360 páginas convienen a quien busca piezas breves y observacionales sin seguir un orden cronológico estricto.",
+      "texto": "Calendario sin fechas interesa a lectores de periodismo literario que desean conocer los artículos originales de Josep Pla. La selección procede de una sección semanal publicada en Destino entre 1939 y 1975. Permite observar su escritura en castellano y reconocer materiales que posteriormente sirvieron para elaborar muchos de sus libros.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Calendario sin fechas: Selección y prólogo de Xavier Febrés incorpora el aparato introductorio de ese editor sobre el corpus de Josep Pla. Ediciones Destino la publica en castellano el 2022-11-09 con 360 páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Ediciones Destino reúne las 360 páginas de Calendario sin fechas: Selección y prólogo de Xavier Febrés como única presentación recogida en la ficha. Tampoco constan ediciones en tapa dura, libro electrónico ni audiolibro bajo el ISBN 9788423362325. Publicada en español el 2022-11-09 con texto de Josep Pla, esta tirada define la extensión impresa de la selección.",
-      "evidencias": [
-        "edicion",
-        "formato_edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion",
-        "idioma",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La inflación alemana. Crónicas 1923-1924, de Josep Pla se ciñe a un episodio económico y temporal concreto, y Gaudí, Maillol, Dalí (Contemporánea), de Josep Pla enfoca perfiles artísticos. Esta selección amplía el registro a una panorámica sin fecha fija.",
+      "modulo": "esta_edicion",
+      "texto": "Calendario sin fechas recupera por primera vez en su redacción original una selección de los más de 1.700 artículos de Josep Pla. Xavier Febrés firma la selección y el prólogo de este volumen. La recuperación conserva el castellano empleado en la revista Destino y permite conocer una etapa de escritura anterior a la reelaboración de numerosos textos.",
       "evidencias": [
-        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La actividad periodística de Josep Pla en Destino permite seguir la evolución de su escritura durante varias décadas. Los artículos seleccionados muestran cómo la práctica semanal contribuyó a formar materiales que después utilizaría en sus libros. El interés se centra en la relación entre publicación periódica, lengua de escritura y creación literaria.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calendario sin fechas y La inflación alemana. Crónicas 1923-1924 recuperan artículos de Josep Pla publicados originalmente en prensa. El primero selecciona textos de una columna semanal mantenida durante décadas; el segundo reúne reportajes escritos desde Alemania durante una crisis económica concreta. Cambian la amplitud temporal y el grado de especialización temática.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423363940",
-        "isbn-9788423366132"
+        "isbn-9788423363940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd2aa0401718ed07",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "dba789bf4e2b6928",
+  "origen": "copilot-web"
 }

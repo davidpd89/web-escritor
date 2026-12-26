@@ -4,30 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciencia ficción en viñetas para público juvenil es el ámbito editorial de Saga nº 11 (Ciencia ficción). Brian K. Vaughan y Fiona Staples firman este volumen en castellano, publicado por Planeta Cómic en 2024.",
+      "texto": "Undécimo volumen de Saga, pensado para quienes acompañan la huida de Marko, Alana y Hazel en Planeta Cómic. Brian K. Vaughan y Fiona Staples entregan 152 páginas en tapa dura y Kindle.",
+      "evidencias": [
+        "saga_amazon",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, el undécimo tomo de Saga mezcla violencia explícita, maniobras de poder y dilemas afectivos propios de una lectura madura. Las 152 páginas editadas por Planeta Cómic en tapa dura o Kindle concentran golpes emocionales sin pausa. La traducción de Diego de los Santos mantiene la aspereza del original.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las alianzas de los sectores más poderosos tensan una guerra interminable mientras Marko, Alana y Hazel intentan sobrevivir. El conflicto cruza intriga política y drama doméstico en 152 páginas. Aporta un tramo de desgaste antes del siguiente vuelco de la serie.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la misma serie, Saga nº 12 (Ciencia ficción) mantiene la colaboración entre Brian K. Vaughan y Fiona Staples en un volumen con numeración diferente. Saga Integral nº 01: 1 (Ciencia ficción) pertenece a la presentación integral de la colección.",
+      "texto": "Con respecto a Saga nº 12, actúa como antesala del reajuste de equilibrio que llega en el siguiente tomo. Se aleja de Saga nº 01 por situar el foco en la resistencia prolongada más que en el debut.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413411446",
-        "isbn-9788411619660"
+        "isbn-9788411619660",
+        "isbn-9788468478876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f7bba954c1684b7",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "11aeb9095ece9af3",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores aprendices desde 7 años que empiezan Colegio de poderes secretos por el primer curso. Axel recibe por su cumpleaños un gato que habla y una invitación al colegio.",
+      "texto": "El comienzo de Colegio de poderes secretos resulta adecuado para niños de 7 a 10 años aficionados a la magia escolar. La incertidumbre de Axel sobre sus propias capacidades permite conocer las reglas de ese mundo al mismo tiempo que el protagonista.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los regalos de cumpleaños de Axel introducen una historia de lectura accesible para niños que empiezan a ganar autonomía. Sus 128 páginas combinan una narración sencilla con ilustraciones en color que acompañan el descubrimiento del entorno escolar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colegio de poderes secretos 3 - El viajero del tiempo ya cuenta con amigos y mascotas conocidas en el colegio. El gato número trece presenta la llegada, la desaparición misteriosa y si Axel tiene poder.",
+      "texto": "El conjuro mágico y El viajero del tiempo son las continuaciones inmediatas de El gato número trece. Comparten el entorno de Colegio de poderes secretos, cuyo funcionamiento y posibilidades extraordinarias se presentan por primera vez en esta aventura.",
       "evidencias": [
+        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419366290"
+        "isbn-9788419191984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6749a48da743b703",
-  "origen": "meta-web"
+  "fuente_hash": "c5b7a5aff9054be5",
+  "origen": "chatgpt-web"
 }

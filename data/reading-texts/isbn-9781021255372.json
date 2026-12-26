@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien disfruta la novela histórica de Salomé (José Milla) Jil y quiere una lectura larga. Historia de un Pepe, con 476 páginas, no encaja con quien busque ficción contemporánea o un relato corto.",
+      "texto": "Pensado para aficionados a la novela histórica que prefieren conocer una época desde sus sectores sociales desfavorecidos. La perspectiva de Pepe acerca al lector a las dificultades de supervivencia y a las condiciones de existencia en la Guatemala del siglo XIX.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para avanzar por las 476 páginas sin el peso de una encuadernación rígida. La edición de Legare Street Press sirve para leer seguido y volver a pasajes concretos.",
+      "modulo": "encaje_documentado",
+      "texto": "La necesidad de sobrevivir en condiciones de exclusión social sostiene el argumento de la novela. La experiencia individual de Pepe permite representar las dificultades de quienes ocupaban una posición marginal dentro de la sociedad guatemalteca decimonónica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Visitador (novela histórica) comparte autor y género con Historia de un Pepe, pero desarrolla otro argumento dentro de la novela histórica. La hija del adelantado, también de Salomé (José Milla) Jil, ofrece en cambio una lectura más breve.",
+      "texto": "El Visitador comparte con Historia de un Pepe el interés por las injusticias presentes en la sociedad guatemalteca. La primera novela las examina mediante una investigación oficial durante el periodo colonial, mientras que Pepe representa las dificultades cotidianas de una persona marginada.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021301918",
-        "isbn-9781021301536"
+        "isbn-9781021301918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40e98a50452e90bf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fc81ba4c86c7d6e6",
+  "origen": "chatgpt-web"
 }

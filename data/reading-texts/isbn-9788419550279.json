@@ -4,45 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brian Catling firma La montaña hueca: 14 (Libros singulares), publicada por Aristas Martínez el 2025-10-10. Quien lee fantasía y aventuras en novelas de 400 páginas tiene aquí el número 14 de Libros singulares, en castellano.",
+      "texto": "Pensado para lectores de fantasía barroca dispuestos a una travesía densa de 400 páginas. Brian Catling publica esta novela en Aristas Martínez, con traducción de Javier Calvo Perales.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
-        "categorias",
         "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La montaña hueca: 14 (Libros singulares), de Brian Catling, se publica en tapa dura con Aristas Martínez y reúne 400 páginas en un solo volumen. La edición en castellano, con ISBN 9788419550279 y fecha 2025-10-10, es la única disponible. No hay tapa blanda más ligera ni Kindle ni audiolibro para repartir esa extensión entre soportes.",
+      "modulo": "encaje_documentado",
+      "texto": "Una cuadrilla mercenaria al mando de Barry Follett cruza la montaña tras el nuevo Oráculo mientras el Carnaval y la conjura de Meg la Gris agitan el monasterio. Con 400 páginas en tapa dura y traducción de Javier Calvo Perales, mezcla expedición dura, erudición y grotesco pictórico. Pide paciencia de largo aliento ante un imaginario denso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acero y magia 1 - El aprendiz de Argéntea anuncia desde el título un aprendizaje y un mundo de magia. La montaña hueca: 14 (Libros singulares) comparte la fantasía, pero su título pone el acento en un lugar, la montaña, no en un aprendiz.",
+      "texto": "A diferencia de La Guerra de la Reina Araña, anclada en franquicia rolera, aquí pesa la erudición visual y el desvío moral. Se aleja de El libro de las puertas por priorizar una geografía única y barroca.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387517175"
+        "isbn-9788418185977"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbb09a5b164548fd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bb4282345f095077",
+  "origen": "gemini-web"
 }

@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tolkien como artista e ilustrador es el objeto anunciado en el título, dentro de Biblioteca J R R Tolkien. Wayne G Hammond y Christina Scull firman este volumen de Minotauro sobre su faceta gráfica.",
+      "texto": "Catálogo visual para aficionados al diseño gráfico y a la obra plástica de J.R.R. Tolkien. Wayne G. Hammond y Christina Scull reúnen en 208 páginas pinturas, caligrafía y bocetos traducidos por Ramón Ibero. Minotauro lo edita en tapa dura.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas en tapa dura componen la edición de Minotauro del 2024-02-07, firmada por Wayne G Hammond y Christina Scull. Está en castellano y es el único formato disponible citado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido abarca desde los dibujos infantiles hasta las láminas de El Hobbit, El Señor de los Anillos y El Silmarillion. Examina también la tipografía de los volúmenes y piezas como Cartas de Papá Noel o El señor Bliss. Sus 22.5 × 2.4 × 29 cm y 1180 g exigen mesa de consulta.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Superman, la creación de un superhéroe: 44 (Biblioteca No Ficción), de David Hernando, también mira a la creación gráfica, pero centrada en Superman. Este volumen se concentra en Tolkien como artista e ilustrador, con Wayne G Hammond y Christina Scull como autores.",
+      "texto": "Frente a Ruth Asawa.: Retrospectiva, centrado en una retrospectiva escultórica y museística, aquí predomina el trazo narrativo vinculado a un universo literario. Comparte con Apokalupsis el interés por ilustrar textos visionarios, pero amplía el arco a la tipografía.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445012130"
+        "isbn-9791387960100",
+        "isbn-9788494942143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fbc0005aba20ca9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ffca79ad86ec31cf",
+  "origen": "gemini-web"
 }

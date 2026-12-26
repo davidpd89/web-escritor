@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años, para quien entra en la serie por su segundo tomo. Lola hace crecer las plantas y acompaña a Axel y Trece cuando el colegio entra en peligro. Salvar a los compañeros da al grupo una misión común.",
+      "texto": "Para niños de 7 a 10 años, esta aventura reúne poderes sobre las plantas y mascotas capaces de hablar. La amenaza que pesa sobre los compañeros de Axel y Lola convierte sus habilidades extraordinarias en herramientas para proteger a los demás.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Colegio de poderes secretos 1 - El gato número trece presenta cumpleaños, gato parlante e invitación al colegio. El conjuro mágico ya usa amistades y poderes para defender a los compañeros. Llegada y descubrimiento frente a peligro compartido.",
+      "modulo": "edad_y_formato",
+      "texto": "El peligro que amenaza al Colegio de Poderes Secretos se cuenta mediante una narración sencilla, pensada para lectores principiantes. Las 128 páginas incorporan ilustraciones en color que acompañan las intervenciones mágicas de los alumnos y sus animales.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gato número trece presenta el universo escolar que continúa El conjuro mágico, mientras que El viajero del tiempo prolonga la colección. Esta segunda aventura desarrolla una misión colectiva en la que los alumnos deben proteger su propio colegio.",
+      "evidencias": [
+        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788419366290",
         "isbn-9788419366009"
       ]
     }
@@ -24,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "119ae328a09ab475",
-  "origen": "meta-web"
+  "fuente_hash": "902d1d168ddcf806",
+  "origen": "chatgpt-web"
 }

@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para estudiantes que leen a Joan Estruch Tobella, Juan Ramon Torregrosa Torregrosa, Agustín Sánchez Aguilar en Aula de Literatura. No encaja con quien busca narrativa contemporánea actual ni con quien evita edición escolar.",
+      "texto": "Los lectores juveniles de literatura romántica encontrarán relatos de misterio y poemas sobre el amor y la creación artística. El volumen reúne una selección de Leyendas y Rimas de Gustavo Adolfo Bécquer. Alterna narraciones de atmósfera sobrenatural con composiciones líricas sobre el sufrimiento y la fragilidad humana.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las Leyendas presentan situaciones en las que lo desconocido amenaza la seguridad de los personajes y provoca inquietud. Las Rimas trasladan el conflicto al interior de la voz poética, marcada por el amor, el sufrimiento y las dificultades de la creación artística. La combinación permite conocer dos formas de expresión de Gustavo Adolfo Bécquer: el relato de atmósfera siniestra y la reflexión lírica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mitos y leyendas de Latinoamérica, de Agustín Sánchez Aguilar, comparte autor Agustín Sánchez Aguilar y fondo de leyendas, pero cambia de corpus a Latinoamérica. Las historias más bellas de la mitología norteamericana (Mitos y leyendas) mantiene esa línea mitológica norteamericana frente a las rimas y leyendas españolas.",
+      "texto": "Mitos y leyendas de Latinoamérica también reúne historias vinculadas a tradiciones culturales y elementos extraordinarios. Leyendas y Rimas combina esa dimensión narrativa con poemas sobre el amor y la creación artística. La lectura de Bécquer incorpora además una atmósfera de amenaza y terror característica de sus relatos.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417127930",
         "isbn-9791399073034"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62e8146e23cb3a77",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c8a71f43c9de03ab",
+  "origen": "copilot-web"
 }

@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que conocen los cuentos clásicos ven a un Lobo feroz vegetariano que quiere vivir del teatro. José Carlos Andrés lo enfrenta a personajes infantiles que no entienden que ya no sea malvado.",
+      "texto": "Niños de 8 a 10 años que conocen cuentos clásicos verán a Lobo feroz vegetariano queriendo vivir del teatro. José Carlos Andrés rompe estereotipos con ayuda de personajes de cuentos infantiles.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento veinte páginas ilustradas por Bea Marín para 8 a 10 años dan teatro infantil legible en clase. Nadie entiende que Lobo ya no sea malvado, conflicto claro para representar y debatir.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El fantasma de las bragas rotas asusta en Villa Pesadilla en álbum de cartón para pequeños. Max Marea 1 busca un tesoro pirata en cómic, frente al Lobo reformado que intenta adaptarse a nuevos tiempos.",
+      "texto": "Max Marea 1 zarpa a aventura pirata de tesoros, risas y líos en alta mar. Un vampiro peligrozo es edición de cartón para más pequeños, frente a Lobo vegetariano en teatro para 8 a 10 años.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9791388132858",
+        "isbn-9791388434624",
         "isbn-9788427255906"
       ]
     }
@@ -26,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a293b3af23f65273",
+  "fuente_hash": "6e8823dc84055e7d",
   "origen": "meta-web"
 }

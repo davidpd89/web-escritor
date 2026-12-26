@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por filosofía y arte y busca un ensayo breve de 120 páginas de Francisco Javier Ruiz Carrasco. No encaja con quien espera una guía práctica o una novela.",
+      "texto": "Lectores inclinados a la viñeta lírica y la observación botánica tienen 120 páginas en Editorial Comares. Francisco Javier Ruiz Carrasco construye escenas mínimas alrededor de cálices y pétalos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La flor como refugio, de Francisco Javier Ruiz Carrasco, consta solo en Tapa blanda, en Tapa blanda · Editorial Comares, en castellano. Son 120 páginas, un volumen ligero que se lee de una sentada y deja margen para subrayar y tomar notas a lápiz.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Observa el cáliz como refugio geométrico para un insecto entre pétalos de rosa o un ave que poliniza una peonía. Francisco Javier Ruiz Carrasco construye estampas breves de 120 páginas en Editorial Comares, con 240 gramos en rústica. El enfoque es contemplativo y poético, lejos del manual técnico o del ensayo sistemático.",
       "evidencias": [
-        "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) comparte el terreno del ensayo filosófico, aunque desde la mirada sobre la naturaleza y no sobre la flor como refugio. Arte y belleza en la estética medieval (Contemporánea | Ensayo) también une arte y filosofía, pero centrado en la estética medieval y no en la propuesta contemporánea de Francisco Javier Ruiz Carrasco.",
+      "texto": "Se separa de La obra de arte en la época de su reproducibilidad técnica en alcance teórico, pues Benjamin disecciona medios y masas. La flor como refugio se queda en la miniatura sensible.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399263213",
-        "isbn-9788499894461"
+        "isbn-9791387521448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3777e003d223d7e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3c907c4f2704e748",
+  "origen": "gemini-web"
 }

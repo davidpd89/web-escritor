@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puerta de entrada a la serie de Mango y Zas: pensada para quienes buscan viñetas gamberras en 208 páginas a color. Con traducción de Mariola Cortés-Cros, abre el catálogo de casos con dos enigmas simultáneos.",
+      "texto": "Primer volumen de InvestiGators para lectores desde 7 años que entran por primera vez en la agencia de Mango y Zas. John Patrick Green arma 208 páginas de debut con dos enigmas: el chef Ocarino Mostacho y unos científicos locos.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "autores",
         "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 350 g, 15 × 23 cm, tapa blanda o Kindle y traducción de Mariola Cortés-Cros, resulta accesible para lectores jóvenes. El sello Alfaguara reparte 208 páginas a todo color entre pistas, artilugios CHALECOS y gags rápidos.",
+      "evidencias": [
+        "medidas_y_peso",
+        "formatos_disponibles",
         "traduccion",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a InvestiGators 2 - De cabeza al váter, que concentra el desastre en los desagües de la ciudad, aquí se reparte la intriga entre Ocarino Mostacho y unos científicos. Comparte reparto con InvestiGators 4 - Hormigas contra robots, pero sin el desgaste de entregas posteriores.",
+      "texto": "Junto a InvestiGators 2 - De cabeza al váter, comparte el humor de espías con artilugios, pero presenta el caso del chef Ocarino Mostacho como arranque. Con InvestiGators 3 - Hasta luego, cocodrilo coincide en formato, sin el ajuste de cuentas con Crackerdilo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798890988461",
-        "isbn-9788410489172",
         "isbn-9788410489455",
+        "isbn-9788410489165",
+        "isbn-9798890988461",
         "isbn-9798890988478"
       ]
     }
@@ -29,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4d2097375bd680af",
+  "fuente_hash": "fa4c9de65bafa52d",
   "origen": "gemini-web"
 }

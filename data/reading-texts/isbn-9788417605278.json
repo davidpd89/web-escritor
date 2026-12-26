@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que buscan cuentos sobre criar con sentido común, de Armando Bastida, y no solo una historia infantil suelta. Sus 96 páginas permiten leer un cuento, comentarlo y volver a él cuando surge una situación de crianza. No encaja igual con quien quiere una novela infantil larga ni con quien evita temas de familia y crianza.",
+      "texto": "De 2 a 6 años, madres y padres que desean traducir pautas de crianza a historias cortas tienen la propuesta inicial de Armando Bastida. Cada cuento viene respaldado por explicaciones prácticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas se prestan a regalo, a dejar el libro a mano y a consultar cuentos concretos muchas veces. En Kindle se lee en el móvil cuando se quiere llevar sin volumen, por ejemplo en una sala de espera. Si se va a compartir en casa, el papel facilita pasar de un cuento a otro; si se lee en solitario fuera, gana la edición digital.",
+      "modulo": "edad_y_formato",
+      "texto": "De 2 a 6 años, la edición de 96 páginas en tapa dura o Kindle mide 21.08 × 1.27 × 26.67 cm y pesa 567 g. Agrupa cuatro cuentos ilustrados breves con explicaciones finales de Armando Bastida para resolver dudas de crianza sin texto denso.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y enfoque con Cuentos para criar con amor y respeto, también de Armando Bastida. Se diferencia de Mara y el miedo: Un cuento para aprender a acompañar el miedo (Los niños del parque), centrado en el miedo según su título.",
+      "texto": "Con Cuentos para criar con amor y respeto comparte el modelo de cuento más apunte adulto, pero aquí el escalón de entrada es más temprano. Frente a Somos iguales, somos diferentes, abre el espectro a rutinas de crecimiento antes que a un único rasgo.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788417605865",
-        "isbn-9798255307197"
+        "isbn-9788418050053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55b1fddb54041aeb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "11e08f11cbfa85be",
+  "origen": "gemini-web"
 }

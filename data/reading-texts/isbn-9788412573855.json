@@ -1,47 +1,41 @@
 {
   "id": "isbn-9788412573855",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "80 páginas de poesía firma Adrián Viéitez en Alta escuela musical, publicado por Editorial Dieciséis en 2022. El título une escuela y música, así que la referencia musical forma parte de la propuesta desde la cubierta. Es un poemario de autor único, no una antología de varios nombres.",
+      "texto": "Lectores de poesía contemporánea sensibles a la elipsis y al humor pop hallan aquí un tanteo amoroso. En 80 páginas y tapa blanda, Adrián Viéitez cruza cultura popular con dudas sobre cómo decir afecto hoy.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Dieciséis ofrece Alta escuela musical únicamente en tapa blanda, con 80 páginas en castellano. La fecha de publicación es 2022-12-09 y no hay Kindle ni audiolibro asociados a esta edición. La decisión se reduce a aceptar ese ejemplar impreso breve.",
+      "modulo": "encaje_documentado",
+      "texto": "El titubeo al nombrar el amor tras perder la ingenuidad vertebra un recorrido abstracto y móvil. Cada poema trabaja sobre el desfase entre deseo y códigos compartidos sin apoyo narrativo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dieciseis sueños y cinco deseos cumplidos, de Gloria Nistal, también es un poemario de autoría única como Alta escuela musical. Las hembras, de Natalia Velasco Urquiza, se diferencia por el tema que anuncia su título frente a la referencia musical de Adrián Viéitez.",
+      "texto": "De la mano de Amor divino, comparte el escrutinio del vocabulario sentimental, pero opta por el chispazo pop frente al ensayo lírico. Con Corte/frecuencia coincide en el atasco comunicativo, aunque evita la mediación tecnológica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399302530",
-        "isbn-9788412573824"
+        "isbn-9788495291660",
+        "isbn-9791388356513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "314187cc36f5625b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7f34e5be9daa0f49",
+  "origen": "gemini-web"
 }

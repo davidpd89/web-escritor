@@ -4,42 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Dillon firma Cuello de botella: I Premio de Novela Joven Leer Suma (Fuera de colección), clasificado en Narrativa juvenil y Ciencia ficción. La extensión de 288 páginas corresponde a una novela juvenil completa.",
+      "texto": "A partir de 16 años, convoca a lectores juveniles de distopía que prefieran el dilema identitario sobre la acción bélica. María Dillon publica 288 páginas en Fundación José Manuel Lara.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "María Dillon publica Cuello de botella: I Premio de Novela Joven Leer Suma (Fuera de colección) con Fundación José Manuel Lara en Tapa blanda y Kindle. La edición impresa suma 288 páginas en castellano de Narrativa juvenil, con fecha 2025-10-08.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, el miedo a perder el propio cuerpo y la disidencia frente a la norma piden cierta madurez. En 288 páginas en tapa blanda o Kindle prioriza el desasosiego conceptual.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En Anavrin, donde las conciencias saltan de cuerpo para conservar el orden, la sonrisa de Marlen y la duda de Alma sobre el cielo nocturno abren una fuga hacia el desierto de Tressed. A lo largo de 288 páginas en tapa blanda o Kindle, María Dillon mezcla misterio urbano con temor a perder la identidad. Propone una distopía juvenil apoyada en el vértigo del yo antes que en la batalla.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esperanza (Bilogía Sociedades), de Nika Casado, se presenta como parte de una bilogía en su título. Cuello de botella: I Premio de Novela Joven Leer Suma (Fuera de colección) se distingue por citar ese premio en el propio título.",
+      "texto": "Frente a Lady Marian, centrada en un entorno virtual decadente, aquí el extrañamiento nace de la propia biología social. Se aparta de Susaeta - El hombre invisible por situar la invisibilidad en el recambio constante.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409934836"
+        "isbn-9788419621375",
+        "isbn-9788411960304"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "837c2736b67f1b4d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3631afa91c85c401",
+  "origen": "gemini-web"
 }

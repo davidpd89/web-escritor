@@ -4,32 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de aventuras que se acercan a Las aventuras de Marco Polo (Mitos y leyendas), de Martina Forti, Silvia Forzani, Lorenza Cingoli. Quien busque una novela para adultos encontrará un libro de 192 páginas pensado para ese público infantil.",
+      "texto": "A partir de 8 años, quienes buscan grandes travesías tienen el viaje de Marco Polo. El volumen ilustrado sigue su ruta del siglo XIII hacia el imperio de Kublai Kan, pasando por Bagdad, el desierto del Gobi y Xanadú.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las aventuras de Marco Polo (Mitos y leyendas), de Martina Forti, Silvia Forzani, Lorenza Cingoli, está en tapa dura en la edición de Gribaudo Kids, con 192 páginas. La cubierta rígida protege mejor el libro si lo manipula un lector infantil, se lee en la cama o se regala. También ayuda a conservarlo en la estantería tras varias relecturas, frente a una tapa blanda más expuesta a dobleces.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 192 páginas y 910 g en tapa dura, esta versión ilustrada pesa bastante para manos de 8 años. Resulta más cómoda sobre una mesa o en Kindle que para leer de pie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Heroínas de la historia (Mitos y leyendas), de Lorenza Cingoli, Martina Forti, por compartir colección y parte de la autoría. Frente a Cuentos de las mil y una noches (Cuentos para todos), de Martina Forti, este título se centra en Marco Polo.",
+      "texto": "Comparte la tradición de relatos de viaje y maravillas con Cuentos de las mil y una noches, aunque aquí el hilo es la memoria de un mercader en el Lejano Oriente. Frente a Heroínas de la historia, que recoge figuras femeninas, este tomo se centra en el itinerario de Marco Polo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412804676",
@@ -39,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66a987344c06daa8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "caa28b0fe2cfebc0",
+  "origen": "gemini-web"
 }

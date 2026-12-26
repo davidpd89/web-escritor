@@ -1,48 +1,44 @@
 {
   "id": "isbn-9788412573824",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las hembras reúne poesía de Natalia Velasco Urquiza en un volumen breve. Su extensión de 78 páginas lo sitúa como lectura poética concentrada, sin estructura de novela ni de ensayo.",
+      "texto": "Lectores de poesía breve que toleran el vacío tipográfico y el símbolo áspero hallan aquí 78 páginas sin desarrollo narrativo. Natalia Velasco Urquiza trabaja el cuerpo y sus ausencias en tapa blanda de 156 g, editada por Editorial Dieciséis.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "78 páginas en tapa blanda forman la edición de Editorial Dieciséis de Las hembras, de Natalia Velasco Urquiza, fechada el 2022-09-24. Es un poemario breve en castellano y la única opción registrada es ese impreso, sin tapa dura, Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Silencios, cantos de cigarras y ecos del Hades sostienen una lírica contenida que rehúye la anécdota y el desenlace lineal. Con 13 × 0,6 × 19,5 cm y edición de septiembre de 2022, funciona como cuaderno de relectura pausada.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "medidas_y_peso",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amarilis, de Natalia Litvinova, comparte con Las hembras el terreno de la poesía breve firmada por una autora. Frente a ese título, el de Natalia Velasco Urquiza se distingue por su título plural y por las 78 páginas de Editorial Dieciséis.",
+      "texto": "Frente a Oficios de otros tiempos, abandona el inventario de labores desaparecidas para centrarse en la huella corporal. Con Donde Habitan Las Palabras coincide en el refugio verbal, pero prescinde del tono terapéutico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433946782"
+        "isbn-9791388223099",
+        "isbn-9788426741547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54fb1b87fd2c81ce",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20d26ddc76ee7890",
+  "origen": "gemini-web"
 }

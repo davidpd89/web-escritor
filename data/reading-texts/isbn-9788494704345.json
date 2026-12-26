@@ -4,31 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ciencia ficción de Eva Cid en una novela de 321 páginas en tapa blanda. El título, Tras esa montaña está la orilla, sugiere un desplazamiento o un límite que cruzar dentro de la historia. No encaja con quien busca ensayo breve, relatos sueltos sin hilo novelístico o una lectura sin componente de ciencia ficción.",
+      "texto": "Lectores de ciencia ficción social irán a un planeta de dos continentes tras dejar la Tierra inhabitable. Eva Cid hace confluir protagonistas entre conflictos tecnológicos, identitarios y robots.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta manejable para 321 páginas y permite llevar la novela encima sin la rigidez de la tapa dura. Sirve para leer en papel por tandas, marcar el avance y prestarla con facilidad. Quien la quiera como objeto de estantería debe asumir ese carácter práctico de la edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Un continente habitado únicamente por mujeres contrasta con otra civilización evolucionada de forma distinta. Rencillas históricas y amenaza de nueva crisis empujan caminos paralelos hacia un encuentro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Niebla y ruinas: Historias en el corazón de fromsoftware porque también es de Eva Cid. Este es ciencia ficción en 321 páginas; el otro anuncia historias en el corazón de fromsoftware.",
+      "texto": "Niebla y ruinas también es de Eva Cid, pero ensayo sobre FromSoftware, Boletaria y Lothric. Tras esa montaña está la orilla inventa dos civilizaciones, un continente de mujeres y robots.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410390379"
@@ -37,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fd4311479e74af9",
+  "encargo": 2,
+  "fuente_hash": "dd538aa3a18acac0",
   "origen": "meta-web"
 }

@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Saga Sangre enamorada da marco a Sangre enamorada (Saga Sangre enamorada), de Natalia Hatt, entre fantasía y romance juvenil. Con 148 páginas, es una entrega corta para seguir la saga.",
+      "texto": "Sangre enamorada abre una trilogía de fantasía romántica oscura para lectores interesados en vampiros y secretos de identidad. Natalia Hatt presenta una relación marcada por la atracción y la desconfianza, mientras una disputa entre especies amenaza a sus protagonistas. El vínculo amoroso y el peligro sobrenatural avanzan juntos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "148 páginas en castellano componen Sangre enamorada (Saga Sangre enamorada), de Natalia Hatt. Editorial Vanadis lo editó en tapa blanda con fecha 2025-12-23. Esa encuadernación impresa es el único formato disponible, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Alejandra descubre que su sangre tiene una importancia decisiva para la supervivencia de los vampiros. Nikolav, que la buscaba desde antes de conocerla, introduce una relación donde el deseo se mezcla con la amenaza. La novela combina el descubrimiento de una identidad desconocida con una lucha sobrenatural y decisiones sobre confianza y libertad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sangre de hada (Saga Sangre enamorada) pertenece a la misma saga de Natalia Hatt que Sangre enamorada (Saga Sangre enamorada). Se distinguen por el elemento del título, hada en un caso y enamorada en el otro.",
+      "texto": "Sangre enamorada y Sangre de hada siguen el conflicto sentimental de Alejandra y Nikolav dentro de una misma trilogía. La primera establece el misterio de su sangre y la amenaza vampírica; la segunda traslada el conflicto al reino de las hadas y plantea el sacrificio de una corona para salvar al amado. Deben leerse en ese orden.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9786316562319"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90429c76e8ecbb38",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d9ede791a2af5b12",
+  "origen": "copilot-web"
 }

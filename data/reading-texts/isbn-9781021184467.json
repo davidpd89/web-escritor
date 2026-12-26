@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Napoleón y Josefina se escriben durante la Primera Campaña de Italia, el Consulado y el Imperio en estas 176 páginas. Quien busca correspondencia histórica entre ambos, con cartas también de Josefina a su hija, tiene aquí ese conjunto.",
+      "texto": "Interesa a lectores atraídos por la correspondencia de Napoleón y Josefina desde la campaña de Italia hasta el Imperio. Son 176 páginas en tapa blanda, con 254 g y medidas de 15.6 × 0.97 × 23.39 cm. Reúne cartas cruzadas de ambos y de su hija.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El matrimonio y el ejercicio del poder se entrecruzan en estas misivas de los primeros años y del liderazgo francés. Ofrece una mirada directa sobre el entorno familiar y político del emperador. Contrasta el registro íntimo con el contexto de campaña y gobierno.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia Y Cartas Autenticas En Prosa Y Verso Des Los Celebres Amantes Abelardo Y Eloisa... combina historia y cartas en prosa y verso de Abelardo y Eloisa, frente a la correspondencia de Napoleón y Josefina. Noticias Biográficas Del Escelentísimo Señor D. Manuel Pavía Y Lacy, Marqués De Novaliches, Vizconde De Rabosal ...: Publicadas En La Obra Titulada: Teatro De La Guerra En Cataluña... es biográfico sobre Manuel Pavía Y Lacy, no epistolar entre Napoleón y Josefina.",
+      "texto": "A diferencia de Noticias Biográficas del Escelentísimo Señor D. Manuel Pavía y Lacy, centrada en una crónica militar, aquí pesa el intercambio epistolar íntimo. Coincide con Historia y Cartas Autenticas en Prosa y Verso Des los Celebres Amantes Abelardo y Eloisa en el interés por las cartas, pero con anclaje imperial.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021215277",
-        "isbn-9781021296184"
+        "isbn-9781021215277"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "bc3bc51dc7730763",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a56e53d36f824e7e",
+  "origen": "gemini-web"
 }

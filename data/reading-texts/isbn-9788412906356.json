@@ -4,45 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La extraña librería (Peques), de Yuko Higuchi, pertenece a la fantasía infantil en formato de cómic o novela gráfica. Su título sitúa una librería de carácter extraño como referencia principal y la vincula a Peques. El volumen tiene 110 páginas.",
+      "texto": "A partir de 6 años, acompaña a lectores iniciales atraídos por el arte felino y los relatos breves de una gata librera. Yuko Higuchi firma 110 páginas en tapa dura para Tutifruti Editorial.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La extraña librería (Peques) se publica en tapa dura bajo el sello Tutifruti Editorial. La edición de Yuko Higuchi contiene 110 páginas en castellano y lleva fecha del 2025-09-23. Es la presentación recogida para esta obra gráfica infantil.",
+      "modulo": "esta_edicion",
+      "texto": "Primera traducción al español de Yuko Higuchi en cartoné de 110 páginas y 360 g por Tutifruti Editorial. Sus medidas de 15,4 × 21,6 cm acogen la estética surrealista de la autora en formato de colección infantil. Distingue este volumen frente a ediciones previas en su lengua original.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "edicion",
         "autores",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "medidas_y_peso",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 6 años, sus 110 páginas y 360 g en tapa dura de 15,4 × 21,6 cm sostienen escenas cortas con presencia visual. Favorece la lectura compartida sin exigir capítulos extensos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) comparte con La extraña librería (Peques) la combinación de fantasía, narrativa gráfica y público infantil. La diferencia está en su planteamiento anunciado: Tui T. Sutherland presenta una profecía y una entrega numerada, mientras que Yuko Higuchi centra su obra en una librería extraña.",
+      "texto": "Frente a Fukuneko. Los gatos de la felicidad, 2, cambia la viñeta de manga por una galería de clientes con relatos breves. Se aleja de Malas Pulgas 1 - ¡Croquetas mutantes! por su tono contemplativo frente a la comedia gamberra.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427223516"
+        "isbn-9791043306778",
+        "isbn-9791387994723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d09e3c6514d8a4c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9b5ba42eae6115b9",
+  "origen": "gemini-web"
 }

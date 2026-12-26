@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan biografías, memorias y viajes de Elizabeth Gilbert. No encaja con quien espere una novela, aunque el título lleve la mención Ficción en la colección.",
+      "texto": "Para lectores de biografías de vida salvaje contadas por Elizabeth Gilbert en 352 páginas. Eustace Conway dejó hogar a los 17 años y vivió en Apalaches haciendo fuego, cazando y cultivando. Gilbert llega desde ranchos de Wyoming y cowboys de frontera perdida.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda como libro de bolsillo de Penguin Bolsillo, con 352 páginas. Ese tamaño permite llevarlo en el bolso y leerlo en papel sin el peso de una edición grande. Para regalar o prestar, además, queda un ejemplar físico manejable.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Frontera estadounidense perdida se reconstruye mediante ranchos de Wyoming, cowboys y Conway. Mississippi en canoa, Sendero de los Apalaches y Alpes en zapatillas prueban autosuficiencia extrema.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Ciudad de mujeres (Best Seller | Ficción) es de la misma autora, Elizabeth Gilbert, y de la misma colección. La diferencia es el tipo de libro: memorias y viajes frente a narrativa contemporánea.",
+      "texto": "Hacia rutas salvajes pregunta por joven graduado que corta lazos y se pierde en región inhóspita. En tierras salvajes sigue a Conway durante décadas de subsistencia apalache reconstruida por Gilbert.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466374309"
+        "isbn-9788413141220"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c48015706f7db16",
+  "encargo": 2,
+  "fuente_hash": "8333ef5ef7afb5ec",
   "origen": "meta-web"
 }

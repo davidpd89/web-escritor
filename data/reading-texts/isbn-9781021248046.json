@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inglaterra es el objeto de estudio de Historia De Inglaterra..., de Oliver Goldsmith y Charles Coote. La obra se centra en la historia de ese territorio y presenta una autoría compartida, dentro del ámbito de los estudios históricos.",
+      "texto": "Resulta apropiado para estudiantes y aficionados que buscan una historia general de Inglaterra de amplio alcance temporal. El recorrido comienza en la prehistoria y continúa por los sucesivos reinados hasta los tiempos modernos, facilitando una visión de conjunto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Historia De Inglaterra... ocupa 666 páginas en la edición de tapa blanda de Legare Street Press. Esta publicación en castellano tiene fecha del 18 de julio de 2023 y está identificada con el ISBN 9781021248046.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La evolución histórica inglesa se presenta mediante un recorrido que comprende desde sus etapas prehistóricas hasta la época moderna. La sucesión de monarcas proporciona una referencia para seguir las distintas etapas de la historia de la isla británica.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia Constitucional De Inglaterra: Desde La Dominacion Romana Hasta Nuestros Dias..., de Patricio de la Escosura, comparte con Historia De Inglaterra... el territorio estudiado, pero concentra su atención en la evolución constitucional. Historia De Inglaterra Comprendiendo La De Escocia E Irlanda, de J.a. Fleury, amplía expresamente el ámbito a Escocia e Irlanda, mientras que Oliver Goldsmith y Charles Coote identifican su obra con Inglaterra.",
+      "texto": "Historia de Inglaterra Comprendiendo la de Escocia E Irlanda amplía el marco territorial del estudio al incorporar la trayectoria de ambos territorios. Historia de Inglaterra concentra su recorrido en la evolución inglesa, desde los primeros periodos históricos hasta los tiempos modernos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021253903",
         "isbn-9781021174277",
         "isbn-9781021290526"
       ]
@@ -41,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bc2a69a141d0e81",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c0d37f3de49f468f",
+  "origen": "chatgpt-web"
 }

@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores aprendices mayores de 7 años que siguen a Axel y Trece en el séptimo libro. Un concurso de talentos para mascotas choca con la desaparición del Ojo de Zoltec.",
+      "texto": "Desde los 7 años, los aficionados a los animales parlantes tienen una aventura protagonizada por un gato competitivo. El empeño de Trece por demostrar sus habilidades aporta humor a una historia que también incorpora la investigación de una desaparición.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Colegio de poderes secretos 8 - En busca de Trece continúa la colección tras este concurso de talentos. El talento oculto se queda en el colegio, entre dormir, demostrar habilidades y un objeto desaparecido.",
+      "modulo": "edad_y_formato",
+      "texto": "El concurso de mascotas se desarrolla mediante un texto accesible para niños que empiezan a leer novelas por su cuenta. Las ilustraciones en color presentes a lo largo de las 128 páginas acompañan visualmente las situaciones mágicas.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Álex y Catorce y En busca de Trece permiten continuar explorando el universo escolar de Colegio de poderes secretos. El talento oculto ocupa una posición intermedia entre ambas entregas y concede especial protagonismo a las aspiraciones de una mascota.",
+      "evidencias": [
+        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410190856",
         "isbn-9791387741297"
       ]
     }
@@ -25,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7e99ba8f50e64e10",
-  "origen": "meta-web"
+  "fuente_hash": "9373432146f58ac9",
+  "origen": "chatgpt-web"
 }

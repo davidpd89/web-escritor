@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca romance contemporáneo en Londres encontrará a una protagonista de Indiana con cuarenta mil seguidores enfrentada a Cormack Hart. Él quiere demoler su edificio emblemático y la contrata durante treinta días para silenciarla.",
+      "texto": "Aficionados a la comedia romántica con pacto forzado hallan 316 páginas de Louise Bay. Ediciones Pàmies sitúa el choque entre una creadora viral y un magnate en Londres. Sirve para quien busque chispa urbana y tensión de oficina.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La tensión nace de trabajar para el heredero que amenaza el edificio que la hizo viral. A eso se suma su historia familiar: una madre ausente, un padre y dos hermanos abogados, y la sensación de no encajar en Indiana ni en Londres.",
+      "texto": "Aceptar un mes de silencio a sueldo de Cormack Hart enfrenta el intento de salvar un edificio con la atracción inesperada. El abandono materno y el extrañamiento frente a Indiana dan fondo al enredo. Se publica en tapa blanda.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "36 días en Londres también cruza a una estadounidense con un británico antipático en la capital, aunque allí el choque parte del amor a primera vista. Amor intenso mantiene a Louise Bay y el romance contemporáneo, sin el conflicto del edificio por demoler.",
+      "texto": "Con 36 días en Londres comparte el reloj en contra y el choque de caracteres en la capital británica, pero aquí media un encargo corporativo. Frente a Amor intenso, cambia la fricción de manual afectivo por una disputa inmobiliaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -32,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "2e2251b65367a7ab",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de los cómics de aventuras y ciencia ficción y conocen Transformers / regreso al futuro. No encaja con quien busque una novela larga sin viñetas.",
+      "texto": "Fans de Transformers y de Regreso al futuro se cruzan en Marty, Doc y los Decepticons. Cavan Scott y Juan Samu ponen la máquina del tiempo en el punto de mira de Cybertron.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 104 páginas, en la edición de Norma Editorial. El formato ligero conviene para leerlo de una sentada y para coleccionar la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "Marty vuelve de una aventura temporal y descubre que los Decepticons han detectado la máquina de Doc. Un autobot capaz de viajar en el tiempo se suma para proteger Hillalley y la Tierra.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Star Wars. The High Republic nº 01 (Star Wars: Cómics Tomo Marvel), de Cavan Scott, comparte autor y formato de cómic, pero cambia el universo: aquí se cruzan Transformers / regreso al futuro. Frente a Star Wars. Yoda (Star Wars: Cómics Tomo Marvel), de Cavan Scott, Marc Guggenheim, la diferencia es la franquicia, no el tipo de lectura visual.",
+      "texto": "Star Wars. Yoda comparte guionista, Cavan Scott, pero sigue a una leyenda galáctica sin cruce ochentero. Star Wars. The High Republic nº 01 abre otra era de Star Wars, lejos de Marty y Cybertron.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413422961",
         "isbn-9788411611879",
+        "isbn-9788413422961",
         "isbn-9788411121156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37df9b2f3f3962e7",
+  "encargo": 2,
+  "fuente_hash": "9f0050d857b05407",
   "origen": "meta-web"
 }

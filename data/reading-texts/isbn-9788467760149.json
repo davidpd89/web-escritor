@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Machado. Poemas ofrece una introducción breve a los versos de un autor destacado por su lenguaje directo y su sensibilidad social. Puede interesar a jóvenes lectores que comiencen a conocer la poesía española. La selección permite acercarse tanto a su expresión aparentemente sencilla como a las preocupaciones filosóficas que desarrolló.",
+      "texto": "A partir de 10 años, quien empieza con Antonio Machado lo hace en poemas breves y sinceros ilustrados. Nacido en Sevilla en 1875 y educado en Madrid, sorprendió a los modernistas.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 10 años encajan 72 páginas en tapa dura con ilustraciones de Teo Puebla. La aparente sencillez de los versos y los problemas sociales piden lectura pausada, poema a poema.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "9 Ventanas de Antonio Machado utiliza nueve poemas ilustrados para acercar la obra del autor a lectores jóvenes, mientras Antonio Machado. Poemas presenta su escritura y sus preocupaciones sociales. Ambos permiten comenzar con sus versos, pero 9 Ventanas incorpora explicaciones que orientan la interpretación de temas como la naturaleza y el paso del tiempo.",
+      "texto": "9 Ventanas de Antonio Machado convierte cada poema en ventana para descubrir el mundo. Poesía completa reúne inéditos y variantes para adultos, mucho más que estos 72 folios infantiles.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388310515"
+        "isbn-9791388310515",
+        "isbn-9788466360395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "40a4866dd160d0a4",
-  "origen": "copilot-web"
+  "fuente_hash": "f2cf820db2b37340",
+  "origen": "meta-web"
 }

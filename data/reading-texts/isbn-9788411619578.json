@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manhwa y romance que siguen series por tomos. El título lo identifica como el n.º 4, así que quien empiece aquí se salta los volúmenes previos de Seri, Biwan y Lenoa.",
+      "texto": "El interés por las intrigas palaciegas y su repercusión sentimental caracteriza esta cuarta entrega de La leyenda de Shim Chong. Los lectores de los volúmenes anteriores encuentran un conflicto en el que las discrepancias personales coinciden con una creciente hostilidad colectiva.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda suma 272 páginas, un tomo manejable para leer seguido y guardar junto al resto de la serie. No figura Kindle entre los formatos disponibles, por lo que la lectura es en papel.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Su público previsto comienza a los 14 años. La narración incorpora situaciones de odio colectivo, amenazas contra la seguridad de una protagonista y conflictos afectivos que obligan a decidir entre mantener el distanciamiento o intervenir ante el peligro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La posibilidad de reconciliación entre las protagonistas queda condicionada por un conflicto que supera sus diferencias personales. El aumento de la hostilidad popular hacia el palacio convierte una disputa sentimental en una decisión relacionada con la seguridad de la señora Jang.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es La leyenda de Shim Chong nº 03: 3 (Manhwa), de Seri, Biwan, Yama & Piro y Lenoa, por precederlo en la numeración. También se enlaza con La leyenda de Shim Chong nº 05: 5 (Manhwa), de Seri, Biwan y Lenoa, que lo continúa.",
+      "texto": "La leyenda de Shim Chong mantiene en su sexto tomo el romance entre mujeres que identifica la serie. El cuarto volumen desarrolla ese vínculo mediante una crisis concreta, marcada por el distanciamiento de las protagonistas y el peligro derivado de las tensiones entre el pueblo y el palacio.",
       "evidencias": [
         "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
-      "enlaces": [
-        "isbn-9788411618717",
-        "isbn-9791387779917"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5502ffd31da962f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f50fe642519ab8cf",
+  "origen": "chatgpt-web"
 }

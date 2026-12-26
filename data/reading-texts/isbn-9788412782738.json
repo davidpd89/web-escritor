@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que quieran una novela de Ryū Murakami de 224 páginas. Quien evite la tensión propia del thriller o busque una lectura infantil encontrará otro registro.",
+      "texto": "Crónica urbana con amenaza latente, pensada para lectores que toleran el desencanto nocturno y la violencia seca. Kenji acompaña durante tres noches de fin de año a Frank por Kabukichō mientras la ciudad teme a un homicida. Encaja con quien prefiere el ambiente asfixiante al enigma clásico.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sopa de miso, de Ryū Murakami, está en tapa blanda en la edición de Malas Tierras Editorial, con 224 páginas. Es un volumen manejable para leer en trayectos, subrayar y llevar sin el peso de una cubierta dura. Si se busca conservarlo con menos marcas en las esquinas, la tapa blanda ofrece menos protección que una edición rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa enfrenta un encargo lucrativo con la promesa rota hacia Jun en medio de una alerta policial. Concebida originalmente por entregas en el Yomiuri Shimbun en 1997, la trama avanza entre locales de alterne y sospechas crecientes. Su conflicto nace del roce entre guía y visitante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Audición, de Ryū Murakami, porque ambos comparten autoría y se sitúan para quien ya lee a Ryū Murakami. Sopa de miso anuncia en el título un plato, mientras que Audición anuncia una prueba, así que el punto de partida que sugiere cada título es distinto. Elegir entre uno y otro depende de si se prefiere empezar por el título centrado en la sopa o por el centrado en la audición.",
+      "texto": "Audición mantiene el pulso turbador de Ryū Murakami, pero concentra el peligro en un vínculo sentimental en vez de en un recorrido de fin de año. Mantequilla sitúa el crimen en otro registro social japonés, con mayor peso en el interrogatorio que en la calle.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399035728"
+        "isbn-9791399035728",
+        "isbn-9791387869489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bd31b44fefd6e87",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cce498029f65b54e",
+  "origen": "gemini-web"
 }

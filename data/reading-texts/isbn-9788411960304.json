@@ -1,39 +1,43 @@
 {
   "id": "isbn-9788411960304",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - El hombre invisible, de H.G. Wells y Olga M. Yuste, reúne ciencia ficción y novela juvenil en 72 páginas. Quien busca un primer acercamiento breve a un clásico de ciencia ficción en castellano encuentra aquí un formato contenido dentro del sello Susaeta Ediciones.",
+      "texto": "A partir de 12 años, introduce el terror científico de H. G. Wells mediante una adaptación ilustrada. Olga M. Yuste firma el texto y José María Rueda las láminas en 72 páginas. Susaeta Ediciones lo edita en tapa dura.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
+        "otros_papeles",
         "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Susaeta Ediciones publica este título únicamente en tapa dura, con 72 páginas en castellano y fecha del 26 de diciembre de 2023. Al no haber versión en tapa blanda, Kindle ni audiolibro, la elección se centra en esta edición única de Susaeta Ediciones.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Doce años delimita una historia donde la pérdida de control deriva en violencia y engaño. La deriva paranoica del protagonista puede inquietar a lectores jóvenes poco hechos al suspense. Sus 13.7 × 1 × 20.2 cm pesan 255 g.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "No poder recuperar la visibilidad empuja a un joven investigador a usar su hallazgo como arma. El conflicto opone ambición científica a consecuencias morales. Su extensión breve favorece una lectura directa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El hombre invisible, de H.G. Wells, esta edición de Susaeta Ediciones suma a Olga M. Yuste en 72 páginas. También contrasta con La máquina del tiempo: Ediciones icónicas, centrada en un científico que construye una máquina para viajar por el tiempo.",
+      "texto": "Frente a El hombre invisible, de prosa original más extensa, esta edición recorta el recorrido para público juvenil. Se separa de La máquina del tiempo por centrarse en la ocultación corporal antes que en el viaje temporal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491055419",
@@ -43,6 +47,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb51d0c82d551c5f",
+  "encargo": 2,
+  "fuente_hash": "22c21cca92509eb3",
   "origen": "gemini-web"
 }

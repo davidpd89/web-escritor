@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con jóvenes lectores que disfrutan del humor y de un diario, pues el título lo identifica como Diario de una friki 2. No encaja con quien busca empezar la serie o prefiere una lectura corta, porque tiene 272 páginas.",
+      "texto": "El segundo libro de Diario de una friki está dirigido a lectores de 9 a 12 años que disfrutan del humor entre amigas. Lía vuelve acompañada de Choco y Ana, las Invencibles, en una sucesión de contratiempos narrados como un diario. La complicidad del grupo y las situaciones exageradas sostienen el tono cómico.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, más resistente para relecturas y para llevarlo de un sitio a otro. Sus 272 páginas en ese formato también lo hacen apto como regalo para un lector infantil.",
+      "modulo": "edad_y_formato",
+      "texto": "La franja indicada es de 9 a 12 años y el volumen ocupa el segundo lugar de una serie de tres libros. Sus 272 páginas desarrollan nuevas peripecias de Lía y sus amigas mediante el formato de diario. La continuidad de los personajes permite reconocer las relaciones establecidas en la serie.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría parcial con 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), donde figura Àlex López. Se diferencia porque Las invencibles la lían parda (Diario de una friki 2): (¡Una vez más!) (Jóvenes lectores) se presenta como diario y no como libro de chistes.",
+      "texto": "555 chistes geniales para risas totales comparte con Las invencibles la lían parda el propósito de provocar humor entre lectores infantiles. El primero reúne chistes independientes, mientras que el segundo desarrolla situaciones cómicas mediante un diario protagonizado por Lía y sus amigas. Cambia la lectura fragmentaria por una narración con personajes recurrentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419085665"
+        "isbn-9788418594229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "366297d5c7d6993c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aa65551dc19d6742",
+  "origen": "copilot-web"
 }

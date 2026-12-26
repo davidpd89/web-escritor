@@ -1,50 +1,37 @@
 {
   "id": "isbn-9798350718263",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo pasa lleva la firma de Sofía I Cardona y Non Fiction lo sitúa en narrativa contemporánea. La fecha registrada es 2024-04-08, el idioma es castellano y la extensión alcanza 138 páginas. Quien busque una novela contemporánea de esa extensión, sin serie ni subtítulo que delimite un tema, tiene aquí los datos editoriales que la definen.",
+      "texto": "La escritura íntima de Sofía I Cardona interesa a lectores de crónicas personales sobre pérdidas y memoria. Todo pasa combina experiencias individuales y colectivas mediante una voz poética que reconoce sus propias dudas. El libro explora cómo continuar viviendo y escribiendo después de acontecimientos dolorosos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Non Fiction registra Todo pasa únicamente en tapa blanda, con 138 páginas. La referencia 9798350718263 está fechada el 2024-04-08 y en castellano. Kindle y audiolibro no aparecen como alternativas para Sofía I Cardona en este título.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Mis tardes en el pequeño café de Tokio: La gran maestra del healing fiction japonés: 1 sitúa su título en un café de Tokio, un escenario concreto ausente del título Todo pasa. Mis lunes con aroma a matcha: La gran maestra del healing fiction japonés: 2 también nombra un lugar y un aroma, frente a la fórmula breve de Sofía I Cardona.",
+      "modulo": "encaje_documentado",
+      "texto": "La experiencia del duelo se presenta mediante una escritura que evita ofrecer respuestas cerradas. La narradora reconoce las dificultades de ordenar sus recuerdos y entregar el texto a otros lectores. La crónica relaciona pérdida, incertidumbre y alegría como dimensiones que pueden coexistir después del sufrimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua viva también utiliza una voz íntima para reflexionar sobre la existencia y la relación entre vida y muerte. Todo pasa se concentra en las pérdidas personales y colectivas mediante una crónica fragmentaria. Ambas conceden importancia al propio acto de escribir como forma de explorar experiencias difíciles de explicar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408317456",
-        "isbn-9788408303466"
+        "isbn-9788466381703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b6e0e4a9e66656b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b965dd85fa1bfdb7",
+  "origen": "copilot-web"
 }

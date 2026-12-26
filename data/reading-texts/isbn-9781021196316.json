@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ramón Ortega y Frías firma una novela histórica centrada en los secretos del rey y en un tribunal de la sangre. Sus 876 páginas piden una lectura adulta y sostenida, atenta a la intriga palaciega que anuncia el título.",
+      "texto": "Quienes prefieren novelas históricas centradas en las disputas por el poder encontrarán una trama protagonizada por Isabel la Católica. La reconstrucción del pasado español se combina con conflictos políticos y traiciones que condicionan la trayectoria de sus personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "876 páginas en tapa blanda forman la edición de Legare Street Press de El Tribunal De La Sangre, Ó, Los Secretos Del Rey: Novela Histórica..., de Ramón Ortega y Frías. Publicada el 2023-07-18 y en castellano, esa encuadernación es el único formato disponible, así que la decisión pasa por asumir un volumen histórico muy extenso en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La disputa por la autoridad política organiza una narración que utiliza la figura de Isabel la Católica como centro del conflicto. Las traiciones y los intereses enfrentados se integran en una reconstrucción novelesca de la historia española sustentada en la investigación histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a El Diablo En Palacio... comparte autor, Ramón Ortega y Frías, y el palacio como espacio de poder. Frente a Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original..., de Manuel Fernández Y González, aquí el foco anunciado son los secretos del rey, no un héroe nombrado en el título.",
+      "texto": "El Diablo en Palacio comparte la utilización de una trayectoria individual para reconstruir un contexto histórico de tensiones políticas. Su protagonista pertenece a la Francia prerrevolucionaria, mientras que El Tribunal de la Sangre sitúa las disputas por el poder alrededor de Isabel la Católica.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021172082",
-        "isbn-9781021295750"
+        "isbn-9781021172082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96fe35d8a40b789c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c7b40f2de49c5bd4",
+  "origen": "chatgpt-web"
 }

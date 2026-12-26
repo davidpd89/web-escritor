@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Días simétricos (Hispánica) pertenece a la narrativa contemporánea de Bob Pop, según su clasificación editorial. Publicado por Alfaguara dentro de Hispánica, tiene 392 páginas y constituye una de las obras extensas del autor recogidas en esta colección.",
+      "texto": "Quien sigue a Bob Pop tras Maricón perdido tiene diario personal de 392 páginas, defensa de memoria y derecho a posteridad. Lecturas, reflexiones, películas, trabajo, dinero, sexo y enfermedad componen identidad hecha también de canciones oídas en bucle y muescas de amores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Días Ajenos: Primavera · Verano comparte con Días simétricos (Hispánica) la autoría de Bob Pop. La diferencia identificable está en su presentación: Días Ajenos: Primavera · Verano lleva una referencia estacional en el título, mientras que Días simétricos pertenece a la colección Hispánica y está clasificado como narrativa contemporánea.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Identidad hecha de libros leídos, películas vistas, canciones en bucle y muescas de quienes amaron o no. Dolor físico y emocional convive con curiosidad intelectual y homenaje a creadores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mansos (Hispánica) es novela de Mateo, de 34 años, en una noche de sauna tras cena y alcohol, contada en Maricón perdido. Días simétricos cambia ficción por diario de Bob Pop con enfermedad, sexo, dinero, lecturas, películas y homenaje a creadores que lo inspiraron.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412011548",
-        "isbn-9788412011562"
+        "isbn-9788420454764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2a9bab2fa1b4c54",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5f82da6fa4183673",
+  "origen": "meta-web"
 }

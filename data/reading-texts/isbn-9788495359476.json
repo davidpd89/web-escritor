@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carta de una desconocida: 21 ocupa 72 páginas de Stefan Zweig en Editorial Acantilado, en castellano. Clásicos y narrativa contemporánea son los ámbitos que le da la editorial, con publicación del 18 de enero de 2002. Solo consta en tapa blanda, una extensión cercana a Mendel el de los libros: 33.",
+      "texto": "Una confesión de 72 páginas para lectores de monólogos intensos y revelaciones tardías. Stefan Zweig articula el secreto de una vida entera en traducción de Berta Conill Purgimon. Se lee de una vez.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "autores",
-        "editorial",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La carta escrita al borde de la muerte expone un vínculo que el destinatario nunca advirtió. Sin réplica posible, el conflicto se juega en la memoria y el silencio acumulado. Tensión sostenida en primera persona.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mendel el de los libros: 33 comparte autor, Stefan Zweig, y una extensión breve frente a las 72 páginas de Carta de una desconocida: 21. Novela de ajedrez: 10 mantiene a Stefan Zweig y desplaza el centro hacia el ajedrez. Miedo: 85 (Cuadernos) ofrece otra opción breve del mismo autor, con Miedo como palabra principal.",
+      "texto": "Frente a Veinticuatro horas en la vida de una mujer, centrada en un arrebato puntual, aquí la entrega se prolonga durante toda una existencia. Comparte el peso psicológico de Stefan Zweig.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387833503",
-        "isbn-9788416748969",
-        "isbn-9788496834903",
-        "isbn-9788495359452"
+        "isbn-9788495359391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01c50f45438d095f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2c0ba0e2d9b55837",
+  "origen": "gemini-web"
 }

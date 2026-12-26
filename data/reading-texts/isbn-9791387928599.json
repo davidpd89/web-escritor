@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Barcelona a comienzos de los años cincuenta, con posguerra y silencio, enmarca el caso de Laureano Castañeda. Victoria González Torralba combina investigación privada y memoria de la División Azul.",
+      "texto": "Aficionados al policial histórico con ecos de posguerra hallan en Laureano Castañeda un detective de oficio poco común. Victoria González Torralba lo sitúa en la Barcelona de los años cincuenta tras un encargo del editor Francisco Bruguera. Conviene a quienes busquen intriga urbana y memoria.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Un cadáver en una cantera con números en el pecho y un encargo de Francisco Bruguera abren la intriga. Barrio popular, represión franquista e identidad falsa del supuesto hortelano mudo se entrecruzan.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un cadáver hallado en una cantera con cifras marcadas en el pecho abre un caso que desborda el barrio. El conflicto enlaza la pesquisa con silencios franquistas y suplantaciones. Salamandra publica 272 páginas y 360 g.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El asesino de la almarada (Novela Histórica) sitúa su crimen en Granada, 1892, más de medio siglo antes. Aquí la investigación ocurre junto a la editorial Bruguera en la Barcelona de posguerra, con Castañeda como excomisario.",
+      "texto": "Con Alarcón y el caso protestante comparte el enigma policial en una ciudad española de los años cincuenta, pero aquí el foco se ancla en el entorno editorial barcelonés. Frente a El prisionero de la planta 15, cambia el misterio contemporáneo por una trama de posguerra.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370205362"
+        "isbn-9788410641419",
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "ad54a9bbbd82fc40",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

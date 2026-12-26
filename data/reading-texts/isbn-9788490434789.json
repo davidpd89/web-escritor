@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rebecca Beltrán propone Tu vida en un libro: Es tu vida, la escribes tú (No ficción ilustrados) para público juvenil. La promesa del subtítulo es escribir la propia vida dentro del libro, no seguir una trama ajena.",
+      "texto": "Para lectores a partir de 12 años, Rebecca Beltrán propone recoger la propia biografía respondiendo preguntas. Viajes, amigos, gustos, miedos y futuro imaginado se anotan en 192 páginas para conservar recuerdos y definir cómo es cada uno.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tu vida en un libro: Es tu vida, la escribes tú (No ficción ilustrados), de Rebecca Beltrán, salió el 2015-10-15 con Montena. Son 192 páginas en tapa blanda, dentro de No ficción ilustrados. Al no constar edición digital, el trabajo de escribir en el libro se hace sobre ese impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años por preguntas de identidad, primer amigo, premios deseados y por qué ser recordado. Contenido delicado es personal: miedos y recuerdos quedan escritos en libro propio para conservar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sacar punta a lápices y afilar imaginación convierte vida en libro por completar, no lectura cerrada. Si tuvieras alas adónde volarías y qué tres premios ganarías disparan respuestas breves y dibujo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bookish Activity Book: Actividades, tests y retos para lectoras compulsivas (No ficción) también pide hacer cosas en el libro, con actividades y tests. Tu vida en un libro: Es tu vida, la escribes tú (No ficción ilustrados) centra esa actividad en escribir la propia vida.",
+      "texto": "Taylor Swift: Un diario swiftie se dirige a fans según era, diario temático frente a biografía propia general. Half-life trata shooter y narrativa interactiva en videojuegos de acción en primera persona.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408319276"
+        "isbn-9788419688422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cbf2bc44cc9145f",
+  "encargo": 2,
+  "fuente_hash": "3d2fd857b74a5807",
   "origen": "meta-web"
 }

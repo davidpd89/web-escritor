@@ -4,44 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apto para lectores de Tolkien que buscan el texto precursor de El Señor de los Anillos en edición ilustrada por el autor. Fëanor crea los Silmarils y Morgoth los roba para su corona de hierro.",
+      "texto": "Desde los 14 años, El Silmarillion interesa a lectores que desean conocer los mitos y conflictos antiguos de la Tierra Media. La obra desarrolla la rebelión de Fëanor, el robo de los Silmarils y la guerra contra Morgoth. Su estructura histórica y mitológica amplía los antecedentes de personajes y acontecimientos de El Señor de los Anillos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El Silmarillion está recomendado desde los 14 años y contiene guerras, exilios y enfrentamientos contra un poder oscuro. El conflicto por las joyas robadas a Fëanor conduce a una lucha prolongada contra Morgoth. Sus 538 páginas y la amplitud de su mitología exigen atención a numerosos personajes, lugares y acontecimientos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Rebelión contra los dioses, exilio de Valinor y guerra desesperada contra el gran Enemigo forman el antiguo drama recordado después. Elrond y Galadriel participaron en aquellos acontecimientos.",
+      "texto": "El robo de los Silmarils por Morgoth desencadena la rebelión de Fëanor y su regreso desde Valinor a la Tierra Media. La lucha por recuperar las joyas enfrenta a los elfos con un enemigo cuya fortaleza parece inexpugnable. El relato construye una historia antigua de exilio, guerra y resistencia que sirve de trasfondo a El Señor de los Anillos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ilustraciones del propio Tolkien, cinta marcapáginas, taco decorado con runas y dos mapas distinguen la edición de lujo. Son 538 páginas en tapa dura con cantos tintados.",
+      "texto": "El Silmarillion se presenta ilustrado por J. R. R. Tolkien en una edición de lujo con tapa dura. Incluye dos mapas, cinta de lectura y cantos decorados con runas. La traducción corresponde a Rubén Masera y Luis Domènech, y el volumen reúne 538 páginas dedicadas a la mitología antigua de la Tierra Media.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "traduccion",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El hobbit. Edición ilustrada por el autor (cantos tintados) se presenta como edición única de Tolkien, en cuento más breve de entrada. El Silmarillion remonta a Luz de los Dos Árboles, Angband y guerra contra Morgoth.",
+      "texto": "El Silmarillion y La Caída de Númenor desarrollan la historia antigua de la Tierra Media más allá de las aventuras de sus personajes conocidos. El primero relata la rebelión de Fëanor y la guerra contra Morgoth; La Caída de Númenor se concentra en los acontecimientos de la Segunda Edad. Ambos amplían el contexto histórico del universo de Tolkien.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445017210"
+        "isbn-9788445019726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "788c574d38f4e355",
-  "origen": "meta-web"
+  "fuente_hash": "4abb0c82655af754",
+  "origen": "copilot-web"
 }

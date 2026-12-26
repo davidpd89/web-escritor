@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a niños de 2 a 6 años que disfrutan pulsando botones y escuchando sonidos. Hervé Tullet creó esos sonidos con su propia voz y luego los dibujó a mano en colores, formas y trazos.",
+      "texto": "De 2 a 6 años, resulta adecuado para quienes buscan un libro interactivo basado en la voz y el dibujo gestual. Hervé Tullet firma esta propuesta de 36 páginas con traducción de Esther Rubio Muñoz y publicación prevista el 3 de marzo de 2027.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Pulsar botones y escuchar es el primer paso; después toca imitar o responder a esos sonidos. Las páginas llenas de trazos de Hervé Tullet convierten cada sonido en una imagen para mirar mientras suena.",
+      "texto": "Invita a pulsar los botones para oír los sonidos grabados por el autor y responder luego con trazos o juegos propios. Favorece la participación activa frente a la escucha pasiva.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "De 2 a 6 años abarca este libro sonoro de 36 páginas en tapa dura. La extensión permite repetir botones y sonidos sin que la actividad se haga larga para los más pequeños.",
+      "texto": "Sus 36 páginas en tapa dura, con un peso de 505 g, encajan en la franja de 2 a 6 años por la sencillez del botón y el formato resistente. Es un objeto pensado para manipular en mesa o suelo más que para llevar ligero.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey ¡Wackadoo! Palabras y sonidos de Bluey - libro sonoro con 30 botones para oír palabras y sonidos - PI kids (Apple sound book) ofrece botones con palabras de Bluey. Libro sonoro cambia personajes conocidos por sonidos de la voz de Hervé Tullet dibujados a mano.",
+      "texto": "Con Susaeta - 100 sonidos de animales comparte el mecanismo de botones sonoros, pero aquí el origen es la voz dibujada del creador y no un catálogo faunístico. Frente a El bosque, sustituye las lengüetas por respuesta gráfica tras escuchar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798384602934"
+        "isbn-9788410848276",
+        "isbn-9788410695702"
       ]
     }
   ],
@@ -42,5 +49,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "28e20cba379a5697",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

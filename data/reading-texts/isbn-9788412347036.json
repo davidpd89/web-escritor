@@ -4,34 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que leen con un adulto y con familias que buscan un álbum ilustrado sobre emociones. No encaja con quien busque una novela larga, porque Pequeño emocionario instantáneo (ALBUMES ILUSTRADOS), de Gastón Hauviller, consta de 52 páginas y se incluye en relatos e infantil.",
+      "texto": "Entre los 6 y los 10 años, las investigaciones de JJ Lacabre permiten jugar con los nombres de las emociones. El personaje ha dedicado su vida a estudiar los sentimientos mediante un método peculiar. El libro interesa a niños que empiezan a distinguir experiencias emocionales y a comprender que cada persona puede vivirlas de manera diferente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Tres Tigres Tristes reúne las 52 páginas de Pequeño emocionario instantáneo (ALBUMES ILUSTRADOS), de Gastón Hauviller, un álbum de relatos e infantil pensado para nombrar emociones con un adulto. Solo se ofrece en tapa dura, un formato que aguanta la consulta repetida en casa y que se presta a regalar.",
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 6 a 10 años corresponde a un álbum de 52 páginas centrado en reconocer sentimientos. La investigación de JJ Lacabre ofrece un hilo narrativo para hablar de emociones distintas y ponerles nombre. Su formato ilustrado permite relacionar las situaciones del personaje con experiencias personales de los pequeños lectores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando te vas (SIN COLECCION), también de Gastón Hauviller, comparte autor, editorial y formato de álbum ilustrado. Pequeño emocionario instantáneo (ALBUMES ILUSTRADOS) se centra en las emociones, mientras el otro es un relato breve para leer con un adulto.",
+      "texto": "Cuando te vas también aborda emociones infantiles, pero parte de la separación temporal entre un niño y su madre. Pequeño emocionario instantáneo amplía el enfoque hacia la diversidad de sentimientos mediante las investigaciones de JJ Lacabre. Ambos permiten conversar sobre experiencias interiores, aunque uno desarrolla una situación familiar y el otro explora cómo nombrarlas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412112689"
@@ -40,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34c8d49c4ef6d733",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1a0516c64a4f47b5",
+  "origen": "copilot-web"
 }

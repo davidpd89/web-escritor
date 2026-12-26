@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nina. Diario de una adolescente / Nina: Diary of a Teenager (Libros ilustrados) se dirige a lectores juveniles interesados en historias ilustradas sobre la adolescencia. La obra de Agustina Guerrero combina su identificación como diario adolescente con el humor y el cómic. No responde a quien busca una novela exclusivamente en prosa o una lectura técnica.",
+      "texto": "De 9 a 14 años, Nina ofrece una novela gráfica sobre las dudas y contradicciones de la adolescencia. Su protagonista, de 16 años, se pregunta por su identidad, las relaciones afectivas y las expectativas adultas. El humor acompaña sus intentos de comprender los cambios personales y encontrar su lugar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nina. Diario de una adolescente / Nina: Diary of a Teenager (Libros ilustrados) se ofrece en tapa blanda. La edición de Montena tiene 136 páginas y permite consultar las ilustraciones directamente sobre papel. Es una opción física para quienes prefieren conservar y hojear el libro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 9 a 14 años. La historia plantea inseguridades sobre la identidad, la aceptación social y las primeras experiencias románticas, incluidas preguntas sobre los besos. También aparecen conflictos de comprensión entre adolescentes y adultos. El tratamiento descrito combina estas inquietudes con humor.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nina, una adolescente de 16 años, intenta comprender quién es y qué espera de su futuro. Sus preguntas abarcan las relaciones sentimentales, la sensación de ser diferente y las dificultades para comunicarse con los adultos. La novela gráfica organiza estas preocupaciones alrededor de una protagonista inconformista y llena de dudas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A calzón quitado (La Volátil) permite seguir leyendo a Agustina Guerrero después de Nina. Diario de una adolescente / Nina: Diary of a Teenager (Libros ilustrados). La coincidencia principal es la autoría, mientras que Nina se identifica expresamente como diario adolescente y libro ilustrado. La Volátil Mamma Mia! (edición en español) ofrece otra comparación dentro de la obra de la misma autora.",
+      "texto": "Nina y Érase una vez la Volátil presentan protagonistas que buscan definir su identidad en momentos diferentes. Nina aborda las inseguridades de una adolescente de 16 años; Érase una vez la Volátil sigue a una mujer adulta que intenta empezar de nuevo en la ciudad. La primera se dirige a lectores juveniles y la segunda explora la independencia adulta.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788426403377",
-        "isbn-9788426402035"
+        "isbn-9788426403384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f52a9f0f82d9a49",
+  "encargo": 2,
+  "fuente_hash": "cc891e29730a6990",
   "origen": "copilot-web"
 }

@@ -4,44 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comerás flores: 345, de Lucía Solla Sobral, se sitúa en la narrativa contemporánea. El título utiliza la expresión Comerás flores como elemento identificador de la obra y añade la numeración 345. Libros del Asteroide publica esta edición en castellano para lectores de ficción literaria actual.",
+      "texto": "Una novela de iniciación adulta para quienes busquen retratos de duelo y vínculos desiguales. Lucía Solla Sobral sigue a Marina tras perder a su padre, cuando el círculo de Jaime desplaza su vida anterior. Suma 248 páginas de pulso íntimo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Comerás flores: 345 tiene 248 páginas y encuadernación en tapa blanda. Libros del Asteroide publica esta edición de Lucía Solla Sobral en castellano, con fecha editorial de 2025-09-01. El volumen mantiene la identificación 345 en su título.",
+      "modulo": "encaje_documentado",
+      "texto": "El deslumbramiento ante una pareja veinte años mayor erosiona los lazos que sostenían a la protagonista. Alterna ternura y dureza para mostrar cómo el luto altera la identidad. Propone drama psicológico de cámara.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ahora el viento es más oscuro, de Osiris Madera, comparte con Comerás flores: 345 el uso de imágenes relacionadas con la naturaleza en sus títulos. La diferencia está en el motivo elegido: Osiris Madera recurre al viento y la oscuridad, mientras que Lucía Solla Sobral utiliza las flores mediante una expresión dirigida al futuro. Comerás flores aparece clasificada como narrativa contemporánea.",
+      "texto": "A diferencia de El canto invisible, donde el duelo y los silencios pesan sobre un entramado coral, aquí el eje es el aislamiento de Marina frente a su amiga Diana. Comparte la gravedad emocional, con foco en el noviazgo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781105061615"
+        "isbn-9791387975753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c5e3f596cfc0332",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9283885f4e32b97f",
+  "origen": "gemini-web"
 }

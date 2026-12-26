@@ -3,29 +3,33 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Universidad de las Palmas de Gran Canaria lo edita en tapa blanda dentro de Colección de Divulgación Científica, con 284 páginas. Es el único formato disponible para este título numerado como 25.",
+      "modulo": "para_quien",
+      "texto": "Resulta útil para estudiosos de filología clásica y artes escénicas que sigan las reescrituras actuales del mito. Francisco José Bravo de Laguna Romero coordina 284 páginas en tapa blanda para la Universidad de las Palmas de Gran Canaria.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El universo temático de los villancicos de la Catedral de Toledo: 22 (INVESTIGACIÓN Y PATRIMONIO MUSICAL) también examina una tradición cultural, aunque musical y toledana. CUARTERÍAS. En los márgenes del teatro: TRES modelos de recepción y recreación de la tradición grecolatina en la escena actual: 25 (Colección de Divulgación Científica) se ocupa en cambio de la escena teatral.",
+      "texto": "A diferencia de Cómo se pone en pie una obra de teatro, centrada en oficios de dirección escénica, aquí el eje es el diálogo crítico con la tradición grecolatina. Comparte con La invención de los visigodos el estudio de pervivencias culturales, aunque aplicado a montajes recientes.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490447789"
+        "isbn-9788437650081",
+        "isbn-9788491596882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8681e5d4b2a2d078",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "511a163e8d55083c",
+  "origen": "gemini-web"
 }

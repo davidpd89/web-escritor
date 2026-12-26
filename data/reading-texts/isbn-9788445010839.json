@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores juveniles de fantasía que siguen Transiciones cierran la trilogía en su 03/03 con Drizzt Do'Urden. La Plaga de Conjuros deshace el Tejido y obliga a replantear creencias ya dadas por ganadas.",
+      "texto": "A partir de 14 años, convence a seguidores de Drizzt Do'Urden que cierran la trilogía Transiciones en el sello de Minotauro. R. A. Salvatore, traducido por Emma Fondevila, tensa Faerun en 384 páginas ante la Plaga de Conjuros. Está disponible en tapa blanda y Kindle para quienes ya conocen el reparto.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "edad_recomendada",
+        "editorial",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 14 años, concentra batallas reiteradas, ruina mágica y amenazas ancestrales vinculadas a la Piedra de Cristal. Exige familiaridad con el reparto y la cronología de Reinos Olvidados.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cataclismo mágico en Faerun: magia descontrolada y restos de la Piedra de Cristal despiertan un mal antiguo. Cadderly y clérigos del Espíritu Elevado entran como ayuda también puesta a prueba.",
+      "texto": "El descontrol del Tejido obliga a Drizzt, Cadderly y los clérigos del Espíritu Elevado a encarar pruebas extremas. En tapa blanda y Kindle, resuelve un cierre de ciclo bajo presión.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los compañeros plantea amenaza sin precedentes desde tres jóvenes ligados a Drizzt. El rey Fantasma pone el peligro en la Plaga de Conjuros y en batallas que Drizzt creía ya ganadas.",
+      "texto": "Frente a Los compañeros, eleva la escala de catástrofe mágica sobre el equilibrio de Faerun. Con Pentalogía del Clérigo comparte el trasfondo clerical, pero prioriza el desenlace coral de Drizzt.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "74454f7a6cbd7881",
-  "origen": "meta-web"
+  "fuente_hash": "88db17a4d31c06c8",
+  "origen": "gemini-web"
 }

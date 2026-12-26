@@ -4,34 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De cuerpo presente: 37 (Libros inútiles) pertenece a la producción poética de Bob Pop, dentro de la colección Libros inútiles. Sus 56 páginas delimitan una obra breve, publicada por Ediciones la Uña Rota, cuya clasificación editorial es poesía.",
+      "texto": "Desde los 16 años, quien lee poesía de enfermedad tiene dos tiempos en un solo cuerpo. Roberto Enríquez debuta a los 27 tras diagnóstico de esclerosis múltiple y responde a los 53 como Bob Pop.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 16 años para poemas nacidos de diagnóstico de esclerosis múltiple en 1998, a los veintisiete años. Hay terremoto neurológico, cuerpo esclerotizado, dedos endurecidos y rígidos, y textos urgentes de entonces conversando contra los nuevos a los cincuenta y tres.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Maqueta idéntica a edición grapada de 1998, con fotografías de Toya Legido, convive con cara B actual. Retratos de Maridito Rétiz entreveran poemas que se responden veintisiete años después.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Días Ajenos: Otoño · Invierno comparte con De cuerpo presente: 37 (Libros inútiles) la autoría de Bob Pop. La diferencia documentada es la identificación editorial: De cuerpo presente pertenece a Libros inútiles, tiene 56 páginas y está clasificado como poesía; Días Ajenos: Otoño · Invierno se identifica por su división estacional.",
+      "texto": "Días simétricos (Hispánica) lleva a diario personal de Bob Pop tras Maricón perdido, con lecturas, sexo y enfermedad. De cuerpo presente condensa 56 páginas de poemas a los 27 y a los 53, con fotografías de Toya Legido y retratos de Maridito Rétiz entreverados.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "genero_amazon",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788412011548",
-        "isbn-9788412011562"
+        "isbn-9788420455426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0239ffa8dd54d1b5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0a25b228e000b8c4",
+  "origen": "meta-web"
 }

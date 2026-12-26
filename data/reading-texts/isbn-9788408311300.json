@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a leer solos y quieren una aventura pirata de Bob Esponja. No encaja con quien busque un álbum para prelectores o una historia larga.",
+      "texto": "A partir de los 5 años, Bob Esponja: Una aventura pirata. Voy a leer acompaña a niños que practican la lectura independiente. Sus textos breves permiten seguir el rescate de Bob Esponja y el encuentro con el fantasma del Holandés Errante. Forma parte de una colección concebida para comprender historias sin depender continuamente de un adulto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Planeta Junior protege un cuento de 32 páginas pensado para uso repetido y lectura autónoma. Aguanta mejor mochila, préstamo entre hermanos y relecturas que una cubierta blanda. También se presenta mejor como regalo para un niño que empieza a leer solo.",
+      "modulo": "edad_y_formato",
+      "texto": "La colección Voy a leer utiliza frases cortas y comprensibles para niños desde los 5 años. Esta entrega de Bob Esponja tiene 32 páginas y se presenta en tapa dura, con un tamaño de 18 × 12 cm. Su brevedad permite practicar la lectura individual mediante una historia relacionada con la película Una aventura pirata.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Bob Esponja: Una aventura pirata. Primeros lectores, con el mismo personaje y tema pirata. Se diferencia porque este título se anuncia como cuento para leer solo.",
+      "texto": "Bob Esponja: Una aventura pirata. Voy a leer y Enredados. Voy a leer pertenecen a una propuesta de cuentos para iniciarse en la lectura individual. El primero desarrolla una aventura de rescate con un fantasma submarino; el segundo parte del encierro de Rapunzel en una torre. Comparten orientación infantil, pero cambian el escenario y el conflicto.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408311294"
+        "isbn-9788408311294",
+        "isbn-9791387901790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f8a254acce8f9a0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f840d4773bf0acdf",
+  "origen": "copilot-web"
 }

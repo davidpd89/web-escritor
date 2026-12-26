@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños y niñas que buscan chistes sobre las vacaciones encuentran aquí el tema central de Pau Clua y Àlex López. El título lo identifica como el n.º 2 y lo sitúa en No ficción ilustrados.",
+      "texto": "Desde los 7 años, para niños que buscan chistes de vacaciones para compartir en verano. Es el segundo Súperchistes, con 216 páginas ilustradas sobre los mejores días del año, campamento incluido, para leer a saltos y contar después.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Montena publica Súper Chistes 2 en tapa blanda, con 216 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "216 páginas en tapa blanda o Kindle, con 350 g y 14 × 1.5 × 20.3 cm, piden lectura autónoma desde los 7 años. Al ser recopilatorio de vacaciones y no historia seguida, se abre por cualquier chiste durante el verano sin perder un hilo.",
       "evidencias": [
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Súper Chistes 1 - Los chistes más tronchantes sobre el lugar más aburrido del mundo: ¡EL COLE!: Libro de chistes para niños y niñas (No ficción ilustrados), también de Pau Clua y Àlex López, cambia el escenario del cole por las vacaciones. Ambos mantienen el formato de libro de chistes ilustrado para niños y niñas.",
+      "texto": "Súper Chistes 1 concentra las bromas en profesores, clases y patio. Súper Chistes 2 cambia el escenario por las vacaciones, manteniendo recopilatorio ilustrado y chistes breves para contar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410396890",
@@ -35,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "047e50cc41773339",
+  "encargo": 2,
+  "fuente_hash": "a647b4e86f26ec8c",
   "origen": "meta-web"
 }

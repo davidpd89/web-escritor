@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Pérez-Reverte y Carlota Pérez-Reverte firman El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción). El título lo identifica como el n.º 1, así que sirve para empezar Las aventuras del capitán Alatriste por su primera entrega.",
+      "texto": "Puerta de entrada a una serie de ocho entregas para lectores de capa y espada en el Madrid del siglo XVII. Arturo Pérez-Reverte y Carlota Pérez-Reverte sitúan en 240 páginas un encargo de alto riesgo.",
       "evidencias": [
         "autores",
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo presenta este Alatriste como libro de bolsillo, con tapa blanda y Kindle entre las opciones. La edición impresa de El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción) tiene 240 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "Mezcla duelos callejeros, intrigas de palacio y mentideros teatrales alrededor de un veterano de los tercios de Flandes. El conflicto nace de aceptar un trabajo sucio en una corte en decadencia.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misión en París (Las aventuras del capitán Alatriste 8) continúa la misma serie que El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción). La diferencia está en el lugar de la serie que marca cada título: el n.º 8 frente al n.º 1.",
+      "texto": "Comparte pulso de acción histórica con Corsarios de Levante, aunque aquella desplaza la peripecia al mar y al abordaje. El capitán Alatriste fija el tono urbano y sombrío del ciclo en su arranque.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788420479446"
+        "isbn-9788466329194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e33955944eccd73",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a4564c0e79613cec",
+  "origen": "gemini-web"
 }

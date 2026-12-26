@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan cuentos sobre crianza con amor y respeto, en 96 páginas de Armando Bastida. Quien prefiera una historia infantil larga y seguida puede elegir otro título.",
+      "texto": "De 4 a 8 años, familias que buscan apoyo pediátrico en clave de cuento hallarán el segundo volumen de Armando Bastida. Combina relatos ilustrados para los niños con notas orientadas a adultos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el ejemplar de 96 páginas se conserva mejor con lecturas repetidas y sirve para regalar. En Kindle se lleva en el móvil o en una tableta sin cargar el libro.",
+      "modulo": "edad_y_formato",
+      "texto": "Álbum de 96 páginas en tapa dura o Kindle (21.21 × 1.24 × 26.64 cm y 558 g), pensado para lectura compartida entre 4 y 8 años. Agrupa cuatro historias breves sin exigir autonomía lectora previa.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cuentos para criar con sentido común, también de Armando Bastida, por la misma fórmula de cuentos para criar. Se diferencia en el acento del título, amor y respeto frente a sentido común.",
+      "texto": "Con Cuentos para criar con sentido común comparte estructura de cuatro cuentos y guía familiar, pero esta entrega amplía la franja hacia edades escolares. Frente a Mara y el miedo, cambia el monográfico sobre temor por un abanico de retos cotidianos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417605278"
+        "isbn-9788417605278",
+        "isbn-9798255307197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba1ddf49eec2bf0f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a88e828fc9e37f3b",
+  "origen": "gemini-web"
 }

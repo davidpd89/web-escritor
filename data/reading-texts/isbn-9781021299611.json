@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres actos y verso definen esta zarzuela de Francisco Asenjo Barbieri sobre los diamantes de la corona. Quien lee teatro cantado encuentra aquí esa estructura anunciada en el título.",
+      "texto": "Zarzuela en tres actos y en verso para lectores de teatro musical español. Francisco Asenjo Barbieri pone música y letras a amor y traición en corte española del siglo XVIII.",
       "evidencias": [
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "94 páginas reúne la zarzuela en tapa blanda de Legare Street Press. El texto en verso se ofrece en castellano en un solo formato.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Amor y traición cortesanos se cantan en zarzuela popular española de 94 páginas. Diamantes de la corona dan objeto y conflicto a una historia de corte del siglo XVIII en verso.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Cura de Aldea: Drama en Tres Actos en Verso comparte los tres actos en verso. Cambia el género anunciado: drama frente a zarzuela, y un cura de aldea frente a los diamantes de la corona.",
+      "texto": "La Cadena del Esclavo es drama en tres actos y en verso sobre esclavitud en América Latina y Cuba. Los Diamantes de la Corona cambia denuncia por zarzuela de amor y traición en corte española.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781021222329"
+        "isbn-9781021297082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "656189cac47bb9df",
+  "encargo": 2,
+  "fuente_hash": "6a93305522836ca5",
   "origen": "meta-web"
 }

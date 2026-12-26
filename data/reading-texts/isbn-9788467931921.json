@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de cómic y novela gráfica interesados en ciencia que siguen a Farinella. Los sentidos tiene 168 páginas de Norma Editorial y explica contenido de ciencia en viñetas, por lo que encaja menos con quien busca novela histórica o relato de fantasía puro.",
+      "texto": "A lectores curiosos por el funcionamiento del cuerpo y la percepción les ofrece una aproximación divulgativa a los sentidos. Farinella parte de preguntas concretas sobre el oído, el gusto y la memoria para explicar cómo interpretamos los estímulos. Su formato de cómic facilita una lectura visual de cuestiones científicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La percepción sensorial constituye el núcleo del libro. Examina cómo el oído transforma vibraciones en información, qué función cumplen determinados sabores y cómo una experiencia gustativa puede despertar recuerdos. El enfoque conecta procesos físicos y experiencias personales mediante preguntas reconocibles de la vida cotidiana.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 168 páginas. La tapa dura de Norma Editorial aguanta mejor la lectura visual y el regalo, con fecha de publicación 2018-10-31.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Sapiens. Una historia gráfica 1 - El nacimiento de la humanidad por ser cómic que divulga ciencia e historia, pero Los sentidos, de Farinella, se centra en 168 páginas en los sentidos y no en la historia de la humanidad. Frente a Primates: La Intrepida Ciencia De Jane Goodall, Dian Fossey y Birute Galdikas / The Intrepid Science of Jane Goodall, Dian Fossey and Birute Galdikas (COMIC), comparte enfoque de cómic científico, con autoría y tema distintos.",
+      "texto": "El alucinante libro de los inventos también combina explicaciones y dibujos, pero se ocupa de objetos y mecanismos creados por el ser humano. Primates presenta conocimientos científicos a través de la trayectoria de investigadoras y sus animales de estudio. Los sentidos dirige esa curiosidad hacia los procesos corporales que hacen posible percibir el entorno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467934618",
-        "isbn-9788418006814"
+        "isbn-9791399113396",
+        "isbn-9788467934618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59f8fcade188c032",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "70550d2683d7e43b",
+  "origen": "copilot-web"
 }

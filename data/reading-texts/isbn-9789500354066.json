@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "716 páginas de Alfonsina Storni reúne Losada bajo el título Alfonsina Sttorni. Poesía. La salida, fechada el 2018-04-25 y en castellano, apunta a quien quiere un conjunto amplio y no un cuaderno breve.",
+      "texto": "Volumen de 716 páginas pensado para lectores que quieren un corpus extenso de Alfonsina Storni en tapa blanda. Figura en el puesto 1434 en Poesía el 26 de diciembre de 2026. Pesa 843 gramos.",
       "evidencias": [
         "numero_paginas",
         "autores",
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "mas_vendidos_amazon",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Losada concentra las 716 páginas en un solo volumen en tapa blanda, fechado el 2018-04-25. No constan Kindle ni audiolibro para esta presentación en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La nota introductoria ancla la voz poética en su infancia entre San Juan y Santa Fe y su oficio docente. Su peso de 843 gramos lo sitúa en lectura de mesa. Favorece la consulta prolongada.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Irremediablemente (SIN COLECCION), de Alfonsina Storni, nombra una obra concreta frente al volumen general de poesía. La inquietud del rosal, también de Alfonsina Storni, acota el título a esa imagen del rosal.",
+      "texto": "Frente a Poesía, de selección más acotada, aquí domina el bloque de gran alcance. Poesía completa de Alejandra Pizarnik cumple un papel equivalente en otro registro argentino. Este tomo prioriza volumen.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788478399116",
-        "isbn-9789403916545"
+        "isbn-9788426424693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2fc5507286c2a01",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5748e14e7f4e92f1",
+  "origen": "gemini-web"
 }

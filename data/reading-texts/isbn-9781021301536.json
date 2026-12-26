@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de Salomé (José Milla) Jil en una extensión moderada. La hija del adelantado, con 280 páginas, no conviene a quien prefiera ficción contemporánea o relatos muy breves.",
+      "texto": "Los lectores de novela histórica con argumento sentimental encontrarán una historia amorosa ambientada en Guatemala. El contexto del siglo XVI enmarca la relación entre una joven española y un criollo, con el encuentro entre distintas procedencias como elemento narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 280 páginas se leen con comodidad en casa o en desplazamiento. En Kindle, el mismo texto se lleva entero en el móvil y permite retomar la lectura en cualquier momento.",
+      "modulo": "encaje_documentado",
+      "texto": "El desplazamiento de una joven española hacia Guatemala durante el siglo XVI establece el marco histórico del relato. Su enamoramiento de un criollo introduce el componente sentimental dentro de una ficción que vincula la experiencia amorosa con el encuentro entre distintas procedencias.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Visitador (novela histórica) comparte autor y marco histórico con La hija del adelantado, pero es una novela más extensa. Historia de un Pepe también es de Salomé (José Milla) Jil, mientras este título ofrece una lectura más corta dentro del mismo universo histórico.",
+      "texto": "El Visitador comparte la ambientación colonial guatemalteca, pero desarrolla una investigación sobre la corrupción de las autoridades locales. La hija del adelantado sitúa en ese entorno histórico una relación amorosa entre una joven española y un criollo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021301918",
-        "isbn-9781021255372"
+        "isbn-9781021301918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54eb1b783fec63d8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "554029d9f6a694c2",
+  "origen": "chatgpt-web"
 }

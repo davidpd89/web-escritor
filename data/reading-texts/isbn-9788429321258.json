@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta útil para quienes desean entender cómo los estados de ánimo empujan o bloquean la acción cotidiana. Anselm Grün articula un recorrido de 200 páginas con traducción de Melecio Agúndez Agúndez. Lectura formativa.",
+      "texto": "La Escuela de las Emociones interesa a lectores de espiritualidad cristiana que desean comprender sus reacciones afectivas. Anselm Grün examina cómo los sentimientos influyen en la conducta y en las relaciones personales. Su planteamiento invita a reconocer las emociones contradictorias y trabajar con ellas en lugar de reprimirlas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Melecio Agúndez Agúndez firma la traducción española de este volumen de la colección El Pozo de Siquén. La edición de Sal Terrae presenta en 200 páginas las reflexiones de Anselm Grün sobre la ambivalencia emocional. El texto relaciona la comprensión de los sentimientos con sus consecuencias para la conducta y la convivencia.",
+      "evidencias": [
+        "traduccion",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "traduccion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina el carácter ambiguo de las emociones y cómo aclararlas para que impulsen compromisos sociales. Relaciona vida íntima y responsabilidad compartida. Mirada teológico-práctica.",
+      "texto": "La ambivalencia emocional constituye el centro del análisis: una misma emoción puede impulsar una decisión o impedir actuar. Grün estudia la relación entre los estados interiores y el comportamiento hacia los demás. Su perspectiva espiritual propone comprender esas reacciones para orientar la energía afectiva hacia cambios personales y sociales.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialoga con Emociones Como Fuente de Energia en la lectura de afectos intensos, pero aquí se subraya su doble filo para la acción. Frente a De la felicidad en las pequeñas cosas, amplía del ánimo puntual al vínculo social.",
+      "texto": "Emociones Como Fuente de Energia también examina los sentimientos como fuerzas interiores capaces de influir en la vida personal. La Escuela de las Emociones se concentra en comprender su ambivalencia y sus efectos sobre la conducta. Ambos títulos de Anselm Grün relacionan el trabajo emocional con la transformación interior.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788499886695",
         "isbn-9788429328714"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: «2014-01-01» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ab7fe5410e2bdf9b",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

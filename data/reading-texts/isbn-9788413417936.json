@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de ciencia ficción en cómic que ya conocen a Brian K. Vaughan y Cliff Chiang. El título lo identifica como el n.º 02/02, por lo que quien empiece la serie tendrá que buscar antes la parte anterior.",
+      "texto": "El segundo y último integral de Paper Girls interesa a lectores juveniles que quieren completar la aventura temporal. Tiffany, repartidora de periódicos procedente de 1988, llega al año 2000 después de pasar por la prehistoria. La historia plantea un futuro alterado por una catástrofe informática y sitúa a una niña en el centro de su resolución.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el único formato y reúne 472 páginas en un integral de cómic. Esa presentación favorece conservarlo, abrirlo sobre una mesa y releer arcos largos sin separar tomos. Para transporte diario resulta voluminoso, así que encaja mejor como lectura en casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad mínima recomendada para este cómic de ciencia ficción con escenarios amenazantes. Tiffany atraviesa distintas épocas y encuentra una versión del año 2000 devastada por el problema Y2K. La tensión procede de una catástrofe tecnológica y de la responsabilidad que recae sobre una protagonista de 12 años.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El salto de Tiffany desde la prehistoria hasta el año 2000 introduce una realidad donde el fallo Y2K ha tenido consecuencias extremas. La protagonista procede de 1988 y debe intervenir en acontecimientos que afectan al futuro. La narración combina desplazamientos temporales, versiones alternativas de la historia y una amenaza tecnológica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paper Girls Tomo nº 02/06: 2 (Ciencia ficción) pertenece a la misma serie y comparte autores, pero se presenta como tomo y no como integral. Saga Integral nº 01: 1 (Ciencia ficción) también es un integral de Brian K. Vaughan, con Fiona Staples en lugar de Cliff Chiang.",
+      "texto": "Paper Girls Tomo nº 02/06 pertenece a la misma aventura de viajes temporales, pero corresponde a la recopilación en tomos más breves. Paper Girls Integral nº 02/02 reúne la parte final en un volumen de 472 páginas. Ambos mantienen la ciencia ficción ambientada alrededor de 1988, aunque el integral permite continuar la historia en una recopilación más extensa.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788491730002",
-        "isbn-9788413411446"
+        "isbn-9788491730002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d499c2495cc2a528",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a2deca68d963a176",
+  "origen": "copilot-web"
 }

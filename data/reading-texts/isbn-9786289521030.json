@@ -1,47 +1,47 @@
 {
   "id": "isbn-9786289521030",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El coronel tiene quien le escriba, de Isidro Pereira e Isipem Pereira, pertenece a la literatura infantil y presenta en su título a un coronel relacionado con la correspondencia. La formulación pone el foco en la existencia de alguien que le escribe. La obra cuenta con 130 páginas.",
+      "texto": "Para lectores de García Márquez que quedaron preguntando por gallo y pensión. Isidro Pereira imagina continuación donde cartero trae carta capitalina al coronel que sirvió con Aureliano Buendía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gold Editorial publica El coronel tiene quien le escriba en tapa blanda, con 130 páginas en castellano. La edición de Isidro Pereira e Isipem Pereira está fechada el 2022-09-15. El volumen corresponde a una obra clasificada como literatura infantil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Diez a 17 años figuran como edad recomendada para 130 páginas de homenaje declarado. Conviene saber antes que no escribe García Márquez: otro autor responde dudas que dejó su coronel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Coronel que sirvió con Aureliano Buendía espera aviso de pensión en su pueblo, con gallo sin destino cerrado. Cartero de alforja capitalina trae por fin carta a su nombre en giro sobrenatural imaginado por admirador.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black - Escape Book: El secreto de la mansión Black: Un libro lleno de enigmas y acertijos (Juan Gómez-Jurado y Bárbara Montes), de Juan Gómez-Jurado y Bárbara Montes, permite contrastar dos planteamientos infantiles con elementos narrativos distintos. Amanda Black anuncia una mansión, un secreto y la resolución de enigmas, mientras que El coronel tiene quien le escriba sitúa en su título a un coronel y la existencia de correspondencia dirigida a él. Este último está firmado por Isidro Pereira e Isipem Pereira.",
+      "texto": "En agosto nos vemos sí trae texto de Gabriel García Márquez para sus lectores, no continuación imaginada por admirador. El librero de Macondo sigue a sabio catalán olvidado en novela premiada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419048172"
+        "isbn-9788419132857",
+        "isbn-9788466395076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36a451a1b8ad0d7b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ea7c054a0451dea8",
+  "origen": "meta-web"
 }

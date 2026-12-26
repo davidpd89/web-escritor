@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 15 años, encaja con lectores atraídos por contrastes de temperamento entre hermanas tras una caída económica. Jane Austen contrapone la cautela de Elinor con el impulso de Marianne.",
-      "evidencias": [
-        "edad_recomendada",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde 15 años resulta accesible, con desengaños sentimentales, estrecheces materiales y presión de reputación. No incluye violencia gráfica, aunque sí decepciones afectivas marcadas.",
+      "texto": "Desde los 15 años, Sentido y sensibilidad permite acercarse al romance clásico mediante dos hermanas de carácter opuesto. Elinor y Marianne Dashwood afrontan pérdidas familiares y decepciones amorosas desde perspectivas diferentes. Jane Austen contrapone la prudencia y la impulsividad para examinar cómo se toman decisiones sentimentales.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
+        "autores",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La muerte del padre obliga a las Dashwood a abandonar su casa y ajustar expectativas matrimoniales. El conflicto enfrenta contención social y entrega sin reservas hasta que ambas revisan sus certezas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 15 años, Sentido y sensibilidad presenta conflictos emocionales relacionados con la muerte de un padre y la pérdida del hogar familiar. Las hermanas Dashwood también experimentan rechazo amoroso, dificultades económicas y presión social. El contenido delicado procede del duelo y del sufrimiento sentimental, no de una violencia explícita.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La muerte del padre obliga a Elinor y Marianne Dashwood a adaptarse a una situación económica más difícil. Sus relaciones con Edward Ferrars y Willoughby ponen a prueba dos maneras de afrontar el amor. La novela utiliza sus experiencias para cuestionar la oposición entre el control racional y la expresión abierta de los sentimientos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Orgullo y prejuicio comparte el tablero de matrimonios y reputación, pero aquí la tensión se reparte entre dos hermanas de polos opuestos. Frente a Estuche Jane Austen, se centra en un solo clásico en vez de reunir tres.",
+      "texto": "Orgullo y prejuicio y Sentido y sensibilidad combinan conflictos amorosos con una mirada crítica sobre las normas sociales. Orgullo y prejuicio destaca por la ironía y los juicios precipitados, mientras Sentido y sensibilidad contrapone las respuestas emocionales de Elinor y Marianne Dashwood. Esta última concede especial importancia a la pérdida familiar y la precariedad económica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058304",
-        "isbn-9791370311353",
-        "isbn-9788408305200",
-        "isbn-9788491057345"
+        "isbn-9791370311353"
       ]
     }
   ],
@@ -47,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "be74d4af47052164",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

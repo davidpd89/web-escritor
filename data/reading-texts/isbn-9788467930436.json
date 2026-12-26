@@ -4,28 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos gráficos y con interés por el vino, como indica el título de Varios Aurores. Quien busque una novela en prosa seguida encontrará aquí relatos en formato gráfico.",
+      "texto": "Propuesta para aficionados al cómic corto que disfrutan de variaciones temáticas alrededor del vino. Norma Editorial reúne en 136 páginas piezas firmadas por autores como Alberts Monteys, Manel Fontdevila o Miguel Gallardo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, con 136 páginas que protegen mejor las ilustraciones al hojear y guardar. Es la opción para regalo o para conservarlo en estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como antología de registros dispares, del humor cotidiano al drama de época o el relato erótico, con el vino como hilo conductor. Su brevedad favorece lecturas salteadas antes que una trama continua.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Animales domésticos, de Bianca Bagnarelli, por compartir el terreno gráfico breve. Se diferencia en el tema del vino y en la autoría colectiva de Varios Aurores frente a una sola autora.",
+      "texto": "Aproxima su formato fragmentario a Animales domésticos, centrada en la convivencia y la soledad en historias breves. Vinomics relatos graficos con sabor a buen vino dispersa el tono entre géneros y estilos gráficos ligados al viñedo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419981233"
@@ -34,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "179cce703580e00d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6d01d67846168537",
+  "origen": "gemini-web"
 }

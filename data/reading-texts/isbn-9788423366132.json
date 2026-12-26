@@ -4,32 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gaudí, Maillol, Dalí (Contemporánea), de Josep Pla, encaja con quien lee biografías y memorias y arte y diseño y quiere acercarse a tres figuras en 208 páginas. Quien busca una biografía extensa de una sola persona puede echar en falta ese desarrollo.",
+      "texto": "Gaudí, Maillol, Dalí interesa a lectores de semblanzas artísticas que buscan conocer a los creadores a través de su personalidad. Josep Pla dedica un retrato a Antoni Gaudí, otro a Arístides Maillol y otro a Salvador Dalí. Cada texto relaciona la trayectoria individual con el contexto cultural de la Cataluña contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gaudí, Maillol, Dalí (Contemporánea), de Josep Pla, se publica en castellano en tapa blanda en esta edición de Austral Editorial, sin Kindle entre los formatos disponibles. Con 208 páginas, el volumen en papel resulta ligero para leer en casa, llevar de viaje o regalar. Su extensión contenida permite leerlo por figuras, Gaudí, Maillol y Dalí, sin cargar con un ejemplar pesado.",
+      "modulo": "esta_edicion",
+      "texto": "Gaudí, Maillol, Dalí reúne tres textos pertenecientes a los retratos que Josep Pla denominaba grandes tipos. Esta edición incorpora un prólogo de Enric Casasses, dedicado a distinguir las particularidades de cada semblanza. El volumen presenta conjuntamente las aproximaciones al arquitecto, al escultor y al pintor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "idioma",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las figuras de Antoni Gaudí, Arístides Maillol y Salvador Dalí permiten a Pla recorrer distintas disciplinas artísticas. Su método combina episodios vitales, rasgos de carácter y observaciones sobre las obras. Los retratos también funcionan como fragmentos de historia cultural y social, construidos desde el conocimiento directo o los testimonios cercanos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rusiñol y su tiempo (Contemporánea), de Josep Pla, comparte autor y colección con Gaudí, Maillol, Dalí (Contemporánea). La diferencia está en el objeto: uno aborda a tres creadores y el otro se centra en Rusiñol y su tiempo.",
+      "texto": "Gaudí, Maillol, Dalí y Rusiñol y su tiempo utilizan el retrato personal para interpretar la creación artística. El primero ofrece tres semblanzas independientes de figuras de la arquitectura, la escultura y la pintura; el segundo sigue extensamente la vida de Santiago Rusiñol y su relación con el modernismo. Cambian la amplitud biográfica y la estructura.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "920d45f403145665",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aa7238482206d416",
+  "origen": "copilot-web"
 }

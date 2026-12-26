@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roger Escriche y Guillem Escriche firman La última victoria (Memoria grafica) en 128 páginas. La colección Memoria grafica sitúa el volumen en ese marco editorial concreto.",
+      "texto": "Recomendable desde los 16 años para quienes busquen crónica gráfica donde el motor se cruza con el espionaje político. Roger Escriche y Guillem Escriche condensan 128 páginas en tapa dura y alcanzaron el nº 124 en el ranking de su departamento el 26 de diciembre de 2026.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa dura forman La última victoria (Memoria grafica), de Roger Escriche y Guillem Escriche. Desfiladero Ediciones lo publica en castellano como único formato recogido. La fecha indicada es 2024-11-07.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, retrata persecuciones de la Gestapo, deportaciones y disputas a vida o muerte en Barcelona. La violencia política es central aunque se narre mediante montaje cronológico.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El GP Penya Rhin en Montjuïc sirve de escaparate para escuderías y regímenes mientras el Grupo DAS lidia con la clandestinidad. El montaje comprime el tiempo para enfrentar pista y represión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Insurrección (MEMORIA GRAFICA), de Jordi Peidro, comparte colección con La última victoria (Memoria grafica). Una se nombra desde una insurrección y la otra desde una última victoria.",
+      "texto": "Fotógrafos de guerra comparte el marco de la Guerra Civil en viñetas, pero cambia el circuito automovilístico por la cámara. Cartier-Bresson. Alemania 1945 desplaza el foco hacia la posguerra europea.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412835694"
+        "isbn-9788494859700",
+        "isbn-9788411619707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f336d2ded66fb5fa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a288557fd3914285",
+  "origen": "gemini-web"
 }

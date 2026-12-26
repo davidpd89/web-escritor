@@ -4,28 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados en historia y en biografías y memorias narradas en 144 páginas. Insurrección (MEMORIA GRAFICA), de Jordi Peidro, no encaja con quien busca un manual jurídico o un relato sin componente visual ni histórico.",
+      "texto": "Lectores adultos de cómic histórico encontrarán el alzamiento obrero de julio de 1873 en memoria gráfica. Jordi Peidro narra en 144 páginas una revolución de un grupo ajeno a la Iglesia, el Ejército y la clase media.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 144 páginas se sostienen como volumen único de lectura seguida y de consulta visual. Al estar solo en tapa blanda, no hay alternativa en tapa dura, Kindle o audiolibro para este título concreto.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El alzamiento obrero más importante del siglo XIX se presenta como microcosmos y esperanza del género humano. La ciudad imaginada funcionaría ocupándose de las tareas necesarias para la vida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Esperaré sempre tu regreso (MEMORIA GRAFICA), de Jordi Peidro, comparte autor, editorial de memoria gráfica y enfoque biográfico, pero cambia de caso y de periodo. Con Siegfried, también de Jordi Peidro, coincide en llevar una vida a viñetas y se diferencia en el protagonista y en el contexto que retrata.",
+      "texto": "Esperaré sempre tu regreso también es memoria gráfica de Jordi Peidro, sobre republicanos españoles y Paco Aura. Siegfried traslada a viñetas la vida de Siegfried Meier, frente a esta revolución colectiva de 1873.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412663167",
@@ -35,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef0c73da1ffa8929",
+  "encargo": 2,
+  "fuente_hash": "d836f9b2c88e6fe2",
   "origen": "meta-web"
 }

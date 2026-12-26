@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que prefieren cuentos a una novela única, en un volumen de 416 páginas. Quien busque una sola trama continua de principio a fin debe tener en cuenta ese formato de relatos.",
+      "texto": "Desde 14 años, para quien quiere Tolkien breve fuera de la novela río. Reúne cinco relatos, entre ellos Egidio, el granjero de Ham, Tom Bombadil, El herrero de Wootton Mayor y Hoja de Niggle.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Minotauro hace más llevadero un volumen de cuentos de 416 páginas que se puede leer por piezas sueltas. Es práctica para dejarlo en la mesilla, retomarlo sin recordar un capítulo anterior y prestarlo a otro lector de fantasía. No hay formato digital en esta edición para reducir el grosor.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica desde 14 años, aunque los relatos se presentan para lectores de todas las edades. Hay fantasía y aventuras en piezas breves, con ensayo sobre cuentos de hadas para quien busque marco teórico.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como antología de cinco trabajos breves, no como viaje continuo por Tierra Media. Alterna granjero, Bombadil, herrero y Niggle, y suma reflexión sobre imaginación y cuentos de hadas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Nueva edición en rústica con ilustraciones diseñadas para el volumen, epílogo de Alan Lee e introducción de Tom Shippey. Incluye ensayo Sobre los cuentos de hadas y traducción de varios traductores.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El hobbit (Nueva edición) por compartir autoría y el terreno de la fantasía y las aventuras. Se diferencia en la forma, porque este volumen reúne cuentos frente a una obra presentada como título único.",
+      "texto": "Cuentos inconclusos Ilustrada por A.Lee, J.Howe,T.Nasmith (revisada) recoge relatos sobre historia de Tierra Media. Cuentos desde el Reino Peligroso cambia ese lore por Egidio, Tom Bombadil, herrero de Wootton Mayor, Hoja de Niggle y ensayo sobre hadas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467909227"
+        "isbn-9788445013625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c07711d83e7c0fb",
+  "encargo": 2,
+  "fuente_hash": "9cc852f476d330b4",
   "origen": "meta-web"
 }

@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La librería en la colina (Narrativa), de Alba Donati, encaja con quien busca narrativa contemporánea de extensión media y ambiente de librería. Sus 224 páginas permiten leerla en varias sesiones sin una novela muy larga. Quien prefiera poesía o ensayo no encontrará aquí ese registro.",
+      "texto": "Para lectores atraídos por historias de cambios vitales y proyectos culturales en comunidades pequeñas. Alba Donati cuenta su regreso a Lucignana y la apertura de una librería financiada mediante aportaciones colectivas. La vida cotidiana del establecimiento y sus visitantes sostiene el relato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 224 páginas se llevan con facilidad y sirven para leer en casa o fuera. En Kindle, el mismo texto se traslada entero en el móvil para aprovechar ratos sueltos. La decisión depende de si se prefiere el papel o la lectura digital.",
+      "modulo": "encaje_documentado",
+      "texto": "La obra sigue la decisión de abandonar la ciudad para construir una nueva vida alrededor de los libros. Los obstáculos prácticos de abrir una librería se entrelazan con las relaciones familiares y vecinales. Más que una intriga convencional, propone una narración centrada en la transformación personal y la creación de comunidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esas muchachas que escriben poemas, de Alba Donati, comparte autora con La librería en la colina (Narrativa), pero se centra en mujeres que escriben poemas, con tonos que van de lo pasional a lo reservado. La librería en la colina (Narrativa) se presenta como narrativa, no como retrato poético. Quien siga a la autora pasará de la novela a un libro sobre poetas, no a dos novelas iguales.",
+      "texto": "Esas muchachas que escriben poemas comparte el interés por las vidas vinculadas a la literatura, pero dirige la atención hacia distintas figuras poéticas. El exilio de los mosquitos danzantes japoneses también explora experiencias personales, aunque desde la memoria y el paso del tiempo. La librería en la colina se centra en un proyecto cultural cotidiano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788426434272"
+        "isbn-9788426434272",
+        "isbn-9791399237702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b84331cb10efb27f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2c4a03e32052c022",
+  "origen": "copilot-web"
 }

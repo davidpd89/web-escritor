@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Fantasía y Aventuras de Albert Sánchez Piñol con marco de novela histórica. No encaja con quien evita la narrativa contemporánea ambientada en expediciones, que es donde lo sitúa la editorial.",
+      "texto": "El encargo de reconstruir un asesinato en África interesa a lectores de aventuras con juegos entre ficción y realidad. Albert Sánchez Piñol sitúa en Londres, en 1914, a un escritor que debe narrar el caso de Marcus Garvey. La investigación literaria se convierte en una forma de cuestionar cómo se establece la verdad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda de Alfaguara para Pandora en el Congo (Hispánica), con 440 páginas en castellano y edición de 12 de marzo de 2009. Son 440 páginas en tapa blanda que permiten leer por capítulos largos y abrir el libro sin forzar el lomo para anotar. Al ser de Albert Sánchez Piñol en edición Tapa blanda · Alfaguara, el ejemplar cabe en mochila y sirve para relectura sin depender de lector electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Thomas Thompson trabaja escribiendo novelas por encargo cuando recibe la misión de contar la historia de Marcus Garvey, condenado por matar a dos aristócratas. El relato debe contribuir a demostrar su inocencia. La novela utiliza ese encargo para explorar la capacidad de las palabras de alterar la interpretación de los acontecimientos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Después del naufragio, de Albert Sánchez Piñol, comparte autor y querencia por la aventura, pero Pandora en el Congo (Hispánica) se mueve en un registro más cercano a Fantasía. Con La piel fría (Hispánica), de Albert Sánchez Piñol, coincide en la firma de Albert Sánchez Piñol, aunque difiere en escenario y criaturas.",
+      "texto": "La piel fría comparte con Pandora en el Congo el interés por las aventuras en territorios remotos y las dificultades para comprender lo desconocido. La primera desarrolla un asedio sobrenatural en una isla; Pandora utiliza un crimen africano y un narrador profesional para investigar los límites entre los hechos y su representación literaria.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388211188",
         "isbn-9788420412139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d6526ce255ff7bb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bc144ffd38020d60",
+  "origen": "copilot-web"
 }

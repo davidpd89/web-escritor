@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tadeo Jones 3. El libro de la película: La tabla esmeralda, de Mediaset España Comunicación, encaja con lectores infantiles que conocen Tadeo Jones y disfrutan de las aventuras. Sus 112 páginas acompañan la película con el relato de La tabla esmeralda. Quien busque una novela larga sin relación con la película no encontrará aquí ese formato.",
+      "texto": "A partir de los 6 años, El libro de la película interesa a niños que siguen las aventuras de Tadeo Jones y disfrutan de los viajes con peligros y misterios. El recorrido pasa por México, Chicago, París y Egipto mientras el protagonista busca deshacer una maldición. Sus 112 páginas desarrollan el conflicto que amenaza a Momia, Jeff y Belzoni.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en edición de Planeta Junior con 112 páginas. Ese formato aguanta mejor la relectura y el uso infantil, y conviene para regalar. No hay en esta ficha edición en tapa blanda, Kindle ni audiolibro.",
+      "modulo": "edad_y_formato",
+      "texto": "El libro de la película presenta la tercera aventura de Tadeo Jones en 112 páginas de tapa dura y formato grande. Sus medidas de 21 × 28,5 centímetros lo distinguen de las versiones narrativas más pequeñas. Está recomendado desde los 6 años y permite seguir el recorrido del protagonista por cuatro escenarios internacionales.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tadeo Jones 3. La novela: Narrativa. La tabla esmeralda, de Mediaset España Comunicación, comparte autor y historia con este volumen pero la presenta como novela, mientras Tadeo Jones 3. Primeros lectores, de Mediaset España Comunicación, comparte autor y personajes pero está pensado para primeros lectores.",
+      "texto": "Tadeo Jones 3. La novela desarrolla la búsqueda de una solución al hechizo en formato narrativo, mientras El libro de la película utiliza una edición de mayor tamaño. Tadeo Jones 3. La maldición de la momia presenta el mismo peligro para Momia, Jeff y Belzoni en un cuento más breve. Las diferencias principales están en la extensión y la presentación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso"
       ],
       "enlaces": [
         "isbn-9788408253594",
-        "isbn-9788408253587"
+        "isbn-9788408253570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b56c42043326a854",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0de6426d709bdf8e",
+  "origen": "copilot-web"
 }

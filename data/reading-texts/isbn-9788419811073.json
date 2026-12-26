@@ -1,45 +1,43 @@
 {
   "id": "isbn-9788419811073",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rorschach ofrece una lectura centrada en el personaje que da nombre a la obra, con Tom King como autor. Se presenta como un volumen de cómic publicado por ECC Ediciones en castellano. El título identifica directamente a Rorschach, sin numeración de entrega ni referencia a una colección específica.",
+      "texto": "Conviene a lectores de intriga negra atraídos por las secuelas de Watchmen treinta y cinco años después del plan de Ozymandias. Tom King y Jorge Fornés firman este tomo en tapa dura de 320 páginas, con traducción de Felip Tobar Pastor.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "idioma",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rorschach cuenta con 320 páginas encuadernadas en tapa dura. ECC Ediciones publicó esta edición en castellano en julio de 2023. La presentación utiliza únicamente el título Rorschach, sin añadir una denominación de colección o una numeración de edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Un asesinato y la amenaza contra un aspirante presidencial reactivan el mito de Rorschach en clave de pesquisa. La tensión gira en torno a quién asume la máscara en un clima de desconfianza hacia los justicieros.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "FOCUS - Jorge Fornés: Rorschach (Segunda edición) es la comparación más directa con Rorschach, porque ambos títulos identifican la misma obra de Tom King. La diferencia está en la presentación editorial: el volumen FOCUS incorpora expresamente el nombre de Jorge Fornés y se identifica como segunda edición, mientras que Rorschach utiliza el título sin esos añadidos.",
+      "texto": "Frente a Calle peligro, que dispersa el foco entre secundarios de la Liga de la Justicia, aquí manda el seguimiento de un solo caso vinculado a Watchmen. Comparte con Blanco humano el pulso de thriller, pero prioriza el peso simbólico del legado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419626127"
+        "isbn-9788410429062",
+        "isbn-9788410134386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "151a044dd50f9d29",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "75fc9e798bfbd864",
+  "origen": "gemini-web"
 }

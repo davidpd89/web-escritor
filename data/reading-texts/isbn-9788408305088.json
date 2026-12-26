@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a público infantil que busca humor en cómic, con una batalla de chistes como propuesta. Sus 184 páginas no lo convierten en novela juvenil de texto continuo.",
+      "texto": "Desde los 8 años, Batalla de chistes interesa a niños que disfrutan del humor gráfico y las rivalidades escolares. Es el primer libro de Pera Toons y enfrenta a Pera con Alfie, un recién llegado cuyos chistes impresionan a Eli. La historia intercala más de 100 bromas con una competición por hacer reír.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, en Destino Infantil & Juvenil, con 184 páginas. La cubierta rígida protege un cómic infantil que se abre muchas veces y se comparte entre lectores. Para llevarlo en mochila, conviene valorar el grosor frente a un cuento breve.",
+      "modulo": "edad_y_formato",
+      "texto": "Batalla de chistes está recomendado a partir de los 8 años y reúne 184 páginas ilustradas a todo color. Una historia escolar se alterna con series de chistes breves, lo que permite leer por episodios. La edición en tapa dura incorpora la traducción de María Cárcamo Ramos y abre la serie Pera Toons.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "traduccion",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Échate unas risas!: 2 (Pera Toons), de Pera Toons, comparte autor y humor infantil. Batalla de chistes: 1 (Pera Toons) se diferencia por llevar el número 1 en el título y tener 184 páginas.",
+      "texto": "Batalla de chistes y ¡Échate unas risas! comparten el humor gráfico de Pera Toons y la combinación de historia principal con bromas cortas. El primero desarrolla una competición escolar entre Pera y Alfie; el segundo reúne más de 150 chistes protagonizados por animales, objetos y personajes peculiares. Son las dos entregas de la serie.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788408309703"
@@ -37,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61467ff622597fb8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e86ca0182b5b4a27",
+  "origen": "copilot-web"
 }

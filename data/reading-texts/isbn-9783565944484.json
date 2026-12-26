@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Demostraciones completas y ejercicios con soluciones definen este texto de Lucien Sina sobre aprendizaje automático. Requiere seguir el modelo estadístico del aprendizaje en clave matemática.",
+      "texto": "Manual matemático de 317 páginas para estudiantes y especialistas que quieran demostraciones formales sobre aprendizaje PAC, convergencia uniforme y riesgo empírico. Lucien Sina exige base estadística.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Riesgo empírico, aprendizaje PAC, convergencia uniforme y dimensión VC estructuran el recorrido matemático. La complejidad de Rademacher conduce al teorema fundamental del aprendizaje estadístico.",
+      "texto": "Avanza desde la complejidad de clases de hipótesis hasta el teorema fundamental del aprendizaje estadístico con ejercicios resueltos. El enfoque prioriza rigor demostrativo sobre recetas de código.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Teoría de la probabilidad: Una introducción a las matemáticas del azar, de Lucien Sina, trata el azar. Este libro aplica esa base matemática a predecir datos nuevos y a la generalización de modelos.",
+      "texto": "Comparte el rigor de texto universitario con Introducción a la matemática numérica, pero se concentra en estadística de generalización y no en cálculo numérico. Se aleja de Desarrollo Multiplataforma con Inteligencia Artificial por evitar aplicaciones y marcos de software.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783696729998"
+        "isbn-9783662741955",
+        "isbn-9786630450613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "b6a6ffb691ec48c4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,46 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La marca del agua (Narrativa) pertenece a la novela histórica de Montserrat Iglesias y también se relaciona con la narrativa contemporánea y los asuntos familiares. El agua aparece como referente central del título, mientras que su clasificación editorial sitúa la obra en un marco histórico con componentes familiares.",
+      "texto": "Lectores de novela rural de posguerra seguirán a Marcos llevando a Sara fuera de Hontanar en 1950. Montserrat Iglesias sitúa el viaje cuando el pantano va a inundar el pueblo en menos de diez días.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sara aparece colgada en la cuadra y Marcos la oculta entre sacos de patatas en su carro. El trayecto por el páramo recuerda origen escondido, boda buscada y relación con el ingeniero falangista.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 272 páginas de La marca del agua (Narrativa) están encuadernadas en tapa blanda. Lumen publicó esta edición en castellano el 2021-10-07, con ISBN 9788426410436. El volumen presenta la novela histórica de Montserrat Iglesias dentro de la línea Narrativa.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El secreto de La Perfección: Un puente de historia y sentimientos entre Galicia y América (HARPERBOLSILLO) comparte con La marca del agua (Narrativa) la relación entre historia y asuntos personales. Lola Fernández Pazos identifica expresamente Galicia y América como espacios de su obra, mientras que Montserrat Iglesias utiliza el agua como referencia principal de su título.",
+      "texto": "Amapolas de abril sitúa a Karmele en un pueblo de Navarra en la posguerra, un marco cercano. Nunca hablábamos de la guerra arranca en La Rioja en 1936, antes del pantano de Hontanar de 1950.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410644083"
+        "isbn-9791388202711",
+        "isbn-9788466686440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eca184fb817d0c8d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b77ac491f1513d73",
+  "origen": "meta-web"
 }

@@ -1,33 +1,29 @@
 {
   "id": "isbn-9788412862256",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos que buscan misterio y thriller con humor en Payaso, de Luis Maura, en 192 páginas. esa extensión breve permite leerlo en pocos días y sirve si se quiere crimen sin un tono siempre sombrío. no encaja con quien prefiere un thriller sin componente cómico, terror puro o una lectura infantil.",
+      "texto": "Lectores de thriller con comedia negra seguirán a Miki, actor de payaso que huye de la policía en un centro comercial. Luis Maura lo junta con Loreto, artista del croché, y la Butcher, carnicera gaditana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "en tapa blanda, la edición de Editorial Dos Bigotes tiene 192 páginas para leer en papel, prestarlo o regalarlo. en Kindle se lleva en el móvil y se lee sin cargar el ejemplar físico, algo útil en desplazamientos. la decisión es entre conservar el objeto en papel o priorizar leerlo en cualquier sitio.",
+      "modulo": "encaje_documentado",
+      "texto": "Un secreto en la nevera amenaza los planes de éxito de un actor de castings fallidos y buhardilla diminuta. Persecuciones y malentendidos convierten el plan para librarse de él en caos creciente.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "se compara con Cómo cazar a tu asesino, de Bella Mackie, por el cruce de crimen y tono ligero que anuncian ambos títulos. se diferencia por la autoría de Luis Maura y por el payaso que nombra el título Payaso.",
+      "texto": "Cómo cazar a tu asesino también mezcla acidez, humor y misterio en torno a un crimen. Payaso baja a un trío disfuncional, una nevera comprometedora y la obsesión por triunfar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410257382"
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "722febd4960b9504",
+  "encargo": 2,
+  "fuente_hash": "ed2b77f105c313f0",
   "origen": "meta-web"
 }

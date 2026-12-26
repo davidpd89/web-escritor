@@ -4,18 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños aficionados a las historias de piratas y princesas encontrarán una aventura breve de rescate. El propósito de Pepe es liberar a Brunilda, una misión claramente definida que permite mantener la atención sobre el conflicto durante una sesión de lectura compartida.",
+      "texto": "A niños de 3 a 5 años que piden piratas y princesas les va esta versión corta. Pepe, héroe simpático, intenta liberar a Brunilda de secuestradores, ilustrado por Mikel Valverde Tejedor en cuento de aventura única.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Solo 24 páginas en tapa dura, de 17,5 por 20 centímetros, lo hacen muy breve para escucha atenta corta. Encaja con héroe simpático y objetivo único de rescate, sin alargar la aventura de Brunilda ni añadir personajes.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La princesa aburrida presenta otro personaje femenino cuya libertad está limitada por las circunstancias que lo rodean. Su conflicto nace de las restricciones de la vida palaciega, mientras que El pirata Pepe y la princesa introduce un secuestro y una misión de rescate.",
+      "texto": "La princesa aburrida se centra en una princesa harta de palacio que no hace lo que le gusta. Nuevas aventuras de pirata Pepe lo jubila en familia, frente a este secuestro de Brunilda.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "48518f69f068355c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c1e64ca7e93b30f2",
+  "origen": "meta-web"
 }

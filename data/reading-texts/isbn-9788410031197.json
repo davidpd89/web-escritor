@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic de misterio de Maurice Tillieux reunido por años, en este caso 1956-1960. Son 240 páginas en un solo tomo. No encaja con quien busque una entrega breve o una novela en prosa.",
+      "texto": "Quienes empiezan Gil Pupila abren por volumen 1956-1960, primero de serie de cuatro. Joven licenciado en Derecho funda agencia en París y conoce a Cerecita, Corrusco y Libélula. Tapa dura de 240 páginas recopila inicios con extras sobre Maurice Tillieux.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gil pupila 1956-1960, de Maurice Tillieux, está en tapa dura de Fuera Borda. El tomo reúne 240 páginas de ese periodo y la cubierta rígida protege el lomo al sacarlo y volver a colocarlo con otros volúmenes. Para consultarlo por años y releer episodios concretos, el papel rígido da más apoyo al abrirlo sobre una mesa.",
+      "modulo": "encaje_documentado",
+      "texto": "Historieta policíaca con humor defiende indefensos con inteligencia antes que fuerza en París. Contrabandistas de droga y criminales ponen a prueba agencia recién fundada de Gil Pupila. Maurice Tillieux creó elenco en 1956 para revista Spirou.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Gil pupila 1960-1963, también de Maurice Tillieux. Ambos reúnen material por periodos de años. Este cubre 1956-1960, anterior al tramo 1960-1963 del otro tomo.",
+      "texto": "Gil pupila 1960-1963 sigue con dictadura sudamericana, furgonetas en París y cripta junto al mar. Volumen 1956-1960 explica origen de agencia, secretaria Cerecita y antiguo delincuente Libélula. Continuidad de misiones frente a presentación de equipo y traje azul.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -38,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5163866f81c682c",
+  "encargo": 2,
+  "fuente_hash": "3f086c1414b3bf94",
   "origen": "meta-web"
 }

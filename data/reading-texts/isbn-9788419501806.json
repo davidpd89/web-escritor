@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren 100 herramientas psicológicas para el día a día, en un libro de 224 páginas de Ana Pérez (nacídramática). El enfoque es práctico y de consulta por partes, no una lectura seguida de principio a fin. No encaja con quien busque una novela, poesía o un tratado académico extenso de psicología.",
+      "texto": "A partir de los 14 años, ofrece recursos a lectores que quieran comprender sus emociones y afrontar dificultades personales. Trabaja situaciones reconocibles durante la adolescencia, desde la preocupación por las opiniones ajenas hasta las rupturas sentimentales, la incertidumbre y el establecimiento de límites.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Montena, con 224 páginas para marcar, subrayar y volver a una herramienta concreta. Ese uso de consulta frecuente se hace mejor en papel que en una pantalla compartida. Al no constar en Kindle, no se puede llevar en el móvil desde esta ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y planteamiento con Cuídate para crecer: 100 herramientas psicológicas para desarrollar la autoestima que mereces (GROU). Se diferencia de Tiempo para vivir: 100 herramientas psicológicas para optimizar tu tiempo de ocio, trabajo y descanso (GROU), centrado en organizar el tiempo.",
+      "texto": "Cuídate para crecer profundiza en la autoestima mediante herramientas psicológicas, mientras que Tiempo para vivir se especializa en la gestión del tiempo. Terapia para llevar reúne un abanico más amplio de dificultades emocionales, entre ellas el miedo al fracaso, los pensamientos intrusivos y la comunicación interpersonal.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410050044",
-        "isbn-9788410395671"
+        "isbn-9788410395671",
+        "isbn-9786073864411"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e0a595590101372",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9bde6b8e7b334502",
+  "origen": "chatgpt-web"
 }

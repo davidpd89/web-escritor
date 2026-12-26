@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otra vuelta de tuerca acompaña a El héroe de las mansardas de Mansard: 28 (Otra vuelta de tuerca), novela de Álvaro Pombo con 248 páginas. Editorial Anagrama la incluye en narrativa contemporánea y novela juvenil.",
+      "texto": "Novela coral de costumbres en la posguerra, pensada para lectores atraídos por el esperpento doméstico y el léxico cultivado. Kus-Kús observa a su tía Eugenia y al servicio desde un ángulo singular. Encaja con quien busca sátira social densa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Aparición del eterno femenino contada por S.M. el Rey: 385 (Compactos) y El héroe de las mansardas de Mansard: 28 (Otra vuelta de tuerca) comparten Álvaro Pombo, con Compactos frente a Otra vuelta de tuerca. Poesía completa: 1041 (Baños del Carmen) se aparta hacia la poesía completa.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa cruza la inocencia de un niño de clase alta con las convenciones y secretos de su entorno adulto. Álvaro Pombo alterna registro culto y coloquial para sostener el desajuste. El conflicto nace del contraste entre apariencia y conducta.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aparición del eterno femenino contada por S.M. el Rey comparte la posguerra y el filtro infantil de Álvaro Pombo, pero concentra la voz en un narrador charlatán. El exclaustrado cambia el fresco familiar por un encierro adulto marcado por la culpa.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788433968166",
-        "isbn-9791399003284"
+        "isbn-9788433924247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3bacbc35840e88f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "498aa2299009e4a7",
+  "origen": "gemini-web"
 }

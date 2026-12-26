@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro breve en castellano de Shiekh Sultan Al Qasimi; sus 72 páginas en tapa blanda se leen en una sentada. No es una novela histórica extensa ni un ensayo general sobre arte y diseño, aunque la editorial lo ubique también ahí.",
+      "texto": "Conviene a lectores de teatro centrados en el norte de África en 1510. La pieza de Shiekh Sultan Al Qasimi condensa en 72 páginas la campaña de Turgut frente al avance de los españoles sobre dominios de la dinastía Hafsid. Ofrece una crónica dramática más que una intriga íntima.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda dentro de los formatos disponibles, con 72 páginas que facilitan llevarlo, anotar y releer el texto dramático. La edición de Alqasimi Publications de 2021 mantiene el castellano en un volumen ligero, sin alternativa en tapa dura indicada.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un drama de conquista y resistencia a partir de 1510, cuando la debilidad del príncipe Muhammad bin Hussein facilita la expansión española en el norte de África. El conflicto se resuelve en torno a la intervención militar otomana y su coste humano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y adscripción teatral con Alejandro Magno y La piedra negra, ambos de Shiekh Sultan Al Qasimi en el catálogo. Turgut mantiene esa autoría y la brevedad de 72 páginas, mientras los otros títulos toman figuras y episodios históricos distintos.",
+      "texto": "Con Alejandro Magno comparte la recreación escénica del poder y la guerra, aunque aquí el foco se estrecha en Túnez, los españoles y los turcos otomanos. Respecto a Alia e Issam, abandona el lirismo tribal para seguir una campaña bélica fechada.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789948469278",
-        "isbn-9789948469292"
+        "isbn-9789948469230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "263b39a88c30f6dc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ccca09a5c27baa8c",
+  "origen": "gemini-web"
 }

@@ -4,44 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Bastien Vives una lectura breve de 128 páginas dentro de cómic y novela gráfica con toque de Humor. Quien no disfrute de ese registro o prefiera una edición distinta a la tapa dura de Diabolo Ediciones encajará peor.",
+      "texto": "Álbum para mayores de 18 años en 128 páginas, pensado para lectores de sátira sórdida y erotismo sin rodeos. Bastien Vives entrega un tomo de 515 g en tapa dura por Diabolo Ediciones. Conviene a quien busque un relato incómodo sobre abuso institucional antes que comedia ligera.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "formato_edicion",
+        "autores",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa dura entre los formatos disponibles, con 128 páginas en castellano. El cartoné de Diabolo Ediciones protege mejor las páginas para la relectura y para tenerlo a mano en estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "El aislamiento de Paule y Magalie se quiebra cuando los problemas físicos de ella los exponen a médicos y políticos sin escrúpulos. El conflicto enfrenta la ingenuidad familiar a un entorno institucional depredador.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Amistad estrecha (Sin coleccion), también de Bastien Vives en Diabolo Ediciones. Los dos se dirigen al mismo público de cómic y novela gráfica breve con humor cotidiano y trazo reconocible del autor. La diferencia está en el enfoque narrativo de Los melones de la ira (Sin coleccion), centrado en situaciones más satíricas que en el otro título.",
+      "texto": "A diferencia de La verdad sobre el caso vivès, sustituye la polémica mediática por una fábula rural de explotación. Con Amistad estrecha comparte el interés por la fisicidad, pero abandona el romance de pareja.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419790897",
         "isbn-9788493793364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c9ed435e4b32d50",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "766a37cef23d9fcd",
+  "origen": "gemini-web"
 }

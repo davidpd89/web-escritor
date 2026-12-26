@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Azca, de Alba Flores Robla, es un libro de poesía de 86 páginas y título de una sola palabra. Ediciones Venera - Colectivo Laika lo publicó el 2021-04-15. Su clasificación se limita a poesía.",
+      "texto": "Lectores de poesía española reciente seguirán a Alba Flores Robla, ganadora del Adonáis y Ojo Crítico de RNE en 2018. Azca ofrece amor granítico, asfalto y ausencia en 86 páginas de tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "86 páginas en tapa dura forman Azca en Ediciones Venera - Colectivo Laika. No consta tapa blanda ni Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Asfalto y ausencia conviven con bosques que crecerán en algún lugar sin que podamos verlos. Poemario de amor granítico para después de tanta bruma, copublicado por Ediciones Venera, iniciativa del Colectivo Laika, y Mr. Griffin.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo que debe estar roto, de Fabián D. Cuesta, y Aquel incendio, de Xisco Rojo, comparten títulos breves de imagen única. Charles Wright Poesía- 2: 22 (Esenciales), de Charles Wright, añade en cambio colección Esenciales y número 22.",
+      "texto": "Aquel incendio es poemario de Xisco Rojo y segunda colaboración con Colectivo Laika tras Azca. La falsa autónoma trae a Yolanda Castaño, voz reconocida y personal, frente a amor granítico y bosques invisibles.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788494853524",
         "isbn-9788494853531",
-        "isbn-9791387604448"
+        "isbn-9791387745448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd35ad400b4f1edf",
+  "encargo": 2,
+  "fuente_hash": "d8739041ecaae770",
   "origen": "meta-web"
 }

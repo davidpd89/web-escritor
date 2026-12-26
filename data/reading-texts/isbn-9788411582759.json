@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 8 a 11 años, se recomienda a lectores atraídos por las historias de héroes, batallas y destinos anunciados. El poema atribuido a Homero permite descubrir la tradición épica mediante las aspiraciones de Aquiles y los acontecimientos de la guerra de Troya.",
+      "texto": "Entre los 8 y los 11 años, los aficionados a los héroes mitológicos pueden acercarse a la historia de Aquiles. El deseo de alcanzar una fama que perdure después de la guerra permite introducir cuestiones propias de la épica griega.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Alas de fuego (novela gráfica) 1 - La profecía plantea el conflicto entre los deseos individuales y un destino anunciado. La Ilíada desarrolla esa inquietud mediante la búsqueda de gloria de Aquiles, dentro de la tradición mitológica griega y del enfrentamiento bélico de Troya.",
+      "modulo": "edad_y_formato",
+      "texto": "El relato de la Guerra de Troya ocupa 168 páginas ilustradas por Arnal Ballester Arbonès. Su presentación en tapa dura, con traducción de Míriam Reyes Cárcamo García, ofrece un primer acercamiento infantil a una narración procedente de la tradición oral.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas",
+        "otros_papeles",
+        "traduccion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de fuego comparte con La Ilíada el conflicto entre el destino anunciado y los deseos de sus protagonistas. Los dragones cuestionan una profecía en una historia fantástica, mientras que Aquiles aspira a alcanzar la fama eterna que su madre le había predicho.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788427223516"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: empieza con una fórmula gastada («La edición de»): abre con el dato propio de este libro",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d6696be578f9a8be",

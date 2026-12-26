@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alejandro Magno, de Shiekh Sultan Al Qasimi, encaja con quien lee teatro breve sobre una figura histórica en 68 páginas. Quien busque una biografía extensa o una novela histórica no encontrará aquí ese formato.",
+      "texto": "Conviene a lectores de teatro histórico interesados en paralelos entre antigüedad y política actual. Shiekh Sultan Al Qasimi recorre en 68 páginas la trayectoria de Alejandro Magno como espejo de conflictos vigentes. Se lee mejor con atención a las analogías regionales que sugiere.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Alqasimi Publications en tapa blanda reúne 68 páginas en castellano. Esa extensión permite leer la obra completa en una sesión y releer escenas concretas para el estudio. La tapa blanda la hace ligera para llevar y fácil de archivar junto a otras obras del mismo autor.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula el ascenso y las campañas de Alejandro Magno como comentario sobre guerras, fracturas y ambiciones que siguen abiertas. La premisa cruza el retrato de época con una lectura crítica de la inestabilidad contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La causa, de Shiekh Sultan Al Qasimi, comparte autoría y formato teatral breve, pero Alejandro Magno se centra en una figura histórica concreta. También se distingue de Alia e Issam, de Shiekh Sultan Al Qasimi, por título y por obra, aunque ambas sean piezas breves del mismo autor.",
+      "texto": "Con La realidad... Es una réplica comparte la voluntad de leer el presente a través de crisis mayores, pero ancla el drama en una figura imperial concreta. Respecto a Dahis y al-Ghabra`a, amplía el foco hacia la geopolítica y la escala de imperio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789948469230",
-        "isbn-9789948469209"
+        "isbn-9789948469247",
+        "isbn-9789948469261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1dea67c6c35025e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "780c1f6d34043566",
+  "origen": "gemini-web"
 }

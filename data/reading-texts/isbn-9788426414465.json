@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788426414465",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álvaro Pombo reúne en Protocolos (1973-2003) (Poesía) un arco fechado entre 1973 y 2003, con 232 páginas en castellano. Lumen publicó esta recopilación poética el 2004-05-14, un año después del cierre 2003 indicado junto a Protocolos. Quien busque poesía de Álvaro Pombo acotada a ese periodo tiene aquí el tramo 1973-2003, diferenciado de Poesía completa: 1041 (Baños del Carmen).",
+      "texto": "Reunión de cuatro poemarios de 1973-2003, pensada para lectores que buscan el laboratorio verbal de Álvaro Pombo en tapa blanda. Ofrece un corte intermedio de su obra lírica. Conviene a quien quiere contrastar su prosa con su verso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El libro yuxtapone piezas de tono severo y giros insólitos que funcionan como contrapunto de su narrativa. El conflicto es formal y conceptual, apoyado en la tensión entre ritmo y argumento. Se lee como secuencia de ensayos métricos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Volumen de Lumen de 232 páginas con prólogo de José Antonio Marina y medidas de 14.17 × 2.01 × 20.93 cm. Agrupa cuatro títulos previos en un solo bloque de 272 g. Sirve como compendio de etapa antes de antologías posteriores.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa: 1041 (Baños del Carmen) se relaciona con Protocolos (1973-2003) (Poesía) por la poesía de Álvaro Pombo, pero se presenta como completa frente al intervalo 1973-2003. Cuentos autobiográficos: Volumen I (Narrativas hispánicas) cambia el terreno a cuentos.",
+      "texto": "Poesía completa comparte el repertorio poético de Álvaro Pombo, pero extiende el balance hasta 2024 en lugar de cerrarlo en 2003. Cuentos autobiográficos cambia el verso por la evocación en prosa de recuerdos y lugares.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399003284",
@@ -32,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3ab691c1915b407",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "22f879713c98fb3c",
+  "origen": "gemini-web"
 }

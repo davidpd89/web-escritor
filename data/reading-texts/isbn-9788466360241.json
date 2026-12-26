@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sueño de los héroes interesa a lectores de fantasía literaria donde los recuerdos cotidianos adquieren un significado inquietante. Emilio Gauna intenta comprender lo ocurrido durante tres noches de carnaval en el Buenos Aires de los años treinta. Su decisión de repetir la experiencia tiempo después convierte una celebración pasada en una confrontación con el destino.",
+      "texto": "Quienes disfrutan de lo fantástico filtrado por barrios y memoria tienen una novela de 1954. Emilio Gauna intenta repetir tres años después una noche de carnaval en los suburbios de Buenos Aires.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Partiendo de una juerga nocturna, el relato convierte el recuerdo de una revelación en un pulso con el destino. Sus 240 páginas en tapa blanda, Kindle o audiolibro tensan la frontera entre calle y prodigio.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de la Guerra del Cerdo también transforma la vida cotidiana de Buenos Aires mediante elementos fantásticos, pero desarrolla un conflicto violento entre jóvenes y ancianos. Antología de la literatura fantástica reúne narraciones de distintos autores vinculadas a lo extraordinario. El sueño de los héroes concentra el misterio en el recuerdo de un carnaval y el intento de recuperar una revelación.",
+      "texto": "De Diario de la Guerra del Cerdo toma el cruce entre Buenos Aires y lo insólito, pero allí pesa la alegoría social y aquí la obsesión individual. Con Antología de la literatura fantástica cambia el formato: pasa de novela larga a muestrario breve.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435017947",
-        "isbn-9788466360296"
+        "isbn-9788466360296",
+        "isbn-9788435017947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "96966026baa123e0",
-  "origen": "copilot-web"
+  "fuente_hash": "5abb0d19409af313",
+  "origen": "gemini-web"
 }

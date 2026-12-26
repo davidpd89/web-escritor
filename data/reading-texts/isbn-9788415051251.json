@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El origen de Superpatata en la colección Mamut 6+ interesa a niños que empiezan a leer cómics de superhéroes. El Doctor Malévolo transforma a Supermax en una patata y amenaza con hacer lo mismo a sus adversarios. La historia presenta cómo el protagonista mantiene su capacidad de defender a otros pese a su nuevo aspecto.",
+      "texto": "De 6 a 7 años, lectores que estrenan cómic de humor hallarán el arranque de Superpatata. Artur Laperla convierte a Supermax en tubérculo tras el plan del Doctor Malévolo, y la amenaza se extiende a quien lo contradiga.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tomo de 56 páginas en tapa blanda (19.2 × 0.7 × 26.3 cm y 228 g), pensado para la franja de 6 a 7 años. Su lomo de 0.7 cm y el giro del héroe convertido en patata permiten terminar la historia en una sesión.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Superpatata 1 - El origen de superpatata y esta entrega de Mamut 6+ narran el enfrentamiento inicial del héroe con el Doctor Malévolo. Ambas presentan su transformación en patata, pero la nueva edición de Beascoa incorpora contenido adicional y un diseño actualizado. La versión de Mamut cuenta la historia en 56 páginas, mientras que la reedición amplía su presentación.",
+      "texto": "Con Superpatata 1 - El origen de superpatata comparte la premisa del héroe convertido en patata, pero la reedición incorpora extras y cambia de sello. Frente a Superpatata 2 - Zort III, el rey extraterrestre, sustituye la amenaza cósmica por el duelo inicial con el Doctor Malévolo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448873967"
+        "isbn-9788448873967",
+        "isbn-9788448873981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "978e39e216ddb839",
-  "origen": "copilot-web"
+  "fuente_hash": "eff3795ea2057130",
+  "origen": "gemini-web"
 }

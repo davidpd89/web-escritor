@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, recomendado para fans de Ana Oncina que quieren Just Friends y Planeta en cofre coleccionista. Caja de lujo por cinco años de Planeta Manga, con pins y figura acrílica de 10 cm.",
+      "texto": "Desde los 13 años, quienes siguen el manga de Ana Oncina hallan aquí una caja conmemorativa con dos títulos y extras. Reúne Just Friends y Planeta junto a pins y figura. Pensada para coleccionistas.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientada a partir de 13 años, mezcla afectos adolescentes con el desconcierto de un aislamiento onírico. No hay violencia explícita, aunque sí extrañeza psicológica. Apropiada para lectores jóvenes.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dos mangas conviven: primer tomo autoconclusivo de Ana Oncina y Valentina en cabaña del bosque con su perra Sopa. Cada noche sueña otro planeta blanco y silencioso con Ane, su pareja.",
+      "texto": "Contrapone el campamento juvenil de Just Friends a la duda sobre si Ane y el entorno blanco de Planeta son reales. El conflicto gira en torno a pertenencia e ilusión. Lectura doble.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga: Planeta aisla la historia de Valentina y Ane sin cofre ni extras. Planeta Manga: Just Friends (Integral) suma historias cortas Neko GRL, Mangaka y Not a regular day.",
+      "texto": "Agrupa en un estuche a Planeta Manga: Planeta y a Planeta Manga: Just Friends para ofrecer ambos registros de golpe. Frente a Planeta Manga: Just Friends (Integral), añade objetos de aniversario.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d81d4624333ddab7",
-  "origen": "meta-web"
+  "fuente_hash": "e53fb59af28c9a06",
+  "origen": "gemini-web"
 }

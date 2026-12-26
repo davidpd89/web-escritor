@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, esta lectura reúne fantasía y aventuras dentro de la narrativa juvenil. Rick Riordan desarrolla ambas vertientes en un volumen de 448 páginas perteneciente a la serie de Magnus Chase.",
+      "texto": "El barco de los muertos cierra la trilogía Magnus Chase y los dioses de Asgard con su tercera entrega. Recomendado de 10 a 14 años, continúa las aventuras de Magnus y sus compañeros después de recuperar el martillo de Thor. El conflicto se desplaza hacia Jotunheim y Niflheim ante la amenaza del Ragnarok.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 10 y los 14 años se sitúa la recomendación para esta aventura de mitología nórdica. Magnus Chase debe afrontar amenazas contra Asgard, enfrentamientos con gigantes y la posibilidad del Ragnarok. La destrucción de los mundos y el peligro para los protagonistas aportan tensión, aunque el conflicto se desarrolla dentro de la fantasía mitológica.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Magnus, hijo de Frey y guerrero de Odín, debe participar en una misión que contradice su escasa inclinación hacia las batallas. El viaje a territorios remotos de la mitología nórdica reúne a sus compañeros frente a una amenaza para Asgard. La novela continúa conflictos anteriores y conduce la trilogía hacia su desenlace.",
+      "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El martillo de Thor / The Hammer of Thor: 2 (Serie Magnus Chase y los Dioses de Asgard / Magnus Chase and the Gods of Asgard Series) pertenece al mismo ciclo narrativo de Rick Riordan. La numeración de ambos títulos sitúa aquella entrega antes de este volumen.",
+      "texto": "El martillo de Thor es la entrega inmediatamente anterior y presenta la búsqueda del arma robada al dios del trueno. El barco de los muertos continúa las consecuencias de aquella aventura y lleva el conflicto hacia Jotunheim y Niflheim. El hijo de Neptuno también utiliza la mitología como base de una misión colectiva, pero pertenece a Los héroes del Olimpo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9786073862875"
+        "isbn-9786073862875",
+        "isbn-9786073878401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c26aaaa2c655942",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "de48ab507c8962fc",
+  "origen": "copilot-web"
 }

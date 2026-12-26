@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que mezclan misterio y humor en American rancio (El asesino de las Holy Cards), de Julio Muñoz Gijón. Son 192 páginas, una extensión corta para una trama con asesino sin convertirse en thriller extenso. No encaja con quien quiera suspense sin humor ni con quien busque una novela larga de investigación.",
+      "texto": "A partir de 12 años, entrega final de El Paseo Bizzarro, pensada para quienes buscan comedia disparatada sobre dos policías fuera de su terreno. Julio Muñoz Gijón traslada el caso a Nueva York. Conviene a lectores de farsa costumbrista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años marca la referencia para un humor verbal rápido y de trazo grueso. El tono paródico rebaja cualquier arista criminal en favor del chiste de situación. Su brevedad de 192 páginas facilita una lectura corrida.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de El Paseo Editorial, fácil de transportar con sus 192 páginas. Es un formato pensado para leerlo seguido y prestarlo sin el peso de una cubierta rígida. Si va a quedarse en colección, la tapa blanda se rozará antes en las esquinas que una edición dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa coloca a los inspectores Jiménez y Villanueva ante un enredo cómico lejos de su rutina habitual. El conflicto surge del contraste entre su torpeza y el entorno neoyorquino. Funciona como continuación episódica sin exigir solemnidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cómo cazar a tu asesino, de Bella Mackie, por unir crimen y humor. Se diferencia por la autoría de Julio Muñoz Gijón y por el subtítulo El asesino de las Holy Cards.",
+      "texto": "Los once sacramentos de silvio el rockero comparte el humor de Julio Muñoz Gijón, pero cambia el caso policial por una biografía ilustrada de tono trágico. The Fable, 7 mantiene el choque entre crimen y comedia, aunque se apoya en el manga.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410257382"
+        "isbn-9788419188953",
+        "isbn-9782811699178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c13fefbea2ea86ca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3e7cc0feef8dfbed",
+  "origen": "gemini-web"
 }

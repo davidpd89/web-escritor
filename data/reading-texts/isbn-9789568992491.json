@@ -1,44 +1,37 @@
 {
   "id": "isbn-9789568992491",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela de Mario Valdivia de extensión media. No encaja con quien busca lectura infantil o juvenil, porque tiene 256 páginas y se clasifica en misterio.",
+      "texto": "Los seguidores de investigaciones policiales protagonizadas por equipos recurrentes encontrarán un nuevo caso de Oscar Morante. Un acontecimiento inesperado devuelve importancia a un pasado que parecía olvidado. La intriga se apoya en la ruptura de una tranquilidad aparente y en las consecuencias de hechos anteriores.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de un pasado oculto altera una situación de aparente estabilidad y desencadena una investigación vinculada a Oscar Morante y su equipo. La premisa contrapone el deseo de mantener las cosas como están con la irrupción de un suceso imprevisible. El misterio policial se construye alrededor de aquello que parecía definitivamente enterrado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El canal del ministro, de Mario Valdivia, consta en tapa blanda y Kindle, con 256 páginas de misterio en Editorial Kairós. La tapa blanda conviene para leer en casa, marcar páginas y prestar el ejemplar. El Kindle conviene para llevarlo en el móvil o en un lector digital, leer en transporte y evitar el peso del volumen en desplazamientos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Muerte de un peluquero, también de Mario Valdivia, por compartir autoría. Se diferencia de Nada más que mercados y leyes: La pobreza de un liberalismo extremo, del mismo autor, porque aquel título anuncia mercados y leyes.",
+      "texto": "Muerte de un peluquero también sigue al comisario Morante, pero comienza con el asesinato discreto de un anciano cuyo caso amenaza con quedar relegado. El canal del ministro introduce un acontecimiento que obliga a reconsiderar un pasado olvidado. Ambos comparten la investigación policial, aunque uno parte de un homicidio concreto y el otro de una ruptura inesperada de la normalidad.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789568992743",
-        "isbn-9789569946172"
+        "isbn-9789568992743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59fe30729edbf09c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3d704c0601058727",
+  "origen": "copilot-web"
 }

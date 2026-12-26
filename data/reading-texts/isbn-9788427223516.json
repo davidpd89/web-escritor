@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de Alas de fuego (novela gráfica), así que marca el arranque de la serie de Tui T. Sutherland. Molino lo sitúa en Ficción Kids, con fantasía y aventuras en formato gráfico.",
+      "texto": "De 9 a 12 años, La profecía es la entrada a Alas de fuego para lectores de aventuras gráficas con dragones. Cieno y otros cuatro dragonets han crecido aislados para cumplir una misión relacionada con la guerra entre tribus. La amistad del grupo y sus dudas sobre el destino sostienen el conflicto de esta primera entrega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Molino edita Alas de fuego (novela gráfica) 1 - La profecía en tapa blanda, con 224 páginas en castellano. Es el volumen inicial de Tui T. Sutherland dentro de Ficción Kids, publicado el 2021-06-17. La elección se reduce a ese tomo impreso de novela gráfica.",
+      "modulo": "esta_edicion",
+      "texto": "La profecía adapta el comienzo de Alas de fuego al formato de novela gráfica. Mike Holmes y Maarta Lahiho figuran entre los responsables de las ilustraciones, que representan a Cieno y los demás dragonets. La edición permite seguir visualmente su salida de la montaña y los primeros conflictos relacionados con la guerra entre tribus.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja recomendada de 9 a 12 años corresponde a una aventura de 224 páginas presentada en viñetas. El relato sigue a cinco dragones jóvenes que deben decidir cómo actuar ante una profecía y una guerra. La estructura gráfica combina diálogos, escenas de acción y representación visual del mundo fantástico.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de fuego (novela gráfica) 2 - La heredera perdida: La heredera perdida/ The Lost Heir (Ficción Kids) continúa la misma serie tras La profecía. Los buscadores de las nubes / The Cloud Searchers: 3 (Ficción Kids), de Kazu Kibuishi, cambia de autor y entra ya en su tercer número.",
+      "texto": "La heredera perdida continúa Alas de fuego y traslada la aventura al Reino del Mar, donde Tsunami afronta amenazas relacionadas con la sucesión. La profecía presenta primero a Cieno y al grupo de dragonets elegidos para detener una guerra. Las dos entregas comparten formato gráfico, pero desarrollan conflictos diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788427223523",
-        "isbn-9788427219564"
+        "isbn-9788427223523"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c23fff6884140747",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1a49df4dde9ff3f2",
+  "origen": "copilot-web"
 }

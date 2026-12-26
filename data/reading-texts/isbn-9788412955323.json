@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance que aceptan una novela larga, de 526 páginas, de Consuelo Pascual. Quien busque una lectura breve encontrará aquí una extensión considerable.",
+      "texto": "A partir de 16 años, atrae a quienes prefieren romances corales de verano con enredos familiares y escenarios patrimoniales. Consuelo Pascual trenza en 526 páginas las dudas de Lidia, Nuria, Roberto y Hugo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuando las tortugas vuelen, de Consuelo Pascual, solo consta en tapa blanda de Munyx Editorial. Con 526 páginas, es un volumen grueso para leer en casa, en trayectos largos o con bolsa amplia. No consta Kindle para reducir ese peso en el móvil.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Aconsejada desde los 16 años, aborda pérdidas recientes, aislamiento emocional y decisiones afectivas enredadas. Su extensión de 526 páginas y el tono melancólico piden constancia.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Aceptar el cuidado de Hugo durante las vacaciones junto al Tormes altera el paréntesis profesional de Lidia. El conflicto cruza secretos callados con vínculos que se tensan en plazas y paseos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 10 citas a ciegas (Ficción), de Ashley Elston, dentro de lecturas de romance juvenil. Cuando las tortugas vuelen es de Consuelo Pascual y alcanza 526 páginas, una extensión larga para el género. Aquel título anuncia citas en su nombre, frente a la imagen de las tortugas de este.",
+      "texto": "Comparte con 31 días para enamorarte el marco estival y el pulso sentimental, pero amplía el reparto y la ciudad. Frente a 10 citas a ciegas, sustituye el juego de comedia por un drama coral.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408234401"
+        "isbn-9788408234401",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31635c5b56042894",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5c7568b91952ee29",
+  "origen": "gemini-web"
 }

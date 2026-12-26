@@ -4,35 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comisión Científica firma Gaceta Médica De México, Volume 4..., una gaceta médica de 522 páginas. Es lectura adulta en formato de publicación médica seriada, y el Volume 4 marca su lugar dentro de esa cabecera.",
+      "texto": "Médicos, estudiantes y lectores de historia sanitaria tienen aquí 522 páginas de artículos de época. Comisión Científica reúne trabajos en tapa blanda de 721 g, publicados el 18 de julio de 2023.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Gaceta Médica De México, Volume 4..., de Comisión Científica, llega en tapa blanda con 522 páginas. Legare Street Press lo publicó el 2023-07-18 en castellano y es el único formato disponible para este Volume 4.",
-      "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "medidas_y_peso",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gaceta Médica De México, Volume 44..., de Comisión Científica, comparte cabecera médica y autoría colectiva con este volumen. La diferencia útil para elegir es el número de serie: Volume 4 aquí, con 522 páginas, frente a Volume 44 en el título afín.",
+      "texto": "Junto a Gaceta Médica de México, Volume 44, conserva la cabecera periódica, la firma de Comisión Científica y el archivo de salud pública, pero entrega el cuarto volumen. Frente a ese tomo posterior, resulta útil para rastrear la evolución histórica de los artículos en 522 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781021247346"
@@ -41,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a2e15cdb0a9bc01",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6011f14f3a787493",
+  "origen": "gemini-web"
 }

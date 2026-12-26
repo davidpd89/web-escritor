@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic interesados en misterio y aventuras. No es una novela en prosa: sus 158 páginas se leen en formato gráfico.",
+      "texto": "Una novela gráfica de 158 páginas para lectores de crónicas duras y amistad en los márgenes. Alejandro Cruz Santana y Antonio Sachs siguen la fuga de Jehona y Zero tras hallar expedientes ocultos. No esquiva el golpe social.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tengu Ediciones lo publica en tapa dura, con 158 páginas, un acabado adecuado para un cómic que se hojea y se relee por escenas. La cubierta rígida protege las páginas ilustradas al guardarlo en estantería o transportarlo en mochila. Para regalar a un lector de novela gráfica, presenta mejor que una edición flexible del mismo grosor.",
+      "modulo": "encaje_documentado",
+      "texto": "Descubrir el origen de dos asesinatos impunes dispara una huida del centro de menores. El conflicto junta rebeldía juvenil y pesquisa del pasado. Funciona como drama de carretera con filo negro.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte a Antonio Sachs con Lina Lupina 1. Aventura en Lobo City, donde también figura Lourdes Navarro, así que el parentesco es de autoría parcial. Vicious Pop (NOVELA GRAFICA) se acerca por el formato gráfico y por Antonio Sachs, pero cambia el equipo con Dunia Navinés. Frente a esos títulos, este volumen suma a Alejandro Cruz Santana y se sitúa en misterio y aventuras.",
+      "texto": "Frente a Vicious Pop, centrada en una banda de tecno en locales nocturnos, aquí el pulso criminal nace de un expediente familiar. Conserva la energía urbana del cómic español, con otro registro.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410287310",
-        "isbn-9788408282648"
+        "isbn-9788410287310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ab7cdace203c072",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d37c025dfec70f0a",
+  "origen": "gemini-web"
 }

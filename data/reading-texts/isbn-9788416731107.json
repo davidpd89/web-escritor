@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande) pertenece al ámbito de la poesía y está firmado por German García Martorell. El título lo identifica con el número 16 de la serie Premio Nacional de Poesía Joven Félix Grande. Su extensión es de 74 páginas.",
+      "texto": "La poesía joven premiada en certámenes nacionales constituye el principal interés de este volumen para lectores del género. Cenotafios, de German García Martorell, corresponde a la decimosexta edición del Premio Nacional de Poesía Joven y fue publicado en 2020.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande) se publica en tapa blanda, con 74 páginas. El Ayuntamiento de San Sebastíán de los Reyes figura como editorial de esta edición en castellano. La fecha de publicación es 2020-03-01 y el autor es German García Martorell.",
+      "modulo": "encaje_documentado",
+      "texto": "Cenotafios pertenece al ámbito de la creación poética contemporánea. Su edición municipal de 2020 presenta la obra de German García Martorell dentro de una colección dedicada a la poesía joven.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "edicion",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores",
-        "formatos_disponibles"
+        "genero_amazon",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia del tacto: 18 (Premio Nacional de Poesía Joven Félix Grande), de Sergio Navarro Navarro, comparte con Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande) su pertenencia a la misma serie poética. Los títulos identifican posiciones distintas dentro de ella: 18 y 16, respectivamente. También cambia la autoría, pues Cenotafios está firmado por German García Martorell.",
+      "texto": "Las voces de Jano e Historia del tacto corresponden a las dos convocatorias posteriores del mismo premio de poesía joven. Ambos poemarios tienen 50 páginas y fueron publicados en 2021 y 2022, respectivamente, frente a las 74 páginas de Cenotafios.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788416731145"
+        "isbn-9788416731145",
+        "isbn-9788416731121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0da8336caa149651",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "dc25aeb746d15ab7",
+  "origen": "chatgpt-web"
 }

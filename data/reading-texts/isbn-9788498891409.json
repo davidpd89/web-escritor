@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elsinor: 105 reúne aventuras y fantasía según Alamut, en una novela de Rafael Marín Trechera de 354 páginas. Quien busque esa combinación en tapa dura tiene aquí el título más extenso entre los suyos citados en este lote.",
+      "texto": "Las reinterpretaciones fantásticas de tragedias clásicas son el principal atractivo para los lectores de Elsinor. Rafael Marín Trechera reconstruye la historia mediante perspectivas diversas, combinando la intriga sucesoria con elementos sobrenaturales y referencias al mundo teatral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La disputa por la corona enfrenta la preparación intelectual de Amleth con la experiencia guerrera de Fenge ante una amenaza militar. La presencia de un espectro que desconoce la identidad de su asesino introduce una investigación sobrenatural dentro del conflicto político.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mobtel (Sin coleccion), del mismo Rafael Marín Trechera, se clasifica como misterio y narrativa contemporánea, lejos de las aventuras y la fantasía atribuidas a Elsinor: 105. Memento mori (Habeas Corpus) sí comparte la fantasía, pero añade terror y misterio en su clasificación editorial.",
+      "texto": "Memento mori comparte con Elsinor la intervención de fuerzas que actúan al margen de la temporalidad humana. En aquel libro, varios personajes quedan atrapados en un plan concebido milenios atrás; aquí, la apuesta entre entidades ajenas al tiempo acompaña una crisis dinástica.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788494351600",
         "isbn-9788412130706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99ed4f1f6fb1d825",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6d1dac101e152123",
+  "origen": "chatgpt-web"
 }

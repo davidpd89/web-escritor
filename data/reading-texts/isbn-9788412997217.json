@@ -1,45 +1,38 @@
 {
   "id": "isbn-9788412997217",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que siguen a Haizea López Martínez y quieren una novela de 360 páginas de Uzanza Editorial. Es una opción para quien ya conoce Los crímenes de Getxo y busca otro título suyo sin numeración en el título. Quien busque fantasía, romance juvenil o un libro infantil no encontrará aquí ese planteamiento.",
+      "texto": "Seguidores del thriller rural con investigación coral encontrarán en Haizea López Martínez un caso cerrado en falso. La muerte de Ane Ortiz en la presa de Artziniega empuja a la periodista Ainhoa, al comisario Arrazuria y a Jon a revisar lo que el pueblo calla.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pacto de silencio está en tapa blanda de Uzanza Editorial, con 360 páginas en castellano. Se transporta mejor que un volumen en tapa dura y funciona para leer en trayectos o prestarlo. Quien prefiera pantalla no tiene Kindle para alternar con el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Parte de un supuesto accidente juvenil para destapar pactos antiguos y amenazas ligadas a un mural. El pulso mezcla las grietas personales del investigador con la presión de una comunidad pequeña donde todos protegen su coartada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El akelarre de brujas: Los crímenes de Getxo III, de Haizea López Martínez, comparte autora y serie de crímenes. Pacto de silencio se presenta con un título independiente, sin numeración de Getxo.",
+      "texto": "El canto de Lamia comparte el escenario vasco y el hallazgo de un cadáver que altera la calma local, pero cambia el foco hacia la pareja policial. El Club mantiene el pulso de intriga vecinal con un trasfondo deportivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412933673"
+        "isbn-9788412753936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a801c5fb8e71bb12",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2b6d642a8c5ad5f7",
+  "origen": "gemini-web"
 }

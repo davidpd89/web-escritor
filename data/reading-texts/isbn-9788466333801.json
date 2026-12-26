@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Constantinos Cavafis ocupa 312 páginas con Poemas (Contemporánea | Narrativa), un volumen de poesía publicado por Penguin Bolsillo en 2016 en castellano. La colección Contemporánea | Narrativa y la clasificación en poesía lo colocan junto a recopilaciones de autores clásicos contemporáneos, no junto a un poemario nuevo de tema único. Su grosor permite leer a Cavafis en conjunto sin acudir a una antología de varios poetas.",
+      "texto": "Lectores de poesía moderna atraídos por el cruce entre ironía, erotismo y evocación antigua hallarán 154 composiciones. Constantinos Cavafis reúne en 312 páginas piezas como Ítaca o El dios abandona a Antonio.",
       "evidencias": [
         "autores",
         "numero_paginas",
-        "titulo",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "312 páginas en libro de bolsillo de Penguin Bolsillo o edición en Kindle: así se ofrece Poemas (Contemporánea | Narrativa). El bolsillo impreso es la opción en papel de Constantinos Cavafis.",
+      "modulo": "encaje_documentado",
+      "texto": "El canon poético se sostiene en el contraste entre escepticismo, orgullo griego y confesión íntima. Los poemas avanzan como estampas breves donde la historia bizantina y helenística sirve de espejo.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo publica este libro de bolsillo con prólogo, traducción y notas de Ramón Irigoyen. Sus 312 páginas y 400 gramos ofrecen un formato ligero para consulta reiterada.",
+      "evidencias": [
         "edicion",
         "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "autores"
+        "medidas_y_peso",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología poética (Contemporánea | Narrativa), de Miguel Hernández, comparte colección y forma antológica con Poemas (Contemporánea | Narrativa). Poesía completa: Este Sol De La Infancia (Contemporánea | Narrativa), de Antonio Machado, anuncia poesía completa frente a la selección de Constantinos Cavafis.",
+      "texto": "Se distancia de Nueve novísimos poetas españoles en alcance, ya que aquella reúne voces colectivas de una promoción. Poemas concentra la lectura en una voz individual y en su recorrido canónico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466363754",
-        "isbn-9788466360395"
+        "isbn-9788411002226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d40a7972f0bdd33",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aefef516d84dbbbf",
+  "origen": "gemini-web"
 }

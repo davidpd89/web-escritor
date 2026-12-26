@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Team Heretics pone los esports en el centro, con TheGrefg, Methodz y Goorgo como autores. Son 192 páginas de ocio y aficiones para público juvenil interesado en ese equipo y en la competición electrónica.",
+      "texto": "Con enfoque de trastienda competitiva a partir de 12 años, interesa a jugadores jóvenes que quieren entender cómo se entrena en deportes electrónicos. TheGrefg, Methodz y Goorgo repasan hábitos, análisis de partidas y rutinas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta lo publica en tapa blanda con 192 páginas. Kindle figura como alternativa digital para el mismo contenido sobre Team Heretics y los esports.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado desde los 12 años, el volumen insiste en jornadas prolongadas, presión competitiva y tolerancia al revés, sin escenas explícitas. En 192 páginas mantiene un tono de vestuario.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Contrasta el talento puntual con la disciplina diaria, el estudio del rival y la nutrición. Registra el nº 61 en Guías de videojuegos para videoconsola y ordenador para jóvenes el 26 de diciembre de 2026.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yellowstar: Conviértete en un campeón de League of Legends (Libros basados en juegos), de Bora Kim, comparte el juego competitivo y se centra en League of Legends. Team Heretics, de TheGrefg, Methodz y Goorgo, gira en cambio alrededor del equipo nombrado y de los esports en general.",
+      "texto": "Los secretos de YouTube comparte el ecosistema de creadores y la firma de TheGrefg, pero se centra en el canal de vídeo más que en el circuito competitivo. Jaque mate traslada la estrategia y el estudio del rival al tablero clásico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408178828"
+        "isbn-9788427044982",
+        "isbn-9791387869182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2cfcbaf050afb2b2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "04f52c0e0fbc4092",
+  "origen": "gemini-web"
 }

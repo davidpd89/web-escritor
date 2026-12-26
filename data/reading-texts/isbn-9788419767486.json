@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andrea Stewart firma La guerra de los huesos: 3 (El imperio hundido), clasificado en Fantasía. El título lo identifica como el n.º 3 de El imperio hundido, así que la lectura presupone ese orden dentro de la serie y suma 560 páginas.",
+      "texto": "Tercera entrega de El imperio hundido, pensada para lectores que ya siguen el recorrido de Lin. Andrea Stewart publica 560 páginas en Gamon Fantasy, traducidas por Federico Cristante en tapa dura y Kindle.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "traduccion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gamon Fantasy edita La guerra de los huesos: 3 (El imperio hundido), de Andrea Stewart, solo en Tapa dura. Son 560 páginas en castellano de Fantasía, con fecha 2025-10-09 y sin formato digital registrado.",
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de siete espadas míticas decide si Lin evita el derrumbe del Imperio del Fénix y de su dinastía. Con 560 páginas en tapa dura o Kindle y traducción de Federico Cristante, sostiene un pulso de fantasía épica de largo aliento. El conflicto prioriza la misión resolutiva sobre el desvío contemplativo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La república de otoño: 3 (Los magos de la pólvora), de Brian McClellan, también lleva el 3 en su título. La guerra de los huesos: 3 (El imperio hundido) se diferencia porque su serie indicada es El imperio hundido.",
+      "texto": "A diferencia de El destino, planteado como enigma cerrado, aquí el conflicto se apoya en una campaña dinástica de 560 páginas. Comparte con La guerra de los hambrientos la escala bélica, aunque con mayor peso de reliquias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419767004"
+        "isbn-9789564241944"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "583271d635e730c8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "80fcfa818ee5d2cf",
+  "origen": "gemini-web"
 }

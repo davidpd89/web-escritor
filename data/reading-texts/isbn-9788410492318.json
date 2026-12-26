@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las voces caídas. Estuche poetas de la República (Novela gráfica), de Carles Esquembre, encaja con lectores adultos que quieren recorrer varias vidas de poetas en un solo estuche. Quien busque una biografía breve de un solo poeta puede sentirse ante un volumen demasiado amplio.",
+      "texto": "Las voces caídas interesa a lectores de novela gráfica biográfica que quieren conocer a Lorca, Miguel Hernández y los Machado. Carles Esquembre reúne tres obras que combinan documentación histórica y recursos visuales inspirados en la poesía. Cada volumen aborda una trayectoria distinta, desde el viaje de Lorca a Nueva York hasta la vida de los hermanos Machado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las voces caídas reúne en un estuche de tapa dura tres novelas gráficas de Carles Esquembre: Lorca, un poeta en Nueva York, Las tres heridas de Miguel Hernández y Los hermanos Machado. El conjunto suma 496 páginas. Permite acceder a la trilogía completa en una sola presentación, con sus diferentes estructuras narrativas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato adecuado para sus 496 páginas y para un estuche que se consulta y se relee. El volumen se presta a leerlo por poetas, sin necesidad de terminarlo de una sentada.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La vida de tres figuras de la poesía española se reconstruye mediante imágenes que dialogan con sus obras. Carles Esquembre presenta la crisis de Lorca en Nueva York, la trayectoria de Miguel Hernández hasta la posguerra y la historia de Antonio y Manuel Machado como una representación teatral. El enfoque combina biografía, contexto histórico y experimentación gráfica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las tres heridas de Miguel Hernández (Novela gráfica), de Carles Esquembre, comparte con este título el autor y la biografía de poetas en novela gráfica, aunque se centra en un solo poeta. Lorca, un poeta en Nueva York (Novela gráfica), también de Carles Esquembre, sigue la misma línea con Lorca, mientras este estuche reúne varias voces.",
+      "texto": "Las voces caídas y Lorca, un poeta en Nueva York comparten la reconstrucción gráfica de la vida de Federico Garcia Lorca. El estuche incorpora esa obra junto a las dedicadas a Miguel Hernández y los Machado; Lorca, un poeta en Nueva York permite concentrarse en el viaje de 1929 y su crisis personal. Cambian la amplitud del conjunto y el foco biográfico.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491749325",
-        "isbn-9791388545900",
-        "isbn-9788411404280",
-        "isbn-9791388103742"
+        "isbn-9788411404280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1242b73795d23f32",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "488a274eb6b546dc",
+  "origen": "copilot-web"
 }

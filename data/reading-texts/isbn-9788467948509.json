@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic europeo con humor, firmado por LARCENET. Sus 292 páginas y su condición de edición integral lo alejan de quien prefiere un álbum breve o una novela sin dibujos.",
+      "texto": "Seguidores de comedia costumbrista en viñetas encontrarán una recopilación ampliada de Manu Larcenet. El volumen reúne tramos antes inéditos sobre el traslado de la ciudad al campo.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda de Norma Editorial. Es la opción en papel para leer sus 292 páginas, con un formato flexible pese a tratarse de una edición integral.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una comedia de costumbres rurales donde la vida en el pueblo descoloca a un dibujante urbano. Sus 292 páginas en tapa blanda reúnen tramos antes inéditos y alternan hospitalidad vecinal con situaciones desbordadas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La mazmorra. Integral 7, donde también figura LARCENET entre los autores. Se diferencia porque aquel título reúne a Sfar Trondheim, David B y BOULET junto a LARCENET, mientras que este se firma solo con LARCENET.",
+      "texto": "Con El sinsentido comparte el aislamiento en entorno reducido, pero allí pesa el retiro solitario y aquí la sátira coral del pueblo. Frente a La mazmorra. Integral 7, abandona la parodia fantástica por el realismo cómico.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467979145",
+        "isbn-9788467985269",
         "isbn-9788467984552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15e0919fbaa53be4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "31d7cf2db864c99d",
+  "origen": "gemini-web"
 }

@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susannah Nix presenta Citas y otras teorías: 2 como segunda entrega, según el número del título, dentro del romance. Quien ya leyó El código del amor: 1 sigue aquí la secuencia.",
+      "texto": "Comedia romántica de 384 páginas para lectores desde 16 años atraídos por tramas de enredo con base técnica. Traducida por Mariana Hernández Cruz, alcanzó el nº 2356 en Ficción para sentirse bien el 26 de diciembre de 2026. Conviene entrar sabiendo que el choque de caracteres manda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "edad_recomendada",
+        "traduccion",
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "384 páginas en tapa blanda tiene Citas y otras teorías: 2, de Susannah Nix, en Editorial Planeta y en castellano. La edición se cita como Tapa blanda · Editorial Planeta, fechada el 2025-01-08, dentro del romance. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, plantea discusiones, celos y atracción entre Esther y Jonathan sin registrar advertencias de violencia. Su presencia en el nº 4542 en Libros románticos eróticos el 26 de diciembre de 2026 apunta a escenas íntimas por encima del tono ligero.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "edicion",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un acuerdo de conveniencia entre la vecina metódica y el guionista que pretende a su amiga altera la rutina de ambos. El conflicto surge de la convivencia forzada más que de amenazas externas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El código del amor: 1, de Susannah Nix, precede a Citas y otras teorías: 2 en la numeración de los títulos. Comparten autora y el terreno de amor y citas; se diferencian por el orden, 1 frente a 2, y por el foco, código frente a teorías.",
+      "texto": "El código del amor repite la autoría de Susannah Nix y el cruce entre humor y afecto, pero cambia el trato del guion por una oficina aeroespacial. Diario de una periodista deja la comedia de despacho para centrarse en crisis laborales.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408289838"
+        "isbn-9788408289838",
+        "isbn-9788410479845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab87d9eb62091f53",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0a17f1ccb0d007e2",
+  "origen": "gemini-web"
 }

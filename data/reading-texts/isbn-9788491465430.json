@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos) corresponde al periodo 1950-1952 y el título lo identifica como el n.º 1 de una colección de 25. Charles M. Schulz firma este volumen de cómic y humor, dirigido a quienes desean comenzar la colección por el periodo inicial indicado.",
+      "texto": "El primer tomo de Snoopy y Carlitos interesa a lectores desde los 9 años que desean comenzar la serie por sus primeras tiras. La recopilación corresponde al periodo 1950-1952 y permite conocer los comienzos de los personajes de Charles M. Schulz. Su organización cronológica muestra los cambios iniciales en el dibujo y en la caracterización de Carlitos.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 368 páginas de Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos) se presentan en tapa dura. Editorial Planeta publicó esta edición en castellano el 2018-10-30, dentro de la colección Cómics Clásicos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los lectores desde los 9 años pueden seguir las situaciones cotidianas de Carlitos mediante tiras cómicas breves. El humor nace de las relaciones y comportamientos de los personajes, sin depender de una narración extensa. El volumen permite alternar sesiones cortas de lectura con una observación más detenida de la evolución gráfica.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las relaciones cotidianas de Carlitos se presentan mediante escenas breves que combinan humor y observación del comportamiento humano. La recopilación permite comparar las primeras representaciones de los personajes con sus versiones posteriores dentro del mismo periodo. Cada tira funciona como una pequeña situación independiente, sin exigir una lectura narrativa continuada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Snoopy y Carlitos 1957-1958 nº 04/25: 4 (Cómics Clásicos) comparte con Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos) los personajes, el autor Charles M. Schulz y la colección. La diferencia está en el periodo recogido: el primero identifica 1957-1958 y el n.º 4, mientras que el segundo corresponde a 1950-1952 y lleva el n.º 1.",
+      "texto": "Snoopy y Carlitos 1965-1966 pertenece a una etapa posterior de la misma recopilación. Snoopy y Carlitos 1950-1952 permite observar los comienzos del universo de Carlitos y la evolución inicial del dibujo. Ambos presentan humor mediante tiras de prensa, pero corresponden a momentos distintos del desarrollo de los personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491465461"
+        "isbn-9788491465508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "736d635b7a32f602",
+  "encargo": 2,
+  "fuente_hash": "d196b0195cf36525",
   "origen": "copilot-web"
 }

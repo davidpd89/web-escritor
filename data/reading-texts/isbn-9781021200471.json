@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer o representar un drama breve de Eugène Sue y Vicente De Lalama. No encaja con quien busque una novela extensa, porque Los misterios de Paris. Primera parte: Drama en once cuadros tiene 28 páginas y el título lo identifica como primera parte.",
+      "texto": "Primera parte teatral para lectores de drama social parisino breve. Eugène Sue y Vicente De Lalama presentan clases bajas de París en once cuadros y 28 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 28 páginas. Esa presentación tan breve permite leer la obra de una sentada y usarla en lecturas o ensayos. No hay en esta ficha otra presentación entre la que elegir.",
+      "modulo": "encaje_documentado",
+      "texto": "Once cuadros muestran vida de clases bajas parisinas con visión realista de la década de 1850. La brevedad de 28 páginas hace lectura de escenas sucesivas, previa a una segunda parte.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los misterios de Paris. Segunda parte: Drama en once cuadros, de Eugène Sue, Vicente De Lalama, comparte autores y estructura en once cuadros, aunque cada parte cubre otra sección de la obra. Frente a El Judio Errante, Volume 4..., de Eugène Sue, la diferencia está en la forma: aquí el texto es un drama, mientras allí la obra se presenta como novela en varios volúmenes.",
+      "texto": "Los misterios de Paris. Segunda parte continúa calles parisinas de pobreza y desesperación en otros once cuadros. Esta primera parte introduce clases bajas con mirada realista en 28 páginas.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781021213877",
-        "isbn-9781021240545"
+        "isbn-9781021213877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20a4fe98a4eaaf0f",
+  "encargo": 2,
+  "fuente_hash": "e3b19c141e1e3904",
   "origen": "meta-web"
 }

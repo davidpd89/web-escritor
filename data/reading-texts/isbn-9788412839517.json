@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noemi Schneider reúne a Ludwig y un rinoceronte en un libro infantil de la colección Rosa y manzana. Lóguez Ediciones lo publica el 2025-06-12 con 40 páginas en castellano. Esa extensión breve y la pareja del título definen su propuesta.",
+      "texto": "A partir de 7 años, encaja con pequeños lectores curiosos por las paradojas y el debate. Noemi Schneider parte del cruce filosófico entre Ludwig Wittgenstein y Bertrand Russell para armar una discusión doméstica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lóguez Ediciones encuaderna en tapa dura las 40 páginas de Ludwig y el rinoceronte (Rosa y manzana). La salida está fechada el 2025-06-12 y es en castellano. No consta otra presentación.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 40 páginas en tapa dura y 788 g, es un cuento breve pensado para la hora de dormir. La traducción de Lorenzo Rodríguez López y las láminas de Golden Cosmos sostienen el juego de ideas en pocas líneas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminos de la filosofía (ASTROLABIO FILOSOFIA) plantea la filosofía para otro tipo de lectura. Ludwig y el rinoceronte (Rosa y manzana) la acerca en formato infantil de 40 páginas con Ludwig y un rinoceronte.",
+      "texto": "Comparte con PMA Science Estoico para niños la intención de acercar conceptos filosóficos, pero resuelve el argumento mediante un diálogo absurdo. Se aleja de Veo a Satán caer como el relámpago al prescindir del ensayo histórico y teológico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788431328054"
+        "isbn-9788284850849",
+        "isbn-9788433951885"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a26e4159dfb8975",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "59925022029802e7",
+  "origen": "gemini-web"
 }

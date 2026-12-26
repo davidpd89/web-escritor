@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo tomo de InvestiGators: encaja con lectores jóvenes que disfrutan del chiste escatológico en 208 páginas. Traducido por Mariola Cortés-Cros, traslada la pesquisa a un asalto contra la base secreta.",
+      "texto": "Segunda entrega para lectores desde 7 años atraídos por misterios disparatados con viñetas a color. Mango y Zas deben frenar el atasco generalizado de la ciudad en 208 páginas traducidas por Mariola Cortés-Cros.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "traduccion",
-        "sinopsis_editorial"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa blanda o Kindle, 334 g y 15 × 0,9 × 23 cm configuran un tomo manejable para infancia temprana y media. Alfaguara mantiene 208 páginas ilustradas, con el puesto 129 en Cómics de misterios y detectives para niños el 26 de diciembre de 2026.",
+      "evidencias": [
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "editorial",
+        "numero_paginas",
+        "edad_recomendada",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enlaza con InvestiGators 3 - Hasta luego, cocodrilo por la comedia física del dúo, pero aquí el detonante es el colapso de los inodoros. Cambia respecto a InvestiGators 1 - Agentes con muchos dientes, que arranca con la búsqueda del chef.",
+      "texto": "Frente a InvestiGators 3 - Hasta luego, cocodrilo, cambia el pulso con Crackerdilo por un asalto al cuartel y tuberías colapsadas. Con InvestiGators 1 - Agentes con muchos dientes conserva la agencia de John Patrick Green, pero evita el arranque de doble enigma.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410489165",
@@ -30,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c67a41805f874e14",
+  "fuente_hash": "b6327d9d2c2172c8",
   "origen": "gemini-web"
 }

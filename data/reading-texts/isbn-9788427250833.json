@@ -4,53 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres hermanas y tres legados plantean la historia para quien siga la ficción crossover de Iguazel Serón. Herederas de sombras se presenta en edición especial con cantos pintados. Molino publica sus 432 páginas en castellano.",
+      "texto": "Lectores juveniles desde 14 años de fantasía familiar seguirán a Victoria, Emma y Melanie Lanau. Se reencuentran en el funeral de su abuela y quedan atrapadas en un pueblo varado en el tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Victoria, Emma y Melanie afrontan muerte, venganza y pasión en una novela señalada desde 14 años. La Muerte acecha y la magia tiene un precio, con una tragedia familiar del pasado por desentrañar.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cabellos como oro, fuego y ala de cuervo distinguen a tres hermanas unidas por sangre y legado. Solo juntas pueden enfrentarse al mal que persigue a la familia Lanau y decidir si repiten el pasado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos pintados distinguen esta edición especial de Herederas de sombras publicada por Molino. Ficción crossover figura en el título como marco de la novela de Iguazel Serón. La fecha editorial consta en 2025-11-06.",
+      "texto": "Cantos pintados distinguen esta edición especial de la historia de Victoria, Emma y Melanie. El acabado acompaña un relato de magia familiar, pueblo detenido y secreto entre pasión, venganza y amor.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "autores",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Molino publica Herederas de sombras en un volumen de 432 páginas encuadernado en tapa blanda. La edición en castellano de Iguazel Serón consta con esa única presentación entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Seda blanca, fuego malva comparte a Iguazel Serón, junto a Marta Álvarez, frente a la autoría única de Herederas de sombras. Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) comparte Ficción crossover, pero anuncia misterio romántico y páginas selladas.",
+      "texto": "Seda blanca, fuego malva propone fantasía de inspiración asiática, con Iguazel Serón entre sus autoras. El círculo escarlata arranca con un fantasma recordado, frente a las hermanas Lanau y su magia con precio.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788445014738",
-        "isbn-9788427255876"
+        "isbn-9788468372198",
+        "isbn-9788468348964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82962fd6408d63da",
+  "encargo": 2,
+  "fuente_hash": "c81eea81d364ce97",
   "origen": "meta-web"
 }

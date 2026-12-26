@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Marín Trechera firma Mundo de dioses en Alamut, una novela de ciencia ficción de 272 páginas que la editorial también sitúa entre fantasía y narrativa contemporánea. Quien siga esa mezcla de géneros en un solo volumen encontrará además la mención a novela juvenil en su clasificación editorial.",
+      "texto": "La ciencia ficción sobre sociedades jerarquizadas y seres con capacidades extraordinarias encuentra aquí una vertiente política. Una agente de los Centinelas descubre su condición mutante y establece una alianza que amenaza el dominio ejercido por los metahumanos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Desde sus residencias orbitales, una élite de seres superiores mantiene sometida a la población humana. La persecución de sus descendientes mutantes enfrenta a una oficial con su propia identidad y convierte su colaboración con una periodista en una amenaza para el sistema establecido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Franco: Una historia alternativa: 135, obra colectiva que plantea qué habría ocurrido si Franco no sube al Dragon Rapide, Mundo de dioses es una novela firmada en solitario por Rafael Marín Trechera. También se distingue de La leyenda del navegante. Libro primero: Crisei (Futuropolis), identificado como libro primero, porque aquí no consta numeración de serie.",
+      "texto": "Franco: Una historia alternativa explora las consecuencias de modificar un acontecimiento decisivo del pasado. Mundo de dioses también plantea una transformación del orden establecido, aunque sitúa el conflicto en una sociedad futura dominada por metahumanos y amenazada por una rebelión.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788498891768",
-        "isbn-9788478130948"
+        "isbn-9788498891768"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2657fcff97ff6b62",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "633b1222536adc22",
+  "origen": "chatgpt-web"
 }

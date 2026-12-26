@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer tomo para lectores juveniles de shônen que quieren retomar Dragon Ball desde el inicio de Super. Son 192 páginas en tapa blanda o Kindle, bajo las directrices de Akira Toriyama.",
+      "texto": "Dragon Ball Super comienza aquí para lectores desde los 8 años que quieran seguir las aventuras posteriores al monstruo Bû. Es el volumen 1 de 24 y recupera la continuidad de la historia original bajo las directrices creativas de Akira Toriyama.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación a partir de los 8 años corresponde a una aventura fantástica que recupera el peligro tras una etapa de tranquilidad. Los antecedentes de enfrentamientos entre Goku y sus adversarios, junto con la aparición de nuevas amenazas, sitúan el combate dentro del conflicto narrativo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Meses después del combate contra Bû, la paz dura poco y asoma una amenaza llegada del sexto universo. La propuesta es de relevo: mismo mundo, escala cósmica mayor y Goku otra vez en el centro.",
+      "texto": "La posibilidad de que el nuevo adversario proceda del sexto universo amplía el escenario de los conflictos anteriores. El regreso de Goku a una situación de peligro después de vencer al monstruo Bû sirve para conectar las aventuras conocidas con una nueva etapa narrativa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Super nº 09 ya está en el Torneo del Poder, con Jiren como rival del undécimo universo. Dragon Ball Super nº 05 se concentra en la transformación Blue y en Zamasu, conflictos posteriores al planteamiento de este arranque.",
+      "texto": "Dragon Ball Super nº 09 desarrolla la dimensión interuniversal mediante el Torneo del Poder y el enfrentamiento con Jiren. Este volumen inicial introduce la posibilidad de amenazas procedentes de otros universos, por lo que establece el punto de partida de ese escenario más amplio.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413415802",
-        "isbn-9788413410135"
+        "isbn-9788413415802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0196797b7b8b03ac",
-  "origen": "meta-web"
+  "fuente_hash": "f0f19ac7991e3da2",
+  "origen": "chatgpt-web"
 }

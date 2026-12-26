@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y viajeros que necesitan un diccionario básico español-inglés e inglés-español en castellano, con 448 páginas. No encaja con quien busque novela o poesía, porque la editorial lo incluye en guías y referencia y ensayo.",
+      "texto": "Interesa a quien lleva un diccionario bilingüe para viajes, trabajos y relaciones sociales en inglés. Son 448 páginas para consultas, dudas, vocabulario y término exacto en una traducción.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Libsa, con 448 páginas en castellano de diccionario básico. La blanda aligera el transporte en mochila de clase y permite consulta rápida a dos manos, con buen compromiso entre resistencia y peso.",
+      "modulo": "esta_edicion",
+      "texto": "Libsa lo editó en tapa blanda en 2015 como número 11 de la serie básica. Mide 13 por 19 cm, formato de mano para consultas rápidas en ambas direcciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "idioma",
-        "editorial"
+        "fecha_publicacion",
+        "titulo",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Español-inglés e inglés-español se consultan para mantener una comunicación eficaz. Ampliar vocabulario y aclarar dudas pesan más que estudiar reglas gramaticales.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diccionario Básico de Español-Francés e Francés-Español: 3, comparte autor Equipo Editorial y formato de diccionario básico, cambia el par de lenguas. Con Diccionario Básico de Español-Inglés e Inglés-Español: 4, también de Equipo Editorial, mantiene idioma y tipo de obra, con otra edición numerada de la misma colección.",
+      "texto": "Diccionario Básico de Español-Francés e Francés-Español cambia de lengua y suma etimología y ortografía. Diccionario Básico de Sinónimos, Antónimos y Parónimos resuelve equivalencias y oposiciones dentro del español.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466242899",
-        "isbn-9788466242905"
+        "isbn-9788466242875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "281069df287920cf",
+  "encargo": 2,
+  "fuente_hash": "a2bf41a4df983d52",
   "origen": "meta-web"
 }

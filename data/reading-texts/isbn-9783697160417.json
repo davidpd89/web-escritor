@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 13 a 17 años, resulta apropiado para lectores que sueñan con pilotar aviones y quieren familiarizarse con la aviación. Explica los fundamentos del vuelo, los instrumentos de cabina, la meteorología y las comunicaciones aeronáuticas mediante ejemplos cotidianos y el aprendizaje de una joven aspirante a piloto.",
+      "texto": "Juvenil de 13 a 17 años que quiere pisar su primera clase de vuelo sin perderse en la jerga. Acompaña a Maya en tierra con ejemplos cotidianos, como una mano ante el ventilador o una bici cuesta abajo, antes de introducir términos de EASA, AESA y ENAIRE.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Orientado a adolescentes de 13 a 17 años, introduce terminología aeronáutica mediante explicaciones accesibles y situaciones prácticas. Aborda cuestiones de seguridad, condiciones meteorológicas y requisitos médicos desde una perspectiva formativa, sin sustituir la enseñanza profesional de vuelo.",
+      "texto": "Pensado entre los 13 y los 17 años, sin escenas delicadas ni carga dramática. Su único roce exigente es la densidad técnica al pasar de ejemplos caseros a cartas aeronáuticas, códigos METAR y requisitos del certificado médico de clase 2.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,27 +21,31 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El aprendizaje sigue el recorrido de Maya desde su acercamiento al aeródromo hasta la cabina del avión. La combinación de explicaciones técnicas, experimentos domésticos, acertijos y situaciones hipotéticas permite adquirir vocabulario aeronáutico antes de iniciar una formación reglada.",
+      "texto": "Quien busca una base práctica antes de matricularse encuentra aquí una guía previa al examen: explica sustentación, cabina y radio en inglés con traducción. Cruza reglas europeas SERA con particularidades de España, como AEMET o los costes en euros.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Adaptado a la normativa aeronáutica europea y a las particularidades españolas, el manual incorpora comunicaciones por radio en inglés y castellano, referencias a organismos nacionales y costes expresados en euros. Incluye además materiales imprimibles para practicar terminología y meteorología.",
+      "texto": "Lucid Page Media publica en tapa blanda un volumen de 230 páginas con 26 diagramas, 13 ilustraciones y glosario. Añade un pack imprimible sin registro con alfabeto fonético y 20 partes meteorológicos, además de notas sobre la radio en español e inglés.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Construcción para no técnicos comparte la intención de acercar conocimientos especializados a personas sin formación profesional previa. Mientras ese manual introduce conceptos de arquitectura e ingeniería, Antes de volar prepara al lector para comprender el lenguaje y los procedimientos básicos de la aviación.",
+      "texto": "Frente a Copywriting para principiantes, este volumen no entrena redacción comercial sino vocabulario técnico para cabina y torre. Comparte con Construcción para no técnicos el propósito de traducir un oficio especializado a quien parte de cero, aunque aquí manda la aviación.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9783697105913",
         "isbn-9781967167739"
       ]
     }
@@ -48,6 +53,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "45c701178f0d2723",
-  "origen": "chatgpt-web"
+  "fuente_hash": "50e44e87cc9888c1",
+  "origen": "gemini-web"
 }

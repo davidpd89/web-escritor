@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las voces del desierto, de Marlo Morgan, tiene 224 páginas y la editorial lo incluye en aventuras, familia y crianza e historia. Esa triple adscripción amplía su encaje más allá de la aventura que sugiere el desierto del título.",
+      "texto": "Recomendable para lectores de relatos iniciáticos con trasfondo espiritual: Marlo Morgan narra una marcha por el desierto australiano junto a una comunidad aborigen. Son 224 páginas en Penguin Bolsillo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo publica como libro de bolsillo de 224 páginas, registrado como tapa blanda. No hay otro formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "El choque de hábitos y la transformación interior sostienen una crónica de viaje espiritual, traducida por Gemma Moral Bartolomé. Pesa 191 gramos en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion",
+        "medidas_y_peso",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aventuras de tres rusos y tres ingleses en el África Austral (Clásicos de la literatura), de Julio Verne, comparte el terreno de la aventura y un espacio abierto, el África Austral. Las voces del desierto sitúa su referencia en el desierto y es de Marlo Morgan.",
+      "texto": "Muchas vidas, muchos maestros comparte el interés por la transformación espiritual, pero parte de la consulta clínica y la regresión. Cabeza de Vaca traslada la supervivencia en territorios hostiles a la ficción histórica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410989238"
+        "isbn-9788490707180",
+        "isbn-9788413142685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8027243061e90795",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2adccfd387185478",
+  "origen": "gemini-web"
 }

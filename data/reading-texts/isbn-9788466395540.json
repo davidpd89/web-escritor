@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obsesión de una admiradora por los personajes de su escritor favorito convierte esta novela de Stephen King en una lectura para aficionados al suspense psicológico. La dependencia física de Paul Sheldon introduce situaciones de vulnerabilidad y sometimiento.",
+      "texto": "El enfrentamiento psicológico entre un escritor y su admiradora encaja con lectores de terror basado en el encierro y la dependencia. Stephen King convierte la necesidad de recuperarse de un accidente y el deseo de cambiar de rumbo literario en fuentes de tensión narrativa.",
       "evidencias": [
         "autores",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El aislamiento en una casa de montaña concentra el conflicto entre Paul Sheldon y Annie Wilkes. La escritura adquiere una función narrativa ligada a la supervivencia, pues las decisiones del novelista tienen consecuencias directas sobre su integridad física.",
+      "texto": "Paul Sheldon depende de los cuidados de Annie Wilkes mientras permanece incapacitado en una vivienda apartada. La reacción de su anfitriona ante el destino de Misery Chastain convierte la creación literaria en una cuestión de supervivencia y transforma la admiración en una amenaza.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La novela de Stephen King sobre el cautiverio de Paul Sheldon cuenta con una versión especial de cantos pintados publicada por Penguin Bolsillo. El volumen contiene 408 páginas en castellano y está encuadernado en tapa dura.",
+      "texto": "Penguin Bolsillo presenta Misery en una edición especial de tapa dura con los cantos pintados. El volumen consta de 408 páginas y mantiene la traducción al castellano realizada por Luis Murillo Fort.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "It (edición especial · cantos tintados) (Campaña | Edición con cantos tintados) comparte con esta novela de Stephen King la amenaza contra la integridad física de sus personajes. Mientras aquella plantea un misterio relacionado con la muerte de menores en una localidad norteamericana, aquí el peligro procede de una relación de dependencia entre un escritor y su admiradora.",
+      "texto": "La Milla Verde también explora el horror dentro de un espacio donde la libertad individual está restringida. Su escenario es una prisión para condenados a muerte, mientras que Misery reduce el conflicto al ámbito doméstico y a la relación entre un escritor incapacitado y su cuidadora.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466394697"
+        "isbn-9788466391313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "d8b48511087ef134",
   "origen": "chatgpt-web"
 }

@@ -4,47 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La palabra cuando, de Juan Piqueras, es poesía de 128 páginas en SAN Sebastian de los Reyes, fechada el 2023-11-01. Palabra y cuando ponen lenguaje y tiempo en el título, sin referencia a un lugar o a una imagen. Es para quien busca a Juan Piqueras en un poemario de extensión media.",
+      "texto": "Interesa a seguidores de la poesía española que buscan un recorrido amplio dentro de la colección del premio. Juan Piqueras reúne en 128 páginas una obra asociada al II Premio Nacional de Poesía José Hierro. La cronología abarca de 1991 a 2001.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda componen La palabra cuando, de Juan Piqueras, en castellano. SAN Sebastian de los Reyes lo fechó el 2023-11-01, con ISBN 9788487451096. La edición recogida es solo impresa.",
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece un corpus poético más extenso que el cuaderno habitual de concurso, con 128 páginas en tapa blanda. La franja temporal indicada permite apreciar continuidad de voz. Invita a una lectura por etapas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Palabra e imagen, de José Hierro, comparte la palabra inicial con La palabra cuando, de Juan Piqueras, dentro de la poesía. José Hierro añade imagen; Juan Piqueras añade cuando, con 128 páginas en su edición. Elegir entre ambos pasa por ese segundo término y por la autoría.",
+      "texto": "Se diferencia de El rumor de los chopos, de 80 páginas y edición de 1996, por abarcar un decenio de trabajo. Fábulas de un tiempo nuevo queda en 72 páginas. Aquí pesa más la amplitud del conjunto.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495710550"
+        "isbn-9788487451201",
+        "isbn-9788495710161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffedafe7c086915b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3adf9aafdf30e462",
+  "origen": "gemini-web"
 }

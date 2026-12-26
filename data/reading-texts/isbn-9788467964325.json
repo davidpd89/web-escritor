@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Walsh firma Conan el barbaro dentro de Libros ilustrados, con la historia oficial como planteamiento anunciado en el título. El volumen tiene 176 páginas y se incluye en arte y diseño.",
+      "texto": "Los aficionados al cine fantástico y a los procesos de producción cinematográfica pueden conocer cómo se realizó Conan el Bárbaro. Las entrevistas con actores y profesionales del rodaje se acompañan de fotografías, diseños preparatorios y documentación sobre los decorados.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial lo edita en tapa dura como único formato disponible. Son 176 páginas en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El proceso de creación de la película estrenada en 1982 se reconstruye mediante testimonios y documentación gráfica. Las fotografías del rodaje, los diseños conceptuales y las entrevistas permiten conocer el trabajo de los profesionales responsables de sus escenarios y su estética.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El rodaje de la odisea (Libros ilustrados), de James Mottram, comparte la colección Libros ilustrados con Conan el barbaro. La diferencia está en el foco anunciado: un rodaje frente a la historia oficial que nombra el título de John Walsh.",
+      "texto": "El rodaje de la odisea examina el trabajo realizado detrás de las cámaras en una producción cinematográfica de carácter épico. Conan el Bárbaro comparte ese interés por la elaboración de una película, pero documenta un largometraje fantástico estrenado en 1982 mediante fotografías y entrevistas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467984392"
@@ -37,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce25afbf40e0720e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f42cdecf784105a",
+  "origen": "chatgpt-web"
 }

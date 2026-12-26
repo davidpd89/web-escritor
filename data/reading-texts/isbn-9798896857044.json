@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Producir alimento para crecer es la función que Ana Brauer atribuye a las hojas en este volumen de Partes de las plantas. Patios, jardines y parques sirven para observarlas en fotografías mientras el texto introduce vocabulario STEM sencillo.",
-      "evidencias": [
-        "autores",
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Para 4 a 7 años, el libro suma 16 páginas de texto simple sobre hojas y producción de alimento. Cierra con glosario con fotos, mantiene la búsqueda de Spot y se alinea con NGSS para kínder y primer grado.",
+      "texto": "Lectores de 4 a 7 años que inician unidades de botánica hallan aquí 16 páginas dedicadas a la fabricación de alimento vegetal. Ana Brauer incorpora glosario fotográfico y frases sencillas. Sirve para comparar siluetas en patios y jardines.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Entre 4 y 7 años cuadra el ritmo de 16 páginas en tapa blanda con apoyo de búsqueda visual. Su tamaño breve permite repasos rápidos antes de salir al exterior. No aparece en otros formatos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los Frutos (Partes de Las Plantas) usa el mismo formato breve y fotográfico para explicar la protección de semillas. Las Hojas (Partes de Las Plantas) cambia el foco a cómo la planta fabrica su alimento, observable en patios, jardines y parques.",
+      "texto": "Las Semillas explica cómo viajan y germinan, mientras este título de Partes de las plantas concentra la mirada en la producción de alimento. Con Las Raíces comparte el glosario visual, pero cambia la captación subterránea por la superficie foliar.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798896857037"
+        "isbn-9798896857051",
+        "isbn-9798896857068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "74656a389da59892",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

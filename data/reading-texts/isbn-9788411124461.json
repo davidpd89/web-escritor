@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de manga shōnen que conocen a Astroboy llegan al tercer volumen de Team Phoenix con su rescate. Zafiro y su tripulación pirata resisten a Atlas, dueño del 90% del universo, a bordo de la nave Phoenix.",
+      "texto": "Desde los 9 años, los aficionados a las aventuras espaciales pueden continuar aquí la historia de Team Phoenix. Corresponde al volumen 3 de 5 y desarrolla la resistencia de una tripulación pirata contra Atlas, incorporando a un héroe cuyo destino parecía resuelto.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La guerra entre seres biológicos y robots constituye el trasfondo de este manga recomendado a partir de los 9 años. El sometimiento de gran parte del universo y la incertidumbre sobre personajes desaparecidos introducen situaciones de peligro dentro de la aventura espacial.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cien años después de la guerra entre biológicos y Unión Robótica, el paciente Alfa resulta ser Astroboy. Su regreso, pese a caer en batalla años atrás, convierte la resistencia contra Atlas en homenaje al dios del manga.",
+      "texto": "La identidad del paciente Alfa modifica el sentido de la misión de rescate emprendida por la tripulación de Zafiro. La aparición de Astroboy conecta el conflicto actual con acontecimientos de la antigua guerra y abre interrogantes sobre el pasado de la Unión Robótica.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. La senda de la espada laser pone a Nioka a aprender el sable de luz bajo la Primera Orden. Team Phoenix reúne piratas espaciales y robots en torno a Astroboy, con Atlas controlando casi todo el universo.",
+      "texto": "Star Wars. La senda de la espada laser comparte las aventuras espaciales en las que el legado de antiguos héroes condiciona el presente. Allí una joven debe aprender a manejar el sable de luz, mientras que Team Phoenix centra su conflicto en una tripulación rebelde y la recuperación de Astroboy.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -32,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c339595c4e286a78",
-  "origen": "meta-web"
+  "fuente_hash": "c3a73adc3a4bdbd7",
+  "origen": "chatgpt-web"
 }

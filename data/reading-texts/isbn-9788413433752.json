@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relato breve con golpes de humor para leer antes de dormir. Noche de golpes (Clásicos contemporáneos), de Allan Ahlberg, tiene 32 páginas; no encaja con quien quiere trama larga con varios capítulos.",
+      "texto": "Niños desde 3 años que ríen con tropiezos repetidos seguirán al esqueleto grande y al pequeño chocando sin parar. Uno lee un cómic en el sótano, el otro pasea al perro, el Dr. Huesos resuelve cada golpe y la portada brilla en la oscuridad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 32 páginas de Noche de golpes (Clásicos contemporáneos) aguantan mejor el uso frecuente y la lectura compartida. Al estar únicamente en tapa dura, no hay versión en tapa blanda, Kindle o audiolibro para este título.",
+      "modulo": "edad_y_formato",
+      "texto": "Sótano oscuro, cómic y paseo del perro abren un álbum de 32 páginas para leer de noche. Tapa dura y personajes luminosos en portada encajan con niños desde 3 años y tropiezos repetidos.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con ¡Qué risa de huesos! (Clásicos contemporáneos), de Allan Ahlberg, Noche de golpes (Clásicos contemporáneos) comparte autor y colección con otro registro cómico. Frente a Soñar con dinosaurios (Clásicos contemporáneos), de Allan Ahlberg, mantiene la misma colección y el tono para lectura compartida.",
+      "texto": "¡Qué risa de huesos! presenta a hombre, niño y perro esqueletos que salen a asustar gente. Soñar con dinosaurios los persigue en sueños con osamentas, frente a estos choques que resuelve el Dr. Huesos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788484643852",
-        "isbn-9788413432410"
+        "isbn-9788413432410",
+        "isbn-9788484643852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15af7e0179a2643c",
+  "encargo": 2,
+  "fuente_hash": "c3ff2d01fa2ded31",
   "origen": "meta-web"
 }

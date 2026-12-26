@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores interesados en la comedia de costumbres inglesa y en el retrato irónico del cortejo. Jane Austen construye el relato alrededor de las hermanas y los cálculos matrimoniales de su entorno. Sus 448 páginas desarrollan una trama con diálogos y caracteres de época.",
+      "texto": "Lectores de clásicos ingleses con ironía social tienen la novela de 1813 de Jane Austen en 448 páginas. Una madre busca partidos para sus hijas entre hermanas sentimentales, un clérigo oportunista y relaciones marcadas por la costumbre.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
@@ -13,30 +13,38 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La trama enfrenta primeras impresiones erróneas con las expectativas económicas y sociales de 1813. El conflicto surge entre la vanidad, el oportunismo de secundarios y la rectificación moral de los protagonistas. Es una lectura de observación psicológica sostenida.",
+      "texto": "Casamientos, reputación y vaivenes sentimentales mueven una trama de ritmo preciso entre familias de la región. El interés está en el estudio de caracteres: cada visita y conversación revela orgullo, prejuicio y cálculo social.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Clásicos recupera la introducción de Tony Tanner, de la Universidad de Cambridge, y suma una cronología detallada de Jane Austen. Sus reflexiones guían la entrada al universo de la autora en un libro de bolsillo de 448 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Sentido y sensibilidad comparte el ingenio social y el escrutinio del noviazgo, aunque allí pesa más el contraste entre temperamentos opuestos. Frente a Persuasión, este título ofrece un arranque más ágil y menos marcado por la melancolía de una segunda oportunidad.",
+      "texto": "Persuasión también trae introducción de una catedrática de Cambridge, Gillian Beer, pero es la novela póstuma de 1818. Orgullo y prejuicio, de 1813, pone el foco en varias hermanas y en la madre empeñada en casarlas bien.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491058311",
         "isbn-9788491057567"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: habla de las fuentes en vez de informar: la fuente",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "86a42fc7f7584676",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

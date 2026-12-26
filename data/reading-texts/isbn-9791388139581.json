@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Verdon cierra la Serie David Gurney con el título identificado como el 9. Dave Gurney, retirado cerca de Gladstone, recibe el encargo de Stuart Wilmot tras quince años desde sé lo que estás pensando.",
+      "texto": "El noveno y último caso de David Gurney interesa a lectores que han seguido la serie de John Verdon. El investigador afronta una campaña electoral marcada por amenazas y un proyecto urbanístico conflictivo. Su deteriorada vida personal añade tensión a una investigación que conduce al granero fantasma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una campaña electoral en Gladstone deriva en vandalismo, ataques, intimidaciones y desapariciones. La investigación apunta al granero fantasma, ligado a un antiguo campamento infantil.",
+      "texto": "Dave Gurney intenta aislarse cerca de Gladstone tras una crisis matrimonial, pero Stuart Wilmot solicita su ayuda durante unas elecciones municipales. Los actos vandálicos evolucionan hacia agresiones y desapariciones. Las pesquisas terminan vinculándose con un antiguo campamento infantil y un cobertizo rodeado de temor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mentiroso (Trilogía de Illumbe 1) (edición especial firmada por el autor) (Campaña | Libros firmados) abre la trilogía de Illumbe de Mikel Santiago. Este volumen hace lo contrario en la serie: presenta el último caso de Dave Gurney.",
+      "texto": "Aguas oscuras también pertenece a una serie de suspense con investigadores recurrentes, aunque sigue a Kate Linville y Caleb Hale. El mentiroso inicia una trilogía de intriga, mientras La verdad más oscura cierra la trayectoria de David Gurney. Su conflicto combina amenazas políticas, intereses inmobiliarios y secretos de una comunidad.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788466388023",
         "isbn-9788410381544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "ce742131e3426d8a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

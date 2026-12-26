@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan una novela de Lauren Groff de 296 páginas. No encaja con quien busque una novela contemporánea ambientada en el presente, porque la obra se sitúa en la novela histórica.",
+      "texto": "María de Francia protagoniza una novela histórica para adultos sobre poder femenino y vida religiosa medieval. Lauren Groff presenta su llegada a una abadía empobrecida después de ser apartada de la corte. La historia relaciona sus obligaciones como priora con el descubrimiento de nuevas formas de autoridad y autonomía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Matrix (Narrativa), de Lauren Groff, ofrece 296 páginas en la edición de Lumen, un tamaño que se lee seguido sin resultar pesado. Al ser el único formato recogido, conviene elegirlo si se busca una novela para llevar en el bolso y leer en ratos largos.",
+      "modulo": "encaje_documentado",
+      "texto": "El destierro de Marie desde la corte francesa la obliga a dirigir una comunidad religiosa en dificultades. La pobreza, las disputas internas y la distancia respecto a Cecily condicionan su nueva vida. Su acceso a conocimientos medicinales y a la correspondencia privada modifica las posibilidades de ejercer poder.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La tierra más salvaje (Narrativa), de Lauren Groff, comparte autora y editorial en narrativa. Se diferencia en que Matrix (Narrativa) y La tierra más salvaje (Narrativa) son dos novelas distintas de la misma autora, cada una con su propio argumento y ambientación.",
+      "texto": "La tierra más salvaje también presenta una mujer que debe sobrevivir fuera de las estructuras sociales conocidas. Matrix sitúa esa transformación dentro de una abadía medieval y examina el poder que puede adquirir su protagonista. Ambas novelas relacionan resistencia personal y autonomía femenina con contextos históricos restrictivos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426425669"
@@ -39,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8af2002463b3fb09",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bb3fe925801c423d",
+  "origen": "copilot-web"
 }

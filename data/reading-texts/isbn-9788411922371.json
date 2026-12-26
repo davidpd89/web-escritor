@@ -3,36 +3,40 @@
   "familia": "practico",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Los estudiantes que afrontan su primer curso de álgebra lineal pueden utilizarlo para afianzar los conceptos abstractos. Su planteamiento conecta la geometría conocida con el razonamiento formal necesario en titulaciones científicas, económicas y tecnológicas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Se trata de la segunda edición del manual, precedida por un prólogo de María Teresa Freire Rubio. Mantiene un planteamiento didáctico que combina la comprensión intuitiva de los conceptos matemáticos con su tratamiento formal mediante demostraciones y ejercicios.",
+      "texto": "La segunda edición mantiene una presentación que combina el razonamiento matemático con la resolución práctica de problemas. Incorpora un prólogo de María Teresa Freire Rubio y conserva la finalidad de preparar al estudiante para aplicar lo aprendido.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El programa comienza con matrices y determinantes antes de introducir los espacios vectoriales, la diagonalización y las formas cuadráticas. Los ejemplos desarrollados acompañan el estudio teórico y permiten practicar procedimientos matemáticos necesarios en distintas disciplinas universitarias.",
+      "texto": "Matrices, determinantes y sistemas lineales constituyen la base del temario, que avanza hacia la diagonalización y las formas cuadráticas y bilineales. Los ejercicios resueltos permiten comprobar cómo se aplican los procedimientos estudiados en cada materia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Matemáticas aplicadas a la economía y la empresa comparte el propósito de proporcionar fundamentos matemáticos mediante ejercicios. Su orientación responde a las necesidades de las titulaciones económicas, mientras Introducción al álgebra lineal profundiza en estructuras vectoriales y procedimientos algebraicos de aplicación transversal.",
+      "texto": "Matemáticas aplicadas a la economía y la empresa también desarrolla herramientas algebraicas mediante ejercicios, con una finalidad específica para esas titulaciones. Introducción al álgebra lineal profundiza en los fundamentos vectoriales y amplía su utilidad a otras disciplinas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788411922715"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "66d8fbe0c0b1d825",

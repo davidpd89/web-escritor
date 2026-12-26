@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños interesados en los transportes en un libro sonoro de BALLON de solo 10 páginas. El uso es breve, visual y con escucha, adecuado para sesiones cortas acompañado de un adulto. Quien busque una historia extensa para leer seguida no encontrará aquí ese recorrido.",
+      "texto": "Primeros descubridores y adultos que leen en voz alta encontrarán en BALLON un cartón sonoro de 10 páginas en tapa dura. Con traducción de Aurora Burgués y medidas de 19 por 2 por 12 centímetros, centra la atención en vehículos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Ballon es el único formato disponible y aguanta mejor la manipulación de sus 10 páginas por manos pequeñas. Al tratarse de un libro sonoro, el ejemplar físico concentra imagen y sonido. No consta edición digital para usarlo en el móvil o en una tableta.",
+      "modulo": "como_se_utiliza",
+      "texto": "Con 10 páginas en tapa dura y 19 por 2 por 12 centímetros, el uso gira en torno a levantar solapas para disparar sonidos de vehículos. Sirve para enlazar gesto, escena y audio en ratos breves con un adulto. Su formato rígido aguanta manipulaciones repetidas sin exigir lectura autónoma.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo se acerca a Descubro y escucho - la naturaleza (Descubro y escucho - libro sonoro), de BALLON, por la misma serie sonora. Aquí cambia el tema a los transportes, como indica el título.",
+      "texto": "Descubro y escucho - la naturaleza comparte la mecánica de solapas y audio, pero traslada la escucha a bosques, playas y selvas. Pinto con agua-bajo el océano (Mis dibujos mágicos-pinto con agua) sustituye el botón sonoro por pintura reutilizable.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789403238555"
+        "isbn-9789403238555",
+        "isbn-9789403236223",
+        "isbn-9789403247557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "124c510c63c3161a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f654589f75313f98",
+  "origen": "gemini-web"
 }

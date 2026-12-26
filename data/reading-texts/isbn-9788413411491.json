@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca aventuras en novela gráfica y una versión ilustrada firmada por Carmen Estrada, Miguel Brieva y Homero. No encaja igual con quien quiera leer el poema en una edición solo de texto o en un volumen breve.",
+      "texto": "El regreso de Odiseo a Ítaca interesa a lectores que buscan una versión ilustrada y abreviada del poema de Homero. Carmen Estrada adapta la estructura y selecciona sus episodios principales. Los dibujos de Miguel Brieva relacionan la aventura mitológica con representaciones de la vida en la civilización micénica.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 352 páginas se conservan mejor si el volumen se va a consultar y releer en casa. En Kindle, se lleva en el móvil o en un lector, aunque las ilustraciones se aprecian en una pantalla más pequeña.",
+      "modulo": "encaje_documentado",
+      "texto": "El viaje de Odiseo después de la conquista de Troya organiza una narración de aventuras y regreso al hogar. Esta versión conserva las escenas fundamentales del poema, pero reduce determinados pasajes. Las imágenes buscan representar personajes y acontecimientos con una apariencia vinculada al contexto histórico micénico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La Odisea ilustrada adapta y abrevia el texto de Homero, con intervención de Carmen Estrada e ilustraciones de Miguel Brieva. La edición modifica la distribución de algunos episodios y mantiene las escenas centrales del poema. Los dibujos acompañan la narración con una interpretación visual de la cultura micénica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Odisea (cómic) (Austral Cómic), de Homero, porque ambas presentan la misma obra en lenguaje gráfico, aunque aquí firman también Carmen Estrada y Miguel Brieva. Se diferencia de Estuche Ilíada & Odisea. Edición limitada con cantos decorados, de Homero, que reúne dos títulos según indica su nombre.",
+      "texto": "Odisea (cómic) también transforma el regreso de Ulises a Ítaca en una narración visual. La Odisea ilustrada conserva una relación más directa con la composición épica mediante un texto abreviado acompañado de dibujos. Odisea. Una adaptación ilustrada ofrece otra interpretación gráfica del mismo poema clásico.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408270867",
-        "isbn-9788408322610"
+        "isbn-9789361905452",
+        "isbn-9791388220043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9218006ca3a28756",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f5b341440c4d17e6",
+  "origen": "copilot-web"
 }

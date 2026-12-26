@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Figaro, de D Mariano Jose de Larra, pertenece al ámbito del ensayo y el arte y diseño. Sus 398 páginas sitúan esta publicación entre los volúmenes extensos del autor, con una orientación hacia la lectura de textos vinculados a esas materias.",
+      "texto": "Se recomienda a lectores de Mariano José de Larra, periodista y ensayista, y de sátira española fechada en 1835. Hipocresía, corrupción y amor se critican con diálogos ingeniosos e irónicos en obra teatral de 398 páginas, en tapa dura o blanda.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sociedad española de la época se satiriza mediante hipocresía, corrupción y amor, tres frentes que se cruzan en escena. Larra, periodista y ensayista, usa diálogo ingenioso e irónico en obra de teatro escrita en 1835 y recogida en 398 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figaro se presenta en un volumen de tapa blanda publicado por Legare Street Press. Esta edición en castellano tiene 398 páginas, fecha editorial del 18 de julio de 2023 e ISBN 9781021289841.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Aproximaciones a una definición de lo bizarro en el arte, de Valeria Arévalos, comparte con Figaro su relación con el ámbito artístico, pero delimita su asunto a la definición de lo bizarro. Ars-verba, de José María Vargas Vila, ofrece otra referencia del catálogo vinculada por su título a las palabras y el arte, mientras que Figaro se identifica directamente con la obra de D Mariano Jose de Larra.",
+      "texto": "Ars-verba ensaya la relación entre arte y literatura y defiende que el arte inspire a la literatura sin imitarla. Figaro, de Mariano José de Larra en 1835, satiriza en cambio la sociedad española con diálogos sobre hipocresía, corrupción y amor.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781021255334",
-        "isbn-9781105965012"
+        "isbn-9781021255334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7293f6804e8207ba",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "dc6f8b4d979a71f0",
+  "origen": "meta-web"
 }

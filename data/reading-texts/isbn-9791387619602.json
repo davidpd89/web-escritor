@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya lee este cómic de humor y avanza hasta el volumen que el título identifica como el n.º 06. Para un primer contacto, la numeración indica que hay números previos.",
+      "texto": "La sexta entrega de Bocchi The Rock interesa a quienes ya conocen a Goto Hitori y su deseo de tocar la guitarra en una banda. Aki Hamazi combina la formación musical con las dificultades de una estudiante extremadamente tímida. La amistad con Ijichi Nijika constituye una parte importante de su integración en el grupo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Ivrea contiene 120 páginas en formato de tomo para coleccionar junto a los números anteriores y posteriores. Leerlo en papel evita recortes de página en pantallas pequeñas y permite comparar viñetas de una misma página de un vistazo. No consta edición en Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "La dedicación de Goto Hitori a la guitarra contrasta con su dificultad para relacionarse con otros estudiantes. Ijichi Nijika, baterista de un grupo que necesita guitarrista, representa una oportunidad para superar ese aislamiento. El manga desarrolla el conflicto mediante situaciones breves relacionadas con música y convivencia adolescente.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bocchi The Rock 01, de Aki Hamazi, el inicio numerado de la misma serie. Comparten autoría y tono de cómic con humor; este se lee mucho después, como n.º 06 según el título, con 120 páginas. La distancia entre ambos marca cuánto se ha avanzado en la colección.",
+      "texto": "Bocchi The Rock 05 precede directamente a este sexto volumen y mantiene la historia de Goto Hitori dentro del grupo musical. Bocchi The Rock 01 presenta el punto de partida de su aprendizaje y sus dificultades sociales. La sexta entrega corresponde a una fase posterior de esa misma trayectoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791387500986",
         "isbn-9788410213517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1f1cbe82ffcd5ee",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d367aa6e9ecc6920",
+  "origen": "copilot-web"
 }

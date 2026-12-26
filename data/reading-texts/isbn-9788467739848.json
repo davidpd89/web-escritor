@@ -1,50 +1,40 @@
 {
   "id": "isbn-9788467739848",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Setenta y dos páginas de lectura breve reúne Heidi, de Sara Torrico, con un tono pensado para público infantil dentro de Susaeta Ediciones. Responde a quienes buscan un relato corto de autoría de Sara Torrico publicado en enero de 2015.",
+      "texto": "Desde los 10 años, Heidi interesa a lectores infantiles de historias sobre naturaleza y libertad personal. La vida en las montañas representa para la protagonista una experiencia distinta de las comodidades urbanas. Johanna Spyri relacionó esa sensación con sus propios recuerdos de infancia.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y 72 páginas identifican la edición en castellano de Heidi registrada con el ISBN 9788467739848. Susaeta Ediciones no lista otras variantes en formatos disponibles para esta ficha.",
+      "modulo": "edad_y_formato",
+      "texto": "Heidi ofrece una lectura de 72 páginas recomendada desde los 10 años, con ilustraciones de José María Rueda. El contraste entre las montañas y la vida acomodada de la ciudad permite seguir el conflicto del personaje. Johanna Spyri trasladó a esta historia su propia experiencia infantil de libertad en la naturaleza.",
       "evidencias": [
-        "formato_edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "isbn13",
-        "editorial",
-        "formatos_disponibles"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los tres cerditos, de Sara Torrico, y La bella durmiente, de Sara Torrico, comparten con Heidi la autoría de Sara Torrico y la presencia en el catálogo de Susaeta Ediciones. Varían en el motivo central de cada entrega respecto a las 72 páginas de esta edición.",
+      "texto": "La bella durmiente y Heidi presentan dos formas distintas de afrontar una situación que limita la libertad personal. La princesa queda sometida a una maldición que la obliga a dormir durante cien años; Heidi encuentra su bienestar en las montañas, lejos de las comodidades urbanas. La primera utiliza un conflicto mágico y la segunda se apoya en la relación con la naturaleza.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467729658",
-        "isbn-9788467729665"
+        "isbn-9788467729658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88645ae750f04222",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e9807f5bb271fac2",
+  "origen": "copilot-web"
 }

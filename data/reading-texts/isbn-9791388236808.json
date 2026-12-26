@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca al Dostoievski tardío en formato breve tiene aquí un relato de 1876. El marido habla solo tras el suicidio de su esposa y se contradice mientras intenta ordenar lo ocurrido, justo cuando el autor trabajaba en Los hermanos Karamázov.",
+      "texto": "El monólogo de un marido que intenta explicar una tragedia doméstica encaja con lectores de narrativa psicológica intensa. Las contradicciones de su discurso permiten examinar cómo la memoria, la culpa y la necesidad de justificarse alteran la interpretación de una relación.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un hombre recorre su casa con el cuerpo de su mujer sobre la mesa y reconstruye la historia en voz alta. La lectura avanza entre justificaciones, acusaciones y desvíos, hasta que esos recuerdos cambian el tono inicial del desorden.",
+      "texto": "El suicidio de la esposa desencadena una reconstrucción verbal de los acontecimientos que precedieron a su muerte. Las acusaciones, los recuerdos y las explicaciones del marido van modificando el sentido de su relato a medida que intenta comprender su propia responsabilidad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Galaxia Gutenberg recupera en castellano la traducción de Juan Luis Abollado para este relato publicado en 1876. Son 112 páginas en tapa blanda, una extensión que permite leer de una sentada el monólogo completo del marido.",
+      "texto": "Galaxia Gutenberg recupera la traducción castellana de Juan Luis Abollado para esta publicación en tapa blanda. Las 112 páginas contienen el relato publicado originalmente en 1876, perteneciente a la etapa final de la producción literaria de Dostoievski.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "numero_paginas"
+        "edicion",
+        "traduccion",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memorias del subsuelo comparte el narrador que se examina y se contradice, aunque allí la confesión es filosófica y sin un cadáver presente. El eterno marido también gira en torno a un matrimonio, pero con un rival y una trama más externa.",
+      "texto": "Apuntes del subsuelo comparte la exploración de una conciencia encerrada en sus propios razonamientos. Mientras allí predomina el pensamiento obsesivo de un hombre aislado, La sumisa organiza la introspección alrededor de una tragedia matrimonial y de los intentos del narrador por explicarla.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430628742",
-        "isbn-9791399119725"
+        "isbn-9791370093112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "bb58c5eb812c9a8e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,41 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio relacionado con la herencia cultural y la religión constituye el principal interés para los lectores de El código Da Vinci. Dan Brown sitúa estos ámbitos dentro de una novela que combina elementos históricos y narrativa contemporánea.",
+      "texto": "Segunda entrega de Robert Langdon, indicada para lectores que disfrutan de enigmas patrimoniales a ritmo acelerado. El asesinato en el Louvre activa una pesquisa con Sophie Neveu entre claves artísticas y sociedades ocultas. Conviene a quien busca investigación de tesis rápida.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa convierte obras de Leonardo da Vinci y el priorato de Sión en piezas de un descifrado contrarreloj. Dan Brown encadena pistas documentales y persecuciones sin detenerse en el matiz psicológico. El conflicto gira en torno a qué secreto se oculta.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon",
         "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos decorados distinguen este volumen de Colección Especial publicado por Booket. Con fecha editorial del 19 de noviembre de 2025, reúne 624 páginas en castellano y cuenta con encuadernación en tapa dura.",
+      "texto": "Traducción de Claudia Conde Fisas y María José Díez Pérez en edición especial de Booket con cantos tintados. Esta entrega de 624 páginas llega en tapa dura de la Colección Especial, además de tapa blanda y Kindle. Destaca por su presentación de serie.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
+        "traduccion",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último secreto: Edición limitada a precio especial (Colección Especial) pertenece a la producción novelística posterior de Dan Brown y comparte con El código Da Vinci su pertenencia a Colección Especial. Ambos títulos cuentan con ediciones especiales, aunque los cantos decorados distinguen expresamente la presentación de El código Da Vinci.",
+      "texto": "El último secreto comparte el mecanismo de intriga cultural de Dan Brown, aunque cambia el recorrido por el Louvre por otro desenlace de la serie. El Silencio de la Ciudad Blanca mantiene el crimen con trasfondo simbólico, pero ancla la pesquisa en un caso policial local.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408331483"
+        "isbn-9788408331483",
+        "isbn-9788408310884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32e31bc9160b6b2c",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "47f102d5341c7454",
+  "origen": "gemini-web"
 }

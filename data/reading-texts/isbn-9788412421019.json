@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orquidea azul, la: 1 (LC Ediciones - Lectura Masiva) pertenece al romance de Carmen Sanz Prieto, con una vinculación adicional a la narrativa contemporánea y la historia. El título lo identifica como el n.º 1 de LC Ediciones - Lectura Masiva, aunque esa numeración corresponde a la referencia editorial y no establece por sí misma una continuación argumental.",
+      "texto": "Lectores de folletín dramático con giros geográficos hallarán el arranque de Carmen Sanz Prieto. Sigue a Flor desde la España de los años treinta hasta la India bajo el hilo narrativo del detective Rivera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Orquidea azul, la: 1 (LC Ediciones - Lectura Masiva) tiene 244 páginas en tapa blanda. Editorial Amarante publicó esta edición en castellano el 2021-09-01, con ISBN 9788412421019. El volumen incorpora en su título la referencia a LC Ediciones - Lectura Masiva.",
+      "modulo": "encaje_documentado",
+      "texto": "Cruza afectos familiares y redes mafiosas en 244 páginas en tapa blanda (310 g). El conflicto avanza por encadenamientos de azar y peligro más que por un estudio pausado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor en la tormenta (Colección Titania NOVELA) comparte con Orquidea azul, la: 1 (LC Ediciones - Lectura Masiva) su orientación hacia el romance. Los títulos utilizan imágenes naturales diferentes: Paz Fanlo relaciona el amor con una tormenta, mientras que Carmen Sanz Prieto toma una orquídea azul como referencia y sitúa su obra en LC Ediciones - Lectura Masiva.",
+      "texto": "Con Bajo las auroras boreales comparte el peso de los lazos afectivos bajo presión, pero aquí el desplazamiento es transcontinental y el drama se tiñe de crimen. Frente a Destino o casualidad, apuesta por un melodrama de mayor recorrido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388058882"
+        "isbn-9791370177027",
+        "isbn-9791388225314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41669c94fffa31f1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6e2fddfa33abdd68",
+  "origen": "gemini-web"
 }

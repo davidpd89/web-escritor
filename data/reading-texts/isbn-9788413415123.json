@@ -4,54 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diecinueve firmas reunidas en Voces que cuentan (novela gráfica): Una antología apuntan a lectores interesados en relatos breves ilustrados con enfoque juvenil y biográfico. Almudena Grandes, María Hesse, Leticia Dolera y Amaral figuran entre quienes participan en esta compilación. La propuesta encaja con quienes buscan un volumen coral de 144 páginas en castellano.",
+      "texto": "A partir de los 14 años, interesa a lectores de cómic que desean explorar experiencias femeninas desde distintas perspectivas. La antología reúne historias relacionadas con la influencia de las antepasadas, la creatividad y la dificultad de actuar ante las expectativas sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La anorexia y el síndrome de la impostora figuran entre las cuestiones que pueden requerir especial sensibilidad durante la lectura. Aunque la recomendación comienza a los 14 años, conviene tener presente el tratamiento del malestar emocional y de la tendencia a silenciar las propias necesidades.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Antología de cómic y novela gráfica publicada por Planeta Cómic el 16 de febrero de 2022, estructurada como conjunto de piezas breves. Combina la etiqueta de relatos con las referencias a biografías y memorias que recoge la editorial. Su extensión de 144 páginas la sitúa en un formato contenido dentro del catálogo.",
+      "texto": "Las nueve historias cortas utilizan la narrativa gráfica para presentar experiencias vinculadas a la construcción de la identidad femenina. Entre ellas aparecen la influencia de un padre feminista y la relación entre una madre, su hija y el nacimiento de una obra creativa.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Kindle son las dos opciones registradas para Voces que cuentan (novela gráfica): Una antología en el catálogo. La edición impresa de Planeta Cómic corresponde a tapa dura con 144 páginas en castellano. Quien priorice el acceso digital cuenta con la variante Kindle del mismo título.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Escalera interior (Biblioteca Almudena Grandes), de Almudena Grandes comparte autoría con una de las firmas de Voces que cuentan (novela gráfica): Una antología, aunque se centra en la trayectoria individual de esa autora. Croqueta y Empanadilla en Japón (Novela gráfica), de Ana Oncina Tortosa se aproxima por el medio gráfico y la presencia de Ana Oncina Tortosa, pero sigue una línea narrativa acotada frente a la antología coral.",
+      "texto": "Modelos de mujer comparte con Voces que cuentan la estructura de antología y el interés por experiencias femeninas diversas. Los relatos de Almudena Grandes presentan acontecimientos extraordinarios en distintas etapas vitales, mientras Voces que cuentan recurre al lenguaje gráfico para explorar la identidad y la desigualdad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411077774",
-        "isbn-9788411616232"
+        "isbn-9788483835296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25b5d55aa9977363",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "d81f03164f20ddfe",
+  "origen": "chatgpt-web"
 }

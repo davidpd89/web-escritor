@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños inquietos son los destinatarios nombrados en Cuentos y actividades para niñas y niños inquietos 2ªed (Español Somos8), de Aitor Saraiba. Sus 56 páginas combinan cuentos con actividades, no solo lectura seguida.",
+      "texto": "Desde los 6 años, los niños inquietos encontrarán cuentos muy cortos y actividades que pueden realizar por separado. Aitor Saraiba propone pequeñas experiencias que no exigen seguir una historia de principio a fin. Cada página funciona como una unidad independiente para dedicar unos minutos a leer o hacer un ejercicio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Alternar cuentos y actividades es el uso que plantea el título de Aitor Saraiba en sus 56 páginas. La lectura se interrumpe para hacer las actividades propuestas entre pieza y pieza.",
+      "texto": "Cualquier página sirve como punto de entrada, porque las actividades y los microcuentos son independientes. El niño puede abrir el volumen al azar y realizar la propuesta que encuentre. La duración aproximada de un minuto permite alternar lectura y participación sin necesidad de completar el libro en orden.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos y actividades para niñas y niños inquietos 2ªed (Español Somos8), de Aitor Saraiba, es un volumen breve de 56 páginas que Nubeocho fechó el 2015-03-16. Su tapa blanda en castellano, con ISBN 9788494369100, es el formato para alternar los cuentos con las actividades del título; Kindle y audiolibro no figuran entre las opciones.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad indicada es de 6 años en adelante y el volumen reúne 56 páginas. Su formato combina relatos mínimos con ejercicios que requieren una participación breve. Las ilustraciones de Aitor Saraiba acompañan una propuesta que puede utilizarse en sesiones cortas y discontinuas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La desaparición de Paco (Español Somos8), de Aitor Saraiba, comparte colección y autor, pero su título anuncia una desaparición concreta. Aquí el planteamiento es más amplio: cuentos y actividades para niñas y niños inquietos.",
+      "texto": "La desaparición de Paco comparte con Cuentos y actividades para niñas y niños inquietos el universo infantil de Aitor Saraiba. El primero plantea una historia sobre un personaje perdido, mientras que el segundo reúne propuestas independientes para leer y realizar actividades. Cambia la continuidad de un relato por una estructura abierta que permite escoger cualquier página.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788494413797"
@@ -50,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03b35e8b03d94c0b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f340b883a505d600",
+  "origen": "copilot-web"
 }

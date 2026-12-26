@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que ya conocen a Bob Esponja y quieren un cuento breve. Sus 32 páginas no encajan con quien busque una novela juvenil larga.",
+      "texto": "A partir de los 3 años, los niños que disfrutan de las situaciones disparatadas de Bob Esponja tienen un cuento sobre responsabilidades. El protagonista debe sustituir al señor Cangrejo en el Crustáceo Crujiente. Su empeño en copiar la manera de trabajar del dueño provoca dificultades cada vez mayores en el restaurante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un cuento de 32 páginas pensado para manos infantiles. También funciona mejor como regalo y para releer en casa.",
+      "modulo": "edad_y_formato",
+      "texto": "Bob Esponja. Jefe por un día está recomendado desde los 3 años y reúne 32 páginas en tapa dura. El formato de 18 × 16 cm contiene una historia breve sobre la sustitución del señor Cangrejo al frente de su restaurante. La extensión permite compartir el episodio en una sesión de lectura acompañada.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bob Esponja: Una aventura pirata. Primeros lectores porque comparte personaje, autoría atribuida a Bob Esponja y extensión breve de cuento infantil. La diferencia está en el arranque: aquí manda ser jefe por un día, allí una aventura pirata pensada para primeros lectores. Para un niño que ya lee solo, el título afín marca mejor ese paso; para lectura compartida, este cuento basta.",
+      "texto": "Bob Esponja. Jefe por un día y Bob Esponja: Una aventura pirata. Primeros lectores presentan al mismo personaje en situaciones diferentes. El primero utiliza las dificultades de dirigir un restaurante para crear humor; el segundo desarrolla una aventura submarina contra el Holandés Errante. También cambian las edades recomendadas: 3 y 5 años, respectivamente.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788408311294",
@@ -37,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1fa913e33580a1e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "50803b8a66ec5ddf",
+  "origen": "copilot-web"
 }

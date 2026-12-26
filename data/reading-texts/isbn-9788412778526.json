@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cristina Jurado titula Limítrofes una obra de ciencia ficción de 184 páginas. Quien busca ese género en una extensión contenida, sin saga anunciada en el título, tiene aquí una propuesta de Obscura Editorial.",
+      "texto": "Para lectores desde 15 años que buscan superhéroes sin tono luminoso. Cristina Jurado arranca a Muro del subte, ciudad bajo la superficie, y lo lleva a la Madriguera, donde agentes con habilidades letales se entrenan para misiones concretas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Obscura Editorial ofrece Limítrofes, de Cristina Jurado, en tapa blanda y en Kindle, en castellano, con ISBN 9788412778526 para la edición impresa. Esa edición tiene 184 páginas y fecha editorial de 2024-06-05, una extensión contenida para una obra de ciencia ficción de Cristina Jurado. La decisión es entre ese tomo de 184 páginas de Obscura Editorial y el Kindle, porque no se recoge audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 15 años, conviene contar con dolor, pérdida y entrenamiento para misiones peligrosas en un complejo de alta seguridad. Muro, con un poder que nadie debería albergar, descubre su origen mientras desciende por recodos oscuros de su pasado.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "isbn13",
-        "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ciudad bajo la superficie deja paso a una instalación de alta seguridad que usa habilidades extraordinarias. El conflicto une control institucional, poder que nadie debería albergar e identidad oculta.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "SuprAdalid, de Antonio Runa, comparte vecindad de ciencia ficción en el catálogo, pero su título remite a un adalid. Limítrofes, de Cristina Jurado, sugiere en cambio una condición de borde o límite como centro del libro.",
+      "texto": "Mascota parte de Lucille, donde enseñan a los niños que ya no quedan monstruos, con una amenaza negada por el entorno. Limítrofes encierra a personas poderosas en la Madriguera y convierte su entrenamiento y uso en problema central para Muro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788445021477"
+        "isbn-9788412571745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "025ae0db35873e07",
+  "encargo": 2,
+  "fuente_hash": "3b786603cd966cbc",
   "origen": "meta-web"
 }

@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The black holes (Las Tres Noches 1) (Reservoir Gráfica) (Espaniol), de Borja González, encaja con lectores adultos que quieren entrar en una serie de novela gráfica con fantasía. Quien busque una novela sin imágenes puede no encontrar aquí el formato que espera.",
+      "texto": "El comienzo de Las Tres Noches puede interesar a lectores de novelas gráficas sobre inquietudes juveniles y sucesos inexplicables. La formación de una banda punk proporciona el contexto para una historia donde el pasado empieza a interferir en las aspiraciones musicales de sus protagonistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 144 páginas y para apreciar el dibujo sin un tomo pesado. Se lleva bien fuera de casa y se presta a empezar la serie.",
+      "modulo": "encaje_documentado",
+      "texto": "Los ensayos de un grupo musical con escasa preparación sirven de punto de partida para una fábula inquietante. Un acontecimiento sucedido 160 años antes empieza a perseguir a una de las integrantes, alterando el desarrollo cotidiano de su proyecto artístico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título lo identifica como el n.º 1 de Las Tres Noches, por lo que Grito nocturno (Las Tres Noches 2) (Reservoir Gráfica), de Borja González, es su continuación directa con el mismo autor y la misma serie. El pájaro y la serpiente (Las Tres Noches 3) (Reservoir Gráfica), también de Borja González, cierra la serie, mientras este tomo abre la historia.",
+      "texto": "El pájaro y la serpiente completa el ciclo gráfico que comienza con The Black Holes. Ambos volúmenes forman parte de una misma propuesta narrativa, cuyo punto de partida combina las aspiraciones musicales de unas jóvenes con la aparición de un misterio procedente del pasado.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419437150",
-        "isbn-9788418052675"
+        "isbn-9788419437150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51b65c3e26b17059",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a10497a5a58ee470",
+  "origen": "chatgpt-web"
 }

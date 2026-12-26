@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras con humor que aceptan seguir una serie, ya que el título lo identifica como el n.º 2. Quien busque un libro autoconclusivo o breve debe contar con 480 páginas.",
+      "texto": "Interesa a lectores de fantasía cómica y desbordada que acepten 480 páginas de follón en Villa Trifulcas. Wifo Medroso, becario cobarde de Enanología, queda entre elfos xenófobos, enanas homicidas y un burro guardaespaldas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como volumen físico de 480 páginas y se puede prestar o guardar en la estantería. En Kindle, la misma extensión se lleva en el móvil o en un lector sin cargar el ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "Aventura humorística de prácticas estudiantiles mientras el mundo va al desastre. Políticos corruptos, trolls, orcos, magos, secuestros y batallas se acumulan alrededor de salvar a los enanos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Del mismo Ángel Sanchidrián, 50 sombras de Luisi: 1 (Novela) permite comparar su humor fuera de la fantasía que anuncia el título principal. 50 sombras de Luisi. Hasta el moño: 2 (Novela) comparte autora o autor y numeración en el título, con otro asunto anunciado.",
+      "texto": "50 sombras de Luisi también busca risa, pero en matrimonio y fantasías domésticas con Manolo. Tres enanos y pico cambia a fantasía coral con Wifo, Villa Trifulcas y asedios.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788445019191",
-        "isbn-9788445022146",
         "isbn-9788445022139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67619e27d798cb77",
+  "encargo": 2,
+  "fuente_hash": "d241a1d8b208d726",
   "origen": "meta-web"
 }

@@ -4,47 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiosos de la historia de la lengua y lectores de textos bíblicos clásicos tienen aquí la traducción de Casiodoro de Reina. Sus 3592 páginas exigen un recorrido largo, pensado para consulta filológica, histórica o devocional continuada. El título remite a la edición de Basilea de 1569, lo que define su peso documental.",
+      "texto": "Interesa a estudiosos de historia del idioma y lectores de textos fundacionales: el estuche reúne los cuatro bloques de La Biblia del Oso. Casiodoro de Reina firma la versión del siglo XVI.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alfaguara publica el 2021-11-11 esta edición en tapa blanda de 3592 páginas en castellano. Agrupa libros históricos, proféticos, sapienciales y Nuevo Testamento a partir de la traducción de Casiodoro de Reina. Su ISBN 9788420479712 la identifica como entrega de la línea Hispánica.",
+      "texto": "Estuche en tapa blanda de Alfaguara con 3592 páginas y 3630 g, apoyado en edición y comentarios de especialistas. Conserva la traducción humanista de 1569.",
       "evidencias": [
+        "edicion",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El corpus bíblico se presenta aquí como testimonio histórico de la traducción renacentista en español. Reúne libros históricos, proféticos, sapienciales y Nuevo Testamento con el marco de la edición de Basilea de 1569. En el catálogo figura bajo religión y espiritualidad sin comentarios modernos extensos.",
-      "evidencias": [
-        "titulo",
-        "categorias",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción recogida para este volumen de 3592 páginas de Alfaguara. No hay alternativa en tapa dura, lectura digital ni audio en esta ficha. La dimensión del tomo convierte la manipulación sobre mesa en el escenario habitual de consulta.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Presenta las Escrituras como eje teológico y, a la vez, como archivo narrativo de peso en la literatura en castellano. Su extensión exige consulta por tramos más que lectura lineal.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Sagrada Biblia comparte el corpus escritural, pero esta edición prioriza el monumento histórico en castellano del siglo XVI frente al aparato bilingüe latino. Frente a Libros proféticos, abarca el conjunto completo en un estuche.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021247797",
+        "isbn-9788410632967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91467f32c289fda4",
+  "encargo": 2,
+  "fuente_hash": "f9194fe5a28c1805",
   "origen": "gemini-web"
 }

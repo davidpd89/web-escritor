@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Benito Taibo escribe para público juvenil en Persona normal (Ficción), incluida en novela juvenil y también en fantasía según la clasificación editorial. Son 224 páginas en castellano, una extensión intermedia para quien ya lee novela juvenil completa.",
+      "texto": "Para lectores desde los 14 años que disfruten con aventuras imaginativas y relaciones familiares poco convencionales. Sebastián vive con su tío Paco y atraviesa situaciones que incluyen criaturas extraordinarias, viajes imaginarios y encuentros imposibles. La novela combina experiencias sorprendentes con la pregunta de qué significa llevar una vida normal.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Crossbooks, el 2016-09-27, suma tres vías: tapa blanda, Kindle y audiolibro. Persona normal (Ficción) tiene 224 páginas en papel, mientras el audiolibro es la única opción que no exige leer el texto de Benito Taibo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de 14 años. Las aventuras de Sebastián incluyen encuentros con animales imponentes, un monstruo marino y conflictos relacionados con la defensa de un territorio frente a colonizadores. Estos elementos introducen peligro y enfrentamientos dentro de una narración de carácter imaginativo.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La convivencia de Sebastián con su tío Paco abre la puerta a experiencias extraordinarias que rompen cualquier idea convencional de normalidad. Un felino gigantesco, un extraterrestre perdido y una criatura marina forman parte de sus aventuras. La sucesión de episodios fantásticos sirve para cuestionar la frontera entre una existencia corriente y otra excepcional.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corazonadas (Ficción) comparte autor, Benito Taibo, y la etiqueta (Ficción) con Persona normal (Ficción). Se diferencian ya en el título: corazonadas frente a una persona normal como centro anunciado.",
+      "texto": "Corazonadas pertenece al mismo universo narrativo, pero comienza con el descubrimiento de cuadernos y objetos vinculados a recuerdos personales. Persona normal presenta directamente las aventuras de Sebastián bajo el cuidado de su tío Paco. Sherlock en Busca de Moby Dick también conecta imaginación y libros, aunque se centra en un recorrido por lecturas que marcaron una vida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408185369"
+        "isbn-9788408185369",
+        "isbn-9786073948548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab532ae73847daec",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "256a31ededf9bed3",
+  "origen": "copilot-web"
 }

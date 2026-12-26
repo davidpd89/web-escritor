@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil que lee libros cortos de Andrea Maturana Reichenstein, aquí de 48 páginas en tapa dura. La edición de FCE de España lo sitúa en infantil, no en novela juvenil extensa. No encaja con quien busque una historia larga por capítulos o lectura pensada para adultos.",
+      "texto": "Entre los 3 y los 7 años, resulta pertinente para pequeños lectores que estén viviendo la marcha de alguien cercano. La historia permite reconocer la tristeza inicial, los cambios que introduce la distancia y las dudas que pueden surgir ante la posibilidad de reencontrarse.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en FCE de España, con 48 páginas y sin opción en pantalla. La cubierta rígida aguanta mejor la relectura, el préstamo entre niños y el uso como regalo. Para leerlo muchas veces seguidas, ese formato protege más el ejemplar.",
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado entre los 3 y los 7 años, este libro de 48 páginas se publica en tapa dura e incluye ilustraciones de Francisco Javier Olea Martínez. La historia aborda la tristeza que sienten dos niños al separarse y cómo cambia su percepción de la distancia con el paso del tiempo.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Secreto (Los Especiales de la A la Orilla del Viento), de Andrea Maturana Reichenstein, por compartir autoría y colección. Se diferencia en el título y en el asunto que cada uno anuncia.",
+      "texto": "Secreto presenta a una niña cuya vida cotidiana está llena de juegos y conversaciones con su entorno. La vida sin Santi también concede importancia a los vínculos infantiles, pero concentra su conflicto en cómo cambia la experiencia cotidiana cuando una persona cercana debe marcharse lejos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788437508429"
@@ -38,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "946d71c3109a3022",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d39f840da203d2b3",
+  "origen": "chatgpt-web"
 }

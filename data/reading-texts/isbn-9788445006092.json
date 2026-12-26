@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gondolin es el eje de esta obra de fantasía de Tolkien, editada por Christopher Tolkien e ilustrada por Alan Lee. La combinación de relato fantástico, trabajo editorial e ilustraciones responde al interés por conocer esta historia mediante una edición que incorpora distintas aportaciones.",
+      "texto": "Desde 14 años, quien completa grandes relatos de Tolkien llega a Gondolin editado por Christopher Tolkien. Tuor viaja guiado por Ulmo, se casa con Idril y afronta traición que revela ciudad a Morgoth.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Christopher Tolkien figura expresamente como editor y Alan Lee como ilustrador de La Caída de Gondolin: Editado por Christopher Tolkien. Ilustrado por Alan Lee (Biblioteca J. R. R. Tolkien). Esta identificación permite distinguir la versión de Editorial Planeta, publicada el 2019-03-05, de otras presentaciones de la obra.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La versión de La Caída de Gondolin publicada por Editorial Planeta tiene 326 páginas en tapa dura. Apareció el 5 de marzo de 2019, en castellano, como parte de Biblioteca Tolkien.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Los Hijos de Húrin: Ilustrado por Alan Lee (Biblioteca J. R. R. Tolkien) comparte con La Caída de Gondolin la autoría de Tolkien y el trabajo gráfico de Alan Lee. La diferencia narrativa está en el asunto anunciado por cada título: los Hijos de Húrin en uno y la caída de Gondolin en el otro, que también acredita la edición de Christopher Tolkien.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica desde 14 años, con ataque devastador, balrogs, dragones e incontables orcos contra Gondolin. Traición suprema y final terrible marcan tramo delicado en 326 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Morgoth desde Angband y Ulmo apoyando en secreto a Noldor enmarcan ciudad bella e invisible. Turgon teme descubrimiento mientras Tuor, primo de Túrin, cumple planes divinos y madura en Gondolin.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Christopher Tolkien extrae historia entretejida y muestra evolución del Gran Relato en palabras de su padre. Ilustraciones de Alan Lee, traducción de Luis Domènech y tapa dura, blanda o Kindle.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Hijos de Húrin comparte Primera Edad, Morgoth y cubierta de colección ilustrada por Lee. La Caída de Gondolin añade edición de Christopher, Ulmo emergiendo del mar y traición contra ciudad escondida.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788445006498"
@@ -47,6 +50,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e429470a7c42003",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "0b0b7513989a424c",
+  "origen": "meta-web"
 }

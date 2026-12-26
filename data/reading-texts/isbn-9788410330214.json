@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de cómic de Las Tortugas Ninja que siguen El último ronin II - Reevolución, con Kevin Eastman y Tom Waltz entre los autores. El título lo identifica como el n.º 2 de 5, así que presupone haber leído la entrega anterior. Quien empiece desde cero con estos personajes tendrá aquí una continuación, no un arranque.",
+      "texto": "Segunda entrega de Las Tortugas Ninja: El último ronin para lectores que siguen el relevo en Nueva York. Con 48 páginas en tapa blanda, el equipo de Kevin Eastman y Tom Waltz arma una grapa breve. Conviene a quienes ya conocen el peso de la nueva guardia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, edición de ECC Ediciones, con 48 páginas. Es un número breve, de lectura rápida, que se guarda junto a las demás entregas de la serie de 5. No consta tapa dura ni Kindle, así que quien coleccione en rígido o lea en pantalla no tiene esa opción aquí.",
+      "modulo": "encaje_documentado",
+      "texto": "Casey Marie y la camada reciente asumen la custodia de la ciudad mientras una ofensiva amenaza con desatar el terror. El conflicto mide la inexperiencia frente a un golpe coordinado. ECC Ediciones lo edita en grapa de 48 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Teenage Mutant Ninja Turtles: El último ronin - Día de entrenamiento, de Kevin Eastman y Tom Waltz, entre otros. Comparten universo y parte del equipo; este es el n.º 2 de 5 de Reevolución.",
+      "texto": "Con Teenage Mutant Ninja Turtles: El Último Ronin comparte la ciudad asediada y el pulso sombrío, pero aquí el relevo ya está en marcha en lugar de mostrar el ocaso inicial. Frente a Teenage Mutant Ninja Turtles: El último ronin - Día de entrenamiento, pasa del fogueo previo al choque abierto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388484001"
+        "isbn-9791388484186",
+        "isbn-9791388484001",
+        "isbn-9791388484384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99e4cbae98436d48",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "70b06503b7827b91",
+  "origen": "gemini-web"
 }

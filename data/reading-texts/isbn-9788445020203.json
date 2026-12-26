@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien quiera conocer la novela capital de Ursula K. Le Guin en ciencia ficción tiene 336 páginas en tapa dura, blanda o Kindle. Su condición de clásico transformador del género es el argumento central de esta presentación escueta.",
+      "texto": "Desde los 14 años, resulta idónea para lectores de ciencia ficción especulativa que buscan diplomacia y ética antes que batallas. Ursula K. Le Guin, traducida por Francisco Abelenda, despliega 336 páginas en el Ciclo de Hainish.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "traduccion",
         "numero_paginas",
-        "formatos_disponibles"
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 14 años, plantea un encuentro intercultural en un clima hostil y una arquitectura social poco familiar. Exige paciencia con el ritmo pausado y los dilemas políticos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un enviado exterior debe negociar en el Ciclo de Hainish con normas de confianza y lealtad distintas a las suyas. El conflicto nace de la traducción mutua entre culturas distantes.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El lugar del comienzo es una fábula sobre el tránsito a la madurez, con un umbral hacia otro mundo. La mano izquierda de la oscuridad se presenta, en cambio, como novela capital y clásico que transformó la ciencia ficción.",
+      "texto": "Frente a Las llaves del aire, cambia el cuento breve por una novela unitaria de largo aliento. Se distancia de El libro de los gatos al prescindir del registro poético y misceláneo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445022023"
+        "isbn-9788445021989",
+        "isbn-9791388306297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "584987feb598d022",
-  "origen": "meta-web"
+  "fuente_hash": "9cc2128fa9b39c77",
+  "origen": "gemini-web"
 }

@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere leer Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello sin enfrentarse al castellano original. El trabajo de Andrés Trapiello y Miguel de Cervantes y sus 1040 páginas piden lector con tiempo y hábito de clásico largo. No encaja con quien busque una edición abreviada o el texto cervantino sin intervención.",
+      "texto": "Con el texto completo vertido al español vigente en 1040 páginas, orienta a quienes desean leer la novela cervantina sin frenos sintácticos del siglo XVII. Andrés Trapiello firma la traducción al castellano actual.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda. Con 1040 páginas pesa y ocupa, pero permite subrayar y volver atrás sin depender de batería. Es la opción que hay para regalo y biblioteca personal en esta edición de Editorial Planeta.",
+      "modulo": "encaje_documentado",
+      "texto": "Mantiene la arquitectura de la obra original buscando fluidez sostenida para lectores contemporáneos. Marca el nº 6 en Clásicos de acción y aventura el 26 de diciembre de 2026.",
       "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Presentada en rústica de 12,5 por 19 centímetros y 643 gramos, reúne la versión íntegra de Trapiello con el prólogo citado de Mario Vargas Llosa. Disponible también en Kindle y audiolibro.",
+      "evidencias": [
+        "edicion",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del mismo catálogo comparte autor con Ayer no más (Contemporánea), de Andrés Trapiello, que es narrativa actual y no versión de un clásico. Frente a Don Quijote de la Mancha (Clásicos ilustrados), de Miguel de Cervantes, este volumen prioriza el castellano actual íntegro de Andrés Trapiello y Miguel de Cervantes en 1040 páginas.",
+      "texto": "Ayer no más cambia la reescritura clásica por una novela de memoria sobre la Guerra Civil del mismo autor. La gran sultana doña Catalina de Oviedo desplaza el universo cervantino hacia el teatro ambientado en Constantinopla.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788423347148",
-        "isbn-9788423353385",
-        "isbn-9791387752385"
+        "isbn-9788496428546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb49913a9a2e74a2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e76a39f2d1b51487",
+  "origen": "gemini-web"
 }

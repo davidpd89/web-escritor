@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orlando furioso (Clásica), de Ludovico Ariosto, encaja con lectores de poesía, fantasía y aventuras dispuestos a leer 1120 páginas por sesiones. No encaja con quien busca una lectura corta, narrativa actual o una novela para terminar en un fin de semana. Exige constancia y un sitio cómodo para apoyar el volumen.",
+      "texto": "La tradición caballeresca del Renacimiento italiano atraerá a lectores interesados en los grandes poemas épicos europeos. Ludovico Ariosto incorpora a esa herencia medieval una sensibilidad vinculada al humanismo y a la recuperación de los ideales clásicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, pero sus 1120 páginas lo convierten en un libro de casa más que de transporte diario. La cubierta flexible aligera el conjunto frente a una edición rígida, aunque el lomo sufre si se abre del todo. Conviene leerlo apoyado, marcar el avance y evitar llevarlo suelto en la mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "El encuentro entre la cultura clásica y el imaginario caballeresco define la naturaleza literaria del poema. Con 1120 páginas, Orlando furioso supone una lectura extensa que permite aproximarse a la dimensión épica de la literatura renacentista.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
         "titulo"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "José María Micó Juan firma la traducción al español de este poema de Ludovico Ariosto. Su aportación permite abordar en castellano una composición perteneciente a la tradición literaria italiana del Renacimiento, en un volumen publicado por Austral Editorial.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Orlando enamorado, Orlando furioso (El Bosque Viejo) porque reúne a Ludovico Ariosto con Matteo Maria Boiardo. Se diferencia de Odisea: Ediciones icónicas en autoría, aquí Ludovico Ariosto frente a Homero.",
+      "texto": "Orlando enamorado, Orlando furioso permite situar el poema de Ariosto junto a la obra caballeresca de Matteo Maria Boiardo dentro del Renacimiento italiano. Odisea ofrece otro acercamiento a la tradición épica, desde la aventura clásica que antecede al universo literario renacentista.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791399188578",
-        "isbn-9788491058762"
+        "isbn-9791399188578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8d9b5a51342b238",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ced559544434a689",
+  "origen": "chatgpt-web"
 }

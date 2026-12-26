@@ -4,18 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de manga shonen detectivesco siguen a Conan en el volumen 21, de 384 páginas. Hay amenazas contra Fujieda, un asesinato en cámaras de vigilancia y la sombra de Vermouth.",
+      "texto": "Volumen 21 de la serie para jóvenes aficionados al misterio policial que siguen los enigmas de Gosho Aoyama. Reúne amenazas contra el señor Fujieda, un crimen en un pase privado y el acecho de Vermouth.",
       "evidencias": [
+        "autores",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 384 páginas y 468 gramos en rústica, este tomo ofrece un bloque largo para lectores desde 9 años. Su mancha compacta admite seguir pistas entre cámaras de vigilancia y persecuciones sin perder el hilo.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detective Conan nº 22 (Manga Shonen) continúa con el asesinato del señor Dejima y cintas de Akemi. Este volumen 21 presenta a Vermouth y deja a Haibara con gripe ante los Hombres de Negro.",
+      "texto": "Hace pareja directa con Detective Conan nº 22 en continuidad de reparto y tensión frente a los Hombres de Negro. Este número 21 adelanta el choque entre Yukiko, Conan y Haibara tras el asesinato en casa de un técnico de cine.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491531142",
@@ -26,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c479921b98b0fa67",
-  "origen": "meta-web"
+  "fuente_hash": "772c14554b03456d",
+  "origen": "gemini-web"
 }

@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Andrés Trapiello que buscan historia de Madrid contada en clave personal y literaria. Relato recorre ciudad desde sus inicios hasta hoy en 560 páginas en tapa dura.",
+      "texto": "Como recorrido urbano de largo aliento, conviene a lectores que prefieren la crónica de autor antes que el manual cronológico. Andrés Trapiello traza la evolución de Madrid desde sus comienzos hasta el presente.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Combina memoria personal y mirada de archivo para seguir las transformaciones de la capital en 560 páginas. Alcanza el nº 192 en Biográfico y autoficción el 26 de diciembre de 2026.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fractal abre puerta a Salón de pasos perdidos, veinticuatro tomos de diarios y novela. Madrid se concentra en una ciudad y su historia completa desde inicios hasta hoy.",
+      "texto": "Las armas y las letras acota el foco a la vida literaria durante la Guerra Civil, frente al panorama secular de la villa. Fractal: del Salón de pasos perdidos lleva la escritura hacia el diario y la autoficción prolongada.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788423370603",
         "isbn-9788411487603"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "7206253c1b89e67e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

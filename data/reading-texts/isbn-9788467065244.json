@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una pensión incomunicada por la nieve y huéspedes amenazados atraen a lectores de teatro de misterio cerrado. Giles y Mollie Ralston reciben al sargento Trotter con la noticia de un asesino cercano.",
+      "texto": "La ratonera interesa a lectores de teatro de misterio que disfrutan de tramas con sospechosos reunidos en un espacio cerrado. Agatha Christie sitúa la acción en una pensión incomunicada por la nieve. La advertencia de un asesino entre los huéspedes convierte la convivencia en una situación de desconfianza creciente.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Giles y Mollie Ralston preparan la llegada de los primeros huéspedes a la mansión Monkswell cuando una nevada deja aislado el edificio. El sargento Trotter comunica que las personas alojadas corren peligro por la presencia de un asesino. La obra desarrolla el suspense mediante el encierro y la incertidumbre sobre el culpable.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Guillermo Berdugo y la introducción con propuestas de trabajo de Rosa Solé distinguen esta versión en bolsillo. Acompañan la pieza teatral con más representaciones de la historia para lectura guiada.",
+      "texto": "La ratonera incorpora ilustraciones de Guillermo Berdugo y una introducción de Rosa Solé. La misma responsable aporta propuestas de trabajo sobre la pieza teatral. La traducción es de Miguel Temprano García, y estos materiales acompañan el texto de Agatha Christie en la publicación de Austral Editorial.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion"
+        "traduccion",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Parker Pyne investiga suma doce casos de infelicidad con ironía sentimental. Noche eterna advierte contra un sueño hecho realidad, frente a una mansión nevada y huéspedes bajo amenaza.",
+      "texto": "La ratonera y Parker Pyne investiga utilizan enigmas criminales de Agatha Christie con estructuras distintas. La ratonera presenta una amenaza única entre huéspedes aislados y está escrita para representarse; Parker Pyne investiga reúne doce investigaciones protagonizadas por el mismo personaje. Cambian el formato teatral y la sucesión de casos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467085099",
         "isbn-9788408318132"
       ]
     }
@@ -33,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d78b070409b059c3",
-  "origen": "meta-web"
+  "fuente_hash": "c29a8ffa07d18b36",
+  "origen": "copilot-web"
 }

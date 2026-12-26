@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic con humor que ya vienen de los volúmenes anteriores. El título lo identifica como el n.º 03, así que no es el punto de entrada si se quiere seguir el orden.",
+      "texto": "El tercer volumen de Bocchi The Rock interesa a lectores que siguen la trayectoria musical de Goto Hitori. La protagonista es una estudiante de secundaria que aprende guitarra con el objetivo de incorporarse a una banda. Aki Hamazi desarrolla esa aspiración mediante el formato de manga seriado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Ivrea reúne 120 páginas en un tomo manejable para leer en una o dos sesiones y guardar junto a los demás números. En papel cada página del cómic se ve entera, sin ampliar viñetas ni desplazar la imagen en una pantalla pequeña. No consta edición en Kindle para este volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Goto Hitori comienza a estudiar guitarra porque desea formar parte de un grupo musical. La historia utiliza esa meta como motor de una trayectoria adolescente centrada en el aprendizaje artístico. Este tercer tomo continúa el recorrido de la protagonista dentro de una serie dedicada a sus aspiraciones musicales.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bocchi The Rock 02, de Aki Hamazi, por ser el volumen anterior según la numeración del título. Comparten autoría y formato de cómic; cambia el lugar en la secuencia.",
+      "texto": "Bocchi The Rock 04 continúa directamente después de este tercer tomo, mientras Bocchi The Rock 01 presenta el comienzo de la historia de Goto Hitori. Los tres siguen su interés por aprender guitarra y tocar en una banda. La diferencia está en la posición que ocupa cada volumen dentro de la continuidad narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410258907"
+        "isbn-9788410475458",
+        "isbn-9788410213517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "416211ac1ec50e53",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b3f7ecca2b7d9335",
+  "origen": "copilot-web"
 }

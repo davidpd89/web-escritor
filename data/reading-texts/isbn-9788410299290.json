@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan narrativa extensa de Marcel Proust y no encaja con lectores que prefieran relatos breves o tramas ligeras. Sus 648 páginas y su presencia en clásicos y narrativa contemporánea marcan una lectura pausada. Quienes busquen guías prácticas o libros infantiles no encontrarán aquí lo que piden.",
+      "texto": "Segundo volumen, para quien ya intimó con los Swann y Gilberte y sigue a Marcel Proust hacia Balbec. En 648 páginas aparecen Saint-Loup, el barón de Charlus, Elstir y Albertine entre las muchachas en flor del Grand-Hôtel.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el volumen reúne 648 páginas en una edición de Alfaguara pensada para la lectura continuada en casa o en trayectos. El formato Kindle permite llevar la obra completa en un dispositivo ligero y ajustar el tamaño de letra. Si se prioriza el papel tradicional de esta tirada, la edición impresa cumple ese uso.",
+      "modulo": "encaje_documentado",
+      "texto": "Memoria, paso del tiempo y paraísos perdidos se mueven entre comicidad y desgarro propios de la condición humana. El amor por Gilberte produce cataclismos anímicos antes del deslumbrante relato costero de Balbec y sus secundarios.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y ciclo con Por el camino de Swann (En busca del tiempo perdido 1): En busca del tiempo perdido / In Search of Lost Time (Literaturas) y con En busca del tiempo perdido IV: Albertine desaparecida. El tiempo recuperado, ambos de Marcel Proust. La semejanza está en pertenecer al mismo proyecto literario, mientras que la diferencia radica en el tramo del ciclo que ocupa cada entrega.",
+      "texto": "Por el camino de Swann abre la saga con infancia del narrador, digresiones y Charles Swann en la primera entrega. A la sombra de las muchachas en flor continúa hacia Gilberte y Balbec, volumen premiado con el Goncourt en 1919.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466360999",
-        "isbn-9788411782920",
         "isbn-9788420479224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be474b9eb7f96e8f",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "31b28508b263a2eb",
+  "origen": "meta-web"
 }

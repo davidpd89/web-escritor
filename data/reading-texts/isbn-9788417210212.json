@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños de 4 y 5 años, Daniel el bombero enseña a pasar de las mayúsculas a la letra de imprenta. Es el primer libro de una colección de nueve niveles progresivos de lectura. Cada página repite un texto rimado en ambos tipos de letra mientras presenta las actividades cotidianas de Daniel como bombero.",
+      "texto": "De 4 a 5 años, abre una colección escalonada para quienes dan sus primeros pasos en la lectura con texto rimado. Maria Grau i Saló muestra el oficio cotidiano de Daniel con ilustraciones de Eva Janàriz.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "autores",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Daniel, El Bombero comparte protagonista y nivel inicial, pero pertenece a una colección bilingüe de español e inglés. Valiente continúa esa serie con una historia sobre un perro que busca hogar. Daniel el bombero trabaja específicamente el cambio entre mayúsculas y letra de imprenta mediante el mismo texto rimado en dos presentaciones.",
+      "modulo": "edad_y_formato",
+      "texto": "En 24 páginas y 91 gramos, cada lámina repite el mismo texto en imprenta arriba y en mayúsculas abajo. Alcanza el nº 6 en Libros infantiles de vehículos de ficción el 26 de diciembre de 2026.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Daniel, El Bombero / Libro Bilingüe Español-Inglés Para ... 1 retoma al mismo protagonista, pero añade el cruce bilingüe. Valiente / Brave conserva el nivel inicial de la autora con otro personaje.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387948573",
-        "isbn-9791387948566"
+        "isbn-9791387948566",
+        "isbn-9791387948573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bf588000e559178a",
-  "origen": "copilot-web"
+  "fuente_hash": "e1d2fc9673f1e341",
+  "origen": "gemini-web"
 }

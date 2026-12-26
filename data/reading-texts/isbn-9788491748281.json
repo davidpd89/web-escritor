@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores infantiles de Capitán Tsubasa que llegan al tomo 11 de 21, ya en la final. Nankatsu y Meiwa se juegan la cima juvenil de Japón, con Tsubasa, Misaki y Wakabayashi lesionados.",
+      "texto": "Desde 8 años, el volumen 11 de 21 conviene a quien viene siguiendo la serie y quiere entrar en la final Nankatsu-Meiwa. Son 336 páginas de Yoichi Takahashi con ataques en ambas áreas y el marcador abierto antes de las lesiones.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ocho años en adelante leen 336 páginas en tapa blanda y Kindle, formato manga de 12,8 por 18 cm. Ataques en ambas áreas y lesiones de Tsubasa, Misaki y Wakabayashi tensan la final.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitán Tsubasa nº 12/21 continúa esa misma final entre Nankatsu y Meiwa por la cima juvenil. El tomo 11 deja al Nankatsu por delante en el marcador, pero en aprieto por las lesiones.",
+      "texto": "Capitán Tsubasa nº 12/21 sigue justo después, cuando uno de los dos equipos juveniles quedará en la cima de Japón. Capitán Tsubasa nº 08/21 retrocede tres tomos a los legendarios magos del balón, útil para recuperar el camino previo.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788411403030"
+        "isbn-9788411403030",
+        "isbn-9788491748250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "43646ebe3d48aba7",
+  "fuente_hash": "901045bad1e31cea",
   "origen": "meta-web"
 }

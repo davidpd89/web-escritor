@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La amistad femenina y la recuperación de la autonomía personal son los principales intereses de lectura de esta novela. Amelia afronta la viudedad después de una vida condicionada por su marido, mientras que Laura intenta compaginar sus responsabilidades profesionales y familiares con sus propias necesidades.",
+      "texto": "El primer libro de Siete agujas de coser interesa a lectores de novelas corales sobre amistad y reconstrucción personal. Lucía Chacón reúne a siete mujeres en una academia de costura del Madrid de 1991. Sus diferencias de edad y circunstancias permiten explorar vínculos, pérdidas y aspiraciones mediante historias entrelazadas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ambientada en Madrid en 1991, la novela construye una historia coral alrededor de una academia de costura. Julia quiere convertir en profesión la afición que heredó de su madre, y las experiencias de sus alumnas introducen conflictos familiares, sentimentales y generacionales.",
+      "texto": "Julia desea crear una academia donde compartir el oficio aprendido de su madre, mientras Amelia intenta recuperar autonomía tras enviudar. Las demás alumnas llegan con conflictos relacionados con la familia, el trabajo y la identidad personal. La costura funciona como actividad compartida que permite establecer relaciones y revelar experiencias ocultas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La firma de Lucía Chacón distingue esta edición especial publicada por Penguin Bolsillo. El volumen tiene 560 páginas, encuadernación en tapa dura y fecha de publicación del 11 de marzo de 2027.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El mismo relato forma parte de Trilogía Siete agujas de coser: (edición estuche con: Siete agujas de coser | Los días que cosemos juntas | El atelier de la calle Lagasca) (Best Seller | Ficción). Ambas opciones permiten comenzar la historia de la academia de costura, pero el estuche reúne también las novelas posteriores, mientras que este volumen contiene la entrega inicial firmada.",
+      "modulo": "esta_edicion",
+      "texto": "La firma de Lucía Chacón caracteriza esta presentación especial del primer volumen de Siete agujas de coser. La edición se ofrece en tapa dura y contiene 560 páginas. Reúne la historia ambientada en Madrid en 1991, centrada en las mujeres que coinciden en la academia de Julia.",
       "evidencias": [
         "titulo",
+        "edicion",
+        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trilogía Siete agujas de coser: (edición estuche con: Siete agujas de coser | Los días que cosemos juntas | El atelier de la calle Lagasca) reúne los tres libros de Lucía Chacón. Siete agujas de coser presenta el inicio de las relaciones entre siete mujeres que coinciden en una academia de costura del Madrid de 1991. El estuche permite seguir toda la serie, mientras que este volumen se concentra en su comienzo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387652739"
@@ -44,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "9199b802ef0f79ba",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

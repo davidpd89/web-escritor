@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuento con sonidos para bebés define el público y el recurso a la vez, con vehículos y animales favoritos. Es el número 3 de Cuentos con sonidos, de Editorial el Pirata, en solo 16 páginas.",
+      "texto": "Pensado especialmente para niños de 1 a 3 años que empiezan a reconocer vehículos y sus sonidos. Las rimas, los animales acompañantes y las onomatopeyas permiten incorporar vocabulario mientras participan en una experiencia de descubrimiento visual y auditivo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Interactuar con los animales favoritos mientras suenan los vehículos es el uso declarado en el subtítulo. El cuento con sonidos para bebés se recorre en 16 páginas de libro de cartón.",
+      "texto": "Durante la lectura compartida, el adulto puede nombrar cada vehículo y animar al niño a identificar su sonido y reproducirlo. Las imágenes muestran diferentes entornos y animales, mientras que el juego final propone practicar las onomatopeyas aprendidas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos con sonidos numera como 3 este cuento de vehículos para bebés, editado por Editorial el Pirata como libro de cartón de 16 páginas. Consta en tapa dura desde el 3 de septiembre de 2025, sin tapa blanda ni formato digital.",
+      "modulo": "edad_y_formato",
+      "texto": "El cuento sonoro tiene 16 páginas, encuadernación en tapa dura y una cubierta con relieves y efectos visuales. Su propuesta se concentra en la etapa de 1 a 3 años, con textos rimados y actividades de imitación auditiva.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Sonido de la Naturaleza comparte la exploración infantil mediante estímulos auditivos y texturas, pero se centra en el entorno natural. ¡Buenas noches, coches! mantiene el interés por los vehículos y lo traslada a una historia relacionada con el momento de dormir.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387948184",
+        "isbn-9788448874049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca965b8ea9a3e8a8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c0bd7ac8887a639",
+  "origen": "chatgpt-web"
 }

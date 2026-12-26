@@ -4,42 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que cocinan en compañía y conocen a Roald Dahl. No encaja con quien busca solo leer relatos, porque el título anuncia 38 recetas para hacer juntos y tiene 144 páginas.",
+      "texto": "De 9 a 12 años, convoca a lectores que disfrutan cocinando guiños disparatados de Roald Dahl. Reúne 38 preparaciones inspiradas en sus cuentos, traducidas por Mariola Cortés-Cros. Alfaguara lo publica en tapa dura y Kindle.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las riquísimas recetas repulsivas de Roald Dahl: ¡38 recetas deliciosas para hacer juntos! solo consta en tapa dura de Alfaguara, con 144 páginas de cocina infantil. La tapa dura se apoya mejor en la encimera, se consulta mientras se cocina en compañía y sirve como regalo. No constan Kindle ni audiolibro, así que las 38 recetas se siguen en papel.",
+      "modulo": "esta_edicion",
+      "texto": "Volumen ilustrado a todo color en tapa dura con traducción de Mariola Cortés-Cros y 144 páginas. Alfaguara ofrece también versión Kindle para consultar recetas en pantalla. Reúne 38 propuestas vinculadas a títulos como Charlie y la fábrica de chocolate.",
       "evidencias": [
-        "titulo",
+        "edicion",
+        "traduccion",
+        "numero_paginas",
         "editorial",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Nueve a doce años encuadra un recetario de 19.71 × 1.68 × 26.64 cm y 748 g. Sus 144 páginas admiten manchas y consulta en encimera con mayor comodidad que el formato digital. Equilibra lámina y paso a paso.",
+      "evidencias": [
+        "edad_recomendada",
+        "medidas_y_peso",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cuentos completos, de Roald Dahl, porque ambos llevan el nombre del autor y se dirigen a lectores que ya lo conocen. La diferencia es el uso: este título anuncia 38 recetas para hacer juntos en 144 páginas, mientras Cuentos completos anuncia cuentos para leer. Frente a Juan y la habichuela mágica, también de Roald Dahl, aquí manda la cocina compartida y no un cuento concreto.",
+      "texto": "Frente a ¿Dónde está Matilda?, centrado en la observación visual, aquí la participación pasa por mezclar ingredientes. Se separa de La terrible señorita Trunchbull por proponer taller gastronómico en vez de relatos de villanos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388277030",
-        "isbn-9788420425290"
+        "isbn-9791388277719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb66330357afbe8e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "04f7022cac6a8be1",
+  "origen": "gemini-web"
 }

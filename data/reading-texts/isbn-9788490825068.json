@@ -4,49 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a investigadores, estudiantes y lectores interesados en la documentación histórica de los monasterios medievales. Su carácter de colección documental y sus 584 páginas responden a una necesidad de consulta especializada, distinta de la divulgación histórica general.",
+      "texto": "Dirigido a investigadores que trabajan con fuentes primarias sobre el señorío de Ayala y el archivo de Quejana. Agurtzane Paz Moro reúne en 584 páginas textos desde 1332 hasta la carta ejecutoria de 1525.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra reúne documentación histórica del monasterio de San Juan de Quejana, en Álava, correspondiente al periodo comprendido entre 1332 y 1525. Agurtzane Paz Moro aborda la historia de esta institución religiosa mediante una recopilación de documentos.",
-      "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de la Universidad del País Vasco contiene 584 páginas. Por su extensión y naturaleza documental, el soporte impreso permite marcar pasajes, incorporar anotaciones y consultar distintos documentos durante el estudio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El monasterio de Barría: Historia y documentos (1232-1524): 7 (Inéditos de Historia) comparte autoría y enfoque documental, pero estudia otra institución monástica. San Juan de Quejana, un monasterio familiar de dominicas en el valle alavés de A: Sus vínculos con el linaje de Ayala: 75 (Historia Medieval y Moderna) aborda el mismo monasterio desde sus relaciones familiares, frente a la recopilación documental de este volumen.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Prioriza el corpus documental, la descripción archivística y el estudio de manuscritos tempranos custodiados por las religiosas. Frente al ensayo narrativo, ofrece material de consulta para cotejar litigios como el del conde de Salvatierra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte método de edición documental con El monasterio de Barría, centrado en religiosas cistercienses entre 1232 y 1524. Colección documental del monasterio de San Juan de Quejana acota el corpus a los fondos de Quejana.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788498607932",
-        "isbn-9788490826393"
+        "isbn-9788498607932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b470794f8fc6c19",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "300f0c9dea69c09c",
+  "origen": "gemini-web"
 }

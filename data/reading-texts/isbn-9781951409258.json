@@ -1,47 +1,39 @@
 {
   "id": "isbn-9781951409258",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frank Alejandro Cuesta plantea Yo es Otro como libro de poesía publicado el 2024-03-18. Sus 76 páginas concentran esa identidad desdoblada que anuncia el título, en un volumen poético breve y no en una antología extensa.",
+      "texto": "Interesa a lectores de poesía breve del yo dividido y la soledad nocturna. Frank Alejandro Cuesta inicia cada noche un poema nuevo al pretender dormir, pero no lo termina porque el otro que quiso ser lo abandona, y se abandonan mutuamente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bluebird Editions publica Yo es Otro en tapa blanda, sin Kindle ni audiolibro recogidos. Son 76 páginas en castellano en esa presentación del 2024-03-18, la única opción citada para este poemario.",
+      "modulo": "encaje_documentado",
+      "texto": "Ojos dorados que no caben en un poema de Borges ni de Rimbaud, criatura más sola del mundo y poemas inacabados sostienen 76 páginas. Luis Yuseff presenta a un poeta que nace frente a un poema que se crea, sin resolver quién abandona a quién.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poses, de Norge Luis Labrada, comparte brevedad titular con Yo es Otro, pero desplaza el foco desde la identidad hacia las poses. Frank Alejandro Cuesta formula un yo que es otro en 76 páginas de poesía; Norge Luis Labrada deja el centro en esa única palabra, Poses.",
+      "texto": "Éxodo y otros poemas, de 1983, presenta al poeta rebelde con dobles existenciales y metafísicos. Ereignis transita entre visible e invisible y cotidiano y sagrado, frente a este yo que es otro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781951409340"
+        "isbn-9788419132796",
+        "isbn-9788412085457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a74a2b68319269c",
+  "encargo": 2,
+  "fuente_hash": "3c2ee92ef85b19e5",
   "origen": "meta-web"
 }

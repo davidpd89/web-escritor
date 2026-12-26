@@ -4,44 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arterial: 105, de María José Galé Moyano, pertenece a la narrativa contemporánea. El título introduce una referencia arterial como elemento identificador de la obra y añade la numeración 105. Candaya publica esta edición en castellano para lectores interesados en ficción literaria contemporánea.",
+      "texto": "Novela fragmentaria de 176 páginas en tapa blanda, dirigida a lectores de ficción urbana que busquen escenas breves sobre el duelo. María José Galé Moyano debuta en Candaya con el recorrido de Django y Florencia.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
         "autores",
-        "categorias",
         "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Arterial: 105 cuenta con 176 páginas y encuadernación en tapa blanda. Candaya publica esta edición de María José Galé Moyano en castellano, con fecha editorial de 2025-10-06. El volumen conserva la identificación 105 junto al título.",
+      "modulo": "encaje_documentado",
+      "texto": "Un trayecto nocturno en un Kadett rojo conecta la pérdida familiar de Django con el hallazgo que altera la exposición de Florencia. La estructura en estampas prioriza el detalle vulnerable sobre la trama lineal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A pesar de todo, yo, de María Macarena Clavería Mayoral, permite comparar Arterial: 105 con otra obra cuyo título remite a una dimensión personal. La diferencia está en la imagen utilizada: María Macarena Clavería Mayoral destaca la afirmación del yo, mientras que María José Galé Moyano recurre al término arterial. Arterial pertenece a la narrativa contemporánea.",
+      "texto": "A diferencia de Mamá está dormida, centrada en el vínculo directo tras una revelación materna, aquí el duelo se cruza con un itinerario nocturno coral. Se aparta de Días salvajes por su mirada lírica y fragmentaria frente al accidente juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388508554"
+        "isbn-9788408314134",
+        "isbn-9788408287322"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88797c9fd9029bee",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "fefc27749ec60c68",
+  "origen": "gemini-web"
 }

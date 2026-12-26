@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en personajes de la historia, en un volumen de 96 páginas. Quien busque una biografía adulta extensa encontrará aquí un planteamiento más breve y escolar.",
+      "texto": "Interesa a lectores de 8 a 12 años que conocen personajes históricos por sus vidas. Carla Nieto Martinez reúne reyes, exploradores, artistas, inventores y científicos en 96 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Libsa es solo en tapa dura, útil para un libro infantil de historia que se abre y se cierra a menudo. Con 96 páginas, Protagonistas de la Historia: 3 (Personajes Extraordinarios) no resulta pesado pese a la cubierta rígida. Funciona como ejemplar para casa, colegio o regalo, siempre en papel.",
+      "modulo": "edad_y_formato",
+      "texto": "Niños de 8 a 12 años tienen 96 páginas en tapa dura de gran formato, 24 por 30 cm y 726 g, para leer por personajes y mirar las ilustraciones de Hannah Wood. Reyes, exploradores, conquistadores, artistas, inventores y científicos permiten entrar por una vida cada vez sin seguir un hilo único.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Mujeres con historia: 1 (Personajes Extraordinarios) en la misma línea de personajes y en la autoría de Carla Nieto Martinez. Se diferencia de Enciclopedia de las Cosas Asombrosas: 2 (Pregunta al Profesor) porque se centra en protagonistas históricos.",
+      "texto": "Mujeres con historia centra las biografías en protagonistas que estudiaron y trabajaron contra las ideas de su sociedad. Piratas sigue en cambio a bucaneros y corsarios entre realidad y ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466216128",
-        "isbn-9788466237215"
+        "isbn-9788466216128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cc7ed7830841f24",
+  "encargo": 2,
+  "fuente_hash": "6d53b0da0dfab9da",
   "origen": "meta-web"
 }

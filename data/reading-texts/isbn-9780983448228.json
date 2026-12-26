@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere relatos breves de Miriam Mejía en castellano y prefiere lecturas de 110 páginas. Encaja con lector de narrativa contemporánea que busca textos introspectivos; no encaja con quien quiere novela larga.",
+      "texto": "Aficionados al cuento breve con desplazamientos oníricos y trasfondo migratorio hallarán 110 páginas en Guapane. Miriam Mejía reúne dieciocho relatos en un volumen ligero de 172 gramos y 15.19 por 22.91 centímetros. Es su segundo libro de cuentos, apto para leer por piezas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "editorial",
+        "medidas_y_peso",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda de Guapane, con 110 páginas en castellano. El tamaño corto permite leer De fantasmas interiores y otras complejidades de Miriam Mejía en una tarde y guardarlo en una estantería pequeña. Al no existir Kindle, el papel es la forma de conservar el texto de 2014-02-06.",
+      "modulo": "encaje_documentado",
+      "texto": "Entrelaza dificultades socioeconómicas de inmigrantes con imágenes de vigilia, ensueño y pesadilla, desplazando lugares y figuras. En 110 páginas y tapa blanda, la estructura de dieciocho relatos facilita entrar y salir sin perder el tono. Funciona como un mosaico de memoria y fricción material.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crisalida comparte autora, Miriam Mejía, con De fantasmas interiores y otras complejidades. Ambos son de la misma autora en castellano en tapa blanda, uno en la línea de relatos y el otro con título propio.",
+      "texto": "Se acerca a Crisalida en la sensibilidad ante la desigualdad y el desarraigo, aunque aquel enfoca la subordinación femenina. De fantasmas interiores intensifica el salto entre memoria y sueño.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781105638220"
@@ -40,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6422a711a1f0c048",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5472c154c47ee9cc",
+  "origen": "gemini-web"
 }

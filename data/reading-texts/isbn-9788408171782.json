@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee historia de Roma en castellano con enfoque en vida cotidiana. Pierre Grimal firma El amor en la Roma antigua (Contemporánea), de 352 páginas en tapa blanda. No es novela ni cómic, sino ensayo histórico.",
+      "texto": "Quien se interesa por la vida íntima en Roma tiene aquí un ensayo de Pierre Grimal sobre amor y matrimonio. Pasa de lo sagrado a la institución a partir del siglo i.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Austral Editorial, con 352 páginas, facilita la lectura seguida y el transporte. Es un formato habitual para ensayo histórico en castellano. El tamaño permite consulta cómoda sin el peso de la tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "César, Cleopatra y Marco Antonio muestran el amor mezclado con la alta política romana. Mesalina y Nerón sirven para ejemplificar su papel en la decadencia del imperio, según Grimal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se emparenta directamente con Historia de Roma (Contemporánea), de Pierre Grimal, del mismo autor y colección Contemporánea, aunque aquel recorre la historia general y este se centra en el amor. También con La civilización romana: Vida, costumbres, leyes, artes (Contemporánea), de Pierre Grimal, que comparte autor y mirada a costumbres.",
+      "texto": "La civilización romana amplía el foco a leyes, artes y costumbres de todo el sistema romano. Historia de Roma resume la trayectoria general, mientras este volumen se queda en amor, sexo y matrimonio.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408170341",
-        "isbn-9788408216629"
+        "isbn-9788408216629",
+        "isbn-9788408170341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e85162fcd9a8a302",
+  "encargo": 2,
+  "fuente_hash": "165c483b6612fd87",
   "origen": "meta-web"
 }

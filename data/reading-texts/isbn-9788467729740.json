@@ -4,35 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blancanieves da nombre a este libro infantil de Olga M. Yuste, clasificado en Fantasía e Infantil y juvenil. Susaeta Ediciones lo publica en castellano dentro de su línea Susaeta - Blancanieves. Quien busque Fantasía para público infantil encuentra aquí ese encuadre editorial concreto, sin nivel de lectura indicado en el título.",
+      "texto": "Desde los 7 años, Blancanieves interesa a lectores infantiles de cuentos con conflictos familiares y elementos fantásticos. La protagonista escapa de su madrastra y encuentra protección en el hogar de unos enanitos. Olga M. Yuste presenta una historia donde la amistad y la acogida preceden al desenlace romántico.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 7 años y el volumen tiene 48 páginas. Fabiana Attanasio firma las ilustraciones que acompañan la historia de Blancanieves. La extensión permite seguir una narración completa con un conflicto familiar, personajes fantásticos y un desenlace sentimental.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tres formatos figuran para Susaeta - Blancanieves: Tapa dura, Tapa blanda y Audiolibro. La edición de Susaeta Ediciones descrita tiene 48 páginas en tapa dura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La Bella y la Bestia comparte autora, Olga M. Yuste, y editorial, Susaeta Ediciones. Frente a Susaeta - Blancanieves, cambia la protagonista que da título al libro, aunque ambos se sitúan en Fantasía e Infantil y juvenil.",
+      "texto": "La Bella y la Bestia comparte con Blancanieves la estructura de cuento fantástico y la importancia de los vínculos afectivos. En el primero, el conflicto gira alrededor de la apariencia de una criatura monstruosa. Blancanieves desarrolla una huida provocada por la madrastra y una convivencia protectora con los enanitos antes del desenlace amoroso.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467729733"
@@ -41,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16b55b867eb176f5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9608240eba598361",
+  "origen": "copilot-web"
 }

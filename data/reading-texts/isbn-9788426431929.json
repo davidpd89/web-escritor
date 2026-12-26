@@ -4,42 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Austen es el centro de esta biografía literaria firmada por Cristina Oñoro y Ana Jarén. Quien busca acercarse a su figura en formato de cómic y novela gráfica encuentra aquí una vía distinta a la biografía solo en texto.",
+      "texto": "Una biografía ilustrada que encaja con seguidores de Jane Austen y del cómic de no ficción. Cristina Oñoro y Ana Jarén recorren la rectoría de Steventon y la formación de su mirada. Son 160 páginas en tapa dura con texto y dibujo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cristina Oñoro y Ana Jarén plantean el retrato como biografía literaria de Jane Austen. El enfoque combina vida y literatura, y Lumen lo sitúa también junto a la narrativa contemporánea.",
+      "texto": "La lectura doméstica y el teatro familiar aparecen como taller de independencia intelectual. Revisa la etiqueta de conformidad atribuyendo peso crítico a su ironía. El dibujo acompaña la intimidad sin competir con el texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa dura forman el volumen de Lumen publicado el 2025-09-10. Cristina Oñoro y Ana Jarén firman esta biografía literaria de Jane Austen en una única presentación impresa. No figuran tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Almudena. Una biografía: Una biografía / A Biography comparte con Jane el retrato biográfico y la firma de Ana Jarén. Cambia la protagonista, Almudena frente a Jane Austen, y también la coautoría, con Aroa Moreno Durán frente a Cristina Oñoro.",
+      "texto": "Con Almudena. Una biografía comparte el retrato ilustrado de escritora, pero aquí el recorrido gira en torno al 250.º aniversario de Jane Austen. Cambia la memoria contemporánea por una relectura de su trayectoria en Steventon.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426426536"
@@ -48,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a4bafcf2af3c84b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1bd185294bfbd522",
+  "origen": "gemini-web"
 }

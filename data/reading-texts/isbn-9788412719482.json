@@ -1,47 +1,38 @@
 {
   "id": "isbn-9788412719482",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perverso, de Ivan Mourin en Fabula Nova, se clasifica en misterio y thriller y suma 264 páginas. Quien busca ese género en una novela de esa extensión, publicada el 2024-03-07, tiene aquí el título directo que anuncia el tono.",
+      "texto": "Interesa a lectores de thriller violento y asesino serial. Ivan Mourin abre con una niña asesinada en Nochebuena y a Benjamín Bosco, psiquiatra forense, reconociendo patrones que se repiten.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ivan Mourin aparece en Fabula Nova con tres vías para Perverso: tapa blanda de 264 páginas, Kindle y Audiolibro, desde el 2024-03-07. El impreso se identifica como Tapa blanda · Fabula Nova, frente a leerlo en Kindle o escucharlo en Audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "La prensa llama Edward Hyde al asesino metódico cuyos crímenes ganan crueldad. La frontera entre hombre y monstruo, moral y cordura, se examina desde los inicios del serial.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A ciegas: 51 (Noches Negras), de Josh Malerman, comparte el clima de misterio sugerido por Noches Negras. Ivan Mourin resume su propuesta en Perverso, frente al título A ciegas: 51 (Noches Negras) de Josh Malerman.",
+      "texto": "La primera muerte de Lola Han presenta al Hombre de Paja como amenaza que nadie detiene. El mentalista abre serie de Camilla Läckberg y Henrik Fexeus, frente a este forense tras Edward Hyde.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387690458"
+        "isbn-9788408268284",
+        "isbn-9791388137129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a60ad0b1bb55b2a9",
+  "encargo": 2,
+  "fuente_hash": "5373daaffb64fa9d",
   "origen": "meta-web"
 }

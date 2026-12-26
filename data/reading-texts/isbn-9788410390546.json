@@ -4,30 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio en viñetas y con interés por la soledad como tema. Quien busque novela solo en texto encontrará 136 páginas gráficas de Tomeu Riera y Enric Pujadas.",
+      "texto": "Lectores de novela gráfica histórica y crimen real irán a Mallorca en 1940, al barrio obrero de la Soledad. Tomeu Riera dibuja y Enric Pujadas escribe sobre cuatro muertes y la curandera Magdalena Castell.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible y protege bien una novela gráfica de misterio de 136 páginas. Se presta a regalo y a guardarla en estantería sin que las esquinas se doblen con facilidad. Para llevarla en bolso ocupa más y conviene protegerla de golpes.",
+      "modulo": "encaje_documentado",
+      "texto": "Guardia Civil, curandera y cuatro asesinatos plantean si hubo ejecutoras o vengadoras. El caso se lee en una España de miseria y racionamiento, donde las mujeres habían perdido derechos ganados con la república.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte firma con Bienvenidos a C.A.S.A. (Spanish Bombs), de Tomeu Riera, así que sirve para seguir a ese autor en novela gráfica. Las asesinas de la soledad, con Enric Pujadas también en la autoría, anuncia asesinas y soledad desde el título. La diferencia práctica está entre volver a Tomeu Riera o entrar por un misterio de soledad.",
+      "texto": "Bienvenidos a C.A.S.A., también de Tomeu Riera, imagina un lugar donde Celeste tiene todo cubierto. Las asesinas de la soledad parte de un caso real de 1940 y añade recortes de prensa de la época.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388003226"
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff6bb8ac5f298538",
+  "encargo": 2,
+  "fuente_hash": "56499e0df1a7b249",
   "origen": "meta-web"
 }

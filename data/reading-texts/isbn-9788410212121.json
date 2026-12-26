@@ -1,48 +1,38 @@
 {
   "id": "isbn-9788410212121",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca, de Lucía Melz, pertenece a la poesía y se presenta como un volumen de 58 páginas. Su título utiliza una negación absoluta como referencia expresiva, un punto de partida para lectores adultos interesados en la escritura poética. La obra está publicada por La Consentida Editorial.",
+      "texto": "Las miradas a distancia y la imposibilidad de contener el amor articulan este poemario de Lucía Melz. Interesa a lectores de poesía sentimental centrada en la pérdida y la persistencia del vínculo afectivo. La autora utiliza la imagen de los ojos para expresar lo que permanece cuando la cercanía entre dos personas desaparece.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nunca cuenta con una edición en tapa blanda de La Consentida Editorial. El poemario de Lucía Melz contiene 58 páginas en castellano y lleva fecha de publicación del 2024-09-30. Esta es la encuadernación recogida para el título.",
+      "modulo": "encaje_documentado",
+      "texto": "El amor aparece como una experiencia que supera la capacidad de expresarlo o conservarlo. Los poemas recurren a las miradas para representar una relación marcada por la distancia. La tensión emocional procede del contraste entre la intensidad de lo sentido y la separación que permanece después.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aquello de lo que nunca pudimos hablar, de José Luis Alcaraz Díaz, permite comparar Nunca con otra obra cuyo título gira alrededor de una negación. La diferencia expresiva está en que Lucía Melz utiliza una sola palabra absoluta, mientras que el título de José Luis Alcaraz Díaz introduce una imposibilidad de comunicación. Nunca está clasificada como poesía.",
+      "texto": "Contemplando el día también dedica parte de sus poemas a las relaciones amorosas, aunque incorpora paisajes, recuerdos y otros asuntos. Nunca concentra su expresión en el amor desbordado y las miradas que sobreviven a la distancia. Batir las alas comparte la intensidad emocional, pero orienta su recorrido hacia la transformación personal y la liberación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781329858305"
+        "isbn-9788410051751",
+        "isbn-9788410212039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21cf0d7812f0e375",
+  "encargo": 2,
+  "fuente_hash": "f93254e86ca2c25c",
   "origen": "copilot-web"
 }

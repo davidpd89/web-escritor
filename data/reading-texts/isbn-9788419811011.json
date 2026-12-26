@@ -4,28 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que siguen a Alex Paknadel, Guillaume Singelin, Matthew Rosenberg, Emma Vieceli, Danny Lore y Mirka Andolfo y quieren una historia de vampiros en el universo DC. No encaja con quien busque una novela sin imágenes, porque DC contra vampiros: Guerra a tumba abierta es una novela gráfica de 208 páginas.",
+      "texto": "Héroes escondidos bajo tierra buscan lectores de superhéroes contra vampiros. John Constantine lidera a Mary Marvel y Deathstroke en una misión posiblemente suicida contra un líder no muerto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 208 páginas, resistente para la relectura y para guardar el álbum en la colección. La tapa dura protege bien las páginas ilustradas y hace el volumen cómodo de apoyar en la mesa.",
+      "modulo": "encaje_documentado",
+      "texto": "El imperio vampírico se extiende por la Tierra y los humanos resisten desde debajo de la superficie. Eliminar a uno de sus principales líderes exige salir del escondite con un grupo heterogéneo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Creepshow: ¡¡¡Narraciones escalofriantes y perturbadoras!!!, de Jeremy Adams, Rachel Pinnelas, Alex Paknadel, este libro de Alex Paknadel y otros autores desarrolla una guerra contra vampiros con personajes DC, mientras el otro reúne narraciones escalofriantes. Ambos comparten terror dibujado y autoría de Alex Paknadel, pero uno sigue una trama continua y el otro, relatos.",
+      "texto": "Creepshow ofrece narraciones escalofriantes presentadas por el Creep en piezas separadas. DC contra vampiros sostiene una sola misión de guerra con Constantine, Mary Marvel y Deathstroke.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387953362"
@@ -34,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97725e8fc8ec6fe9",
+  "encargo": 2,
+  "fuente_hash": "475f503cae248026",
   "origen": "meta-web"
 }

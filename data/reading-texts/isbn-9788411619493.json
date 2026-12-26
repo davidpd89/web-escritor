@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volar como un pájaro (Manga Josei), de Keiko Nishi, pertenece al manga josei y está clasificado como cómic y novela gráfica. Su título utiliza la imagen del vuelo de un pájaro, mientras que la clasificación editorial también lo relaciona con la narrativa juvenil. El volumen tiene 218 páginas y su identificación como josei lo sitúa en el ámbito del manga para adultos.",
+      "texto": "Las historias independientes de Keiko Nishi interesan a lectores de manga josei desde los 14 años. El volumen alterna conflictos realistas, como la huida de un reformatorio o la vocación de un dibujante, con elementos fantásticos. La variedad de protagonistas permite acercarse a distintas formas de conflicto personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Volar como un pájaro (Manga Josei) cuenta con una edición de Planeta Cómic en tapa blanda. El volumen de Keiko Nishi contiene 218 páginas en castellano y lleva fecha editorial del 2025-07-16. Es la presentación recogida para esta obra gráfica.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, esta antología combina situaciones de conflicto personal con episodios fantásticos. La fuga de un menor de un reformatorio y las dificultades de un aspirante a mangaka introducen asuntos relacionados con la libertad y el fracaso. También aparecen extraterrestres y una figura inspirada en Ícaro.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La huida, la vocación artística y los encuentros extraordinarios articulan las historias de esta antología. Keiko Nishi presenta personajes enfrentados a decisiones personales, desde un joven que abandona un reformatorio hasta un estudiante relacionado con un Ícaro contemporáneo. El volumen alterna situaciones cotidianas y elementos de fantasía.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historias cortas Ai Yazawa nº 01 ¡Sé como el viento!: 1 (Manga Josei) comparte con Volar como un pájaro (Manga Josei) su pertenencia al manga josei y el uso de imágenes relacionadas con el movimiento en sus títulos. La diferencia está en la estructura anunciada: Ai Yazawa presenta historias cortas identificadas mediante una numeración, mientras que Keiko Nishi publica Volar como un pájaro como un volumen de 218 páginas.",
+      "texto": "Historias cortas Ai Yazawa nº 01 ¡Sé como el viento comparte con Volar como un pájaro el formato de manga compuesto por relatos breves. La antología de Keiko Nishi incorpora situaciones tan distintas como una fuga, una familia extraterrestre y un Ícaro moderno. Ambas permiten leer historias independientes dentro del manga josei.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387920371"
+        "isbn-9791387920371",
+        "isbn-9791388102202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d07445085c88ea4",
+  "encargo": 2,
+  "fuente_hash": "6e693837efbff7b4",
   "origen": "copilot-web"
 }

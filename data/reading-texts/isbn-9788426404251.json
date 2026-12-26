@@ -4,39 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de narrativa extensa, porque Jennifer Zeynab Joukhadar firma un volumen de 448 páginas. Quien busque una novela corta o infantil encontrará aquí una lectura juvenil más larga.",
+      "texto": "Entre los 12 y los 17 años, esta novela de 448 páginas enlaza el éxodo de Nour desde Homs con la ruta de Rawiya nueve siglos antes. Jennifer Zeynab Joukhadar cuenta con traducción de Noemí Sobregués Arias.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa dura, con 448 páginas de narrativa juvenil de Jennifer Zeynab Joukhadar. La cubierta rígida ayuda a conservar un volumen largo y a prestarlo sin que se doblen las esquinas. Para llevarlo a diario en la mochila pesa más que una edición flexible o digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Dirigida a lectores de 12 a 17 años, incorpora bombardeos, duelo paterno y desplazamiento por siete países. La alternancia temporal amortigua el golpe sin ocultar el desarraigo.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El contrapunto entre la cartógrafa moderna y la viajera medieval convierte el mapa en hilo de memoria, con el nº 9 en Novelas juveniles sobre el islamismo el 26 de diciembre de 2026. El conflicto gira en torno a hallar un refugio.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editada en tapa dura por Lumen, traslada al español la novela con la traducción de Noemí Sobregués Arias. También se ofrece en rústica y formato digital.",
+      "evidencias": [
+        "edicion",
+        "traduccion",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, este título anuncia un mapa de sal y estrellas y otra autoría. Las deudas del chamán, de Boris Gorjón, se diferencia también por autor y por el asunto que sugiere su título.",
+      "texto": "La cicatriz dorada comparte el interés por la memoria de las heridas, pero adopta el testimonio vivencial en lugar de la ficción doble. Cuento de Navidad se aleja del exilio contemporáneo hacia la fábula decimonónica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789709614619",
-        "isbn-9788408234401"
+        "isbn-9788419507594",
+        "isbn-9791388414145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f1d3a9bf0865e02",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "157900947c43de68",
+  "origen": "gemini-web"
 }

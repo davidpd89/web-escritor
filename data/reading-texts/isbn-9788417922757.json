@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores jóvenes que siguen a Martina D'Antiochia y buscan un diario ilustrado de 144 páginas. No encaja con quien espere una novela extensa o un ensayo, porque se incluye en biografías y memorias y tiene tono de diario.",
+      "texto": "Cuaderno participativo de Martina D'Antiochia para niños desde 7 años que disfrutan anotando fantasías y temores antes de dormir. Alterna breves explicaciones sobre los sueños con páginas en blanco. Sirve más como soporte creativo que como lectura corrida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura, con 144 páginas en edición de Montena. La tapa dura protege el interior de Diario de sueños (Jóvenes lectores) ante el uso frecuente y la mochila, y encaja con un diario de 144 páginas pensado para lectura y relectura.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 144 páginas en tapa dura, la propuesta encaja a partir de 7 años cuando ya existe soltura para escribir frases propias. El espacio reservado a notas marca un uso gradual y personal.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "titulo",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), este Diario de sueños (Jóvenes lectores) comparte público joven pero es diario personal de Martina D'Antiochia y no recopilación de casos. Uno propone resolver, el otro recoge sueños.",
+      "texto": "Con Calendario de Greg 2019 comparte el atractivo del registro cotidiano y el guiño juvenil, pero aquí manda la introspección nocturna sobre el humor de viñeta. Frente a El fútbol - Guía para superfans, cambia el dato deportivo por la escritura libre.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419982919"
+        "isbn-9788427214668",
+        "isbn-9781806070275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7eca8d01490e4309",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f802c0e13f548c4c",
+  "origen": "gemini-web"
 }

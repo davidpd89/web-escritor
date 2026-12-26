@@ -4,27 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años: interesa a primeros lectores que siguen a Rita Bumbum en su cuarta entrega. Míriam Tirado cuenta su fiesta de nueve años, el miedo a que falte Eva y los celos de Nil y Mía.",
+      "texto": "Desde los 7 años, ¡Rita Bumbum cumple años! es la cuarta aventura de una serie de primeras lecturas. Rita prepara su primera fiesta con compañeros de clase y teme que sus invitados no acudan. Los celos de Nil y Mía introducen situaciones familiares reconocibles, tratadas con humor y sensibilidad.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "La edad indicada parte de 7 años, en el tramo de 6 a 8 años de ficción y humor. Sus 128 páginas llevan ilustraciones a todo color y texto sencillo de primeras lecturas realistas.",
-      "evidencias": [
-        "edad_recomendada",
-        "genero_amazon",
-        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La cuarta entrega de Rita Bumbum está recomendada a partir de los 7 años y tiene 128 páginas. El texto sencillo y las ilustraciones a color de NaomiKado acompañan una historia sobre la celebración de un cumpleaños. Su formato facilita que los niños sigan las preocupaciones de Rita mientras consolidan la lectura autónoma.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Rita Bumbum 3 - Rita Bumbum se va de campamento: ¿Dónde nos hemos metido? (Primeras lecturas) saca a Rita de campamento. La cuarta entrega comparte serie y edad, pero cambia aventura exterior por fiesta de cumpleaños y celos.",
+      "texto": "Rita Bumbum se va de campamento y ¡Rita Bumbum cumple años! presentan situaciones cotidianas que despiertan inseguridad en la protagonista. La tercera aventura aborda su primera noche fuera de casa con la nueva clase; la cuarta se centra en una fiesta y el miedo al rechazo. Ambas combinan humor, amistad y pequeños conflictos familiares.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -38,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a0060526c0de4660",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

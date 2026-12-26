@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere las siete partes de Marcel Proust reunidas y no ir comprando tomo a tomo durante años. Más de tres mil páginas siguen a Odette, Charles Swann, Charlus, muchachas en flor de Balbec y duquesa de Guermantes.",
+      "texto": "Lectores adultos dispuestos a más de tres mil páginas tienen las siete partes de Marcel Proust en estuche. Odette, Charles Swann, el barón de Charlus y la duquesa de Guermantes rodean al narrador y su memoria.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Novela río de memoria que revive un mundo desaparecido de la belle époque desde el narrador. Psicologías, situaciones e impulsos se multiplican hasta parecer contener la humanidad entera, más allá del balneario y los salones.",
+      "texto": "La memoria del narrador revive la belle époque desaparecida entre Balbec, muchachas en flor y salones de Guermantes. Psicologías, situaciones e impulsos se multiplican a lo largo de una novela río en siete partes.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Estuche Debolsillo para conmemorar el centenario de la muerte de Marcel Proust, con traducción de Carlos Manzano realizada en la década del 2000. Reúne las siete partes, desde Por la parte de Swann hasta El tiempo recobrado.",
+      "texto": "Carlos Manzano firma una traducción reciente realizada a lo largo de la década del 2000. El estuche conmemora el centenario de la muerte de Marcel Proust y reúne desde Por la parte de Swann hasta El tiempo recobrado.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por el camino de Swann abre la saga en un solo volumen sobre memoria y paraísos perdidos. A la sombra de las muchachas en flor continúa como segunda parte, frente a este estuche con las siete y traducción de Carlos Manzano.",
       "evidencias": [
         "sinopsis_editorial",
-        "editorial",
-        "autores",
         "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410299290",
+        "isbn-9788420479224"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: repite otro bloque",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8451a0ac704f45a2",

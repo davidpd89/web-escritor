@@ -4,44 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Bastien Vives y busca Amistad estrecha (Sin coleccion) como cómic y novela gráfica de 132 páginas con presencia de Romance. Quien no quiera ese cruce o evite la edición en tapa blanda de Diabolo Ediciones encontrará menos afinidad.",
+      "texto": "Tercer título de la trilogía no oficial sobre el enamoramiento en 132 páginas, para lectores de romance contenido. Bastien Vives plantea el acercamiento entre Francesca y Bruno en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "formato_edicion",
-        "editorial"
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda entre los formatos disponibles, con 132 páginas en castellano editado por Diabolo Ediciones. Ese volumen ligero facilita el transporte y el almacenamiento sin recurrir a otro soporte.",
+      "modulo": "encaje_documentado",
+      "texto": "Paseos, cafés y silencios miden la frontera inestable entre amistad y deseo en la tercera entrega de la trilogía no oficial. La relación de Francesca y Bruno avanza por microgestos y proximidad física antes que por giros narrativos. En 132 páginas de 0.4 × 20 × 20 cm, el interés reside en el matiz emocional.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y sello con En mis ojos (Sin coleccion), también de Bastien Vives en Diabolo Ediciones. Ambos se mueven en cómic y novela gráfica y mantienen una extensión contenida frente a El gusto del cloro (Sin coleccion), que en el catálogo aparece con planteamiento distinto.",
+      "texto": "Frente a El gusto del cloro, traslada la tensión afectiva de la piscina a los encuentros cotidianos entre dos personajes. Con Los melones de la ira cambia el grotesco institucional por una observación íntima del vínculo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788493742263",
-        "isbn-9788493676483"
+        "isbn-9788493676483",
+        "isbn-9788415153450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3740f1df84e2e3f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c3509ecc182d3d78",
+  "origen": "gemini-web"
 }

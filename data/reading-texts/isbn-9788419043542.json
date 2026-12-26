@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Petites Luxures aparece como autor y en el propio título de El libro de las primeras veces. Petites Luxures (ARTE). Son 112 páginas dentro de la referencia ARTE de Cinco Tintas.",
+      "texto": "Para adultos que siguen ilustración erótica en redes y buscan testimonios íntimos dibujados. Cincuenta hombres y mujeres cuentan su primera vez, ilustrados por Petites Luxures en 112 páginas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cinco Tintas lo publica en tapa dura, con 112 páginas. No consta otra presentación entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Dónde ocurrió, qué se sintió y qué significó ordenan recuerdos de primeras experiencias sexuales. El enfoque mezcla confesión breve e imagen erótico-poética, sin convertirlo en guía práctica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Artemisia Gentileschi. Una vida en imágenes (ARTE) comparte la marca ARTE, pero organiza su contenido alrededor de Artemisia Gentileschi. Frida Kahlo. Una vida en imágenes (ARTE) hace lo propio con Frida Kahlo, mientras este título se ordena por las primeras veces.",
+      "texto": "Artemisia Gentileschi. Una vida en imágenes recorre una trayectoria artística mediante obras destacadas. El libro de las primeras veces reúne cincuenta testimonios íntimos ilustrados, no una biografía de artista.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387934279",
-        "isbn-9791387934262"
+        "isbn-9791387934279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e800a8ea259fb34",
+  "encargo": 2,
+  "fuente_hash": "1aac9b6d23f053c5",
   "origen": "meta-web"
 }

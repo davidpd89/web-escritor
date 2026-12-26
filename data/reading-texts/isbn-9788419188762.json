@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea y prefiere novelas de 192 páginas. No es la opción de quien busque el enfoque histórico de otros libros de Manuel Ferrand, porque aquí el acento está en la narración.",
+      "texto": "Recuperación para lectores de realismo social y género negro en barrio sevillano de los sesenta. Manuel Ferrand ganó Premio Planeta en 1968 con crítica y transformación social, suspense psicológico y sátira sutil.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de El Paseo Editorial, práctica para leer Con la noche a cuestas (Narrativa) en transporte o guardarlo en un bolso. Sus 192 páginas mantienen el volumen ligero y permiten avanzar en sesiones cortas sin apoyar el libro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Barrio, cambios sociales y suspense psicológico se indican desde 12 años, aunque su fondo adulto se aprecia mejor después. Son 192 páginas de narración psicológica sin truculencia anunciada.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Crítica y transformación social delicada con género negro, realismo social, suspense psicológico y sátira sutil en barrio sevillano. Lo psicológico pesa tanto como intriga en España de los sesenta, con cambios que siguen resultando actuales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición de centenario de Manuel Ferrand con prólogo de Fran G. Matute, que recupera novela del Planeta 1968. Tapa blanda de El Paseo Editorial para volver a voz referente de su generación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Puede ponerse junto a Calles de Sevilla: LA TRILOGÍA SEVILLANA DE MANUEL FERRAND, 1, del mismo Manuel Ferrand. Se diferencian en que Con la noche a cuestas (Narrativa) se presenta como narrativa, mientras el otro título remite a Sevilla.",
+      "texto": "Calles de Sevilla recorre ciudad, barrios y gentes con fotos originales de Alberto Viñals, como paseo literario. Con la noche a cuestas noveliza ese mundo en trama de barrio, suspense psicológico y Premio Planeta 1968.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419188779",
-        "isbn-9788419188809"
+        "isbn-9788419188779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e36d83059d558a12",
+  "encargo": 2,
+  "fuente_hash": "b663c911b33abbb3",
   "origen": "meta-web"
 }

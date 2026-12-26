@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Alfonso Casas en cómic y novela gráfica e ilustración, con interés por relatos sobre amor. No encaja con quien evita el formato ilustrado.",
+      "texto": "Libro ilustrado para quien aprendió en películas y canciones que amar era sufrir y esperar rescate. Alfonso Casas comparte experiencias de rupturas, pasos adelante y vueltas atrás hasta el amor por uno mismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 278 páginas. La tapa dura realza la ilustración y resiste la relectura.",
+      "modulo": "encaje_documentado",
+      "texto": "No ofrece lecciones cerradas, sino camino torcido de relación en relación y noches en vela. El conflicto es desmontar la idea de que alguien vendrá a salvarnos de un peligro difuso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a MonstruosaMente (Random Cómics), también de Alfonso Casas, ambos comparten autor y arte y diseño, pero AMORes se centra en amores y aquel en psicología. Con El final de todos los agostos (Ilustración), comparten autor e ilustración, aunque uno habla de relaciones y el otro de veranos y memoria.",
+      "texto": "MonstruosaMente pone cuerpo a dudas nocturnas y dramas pequeños con humor. AMORes amplía el foco a una educación sentimental completa, de Hollywood y el pop a quererse sin masoquismo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419466419",
         "isbn-9788417247881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b1603feb4a7a568",
+  "encargo": 2,
+  "fuente_hash": "a45ce7c6ff982628",
   "origen": "meta-web"
 }

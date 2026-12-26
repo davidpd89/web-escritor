@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y quiere conocer los poemas sinfónicos de José María Vargas Vila. Con 234 páginas, permite leer unos pocos poemas cada día y volver a ellos, en lugar de seguir una trama continua. No encaja con quien busca una novela del autor, porque aquí el contenido es poesía y no narración.",
+      "texto": "La musicalidad verbal atraerá a lectores de poesía interesados en las posibilidades expresivas del sonido. Vargas Vila utiliza esos recursos para representar las emociones y la agitación de la existencia moderna mediante imágenes de carácter sensorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única edición es la tapa blanda de Legare Street Press, en castellano y publicada el 2023-07-18. Con 234 páginas, el volumen se presta a leer poemas por partes: unos pocos cada día, con pausa entre ellos. El ejemplar físico permite marcar los poemas que se quieren releer sin buscarlos en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Los poemas convierten la experiencia de la modernidad en materia de exploración lírica. El trabajo con los efectos sonoros de las palabras establece una relación entre las imágenes evocadas, las sensaciones y la intensidad emocional de las composiciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y editorial con Ars-verba, de José María Vargas Vila. Archipiélago sonoro: Poemas sinfónicos se diferencia por ser poesía, mientras Ars-verba es un texto de ensayo y arte y diseño.",
+      "texto": "El alma de los lirios ofrece otra aproximación a la producción poética de Vargas Vila. Archipiélago sonoro permite concentrarse específicamente en la dimensión musical de su escritura y en los procedimientos expresivos utilizados para representar la vida moderna.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021255334"
+        "isbn-9781021226839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7bc6000efaba645",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7314b29d1632ebc3",
+  "origen": "chatgpt-web"
 }

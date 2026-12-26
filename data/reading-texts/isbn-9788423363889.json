@@ -4,50 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de novela histórica y de clásicos que quieran leer a Miguel Delibes en una edición con prólogo. No encaja con quien busque una lectura breve, porque son 448 páginas, ni con quien prefiera narrativa infantil o juvenil.",
+      "texto": "Lectores de ficción histórica densa hallan aquí el recorrido de Cipriano Salcedo en 448 páginas. Miguel Delibes sitúa el relato en el Valladolid del siglo XVI. Figura en el puesto 306 en Ficción clásica el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El nacimiento coincidente con las tesis de Lutero en 1517 marca el choque entre comercio, fe y vigilancia. La novela examina lealtades bajo presión. Combina fresco urbano y drama interior.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El hereje: Prólogo de Víctor del Árbol se distingue por ese prólogo señalado en el título. Austral Editorial lo publicó el 2023-09-06 en tapa dura, en castellano y con 448 páginas.",
+      "texto": "Austral Editorial incorpora prólogo de Víctor del Árbol en tapa dura, rústica o Kindle. Sus 448 páginas sostienen una edición de fondo. Acompaña la conmemoración de su trayectoria.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "fecha_publicacion",
         "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa dura, un formato que aguanta mejor la relectura de sus 448 páginas y funciona bien como regalo. Para leer en el móvil o escuchar, esta ficha no ofrece otra alternativa.",
-      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La sombra del ciprés es alargada (Áncora & Delfín), también de Miguel Delibes, presentada como su primera novela. Las ratas (Contemporánea) comparte autoría con Miguel Delibes, pero El hereje: Prólogo de Víctor del Árbol se sitúa en novela histórica y añade ese prólogo.",
+      "texto": "A diferencia de Las ratas, centrada en la supervivencia rural, aquí se despliega una trama urbana y doctrinal. La sombra del ciprés es alargada ahonda en otro duelo formativo. Este volumen amplía el alcance histórico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423371129",
-        "isbn-9788423357222"
+        "isbn-9788423357222",
+        "isbn-9788423371129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1f911d65ea7e744",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "47b58291dbcc453b",
+  "origen": "gemini-web"
 }

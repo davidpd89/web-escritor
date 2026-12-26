@@ -4,15 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La invención de Morel interesa a lectores de ciencia ficción filosófica construida mediante diarios y narradores poco fiables. Adolfo Bioy Casares sitúa a un fugitivo en una isla con un edificio misterioso, donde se enamora de una mujer que permanece indiferente. Las notas de un comentarista cuestionan su relato y añaden incertidumbre sobre lo que realmente sucede.",
+      "texto": "Aficionados a enigmas breves con armazón filosófico encuentran aquí un clásico compacto. Un fugitivo en una isla de 1924 anota su obsesión amorosa mientras notas al pie contradicen su relato.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Con 128 páginas en tapa blanda, Kindle o audiolibro, la novela junta diario íntimo y aparato crítico. El choque entre lo que el narrador cree ver y lo que desmienten las notas sostiene toda la tensión.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La invención de Morel; El gran Serafín incluye esta misma novela junto a otra obra, mientras la edición individual concentra la lectura en el misterio del fugitivo y sus apariciones. Diario de la Guerra del Cerdo también altera una realidad reconocible mediante elementos fantásticos, pero desarrolla una persecución colectiva con resonancias políticas. Aquí predominan el aislamiento y la incertidumbre sobre lo percibido.",
+      "texto": "Con La invención de Morel; El gran Serafín comparte el núcleo de la novela, aunque allí se suma un conjunto de cuentos. Frente a Diario de la Guerra del Cerdo, cambia el encierro especulativo por una sátira política de calle.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8384ac1282f3c206",
-  "origen": "copilot-web"
+  "fuente_hash": "9b3052160d74b432",
+  "origen": "gemini-web"
 }

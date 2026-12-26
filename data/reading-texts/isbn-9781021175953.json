@@ -4,30 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca tres textos de José María Vargas Vila en un solo volumen de 312 páginas. Quien prefiera una novela inédita breve de una sentada puede encontrarlo más extenso de lo que busca.",
+      "texto": "La combinación de amor sobrenatural, ficción histórica y surrealismo interesa a lectores de narrativa breve. El volumen permite alternar una historia sentimental marcada por el misterio con otras dos piezas de distinta naturaleza, sin mantener un único conflicto durante toda la lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Legare Street Press. Con 312 páginas, reúne Aura, ó, las violetas; Emma; Lo irreparable en un volumen físico cómodo para leer en casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Aura, Emma y Lo irreparable constituyen tres unidades narrativas diferenciadas. La primera incorpora elementos sobrenaturales, la segunda parte de un acontecimiento histórico y la última utiliza recursos surrealistas para explorar la existencia y la muerte.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y editorial con Némesis, de José María Vargas Vila. Aura, ó, las violetas; Emma; Lo irreparable se diferencia por reunir tres títulos en un solo volumen, mientras Némesis presenta una sola novela.",
+      "texto": "La reflexión sobre la existencia y la muerte encuentra un punto de contacto con Némesis, centrada en el destino y la venganza. Aura, ó, las violetas; Emma; Lo irreparable distribuye sus inquietudes entre historias independientes, con registros que incluyen lo sobrenatural y lo histórico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021217745"
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c04049860c8d248",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1ded20bf4d381f11",
+  "origen": "chatgpt-web"
 }

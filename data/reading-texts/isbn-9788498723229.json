@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chicago Stars 4 identifica la posición de Apenas un sueño (Chicago Stars 4) (Best Seller | Ficción) dentro de la serie, según su título. La novela de Susan Elizabeth Phillips pertenece al romance y tiene 432 páginas, por lo que permite reconocer tanto su continuidad con Chicago Stars como su extensión antes de elegirla.",
+      "texto": "Adecuado para seguidores de romance contemporáneo con heridas previas: la serie Chicago Stars reúne aquí a Rachel Stone y Gabe Bonner tras el duelo. Susan Elizabeth Phillips desarrolla el choque en 432 páginas.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo publicó Apenas un sueño (Chicago Stars 4) (Best Seller | Ficción) en formato de bolsillo, con encuadernación de tapa blanda. Son 432 páginas en castellano, correspondientes a la edición del 11 de noviembre de 2009.",
+      "modulo": "encaje_documentado",
+      "texto": "Una viuda con su hijo y un hombre aislado miden fuerzas en Carolina del Norte, con traducción de María José Losada Rey y Rufina Moreno Ceballos. Penguin Bolsillo lo edita en 340 gramos en tapa blanda y bolsillo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "traduccion",
         "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Heaven, Texas (Chicago Stars 2) (Best Seller | Ficción) es la comparación más directa para Apenas un sueño (Chicago Stars 4) (Best Seller | Ficción): ambas pertenecen a Chicago Stars y están firmadas por Susan Elizabeth Phillips. Sus títulos las identifican como las entregas 2 y 4, respectivamente, una diferencia relevante para situarlas dentro de la serie.",
+      "texto": "Heaven, Texas comparte la firma de Susan Elizabeth Phillips y el universo de la serie, pero gira hacia un rodaje con un futbolista. Mi pecado favorito mantiene el romance adulto con un tono más ligero.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498722949"
+        "isbn-9788498722949",
+        "isbn-9788419498274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f22d48a75fa024ec",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bb2425b1a94e9062",
+  "origen": "gemini-web"
 }

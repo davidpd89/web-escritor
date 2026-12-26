@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un cómic europeo de Antonio Altarriba y KEKO de misterio y thriller. No encaja con quien quiere un primer cómic muy breve para iniciar lectura, porque consta de 136 páginas y es tapa dura.",
+      "texto": "Después de Yo, asesino, los lectores de la serie encontrarán un thriller psicológico centrado en la industria farmacéutica. La historia de Ángel Molinos cuestiona la utilización comercial de los diagnósticos mentales mediante una conspiración relacionada con su entorno laboral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Norma Editorial de Yo, loco (Comic europeo) de Antonio Altarriba y KEKO protege 136 páginas en castellano dentro de misterio y thriller y cómic y novela gráfica. Al ser el único formato disponible de 2019, resiste relectura y préstamo manteniendo el dibujo sin combas ni marcas.",
+      "modulo": "encaje_documentado",
+      "texto": "Otrament y la farmacéutica Pfizin constituyen el entramado empresarial alrededor del cual se desarrolla el misterio. La desaparición de un trabajador dispuesto a denunciar irregularidades agrava los conflictos personales de Ángel y sitúa la paranoia en el centro de la narración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Yo, Mentiroso (COMIC EUROPEO), también de Antonio Altarriba y KEKO, este es Yo, loco con la misma línea de cómic europeo. Con El perdón y la furia (Comic europeo) comparte autores y género de misterio y thriller en cómic, pero cambia título y planteamiento.",
+      "texto": "Yo, Mentiroso prolonga el interés por los conflictos institucionales mediante un misterio que comienza con el asesinato de dirigentes políticos. Yo, loco sitúa las amenazas dentro de una empresa farmacéutica y concede especial importancia al pasado traumático de su protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467948868",
         "isbn-9788467943863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce76f60b31cbe093",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4f5da2da1d19a770",
+  "origen": "chatgpt-web"
 }

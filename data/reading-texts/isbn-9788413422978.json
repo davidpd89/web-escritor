@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "From Hell Edición a color (novela gráfica) (Biblioteca Alan Moore) se dirige a lectores adultos interesados en el misterio narrado mediante viñetas. Sus 584 páginas y su presentación como novela gráfica la alejan de quienes buscan una novela convencional en prosa o una lectura ilustrada breve.",
+      "texto": "La versión restaurada y coloreada de From Hell interesa a lectores desde los 16 años de cómic histórico y terror. Alan Moore y Eddie Campbell presentan una interpretación de los asesinatos atribuidos a Jack el Destripador. La historia combina investigación, conspiración y una representación inquietante de Londres.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 584 páginas de From Hell Edición a color (novela gráfica) (Biblioteca Alan Moore) en un volumen físico publicado por Planeta Cómic. Esta edición permite consultar las ilustraciones en color sobre papel y resulta adecuada para quien quiere conservar la obra en formato encuadernado.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada desde los 16 años por su tratamiento de asesinatos y violencia sangrienta. Los crímenes relacionados con Jack el Destripador y la atmósfera de conspiración mantienen una tensión constante. La representación gráfica del horror puede resultar especialmente perturbadora.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cinco asesinatos sin resolver constituyen el núcleo de una historia sobre conspiraciones y violencia urbana. La acción se desarrolla en Londres, cerca del comienzo del siglo XX, y utiliza el mito de Jack el Destripador para explorar el miedo colectivo. El color de Eddie Campbell refuerza visualmente la atmósfera de la narración.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "From Hell (nueva edición) (Biblioteca Alan Moore) comparte autores, Alan Moore y Eddie Campbell, y pertenece a la misma obra editorialmente identificada como From Hell. La diferencia explícita de esta edición es su presentación a color; frente a Archivos dc watchmen, también vinculado a Alan Moore, mantiene la autoría conjunta con Eddie Campbell.",
+      "texto": "Archivos dc watchmen también examina críticamente figuras y convenciones del cómic, aunque se centra en los superhéroes. From Hell Edición a color utiliza esa complejidad narrativa para reconstruir un episodio de terror criminal. El gran cuando comparte Londres como escenario y la mezcla de historia con elementos inquietantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411611398",
         "isbn-9791370132880",
+        "isbn-9788419680822",
         "isbn-9791370582005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6c16a103a6a7ba0",
+  "encargo": 2,
+  "fuente_hash": "d07d9e2f878f4f85",
   "origen": "copilot-web"
 }

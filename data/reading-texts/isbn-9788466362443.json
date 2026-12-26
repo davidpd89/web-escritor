@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Barea reúne La forja, La ruta y La llama en un estuche titulado La forja de un rebelde. Penguin Bolsillo lo clasifica en biografías y memorias, y editorialmente también lo vincula a historia, narrativa contemporánea y aventuras. Es un libro de bolsillo en tapa blanda publicado el 2022-05-12.",
+      "texto": "La forja de un rebelde interesa a lectores de memorias noveladas sobre la Guerra Civil española y el exilio. El estuche reúne La forja, La ruta y La llama, las tres partes del relato autobiográfico de Arturo Barea. El recorrido comienza con su infancia en Madrid, continúa con la guerra de Marruecos y culmina con el conflicto iniciado en 1936 y su salida hacia Inglaterra en 1938.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "categorias",
         "sinopsis_editorial",
-        "edicion",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Arturo Barea reconstruye su vida mediante tres etapas ligadas a conflictos históricos españoles. La forja aborda la infancia en Madrid; La ruta incorpora sus experiencias militares en Marruecos; La llama se concentra en la Guerra Civil y el exilio de 1938. La estructura autobiográfica convierte los acontecimientos colectivos en vivencias personales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de Anne Frank (nueva edición escolar) (Contemporánea | Narrativa) se presenta como diario en una edición escolar. La forja de un rebelde se presenta como estuche con La forja, La ruta y La llama de Arturo Barea.",
+      "texto": "La arboleda perdida también utiliza la memoria personal para recorrer la historia española del siglo XX, aunque parte de la experiencia autobiográfica de Rafael Alberti. Caja de alegria sitúa su mirada en el entorno familiar de Federico García Lorca durante 1925. La forja de un rebelde amplía el recorrido desde la infancia hasta la Guerra Civil y el exilio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466378567"
+        "isbn-9791387811754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ed8145882bc0599",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8f0f1e93ed274f9b",
+  "origen": "copilot-web"
 }

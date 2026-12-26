@@ -4,31 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Batman: Detective Comics núm. 12/ 37 reúne a Simon Spurrier, Ram V Ram V, Rafael Albuquerque y Scott Bryan Wilson. El título lo identifica como el n.º 12/ 37 dentro de Detective Comics.",
+      "texto": "Esta entrega de Detective Comics está pensada para seguidores de Batman interesados en sus conflictos sobrenaturales. La lucha contra los Azmer continúa mientras aumenta la influencia demoníaca sobre Gotham y cobran importancia los posibles aliados del protagonista.",
       "evidencias": [
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "ECC Ediciones reúne este número en tapa blanda de 112 páginas, con fecha 2023-11-14. Batman: Detective Comics núm. 12/ 37 se presenta en castellano como entrega numerada, no como tomo en tapa dura. Tampoco constan Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "La amenaza contra las almas de los habitantes de Gotham sitúa al protagonista ante un conflicto que supera la delincuencia convencional. Los descubrimientos de Batman y la participación de sus enemigos habituales introducen nuevas incógnitas dentro del enfrentamiento con los Azmer.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman: Detective Comics núm. 11/ 36 precede en numeración a este 12/ 37 y comparte a Simon Spurrier, Ram V Ram V y Rafael Albuquerque. Batman: Detective Comics núm. 13/ 38 continúa después, ya con Dan Watters entre los autores citados.",
+      "texto": "Batman: Detective Comics núm. 11/ 36 y Batman: Detective Comics núm. 13/ 38 pertenecen al mismo recorrido narrativo de ambientación gótica. Esta entrega intermedia desarrolla específicamente la expansión del dominio demoníaco sobre Gotham y las incógnitas relacionadas con los aliados del héroe.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419811455",
@@ -38,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b1e463c31ee568c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1410f3656916a1dd",
+  "origen": "chatgpt-web"
 }

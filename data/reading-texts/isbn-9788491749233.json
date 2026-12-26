@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una bruja presentada como la última da título a este cómic infantil juvenil de Conor McCreery y V.V. Glass. Planeta Cómic lo publica dentro de esa línea de lectura gráfica.",
+      "texto": "Lectores de 12 años aficionados a brujas y poderes secretos encontrarán aquí a Saoirse y Brahm. Conor McCreery y V.V. Glass reúnen The Last Witch 1 a 5 en un volumen cerrado de fantasía juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas tiene la versión en tapa blanda de Planeta Cómic. También consta Kindle como alternativa digital.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 12 años se sigue bien la captura de Saoirse y Brahm por la Cailleach. La caza anual de niños del pueblo y la amenaza sobre sus seres queridos pueden inquietar a lectores sensibles al peligro infantil.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Saoirse desafía a su padre para entrar en la torre de la bruja y acaba prisionera con Brahm. Su marca en el hombro y unos poderes ocultos convierten el rescate en una búsqueda de verdad sobre sí misma.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wynd nº 03: Libro 3: El Trono en el Cielo (Cómic infantil juvenil) comparte línea de cómic infantil juvenil. Su título lo identifica como Libro 3, mientras La última bruja se presenta sin numeración de serie.",
+      "texto": "Ichi the Witch comparte un protagonista ligado a la brujería, pero allí la novedad es el primer brujo. Wynd nº 05 amplía el conflicto a humanos, fadas y vampyros al borde de la guerra, frente al pueblo y la torre de Saoirse.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411611565"
+        "isbn-9791388545207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41b60b2785ed2e74",
+  "encargo": 2,
+  "fuente_hash": "091f17e41bb9a285",
   "origen": "meta-web"
 }

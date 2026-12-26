@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una bruja novata y un grimorio definen Manual de la bruja novata: Un grimorio para sacar la magia que hay en ti (No ficción ilustrados), de AIGUADVALENCIA. Está clasificado como juvenil y suma 208 páginas.",
+      "texto": "Jóvenes y adultos desde 16 años atraídos por grimorios ilustrados encuentran aquí 208 páginas de iniciación. AIGUADVALENCIA reúne prácticas cotidianas en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas en tapa blanda o Kindle ofrece Alfaguara para Manual de la bruja novata: Un grimorio para sacar la magia que hay en ti (No ficción ilustrados), de AIGUADVALENCIA. Salió en castellano el 2022-09-22. El impreso conserva la presentación de No ficción ilustrados indicada en el título; el Kindle traslada el grimorio a pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 16 años en adelante y 680 g en papel, el enfoque es recreativo y simbólico antes que litúrgico. No exige experiencia previa, aunque trata la magia como práctica personal de autonomía.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Encantamientos, hechizos y claves diarias articulan un grimorio ilustrado que rehúye el tono maléfico y apuesta por la práctica personal. Alfaguara lo presenta en 16,66 × 1,85 × 25,4 cm, 208 páginas y 680 g como guía de consulta temática desde 16 años.",
+      "evidencias": [
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "editorial",
+        "medidas_y_peso",
+        "numero_paginas",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Palabra de bruja; cómo invocar y cultivar la magia creativa que hay dentro de ti: Crea tu grimorio para invocar y cultivar la magia creativa que hay dentro de ti, de Kate Belew, también propone crear un grimorio. Manual de la bruja novata se dirige en su título a una bruja novata.",
+      "texto": "Junto a Palabra de bruja, comparte la iniciación práctica en rituales, pero adopta un registro más juvenil y divulgativo. Con El libro de la brujería coincide en el catálogo de hechizos, sin el peso enciclopédico.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387852207"
+        "isbn-9780241837832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12e8f7bb2ec67edc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1d2c464bb444f620",
+  "origen": "gemini-web"
 }

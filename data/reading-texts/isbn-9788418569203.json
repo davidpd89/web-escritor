@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sueños pesados, de Alberto Breccia y Norberto Buscaglia, encaja con quien busca un cómic breve de terror en 64 páginas. Quien prefiera narración larga o lectura infantil encontrará aquí un formato y un tono distintos.",
+      "texto": "Las cinco adaptaciones de Alberto Breccia interesan a lectores adultos de cómic de terror literario. El volumen reúne interpretaciones de Papini, Lovecraft, Hearn, Stevenson y Jean Ray realizadas en 1981. Las historias exploran identidades inciertas, robos, encuentros perturbadores y situaciones donde la realidad pierde estabilidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege las 64 páginas y facilita conservar el ejemplar. Esa edición única simplifica la elección: se lee en papel y se guarda como volumen corto.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 18 años son la edad mínima recomendada para estas adaptaciones gráficas de terror psicológico. Un hombre teme ser únicamente la creación de un sueño, mientras otro recuerda un encuentro perturbador con Mr. Hyde. Las historias incluyen amenazas, situaciones extremas y dudas sobre la propia identidad, con una atmósfera que puede inquietar a lectores sensibles al horror.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sueños pesados reúne cinco historias independientes que transforman clásicos literarios en narraciones gráficas. La duda sobre la propia existencia, el tesoro de un anciano y los encuentros con personajes amenazantes permiten explorar distintas formas de inquietud. Breccia interpreta esos materiales mediante su lenguaje visual.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y clima inquietante con El corazón delator y otros relatos extraordinarios de E. A. Poe (CMYK), de Alberto Breccia, aunque aquel se centra en relatos de Poe y este en Sueños pesados. Frente a Informe Sobre Ciegos, de Ernesto Sabato, Alberto Breccia, coincide el dibujo de Breccia y cambia el texto de partida.",
+      "texto": "El corazón delator y otros relatos extraordinarios de E. A. Poe comparte con Sueños pesados la adaptación gráfica de literatura inquietante realizada por Alberto Breccia. El primero reúne cinco relatos de Edgar Allan Poe; el segundo incorpora autores como Lovecraft, Stevenson y Jean Ray. Ambos presentan historias independientes de terror psicológico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417575953",
-        "isbn-9788415163206"
+        "isbn-9788417575953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c071184fd59f36e4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "97c320e18bdb2297",
+  "origen": "copilot-web"
 }

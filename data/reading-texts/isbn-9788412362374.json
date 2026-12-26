@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo firmado por Ander Izagirre Olaizola y Leila Guerriero. En el fondo la forma: 7 (Voces 5W), de 146 páginas, incluido por la editorial en ensayo, no es lectura para quien espere ficción juvenil o cómic de aventuras.",
+      "texto": "Para periodistas y estudiantes que escriben crónica o perfil y cuidan ritmo y tono. Leila Guerriero y Ander Izagirre conversan a larga distancia sobre reportear música, ciclismo, enfermedad y pobreza.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En el fondo la forma: 7 (Voces 5W), de Ander Izagirre Olaizola, Leila Guerriero, está disponible únicamente en tapa blanda en la edición de Revista 5w de 2022-10-05. Con 146 páginas y encuadre en ensayo, el formato permite anotaciones y transporte sin el bulto de la tapa dura. No hay alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "modulo": "esta_edicion",
+      "texto": "Revista 5w lo edita en tapa blanda de 146 páginas, séptimo Voces 5W, con ilustraciones de Cinta Fosch. No es antología de crónicas: es caja de herramientas hablada entre dos autores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "titulo",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lenguaje, ritmo y tono se discuten desde oficios distintos: perfiles y columnas autobiográficas en Guerriero, viajes, deporte y memoria histórica en Izagirre. Derechos humanos aparecen como centro de varios trabajos periodísticos suyos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frutos extraños (edición definitiva) (Hispánica), de Leila Guerriero comparte autora con En el fondo la forma: 7 (Voces 5W). Ambos se sitúan en ensayo, pero el segundo reúne dos firmas, Ander Izagirre Olaizola y Leila Guerriero, y pertenece a la colección Voces 5W, mientras el primero es obra solo de Leila Guerriero.",
+      "texto": "Frutos extraños reúne crónicas de Guerriero en edición ampliada y revisada, para leer resultado acabado. Aquí, en cambio, se escucha cómo se forja la obsesión por reportear antes del texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410496682"
@@ -42,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc44be251ee1ef99",
+  "encargo": 2,
+  "fuente_hash": "4609bdac178725c4",
   "origen": "meta-web"
 }

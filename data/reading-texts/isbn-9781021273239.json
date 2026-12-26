@@ -4,28 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andalucía delimita el Catálogo De Las Aves Observadas En Andalucía de Víctor López Seoane Y Pardo Montenegro. Atiende a quien busca aves observadas en ese territorio, con el alcance geográfico fijado desde el título. Sus 62 páginas lo hacen un catálogo breve y localizado, no una guía general de aves.",
+      "texto": "Naturalistas e interesados en la fauna regional hallan aquí 62 páginas dedicadas a las aves de Andalucía. Víctor López Seoane y Pardo Montenegro reúnen rasgos de especies en tapa blanda de 100 g.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 62 páginas, el volumen de Legare Street Press se ofrece en tapa blanda. No aparece Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nociones de taxidermia se acerca al mundo animal desde la taxidermia, mientras este catálogo registra aves observadas en Andalucía. La Tauromaquia O Arte De Torear...... cambia de animal y de práctica.",
+      "texto": "Frente a Nociones de taxidermia, cambia la conservación anatómica por el inventario de aves en su medio. Con La Tauromaquia O Arte de Torear comparte el interés por la fauna española, pero prescinde del espectáculo taurino.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021215369",
@@ -35,6 +28,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de5a55f4900f63b5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "13c3f51ef6d3e6cd",
+  "origen": "gemini-web"
 }

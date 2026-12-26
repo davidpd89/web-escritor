@@ -3,31 +3,36 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "440 páginas alcanza este volumen en tapa blanda de Legare Street Press. No hay Kindle ni audiolibro entre los formatos disponibles para Obras Literarias De La Señora Doña Gertrudis Gomez De Avellaneda, Coleccion Completa: Novelas Y Leyendas...",
+      "modulo": "para_quien",
+      "texto": "Los lectores que desean conocer la producción literaria de Gertrudis Gómez de Avellaneda disponen de una recopilación de su narrativa. El volumen reúne sus novelas y leyendas, acompañadas de una selección poética que permite explorar otras facetas de su escritura.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La combinación de novelas, leyendas y composiciones poéticas permite recorrer diferentes modalidades de creación literaria. La estructura recopilatoria facilita una aproximación de conjunto a una escritora cuya trayectoria estuvo marcada por el cuestionamiento de las convenciones de su tiempo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alborada: Novela Original propone una novela original única, frente a la colección completa de novelas y leyendas de Gertrudis Gómez de Avellaneda Y Arteaga. Aura, ó, las violetas; Emma; Lo irreparable reúne tres títulos en su portada, con otro reparto de piezas.",
+      "texto": "Poesías de la Señorita Da. Gertrudis Gomez de Avellaneda concentra la lectura en la producción lírica de la escritora. Obras Literarias de la Señora Doña Gertrudis Gomez de Avellaneda amplía el recorrido mediante sus novelas y leyendas, además de incorporar una selección de poemas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021175953",
-        "isbn-9781021259585"
+        "isbn-9781021250537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58cb1ad88fece940",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f21bba0242df1195",
+  "origen": "chatgpt-web"
 }

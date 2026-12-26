@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de aventuras y misterio en formato cómic. No encaja con quien busca novela solo textual, porque Los diarios de Cereza 1 - El zoo petrificado de Joris Chamblain, Aurélie Neyret tiene 96 páginas y es tapa dura de cómic y novela gráfica.",
+      "texto": "Niños de 8 a 10 años empiezan serie con Cereza, escritora en sueño de diez años y medio. Primera investigación con Lina y Érika observa a alguien misterioso hacia corazón del bosque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 96 páginas con ilustración se conservan bien y facilitan el préstamo entre hermanos. En Kindle, Los diarios de Cereza 1 - El zoo petrificado se lleva en tableta para lectura visual sin peso.",
+      "modulo": "edad_y_formato",
+      "texto": "Noventa y seis páginas en tapa dura para 8 a 10 años, aunque serie se anuncia desde 9 años, dan cómic a color con diario. Premio de Angoulême y más de 100.000 lectores marcan inicio accesible.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Forma parte de la misma serie que Los diarios de Cereza 6 - El viaje y el olvido, de Joris Chamblain, y mantiene el equipo con Los diarios de Cereza y Valentín (Cereza y Valentín 1). Los diarios de Cereza 1 - El zoo petrificado presenta el arranque ligado al zoo petrificado dentro del universo de Cereza.",
+      "texto": "Los diarios de Cereza y Valentín comparte secreto con hermano Valentín en aventura posterior. Los diarios de Cereza 6 - El viaje y el olvido avanza serie, frente a primera investigación del zoo petrificado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410489226",
         "isbn-9788420452265",
+        "isbn-9788410489226",
         "isbn-9788419982445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57e0e88856db8a7d",
+  "encargo": 2,
+  "fuente_hash": "252e26150a38495d",
   "origen": "meta-web"
 }

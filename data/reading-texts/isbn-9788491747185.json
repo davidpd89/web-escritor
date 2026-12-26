@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de la miniserie Crazy Zoo que van por el cuarto de cinco tomos. Shiina se acerca a romper la maldición mientras Hana recibe un aviso sobre volver a clase.",
+      "texto": "Lectores desde 9 años en cuarto tomo de Crazy Zoo siguen maldición y clase. Hana recibe mensaje para volver al instituto y Kikuchi le dice algo que la deja helada.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento noventa y dos páginas en tapa blanda de 11,1 por 17,7 centímetros mantienen formato manga manejable. Shiina está cerca de romper maldición, gancho para quien viene de tomos previos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crazy Zoo nº 03/05: 3 es el tomo anterior, con el grupo del zoo como centro y un visitante que lo revuelve. Este cuarto volumen desplaza el peso a Shiina, Hana y Kikuchi, entre la maldición y el regreso a clase.",
+      "texto": "Crazy Zoo nº 03/05 integra a Shishido en grupo y trae visitante del acuario de Ushimi. Shonen Starter Set My Hero Academia nº 1+2+3 abre academia de héroes, frente a este zoo maldito escolar.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491747178"
+        "isbn-9788491747178",
+        "isbn-9788411610308",
+        "isbn-9791388102493",
+        "isbn-9791388100284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fd48809c2add4900",
+  "fuente_hash": "f0b85ec359b5bbb7",
   "origen": "meta-web"
 }

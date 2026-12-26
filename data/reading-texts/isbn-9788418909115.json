@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para lectores infantiles aficionados a los cómics de magia, viajes y situaciones disparatadas. Los errores de Ayu al intentar conceder un deseo desencadenan una aventura colectiva que combina escenarios de inspiración mitológica, conversaciones ágiles y humor visual.",
+      "texto": "Entre los 6 y los 8 años, las meteduras de pata de Ayu introducen una aventura de magia y amistad. La pequeña genia aparece cuando un sultán pide un rival para jugar al shatranj, pero todavía no domina sus poderes. Amina y Ahmed la acompañan en un recorrido por desiertos y palacios para resolver las consecuencias de sus errores.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La primera aventura de Ayu está recomendada de 6 a 8 años y se desarrolla en 168 páginas de cómic a color. Los diálogos breves y las escenas humorísticas acompañan el viaje de tres niños por escenarios de inspiración oriental. El formato gráfico permite seguir las consecuencias de los deseos mágicos mediante acciones y expresiones visuales.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La pequeña genia y el monstruo del valle recupera a Ayu y el entorno palaciego de esta aventura. La partida de shatranj presenta su llegada al mundo del sultán y las dificultades iniciales de su aprendizaje, mientras que la otra historia comienza con la aparición de una viajera desconocida.",
+      "texto": "La pequeña genia y el monstruo del valle continúa las aventuras de Ayu en el palacio del sultán, donde aparece una visitante misteriosa. La partida de shatranj presenta el origen de sus problemas mágicos y su amistad con Amina y Ahmed. La pequeña genia y la noche de las brujas amplía sus viajes y mantiene a Ayu como protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419670427"
+        "isbn-9788419670427",
+        "isbn-9791387927462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f488050997c6d72a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "df14dc72f3042416",
+  "origen": "copilot-web"
 }

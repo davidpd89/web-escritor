@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tercera entrega de la agencia de caimanes: resulta apropiada para lectores habituales del gag policial en 208 páginas. Alfaguara reúne en esta edición la traducción de Mariola Cortés-Cros con la reaparición de Crackerdilo.",
+      "texto": "Tercera entrega de InvestiGators para niños desde 7 años habituados a los casos de Mango y Zas. John Patrick Green plantea el regreso de Crackerdilo en 208 páginas, con un dilema entre salvarse o atrapar al villano.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa blanda o Kindle, 334 g y 208 páginas en 15 × 23 cm configuran un tomo manejable para iniciar en novela gráfica. Editado por Alfaguara con traducción de Mariola Cortés-Cros, su interior en color facilita encadenar chistes cortos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "medidas_y_peso",
         "numero_paginas",
+        "editorial",
         "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con InvestiGators 2 - De cabeza al váter en el humor de alcantarilla y urgencia, aunque aquí el conflicto aprieta con una mutación enemiga. Se separa de InvestiGators 4 - Hormigas contra robots, donde el peso recae en la avería de RoboZas.",
+      "texto": "En diálogo con InvestiGators 4 - Hormigas contra robots, antepone el dilema con Crackerdilo al experimento de RoboZas. Con InvestiGators 1 - Agentes con muchos dientes comparte la pareja protagonista, pero parte de una amenaza ya conocida.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410489455",
         "isbn-9788410489172",
+        "isbn-9788410190139",
         "isbn-9798890988461",
         "isbn-9798890988478"
       ]
@@ -31,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1cd445ebb4906f7f",
+  "fuente_hash": "61c8598743569da0",
   "origen": "gemini-web"
 }

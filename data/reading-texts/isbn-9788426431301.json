@@ -4,46 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tan poca vida (edición especial por el 10º aniversario): Cantos pintados / Sprayed Edges (Narrativa) se dirige a lectores adultos de narrativa contemporánea que buscan una novela de gran extensión. Sus 1008 páginas exigen una dedicación distinta de la que requiere una lectura breve y la alejan de los formatos narrativos cortos.",
+      "texto": "La historia de Jude y sus tres amigos requiere lectores adultos dispuestos a afrontar una novela emocionalmente dura. Tan poca vida sigue durante décadas las relaciones entre Willem, JB, Malcolm y Jude en Nueva York. El trauma infantil, la adicción y la culpa tienen un peso central en una narración extensa.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Lumen conmemora el aniversario indicado en el título e incorpora cantos pintados, identificados también como Sprayed Edges. Publicada el 10 de abril de 2025, presenta Tan poca vida en castellano, con 1008 páginas y encuadernación en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La amistad entre cuatro antiguos universitarios sostiene una historia sobre los límites del afecto ante el sufrimiento. Jude concentra buena parte del conflicto porque las consecuencias de su infancia afectan a sus relaciones posteriores. La novela examina cómo el éxito profesional y la intimidad conviven con heridas que permanecen durante décadas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 1008 páginas y cantos pintados. Su encuadernación rígida y el acabado de los bordes la distinguen como objeto físico, especialmente para conservarla o regalarla; por su extensión, resulta más apropiada para leer apoyada que para transportarla a diario.",
+      "modulo": "esta_edicion",
+      "texto": "El décimo aniversario de Tan poca vida se conmemora con una edición especial de cantos pintados. Lumen mantiene el texto de Hanya Yanagihara en un volumen de tapa dura de 1008 páginas. Su presentación conmemorativa la distingue de las ediciones ordinarias sin modificar la historia de Jude, Willem, JB y Malcolm.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tan poca vida (Narrativa) comparte obra y autora con Tan poca vida (edición especial por el 10º aniversario): Cantos pintados / Sprayed Edges (Narrativa), cuya diferencia explícita está en el carácter conmemorativo y los cantos pintados. Estuche Tan poca vida (Narrativa) ofrece otra presentación identificada como estuche, frente al volumen especial en tapa dura de Lumen.",
+      "texto": "Las gratitudes también examina la importancia de los vínculos personales, pero desarrolla su conflicto alrededor del reconocimiento hacia quienes han ayudado a otros. Tan poca vida extiende esa reflexión durante décadas y la relaciona con traumas persistentes. El estuche Tan poca vida ofrece la misma novela acompañada de material adicional de la autora.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788433980830",
         "isbn-9788426438164",
         "isbn-9788426438171"
       ]
@@ -51,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be413a143acd0833",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e77c77d39af61a50",
+  "origen": "copilot-web"
 }

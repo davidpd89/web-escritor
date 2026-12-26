@@ -1,44 +1,43 @@
 {
   "id": "isbn-9788410330757",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tom King y Tom Taylor firman Coleccionable Joker: Biografía no autorizada vol. 03 de 10: La guerra de bromas y acertijos. El título lo identifica como el vol. 03 de 10 dentro del coleccionable de Joker.",
+      "texto": "El tercer volumen de El origen del Joker interesa a seguidores de Batman y de los conflictos entre sus enemigos. Cierra la guerra entre el Joker y el Acertijo, con Gotham City atrapada entre sus respectivos aliados. También incorpora dos historias de los primeros tiempos del Joker, por lo que combina el desenlace de una confrontación con episodios de su pasado.",
       "evidencias": [
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa dura forman Coleccionable Joker: Biografía no autorizada vol. 03 de 10: La guerra de bromas y acertijos en ECC Ediciones. Su publicación editorial fue el 2 de octubre de 2024, en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "La guerra de bromas y acertijos presenta Gotham City como escenario de una lucha por el poder entre el Joker y el Acertijo. Batman intenta detener la escalada mientras Deadshot y Deathstroke participan en el conflicto. El volumen reúne el cierre de esa guerra y dos relatos anteriores de la trayectoria del Joker, con una estructura que alterna confrontación y pasado.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coleccionable Joker: Biografía no autorizada vol. 02 de 10: El hombre que ríe precede en número a Coleccionable Joker: Biografía no autorizada vol. 03 de 10: La guerra de bromas y acertijos. Comparten coleccionable y a Tom King, con subtítulos distintos.",
+      "texto": "El hombre que ríe comparte con La guerra de bromas y acertijos el interés por los crímenes del Joker en Gotham City. El primero arranca con el hallazgo policial de numerosos cadáveres; el segundo desarrolla una guerra entre villanos que obliga a Batman a intervenir. Ambos pertenecen a El origen del Joker, pero este tercer volumen añade relatos sobre sus comienzos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410330771",
         "isbn-9788410330740",
-        "isbn-9788410330818"
+        "isbn-9788410203723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f86801016d4b1e1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9d3b5ec9ab81b514",
+  "origen": "copilot-web"
 }

@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julia Alvarez firma Yo! (Spanish Language Edition), novela en castellano de Penguin Publishing Group con 416 páginas. Quien busca narrativa contemporánea en español de Julia Alvarez tiene aquí una edición identificada expresamente como Spanish Language Edition.",
+      "texto": "Conecta con lectores de narrativa coral sobre identidad y familia: Yolanda Garcia ve cómo hermanas, padres y parientes responden a su fama en 416 páginas. Julia Alvarez arma el contrapunto desde 18 años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "genero_amazon",
+        "autores",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado desde 18 años, el libro aborda roces íntimos, vida amorosa y reproches familiares sin recurrir a violencia extrema. El desgaste de sentirse expuesta por la escritura exige cierta madurez lectora.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Habia una Vez una Quinceañera: De Niña A Mujer en EEUU comparte autora con Yo! (Spanish Language Edition): en ambos casos consta Julia Alvarez. Cometas en el cielo / The Kite Runner consta de Khaled Hosseini, de modo que cambia la autoría frente a los dos libros de Julia Alvarez.",
+      "modulo": "encaje_documentado",
+      "texto": "Voces cruzadas cuestionan qué queda de la verdad cuando una escritora convierte su entorno en material narrativo. Penguin Publishing Group lo publica en tapa blanda y Kindle con 340 gramos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Habia una Vez una Quinceañera comparte la autora y el pulso bicultural, pero adopta el ensayo antropológico en vez de la réplica familiar. Unos cuantos sueños desplaza el foco hacia vínculos femeninos en otro marco.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9780452289390",
-        "isbn-9786073865692"
+        "isbn-9788466380379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b5b59eeb35f154d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "afd2596928ffdbe4",
+  "origen": "gemini-web"
 }

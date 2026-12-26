@@ -1,46 +1,38 @@
 {
   "id": "isbn-9788412957280",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "100 páginas bastan para El Muñeco Melancólico, de Tamara López Ruiz, clasificado en terror. La brevedad y el muñeco del título definen una lectura corta centrada en ese objeto. Frente a una novela extensa de terror, aquí el compromiso de lectura es de solo 100 páginas.",
+      "texto": "El muñeco Lucky interesa a lectores de terror sobrenatural basado en objetos cotidianos que adquieren una presencia amenazante. Tamara López Ruiz presenta una figura de trapo marcada por la soledad y la tristeza. Su llegada a la vida de Liam transforma un encuentro aparentemente inocente en una experiencia inquietante.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Suseya Ediciones presenta El Muñeco Melancólico en tapa blanda, con 100 páginas y fecha 2025-02-03. Está en castellano y no figura en otro formato. El ISBN 9788412957280 identifica la edición de Tamara López Ruiz.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "isbn13",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Lucky permanece aislado en una tienda hasta que Liam decide llevárselo. El muñeco parece corriente, pero su presencia coincide con cambios perturbadores en el ambiente doméstico. La historia utiliza el contraste entre un juguete infantil y una tristeza que se extiende para construir una atmósfera de terror psicológico y sobrenatural.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El horror acecha y Motel Penumbra anuncian amenaza y un motel desde sus títulos. El Muñeco Melancólico concreta el foco en un muñeco calificado como melancólico, sin motel ni acecho en el nombre. Esa imagen central permite distinguirlo de los títulos de Fran Moreno citados como afines.",
+      "texto": "Charlie, Charlie comparte con El Muñeco Melancólico la transformación de una experiencia aparentemente inofensiva en una amenaza sobrenatural. Andres Carrasco Romero parte de un juego con lápices que abre una presencia antigua; Tamara López Ruiz utiliza un muñeco de trapo cuya llegada altera la tranquilidad de Liam.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399246902",
-        "isbn-9791399038163"
+        "isbn-9791399279610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be8d72d6b770d4be",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e2699c978dca933c",
+  "origen": "copilot-web"
 }

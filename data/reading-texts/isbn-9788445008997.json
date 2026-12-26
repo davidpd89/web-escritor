@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Hobbit Cuaderno de bocetos (Biblioteca J. R. R. Tolkien) está pensado para lectores interesados en la representación visual de El Hobbit y en el trabajo artístico de Alan Lee. Su enfoque pertenece al arte y el diseño, con los bocetos como contenido central, en lugar de presentar la obra como una novela.",
+      "texto": "Seguidores de El Hobbit interesados en ilustración verán dibujos a lápiz y acuarelas de Alan Lee. El cuaderno nace del encargo, sesenta años después de 1937, de una edición especial ilustrada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El cuaderno de bocetos dedicado a El Hobbit tiene 192 páginas en tapa dura. Minotauro publicó esta edición en castellano el 27 de octubre de 2020, dentro de la colección Biblioteca Tolkien.",
+      "modulo": "esta_edicion",
+      "texto": "Minotauro lo publica en tapa dura de 192 páginas dentro de Biblioteca J. R. R. Tolkien. Simon Saito firma la traducción citada y el contenido se centra en el trabajo gráfico de Alan Lee.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "traduccion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lápiz delicado y acuarela muestran cómo Alan Lee construyó su visión de la Tierra Media para El Hobbit. El enfoque es de taller: bocetos previos a la edición especial ilustrada encargada sesenta años después de 1937.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Señor de los Anillos. Cuaderno de bocetos (Biblioteca J. R. R. Tolkien) comparte con el cuaderno dedicado a El Hobbit el trabajo artístico de Alan Lee. Ambos se centran en bocetos vinculados a obras de Tolkien, pero cada volumen toma como referencia un título literario diferente.",
+      "texto": "El Señor de los Anillos. Cuaderno de bocetos aplica la misma mirada de Alan Lee a la obra mayor de Tolkien. Este cuaderno se limita a El Hobbit y a los dibujos surgidos de su edición ilustrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788445005897"
@@ -37,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f669650caa11156",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f0d2bac034ac5cf5",
+  "origen": "meta-web"
 }

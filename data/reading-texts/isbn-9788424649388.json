@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños que quieren pintar y escribir sobre las Navidades, como propone Pinta Y Escribe. Las Navidades: 63, de Anna Canyelles, con 24 páginas en tapa blanda. La editorial la incluye en relatos e infantil, en castellano, con enfoque de ocio. No es para quien busque una novela juvenil extensa o un ensayo.",
+      "texto": "Entre los 4 y los 6 años, Las Navidades interesa a niños que disfrutan coloreando historias sobre fiestas familiares. Daniel y Paula recorren celebraciones como Nochebuena, Nochevieja y Reyes, pero los dibujos han perdido sus colores. La participación del lector consiste en devolverles el color mientras reconoce las tradiciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "idioma",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 24 páginas. El formato ligero facilita su uso sobre mesa con lápices.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 24 páginas de Las Navidades están recomendadas para niños de 4 a 6 años. El cuento combina una historia protagonizada por Daniel y Paula con dibujos para colorear. Aparecen elementos como el belén, el árbol, los villancicos y los dulces navideños, que permiten relacionar la actividad con celebraciones conocidas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mismo concepto que Pinta y escribe los Reyes Magos: 61, de Anna Canyelles, ambos para pintar y escribir. Se diferencia de El ratoncito Pérez: 67, que se centra en una tradición distinta.",
+      "texto": "Pinta y escribe los Reyes Magos comparte con Las Navidades la participación del lector mediante el coloreado de escenas festivas. El primero se concentra en Melchor, Gaspar y Baltasar e incorpora una carta para completar; Las Navidades recorre varias celebraciones, desde Nochebuena hasta Reyes. Ambos combinan cuento y actividad manual.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788424648855",
-        "isbn-9788424637941",
         "isbn-9788424665616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e218440d01ca8384",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6f9d574563dfa857",
+  "origen": "copilot-web"
 }

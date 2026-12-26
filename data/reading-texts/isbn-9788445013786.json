@@ -4,19 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomás Hijo firma este tarot de El Señor de los Anillos para quien busca ese universo en formato de cartas. No es una novela, sino un producto de tarot vinculado a ese título y a la Biblioteca Tolkien.",
+      "texto": "A partir de 14 años, resulta adecuado para aficionados a El Señor de los Anillos que busquen una baraja oficial ilustrada por Tomás Hijo. Con traducción de Simon Saito y 410 g en tapa dura, prioriza el objeto sobre el tratado.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Traslada motivos de las novelas de Tolkien a un sistema adivinatorio pensado para repasar pasado, presente y futuro. El enfoque es ilustrativo y coleccionable, con el aval del trabajo previo del autor en cine.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tarot Tolkien edición especial (Biblioteca J. R. R. Tolkien) es la comparación más directa, también con Tomás Hijo. Tarot La casa del dragón cambia el universo de referencia manteniendo el formato de tarot.",
+      "texto": "A diferencia de Tarot La casa del dragón, ancla la simbología en el canon de Tolkien en vez del drama televisivo. Frente a Tarot Tolkien edición especial, ofrece una variante oficial sin centrarse en el formato conmemorativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788445019771",
@@ -26,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f138aeba4e90827",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1ba4c1adb037ae18",
+  "origen": "gemini-web"
 }

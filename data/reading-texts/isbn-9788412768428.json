@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viaje al centro de la infamia 3º edición se presenta como una obra de Miguel Angel Sosa Machin vinculada a la novela histórica. Su título introduce la infamia como eje temático y esta tercera edición, publicada por Mercurio Editorial, está disponible en castellano y tapa blanda.",
+      "texto": "La recuperación de la memoria de los internos de Tefía interesa a lectores de narrativa histórica centrada en episodios de represión y sufrimiento colectivo. Viaje al centro de la infamia dirige la atención hacia la antigua colonia penitenciaria de Fuerteventura. Su planteamiento prioriza el recuerdo de quienes pasaron por aquella institución frente al entretenimiento de intriga convencional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El relato se articula alrededor de la Colonia Agrícola Penitenciaria de Tefía, en Fuerteventura, y de los hombres que estuvieron recluidos allí. El conflicto central es la recuperación de una experiencia de sufrimiento que ha quedado marginada de la memoria colectiva. La obra plantea una aproximación histórica marcada por la denuncia del olvido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las diez muertes de Francisco franco (Contemporáneos) permite comparar dos títulos vinculados a la narrativa histórica y a sus aspectos más conflictivos. El libro de Martín Garrido identifica expresamente a Francisco franco como figura central, mientras Viaje al centro de la infamia 3º edición, de Miguel Angel Sosa Machin, plantea desde su título una aproximación más amplia a la infamia.",
+      "texto": "El candelabro enterrado también utiliza un relato histórico para reflexionar sobre la memoria y la identidad de una comunidad. Viaje al centro de la infamia se concentra en los hombres recluidos en la colonia penitenciaria de Tefía, mientras la obra de Stefan Zweig recurre a un objeto sagrado como símbolo colectivo. Ambas vinculan pasado y memoria desde conflictos distintos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387811365"
+        "isbn-9788410900400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4e325dfb3dee5a6",
+  "encargo": 2,
+  "fuente_hash": "c109cac9bf2c7890",
   "origen": "copilot-web"
 }

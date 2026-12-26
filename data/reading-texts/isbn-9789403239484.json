@@ -1,40 +1,42 @@
 {
   "id": "isbn-9789403239484",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para niños que quieran resolver juegos sobre el fútbol, como anuncia el título de BALLON, en un volumen de 96 páginas. Esa extensión da para muchas sesiones cortas de actividad, más que para una lectura seguida. No encaja con quien busque un cuento breve para antes de dormir.",
+      "texto": "Niños aficionados al fútbol que buscan retos rápidos hallarán en BALLON un cuaderno de 96 páginas en tapa blanda. Traducido por Aurora Burgués, propone pasatiempos variados sin hilo narrativo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Ballon, manejable para usar sus 96 páginas sobre la mesa, en casa o de viaje. Al ser un libro de juegos, el papel permite escribir, marcar y volver a las actividades. No consta versión para móvil, así que no sustituye a una aplicación de pasatiempos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se resuelve por pruebas sueltas —emparejamientos, cálculos con balones o búsquedas de diferencias— en ratos cortos. Funciona como entretenimiento autónomo para ir completando retos uno a uno.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 100 juegos divertidos- princesas y unicornios, de BALLON, por compartir planteamiento de juegos en el catálogo. Este volumen se diferencia porque el tema es el fútbol, según su título.",
+      "texto": "100 juegos divertidos- princesas y unicornios repite exactamente la mecánica de desafíos, pero cambia el fútbol por otro imaginario. Manualidades con tijeras-los animales (El libro de manualidades para los más pequeños) exige corte y pegado manual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789403239460"
+        "isbn-9789403239460",
+        "isbn-9789403236322"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97ea41c1c94bc778",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0a5b31f7c95ff137",
+  "origen": "gemini-web"
 }

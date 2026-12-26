@@ -1,50 +1,39 @@
 {
   "id": "isbn-9791387807474",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aída Sánchez-Gadeo firma Meandros, un poemario de 88 páginas publicado por Talón de Aquiles el 2025-04-14. Su extensión breve y el título de una sola palabra lo distinguen para quien busca poesía en castellano sin un volumen largo.",
+      "texto": "Los poemas sobre pérdidas, ansiedad y reconciliación con el pasado interesan a lectores de poesía emocional contemporánea. Aída Sánchez-Gadeo reúne experiencias afectivas que abarcan desde las primeras relaciones hasta el desamor. La imagen del río y sus curvas sirve para expresar cómo cambian las personas después de atravesar situaciones difíciles.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Talón de Aquiles lo sacó el 2025-04-14 en castellano, con ISBN 9791387807474. Meandros tiene 88 páginas y encuadernación en tapa blanda. No se registra una versión en Kindle ni en audiolibro de este poemario de Aída Sánchez-Gadeo.",
+      "modulo": "encaje_documentado",
+      "texto": "El recorrido emocional de Meandros relaciona recuerdos personales, vínculos afectivos y experiencias de duelo. La escritura aparece como una forma de procesar el dolor y aceptar decisiones anteriores. Aída Sánchez-Gadeo utiliza el movimiento del agua como metáfora de una evolución que no sigue siempre el camino previsto.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo referente al alma, de Carla Laredo, anuncia el alma como asunto en un título de varias palabras. Meandros, de Aída Sánchez-Gadeo, condensa su presentación en una sola palabra y suma 88 páginas en Talón de Aquiles. La diferencia visible está en ese título breve frente a la referencia explícita al alma.",
+      "texto": "El jardín de la memoria comparte con Meandros el interés por recuperar experiencias emocionales y revisar el pasado. Mercedes Maroto Márquez utiliza los recuerdos para explorar la nostalgia y la aceptación; Aída Sánchez-Gadeo incorpora el duelo, la ansiedad y las relaciones sentimentales mediante la imagen de un río que cambia de curso.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388122132"
+        "isbn-9791387911621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5eaf9e3eec15d2e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6cbef8d34edd10fd",
+  "origen": "copilot-web"
 }

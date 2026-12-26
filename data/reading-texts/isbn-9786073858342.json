@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen a Yung Pueblo y buscan textos breves de crecimiento personal. Sus 240 páginas no forman una novela con trama continua.",
+      "texto": "Compendio de 240 páginas en tapa blanda, Kindle o audiolibro, pensado para lectores de autoayuda meditativa que busquen pautas de calma ante lo incierto. Yung Pueblo publica este título en Penguin Random House Grupo Editorial.",
       "evidencias": [
-        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Cómo amar mejor / How to Love Better, de Yung Pueblo, centrado en amar mejor. También se relaciona con El viaje: Un año para transformar tu vida: 365 reflexiones para cultivar el autoconocimiento y la paz interior (Crecimiento personal), del mismo autor.",
+      "texto": "Frente a El viaje, estructurada como calendario diario de 365 notas, aquí el texto se organiza en orientaciones temáticas. Comparte con Cómo amar mejor el tono pausado, con mayor foco en la autonomía personal.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073870269",
         "isbn-9788425373916",
-        "isbn-9788425376320"
+        "isbn-9788425376320",
+        "isbn-9786073870269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34eb8d55072cc1d8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ee734bb985d86156",
+  "origen": "gemini-web"
 }

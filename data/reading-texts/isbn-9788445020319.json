@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores juveniles de fantasía interesados en Raistlin como aprendiz de mago. Con 512 páginas, no encaja con quien prefiere historias cortas o ajenas a los magos.",
+      "texto": "Desde los 14 años, conviene a lectores de fantasía clásica que abren el primer tomo de cuatro en La forja de un Túnica Negra. Margaret Weis, traducida por Mila López, traza en 512 páginas el ascenso de Raistlin Majere.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Minotauro, así que la decisión no es entre papel y pantalla, sino si se acepta cargar con 512 páginas. Para un lector juvenil que lo lleva en la mochila, la cubierta flexible reduce rigidez, pero el lomo sufrirá si se abre del todo o se presta. En casa, en cambio, permite leer a Raistlin como aprendiz de mago sin depender de un dispositivo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada a partir de 14 años, la trama gira en torno a una elección sombría vinculada al poder mágico y la pérdida del alma. El peso bélico y el tono sombrío de Krynn piden hábito en fantasía extensa.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La designación por la Torre de la Hechicería enfrenta la utilidad del mago en la Guerra de la Lanza con su deriva interior. En tapa blanda y 513 g, funciona como origen de personaje.",
+      "evidencias": [
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es La forja de un Túnica Negra nº 02/02 Raistlin, mago guerrero: 2 (D&D Dragonlance), de Margaret Weis, por autoría y personaje. Frente a ese otro título, aquí Raistlin aparece como aprendiz de mago.",
+      "texto": "Frente a La forja de un Túnica Negra nº 02/02 Raistlin, mago guerrero, se queda en la iniciación antes de la Prueba de Wayreth. Con Cuentos de la Dragonlance nº 06/06 La Guerra de la Lanza comparte ambientación, pero prioriza un arco biográfico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445011386"
+        "isbn-9788445011386",
+        "isbn-9788445011362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ced39da65295db9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0e6032ce0c47fa72",
+  "origen": "gemini-web"
 }

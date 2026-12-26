@@ -1,47 +1,49 @@
 {
   "id": "isbn-9788419283887",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Five Nights at Freddy's | Escalofríos de Fazbear 3 - 1:35 pertenece al terror infantil y juvenil, y el título lo identifica como el n.º 3 de Escalofríos de Fazbear. Scott Cawthon, Elley Cooper y Andrea Waggener firman esta entrega de 272 páginas. Su temática de terror es relevante para valorar la sensibilidad de los lectores más jóvenes.",
+      "texto": "El tercer volumen de Escalofríos de Fazbear reúne tres relatos de terror ambientados en el universo Five Nights at Freddy's. Interesa a lectores juveniles que conocen el videojuego y buscan historias independientes de extensión breve. Los conflictos parten de deseos, objetos y bromas que terminan provocando consecuencias siniestras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 9 años son la edad mínima recomendada para estas tres historias de Five Nights at Freddy's. Los relatos incorporan situaciones sobrenaturales, objetos inquietantes y bromas que desembocan en episodios de terror. La intención de provocar miedo puede resultar intensa para lectores especialmente sensibles a las amenazas y los desenlaces siniestros.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 272 páginas de Five Nights at Freddy's | Escalofríos de Fazbear 3 - 1:35 se presentan en tapa dura. Roca Infantil publica esta edición en castellano, con fecha editorial del 2023-06-15. Es la encuadernación recogida para la entrega firmada por Scott Cawthon, Elley Cooper y Andrea Waggener.",
+      "modulo": "encaje_documentado",
+      "texto": "Tres historias independientes exploran cómo situaciones aparentemente controlables terminan convirtiéndose en amenazas. Un deseo desesperado, un objeto con poderes y una broma que se descontrola sirven de punto de partida. La estructura de relatos permite recorrer distintos rincones del universo FNAF sin seguir una única trama continuada.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Five Nights at Freddy's | Escalofríos de Fazbear 4 - Acércate más es la comparación más directa con Five Nights at Freddy's | Escalofríos de Fazbear 3 - 1:35. Ambas pertenecen a Escalofríos de Fazbear y comparten a Scott Cawthon, Elley Cooper y Andrea Waggener. Sus títulos las identifican como entregas distintas, mientras que Acércate más incorpora también a Kelly Parra entre sus autores.",
+      "texto": "Five Nights at Freddy's | Escalofríos de Fazbear 4 continúa el formato de tres historias de terror dentro del mismo universo, pero presenta otros conflictos. Five Nights At Freddy's. La novela gráfica 1 adapta una historia al cómic. Escalofríos de Fazbear 3 mantiene la narración en prosa y reúne tres episodios independientes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419283207",
-        "isbn-9791387517168"
+        "isbn-9791387517168",
+        "isbn-9788419449733",
+        "isbn-9788419283207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eac2e2e948f030d",
+  "encargo": 2,
+  "fuente_hash": "ab77d522584d5541",
   "origen": "copilot-web"
 }

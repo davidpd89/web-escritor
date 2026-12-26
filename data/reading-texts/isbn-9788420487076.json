@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores en catalán que empiezan Cançó de gel i foc tienen aquí Joc de Trons, primer libro de la serie de George R. R. Martin en Alfaguara. Son 824 páginas en tapa blanda, bolsillo o Kindle, antes de seguir con Xoc de Reis como segundo volumen.",
+      "texto": "Quienes entran en sagas corales de gran aliento tienen aquí el primer tomo en catalán de George R. R. Martin. Mercè Santaularia Campillo y Esther Roig Giménez firman la traducción.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "autores",
-        "editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado desde los 16 años, el volumen alcanza 824 páginas en tapa blanda, bolsillo o Kindle. Su escala épica y dureza de ciclo largo piden paciencia lectora.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Xoc de Reis continúa como segundo volumen de Cançó de gel i foc en catalán. Joc de Trons abre la serie en esa lengua, antes de pasar a la historia Targaryen de Fuego y Sangre en castellano.",
+      "texto": "Con Xoc de Reis comparte el mismo universo y lengua de edición, pero allí avanza el conflicto ya desplegado y aquí se ponen los cimientos. Frente a Estuche Canción de hielo y fuego, es una toma de contacto aislada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788420487083",
-        "isbn-9788466381000"
+        "isbn-9788466393225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "deb725b662990572",
-  "origen": "meta-web"
+  "fuente_hash": "df3f81ab8204f6b0",
+  "origen": "gemini-web"
 }

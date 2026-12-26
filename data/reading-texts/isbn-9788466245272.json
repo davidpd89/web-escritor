@@ -4,32 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Mañeru Cámara abre Mi Mascota Influencer con Mi Perro Influencer: 1 (Mi Mascota Influencer). El título lo identifica como el n.º 1 y centra el interés en un perro influencer, en 128 páginas.",
+      "texto": "Mi Perro Influencer interesa a amantes de los perros que disfrutan de imágenes y comentarios humorísticos sobre sus mascotas. María Mañeru Cámara reúne perros presentados como celebridades y frases dedicadas al universo canino. El tono combina bromas y expresiones de cariño hacia los animales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Mi Mascota Influencer arranca con este volumen en tapa blanda de Libsa, identificado por 9788466245272. María Mañeru Cámara lo deja en 128 páginas en castellano y no añade Kindle ni audiolibro a Mi Perro Influencer: 1 (Mi Mascota Influencer).",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi Gato Influencer: 2 (Mi Mascota Influencer), de María Mañeru Cámara, continúa la misma serie cambiando el perro por el gato. Mi Perro Influencer: 1 (Mi Mascota Influencer) ocupa el primer puesto de Mi Mascota Influencer.",
+      "texto": "Mi Perro Influencer y Mi Gato Influencer comparten una estructura basada en mascotas retratadas con humor y frases breves. El primero se centra en perros y en el afecto que despiertan; el segundo utiliza la supuesta superioridad de los gatos sobre sus dueños como fuente de bromas. Cambia el animal protagonista y el tipo de relación caricaturizada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +24,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0725cd37f1f98703",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "db0ced32282bb31f",
+  "origen": "copilot-web"
 }

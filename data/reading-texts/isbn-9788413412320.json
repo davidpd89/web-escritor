@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fans coleccionistas de One Piece que miran el dibujo de Eiichiro Oda tienen el Color Walk nº 04. No continúa la historia: recopila ilustraciones y portadillas originales a todo color en 108 páginas.",
+      "texto": "La cuarta entrega de One Piece Color Walk está pensada para seguidores interesados en el trabajo gráfico de Eiichiro Oda. Reúne ilustraciones en color y portadillas originales que permiten detenerse en la faceta artística de la serie.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 8 años y el contenido se centra en una recopilación de imágenes del manga. El interés principal para estas edades reside en observar las ilustraciones y las portadillas originales reproducidas en color.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Artbook para hojear por imágenes, no para seguir un arco de Luffy ni resolver un conflicto. El interés está en ver portadillas de la serie reunidas y arte a color del autor.",
+      "texto": "Las ilustraciones constituyen el contenido principal de este volumen de 108 páginas. La recopilación permite recorrer el trabajo artístico de Eiichiro Oda mediante las portadillas originales y otras imágenes en color procedentes de su manga.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 113 cuenta las aventuras de Luffy y su camino para convertirse en Rey de los Piratas en manga narrativo. Color Walk nº 04 cambia esa narración por recopilación de ilustraciones y portadillas originales a todo color.",
+      "texto": "One Piece nº 113 permite seguir las aventuras de Luffy en su camino hacia el título de Rey de los Piratas. One Piece Color Walk ofrece una experiencia complementaria centrada en contemplar las ilustraciones y portadillas originales de la serie reproducidas en color.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791388100215"
@@ -34,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "703e99a31f65770d",
-  "origen": "meta-web"
+  "fuente_hash": "5932c1621ae32b8e",
+  "origen": "chatgpt-web"
 }

@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela gráfica social seguirán a Adela, arquitecta de viviendas de lujo en barrios gentrificados. Su dificultad para acceder a casa digna contrasta con el pasado familiar en Can Valero, en Montjuïc.",
+      "texto": "Interesa a lectores de novela gráfica documental sensibles a la historia urbana de Barcelona y al acceso a la vivienda. Marta Sabaté, con dibujo de Anna-Lina Mattar, suma 148 páginas en tapa blanda y el nº 902 en novelas gráficas de no ficción el 26 de diciembre de 2026.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El rastreo de una palmera trasplantada conecta los recuerdos de Can Valero con la precariedad actual de una arquitecta. Funciona como crónica de archivo y testimonio familiar antes que como ficción de intriga.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Una palmera trasplantada y desaparecida se convierte en pista de memoria y pertenencia. Archivos, bibliotecas y recuerdos unen barraquismo del siglo XX en Barcelona con precariedad habitacional actual.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Donde hay más luz se centra en un librero anticuario y su esposa, que perdió la memoria. La palmera usa también memoria, pero colectiva y urbana, ligada a especulación y derecho a la vivienda.",
+      "texto": "La palmera comparte con Donde hay más luz la memoria como hilo conductor en viñetas, pero ancla el relato en el urbanismo y la gentrificación de Montjuïc. Con Por culpa de una flor difiere al priorizar la investigación histórica sobre la experimentación visual pura.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388003394"
@@ -31,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "ab5911ed07230776",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

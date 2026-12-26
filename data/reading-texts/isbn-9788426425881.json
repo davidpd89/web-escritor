@@ -1,46 +1,38 @@
 {
   "id": "isbn-9788426425881",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectoras que quieren reunir la obra poética de Ana María Moix en un solo volumen de 208 páginas. Clasificada en poesía y editada en tapa blanda, no encaja con quien busque novela o relato lineal.",
+      "texto": "Interesa a lectores de Ana María Moix que quieren su poesía reunida e inédita. El volumen abre con Baladas del Dulce Jim, No time for flowers y Call me Stone, al cuidado de Andreu Jaume.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La edición en tapa blanda de 2024 con 208 páginas permite subrayar versos, el Kindle lleva todo el volumen en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Ironía, ternura, melancolía y provocación conviven con material no publicado antes: Cancionero para una dama y Palabras, por ejemplo. Datados entre 1966 y primeros setenta, esos conjuntos amplían el corpus que vio la luz en vida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Nueve novísimos poetas españoles (Contemporánea), antología que incluye a Ana María Moix entre sus autores. A diferencia de Vals Negro (BIOGRAFIAS), aquí el contenido es poético y no biográfico en prosa.",
+      "texto": "Nueve novísimos poetas españoles la sitúa en antología de segunda mitad del siglo XX junto a Gimferrer o Panero. 24 horas con la gauche divine es crónica en prosa, frente a esta poesía completa con inéditos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411002226",
-        "isbn-9788477653189"
+        "isbn-9788426413215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "454ddeef88bb0666",
+  "encargo": 2,
+  "fuente_hash": "ddb60a1f414ec17e",
   "origen": "meta-web"
 }

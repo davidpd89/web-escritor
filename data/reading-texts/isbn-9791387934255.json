@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que desean conocer a Vincent Van Gogh desde su pintura, el volumen propone una aproximación a su vida mediante sus creaciones fundamentales. Este planteamiento interesa tanto a aficionados a la historia del arte como a quienes sienten curiosidad por la vocación artística.",
+      "texto": "Conviene a lectores que prefieren entender a un pintor por su catálogo antes que por el anecdotario: Nick Trend ordena la vida de Vincent Van Gogh en 184 páginas. Cinco Tintas lo edita en tapa dura de 788 gramos.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La producción pictórica funciona como referencia para comprender la evolución personal del artista. La reflexión sobre la necesidad de pintar incluso cuando surgen dudas acerca de la propia capacidad introduce el tema de la perseverancia creativa.",
+      "texto": "Traducido por Yolanda Casamayor, el volumen enlaza obsesión creadora y evolución formal en 17 por 23 centímetros. Funciona como entrada visual accesible a su corpus.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "traduccion",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Katsushika Hokusai. Una vida en imágenes (ARTE) ofrece otro recorrido vital construido mediante una selección de creaciones representativas. La continuidad del enfoque permite ampliar el conocimiento de diferentes artistas y comparar sus respectivas trayectorias desde la observación de sus obras.",
+      "texto": "Artemisia Gentileschi. Una vida en imágenes mantiene el mismo formato y autor, pero aborda otro contexto histórico y de taller. Katsushika Hokusai. Una vida en imágenes lleva la secuencia hacia el grabado japonés.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387934279",
         "isbn-9791387934286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "66d8887387b550e4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

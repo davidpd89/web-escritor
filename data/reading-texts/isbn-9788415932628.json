@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el cómic de Víctor Santos y quiere dos historias en un mismo volumen. Quien busque una novela en prosa o un solo título suelto no encontrará ese planteamiento aquí.",
+      "texto": "Doble propuesta de Víctor Santos para aficionados al cómic de género que alternan comedia festiva y acción sobrenatural. Reúne 166 páginas en tapa dura con dos registros muy distintos. Conviene saber que mezcla una elfa televisiva con cacería de demonios.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en la edición de Dolmen Editorial. Sus 166 páginas reúnen Jingle Belle y Demon Cleaners en un volumen resistente para guardar; para este título no hay otra presentación.",
+      "modulo": "encaje_documentado",
+      "texto": "Jingle Bell busca visibilidad propia frente al legado de Papá Noel, mientras Demon Cleaner enfrenta tres demonios fugados por negligencia humana. El volumen contrapone enredo mediático y persecución continua.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fahrenheit 451 (novela gráfica) comparte autor, Víctor Santos, y el formato de novela gráfica con Pack Dolmen: Jingle Belle + Demon Cleaners (COMIC). La diferencia está en el origen: una adapta una novela conocida y el pack reúne dos cómics del autor en un mismo volumen.",
+      "texto": "Fahrenheit 451 conserva el trazo de Víctor Santos, pero abandona la sátira festiva y el gore urbano por una distopía literaria cerrada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411404273",
         "isbn-9788408298700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd30778067d0f83c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5086e3ef0f331593",
+  "origen": "gemini-web"
 }

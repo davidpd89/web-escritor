@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas de Kelly: 0 (fuera de colección), de Wolf Wondratschek, se sitúa en el romance y utiliza las cartas como referencia de su planteamiento narrativo. La presencia de Kelly en el título identifica una figura concreta, mientras que la indicación 0 forma parte de la denominación editorial de esta obra.",
+      "texto": "Conviene a quienes buscan piezas breves sobre el amor: Wolf Wondratschek firma un volumen de 140 páginas editado por Herder Editorial. Su planteamiento funciona mejor como pausa meditativa que como novela de largo aliento.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cartas de Kelly: 0 (fuera de colección) cuenta con 140 páginas en tapa blanda, publicadas por Herder Editorial. El volumen de Wolf Wondratschek está escrito en castellano y lleva fecha editorial de junio de 2016.",
+      "modulo": "encaje_documentado",
+      "texto": "Reflexiones extrañas y amenas sobre el amor sostienen un librito de 216 gramos en tapa blanda, traducido por Gonzalo Vélez. El diseño de Claudio Bado acompaña una lectura más cercana al apunte que al relato con nudo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo entre nosotros (Lo más visto) permite comparar dos títulos vinculados al romance y a las relaciones entre personas. Juan Arcones utiliza la expresión mundo entre nosotros para señalar una separación, mientras que Cartas de Kelly: 0 (fuera de colección), de Wolf Wondratschek, introduce la correspondencia como elemento identificador. La diferencia está entre una distancia expresada de forma general y una referencia concreta a las cartas.",
+      "texto": "Cuando el tiempo robó el sol gira hacia una fantasía juvenil de sombras y profecías, muy lejos del tono íntimo de este título. Cardinal rule cambia el registro hacia el romance deportivo de serie, con mayor extensión y tensión de pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387924478"
+        "isbn-9791399224832",
+        "isbn-9791388222030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d67dd09a068ae8ad",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d6c5975d5713e57d",
+  "origen": "gemini-web"
 }

@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de humor gráfico que quieran una lectura breve de Liniers, de solo 80 páginas, para hojear a ratos. El título, Volar es cuestión de actitud (Best Seller | Cómic), marca un tono ligero frente a una novela gráfica extensa. Quien busque prosa larga, trama seguida o lectura infantil encontrará otro tipo de libro.",
+      "texto": "Para lectores de Macanudo que siguen a los pingüinos de Liniers, estas tiras reúnen su empeño en volar. El Pingüinus macanudicus usa sus pequeñas alitas contra la creencia popular y la evolución.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Debolsillo lo presenta como libro de bolsillo en tapa blanda, con 80 páginas en castellano, muy ligero para llevar y abrir en cualquier espera. Ese formato encaja con el humor gráfico de Liniers, pensado para hojear sin compromiso de volumen grande. No consta opción digital ni rígida entre los formatos señalados.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Disparate, absurdo y fuerza de voluntad mueven a pingüinos hallados en la Patagonia y en Macanudo. Cada tira busca demostrar que volar es cuestión de actitud, pese a las alitas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La imaginación al poder (Best Seller | Cómic), de Liniers, por compartir autor y formato gráfico de humor. Se diferencia en el tema que anuncia cada título, actitud frente a imaginación.",
+      "texto": "La imaginación al poder cambia pingüinos por Martín y Olga y su amistad de infancia imaginada. Para gustos, colores pasa a duendes que enredan cables y esconden llaves en Macanudo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466341851",
         "isbn-9788466342254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "959e638c920e86bc",
+  "encargo": 2,
+  "fuente_hash": "f0426c7fe4c0f56e",
   "origen": "meta-web"
 }

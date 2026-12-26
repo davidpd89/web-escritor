@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Días Ajenos: Primavera · Verano, de Bob Pop, pertenece a una línea editorial situada entre las memorias, el ensayo y la historia. Sus 240 páginas, publicadas por Somos Libros, ofrecen una extensión intermedia dentro de los títulos de Bob Pop relacionados con esta clasificación.",
+      "texto": "Quien lee diarios ajenos tiene primavera y verano escritos también por Barbellion, Berger, Cernuda y Coetzee. Bob Pop reúne voces como Kafka, Lispector, Pizarnik, Sontag y Woolf en 240 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Diario de diarios cruza a Barbellion, Berger, Cernuda, Coetzee, Durrell, Escobar, Foster Wallace, Gil de Biedma, Goytisolo, Haring, Kafka, Lispector, Millás, Pavese, Pizarnik, Sontag, Warhol y Woolf. La forma es montaje de entradas ajenas de primavera y verano, no relato continuo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Días Ajenos: Otoño · Invierno es el título más próximo a Días Ajenos: Primavera · Verano por su autor, Bob Pop, y por la división estacional que identifica ambos libros. El volumen de primavera y verano tiene 240 páginas y Somos Libros lo sitúa entre las memorias, el ensayo y la historia. La comparación permite distinguir los periodos anunciados en sus títulos sin atribuirles una continuidad narrativa.",
+      "texto": "Días simétricos (Hispánica) es diario personal de Bob Pop con enfermedad, lecturas, películas, trabajo, dinero y sexo propios. Días Ajenos: Primavera · Verano cede escritura a diaristas como Kafka, Woolf, Lispector, Pizarnik y Warhol en 240 páginas de montaje.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788412011548"
+        "isbn-9788412011548",
+        "isbn-9788420455426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c7e17caf4ee2c91",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a1bf1ab360d8bd63",
+  "origen": "meta-web"
 }

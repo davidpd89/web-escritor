@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan del humor en viñetas y quieren seguir la etapa 1975-1976 de Snoopy y Carlitos 1975-1976 nº 13/25 de Charles M. Schulz. No encaja con quien busca narrativa sin dibujos, porque consta de 352 páginas y la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "El periodo 1975-1976 de Snoopy y Carlitos interesa a lectores desde los 9 años que quieren conocer la serie por etapas. Charles M. Schulz reúne historietas de esos años centradas en pequeñas situaciones humanas. La lectura permite observar la continuidad de sus personajes y su humor cotidiano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa dura, con 352 páginas en edición de Editorial Planeta de 2019-09-03. Esa encuadernación protege las páginas a color y aguanta bien la relectura y el préstamo entre varios lectores.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza en los 9 años para esta recopilación de tiras cómicas de 1975 y 1976. El contenido presenta situaciones cotidianas mediante humor y personajes infantiles. Su enfoque se centra en relaciones y comportamientos humanos, sin que la descripción incorpore conflictos violentos o temas especialmente delicados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las tiras de 1975 y 1976 reúnen pequeñas escenas de la vida de Carlitos y sus compañeros. Cada historieta utiliza una situación concreta para desarrollar humor y observaciones sobre el comportamiento humano. La recopilación permite seguir la evolución gráfica de Charles M. Schulz dentro de una etapa delimitada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección con Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos), ambos en cómic y novela gráfica, pero aquel cubre los primeros años y Snoopy y Carlitos 1975-1976 nº 13/25 cubre 1975-1976. Frente a Snoopy y Carlitos 1961-1962 nº 06/25: 6 (Cómics Clásicos), la diferencia está en el tramo cronológico y no en el humor ni en las 352 páginas.",
+      "texto": "Snoopy y Carlitos 1977-1978 continúa cronológicamente las historietas reunidas en 1975-1976. Ambas recopilaciones pertenecen a la misma serie de Charles M. Schulz y permiten seguir etapas consecutivas. El volumen de 1975-1976 constituye el tramo anterior del recorrido por la evolución de Carlitos y sus personajes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491465430",
-        "isbn-9788491465485"
+        "isbn-9788491465560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97de22073ad89e29",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "00db9be8e6937d95",
+  "origen": "copilot-web"
 }

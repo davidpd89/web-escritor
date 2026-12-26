@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic europeo y ciencia ficción y quiere Los hijos de jápeto (Comics europeos), de Alejandro Cruz Santana y Raul Balen, en 136 páginas. No encaja con quien prefiera solo texto sin dibujo, una novela larga o un libro infantil de cuentos.",
+      "texto": "El primer contacto extraterrestre sirve de punto de partida para una novela gráfica de ciencia ficción introspectiva. Cuatro humanos viajan hasta Jápeto, una luna de Saturno, y experimentan alteraciones sensoriales. La historia interesa a lectores adultos que buscan conflictos psicológicos y existenciales dentro de una misión espacial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura de Tengu Ediciones, un formato en papel que protege las 136 páginas del cómic al guardarlo en la estantería. Sirve para leerlo apoyado en una mesa y prestarlo con menos riesgo de doblar las cubiertas, sin versión en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Una misión de cuatro personas hacia Jápeto comienza después del encuentro de la humanidad con seres extraterrestres. Durante el trayecto, las experiencias sensoriales de los viajeros modifican su percepción. El conflicto desplaza la atención desde el contacto exterior hacia las decisiones personales que deberán afrontar.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Black candy (Comics autores españoles) comparte a Alejandro Cruz Santana entre sus autores. Los hijos de jápeto (Comics europeos) se diferencia porque también firma Raul Balen y suma 136 páginas.",
+      "texto": "The weirdnauts - pack serie completa también presenta personajes enfrentados a fenómenos que superan su comprensión. Los hijos de jápeto traslada esa inquietud a una misión espacial y concede importancia a las experiencias interiores de sus protagonistas. The Weirdnauts #4 comparte la amenaza de fuerzas desconocidas, pero desarrolla una investigación paranormal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419949332"
+        "isbn-9791399191004",
+        "isbn-9788412688153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dae6e344b5b49413",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "772f7c72c618a534",
+  "origen": "copilot-web"
 }

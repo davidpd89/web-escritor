@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La edición conmemorativa de El Mago de Oz interesa a lectores del clásico que buscan acompañamiento crítico e ilustraciones históricas. La aventura de Dorothy y sus compañeros se presenta junto a una introducción de Jack Zipes. El volumen permite leer la novela y situarla dentro de su tradición literaria.",
+      "texto": "Niños de 5 a 6 años que escuchan clásicos largos seguirán a Dorothy y Toto desde Kansas hasta Ciudad Esmeralda. L. Frank Baum suma aliados que buscan cerebro, coraje y corazón durante el camino.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La traducción de Ignacio Gómez Calvo y la introducción de Jack Zipes distinguen esta edición conmemorativa. El volumen recupera las ilustraciones asociadas a la novela desde sus primeras publicaciones. La presentación en tapa dura reúne el relato de Dorothy y materiales que permiten contextualizar su trayectoria literaria.",
+      "texto": "Penguin Clásicos presenta edición especial conmemorativa en tapa dura, con introducción de Jack Zipes. Ignacio Gómez Calvo traduce y se recuperan las ilustraciones que acompañaron a la novela desde sus inicios.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Dorothy y Toto sostienen 241 páginas, mucho texto para la franja de 5 a 6 años indicada. Funciona mejor como lectura compartida por capítulos, con las ilustraciones históricas marcando pausas en el viaje.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El maravilloso Mago de Oz ofrece una versión ilustrada orientada a lectores infantiles de menor edad. Esta edición conmemorativa incorpora una introducción de Jack Zipes y las ilustraciones históricas de la novela. El mago de Oz utiliza escenas pop-up, por lo que transforma el recorrido de Dorothy en una experiencia visual desplegable.",
+      "texto": "El mago de Oz convierte escenas en pop up en 3D para mirar y desplegar. El Mago de Oz conmemorativo conserva la novela completa de L. Frank Baum, con introducción de Jack Zipes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387722449",
         "isbn-9788428575096",
         "isbn-9791399155754",
         "isbn-9788428575140"
@@ -37,6 +48,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "11aa2a939d003dc4",
-  "origen": "copilot-web"
+  "fuente_hash": "0a07c7d31ba00039",
+  "origen": "meta-web"
 }

@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Héroes en Crisis (DC Pocket) plantea desde su título una crisis que afecta a héroes, con Tom King como autor. La obra pertenece a la línea DC Pocket de ECC Ediciones. Su enfoque colectivo, anunciado por el plural del título, la distingue de las publicaciones identificadas por un único personaje.",
+      "texto": "Santuario, el hospital secreto que Superman, Batman y Wonder Woman levantaron para tratar traumas, queda bajo sospecha tras un asesinato. Tom King, Clay Mann y Lee Weeks reúnen nueve entregas en 224 páginas en tapa blanda. ECC Ediciones lo publica en formato de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "otros_papeles",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Héroes en Crisis (DC Pocket) reúne 224 páginas en tapa blanda. ECC Ediciones publicó esta versión en castellano en agosto de 2023. La denominación DC Pocket forma parte del título y permite identificar esta presentación editorial de la obra de Tom King.",
+      "modulo": "encaje_documentado",
+      "texto": "La persecución de Harley Quinn y Booster Gold destapa grietas clínicas y secretos compartidos por los héroes. Plantea un thriller de investigación donde la vulnerabilidad pesa más que la épica. El formato compacto sostiene una lectura directa del caso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Omega Men (DC Pocket) comparte con Héroes en Crisis (DC Pocket) la autoría de Tom King, la línea DC Pocket y una referencia colectiva en el título. La diferencia está en el foco anunciado: Omega Men identifica a un grupo concreto, mientras que Héroes en Crisis plantea una situación que afecta a héroes sin limitarla en el título a un equipo determinado.",
+      "texto": "Frente a Blanco humano, centrada en la suplantación de un infiltrado, este volumen abre el conflicto a la terapia y al expediente colectivo. Comparte con el catálogo de Tom King el examen de las secuelas, pero con mayor exposición coral.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419279392"
+        "isbn-9788410134386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fd358ffd444a042",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b43dbec217c0b52e",
+  "origen": "gemini-web"
 }

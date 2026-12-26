@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minitwins nº 03. ¡Qué tsunami!: 3 (Cómic infantil juvenil), de Elisenda Roca Palet, encaja con niños que ya conocen la serie y buscan otra aventura en cómic. Quien no haya leído las anteriores puede tardar en situar a los personajes.",
+      "texto": "Tercer tomo para niños desde 5 años que disfrutan rescates con animales y un poco de tensión. Una tormenta desborda el riachuelo, amenaza los hogares del bosque y obliga a los gemelos diminutos a organizar la ayuda pedida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 72 páginas resisten bien la relectura y la lectura compartida en casa. El título lo identifica como el n.º 03, así que conviene leerlo en orden.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "72 páginas en tapa dura, ilustradas por Cuchu, para peques desde 5 años que leen por imágenes y bocadillos. El peligro del agua se entiende visualmente y el álbum se termina en una sentada.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Minitwins nº 01 ¡Una aventura bestial!: 1 (Cómic infantil juvenil), de Elisenda Roca Palet, es la primera entrega de la misma serie y con la misma autora. Quien empiece por el n.º 03 puede volver al n.º 01 para conocer el inicio.",
+      "texto": "Minitwins nº 01 ¡Una aventura bestial! explica cómo los mellizos se encogen y conocen a Kitsune. ¡Qué tsunami! ya da por sabido ese don y lo usa para salvar hogares inundados, con conflicto más externo.",
       "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411408400"
@@ -35,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18d8e53014e00ee1",
+  "encargo": 2,
+  "fuente_hash": "fa2270e0475e4194",
   "origen": "meta-web"
 }

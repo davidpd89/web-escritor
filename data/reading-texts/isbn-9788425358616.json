@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de humor en cómic y novela gráfica, en 120 páginas de Maestra de pueblo y Cristina Picazo. Quien busque solo texto o una novela extensa encontrará otro formato.",
+      "texto": "Interesa a maestras lectoras de humor de claustro. María, ya con plaza fija tras oposiciones, afronta en 120 páginas directora desastre, paralela hostil, padres en Whatsapp y acampada de fin de curso.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Grijalbo, sus 120 páginas se hojean, se prestan y se llevan con facilidad. En Kindle se lee en pantalla y no ocupa espacio, útil si se quiere llevar junto a otros libros. Para ver las viñetas en papel y compartir el ejemplar, conviene la edición impresa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Paralela que hace vida imposible, padres confabulando en Whatsapp e huerto de malas hierbas arruinan curso. Organizar acampada de fin de curso corona supervivencia diaria con archienemiga.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Maestra de pueblo. La escuela vaciada (Ficción) porque comparte autoría y arranque del título. Frente a La mosca, de Maestra de pueblo, aquí también firma Cristina Picazo.",
+      "texto": "Maestra de pueblo. La escuela vaciada asciende leyenda a homenaje rural con beca y tres escuelas. Leo Luna 4 es movida de campamento para jóvenes lectores, no acampada organizada por maestra.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425361319",
-        "isbn-9791387501761"
+        "isbn-9791387949846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6deaa0d05f3dc8dd",
+  "encargo": 2,
+  "fuente_hash": "56248785bdf94529",
   "origen": "meta-web"
 }

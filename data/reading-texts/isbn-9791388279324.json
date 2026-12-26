@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detective Lógico ve interrumpidas unas fiestas tranquilas por varios asesinatos. Es una entrega de Murdle para quien ya conoce su juego de deducción y busca casos con ambiente festivo.",
+      "texto": "Los seguidores de Murdle que buscan entretenimiento detectivesco durante las fiestas son sus destinatarios. Esta entrega traslada las investigaciones del Detective Lógico a un contexto festivo, contraponiendo sus expectativas de descanso con la aparición de nuevos crímenes.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Unas fiestas tranquilas quedan rotas por asesinatos nada festivos que hay que investigar. El volumen tiene 256 páginas y se usa como los Murdle de casos, siguiendo las pistas hasta dar con el culpable.",
+      "texto": "El volumen plantea una sucesión de investigaciones criminales vinculadas a las celebraciones festivas. Su propuesta de entretenimiento combina el misterio con el componente humorístico y deductivo característico de los juegos de investigación.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Murdle: Muchos más crímenes por resolver ofrece 100 acertijos nuevos sin el marco de las fiestas. Estuche Murdle reúne los tres primeros libros, una opción más larga que esta entrega suelta de 256 páginas.",
+      "texto": "Murdle: El caso de las siete calaveras presenta también una celebración interrumpida por un delito que requiere la intervención del Detective Lógico. En aquella aventura se investiga un robo durante una inauguración museística, mientras Merry Murdle gira alrededor de varios asesinatos en fechas festivas.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388279348"
+        "isbn-9791387869960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "f93c590d2f4e8148",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

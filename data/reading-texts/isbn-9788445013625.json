@@ -4,53 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos inconclusos reúne relatos ilustrados en 736 páginas dentro de una biblioteca de autor. Alan Lee y John Howe acompañan una lectura extensa pensada para seguir esos cuentos con imágenes.",
+      "texto": "Interesa a lectores de Tolkien que ya conocen El Silmarillion y El Señor de los Anillos: son relatos de la Tierra Media. J. R. R. Tolkien recorre Primeros Días, Segunda Edad y Guerra del Anillo en 736 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años en adelante afrontan 736 páginas de relatos, comentarios de Christopher Tolkien y mapas detallados. Guerra del Anillo, levantamiento de Sauron y caída de Númenor aportan el contenido más oscuro.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gandalf explica cómo envió Enanos a Bolsón Cerrado y Ulmo emerge ante Tuor en Beleriand. Jinetes de Rohan, Jinetes Negros, Cinco Magos, Palantíri y Amroth completan historia y organización militar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Minotauro marca Cuentos inconclusos como revisada, ilustrada y fechada el 2023-03-22 en castellano. Alan Lee y John Howe figuran entre los autores junto al autor de Biblioteca citada en el título.",
+      "texto": "Minotauro presenta edición revisada en tapa dura ilustrada por Alan Lee, John Howe y Ted Nasmith. Dieciocho ilustraciones a todo color acompañan comentarios de Christopher Tolkien y mapas redibujados.",
       "evidencias": [
-        "editorial",
+        "edicion",
         "titulo",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "736 páginas en tapa dura de Minotauro forman Cuentos inconclusos, único formato disponible. No consta tapa blanda ni Kindle para esta edición revisada en castellano del 2023-03-22.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) comparte cuentos, biblioteca y Alan Lee; Cuentos inconclusos se distingue por 736 páginas, tapa dura de Minotauro y condición revisada e ilustrada.",
+      "texto": "La Caída de Númenor crónica la Segunda Edad de la Tierra Media de forma concentrada. Cuentos desde el Reino Peligroso reúne cinco relatos fantásticos en un volumen, fuera de esa historia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788445019726",
         "isbn-9788445019467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56651b0f6bc554db",
+  "encargo": 2,
+  "fuente_hash": "892ff3b9556eecf8",
   "origen": "meta-web"
 }

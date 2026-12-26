@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Brauer dedica este título de Partes de las plantas a explicar que los tallos mantienen erguidas las plantas y mueven el agua hacia el resto. Fotografías de tallos altos, bajos, delgados y gruesos conectan la explicación con jardines, parques y plantas comestibles.",
-      "evidencias": [
-        "autores",
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "De 4 a 7 años y con 16 páginas, la lectura usa texto controlado para introducir vocabulario STEM sobre tallos. Incluye glosario con fotos, búsqueda de Spot y contenido alineado con NGSS para kínder y primer grado.",
+      "texto": "Niños de 4 a 7 años que empiezan con la no ficción encuentran aquí una guía de 16 páginas sobre el soporte de las plantas. Ana Brauer combina fotos claras y glosario visual para aulas iniciales. Acompaña bien rutinas de observación en parques.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Entre 4 y 7 años encaja el vocabulario controlado y la búsqueda de Spot en 16 páginas de tapa blanda. Su brevedad facilita lecturas cortas sin saltos de dificultad. Solo consta en tapa blanda.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Las Hojas (Partes de Las Plantas) mantiene autora, fotos y texto controlado, pero pregunta por las hojas. Los Tallos (Partes de Las Plantas) se concentra en sostener la planta y mover el agua.",
+      "texto": "Las Raíces atiende a lo que ancla y nutre bajo tierra, mientras este volumen de Partes de las plantas se fija en cómo se sostienen y circulan líquidos. Con Las Hojas comparte la dinámica de búsqueda, pero cambia la fotosíntesis por el porte.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798896857044"
+        "isbn-9798896857044",
+        "isbn-9798896857051"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "721a1e63cbec9cd4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

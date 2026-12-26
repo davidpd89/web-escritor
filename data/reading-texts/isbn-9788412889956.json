@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Pérez Zúñiga reúne aquí varias novelas cortas bajo el título El cocodrilo azul: Y otras novelas cortas: 18 (La Risa Floja). Quien busca piezas breves dentro de La Risa Floja encuentra el n.º 18 que indica el título, publicado por Pez de Plata.",
+      "texto": "Amantes de humor absurdo español hallan tres novelas cortas de Juan Pérez Zúñiga en La Risa Floja. Falso explorador busca saurio extinto, infeliz busca amor y don Homobono busca entraña secretora.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pez de Plata lo publica en tapa blanda con 176 páginas. No hay otro formato, así que la elección se limita a esa edición impresa en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Panfilonia, Asaurandia occidental y Orejuela de los Molinos acogen princesas, monarcas, monjas pasteleras y bailarinas. Naufragios, conventos, verbenas y casquería encadenan calamidades insolentes.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Pratchett: 19 (La Risa Floja), de Iván Humanes, comparte colección y numeración inmediata con este n.º 18. Pirelli al rojo vivo: La maldición del diamante: 20 (La Risa Floja), de Julio Rodríguez, sigue esa misma serie, mientras Juan Pérez Zúñiga agrupa varias novelas cortas en un solo volumen.",
+      "texto": "Don Quijote de la Mancha hace salir a Alonso Quijano a restaurar justicia como caballero. El cocodrilo azul multiplica salidas absurdas: saurio extinto, amor entre conventos e hígados secretores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399038903",
-        "isbn-9791399038965"
+        "isbn-9791387752385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45b52c5d1e1e5d79",
+  "encargo": 2,
+  "fuente_hash": "452c0c0bf3370cdb",
   "origen": "meta-web"
 }

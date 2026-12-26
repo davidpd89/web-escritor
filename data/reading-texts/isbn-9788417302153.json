@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ojos de muñeca (FICCIÓN), de Ingrid Desjours, pertenece a la narrativa de misterio y también está clasificada editorialmente como narrativa contemporánea. Su planteamiento corresponde a lectores adultos interesados en una obra de ficción cuyo eje de lectura es el misterio.",
+      "texto": "Apunta a lectores de suspense psicológico dispuestos a soportar violencia sexual y dureza emocional. Ingrid Desjours cruza a un policía en silla de ruedas con una esteticista marcada por una agresión en un parque, sin concesiones amables.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto nace del choque entre el cinismo de Marc Percolès y la vulnerabilidad de Barbara, que cuida a su madre ciega. Es una novela breve de 224 páginas centrada en la herida íntima y la tensión del cruce entre ambos.",
+      "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 224 páginas de Ojos de muñeca (FICCIÓN) se publicaron en castellano y tapa blanda el 25 de junio de 2018. La edición corresponde a Libros del Lince y presenta la obra de Ingrid Desjours en formato impreso.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cómo cazar a tu asesino, de Bella Mackie, comparte con Ojos de muñeca (FICCIÓN), de Ingrid Desjours, su vinculación con el misterio. El título de Bella Mackie plantea explícitamente la búsqueda de un asesino, mientras que Ojos de muñeca (FICCIÓN) presenta su identidad narrativa mediante la imagen de unos ojos de muñeca.",
+      "texto": "Comparte el cruce entre trauma familiar y investigación con Catorce de Julio, aunque aquel resuelve su duelo en clave de cómic. Ojos de muñeca concentra la fricción en un relato de 224 páginas dominado por la asfixia psicológica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410257382"
+        "isbn-9788418320057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "998aa5f57b0c660d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "08a480b023cef4db",
+  "origen": "gemini-web"
 }

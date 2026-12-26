@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un otoño de perros (Rosa y manzana), de Andreas Steinhöfel, es un título infantil de 40 páginas. La colección Rosa y manzana y esa extensión lo colocan entre los álbumes breves de Lóguez Ediciones.",
+      "texto": "Desde 3 años, para pequeños que miran colores, mariposas y cambios de tiempo con un cachorro. Henri descubre el mundo guiado por la curiosidad, tanto con sol como cuando llueve a cántaros, en un viaje pensado para participar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura componen la salida de Lóguez Ediciones del 19 de agosto de 2025. El ISBN 9788412975437 identifica esa presentación infantil en castellano. No se registra Kindle ni audiolibro para Rosa y manzana en este título.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad indicada parte de 3 años y el álbum suma 40 páginas en tapa dura. Esa extensión breve encaja con una lectura compartida sobre un cachorro aventurero, sin exigir seguir una trama larga ni muchos personajes.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "isbn13",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ángel del abuelo (Rosa y manzana), de Jutta Bauer, comparte colección con Un otoño de perros (Rosa y manzana). La diferencia está en el foco del título: un abuelo frente a unos perros en otoño, y en la autoría de Andreas Steinhöfel.",
+      "texto": "Las Mariposas acerca su ciclo de vida y el color en campos y patios, un foco naturalista más directo que seguir a Henri. Agua parte del universo cercano del pequeño lector para descubrir belleza y sensaciones, parecido en asombro pero sin cachorro protagonista.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788489804494"
+        "isbn-9798896804369"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e697a3ab0d92ef35",
+  "encargo": 2,
+  "fuente_hash": "c1978763ef0774de",
   "origen": "meta-web"
 }

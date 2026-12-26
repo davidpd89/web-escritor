@@ -1,34 +1,21 @@
 {
   "id": "isbn-9788410390935",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pandilla 1964-1976, de Jean Roba, encaja con lectores de cómic y novela gráfica que disfrutan de las aventuras y el humor. Sus 176 páginas reúnen material de 1964-1976 en un solo volumen. No encaja con quien busque una novela sin imágenes o una historia nueva de creación reciente.",
+      "texto": "Recopilación de historietas de 1964-1976, indicada para lectores que disfrutan de enredos corales y golpes de situación clásicos. Phil, Archibald y la Pandilla chocan con los Caimanes. Resulta próxima a quien busca tebeo de aventuras ligeras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de La pandilla 1964-1976 aguanta mejor la relectura y la conservación en estantería. Sus 176 páginas se leen en varias sesiones. Es una opción pensada para coleccionar y releer.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Bill y bolita 02 (1967-1969), de Jean Roba, comparte autor y época con La pandilla 1964-1976. La pandilla 1964-1976 se diferencia en que recoge el tramo 1964-1976 de La pandilla. Quien disfrute del humor de Jean Roba encontrará aquí otra recopilación del mismo autor.",
+      "texto": "Bill y bolita 02 comparte el trazo y el humor de Jean Roba, pero cambia las misiones de grupo por gags domésticos centrados en un perro y su dueño. Ideafix y los irreductibles mantiene el humor animal, aunque se apoya en un universo galos y romanos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410031050"
@@ -37,6 +24,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d89df9643575e5bc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ca064b23d6e089ad",
+  "origen": "gemini-web"
 }

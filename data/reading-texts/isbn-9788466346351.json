@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieren acercarse a George Orwell en novela gráfica. Tiene 176 páginas; quien busque solo texto en prosa encontrará una versión dibujada.",
+      "texto": "En adaptación gráfica de 176 páginas, acerca la fábula política de George Orwell a lectores que prefieren la lectura visual. Bernardi Odyr traslada el texto a viñetas con aval de The Orwell Foundation.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Penguin Bolsillo, publicada en 2019, conviene para conservar y prestar la novela gráfica, hojear las 176 páginas en papel y apreciar las viñetas a tamaño completo sin hacer zoom. El Kindle conviene para llevarla en el móvil en trayectos y leerla fuera de casa sin cargar el volumen. En pantalla pequeña, el dibujo de Bernardi Odyr pierde visión de conjunto y obliga a ampliar viñetas que en papel se ven de un vistazo.",
+      "modulo": "encaje_documentado",
+      "texto": "La revuelta en la Granja Solariega muestra cómo el impulso igualitario deriva en dominación y culto al líder. La sátira mordaz conserva su filo al apoyarse en el trazo como contrapunto del relato.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara de forma directa con Rebelión en la granja: Novela gráfica, porque ambos adaptan la misma obra de George Orwell. Se diferencia en la autoría gráfica, ya que este lleva también la firma de Bernardi Odyr.",
+      "texto": "Opresión y resistencia aborda el mismo eje antitotalitario, pero cambia la fábula gráfica por el ensayo y el artículo político. Tiempos críticos desplaza el foco hacia textos breves sobre artes, literatura y libertad.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388454004"
+        "isbn-9788466354592",
+        "isbn-9788466363099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46388ecf401b9d74",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "158386e4bf72086f",
+  "origen": "gemini-web"
 }

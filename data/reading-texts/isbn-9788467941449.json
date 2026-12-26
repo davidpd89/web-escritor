@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Japón es el centro de Otro Japón (COMIC EUROPEO), de Jorge Arranz, una obra que combina cómic, viajes y arte. Su planteamiento interesa a lectores que buscan una aproximación gráfica a Japón, con el país como asunto principal y la expresión visual como parte de la lectura.",
+      "texto": "Relato gráfico de Jorge Arranz para lectores que prefieren la memoria íntima y el dibujo contemplativo al itinerario turístico. En 192 páginas reconstruye una juventud compartida en los años setenta y un regreso cuarenta años después. Pide pausas para observar la lámina.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Otro Japón (COMIC EUROPEO) cuenta con 192 páginas en tapa dura, en una edición de Norma Editorial publicada el 29 de octubre de 2020. El volumen está en castellano y reúne las vertientes de cómic, viajes y arte asociadas a la obra de Jorge Arranz. Su ISBN es 9788467941449.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula el cruce entre Oriente y Occidente a partir de un vínculo amoroso inconcluso y una visita tardía a Japón. El conflicto nace del desfase entre el deseo de comprender racionalmente y la aceptación del paso del tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma",
-        "categorias",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vuelta al mundo en 30 poemas (Literatura ilustrada) comparte con Otro Japón (COMIC EUROPEO) el interés por representar lugares mediante una propuesta artística. Alicia Aradilla utiliza la poesía ilustrada y un recorrido mundial, mientras que Jorge Arranz concentra su obra gráfica en Japón. La diferencia para el lector está entre una mirada poética a distintos lugares y un cómic centrado en un país.",
+      "texto": "Con Egipto comparte el motivo del desplazamiento geográfico, pero este título sustituye la utilidad práctica por una autobiografía dibujada. Frente a La vuelta al mundo en 30 poemas, sostiene un único arco narrativo y afectivo en lugar de estampas sueltas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387761882"
@@ -42,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f132c6013175bd9e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9aa1110e6db30a5e",
+  "origen": "gemini-web"
 }

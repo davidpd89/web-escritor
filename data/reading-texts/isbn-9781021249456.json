@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Medicinas y cirujia, impresas en Mexico en 1713, definen el interés de Juan De Esteyneffer en este florilegio. Quien estudia esa primera obra sobre esta ciencia impresa en Mexico encuentra aquí su epitome.",
+      "texto": "Primera obra de medicina y cirugía impresa en México en 1713 para lectores de historia sanitaria. Juan De Esteyneffer recopila textos antiguos y modernos, curas concretas y técnicas quirúrgicas de época.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "346 páginas en tapa blanda recogen el Florilegio Medicinal de Juan De Esteyneffer en la edición en castellano de Legare Street Press, de 2023-07-18. No hay Kindle ni audiolibro entre los formatos disponibles para esa obra de medicinas y cirujia impresa en Mexico en 1713.",
+      "modulo": "contenido_y_uso",
+      "texto": "Historia médica desde época grecorromana hasta siglo XVIII, prácticas y cirugía, curas para enfermedades específicas e intervención quirúrgica. Útil como fuente histórica en 346 páginas, no como guía clínica actual.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gaceta Médica De México, Volume 4... comparte el ámbito médico mexicano. Florilegio Medicinal: O, Brevo Epitome De Las Medicinas Y Cirujia La Primera Obra Sobre Esta Ciencia Impresa En Mexico En 1713 se presenta como epitome de medicinas y cirujia ligado a 1713.",
+      "texto": "Gaceta Médica de México reúne artículos médicos en volumen de revista especializada. Florilegio Medicinal es epitome de 1713, primera impresión mexicana sobre medicina y cirugía con curas de época.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c2421cfcbb96cb4",
+  "encargo": 2,
+  "fuente_hash": "476760829a2a7ad7",
   "origen": "meta-web"
 }

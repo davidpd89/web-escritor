@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tragedia de la calle de las Flores es una obra narrativa de José María Eça de Queirós incluida entre los clásicos por su editorial. Su título sitúa el foco en una tragedia vinculada a una calle concreta, mientras que su clasificación la relaciona con la narrativa contemporánea.",
+      "texto": "Destinada a lectores de clásicos europeos inclinados al melodrama moral y la sátira de costumbres. José María Eça de Queirós enfrenta deseo y decoro social en una pieza de 380 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gadir Editorial ofrece La tragedia de la calle de las Flores en tapa blanda, con 380 páginas en castellano. La edición está fechada el 27 de febrero de 2018 y presenta la obra de José María Eça de Queirós dentro del ámbito de los clásicos.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un choque entre impulsos amorosos y normas de una sociedad del XIX que oscila entre la ironía y el desenlace trágico. Su extensión de 380 páginas sostiene un desarrollo pausado de caracteres.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Gadir Editorial ofrece la primera versión en castellano, firmada por José Juan Álvarez Galán, de un manuscrito editado ochenta años tras la muerte del autor. El formato en rústica reúne 380 páginas y 440 gramos.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "medidas_y_peso",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El crimen del Padre Amaro comparte autor y pertenencia a la narrativa clásica con La tragedia de la calle de las Flores. Ambos títulos anuncian conflictos graves, pero el primero identifica un crimen relacionado con el Padre Amaro y el segundo sitúa una tragedia en la calle de las Flores. La comparación permite distinguir sus respectivos puntos de partida sin anticipar el desarrollo de las historias.",
+      "texto": "Dialoga con Abel Sánchez en la exploración de pasiones que corroen la intimidad, aunque Unamuno aprieta el celo fraterno. La tragedia de la calle de las Flores abre el abanico hacia el escándalo y las convenciones del XIX.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491053200"
+        "isbn-9788420683522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a98c27e3903ca28",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "b10da3aa4d5edfbc",
+  "origen": "gemini-web"
 }

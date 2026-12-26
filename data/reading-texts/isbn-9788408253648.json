@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Ciclo de la Vida da título a Massi 2. Massi y el Ciclo de la Vida (Jóvenes influencers), de Massi. El título lo identifica como el n.º 2 para público infantil, entre aventuras y ciencia ficción.",
+      "texto": "Desde los 9 años, quienes disfrutan de aventuras con guiños de videojuegos hallarán la segunda entrega. Massi queda como único adulto aparente mientras Pancri, Elyas, Sel, el Noob y el Policía envejecen deprisa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa dura forman la edición de Destino Infantil & Juvenil de Massi 2. Massi y el Ciclo de la Vida (Jóvenes influencers), de Massi. La referencia 9788408253648 salió el 2022-03-23 en castellano, sin tapa blanda ni Kindle para este segundo volumen titular.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 176 páginas en tapa dura o Kindle se reparten en capítulos breves para un público de 9 años en adelante. La cuenta atrás por el envejecimiento acelerado marca el avance del relato.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "isbn13",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Massi 1. Massi y la Ciudad del Apocalipsis (Jóvenes influencers), de Massi, es el volumen anterior por su numeración titular. Massi 2. Massi y el Ciclo de la Vida (Jóvenes influencers) avanza al Ciclo de la Vida.",
+      "texto": "Con Massi 1. Massi y la Ciudad del Apocalipsis comparte escenario y elenco, aunque allí el nudo es una suplantación tras un incendio y aquí manda el reloj biológico. Frente a Arta Game 1 - ARTA en el apocalipsis máximo, el giro gira en torno a una maldición de edades.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408247203"
+        "isbn-9788408247203",
+        "isbn-9791387973162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30438e615cb19925",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d9f04ea607a5a800",
+  "origen": "gemini-web"
 }

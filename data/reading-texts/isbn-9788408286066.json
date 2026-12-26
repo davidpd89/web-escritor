@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Genshin Impact. Guía para jugadores (Libros basados en juegos), de Stéphane Pilet, encaja con jugadores jóvenes de Genshin Impact que buscan una guía para jugar mejor. Quien no juegue a Genshin Impact encontrará aquí un libro muy específico, de 96 páginas, ligado a ese juego.",
+      "texto": "A quien juega a Genshin Impact desde 12 años le sirve esta guía no oficial de Teyvat en 96 páginas. Stéphane Pilet explica enemigos, personajes, equipo ideal, mazmorras y misiones para avanzar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para sus 96 páginas y para consultarlo junto a la pantalla. La tapa dura aguanta mejor el uso frecuente y la consulta repetida.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Combate, características de personajes y formación de equipo ordenan enfoque práctico. Mazmorras y misiones se abordan como problemas de composición y estrategia dentro de Teyvat.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft. El gran libro de los trucos, de Stéphane Pilet, comparte autor y planteamiento con Genshin Impact. Guía para jugadores (Libros basados en juegos), de Stéphane Pilet. La diferencia es el juego: uno se centra en Minecraft y el otro en Genshin Impact.",
+      "texto": "La enciclopedia de Minecraft cubre biomas, pociones, criaturas y redstone desde 9 años. Genshin Impact sube a 12 años y cambia construir por equipo, enemigos, mazmorras y misiones en Teyvat.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ],
       "enlaces": [
-        "isbn-9788408271987"
+        "isbn-9788408299486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eacf91ff14918125",
+  "encargo": 2,
+  "fuente_hash": "d6fca8c6f084b3ef",
   "origen": "meta-web"
 }

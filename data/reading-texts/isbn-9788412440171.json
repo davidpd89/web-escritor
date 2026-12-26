@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Josefina Vicens reúne aquí El libro vacío y Los años falsos en un mismo volumen de 308 páginas. Quien busca narrativa contemporánea en castellano tiene dos títulos de la autora sin recurrir a ediciones separadas.",
+      "texto": "Recomendable para quienes disfrutan de la ficción introspectiva y el diario mental. Junta las dos novelas de Josefina Vicens en 308 páginas, con el bloqueo ante la página y la rutina doméstica.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "308 páginas reúnen El libro vacío y Los años falsos de Josefina Vicens en el volumen de Editorial Tránsito fechado en 2022. La compra se limita a la tapa blanda en castellano, sin alternativa Kindle ni audiolibro para separar ambos títulos. Quien busque uno solo de los dos tendrá que asumir el conjunto completo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con etiqueta desde los 14 años, su ritmo pausado y su peso metaliterario piden paciencia lectora. No contiene escenas gráficas, pero sí un examen asfixiante de costumbres heredadas.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El díptico desplaza la acción externa hacia el monólogo sobre el acto de narrar y el molde social. Entre 1958 y 1982, la mesura sostiene dos retratos de varones atrapados en sus límites.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Appius y Virginia, de Gertrude Eileen Trevelyan, comparte el formato de narrativa en un solo volumen, frente al díptico de Josefina Vicens. El león de marzo núm. 03: 3, de Chica Umino, se diferencia porque su título lo identifica como el n.º 03 de una serie.",
+      "texto": "Cerca de El cuarto de atrás, comparte el enigma de la escritura, pero prescinde del diálogo nocturno fantástico en favor de la sobriedad. Con Distintas formas de mirar el agua coincide en la memoria contenida, sin el paisaje de embalse.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412763294",
-        "isbn-9791387885359"
+        "isbn-9788466330015",
+        "isbn-9788418245886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da7e83a64c4138b8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8eb4631d8067a1b3",
+  "origen": "gemini-web"
 }

@@ -1,44 +1,39 @@
 {
   "id": "isbn-9788410330818",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 09 de 10 dentro de Coleccionable Joker: Biografía no autorizada. Scott Snyder, James Tynion Iv y Tom King firman El invitado.",
+      "texto": "Coleccionistas del Joker tienen el volumen 09 de 10 de su Biografía no autorizada, con Scott Snyder y Tom King. Batman, Selina Kyle y una boda inminente ponen al Príncipe Payaso ante la invitación que anhela.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El invitado se edita en tapa dura por ECC Ediciones, con 144 páginas en castellano. Es el único formato disponible para este vol. 09 de 10, sin alternativa en tapa blanda o Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Green Lantern halla algo en la batcueva tras la última batalla entre Batman y el Joker. El enlace de Bruce Wayne y Selina Kyle convierte la irrupción en la boda en el conflicto central del volumen.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman: La noche de los hombres monstruo (DC Pocket) comparte a Tom King y James Tynion Iv entre sus autores, pero se presenta en DC Pocket. Coleccionable Joker: Biografía no autorizada vol. 09 de 10: El invitado (NOVELAS GRAFICAS DC / COLECCIONABLES DC) pertenece a un coleccionable numerado de Joker.",
+      "texto": "Batman/Catwoman también se centra en la relación nada sencilla de la Gata y el Murciélago. El invitado mira esa boda desde el Joker y reúne incursiones recientes de varios autores.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410330771",
-        "isbn-9788410330740",
-        "isbn-9788410330757",
-        "isbn-9788410330641"
+        "isbn-9788410330399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e23b7e996b329f24",
+  "encargo": 2,
+  "fuente_hash": "336f2314834be879",
   "origen": "meta-web"
 }

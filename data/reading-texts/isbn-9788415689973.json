@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca romance dentro de los clásicos tiene en Confusión de sentimientos: 235, de Stefan Zweig, una novela de 112 páginas. Editorial Acantilado lo incluye también en novela juvenil, así que su extensión breve se combina con esa doble ubicación entre clásicos y romance. La edición en castellano es del 8 de enero de 2014.",
+      "texto": "Una novela breve de 112 páginas para lectores atraídos por relaciones asimétricas de admiración. Stefan Zweig retrata la entrega de Roland ante un catedrático, en traducción de Joan Fontcuberta i Gel. Pide atención al subtexto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "genero_amazon",
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Ante Veinticuatro horas en la vida de una mujer: 6, este título pone la confusión de sentimientos en el centro y no un plazo de veinticuatro horas. Miedo: 85 (Cuadernos) reduce ese campo emocional a una sola palabra, miedo.",
+      "modulo": "encaje_documentado",
+      "texto": "La alternancia entre cercanía intelectual y frialdad tormentosa sostiene la tensión de estas 112 páginas. Solo al final de su carrera, ya convertido en profesor, Roland reordena lo vivido con el maestro. Es un relato de revelación diferida, traducido por Joan Fontcuberta i Gel.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Una historia crepuscular, centrada en un enigma amoroso durante el ocio estival, aquí el desconcierto se instala en la rutina universitaria. Mantiene el pulso confesional sobre la iniciación de Stefan Zweig, con mayor densidad psicológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788495359391",
-        "isbn-9788416748969"
+        "isbn-9788416011681"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10926b958f31f492",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bb0b1f9c07c7b0b4",
+  "origen": "gemini-web"
 }

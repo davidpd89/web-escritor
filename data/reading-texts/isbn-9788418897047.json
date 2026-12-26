@@ -4,32 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El eternauta 1969, de Héctor Germán Oesterheld y Alberto Breccia, encaja con quien lee cómic de ciencia ficción en formato breve. Sus 64 páginas no encajan con quien busca una novela larga solo en texto.",
+      "texto": "Quien conoce El Eternauta puede comparar el reboot dibujado por Alberto Breccia en 1969, restaurado en 64 páginas. Cuatro amigos juegan a cartas en un ático mientras cae nieve en Buenos Aires y descubren que alienígenas se apoderan de América Latina, con horas cruciales para sobrevivir.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El eternauta 1969, de Héctor Germán Oesterheld y Alberto Breccia, en tapa dura protege un volumen de cómic y ciencia ficción de solo 64 páginas, pensado para guardarlo y releerlo. En Kindle se lleva en pantalla para una lectura corta sin ocupar sitio en la mochila. Como es breve, la tapa dura aporta más como ejemplar de colección o regalo que como necesidad de transporte.",
+      "modulo": "encaje_documentado",
+      "texto": "La nieve anuncia invasión alienígena sobre América Latina y las horas siguientes deciden supervivencia. Son 64 páginas restauradas, en tapa dura o Kindle, frente al ejército invasor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El eternauta 1969 comparte autoría con Che / Evita, de Héctor Germán Oesterheld y Alberto Breccia. Se diferencia de Che / Evita por su planteamiento de ciencia ficción frente al vínculo biográfico e histórico.",
+      "texto": "Che / Evita biografía en viñetas a dos figuras del siglo XX con Oesterheld y Breccia. El eternauta 1969 deja la biografía y encierra a cuatro amigos ante nieve mortal en Buenos Aires.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419940568"
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9b68e3b4a0f7922",
+  "encargo": 2,
+  "fuente_hash": "e14376d3ed8e7f6e",
   "origen": "meta-web"
 }

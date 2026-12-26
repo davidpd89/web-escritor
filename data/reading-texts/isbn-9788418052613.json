@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción dibujada, con Alejandro Jodorowsky y Zoran Janjetov. Quien busque una lectura breve o realista debe contar con sus 312 páginas y su mundo gráfico.",
+      "texto": "Seguidores del cómic especulativo desmedido hallarán la precuela integral de John Difool. Alejandro Jodorowsky y Zoran Janjetov reúnen seis álbumes con traducción de Carlos Mayor Ortega.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Antes del Incal, de Alejandro Jodorowsky y Zoran Janjetov, solo está en tapa dura, con 312 páginas de novela gráfica. La encuadernación rígida ayuda a conservar el volumen en relecturas y a guardarlo junto a otros álbumes, aunque resulta menos ligera para llevar a diario. No figura tapa blanda ni lectura en móvil o lector electrónico entre las opciones disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Reúne seis álbumes en 312 páginas en tapa dura (22.7 × 2.7 × 29.7 cm y 1410 g) para responder si John Difool era tan torpe como aprendiz de detective de clase R. La sátira, el desfase y la traducción de Carlos Mayor Ortega desplazan la épica solemne hacia una picaresca espacial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "traduccion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es El Incal (Integral), de Alejandro Jodorowsky y MOEBIUS, por el universo compartido que anuncia el título. Frente a La casta de los Metabarones, también con Alejandro Jodorowsky, cambia el equipo de dibujo y el foco.",
+      "texto": "Con El Incal comparte universo y humor cósmico, pero este tomo retrocede al aprendizaje del protagonista. Frente a La casta de los Metabarones, cambia la tragedia dinástica por el enredo de calle.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416709298",
@@ -37,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "891800251e2bcc19",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "706eb4188037219b",
+  "origen": "gemini-web"
 }

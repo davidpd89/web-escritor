@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lobo: Retrato de un bastardo encaja con quien lee cómic de ciencia ficción con humor y busca una novela gráfica completa de 368 páginas. Quien prefiera relatos infantiles o historias realistas encontrará aquí otro registro, con un protagonista bastardo y un tono ajeno a ese público.",
+      "texto": "Seguidores del cómic espacial gamberro hallan aquí 368 páginas centradas en el czarniano del Universo DC. Keith Giffen, Alan Grant, Neil Gaiman, Amanda Conner y Jimmy Palmiotti escriben sobre dibujos de Simon Bisley. Ocupa el puesto 2411 en Cómics y novelas gráficas de superhéroes el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "otros_papeles",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 368 páginas en la estantería y en la relectura. Esa edición de ECC Ediciones funciona también como ejemplar de colección para quien guarda las Grandes Novelas Gráficas de DC.",
+      "modulo": "encaje_documentado",
+      "texto": "Un encargo hacia el planeta Cairn deriva en el reencuentro con una antigua maestra biógrafa y un cruce con Harley Quinn. El tono parodia la épica de encargo. Su peso de 990 gramos sostiene un tomo contundente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Batman/Juez Dredd, de Alan Grant y John Wagner, comparte autoría de Alan Grant y el choque entre personajes de universos distintos. Lobo: Retrato de un bastardo se centra en un solo protagonista de DC, mientras el otro título se construye sobre el encuentro entre Batman y Juez Dredd.",
+      "texto": "Frente a Juez dredd: La guerra del apocalipsis, volcado en conflictos urbanos masivos, aquí manda el humor negro interplanetario. Perro de estroncio vol. 4 sigue otra línea de cazarrecompensas. Este volumen mezcla sátira y violencia gráfica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418225925",
-        "isbn-9788410390218"
+        "isbn-9788410390942",
+        "isbn-9791388074851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35545aebb1f58107",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "78550853196ea567",
+  "origen": "gemini-web"
 }

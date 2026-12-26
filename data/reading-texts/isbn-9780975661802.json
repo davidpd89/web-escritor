@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance y aventuras dispuestos a una novela de 494 páginas de José F Nodar. Quien prefiera libros cortos o lectura por relatos encontrará aquí una extensión considerable.",
+      "texto": "Interesa a lectores de comedia romántica con librería, delito y doble vida. José F Nodar sigue a Danny Monk, que ama vender libros aunque le cuesta llegar a fin de mes, hasta que su amigo Albert le pide cometer un crimen para salvar el negocio.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en Northport Booksellers, así que la lectura de José F Nodar es en papel. Con 494 páginas, es un volumen para leer en casa, apoyar en la mesa y llevar solo con espacio en la bolsa. Quien prefiera cargar novelas largas en el móvil no tiene aquí opción en Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Albert, su mejor amigo, le propone robar bajo el nombre de negocio de adquisiciones para salvar la librería. Alessia, coleccionista ávida, entra entonces y pone en riesgo los secretos de Danny.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Corazones en alta mar 2: Espadas y coronas, de Ana Cuadrado Dorrio, otro título de resonancia aventurera en el catálogo. Este, de José F Nodar, combina romance y aventuras en 494 páginas y no lleva número de serie en el título.",
+      "texto": "Amor Bajo Fuego sigue a Julieta, influencer argentina en Israel que viaja a la India buscando amor. Batman vol. 07 compromete a Bruce Wayne y Selina Kyle, frente a este librero entre hurto y enamoramiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399020168"
+        "isbn-9788418293863",
+        "isbn-9789659340897"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4f1a89fd90fd837",
+  "encargo": 2,
+  "fuente_hash": "586eee53b72e05ff",
   "origen": "meta-web"
 }

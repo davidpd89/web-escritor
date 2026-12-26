@@ -1,44 +1,40 @@
 {
   "id": "isbn-9781021253132",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cruzadas es la materia única de Historia De Las Cruzadas..., de Michaud, clasificada en Historia. Quien busca ese fenómeno como asunto central, en un volumen de 310 páginas y sin mezclarlo con la historia de un solo país, tiene aquí esa delimitación.",
+      "texto": "Las Cruzadas se estudian desde sus causas religiosas hasta sus consecuencias históricas en esta obra de Michaud. Interesa a lectores de historia medieval que buscan una exposición de campañas, dirigentes y enfrentamientos. El relato relaciona las motivaciones cristianas con las batallas y el contacto entre Oriente y Occidente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "310 páginas en tapa blanda reúne Historia De Las Cruzadas..., de Michaud, publicado por Legare Street Press el 2023-07-18. Está en castellano y es el único formato disponible, un volumen intermedio para un asunto tan amplio como las cruzadas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los motivos que impulsaron las Cruzadas se relacionan con su desarrollo militar y su repercusión posterior. Michaud examina las principales campañas y a los personajes que participaron en ellas. El enfoque combina historia religiosa y bélica para explicar las relaciones entre Oriente y Occidente durante la Edad Media.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Belice: Estudio Sobre El Origen De Ese Nombre..., las cruzadas ocupan un campo histórico distinto del origen de un nombre. Uno se ordena por un fenómeno y el otro por Belice.",
+      "texto": "Los Anales de Cayo Cornelio Tácito también reconstruye conflictos y decisiones de poder, pero se ocupa del Imperio romano. Breve historia de Bizancio estudia la continuidad romana en Oriente. Historia de las Cruzadas se concentra en expediciones militares de motivación religiosa y sus consecuencias medievales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021294357"
+        "isbn-9791387592509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7aa0715dbd925d1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1b01630842326ec5",
+  "origen": "copilot-web"
 }

@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Más allá de Lovecraft: 26 (Disovery) se sitúa en el terror narrativo de Álvaro Aparicio. El Transbordador lo publicó el 5 de diciembre de 2024 con 286 páginas, y el título incorpora el número 26 de Disovery.",
+      "texto": "Lectores de terror que vienen de Lovecraft tienen el segundo volumen de dos de Álvaro Aparicio. Un narrador vuelve por quinta vez a una historia que ya contó cuatro y advierte de un descenso largo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Contar por quinta vez lo que se deseó no haber contado crea una confesión con advertencia directa. El respeto por el oyente sostiene el regreso, pero el aviso de cuidado marca el tono de amenaza.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Señora de los caidos: 20 (Endeavor) comparte con Más allá de Lovecraft: 26 (Disovery) la autoría de Álvaro Aparicio y su vinculación con el terror. La primera pertenece a Endeavor, mientras que Más allá de Lovecraft: 26 (Disovery) figura en Disovery y se presenta como una obra de terror de 286 páginas.",
+      "texto": "ATLAS NEGRO es novela apocalíptica con relatos intercalados de varios autores de terror y ciencia ficción. Más allá de Lovecraft se apoya en una sola voz que repite su historia y teme el descenso.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412987072"
+        "isbn-9788412604238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54458e806b7486ec",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "069ad0c647f77c60",
+  "origen": "meta-web"
 }

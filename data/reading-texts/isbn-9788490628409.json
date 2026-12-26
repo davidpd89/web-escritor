@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Serie Castle arranca según el título de Ola de calor (Serie Castle 1) (Best Seller | Ficción), de Richard Castle. Es una novela de misterio pensada para seguir la serie desde ese primer volumen identificado.",
+      "texto": "Arranque de una serie de nueve entregas para lectores de procedimental urbano con chispa romántica. Richard Castle sitúa en 360 páginas, con Penguin Bolsillo, a Nikki Heat y Jameson Rook.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo presenta Ola de calor (Serie Castle 1) (Best Seller | Ficción), de Richard Castle, como libro de bolsillo de 360 páginas en castellano. Kindle completa las opciones, sin audiolibro, con fecha de publicación registrada de 2015-04-16. Ambas vías corresponden al volumen de misterio que el título identifica como Serie Castle 1.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte de un magnate inmobiliario y un segundo homicidio bajo el calor abren pesquisas entre coartadas de élite. Combina investigación de homicidios con el tira y afloja entre detective y periodista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ceguera asesina (Jack Stapleton y Laurie Montgomery 1) (Best Seller | Ficción), de Robin Cook, también abre una serie según su título. Ola de calor (Serie Castle 1) (Best Seller | Ficción) se diferencia por Richard Castle y por la Serie Castle que nombra.",
+      "texto": "Comparte el marco de investigación policial con Un hombre normal, aunque Tavares construye un drama más sobrio. Ola de calor aligera el tono con comedia de compañeros y crónica mediática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788497931045"
+        "isbn-9791370207137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b003cb879dd6076",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "18485d26b68d4249",
+  "origen": "gemini-web"
 }

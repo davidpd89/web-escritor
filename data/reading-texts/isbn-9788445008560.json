@@ -4,44 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Assassin's Creed. Renaissance, de Oliver Bowden, une el nombre Assassin's Creed al término Renaissance en 400 páginas. Minotauro lo publicó el 2023-05-31 dentro de novela histórica y aventuras.",
+      "texto": "Como entrega 1 de Assassin's Creed, este tomo de 400 páginas sirve a lectores juveniles desde 14 años atraídos por intrigas de época. Isabel Murillo Fort traduce el periplo de Ezio junto a Leonardo da Vinci y Maquiavelo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "saga_amazon",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "400 páginas de Oliver Bowden se ofrecen en tapa blanda y en Kindle en la edición de Minotauro de 2023-05-31. Assassin's Creed. Renaissance queda así entre el impreso en castellano y la edición Kindle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años encaja por su aventura histórica, pero la violencia explícita y las luchas de poder piden cautela. La promesa de que la verdad se escribe con sangre marca el tono del conflicto.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La pugna de Ezio contra tiranos italianos y el choque entre afecto y deber sostienen la trama, con presencia el 26 de diciembre de 2026 en Ficción basada en TV, cine y videojuegos. Funciona como entrada directa al universo de la serie.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Assassin's creed. Forgotten temple 01: 1 comparte el nombre Assassin's creed en el título. Assassin's Creed. Renaissance, de Oliver Bowden, se diferencia por el término Renaissance y por su inclusión en novela histórica.",
+      "texto": "En paralelo a Assassin's Creed. Underworld por el pulso de conspiración ligado a la franquicia, cambia la Italia renacentista por el subsuelo industrial londinense. Se aleja de Prométeme que serás libre, volcada en otro arco histórico sin vínculo con la serie.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467975109"
+        "isbn-9788445012024",
+        "isbn-9788425371387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e789b50789454a0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f7d271d6c1d917d5",
+  "origen": "gemini-web"
 }

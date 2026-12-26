@@ -4,28 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a Ingmar Bergman desde una trilogía familiar extensa, de 792 páginas. No encaja con quien busque una lectura breve o una novela independiente de pocas sesiones.",
+      "texto": "Mis padres interesa a lectores de narrativa autobiográfica que buscan retratos familiares sin idealización. Ingmar Bergman reconstruye la relación conflictiva de sus progenitores desde una perspectiva crítica. La extensión de 792 páginas permite abordar esta historia familiar como una lectura larga, centrada en sus tensiones personales.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, un libro de 792 páginas gana resistencia para conservarlo y consultarlo por partes. Su peso lo hace más propio de la mesilla o la estantería que del transporte diario.",
+      "modulo": "encaje_documentado",
+      "texto": "La relación entre los padres de Ingmar Bergman constituye el núcleo de Mis padres. El autor reconstruye sus enfrentamientos y dificultades mediante una mirada deliberadamente severa. La obra propone una exploración literaria de la intimidad familiar, donde el conflicto entre los progenitores ocupa el centro del relato.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es Las palabras nunca están ahí cuando las necesitas (NARRATIVA), de Ingmar Bergman, por la misma autoría. Mis padres: Trilogía familiar (NARRATIVA) se distingue por el foco familiar y por sus 792 páginas.",
+      "texto": "Mis padres y Las palabras nunca están ahí cuando las necesitas permiten acercarse a la dimensión personal de Ingmar Bergman mediante formas distintas. Mis padres reconstruye la relación turbulenta de sus progenitores; Las palabras nunca están ahí cuando las necesitas reúne reflexiones del cineasta sobre su oficio, sus contradicciones y su imagen pública.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419737458"
@@ -34,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c7ed3b6d4dc4d08",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1e1064820a5c25db",
+  "origen": "copilot-web"
 }

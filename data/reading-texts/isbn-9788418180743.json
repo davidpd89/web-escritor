@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Héroes en Crisis, de Tom King, se orienta a lectores de cómic interesados en historias que relacionan figuras heroicas con una situación de crisis. El título presenta el conflicto de manera colectiva mediante el plural héroes, sin identificar a un único personaje como referencia principal.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Héroes en Crisis cuenta con 240 páginas en tapa dura, una extensión considerablemente mayor que la de un cómic breve. ECC Ediciones publicó esta versión en castellano en mayo de 2020. El volumen de Tom King presenta una encuadernación rígida y reúne su contenido bajo un único título, con una extensión de lectura propia de una recopilación amplia.",
+      "texto": "Interesa a lectores de thriller superheroico que busquen un caso centrado en las secuelas psíquicas del oficio. Tom King reúne nueve números en tapa dura de 240 páginas por ECC Ediciones, con Clay Mann y Jorge Fornés.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un crimen en Santuario señala a Harley Quinn y Booster Gold y abre una investigación que expone expedientes íntimos. El conflicto desplaza la batalla abierta hacia la sospecha interna.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman/Catwoman (DC Pocket Max) comparte con Héroes en Crisis la autoría de Tom King y su vinculación con personajes del cómic. Batman/Catwoman (DC Pocket Max) identifica expresamente a Batman y Catwoman como figuras centrales y cuenta también con Clay Mann y Liam Sharp, mientras que Héroes en Crisis plantea desde su título una situación colectiva que afecta a héroes.",
+      "texto": "A diferencia de Batman/Flash: La chapa, volcada en un evento de continuidad, aquí la crisis nace de la terapia y el encubrimiento. Comparte con Strange Adventures la fractura moral del elenco, con mayor extensión coral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410330399"
+        "isbn-9788419972910",
+        "isbn-9788417665289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "036829ff9939d4a5",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a3e2dceaffbc6edd",
+  "origen": "gemini-web"
 }

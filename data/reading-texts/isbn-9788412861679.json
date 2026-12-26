@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cancionero: 28 pone un número, 28, junto a la palabra cancionero en el libro de Patricio Contreras Navarrete. Editorial Ultramarina C&d lo clasifica como poesía, con 91 páginas en castellano. La publicación recogida es el 2025-05-30.",
+      "texto": "Poemario de 91 páginas en tapa blanda para lectores atraídos por el pulso melódico y el desgarro urbano. Patricio Contreras Navarrete reúne en 100 g una voz de cadencia cercana al bolero, editada por Editorial Ultramarina C&d. Encaja mejor en lecturas pausadas que en antologías de tono festivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "medidas_y_peso",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Ultramarina C&d edita Cancionero: 28 en tapa blanda de 91 páginas, con fecha 2025-05-30. Está en castellano. Los formatos disponibles se quedan en ese impreso, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "El recorrido por ciudades en descomposición alterna violencia cotidiana, ternura y desencanto irónico. El conjunto se articula como una escucha continua de 21.5 × 15 × 21 cm antes que como sucesión de estampas aisladas. Exige aceptar el vaivén entre esperanza y amargura.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cancionero Boricua, de Osvaldo Torres Santiago, comparte la palabra cancionero y la califica como boricua frente al 28 de Cancionero: 28. Bazar de estados fallidos: 13 (México Ultramarino) cambia el cancionero por un bazar y el n.º 13.",
+      "texto": "Con Cuerpos desnudos comparte la intemperie afectiva, aunque aquí el recorrido se ancla en el desgaste de las urbes. A diferencia de Mientras duela, evita el aforismo reconfortante para sostener el desencanto.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399056761",
-        "isbn-9781105626098"
+        "isbn-9788410212541",
+        "isbn-9788467081671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48f84f48465db539",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "232ec54606bbeaeb",
+  "origen": "gemini-web"
 }

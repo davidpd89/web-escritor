@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El primer misterio de Flavia de Luce es una entrada a la serie para lectores juveniles aficionados a la ciencia y la investigación. Su protagonista de once años combina la experimentación química, una curiosidad detectivesca y una convivencia familiar llena de rivalidades.",
+      "texto": "El número 1 de Cozy Mystery Juvenil espera a lectores de 8 a 14 años que empiezan con Flavia de Luce. Con once años, bicicleta Gladys y laboratorio de venenos, investiga un pájaro muerto y un hombre moribundo.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pájaro muerto en la puerta y hombre a punto de morir abren un misterio de 8 a 14 años. Hermanas que la odian, venganza planeada y afición por venenos piden lectores con cierta madurez.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una mansión familiar, un laboratorio de química y una bicicleta constituyen el entorno habitual de Flavia. El descubrimiento de un ave muerta y de un hombre agonizante desencadena una investigación en la que su afición por los venenos adquiere una dimensión diferente.",
+      "texto": "Mansión oscura, padre absorto en filatelia y dos hermanas hostiles dejan a Flavia con Gladys y su química. La investigación demuestra que una niña de once años puede resolver misterios enterrados.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigma de la bola de cristal prolonga las investigaciones de Flavia y las tensiones de su convivencia con las hermanas mayores. Asesinato en el huerto de pepinos presenta su entorno y sus aficiones científicas, mientras aquella aventura introduce el misterio de una adivina agredida.",
+      "texto": "La muerte cuelga de un hilo sigue con titiritero muerto en Bishop’s Lacey en el número 2. Secretos entre huesos subraya curiosidad y química de Flavia en el 5, frente a este arranque con pájaro muerto.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410206687"
+        "isbn-9788419599544",
+        "isbn-9791387752194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "257a146478c2ba1d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f19c47fc18acddf2",
+  "origen": "meta-web"
 }

@@ -4,20 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores curiosos por el aviador y por Antoine de Saint-Exupéry encontrarán aquí su accidente en el Sáhara. Deshidratación, alucinaciones y rescate por un beduino enmarcan las 72 páginas de Sara Torrico.",
+      "texto": "Desde los 6 años, esta versión de El Principito interesa a niños que empiezan a leer clásicos ilustrados. La presentación relaciona la historia del aviador con un accidente real de Antoine de Saint-Exupéry en el Sáhara. El episodio de supervivencia ayuda a contextualizar el escenario desértico asociado a la obra.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación desde los 6 años corresponde a una edición de 72 páginas de la colección Clásicos ilustrados. La información introductoria conecta la ficción con la experiencia de Saint-Exupéry y André Prévot, que sobrevivieron a un accidente aéreo en el Sáhara. Su extensión permite abordar el clásico en un volumen breve.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - El principito (Nuevos clásicos juveniles) se presenta como cuento infantil convertido en obra universal. El Principito pone en cambio el acento en el accidente de Antoine de Saint-Exupéry en el desierto del Sáhara.",
+      "texto": "Susaeta - El principito comparte con El Principito la historia vinculada a Antoine de Saint-Exupéry. Esta edición de Clásicos ilustrados relaciona el escenario desértico con el accidente aéreo que sufrió el escritor junto a André Prévot en el Sáhara. Ambas acercan a lectores jóvenes una obra asociada a la experiencia del aviador.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791370342531"
@@ -27,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e8dd0ffb5e4c22f2",
-  "origen": "meta-web"
+  "fuente_hash": "f053c759c3595b6b",
+  "origen": "copilot-web"
 }

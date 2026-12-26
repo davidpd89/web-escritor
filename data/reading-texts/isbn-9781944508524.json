@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amarillo inaudito: Los poemas a Ucrania, de Gladys Ilarregui, encaja con quien lee poesía en castellano y busca un libro corto, de 71 páginas. Quien busque narrativa con personajes y trama no encontrará aquí ese tipo de lectura.",
+      "texto": "Poemas a Ucrania para quien sigue el girasol desde América en el siglo XVI hasta campos de Rusia y Ucrania en el XVIII. Gladys Ilarregui lo convierte en 71 páginas en símbolo de paz y de un país que reclama ser libre.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 71 páginas y para releer poemas sueltos. Funciona bien como ejemplar de mesilla y como regalo para quien lee poesía.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, El amarillo inaudito: Los poemas a Ucrania comparte la poesía en castellano y el formato breve. Se diferencia en el enfoque: el libro de Gladys Ilarregui se centra en los poemas a Ucrania, mientras el otro se presenta como una colección de poemas para matar el tiempo.",
+      "modulo": "encaje_documentado",
+      "texto": "Nezahualpilli con ramo de girasoles en Códice Ixtlilxóchitl y tallos de hasta tres metros unen prehispanidad y Ucrania. Planta que sigue luz del sol se vuelve reclamo de país libre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología poética selecciona poemas famosos de Miguel Hernández, poeta español del siglo XX. El tiempo está cambiando reúne nueva poesía española debutada en siglo XXI con temas y formas nuevas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9788419132659",
+        "isbn-9788466363754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b8b91e0b86e089b",
+  "encargo": 2,
+  "fuente_hash": "f1b42e83255a78e2",
   "origen": "meta-web"
 }

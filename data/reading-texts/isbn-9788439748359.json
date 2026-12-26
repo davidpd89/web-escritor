@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de García Márquez que quieran Cien años de soledad como objeto de centenario, no lectura de bolsillo. Gran formato, estuche y 176 grabados acompañan novela de hace sesenta años. Sirve para releer mirando ilustraciones exclusivas.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Clásico del siglo XX presentado en edición conmemorativa por centenario del autor. Peso está en acabados, tipografía de Gonzalo García Barcha y grabados de Pedro Villalba Ospina. Quien busque solo texto pagará por objeto grande.",
+      "texto": "Cien años de soledad interesa a quienes buscan una edición de colección de este clásico del siglo XX. La publicación conmemora dos aniversarios: el nacimiento de Gabriel García Márquez y la aparición de su novela. Los grabados de Pedro Villalba Ospina y la tipografía diseñada por Gonzalo García Barcha añaden una dimensión artística a la lectura.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Edición especial limitada en tapa dura con estuche, gran formato y acabados de lujo. Incorpora tipografía creada por hijo del autor y 176 grabados exclusivos colombianos. Celebra centenario de García Márquez y sesenta años de publicación.",
+      "modulo": "encaje_documentado",
+      "texto": "Cien años de soledad ocupa un lugar central en la narrativa latinoamericana del siglo XX y en la tradición del realismo mágico. Esta publicación pone el acento en su dimensión literaria y visual mediante una edición conmemorativa. Los grabados de Pedro Villalba Ospina ofrecen una interpretación artística que acompaña la lectura de la novela.",
       "evidencias": [
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El centenario de Gabriel García Márquez y los sesenta años de Cien años de soledad motivan esta edición limitada. Incluye 176 grabados de Pedro Villalba Ospina y una tipografía diseñada por Gonzalo García Barcha, hijo del escritor. El gran formato, la tapa dura, el estuche y los acabados especiales la distinguen de las ediciones de lectura habituales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amor en los tiempos del cólera sigue amor no correspondido por medio siglo en edición con cantos pintados. Cien años de soledad aquí se vende por centenario, estuche y grabados. El general en su laberinto retrata a Simón Bolívar histórico.",
+      "texto": "El amor en los tiempos del cólera y Cien años de soledad pertenecen al universo narrativo de Gabriel García Márquez. La primera desarrolla una relación sentimental durante más de sesenta años en el Caribe, mientras Cien años de soledad constituye una referencia del realismo mágico. Esta edición añade un componente visual mediante grabados creados para la obra.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788439748533",
         "isbn-9788466395878"
       ]
     }
@@ -42,5 +41,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d83f5c4d2ecaaf69",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

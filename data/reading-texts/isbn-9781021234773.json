@@ -1,47 +1,45 @@
 {
   "id": "isbn-9781021234773",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emilio Bobadilla es el autor de Á Fuego Lento, novela incluida en misterio según la editorial. Quien sigue la narrativa de Emilio Bobadilla y busca ese título concreto tiene aquí su edición en castellano.",
+      "texto": "Intriga de represalia y encubrimientos con giro final, interesa a quienes buscan suspense sostenido. Suma 328 páginas de Emilio Bobadilla en tapa dura y blanda, con 458 g y medidas de 15.6 × 1.75 × 23.39 cm.",
       "evidencias": [
-        "autores",
-        "titulo",
         "sinopsis_editorial",
-        "idioma"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "328 páginas alcanza Á Fuego Lento de Emilio Bobadilla en Legare Street Press, con fecha 2023-07-18. Su ISBN es 9781021234773 y el idioma consignado es el castellano. Figura en Tapa blanda y sin versión Kindle o en audiolibro, así que la decisión se reduce a ese impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Venganza, secretos y corrupción sostienen un thriller de tensión continua hasta un desenlace sorpresivo. Emilio Bobadilla prioriza el gancho argumental y el suspense sobre el cuadro de costumbres. Ofrece 328 páginas en tapa dura y blanda, con 458 g y 15.6 × 1.75 × 23.39 cm.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alborada: Novela Original, de José Quilis, se identifica expresamente como novela original en el subtítulo. Á Fuego Lento de Emilio Bobadilla no lleva esa aclaración y la editorial lo incluye en misterio.",
+      "texto": "Con Némesis comparte el peso de la venganza y el destino, pero aquí se subraya el mecanismo de suspense y corrupción. Se separa de La Coquito, Novela por su tensión oscura frente a la búsqueda de tesoro en el XVII.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021259585"
+        "isbn-9781021290762",
+        "isbn-9781021217745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b8cb55d82d67f18",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0e2960574f09c325",
+  "origen": "gemini-web"
 }

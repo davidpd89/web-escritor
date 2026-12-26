@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere Fantasía en formato breve de Relatos y con etiqueta de Clásicos, Cuentos completos (El libro de bolsillo - Literatura), de Charles Perrault, reúne ese perfil. No encaja si se busca narrativa contemporánea actual o historias largas fuera del cuento tradicional.",
+      "texto": "Jóvenes de 11 a 15 años que quieran Perrault completo hallarán Cuentos de antaño y cuentos en verso. Charles Perrault, 1628-1703, reúne Bella Durmiente, Caperucita Roja, Barba Azul, Cenicienta y Pulgarcito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 192 páginas, una extensión contenida que resiste la relectura y el préstamo. Cuentos completos (El libro de bolsillo - Literatura) en ese acabado se guarda bien y se abre plano para lectura en mesa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre 11 y 15 años, Barba Azul y Caperucita Roja traen peligro de tradiciones antiguas, no versiones para pequeños. Grisélidis, Piel de Asno y Los deseos ridículos en verso piden lectura más madura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Grabados de Gustavo Doré del siglo XIX ilustran símbolos de narraciones de albores de humanidad. Maese Gato, Las hadas y Riquete el del Copete conviven con verso en 192 páginas traducidas por Emilio Pascual Martín.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de hadas (Clásicos ilustrados) es el mismo Charles Perrault en otra edición de la misma obra base, mientras Cuentos completos (El libro de bolsillo - Literatura) se presenta como Cuentos completos (El libro de bolsillo - Literatura) de ese autor. Historias crueles: Cuentos de Perrault sin censura mantiene a Charles Perrault y el foco en cuentos, pero con un recorte distinto dentro del catálogo.",
+      "texto": "Historias crueles ofrece ocho relatos sin censura y humor negro para adultos. Barba Azul aísla un cuento oscuro en álbum ilustrado por Gabriel Pacheco, frente a completos con Doré y verso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417430597",
-        "isbn-9781648000157"
+        "isbn-9781648000157",
+        "isbn-9788414023372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59e88547ede1cded",
+  "encargo": 2,
+  "fuente_hash": "9bfd1d9aef4e5938",
   "origen": "meta-web"
 }

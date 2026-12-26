@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y aventuras que quieran una novela larga de Adalyn Grace, de 408 páginas, publicada por La Galera. Pide varias sesiones y gusto por mundos inventados. No es una lectura infantil breve ni una novela adulta de otro género.",
+      "texto": "Entre los 14 y los 17 años, los lectores de fantasía con piratas y magia encontrarán en El trono de las siete islas una aventura marítima. Amora Montara pierde su seguridad como heredera de Visidia tras fallar una prueba. Su pacto con Bastian la conduce hacia criaturas legendarias y una amenaza sobrenatural para el reino.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Galera lo publica en tapa blanda, con 408 páginas que se llevan en la mochila mejor que en tapa dura. Es práctico para leer en transporte y prestarlo entre lectores juveniles. Solo consta este formato en papel, sin opción en pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El trono de las siete islas está recomendado de 14 a 17 años y contiene peligros sobrenaturales y enfrentamientos con criaturas fantásticas. La magia de las almas representa un riesgo para Amora, que también puede perder su derecho al trono. El viaje incorpora monstruos, sirenas vengativas y una fuerza mágica destructiva.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Amora Montara necesita demostrar su dominio de la magia de las almas para convertirse en Alta Animante. Una prueba fallida la obliga a huir y aliarse con Bastian, un pirata misterioso. La travesía por Visidia combina la defensa de su legitimidad con el descubrimiento de una magia capaz de poner en peligro el reino.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Las mareas del destino: 92 (Luna roja) porque comparte autora, Adalyn Grace, y referencia entre paréntesis en el título. Frente a Divinos y miserables, también de la misma autora, cambia el título y la serie anunciada.",
+      "texto": "El trono de las siete islas y Las mareas del destino siguen a Amora Montara antes y después de alcanzar el poder. El primero desarrolla su huida como heredera y una travesía llena de peligros mágicos; el segundo la presenta como reina, afectada por una maldición y la pérdida de sus poderes. Conviene leer primero El trono de las siete islas.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788424668976",
-        "isbn-9786316947055"
+        "isbn-9788424668976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "983aa6242cf54600",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1827d1053c9bdf2d",
+  "origen": "copilot-web"
 }

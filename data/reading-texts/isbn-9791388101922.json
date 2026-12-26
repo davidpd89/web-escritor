@@ -4,15 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de manga josei e ilustración pasean por Euphemia en este segundo volumen de Belles Ruelles. Cada artista diseña una tienda o edificio del casco antiguo, de la calle del gato de plata a la de las gaviotas.",
+      "texto": "El cierre de la colección de dos tomos atrae a partir de 14 años a quienes disfrutan del manga josei y la ilustración arquitectónica. Traducido por María Reimondo Saá, recorre 152 páginas de tiendas y recuerdos en Euphemia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "edad_recomendada",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es de 14 años, aunque el contenido se centra en tiendas, recuerdos y vida de habitantes a lo largo del tiempo. No hay conflicto violento descrito: el paseo por callejones marca un tono contemplativo.",
+      "texto": "Orientado desde 14 años, el volumen prescinde de violencia explícita y apuesta por la melancolía cotidiana. Su ritmo pausado resulta más cercano a la viñeta costumbrista que a la acción juvenil.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,19 +23,20 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cada edificio funciona como parada de un recorrido por una ciudad ficticia que se nutre de historias. Cómics e ilustraciones de varios artistas representan establecimientos con visiones distintas, sin una trama única que lo ate todo.",
+      "texto": "Cada ilustrador levanta un edificio entre la calle del gato de plata y la calle de las gaviotas para componer un casco antiguo coral. El conflicto es más temporal que dramático, marcado por el paso de los años.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo dibujar manga nº 02 enseña a crear personajes propios con una guía práctica. Belles Ruelles no instruye: muestra tiendas y callejones de Euphemia dibujados por artistas de manga e ilustradores.",
+      "texto": "Se aproxima a Manual de ilustración científica en el amor por el detalle dibujado, aunque aquí manda la ficción urbana y no el tratado técnico. Frente a Cómo dibujar manga nº 02, entrega una galería terminada en lugar de un curso.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408328117",
         "isbn-9791387919337"
       ]
     }
@@ -41,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "562bfccd95c21897",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

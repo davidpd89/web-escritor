@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Umbría lleva la firma de Santiago Eximeno y la clasificación de terror de Dilatando Mentes Editorial. Publicada el 2023-11-13, se anuncia solo con Umbría como título, sin subtítulo que nombre lugar o protagonista.",
+      "texto": "Pensado para lectores adultos que buscan terror en formato de relatos y sienten curiosidad por las propuestas de Santiago Eximeno. Umbría presenta una colección vinculada a imágenes infernales y a la aparición de espacios inquietantes. Sus 182 páginas permiten acercarse a este imaginario mediante narraciones independientes, en lugar de una novela extensa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "182 páginas en tapa blanda forman la edición de Umbría fechada el 2023-11-13. Dilatando Mentes Editorial la registra con isbn13 9788412754759 y un único formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Umbría reúne relatos de terror y utiliza una imagen de acceso físico a un ámbito infernal como parte de su presentación. La relación entre lo cotidiano y lo sobrenatural define el atractivo inicial de la colección. El formato breve permite abordar ese imaginario desde distintas narraciones, sin plantear una única trama continuada.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "fecha_publicacion",
-        "editorial",
-        "isbn13"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lancolía comparte autor y editorial con Umbría, pero Lancolía se clasifica en ciencia ficción y narrativa contemporánea. Umbría queda en terror, así que el parecido de autoría no implica el mismo género.",
+      "texto": "En los acantilados comparte con Umbría el formato de relatos y la búsqueda de inquietud, pero añade una novela corta y desarrolla el miedo a no recibir ayuda. Umbría se presenta mediante una imaginería infernal y sobrenatural. Para quien quiera explorar el terror de Eximeno, ambos libros ofrecen colecciones con puntos de partida distintos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412558074"
+        "isbn-9788412754704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e0c7dbb8db7d5d2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "819a13aa527c769c",
+  "origen": "copilot-web"
 }

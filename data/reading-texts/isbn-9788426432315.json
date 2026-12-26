@@ -4,50 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes y adultos interesados en los testimonios personales, la memoria histórica y las ediciones ilustradas. Su naturaleza autobiográfica lo diferencia de las novelas de ficción histórica protagonizadas por personajes inventados.",
+      "texto": "Interesa a quien quiere releer a Anne Frank con ilustraciones de María Hesse. La familia judía alemana emigró a Ámsterdam y luego se ocultó con cuatro refugiados más en una buhardilla.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión ilustrada del diario reúne a Anne Frank y María Hesse en una edición publicada por Lumen. El volumen contiene 360 páginas en castellano y se presenta con encuadernación en tapa dura.",
+      "texto": "María Hesse ilustra el Diario con su trazo sensible, simbolismo y ternura, en tapa dura de Lumen con 360 páginas y traducción de Diego J. Puls. Obtuvo el Premio «Un año de libros» a la mejor Novela Gráfica 2025 y se vende también en Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite disfrutar de la presentación ilustrada de sus 360 páginas y conservar el volumen para futuras relecturas. Kindle facilita llevar la lectura en dispositivos electrónicos. El audiolibro permite escuchar el diario durante los desplazamientos, aunque prescinde de la experiencia visual.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Entre 1942 y 1944, Anne escribe con trece años para escapar de su realidad encerrada. El testimonio del horror nazi convive con experiencias y sentimientos cotidianos hasta su muerte en Bergen-Belsen en marzo de 1945.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El diario de Anne Frank (novela gráfica) (Best Seller | Ficción) comparte el testimonio de Anne Frank, pero lo presenta mediante el lenguaje narrativo del cómic. El diario de Anne Frank. Primera versión de la autora ofrece otro punto de acercamiento al texto, centrado en su versión inicial frente a la presentación ilustrada de esta edición.",
+      "texto": "El diario de Anne Frank adapta la historia como novela gráfica, con viñetas que reordenan el relato. Aquí se lee el Diario de 1942 a 1944 acompañado por ilustraciones de María Hesse, desde la emigración a Ámsterdam y la buhardilla con cuatro refugiados hasta Bergen-Belsen.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410206984",
         "isbn-9788466358460",
-        "isbn-9788441444782"
+        "isbn-9788410206984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67bcd4ddf277d594",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d4e7a6de7cc562e4",
+  "origen": "meta-web"
 }

@@ -3,15 +3,23 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Los lectores de fantasía con misterios familiares encontrarán en Sergio un protagonista cuya rutina cambia por un regreso inesperado. Su tío materno, al que la familia creía muerto, reaparece sin que se expliquen las circunstancias. La novela utiliza ese acontecimiento para introducir preguntas sobre el pasado familiar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Madre, padre y hermano que toca narices forman familia corriente hasta regreso del tío. Pregunta central es qué misterios encierra su vida y por qué se le creyó muerto.",
+      "texto": "Sergio lleva una existencia corriente junto a sus padres y su hermano hasta que aparece un familiar considerado fallecido. La presencia del tío rompe la normalidad doméstica y abre un conflicto relacionado con su historia desconocida. El misterio se construye alrededor de las razones de su ausencia y de lo que puede revelar su regreso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Danza de tinieblas cambia imperio con Juan de Austria y Madrid de hollín. Sueños de fuego cambia casa de Sergio con tío reaparecido, en escala doméstica y fantástica.",
+      "texto": "Danza de tinieblas también altera una situación establecida mediante un acontecimiento que modifica el destino de sus personajes: la muerte de Felipe II antes de Lepanto. Sueños de fuego traslada esa ruptura al ámbito familiar, con la aparición del tío de Sergio. Ambos parten de un cambio inesperado, aunque uno afecta a un imperio y el otro a una familia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -21,12 +29,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: «quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "1b08b8aae612f437",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

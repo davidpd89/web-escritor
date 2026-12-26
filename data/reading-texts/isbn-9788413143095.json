@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan novela histórica con memoria familiar y lectura de varias sesiones. Quien prefiera una novela contemporánea ligera o un relato de misterio encontrará aquí otra materia.",
+      "texto": "Las cartas de una madre durante la guerra desencadenan una novela histórica para lectores adultos de sagas familiares. Armando Lucas Correa sitúa la investigación de Elise Duval en Nueva York, en 2015. El relato conecta sus recuerdos con una atrocidad cometida durante la ocupación nazi de Francia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 368 páginas se leen cómodas en casa y en el transporte. En Kindle se lleva entero en el móvil; en audiolibro se sigue la novela sin tener el libro delante.",
+      "modulo": "encaje_documentado",
+      "texto": "Una llamada inesperada devuelve a Elise Duval a acontecimientos que había dejado atrás durante décadas. Las cartas escritas por su madre y conservadas por una desconocida permiten reconstruir secretos familiares. La novela utiliza esa investigación tardía para examinar las consecuencias de la violencia nazi sobre varias generaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La niña alemana (Best Seller | Ficción) comparte la autoría de Armando Lucas Correa y la novela histórica. Frente a esa novela, La hija olvidada desarrolla su propia historia dentro del mismo género y la misma mano del autor.",
+      "texto": "La niña alemana también reconstruye un episodio de persecución nazi mediante recuerdos familiares y desplazamientos entre países. La hija olvidada sitúa el misterio en unas cartas relacionadas con la Francia ocupada. La viajera nocturna amplía la perspectiva a cuatro generaciones de mujeres y distintos conflictos políticos del siglo XX.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788413146775",
         "isbn-9788413143101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9717101b70fc7492",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eabb7d741589e9ae",
+  "origen": "copilot-web"
 }

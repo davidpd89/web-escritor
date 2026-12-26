@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor que siguen series por entregas, ya que el título lo identifica como el n.º 3. No encaja con quien busca una historia única y cerrada en un solo volumen.",
+      "texto": "Seguidores de El Hombre y El gato tienen el tomo 3 de 13, centrado en Fukumaru y su dueño. Umi Sakurai combina día a día doméstico con lágrimas cuyo motivo revelan un amigo y un compañero.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace que sus 144 páginas se manejen bien para leer de una sentada o en trayectos. También facilita guardar varios volúmenes seguidos sin que ocupen demasiado espacio.",
+      "modulo": "encaje_documentado",
+      "texto": "Fukumaru va al veterinario y el corazón de su dueño también parece en problemas. La visita de dos conocidos destapa por qué llora un hombre que conoció la soledad, como su gato.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El hombre y el gato 13 pertenece a la misma serie y mantiene la misma autoría de Umi Sakurai. Frente a ese volumen posterior, este se sitúa al principio de la colección, como indica su numeración.",
+      "texto": "El hombre y el gato 13 avanza hasta el regreso de Marin a casa de Kanda, mucho después de este tercer tomo. Gato Pachorro: ¡Superpachorro! sueña con ser rey del mundo, un humor infantil distinto.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788467981407"
+        "isbn-9788467981407",
+        "isbn-9788414066850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f10389f546aad8e",
+  "encargo": 2,
+  "fuente_hash": "cd42169d49d3fcdd",
   "origen": "meta-web"
 }

@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de correspondencia personal que siguen a Albert Camus y María Casares y quieren leer el intercambio entre 1944 y 1959 que da título al libro. Con 1232 páginas y tapa dura, no encaja con quien busca una novela breve o una introducción rápida a los autores.",
+      "texto": "Interesa a quienes siguen la vida intelectual y teatral de la posguerra europea. Reúne cartas cruzadas entre Albert Camus y María Casares desde 1944 hasta 1959, entre ausencias y ensayos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Correspondencia 1944-1959 (Ensayo y Pensamiento), de Albert Camus y María Casares, solo está en Tapa dura, edición Tapa dura · Debate de Debate. Con 1232 páginas, la tapa dura sostiene el peso en lectura en mesa y evita que el lomo ceda en un volumen que se consulta durante semanas. Es el formato que mejor aguanta para regalo y para tenerlo abierto con marcapáginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Observa la relación amorosa en paralelo al oficio escénico, el París de Les Mathurins y los viajes. La extensión de 1232 páginas responde a un seguimiento epistolar largo y minucioso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diarios de viaje (Contemporánea | Narrativa), de Albert Camus, ambos son textos personales de Albert Camus, pero allí es diario y aquí es epistolario con María Casares. Con Crónicas argelinas (Contemporánea | Narrativa), de Albert Camus, comparte autor y fondo histórico y se diferencia en que uno es crónica periodística y el otro cartas íntimas.",
+      "texto": "A diferencia de Diarios de viaje, privilegia el diálogo íntimo sostenido sobre el cuaderno de ruta americano. Con La muerte feliz comparte el taller del autor, pero sustituye la ficción inédita por el testimonio directo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466355773",
-        "isbn-9788466355575",
-        "isbn-9788466355568"
+        "isbn-9788466354967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2e84f48195bed75",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ea310105d3125e69",
+  "origen": "gemini-web"
 }

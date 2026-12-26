@@ -4,39 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valores familiares está dirigido a lectores adultos interesados en relatos de terror y fantasía escritos por distintos autores. No corresponde a quien busca una novela de trama continuada, literatura infantil o una obra de carácter familiar y educativo.",
+      "texto": "Trece relatos de diez autores de Orciny Press atraen a quien lee bizarro, horror cósmico y ciencia-ficción humorística. Gatos coleccionables para gente con agorafobia y recetas de comida alienígena dan el tono.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Valores familiares reúne relatos de diez autores y combina el terror con la fantasía. Su formato colectivo permite encontrar distintas autorías dentro de un mismo volumen, en lugar de seguir una única voz narrativa durante toda la lectura.",
+      "texto": "Un túnel que desemboca en televisión con Sara Montiel y altares surgidos de la nada mezclan registros muy distintos. Döpplegangers profesionales con un espejo por cara conviven con realismo mágico y lo cinematográfico en trece piezas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne los relatos de Valores familiares en un volumen de 204 páginas. Es el formato disponible para leer la colección en papel y alternar entre sus diferentes autores sin recurrir a un dispositivo electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vieja sangre: 17 (Tar) comparte con Valores familiares la autoría de Alfredo Álamo Marzo y la indicación Tar en el título. Caníbales de caramelandia también figura entre las obras de Carlton Mellick III, que participa en Valores familiares junto a otros nueve autores.",
+      "texto": "La vieja sangre pone ratas y cucarachas a proteger el Cabanyal de lo que viene del mar. Caníbales de caramelandia imagina caníbales hechos de caramelo, un solo monstruo frente a trece piezas variadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412604221",
@@ -46,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96e31fd35b66d3e9",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "aa2a2280978fe93e",
+  "origen": "meta-web"
 }

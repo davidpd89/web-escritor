@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles interesados en la fantasía ilustrada y con quienes disfrutan de la lectura compartida en familia. Sus 304 páginas requieren una dedicación distinta de la que supone un cuento ilustrado breve.",
+      "texto": "Niños desde 8 años que empiezan con Tolkien acompañarán a Bilbo fuera de Bolsón Cerrado con Gandalf y los enanos. La misión de robar el tesoro de Smaug se lee con ilustraciones de Alan Lee.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición revisada incorpora ilustraciones de Alan Lee y pertenece a la biblioteca dedicada a Tolkien. Publicada por Minotauro, presenta 304 páginas en castellano y una encuadernación en tapa dura.",
+      "texto": "Minotauro recupera la edición especial de 1997 por el sexagésimo aniversario de la publicación de 1937. Alan Lee ilustra el volumen en tapa dura y Manuel Figueroa firma la traducción citada.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial",
+        "edicion",
+        "traduccion",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 304 páginas durante las relecturas y las sesiones de lectura compartida. El soporte físico permite detenerse en las ilustraciones de Alan Lee y conservar el ejemplar como parte de una colección.",
+      "modulo": "edad_y_formato",
+      "texto": "Bilbo frente a Smaug sostiene 304 páginas ilustradas, una extensión seria para lectores de 8 años en adelante. El tamaño de 19 × 24 cm y el peso de 1140 g lo acercan más a lectura en casa que a llevarlo encima.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte obra original con El hobbit (Nueva edición), aunque los nombres que acompañan al autor son distintos. La edición revisada incorpora ilustraciones de Alan Lee y presenta 304 páginas encuadernadas en tapa dura.",
+      "texto": "El hobbit. Edición ilustrada por el autor ofrece las imágenes del propio J. R. R. Tolkien. Aquí manda Alan Lee, con la edición de aniversario de 1997 y traducción de Manuel Figueroa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788467909227"
+        "isbn-9788467909227",
+        "isbn-9788445017210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df4209e3b787e33a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "70583c28772b3a0b",
+  "origen": "meta-web"
 }

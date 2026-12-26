@@ -4,48 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren acercarse a la historia de la humanidad en formato de cómic, con texto e imagen trabajando juntos. Quien busque el ensayo completo en prosa encontrará aquí una versión gráfica más concentrada.",
+      "texto": "El primer volumen de Sapiens interesa a lectores que buscan una introducción ilustrada a la evolución y la historia humana. Yuval Noah Harari, David Vandermeulen y Daniel Casanave adaptan el ensayo original mediante personajes como Bill el Troglodita y la Doctora Ficción. El recorrido examina cómo nuestra especie llegó a transformar el planeta.",
       "evidencias": [
-        "categorias",
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El nacimiento de la humanidad transforma Sapiens. De animales a dioses en una narración gráfica de 256 páginas. La adaptación incorpora ilustraciones y personajes como la detective López para presentar los procesos históricos. Este primer volumen abre una serie que desarrolla visualmente las ideas del ensayo de Yuval Noah Harari.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el nacimiento de la humanidad desde la historia y la divulgación científica, en la primera entrega de una historia gráfica. El enfoque es narrativo y visual: Yuval Noah Harari firma el contenido junto a David Vandermeulen y Daniel Casanave.",
+      "texto": "La evolución de Homo sapiens se presenta como un proceso que combina biología, historia y capacidad de transformar el entorno. El relato parte de los primeros humanos y contempla desarrollos posteriores como la tecnología y la manipulación genética. Los personajes ficticios introducen explicaciones y situaciones humorísticas para relacionar acontecimientos separados por grandes periodos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 256 páginas se prestan a la lectura en mesa y a conservar el dibujo con buena presentación. En Kindle se lleva entero en el móvil y permite avanzar por capítulos sin cargar con el volumen.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Sapiens. Una historia gráfica 2 - Los pilares de la civilización, de Yuval Noah Harari, David Vandermeulen, Daniel Casanave, comparte autores y formato gráfico, pero este volumen aborda el nacimiento de la humanidad y el otro continúa la serie. Frente a Sapiens. De animales a dioses: Una breve historia de la humanidad (Best Seller | Ficción), de Yuval Noah Harari, coincide en el tema, aunque allí la historia se cuenta en prosa y aquí en viñetas.",
+      "texto": "Sapiens. Una historia gráfica 2 - Los pilares de la civilización continúa el recorrido histórico iniciado en El nacimiento de la humanidad. El primer volumen aborda la evolución y expansión de nuestra especie; el segundo examina el sedentarismo, la agricultura y las primeras jerarquías sociales. Ambos adaptan el ensayo de Harari mediante ilustraciones y personajes recurrentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466347518",
-        "isbn-9791388387494",
         "isbn-9788418056925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b9ac58cf6502c05",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b9e6894caa102b13",
+  "origen": "copilot-web"
 }

@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lector recomendado tiene a partir de 14 años y quiere historias cortas de Boba Fett. La antología monocromática con rojo intenso recopila los números 1 a 4 de 2024, entre Imperio y facción rebelde extremista por una recompensa.",
+      "texto": "La caza de Boba Fett en un sistema volcánico apunta a seguidores del universo galáctico a partir de 14 años que prefieren historias cortas. Este tomo de 128 páginas recoge los números 1 a 4 de la miniserie en traducción de Víctor Manuel García de Isusi.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde 14 años, el volumen gira en torno a emboscadas, asesinatos y ajustes de cuentas vinculados a la familia Tarkin. El contraste en blanco, negro y rojo endurece la violencia sin caer en el registro infantil.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años, con cazarrecompensas, asesino despiadado, viejas cuentas y misión en sistema volcánico inestable. Son 128 páginas de acción y peligro, con Raslin Grace cruzándose en el camino de Fett.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Fett da caza a un objetivo oculto mientras Imperio y rebeldes extremistas persiguen la misma recompensa. Otras historias siguen a un asesino relacionado con la familia Tarkin y saldan cuentas pendientes, en piezas separadas.",
+      "texto": "Quedar atrapado entre el Imperio y una facción rebelde extrema marca el pulso de unas piezas centradas en el oficio de cazarrecompensas. El cruce con Raslin Grace añade fricción de rivalidad sobre misiones cerradas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars: La sombra de Maul es precuela en Janix, planeta laberíntico de neones y sombras. Boba Fett cambia Janix por sistema volcánico y antología en blanco, negro y rojo con recompensa disputada.",
+      "texto": "Comparte universo y ambientación con Star Wars: La sombra de Maul, pero cambia la precuela seriada por una antología cromática autocontenida. Frente a Star Wars: Honor entre ladrones, adopta el formato de historietas breves en lugar de la novela.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791388102356",
@@ -43,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b3e154ca20d58fa6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

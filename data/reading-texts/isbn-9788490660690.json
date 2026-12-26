@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gödel, Escher, Bach: Un eterno y grácil bucle (Divulgación) - 9788490660690 de Douglas R. Hofstadter encaja con quien sigue Filosofía y Divulgación científica en castellano y disfruta de un libro de bolsillo extenso de 912 páginas. No encaja con quien busca ficción de misterio o una lectura ligera para trayecto corto.",
+      "texto": "Lectores de ensayo exigente atraídos por la autorreferencia, la lógica y los puentes entre arte y ciencia encontrarán 912 páginas en Booket. Douglas R. Hofstadter enlaza paradojas clásicas, grabados y contrapunto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gödel, Escher, Bach: Un eterno y grácil bucle (Divulgación) - 9788490660690 de Douglas R. Hofstadter circula en Tapa blanda dentro de la edición Libro de bolsillo · Booket. Son 912 páginas que ocupan, pero al ser tapa blanda se abre bien para subrayar y llevar en mochila.",
+      "modulo": "esta_edicion",
+      "texto": "Booket publica esta edición de bolsillo en tapa blanda con traducción de Mario Arnaldo Usabiaga Bandizzi y Alejandro López Rousseau, más un prólogo específico sobre el reto de verterla al español. Sus 912 páginas y 642 gramos exigen mesa de trabajo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
+        "editorial",
+        "medidas_y_peso",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Interroga si un sistema formal o mental puede explicarse a sí mismo sin caer en bucles infinitos, apoyándose en Escher, Bach y Gödel. El enfoque es lúdico y enciclopédico, con digresiones que convierten la prueba en relato.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gödel, Escher, Bach: Un eterno y grácil bucle (Divulgación) - 9788490660690 de Douglas R. Hofstadter comparte tema con Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), que también explora conciencia desde otro enfoque. Mientras Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo) parte de la antropología, este título de Douglas R. Hofstadter lo hace desde la lógica, el arte y la música.",
+      "texto": "Comparte la fascinación por los límites del saber con Sobre la igualdad de todas las cosas, aunque Rovelli apuesta por lecciones breves. Gödel, Escher, Bach despliega un laberinto largo y polifónico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388054129"
+        "isbn-9788433951007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc6764f460eaa308",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7690670d10dafb18",
+  "origen": "gemini-web"
 }

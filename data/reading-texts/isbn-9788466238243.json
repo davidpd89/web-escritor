@@ -3,29 +3,37 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, con 143 páginas, de Libsa, se maneja como libro de consulta rápida y resiste el uso en biblioteca. Al ser volumen corto, permite leerlo en pocas sesiones y llevarlo en bolso.",
+      "modulo": "para_quien",
+      "texto": "Estructurado como repertorio de preguntas y respuestas en 143 páginas, sirve a quienes buscan un mapa introductorio de regímenes e instituciones. Luis Melgar y Pablo Martin Avila aportan perspectiva diplomática.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Recorre desde la democracia de la Grecia clásica hasta organismos actuales, cotejando monarquías, presidencias y dictaduras en formato de 20 por 27 centímetros. La claridad expositiva prima sobre el debate teórico especializado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Breve Historia del Mundo: 27, comparten autoría de Pablo Martin Avila y planteamiento divulgativo. Cuestiones políticas. Respuestas con perspectiva: 5 (Soluciones Maestras) se centra en poder y política con respuestas con perspectiva, mientras el otro aborda historia general del mundo, por lo que tema y enfoque para el lector difieren.",
+      "texto": "Breve Historia del Mundo comparte el afán panorámico de los autores, pero abarca la evolución humana desde la Prehistoria. La noche cae sobre Shanghái traslada la experiencia diplomática al thriller internacional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466242370"
+        "isbn-9788466242370",
+        "isbn-9788401036361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9459bf91b12d9ead",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5542fc56edf59a28",
+  "origen": "gemini-web"
 }

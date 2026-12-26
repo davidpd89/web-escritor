@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amos Oz firma Tocar el agua, tocar el viento (Contemporánea | Narrativa), una novela breve de 216 páginas. Penguin Bolsillo la sitúa entre narrativa contemporánea, novela histórica y romance.",
+      "texto": "Para lectores de Amos Oz en sus primeras novelas, Elisha Pomeranz huye a bosques gélidos en 1939. Deja a Stefa, su esposa, mientras nazis entran en Polonia y luego buscan reencontrarse.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Stefa rehace su vida en la Rusia de Stalin y Elisha en Israel, con otro conflicto fraguándose. Cuerpo y alma, Naturaleza, muerte e infinitud atraviesan esa separación tras campos de concentración eludidos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo ofrece Tocar el agua, tocar el viento (Contemporánea | Narrativa), de Amos Oz, como libro de bolsillo en tapa blanda. Son 216 páginas en castellano en la edición del 15 de febrero de 2018, dentro de Contemporánea | Narrativa. Los formatos recogidos no incluyen Kindle ni audiolibro, así que la elección se reduce a ese bolsillo impreso.",
+      "modulo": "lecturas_afines",
+      "texto": "La ladrona de libros es fenómeno juvenil e histórico muy difundido, tono distinto al matemático relojero judío. La dama de la niebla, de Carla Montero, centra fuerza femenina y amor inesperado.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423370696",
+        "isbn-9788426432698"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1da567c05448a9a8",
+  "encargo": 2,
+  "fuente_hash": "187049fc9c845104",
   "origen": "meta-web"
 }

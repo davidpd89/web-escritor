@@ -4,17 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores infantiles que empiezan Dan Diésel por el primer libro y quieren universo paralelo. Daniel, de doce años, se traslada con su tío Marc tras morir su padre.",
+      "texto": "El inicio de Dan Diésel resulta apropiado para lectores de 10 a 12 años interesados en universos paralelos y secretos familiares. La aventura comienza con el descubrimiento de una identidad desconocida para el propio protagonista.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 184 páginas e ilustraciones de Pablo Broseta Micó, el volumen ofrece una primera aventura de ciencia ficción para lectores de 10 a 12 años. La presentación en tapa dura acompaña el descubrimiento de un universo poblado por robots y agentes con poderes extraordinarios.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "otros_papeles",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dan Diésel 3: La máscara púrpura sigue descubriendo Terra Prima bajo la tutela del tío Marc. El misterio del Artefacto C presenta antes a Carmen Ventura, la familia Cruz y la amenaza de secuestro.",
+      "texto": "La máscara púrpura continúa la exploración de Terra Prima bajo la tutela del agente Lizard. El misterio del Artefacto C establece los secretos familiares y presenta el universo paralelo que sirve de escenario a las aventuras posteriores.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
+        "saga_amazon",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -25,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cb529b44f622c18d",
-  "origen": "meta-web"
+  "fuente_hash": "d11743f6c9eba711",
+  "origen": "chatgpt-web"
 }

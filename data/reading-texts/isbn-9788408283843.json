@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La infancia delimitada como coto privado da título a Coto privado de infancia (Novela), de Paco Tomás, para quien busca una novela centrada en ese territorio. Booket la publicó el 2024-02-07 en 432 páginas, una extensión larga para seguir ese mundo infantil.",
+      "texto": "Relato descarnado para lectores de autoficción que buscan dramas familiares sin concesiones. Paco Tomás sigue a Tomás Yagüe en un regreso navideño marcado por heridas de infancia a lo largo de 432 páginas. Booket lo publica en tapa dura, blanda y Kindle.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Volver al hogar tras una ruptura obliga al protagonista a revisar el rechazo sufrido de niño. El conflicto enfrenta el peso de la culpa ajena con la posibilidad de perdonarse. Las 432 páginas dan espacio a una revisión lenta.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket presenta Coto privado de infancia (Novela) como libro de bolsillo, con tapa blanda y 432 páginas. La edición en castellano del 2024-02-07 no tiene versión en Kindle ni en audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Días salvajes (Novela), de David Jiménez, comparte la indicación de novela entre paréntesis, pero su título apunta a unos días calificados como salvajes. Cada día es un buen día (Novela), de Noriko Morishita, formula una afirmación cotidiana, mientras Coto privado de infancia (Novela) delimita un territorio ligado a la infancia.",
+      "texto": "Frente a Ese dolor que no existe, este título ancla el ajuste de cuentas en un retorno adulto durante las fiestas. Cambia respecto a El pecado I por centrarse en el acoso escolar y la reconciliación íntima antes que en el poder familiar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408313922",
-        "isbn-9788408304487"
+        "isbn-9788410249813",
+        "isbn-9791388290541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79971fdfdc9b0d56",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f9992048b4fe7d1c",
+  "origen": "gemini-web"
 }

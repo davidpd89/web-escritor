@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lina Lupina 1. Aventura en Lobo City, de Antonio Sachs y Lourdes Navarro, está dirigido a lectores infantiles de fantasía y aventuras, con terror e infantil en la clasificación editorial. El título lo identifica como el n.º 1, por lo que sirve como entrada a la serie antes de las entregas siguientes. Sus 144 páginas encajan con quien empieza libros por capítulos sin enfrentarse a una novela extensa.",
+      "texto": "La primera entrega de Lina Lupina interesa a niños desde los 7 años que empiezan a leer aventuras fantásticas con humor. Un espejo de El Cajón Desastre permite conocer a Tina Arteria, una vampira que necesita ayuda. La búsqueda del Jardín Nocturno introduce el mundo de Lobo City y sus personajes monstruosos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Destino Infantil & Juvenil es en tapa blanda, ligera para sus 144 páginas y fácil de llevar al colegio o de guardar con el resto de la serie. En Kindle se lee en pantalla y se pueden reunir varias entregas de Lina Lupina en un solo dispositivo. Para un lector infantil que aún prefiere papel, la tapa blanda evita depender de una tableta.",
-      "evidencias": [
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se continúa con Lina Lupina 2. Misterio en Vamp City, de Antonio Sachs y Lourdes Navarro, que cambia la ciudad del título. También figura Lina Lupina 4. Los fantasmones de Susto City, de los mismos autores.",
+      "modulo": "como_se_utiliza",
+      "texto": "La investigación sobre el espejo misterioso se combina con actividades que invitan a participar en la aventura. El lector puede resolver laberintos, buscar elementos ocultos y tomar decisiones en determinadas páginas. Las ilustraciones y las secuencias de cómic ayudan a seguir el rescate de Tina Arteria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 144 páginas están recomendadas desde los 7 años y alternan narración, dibujos y fragmentos de cómic. La aventura del espejo y el Jardín Nocturno se desarrolla como una historia independiente. Los juegos intercalados permiten combinar lectura y resolución de pequeñas pruebas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lina Lupina 2. Misterio en Vamp City continúa la colección con una visita a la ciudad de los vampiros y un anillo maldito. Aventura en Lobo City presenta primero a Lina y el rescate relacionado con un espejo. Ambos pueden leerse por separado, aunque el segundo amplía los escenarios del mismo universo fantástico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408282655",
-        "isbn-9788408297413"
+        "isbn-9788408282655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff585921182b58b6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "83b5fae04b9cd8ec",
+  "origen": "copilot-web"
 }

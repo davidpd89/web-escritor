@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segmento corresponde a lectores adultos interesados en la ciencia ficción contada mediante cómic o novela gráfica. L. Ángel Palomeque Lizano firma una obra clasificada dentro de ambos ámbitos, con una extensión de 144 páginas. Su propuesta combina así una temática de ciencia ficción con el formato narrativo gráfico.",
+      "texto": "Lectores de novela gráfica especulativa con carga existencial hallarán en L. Ángel Palomeque Lizano el salto temporal de Firmo García Núñez. Consta de 144 páginas en tapa blanda y 530 gramos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un madrileño de treinta años viaja tres años adelante para entender su propia decisión terminal, acompañado por cuatro yoes anteriores. El conflicto exige aparcar reproches entre edades para alterar un desenlace común.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell comparte con Segmento el formato de novela gráfica y su relación con la ciencia ficción. El título de George Orwell, Jean-Christophe Derrien y Rémi Torregrossa indica expresamente que está basado en una obra de George Orwell, mientras que Segmento está firmado por L. Ángel Palomeque Lizano. Ambos utilizan la narración gráfica, pero presentan títulos y autorías diferentes.",
+      "texto": "Black Paradox (Novela gráfica) comparte el cruce entre ciencia ficción gráfica e inquietud existencial, pero se inclina hacia el horror episódico. Incal final despliega una épica cósmica de gran escala frente a este drama íntimo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411615327"
+        "isbn-9791388100161",
+        "isbn-9788418897559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b9f0017c0781d10",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "353d995e2b97f80d",
+  "origen": "gemini-web"
 }

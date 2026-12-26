@@ -4,54 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea interesados en la obra de Alice Walker y en las ediciones literarias vinculadas al cine. Quien busque específicamente un guion cinematográfico encontrará aquí una edición de la obra narrativa.",
+      "texto": "Interesa a lectores de novela epistolar sobre Celie y Nettie, separadas entre el Sur de Estados Unidos y África. Durante treinta años sostienen por cartas la esperanza de reencontrarse, mientras Shug Avery altera la vida de Celie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Celie vive casada con un hombre al que odia y marcada por la violación de quien cree su padre; Nettie ejerce como misionera en África. Las cartas cruzan abuso, racismo y feminismo en la primera mitad del siglo XX sin abandonar el vínculo entre hermanas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial vinculada a la película fue publicada por Penguin Bolsillo el 18 de enero de 2024. Presenta la obra de Alice Walker en castellano, con 224 páginas y encuadernación de bolsillo en tapa blanda.",
+      "texto": "Penguin Bolsillo presenta esta edición especial película en libro de bolsillo, publicada el 18 de enero de 2024. Alice Walker obtuvo por la historia de Celie y Nettie el Premio Pulitzer y el National Book Award en 1983, y el volumen se ofrece también en Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma",
-        "numero_paginas",
         "edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda ofrece 224 páginas y permite conservar un ejemplar físico de la edición especial vinculada a la película. Kindle facilita la lectura en dispositivos compatibles, con la posibilidad de ajustar el tamaño de letra y continuar la novela desde el móvil.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La tercera vida de Grange Copeland comparte con este título la autoría de Alice Walker. Aquella novela permite conocer su primera obra literaria a través de una historia familiar que abarca varias generaciones, mientras que este volumen presenta una edición especial de su narrativa vinculada al cine.",
+      "texto": "La tercera vida de Grange Copeland, primer libro de Alice Walker, sigue a tres generaciones en Georgia, sin el intercambio epistolar entre África y el Sur. Matar a un ruiseñor comparte condición de clásico del siglo XX, pero no la voz en cartas de Celie y Nettie.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388306273"
+        "isbn-9791388306273",
+        "isbn-9791387652616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "902abeb6ef44e0ad",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "dc6639cab81232d4",
+  "origen": "meta-web"
 }

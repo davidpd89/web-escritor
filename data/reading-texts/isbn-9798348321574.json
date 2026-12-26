@@ -1,44 +1,42 @@
 {
   "id": "isbn-9798348321574",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puedo Ser Fuerte (I Can Be), de Arielle DeMarco, se incluye en infantil y suma 26 páginas. Su título en castellano y en inglés orienta a familias que buscan un libro infantil breve con esa doble referencia.",
+      "texto": "De 3 a 5 años, este primer título de la serie Puedo Ser introduce una idea positiva de la fortaleza personal. Sus 26 páginas permiten compartir una lectura breve con niños pequeños. Está dirigido a familias y educadores que busquen acercar mensajes de confianza y capacidad personal mediante un libro infantil de iniciación.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Puedo Ser Fuerte (I Can Be), de Arielle DeMarco, consta únicamente en tapa blanda de Little Mermaid. Es una edición infantil de 26 páginas en castellano, fechada el 2025-01-06, sin tapa dura, Kindle ni audiolibro entre las opciones.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada es de 3 a 5 años y la edición tiene 26 páginas en tapa blanda. Su extensión breve encaja con sesiones de lectura acompañada en educación infantil. Es el comienzo de una colección centrada en mensajes de desarrollo personal y se indica que sus títulos están disponibles en español e inglés, aunque no se acredita que esta edición sea bilingüe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Federico Garcia Lorca (Cuando los Grandes Eran Pequeños / When The Greatest Were Little) comparte el guiño bilingüe del título con Puedo Ser Fuerte (I Can Be). Se diferencia porque aquel nombra a Federico Garcia Lorca y una serie, mientras este se centra en ser fuerte.",
+      "texto": "El Tesoro del Pirata también se orienta al contacto temprano con la lectura y ofrece una propuesta bilingüe, mientras Puedo Ser Fuerte se centra en transmitir confianza personal. Cristiano Ronaldo vs. Diego Maradona plantea una comparación deportiva para lectores interesados en el fútbol. Frente a ambos, este libro prioriza un mensaje de empoderamiento para edades preescolares.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9786073946889"
+        "isbn-9798348064839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "266c351535769420",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ff8564fb32166446",
+  "origen": "copilot-web"
 }

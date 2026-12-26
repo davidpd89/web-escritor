@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela legendaria es la etiqueta de El Peregrino Camanita: Novela Legendaria..., de Carlos Gjellerup y Karl Gjellerup. La editorial lo relaciona con aventuras, fantasía y relatos, en castellano. Camanita, el peregrino del título, da nombre a una narración de 300 páginas.",
+      "texto": "Novela legendaria de travesía y maravilla, encaja con quienes buscan fantasía de corte romántico y folclórico. Suma 300 páginas de Carlos Gjellerup y Karl Gjellerup en tapa blanda, con 422 g y medidas de 15.6 × 1.6 × 23.39 cm.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "300 páginas en castellano componen la salida en tapa blanda con ISBN 9781021246585. Legare Street Press la publicó el 2023-07-18 como volumen único de la novela legendaria. No figura otra encuadernación disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "La aventura de un joven peregrino en busca de felicidad y verdad sostiene una novela legendaria de tono romántico y folclórico. Carlos Gjellerup y Karl Gjellerup combinan fantasía épica con búsqueda moral en un escenario imaginario. Suma 300 páginas en tapa blanda, con 422 g y 15.6 × 1.6 × 23.39 cm.",
       "evidencias": [
-        "numero_paginas",
         "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "isbn13",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amok, de Stefan Zweig, se presenta con un título de una sola palabra. El Peregrino Camanita: Novela Legendaria... añade el subtítulo de novela legendaria y nombra a su peregrino, una presentación más explicativa.",
+      "texto": "Frente a El Esgaña-pobres, drama campesino de crudo realismo, traslada la lectura a un escenario fabulado. Se separa de Los Miserables, Volume 2 por su clave legendaria frente al fresco social urbano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021186362"
+        "isbn-9781021245823",
+        "isbn-9781021297457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73cdba7c9dddd496",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f07f7c5611e0af2a",
+  "origen": "gemini-web"
 }

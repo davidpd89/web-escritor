@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ricardo Salvador titula La Oveja Negra una obra de 244 páginas publicada por Lng LLC. Quien busque una lectura breve en extensión, dentro del terror catalogado para este título, tiene aquí ese marco concreto de autor y paginación.",
+      "texto": "Debut de 244 páginas para lectores de terror interior donde la amenaza nace de la culpa y la memoria. Ricardo Salvador sigue a Franky en un rincón aislado asediado por voces antiguas. Pide tolerancia al simbolismo sombrío.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "244 páginas separan el impreso en tapa blanda de La Oveja Negra, de Ricardo Salvador, de su versión Kindle en Lng LLC. Ambas constan en castellano con fecha 2025-07-01 e ISBN 9789917054375 para la edición en tapa blanda, sin audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Huir de un lugar remoto no detiene el acoso de sombras vinculadas al pasado del protagonista. El conflicto gira en torno a la reconciliación con lo negado. Prioriza atmósfera claustrofóbica sobre susto fácil.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Luz negra, de Pedro Berruezo, comparte con La Oveja Negra el juego cromático del título y un solo autor al frente. Se diferencian en la imagen central que anuncia cada nombre: una oveja frente a una luz, con Ricardo Salvador firmando la primera.",
+      "texto": "Frente a Motel Discordia, articulada en torno a una carretera nocturna, aquí el cerco se concentra en la memoria fragmentada y la reconciliación. Comparte el descenso psicológico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445019917"
+        "isbn-9791399038156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d918eab0a811580c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "df56f3132a4d5dc6",
+  "origen": "gemini-web"
 }

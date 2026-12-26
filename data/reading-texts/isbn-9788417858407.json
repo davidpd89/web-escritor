@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romancero gitano: 1 (Literatura ilustrada) presenta la poesía de Federico García Lorca vinculada al trabajo visual de Ricardo Cavolo. Su clasificación editorial combina poesía, relatos y arte y diseño, mientras que el título lo identifica como el n.º 1 de Literatura ilustrada.",
+      "texto": "A quienes desean leer el Romancero gitano de García Lorca en diálogo con el arte contemporáneo. Ricardo Cavolo interpreta los poemas mediante ilustraciones de colores intensos y abundante simbolismo. La edición permite apreciar el texto literario junto a una lectura visual de sus imágenes poéticas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Romancero gitano: 1 (Literatura ilustrada) se publica en tapa dura, con 256 páginas en castellano. Editorial Planeta fecha esta edición de Federico García Lorca y Ricardo Cavolo el 23 de junio de 2020, dentro de la colección Literatura ilustrada.",
+      "modulo": "encaje_documentado",
+      "texto": "Esta propuesta reúne poesía e ilustración en una interpretación artística de un clásico. El interés no reside en una trama narrativa continua, sino en la relación entre los versos y las imágenes creadas para acompañarlos. Los símbolos visuales aportan otra forma de aproximarse al universo poético de García Lorca.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lorca, puño y letra: Antología poética con dibujos y páginas manuscritas del autor comparte con Romancero gitano: 1 (Literatura ilustrada) la combinación de poesía de Federico García Lorca y materiales visuales. La antología incorpora dibujos y manuscritos del propio poeta, mientras que Romancero gitano acredita la participación de Ricardo Cavolo en una edición ilustrada de un poemario concreto.",
+      "texto": "Romancero gitano (edición especial con cantos tintados) presenta otra edición ilustrada de la misma obra, con un acabado material diferente. Poeta en Nueva York: 2 mantiene el diálogo entre poesía e ilustración, pero aborda la experiencia más oscura del poeta y su crítica de la modernidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798147437902"
+        "isbn-9791388220265",
+        "isbn-9788419466242",
+        "isbn-9791388220272",
+        "isbn-9791370094171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4eae877bfadef4c9",
+  "encargo": 2,
+  "fuente_hash": "f5f34f2fb861124c",
   "origen": "copilot-web"
 }

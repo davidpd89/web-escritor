@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las tres heridas de Miguel Hernández (Novela gráfica), de Carles Esquembre, encaja con lectores de novela gráfica y biografías interesados en Miguel Hernández en 160 páginas. No encaja con quien busca solo texto o una biografía extensa en prosa. Su formato permite leerlo en pocas sesiones y volver a las páginas gráficas.",
+      "texto": "Desde los 14 años, Las tres heridas de Miguel Hernández interesa a lectores de biografías gráficas sobre escritores españoles. Carles Esquembre recorre la vida del poeta desde 1925 hasta la posguerra mediante tres capítulos. La narración utiliza imágenes de fuerte carga expresiva para acercarse a su trayectoria personal y literaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas aguantan mejor la relectura y el regalo. En Kindle se lleva en el móvil, aunque la página gráfica se aprecia mejor en pantalla grande.",
+      "modulo": "esta_edicion",
+      "texto": "Las tres heridas de Miguel Hernández incluye un prólogo de Carmen Alemany y presenta la biografía del poeta en tres capítulos ilustrados por Carles Esquembre. El volumen tiene 160 páginas y está disponible en tapa dura. Su estructura gráfica permite seguir distintas etapas de la vida del escritor desde 1925 hasta la posguerra.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La trayectoria de Miguel Hernández se reconstruye mediante una interpretación gráfica personal de Carles Esquembre. El relato abarca desde 1925 hasta los años posteriores a la guerra y relaciona los acontecimientos vitales con la figura del poeta. La intensidad visual y la sugerencia ocupan un lugar central en la representación de su experiencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Lorca, un poeta en Nueva York (Novela gráfica), de Carles Esquembre, por autoría y formato gráfico. Se diferencia en la figura central del título, aquí Miguel Hernández.",
+      "texto": "Las tres heridas de Miguel Hernández y Los hermanos Machado utilizan recursos gráficos para representar biografías de poetas españoles. La primera desarrolla la trayectoria de Hernández en tres capítulos, desde 1925 hasta la posguerra; Los hermanos Machado organiza la vida de Antonio y Manuel como una tragedia de seis actos. Ambas recurren a estructuras narrativas deliberadas.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411404280"
+        "isbn-9788411617123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cba6ceab89f1c256",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8823ae5de53e4096",
+  "origen": "copilot-web"
 }

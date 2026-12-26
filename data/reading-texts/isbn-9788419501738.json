@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hooked (Nunca Jamás 1): Una historia de Nunca Jamás (Lo más visto), de Emily McIntire, encaja con quien busque romance con misterio y quiera empezar una serie. No encaja con quien evite las reinterpretaciones oscuras de cuentos, porque el título lo identifica como el n.º 1 de Nunca Jamás.",
+      "texto": "Primer tomo de seis de Nunca Jamás para quien lee romance oscuro con villanos de cuento. James quiere acabar con Peter Michaels y seducir a su hija Wendy, de veinte años, para vengarse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en una edición de 384 páginas que se lee bien en casa y en desplazamientos. Ese formato sirve para empezar la serie sin comprometerse a una edición más voluminosa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Es para mayores de 18 años, pese a otra indicación más baja. Incluye contenido sexual explícito, consumo de drogas y escenas violentas en la relación intensa entre Wendy y James, llamado Garfio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Wendy, de veinte años y protegida por un padre frío y adinerado, entra una noche con amigas en el bar de James. Él planea seducirla para vengarse de Peter Michaels, pero ella deja de ser un peón mientras él busca al traidor escondido entre los suyos y ella descubre ese mundo turbio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Scarred (Nunca Jamás 2): Una historia de Nunca Jamás (Lo más visto), de Emily McIntire, comparte autora, romance y misterio, aunque es el segundo volumen y no el primero. Wretched (Nunca Jamás 3): El retelling oscuro del Mago de Oz que te cautivará (Lo más visto), de Emily McIntire, también es de la misma serie, pero toma como referencia el Mago de Oz.",
+      "texto": "Scarred es el segundo tomo de Nunca Jamás y sigue con villanos de cuento en busca de final feliz. Hooked abre los seis con otro villano, Garfio: James usa a Wendy contra Peter Michaels y la venganza se complica con deseo, drogas, violencia y un traidor interno.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788410050921",
         "isbn-9788419650351"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0e7137afd880592",
+  "encargo": 2,
+  "fuente_hash": "44ffe3bd34d8d0be",
   "origen": "meta-web"
 }

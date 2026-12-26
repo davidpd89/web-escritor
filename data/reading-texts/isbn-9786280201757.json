@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos con robots en el arte: Humanización, arte y tecnología, de Blanca Inés Velásquez, reúne relatos infantiles relacionados con los robots y su presencia en el arte. El subtítulo vincula la humanización con la tecnología y la creación artística. La obra tiene 104 páginas y se sitúa entre las lecturas infantiles de temática tecnológica.",
+      "texto": "De 9 a 18 años, colección de relatos escolares con mediación robótica, indicada para aulas y familias que trabajan acoso, discapacidad o clima. Blanca Inés Velásquez sitúa el taller junto a Aura. Resulta próxima a lectores de ficción didáctica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos con robots en el arte: Humanización, arte y tecnología se presenta en tapa blanda, con 104 páginas en castellano. La edición corresponde a Editorial Grammata y lleva fecha de publicación del 2025-11-03. Es el formato recogido para la obra de Blanca Inés Velásquez.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "De 9 a 18 años abarca un tramo amplio para sus 104 páginas de lectura breve. Editorial Grammata lo publica en tapa blanda de 191 g y Kindle, con medidas de 13.97 × 0.61 × 21.59 cm. Su ligereza encaja en sesiones de tutoría.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos: Cuentos Completos (All Stories in One Volume), de Beatrix Potter, permite comparar Cuentos con robots en el arte: Humanización, arte y tecnología con otra obra presentada como recopilación de cuentos. La diferencia temática está en que Blanca Inés Velásquez relaciona sus relatos con robots, arte y tecnología, mientras que el título de Beatrix Potter destaca la reunión de sus cuentos en un volumen.",
+      "texto": "Cuentos para quererte mejor comparte el propósito de acompañar emociones infantiles, pero prescinde del marco tecnológico y de la academia artística. La Ley de Murphy para Niños cambia el trasfondo social por el gag de percances diarios.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448819101"
+        "isbn-9788408194637",
+        "isbn-9783692961118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1c9f98515d4666e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "153c4c06f4438290",
+  "origen": "gemini-web"
 }

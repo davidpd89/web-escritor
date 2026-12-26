@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Misterio y thriller y Aventuras en clave juvenil, con protagonista de Ficción Young Adult. No encaja con quien espera ensayo o manual práctico, porque Ladrona con clase (Ficción Young Adult), de Ally Carter, se mueve en la intriga juvenil.",
+      "texto": "Katarina Bishop, hija de un ladrón de arte, abre Heist Society para quien busca aventura juvenil de robos. Ally Carter la saca de su escuela privada para limpiar el nombre de su padre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 352 páginas de edición Molino. Ese volumen se maneja bien para lectura continuada y préstamo entre lectores de la misma saga.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 7 y los 12 años se sitúa esta historia de un padre acusado de robar a un millonario italiano peligroso. El delito y la persecución son el motor, con Kat buscando las obras en dos semanas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dejar el negocio familiar choca con la acusación contra su padre y la certeza de su inocencia. El viaje por Europa para hallar las piezas convierte el robo en investigación contrarreloj.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Crimen antes de Navidad, también de Ally Carter, comparte autora y el marco de Misterio y thriller. Ladrona con clase (Ficción Young Adult) mantiene la etiqueta Ficción Young Adult, mientras Crimen antes de Navidad introduce la estructura de reconstrucción diaria del caso.",
+      "texto": "Crimen antes de Navidad, también de Ally Carter, se lee abriendo una ventana cada día de diciembre. Ladrona con clase es novela seguida, con dos semanas para recorrer Europa tras el arte robado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408324683"
@@ -37,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "498a5ebc1ddc4efb",
+  "encargo": 2,
+  "fuente_hash": "101577b138e16fcf",
   "origen": "meta-web"
 }

@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fahrenheit 451 (novela gráfica), de Víctor Santos, traslada ese título al cómic en 160 páginas. Planeta Cómic lo incluye en novela juvenil y clásicos, una combinación que orienta sobre su lector.",
+      "texto": "Adaptación gráfica recomendada a partir de 14 años para lectores juveniles que buscan distopía clásica en formato visual. Alcanzó el nº 24 en Cómics y novelas gráficas juveniles de adaptaciones clásicas el 26 de diciembre de 2026. Su dibujo endurece el control estatal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "edad_recomendada",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic edita Fahrenheit 451 (novela gráfica) en tapa dura y en Kindle. El impreso suma 160 páginas; Kindle permite leer la misma novela gráfica en pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcada a partir de 14 años, expone quema de libros, persecución policial y amenazas con inyección letal mediante el Sabueso Mecánico. La violencia es institucional y opresiva más que explícita.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Guy Montag ejecuta incendios de volúmenes prohibidos hasta que la vigilancia y la disidencia fracturan su obediencia. El conflicto enfrenta el conformismo mediático con la memoria escrita.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paper Girls Integral nº 02/02: 2 (Ciencia ficción), de Brian K. Vaughan y Cliff Chiang, también es cómic de ciencia ficción, pero en tomo integral numerado. Fahrenheit 451 (novela gráfica) es en cambio un volumen único de 160 páginas firmado por Víctor Santos.",
+      "texto": "1984. La novela gráfica comparte la traducción al cómic de un clásico vigilado, aunque cambia el fuego por el control burocrático. Pack Dolmen: Jingle Belle + Demon Cleaners mantiene la firma de Víctor Santos con un tono mucho más disperso.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466346818",
-        "isbn-9788413417936"
+        "isbn-9788415932628",
+        "isbn-9788466352062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df74d4eb132e4385",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "90349282fc62e07c",
+  "origen": "gemini-web"
 }

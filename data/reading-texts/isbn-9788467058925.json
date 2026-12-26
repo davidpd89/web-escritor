@@ -4,42 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una antología escogida por la propia Alfonsina Storni interesa a lectores que buscan comprender la evolución de su escritura. El recorrido permite apreciar los cambios entre sus primeras composiciones románticas y las inquietudes renovadoras de su producción posterior.",
+      "texto": "A partir de 18 años, resulta idónea para quienes desean una puerta de entrada amplia a Alfonsina Storni. La propia autora reunió 180 poemas en 208 páginas. Combina etapas románticas y de renovación.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 18 años encaja con una lírica de fuerte carga psicológica y tensión existencial. No incluye advertencias gráficas de otro tipo. Requiere pausas para asimilar su ironía.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La selección personal de Storni permite recorrer diferentes etapas de su creación desde el criterio de la propia poeta. Las composiciones alternan registros apasionados, irónicos y reflexivos, mostrando las transformaciones expresivas que experimentó su escritura.",
+      "texto": "El criterio subjetivo de la selección expone el tránsito entre pasión temprana y mirada feminista precursora. Funciona tanto para lectura continua como para calas. Evita la cronología rígida.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Berta García Faet firma el prólogo que acompaña esta recopilación de 180 poemas seleccionados por la propia Storni. La presentación conserva el carácter personal de la antología y añade un texto introductorio que sirve de acceso a su trayectoria literaria.",
+      "texto": "Editorial Planeta añade prólogo de Berta García Faet en tapa dura, rústica o Kindle. Sus 208 páginas equilibran amplitud y manejabilidad. Facilita el cotejo con otros libros del sello.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No perdones, corazón combina poesía y prosa en una recopilación preparada por Luna Miguel. Antología poética responde a un criterio diferente: reúne exclusivamente composiciones líricas elegidas por Storni para representar distintas etapas de su propia trayectoria.",
+      "texto": "A diferencia de Ocre, centrado en un único poemario de 1925, aquí se abarca toda la curva vital. La inquietud del rosal muestra el debut de 1916. Esta antología ofrece el mapa más legible.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466378116"
+        "isbn-9788478399147",
+        "isbn-9789403916545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bd908c1123951b79",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9faf2ba10a392caf",
+  "origen": "gemini-web"
 }

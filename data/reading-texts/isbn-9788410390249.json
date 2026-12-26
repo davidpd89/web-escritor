@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo y arte y diseño sobre tiras cómicas fechadas entre 1894 y 1928, en 240 páginas de Antoni Guiral. No encaja con quien quiera leer historietas sueltas o busque el periodo posterior, porque el propio título cierra el recorrido en 1928.",
+      "texto": "Los aficionados a la historia del cómic encontrarán un estudio de sus antecedentes en los periódicos norteamericanos. Personajes como Yellow Kid y Krazy Kat sirven para acercarse a una etapa decisiva en la formación del lenguaje de la historieta.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Plan B Publicaciones deja las 240 páginas en un ejemplar impreso pensado para consulta repetida, relectura y estantería. No consta Kindle ni audiolibro, así que quien lea sobre todo en pantalla tendrá que pasar al papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El periodo comprendido entre 1894 y 1928 permite examinar los comienzos de la historieta publicada en prensa. Antoni Guiral estudia cómo aquellas narraciones gráficas adquirieron relevancia dentro de la cultura popular y contribuyeron al desarrollo del medio.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Comic strips made IN USA: 1929-1949 porque continúa el mismo territorio y la misma firma de Antoni Guiral. Se diferencia por las fechas del título: este cubre 1894-1928 y el afín empieza en 1929.",
+      "texto": "Del Tebeo al Manga prolonga el interés por la evolución histórica de la historieta mediante el estudio del comic-book y sus géneros. Comic strips made IN usa centra la investigación en una etapa anterior, marcada por la publicación de tiras en periódicos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388074363"
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3de01fc686a4a3ba",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6e87efded34da742",
+  "origen": "chatgpt-web"
 }

@@ -1,40 +1,32 @@
 {
   "id": "isbn-9781021252326",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Cristiada..., de Hojeda, pertenece a la poesía vinculada con la religión y la espiritualidad. Esta combinación sitúa la obra en el ámbito de la creación poética religiosa, con una extensión que permite distinguirla de una composición breve.",
+      "texto": "Los lectores interesados en la literatura vinculada al cristianismo pueden consultar este volumen titulado La Cristiada. Su relación bibliográfica con La Christiada, también atribuida a Hojeda, resulta relevante para quienes estudian distintas ediciones de obras de temática religiosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 450 páginas de La Cristiada... corresponden a una edición en tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021252326 y tiene fecha editorial del 18 de julio de 2023.",
+      "modulo": "encaje_documentado",
+      "texto": "La temática religiosa constituye el punto de encuentro entre La Cristiada y La Christiada, atribuida igualmente a Hojeda. Ambas publicaciones permiten situar el volumen dentro de un conjunto de lecturas relacionadas con el cristianismo y su presencia en la tradición literaria.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Christiada, de Diego De Hojeda, es la comparación más directa con La Cristiada..., de Hojeda, por la semejanza de sus títulos y la coincidencia del apellido atribuido a sus autores. Ambas se relacionan con la poesía religiosa, aunque La Cristiada... se presenta en una edición de 450 páginas publicada por Legare Street Press.",
+      "texto": "La Christiada presenta una denominación y una atribución bibliográfica próximas a La Cristiada. Proverbios Morales y Consejos Christianos ofrece otra vertiente de la literatura religiosa, organizada mediante enseñanzas y reflexiones destinadas a orientar la conducta de los creyentes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021283986"
@@ -43,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef8dedc594c2ee6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a15ce19456bdddef",
+  "origen": "chatgpt-web"
 }

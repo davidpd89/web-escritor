@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agustín Faro Forteza prepara un curso de Selectividad de Lengua Castellana y Literatura, en Biblioteca estudios. Quien se examina de esa asignatura en Selectividad encuentra aquí un manual de preparación específico.",
+      "texto": "Los estudiantes de 2.º de Bachillerato que preparan Lengua Castellana y Literatura encontrarán ejercicios orientados a Selectividad. Agustín Faro Forteza combina explicaciones gramaticales con modelos de comentario de texto. El manual incluye análisis sintácticos resueltos y preguntas del temario literario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La preparación de la prueba de acceso a la Universidad se organiza en dos áreas: lengua y literatura. La primera compara enfoques gramaticales y trabaja con textos de exámenes anteriores. La segunda desarrolla las preguntas del programa y analiza seis lecturas obligatorias, ofreciendo materiales para el estudio y la práctica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Próxima parada: la comunicación, de Nerea Saura Parra, comparte asignatura. Se diferencia en el nivel, Primero de E.S.O. frente a un curso de preparación de Selectividad.",
+      "texto": "350 problemas de álgebra lineal: (2ª Edición) comparte con Selectividad, Lengua Castellana y Literatura el uso de ejercicios para preparar una materia académica. El primero reúne problemas matemáticos de nivel universitario, mientras que el segundo trabaja comentarios de texto, análisis sintácticos y lecturas de Bachillerato. Ambos incluyen práctica aplicada, aunque corresponden a asignaturas y niveles educativos diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781445226460"
+        "isbn-9788410409477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afdd65298d57d61c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e9b96e92c0027cf9",
+  "origen": "copilot-web"
 }

@@ -4,46 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Fantasía y Relatos que quieren variaciones sobre el País de las Maravillas. No encaja con quien espera una novela única de autor solo o una continuación canónica de la obra original.",
+      "texto": "Los lectores familiarizados con el País de las Maravillas encontrarán relatos dedicados al pasado de sus habitantes. La antología reúne distintas voces literarias que imaginan los orígenes de personajes como la Reina de Corazones, la Oruga Azul y el Conejo Blanco.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de relatos de fantasía, obra coral de doce autoras y autores como Covadonga González-Pola y Cassandra Ripoll. Con 212 páginas, plantea múltiples aproximaciones al origen del País de las Maravillas en formato antología.",
+      "texto": "Las historias anteriores a los acontecimientos conocidos del País de las Maravillas constituyen el asunto de esta antología ilustrada. La participación de autores con trayectorias diferentes permite desarrollar los antecedentes de sus personajes desde varias perspectivas narrativas.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda. Con 212 páginas, ese formato en tapa blanda facilita la lectura por piezas y el préstamo entre lectores.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Ende interminable: Edición con ilustraciones en blanco y negro, comparte autoría coral con nombres como Covadonga González-Pola y Alba Quintas Garciandia y la idea de antología en torno a un universo fantástico. Frente a Yo soy el Pirata Roberts: Las inconcebibles aventuras del pirata de «La princesa prometida», coincide en el juego intertextual, pero cambia de referente literario.",
+      "texto": "Yo soy el Pirata Roberts comparte el interés por ampliar un universo fantástico conocido mediante nuevas aventuras de sus personajes. Allí predominan los piratas, los espadachines y las venganzas, mientras que El origen del País de las Maravillas imagina los antecedentes de sus habitantes.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412079296",
         "isbn-9788412720952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "488587a76c6f4c80",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "367a2221bee267cf",
+  "origen": "chatgpt-web"
 }

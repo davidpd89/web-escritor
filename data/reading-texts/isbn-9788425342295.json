@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina pescado y marisco en casa y quiere reunir 101 platos en un solo volumen de 216 páginas de Jeni Wright. También encaja con quien prefiere consultar recetas en papel, con tapa dura, mientras cocina. No encaja con quien busca platos de carne, repostería o una lectura narrativa sin recetas.",
+      "texto": "Resulta útil para quien busca recetas de pescado y marisco con elaboraciones ágiles: Jeni Wright reúne 101 fórmulas en 216 páginas. Grijalbo lo edita en tapa dura de 324 gramos, orientado a lograr resultados vistosos sin recurrir a técnicas de cocina complejas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "101 platos de pescado y marisco (SABORES), de Jeni Wright, se ofrece en tapa dura. Con 216 páginas, la cubierta rígida ayuda a mantener el libro abierto en la encimera y protege mejor frente a salpicaduras y uso repetido en cocina. Es menos práctico para llevar de compra o de viaje, pero más resistente para consultar recetas a menudo.",
+      "modulo": "contenido_y_uso",
+      "texto": "Recetas directas de producto marino sirven para comidas cotidianas y mesas con invitados. El formato compacto de 13,6 por 15,5 centímetros facilita consultarlo junto a los fogones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 101 recetas de pasta (SABORES), también de Jeni Wright, por compartir autoría y el número de propuestas en el título. Se diferencia en el ingrediente central: aquí es pescado y marisco y allí es pasta.",
+      "texto": "101 recetas de pasta comparte estructura y autora, pero desplaza el centro de gravedad hacia harinas y salsas. 5 ingredientes, 15 minutos acota todavía más el tiempo de preparación y la lista de compra.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425342738"
+        "isbn-9788425342738",
+        "isbn-9791388145087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e5a2e595d32e1b2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9671ff8fcc944166",
+  "origen": "gemini-web"
 }

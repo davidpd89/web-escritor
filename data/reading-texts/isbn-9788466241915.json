@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Símbolos ordenados como diccionario ilustrado definen la consulta de Alvaro Pascual Chenel y Alfonso Serrano Simarro. El título lo integra en Grandes Libros y su clasificación lo sitúa en guías y referencia y arte y diseño.",
+      "texto": "Alvaro Pascual Chenel y Alfonso Serrano Simarro reúnen símbolos para quien lee por curiosidad, sin bagaje académico. Las ilustraciones acompañan un recorrido antropológico, histórico, teológico, artístico y científico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "304 páginas en tapa dura publica Libsa para Gran Diccionario Ilustrado de los Símbolos, de Alvaro Pascual Chenel y Alfonso Serrano Simarro. El título lo sitúa como n.º 6 de Grandes Libros y la edición en castellano es de 18 de agosto de 2022. Su clasificación en guías y referencia y arte y diseño refuerza el carácter de consulta ilustrada.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada símbolo se lee como parte de la construcción cultural humana. El diccionario cruza antropología, historia, teología, arte y ciencia para buscar una comprensión del alma intemporal de la humanidad.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "categorias"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario de historia medieval ibérica ordena especialistas y métodos sobre un periodo concreto. Este Gran Diccionario Ilustrado de los Símbolos, en cambio, abarca culturas y disciplinas con apoyo visual constante.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788446050858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6463496282d0943",
+  "encargo": 2,
+  "fuente_hash": "06a8e7749442beed",
   "origen": "meta-web"
 }

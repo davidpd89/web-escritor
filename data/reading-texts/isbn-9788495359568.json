@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Castellio contra Calvino: Conciencia contra violencia: 48 enfrenta a Castellio y Calvino en 256 páginas de Stefan Zweig. Editorial Acantilado lo incluye en ensayo e historia, con la conciencia contra la violencia como eje del título.",
+      "texto": "Un ensayo histórico de 256 páginas para lectores atraídos por polémicas doctrinales con proyección ética. Stefan Zweig reconstruye el choque entre Castellio y Calvino en traducción de Berta Vias Mahou. Sirve para pensar los límites de la autoridad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La ejecución de Servet actúa como síntoma de una época donde el dogma aplasta la disidencia. El texto eleva el pleito del siglo XVI a dilema permanente entre ética individual y coerción política. Mantiene tensión de debate.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ante Momentos estelares de la humanidad: catorce miniaturas históricas: 64, este libro se concentra en Castellio contra Calvino y no en catorce miniaturas. Fouché: Retrato de un hombre político: 217 se define como retrato político de Fouché.",
+      "texto": "A diferencia de María Estuardo, centrada en el retrato cortesano de una soberana, aquí manda el enfrentamiento de ideas y conciencias. Comparte la densidad documental de Stefan Zweig, con menor foco biográfico.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788495359926",
-        "isbn-9788492649839"
+        "isbn-9788415689294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b98b2c7e49329de",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f2661a2aec23cb06",
+  "origen": "gemini-web"
 }

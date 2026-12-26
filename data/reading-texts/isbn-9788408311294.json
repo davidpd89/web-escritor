@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que quieren seguir a Bob Esponja en una aventura pirata sin enfrentarse a un libro largo. Sus 32 páginas y el aviso Primeros lectores del título marcan una lectura breve de aventuras y relatos. No encaja con lectores juveniles que busquen capítulos extensos ni con niños que aún no leen frases seguidas.",
+      "texto": "Desde los 5 años, quienes empiezan a leer solos pueden seguir a Bob Esponja en una aventura de piratas y fantasmas. El cuento adapta la película Una aventura pirata con palabras sencillas y un enfrentamiento con el Holandés Errante. La acción transcurre en el Submundo y mantiene el componente fantástico del personaje.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Viene en tapa dura de Planeta Junior, adecuada para un cuento de 32 páginas que se abre muchas veces y pasa de mano en mano. La cubierta rígida ayuda a que se conserve en casa, en la mochila o como regalo. Para leer en regazo o en cama, mantiene mejor la forma que una edición blanda.",
+      "modulo": "edad_y_formato",
+      "texto": "Bob Esponja: Una aventura pirata. Primeros lectores combina una edad recomendada desde los 5 años con una extensión de 32 páginas. Su vocabulario está simplificado para facilitar la lectura autónoma. El formato de tapa dura y las dimensiones de 18 × 12 cm corresponden a un cuento breve que permite completar una aventura sin afrontar un texto largo.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Bob Esponja. Jefe por un día: Cuento en personaje y extensión breve. Se diferencia en el marco pirata y en dirigirse a primeros lectores.",
+      "texto": "Bob Esponja: Una aventura pirata. Primeros lectores y Bob Esponja: Una aventura pirata. Voy a leer presentan el encuentro con el Holandés Errante mediante textos accesibles para niños. El primero destaca el vocabulario sencillo; el segundo pertenece a Voy a leer y utiliza fragmentos cortos para favorecer la autonomía. Ambos parten de la misma aventura submarina.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408311300",
-        "isbn-9788408304050"
+        "isbn-9788408311300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e6da6fdfd4026b0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ae5526167b856823",
+  "origen": "copilot-web"
 }

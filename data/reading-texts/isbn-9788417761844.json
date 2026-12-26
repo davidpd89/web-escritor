@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue novelas históricas largas de Conn Iggulden y quiere entrar en la Guerra de las dos rosas desde su inicio. No encaja si busca un ensayo breve o una historia contemporánea, porque el libro se encuadra en novela histórica y tiene 576 páginas.",
+      "texto": "La cuarta y última entrega de La guerra de las Dos Rosas está destinada a quienes siguen el enfrentamiento dinástico. Eduardo IV intenta recuperar su posición después del exilio, mientras la aparición de Enrique Tudor introduce otra figura en la disputa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 576 páginas en la edición de Duomo Ediciones. Ese formato facilita llevarlo y subrayar, y aguanta bien una lectura larga en casa sin depender de dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "La derrota de la Casa de York obliga a Eduardo IV a reorganizar sus fuerzas desde Flandes. Su desembarco en Ravenspur, acompañado de un ejército debilitado, establece una situación militar en la que la recuperación del poder depende de actuar con recursos limitados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El halcón de Esparta (LOS IMPERDIBLES), del mismo Conn Iggulden, comparte autor y encuadre en novela histórica, con otro título y otro momento de la saga. Con La Guerra de las dos rosas. Estirpe (EDICION BESTSELLER) comparte autor y serie Guerra de las dos rosas, y sirve para continuar tras Amanecer dentro del mismo ciclo.",
+      "texto": "La Guerra de las Dos Rosas. Trinidad sitúa su planteamiento en el enfrentamiento prolongado entre dos familias por un reino. Guerra de las dos rosas. Amanecer lleva ese conflicto hasta el cierre de la saga, con el regreso de Eduardo IV y la incorporación de Enrique Tudor.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788417128975",
-        "isbn-9788417128180"
+        "isbn-9791388273049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68af687709129d1e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ebe031b64dd2d040",
+  "origen": "chatgpt-web"
 }

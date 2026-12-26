@@ -4,31 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en Álvaro de Luna y en la narrativa de Manuel Fernández Y González. Con 198 páginas y 34 grabados, no encaja con quien busque una novela histórica muy extensa.",
+      "texto": "Álvaro de Luna, figura del reinado de Juan II de Castilla, protagoniza esta novela histórica ilustrada. Interesa a lectores de ficción medieval centrada en las disputas políticas y sociales. Manuel Fernández y González reconstruye su entorno mediante una narración acompañada de 34 grabados.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en edición de Legare Street Press. Sus 198 páginas y sus 34 grabados se disfrutan mejor en el ejemplar físico, para ver las ilustraciones junto al texto.",
+      "modulo": "encaje_documentado",
+      "texto": "La posición de Álvaro de Luna durante el gobierno de Juan II de Castilla permite desarrollar una historia de poder y conflictos sociales. La narración recrea las tensiones políticas del periodo medieval y utiliza grabados como complemento visual. El protagonista sirve de eje para presentar las relaciones de autoridad de su época.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y género con Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original..., de Manuel Fernández Y González. El Condestable D. Álvaro De Luna, Novela Histórica, Original, De Manuel Fernández Y González: Adornada Con 34 Grabados... se distingue por su protagonista y por sus 34 grabados.",
+      "texto": "Cid Rodrigo de Vivar comparte la ambientación medieval y la reconstrucción de personajes históricos, pero se concentra en hazañas militares del siglo XI. La Marquesa de Bellaflor también desarrolla intrigas de poder, aunque en la Restauración española. El Condestable D. Álvaro de Luna sitúa el conflicto en la política del reinado de Juan II de Castilla.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021295750"
@@ -37,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78323bcc72e47ddf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a1e5d79be01824d2",
+  "origen": "copilot-web"
 }

@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "From Hell (nueva edición) (Biblioteca Alan Moore), de Alan Moore, Eddie Campbell, encaja con quien quiere leer en novela gráfica un misterio de fondo histórico. Quien busque una novela de texto quedará fuera, porque la historia se cuenta en viñetas.",
+      "texto": "La investigación sobre Jack el Destripador interesa a lectores desde los 16 años de cómic histórico y terror criminal. Alan Moore y Eddie Campbell reconstruyen el mito del asesino mediante una interpretación de la sociedad victoriana. La obra combina violencia, conspiraciones y crítica de las estructuras sociales de su época.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 592 páginas se conservan bien y se prestan a la relectura pausada. Es una edición voluminosa pensada para la estantería y para leer en casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad mínima recomendada para esta novela gráfica. La historia gira alrededor de Jack el Destripador y contiene asesinatos, violencia y una representación sombría de la sociedad victoriana. Su tratamiento del crimen y del horror puede resultar perturbador para lectores sensibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El mito de Jack el Destripador sirve para examinar la violencia y las contradicciones sociales de la época victoriana. Alan Moore y Eddie Campbell relacionan la investigación criminal con una interpretación crítica de Londres y sus instituciones. La narración gráfica utiliza el asesinato como punto de entrada a un análisis histórico más amplio.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a From Hell Edición a color (novela gráfica) (Biblioteca Alan Moore), de Alan Moore, Eddie Campbell, esta nueva edición presenta la misma obra con otro acabado. Frente a Joker: La broma asesina y otras historias (DC Pocket), de Alan Moore, comparte autor, pero con otra historia y otro formato.",
+      "texto": "Archivos dc watchmen también utiliza el cómic para cuestionar los modelos tradicionales de sus personajes y su entorno social. From Hell aplica esa mirada crítica al mito de Jack el Destripador y a la sociedad victoriana. El gran cuando comparte la presencia de Londres como escenario de una narración donde historia y elementos inquietantes se entrelazan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413422978",
-        "isbn-9788410108837"
+        "isbn-9791370132880",
+        "isbn-9788419680822",
+        "isbn-9791370582005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bf9bd6d47e8da63",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a237c409e34a8c29",
+  "origen": "copilot-web"
 }

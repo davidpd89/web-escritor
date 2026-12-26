@@ -3,29 +3,36 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la única opción y resulta cómoda para leer poemas sueltos y volver a ellos. La edición de Legare Street Press permite llevar el volumen y marcar los textos preferidos.",
+      "modulo": "para_quien",
+      "texto": "Quienes buscan poesía escrita por mujeres sobre la libertad y los sentimientos pueden descubrir aquí a Gertrudis Gómez de Avellaneda. La recopilación incluye composiciones como Al partir, A él y Canto a la verdad, representativas de sus preocupaciones literarias.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La expresión de los sentimientos personales convive con una dimensión reivindicativa en esta colección poética. Las composiciones relacionan la experiencia amorosa con cuestiones de autonomía e igualdad entre mujeres y hombres, ofreciendo distintas vertientes de la escritura de la autora.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Baronesa De Joux: Novela Original es de la misma autora, Gertrudis Gómez Avellaneda de Arteaga, pero se desarrolla en prosa narrativa. Frente a la novela, este libro reúne poemas y pide una lectura más fragmentada.",
+      "texto": "Literatas aborda la exclusión histórica de las mujeres de determinadas instituciones literarias. Poesías de la Señorita Da. Gertrudis Gomez de Avellaneda permite acercarse a las inquietudes relacionadas con la igualdad y la libertad mediante la expresión lírica de una de sus autoras.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021304001"
+        "isbn-9791399016130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76cf1df6c2d92ee6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e494d2a6e5f3a779",
+  "origen": "chatgpt-web"
 }

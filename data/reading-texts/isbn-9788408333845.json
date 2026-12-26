@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro 13 para lectores desde 6 años que ya siguen a Abi, Éric, Cloe, Yuna y Nico en Blim. Un robo en la librería suelta monstruos traviesos de un libro mágico peligroso. Capítulos breves y cómic ayudan a primeros lectores.",
+      "texto": "A partir de 6 años, conviene a primeros lectores que alternan texto breve y viñetas en una aventura de misterio. Susanna Isern, Carles Dalmau y Nil López sitúan en 128 páginas el robo de un libro en la librería de Blim.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ilustraciones a todo color de Carles Dalmau alternan narrativa y páginas de cómic en tapa blanda. Letra grande y lenguaje adaptado buscan facilitar comprensión a quien aprende a leer. La criatura más temible amenaza con salir del libro robado.",
+      "texto": "Destino Infantil & Juvenil presenta esta entrega en tapa blanda de 128 páginas y 505 g, con fecha prevista del 3 de marzo de 2027. Combina capítulos cortos y letra grande con páginas ilustradas a color y tramos en formato cómic.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Ciento veintiocho páginas encajan de 6 a 8 años, con capítulos breves y parte en cómic. Ser el decimotercer Magic Animals pide conocer amuleto y valle de Blim, aunque el robo se entiende solo. Animales que se transforman sostienen la aventura.",
+      "texto": "La recomendación desde 6 años casa con sus 128 páginas en tapa blanda y el apoyo visual constante. El formato aligera el salto a la lectura autónoma sin exigir tramos largos sin imagen.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
-        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals 1 presenta el poder del amuleto y a niños que se vuelven animales. Este decimotercero ya da por sabido Blim y suelta monstruos de un libro robado. Magic Animals 8 entra en fábrica de galletas, aventura dulce y peligrosa.",
+      "texto": "Con Magic Animals 2. La invasión de las ranas gigantes comparte el valle de Blim y el reparto infantil, pero aquí el detonante es la fuga de monstruos tras un robo en la librería. Frente a Magic Animals 8. Una trampa carnívora, cambia el escenario de la fábrica de galletas por una persecución de criaturas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408271840",
         "isbn-9788408294047"
       ]
     }
@@ -45,5 +51,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ef1cb4779d1faad9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nosotras vinimos tarde, de Elisa Coll Blanco, se sitúa entre la narrativa contemporánea y la novela histórica. La referencia colectiva y temporal de su título, junto con esa doble clasificación editorial, la orienta hacia lectores adultos interesados en narraciones vinculadas al pasado y al presente.",
+      "texto": "Conecta con quienes leen narrativa híbrida entre ficción y memoria sobre la sensación de desfase generacional. Elisa Coll Blanco debuta en novela tras Resistencia bisexual con 232 páginas. Alcanza el puesto 4886 en Ficción histórica el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El cruce de relatos pasados, humor y crudeza examina los espacios domésticos y sus grietas. La fricción entre expectativas heredadas y precariedad sostiene el pulso del libro. Plantea una lectura fragmentaria más que un arco lineal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nosotras vinimos tarde cuenta con 232 páginas encuadernadas en tapa blanda. Amor de Madre Editoras publicó esta edición en castellano el 2023-10-17, con Elisa Coll Blanco como autora.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Aunque viva cien años (Novela), de Silvia Ribelles de la Vega, ofrece una comparación con Nosotras vinimos tarde por la importancia que ambos títulos conceden al paso del tiempo. La obra de Silvia Ribelles de la Vega introduce una referencia explícita a la duración de la vida, mientras que Elisa Coll Blanco plantea una llegada tardía desde una voz colectiva.",
+      "texto": "Frente a El cuarto de atrás, que entrelaza conversación, ensayo y memoria, aquí el foco recae en redes afectivas contemporáneas. Hay un gato sitúa su relato en un pueblo del norte peninsular. Esta entrega mezcla crónica íntima y cuestionamiento del hogar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370203320"
+        "isbn-9788466381819",
+        "isbn-9788412941210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43631a2549e09738",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a44af67c67460c81",
+  "origen": "gemini-web"
 }

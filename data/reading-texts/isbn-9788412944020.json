@@ -3,8 +3,17 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "A partir de 16 años, El Protocolo interesa a lectores de cómic que disfrutan de la ciencia ficción espacial con humor. Ernesto Priego combina una misión de supervivencia humana con encuentros entre especies y rivalidades dentro de la expedición. El dibujo en blanco y negro acompaña una historia de aventuras y conflictos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 16 años son la edad mínima recomendada para esta historia de supervivencia y conflicto espacial. La destrucción de la Tierra obliga a buscar otro lugar donde mantener la especie humana. La presencia de personajes con intenciones hostiles y las tensiones con los habitantes del nuevo planeta introducen amenazas dentro de un relato que también utiliza el humor.",
+      "texto": "El Protocolo está recomendado desde los 16 años y plantea la desaparición de las condiciones de vida en la Tierra. La exploración de otro planeta introduce conflictos con sus habitantes y amenazas procedentes de otros humanos. Son elementos de tensión tratados dentro de una aventura espacial que también utiliza el humor.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,27 +21,24 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Daniels aterriza en un planeta con condiciones atmosféricas compatibles con la vida humana, acompañado por Sally, una androide orgánica. La exploración se transforma en un conflicto cuando aparecen los primates que ya lo habitan y otros miembros de la expedición. El cómic utiliza convenciones de la aventura espacial para plantear tensiones sobre la ocupación de nuevos territorios.",
+      "texto": "Daniels y la androide Sally protagonizan una exploración que pronto deja de ser una simple búsqueda de refugio. Los primates del planeta tienen intereses propios y la llegada de otros humanos complica la misión. Ernesto Priego desarrolla este choque de objetivos mediante una narración gráfica de ciencia ficción con elementos cómicos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La guerra de los mundos comparte la presencia de un conflicto entre especies y la amenaza sobre la supervivencia humana, pero plantea una invasión de la Tierra. El Protocolo invierte el desplazamiento: son los humanos quienes llegan a otro planeta habitado. Semprún también cuenta con dibujos de Ernesto Priego, aunque desarrolla una reconstrucción histórica en lugar de ciencia ficción.",
+      "texto": "El Protocolo y La guerra de los mundos comparten el encuentro conflictivo entre humanos y otras formas de vida dentro de la ciencia ficción gráfica. La obra de Ernesto Priego desplaza la acción a un planeta explorado tras el desastre terrestre y añade humor; La guerra de los mundos sitúa la amenaza marciana en la Tierra.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408286165"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "89df448f0a3a02bc",

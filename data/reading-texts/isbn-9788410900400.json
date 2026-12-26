@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El candelabro enterrado, de Stefan Zweig, se mueve entre historia, narrativa contemporánea y relatos en 148 páginas. Esa combinación da una lectura histórica breve, distinta de una novela histórica de gran extensión.",
+      "texto": "Una novela breve de 148 páginas para lectores de ficción histórica centrada en el desarraigo. Stefan Zweig sigue el rastro de un objeto litúrgico entre la Roma antigua y la diáspora. Conviene a quien busque alegoría contenida.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El tránsito de un candelabro sagrado entre la Roma antigua y el exilio judío articula una novela breve de 148 páginas. Stefan Zweig convierte el objeto en termómetro de fe, memoria y sacrificio colectivo. El conflicto gira en torno a la supervivencia cultural y no a la crónica militar.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura de Editorial Letra Minúscula con traducción de Alejo Castro Ruiz, incorpora prólogo y notas. El acompañamiento crítico sitúa el trasfondo histórico antes de entrar en la fábula.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ante Amok, de Stefan Zweig, El candelabro enterrado se presenta vinculado a la historia y a las antologías históricas. Cuentos de Stefan Zweig, en cambio, anuncia en su título una recopilación de cuentos y no un único candelabro como centro.",
+      "texto": "A diferencia de Joseph Fouché, volcada en la intriga política de despachos, aquí el poder se lee como memoria dispersa. Conserva la precisión de época, con tono más elegíaco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021186362",
-        "isbn-9788408320463"
+        "isbn-9788410909465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41ceef4d9ff0229a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f8780d20ff825121",
+  "origen": "gemini-web"
 }

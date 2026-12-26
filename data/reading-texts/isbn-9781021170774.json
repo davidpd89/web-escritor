@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de José María Vargas Vila interesados en motivos para pensar y en una lectura reflexiva de 292 páginas. No encaja con quien busca una novela del mismo autor, porque aquí el texto es de ensayo y filosofía.",
+      "texto": "La búsqueda de un propósito vital centra esta lectura para personas interesadas en la reflexión sobre su propia existencia. Los ensayos plantean cuestiones relacionadas con las aspiraciones individuales, el conocimiento personal y la manera de orientar las decisiones cotidianas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Legare Street Press en castellano publicada el 2023-07-18. Con 292 páginas, da para leer un motivo cada día y volver atrás a releer pasajes, porque es un texto de ensayo y filosofía de José María Vargas Vila. El ejemplar físico ayuda a marcar páginas y a consultar un pasaje concreto sin depender del móvil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El sentido que cada persona atribuye a su existencia constituye el asunto principal de las reflexiones. El planteamiento vincula la introspección con la identificación de objetivos personales y la búsqueda de una manera satisfactoria de vivir.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Ars-verba por compartir autor y por ser ambos textos de ensayo de José María Vargas Vila. Este libro se distingue por tratar motivos para pensar, mientras Ars-verba se centra en arte y diseño.",
+      "texto": "Ars-verba utiliza también la argumentación ensayística para examinar cuestiones relacionadas con la experiencia humana. Su objeto de estudio es la relación entre creación artística y escritura, mientras que El ritmo de la vida dirige la reflexión hacia las aspiraciones y el propósito individual.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021255334"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f162c3452a04d8d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d22f89b81fc18e55",
+  "origen": "chatgpt-web"
 }

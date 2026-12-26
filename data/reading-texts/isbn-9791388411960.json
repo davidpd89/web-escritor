@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre piel y silencio, de María Clemencia Botero Yali, se incluye en poesía con 116 páginas en Editorial Adarve. Junto a Del pasado recuerdos y El cuaderno de Emma, ambos de José María García Páez, encaja en una comparación de poemarios breves en castellano.",
+      "texto": "Poesía de María Clemencia Botero Yali para quien busca un recorrido sostenido por el daño ambiental, la memoria y la muerte. Sus 116 páginas en tapa blanda avanzan por secciones que pasan del reclamo ecológico a la intimidad.",
+      "evidencias": [
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El poemario articula una protesta inicial ante la devastación de la tierra y la violencia histórica antes de volver sobre la infancia. Cierra examinando lo mortal como tránsito y diálogo silencioso, apoyado en imágenes del mar, la música y los sueños.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "genero_amazon",
-        "afines_catalogo"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sino piel tirante: Conversaciones con maría merlo anuncia conversaciones con maría merlo y comparte la palabra piel en el título. Entre piel y silencio, de María Clemencia Botero Yali, es un libro de poesía de 116 páginas.",
+      "texto": "Junto a Bitácora de un instante, comparte la atención a lo frágil, pero amplía el foco hacia la herida colectiva y el paisaje. Se separa de La calma furiosa por integrar una denuncia ecológica de arranque y un cierre centrado en la muerte.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399022551"
+        "isbn-9791387650452",
+        "isbn-9789998394704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9da158830b307286",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ab2c97ab00d2c22f",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Punset firma el volumen que el título identifica como el n.º 4 de Unicornia, dentro de Universo Unicornia. Está clasificado para público infantil y en fantasía, con los cupcakes como elemento nombrado en el título.",
+      "texto": "Cuarto tomo de Unicornia, dirigido a quienes siguen enredos de cocina donde el desastre forma parte del juego. Un certamen de cupcakes con mantequilla inquieta y glaseado con purpurina obliga a coordinar un equipo. El planteamiento se dirige a niños habituados al humor de receta.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ana Punset firma el volumen 4, centrado en unos cupcakes y fechado por Montena el 2023-02-16. Se presenta en castellano, en tapa blanda y con 128 páginas, además de purpurina en la cubierta dentro de Universo Unicornia. El ISBN 9788419357199 identifica esa presentación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre 6 y 9 años marca la franja para sus 128 páginas, ilustradas por Diana Vicedo con purpurina en portada. Llega de Montena en tapa blanda de 204 g y en Kindle, con dimensiones de 13.97 × 0.94 × 20.14 cm. La brevedad sostiene bien la lectura autónoma.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "isbn13"
+        "otros_papeles",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Unicornia 8 - Unos patines voladores: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) lleva una numeración posterior a la de este volumen. El contraste entre ambos títulos está en el objeto de cada episodio, patines voladores frente a cupcakes.",
+      "texto": "Unicornia 5 - Un campamento en las nubes conserva el pulso ligero de Ana Punset, pero cambia el horno escolar por pruebas de orientación entre nubes. Unicornia 3 - Un reto mágico mantiene la fantasía cotidiana, aunque gira hacia el cuidado de crías en el refugio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419746474"
+        "isbn-9788419421418",
+        "isbn-9788418949685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaae8abb645b9af7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cc13eb1610b812ce",
+  "origen": "gemini-web"
 }

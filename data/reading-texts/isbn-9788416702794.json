@@ -1,37 +1,21 @@
 {
   "id": "isbn-9788416702794",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudio y seguimiento de Aves En Un Espacio Natural. Marismas De Txigundi (AVES ESTUDIO) trata el estudio y la observación de aves en las Marismas De Txigundi. Juan Arizaga firma esta publicación centrada en un espacio natural concreto. Su enfoque corresponde a lectores interesados en la ornitología y el seguimiento de aves.",
+      "texto": "Enseña a diseñar programas de seguimiento ornitológico y se dirige a naturalistas e investigadores interesados en estudiar poblaciones de aves. El caso práctico de las marismas de Txingudi permite conocer cómo abordar la diversidad, la estacionalidad y la distribución espacial de la avifauna.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Estudio y seguimiento de Aves En Un Espacio Natural. Marismas De Txigundi (AVES ESTUDIO) tiene 132 páginas en tapa blanda. Tundra publicó esta edición en castellano en julio de 2019. El volumen está firmado por Juan Arizaga y se identifica mediante la denominación AVES ESTUDIO.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Migración de aves en Euskadi según los datos de anillamiento comparte con Estudio y seguimiento de Aves En Un Espacio Natural. Marismas De Txigundi (AVES ESTUDIO) el estudio científico de aves y la autoría de Juan Arizaga. La diferencia está en el objeto de investigación: el primero analiza la migración en Euskadi mediante datos de anillamiento, mientras que el segundo se centra en el estudio y seguimiento de aves en las Marismas De Txigundi.",
+      "texto": "Migración de aves en Euskadi según los datos de anillamiento concentra su atención en los desplazamientos de las aves mediante una fuente de información específica. Estudio y seguimiento de Aves En Un Espacio Natural amplía el campo de observación a las comunidades, la invernada y otros aspectos de su biología.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410192140"
@@ -40,6 +24,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f63cbc8ad10193a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e536ea8d1244956f",
+  "origen": "chatgpt-web"
 }

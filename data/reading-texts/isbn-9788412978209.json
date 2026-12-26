@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Caca para siempre! forma parte de Ilustres ilustrados y está pensado para público infantil. Silvia Achille firma un álbum de 32 páginas, una extensión propia de lectura compartida breve.",
+      "texto": "Desde los 3 años, los niños que se despiertan asustados por pesadillas pueden reconocer sus miedos en la historia de Eloy. El cuento utiliza un dragón imaginario y la intervención de su madre para trabajar la expresión emocional. La conversación entre ambos permite transformar una experiencia angustiosa en un relato compartido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gribaudo Kids lo edita en tapa dura con 32 páginas dentro de Ilustres ilustrados. Es el único formato disponible para ¡Caca para siempre!, de Silvia Achille. La edición en castellano tiene fecha 2025-03-12.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 32 páginas y una recomendación desde los 3 años, el álbum permite abordar una pesadilla mediante una historia breve. El formato de tapa dura y las ilustraciones de Anna Simeone acompañan el diálogo entre Eloy y su madre. La lectura puede servir para hablar de los miedos nocturnos antes de comenzar la jornada escolar.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinosaurios contra alienígenas (Ilustres ilustrados) comparte colección, pero plantea un enfrentamiento entre dinosaurios y alienígenas. Y tú, ¿qué monstruo eres? (Ilustres ilustrados) se diferencia porque interpela sobre monstruos frente al tema anunciado por ¡Caca para siempre!.",
+      "texto": "Maya y las botellas de colores comparte con ¡Caca para siempre! el objetivo de ayudar a los niños a reconocer y expresar emociones difíciles. Maya utiliza las emociones como asunto central; la historia de Eloy se concentra en el miedo provocado por una pesadilla y en la conversación con su madre para afrontarlo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412763164",
-        "isbn-9788412978261"
+        "isbn-9789962285243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c08cfe51c2773a1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f33cf262db9c5922",
+  "origen": "copilot-web"
 }

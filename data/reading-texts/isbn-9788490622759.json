@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores de fantasía con humor que siguen a Terry Pratchett y la serie Mundodisco. El título lo identifica como el n.º 35, por lo que quien llegue sin haber leído antes la saga puede preferir empezar por entregas anteriores.",
+      "texto": "La entrega 35 de Mundodisco interesa a lectores juveniles atraídos por las historias de aprendizaje y autonomía sentimental. Dentro de una serie de 41 novelas, el protagonismo recae en Tiffany Dolorido y su formación como bruja, con un conflicto que relaciona los afectos y la magia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda son 368 páginas en libro de bolsillo de Penguin Bolsillo, manejable para llevar y prestar. En Kindle se lleva entero en el móvil y permite buscar nombres y lugares de Mundodisco sin cargar peso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Tiffany Dolorido tiene trece años y afronta problemas afectivos propios de la adolescencia dentro de un entorno fantástico. La insistencia del espíritu del invierno en retenerla y la posibilidad de que desaparezca la primavera aportan tensión a una lectura de orientación juvenil.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las manifestaciones amorosas del espíritu del invierno alteran el funcionamiento de las estaciones y convierten un problema sentimental en una amenaza colectiva. Yaya Ceravieja y Tata Ogg aportan experiencia, aunque la responsabilidad de resolver el conflicto corresponde a la joven aprendiz.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pueblo de la Alfombra (Biblioteca Terry Pratchett), de Terry Pratchett comparte autor y fantasía con humor, pero es una novela independiente frente a una entrega numerada de Mundodisco. El Atlético Invisible (Mundodisco 37) (Best Seller | Ficción), de Terry Pratchett también pertenece a Mundodisco, con dos números de diferencia según indica el título, y mantiene el mismo universo con otra historia.",
+      "texto": "El Atlético Invisible comparte el recurso a situaciones extraordinarias para examinar comportamientos humanos dentro de Mundodisco. Su sátira se articula alrededor del fútbol, mientras que La Corona de Hielo utiliza la magia estacional para tratar el crecimiento personal y los conflictos amorosos.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445018743",
         "isbn-9788490326312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e65e642181c0f743",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "074ab1cd6c04ade1",
+  "origen": "chatgpt-web"
 }

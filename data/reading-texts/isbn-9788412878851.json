@@ -4,50 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciudad es nuestra encaja con lectores de fantasía que disfrutan de la narrativa breve y de las obras colectivas. Se ajusta menos a quienes buscan una novela extensa escrita por un único autor.",
+      "texto": "Lectores de antologías urbanas recorrerán regiones españolas desde Valladolid hasta el aeropuerto Adolfo Suárez de Barajas. Varias voces mezclan magia y junglas de cristal en una colección solidaria de 208 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una obra colectiva que combina la fantasía con el formato de relato. Sus 208 páginas reúnen aportaciones de distintos escritores, lo que permite acercarse al género mediante diferentes voces narrativas.",
+      "texto": "Comarcas provincianas y aeropuerto cosmopolita marcan extremos de un tour urbano en relatos. El tono Grand Guignol tiñe historias de ciudad con exceso, magia y cristal.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Suseya Ediciones reúne 208 páginas en castellano. Su extensión y encuadernación permiten llevar el volumen durante los desplazamientos y distribuir la lectura en sesiones dedicadas a los distintos relatos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la autoría colectiva y la participación de Amparo Montejano con Desde la cripta: Historias para el Día de Muertos, cuya temática se vincula a esa celebración. También coincide en autora con Profanación: y cuentos de cebolla, que presenta una propuesta de narrativa breve firmada individualmente.",
+      "texto": "Desde la cripta también reúne relatos colectivos, ligados al Día de Muertos mexicano. La ciudad es nuestra se queda en urbes españolas, de Valladolid a Barajas, con magia urbana.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786072683532",
-        "isbn-9786072683594"
+        "isbn-9786072683532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09b2540a03d343e5",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "bf224f885d1fd0c5",
+  "origen": "meta-web"
 }

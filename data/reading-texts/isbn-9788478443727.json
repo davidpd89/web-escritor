@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reinterpretación fantástica de personajes religiosos interesa a jóvenes lectores que disfrutan de relatos con significado simbólico. Las pinturas de Paolo Uccello, Zurbarán y Robert Champin sirven de origen a historias medievales que cuestionan la tiranía, la soberbia y la exclusión.",
+      "texto": "Lectores desde 12 años que mezclen arte y cuento seguirán a Ana Rossetti ante Paolo Uccello y Zurbarán. Santos retratados pasan a un mundo medieval de dragones y princesas rebeldes.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 12 años como referencia, las alegorías tratan libertad, soberbia, racismo, soledad, política, marginados y educación de niños. Hay princesas secuestradas que se rebelan, gigantes autómatas, caballeros torpes y codiciosos, ángeles y demonios: fantasía medieval con invitación a reflexionar, no solo aventura.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pinturas de Paolo Uccello, Zurbarán o Robert Champin dan pie a recrear santos y santas, arquetipos simbólicos y culturales, en mundo medieval. Dragones, princesas rebeldes contra tiranía, gigantes pobres autómatas y caballeros codiciosos convierten cada historia en alegoría sobre libertad, racismo o máquinas actuales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rase otra vez comparte la recuperación de figuras y argumentos heredados de la tradición para construir historias nuevas. Sus cinco narraciones parten de cuentos conocidos, mientras que Una mano de santos utiliza personajes de la pintura religiosa para desarrollar alegorías sobre cuestiones sociales.",
+      "texto": "El libro de las ciudades comparte a Ana Rossetti y mitos, pero busca cimientos de la sociedad y origen legendario urbano, con mujeres y ciudadanía en la polis. Rase otra vez reescribe cinco historias transmitidas entre generaciones; Una mano de santos parte de cuadros de santos llevados a dragones y princesas.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788418708602",
         "isbn-9791388032554"
       ]
     }
@@ -25,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a3959b4ec28d504f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9b17824d00047c13",
+  "origen": "meta-web"
 }

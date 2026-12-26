@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y novela gráfica interesados por la ciencia ficción. El título lo identifica como el n.º 3, por lo que conviene conocer los volúmenes anteriores.",
+      "texto": "El tercer volumen de Bolchoi Arena continúa una historia de ciencia ficción recomendada desde los 14 años. Marje intenta proteger un planeta descubierto dentro del Bolshoi mientras aumenta la presión de otros jugadores. La trama combina realidad virtual, conflictos sociales y disputas por el control de territorios.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Nuevo Nueve Editores es en tapa blanda y contiene 168 páginas de novela gráfica de Aseyn y BOULET. El papel permite ver las viñetas a tamaño de página y guardar el tomo junto al resto de la serie. Al ser el volumen que el título identifica como el n.º 3, conviene tener sitio y orden para los tomos anteriores.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 14 años. Revoluciones presenta una Tierra afectada por una crisis económica, protestas crecientes y represión violenta. Dentro del Bolshoi, la disputa por nuevos territorios introduce amenazas y enfrentamientos que aportan tensión a esta entrega de ciencia ficción.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La desaparición de BOGI ha agravado los problemas económicos y políticos de la Tierra. Marje permanece en el Bolshoi para defender un planeta amenazado por jugadores interesados en ocuparlo. El conflicto relaciona las consecuencias sociales del colapso empresarial con las disputas de poder dentro del entorno virtual.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bolchoi Arena - 2: La Sonámbula (NOVELA GRAFICA) es el volumen anterior de la misma serie y comparte a Aseyn entre sus autores. Este tomo avanza al n.º 3 con el subtítulo Revoluciones.",
+      "texto": "Bolchoi Arena - 2: La Sonámbula comparte el entorno de realidad virtual y precede a los acontecimientos de Revoluciones. El tercer volumen desarrolla las consecuencias de la caída de BOGI y aumenta el conflicto territorial que afronta Marje. La continuidad de personajes y escenario hace recomendable seguir el orden de la serie.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "569bed4f927928b3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c5123a248d1006d1",
+  "origen": "copilot-web"
 }

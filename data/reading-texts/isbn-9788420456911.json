@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del cómic de aventuras y de las historias con animales. El título lo identifica como el n.º 2, así que quien prefiera empezar por el principio puede buscar antes el volumen anterior.",
+      "texto": "Niños de 7 a 10 años que leyeron el primer tomo continúan con Lulú y Nelson en Sudáfrica. Aurélie Neyret ilustra el refugio en la granja de Mary mientras el padre sigue detenido.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 72 páginas resisten mejor el uso repetido y el préstamo entre niños. Es un formato adecuado para leer en mesa o en el regazo y para guardar en la estantería infantil.",
+      "modulo": "esta_edicion",
+      "texto": "Mariola Cortés-Cros traduce este segundo volumen ilustrado por Aurélie Neyret, dibujante de Los diarios de Cereza. Sus 72 páginas en tapa dura mantienen el álbum grande de la serie de Alfaguara.",
       "evidencias": [
-        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Lulú y Nelson persiguen huellas de leones en la sabana sudafricana en 72 páginas de cómic. El tramo de 7 a 10 años encaja con peligro, cárcel paterna y lucha contra desigualdades contados en viñetas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Lulú y Nelson 1 - Rumbo a África (Aventuras de Lulú y Nelson) comparte protagonistas y autoría con este volumen. La diferencia está en el escenario que anuncia cada título: África en el primero y el reino de los leones en este.",
+      "texto": "Lulú y Nelson 1 - Rumbo a África presenta la llegada accidentada y el arresto del padre. Los diarios de Cereza 1 - El zoo petrificado comparte ilustradora, pero Cereza tiene 10 años y sueña con escribir.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420441078"
+        "isbn-9788420441078",
+        "isbn-9788420486291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e874b05c7bfabcbe",
+  "encargo": 2,
+  "fuente_hash": "811ee0c20913fbbe",
   "origen": "meta-web"
 }

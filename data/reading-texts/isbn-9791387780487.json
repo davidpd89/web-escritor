@@ -4,28 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de la novela de época en viñetas encuentran en Orgullo y prejuicio una lectura de 312 páginas centrada en el cortejo y la reputación. El recorrido por las alianzas de las hermanas Bennet encaja con quien busca el clásico sin añadidos de estuche.",
+      "texto": "Elizabeth Bennet y el señor Darcy protagonizan una recreación ilustrada para lectores de romance y clásicos literarios. Ana Oncina traslada sus encuentros a una Inglaterra dieciochesca de bailes y compromisos familiares. El dibujo permite seguir las diferencias de carácter y las presiones sociales que influyen en las decisiones de las jóvenes Bennet.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "genero_amazon",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La irrupción del señor Bingley en Netherfield activa los malentendidos y la distancia inicial entre Elizabeth Bennet y el señor Darcy. La narración gráfica sostiene el humor y el peso de las convenciones del siglo XVIII.",
+      "texto": "La llegada del señor Bingley a Netherfield desencadena una sucesión de encuentros sociales que afectan a las hermanas Bennet. Orgullo y prejuicio utiliza el lenguaje del cómic para mostrar cómo el matrimonio condiciona las expectativas femeninas. La relación entre Elizabeth y Darcy concentra las tensiones entre sentimientos, carácter y convenciones de su época.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparada con Croqueta y empanadilla - 20ª edición, esta obra traslada el trazo de Ana Oncina a un relato decimonónico en vez de a una sátira cotidiana. En relación con Croqueta y empanadilla 1, prescinde del humor costumbrista contemporáneo para seguir el cortejo de los Bennet.",
+      "texto": "Croqueta y Empanadilla 1 también cuenta una relación amorosa a través de personajes dibujados por Ana Oncina, aunque adopta un tono humorístico. Orgullo y prejuicio sitúa el conflicto sentimental en una sociedad donde casarse implica importantes consecuencias familiares. Las dos obras exploran las relaciones mediante imágenes, pero con ambientaciones y convenciones muy distintas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788418809118",
@@ -35,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "535db3f0ff1e95c2",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

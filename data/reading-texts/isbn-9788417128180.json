@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica centrada en la Guerra de las dos rosas; La Guerra de las dos rosas. Estirpe (EDICION BESTSELLER) de Conn Iggulden se incluye en Novela histórica y consta de 524 páginas. No encaja si se quiere una lectura breve o fuera de ese conflicto dinástico.",
+      "texto": "El tercer volumen de La guerra de las Dos Rosas interesa a quienes siguen las rivalidades familiares de la saga. La acción se sitúa en 1461, cuando la muerte de Ricardo de York desencadena la reacción de sus descendientes contra la reina Margarita.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 524 páginas de esta edición de Duomo Ediciones se sostienen bien en mano para lectura prolongada y anotaciones. Es el único formato listado para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "La exhibición pública de la cabeza de Ricardo de York establece el carácter violento del enfrentamiento político. La victoria de la reina Margarita provoca nuevas hostilidades, situando las consecuencias familiares de sus decisiones en el centro del conflicto.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El halcón de Esparta (LOS IMPERDIBLES), de Conn Iggulden, pero uno lleva en el título Esparta y el otro La Guerra de las dos rosas. Estirpe (EDICION BESTSELLER). Frente a Guerra de las dos rosas. Amanecer (EDICION BESTSELLER), de Conn Iggulden, mantiene autor y serie y corresponde a otro volumen.",
+      "texto": "La Guerra de las Dos Rosas. Trinidad presenta la dimensión familiar de una guerra prolongada durante treinta años. Estirpe concreta esa rivalidad en las consecuencias de la muerte de Ricardo de York, mientras Guerra de las dos rosas. Amanecer constituye el desenlace de la saga.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788417128975",
-        "isbn-9788417761844"
+        "isbn-9788417761844",
+        "isbn-9791388273049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afd636fb2022781b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eace9737bec51771",
+  "origen": "chatgpt-web"
 }

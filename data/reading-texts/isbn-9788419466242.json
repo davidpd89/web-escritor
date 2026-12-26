@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poeta en Nueva York: 2 (Literatura ilustrada) reúne el interés por la poesía de Federico García Lorca y la ilustración de Ricardo Cavolo. El título lo identifica como el n.º 2 de Literatura ilustrada, una presentación que vincula la obra poética con su dimensión gráfica.",
+      "texto": "Para lectores de poesía que quieran acercarse a la visión más sombría de García Lorca mediante una edición ilustrada. Ricardo Cavolo acompaña los poemas con composiciones cargadas de color y símbolos. La combinación permite explorar tanto el conflicto personal del poeta como su crítica de la sociedad industrial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 256 páginas de Poeta en Nueva York: 2 (Literatura ilustrada) se presentan en tapa dura. Lunwerg Editores publica esta edición en castellano, con fecha editorial de febrero de 2023 y la participación de Federico García Lorca y Ricardo Cavolo.",
+      "modulo": "encaje_documentado",
+      "texto": "El poemario presenta una experiencia marcada por la inquietud interior y el choque con la modernidad urbana. El progreso industrial aparece asociado a transformaciones sociales y a una pérdida de valores. Las ilustraciones reinterpretan esa tensión mediante recursos visuales que dialogan con los poemas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra selecta de Federico García Lorca (AUSTRAL EDICIONES ESPECIALES) ofrece una selección de la producción del poeta, mientras que Poeta en Nueva York: 2 (Literatura ilustrada) se concentra en un poemario concreto. La diferencia para el lector está en el alcance: una recopilación de obras frente a una presentación de Poeta en Nueva York vinculada al trabajo gráfico de Ricardo Cavolo.",
+      "texto": "Poeta en Nueva York (edición especial con cantos tintados) ofrece otra presentación ilustrada del mismo poemario, diferenciada por sus cantos tintados. Romancero gitano: 1 también combina los versos de García Lorca con imágenes de Ricardo Cavolo, pero corresponde a una obra poética distinta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467036848"
+        "isbn-9791388220272",
+        "isbn-9791388220265",
+        "isbn-9788417858407",
+        "isbn-9791370094171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eff2e7536c28b32",
+  "encargo": 2,
+  "fuente_hash": "14b680a10896c12a",
   "origen": "copilot-web"
 }

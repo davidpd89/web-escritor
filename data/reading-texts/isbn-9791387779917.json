@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manhwa y romance que siguen series largas por entregas. El título lo identifica como el n.º 5, así que empezar aquí deja fuera los volúmenes anteriores de Seri, Biwan y Lenoa.",
+      "texto": "Llegados al quinto volumen de La leyenda de Shim Chong, los seguidores de la serie encuentran una nueva prueba para sus protagonistas. Una celebración popular ofrece una tregua aparente dentro de una relación condicionada por las injusticias de su entorno social.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda suma 288 páginas, un tomo grueso para leer en casa o llevar en la mochila. Al no figurar Kindle entre los formatos disponibles, la lectura queda ligada al ejemplar impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 14 años se sitúa la recomendación de este manhwa. El contenido potencialmente delicado procede de las situaciones de injusticia social y de la presión que el entorno ejerce sobre la relación de las dos protagonistas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El contraste entre la alegría pública de un festival y las dificultades privadas de sus protagonistas sostiene el conflicto de esta entrega. La celebración permite mostrar cómo las tensiones sociales interfieren incluso en los momentos de aparente tranquilidad sentimental.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es La leyenda de Shim Chong nº 04: 4 (Manhwa), de Seri, Biwan y Lenoa, por compartir serie y autoría. También se sitúa junto a La leyenda de Shim Chong nº 06: 6 (Manhwa), de Seri y Biwan, que continúa la numeración.",
+      "texto": "La leyenda de Shim Chong, en su cuarto tomo, sitúa el drama alrededor de las intrigas palaciegas. El quinto volumen conserva la presión social sobre sus protagonistas, pero traslada parte del conflicto a una celebración popular que inicialmente parece ofrecerles tranquilidad.",
       "evidencias": [
         "titulo",
-        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
-      "enlaces": [
-        "isbn-9788411619578",
-        "isbn-9791387781569"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd266e7779b4871e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cdd3127cd8f96035",
+  "origen": "chatgpt-web"
 }

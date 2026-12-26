@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Retratos de los hijos: 33, de George R. R. Martin, se incluye en aventuras, fantasía y relatos. Con 480 páginas en libro de bolsillo, su lectura adulta es por piezas breves.",
+      "texto": "Lectores habituales de antologías especulativas tienen aquí una continuación de George R. R. Martin con traducción de Cristina Macía. Mantiene el pulso de piezas breves fuera de sus novelas largas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En 480 páginas en tapa blanda o bolsillo, alterna registros fantásticos, oscuros y científicos. Propone saltos temáticos cortos en lugar de una trama sostenida.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nómadas nocturnos: 33 comparte el 33 final y a George R. R. Martin con este título. Retratos de los hijos: 33 salió el 2022-02-02 en Ediciones Gigamesh, dato que lo sitúa junto a aquel en el catálogo.",
+      "texto": "Con Canciones que cantan los muertos comparte la estructura por relatos independientes, pero aquí el volumen ocupa un tramo distinto dentro del conjunto. Frente a Canciones de sombras y estrellas, varía el reparto de tonos entre cuentos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "fecha_publicacion",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417507411"
+        "isbn-9788418701177",
+        "isbn-9788417507565"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff9dbd445777def3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f2c45664ed7a17ef",
+  "origen": "gemini-web"
 }

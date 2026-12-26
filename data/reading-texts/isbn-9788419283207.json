@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Five Nights at Freddy's - Cuaderno de supervivencia, de Scott Cawthon, se relaciona con el terror dentro de la literatura infantil y juvenil. Su título lo presenta como un cuaderno de supervivencia vinculado a Five Nights at Freddy's, una orientación distinta de la novela convencional. La edición tiene 112 páginas.",
+      "texto": "Interesa a lectores de 9 a 12 años fans de Five Nights at Freddy's: Scott Cawthon lo plantea como cuaderno de supervivencia. Nuevos guardias nocturnos de Freddy Fazbear's Pizza reciben pistas en 112 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Five Nights at Freddy's - Cuaderno de supervivencia se publica en tapa dura bajo el sello Roca Infantil. Esta edición de Scott Cawthon contiene 112 páginas en castellano y lleva fecha editorial del 2023-03-16. La tapa dura es el formato recogido para este cuaderno.",
+      "modulo": "como_se_utiliza",
+      "texto": "Rellenar primero la información con contacto de emergencia abre el juego de guardia nocturno. Pistas y trucos ayudan a sobrevivir la primera semana de trabajo entre peligros de Freddy Fazbear's Pizza.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Nueve años en adelante tienen 112 páginas en tapa dura para usar como cuaderno, no solo leer. El universo del videojuego juvenil de terror se traslada a actividades de supervivencia.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Five Nights At Freddy's. La novela gráfica 1 - Los ojos de plata comparte con Five Nights at Freddy's - Cuaderno de supervivencia el universo identificado en sus títulos y la participación de Scott Cawthon. La diferencia principal es el tipo de obra: Los ojos de plata se presenta como novela gráfica, mientras que Cuaderno de supervivencia se identifica como cuaderno y cuenta con 112 páginas.",
+      "texto": "Five Nights at Freddy's | Escalofríos de Fazbear 3 - 1:35 reúne tres historias nuevas de terror para mantenerse despierto. Five Nights At Freddy's. La novela gráfica 1 adapta Los ojos de plata a cómic.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419283887",
         "isbn-9788419449733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d34411c785de150c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e7d72846fffb53c3",
+  "origen": "meta-web"
 }

@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susannah Nix marca El código del amor: 1 con el número 1 en el título, dentro del romance. Es el punto de entrada a esa secuencia, antes de Citas y otras teorías: 2.",
+      "texto": "Novela romántica de 320 páginas recomendada desde 16 años para quienes disfrutan de enredos laborales con chispa. Traducida por Mariana Hernández Cruz, ocupó el nº 2879 en Ficción para sentirse bien el 26 de diciembre de 2026. Pide gusto por el contraste entre prudencia y desparpajo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "edad_recomendada",
+        "traduccion",
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta edita El código del amor: 1 en tapa blanda, con 320 páginas. No consta Kindle ni audiolibro para esta entrega.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada desde los 16 años, gira en torno a tensiones afectivas, fidelidad en duda y roces de oficina sin avisos de violencia. El nº 5336 en Libros románticos eróticos el 26 de diciembre de 2026 sugiere pasajes de contenido sensual explícito.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Melody coincide en su nuevo empleo aeroespacial con un antiguo ligue universitario que además es hijo de la directora. El dilema enfrenta la cautela profesional con la atracción.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Citas y otras teorías: 2, también de Susannah Nix, continúa la numeración que abre El código del amor: 1. Ambos títulos giran sobre amor, citas y teorías, pero Citas y otras teorías: 2 se presenta como segunda entrega y El código del amor: 1 como primera.",
+      "texto": "Citas y otras teorías: 2 conserva la firma de Susannah Nix y el tono de comedia romántica, pero traslada el pacto a vecinos y guiones. El método Charlie lleva el romance hacia un marco de secretos y tensión dramática distinta.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408297765"
+        "isbn-9788408297765",
+        "isbn-9788410425538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1202164b22cd44be",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20d6aeb3ff615bc5",
+  "origen": "gemini-web"
 }

@@ -1,44 +1,43 @@
 {
   "id": "isbn-9789563626056",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Testigo, de Jorge Luis Navarro, es un libro de poesía de 52 páginas de Ediciones Filacteria. Su brevedad lo distingue dentro de una lectura poética en castellano firmada por un solo autor.",
+      "texto": "Dirigido a lectores de poesía contemporánea que buscan un poema continuo y de aliento sostenido. Jorge Luis Navarro concentra la pieza en 52 páginas con Ediciones Filacteria.",
       "evidencias": [
-        "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Filacteria lo publica en tapa blanda con 52 páginas. Esa es la única opción entre los formatos disponibles, sin versión Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una sola respiración discursiva donde el vértigo y la existencia quedan expuestos como un cuerpo. Su brevedad favorece una lectura seguida, con edición de Rodrigo Peralta.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Criptofanía (Eria), de Jorge Fernández Gonzalo, se acerca por el terreno poético que sugiere su presencia junto a Testigo. Herrumbre o del nacer, de Vladimir Boroa, Rodrigo Peralta y Carlos Vega, se diferencia porque reúne tres autores frente al único Jorge Luis Navarro.",
+      "texto": "Comparte registro lírico y entrega corporal con Criptofanía, centrada en la penumbra y la disolución de dos presencias. Testigo tensa el impulso hacia un dibujo unitario y abismal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388299469",
-        "isbn-9789569896675"
+        "isbn-9791388299469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55bdd7101d6e70ff",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "883cacd21813bd2f",
+  "origen": "gemini-web"
 }

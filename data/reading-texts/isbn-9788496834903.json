@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mendel el de los libros: 33 suma 64 páginas de Stefan Zweig en Editorial Acantilado. Narrativa contemporánea y relatos son los ámbitos editoriales, con ficción literaria y literatura mundial en Amazon. Solo consta en tapa blanda, publicado el 12 de enero de 2009.",
+      "texto": "Un retrato breve de 64 páginas para lectores sensibles a historias de marginación y pérdida de oficio. Stefan Zweig sigue a Jakob Mendel entre mesas de café y un campo de internamiento, traducido por Berta Vias Mahou.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "autores",
-        "editorial",
         "sinopsis_editorial",
-        "genero_amazon",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La memoria prodigiosa de un librero judío ruso choca con la sospecha estatal del Imperio austrohúngaro en 1915. El giro de la acusación injusta convierte la costumbre en tragedia. Avanza con concisión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida: 21 es otro volumen breve de Stefan Zweig en la misma línea de ficción literaria. Miedo: 85 (Cuadernos) comparte autor y cambia Mendel por Miedo como palabra central.",
+      "texto": "A diferencia de Carta de una desconocida, volcada en el desamor íntimo, aquí la amenaza procede de la maquinaria policial y del exilio. Mantiene la brevedad de Stefan Zweig en un marco urbano reconocible.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788495359476",
-        "isbn-9788416748969"
+        "isbn-9788495359476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1853189b5db1b2c1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "055c0bde3f24828f",
+  "origen": "gemini-web"
 }

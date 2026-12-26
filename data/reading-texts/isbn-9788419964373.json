@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gijón 2085: 47, de Rubén González Tuero, se sitúa en el ámbito de la ciencia ficción y el misterio, con una referencia temporal futura en su título. La clasificación editorial también la vincula con la novela juvenil. Gijón y 2085 delimitan el marco geográfico y temporal anunciado para esta obra.",
+      "texto": "Desde los 14 años, puede atraer a lectores de intriga criminal interesados en imaginar las consecuencias del progreso tecnológico. La aparición de un cadáver en una instalación mareomotriz introduce una investigación periodística dentro de una sociedad futura marcada por la inteligencia artificial y la vigilancia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gijón 2085: 47 tiene 376 páginas y encuadernación en tapa blanda. Menoscuarto Ediciones publica esta edición de Rubén González Tuero en castellano, con fecha editorial de 2025-06-02. El volumen conserva la identificación 47 junto al título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada para mayores de 14 años, contiene una premisa criminal que incluye el descubrimiento de un cadáver desnudo. También plantea cuestiones potencialmente inquietantes relacionadas con la transformación climática, el control de la población y la incorporación de sistemas de inteligencia artificial a la sociedad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación comienza cuando un periodista independiente cubre una muerte en una instalación energética. El escenario distópico permite combinar las convenciones de la novela negra con preguntas sobre la organización de una sociedad transformada por la abundancia energética y los mecanismos tecnológicos de control.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "U.N.I.: 46, de Antonio Garber, comparte con Gijón 2085: 47 la relación entre ciencia ficción y misterio dentro de la narrativa juvenil. La diferencia está en la ambientación anunciada: Rubén González Tuero identifica Gijón y el año 2085, mientras que Antonio Garber utiliza la denominación U.N.I. Ambas obras están vinculadas a Menoscuarto Ediciones.",
+      "texto": "El Umbral sitúa su acción en 2073 y comparte con Gijón 2085 la elección de un futuro relativamente próximo. Esta última novela concreta su escenario mediante una ciudad transformada por la energía mareomotriz y convierte una investigación criminal en el punto de entrada a sus conflictos sociales y tecnológicos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419964359"
+        "isbn-9791387810887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64bfc6e6ad6ee26f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "27b3b77d39f36932",
+  "origen": "chatgpt-web"
 }

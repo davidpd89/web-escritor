@@ -4,33 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en Taylor Swift que quieren Taylor Swift: Un diario swiftie (No ficción ilustrados), de Marcos Bueno y Laia López, en 120 páginas en tapa dura de Alfaguara. No encaja con quien busque una novela con trama, una biografía extensa en solo texto o un libro infantil de cuentos para leer antes de dormir.",
+      "texto": "Interesa a lectoras juveniles de 12 a 17 años seguidoras de Taylor Swift. Marcos Bueno mezcla la vida de una fan con éxitos, fracasos y momentos que marcaron a la artista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura de Alfaguara, un formato en papel que protege las 120 páginas ilustradas al hojearlo y guardarlo. Sirve para escribir en el diario y conservarlo en la estantería, sin versión en pantalla para completarlo en el móvil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada era se recrea con ilustraciones inéditas a todo color de Laia López. El diario pregunta qué tienen sus letras para que una generación se sienta reflejada y fiel casi religiosamente.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Strawberry Moon. Coloring book (Libros ilustrados) comparte a Laia López y el carácter ilustrado. Taylor Swift: Un diario swiftie (No ficción ilustrados) se diferencia porque también firma Marcos Bueno y gira en torno a Taylor Swift.",
+      "texto": "Strawberry Moon. Coloring book convierte escenarios de una bilogía en páginas para colorear. Royalty witches 01 abre fantasía juvenil con Emma, Kibibi y Lilith, frente a este diario swiftie ilustrado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408317234"
@@ -39,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28f302b71f257f3c",
+  "encargo": 2,
+  "fuente_hash": "08892a54cc152635",
   "origen": "meta-web"
 }

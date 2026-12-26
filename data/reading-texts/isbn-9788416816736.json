@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pokémon Go! es el objeto de la parodia que anuncia Go!: ¡La parodia más descarada de Pokémon Go!, de Jose Fonollosa. Es un cómic juvenil de humor de 72 páginas publicado por Editorial Planeta.",
+      "texto": "A partir de 14 años, quien salió a cazar Pokémon con el móvil se reconoce en Jose Fonollosa. Un Vaporeon salvaje aparece justo cuando la batería marca 1% y hay que desenfundar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta lo presenta en tapa dura y con 72 páginas. Los formatos disponibles se limitan a esa tapa dura, sin Kindle ni audiolibro registrados.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda desde los 14 años, con entrenadores viciados y pokémon angustiados por la fama. Hasta el papa Francisco y Batman aparecen en viñetas de humor sin contenido delicado señalado.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Salir por tercera vez hoy con la mochila, pasear al gato como excusa y oír reproches maternos dan las escenas. La parodia de Pokémon Go convierte la caza callejera en gift book de 72 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fornait (Biblioteca Planeta), de Jose Fonollosa, comparte autor con Go!: ¡La parodia más descarada de Pokémon Go! pero pertenece a Biblioteca Planeta. Gintama nº 09/26: 9 (Manga Shonen), de Hideaki Sorachi, se diferencia por autor y por la colección Manga Shonen.",
+      "texto": "Fornait lleva a Jose Fonollosa al videojuego de moda de los E-Games, sin Vaporeon ni batería. Diario de una ansiosa, de Beth Evans, cambia la parodia jugable por ansiedad adulta en cómic.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491733621",
-        "isbn-9791387919177"
+        "isbn-9788417247010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "887ea9dce71c61f0",
+  "encargo": 2,
+  "fuente_hash": "7684254e51f056fb",
   "origen": "meta-web"
 }

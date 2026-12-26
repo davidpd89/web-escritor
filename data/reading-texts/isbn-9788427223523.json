@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía, las aventuras y la novela gráfica. Quien busque una novela sin dibujos, o una lectura para adultos, encontrará otro formato.",
+      "texto": "De 9 a 12 años, La heredera perdida interesa a lectores de cómic fantástico que ya conocen Alas de fuego. Tsunami regresa al Reino del Mar para reunirse con la Reina Coral, pero encuentra una sucesión marcada por asesinatos. Esta segunda entrega combina intriga palaciega, peligros submarinos y relaciones familiares entre dragones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Molino de Alas de fuego (novela gráfica) 2 - La heredera perdida: La heredera perdida/ The Lost Heir (Ficción Kids). Con 224 páginas, se lleva con facilidad en la mochila para leer en casa o en el colegio. Al ser novela gráfica, el formato blando facilita pasar las páginas y seguir la historia sin cargar con un volumen rígido.",
+      "modulo": "esta_edicion",
+      "texto": "La heredera perdida presenta el regreso de Tsunami al Reino del Mar mediante una novela gráfica ilustrada por Mike Holmes. Las imágenes representan los escenarios submarinos, los encuentros con la Reina Coral y los peligros que amenazan a los herederos. Jorge Rizzo Tortuero firma la traducción española de esta segunda aventura gráfica de Alas de fuego.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 9 y los 12 años se sitúa la recomendación de lectura de esta aventura gráfica. Sus 224 páginas desarrollan el regreso de Tsunami al Reino del Mar mediante secuencias ilustradas. El conflicto incluye asesinatos de herederos, amenazas y traiciones, elementos que aportan tensión a una historia de dragones.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "titulo",
-        "categorias",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de la misma autora, que abre la serie. El título lo identifica como el n.º 2, así que continúa la historia después de ese primer volumen.",
+      "texto": "La profecía es la entrega anterior de Alas de fuego y presenta a los dragonets vinculados a un destino común. La heredera perdida desplaza el protagonismo hacia Tsunami y los conflictos de sucesión del Reino del Mar. Ambas utilizan el formato de novela gráfica y desarrollan aventuras dentro del mismo mundo de dragones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788427223516"
@@ -38,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6f0acfbbfa48eb3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2bb55baaa998215e",
+  "origen": "copilot-web"
 }

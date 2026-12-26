@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de humor político en viñetas, porque Bernardo Vergara presenta un diccionario de corrupción española. Quien busque un análisis político en prosa encontrará aquí un cómic.",
+      "texto": "Conviene a quien busca humor gráfico sobre la corrupción en España. Bernardo Vergara ordena como diccionario una serie de viñetas pensadas para señalar abusos cotidianos que a menudo se despachan como casos aislados. El tono mezcla retranca y denuncia sin ánimo de manual académico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 192 páginas del diccionario en viñetas de Bernardo Vergara quedan protegidas para hojear entradas sueltas y regalar el volumen. En Kindle se consulta en el móvil sin cargar con el libro, aunque las viñetas se ven en una pantalla más pequeña. El papel encaja mejor para saltar de una entrada a otra con las manos.",
+      "modulo": "encaje_documentado",
+      "texto": "La sátira en viñetas de este volumen convierte la denuncia pública en entradas breves. En lugar de una crónica lineal, plantea un recorrido por términos asociados a redes corruptas y telediarios complacientes, con un chiste amargo que sostiene el repaso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nuevo desorden mundial (Cómic | Novela gráfica), de Pablo Ríos, comparte el terreno gráfico y político, con otra autoría. Nuestra pandilla (Contemporánea | Narrativa), de Philip Roth, se diferencia porque se presenta como narrativa y no como diccionario en viñetas.",
+      "texto": "El cruce de política e ironía gráfica lo acerca a Nuevo desorden mundial, centrado en el poder internacional con trazo de crónica. Frente a ese panorama global, Corrupcionario acota el foco a los modismos y escándalos locales bajo la forma de diccionario.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788494616778",
-        "isbn-9788499082165"
+        "isbn-9788494616778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7012c35b68fe55a2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0e99fca680b04e96",
+  "origen": "gemini-web"
 }

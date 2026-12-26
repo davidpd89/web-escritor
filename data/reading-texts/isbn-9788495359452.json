@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela de ajedrez: 10, de Stefan Zweig, concentra su lectura en 96 páginas de clásicos y narrativa contemporánea. El ajedrez del título distingue esta pieza breve dentro de Editorial Acantilado.",
+      "texto": "Quinto cierre de serie en 96 páginas para lectores que busquen duelos psicológicos concentrados en un espacio cerrado. Stefan Zweig enfrenta a Mirko Czentovicz con el señor B. a bordo de un barco entre Nueva York y Buenos Aires, en traducción de Manuel Lobo Serra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "saga_amazon",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un pasajero testigo sirve de puente entre un campeón de tablero sin otra cultura y un noble vienés marcado por la persecución nazi. La partida expone cuánto aguanta la mente bajo presión extrema. Combina tensión de cámara con elegancia clásica.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparada con Una historia crepuscular: 69, esta novela nombra el ajedrez como elemento central. Carta de una desconocida: 21, en cambio, organiza su título alrededor de una carta y una desconocida.",
+      "texto": "Frente a Carta de una desconocida, centrada en el monólogo de una vida oculta, aquí el conflicto se resuelve en un cara a cara público en alta mar. Conserva la economía dramática de Stefan Zweig, con mayor componente lúdico y de estrategia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788416011681",
         "isbn-9788495359476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c92df42f27816639",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bc32f9fef0bfa70e",
+  "origen": "gemini-web"
 }

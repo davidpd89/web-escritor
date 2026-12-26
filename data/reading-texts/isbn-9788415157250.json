@@ -1,38 +1,31 @@
 {
   "id": "isbn-9788415157250",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia ficción y ensayo se cruzan en Prospectiva: 10 (Cyberdark Presenta), de Julián Díez González. Bibliópolis lo publicó el 20 de junio de 2022 y el título lo identifica con el n.º 10 de Cyberdark Presenta, en 202 páginas.",
+      "texto": "Recopilación panorámica con introducción de Luis G. Prado, dirigida a lectores que quieren revisar la evolución de la ciencia ficción sin perder de vista a sus autores previos. Julián Díez González reúne piezas de hemeroteca. Encaja con curiosos del archivo.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "otros_papeles",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bibliópolis publicó Prospectiva: 10 (Cyberdark Presenta), de Julián Díez González, el 20 de junio de 2022. La presentación en castellano es en tapa blanda, con 202 páginas e ISBN 9788415157250. No se recogen tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Discute el riesgo de que la presencia masiva del género eclipse escritores clásicos, junto a notas de arquitectura y representación. El enfoque es documental y defensivo del legado. Prioriza la perspectiva histórica sobre el balance actual.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Porvenir: 13 (Cyberdark Presenta) comparte autor, Julián Díez González, y colección Cyberdark Presenta. Cambia el título y el número, Prospectiva: 10 frente a Porvenir: 13, así que son entregas distintas de la misma línea.",
+      "texto": "Porvenir prolonga la selección de Julián Díez González, pero adopta un tono más distendido y rehúye el debate sobre el olvido de los clásicos. Franco: Una historia alternativa abandona el artículo crítico por el contrafactual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788415157281"
@@ -41,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bde2175cf5dc95b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d37fc612cc385ee3",
+  "origen": "gemini-web"
 }

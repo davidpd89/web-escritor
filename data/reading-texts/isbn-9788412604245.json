@@ -1,46 +1,37 @@
 {
   "id": "isbn-9788412604245",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trilogía ¡Iiiuminatus! reúne en un volumen la trilogía firmada por Robert Shea. Quien busca misterio, ciencia ficción y humor en un solo libro tiene aquí esa combinación registrada.",
+      "texto": "La trilogía completa interesa a lectores de sátira conspirativa que disfrutan de novelas extensas y mezclas deliberadas de géneros. Sus 728 páginas enlazan investigaciones policiales, sociedades secretas y tensiones geopolíticas con ciencia ficción y humor provocador. Es adecuada para quien acepta una narración desbordante donde la realidad y la invención se confunden.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Orciny Press reunió la trilogía de Robert Shea en un solo volumen en castellano, fechado el 2023-11-30. La tapa blanda (Bunko) alcanza 728 páginas, una extensión muy superior a la de una entrega suelta. No hay Kindle ni audiolibro entre los formatos registrados.",
+      "modulo": "encaje_documentado",
+      "texto": "La desaparición de un editor y un atentado abren una investigación que conecta conspiraciones históricas con una posible crisis nuclear. La trilogía entrecruza intriga policial, aventura y especulación científica, mientras cuestiona la obsesión por encontrar poderes ocultos detrás de los acontecimientos. Su tono satírico convierte la sospecha permanente en motor narrativo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuna de Gato / Cat's Cradle, de Kurt Vonnegut, comparte espacio de catálogo con la trilogía de Robert Shea. Amado Gurú. Crónicas desde la tierra (Novela), de J. J. Benítez, se presenta como novela, frente al volumen que reúne una trilogía.",
+      "texto": "Cuna de Gato también utiliza la amenaza de una catástrofe mundial para combinar ciencia ficción y sátira. Sin embargo, Trilogía ¡Illuminatus! amplía el juego hacia sociedades secretas, investigaciones policiales y conflictos internacionales. Ambas permiten leer el peligro global desde una perspectiva irreverente, aunque la trilogía apuesta por una acumulación mayor de conspiraciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370204693",
         "isbn-9791387748906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ad7db8dc0dad8bc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "219d795286a9db64",
+  "origen": "copilot-web"
 }

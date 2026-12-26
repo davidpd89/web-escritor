@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un año mágico (Harry Potter): The Illustrations of Jim Kay se orienta al público infantil interesado en el universo de Harry Potter y en sus representaciones visuales. La obra reúne los nombres de Jim Kay y J.K. Rowling, con una propuesta centrada en las ilustraciones dentro de la fantasía.",
+      "texto": "A partir de los 9 años, interesa especialmente a seguidores de Harry Potter que disfrutan de las ilustraciones de Jim Kay. La selección de citas, dibujos y bocetos inéditos propone un reencuentro con los personajes de la serie siguiendo el calendario anual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra presenta Un año mágico (Harry Potter): The Illustrations of Jim Kay en tapa dura, con 240 páginas. Esta edición en castellano, publicada el 2022-01-13, identifica expresamente las ilustraciones de Jim Kay como parte de su contenido.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 9 años. A lo largo de 240 páginas, el libro reúne 366 citas de la serie Harry Potter, dibujos de Jim Kay y bocetos inéditos, con referencias a cumpleaños, estaciones y fechas señaladas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo mágico de Harry Potter (Harry Potter): El libro oficial que amplía los libros de Harry Potter, de J.K. Rowling comparte con Un año mágico (Harry Potter): The Illustrations of Jim Kay el universo creado por J.K. Rowling. El primero se presenta como una ampliación de los libros originales; Un año mágico destaca las ilustraciones de Jim Kay y organiza su propuesta alrededor de un año mágico.",
+      "texto": "Pocket Potters - Hagrid y Pocket Potters - Ron Weasley recuperan personajes del mismo universo mediante miniguías coleccionables destinadas a mayores de 7 años. Un año mágico propone un recorrido más amplio por la serie mediante ilustraciones y fragmentos literarios distribuidos a lo largo del calendario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419275448"
+        "isbn-9788419868862",
+        "isbn-9788419868435",
+        "isbn-9788419868855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21203b4a49b2171b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "75445235a65f3e2b",
+  "origen": "chatgpt-web"
 }

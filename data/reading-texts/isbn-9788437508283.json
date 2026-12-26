@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Florecemos en un abismo: Poemas (Biblioteca Premios Cervantes), de Rafael Cadenas, anuncia poemas en el subtítulo. Fondo de Cultura Económica de España lo publica con 208 páginas, fechado el 2023-04-17. Biblioteca Premios Cervantes identifica la colección.",
+      "texto": "Interesa a lectores que recorren la obra de Rafael Cadenas tras el Premio Cervantes 2022. La antología de 208 páginas pasa por Una isla, Memorial y Amante, con seis poemas inéditos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas en tapa dura tiene Florecemos en un abismo: Poemas en Fondo de Cultura Económica de España. No constan tapa blanda, Kindle ni audiolibro para Rafael Cadenas en este título. Biblioteca Premios Cervantes consta en el título completo.",
+      "modulo": "encaje_documentado",
+      "texto": "Amor y mujer, vida como experiencia poética y una isla vinculada al destierro cruzan los poemas de Rafael Cadenas. El lenguaje aparece orgánico y vital, pero también arduo y dificultoso, en una conciencia sin simulacros ni imposturas.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Arturo Gutiérrez Plaza prologa esta antología en tapa dura de homenaje al Premio Cervantes 2022. Incluye seis poemas inéditos bajo Poemas de Trinidad junto a libros importantes de Cadenas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología personal (Poesía), de Luis García Montero, comparte la poesía como forma citada. Rafael Cadenas titula su libro Florecemos en un abismo: Poemas frente a la antología personal del afín.",
+      "texto": "Nuevos dichos ofrece textos inéditos de Rafael Cadenas, voz coherente de Hispanoamérica según su presentación. Cuentos y poemas para un año cualquiera mezcla cuento y poesía de varios autores premiados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437508535"
+        "isbn-9791387745639",
+        "isbn-9791387883447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59e5866282c4594c",
+  "encargo": 2,
+  "fuente_hash": "ab5d1f6edf962784",
   "origen": "meta-web"
 }

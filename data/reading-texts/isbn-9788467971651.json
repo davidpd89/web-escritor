@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de cómic y misterio que siguen a Rei Hiroe. El título lo identifica como el n.º 12, así que quien empiece la serie debe tener en cuenta ese orden.",
+      "texto": "Duodécimo tomo para seguidores de Rei Hiroe que quieren una investigación en Roanapura. Cinco asesinas trajeadas matan a hombres altos de color y Chang contrata a Rock para liderar el caso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para sus 176 páginas. Resulta ligera para leer el tomo y colocarlo junto a otros volúmenes.",
+      "modulo": "encaje_documentado",
+      "texto": "Es un manga de persecución con una pista temporal precisa: las asesinas han fijado el 19 de septiembre de 1989. El interés de Rock convierte un encargo de Chang en motor de la investigación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Black lagoon 13, de Rei Hiroe, es la continuación numerada inmediata por el título tras Black lagoon 12. Devorar al casuario, de Hiya Kuraichi, cambia de autor y de serie dentro del cómic. Elegir entre seguir el orden de Rei Hiroe o probar otra autoría es la diferencia principal.",
+      "texto": "Black lagoon 13 cambia Roanapura por la tienda Sudachi y el destino de la Capital Real tras poner a Jabara a salvo. El pájaro y la serpiente cierra un ciclo gráfico de Borja González, frente a esta entrega intermedia de una serie de trece.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788467971668",
-        "isbn-9791388495250"
+        "isbn-9788419437150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ea97382b171431a",
+  "encargo": 2,
+  "fuente_hash": "e1e0e2f873328a37",
   "origen": "meta-web"
 }

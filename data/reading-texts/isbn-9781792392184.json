@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Trelles titula su obra Los ojos de Juan Pantaleón y la sitúa entre narrativa contemporánea y arte y diseño. Esa doble adscripción marca una lectura breve centrada en Juan Pantaleón, no una novela extensa de trama continuada.",
+      "texto": "Lectores atraídos por piezas híbridas entre cuento y grabado hallan en Rafael Trelles una plaqueta de 38 páginas en tapa blanda. Editora Educación Emergente reúne texto e imagen en torno a una figura histórica local.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rafael Trelles queda en tapa blanda con Los ojos de Juan Pantaleón, publicado por Editora Educación Emergente en castellano con 38 páginas. La edición se identifica como Tapa blanda · Editora Educación Emergente, de 2024-05-31, entre narrativa contemporánea y arte y diseño. Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Toma la figura del Niño Avilés, retratada por Campeche en 1808, como alegoría de Puerto Rico bajo tutela, especulación y subasta. Rafael Trelles convierte esa mirada inquisidora en un cruce de cuento breve y grabado donde el peso es más simbólico que narrativo. De 38 páginas, exige disposición a leer el trazo como parte del conflicto.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de Editora Educación Emergente con apenas 36 g y 12,7 × 0,23 × 15,24 cm, concebida como cuaderno breve. El propio autor articula el diálogo entre trazo y relato.",
+      "evidencias": [
         "edicion",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "editorial",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo se filma un unicornio (Las Hespérides), de Emilio Belmonte, comparte con Los ojos de Juan Pantaleón el interés por una figura nombrada en el título. Se diferencian en el foco: un unicornio que se filma frente a los ojos de Juan Pantaleón, y en la autoría, Emilio Belmonte frente a Rafael Trelles.",
+      "texto": "A diferencia de El eslabón perdido del arte, orientado a periodos históricos de desaparición artística, este título usa una iconografía concreta para interrogar el presente. Con Cómo se filma un unicornio comparte la brevedad ensayística, aunque cambia el cine por la alegoría insular.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418657863"
+        "isbn-9788418657863",
+        "isbn-9788419887740"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1482824afb531ba",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5a86cb220fda9003",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y novela gráfica que busquen misterio en un volumen de 120 páginas de Dunia Navinés y Antonio Sachs. La lectura se apoya en la imagen, así que entra bien a quien prefiere historias contadas en viñetas. No encaja con quien quiera una novela solo en texto, un ensayo o una obra extensa.",
+      "texto": "Desde los 14 años, los lectores de cómic sobre música y excesos pueden seguir a una banda de tecno que acepta un contrato peligroso. Dunia Navinés y Antonio Sachs sitúan la historia entre clubes nocturnos y una gira europea. El ascenso a la fama exige a los músicos abandonar sus límites personales.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "categorias",
-        "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor las 120 páginas de esta novela gráfica al prestarla o releerla. Es el único formato disponible.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para esta novela gráfica sobre una banda vinculada a la delincuencia nocturna. La historia incluye consumo de alcohol y drogas, comportamientos autodestructivos y pérdida de escrúpulos. La gira musical presenta los excesos como parte de un acuerdo que condiciona la conducta de los protagonistas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los integrantes de una banda de tecno sobreviven mediante pequeños delitos hasta que un mánager les ofrece fama y riqueza. El contrato implica aceptar conductas cada vez más extremas. La gira por Europa convierte el éxito musical en una reflexión sobre los estereotipos de las estrellas y el precio de renunciar a los propios límites.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Black candy (Comics autores españoles), donde también participa Antonio Sachs junto a Alejandro Cruz Santana. El parecido está en la autoría compartida y en el formato de cómic. La diferencia es la compañía: en Vicious Pop (NOVELA GRAFICA) Antonio Sachs firma con Dunia Navinés y el volumen suma 120 páginas.",
+      "texto": "Black candy comparte con Vicious Pop el formato de novela gráfica de ficción y la participación de Antonio Sachs. Vicious Pop concreta su conflicto en una banda de tecno que intercambia sus principios por fama y excesos. La relación entre ambos títulos se sostiene en el medio narrativo y la autoría compartida.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788419949332"
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "054b728f28930330",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9c886bdab40fbf8b",
+  "origen": "copilot-web"
 }

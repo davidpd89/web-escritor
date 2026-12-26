@@ -4,31 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adrián González Sánchez encabeza un equipo de diez autores en Inteligencia Artificial. Guia definitiva desde los orígenes a la IA generativa (MANUALES IMPRESCINDIBLES). Quien quiere un recorrido desde los orígenes hasta la IA generativa tiene 448 páginas.",
+      "texto": "Inteligencia Artificial. Guia definitiva interesa a estudiantes y profesionales que necesitan una formación amplia sobre sistemas de IA. El manual recorre su evolución histórica hasta los modelos generativos utilizados en ChatGPT, Gemini y Copilot. También incorpora cuestiones de gobernanza, implementación e innovación basadas en experiencias de la industria.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Inteligencia Artificial. Guia definitiva desde los orígenes a la IA generativa, con Adrián González Sánchez y Laura Sánchez Fernández entre sus diez autores, está en tapa blanda y en Kindle con Anaya Multimedia. La edición impresa reúne 448 páginas, lleva el ISBN 9788441552128 y salió el 2025-10-16. No consta audiolibro ni tapa dura, así que frente al volumen impreso la alternativa es Kindle.",
+      "modulo": "contenido_y_uso",
+      "texto": "Inteligencia Artificial. Guia definitiva organiza el aprendizaje en capítulos que abarcan fundamentos históricos, técnicas actuales y aplicaciones generativas. Incluye contenidos sobre gobernanza y despliegue de soluciones, además de innovación tecnológica. Puede utilizarse como material de estudio individual o como apoyo en cursos de formación académica y profesional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía de IA Responsable: Enfoque práctico para el cumplimiento y ética de la IA (MANUALES IMPRESCINDIBLES) comparte colección y se centra en cumplimiento y ética. Inteligencia Artificial. Guia definitiva desde los orígenes a la IA generativa (MANUALES IMPRESCINDIBLES) abarca en cambio desde los orígenes hasta la IA generativa.",
+      "texto": "Inteligencia Artificial. Guia definitiva y Guía de IA Responsable sirven como materiales formativos sobre inteligencia artificial. El primero ofrece un recorrido general desde sus orígenes hasta la IA generativa y su implementación; el segundo concentra la atención en cumplimiento normativo y ética. Ambos pueden utilizarse para aprendizaje autónomo o en cursos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11f8dcf3b9d11766",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "50d667e3526cb882",
+  "origen": "copilot-web"
 }

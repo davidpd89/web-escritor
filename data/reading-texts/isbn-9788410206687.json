@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tercer caso de Flavia de Luce interesa a lectores juveniles que prefieren los misterios resueltos mediante la observación. La presencia de una adivina y las dificultades de convivencia con las hermanas de la protagonista añaden conflictos personales a la investigación criminal.",
+      "texto": "El número 3 de Cozy Mystery Juvenil espera a lectores de 8 a 14 años que siguen a Flavia. Una adivina anciana es atacada en Buckshaw y otra muerte sacude su pequeño pueblo.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Ataque a una adivina y otra muerte en el pueblo marcan un misterio señalado de 8 a 14 años. La convivencia con dos hermanas mayores muy molestas añade conflicto familiar sin gore descrito.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La agresión sufrida por una adivina instalada en Buckshaw pone en marcha una investigación que se complica con una muerte posterior. Flavia combina sus pesquisas en el pueblo con las dificultades domésticas, recurriendo a sus capacidades deductivas para esclarecer los acontecimientos.",
+      "texto": "Sin bola de cristal, Flavia investiga al asaltante de la adivina acampada en los terrenos de Buckshaw. La segunda muerte complica un pueblo tranquilo y pone a prueba sus dotes de investigación.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La muerte cuelga de un hilo mantiene el interés por las investigaciones de Flavia y sus peculiares relaciones familiares. El enigma de la bola de cristal introduce una agresión contra una adivina, mientras aquella aventura destaca la afición de la protagonista por los experimentos de laboratorio.",
+      "texto": "La muerte cuelga de un hilo trae a un titiritero muerto en Bishop’s Lacey en el número 2. Asesinato en el huerto de pepinos abre la serie con mansión oscura y padre filatélico, frente a esta adivina atacada.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419599544"
+        "isbn-9788419599544",
+        "isbn-9788419599537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3f7de2bf4bcdec80",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55519cd5c961623b",
+  "origen": "meta-web"
 }

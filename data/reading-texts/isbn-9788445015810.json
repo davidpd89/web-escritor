@@ -4,32 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Studio Ghibli centra El mundo de Studio Ghibli (Series y Películas), guía juvenil de arte y diseño. Carlton Books Limited firma un recorrido de 128 páginas por ese mundo nombrado.",
+      "texto": "Los aficionados a Studio Ghibli desde los 14 años encontrarán una enciclopedia dedicada a sus películas y personajes. El contenido también invita a trasladar elementos de esas historias a actividades relacionadas con la cocina, la vestimenta y la creación de objetos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Minotauro edita El mundo de Studio Ghibli (Series y Películas) en tapa dura. Son 128 páginas en castellano y no aparece otro formato en la lista.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los personajes, escenarios y elementos imaginarios de las películas organizan el acercamiento al estudio de Miyazaki. La dimensión enciclopédica convive con propuestas participativas, desde preparar ramen inspirado en Ponyo hasta recrear pequeños elementos de sus mundos animados.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ghiblipedia (Series y Películas), de Jake Cunningham y Michael Leader, comparte colección con El mundo de Studio Ghibli (Series y Películas). Cambia la autoría, Carlton Books Limited frente a Cunningham y Leader, y el planteamiento de mundo frente a Ghiblipedia.",
+      "texto": "Ghiblipedia reúne curiosidades y secretos sobre el universo de Studio Ghibli. El mundo de Studio Ghibli comparte ese interés por las producciones del estudio, pero incorpora actividades creativas que permiten recrear elementos asociados a sus personajes y películas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788445022405"
@@ -38,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f42755cf9dbb98b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4ab9070d32ad5405",
+  "origen": "chatgpt-web"
 }

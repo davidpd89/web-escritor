@@ -4,50 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que disfrutan de las narraciones extensas y aprecian las ediciones ilustradas. Sus 480 páginas requieren una dedicación mayor que una lectura breve, por lo que responde menos a quienes buscan historias cortas o prefieren la narrativa realista.",
+      "texto": "Para quien entra en El Señor de los Anillos por su primera parte ilustrada, sin cargar el ómnibus completo. Frodo hereda el Anillo de Bilbo y parte con Gandalf, Sam, Merry, Pippin, Gimli, Legolas y Trancos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Frodo queda a cargo del Anillo tras desaparición de Bilbo en su cumpleaños y debe atravesar Tierra Media hacia País Oscuro. Destruirlo en Grietas del Destino ordena misión frente a Sauron, que busca desde Mordor completar dominio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Alan Lee y la encuadernación en tapa dura distinguen esta edición revisada de La Comunidad del Anillo. Minotauro publicó el volumen en castellano el 26 de marzo de 2025, con 480 páginas e ISBN 9788445017319.",
+      "texto": "Nueva edición revisada en tapa dura, ilustrada por Alan Lee, dentro de Biblioteca J. R. R. Tolkien. Son 480 páginas solo para La Comunidad del Anillo, frente a reunir toda la obra en un tomo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 480 páginas de esta edición ilustrada por Alan Lee y facilita su conservación tras sucesivas lecturas. Su encuadernación favorece el uso doméstico y la colección de volúmenes ilustrados, aunque su extensión resta comodidad al transporte diario.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hobbit, el. Edición especial con cantos decorados comparte autor con La Comunidad del Anillo, pero presenta otra narración con un acabado ornamental diferente. Mientras aquella edición destaca por la decoración de los cantos, este volumen incorpora ilustraciones de Alan Lee.",
+      "texto": "El Señor de los Anillos reúne el ómnibus revisado e ilustrado por Alan Lee en un solo volumen. La Comunidad del Anillo separa la primera parte en 480 páginas y deja la misión de Frodo en marcha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445022719"
+        "isbn-9788445018538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9ee8f0f26f61be2",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "30e117c4ecc9dce0",
+  "origen": "meta-web"
 }

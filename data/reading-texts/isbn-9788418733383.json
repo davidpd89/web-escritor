@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Alonso presenta El libro del Génesis: liberado dentro de Clásicos Liberados. El Génesis es el texto nombrado, y el apellido liberado marca la propuesta de la colección.",
+      "texto": "Lectores de clásicos que quieran el Génesis como saga hallarán traducción laica y directa del hebreo. Javier Alonso lo presenta saturado de crímenes y virtudes, liberado de prejuicios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Clásicos Liberados edita El libro del Génesis: liberado en tapa dura, con 336 páginas. No hay otro formato recogido para esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Humanidad en su arranque, en una historia desmesurada sepultada en la Biblia, centra la lectura. Sara Mesa aporta texto inédito y acompañan Voltaire, Borges, Primo Levi o Nick Cave.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Blackie Books lo coloca como segundo clásico liberado tras Odisea Liberada, en tapa dura. Javier Alonso firma traducción nueva y Sara Mesa suma un texto inédito a las aportaciones.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Evangelio liberado, de Mateo, comparte el término liberado en el título. El libro del Génesis: liberado se distingue por nombrar el Génesis y por llevar la firma de Javier Alonso.",
+      "texto": "Evangelio liberado aplica nueva lectura a Mateo, no al arranque del Génesis. La Biblia del Oso reúne traducción de Casiodoro de Reina de 1569 en cuatro libros, un enfoque histórico distinto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410323735"
+        "isbn-9788410323735",
+        "isbn-9788420479712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f9a971104c33f63",
+  "encargo": 2,
+  "fuente_hash": "6dc6bbec1ceb83f0",
   "origen": "meta-web"
 }

@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sukkubus, de L. Villena, se cataloga entre terror y misterio y thriller, con 186 páginas. Esa doble adscripción y su extensión marcan una novela corta de género frente a títulos más largos de Apache Libros.",
+      "texto": "Aficionados al horror biológico que disfrutan de historias sobre experimentos científicos y sus consecuencias psicológicas. El descubrimiento de una criatura desconocida desencadena una investigación farmacéutica marcada por dilemas morales, relaciones impuestas y fenómenos que escapan al control de sus responsables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sukkubus, de L. Villena, sale en Apache Libros en tapa blanda de 186 páginas y también en Kindle. Las dos opciones en castellano llevan fecha 2025-07-01; el audiolibro no figura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de una criatura hallada durante una expedición sirve de punto de partida para explorar los límites éticos de la experimentación. El conflicto combina anomalías biológicas con el deterioro psicológico de quienes participan en un proyecto cada vez menos controlable.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tumbas de sangre / Blood-Soaked Graves, de Xavier M. Sotelo, comparte el imaginario oscuro que sugiere su título bilingüe. Sukkubus se diferencia por concentrar ese tono en una sola palabra y por la autoría de L. Villena.",
+      "texto": "La bella durmiente desarrolla la inquietud psicológica mediante recuerdos ajenos, pesadillas y advertencias que atormentan a su protagonista. Sukkubus comparte la preocupación por la fragilidad mental, pero sitúa el origen de la amenaza en una investigación biológica realizada dentro de una farmacéutica.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073862493"
+        "isbn-9782813238337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caf59e9c268807ce",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bbf02f46ddb6d9d3",
+  "origen": "chatgpt-web"
 }

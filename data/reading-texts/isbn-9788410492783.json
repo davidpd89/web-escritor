@@ -4,26 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela gráfica de Joe Sacco y quiere un título centrado en Gorazde. No encaja con quien prefiere novela solo en texto o busca una lectura ligera para niños.",
+      "texto": "Desde los 14 años, Gorazde se dirige a lectores interesados en el periodismo gráfico sobre conflictos bélicos. Joe Sacco documenta la situación de una población bosnia aislada durante la guerra de los Balcanes. La narración parte de sus visitas entre 1995 y 1996 y combina observación directa con testimonios sobre la vida bajo el asedio.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 296 páginas en un volumen manejable para leer en casa. El Kindle reduce el peso al viajar, pero la lectura gráfica suele agradecer la página completa en papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El aislamiento de Gorazde durante la guerra de Bosnia permite examinar las consecuencias del conflicto sobre la población civil. Sacco contrapone el deterioro de las condiciones de vida con las expectativas de paz de sus habitantes. Su aproximación periodística utiliza la narración gráfica para documentar una experiencia localizada de la guerra.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Palestina (Novela gráfica), de Joe Sacco, en autoría y en planteamiento como novela gráfica. La diferencia visible está en el territorio del título, Gorazde frente a Palestina.",
+      "texto": "Gorazde y Palestina emplean el cómic para documentar conflictos políticos desde la experiencia del reportero. Gorazde se concentra en una población bosnia sometida al aislamiento durante la guerra; Palestina recoge un recorrido por territorios palestinos a comienzos de los noventa. Cambian el escenario, el conflicto y las circunstancias observadas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -33,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a0b99000076e0a8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "292c24bf237cbae0",
+  "origen": "copilot-web"
 }

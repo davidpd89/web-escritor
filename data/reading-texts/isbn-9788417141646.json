@@ -4,25 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un miércoles de enero (Minor), de Bob Pop, se presenta editorialmente dentro del ensayo y la narrativa contemporánea. Sus 96 páginas y su pertenencia a la colección Minor de Turner permiten identificar una publicación breve, diferenciada de los volúmenes más extensos del autor.",
+      "texto": "Quien analiza prensa española tiene instantánea del miércoles 10 de enero de 2018 en 96 páginas. El País, El Mundo, ABC, La Razón, La Vanguardia, El Periódico, Mundo Deportivo, Sport, As, Marca, ¡Hola!, Expansión y Cinco Días se cruzan uniendo puntos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuántas mujeres en titulares, cuántas veces presidente del Gobierno, cuántos vivos y muertos. Protagonistas de ¡Hola! se relacionan con consejos de administración de Expansión uniendo puntos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como las grecas (Serie ENDEBATE) es una referencia cercana a Un miércoles de enero (Minor) por la autoría de Bob Pop y su presentación en colecciones editoriales identificadas. La diferencia visible está en esas colecciones: Un miércoles de enero (Minor) pertenece a Minor, de Turner, y consta de 96 páginas, mientras que Como las grecas (Serie ENDEBATE) se identifica con la serie ENDEBATE.",
+      "texto": "Como las grecas (Serie ENDEBATE) defiende actitud en ensayo breve sobre ponernos como las grecas. Un miércoles de enero hace inventario de un día de periódicos, mujeres en titulares y presidente del Gobierno, para dibujar país, mundo e instante presente.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419951380"
@@ -31,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20d8a9622b8cf431",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a9892ac0d45cc1e0",
+  "origen": "meta-web"
 }

@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica en castellano que siguen misterio. Antonio Altarriba y Sergio García firman Cuerpos del delito 1: Por el humo se sabe donde está el fuego (Aventúrate), de 76 páginas en tapa dura. No es novela de texto ni ensayo.",
+      "texto": "Recomendado desde 14 años para lectores de novela gráfica dispuestos a un montaje arriesgado sobre la Sarajevo de 1994. Antonio Altarriba y Sergio García reúnen en Dibbuks cuatro vidas cruzadas por el conflicto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Dibbuks, con 76 páginas, protege bien el dibujo y resulta adecuada para colección. Es un tomo corto que se lee en una sentada y se conserva mejor con cartoné. El formato Aventúrate marca la serie juvenil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con recomendación desde 14 años, aborda violencia bélica, francotiradores y la silueta de un cadáver como eje gráfico. Quienes busquen intriga convencional pueden chocar con su planteamiento descarnado.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una doble lectura visual en 76 páginas, combinando relato ilustrado y póster de dos caras con viñetas. El conflicto surge de la convivencia forzada entre contrabandistas, cascos azules y tiradores.",
+      "evidencias": [
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte equipo creativo con El perdón y la furia (Comic europeo), de Antonio Altarriba, KEKO, ambos con Antonio Altarriba como autor y en cómic europeo. Respecto a Yo, loco (Comic europeo), de Antonio Altarriba, KEKO, mantiene autoría y editorial de cómic, cambiando de historia y con dibujante distinto al de Sergio García.",
+      "texto": "Conecta con Yo, loco en la exploración gráfica de identidades al límite, aunque aquel se adentra en trastornos mentales y farmacéuticas. Cuerpos del delito 1 ancla el experimento en la crónica coral de Sarajevo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788467948868",
         "isbn-9788467936377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b1f80f92d2a5217",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "26a2cb15fa1bbe94",
+  "origen": "gemini-web"
 }

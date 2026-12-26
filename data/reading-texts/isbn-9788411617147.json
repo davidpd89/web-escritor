@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "High Republic III sitúa la novela de George Mann dentro de Star Wars: Novelas. Sus 456 páginas piden familiaridad con ese marco de Star Wars antes que una lectura independiente breve.",
+      "texto": "Seguidores de la tercera fase de High Republic encontrarán en George Mann un episodio de cerco en el Borde Exterior. Traducida por Albert Agut Iglesias, la novela suma 456 páginas en tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "456 páginas ocupa Star Wars. High Republic III: El ojo de la oscuridad (novela) (Star Wars: Novelas), de George Mann, en tapa blanda de Planeta Cómic. Esa edición en castellano, con ISBN 9788411617147, se publicó el 19 de febrero de 2025. Es el único formato disponible, así que la novela de High Republic III se lee aquí en ese volumen blando de 456 páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "traduccion",
         "numero_paginas",
-        "idioma",
-        "isbn13",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Star Wars. High Republic III: Pruebas de los Jedi (novela) (Star Wars: Novelas), de Charles Soule, comparte etapa High Republic III. George Mann firma en cambio El ojo de la oscuridad, con otro foco anunciado en el título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pensada desde los 9 años, la trama incluye destrucción de naves, mundos incomunicados y criaturas letales. Su extensión de 456 páginas pide constancia lectora mayor que un tomo breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras la caída del Faro Starlight, el bloqueo de los Nihil convierte el espacio en trampa. El conflicto enfrenta la impotencia de la República con el miedo de los Jedi ante amenazas sin nombre.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. High Republic III: Pruebas de los Jedi (novela) (Star Wars: Novelas) comparte el desenlace frente a Marchion Ro, mientras Star Wars. The High Republic nº 02: 2 (Star Wars: Cómics Tomo Marvel) traslada la época a la viñeta.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411619622"
+        "isbn-9788411619622",
+        "isbn-9788411121156",
+        "isbn-9788411121354",
+        "isbn-9791387918330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e29aecdbdaa1b0f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1815fb1cab295111",
+  "origen": "gemini-web"
 }

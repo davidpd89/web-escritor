@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yolanda Regidor firma La última cabaña (Narrativa), publicada por Lumen dentro de Narrativa. Quien busca narrativa contemporánea con una cabaña como elemento central del título tiene ahí su punto de partida.",
+      "texto": "Quienes buscan novelas breves de tono descarnado sobre el duelo encontrarán un diario en retirada. Yolanda Regidor sigue a Escolta en una cabaña serrana donde los libros pasan de refugio a leña.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Yolanda Regidor ocupa 264 páginas en La última cabaña, que Lumen publicó el 2022-03-17 en tapa blanda. El volumen está en castellano y dentro de Narrativa, como novela contemporánea de extensión media. No figura una edición en tapa dura, Kindle o audiolibro junto a esta.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuadernos escritos a lo largo de meses articulan una caída controlada que deriva en búsqueda de alivio. Sus 264 páginas en tapa blanda o Kindle sostienen un monólogo sin concesiones.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A media luz (Narrativa), de Joyce Carol Oates, comparte colección Narrativa, pero cambia autora y título. Ama de casa (Narrativa), de Maria Roig, también está en Narrativa y desplaza el foco desde la cabaña hacia la figura anunciada en su título.",
+      "texto": "Con Dicen los síntomas comparte la apuesta por una voz literaria áspera, aunque aquí el aislamiento se concentra en un diario rural. Frente a El cielo está vacío, el conflicto pesa más en el duelo solitario que en el choque entre mundos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426433688",
-        "isbn-9788426424785"
+        "isbn-9788490668702",
+        "isbn-9788426431363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6a128009dde12d5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e3b2cf9f7a8bae68",
+  "origen": "gemini-web"
 }

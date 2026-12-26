@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Moyano anuncia que El mundo acabará en viernes, con el título identificado como el n.º 48. La clasificación en fantasía y humor marca un fin del mundo tratado desde esos dos registros.",
+      "texto": "A partir de 14 años, convoca a lectores de sátira coral que disfruten de tramas cruzadas entre Idaho, Tel Aviv y Londres. Manuel Moyano reúne 224 páginas en tapa blanda para Menoscuarto Ediciones.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El mundo acabará en viernes: 48, de Manuel Moyano, se presenta en tapa blanda con 224 páginas en castellano. Menoscuarto Ediciones lo publicó el 2025-09-29 y entre los formatos disponibles aparece esa edición impresa, clasificada en fantasía y humor.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, el humor absurdo y los diálogos afilados sostienen un tono juguetón sin violencia gráfica. En 224 páginas prioriza el desconcierto satírico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un psiquiatra vasco, una técnica de atrezo y un paparazzo orbitan alrededor de un ser gigante sobre las nubes y las maniobras de Boris Woon. Construye una farsa dispersa con vocación de enredo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres enanos y pico: 2, de Ángel Sanchidrián, comparte numeración en el título y un tono de fantasía con enanos. Condenada: La vida es corta, la muerte es eterna (Contemporánea | Narrativa), de Chuck Palahniuk, pone el acento en la muerte eterna frente al viernes del fin del mundo.",
+      "texto": "A diferencia de Miss pipelette 01 ¡Cuidado! ¡Bruja parlanchina!, de cuento infantil acotado, aquí la comedia se estira en subtramas internacionales. Se aparta de Andanzas de una cabeza por apostar por el enredo novelesco frente al álbum.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408171133",
-        "isbn-9788490622513"
+        "isbn-9791399222951",
+        "isbn-9791399249231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fae831b7fe1367d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ad640235f92a18dc",
+  "origen": "gemini-web"
 }

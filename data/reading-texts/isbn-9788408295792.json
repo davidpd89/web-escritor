@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que empiezan el cole y para adultos que les leen sobre ese cambio, como indica El pequeño tigre empieza el cole (Un libro para entender mi día a día). No es un libro de lectura autónoma larga: tiene 32 páginas.",
+      "texto": "El primer día de colegio del pequeño tigre sirve para acompañar a niños desde los 4 años ante el inicio escolar. Sus dudas sobre las actividades y la posibilidad de quedarse sin amigos permiten identificar preocupaciones concretas. Los consejos de su hermana y del león introducen formas de afrontarlas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El pequeño tigre empieza el cole (Un libro para entender mi día a día), de Sue Graves, se publica solo en tapa dura en Planeta Junior, con 32 páginas. La cubierta rígida protege las esquinas cuando un niño lo coge, lo deja en el suelo o lo lleva de una habitación a otra antes de empezar el cole. Con esa extensión, se lee entero en una sentada compartida y se puede repetir varias noches sin que el lomo se resienta como en una tapa blanda.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las dudas del tigre sobre hacer amigos y desenvolverse en clase permiten hablar de las expectativas ante el colegio. La lectura puede acompañarse de preguntas sobre sus temores y los consejos que recibe. Las actividades finales ofrecen propuestas para continuar esa conversación con los niños antes de empezar las clases.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 4 años, sus 32 páginas ofrecen una historia centrada en la llegada a la escuela. El miedo aparece después de la ilusión inicial del tigre, una transición que permite reconocer sentimientos contradictorios ante el primer día. Las propuestas finales amplían la lectura con actividades relacionadas con esa experiencia.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La jirafa va al médico (Un libro para entender mi día a día), también de Sue Graves, comparte serie y autora con este título. La diferencia está en la situación: aquí es empezar el cole y allí, ir al médico.",
+      "texto": "La jirafa va al médico comparte colección y enfoque tranquilizador con El pequeño tigre empieza el cole. Ambos presentan animales pequeños que afrontan situaciones desconocidas con ayuda de personas cercanas. La diferencia es el escenario: una consulta médica en el primero y el comienzo de la vida escolar en el segundo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788408295808"
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81e6e0c2eb41ae95",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "279092c2e97b657e",
+  "origen": "copilot-web"
 }

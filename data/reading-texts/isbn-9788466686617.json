@@ -1,34 +1,40 @@
 {
   "id": "isbn-9788466686617",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una lectura espiritual en clave testimonial encuentran en estas 216 páginas una revisión de diez valores cristianos aplicados al día a día. Sirve a lectores de autoayuda con sensibilidad religiosa que prefieren el relato en primera persona a un tratado doctrinal.",
+      "texto": "La experiencia de Marichu Suárez interesa a adultos que buscan vivir su fe cristiana en las decisiones cotidianas. Su recorrido parte del agotamiento de querer controlarlo todo y recupera diez valores, entre ellos la humildad, la gratitud y la misericordia, como formas de afrontar la incertidumbre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El silencio y la esperanza marcan los extremos de una reflexión sobre la relación con Dios. Marichu Suárez utiliza su propia experiencia para examinar cómo cambian el amor, el servicio y la confianza cuando dejan de entenderse como principios aprendidos y empiezan a orientar la conducta.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una vida con sentido aborda la actualidad desde una regla monástica antigua, mientras Del silencio a la esperanza parte de la experiencia personal de Marichu Suárez con el control y la fe. 100 fábulas para despertar recurre a relatos breves, a diferencia de este recorrido por diez palabras concretas.",
+      "texto": "Año cristiano con Pemán también busca reconocer lo trascendente en la rutina, aunque organiza esa mirada alrededor del paso del tiempo. FE Y TRABAJO comparte el interés por trasladar la fe fuera del culto religioso, pero se centra en la actividad laboral y la comunidad eclesial, mientras Marichu Suárez parte de una transformación personal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788427259799",
-        "isbn-9791388038556"
+        "isbn-9791388176418",
+        "isbn-9788419779045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "706fad84645333cc",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7cf974b9624c9d6f",
+  "origen": "copilot-web"
 }

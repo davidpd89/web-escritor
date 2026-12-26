@@ -1,47 +1,39 @@
 {
   "id": "isbn-9788410212008",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muñeca Rota pertenece a la poesía y está firmado por Emma Cadenas. El título utiliza la imagen de una muñeca rota como referencia expresiva, por lo que su presentación se apoya en una figura concreta. La obra tiene 102 páginas y corresponde a lectores adultos interesados en la creación poética.",
+      "texto": "Poesía de tránsito y despedidas conviene a quien lee imágenes breves de viaje. Emma Cadenas condensa la vida en valija cerrada al apuro, atiborrada entre salas de embarque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos puertos, dos adioses, un ayer y un mañana inexistentes dejan identidad en carrera. Las 102 páginas sostienen ese entre, sin casa estable donde soltar la valija.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Muñeca Rota se publica en tapa blanda, con 102 páginas. La Consentida Editorial lanzó esta edición de Emma Cadenas en castellano en enero de 2024, identificada mediante el ISBN 9788410212008.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Colores que me pintaron comparte con Muñeca Rota el empleo de una imagen material como elemento central del título poético. Irene Aliaga utiliza los colores y la acción de pintar, mientras que Emma Cadenas recurre a una muñeca rota. Ambas denominaciones permiten comparar sus recursos expresivos, aunque cada una parte de una imagen diferente.",
+      "texto": "Batir las alas nombra quién encierra a la niña hasta hablar la mujer fuera de la jaula. De un dios ciego baja a infiernos de dolor buscando curación, frente a esta valija entre puertos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410212695"
+        "isbn-9788410212039",
+        "isbn-9788410212190"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48f72ce1e1d657c2",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "da32f5402a2b86f4",
+  "origen": "meta-web"
 }

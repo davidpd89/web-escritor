@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pieza breve de comedia negra pensada para lectores de teatro que disfrutan del ridículo incómodo y la sospecha vecinal. Juan afronta un cumpleaños ignorado y una caída infantil que lo pone bajo escrutinio.",
+      "texto": "La combinación de depresión y situaciones absurdas interesa a lectores de teatro contemporáneo y comedia negra. El contraste entre la vulnerabilidad de Juan y sus ridículas zapatillas de oso permite tratar conflictos personales mediante el humor y la incomodidad.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El desánimo doméstico choca con un accidente en las escaleras que convierte a un hombre abatido en sospechoso. La tensión nace de defender una coartada mínima mientras la ironía pesa más que los hechos.",
+      "texto": "La sospecha de que Juan ha provocado la caída de una niña desplaza el conflicto hacia la interpretación de las apariencias. La obra dramática examina cómo las relaciones deterioradas y las actitudes victimistas pueden interferir en la búsqueda de la verdad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editora Regional de Extremadura publica en tapa blanda esta edición bilingüe de 113 páginas. Refuerza el cruce escénico entre compañías del ámbito ibérico señaladas en la nota editorial.",
+      "texto": "El carácter bilingüe de la publicación responde al propósito de acercar el teatro portugués a otros lectores. Rui Díaz mantiene una relación profesional con compañías teatrales situadas a ambos lados de la Raya, contexto que explica la orientación de la colección.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pero no se lo digas concentra el enredo en visitas tras una ruptura, mientras aquí una acusación doméstica fractura el grupo. Con Turismo rural comparte el humor incómodo, pero cambia la escapada campestre por un drama de escalera.",
+      "texto": "La cámara acorazada comparte el recurso de colocar a sus personajes en situaciones comprometidas de carácter absurdo. Fernando Lalana parte de un atraco protagonizado por delincuentes inexpertos, mientras El salto utiliza una sospecha de agresión para desarrollar sus conflictos personales.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388581106",
-        "isbn-9788416503711"
+        "isbn-9788410860124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "738982f4dd6c69a4",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

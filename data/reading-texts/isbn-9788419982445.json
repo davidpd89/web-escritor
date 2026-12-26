@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, Cereza sigue junto a Lina y Érika a una persona misteriosa en 176 páginas ilustradas a todo color. Quien ya lee sus cómics encuentra aquí el paso a novela ilustrada, con páginas de diario integradas en la investigación.",
+      "texto": "Indicado desde los 9 años para quienes disfrutan del misterio de Cereza en prosa ilustrada en vez de álbum de viñetas. Joris Chamblain, traducido por Mariola Cortés-Cros, reúne a la protagonista con Lina y Érika tras una pista enigmática.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 176 páginas y 788 g en tapa dura piden algo más de aguante lector que una grapa breve, aunque las ilustraciones a color aligeran el avance. En Kindle se sortea el peso en mano.",
+      "evidencias": [
         "numero_paginas",
-        "genero_amazon"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los diarios de Cereza 1 - El zoo petrificado, firmado también por Aurélie Neyret, este volumen cambia el cómic por la novela ilustrada con ilustraciones a todo color. Con Los diarios de Cereza 6 - El viaje y el olvido comparte a Cereza y a Joris Chamblain, aunque aquí el centro es el zoo abandonado y la observación de una persona misteriosa.",
+      "texto": "A diferencia de Los diarios de Cereza 6 - El viaje y el olvido, cambia el cómic puro por una novela ilustrada con páginas de diario. Con Los diarios de Cereza 1 - El zoo petrificado comparte el gancho de enigma, pero altera el ritmo de lectura.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420486291",
-        "isbn-9788410489226"
+        "isbn-9788410489226",
+        "isbn-9788420486291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45ad3a503900e925",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "88be1b752f8fc7e2",
+  "origen": "gemini-web"
 }

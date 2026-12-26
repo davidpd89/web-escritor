@@ -4,21 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo volumen de Los embrujos de Zora, útil para lectores que disfrutan del choque entre hechizos y rutina de aula. Judith Peignen y Ariane Delrieu articulan 56 páginas en Planeta Cómic.",
+      "texto": "Segundo volumen de Los embrujos de Zora, pensado para chavales que disfrutan de enredos mágicos en el colegio. La protagonista, una hechicera de doce años oculta con su abuela en una azotea parisina, choca con la rutina de las aulas sin magia.",
       "evidencias": [
         "saga_amazon",
-        "autores",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Pensado desde los 9 años, este tomo de 56 páginas se presenta en tapa dura y Kindle, con un tamaño amplio de 21,8 por 29,5 centímetros. Sus 518 gramos en papel favorecen la lectura en casa más que el trasiego diario.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los embrujos de Zora nº 03, subraya el roce cotidiano de encajar en un colegio ordinario frente al dilema de intervenir con magia. Con Los embrujos de Zora nº 01 prolonga el arranque sin cerrar el arco de la serie.",
+      "texto": "Los embrujos de Zora nº 01: 1 (Cómic infantil juvenil) abre el mismo refugio en París y el choque entre pociones y pupitres, pero aquí el arranque ya asume el conflicto escolar. Los embrujos de Zora nº 03: 3 (Cómic infantil juvenil) prolonga el elenco y el tono ligero de Judith Peignen y Ariane Delrieu.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788411612067",
@@ -29,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "146a4d7662bd7b00",
+  "fuente_hash": "9c9c855faabcd0fd",
   "origen": "gemini-web"
 }

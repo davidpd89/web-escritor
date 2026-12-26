@@ -4,45 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enigmas y conspiraciones dan el marco a este ensayo de David Cuevas. Luciérnaga CAS lo publica con 320 páginas, una extensión contenida frente a otros títulos del autor en el catálogo.",
+      "texto": "Pensado para lectores atraídos por el reportaje de enigmas que prefieren relatos de testigos antes que resoluciones cerradas. David Cuevas compila 320 páginas y figuró en el nº 185 en Entrevistas el 26 de diciembre de 2026. Advierte sobre pasajes perturbadores.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "320 páginas en tapa blanda tiene Inexplicado (ENIGMAS Y CONSPIRACIONES) en Luciérnaga CAS. La otra opción registrada es Kindle; no constan tapa dura ni audiolibro. David Cuevas firma esta edición en castellano fechada el 2024-10-30. Su ISBN 9788419996596 lo separa de Diálogos sobre lo desconocido, también de David Cuevas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Agrupa 140 casos entre avistamientos, episodios asociados a Ummo o Manises, apariciones y rituales, apoyándose en pilotos, guardias y vigilantes. El enfoque deja los desenlaces abiertos a criterio de quien lee.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "autores",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diálogos sobre lo desconocido comparte a David Cuevas y la atracción por lo desconocido, con más de 40 personalidades. Inexplicado (ENIGMAS Y CONSPIRACIONES) se presenta desde su título como ensayo sobre enigmas y conspiraciones.",
+      "texto": "Diálogos sobre lo desconocido comparte la firma de David Cuevas y el territorio de lo anómalo, pero ordena el material en conversaciones con más de cuarenta voces. TONI PERET Y SUS HERMAN@S EN EL RITMO abandona el misterio para centrarse en la música.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387667849"
+        "isbn-9791387667849",
+        "isbn-9788412789508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d03ec95187327ed",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "00cce7e2a50ac9e1",
+  "origen": "gemini-web"
 }

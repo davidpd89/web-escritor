@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La piel fría (Hispánica) encaja con lectores de aventuras en castellano que siguen a Albert Sánchez Piñol. No encaja con quien busque un manual o un libro infantil, porque consta de 248 páginas de narrativa.",
+      "texto": "El aislamiento en una isla del Atlántico Sur interesa a lectores de fantasía oscura y suspense de supervivencia. Albert Sánchez Piñol enfrenta a un meteorólogo y al habitante de un faro con criaturas que emergen del mar durante la noche. La convivencia entre ambos se vuelve tan importante como la defensa frente a los ataques.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La piel fría (Hispánica) está solo en tapa blanda de Alfaguara, con 248 páginas. La edición en castellano en tapa blanda equilibra portabilidad y lectura seguida, sin el volumen de una tapa dura. Para una novela de aventuras de esa extensión, el blando facilita llevarla y retomarla.",
+      "modulo": "encaje_documentado",
+      "texto": "Un antiguo miembro de la resistencia irlandesa llega a una isla para trabajar durante un año y encuentra un faro habitado por un hombre hermético. Las incursiones nocturnas de criaturas oceánicas convierten el lugar en una fortaleza improvisada. El conflicto explora cómo el miedo modifica la percepción del enemigo y obliga a reconsiderar la convivencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción de Claudia Ortego Sanmartín corresponde a esta publicación de La piel fría en tapa blanda. El volumen recoge la novela de Albert Sánchez Piñol sobre el asedio nocturno de una isla por criaturas marinas. La obra recibió los premios Ojo Crítico y Llibreter, aunque esta edición no anuncia contenidos adicionales.",
+      "evidencias": [
+        "traduccion",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Pandora en el Congo (Hispánica), de Albert Sánchez Piñol, comparte autor, editorial y línea de aventuras, cambiando escenario y conflicto. Frente a Victus (edición en castellano) (edición actualizada): Barcelona 1714 (Narrativa), también de Albert Sánchez Piñol, la diferencia está en la extensión y el anclaje histórico de Barcelona 1714.",
+      "texto": "Pandora en el Congo comparte con La piel fría la combinación de aventuras, territorios aislados y reflexión sobre lo desconocido. La primera utiliza un relato encargado a un escritor para cuestionar los límites de la ficción; La piel fría concentra la tensión en dos hombres asediados por criaturas marinas y obligados a convivir.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420422794",
-        "isbn-9788419245021"
+        "isbn-9788420422794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3b97157c7ec869a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2a32689ad71156d3",
+  "origen": "copilot-web"
 }

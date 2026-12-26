@@ -1,47 +1,43 @@
 {
   "id": "isbn-9788416344499",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los signos del Zodiaco y el amor, de Linda Goodman, cruza astrología y amor en 1040 páginas. Quien busca una obra extensa sobre los signos aplicada a las relaciones, clasificada en Religión y espiritualidad, tiene aquí esa amplitud. Kepler la publicó en castellano el 2024-02-06.",
+      "texto": "Tratado extenso para aficionados a la astrología que buscan cruces de afinidad entre los doce signos. Linda Goodman desgrana en 1040 páginas combinaciones amorosas y tensiones afectivas. Kepler lo publica en tapa blanda de 505 g.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kepler edita Los signos del Zodiaco y el amor en tapa blanda con 1040 páginas. No consta otro formato para Linda Goodman en esta edición en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Doce misterios del amor y correspondencias entre signos iguales o distintos articulan este estudio. Combina retratos de compatibilidad con reflexiones sobre confianza mutua y armonía doméstica. Su extensión exige consulta por apartados.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía astrológica de Leo: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), de Astrid Carvel, se centra en Leo. Los signos del Zodiaco y el amor, de Linda Goodman, abarca los signos en relación con el amor.",
+      "texto": "Frente a Guía astrológica de Libra, acotada a un solo perfil zodiacal, aquí se cruzan las doce combinaciones en un mismo volumen. Se aleja de Taco Calendario del Corazón de Jesús por centrarse en vínculos afectivos y no en devociones diarias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410359970"
+        "isbn-9788410359727",
+        "isbn-9788427150553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42ce6a3ca13a7e41",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "733810dce1704d88",
+  "origen": "gemini-web"
 }

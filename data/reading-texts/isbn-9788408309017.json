@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Pitufos. Papá Pitufo abandona el nido: Cuento, de Los Pitufos, encaja con público infantil que sigue a Papá Pitufo y busca un cuento breve de aventuras y fantasía. Sus 32 páginas permiten leerlo de una sentada y repetirlo en otra sesión, frente a Pitufos. El libro de la película (Los Pitufos), que en el catálogo aparece como opción más extensa de los mismos personajes. No encaja con quien busque fantasía juvenil desarrollada en capítulos ni una historia larga para varios días.",
+      "texto": "Interesa a familias con niños desde 3 años que conocen a Papá Pitufo. Poción para afonía e intercambio de cuerpos con gorrión lo dejan irreconocible, expulsado del pueblo, mientras amigos buscan revertir hechizo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, en Planeta Junior, con 32 páginas. La cubierta rígida facilita conservarlo tras lecturas repetidas y apoyarlo abierto durante la lectura compartida. Al ser breve, se lleva bien en una bolsa, aunque no se dobla como una edición flexible.",
+      "modulo": "edad_y_formato",
+      "texto": "32 páginas en tapa dura encajan en lectura compartida desde 3 años, con problema mágico claro. Poción para afonía, sustancia dispersada y amigos buscando revertir hechizo ordenan escenas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Pitufos. Una cuestión de narices: Cuento comparte formato de cuento y personajes. Los Pitufos. Papá Pitufo abandona el nido: Cuento se diferencia por poner a Papá Pitufo en el centro del título.",
+      "texto": "Los Pitufos. Una cuestión de narices convierte complejo de Fortachón en nariz enorme que succiona aldea. Papá Pitufo abandona el nido cambia cuerpo con gorrión y pierde reconocimiento de amigos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408309024"
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0efe1bd1e19b64b3",
+  "encargo": 2,
+  "fuente_hash": "bb738509b1c3245a",
   "origen": "meta-web"
 }

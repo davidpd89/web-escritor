@@ -4,33 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rayo Verne: 7 (Calcetín de Teatro), de Juan Luis Mira, pertenece a una colección de teatro para lectores infantiles. Su presentación vincula la obra con la expresión escénica y el título la identifica como el n.º 7 de Calcetín de Teatro, una referencia útil para localizarla dentro de la colección.",
+      "texto": "De 9 a 12 años, quien empieza con Julio Verne entra por Sara, fanática de sus historias. Juan Luis Mira la pone junto a Lena, que descubre esos relatos por primera vez.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El rayo Verne: 7 (Calcetín de Teatro) tiene 104 páginas en tapa blanda. Algar Editorial publica esta edición en castellano de Juan Luis Mira, fechada el 2019-10-01 y perteneciente a Calcetín de Teatro.",
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 9 a 12 años encaja con una obra teatral de 104 páginas en tapa blanda. Sara y Lena abren una puerta al mundo de Verne, pensado para leer o representar en esa edad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vuelta al mundo en 80 dias: 9 (Calcetín de Teatro), de Jules Verne, comparte con El rayo Verne: 7 (Calcetín de Teatro) su pertenencia a la misma colección escénica. La primera remite expresamente a una vuelta al mundo y el título la identifica como el n.º 9; la obra de Juan Luis Mira incorpora el nombre Verne y lleva el n.º 7.",
+      "texto": "La vuelta al mundo en 80 dias adapta directamente a Phileas Fogg y su apuesta de dar la vuelta al mundo. Aquí Sara y Lena median entre el lector infantil y las historias de Julio Verne.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491424307"
@@ -39,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "631c23f9e6b8595e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f822b78d8588e4b7",
+  "origen": "meta-web"
 }

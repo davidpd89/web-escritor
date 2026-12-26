@@ -4,37 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la fantasía, las aventuras de piratas y el universo de «La princesa prometida». Queda fuera de las preferencias de quienes buscan una narración realista o una obra histórica sobre la piratería.",
+      "texto": "Seguidores de La princesa prometida que se preguntan quiénes heredaron el nombre del Pirata Roberts tienen aquí una recopilación de aventuras. Westley, Íñigo y Fezzik aparecen como eslabones conocidos antes de abrir paso a otros capitanes del Venganza.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ofrece una colección de relatos fantásticos vinculados al pirata de «La princesa prometida». La participación de distintos autores define su carácter colectivo, mientras que las aventuras constituyen el eje temático de la obra.",
+      "texto": "La propuesta es coral y episódica: espadachines, gigantes, venganzas, secuestros y amor verdadero se reparten entre quienes asumieron una misma identidad temible. Florin y sus anguilas chillonas sitúan al lector dentro de un mundo ya familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 285 páginas y permite transportar el volumen durante los desplazamientos. Su organización en relatos facilita alternar sesiones de lectura sin abordar necesariamente toda la obra de una vez.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El origen del País de las Maravillas comparte con esta colección su carácter colectivo y la participación de Cassandra Ripoll, Josué Ramos y Óscar Navas. La diferencia temática está en el referente literario: las aventuras del pirata de «La princesa prometida» frente al origen del País de las Maravillas.",
+      "texto": "El origen del País de las Maravillas también expande un mundo fantástico conocido y reúne a varios autores, aunque mira su huella en cine, moda y artes. Aquí la expansión se queda a bordo del Venganza, siguiendo a sucesivos Pirata Roberts.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -44,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "619c6e70d8eca481",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5435181549234c7f",
+  "origen": "meta-web"
 }

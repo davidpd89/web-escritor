@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan una novela de 400 páginas de Katherine Marsh. No encaja si busca ensayo o autoayuda, porque la editorial la incluye en narrativa contemporánea y se clasifica como juvenil.",
+      "texto": "Novela de Katherine Marsh para lectores juveniles dispuestos a afrontar un drama de refugio y lealtad en Bruselas. Traducida por Aurora Echevarría Pérez, reúne 400 páginas en torno a Ahmed y Max. Conviene a quien busque ficción social de largo aliento.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, como Libro de bolsillo de Editorial Planeta con 400 páginas. Para Un lugar en el mundo (Novela), el bolsillo aligera el peso en mochila y facilita llevarlo para leer por ratos, con buen agarre para una novela de esa extensión.",
+      "modulo": "encaje_documentado",
+      "texto": "Cruza la huida de un adolescente sirio sin papeles con el encubrimiento que asume un vecino en la bodega de su casa. El conflicto tensiona la solidaridad cotidiana frente al miedo y la sospecha en Europa.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Un mapa de sal y estrellas comparte la memoria de Siria y el desarraigo, aunque aquí la trama se concentra en una clandestinidad urbana. Frente a Mujercitas, sustituye la crónica familiar apacible por un riesgo de supervivencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426404251",
+        "isbn-9786316925787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dff134327e1d708",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "69106763eddb5c24",
+  "origen": "gemini-web"
 }

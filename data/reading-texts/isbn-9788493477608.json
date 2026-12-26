@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de filosofía y religión interesados en diálogos sobre consciencia de Francis Lucille, con 208 páginas. No encaja con quien busque novela o manual práctico de meditación paso a paso, porque se incluye en autoayuda, filosofía, religión y espiritualidad.",
+      "texto": "El formato de conversación interesa a lectores que desean acercarse al pensamiento Advaita mediante el diálogo. Francis Lucille examina la búsqueda de la felicidad y la importancia que atribuye al conocimiento de los mecanismos del sufrimiento humano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 208 páginas en edición de Vía Directa Ediciones. El formato blando aligera el volumen de Flores del silencio. Dialogos en la consciencia: 2 (ADVAITA) y permite subrayar diálogos y llevarlo a retiros sin el peso de la tapa dura.",
+      "modulo": "esta_edicion",
+      "texto": "El volumen pertenece a la colección Advaita de Vía Directa Ediciones y reúne 208 páginas de conversaciones. La presentación de la colección incorpora una reflexión de Jean Klein que distingue el Advaita de los sistemas religiosos, filosóficos y técnicos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "titulo",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La meditación y los ejercicios físicos o mentales aparecen dentro de una reflexión sobre los caminos utilizados para alcanzar la felicidad. Lucille sostiene que estas prácticas requieren una comprensión previa de la ignorancia y del origen del sufrimiento.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Advaita-Vedanta: Blanco y en botella., de Antonio Plana, este Flores del silencio. Dialogos en la consciencia: 2 (ADVAITA) comparte la referencia ADVAITA y el diálogo sobre consciencia. Uno es exposición introductoria, el otro es registro de diálogos de Francis Lucille.",
+      "texto": "Advaita-Vedanta: Blanco y en botella. se ocupa de aclarar conceptos y términos de esta tradición de pensamiento. Flores del silencio comparte ese interés por la comprensión, pero organiza su exposición mediante conversaciones centradas en la felicidad y el sufrimiento.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399101379"
@@ -38,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e1193155ddec53f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fa37a74abf1a5f65",
+  "origen": "chatgpt-web"
 }

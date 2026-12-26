@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dong Dan protagoniza este relato satírico cuando lo confunden con un periodista tras su paso como trabajador en reserva de una fábrica. La historia de Geling Yan gira en torno a ese equívoco y al giro inesperado que provoca en su rutina.",
+      "texto": "La impostura de un falso periodista en Pekín atraerá a lectores de sátiras sobre las desigualdades y el oportunismo social. Geling Yan convierte el acceso a banquetes reservados a determinados círculos en una forma de explorar los privilegios y las contradicciones de ese entorno.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El pase de prensa que utiliza Dong Dan funciona como instrumento de ascenso social y origen de sus problemas. Las situaciones cómicas derivadas de su identidad fingida adquieren una dimensión política cuando empieza a conocer secretos relacionados con la corrupción.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Más Al Este publica El banquetista: Crónica de un parásito en tapa blanda, con 300 páginas en castellano. Su fecha de publicación es 2026-11-02 y figura bajo el ISBN 9791399130836.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Adversaria del villano, de Hannah Nicole Maehrer, el título de Geling Yan parte de un enredo cotidiano ligado a una fábrica y al periodismo. Con Hacerse mayor es una mierda (Cómic | Novela gráfica), de Filipa Beleza, comparte presencia en el catálogo sin compartir el formato de viñetas de esa obra.",
+      "texto": "Asistente del villano comparte con El banquetista el recurso humorístico de introducir situaciones inesperadas en ambientes profesionales. Su mezcla de cuento fantástico y comedia de oficina contrasta con la sátira de los círculos privilegiados y los intereses políticos de Pekín.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388108327",
-        "isbn-9788494980893"
+        "isbn-9791388108112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd372298b5a32107",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "bde6ba0015855af7",
+  "origen": "chatgpt-web"
 }

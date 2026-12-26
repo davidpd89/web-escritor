@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Summa de Maqroll el Gaviero. Poesía reunida, de Álvaro Mutis, encaja con quien lee poesía y quiere la poesía reunida en torno a Maqroll el Gaviero. Quien busque una novela con trama seguida no encontrará ese formato en sus 296 páginas.",
+      "texto": "Destinado a lectores de poesía que buscan el mapa completo de la voz de Álvaro Mutis entre 1947 y 1986. El volumen reúne 296 páginas desde La balanza hasta Un homenaje y siete nocturnos. Ofrece tapa dura o tapa blanda.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La poesía reunida de Álvaro Mutis solo sale en tapa blanda de Lumen, con 296 páginas y texto en castellano. Al no existir Kindle ni audiolibro, la lectura es en papel y en un único volumen. El formato en papel facilita volver atrás, marcar poemas y leer en orden libre, sin seguir una trama de principio a fin.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuatro décadas de versos libres recorren batallas, amores fugaces y despedidas sin ceñirse a moldes fijos. El cierre apunta al desgaste del poder frente a la palabra. Funciona como archivo lírico de largo aliento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Incluye páginas del prólogo de William Ospina dentro de la recuperación del centenario por Lumen. Combina 296 páginas con opciones de tapa dura y blanda. Ordena la vertiente poética del ciclo.",
+      "evidencias": [
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
-        "idioma",
         "edicion",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Empresas y tribulaciones de Maqroll el Gaviero I: 1 (Hispánica), de Álvaro Mutis, comparte autor y protagonista, pero es narrativa en lugar de poesía reunida. Relatos de mar y tierra (Contemporánea | Narrativa), de Álvaro Mutis, también es del mismo autor, aunque reúne relatos y no poemas.",
+      "texto": "Frente a Empresas y tribulaciones de Maqroll el Gaviero I y Empresas y tribulaciones de Maqroll el Gaviero II, que desarrollan la prosa novelesca del personaje, aquí manda la condensación en verso. Abdul Bashur, soñador de navíos aísla una figura secundaria. Este tomo da el pulso poético original.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788420476490",
-        "isbn-9788417975098",
-        "isbn-9788483465318"
+        "isbn-9788420476506",
+        "isbn-9788437620718",
+        "isbn-9788417975098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63313e5ad9db5185",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d692d358170cc058",
+  "origen": "gemini-web"
 }

@@ -4,40 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Corto Maltés que buscan este episodio en color. No encaja si quieres la versión en blanco y negro o una novela sin viñetas, porque este es el volumen Color de 104 páginas.",
+      "texto": "Quienes prefieren la aventura colonial de Hugo Pratt con acabado cromático hallarán estas cuatro historias de Corto Maltese. Cush acompaña al protagonista en un continente tensionado por el conflicto.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura de Norma Editorial, con 104 páginas. El color se aprecia mejor en ese cartoné y queda bien en estantería junto a otros títulos de Hugo Pratt.",
+      "modulo": "encaje_documentado",
+      "texto": "En cuatro relatos de 104 páginas (800 g), sigue a Corto Maltese y Cush entre los últimos coletazos de la Primera Guerra Mundial y la pugna colonial en África. Prioriza la crónica de ruta y la fricción humana sobre la acción directa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa dura a color de Norma Editorial, también en Kindle, con prólogo de Juan Díaz Canales. Forma parte del orden cronológico de Corto Maltese y se distingue de la entrega en blanco y negro por su acabado cromático.",
+      "evidencias": [
+        "edicion",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corto Maltés. Las Etiópicas. B/N contiene la misma historia de Hugo Pratt, con acabado en blanco y negro en lugar de color. Frente a Corto Maltés: Bajo El Signo de capricornio (Color): Edición en color, comparte personaje y serie, pero es otra aventura.",
+      "texto": "Con Corto Maltés. Las Etiópicas. B/N comparte trama y prólogo, pero la coloración modifica la lectura de luces y desiertos. Frente a 6. Corto Maltés en Siberia, sustituye el arco invernal continuo por un díptico de episodios.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467943238",
+        "isbn-9788467944372",
         "isbn-9788467938098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c4be5d388f87b18",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "584f49710a421447",
+  "origen": "gemini-web"
 }

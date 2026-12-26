@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía de Ramón Llull y en textos antiguos escritos en idioma catalan-provenzal. No encaja con quien busque una antología breve o una lectura contemporánea, porque esta edición reúne 776 páginas de obras rimadas.",
+      "texto": "La poesía de Ramón Llull en catalán provenzal ocupa esta recopilación extensa de composiciones medievales. Interesa a lectores de literatura catalana antigua y de poesía religiosa. Los textos reúnen reflexiones sobre el amor, la naturaleza y la espiritualidad desde la perspectiva de un autor del siglo XIII.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 776 páginas piden leerlo por tramos y tenerlo a mano para volver a los poemas, más que llevarlo como lectura rápida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Libro Felix, Ó Maravillas Del Mundo..., aunque aquel es una obra en prosa de maravillas y este reúne obras rimadas. Quien lea ambos verá dos formas distintas de Ramón Llull: la narración de prodigios y la escritura en verso.",
+      "modulo": "encaje_documentado",
+      "texto": "Las composiciones rimadas de Ramón Llull relacionan la experiencia amorosa con la religión y el mundo natural. Su forma poética permite expresar ideas filosóficas y místicas mediante recursos literarios. La recopilación propone una lectura de la tradición catalana medieval a través de sus textos versificados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Libro Felix comparte las preocupaciones filosóficas de Ramón Llull, pero las desarrolla mediante historias y cuentos. El cor no en té mai prou también vincula el discurso amoroso con las metáforas morales de la tradición catalana. Obras Rimadas reúne composiciones medievales en las que amor, religión y naturaleza aparecen expresados en verso.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021290878"
+        "isbn-9788412816310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b67c251b8c6651c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "184915e350d53d1f",
+  "origen": "copilot-web"
 }

@@ -4,28 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela extensa, de 752 páginas, de Camilla Läckberg y Henrik Fexeus. No encaja con quien prefiere thrillers breves o historias sin crimen.",
+      "texto": "Segunda entrega devuelve a Mina Dabiri y Vincent Walder dos años después en 752 páginas. Niño desaparecido en parque infantil afecta personalmente a agente de Estocolmo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ayuda a manejar un volumen de 752 páginas con menos peso que una edición rígida. Aun así, por su extensión resulta más cómoda para leer en casa que para llevarla a diario.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La comparación natural es El mentalista: 1 (Crimen y misterio), de Camilla Läckberg y Henrik Fexeus. Se diferencia porque el título lo identifica como el n.º 2, mientras que El mentalista: 1 (Crimen y misterio) aparece identificado con el n.º 1.",
+      "modulo": "encaje_documentado",
+      "texto": "Desaparición infantil comparte similitudes con investigación anterior de trágico desenlace en Estocolmo. Códigos cifrados y mensajes en clave siguen reglas de juego ideado por mente perversa. Recuerdos de Mina y sombra de Vincent amenazan escudo construido entre ambos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mentalista abre serie con joven atravesada por espadas y primera ayuda de Vincent Walder. La secta retoma pareja dos años después ante niño desaparecido y vínculo personal de Mina. Caso de ilusionismo frente a juego cifrado que toca pasado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408268284"
@@ -34,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee04f9bf43748734",
+  "encargo": 2,
+  "fuente_hash": "9eb01a68a6403daf",
   "origen": "meta-web"
 }

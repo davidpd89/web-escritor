@@ -4,17 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Familias que buscan un Pinocho para tocar y mirar encontrarán ilustraciones y elementos interactivos de MinaLima. La nariz que crece con cada mentira sigue en el centro del viaje a niño de verdad.",
+      "texto": "Desde los 9 años, esta edición de Pinocho permite leer las aventuras del muñeco de madera con ilustraciones y elementos interactivos. Interesa a lectores infantiles que buscan una versión extensa del clásico de Carlo Collodi. El recorrido incluye encuentros con titiriteros, animales engañosos y criaturas mágicas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 9 años son la edad mínima recomendada para este Pinocho de 292 páginas. La edición de tapa dura está ilustrada por MinaLima e incorpora elementos interactivos. La traducción es de Celia Filipetto y también existen formatos Kindle y audiolibro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Pinocho arranca con Gepetto, carpintero humilde al que la vida no dio ser padre. Las aventuras de Pinocho: La historia de la marioneta más famosa de todos los tiempos se adapta para pequeños lectores con juegos extra.",
+      "texto": "Las aventuras de Pinocho ofrece otra edición ilustrada del mismo relato, pero con una presentación distinta. Pinocho de MinaLima incorpora elementos interactivos y una traducción de Celia Filipetto. Las aventuras de Pinocho de Mi Primera Biblioteca adapta los textos para pequeños lectores y añade juegos y actividades.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles"
       ],
       "enlaces": [
         "isbn-9788414016923",
@@ -26,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c6981822767115c3",
-  "origen": "meta-web"
+  "fuente_hash": "5981caf612ef28ed",
+  "origen": "copilot-web"
 }

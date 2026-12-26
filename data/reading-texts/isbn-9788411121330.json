@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen Star Wars en formato manga y disfrutan del romance y la ciencia ficción en viñetas. El título lo identifica como el n.º 03/03, así que conviene haber leído las entregas anteriores para seguir la historia. Quien busque una novela tradicional en prosa no encontrará aquí ese formato.",
+      "texto": "Cierre de trilogía para lectores desde 8 años que siguen el manga de Star Wars. Estrellas Perdidas y el pulso romántico de Thane y Ciena. Reúne 200 páginas traducidas por Daruma Serveis Lingüistics S.L.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 200 páginas que se leen con comodidad y se guardan junto a los otros volúmenes de la colección. Ese formato facilita llevarlo en la mochila y releer las viñetas. No hay en esta ficha edición en tapa dura, Kindle ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 8 años, el cierre de Estrellas Perdidas plantea dilemas de combate, lealtad dividida y pérdida sin crudeza explícita. Con 252 g, 200 páginas y 12,8 × 1,5 × 18 cm en tapa blanda o Kindle, se lee con agilidad.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "medidas_y_peso",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos bandos irreconciliables cruzan de nuevo a Thane y Ciena en el frente final, donde elegir implica sobrevivir o enfrentar al otro. Planeta Cómic adapta la novela de Claudia Gray con dibujo de Yusaku Komiyama y traducción de Daruma Serveis Lingüistics S.L.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "autores",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Estrellas Perdidas nº 02/03 (manga): 2 (Star Wars: Manga), de Claudia Gray y Yusaku Komiyama, es la entrega anterior de la misma historia y comparte autores y universo. Quien lo lea después entenderá mejor el cierre que ofrece este tercer volumen. Radio Storm 3 (Distrito Manhwa), de Team S&S, se aleja de Star Wars y ofrece otro manga seriado para lectores habituados a seguir colecciones por entregas.",
+      "texto": "En comparación con Star Wars. Estrellas Perdidas nº 02/03 (manga), resuelve la fractura bélica abierta tras la destrucción de Alderaan. Con The God OF Time, vol. 2 coincide en el manga de corte emotivo, sin el giro temporal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411121323",
-        "isbn-9788419686916"
+        "isbn-9791388495427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72aca0e5e2b5a157",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "98604eb23e60b86f",
+  "origen": "gemini-web"
 }

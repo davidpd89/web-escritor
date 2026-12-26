@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fábulas de un tiempo nuevo, de Julio Alfredo Egea, es poesía breve: 72 páginas en SAN Sebastian de los Reyes. El título junta fábula y tiempo nuevo, una pista temática para quien busca poemarios cortos de un solo autor. Su fecha editorial es 2023-11-01.",
+      "texto": "Lectores atentos a la trayectoria del Premio Nacional de Poesía José Hierro hallan aquí la edición de 2003. Julio Alfredo Egea firma un conjunto breve que pide detenerse en cada poema.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "72 páginas en tapa blanda forman la edición en castellano de Fábulas de un tiempo nuevo, de Julio Alfredo Egea. SAN Sebastian de los Reyes la fechó el 2023-11-01, con ISBN 9788495710161. No hay Kindle recogido para este poemario.",
+      "modulo": "encaje_documentado",
+      "texto": "Inscrito en la decimotercera convocatoria del premio José Hierro, el volumen funciona como testimonio poético de comienzos de siglo. Su extensión de 72 páginas favorece lecturas de una sentada o en tramos cortos.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gnomon, de Jose Ivan Suarez, comparte vecindad poética con Fábulas de un tiempo nuevo, de Julio Alfredo Egea. El contraste está en el título: Gnomon, una sola palabra, frente a fábulas de un tiempo nuevo.",
+      "texto": "En diálogo con Paisaje y Credo del ardor, comparte la órbita del Premio Nacional de Poesía José Hierro y una extensión cercana. Varía el momento histórico de cada entrega, desde 2003 hasta 2019.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495710437"
+        "isbn-9788416731091"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df565fdbf6d3cbe4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a5b380bac0578eb1",
+  "origen": "gemini-web"
 }

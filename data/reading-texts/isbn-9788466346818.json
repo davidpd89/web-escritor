@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores juveniles desde los 12 años interesados en distopías sobre censura tienen aquí una adaptación gráfica de Ray Bradbury. Tim Hamilton convierte el conflicto de Fahrenheit 451 en una narración mediante viñetas. La prohibición de leer y la imposición de una felicidad colectiva permiten reflexionar sobre la libertad intelectual.",
+      "texto": "Entre los 12 y los 17 años, esta novela gráfica de 160 páginas acerca la distopía de Ray Bradbury a través del dibujo de Tim Hamilton. La premisa invierte el oficio de bombero en un régimen de control.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada de 12 a 17 años, expone represión estatal, destrucción de textos y coerción psicológica bajo una apariencia de felicidad obligatoria. El impacto visual refuerza la dureza del entorno.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Montag pertenece a un cuerpo de bomberos encargado de destruir libros en una sociedad que considera peligrosa la lectura. Tim Hamilton traslada esa inversión de las funciones habituales a una narración visual. La historia utiliza la obligación de ser feliz y la prohibición del pensamiento independiente para construir su crítica del control social.",
+      "texto": "El giro de Montag frente a su brigada articula una fábula sobre lectura y disidencia, con el nº 2 en Cómics y novelas gráficas juveniles de ciencia ficción y fantasía el 26 de diciembre de 2026.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Otras crónicas marcianas comparte la ciencia ficción de Ray Bradbury, pero reúne relatos sobre Marte en lugar de desarrollar una distopía sobre la censura. Fahrenheit 451, en la adaptación de Víctor Santos, también utiliza el lenguaje de la novela gráfica, aunque ofrece otra interpretación visual de la misma historia.",
+      "texto": "1984. La novela gráfica comparte el traslado a viñetas de una distopía canónica, pero endurece el control vigilante sobre el lenguaje y la intimidad. Otras crónicas marcianas recupera cuentos del autor fuera del eje de censura.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399205572",
-        "isbn-9788411404273"
+        "isbn-9788466352062",
+        "isbn-9791399205572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "97ff54c3dc7389b5",
-  "origen": "copilot-web"
+  "fuente_hash": "75d399d43e095a1c",
+  "origen": "gemini-web"
 }

@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viaje a los lugares imaginarios, de Altea Villa, es una lectura infantil centrada en lugares imaginarios y en la idea de viajar por ellos. Su título sitúa la imaginación y los espacios ficticios como referencias principales. Tiene 80 páginas y está publicado por Editorial Eccomi.",
+      "texto": "De 8 a 12 años, indicado para lectores jóvenes que disfrutan recorriendo territorios literarios con mapas y anotaciones. Altea Villa reúne 80 páginas traducidas por Elena del Amo e ilustradas por Andrea Alemano. Viene en tapa dura.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "traduccion",
+        "otros_papeles",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Viaje a los lugares imaginarios se presenta en tapa dura, con 80 páginas en castellano. La edición de Editorial Eccomi lleva fecha de publicación del 2023-09-01. Es el formato recogido para el libro de Altea Villa.",
+      "modulo": "edad_y_formato",
+      "texto": "De 8 a 12 años encaja con 80 páginas de lámina grande y 615 gramos en tapa dura. El formato de 21.5 × 13 × 29.5 cm da espacio a planos y guías. Su extensión permite saltos entre destinos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "autores"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Busca y encuentra 3D. Viaje en el tiempo POP-UP comparte con Viaje a los lugares imaginarios la idea de explorar destinos mediante la lectura. La diferencia está en la propuesta anunciada: el libro de Diego VAISBERG incorpora búsqueda visual, elementos 3D y formato POP-UP, mientras que el de Altea Villa centra su título en lugares imaginarios.",
+      "texto": "A diferencia de El extraordinario libro de los piratas, centrado en un solo motivo, aquí se encadenan 10 enclaves como Camelot o La Atlántida. Explorar el universo mira al cosmos. Este título funciona como atlas narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791039583473"
+        "isbn-9788410845848",
+        "isbn-9788419043900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "724e39e036837964",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "9c8b21114aec8ab6",
+  "origen": "gemini-web"
 }

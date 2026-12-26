@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El n.º 13/ 38 identifica esta entrega de Batman: Detective Comics según el título, firmada por Simon Spurrier, Ram V Ram V y Dan Watters. Corresponde a quien sigue esa secuencia de ECC Ediciones.",
+      "texto": "Apropiado para lectores de superhéroes que buscan el registro más sombrío de Gotham y Arkham. Simon Spurrier, Ram V Ram V y Dan Watters condensan revelaciones y amenaza en 104 páginas. ECC Ediciones lo edita en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Batman: Detective Comics núm. 13/ 38 llega en tapa blanda de ECC Ediciones, con 104 páginas en castellano. Simon Spurrier, Ram V Ram V y Dan Watters firman la entrega publicada el 14 de febrero de 2024 en esa encuadernación. Los formatos disponibles recogen solo tapa blanda para este número 13/ 38 de 104 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "Explorar las ruinas del manicomio Arkham coincide con la urgencia de liberar a Gordon de una posesión. El conflicto enfrenta la investigación identitaria de la Gata de Cheshire contra una cuenta atrás. Funciona como entrega de continuidad.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman: Detective Comics núm. 12/ 37 es la entrega anterior en la numeración, con Simon Spurrier y Ram V Ram V. Universo Sandman - El sueño comparte a Simon Spurrier y Dan Watters, pero traslada la lectura a Universo Sandman frente a Batman.",
+      "texto": "Frente a Batman: Detective Comics núm. 12/ 37, centrada en el pulso por el alma de Gotham ante los Azmer, este número lleva el peligro a las ruinas de Arkham. Se aleja de Dc premiere. Amanecer de dc. the flash 03 como es arriba por su atmósfera gótica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419920423",
-        "isbn-9788419279231"
+        "isbn-9791370582098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d19a5659f9e51474",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0591ab3920725202",
+  "origen": "gemini-web"
 }

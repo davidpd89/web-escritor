@@ -1,47 +1,38 @@
 {
   "id": "isbn-9788426424303",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wyoming reúne relatos de Annie Proulx en un volumen extenso, pensado para leer piezas separadas y no una sola trama continuada. Su extensión de 664 páginas marca la diferencia frente a un libro breve de cuentos.",
+      "texto": "Para lectores de western sin mito limpio que aceptan 664 páginas de cuentos. Annie Proulx reúne por primera vez en castellano sus relatos de Wyoming, incluido Brokeback Mountain.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "664 páginas en tapa blanda es la opción impresa de Wyoming en Lumen, publicada en 2022. También hay Kindle, así que la decisión es entre ese volumen grueso de relatos de Annie Proulx y la versión digital. No consta tapa dura ni audiolibro entre los formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Rancheros, cowboys, indios y camareras de saloon cargan rencores familiares y amor bronco. Ray cuenta secretos a su nieta y un árbol del desierto ve morir viajeros: piezas sueltas, mismo territorio hostil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección particular: Prólogo de Ignacio Echevarría (Narrativa) comparte con Wyoming la lectura por piezas breves reunidas en un volumen. Días de fantasmas (Narrativa), de Jeanette Winterson, ofrece otra opción de narrativa breve, mientras Annie Proulx concentra aquí 664 páginas.",
+      "texto": "Exilio trabaja emigración, refugio y diáspora en clave ensayística, lejos de granjas pioneras de principios del siglo XX. Donde cantan las hadas es poemario de cuentos de hadas, no prosa de rancho.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426429902",
-        "isbn-9788426426307"
+        "isbn-9788466686181"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25ba004bac9a863a",
+  "encargo": 2,
+  "fuente_hash": "c20bbe308441932e",
   "origen": "meta-web"
 }

@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esther García Llovet firma Submáquina, una obra de narrativa contemporánea de 160 páginas. Su extensión breve marca la lectura frente a novelas más largas de la misma autora o del catálogo.",
+      "texto": "La desaparición de Tiffani Figueroa interesará a lectores de novelas construidas alrededor de personajes enigmáticos. Esther García Llovet enlaza distintas historias mediante conexiones sutiles, con una ambientación fronteriza que refuerza la incertidumbre sobre los acontecimientos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Submáquina, de Esther García Llovet, consta con ISBN 9788412782752 en la presentación de Malas Tierras Editorial. Son 160 páginas en tapa blanda, publicadas el 2024-09-11. Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El posible pasado policial de Tiffani y los rumores sobre un crimen introducen una ambigüedad moral que condiciona la lectura. Los paisajes desolados acompañan una estructura narrativa en la que las historias funcionan como componentes relacionados de un mismo mecanismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "isbn13",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Besos, chao, de Claire-Louise Bennett, comparte vecindad de narrativa contemporánea breve con Submáquina. Caja 19, también de Claire-Louise Bennett, permite contrastar dos títulos de una misma autora frente al libro único de Esther García Llovet.",
+      "texto": "24 horas en la vida de una mujer comparte el interés por acontecimientos capaces de alterar una situación aparentemente estable. La novela de Stefan Zweig parte de un incidente en una pensión de la Riviera, mientras que Submáquina articula varias historias alrededor de una desaparición y un pasado incierto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399035759",
-        "isbn-9788412782721"
+        "isbn-9788410155954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40953f36ba9da8e4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4172a6746c550458",
+  "origen": "chatgpt-web"
 }

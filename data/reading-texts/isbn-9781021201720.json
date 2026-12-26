@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer un pasillo cómico en un acto y en verso, de Mariano Barranco. Quien busque una novela cómica extensa o un drama en varios actos no encontrará aquí esa estructura.",
+      "texto": "Lectores de teatro cómico español breve, en un acto y en verso. Mariano Barranco satiriza al contable y las situaciones absurdas e injustas de su oficio en 40 páginas, disponibles en tapa dura y tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe la tapa blanda de Legare Street Press, publicada el 2023-07-18, con 40 páginas en castellano. Esa extensión breve corresponde a un pasillo cómico en un acto y en verso, de Mariano Barranco. La tapa blanda se lee en una sentada y se consulta con facilidad antes de un ensayo o una lectura en voz alta.",
+      "modulo": "encaje_documentado",
+      "texto": "La pieza convierte al contable en blanco de sátira dentro de la sociedad española de su época. Su estilo ágil busca la risa del espectador mientras denuncia absurdos e injusticias laborales, todo en un pasillo cómico de un acto y en verso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas), de Fernando Aguado, La contaduria: Pasillo cómico en un acto y en verso es una pieza cómica en verso. La obra de Fernando Aguado trata del teatro en los corrales, mientras este título presenta un pasillo cómico en un acto.",
+      "texto": "Entremeses reúne piezas breves de Miguel de Cervantes con edición y guía de lectura de Jacobo Sanz Hermida. La contaduria concentra en cambio una sola sátira, la del contable, en un acto en verso de 40 páginas de Mariano Barranco.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419370396"
+        "isbn-9788467028461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "235308670a44d76d",
+  "encargo": 2,
+  "fuente_hash": "6699acc358ae15ce",
   "origen": "meta-web"
 }

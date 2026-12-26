@@ -1,34 +1,46 @@
 {
   "id": "isbn-9781955182836",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hechos 13-28 para ti centra la atención en la sección de Hechos comprendida entre los capítulos 13 y 28. Albert Mohler firma esta obra de temática religiosa, publicada en castellano por Poiema Publicaciones, cuyo título delimita con precisión la parte del texto bíblico que interesa al lector.",
+      "texto": "Lectores de devocional y estudio bíblico hallan en Albert Mohler un ejemplar de 250 g en tapa blanda sobre el tramo final de Hechos. Poiema Publicaciones publica este libro, en el puesto 43587 de Cristianismo el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo la acción del Espíritu Santo sostuvo la expansión de la iglesia primitiva en Hechos 13-28 y qué exigencias plantea en la vida cotidiana actual. Albert Mohler publica este comentario en Poiema Publicaciones con 250 g en tapa blanda. El enfoque es expositivo y de lectura guiada, orientado a conectar texto bíblico y aplicación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Iglesia centrada en la Palabra y Hechos 13-28 para ti comparten un marco religioso relacionado con la lectura bíblica y la vida de la iglesia. El título de Jonathan Leeman sitúa el interés en la Palabra como centro de la comunidad, mientras Albert Mohler delimita su obra a los capítulos 13-28 de Hechos.",
+      "texto": "A diferencia de Perdonar, centrado en la sanación relacional, este comentario sigue el hilo narrativo de la segunda mitad de Hechos. Con Iglesia centrada en la Palabra comparte la eclesiología bíblica, pero cambia el tratado temático por el recorrido textual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9781955182935",
         "isbn-9781955182881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a94cef935752134",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "70cf4af84f495a85",
+  "origen": "gemini-web"
 }

@@ -4,44 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños interesados en el cine de terror contado para su edad por Manuel Mañero Domínguez, en un libro de 192 páginas de Ediciones JC. No encaja con quien busca terror escrito para adultos ni relatos sin relación con el cine. La extensión exige ya una lectura sostenida, no un álbum breve.",
+      "texto": "Interesa a lectores desde 9 años curiosos por el cine de miedo. Manuel Mañero Domínguez noveliza clásicos del género buscando la lección tras sus momentos más espeluznantes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Ediciones JC, publicada el 2024-04-29, con 192 páginas en castellano dentro de Imágenes. Es un volumen ligero para que un lector infantil lo lleve en la mochila, lo relea por partes y lo comparta sin la rigidez de la tapa dura. No consta Kindle, por lo que el cine de terror contado a los niños por Manuel Mañero Domínguez se lee en papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Con 192 páginas y dibujos de Ana Lledó López, encaja como antología para leer por relatos. El miedo se plantea como camino hacia la madurez, no solo como susto, para público infantil avanzado.",
+      "evidencias": [
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuéntame un cuento espeluznante (que me dé un poquito de miedo), comparte el miedo dirigido a lectores jóvenes. Aquí el eje es el cine de terror contado a los niños, con autoría de Manuel Mañero Domínguez y 192 páginas. El otro título anuncia cuentos espeluznantes de Varios autores.",
+      "texto": "Diario de Rowley: Historias Supergeniales de Miedo 2 apuesta por humor terrorífico en formato diario. Nueve Delirios reúne referentes como Carmilla o Cthulhu para adultos, frente a esta lente infantil sobre clásicos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786313075041"
+        "isbn-9791399126259",
+        "isbn-9798890989802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25f74cbab0ea96ff",
+  "encargo": 2,
+  "fuente_hash": "e3859bba4a978fcc",
   "origen": "meta-web"
 }

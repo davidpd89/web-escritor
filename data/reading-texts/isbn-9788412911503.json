@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pavel Giroud titula su novela Habana Nostra, de 306 páginas, publicada por Editorial Traveler. La editorial la incluye en narrativa contemporánea. Habana queda así como centro nominal de una novela extensa en castellano.",
+      "texto": "Lectores de mafia histórica seguirán a Meyer Lansky en La Habana frente a Charles Lucky Luciano exiliado en Sicilia. Pavel Giroud reúne tres días en el Hotel Nacional de Cuba con Frank Sinatra como tapadera.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un reportero de Kentucky y una mujer del Café Society de Nueva York ayudan a expulsar a Luciano de La Habana. Cuarenta años saltan entre Cuba republicana, ley seca, Europa liberada y Las Vegas desértica.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Traveler publica Habana Nostra impresa en tapa blanda. La edición en castellano suma 306 páginas, sin Kindle ni audiolibro citados. Su fecha es 2024-10-31 y su ISBN, 9788412911503.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Conspiración en Londres, de Felipe Pigna, une una ciudad y una conspiración en su título. Habana Nostra, de Pavel Giroud, se diferencia por nombrar Habana como centro nominal de la novela.",
+      "texto": "Cada tarde a las ocho también cruza crimen y época, pero en Valladolid confinado por Covid. Habana Nostra huele a pólvora, salitre y ron entre mafia, Sicilia y Hotel Nacional.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408329688"
+        "isbn-9788412957297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "881823b397907140",
+  "encargo": 2,
+  "fuente_hash": "c5ab0c4a008c2c7b",
   "origen": "meta-web"
 }

@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gribaudo Kids publica Arsène Lupin, ladrón y caballero (Clásicos), de Maurice Leblanc, dentro de infantil, misterio y relatos. Son 192 páginas para acercarse a Lupin en una edición de esa línea infantil.",
+      "texto": "Desde los 9 años, para lectores que disfrutan de aventuras protagonizadas por personajes ingeniosos y difíciles de atrapar. Arsène Lupin combina robos cuidadosamente preparados, disfraces y escenarios cambiantes. El atractivo está en descubrir cómo el protagonista supera obstáculos mediante la astucia, con un tono de misterio clásico y aventura.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La lectura está recomendada a partir de 9 años y se dirige especialmente a la franja de 9 a 12. Sus 192 páginas reúnen peripecias de robos y engaños en lugares como trenes, cruceros y galerías de arte. La edición en tapa dura, también disponible en Kindle, ofrece una aproximación infantil a este personaje clásico.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos de Arsène Lupin: 16 (Clásicos) reúne cuatro libros de relatos y cuatro narraciones más de Maurice Leblanc. Arsène Lupin, ladrón y caballero (Clásicos) reduce la propuesta a 192 páginas en Gribaudo Kids.",
+      "texto": "Las confidencias de arsène lupin también presenta a un ladrón elegante que utiliza la inteligencia y el disfraz para superar a sus adversarios. Arsène Lupin, ladrón y caballero destaca la variedad de escenarios donde prepara sus golpes. Ambos atraen a lectores de misterio ingenioso, aunque el primero subraya los enigmas y las metamorfosis del personaje.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387624736"
+        "isbn-9781807131333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e109c6563d4dc519",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aca6c7611084196b",
+  "origen": "copilot-web"
 }

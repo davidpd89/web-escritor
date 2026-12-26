@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veinticuatro horas en la vida de una mujer: 6 reúne 104 páginas de Stefan Zweig en Editorial Acantilado. Clásicos, narrativa contemporánea, novela juvenil y relatos son los ámbitos editoriales, una combinación más amplia que la de Carta de una desconocida: 21. Solo consta en tapa blanda, publicado el 29 de agosto de 2001.",
+      "texto": "Una pieza de 104 páginas para lectores de debates morales sobre conducta femenina y reputación. Stefan Zweig abre el texto con un reproche directo sobre una fuga, en traducción de María Daniela Landa. Conviene a gustos por el drama de tertulia.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "autores",
-        "editorial",
         "sinopsis_editorial",
-        "afines_catalogo",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El choque entre decoro familiar y arrebato emocional se plantea como acusación antes que como crónica. Interroga si cabe disculpar a una mujer casada y con hijas que sigue a un extraño. Brevedad tensa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida: 21 comparte autor, Stefan Zweig, y una mujer como referencia central frente a las veinticuatro horas de este volumen. Confusión de sentimientos: 235 desplaza el foco a los sentimientos, también con Stefan Zweig. Novela de ajedrez: 10 cambia ese terreno íntimo por el ajedrez.",
+      "texto": "Frente a Carta de una desconocida, sostenida en la confesión a solas, aquí el episodio se somete al escrutinio de terceros. Mantiene la economía dramática de Stefan Zweig en torno al deseo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788495359452",
-        "isbn-9788495359476",
-        "isbn-9788415689973"
+        "isbn-9788495359476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4607752efa500561",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a75b8d44a651bba1",
+  "origen": "gemini-web"
 }

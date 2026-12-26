@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cocina que quieren cocinar con lo que les rodea, en un libro de 400 páginas de Claudia Polo. No encaja con quien busque recetas infantiles breves o narrativa.",
+      "texto": "Cocineros caseros que quieren improvisar con criterio técnico y conciencia ecológica hallan en Claudia Polo 400 páginas en tapa dura y Kindle. Ediciones Destino edita este tomo de 810 g, en el puesto 257 de Platos principales y guarniciones el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "medidas_y_peso",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entorno: Un libro para cocinar con lo que te rodea (Imago Mundi), de Claudia Polo, se ofrece en tapa dura de Ediciones Destino y en Kindle, con 400 páginas en la edición en papel. La tapa dura aguanta mejor el uso repetido en cocina, se apoya en encimera y funciona como regalo; el Kindle ocupa menos y se consulta en pantalla. Quien cocine con las manos ocupadas tendrá que valorar si prefiere pasar páginas físicas o tocar una pantalla.",
+      "modulo": "contenido_y_uso",
+      "texto": "Combina fundamentos de cocción, criterios de compra responsable y lectura de consecuencias sociales y ambientales. Sirve para resolver menús con lo disponible más que para seguir un índice rígido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y colección con Mañanitas: desayunos y rituales (Imago Mundi), de Claudia Polo y Blasina Rocher. Entorno: Un libro para cocinar con lo que te rodea (Imago Mundi) se diferencia por su planteamiento centrado en el entorno y por firmarlo solo Claudia Polo.",
+      "texto": "A diferencia de Mañanitas: desayunos y rituales, acotado a la primera comida del día, aquí el marco abarca todo el aprovisionamiento cotidiano. Con Esto es ciencia y cocina comparte la base técnica, pero suma el compromiso territorial del entorno.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423365548"
+        "isbn-9788423365548",
+        "isbn-9786073865975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a568ec89161da0c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "06faa17a331a3386",
+  "origen": "gemini-web"
 }

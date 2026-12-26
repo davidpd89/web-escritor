@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bekim Sejranović titula su libro De ningún lugar a ninguna parte: 14, con ese desplazamiento entre dos negaciones como carta de presentación. La Caja Books lo publica en castellano con 244 páginas.",
+      "texto": "Apropiada para lectores de autoficción desconfiada que disfrutan de narradores fabuladores y paisajes de posguerra. Bekim Sejranović articula en 244 páginas un retorno marcado por el exilio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "De ningún lugar a ninguna parte: 14, de Bekim Sejranović, salió el 2025-04-09 en La Caja Books. El volumen en castellano suma 244 páginas y lleva el ISBN 9788417496982. Su encuadernación es en tapa blanda y no figura otra presentación en los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El funeral del tío Alija dispara recuerdos entre Bosnia, Croacia y Noruega que el propio narrador socava con engaños. El conflicto enfrenta la nostalgia con la impostura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La Caja Books la publica en tapa blanda, con traducción de Patricia Pizarroso y Marc Casals más un epílogo de este último. Supone su primera edición en castellano tras su publicación original en 2008.",
+      "evidencias": [
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "isbn13",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El futuro es un lugar extraño, de Cynthia Rimsky, comparte con De ningún lugar a ninguna parte: 14 la idea de lugar en el título. Uno lo formula como extrañeza y el otro como trayecto de ningún lugar a ninguna parte.",
+      "texto": "Frente a Distintas formas de mirar el agua, comparte el regreso a un origen alterado, pero acentúa la ironía del impostor. Con El cuarto de atrás coincide en el cruce de memoria y ficción, sin el diálogo de salón.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788439745228"
+        "isbn-9788466330015",
+        "isbn-9788466381819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "152ca58d0b68ff8b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7e214e6b505084cb",
+  "origen": "gemini-web"
 }

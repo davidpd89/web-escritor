@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieren cerrar la Trilogía Cliché de Adriana Criado con su tercer volumen. No encaja con quien busca empezar la historia, porque el título lo identifica como el n.º 3.",
+      "texto": "Lectoras juveniles de romance contemporáneo tienen el cierre de la Trilogía Cliché, tercer volumen de tres. Adriana Criado devuelve a Trinity a Newford, con Laureen en Keens y Jordan en una relación fingida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Querida enemiga (Trilogía Cliché 3) (Sin límites), de Adriana Criado, salió el 2024-03-14 en Alfaguara, en castellano y en tapa blanda, con 320 páginas. Como cierre de la Trilogía Cliché, esa extensión se lee en varias sesiones sin un volumen pesado, en casa o fuera de ella. En Kindle, las mismas 320 páginas se llevan en el móvil para terminar la trilogía en trayectos sin cargar con el libro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Trinity, Jordan y Laureen protagonizan un romance recomendado desde los 12 años, con 320 páginas. El conflicto delicado es fingir una relación y confundir amor con amistad, junto a la presión de una hermana hostil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fingir que salen juntos para frenar a Laureen obliga a Trinity a aclararse sobre Jordan. La equitación, antes central, pierde fuerza tras meses fuera, y dar el primer paso pone en riesgo la amistad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pobre diabla (Trilogía Cliché 2) (Sin límites) comparte autora, Adriana Criado, y trilogía, y es el volumen anterior a este. Mala fama / Bad Reputation: 1 (Sin límites) también es de Adriana Criado y de la colección Sin límites, aunque abre otra serie.",
+      "texto": "Pobre diabla es el segundo volumen de la Trilogía Cliché y precede a este desenlace. Querida enemiga cierra la serie en Newford y Keens, con la relación fingida entre Trinity y Jordan.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419366887",
         "isbn-9788419507068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de565ba67a1f1881",
+  "encargo": 2,
+  "fuente_hash": "d8d5427ed46545cf",
   "origen": "meta-web"
 }

@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un resplandor ante el ocaso pertenece a la narrativa contemporánea y está firmado por Santiago Soto Obrador. La obra desarrolla su propuesta narrativa en 370 páginas, una extensión que permite distinguirla de los formatos breves. El título contrapone las imágenes del resplandor y el ocaso como elementos de su presentación literaria.",
+      "texto": "Novela de corte moral para lectores sensibles a la pérdida del diálogo humano en la práctica clínica. Santiago Soto Obrador entrelaza en 370 páginas medicina, palabra y fe. RIL Editores la edita en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reducir al enfermo a expediente técnico activa la pregunta central de un relato teñido de resignación. El conflicto enfrenta el protocolo institucional con el vínculo ético. Sus 370 páginas sostienen un tono grave.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Un resplandor ante el ocaso tiene una edición de 370 páginas en tapa blanda. RIL Editores publicó el libro de Santiago Soto Obrador en castellano en enero de 2024, con ISBN 9789560116222.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El divino infierno permite comparar con Un resplandor ante el ocaso el uso de imágenes contrapuestas en los títulos. Luis Agoni Molina enfrenta lo divino y lo infernal, mientras que Santiago Soto Obrador relaciona el resplandor con el ocaso. La semejanza identificable está en ese contraste expresivo, aunque cada obra utiliza imágenes distintas para presentarse.",
+      "texto": "Frente a La caída, construida como confesión moral en primera persona, aquí el debate se encarna en la relación clínica. Se aparta de A las puertas de europa por centrarse en la ética profesional antes que en el conflicto bélico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560116215"
+        "isbn-9788494839801",
+        "isbn-9788466354769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5e74126ce717f94",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a05276859d32ef3a",
+  "origen": "gemini-web"
 }

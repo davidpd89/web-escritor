@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abejas (Libros para los que aman los libros) acerca las abejas a lectores infantiles con un álbum de Piotr Socha. Su extensión de 76 páginas lo sitúa como lectura de consulta breve sobre ese animal concreto.",
+      "texto": "Recomendable desde 8 años para niños atraídos por los insectos, las colmenas y la miel. Piotr Socha combina datos de biología y apicultura, en traducción de Katarzyna Motoniewicz y Abel Murcia, con un tono cercano y festivo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maeva Ediciones lo publica en tapa dura con 76 páginas, fechado el 2016-10-24. Abejas (Libros para los que aman los libros) no figura en tapa blanda ni en Kindle entre los formatos citados.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 76 páginas, tapa dura y 967 gramos, el volumen responde a su etiqueta de 8 años como obra ilustrada de sobremesa. Su tamaño favorece detenerse en los recorridos de las abejas y en los oficios ligados a la cosecha.",
       "evidencias": [
-        "edicion",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "numero_paginas",
-        "fecha_publicacion",
-        "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Árboles (Libros para los que aman los libros) comparte autor, Piotr Socha, y colección con Abejas (Libros para los que aman los libros). La diferencia está en el objeto: árboles en aquel y abejas en este, ambos dentro de Libros para los que aman los libros.",
+      "texto": "Se empareja de forma natural con Árboles, de la misma serie de Piotr Socha, dedicada a especies forestales y ecosistemas. Abejas mantiene la escala visual pero estrecha el foco hacia la danza, el vuelo y la presencia histórica de la miel.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788417108595"
@@ -38,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "826171162a34d5ac",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4b9eb0b338e173bc",
+  "origen": "gemini-web"
 }

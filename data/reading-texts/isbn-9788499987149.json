@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor y ocio en torno a juegos reunidos feministas, de Ana Galvañ y Patricia Escalona. No encaja con quien espera una novela larga, porque tiene 124 páginas.",
+      "texto": "Estructurado en tres niveles de juegos y notas en 124 páginas, atrae a quienes prefieren repasar conceptos feministas mediante dinámicas satíricas. Ana Galvañ y Patricia Escalona plantean el volumen para uso individual o en grupo.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, con 124 páginas. Es una edición ligera para hojear, compartir en una reunión o llevar en el bolso.",
+      "modulo": "encaje_documentado",
+      "texto": "Alterna chistes y fricción conceptual para llevar las discusiones de sobremesa a ejemplos concretos, con el nº 73 en Estudios de género el 26 de diciembre de 2026. Pide participación activa más que lectura pasiva.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Realidad Cer0, de Ana Galvañ, por compartir una de las autoras. Aquí la firma es doble, con Patricia Escalona, y el planteamiento gira en torno a juegos reunidos feministas.",
+      "texto": "Pecadoras capitales comparte la firma de Ana Galvañ y el humor de género, pero adopta el formato coral de novela gráfica. Realidad Cer0 abandona el cuaderno de actividades por la ciencia ficción contemporánea.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788417247645",
         "isbn-9788492615575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1527ee481f203acf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9cb2e2a35a857b25",
+  "origen": "gemini-web"
 }

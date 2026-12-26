@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ardnakelty, pueblo irlandés remoto, ve aparecer en el río el cuerpo de Rachel Holohan. Cal Hooper, exdetective retirado de Chicago, investiga entre rencores generacionales en una novela de 560 páginas.",
+      "texto": "Lectoras de novela negra rural seguirán a Cal Hooper, exdetective retirado de Chicago arraigado en el pueblecito de Ardnakelty. Rachel Holohan, a punto de comprometerse con el hijo del cacique local, aparece flotando en el río.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rencores y luchas de poder de generaciones dividen al pueblo mientras Lena, novia de Cal, rechaza sus enredos. Un plan secreto sobre la muerte de Rachel pone a la pareja en la línea de fuego durante 560 páginas.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Detectives amateurs e investigadores privados conviven con ficción literaria en su clasificación de Amazon. La muerte de Rachel Holohan divide a Ardnakelty y tensa la relación de Cal Hooper con Lena.",
-      "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El lugar de los secretos (Novela negra), de Tana French, comparte autora y secreto que sacude un grupo cerrado. Aquí ese grupo es Ardnakelty y quien indaga es Cal Hooper, exdetective de Chicago.",
+      "texto": "El lugar de los secretos, también de Tana French, vuelve a un asesinato sin resolver en un internado exclusivo con nota en tablón secreto. Graves esperanzas se traslada a Londres, junio de 1835, lejos de Ardnakelty.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387739553"
+        "isbn-9791387739553",
+        "isbn-9791387752019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "e4c3fe7d1a8d07eb",
   "origen": "meta-web"
 }

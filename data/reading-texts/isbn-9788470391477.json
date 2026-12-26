@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ramón Pérez de Ayala y Andrés Amorós figuran en esta edición de Castalia Ediciones, una novela de 430 páginas. Troteras y danzaderas. pide una lectura larga de narrativa, con el peso de una edición de 1973.",
+      "texto": "La bohemia literaria retratada por Ramón Pérez de Ayala interesa a lectores de novelas de ideas. Troteras y danzaderas se aparta del realismo convencional para incorporar las concepciones ideológicas del autor. Su panorámica del ambiente literario convierte ese entorno en materia de reflexión narrativa.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La vida bohemia sirve como escenario para una novela que concede importancia al pensamiento y a las posiciones ideológicas. Ramón Pérez de Ayala utiliza ese ambiente para desarrollar una forma de narrar menos dependiente de la descripción realista. La lectura combina el retrato de un entorno literario con la exploración intelectual de sus conflictos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tigre Juan y el curandero de su honra (Literatura) comparte a Ramón Pérez de Ayala, pero pone en primer plano a Tigre Juan y la honra. Retratos: Historias verdaderas y fingidas: 73 (Periplos), de Andrés Amorós, se mueve entre historias verdaderas y fingidas, frente a la novela extensa de Troteras y danzaderas.",
+      "texto": "Tigre Juan y el curandero de su honra también pertenece a la producción narrativa de Ramón Pérez de Ayala y se relaciona con sus preguntas sobre la forma de la novela. Troteras y danzaderas sitúa esa experimentación en la bohemia literaria y concede espacio a las ideas. Ambas permiten estudiar su alejamiento de una narración puramente realista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788484598268",
-        "isbn-9788419969163"
+        "isbn-9788484598268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "876616ae73722c93",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b5541fc7417cc596",
+  "origen": "copilot-web"
 }

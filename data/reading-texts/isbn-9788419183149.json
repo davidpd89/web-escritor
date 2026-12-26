@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Anatol Lapifia en el volumen 5, con Petruska Gulominof atenta a sus travesuras. Hay que localizar un robot loco en una planta de reciclaje, pasar revisión médica con documento falso y atrapar una paloma con olla a presión. También desaparecen doce cajas de zanahorias en 96 páginas.",
+      "texto": "El quinto volumen de Anatol Lapifia se recomienda a lectores desde los 7 años que siguen las travesuras escolares del protagonista. Sus aventuras convierten problemas cotidianos en situaciones absurdas mediante la imaginación de Anatol y sus amigos. El humor rápido y la presencia de una profesora que intenta mantener el orden sostienen la continuidad de la serie.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Indicado a partir de 7 años, es el quinto de los diez volúmenes registrados de Anatol Lapifia. Tiene 96 páginas, se presenta en tapa blanda y cuenta con ilustraciones de Clément Devaux. Su extensión y formato de cómic encajan con lectores infantiles que disfrutan de aventuras escolares humorísticas.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatol Lapifia Vol.1 ¡Allá Vamos! presenta al colegial de pelopincho en el patio del cole. Anatol Lapifia Vol.4 !Record conseguido! mantiene desastres encadenados sin el robot de reciclaje.",
+      "texto": "Anatol Lapifia Vol.4 !Record conseguido! comparte con ¡Ultramegasecreto! el humor de travesuras escolares y las situaciones absurdas provocadas por Anatol y sus amigos. El cuarto tomo permite seguir sus peripecias anteriores, mientras el quinto continúa las aventuras del grupo. Ambos mantienen el ritmo acelerado y los conflictos cómicos con la profesora.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788412257168",
         "isbn-9788419183026"
       ]
     }
@@ -27,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "629ef3d721d284ea",
-  "origen": "meta-web"
+  "fuente_hash": "e37011a26480ae54",
+  "origen": "copilot-web"
 }

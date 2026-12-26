@@ -4,14 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de Star Wars en clave Leyendas siguen a Jedi fugitivos bajo el Imperio. K'Kruhk protege a jóvenes padawan y Dass Jennir valora un plan para eliminar a Darth Vader.",
+      "texto": "Lectores de 14 años en adelante aficionados a la continuidad Leyendas hallarán en estas 248 páginas el tercer tomo de Tiempos oscuros. La traducción de Víctor Manuel García de Isusi sigue a Darth Vader y a los supervivientes Jedi.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es 14 años para una huida con refugiados y persecución imperial. Vader busca acabar con los Jedi desde Coruscant y el plan contra él pone el asesinato en el centro del dilema.",
+      "texto": "Recomendado a partir de 14 años, el tomo reúne persecuciones, emboscadas imperiales y planes de asesinato contra Darth Vader. La tensión bélica y el tono sombrío pesan más que el humor aventurero.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -19,14 +23,14 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Coruscant y un planeta gobernado por el Imperio marcan dos frentes de la misma caza. Jennir, reunido con la tripulación de la Uhumele, duda entre su nueva razón para vivir y debilitar al Imperio.",
+      "texto": "Dos frentes cruzan el volumen: el acoso de Vader en Coruscant y la fuga de K'Kruhk con padawans, junto al dilema de Dass Jennir. El conflicto enfrenta la supervivencia discreta a la tentación de golpear al Imperio.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars Clásicos Marvel USA nº 01 vuelve a 1977 y a los Rebeldes de Luke y Leia. Star Wars: Obi-Wan Kenobi adapta su serie, mientras Tiempos oscuros sigue a Jedi ocultos tras el ascenso imperial.",
+      "texto": "Comparte el sello Leyendas con Star Wars: Legado nº 05, pero retrocede a la cacería posterior a la caída Jedi en vez de cerrar una saga tardía. Frente a Star Wars Clásicos Marvel USA nº 01, cambia el arranque fundacional de 1977 por un drama coral de resistencia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "96f2b2494ee7eb82",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

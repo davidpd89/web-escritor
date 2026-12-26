@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hal Foster ocupa las 72 páginas de Una épica post-romántica, en la colección Sin palabras de Ediciones Sins Entido. Rafael Marín Trechera firma en 2004 un volumen que la editorial incluye en cómic y novela gráfica y novela juvenil, centrado en ese nombre propio y no en una historia de ficción suya.",
+      "texto": "Los estudiosos del cómic de aventuras tienen en este ensayo una aproximación a la obra de Harold Foster. Rafael Marín Trechera centra su atención en Príncipe Valiente y en la tradición narrativa que concede al héroe un papel fundamental dentro de la aventura clásica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Príncipe Valiente constituye el eje de una reflexión sobre la épica en la narrativa gráfica. El planteamiento vincula la creación de Harold Foster con una concepción del relato de aventuras sustentada en personajes heroicos de carácter definido.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El muchacho inca (La cuna de Ulises), de Rafael Marín Trechera, pone a un muchacho inca en el título frente a Hal Foster y su épica post-romántica. La leyenda del navegante. Libro primero: Crisei (Futuropolis) se anuncia como Libro primero, mientras este volumen de Sin palabras se cierra en 72 páginas sobre Hal Foster.",
+      "texto": "La leyenda del navegante. Libro primero: Crisei presenta una propuesta narrativa vinculada a la figura del navegante. Hal Foster: Una épica post-romántica aborda la tradición de las aventuras heroicas desde el ensayo, tomando Príncipe Valiente como centro de su estudio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788478131129",
         "isbn-9788478130948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88d04842d223829d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "54b6da456a368449",
+  "origen": "chatgpt-web"
 }
