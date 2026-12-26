@@ -113,6 +113,8 @@ class EdgeFichaTests(unittest.TestCase):
             # En pausa, nada de lo que busca libros nuevos; las fichas de los publicados, con la pestaña ligera.
             self.assertEqual([x is None for x in (barredor, sueltos, nuevos)], [bool(pausa)] * 3)
             self.assertEqual((barrido.called, fake.LectorLigero.called), (not pausa, True))  # los autores, siempre en ligero
+            # 26/12: autores, altas y lotes comparten una pestaña; con una cada uno, Edge guardaba cinco abiertas.
+            self.assertEqual(fake.LectorLigero.call_count, 2 if pausa else 1)
 
 
 AUDIT_SPEC = importlib.util.spec_from_file_location('reading_amazon_audit_ficha', Path(__file__).resolve().parents[1] / 'scripts/reading-amazon-audit.py')
