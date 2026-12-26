@@ -2330,7 +2330,8 @@ def more_author_link(data, b):
         return ''
     name = b['autores'][0]
     # Sin ficha de autor el índice de Autores no lo lista: el enlace llevaría a «0 autores» (16/12, 55 % de 40 fichas).
-    if name not in author_index(author_records()):
+    record = author_index(author_records()).get(name)
+    if record is None:
         return ''
     def counts():
         c = {}
@@ -2339,6 +2340,9 @@ def more_author_link(data, b):
                 c[n] = c.get(n, 0) + 1
         return c
     if cached(data, 'books_per_author', counts).get(name, 0) != 1:
+        return ''
+    # Un autor fino tiene ficha pero el índice tampoco lo lista (author_is_thin): otra vez «0 autores» (26/12).
+    if author_is_thin(record, 1):
         return ''
     return '<p class="catalogue-more-author"><a href="/recomendaciones/autores/#q=' + quote(name, safe='') + '">Más del autor</a></p>'
 
