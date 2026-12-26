@@ -97,6 +97,19 @@ def write_json(path, value):
     tmp.replace(path)
 
 
+def write_registro(path, nota, libros):
+    """El registro publicado, un libro por línea y sin sangrar. 26/12/2026: con 31.000 libros eran 53 MB, 20 de ellos
+    espacios; GitHub rechaza un fichero de 100 MB y las altas suman miles por noche. Así ocupa 33 y caben unos 90.000."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + '.tmp')
+    with open(tmp, 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write('{\n"nota": ' + json.dumps(nota, ensure_ascii=False) + ',\n"libros": {')
+        for n, (i, registro) in enumerate(sorted(libros.items())):
+            fh.write((',\n' if n else '\n') + json.dumps(i) + ': ' + json.dumps(registro, ensure_ascii=False, separators=(',', ':')))
+        fh.write('\n}\n}\n')
+    tmp.replace(path)
+
+
 def git(*args, cwd=ROOT, capture=False):
     if capture:
         return proceso.git(['git', *args], cwd=cwd, check=True, stdout=subprocess.PIPE, text=True, encoding='utf-8').stdout
@@ -1078,9 +1091,8 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         if json.dumps(autores, sort_keys=True) != antes_autores:  # mismo formato que la ingesta (reading_intake_fetch.write_if_changed)
             autores_path.write_text(json.dumps(autores, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
                                     encoding='utf-8', newline='\n')
-    write_json(tree / PUBLISHED, {'nota': 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
-                                          'lo escribe scripts/reading-amazon-audit.py.',
-                                  'libros': dict(sorted(public.items()))})
+    write_registro(tree / PUBLISHED, 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
+                                     'lo escribe scripts/reading-amazon-audit.py.', public)
     return stats
 
 
