@@ -188,6 +188,15 @@ def lengua_de_la_edicion(book):
     return lengua_del_titulo(book.get('titulo'), candidata) or lengua_sin_sinopsis(book)
 
 
+def titulo_en_castellano(titulo, lengua):
+    """True si el título (sin paréntesis) tiene palabras vacías solo castellanas frente a `lengua` y ninguna solo de ella.
+    26/12/2026: Amazon da por inglesa «Microcosmos del movimiento. Una mirada funcional al desarrollo» y por catalana
+    «Madre de lunas y cunas»; «Russian painting» o «On és el Bru?» no cumplen esto y siguen a la ficha."""
+    palabras = set(PALABRAS.findall(re.sub(r'\([^)]*\)', ' ', titulo or '').casefold()))
+    otras = VACIAS.get(lengua, frozenset())
+    return bool(palabras & (set(VACIAS['es']) - set(otras))) and not palabras & (set(otras) - set(VACIAS['es']))
+
+
 def marca_lengua(book):
     """Una edición en otra lengua que la fuente dio por castellana: corrige `idioma` y la descripción base
     («Edición de X en castellano»). La carga la retira después (reading_quarantine.repair_retire_otra_lengua),
