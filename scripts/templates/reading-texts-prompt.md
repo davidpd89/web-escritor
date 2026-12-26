@@ -40,7 +40,7 @@ Además, "clasificacion" de cada libro (tu opinión, no copies "clasificacion_ac
 - "temas": de 2 a 4 asuntos concretos de la obra, de 1 a 4 palabras y en minúscula salvo nombres propios («duelo por un hijo», «Guerra Civil», «opositar a Hacienda»). Con ellos se juntan los libros parecidos: ni el género, ni nombres de personajes, ni «vida» o «aventuras».
 - "motivo": vacío si coincides con "clasificacion_actual"; si no, una frase con el dato que lo respalda.
 
-"saga_amazon", "traduccion", "otros_papeles" y "mas_vendidos_amazon" vienen comprobados: úsalos tal cual (de los más vendidos, di departamento y fecha, nunca «es un éxito»).
+"saga_amazon", "traduccion" y "otros_papeles" vienen comprobados: úsalos tal cual. No escribas peso, medidas ni puestos de ventas: eso ya está en la ficha técnica.
 
 Responde con un único bloque ```json y nada más, un elemento por libro:
 {"fichas": [{"id": "...", "clasificacion": {"genero": "...", "publico": "...", "temporadas": [], "tono": ["..."], "temas": ["...", "..."], "motivo": ""}, "bloques": [{"modulo": "...", "texto": "...", "evidencias": ["clave", "..."]}]}]}
