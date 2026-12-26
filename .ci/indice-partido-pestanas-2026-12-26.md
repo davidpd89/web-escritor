@@ -1,7 +1,7 @@
 # Pestañas del catálogo: índice partido en vista + resto (26/12/2026)
 
 Rama `perf/indice-catalogo-partido` (worktree `.worktrees/indice-partido`). Sigue a #3191 y a
-`.ci/pestanas-primer-toque-medida-2026-12-26.md`. PR con «NO FUSIONAR» (la revisa David): ver el enlace al final.
+`.ci/pestanas-primer-toque-medida-2026-12-26.md`. PR https://github.com/davidpd89/web-escritor/pull/3201, con «NO FUSIONAR» (la revisa David; sin auto-merge).
 
 ## 1. Medida de partida (web publicada + JS de main con #3191, que aún no estaba desplegado)
 
