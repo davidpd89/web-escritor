@@ -643,10 +643,23 @@ _PEGADO = re.compile(r"([A-ZÁÉÍÓÚÑÜ]{2,}[!?.:;,»”\"')]+)(?=[a-záéí�
 _ROTULO_PEGADO = re.compile(r"^(?:[A-ZÁÉÍÓÚÑÜ]{2,} ){2,}[A-ZÁÉÍÓÚÑÜ]{2,}[a-záéíóúñü][^.!?…]*[.!?…]+\s+(?=[A-ZÁÉÍÓÚÑÜ¿¡«])")
 
 
+# Rótulo pegado a la cita que abre el texto («FLORES DEL SILENCIO"Las palabras del sabio…», 26/12) y frase pegada al
+# cierre de esa cita («…su belleza".En nuestra persecución»). La comilla recta solo abre si las anteriores están cerradas.
+_CITA_PEGADA = re.compile(r'(?<=[A-ZÁÉÍÓÚÑÜ]{2})(["«“])(?=[A-ZÁÉÍÓÚÑÜ¿¡][a-záéíóúñü])')
+_TRAS_CITA = re.compile(r'(?<=["»”]\.)(?=[A-ZÁÉÍÓÚÑÜ¿¡])')
+
+
+def _abre_cita(m: re.Match) -> str:
+    cierra = m.group(1) == '"' and m.string.count('"', 0, m.start()) % 2
+    return m.group(1) + ' ' if cierra else ' ' + m.group(1)
+
+
 def _despegar(text: str) -> str:
     m = _ROTULO_PEGADO.match(text.replace(".000", "_000"))  # el punto de «3.000» no acaba la frase
     if m and len(text[m.end():].split()) >= 10:
         text = text[m.end():]
+    if (cita := _CITA_PEGADA.sub(_abre_cita, text)) != text:
+        text = _TRAS_CITA.sub(" ", cita)
     return _PEGADO.sub(r"\1 ", text)
 
 

@@ -108,6 +108,15 @@ class PublishedCatalogueTests(unittest.TestCase):
         sano = "La NASA y la ESA buscan vida. Una historia que recorre medio siglo de exploración del espacio y sus gentes."
         self.assertEqual(strip_shouting(sano), sano)
 
+    def test_label_glued_to_a_quote_is_stripped_with_it(self):
+        """26/12: «FLORES DEL SILENCIO"Las palabras del sabio…» tumbó los contratos del catálogo."""
+        out = strip_shouting('FLORES DEL SILENCIO"Las palabras del sabio son flores del silencio".En nuestra persecución '
+                             'de la felicidad los seres humanos nos embarcamos en las más extravagantes aventuras.')
+        self.assertTrue(out.startswith("En nuestra persecución"), out)
+        cierre = strip_shouting('"FLORES DEL SILENCIO"Las palabras del sabio son flores que ofrecen su perfume a quien '
+                                'pasa a su lado y se toma el tiempo de mirarlas.')
+        self.assertTrue(cierre.startswith("Las palabras del sabio"), cierre)
+
     def test_broken_caps_title_is_normalised_before_it_reaches_the_card(self):
         """Un título gritado salvo la inicial («dERMATOLOGÍA GENERAL BÁSICA») lo rechaza este contrato por su racha
         de 2+ mayúsculas; el normalizador de altas (tidy_title) debe verlo igual y arreglarlo, no solo los enteros
