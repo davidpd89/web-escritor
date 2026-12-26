@@ -241,6 +241,9 @@ def toca_main_verde(libro: dict | None, now: datetime, cabeza: str, main: str) -
     return True, f'main volvió a verde ({main[:12]}) y la PR de datos ({cabeza[:12]}) sigue roja: se reanuda ya'
 
 
+MAX_APLAZADAS_DIA = 2  # relanzamientos de día de una carga aplazada
+
+
 def toca_cadena(libro: dict | None, now: datetime, aceptados: int, guardadas: int = 0,
                 consulta_pendiente: bool = False) -> tuple[bool, str]:
     """Encadena si el lote trajo altas o si quedan ramas de datos guardadas (Fable R4-11, F8): una carga recuperada
@@ -249,7 +252,17 @@ def toca_cadena(libro: dict | None, now: datetime, aceptados: int, guardadas: in
     `consulta_pendiente`: el lote salió de datos guardados, no de las fuentes; la noche aún debe su consulta aunque
     no trajera altas (21/11: un punto de guardado ya publicado gastó el turno y entraron 0 libros)."""
     if de_dia(now):  # desde las 23:17 (21/12) la noche empieza antes de medianoche: las 23:30 también son de noche
-        return False, 'ya no es de noche'
+        # 26/12 (run 51978026376): 4.126 altas montadas y guardadas a las 21:38 se quedaban paradas hasta la noche porque
+        # no cupo la última vuelta. Lo aplazado ya está hecho: se publica en cuanto acaba esta carga, también de día.
+        intentos = de_hoy(libro, now)['intentos']
+        aplazadas = [i for i in intentos if i.get('resultado') == 'aplazado']
+        if not (guardadas > 0 and aplazadas and intentos[-1] is aplazadas[-1]):
+            return False, 'ya no es de noche'
+        if len(aplazadas) > MAX_APLAZADAS_DIA:
+            return False, f'{len(aplazadas)} cargas aplazadas hoy: no se insiste de día'
+        if resumen(libro, now)['pendientes']:
+            return False, 'ya hay otra carga despachada'
+        return True, 'carga aplazada con sus datos guardados: se publica ya, también de día'
     if aceptados <= 0 and guardadas <= 0 and not consulta_pendiente:
         return False, 'el lote no trajo libros nuevos ni quedan ramas guardadas'
     if resumen(libro, now)['pendientes']:

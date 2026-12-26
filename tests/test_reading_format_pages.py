@@ -18,6 +18,7 @@ spec.loader.exec_module(builder)
 
 AMAZON_TAG = re.compile(r'<a [^>]*href="https://www\.amazon\.es/[^"]*"[^>]*>')
 
+BUSQUEDA_GENERICA = re.compile(r'amazon\.es/s\?(?!k=97[89]\d{10}(?:&|"))')
 
 class FormatPagesTest(unittest.TestCase):
     @classmethod
@@ -84,7 +85,14 @@ class FormatPagesTest(unittest.TestCase):
                 self.assertIn('tag=davidporto-21', tag, tag[:160])
                 self.assertIn('rel="sponsored', tag, tag[:160])
                 self.assertIn('target="_blank"', tag)
-                self.assertNotIn('amazon.es/s?', tag)
+                # Buscar por el ISBN exacto vale: es la tapa de esta edición sin precio comprobado (format_box). Prohibirlo
+                # apartó un libro y aplazó 4.126 altas (26/12, carga 51978026376). La búsqueda genérica sigue prohibida.
+                self.assertNotRegex(tag, BUSQUEDA_GENERICA)
+
+    def test_solo_se_admite_buscar_por_el_isbn_exacto(self):
+        self.assertNotRegex('href="https://www.amazon.es/s?k=9781919155074&amp;tag=davidporto-21"', BUSQUEDA_GENERICA)
+        for mala in ('s?k=novela+negra&amp;tag=x', 's?i=stripbooks&amp;rh=n', 's?k=978191915507&amp;tag=x', 's?k=9781919155074+kindle'):
+            self.assertRegex(f'href="https://www.amazon.es/{mala}"', BUSQUEDA_GENERICA)
 
     def test_intro_offers_trial_first_then_direct_purchase(self):
         kindle = re.search(r'<div class="catalogue-format-intro" data-format-intro="ebook">(.*?)</div>', self.pages['ebook'], re.S)[1]
