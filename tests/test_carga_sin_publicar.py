@@ -361,8 +361,42 @@ class HuecoNovedades(unittest.TestCase):
         self.assertFalse(bien)
         self.assertIn('2026-12-31: 28 en Amazon, 3 en la web', texto)
         self.assertIn('9788400000006 (en cuarentena: título vacío)', texto)
-        with tempfile.TemporaryDirectory() as vacio:
+        with tempfile.TemporaryDirectory() as vacio, \
+                mock.patch.object(pulso, 'REPO_GIT', Path(vacio)), \
+                mock.patch.object(pulso, 'LISTADOS_ESTADO', Path(vacio) / 'no-esta.json'):
             self.assertIsNone(pulso.chequear_hueco({'hueco_novedades': True}, T, vacio)[0])
+
+    def test_la_copia_de_la_tarea_sin_catalogo_lee_origin_main_y_los_listados_del_lector(self):
+        # 26/12: la tarea web-escritor-pulso corre en %LOCALAPPDATA% sin catálogo ni .local y el hueco dio «??» en
+        # 41 de 41 pasadas. Debe leer el catálogo de origin/main sin checkout y los listados del estado del lector.
+        import subprocess
+        listados, libros = self.datos()
+        libros[0]['sinopsis'] = 'x' * 1000  # lo que no usa el hueco no se guarda en memoria
+        with tempfile.TemporaryDirectory() as base:
+            repo, copia, estado = Path(base) / 'repo', Path(base) / 'copia', Path(base) / 'estado'
+            for d in (repo / 'data/reading-catalogue/libros', copia, estado):
+                d.mkdir(parents=True)
+            mitad = len(libros) // 2
+            (repo / 'data/reading-catalogue/libros/00.json').write_text(json.dumps(libros[:mitad]), encoding='utf-8')
+            (repo / 'data/reading-catalogue/libros/01.json').write_text(json.dumps(libros[mitad:]), encoding='utf-8')
+            (repo / 'data/reading-quarantine.json').write_text(json.dumps(
+                {'libros': [{'isbn': '9788400000006', 'causa': 'título vacío'}]}), encoding='utf-8')
+            (estado / 'amazon-listados.json').write_text(json.dumps(listados), encoding='utf-8')
+            git = ['git', '-C', str(repo), '-c', 'user.email=t@example.invalid', '-c', 'user.name=t']
+            for orden in (['init', '-q'], ['add', '-A'], ['commit', '-q', '-m', 'c'],
+                          ['update-ref', pulso.REF_GIT, 'HEAD']):
+                subprocess.run([*git, *orden], check=True, capture_output=True)
+            with mock.patch.object(pulso, 'REPO_GIT', repo), \
+                    mock.patch.object(pulso, 'LISTADOS_ESTADO', estado / 'amazon-listados.json'):
+                leidos, apartados = pulso._datos_hueco(copia)
+                bien, texto = pulso.chequear_hueco({'hueco_novedades': True}, T, copia)
+        self.assertEqual(len(leidos), len(libros))
+        self.assertEqual({k for l in leidos for k in l}, {'isbn13', 'estado'})
+        self.assertIsNone(apartados['data/reading-vetados.json'])
+        self.assertFalse(bien)
+        self.assertIn('2026-12-31: 28 en Amazon, 3 en la web', texto)
+        self.assertIn('9788400000006 (en cuarentena: título vacío)', texto)
+        self.assertIn('9788400000003 (en el catálogo como borrador)', texto)
 
 
 if __name__ == '__main__':

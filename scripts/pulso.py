@@ -56,7 +56,7 @@ config/pulso.json del repo: la ruta no viene de argumentos, porque de ella salen
 """
 from __future__ import annotations
 
-import argparse, datetime as dt, glob, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
+import argparse, datetime as dt, glob, itertools, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -895,17 +895,94 @@ def _leer_json(ruta, defecto):
         return defecto
 
 
+CATALOGO_LIBROS = 'data/reading-catalogue/libros'
+APARTADOS = ('data/reading-vetados.json', 'data/reading-quarantine.json')
+# 26/12: la tarea web-escritor-pulso corre una copia de los scripts en %LOCALAPPDATA%\web-escritor-pulso, sin catálogo ni
+# .local. «hueco novedades» dio «??» en todas sus pasadas desde que existe (41 de 41) y no va en --actions: no lo miraba
+# nadie. Sin catálogo junto al script se lee de origin/main de este repo (lo actualiza el fetch de la propia tarea) y los
+# listados de donde los guarda el lector de Amazon (scripts/install-amazon-edge-task.ps1).
+REPO_GIT = Path(os.environ.get('PULSO_REPO_GIT') or r'C:\GIT\web-escritor')
+REF_GIT = 'refs/remotes/origin/main'
+LISTADOS_ESTADO = Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'amazon-listados-estado/amazon-listados.json'
+
+
+def _leer_git(repo, ref, rutas):
+    """(ruta, bytes|None) de cada fichero de `ref`, sin checkout y de uno en uno (un solo `git cat-file --batch`)."""
+    p = subprocess.Popen(['git', '-C', str(repo), 'cat-file', '--batch'], stdin=subprocess.PIPE,
+                         stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    try:
+        for ruta in rutas:
+            p.stdin.write(f'{ref}:{ruta}\n'.encode('utf-8'))
+            p.stdin.flush()
+            cabecera = p.stdout.readline().split()
+            if len(cabecera) != 3:  # «<nombre> missing»
+                yield ruta, None
+                continue
+            datos = p.stdout.read(int(cabecera[2]))
+            p.stdout.read(1)
+            yield ruta, datos
+    finally:
+        p.stdin.close()
+        p.stdout.close()
+        p.wait(timeout=60)
+
+
+def _trozos_git(repo, ref=REF_GIT):
+    """Rutas de los trozos del catálogo en `ref`; [] si el repo o la referencia no están."""
+    try:
+        r = subprocess.run(['git', '-C', str(repo), 'ls-tree', '-z', '--name-only', f'{ref}:{CATALOGO_LIBROS}'],
+                           capture_output=True, timeout=120)
+    except (OSError, subprocess.SubprocessError):
+        return []
+    nombres = r.stdout.decode('utf-8', 'surrogateescape').split('\0') if r.returncode == 0 else []
+    return [f'{CATALOGO_LIBROS}/{n}' for n in sorted(nombres) if n.endswith('.json')]
+
+
+def _datos_hueco(raiz, repo=None):
+    """(libros, {ruta: json} de APARTADOS) del checkout o, si no lo tiene, de origin/main de `repo`.
+
+    De cada libro solo se guardan isbn13 y estado, trozo a trozo: los 64 trozos son 126 MB de JSON; enteros daban 294 MB
+    de pico y así 78 MB (medido el 26/12 con 31.240 libros), cada hora. (None, {}) si no hay catálogo en ninguno."""
+    def lectura(texto):
+        try:
+            return json.loads(texto)
+        except (TypeError, ValueError):
+            return None
+    carpeta = raiz / CATALOGO_LIBROS
+    if carpeta.is_dir():
+        apartados_locales = [(rel, (raiz / rel).read_bytes() if (raiz / rel).is_file() else None) for rel in APARTADOS]
+        fuentes = itertools.chain(apartados_locales, ((f'{CATALOGO_LIBROS}/{p.name}', p.read_bytes())
+                                                      for p in sorted(carpeta.glob('*.json'))))
+    else:
+        trozos = _trozos_git(Path(repo or REPO_GIT))
+        if not trozos:
+            return None, {}
+        fuentes = _leer_git(Path(repo or REPO_GIT), REF_GIT, [*APARTADOS, *trozos])
+    libros, apartados = [], {}
+    for rel, texto in fuentes:
+        filas = lectura(texto)
+        if rel in APARTADOS:
+            apartados[rel] = filas
+            continue
+        libros.extend({'isbn13': l.get('isbn13'), 'estado': l.get('estado')}
+                      for l in filas or [] if isinstance(l, dict))
+    return libros, apartados
+
+
 def chequear_hueco(c, t, raiz=None):
     """Hueco de novedades: compara por fecha los libros de la web de los próximos `dias` (14) con los españoles de
     amazon-listados.json (el listado del lector de Amazon). Lista los ISBN que faltan con su motivo."""
     raiz = Path(raiz or os.environ.get('AUTOREPAIR_REPO') or ROOT)
-    carpeta = raiz / 'data/reading-catalogue/libros'
     listados = _leer_json(raiz / c.get('listados', '.local/amazon-listados/amazon-listados.json'), None)
-    if not carpeta.is_dir() or not isinstance(listados, dict):
-        return None, 'sin catálogo o sin amazon-listados.json en este checkout'
-    libros = [l for trozo in sorted(carpeta.glob('*.json')) for l in _leer_json(trozo, [])]
-    apartados = {str(i): 'vetado' for i in _leer_json(raiz / 'data/reading-vetados.json', {}).get('isbn13') or []}
-    for fila in _leer_json(raiz / 'data/reading-quarantine.json', {}).get('libros') or []:
+    if not isinstance(listados, dict):
+        listados = _leer_json(LISTADOS_ESTADO, None)
+    if not isinstance(listados, dict):
+        return None, f'sin amazon-listados.json (ni en este checkout ni en {LISTADOS_ESTADO})'
+    libros, extra = _datos_hueco(raiz, c.get('repo_git'))
+    if libros is None:
+        return None, f'sin catálogo (ni en este checkout ni en {REF_GIT} de {c.get("repo_git") or REPO_GIT})'
+    apartados = {str(i): 'vetado' for i in (extra.get(APARTADOS[0]) or {}).get('isbn13') or []}
+    for fila in (extra.get(APARTADOS[1]) or {}).get('libros') or []:
         if isinstance(fila, dict) and fila.get('isbn'):
             apartados[str(fila['isbn'])] = f"en cuarentena: {str(fila.get('causa') or '')[:80]}"
     hoy = t.astimezone(ZoneInfo('Europe/Madrid')).date().isoformat()
