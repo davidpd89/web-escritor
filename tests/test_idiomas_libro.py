@@ -36,6 +36,14 @@ class Banderas(unittest.TestCase):
         self.assertIn('href="https://www.amazon.es/dp/B000000001?tag=prueba-21"', html)
         self.assertEqual(idiomas_libro.en_ficha(libro('en'), ''), '')
 
+    def test_en_la_ficha_van_detras_del_boton_de_compra(self):
+        """26/12: once idiomas entre los formatos y el botón lo sacaban de la primera pantalla del móvil."""
+        codigo = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+        caja = codigo[codigo.index('def format_box('):codigo.index('def languages_box(')]
+        self.assertNotIn('idiomas_libro.en_ficha', caja)
+        compra = next(l for l in codigo.splitlines() if l.strip().startswith('buy=format_box('))
+        self.assertLess(compra.index('catalogue-buy-link'), compra.index('languages_box(b)'))
+
     def test_toda_lengua_que_acepta_el_lector_tiene_nombre(self):
         self.assertEqual(set(campos_ficha_amazon.LENGUAS.values()) - {'es'} - set(idiomas_libro.IDIOMAS), set())
 
