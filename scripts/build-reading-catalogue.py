@@ -5928,9 +5928,19 @@ def author_role(text):
     return role if role and len(role) <= 60 and role.lower().startswith(_ROLE_STEMS) else ''
 
 
+_SNIPPET_NUMBER = re.compile(r':\s*\d{1,3}$')
+_SNIPPET_BILINGUAL = re.compile(r'(.{3,}?\w[^/]*?) / \S.{2,}$')
+
+
 def _short_title(t, limit=40):
     """Título para un snippet: sin «(ed. actualizada)» y, si es largo, hasta el subtítulo."""
     t = ' '.join(re.sub(r'\((?:ed\.|edición|edicion)[^)]*\)', '', t).split())
+    # 26/12: 447 de 2.942 autores enseñaban en Google «El tigre y el lobo: 119» (número de colección de Amazon) y 116,
+    # «El niño que fuimos / The Child We Were» (el título repetido en inglés por las ediciones de EE. UU.).
+    if (m := _SNIPPET_NUMBER.search(t)) and sum(c.isalpha() for c in t[:m.start()]) >= 2:
+        t = t[:m.start()]
+    if (m := _SNIPPET_BILINGUAL.match(t)):
+        t = m.group(1)
     if len(t) > limit:
         for sep in (':', '. ', ' (', ' - ', ' / '):
             if sep in t and 3 <= t.index(sep) <= limit:
