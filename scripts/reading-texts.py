@@ -483,7 +483,8 @@ gran grandes sido estos estas aquel ellos ellas nuestra nuestro vuestro donde qu
 def content_words(b):
     """Palabras propias de título y comienzo de sinopsis, plegadas: con qué se mide de qué va un libro."""
     text = fold(f"{b.get('titulo') or ''} {source_text(b)[:600]}")
-    return frozenset(w for w in CONTENT_WORD.findall(text) if w not in CONTENT_STOP)
+    # intern: una copia de cada palabra y no una por libro (~100 MB por carril).
+    return frozenset(sys.intern(w) for w in CONTENT_WORD.findall(text) if w not in CONTENT_STOP)
 
 
 def affine_index(data):
@@ -722,10 +723,22 @@ CODIGO_AL_ARRANCAR = [(ROOT / rel).read_bytes() if (ROOT / rel).exists() else re
 _HUELLA = {}
 
 
+def huella_catalogo(data):
+    """Hash del catálogo por trozos. El JSON entero en una sola cadena pedía 740 MB de golpe a cada carril (26/12): con
+    tres a la vez el equipo se quedaba en 0,4 GB libres y nadie más podía trabajar."""
+    sha = hashlib.sha256()
+    for clave in sorted(data):
+        valor = data[clave]
+        sha.update(f'{clave}={type(valor).__name__}'.encode())
+        for x in valor if isinstance(valor, list) else (valor,):
+            sha.update(json.dumps(x, ensure_ascii=False, sort_keys=True).encode() + b'|')
+    return sha
+
+
 def pending_key(data):
     """Huella del catálogo y del código que lo convierte en payloads: cambia con la carga o con un despliegue."""
     if _HUELLA.get('data') is not data:  # un catálogo nuevo es otro objeto; recorrer sus 50 MB costaba 5 s por lote
-        _HUELLA.update(data=data, sha=hashlib.sha256(json.dumps(data, ensure_ascii=False, sort_keys=True).encode()))
+        _HUELLA.update(data=data, sha=huella_catalogo(data))
     digest = _HUELLA['sha'].copy()
     for codigo in CODIGO_AL_ARRANCAR:
         digest.update(codigo)
@@ -2215,6 +2228,17 @@ def refreshed_catalogue(data, seen):
     return aligerar(fresh), key
 
 
+def catalogo_inicial(de_main):
+    """(catálogo, id) para empezar. Con `de_main`, directamente el de origin/main: leer primero el del árbol y tirarlo al
+    primer refresco cargaba dos catálogos a la vez en cada arranque."""
+    if de_main:
+        try:
+            return refreshed_catalogue(None, None)
+        except (OSError, subprocess.SubprocessError, ValueError) as exc:
+            print(f'Catálogo de main sin leer, uso el del árbol: {exc}', flush=True)
+    return cargar_catalogo(ROOT / 'data/reading-catalogue.json'), None
+
+
 def git_add(paths, cwd=ROOT):
     """Prepara las rutas con `git_estado.preparar`: por stdin (límite de línea de Windows) y sin fallar por un borrado
     que ya está en el índice (#1318)."""
@@ -2798,8 +2822,6 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     state = read_json(state_path, None)
     if state is None:
         state = read_json(STATE, {})
-    data = cargar_catalogo(ROOT / 'data/reading-catalogue.json')
-    catalogue.index_categories(data)
     deadline = time.time() + args.hours * 3600
     since_publish = owed = 0
     publishing, last, retry_at = None, '', 0
@@ -2842,7 +2864,8 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     WORN['origen'] = None if provider == 'enrutador' else origen
     dueno = f"{getattr(args, 'origen_lote', origen)}:{getattr(args, 'worker_id', None) or os.getpid()}"
     lote = Lotes(args, out, state, state_path, origen, dueno, deadline)
-    lote.data = data
+    # El catálogo es solo de `lote`: con otra referencia aquí, el del arranque seguía en memoria toda la vida del proceso.
+    lote.data, lote.seen = catalogo_inicial(getattr(args, 'refresh_data', False))
     lote.adelantar = WORN['en_fondo'] = provider in ('chatgpt', 'meta', 'gemini-web', 'copilot-web') and getattr(args, 'refresh_data', False)
     args.siguiente = None if getattr(args, 'respaldo_proveedores', False) else lote.siguiente
     while time.time() < deadline and lote.done < args.max_books:
