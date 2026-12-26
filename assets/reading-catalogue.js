@@ -174,7 +174,7 @@ const readingOffers = (() => {
   const api = { checked: null, pending: true };
   // El día de Madrid, una vez por minuto: formatearlo en cada llamada (una por descuento de cada tarjeta) era ~0,6 s de
   // CPU al hidratar con CPU 4x (26/12).
-  let dayMinute = -1, dayMs = NaN;
+  let dayMinute = -1, dayMs = Number.NaN;
   const madridDay = () => { const minute = Math.floor(Date.now() / 60000); if (minute !== dayMinute) { dayMinute = minute; dayMs = Date.parse(madrid.format(new Date())); } return dayMs; };
   api.current = own => { const d = own || api.checked; return /^\d{4}-\d{2}-\d{2}$/.test(d || '') && (madridDay() - Date.parse(d)) / 864e5 <= MAX_DAYS; };
   api.prune = (scope = document) => { for (const badge of scope.querySelectorAll('.catalogue-format__off')) badge.classList.toggle('is-current', api.current(badge.dataset.offerChecked)); };
@@ -1627,7 +1627,7 @@ const readingOffers = (() => {
     // La lista de antes se queda, atenuada, hasta que lo primero de la nueva está listo: sin huecos en blanco entre medias.
     if (grid && lead.length) {
       setBusy('tarjetas', true);
-      Promise.race([Promise.allSettled(lead), new Promise(done => setTimeout(done, LEAD_WAIT))]).then(() => { if (paint === paintJob) { swap(); setBusy('tarjetas', false); } });
+      Promise.race([Promise.allSettled(lead), new Promise(done => setTimeout(done, LEAD_WAIT))]).then(() => { if (paint === paintJob) { swap(); setBusy('tarjetas', false); } }).catch(() => setBusy('tarjetas', false));
     } else { swap(); setBusy('tarjetas', false); }
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
     const mode = form && formatRoutes[''] ? formatMode(v) : '';
