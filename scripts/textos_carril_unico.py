@@ -10,7 +10,7 @@ los anteriores, y cada INTERCALAR lotes una ficha de autor o de editorial. Cómo
 
 - 0 o 124 (acabó su hora): otro turno.
 - 76 (sin cupo o sin sesión): esa IA descansa PAUSA_CUPO_S, o lo que diga su control de pausa. Las demás siguen.
-- 77 (contesta y no se guarda nada), 125 (colgada) u otro error: descansa PAUSA_FALLO_S, el doble cada vez que se repite.
+- 77 (contesta y no se guarda nada), 125 (colgada) u otro error: descansa PAUSA_PRIMER_FALLO_S; si se repite, PAUSA_FALLO_S y el doble cada vez.
 
 Entre los turnos de ChatGPT, cada RESENAS_CADA_S, un lote de reseñas de lectores (scripts/resenas_lectores.py): lee opiniones y
 las escribe con ChatGPT, abre y cierra su propio Edge y se publica una vez al día.
@@ -44,6 +44,7 @@ SERVICIO = Path(r'C:\GIT\web-escritor\.worktrees\gemini-verificacion-1213\.local
 TURNO_H = 1.0
 INTERCALAR = 2  # 25/12: los libros ya tienen ficha (solo se renuevan) y a unos 1.700 autores les falta; con 4 salían 2 o 3 por hora
 PAUSA_CUPO_S = 60 * 60
+PAUSA_PRIMER_FALLO_S = 2 * 60  # 26/12: un Edge caído o un choque de ficheros se arregla solo en el turno siguiente, que reabre el Edge
 PAUSA_FALLO_S = 20 * 60
 PAUSA_MAX_S = 4 * 3600
 # 25/12: a las 14 h había 838 libros recientes escritos y sin publicar, esperando a las 21 h.
@@ -118,7 +119,7 @@ def anotar(ia, codigo, pausas, ahora, resto=0):
     if codigo == SIN_CUPO:
         espera = max(PAUSA_CUPO_S, resto)
     else:
-        espera = min(PAUSA_FALLO_S * 2 ** (veces - 1), PAUSA_MAX_S)
+        espera = PAUSA_PRIMER_FALLO_S if veces == 1 else min(PAUSA_FALLO_S * 2 ** (veces - 2), PAUSA_MAX_S)
     pausas[ia.nombre] = {'hasta': ahora + espera, 'veces': veces, 'codigo': codigo}
     return espera
 

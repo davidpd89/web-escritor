@@ -6,10 +6,12 @@ import json
 import os
 import re
 import subprocess
+import sys
 import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
 spec = importlib.util.spec_from_file_location('publication', ROOT / 'scripts/publish-radar-refresh.py')
 if spec is None or spec.loader is None:
     raise ImportError('no se puede cargar scripts/publish-radar-refresh.py')
@@ -117,7 +119,7 @@ def node_modules_satisfies_lock(modules, lock):
     except (OSError, ValueError):
         return False
     for name, meta in declared.items():
-        if not name or 'version' not in meta or meta.get('optional'):
+        if not name or 'version' not in meta or meta.get('optional') or meta.get('extraneous'):  # npm ci no instala los sobrantes
             continue
         if installed.get(name, {}).get('version') != meta['version']:
             return False
@@ -127,32 +129,41 @@ def node_modules_satisfies_lock(modules, lock):
     return True
 
 
-def ensure_node_modules(checkout):
-    """Instala (npm ci) las dependencias del checkout principal si su node_modules no satisface su lockfile.
+def shared_node_modules(tree, checkout):
+    """La instalación compartida de la versión del lockfile de `tree` (scripts/worktrees.py); nunca se reinstala encima.
 
-    Antes bastaba con que la carpeta node_modules existiera para enlazarla; si estaba vacía o desfasada del
-    lockfile, Pagefind caía con «npx canceled due to missing packages ... pagefind@1.6.0» y paraba la
-    publicación (07/11, 08/11, 13/11). Instalar exactamente el lockfile deja el enlace utilizable.
+    26/12/2026: se instalaba con `npm ci` en el checkout principal, cuyo lockfile viejo declaraba paquetes sobrantes y
+    nunca «cuadraba»: cada publicación borraba node_modules, a veces con otra publicación usándolo (textos y Amazon,
+    08:00 y 08:07), y dejaba la versión vieja (452 paquetes de los 520 de main).
     """
-    lock = checkout / 'package-lock.json'
-    modules = checkout / 'node_modules'
-    if not lock.exists() or node_modules_satisfies_lock(modules, lock):
-        return
-    print(f'Instalando node_modules del checkout principal (npm ci) en {checkout}…', flush=True)
-    subprocess.run('npm ci --no-audit --no-fund', cwd=checkout, shell=True, check=True)
+    import worktrees
+    store = checkout / worktrees.ALMACEN_NODE / worktrees.huella_node(tree)
+    modules = store / 'node_modules'
+    if modules.is_dir() and not node_modules_satisfies_lock(modules, tree / 'package-lock.json'):
+        try:
+            store.rename(store.with_name(f'{store.name}.rota-{os.getpid()}'))
+        except OSError as exc:  # en uso por otro proceso: no se le quita
+            print(f'Dependencias compartidas incompletas y en uso ({store.name}): {exc}', flush=True)
+    return modules if modules.is_dir() else worktrees.instalar_almacen(Path(tree), store)
 
 
 def link_node_modules(tree):
-    """Enlaza tree/node_modules al node_modules del checkout principal del repositorio (no lo copia)."""
+    """Enlaza tree/node_modules a la instalación compartida de su lockfile (no la copia); sin lockfile, a la del principal."""
+    tree = Path(tree)
     common = subprocess.check_output(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'],
                                      cwd=tree, text=True).strip()
-    checkout = Path(common).parent
-    ensure_node_modules(checkout)
-    source, link = checkout / 'node_modules', Path(tree) / 'node_modules'
-    if link.exists() or not source.is_dir():
+    checkout, link = Path(common).parent, tree / 'node_modules'
+    source = shared_node_modules(tree, checkout) if (tree / 'package-lock.json').is_file() else checkout / 'node_modules'
+    if not source.is_dir():
         return
-    if os.path.lexists(link):  # enlace roto
-        if os.name == 'nt':
+    if os.path.lexists(link):
+        try:
+            os.readlink(link)
+        except OSError:  # carpeta de verdad, no un enlace: no se toca
+            return
+        if link.exists() and os.path.samefile(link, source):
+            return
+        if os.name == 'nt':  # quita solo el enlace, nunca su destino
             os.rmdir(link)
         else:
             link.unlink()
