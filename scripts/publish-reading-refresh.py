@@ -25,7 +25,7 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
          # normalize-reading-authors.RETIREMENTS: fichas de autor retiradas al unificar grafías (run 50567045622, 20/12).
          'data/reading-author-retirements.json',
          'data/content-registry.json', 'recomendaciones/index.html', 'recomendaciones/autores/index.html',
-         'recomendaciones/editoriales/index.html', 'recomendaciones/novedades-de-la-semana/index.html', 'recomendaciones/kindle/index.html', 'recomendaciones/audiolibros/index.html','recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-catalogo-vista.json', 'recomendaciones/indice-catalogo-resto.json', 'recomendaciones/indice-textos.json', 'recomendaciones/bot-books.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
+         'recomendaciones/editoriales/index.html', 'recomendaciones/novedades-de-la-semana/index.html', 'recomendaciones/kindle/index.html', 'recomendaciones/audiolibros/index.html','recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-catalogo-vista.json', 'recomendaciones/indice-catalogo-resto.json', 'recomendaciones/indice-textos.json', 'recomendaciones/indice-autores.json', 'recomendaciones/indice-autores-textos.json', 'recomendaciones/indice-editoriales.json', 'recomendaciones/indice-editoriales-textos.json', 'recomendaciones/bot-books.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
          'sitemap.xml', 'editoriales-sitemap.xml', 'editoriales/index.html', 'editoriales/editoriales-data.json', 'metodologia-editorial/index.html',
          # Cifras de la web (nº de libros, autores…): build-human-site-stats.py las deriva del catálogo y las inyecta
          # en autor.html; cualquier PR que cambie el catálogo cambia estas cifras al regenerarse (#1980).
@@ -39,7 +39,7 @@ def allowed_path(path):
         r'recomendaciones/(?:autores/|editoriales/|(?:autores|editoriales)/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
         r'recomendaciones/categorias/(?:[a-z0-9-]+/){0,2}index\.html|'
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'
-        r'recomendaciones/tarjetas/[0-9]+\.json|'
+        r'recomendaciones/tarjetas/(?:(?:autores|editoriales)-)?[0-9]+\.json|'  # las de autores y sellos, por orden del índice
         r'recomendaciones/bot-books/[0-9]{2}\.json|'  # trozos del índice de bots (scripts/build-bot-index.py)
         r'editoriales/[a-z0-9-]+/index\.html|'
         r'assets/reading-covers/isbn-97[89][0-9]{10}(?:-(?:ebook|audiolibro))?(?:-v[0-9a-f]{8})?(?:-320)?\.webp|'  # formato (format_cover_path) y -vHASH (fresh_name)

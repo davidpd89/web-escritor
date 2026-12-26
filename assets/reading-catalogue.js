@@ -231,6 +231,11 @@ const readingOffers = (() => {
   // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
   // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
   const formatPage = /^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') ? root.dataset.catalogueFormatPage : '';
+  // Índices de autores y sellos (26/12): sus datos llegan en indice-<hub>.json (build-reading-catalogue.py, hub_index_files)
+  // y no en las 80 páginas del índice; si el JSON falla, se leen las páginas como antes.
+  const HUB = /^(autores|editoriales)$/.test(root.dataset.catalogueHub || '') ? root.dataset.catalogueHub : '';
+  const hubFetch = part => fetch(`/recomendaciones/indice-${HUB}${part}.json?v=${encodeURIComponent(root.dataset.catalogueVersion || '')}`, { signal: AbortSignal.timeout(30000) })
+    .then(response => { if (!response.ok) throw new Error('Hub index unavailable'); return response.json(); });
   const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || (formatPage && root.dataset.cataloguePageCount) || '', 10);
   const continuation = pageCount > 1 || (formatPage && pageCount > 0)
     ? Array.from({length: formatPage ? pageCount : pageCount - 1}, (_, i) => ({href: formatPage && !i ? BASE : `${BASE.slice(0, -1)}/pagina/${i + (formatPage ? 1 : 2)}/`}))
@@ -363,9 +368,8 @@ const readingOffers = (() => {
   // primer filtro. Se piden tras el primer resultado, al entrar en el buscador o si el enlace ya trae texto.
   let textsMissing = false, textsJob = null;
   const readTexts = () => textsJob || (textsJob = (async () => {
-    const response = await fetchIndex('/recomendaciones/indice-textos.json').catch(() => fetchIndex('/recomendaciones/indice-textos.json'));
-    const data = decodeIndex(await response.json());
-    if (!data || !Array.isArray(data.rows) || !data.cols.every(col => ['title', 'author', 'publisher'].includes(col))) throw new Error('Invalid catalogue texts');
+    const data = decodeIndex(HUB ? await hubFetch('-textos').catch(() => hubFetch('-textos')) : await (await fetchIndex('/recomendaciones/indice-textos.json').catch(() => fetchIndex('/recomendaciones/indice-textos.json'))).json());
+    if (!data || !Array.isArray(data.rows) || !data.cols.every(col => (HUB ? ['search'] : ['title', 'author', 'publisher']).includes(col))) throw new Error('Invalid catalogue texts');
     if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
     return data;
   })().catch(error => { textsJob = null; throw error; }));
@@ -374,7 +378,8 @@ const readingOffers = (() => {
     const {cols, rows} = await readTexts();
     await inSlices(fullCards, card => {
       if (card.row < 0) return;
-      cols.forEach((col, i) => { const text = rows[card.row][i]; if (text === '') return; card.dataset[col] = String(text); if (card.el) card.el.setAttribute('data-' + col, text); });
+      // En autores y sellos el fichero trae lo que `data-search` lleva tras el nombre.
+      cols.forEach((col, i) => { const raw = rows[card.row][i]; if (raw === '') return; const text = col === 'search' ? card.dataset.title + ' ' + raw : String(raw); card.dataset[col] = text; if (card.el) card.el.setAttribute('data-' + col, text); });
       card.search = card.compact = card.fieldWords = undefined;
     });
     textsMissing = false;
@@ -419,7 +424,7 @@ const readingOffers = (() => {
     const el = document.createElement('li');
     if (card.attrs) for (const [name, value] of card.attrs) el.setAttribute(name, value);
     else {
-      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); el.setAttribute('data-card', 'libro');
+      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); if (!HUB) el.setAttribute('data-card', 'libro');
       for (const key in card.dataset) el.setAttribute('data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()), card.dataset[key]);
     }
     return card.el = el;
@@ -456,6 +461,8 @@ const readingOffers = (() => {
   let shardOf = null;
   const shards = () => {
     const size = Number(root.dataset.catalogueTarjetas);
+    // Autores y sellos: ficheros de `size` tarjetas seguidas, en el orden del índice.
+    if (root.dataset.catalogueHub && !shardOf && fullCards && size > 0) { shardOf = new Map(); for (const card of fullCards) if (card.row >= 0) shardOf.set(card, Math.floor(card.row / size)); }
     if (shardOf || restCols || !fullCards || !(size > 0) || !routeData) return shardOf;
     const groups = new Map(); let next = 0; shardOf = new Map();
     for (const card of fullCards) {
@@ -470,7 +477,7 @@ const readingOffers = (() => {
   const shardHtml = (id, priority) => {
     let job = shardCache.get(id);
     if (!job) {
-      job = fetch('/recomendaciones/tarjetas/' + id + '.json?v=' + encodeURIComponent(root.dataset.catalogueVersion), { priority, signal: AbortSignal.timeout(20000) })
+      job = fetch('/recomendaciones/tarjetas/' + (HUB ? HUB + '-' : '') + id + '.json?v=' + encodeURIComponent(root.dataset.catalogueVersion), { priority, signal: AbortSignal.timeout(20000) })
         .then(r => { if (!r.ok) throw new Error('Cards unavailable'); return r.json(); })
         .then(data => { if (data?.version !== root.dataset.catalogueVersion) throw new Error('Catalogue changed'); return new Map(Object.entries(data.tarjetas)); });
       job.catch(() => shardCache.delete(id));
@@ -510,7 +517,19 @@ const readingOffers = (() => {
         parts = ahead ? ahead.parts : await cardsFromIndex(data, formatPage ? 0 : data.page_size);
         textsMissing = !data.cols.includes('title');
         restCols = ahead?.joined ? null : data.rest || null;
-      } else {
+      }
+      if (!data && HUB) {
+        // Con texto buscado los textos se piden a la vez que el índice.
+        if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) readTexts().catch(() => {});
+        try {
+          const hub = decodeIndex(await hubFetch(''));
+          if (hub?.schema_version !== 1 || !Array.isArray(hub.rows) || hub.version !== root.dataset.catalogueVersion || hub.rows.length !== Number(root.dataset.catalogueTotal) || cards.length !== Math.min(hub.page_size, hub.rows.length) || !hub.cols.includes('book-id') || !hub.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid hub index');
+          await yieldTask();
+          parts = await cardsFromIndex(hub, hub.page_size);
+          textsMissing = true;
+        } catch { parts = null; }
+      }
+      if (!data && !parts) {
         const pages = await Promise.all(continuation.map(link => readPage(link)));
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
         if (other && stale(other.version)) return false;
@@ -2049,7 +2068,7 @@ const readingOffers = (() => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
-        if (event.type !== 'hashchange' && event.target.closest('[data-filter="q"]') && root.dataset.catalogueIndex) readTexts().catch(() => {});
+        if (event.type !== 'hashchange' && event.target.closest('[data-filter="q"]') && (root.dataset.catalogueIndex || HUB)) readTexts().catch(() => {});
 
         if (event.target.closest?.('[data-catalogue-jump]')) return;
         // El aviso de carga cambia el recuento y desplaza la fila de pestañas entre pointerdown y click:
@@ -2200,7 +2219,9 @@ const readingOffers = (() => {
   ready = true; markReady();
   // Con el primer resultado ya pintado se traen los textos: al ir a buscar suelen estar. Con ahorro de datos, solo si se busca.
   // El resto del índice (si falta) va antes: lo esperan los recuentos del panel.
-  if (textsMissing && !navigator.connection?.saveData) paintDone.then(() => setTimeout(() => addRest().catch(() => {}).then(() => addTexts()).catch(() => {}), 300)).catch(() => {});
+  // En autores y sellos, solo al ir a buscar: quien cambia de pestaña no los necesita.
+  if (textsMissing && HUB) root.querySelector('[data-filter="q"]')?.addEventListener('focus', () => readTexts().catch(() => {}), {once: true});
+  else if (textsMissing && !navigator.connection?.saveData) paintDone.then(() => setTimeout(() => addRest().catch(() => {}).then(() => addTexts()).catch(() => {}), 300)).catch(() => {});
 })();
 
 // Compartir ficha: hoja nativa del móvil o, sin ella, copia el enlace (delegado).

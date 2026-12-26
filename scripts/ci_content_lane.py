@@ -106,6 +106,7 @@ CONTENT_GLOBS = (
     'recomendaciones/ofertas.json',
     'recomendaciones/ofertas-estado.json',
     'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-catalogo-vista.json', 'recomendaciones/indice-catalogo-resto.json', 'recomendaciones/indice-textos.json',
+    'recomendaciones/indice-autores.json', 'recomendaciones/indice-autores-textos.json', 'recomendaciones/indice-editoriales.json', 'recomendaciones/indice-editoriales-textos.json',
     'recomendaciones/bot-books.json',
     'recomendaciones/bot-books/*.json',
     'editoriales/*/index.html',

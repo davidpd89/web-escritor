@@ -4229,7 +4229,7 @@ def encode_catalogue_index(rows, version, cols=CATALOGUE_INDEX_COLS):
     columns, dicts = {}, {}
     for c, col in enumerate(cols):
         values = [row[c] for row in rows]
-        if col == 'book-id':
+        if col == 'book-id' and 'isbn' in cols:  # los índices de autores y sellos no llevan ISBN
             isbn = cols.index('isbn')
             columns[col] = [0 if v == 'isbn-' + row[isbn] and row[isbn] else v for v, row in zip(values, rows)]
             continue
@@ -7571,6 +7571,45 @@ def hub_cards(spec, rows):
     return cards, hashlib.sha256(''.join(cards).encode()).hexdigest()[:16]
 
 
+# Índice ligero de autores y sellos (26/12, QA de visitante en #3220): buscar en /recomendaciones/autores/ bajaba las 80
+# páginas del índice (1,9 MB comprimidos, 13 MB de HTML, 4,6 s en PC); en editoriales, 39. Ahora el JS lee:
+# - indice-<clave>.json: los data-* de cada tarjeta, con las mismas filas y en el mismo orden que las páginas, salvo el
+#   texto de búsqueda. Basta para las pestañas, los filtros y el orden.
+# - indice-<clave>-textos.json: lo que `data-search` añade al nombre (títulos e ISBN; en sellos, también el grupo). Solo
+#   se pide al buscar: son dos tercios del peso.
+# - tarjetas/<clave>-N.json: el HTML de HUB_CARDS_SIZE tarjetas seguidas (fila // HUB_CARDS_SIZE); solo se piden las que
+#   se pintan. Si algo falla, el JS lee las páginas como antes.
+HUB_CARDS_SIZE = 12
+
+
+def hub_index_path(spec, part=''):
+    return f"recomendaciones/indice-{spec['key']}{part}.json"
+
+
+def hub_index_files(spec, rows):
+    """Los tres tipos de fichero de arriba, sacados de las MISMAS tarjetas que pintan las páginas del índice (`hub_cards`):
+    ni un autor más ni uno menos, y los atributos y el HTML tal cual."""
+    all_cards, version = una_vez('tarjetas-' + spec['base'], (rows,), lambda: hub_cards(spec, rows))
+    parsed = []
+    for card in all_cards:
+        require(card.startswith(_CARD_START) and card.endswith('</li>'), 'Tarjeta de índice inesperada')
+        tag, inner = card[len(_CARD_START):].split('>', 1)
+        attrs = {k: html.unescape(v) for k, v in re.findall(r' ([a-z][a-z0-9-]*)(?:="([^"]*)")?', tag)}
+        name, search = attrs.get('data-title', ''), attrs.pop('data-search', '')
+        require(search.startswith(name + ' '), 'El texto de búsqueda de ' + name + ' no empieza por su nombre')
+        parsed.append((attrs, search[len(name) + 1:], inner[:-len('</li>')]))
+    cols = tuple(dict.fromkeys(k[5:] for attrs, _s, _h in parsed for k in attrs if k.startswith('data-')))
+    require('book-id' in cols and all(re.fullmatch(r'[a-z][a-z-]*', c) for c in cols), 'Columnas del índice de ' + spec['noun_many'])
+    rows_out = [[attrs.get('data-' + c, '') for c in cols] for attrs, _s, _h in parsed]
+    files = {hub_index_path(spec): encode_catalogue_index(rows_out, version, cols),
+             hub_index_path(spec, '-textos'): encode_catalogue_index([[s] for _a, s, _h in parsed], version, ('search',))}
+    files = {path: json.dumps(packed, ensure_ascii=False, separators=(',', ':')) + '\n' for path, packed in files.items()}
+    for n in range(0, len(parsed), HUB_CARDS_SIZE):
+        own = {attrs['data-book-id']: inner for attrs, _s, inner in parsed[n:n + HUB_CARDS_SIZE]}
+        files[f"{CATALOGUE_CARDS_DIR}/{spec['key']}-{n // HUB_CARDS_SIZE}.json"] = json.dumps({'version': version, 'tarjetas': own}, ensure_ascii=False, separators=(',', ':')) + '\n'
+    return files
+
+
 def render_hub_index(spec, rows, books, template, data, page_number=1):
     """Índice de un tipo de ficha del catálogo (autores, editoriales) con el mismo formato que el catálogo de libros:
     test, filtros con recuentos, «Mostrar», «Ordenar por», tarjetas y páginas estáticas de 96 que el JS une para filtrar y
@@ -7609,7 +7648,7 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     crumbs = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (spec['crumb'], base)] + ([(f'Página {page_number}', hub_page_url(spec, page_number))] if not first else [])
     nav = ''.join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in crumbs[:-1]) + f'<li aria-current="page">{esc(crumbs[-1][0])}</li>'
     heading = spec['h1'] if first else f"{spec['h1']}: página {page_number}"
-    root_attrs = (f' data-reading-catalogue data-catalogue-total="{len(rows)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}"' if first else '') + f' data-catalogue-version="{version}" data-catalogue-base="{base}" data-noun-one="{noun1}" data-noun-many="{nounn}" data-catalogue-market="off" data-catalogue-hub="{spec["key"]}"'
+    root_attrs = (f' data-reading-catalogue data-catalogue-total="{len(rows)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-tarjetas="{HUB_CARDS_SIZE}"' if first else '') + f' data-catalogue-version="{version}" data-catalogue-base="{base}" data-noun-one="{noun1}" data-noun-many="{nounn}" data-catalogue-market="off" data-catalogue-hub="{spec["key"]}"'
     main = (f'<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue {spec["hub_class"]}"{root_attrs} data-family="recomendaciones">'
             f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
             f'<header class="recommendations-hero catalogue-hero"><p class="eyebrow">{spec["eyebrow"]}</p><h1>{heading}</h1><p>{spec["lead"]}</p></header>'
@@ -7874,9 +7913,11 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     fases.marca(f'fichas de autor ({len(active_authors)}, {sum(author_pages_of.values())} páginas)')
     catalogue_publishers = all_publisher_records(root)
     author_pages = max(1, math.ceil(len(una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))) / CATALOGUE_PAGE_SIZE))
-    publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
+    publisher_hub_rows = publisher_rows(catalogue_publishers, books, data, data_anchor(books))
+    publisher_index_pages = max(1, math.ceil(len(publisher_hub_rows) / CATALOGUE_PAGE_SIZE))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
+    outputs.update(hub_index_files(author_hub_spec(), una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))))
     fases.marca(f'índice de autores ({author_pages} páginas)')
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
@@ -7893,6 +7934,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     fases.marca(f'fichas de sello ({len(active_publishers)})')
     for number in range(1, publisher_index_pages + 1):
         outputs[catalogue_page_url(number, PUBLISHERS_BASE).lstrip('/') + 'index.html'] = render_publishers_index(catalogue_publishers, books, template, data, number)
+    outputs.update(hub_index_files(publisher_hub_spec(), publisher_hub_rows))
     fases.marca(f'índice de sellos ({publisher_index_pages} páginas)')
     anchor_day = data_anchor(books)
     outputs[NEWS_FEED_PATH] = render_feed('Novedades de libros · David Porto Díaz', '/recomendaciones/', 'Últimos libros publicados en el catálogo, con ficha de edición.', books, anchor_day, NEWS_FEED_PATH)
