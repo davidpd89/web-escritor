@@ -121,10 +121,48 @@ class Reparador(unittest.TestCase):
 
     def test_si_queda_demasiado_corta_se_descarta_sin_tocar_el_resto_de_la_ficha(self):
         libro = {'sinopsis_completa': 'Hola. ' + RENTARO[RENTARO.index('Mientras'):], 'sinopsis_fuente_url': TODOS,
-                 'sinopsis_breve': 'Breve…', 'titulo': 'T'}
+                 'sinopsis_breve': 'Una breve que acaba bien.', 'titulo': 'T'}
         corte.repara_sinopsis_cortada(libro)
         self.assertNotIn('sinopsis_completa', libro)
-        self.assertEqual((libro['sinopsis_breve'], libro['titulo']), ('Breve…', 'T'))
+        self.assertEqual((libro['sinopsis_breve'], libro['titulo']), ('Una breve que acaba bien.', 'T'))
+
+    def test_descartada_la_completa_la_breve_en_puntos_suspensivos_no_se_publica_como_sinopsis(self):
+        # 26/12: la ficha pintaba entera la breve «…» (24 fichas cortadas a la vista). Vuelve a la cola de lectura.
+        libro = {'sinopsis_completa': 'Hola. ' + RENTARO[RENTARO.index('Mientras'):], 'sinopsis_fuente_url': TODOS,
+                 'sinopsis_breve': 'Breve…', 'sinopsis_tipo': 'extracto_editorial', 'titulo': 'T', 'estado': 'publicado',
+                 'isbn13': '9791388487880'}
+        self.assertEqual(corte.repara_sinopsis_cortada(libro), 1)
+        self.assertEqual(libro, {'titulo': 'T', 'estado': 'publicado', 'isbn13': '9791388487880'})
+        self.assertIsNone(corte.detecta_sinopsis_cortada(libro))
+        import sinopsis_google_books
+        self.assertTrue(sinopsis_google_books.sin_sinopsis(libro), 'vuelve a la cola de sinopsis')
+
+
+class SoloBreveCortada(unittest.TestCase):
+    """Fichas reales del 25/12 (.ci/repaso-final-web-2026-12-25.md, clase 9): solo breve y acaba en «…»."""
+    CASOS = [
+        ('isbn-9791388484223', 'El ladrón más pícaro de todos, Lupin III, siempre encuentra el modo de meterse…'),
+        ('isbn-9788448049188', 'Durante más de 60 años, los Rolling Stones han redefinido el rock and roll...'),
+        ('isbn-9788410362697', 'Victor von Doom nunca fue de los que se limitan a aceptar su...'),
+    ]
+
+    def test_se_marcan_y_vuelven_a_la_cola(self):
+        for ficha, breve in self.CASOS:
+            libro = {'id': ficha, 'estado': 'publicado', 'sinopsis_breve': breve, 'sinopsis_tipo': 'extracto_editorial',
+                     'sinopsis_fuente_url': TODOS}
+            self.assertEqual(corte.detecta_sinopsis_cortada(libro), 'solo la sinopsis breve, cortada en «…»', ficha)
+            self.assertEqual(corte.repara_sinopsis_cortada(libro), 1)
+            self.assertEqual(libro, {'id': ficha, 'estado': 'publicado'})
+            self.assertEqual(corte.repara_sinopsis_cortada(libro), 0)
+
+    def test_no_se_marcan_con_completa_resumen_propio_o_breve_acabada(self):
+        for libro in ({'sinopsis_breve': 'Corta…', 'sinopsis_completa': 'Una sinopsis entera que acaba bien.'},
+                      {'sinopsis_breve': 'Corta…', 'sinopsis_tipo': 'resumen_propio'},
+                      {'sinopsis_breve': 'Una breve que acaba bien.'}, {'sinopsis_breve': None}, {}):
+            antes = dict(libro)
+            self.assertIsNone(corte.solo_breve_cortada(libro), libro)
+            self.assertEqual(corte.repara_sinopsis_cortada(libro), 0)
+            self.assertEqual(libro, antes)
 
     def test_texto_valido_y_repeticion_no_cambian_nada(self):
         for texto, fuente in VALIDOS:

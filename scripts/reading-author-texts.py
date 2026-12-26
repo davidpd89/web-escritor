@@ -32,6 +32,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from gpt_modo import modo as gpt_modo  # noqa: E402
+from reading_titles import display_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-author-texts/out'
@@ -149,7 +150,11 @@ def payload(a, data, books, authors):
         if k in seen:
             continue
         seen.add(k)
-        title = re.sub(r'\s*\([^)]*\)', '', b['titulo']).strip() or b['titulo']  # sin «(edición cantos tintados)» y similares
+        # Como se muestra (display_title) y sin «(edición cantos tintados)» y similares. 26/12: quitar solo el paréntesis
+        # dejaba suelto el número de colección de Amazon («Nueva York: 6 (La Línea del Horizonte)» → «Nueva York: 6») y
+        # el modelo lo copiaba en la biografía (8 ficheros, .ci/repaso-final-web-2026-12-25.md, clase 8).
+        shown = display_title(b['titulo'])
+        title = re.sub(r'\s*\([^)]*\)', '', shown).strip() or shown
         rows.append({k2: v for k2, v in (('titulo', title), ('editorial', b.get('editorial')),
                                           ('edicion', (b.get('fecha_publicacion') or '')[:4] or None)) if v})
     similar = catalogue.similar_authors(a, data, books, authors, limit=CANDIDATES)
@@ -257,6 +262,16 @@ def _text_errors(label, text, minimum, maximum):
     return errors
 
 
+# Número de colección de Amazon pegado a un título citado con su editorial o su año: «Nueva York: 6 (La Línea…, 2026)»,
+# «La campaña escarlata: 2 (2014)». Es ruido del dato, no del título; el texto lo cita sin él (26/12).
+NUMERO_DE_COLECCION = re.compile(r'(?<=[^\W\d_]): \d{1,4}(?= \()')
+
+
+def sin_numero_de_coleccion(text):
+    """El texto sin el número de colección de Amazon tras los títulos citados."""
+    return NUMERO_DE_COLECCION.sub('', text)
+
+
 def clean_text(value):
     """Sin marcado del chat ni nombres internos; lo que no se puede limpiar queda vacío y falla o se omite."""
     return rt.tildes.clean_generated(re.sub(r'[ \t]+', ' ', str(value or '').replace('\r', '')).strip()) or ''
@@ -274,14 +289,15 @@ def validate(p, t, year=None):
         return {'slug': p['slug'], 'identificado': False}, []
     errors, out = [], {'slug': p['slug'], 'identificado': True}
     for field, lo, hi in (('intro', 40, 110), ('biografia', 100, 320)):
-        text = clean_text(t.get(field))
+        text = sin_numero_de_coleccion(clean_text(t.get(field)))
         errors += _text_errors(field, text, lo, hi)
         out[field] = text
     surname = fold(p['nombre']).split()[-1] if fold(p['nombre']) else ''
     if surname and surname not in fold(out['intro']):
         errors.append('intro: debe nombrar al autor')
     start = [x for x in t.get('por_donde_empezar') or [] if isinstance(x, dict) and clean_text(x.get('titulo')) and clean_text(x.get('motivo'))]
-    out['por_donde_empezar'] = [{'titulo': clean_text(x['titulo']), 'motivo': clean_text(x['motivo'])} for x in start[:3]]
+    out['por_donde_empezar'] = [{'titulo': clean_text(x['titulo']), 'motivo': sin_numero_de_coleccion(clean_text(x['motivo']))}
+                                for x in start[:3]]
     if not out['por_donde_empezar']:
         errors.append('por_donde_empezar: de 2 a 3 obras con su motivo')
     for x in out['por_donde_empezar']:
@@ -320,7 +336,7 @@ def validate(p, t, year=None):
     for x in t.get('faq') or []:
         if not isinstance(x, dict):
             continue
-        q, r = clean_text(x.get('pregunta')), clean_text(x.get('respuesta'))
+        q, r = clean_text(x.get('pregunta')), sin_numero_de_coleccion(clean_text(x.get('respuesta')))
         if q.endswith('?') and r and not SHOP_QUESTION.search(q) and not _text_errors('', r, 4, 90):
             faq.append({'pregunta': q if q.startswith('¿') else '¿' + q, 'respuesta': r})
     out['faq'] = faq[:5]
