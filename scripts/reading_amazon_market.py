@@ -732,23 +732,35 @@ def store_prices(book,offers,day):
 
 # Un precio en papel más de cuatro veces el PVP o el de otra edición en papel del mismo libro es de un vendedor externo
 # o de otra cosa: «Veinticuatro horas en la vida de una mujer», tapa dura a 312 € (21/12). No se publica y va a revisión.
+# No es raro un papel por debajo de 40 € ni uno en torno a su propio PVP: «Niebla» en tapa dura a 18,45 € junto a un
+# bolsillo de 3,57 €, o «El conde Lucanor» a 25,55 € con PVP de 26,90 €, son precios buenos (medido el 26/12).
 PRICE_OUTLIER_FACTOR=4
+PRICE_OUTLIER_MIN=4000
 PAPER_FORMATS=('tapa-blanda','tapa-dura','bolsillo')
 
 
-def drop_price_outliers(book):
-    """Quita el precio de los formatos en papel desorbitados frente al PVP o al formato en papel más barato del libro.
-    Devuelve [{formato, asin, precio_centimos, referencia_centimos}] para el informe de revisión."""
-    paper=[o for o in book.get('formatos_compra') or [] if o.get('formato') in PAPER_FORMATS and isinstance(o.get('precio_centimos'),int)]
+def price_outliers(book):
+    """Precios en papel desorbitados frente al PVP o al formato en papel más barato del libro, sin tocar nada:
+    [{libro_id, formato, asin, precio_centimos, referencia_centimos}]. Lo usan el barrido, la ficha y el reparador."""
+    paper=[o for o in book.get('formatos_compra') or [] if isinstance(o,dict) and o.get('formato') in PAPER_FORMATS and isinstance(o.get('precio_centimos'),int)]
     out=[]
     for option in paper:
-        others=[o['precio_centimos'] for o in paper if o is not option]+([book['pvp_centimos']] if isinstance(book.get('pvp_centimos'),int) else [])
+        pvp=book.get('pvp_centimos') if isinstance(book.get('pvp_centimos'),int) else None
+        if option['precio_centimos']<PRICE_OUTLIER_MIN or (pvp and option['precio_centimos']<=1.25*pvp):
+            continue
+        others=[o['precio_centimos'] for o in paper if o is not option]+([pvp] if pvp else [])
         reference=min((c for c in others if c>0),default=None)
         if reference and option['precio_centimos']>PRICE_OUTLIER_FACTOR*reference:
             out.append({'libro_id':book.get('id'),'formato':option['formato'],'asin':asin_from_url(option.get('url')),
                         'precio_centimos':option['precio_centimos'],'referencia_centimos':reference})
+    return out
+
+
+def drop_price_outliers(book):
+    """Quita esos precios (la oferta sigue, sin precio) y devuelve la lista para el informe de revisión."""
+    out=price_outliers(book)
     for row in out:
-        option=next(o for o in paper if o['formato']==row['formato'])
+        option=next(o for o in book['formatos_compra'] if o.get('formato')==row['formato'])
         option.pop('precio_centimos',None); option.pop('precio_referencia_centimos',None)
     return out
 
@@ -1977,6 +1989,9 @@ def apply_audit(book,record,tag):
             option.pop('precio_referencia_centimos')  # ya no hay rebaja que enseñar
         if book.get('precios_amazon_revision') and book['precios_amazon_revision']<visto:
             book['precios_amazon_revision']=visto
+    # El precio de revendedor que el barrido quita no vuelve a entrar por la ficha: hasta el 26/12 la regla solo corría en
+    # el barrido y 63 publicados enseñaban tapas a 195-685 € (312 € en «Veinticuatro horas en la vida de una mujer»).
+    drop_price_outliers(book)
     options.sort(key=lambda o:FORMAT_ORDER.index(o['formato']))
     book['formatos_pagina_buscados']=record['fecha']
     return added
