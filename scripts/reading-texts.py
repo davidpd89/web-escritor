@@ -899,9 +899,11 @@ def urgencia(b, hoy=None):
         dias = (datetime.strptime((b.get('fecha_publicacion') or '')[:10], '%Y-%m-%d').date() - hoy).days
     except ValueError:
         dias = -10 ** 6
+    # Las entradas del relevo (preparar_relevo) llevan el dato ya calculado en vez de las sinopsis.
+    real = b['sinopsis_real'] if 'sinopsis_real' in b else catalogue.has_real_synopsis(b)
     if dias >= -RECIENTE_DIAS:
-        return (2 if catalogue.has_real_synopsis(b) else 0), -abs(dias)
-    return (1 if catalogue.has_real_synopsis(b) else -1), dias
+        return (2 if real else 0), -abs(dias)
+    return (1 if real else -1), dias
 
 
 def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete):
@@ -1996,6 +1998,9 @@ def preparar_intercalada(out, datos):
         return
     try:
         modulo, base = modulo_intercalado(out, turno)
+        if isinstance(datos, Relevo):  # sin catálogo: la reserva la siguiente candidata del relevo
+            _PREPARADAS[turno] = datos.ficha('autor' if turno % 2 else 'editorial', modulo, base / 'out')
+            return
         _PREPARADAS[turno] = modulo.una_ficha(None, None, None, base / 'out', base / 'state.json', datos=datos, solo_preparar=True)
     except Exception as exc:  # noqa: BLE001 - es un extra: los libros siguen
         print(f'Ficha intercalada sin preparar: {type(exc).__name__}: {str(exc)[:200]}', flush=True)
@@ -2018,6 +2023,12 @@ def ficha_intercalada(args, out, datos=None):
             if (lista := _PREPARADAS.pop(_INTERCALADAS['n'])) is None:
                 return None
             extra = {'preparada': lista}
+        elif isinstance(datos, Relevo):  # nunca sin preparada: una_ficha cargaría su propio catálogo (~500 MB)
+            if (lista := datos.ficha(nombre, _AUTORES[script], base / 'out')) is None:
+                return None
+            extra = {'preparada': lista}
+        if isinstance(datos, Relevo):
+            datos = None
         return _AUTORES[script].una_ficha(args.send, getattr(args, 'port', None), getattr(args, 'wait_min', 25),
                                           base / 'out', base / 'state.json', datos=datos, **extra)
     except Exception as exc:  # noqa: BLE001 - una ficha intercalada no tumba el carril de libros
@@ -2260,18 +2271,24 @@ def git(*args, cwd=ROOT, capture=False, timeout=None):
 FETCH_TIMEOUT = 300
 
 
-def refreshed_catalogue(data, seen):
-    """(catálogo, id de su objeto en origin/main): solo se vuelve a leer si main lo cambió.
-
-    03/12: el bucle releía tras cada lote los 49 MB del catálogo; con la RAM llena el proceso paginaba y pasaba
-    más de 20 min en json.loads sin pedir textos. La carga cambia el catálogo pocas veces al día. El id es el del
-    árbol de trozos (o el del JSON único): se lee con el store desde la misma revisión que dio el id."""
+def catalogo_en_main():
+    """(commit de origin/main, id del catálogo en él) tras un fetch: dice si main trae otro catálogo sin leerlo."""
     git('fetch', '-q', 'origin', 'main', timeout=FETCH_TIMEOUT)
     commit = git('rev-parse', 'origin/main', capture=True).strip()
     try:
         key = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
     except subprocess.CalledProcessError:
         key = git('rev-parse', f'{commit}:{catalogue_store.LEGACY}', capture=True).strip()
+    return commit, key
+
+
+def refreshed_catalogue(data, seen):
+    """(catálogo, id de su objeto en origin/main): solo se vuelve a leer si main lo cambió.
+
+    03/12: el bucle releía tras cada lote los 49 MB del catálogo; con la RAM llena el proceso paginaba y pasaba
+    más de 20 min en json.loads sin pedir textos. La carga cambia el catálogo pocas veces al día. El id es el del
+    árbol de trozos (o el del JSON único): se lee con el store desde la misma revisión que dio el id."""
+    commit, key = catalogo_en_main()
     if key == seen:
         return data, seen
     fresh = catalogue_store.from_git(ROOT, commit, quitar=CAMPOS_SOBRANTES)
@@ -2717,6 +2734,317 @@ def start_publish():
 REFRESCAR_CADA_S = 10 * 60  # mirar si main trae otro catálogo: un `git fetch` por lote tardaba más que el propio lote
 
 
+# 26/12, medido a las 04:55: cada carril ocupaba 700-940 MB privados durante horas, con el equipo en 0,3 GB libres, y
+# casi todo ese tiempo solo esperaba a la IA. El catálogo lo carga ahora un proceso hijo (`preparar`): calcula la cola,
+# deja en disco su cabeza (con todos los libros de esos autores) y sus payloads, y sale, así que Windows recupera la
+# memoria. El carril solo lee eso. Un cerrojo en la carpeta out hace que un preparador sirva a todos los carriles y que
+# nunca haya dos catálogos cargados a la vez.
+RELEVO_DIR = '.cache/relevo'
+RELEVO_LOCK = 'preparando.lock'
+RELEVO_HORIZONTE = 1500  # libros de cabeza de cola con payload, más los demás de sus autores (--agrupar-autor los junta)
+RELEVO_MINIMO = 300      # con menos libros con payload en la cola se pide otro relevo, antes de quedarse sin ellos
+RELEVO_FICHAS = 40       # fichas de autor y de editorial candidatas, sin reservar: el carril reserva la suya al usarla
+RELEVO_MAX_S = 60 * 60   # el árbol de Amazon y lo demás que no entra en la clave de la cola se releen cada hora
+RELEVO_LOCK_STALE_S = 5 * 60  # el preparador renueva el cerrojo cada RELEVO_LATIDO_S: uno parado más que esto murió
+RELEVO_LATIDO_S = 30
+RELEVO_REINTENTO_S = 2 * 60   # tras un preparador fallido, antes de lanzar otro (el carril sigue con el relevo que tenga)
+RELEVO_GUARDAR = 3            # relevos por código que se conservan: un carril puede estar leyendo el anterior
+RELEVO_AJENO_S = 12 * 3600    # los de otro código (carriles ya relanzados) se borran pasado esto
+SALIDA_CODIGO_NUEVO = 3       # el código en disco ya no es el del carril: acaba su turno y vuelve con el nuevo
+
+
+def codigo_relevo():
+    """Huella del código que convierte el catálogo en payloads: un relevo solo vale para carriles con ese mismo código."""
+    sha = hashlib.sha256()
+    for codigo in CODIGO_AL_ARRANCAR:
+        sha.update(codigo)
+    return sha.hexdigest()[:16]
+
+
+def _relevo_gen(path):
+    try:
+        return int(Path(path).stem.rsplit('-', 1)[1])
+    except (IndexError, ValueError):
+        return -1
+
+
+def relevo_ocupado(carpeta):
+    """¿Hay un preparador vivo (cerrojo renovado hace menos de RELEVO_LOCK_STALE_S)?"""
+    try:
+        return time.time() - (Path(carpeta) / RELEVO_LOCK).stat().st_mtime < RELEVO_LOCK_STALE_S
+    except OSError:
+        return False
+
+
+def _tomar_cerrojo_relevo(carpeta):
+    """El cerrojo de preparador, o None si otro lo tiene vivo. El de uno muerto (sin latido) se reutiliza."""
+    lock = Path(carpeta) / RELEVO_LOCK
+    lock.parent.mkdir(parents=True, exist_ok=True)
+    for _ in range(2):
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        except FileExistsError:
+            if relevo_ocupado(carpeta):
+                return None
+            try:
+                lock.unlink()
+            except OSError:
+                return None
+            continue
+        os.write(fd, str(os.getpid()).encode())
+        os.close(fd)
+        return lock
+    return None
+
+
+@contextmanager
+def _latido(lock):
+    parar = threading.Event()
+
+    def renovar():
+        while not parar.wait(RELEVO_LATIDO_S):
+            try:
+                os.utime(lock, None)
+            except OSError:
+                pass
+    hilo = threading.Thread(target=renovar, name='latido-relevo', daemon=True)
+    hilo.start()
+    try:
+        yield
+    finally:
+        parar.set()
+        hilo.join()
+
+
+def _sello(path):
+    try:
+        st = os.stat(path)
+    except OSError:
+        return None
+    return [st.st_mtime_ns, st.st_size]
+
+
+def _pico_mb():
+    """Pico de memoria privada de este proceso en MB (en Windows, peak_pagefile), para el registro del preparador."""
+    try:
+        import psutil
+        info = psutil.Process().memory_info()
+        return round((getattr(info, 'peak_pagefile', 0) or info.rss) / 2 ** 20)
+    except Exception:  # noqa: BLE001 - solo es un dato del registro
+        return '?'
+
+
+def preparar_relevo(out=OUT, codigo=None, de_main=True, horizonte=RELEVO_HORIZONTE, fichas=RELEVO_FICHAS):
+    """Lo que hace el hijo: carga el catálogo, deja el relevo en disco y sale. 0 si lo dejó o si otro preparador ya está
+    en ello (su relevo vale para todos); SALIDA_CODIGO_NUEVO si el código en disco no es el del carril que lo pide."""
+    out = Path(out)
+    propio = codigo_relevo()
+    if codigo and codigo != propio:
+        print(f'Relevo sin preparar: el código en disco ({propio}) no es el del carril ({codigo})', flush=True)
+        return SALIDA_CODIGO_NUEVO
+    carpeta = out / RELEVO_DIR
+    lock = _tomar_cerrojo_relevo(carpeta)
+    if lock is None:
+        print('Relevo: ya hay otro preparador en marcha; su relevo vale para todos los carriles', flush=True)
+        return 0
+    inicio = time.time()
+    try:
+        with _latido(lock):
+            total, con_payload, n_fichas, fases = _escribir_relevo(out, carpeta, propio, de_main, horizonte, fichas)
+    finally:
+        try:
+            lock.unlink()
+        except OSError:
+            pass
+    print(f'Relevo listo: {total} libros pendientes, {con_payload} con payload y {n_fichas} fichas en '
+          f'{time.time() - inicio:.0f} s ({", ".join(f"{k} {v:.0f} s" for k, v in fases.items())}; pico {_pico_mb()} MB)', flush=True)
+    return 0
+
+
+def _escribir_relevo(out, carpeta, codigo, de_main, horizonte, fichas):
+    """Payloads en un JSONL (se leen por desplazamiento, sin cargarlo entero) y, al final y de forma atómica, el
+    manifiesto: un preparador que muere a medias no deja ningún relevo a medias a la vista de los carriles."""
+    fases, t = {}, time.time()
+    data, seen = catalogo_inicial(de_main)
+    catalogue.index_categories(data)
+    fases['catálogo'], t = time.time() - t, time.time()
+    dia = str(datetime.now(ZoneInfo('Europe/Madrid')).date())
+    estado = {}  # sin el estado de ningún carril: cada uno aplica el suyo (intentos y motivos) al leer el relevo
+    cola = pending(data, out=out, state=estado)
+    fases['cola'], t = time.time() - t, time.time()
+    claves = {clave_autor(b) for b in cola[:horizonte]}
+    gen = time.time_ns()
+    base = carpeta / f'{codigo}-{gen}'
+    tmp = carpeta / f'{base.name}.jsonl.tmp'
+    entradas, offsets, listas, momentos = [], {}, {'autor': [], 'editorial': []}, {}
+    with open(tmp, 'wb') as f:
+        def escribir(clave, p):
+            linea = json.dumps(p, ensure_ascii=False).encode('utf-8')
+            offsets[clave] = [f.tell(), len(linea)]
+            f.write(linea + b'\n')
+        for b in cola:
+            if clave_autor(b) not in claves:
+                continue
+            p = payload(data, b)
+            escribir(b['id'], p)
+            entradas.append({'id': b['id'], 'autores': b.get('autores', []), 'saga': b.get('saga'),
+                             'coleccion': b.get('coleccion'), 'fecha_publicacion': b.get('fecha_publicacion'),
+                             'sinopsis_real': catalogue.has_real_synopsis(b), 'h': source_hash(p),
+                             'stale': estado.get(b['id'], {}).get('errores', []), 'stamp': _sello(out / (b['id'] + '.json'))})
+        fases['payloads'], t = time.time() - t, time.time()
+        anterior = Relevo(out, codigo)
+        if not anterior.mirar() or anterior.seen != seen:
+            anterior = None
+        for tipo, turno in (('autor', 1), ('editorial', 2)):
+            if not fichas:
+                break
+            try:
+                modulo, base_fichas = modulo_intercalado(out, turno)
+                # Calcularlas son ~5 min de los ~6 del relevo (26/12): con el mismo catálogo valen las que sigan libres.
+                momentos[tipo], elegidas = _fichas_que_siguen(anterior, tipo, modulo, base_fichas / 'out', fichas)
+                if elegidas is None:
+                    momentos[tipo] = time.time()  # lo escrito después por otra IA no se repite (escrita_desde)
+                    elegidas = modulo.candidatas(fichas, base_fichas / 'out', base_fichas / 'state.json', datos=data)
+                for p in elegidas:
+                    listas[tipo].append(f'{tipo}:{len(listas[tipo])}')
+                    escribir(listas[tipo][-1], p)
+            except Exception as exc:  # noqa: BLE001 - las fichas son un extra: los libros siguen
+                print(f'Relevo sin fichas de {tipo}: {type(exc).__name__}: {str(exc)[:200]}', flush=True)
+    fases['fichas'] = time.time() - t
+    os.replace(tmp, base.with_suffix('.jsonl'))
+    atomic_json(base.with_suffix('.json'), {
+        'codigo': codigo, 'gen': gen, 'creado': gen / 1e9, 'dia': dia, 'seen': seen, 'total': len(cola),
+        'cola': entradas, 'offsets': offsets, 'fichas': listas, 'fichas_at': momentos})
+    _podar_relevos(carpeta)
+    return len(cola), len(entradas), sum(map(len, listas.values())), fases
+
+
+def _fichas_que_siguen(anterior, tipo, modulo, carpeta, fichas):
+    """(momento, payloads) de las candidatas del relevo anterior que siguen libres si son al menos la mitad; si no,
+    (None, None) y se calculan de nuevo."""
+    if anterior is None:
+        return None, None
+    momento = (anterior.actual.get('fichas_at') or {}).get(tipo, 0.0)
+    libres = [p for clave in anterior.actual.get('fichas', {}).get(tipo, [])
+              if (p := anterior.payload(clave)) is not None and modulo.libre(p, carpeta, momento)]
+    return (momento, libres) if len(libres) * 2 >= fichas else (None, None)
+
+
+def _podar_relevos(carpeta, ahora=None):
+    """Conserva los RELEVO_GUARDAR más nuevos de cada código; los de otro código se van con RELEVO_AJENO_S y los restos de
+    un preparador muerto, con RELEVO_LOCK_STALE_S."""
+    ahora = time.time() if ahora is None else ahora
+    def edad(f):
+        try:
+            return ahora - f.stat().st_mtime
+        except OSError:
+            return 0
+    def borrar(*fs):
+        for f in fs:
+            try:
+                f.unlink()
+            except OSError:
+                pass  # un carril puede tenerlo abierto: se borra en la próxima poda
+    grupos = {}
+    for m in sorted(carpeta.glob('*-*.json'), key=_relevo_gen, reverse=True):
+        grupos.setdefault(m.stem.rsplit('-', 1)[0], []).append(m)
+    mas_nuevo = max(grupos, key=lambda c: _relevo_gen(grupos[c][0]), default=None)
+    vivos = set()
+    for codigo, lista in grupos.items():
+        for i, m in enumerate(lista):
+            if i >= RELEVO_GUARDAR and edad(m) > RELEVO_LOCK_STALE_S or codigo != mas_nuevo and edad(m) > RELEVO_AJENO_S:
+                borrar(m, m.with_suffix('.jsonl'))
+            else:
+                vivos.add(m.stem)
+    for f in [*carpeta.glob('*.jsonl.tmp'), *carpeta.glob('*.jsonl')]:
+        if f.name.split('.')[0] not in vivos and edad(f) > RELEVO_LOCK_STALE_S:
+            borrar(f)
+
+
+class Relevo:
+    """El relevo más nuevo de este código, tal como lo lee el carril: la cabeza de la cola (sin catálogo), los payloads
+    por id (leídos del JSONL al usarlos) y las fichas candidatas."""
+
+    def __init__(self, out, codigo):
+        self.out, self.codigo = Path(out), codigo
+        self.carpeta = self.out / RELEVO_DIR
+        self.actual = self.ruta = None
+        self.usadas = set()
+
+    def mirar(self):
+        """Pasa al relevo más nuevo; True si cambió."""
+        try:
+            nuevos = sorted(self.carpeta.glob(f'{self.codigo}-*.json'), key=_relevo_gen, reverse=True)
+        except OSError:
+            return False
+        for m in nuevos:
+            if self.actual is not None and _relevo_gen(m) <= self.actual['gen']:
+                return False
+            try:
+                actual = read_json(m)
+            except (OSError, ValueError):
+                continue  # borrado o a medias: el anterior
+            if isinstance(actual, dict) and m.with_suffix('.jsonl').exists():
+                self.actual, self.ruta, self.usadas = actual, m.with_suffix('.jsonl'), set()
+                return True
+        return False
+
+    def __getattr__(self, campo):
+        if campo in ('seen', 'creado', 'dia', 'total', 'cola', 'offsets', 'gen'):
+            return None if self.actual is None else self.actual.get(campo)
+        raise AttributeError(campo)
+
+    def tiene(self, clave):
+        return self.actual is not None and clave in self.actual['offsets']
+
+    def payload(self, clave):
+        """El payload guardado, o None si este relevo no lo tiene o su fichero ya no está (otro relevo lo sustituyó)."""
+        if not self.tiene(clave):
+            return None
+        inicio, largo = self.actual['offsets'][clave]
+        try:
+            with open(self.ruta, 'rb') as f:
+                f.seek(inicio)
+                return json.loads(f.read(largo))
+        except (OSError, ValueError):
+            return None
+
+    def con_payload(self, cola):
+        return [b for b in cola if self.tiene(b['id'])]
+
+    def ficha(self, tipo, modulo, carpeta):
+        """Reserva y devuelve la siguiente ficha candidata de `tipo` que siga libre, o None si no queda ninguna."""
+        if self.actual is None:
+            return None
+        momento = (self.actual.get('fichas_at') or {}).get(tipo, 0.0)
+        for clave in self.actual.get('fichas', {}).get(tipo, []):
+            if clave in self.usadas:
+                continue
+            self.usadas.add(clave)
+            p = self.payload(clave)
+            if p is not None and modulo.tomar_candidata(p, carpeta, momento):
+                return p
+        return None
+
+    def sin_fichas(self, tipo):
+        return self.actual is not None and all(c in self.usadas for c in self.actual.get('fichas', {}).get(tipo, []))
+
+
+def lanzar_preparador(out, codigo, de_main):
+    """El preparador como proceso aparte (su salida va al registro del carril); al acabar, su memoria vuelve al sistema."""
+    cmd = [sys.executable, '-u', str(Path(__file__).resolve()), 'preparar', '--out', str(out), '--codigo', codigo]
+    if de_main:
+        cmd.append('--refresh-data')
+    # Los descriptores, explícitos: heredados sin más, en Windows el hijo de un carril que escribe a fichero (como lo lanza
+    # textos_carril_unico) perdía su salida (medido el 26/12: ni «Relevo listo» llegaba al registro).
+    try:
+        sys.stdout.flush()
+        salida = {'stdout': sys.stdout.fileno(), 'stderr': sys.stderr.fileno()}
+    except (AttributeError, OSError, ValueError):
+        salida = {}
+    return subprocess.Popen(cmd, cwd=ROOT, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0), **salida)
+
+
 class Lotes:
     """El lote abierto de un carril: lo toma de la cola con sus reservas, lo guarda y lo suelta. `siguiente` encadena
     LOTES_POR_CHAT en la misma conversación (25/12: cada lote abría pestaña, repetía 12.000 caracteres de reglas y cerraba).
@@ -2736,6 +3064,15 @@ class Lotes:
         self._hilo = self._fallo = self._proximo = None
         self._mirado = time.time()
         self.done = self.lotes = self.guardados = self.sin_publicar = self.en_chat = 0
+        # Con relevo (26/12) el carril no carga el catálogo: `data` se queda en None y la cola sale de `relevo`.
+        self.relevo = self._preparador = None
+        self._reintento_en = 0.0
+        self.fin_turno = False
+
+    @property
+    def fuente_fichas(self):
+        """De dónde salen las fichas intercaladas de autor y editorial: el relevo o el catálogo cargado."""
+        return self.relevo if self.relevo is not None else self.data
 
     def en_fondo(self, tarea):
         def correr():
@@ -2762,7 +3099,7 @@ class Lotes:
             worn_section(renovar=True)
             self._proximo = self.tomar()
         if getattr(self.args, 'intercalar', 0):
-            preparar_intercalada(self.out, self.data)
+            preparar_intercalada(self.out, self.fuente_fichas)
 
     def abrir(self):
         """Payloads del siguiente lote, ya reservado, o None si no hay libros libres."""
@@ -2777,6 +3114,8 @@ class Lotes:
 
     def tomar(self):
         """(libros, payloads, renovación de reservas) del siguiente lote, o None si no hay libros libres."""
+        if self.relevo is not None:
+            return self.tomar_del_relevo()
         args = self.args
         for _ in range(3):  # otro bucle pudo guardar justo esos libros entre el cálculo de la cola y la reserva
             if self.cola_de is not self.data or not self.cola or time.time() - self.cola_hora > COLA_VALE_S:
@@ -2836,8 +3175,140 @@ class Lotes:
         self.lotes, self.guardados = self.lotes + 1, self.guardados + saved
         print(f'Lote de {n}: {saved} guardados, {rejected} rechazados', flush=True)
 
+    def tomar_del_relevo(self):
+        """Lo mismo que `tomar`, sin catálogo: la cola, los hashes y los payloads salen del relevo; las reservas, el
+        estado de este carril y lo guardado desde entonces, del disco, como en pending()."""
+        args, r = self.args, self.relevo
+        self.vigilar_relevo()
+        r.mirar()
+        if r.actual is None:  # al arrancar, o si murió el preparador antes de dejar ninguno
+            self.pedir_relevo(esperar=True)
+            if r.actual is None:
+                return None
+        for _ in range(3):
+            if self.cola_de != r.seen or not self.cola or time.time() - self.cola_hora > COLA_VALE_S:
+                self.cola, self.cola_de, self.cola_hora = self.cola_del_relevo(), r.seen, time.time()
+            disponibles = r.con_payload(self.cola)
+            if self.necesita_relevo(len(disponibles)):
+                self.pedir_relevo()
+            books = next_batch(disponibles, self.parked, args.batch, out=self.out,
+                               agrupar_autor=getattr(args, 'agrupar_autor', False), dueno=self.dueno)
+            if not books:
+                return None
+            renovar = mantener_reservas(self.out, [b['id'] for b in books])
+            renovar.__enter__()
+            payloads = {b['id']: r.payload(b['id']) for b in books}
+            if quedan := [b for b in books if self.sigue_pendiente(b, payloads[b['id']])]:
+                return books, cabe_en_el_chat([payloads[b['id']] for b in quedan], self.state,
+                                              getattr(getattr(args, 'send', None), 'max_chars', None)), renovar
+            self.cola = []
+            self.liberar_lote(books, renovar)
+        return None
+
+    def cola_del_relevo(self):
+        """pending() sin catálogo: orden, hash y motivos del relevo; fuera lo que este carril ya agotó (MAX_ATTEMPTS) y lo
+        que otro guardó completo desde que se preparó (un fichero cambiado se vuelve a juzgar con su payload)."""
+        cola = []
+        for e in self.relevo.cola:
+            entry = self.state.get(e['id'], {})
+            if entry.get('hash') == e['h'] and entry.get('intentos', 0) >= MAX_ATTEMPTS:
+                continue
+            stale = e['stale']
+            if _sello(self.out / (e['id'] + '.json')) != e['stamp']:
+                stale = self.pendiente_en_disco(e)
+                if stale is None:
+                    continue
+            self.apuntar_stale(e, stale)
+            cola.append(e)
+        return cola
+
+    def sigue_pendiente(self, e, p):
+        """La comprobación de pending(only=…) tras reservar: otro carril pudo guardarlo desde que se calculó la cola."""
+        if p is None:
+            return False
+        entry = self.state.get(e['id'], {})
+        if entry.get('hash') == e['h'] and entry.get('intentos', 0) >= MAX_ATTEMPTS:
+            return False
+        stale = self.pendiente_en_disco(e, p)
+        if stale is None:
+            return False
+        self.apuntar_stale(e, stale)
+        return True
+
+    def pendiente_en_disco(self, e, p=None):
+        """None si el texto guardado ya está completo y vigente; si no, los bloques que el validador ya no acepta."""
+        path = self.out / (e['id'] + '.json')
+        if _sello(path) is None:
+            return []
+        p = p if p is not None else self.relevo.payload(e['id'])
+        if p is None:
+            return None  # sin payload no se puede juzgar ni enviar
+        summary = saved_summary(path, lambda: p, e['h'])
+        if (summary and summary['fuente_hash'] == e['h'] and summary['version'] == VERSION and not summary['descartados']
+                and not summary['stale']):
+            return None
+        return summary['stale'] if summary else []
+
+    def apuntar_stale(self, e, stale):
+        if stale:  # el motivo llega al prompt como «corregir», igual que en _pending_rows
+            entry = self.state.get(e['id'], {})
+            base = entry if entry.get('hash') == e['h'] else {'hash': e['h'], 'intentos': 0}
+            self.state[e['id']] = {**base, 'errores': list(dict.fromkeys([*base.get('errores', []), *stale]))}
+
+    def necesita_relevo(self, con_payload):
+        """Otro relevo antes de que falte: quedan pocos libros con payload y la cola sigue, es de otro día (la urgencia
+        cuenta los días), tiene más de RELEVO_MAX_S o se acabaron sus fichas de autor o de editorial."""
+        r = self.relevo
+        fichas = getattr(self.args, 'intercalar', 0) or getattr(self.args, 'autores_si_vacio', False)
+        agotadas = fichas and any(r.actual.get('fichas', {}).get(t) and r.sin_fichas(t) for t in ('autor', 'editorial'))
+        return bool((con_payload < RELEVO_MINIMO and len(r.cola) < (r.total or 0)) or agotadas
+                    or time.time() - (r.creado or 0) > RELEVO_MAX_S or r.dia != str(datetime.now(ZoneInfo('Europe/Madrid')).date()))
+
+    def esperando_relevo(self):
+        """Sin libros con payload mientras llega (o se reintenta) un relevo: se espera poco en vez de los 10 min de cola vacía."""
+        r = self.relevo
+        return r is not None and (r.actual is None or self._preparador is not None or relevo_ocupado(r.carpeta)
+                                  or len(r.cola) < (r.total or 0))
+
+    def pedir_relevo(self, esperar=False):
+        """Lanza el preparador si no hay ya uno en marcha (de este carril o de otro); con `esperar`, hasta que acabe."""
+        self.vigilar_relevo()
+        if self._preparador is None and time.time() >= self._reintento_en and not relevo_ocupado(self.relevo.carpeta):
+            print('Relevo pedido: otro proceso carga el catálogo y prepara los próximos lotes', flush=True)
+            self._preparador = lanzar_preparador(self.out, self.relevo.codigo, self.args.refresh_data)
+        while esperar and (self._preparador is not None or relevo_ocupado(self.relevo.carpeta)):
+            if self._preparador is not None:
+                self._preparador.wait()
+            else:
+                time.sleep(5)  # el de otro carril: su relevo vale también para este
+            self.vigilar_relevo()
+        if esperar:
+            self.relevo.mirar()
+
+    def vigilar_relevo(self):
+        if self._preparador is None or (rc := self._preparador.poll()) is None:
+            return
+        self._preparador = None
+        if rc == SALIDA_CODIGO_NUEVO:
+            print('Código nuevo en disco: el carril acaba su turno y vuelve con él', flush=True)
+            self.fin_turno = True
+        elif rc:
+            print(f'Preparador del relevo fallido ({rc}): sigo con el relevo que tengo y reintento en '
+                  f'{RELEVO_REINTENTO_S // 60} min', flush=True)
+            self._reintento_en = time.time() + RELEVO_REINTENTO_S
+
     def refrescar(self):
         self._mirado = time.time()
+        if self.relevo is not None:  # sin leer el catálogo: basta saber si main trae otro
+            try:
+                _commit, clave = catalogo_en_main()
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError) as exc:
+                print(f'Catálogo de main sin mirar: {exc}', flush=True)
+                return
+            if clave != self.relevo.seen:
+                print('Catálogo nuevo en main: pido otro relevo', flush=True)
+                self.pedir_relevo()
+            return
         if self.args.refresh_data:
             try:
                 self.data, self.seen = refreshed_catalogue(self.data, self.seen)
@@ -2847,7 +3318,8 @@ class Lotes:
     def siguiente(self, rows):
         """Lo llama la conversación al acabar un lote: lo guarda y da otro, o None para cerrarla."""
         self.en_chat += 1
-        ultimo = self.en_chat >= LOTES_POR_CHAT or time.time() > self.deadline or self.done + len(self.payloads) >= self.args.max_books
+        ultimo = (self.en_chat >= LOTES_POR_CHAT or time.time() > self.deadline or self.fin_turno
+                  or self.done + len(self.payloads) >= self.args.max_books)
         if ultimo or not self.adelantar:
             self.guardar(rows)
             return None if ultimo else self.abrir()
@@ -2916,11 +3388,15 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     WORN['origen'] = None if provider == 'enrutador' else origen
     dueno = f"{getattr(args, 'origen_lote', origen)}:{getattr(args, 'worker_id', None) or os.getpid()}"
     lote = Lotes(args, out, state, state_path, origen, dueno, deadline)
-    # El catálogo es solo de `lote`: con otra referencia aquí, el del arranque seguía en memoria toda la vida del proceso.
-    lote.data, lote.seen = catalogo_inicial(getattr(args, 'refresh_data', False))
     lote.adelantar = WORN['en_fondo'] = provider in ('chatgpt', 'meta', 'gemini-web', 'copilot-web') and getattr(args, 'refresh_data', False)
+    if (lote.adelantar and not getattr(args, 'catalogo_en_memoria', False) and not getattr(args, 'desde_final', False)
+            and not getattr(args, 'parte', None)):
+        lote.relevo = Relevo(out, codigo_relevo())  # los carriles de chat web: el catálogo, solo en el preparador
+    else:
+        # El catálogo es solo de `lote`: con otra referencia aquí, el del arranque seguía en memoria toda la vida del proceso.
+        lote.data, lote.seen = catalogo_inicial(getattr(args, 'refresh_data', False))
     args.siguiente = None if getattr(args, 'respaldo_proveedores', False) else lote.siguiente
-    while time.time() < deadline and lote.done < args.max_books:
+    while time.time() < deadline and lote.done < args.max_books and not lote.fin_turno:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
         if publishing is not None and publishing.poll() is not None:
             print(f'Publicación terminada ({publishing.returncode})', flush=True)
@@ -2973,9 +3449,12 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 return SALIDA_SIN_FRUTO
             if cada and lote.lotes - intercalado >= cada:
                 intercalado = lote.lotes
-                ficha_intercalada(args, out, lote.data)
+                ficha_intercalada(args, out, lote.fuente_fichas)
         elif lote.cola:  # todo lo pendiente lo tienen reservado otros bucles: mientras acaban o caduca la reserva, autores
-            if autor_si_vacio(args, out, lote.data) is None:
+            if autor_si_vacio(args, out, lote.fuente_fichas) is None:
+                esperar(args, 60)
+        elif lote.esperando_relevo():  # sin libros con payload hasta que llegue el relevo: poco rato, no la espera larga
+            if autor_si_vacio(args, out, lote.fuente_fichas) is None:
                 esperar(args, 60)
         elif not args.refresh_data:
             # revisión de #1612: sigue vivo el reintento de una aplazada, o hay textos (de una fallida) para la próxima hora fija
@@ -2984,7 +3463,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 continue
             print('Sin pendientes', flush=True)
             break
-        elif autor_si_vacio(args, out, lote.data) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
+        elif autor_si_vacio(args, out, lote.fuente_fichas) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
             esperar(args, 600)
         if not lote.adelantar:
             lote.refrescar()
@@ -3043,6 +3522,14 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--desde-final', action='store_true', help='recorrer la cola de pendientes desde el final')
     ru.add_argument('--parte', type=parte_arg, help='K/N: solo los libros cuyo id cae en la parte K de N, para que '
                     'varios bucles de API (groq, gemini, otro modelo) se repartan la cola sin pisarse')
+    ru.add_argument('--catalogo-en-memoria', action='store_true',
+                    help='cargar el catálogo en el propio carril, como antes del 26/12, en vez de leer el relevo del preparador')
+    pp = sub.add_parser('preparar', help='proceso aparte del carril: carga el catálogo, deja el relevo en disco y sale')
+    pp.add_argument('--out', type=Path, default=OUT)
+    pp.add_argument('--codigo', help='huella del código del carril que lo pide (codigo_relevo)')
+    pp.add_argument('--refresh-data', action='store_true', help='el catálogo de origin/main, no el del árbol')
+    pp.add_argument('--horizonte', type=int, default=RELEVO_HORIZONTE)
+    pp.add_argument('--fichas', type=int, default=RELEVO_FICHAS)
     au = sub.add_parser('auditar-inferencias', help='cuántos textos publicados caen en INFERENCIAS, por módulo (solo mide)')
     au.add_argument('--como-web', action='store_true', help='contar solo los bloques que hoy pasan valid_blocks (lento)')
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
@@ -3058,6 +3545,11 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
             parser.error(f'{args.proveedor} requiere --port explícito de un navegador propio')
         if args.port is None:
             args.port = 9240
+        # 26/12: este catálogo del árbol seguía vivo en este marco durante todo el bucle, que además carga el suyo: dos
+        # catálogos por carril. El bucle carga el que necesita, si lo necesita.
+        return loop(args) or 0
+    if args.cmd == 'preparar':
+        return preparar_relevo(args.out, args.codigo, args.refresh_data, args.horizonte, args.fichas)
     data = cargar_catalogo(ROOT / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     if args.cmd == 'pending':
@@ -3107,8 +3599,6 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
         print(f'{len(different)} discrepancias de {len(opinions)} opiniones')
         for i, o in different.items():
             print(i, '| nuestro:', ', '.join(o['genero_nuestro']) or '-', o['publico_nuestro'], '| GPT:', o['genero_gpt'], o['publico_gpt'], '|', o['motivo'])
-    elif args.cmd == 'run':
-        return loop(args) or 0
     elif args.cmd == 'publish':
         # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).
         sys.path.insert(0, str(ROOT / 'scripts'))
