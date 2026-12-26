@@ -391,11 +391,25 @@ def own_title_words(rel: str) -> set[str]:
     return words
 
 
+H1_RE = re.compile(r"<h1\b[^>]*>(.*?)</h1>", re.IGNORECASE | re.DOTALL)
+
+
+def author_name_words(rel: str, src: str) -> set[str]:
+    """Palabras del nombre que titula una ficha de autor: es una firma, se publica como viene.
+
+    Reconocerlo por la frase que lo rodea se quedó corto tres veces («Canónigo Aleman escribe sobre todo…»,
+    «Preguntas frecuentes sobre Canónigo Aleman», 26/12, run 51869989828): el <h1> de su ficha lo dice sin adivinar."""
+    if not AUTHOR_PAGE.search(rel.replace("\\", "/")):
+        return set()
+    match = H1_RE.search(src)
+    return {w.lower() for w in re.findall(r"\w+", re.sub(r"<[^>]+>", " ", match.group(1)))} if match else set()
+
+
 def scan(rel: str, path: Path) -> list[tuple[str, int, str, str]]:
     """(ruta, línea, palabra sin tilde, texto) de un fichero; lo usa también el contrato previo a la PR de la carga."""
     src = path.read_text(encoding="utf-8", errors="replace")
     pieces = html_visible_text(src) if path.suffix == ".html" else js_strings(src)
-    titles = own_title_words(rel)
+    titles = own_title_words(rel) | author_name_words(rel, src)
     out = []
     for line, text, context in pieces:
         for word in flagged_words(text, context):

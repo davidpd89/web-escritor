@@ -1,4 +1,5 @@
 import importlib.util
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -34,6 +35,17 @@ class ContextTests(unittest.TestCase):
             self.assertEqual(self.flagged(' '.join(words[:n]) + '…'), [], ' '.join(words[:n]))
         # En minúscula sigue siendo falta aunque esté cortada.
         self.assertEqual(self.flagged('Una sola linea…'), ['linea'])
+
+    def test_author_page_keeps_the_name_of_its_heading(self):
+        # 26/12 (run 51869989828): «Canónigo Aleman escribe…» en su ficha dejó «Check content indexes» en rojo.
+        html = ('<html><body><h1>Canónigo Aleman</h1><p>Canónigo Aleman escribe sobre todo religión.</p>'
+                '<h2>Preguntas frecuentes sobre Canónigo Aleman</h2><p>Una edicion nueva.</p></body></html>')
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / 'index.html'
+            page.write_text(html, encoding='utf-8')
+            words = lambda rel: [w for _, _, w, _ in tildes.scan(rel, page)]  # noqa: E731
+            self.assertEqual(words('recomendaciones/autores/canonigo-aleman/index.html'), ['edicion'])
+            self.assertIn('aleman', words('recomendaciones/otra/index.html'))
 
     def test_first_name_mid_sentence_is_a_name(self):
         # #1980 (08/12): la biografía de Poe tumbó la publicación de textos de las 21 h.
