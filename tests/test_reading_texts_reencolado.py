@@ -21,7 +21,7 @@ class ReencoladoTest(unittest.TestCase):
                       'texto': 'Para lectores adultos que buscan una historia sobre decisiones personales. El viaje avanza hacia sus consecuencias, así que encaja con quien prefiere tramas de causa y efecto (no solo en Kindle).'}
 
     def record(self, block, errors):
-        return {'id': 'libro', 'bloques': [block], 'version': rt.VERSION,
+        return {'id': 'libro', 'bloques': [block], 'version': rt.VERSION, 'encargo': rt.ENCARGO,
                 'fuente_hash': rt.source_hash(self.payload), 'descartados': errors}
 
     def pending(self, out):
@@ -53,6 +53,38 @@ class ReencoladoTest(unittest.TestCase):
             self.assertEqual(self.pending(out), [])
             self.assertEqual(rt.save_results([self.payload], rows, {}, out=out), (0, 1))
 
+
+    def test_el_encargo_anterior_se_rehace_y_solo_lo_sustituye_una_ficha_completa(self):
+        """26/12: 17.971 fichas al día en datos se habrían quedado para siempre con el encargo antiguo."""
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            vieja = {**self.record(self.block, []), 'encargo': None}
+            rt.write_json(out / 'libro.json', vieja)
+            self.assertEqual(len(self.pending(out)), 1)
+            self.assertEqual(rt.save_results([self.payload], [], {}, out=out), (0, 1))  # sin respuesta: queda la de antes
+            self.assertEqual(rt.read_json(out / 'libro.json'), vieja)
+            rows = [{'id': 'libro', 'bloques': [self.block]}]
+            self.assertEqual(rt.save_results([self.payload], rows, {}, out=out), (1, 0))
+            self.assertEqual(rt.read_json(out / 'libro.json')['encargo'], rt.ENCARGO)
+            self.assertEqual(self.pending(out), [])
+
+    def test_el_encargo_anterior_va_detras_de_lo_que_no_tiene_ficha(self):
+        hoy = rt.datetime.now(rt.ZoneInfo('Europe/Madrid')).date().isoformat()
+        books = [{'id': i, 'estado': 'publicado', 'fecha_publicacion': f, 'sinopsis_breve': s}
+                 for i, f, s in (('viejo_encargo', hoy, 'Una historia.'), ('sin_ficha', '1990-01-01', 'Una historia.'))]
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(rt, 'published', return_value=books), \
+             mock.patch.object(rt, 'payload', side_effect=lambda d, b, **k: {**self.payload, 'id': b['id']}), \
+             mock.patch.object(rt.catalogue, 'index_categories'), \
+             mock.patch.object(rt.catalogue, 'amazon_destination', return_value=None):
+            h = rt.source_hash({**self.payload, 'id': 'viejo_encargo'})
+            rt.write_json(Path(tmp) / 'viejo_encargo.json',
+                          {**self.record(self.block, []), 'id': 'viejo_encargo', 'encargo': None, 'fuente_hash': h})
+            cola = rt.pending({}, out=Path(tmp))
+            self.assertEqual([b['id'] for b in cola], ['sin_ficha', 'viejo_encargo'])
+            for agrupar in (False, True):
+                self.assertEqual([b['id'] for b in rt.next_batch(cola[::-1] if agrupar else cola, set(), 1, agrupar_autor=agrupar)],
+                                 ['sin_ficha'])
 
     def test_cambiar_de_afines_no_reencola_ni_retira_el_bloque(self):
         """25/12: la lista de afines se recalcula con cada carga; el texto escrito con la anterior sigue siendo bueno."""
