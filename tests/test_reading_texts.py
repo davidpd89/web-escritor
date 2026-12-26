@@ -1067,13 +1067,19 @@ class ReadingTextsTest(unittest.TestCase):
         # relacionados de los ~26.000 libros (700 s la primera vez, solo para una ficha). Esta prueba es del orden de los
         # módulos propios y de los enlaces a afines, no de los relacionados: su contrato está en test_reading_related_books.py.
         sin_relacionados = collections.defaultdict(lambda: ([], (frozenset(), {}, set())))
+        # Con el índice activo, como en la construcción: sin él cada dato derivado (sagas, autores…) recorre el catálogo
+        # entero una vez por uso, y la prueba pasaba de 6 minutos y 900 MB en local.
+        antes = builder.CATEGORY_INDEX
         try:
+            builder.index_categories(self.data)
             with mock.patch.object(builder, 'related_reciprocal', return_value=sin_relacionados):
                 page = builder.render_book(self.data, self.book, template)
                 gone = copy.deepcopy(self.data)
                 next(b for b in gone['libros'] if b['id'] == affine['id'])['estado'] = 'retirado'
+                builder.index_categories(gone)
                 without = builder.render_book(gone, self.book, template)
         finally:
+            builder.CATEGORY_INDEX = antes
             builder.OWN_TEXTS.clear()
         self.assertLess(page.index('Antes de elegir este libro'), page.index('Sinopsis de la editorial'))
         self.assertIn('<h3>Qué tipo de lectura propone</h3>', page)
