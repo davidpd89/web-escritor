@@ -5928,9 +5928,19 @@ def author_role(text):
     return role if role and len(role) <= 60 and role.lower().startswith(_ROLE_STEMS) else ''
 
 
+_SNIPPET_NUMBER = re.compile(r':\s*\d{1,3}$')
+
+
 def _short_title(t, limit=40):
     """Título para un snippet: sin «(ed. actualizada)» y, si es largo, hasta el subtítulo."""
     t = ' '.join(re.sub(r'\((?:ed\.|edición|edicion)[^)]*\)', '', t).split())
+    # 26/12: 447 de 2.942 autores enseñaban en Google «El tigre y el lobo: 119» (número de colección de Amazon) y 116,
+    # «El niño que fuimos / The Child We Were» (el título repetido en inglés por las ediciones de EE. UU.).
+    if (m := _SNIPPET_NUMBER.search(t)) and sum(c.isalpha() for c in t[:m.start()]) >= 2:
+        t = t[:m.start()]
+    idioma, barra, otro = t.partition(' / ')
+    if barra and len(idioma) > 3 and len(otro) > 2:
+        t = idioma.rstrip()
     if len(t) > limit:
         for sep in (':', '. ', ' (', ' - ', ' / '):
             if sep in t and 3 <= t.index(sep) <= limit:
@@ -6209,6 +6219,22 @@ REEDICION = re.compile(r'\b(?:bolsillo|tubolsillo|debolsillo|booket|edicion (?:e
                        r'aniversario|pelicula)|aniversario)\b')
 
 
+def obra_del_libro(title, claves, de_saga=frozenset()):
+    """Clave de la obra de la bibliografía a la que pertenece un libro: la suya o, si Amazon rodea el título con la saga
+    («Rey de la IRA: 1 (Pecados)», «Pecados 6. Rey de la gula. Edición Especial»), la obra más larga que aparezca entera
+    dentro, de dos palabras o más. Ana Huang salía con un libro de 2022 como «Última publicación» (26/12). Con un número
+    de tomo solo vale si la obra es un libro de una saga con otro nombre: «Honey lemon soda 4» es un tomo nuevo de la
+    serie, no otra edición."""
+    clave = edition_key(title)
+    if clave in claves:
+        return clave
+    # El paréntesis es la colección: «Qué drama, Goa (Me llamo Goa)» no es otra edición de «Me llamo Goa».
+    dentro = ' ' + ' '.join(re.findall('[a-z0-9]+', _plain(re.sub('[(][^)]*[)]', ' ', title)))) + ' '
+    casan = [k for k, palabras in claves.items() if ' ' in palabras and f' {palabras} ' in dentro
+             and (k in de_saga or not any(c.isdigit() for c in dentro.replace(palabras, '')))]
+    return max(casan, key=lambda k: len(claves[k]), default=clave)
+
+
 def ultima_obra(past, own):
     """(libro, rótulo) de «Última publicación» de un autor con bibliografía propia. La edición más nueva puede ser el
     bolsillo de un libro anterior: Dani Francis salía con «Élite plateada» (Tubolsillo) y no con su novela nueva (26/12).
@@ -6217,21 +6243,25 @@ def ultima_obra(past, own):
     sitio = {}
     for i, w in enumerate(obras_en_orden(own) if own and own.get('obras') else ()):
         sitio.setdefault(edition_key(w['titulo']), (i, w))
-    _, obra = sitio.get(edition_key(ultimo['titulo']), (0, None))
+    claves = {k: ' '.join(re.findall('[a-z0-9]+', _plain(w['titulo']))) for k, (_, w) in sitio.items()}
+    sagas = {k: ' '.join(re.findall('[a-z0-9]+', _plain(w.get('saga') or ''))) for k, (_, w) in sitio.items()}
+    de_saga = {k for k, s in sagas.items() if s and s not in claves[k] and claves[k] not in s}
+    clave_de = {id(b): obra_del_libro(b['titulo'], claves, de_saga) for _, b in past} if claves else {}
+    propia = clave_de.get(id(ultimo))
+    _, obra = sitio.get(propia, (0, None))
     if not obra:
         return ultimo, 'Última publicación'
 
     def reeditado(b, fecha, anio):
         marca = _plain(' '.join(str(b.get(k) or '') for k in ('titulo', 'editorial', 'edicion', 'formato_edicion')))
         return anio < int(str(fecha)[:4]) and bool(REEDICION.search(marca) or int(str(fecha)[:4]) - anio >= 4)
-    otras = [(sitio[k][0], fecha, b) for fecha, b in past if (k := edition_key(b['titulo'])) in sitio]
-    saga_sigue = obra.get('saga') and any(sitio[edition_key(b['titulo'])][1].get('saga') == obra['saga']
-                                          and i > sitio[edition_key(ultimo['titulo'])][0] for i, _, b in otras)
+    otras = [(sitio[k][0], fecha, b) for fecha, b in past if (k := clave_de[id(b)]) in sitio]
+    saga_sigue = obra.get('saga') and any(sitio[clave_de[id(b)]][1].get('saga') == obra['saga'] and i > sitio[propia][0] for i, _, b in otras)
     if not (saga_sigue or reeditado(ultimo, past[0][0], obra['anio'])):
         return ultimo, 'Última publicación'
     _, fecha, nueva = max(otras, key=lambda x: (x[0], x[1]))
-    clave = edition_key(nueva['titulo'])
-    if clave == edition_key(ultimo['titulo']) or reeditado(nueva, fecha, sitio[clave][1]['anio']):
+    clave = clave_de[id(nueva)]
+    if clave == propia or reeditado(nueva, fecha, sitio[clave][1]['anio']):
         return ultimo, 'Última edición'
     return nueva, 'Última publicación'
 
