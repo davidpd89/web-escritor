@@ -11,8 +11,9 @@
 import { createServer } from 'node:http';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, resolve, sep } from 'node:path';
+import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
+import { publicFile } from './lib/public-path.mjs';
 import { RAIZ, rutaSalidaSegura } from './lib/salida-qa.mjs';
 
 const arg = (name, fallback) => { const i = process.argv.indexOf('--' + name); return i > 0 ? process.argv[i + 1] : fallback; };
@@ -57,10 +58,10 @@ if (process.argv.includes('--partir')) {
 
 const servir = (dir, puerto) => createServer(async (req, res) => {
   try {
-    const path = req.url, ruta = decodeURIComponent(path.split('?')[0]), local = dir ? join(dir, ruta.endsWith('/') ? ruta + 'index.html' : ruta) : '';
+    const path = req.url, local = dir ? publicFile(dir, path) : null;
     let r;
-    // Nada fuera de DIR («/../»): esa ruta va a la web, como cualquier otra que DIR no tenga.
-    if (local && resolve(local).startsWith(resolve(dir) + sep) && /\.[a-z]+$/.test(local) && existsSync(local)) {
+    // Nada fuera de DIR («/../», publicFile da null): esa ruta va a la web, como cualquier otra que DIR no tenga.
+    if (local && /\.[a-z]+$/.test(local) && existsSync(local)) {
       const body = readFileSync(local), tipo = TIPOS[local.slice(local.lastIndexOf('.'))] || 'application/octet-stream';
       r = { status: 200, tipo, body, gz: comprimible(tipo) ? gzipSync(body) : null };
     } else r = await upstream(path);
