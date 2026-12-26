@@ -333,6 +333,21 @@ INTERNAL_LEFT = re.compile(
     r'\w+_amazon|otros_papeles|medidas_y_peso|afines_ids|fecha_revision|fuente_hash)\b|(?<![:\w])null\b')
 
 
+# Palabras que en español llevan tilde siempre y que no existen en otra lengua que se cite aquí.
+ALWAYS_ACCENTED = re.compile(r"\b(?:\w{3,}cion|tambien|segun|despues|ademas|nacio|espanol\w*|espana)\b", re.IGNORECASE)
+ACCENTED_CHAR = re.compile(r"[áéíóúñ]", re.IGNORECASE)
+
+
+def unaccented_prose(text: str) -> bool:
+    """El texto entero se escribió sin tildes («un teologo, historiador y publicista catolico frances»).
+
+    26/12: Gemini devolvió así 15 biografías de autor y una de sello. `repair_prose` solo recupera las palabras de su
+    lista, así que quedaban a medias y publicadas: un texto así se vuelve a pedir, no se repara."""
+    accents = len(ACCENTED_CHAR.findall(text))
+    # En español hay unas 20 letras con tilde o eñe por cada 1.000: ninguna en 600 no es casualidad.
+    return max(2, accents) < len(ALWAYS_ACCENTED.findall(text)) or (not accents and len(text) > 600)
+
+
 def clean_generated(text: str) -> str | None:
     """El texto generado sin marcado del chat ni nombres internos, o None si no se puede limpiar sin riesgo."""
     for pattern, new in CHAT_MARKUP + FIELD_REWRITES:
@@ -358,6 +373,20 @@ def files():
 
 
 AUTHOR_PAGE = re.compile(r"(?:^|/)recomendaciones/autores/([^/]+)/index\.html$")
+
+
+BOOK_PAGE = re.compile(r"(?:^|/)recomendaciones/libros/[^/]+/index\.html$")
+ABOUT_AUTHOR = re.compile(r'<section class="bk-caja bk-autor".*?</section>', re.DOTALL)
+
+
+def about_author_page(rel: str, src: str) -> str:
+    """Ruta de la ficha del autor que presenta una ficha de libro, o ''.
+
+    26/12: el bloque «Sobre el autor» repite la presentación de esa ficha, con los mismos títulos originales («Linea
+    nigra»); lo que allí no es una falta tampoco lo es aquí (run 51997642027)."""
+    section = ABOUT_AUTHOR.search(src) if BOOK_PAGE.search(rel.replace("\\", "/")) else None
+    link = re.search(r'href="[^"]*?(recomendaciones/autores/[^/"]+/)"', section.group()) if section else None
+    return link.group(1) + "index.html" if link else ""
 
 
 def own_title_words(rel: str) -> set[str]:
@@ -409,10 +438,12 @@ def scan(rel: str, path: Path) -> list[tuple[str, int, str, str]]:
     """(ruta, línea, palabra sin tilde, texto) de un fichero; lo usa también el contrato previo a la PR de la carga."""
     src = path.read_text(encoding="utf-8", errors="replace")
     pieces = html_visible_text(src) if path.suffix == ".html" else js_strings(src)
-    titles = own_title_words(rel) | author_name_words(rel, src)
+    titles = None
     out = []
     for line, text, context in pieces:
         for word in flagged_words(text, context):
+            if titles is None:
+                titles = own_title_words(rel) | own_title_words(about_author_page(rel, src)) | author_name_words(rel, src)
             if word in titles:
                 continue
             out.append((rel, line, word, re.sub(r"\s+", " ", text).strip()))

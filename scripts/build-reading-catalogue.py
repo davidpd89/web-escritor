@@ -1579,7 +1579,7 @@ def load_author_texts(root):
             print(f'::warning::{path.name}: texto de autor ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
         t['fuentes'] = sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])) or t['fuentes']
-        t = repair_text_record(t, titles=tuple(record_titles(t)))
+        t = None if copy_tildes.unaccented_prose(t['intro'] + ' ' + t['biografia']) else repair_text_record(t, titles=tuple(record_titles(t)))
         if t is None:
             print(f'::warning::{path.name}: texto de autor ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
             continue
@@ -1651,7 +1651,7 @@ def load_publisher_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
-        t = repair_text_record(t)
+        t = None if copy_tildes.unaccented_prose(t['intro'] + ' ' + t['historia']) else repair_text_record(t)
         if t is None:
             print(f'::warning::{path.name}: texto de editorial ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
             continue

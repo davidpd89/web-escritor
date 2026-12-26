@@ -211,7 +211,7 @@ def pending(data, books, authors, state=None, out=OUT, today=None):
         # minutos con los 26.000 autores que ya tienen página (25/12).
         h = source_hash({k: v for k, v in a.items() if v})
         saved = read_json(out / (a['slug'] + '.json'))
-        if saved and saved.get('fuente_hash') == h:
+        if saved and saved.get('fuente_hash') == h and not rt.tildes.unaccented_prose(f"{saved.get('intro')} {saved.get('biografia')}"):
             revised = saved.get('fecha_revision', '')[:10]
             if revised and (today - datetime.fromisoformat(revised).date()) < timedelta(days=REFRESH_DAYS):
                 continue
@@ -249,6 +249,8 @@ def _text_errors(label, text, minimum, maximum):
     n = words(text)
     if not minimum <= n <= maximum:
         errors.append(f'{label}: {n} palabras (de {minimum} a {maximum})')
+    if rt.tildes.unaccented_prose(text):
+        errors.append(f'{label}: escrito sin tildes ni eñes: reescríbelo con la ortografía española completa')
     if NO_MARKUP.search(text):
         errors.append(f'{label}: sin enlaces, Markdown ni HTML')
     if rt.OPINION.search(text):

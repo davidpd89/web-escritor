@@ -8,6 +8,38 @@ spec = importlib.util.spec_from_file_location('copy_tildes', ROOT / 'scripts/che
 tildes = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(tildes)
 
+class SobreElAutorTests(unittest.TestCase):
+    """26/12, run 51997642027: la ficha de libro repite la presentación del autor."""
+
+    LIBRO = ('<p>{fuera}</p><section class="bk-caja bk-autor" aria-labelledby="sobre-autor"><p>Conocida por Linea nigra y otros '
+             'libros.</p><p><a href="{ruta}">Todos sus libros</a></p></section>')
+
+    def escanea(self, ruta, fuera='Un ensayo.'):
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / 'index.html'
+            page.write_text(self.LIBRO.format(ruta=ruta, fuera=fuera), encoding='utf-8')
+            return [x[2] for x in tildes.scan('recomendaciones/libros/atlas/index.html', page)]
+
+    def test_titulo_original_del_autor_no_es_falta_en_la_ficha_del_libro(self):
+        self.assertEqual(self.escanea('/recomendaciones/autores/jazmina-barrera/'), [])
+
+    def test_sin_ese_autor_y_en_otras_palabras_sigue_siendo_falta(self):
+        self.assertEqual(self.escanea('/recomendaciones/autores/no-existe/'), ['linea'])
+        self.assertEqual(self.escanea('/recomendaciones/autores/jazmina-barrera/', 'La ultima pagina.'), ['pagina', 'ultima'])
+
+    def test_texto_entero_sin_tildes(self):
+        malo = ('fue un teologo catolico frances. Escribio tratados de legislacion y, segun su orden, tambien una '
+                'compilacion para la formacion del clero.')
+        self.assertTrue(tildes.unaccented_prose(malo))
+        self.assertFalse(tildes.unaccented_prose('Escribió tratados de legislación y, según su orden, también una compilación.'))
+        self.assertFalse(tildes.unaccented_prose('Reeditó «Introduccion a la navegacion» en Sevilla.'))
+
+    def test_texto_largo_sin_una_sola_tilde(self):
+        frase = 'Alex Segura es un escritor de comics nacido en Miami que publica novela negra. '
+        self.assertTrue(tildes.unaccented_prose(frase * 9))
+        self.assertFalse(tildes.unaccented_prose(frase))
+
+
 class ContextTests(unittest.TestCase):
     def flagged(self, text):
         return [w for w in tildes.WORD_RE.findall(text)
