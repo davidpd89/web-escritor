@@ -532,13 +532,19 @@ def start_publish():
     with open(log, 'a', encoding='utf-8') as f:
         f.write(f'--- {datetime.now(MADRID):%Y-%m-%d %H:%M} publicación\n')
     # Sin heredar el stdin/stdout del lector (bucle.log): ver anotar_pid_lector.
-    intermedio = subprocess.run(
+    intermedio = subprocess.Popen(
         [sys.executable, '-I', '-c', SOLTAR,
          json.dumps([orden_publicacion(), str(log), str(ROOT), [DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP, CREATE_BREAKAWAY_FROM_JOB]])],
-        cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, timeout=120,
-        check=False, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+        cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, close_fds=True, text=True,
+        creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    try:
+        _, error = intermedio.communicate(timeout=120)  # sale en cuanto arranca la publicación
+    except subprocess.TimeoutExpired:
+        intermedio.kill()
+        print('Publicación sin lanzar: el intermedio no terminó en 120 s', flush=True)
+        return False
     if intermedio.returncode:
-        print(f'Publicación sin lanzar: {intermedio.stderr.strip()[-300:]}', flush=True)
+        print(f'Publicación sin lanzar: {error.strip()[-300:]}', flush=True)
         return False
     return True
 
