@@ -40,6 +40,7 @@ import reading_normalizar  # noqa: E402
 from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, price_outliers  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
+import reading_sinopsis_librero  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (MOJIBAKE_TROZO, articulo_delante, basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
                             sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
@@ -664,6 +665,8 @@ REGLAS = {
                               reading_sinopsis_corte.repara_sinopsis_cortada),
     'sinopsis_idioma': Regla('sinopsis_idioma', reading_sinopsis_idioma.detecta_sinopsis_idioma,
                              reading_sinopsis_idioma.repara_sinopsis_idioma),
+    'sinopsis_de_librero': Regla('sinopsis_de_librero', reading_sinopsis_librero.detecta_sinopsis_de_librero,
+                                 reading_sinopsis_librero.repara_sinopsis_de_librero),
     'isbn': Regla('isbn', _detecta_con(reading_normalizar.normalizar_isbn),
                   _repara_con(reading_normalizar.normalizar_isbn)),
     'paginas_de_estuche': Regla('paginas_de_estuche', _detecta_con(reading_normalizar.normalizar_paginas),
