@@ -6206,14 +6206,14 @@ def build_amazon_sagas(books, anchor):
             by_number = {}
             for b in comp:
                 by_number.setdefault(b['saga_amazon']['numero'], []).append(b)
-            if len(by_number) < SAGA_MIN_ENTRIES:
-                continue
             people = {a for b in comp for a in b['autores'] if a not in COLLECTIVE_AUTHORS}
             gaps = {}
             for number, b in by_title.get(key, ()):
                 if number not in by_number and people & set(b['autores']):
                     gaps.setdefault(number, []).append(b)
             by_number.update(gaps)  # nombre y autoría de la página siguen saliendo solo de Amazon
+            if len(by_number) < SAGA_MIN_ENTRIES:  # con los del título: Amazon solo numeraba un tomo de «Blue Exorcist»
+                continue
             entries = []
             for number in sorted(by_number):
                 released = sorted((b for b in by_number[number] if is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '', b['id']), reverse=True)

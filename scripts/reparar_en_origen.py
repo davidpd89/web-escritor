@@ -35,6 +35,7 @@ from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import amazon_rutas_catalogo  # noqa: E402
+import orden_sagas  # noqa: E402
 import reading_normalizar  # noqa: E402
 from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, price_outliers  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
@@ -758,7 +759,8 @@ def reparar_de_lote(libros):
     la publicación de Amazon, que el 24/12 dejó la sinopsis de «Hirayasumi 10» en «La nobleza de las flores 21» y paró
     la carga siguiente. Una regla de lote nueva va aquí, no en quien llama. Devuelve {regla: libros reparados}."""
     cuenta = {'sinopsis_repetida': repara_sinopsis_repetida(libros),       # la sinopsis frente a las de todo el catálogo
-              'editorial_grafia_unica': repara_grafia_de_editorial(libros)}  # un sello, una grafía
+              'editorial_grafia_unica': repara_grafia_de_editorial(libros),  # un sello, una grafía
+              'saga_numero_del_titulo': orden_sagas.corrige_numeros(libros)}  # el número impreso manda sobre el de Amazon
     return {regla: n for regla, n in cuenta.items() if n}
 
 

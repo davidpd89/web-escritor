@@ -155,11 +155,12 @@ class SourceTests(unittest.TestCase):
     def test_amazon_square_and_landscape_covers_are_accepted(self):
         def png(size):
             out = io.BytesIO(); Image.new('RGB', size, '#654321').save(out, 'PNG'); return out.getvalue()
-        for size in ((497, 500), (800, 613), (500, 234)):  # cartoné infantil, álbum apaisado, imagen de 500 px
+        for size in ((497, 500), (800, 613), (500, 234),  # cartoné infantil, álbum apaisado, imagen de 500 px
+                     (256, 360), (370, 1050)):  # vertical pequeña y libro alargado (26/12)
             self.assertEqual(cover_bytes(png(size), amazon=True)[2], size)
             with self.assertRaises(SourceError):  # en webs editoriales, un cuadrado suele ser un logo
                 cover_bytes(png(size))
-        for size in ((60, 49), (300, 300), (1000, 300)):  # marcador, miniatura, banner
+        for size in ((60, 49), (300, 300), (1000, 300), (160, 240), (1000, 443)):  # marcador, miniaturas, banner, desplegado
             with self.assertRaises(SourceError):
                 cover_bytes(png(size), amazon=True)
 

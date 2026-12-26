@@ -297,7 +297,10 @@ def cover_bytes(raw, amazon=False):
     with Image.open(io.BytesIO(raw)) as image:
         w, h = image.size
         if amazon:
-            bad = min(w, h) < 220 or max(w, h) < 400 or not .4 < w / h < 2.2
+            # Vertical desde 220x320 (la tarjeta la pinta a 320 px como mucho) y formas alargadas desde 0,3: el 26/12
+            # «Drácula» (250x395), «Zelda» (256x360) y los libros dudú (370x1050) seguían sin página con su cubierta en
+            # Amazon. Por arriba no se abre: a 2,2 empiezan los desplegados de contra, lomo y portada.
+            bad = min(w, h) < 220 or max(w, h) < (320 if h > w else 400) or not .3 < w / h < 2.2
         else:
             bad = w < 250 or h < 380 or not .4 < w / h < .9
         if bad or w * h > 30_000_000:

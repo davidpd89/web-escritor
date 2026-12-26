@@ -28,6 +28,7 @@ Se decide en el PC, antes de la carga. A Actions solo llegan los libros en estad
 |---|---|---|
 | En español, con editorial y con portada | `leido` | Se publica, tenga el ISBN del país que tenga |
 | Amazon pone la imagen gris de «no disponible» | `sin_portada` | No se publica. Se vuelve a abrir cuando el listado diario ya traiga portada |
+| La portada de Amazon es una miniatura (menos de 220×320), el desplegado entero de la cubierta o «Imagen no disponible» | publicado sin página | Espera a que Amazon ponga una portada válida |
 | Autopublicado: lo dice su editorial (KDP, Lulu, Círculo Rojo…, o el propio autor) o su ISBN (978-84-09) | `autopublicado` | No se publica |
 | Amazon no dice la editorial | `espera` | No se publica todavía. Se relee cada 7 días y entra si aparece |
 | Sin edición en español | `otro_idioma` | No se publica. Se guarda para un futuro catálogo aparte en ese idioma |
@@ -76,7 +77,7 @@ Entran los libros del listado que no están en la web, en el orden de arriba.
 | Peso y medidas | «Más datos de la edición» |
 | Categorías | Género, subgénero y público |
 | Puestos en más vendidos | «Más datos de la edición» |
-| Saga y número (también si Amazon la pone como «Parte de») | Orden de lectura y «Siguiente» |
+| Saga y número (también si Amazon la pone como «Parte de») | Orden de lectura y «Siguiente». Si el título nombra la misma serie con otro número, manda el del título. Hay página de saga con 3 tomos, contando los que solo numera el título |
 | Edad de lectura | Infantil y juvenil |
 | Precio y disponibilidad de cada formato | Botones de compra. Lo que solo venden terceros no se enlaza |
 | Comprados juntos y «también compraron» | Los primeros de «También te puede interesar» |
