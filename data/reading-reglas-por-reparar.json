@@ -1,4 +1,17 @@
 {
   "schema_version": 1,
-  "reglas": []
+  "reglas": [
+    {
+      "regla": "portada-duplicada",
+      "ejemplo": "isbn-9788433974662: isbn-9788433974662: portada duplicada (igual que isbn-9791387600679)",
+      "veces": 1,
+      "desde": "2026-12-26"
+    },
+    {
+      "regla": "sinopsis que empieza gritando",
+      "ejemplo": "isbn-9781506537139: isbn-9781506537139: contrato de datos sinopsis que empieza gritando: ENFRENTA TUS MIEDOS\"Si tienes miedos en tu vida y estos te detienen para seguir ",
+      "veces": 1,
+      "desde": "2026-12-26"
+    }
+  ]
 }
