@@ -32,6 +32,7 @@ PAGINAS_POR_PESTANA = 100  # como el barrido: la misma pestaña todo el día lle
 OCUPADO_S = 90        # un Edge que escucha y no contesta se espera tanto antes de tratarlo como colgado
 SW_SHOWMINNOACTIVE = 7
 EXTRA_FLAGS = []      # opciones propias de quien reutiliza el lanzador (el barrido quita imágenes, GPU...)
+VIDA_PESTANA_S = 900  # y la que lee poco también se renueva: una sola página con su JavaScript abierta 48 min tenía 470 MB (26/12)
 BLANCA_S = 30         # una pestaña about:blank ajena que lleva tanto en blanco sobra
 _PROPIAS = set()      # ids de pestañas de Lectores vivos de este proceso
 _BLANCAS_VISTAS = {}  # id de pestaña about:blank -> primera vez que se vio (time.time())
@@ -235,6 +236,7 @@ class Lector:
         self.tab = None
         self.n = 0
         self.paginas = 0  # cargadas en la pestaña actual
+        self.abierta = time.monotonic()  # cuándo se abrió la pestaña actual (reloj monótono)
         self.extractor = EXTRACTOR.read_text(encoding='utf-8')
 
     def __enter__(self):
@@ -255,7 +257,7 @@ class Lector:
             _PROPIAS.add(self.tab['id'])
             self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True,
                                                   skip_utf8_validation=True)  # en Python puro costaba 1 s por ficha (25/12)
-            self.paginas = 0
+            self.paginas, self.abierta = 0, time.monotonic()
             self.send('Page.enable')
             minimizar(self)
             # 25/12: con la ventana minimizada cada movimiento de ratón esperaba 5 s a un fotograma que no llega (15 s
@@ -279,6 +281,10 @@ class Lector:
         except (OSError, ValueError):  # /json/close responde texto plano, no JSON
             pass
         self.ws = self.tab = None
+
+    def gastada(self):
+        """La pestaña ha leído ya PAGINAS_POR_PESTANA o lleva abierta más de VIDA_PESTANA_S."""
+        return self.paginas >= PAGINAS_POR_PESTANA or time.monotonic() - self.abierta > VIDA_PESTANA_S
 
     def renovar(self):
         """Cambia de pestaña para soltar la memoria acumulada. Abre la nueva antes de cerrar la vieja: si fuera la
@@ -326,7 +332,7 @@ class Lector:
             time.sleep(random.uniform(0.02, 0.05))
 
     def cargar(self, url):
-        if self.paginas >= PAGINAS_POR_PESTANA:
+        if self.gastada():
             self.renovar()
         self.paginas += 1
         self.send('Page.navigate', {'url': url})
@@ -412,7 +418,7 @@ class LectorLigero(Lector):
             self.abrir()
             self.en_amazon = False
         try:
-            if not getattr(self, 'en_amazon', False) or self.paginas >= PAGINAS_POR_PESTANA:
+            if not getattr(self, 'en_amazon', False) or self.gastada():
                 self.cargar(urls[0])  # renueva la pestaña si ya acumula muchas
                 self.en_amazon = True
             self.paginas += len(urls)

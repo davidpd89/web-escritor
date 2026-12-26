@@ -106,6 +106,14 @@ class PestanaNueva(unittest.TestCase):
         self.assertEqual(lector.tab['id'], 'T3')
         self.assertEqual(lector.paginas, 1)
 
+    def test_una_pestana_vieja_se_renueva_aunque_lea_poco(self):
+        lector = amazon_edge.Lector()
+        with mock.patch.object(amazon_edge.time, 'monotonic', return_value=10_000):
+            lector.abierta = 10_000 - amazon_edge.VIDA_PESTANA_S + 1
+            self.assertFalse(lector.gastada())
+            lector.abierta -= 2
+            self.assertTrue(lector.gastada())
+
 
 if __name__ == '__main__':
     unittest.main()

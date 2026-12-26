@@ -1397,9 +1397,12 @@ def main(argv=None):
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         ligero = amazon_edge.LectorLigero() if pausa_altas and args.fichas and args.planas else None
         planas = fichas_planas(ligero) if args.fichas and args.planas else None
-        lector_autores = amazon_autores.Lector(amazon_edge.lector(), ligero=amazon_edge.LectorLigero()) if args.autores else None
+        # Autores, altas y lotes leen por turnos en este mismo hilo: una pestaña ligera para los tres. Tenían una cada uno y el
+        # Edge guardaba cinco abiertas todo el día (David, 26/12). La de `planas` va aparte porque la usan varios hilos.
+        turnos = amazon_edge.LectorLigero()
+        lector_autores = amazon_autores.Lector(amazon_edge.lector(), ligero=turnos) if args.autores else None
         nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo,
-                                                 autores=lector_autores, ligero=amazon_edge.LectorLigero())
+                                                 autores=lector_autores, ligero=turnos)
                   if args.fichas and args.nuevos and not pausa_altas else None)
         almacen = amazon_fichas_completas.Almacen(LOCAL / 'completas')
         try:
@@ -1408,14 +1411,13 @@ def main(argv=None):
                  if args.listados else None,
                  lector_autores,
                  amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None, planas, nuevos,
-                 amazon_lotes.Lotes(amazon_edge.LectorLigero()) if args.fichas else None)
+                 amazon_lotes.Lotes(turnos) if args.fichas else None)
         finally:
             if planas is not None:
                 planas.terminar()
             if ligero is not None:
                 ligero.cerrar()
-            if lector_autores is not None:
-                lector_autores.ligero.cerrar()
+            turnos.cerrar()
             if barrido is not None:
                 parar, hilo = barrido
                 parar.set()
