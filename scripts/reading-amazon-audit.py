@@ -75,10 +75,24 @@ def read_json(path, default=None):
     return json.loads(path.read_text(encoding='utf-8')) if path.exists() else default
 
 
+TROZO_ESCRITURA = 1 << 20  # caracteres por escritura al guardar un registro
+
+
 def write_json(path, value):
+    """Lo mismo que `json.dumps(value, ensure_ascii=False, indent=2) + '\n'`, escrito por trozos. 26/12/2026: con el
+    registro sin navegador de 54 MB la cadena entera eran 202 MB (un emoji la pasa a 4 bytes por carácter), más sus
+    bytes, cada 90 s; por trozos el pico se queda en unos MB y tarda lo mismo."""
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(path.name + '.tmp')
-    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    with open(tmp, 'w', encoding='utf-8') as fh:  # como write_text: CRLF en Windows
+        trozo, largo = [], 0
+        for parte in json.JSONEncoder(ensure_ascii=False, indent=2).iterencode(value):
+            trozo.append(parte)
+            largo += len(parte)
+            if largo >= TROZO_ESCRITURA:
+                fh.write(''.join(trozo))
+                trozo, largo = [], 0
+        fh.write(''.join(trozo) + '\n')
     tmp.replace(path)
 
 
@@ -269,8 +283,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
         if data is None or time.time() - loaded > 1800:  # libros nuevos de la ingesta
             try:
                 git('fetch', '-q', 'origin', 'main')
-                data, loaded = catalogue_store.from_git(ROOT, 'origin/main'), time.time()
-                vistos = publicados_en_main()
+                data, loaded = catalogue_store.from_git(ROOT, 'origin/main', campos=CAMPOS_BUCLE), time.time()
+                vistos = resumen_publicado(publicados_en_main())
                 if planas is not None:
                     planas.actualizar(data, amazon_fichas_planas.mas_reciente(vistos, records))
                 if nuevos is not None:
@@ -383,6 +397,28 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
             autores.publicar(forzar=True)
         except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
             print(f'Autores sin publicar: {exc}', flush=True)
+
+
+# Campos de libro que lee el bucle (colas de fichas, lotes, ISBN sueltos y autores, y audit_book): el catálogo entero
+# eran unos 350 MB del lector y estos 19 campos, menos de la mitad (26/12/2026). Medido con un dict que anota cada
+# clave leída en `due`, `audit_book` (1.596 fichas guardadas), las colas y autores; `fuente_publicacion_url`, de
+# audit_asin (979 sin ISBN-10). La publicación (`apply_records`) lee su catálogo entero del árbol, no este.
+CAMPOS_BUCLE = ('id', 'estado', 'isbn13', 'titulo', 'autores', 'formatos_compra', 'formato_edicion', 'url_amazon_afiliada',
+                'fuente_publicacion_url', 'portadas_formato', 'portada_sustituida', 'portada_fuente_url',
+                'autorizacion_o_base_uso', 'fecha_publicacion', 'fecha_publicacion_parcial', 'categorias_amazon',
+                'sinopsis_breve', 'sinopsis_completa', 'sinopsis_tipo')
+
+
+def resumen_publicado(publicados):
+    """El registro publicado con lo que mira el bucle: fecha, estado y versiones (`due`, `mas_reciente`) y las migas de
+    la ficha (cola de ISBN sueltos). Entero eran 67 MB que solo servían para eso."""
+    out = {}
+    for i, r in publicados.items():
+        corto = {k: r[k] for k in amazon_fichas_planas.RESUMEN if k in r}
+        if (migas := (r.get('ficha') or {}).get('migas')):
+            corto['ficha'] = {'migas': migas}
+        out[i] = corto
+    return out
 
 
 def publicados_en_main():
