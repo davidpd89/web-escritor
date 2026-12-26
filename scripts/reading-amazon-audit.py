@@ -279,6 +279,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
         now = datetime.now(MADRID)
         if now.hour in args.publish_at and now.strftime('%Y-%m-%d %H') != last and (records or planas is not None):
             last = now.strftime('%Y-%m-%d %H')
+            if not dueno_publicacion():  # con una en marcha no se le cambian los ficheros
+                proceso.arbol_en_main(ROOT)
             if start_publish():
                 print('Publicación lanzada aparte (sigue aunque el lector se reinicie)', flush=True)
         if data is None or time.time() - loaded > 1800:  # libros nuevos de la ingesta

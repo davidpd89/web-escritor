@@ -231,6 +231,15 @@ def test_publica_a_su_hora_una_vez_y_reintenta_la_fallida(tmp_path):
     assert p.paso() == ''  # ya salió la de las 21 h
 
 
+def test_pone_el_codigo_al_dia_antes_de_publicar(tmp_path):
+    ahora = [datetime(2030, 1, 10, 21, 5, tzinfo=ZoneInfo('Europe/Madrid')).timestamp()]
+    p, _ = publicador(tmp_path, [0], ahora)
+    orden, lanzar = [], p.rt.start_publish
+    p.al_dia = lambda: orden.append('al día')
+    p.rt.start_publish = lambda: orden.append('publica') or lanzar()
+    assert p.paso() == 'lanzada' and orden == ['al día', 'publica']
+
+
 def test_un_reinicio_no_olvida_la_publicacion_a_medias(tmp_path):
     ahora = [datetime(2030, 1, 10, 21, 5, tzinfo=ZoneInfo('Europe/Madrid')).timestamp()]
     p, out = publicador(tmp_path, [75, 0], ahora)

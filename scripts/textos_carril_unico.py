@@ -37,6 +37,7 @@ import meta_web
 from meta_control import Control, atomic_json, file_lock
 import edge_memoria
 from textos_web_bucle import esperar_hijo
+from ci import proceso
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL = ROOT / '.local/reading-texts'
@@ -209,8 +210,8 @@ class Publicador:
     """Publica a su hora lo guardado desde la última publicación buena. Una aplazada o fallida se reintenta."""
     REINTENTO_FALLO_S = 2 * 3600
 
-    def __init__(self, rt, out, ruta, horas=None, reloj=time.time):
-        self.rt, self.ruta, self.reloj = rt, Path(ruta), reloj
+    def __init__(self, rt, out, ruta, horas=None, reloj=time.time, al_dia=lambda: None):
+        self.rt, self.ruta, self.reloj, self.al_dia = rt, Path(ruta), reloj, al_dia
         self.horas = horas or HORAS_PUBLICAR
         base = Path(out).resolve().parent.parent
         self.carpetas = [Path(out), base / 'reading-author-texts/out', base / 'reading-publisher-texts/out']
@@ -247,6 +248,7 @@ class Publicador:
         self.reintento, self.lanzada = 0, ahora
         self.estado.update(last=vigente, sin_acabar=True)
         atomic_json(self.ruta, self.estado)
+        self.al_dia()  # las reglas ya fusionadas, sin esperar al arranque de mañana
         self.proceso = self.rt.start_publish()
         return 'lanzada'
 
@@ -514,7 +516,8 @@ def main(argv=None):
     try:
         with file_lock(LOCAL / 'carril.lock', blocking=False):
             parar = threading.Event()
-            publicador = Publicador(cargar_textos(), args.out, LOCAL / 'carril-publicacion.json')
+            publicador = Publicador(cargar_textos(), args.out, LOCAL / 'carril-publicacion.json',
+                                    al_dia=lambda: proceso.arbol_en_main(ROOT))
             hilo = threading.Thread(target=publicador.vigilar, args=(parar,), daemon=True)
             hilo.start()
             try:

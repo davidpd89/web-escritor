@@ -132,6 +132,31 @@ def git(cmd, timeout: float | None = None, **kw) -> subprocess.CompletedProcess:
     return run(cmd, timeout=timeout, **kw)
 
 
+def arbol_en_main(raiz) -> bool:
+    """Pone en origin/main el árbol de un bucle local antes de que publique; False si no lo toca.
+
+    Los lanzadores de Amazon y de textos solo lo hacen al arrancar, una vez al día. El 26/12 el arreglo de la lengua
+    (#3198) ya estaba escrito y la publicación siguiente habría vuelto a retirar 17 libros con el código de la mañana.
+    Solo toca un árbol enlazado, sin rama y sin cambios: ni el checkout principal, ni la CI, ni trabajo a medias.
+    Un fallo de git no impide publicar: sale con el código que haya."""
+    raiz = Path(raiz)
+
+    def lee(*args):
+        return git(['git', *args], timeout=120, cwd=raiz, check=True, capture_output=True, text=True, encoding='utf-8').stdout.strip()
+    try:
+        if not (raiz / '.git').is_file() or lee('branch', '--show-current'):
+            return False
+        if lee('status', '--porcelain', '--untracked-files=no'):
+            print('Árbol con cambios: la publicación sale con el código que tiene', flush=True)
+            return False
+        red(['git', 'fetch', '-q', 'origin', 'main'], timeout=PLAZO_RED, cwd=raiz, check=True)
+        git(['git', 'checkout', '-q', '--detach', 'origin/main'], timeout=600, cwd=raiz, check=True)
+    except (OSError, subprocess.SubprocessError) as exc:
+        print(f'Código sin poner al día ({type(exc).__name__}): la publicación sale con el que hay', flush=True)
+        return False
+    return True
+
+
 def ejecutar(cmd, plazo: float, salida=None, **kw) -> tuple[int, str]:
     """Ejecuta `cmd` con plazo. Devuelve (rc, texto).
 

@@ -159,21 +159,23 @@ class IdiomaDeLaFichaDeAmazon(unittest.TestCase):
     def test_codigo_lengua(self):
         for nombre, codigo in (('Español', 'es'), ('castellano', 'es'), ('Spanish', 'es'), ('Inglés', 'en'),
                                ('English', 'en'), ('Portugués', 'pt'), ('Catalán', 'ca'), ('Francés', 'fr'),
-                               ('Klingon', None), ('', None), (None, None)):
+                               ('Alemán, Español, Francés, Inglés', 'es'), ('Catalán, Español', 'es'),
+                               ('Catalán, Inglés', 'ca'), ('Klingon', None), ('', None), (None, None)):
             self.assertEqual(idioma.codigo_lengua(nombre), codigo, nombre)
 
     def record(self, lengua, isbn='9780000000001'):
         return {'estado': 'ok', 'asin': '0000000001', 'fecha': '2026-12-23', 'ficha': {'idioma': lengua, 'isbn13': isbn}}
 
     def test_ficha_de_esta_edicion_en_otra_lengua_anota_el_idioma(self):
-        book = libro()
+        book = libro(titulo='Dawn of the Zombie Apocalypse')
         self.assertIn('idioma', audit.apply_ficha(book, self.record('Inglés')))
         self.assertEqual(book['idioma'], 'en')
         self.assertEqual(idioma.lengua_de_la_edicion(book), 'en')
         self.assertNotIn('idioma', audit.apply_ficha(book, self.record('Inglés')))
 
     def test_ficha_castellana_o_de_otra_edicion_no_cambia_nada(self):
-        for record in (self.record('Español'), self.record('Inglés', isbn='9780000000099'), self.record(None)):
+        for record in (self.record('Español'), self.record('Inglés', isbn='9780000000099'), self.record(None),
+                       self.record('Alemán, Español, Francés')):
             book = libro()
             self.assertNotIn('idioma', audit.apply_ficha(book, record))
             self.assertEqual(book['idioma'], 'es')
