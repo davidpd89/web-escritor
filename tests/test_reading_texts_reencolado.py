@@ -68,7 +68,22 @@ class ReencoladoTest(unittest.TestCase):
             self.assertEqual(rt.read_json(out / 'libro.json')['encargo'], rt.ENCARGO)
             self.assertEqual(self.pending(out), [])
 
-    def test_lo_nuevo_no_entra_como_telegrama_y_lo_publicado_no_se_rehace(self):
+    def test_lo_guardado_en_telegrama_se_queda_hasta_que_llega_uno_bueno(self):
+        """26/12 (David): ~7.300 fichas de Meta sin artículos; se rehacen al final de la cola, sin retirarlas antes."""
+        mala = {**self.block, 'texto': 'Para lectores adultos interesados en viajes, decisiones personales, consecuencias familiares, tramas causales, ritmo pausado, conflictos íntimos, paisajes lejanos y personajes maduros enfrentados a cambios vitales profundos.'}
+        self.assertTrue(rt.telegrama(mala['texto'], rt.TELEGRAMA_BLOQUE))
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            rt.write_json(out / 'libro.json', self.record(mala, []))
+            cola = self.pending(out)
+            self.assertEqual([b.get('solo_encargo') for b in cola], [True])
+            self.assertEqual(rt.save_results([self.payload], [{'id': 'libro', 'bloques': [mala]}], {}, out=out), (0, 1))
+            self.assertEqual(rt.read_json(out / 'libro.json')['bloques'], [mala])
+            self.assertEqual(rt.save_results([self.payload], [{'id': 'libro', 'bloques': [self.block]}], {}, out=out), (1, 0))
+            self.assertEqual(rt.read_json(out / 'libro.json')['bloques'][0]['texto'], self.block['texto'])
+            self.assertEqual(self.pending(out), [])
+
+    def test_el_validador_no_deja_entrar_telegrama_pero_no_borra_lo_guardado(self):
         mala = 'Republicanismo transmoderno busca política emancipadora entre conquistas decoloniales y filosofía europea para sostener universalismo crítico frente a nacionalismos excluyentes, populismos autoritarios y liberalismo globalizador.'
         buena = 'El republicanismo que defiende el autor busca una política emancipadora entre las conquistas decoloniales y la filosofía europea.'
         self.assertTrue(rt.telegrama(mala, rt.TELEGRAMA_BLOQUE))
