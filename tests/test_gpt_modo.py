@@ -51,6 +51,17 @@ class GptModo(unittest.TestCase):
         self.assertIn('GPT_PROCESO', js)
         self.assertNotIn('Siempre High', js)
 
+class SubidaSola(unittest.TestCase):
+    """26/12/2026: con Instantánea puesta, ChatGPT pasó solo a 6.2 Sol Alta en una consulta automática."""
+
+    def test_reconoce_el_aviso_y_solo_actua_en_instant(self):
+        fuente = (Path(__file__).resolve().parents[1] / 'scripts/gpt-consulta.mjs').read_text(encoding='utf-8')
+        patron = re.compile(re.search('const SUBIDA = /(.+)/i;', fuente)[1], re.I)
+        self.assertTrue(patron.search('Se ha cambiado a 6.2 Sol Alta para ejecutar una tarea más compleja'))
+        self.assertFalse(patron.search('Se ha cambiado a otra pestaña'))
+        self.assertIn("if (MODO !== 'instant' || subidas >= 3) return;", fuente)
+        self.assertEqual(fuente.count('await quedarseEnInstant();'), 2)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -89,6 +89,18 @@ const hayRespuesta = async () => (await enMain()).split('ChatGPT dijo:').length 
 const respuestasTerminadas = page.getByRole('button', {name: /^(Copiar|Copy)$/});
 const ocupados = page.locator('[data-testid="stop-button"], button[aria-label*="Detener"], button[aria-label*="Stop"]');
 const COMPLETA = PREFIJO + PREGUNTA;
+// 26/12: con el deslizador en Instantánea, ChatGPT avisa «Se ha cambiado a 6.2 Sol Alta para ejecutar una tarea más
+// compleja» y gasta la cuota igual. En las automatizaciones (instant) se pulsa su «Deshacer», que solo sale mientras contesta.
+const SUBIDA = /(Se ha cambiado a|Switched to) .{2,40}(Alta|High|Media|Medium|Pro|Thinking)/i;
+let subidas = 0;
+const quedarseEnInstant = async () => {
+  if (MODO !== 'instant' || subidas >= 3) return;
+  const deshacer = page.locator('main').getByText(/^(Deshacer|Undo)$/).last();
+  if (!await deshacer.count() || !SUBIDA.test((await enMain()).slice(-3000))) return;
+  subidas += 1;
+  const hecho = await deshacer.click({timeout: 5000}).then(() => true, () => false);
+  console.error(`ChatGPT subió solo de modo (${subidas}): ${hecho ? 'deshecho, sigue en Instant' : 'no se pudo deshacer'}`);
+};
 if (process.argv[2]) await respuestasTerminadas.last().waitFor({timeout: 30000}).catch(() => {});  // historial ya pintado
 let previas = 0, terminadasAntes = 0, veces = 0, enviada = false;
 // 25/12: al seguir una conversación, la página terminaba de cargar mientras se escribía y vaciaba la caja. «Caja vacía»
@@ -102,7 +114,7 @@ for (let intento = 1; intento <= 3 && !enviada; intento++) {
   await page.keyboard.insertText(COMPLETA);
   await page.waitForTimeout(500);
   await page.keyboard.press('Enter');
-  await page.waitForTimeout(8000);
+  for (let i = 0; i < 4; i++) { await page.waitForTimeout(2000); await quedarseEnInstant(); }
   // Enter se pierde a veces con la máquina cargada: si el texto sigue en la caja, se pulsa el botón de enviar.
   if ((await box.innerText().catch(() => '')).trim() && !(await ocupados.count())) {
     await page.locator('[data-testid="send-button"], button[aria-label*="Enviar"]').first().click({timeout: 15000}).catch(() => {});
@@ -125,6 +137,7 @@ let prev = '', estable = 0, reintentos = 0, recargas = 0;
 const reintentar = page.locator('main').getByRole('button', {name: /^(Reintentar|Retry|Volver a intentarlo|Try again)$/});
 for (let i = 0; i < 300; i++) {
   await page.waitForTimeout(5000);
+  await quedarseEnInstant();
   const ocupado = await ocupados.count();
   if (!ocupado && await reintentar.count()) {
     if (++reintentos > 2) { console.error('ChatGPT devuelve error tras 2 reintentos', page.url()); await cerrar(5); }
