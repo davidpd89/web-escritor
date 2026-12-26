@@ -1299,6 +1299,22 @@ def publish():
     return True
 
 
+def publicar_con_reintentos(publicar=None, intentos=3):
+    """publish() repetida si main avanzó durante la CI de su PR (StaleMerge): es el caso previsto que se cura
+    regenerando desde main, y la pasada siguiente lo hacía (retomar_huerfana), pero esta acababa en «failure» y el
+    pulso avisaba de una publicación fallida (26/12, lote de avisos 1055: #3186, tercera vez en tres lotes).
+    Cualquier otro fallo, o el StaleMerge del último intento, sigue saliendo como fallo."""
+    publicar = publicar or publish
+    for intento in range(1, intentos + 1):
+        try:
+            return publicar()
+        except Exception as exc:  # noqa: BLE001 - StaleMerge vive en publish-radar-refresh.py, cargado dentro
+            if type(exc).__name__ != 'StaleMerge' or intento == intentos:
+                raise
+            print(f'::warning::{exc} (intento {intento + 1} de {intentos})', flush=True)
+    return False
+
+
 def arrancar_barrido(args, amazon_edge):
     """23/12 (David): un solo Edge y un solo puerto para todo Amazon. El barrido rápido de categorías corre en un hilo
     de este proceso con sus pestañas en el Edge del lector (fichas, autores y novedades se turnan en otra pestaña).
@@ -1397,7 +1413,7 @@ def main(argv=None):
             # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).
             import estado_local
             with estado_local.vigilado('publicacion-amazon', LOCAL / 'publish.log', orden_publicacion(), ROOT):
-                publish()
+                publicar_con_reintentos()
         finally:
             soltar_cerrojo()
 
