@@ -77,6 +77,17 @@ class Lotes(unittest.TestCase):
         self.assertEqual(lotes.poner_cola([libro(A, 'Uno'), libro(B, 'Dos')], '2026-12-25'), 1)
         self.assertEqual(lotes.cola[0]['isbn13'], B)
 
+    def test_los_aparcados_por_la_carga_van_detras_y_una_vez_al_mes(self):
+        fuera = amazon_lotes.aparcados({'8408000012': {'motivo': 'sin materia'}, '0003883566': {'isbn13': '9780003883565'},
+                                        'B0X': {'isbn13': '9791300000009'}}, [{'asin': '8408000004'}, {'asin': 'B0Y'}], {A})
+        self.assertEqual([b['isbn13'] for b in fuera], [B, '9791300000009'])
+        lotes = amazon_lotes.Lotes(Lector([]), pausa=(0, 0))
+        self.assertEqual(lotes.poner_cola([libro(A, 'Uno')], '2026-12-26', fuera), 3)
+        self.assertEqual([b['isbn13'] for b in lotes.cola], [A, B, '9791300000009'])
+        lotes.hechos[B] = '2026-12-20'
+        lotes.poner_cola([libro(A, 'Uno')], '2026-12-26', fuera)
+        self.assertEqual([b['isbn13'] for b in lotes.cola], [A, '9791300000009'])
+
     def test_captcha_y_pagina_vacia_conservan_el_lote(self):
         lotes = amazon_lotes.Lotes(Lector([{'captcha': True}, {'tarjetas': []}]), pausa=(0, 0))
         lotes.poner_cola([libro(A, 'Uno')], '2026-12-25')

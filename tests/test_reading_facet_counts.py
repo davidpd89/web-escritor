@@ -71,7 +71,7 @@ class FacetCountTests(unittest.TestCase):
         self.assertIn('>Ediciones especiales<', html)
         self.assertIn(f'value="{m.SPECIAL_EDITION}"', html)
         source = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
-        self.assertIn("[(SPECIAL_EDITION, 'Ediciones especiales')]", source)
+        self.assertIn("[(SPECIAL_EDITION, 'Todas las ediciones especiales'), *", source)
 
     def test_facet_box_prints_the_count(self):
         html = m.facet_group('genero', 'Género', [('novela', 'Novela'), ('poesia', 'Poesía')],

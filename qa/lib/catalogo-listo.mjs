@@ -21,6 +21,22 @@ export async function catalogoListo(page, { timeout = 60000 } = {}) {
   await page.waitForFunction(catalogoQuieto, null, { timeout, polling: 'raf' });
 }
 
+// El catálogo no baja su índice ni crea las casillas de Tipo, Género y Subgénero hasta el primer toque (26/12): sin tocar
+// nada, catalogoListo esperaba 60 s en balde en cada apertura (~25 min por pasada de user-profiles). Aquí se despierta como
+// lo hace un enlace con filtros; no cambia ni la dirección ni lo que se ve.
+export async function despertarCatalogo(page, { timeout = 60000 } = {}) {
+  await page.waitForFunction(() => {
+    const root = document.querySelector('[data-reading-catalogue]');
+    if (!root || root.dataset.catalogueReady) return true;
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+    return false;
+  }, null, { timeout, polling: 250 });
+  await catalogoListo(page, { timeout });
+}
+
+// Lista a la vista ya cambiada: la anterior se queda atenuada (data-catalogue-painting) hasta que la nueva está lista.
+export const listaCambiada = page => page.waitForFunction(() => !document.querySelector('[data-reading-catalogue]')?.dataset.cataloguePainting, null, { timeout: 30000 });
+
 // Casilla aplicada: marcada (o no) y el catálogo quieto. Si nunca llega, no lanza: el assert del QA dirá qué ve.
 export async function casillaAplicada(page, facet, value, checked = true, { timeout = 15000 } = {}) {
   await page.waitForFunction(({ facet, value, checked }) => {

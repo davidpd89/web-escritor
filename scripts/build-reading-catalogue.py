@@ -2330,7 +2330,8 @@ def more_author_link(data, b):
         return ''
     name = b['autores'][0]
     # Sin ficha de autor el índice de Autores no lo lista: el enlace llevaría a «0 autores» (16/12, 55 % de 40 fichas).
-    if name not in author_index(author_records()):
+    record = author_index(author_records()).get(name)
+    if record is None:
         return ''
     def counts():
         c = {}
@@ -2339,6 +2340,9 @@ def more_author_link(data, b):
                 c[n] = c.get(n, 0) + 1
         return c
     if cached(data, 'books_per_author', counts).get(name, 0) != 1:
+        return ''
+    # Un autor fino tiene ficha pero el índice tampoco lo lista (author_is_thin): otra vez «0 autores» (26/12).
+    if author_is_thin(record, 1):
         return ''
     return '<p class="catalogue-more-author"><a href="/recomendaciones/autores/#q=' + quote(name, safe='') + '">Más del autor</a></p>'
 
@@ -2616,6 +2620,7 @@ EDITION_BADGE = edicion_especial.TITULO_EDICION
 
 
 SPECIAL_EDITION = 'edicion-especial'
+EDITION_KINDS = {edicion_especial.ESPECIAL: 'edicion-solo-especial', **{t: 'edicion-' + k for k, t in edicion_especial.ETIQUETAS.items()}}
 
 
 def special_edition(b):
@@ -2624,9 +2629,11 @@ def special_edition(b):
 
 
 def edition_tokens(b):
-    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): edición especial.
+    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): el de todas y el de la suya,
+    la misma que dice su banda (David, 26/12: quien busca una edición coleccionista no tiene que ver las demás).
     Los autopublicados no tienen casilla (David, 23/12): no salen en la web (portada_provisional.en_la_web)."""
-    return [SPECIAL_EDITION] if special_edition(b) else []
+    label = edicion_especial.etiqueta(b)
+    return [SPECIAL_EDITION, EDITION_KINDS[label]] if label else []
 
 
 KINDLE_UNLIMITED = 'kindle-unlimited'
@@ -3779,7 +3786,7 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
-        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Todas las ediciones especiales'), *((v, t) for t, v in EDITION_KINDS.items())], counts=counts)
     if (counts or {}).get(('saga', DE_SAGA), 0):
         facets += facet_group('saga', 'Sagas', [(DE_SAGA, 'Libros de una saga, en orden')], counts=counts)
     if counts is None or counts.get(('suscripcion', KINDLE_UNLIMITED), 0):
@@ -4106,6 +4113,38 @@ def catalogue_index_rows(data, ctx):
     return rows
 
 
+CATALOGUE_CARDS_DIR = 'recomendaciones/tarjetas'
+CATALOGUE_CARDS_SIZE = 12
+_CARD_START = '<li class="catalogue-card" data-catalogue-book'
+
+
+def catalogue_card_files(ctx, hubs):
+    """Tarjetas en ficheros de CATALOGUE_CARDS_SIZE, juntas por categoría (tipo, género y grupo de su primera ruta).
+
+    Al filtrar, el JS sacaba cada tarjeta de su página estática: los 48 de «Acción y aventura» están en 27 páginas (1 MB,
+    8 s con móvil lento, 26/12). Aquí caben en unos pocos ficheros de ~8 KB. El número de fichero no se publica: el JS
+    lo calcula con el índice (`shards`), así que la cuenta de las dos partes tiene que ser la misma."""
+    routes = (amazon_routes() or {}).get('routes') or []
+    cards = {}
+    for page in hubs:
+        start = page.index('<ul class="catalogue-grid">')
+        end = page.rindex('</ul>', start, page.index('data-catalogue-static-pagination', start)) if 'data-catalogue-static-pagination' in page[start:] else page.index('</section>', start)
+        for piece in page[start:end].split(_CARD_START)[1:]:
+            attrs, inner = piece.split('>', 1)
+            cards[html.unescape(re.search(r' data-book-id="([^"]*)"', attrs)[1])] = inner[:inner.rindex('</li>')]
+    groups, files, total = {}, {}, 0
+    for b in ctx['books']:
+        own = book_routes(b)
+        parts = routes[own[0]].split('|') if own else ['', '', '', '']
+        group = groups.setdefault((parts[0], parts[1], parts[3]), [0, 0])
+        if group[0] % CATALOGUE_CARDS_SIZE == 0:
+            group[1], total = total, total + 1
+        group[0] += 1
+        files.setdefault(group[1], {})[b['id']] = cards[b['id']]
+    return {f'{CATALOGUE_CARDS_DIR}/{n}.json': json.dumps({'version': ctx['version'], 'tarjetas': own}, ensure_ascii=False, separators=(',', ':')) + '\n'
+            for n, own in files.items()}
+
+
 def catalogue_index_files(data, ctx):
     """Los ficheros del índice, con las filas en el mismo orden: el de filtrar entero, sus dos mitades (vista y resto) y el
     de buscar (CATALOGUE_TEXT_COLS). La vista dice qué columnas faltan (`rest`) para que el JS sepa qué esperar."""
@@ -4301,7 +4340,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     if ctx['discounts']:
         mode += ' data-catalogue-discounts'
     routes_attr = esc(format_routes())
-    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
+    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-tarjetas="{CATALOGUE_CARDS_SIZE}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
     if books:
@@ -6144,10 +6183,11 @@ def render_feed(title, link, description, selected, anchor, self_path):
 # Páginas de saga (plan D4 de posicionamiento, tarea 6; tests/test_paginas_saga.py). Salen de `saga_amazon`, la serie
 # y el número que Amazon declara en la ficha del libro o en la página del autor (ADR 0011, fases 2 y 4), nunca de una
 # deducción por el título. Una URL por saga con SAGA_MIN_ENTRIES o más entregas en castellano publicadas; con menos
-# no hay página (ni sitemap ni enlace). Una vez la saga tiene página por Amazon, un libro del mismo autor cuyo título
-# dice la serie y un número que Amazon no tiene («Diario de Greg 4: días de perros») ocupa ese hueco (25/12/2026); el
-# título nunca crea una saga ni cambia un número de Amazon. La numeración es la de Amazon: si faltan números se dice cuáles, y nunca se
-# afirma que la saga esté completa (el «total» de Amazon cambia cuando sale otro tomo y no se pinta).
+# no hay página (ni sitemap ni enlace). Basta con que Amazon declare un tomo: los del mismo autor cuyo título dice la
+# serie y un número libre («Diario de Greg 4: días de perros») completan la saga y cuentan para el mínimo (26/12/2026:
+# 27 sagas más, «Ciudad Medialuna», «Divergente»…). Solo con títulos no se crea ninguna. Si el título y Amazon dicen
+# números distintos de la misma serie manda el título, corregido en el dato (orden_sagas.saga_corregida). Si faltan
+# números se dice cuáles, y nunca se afirma que la saga esté completa (el «total» de Amazon cambia y no se pinta).
 SAGAS_BASE = '/recomendaciones/sagas/'
 SAGA_MIN_ENTRIES = 3
 
@@ -6206,14 +6246,14 @@ def build_amazon_sagas(books, anchor):
             by_number = {}
             for b in comp:
                 by_number.setdefault(b['saga_amazon']['numero'], []).append(b)
-            if len(by_number) < SAGA_MIN_ENTRIES:
-                continue
             people = {a for b in comp for a in b['autores'] if a not in COLLECTIVE_AUTHORS}
             gaps = {}
             for number, b in by_title.get(key, ()):
                 if number not in by_number and people & set(b['autores']):
                     gaps.setdefault(number, []).append(b)
             by_number.update(gaps)  # nombre y autoría de la página siguen saliendo solo de Amazon
+            if len(by_number) < SAGA_MIN_ENTRIES:  # con los del título: Amazon solo numeraba un tomo de «Blue Exorcist»
+                continue
             entries = []
             for number in sorted(by_number):
                 released = sorted((b for b in by_number[number] if is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '', b['id']), reverse=True)
@@ -6304,14 +6344,14 @@ def render_saga(saga, data, template):
     heading = 'Saga ' + name + ': orden de lectura'
     title = name + ': orden de lectura de la saga'
     summary = ('Orden de lectura de la saga «' + name + '»' + by + ': ' + str(count) + ' libros en castellano en el catálogo, '
-               'por el número que les da Amazon, con edición, fecha y precio de cada uno.')
+               'por su número de tomo, con edición, fecha y precio de cada uno.')
     meta_summary = saga_meta_description(name, authors, count)
     missing = saga_missing_numbers(saga)
     notes = {x['libro']['id']: 'Libro ' + str(x['numero']) + ' de la saga'
              + (' · ' + str(len(x['ediciones'])) + ' ediciones en el catálogo' if len(x['ediciones']) > 1 else '') for x in saga['entregas']}
     author_html = _spanish_list(['<a href="' + author_url(profiles[a]) + '">' + esc(a) + '</a>' if a in profiles else esc(a) for a in authors]) if authors else ''
     # Un autor abreviado («Mar M. G.») ya acaba en punto: no se duplica (QA de muestra 25/12).
-    facts = '<p>Saga' + ((' de ' + author_html) if author_html else '') + ('' if authors and authors[-1].endswith('.') else '.') + ' La numeración es la de Amazon.'
+    facts = '<p>Saga' + ((' de ' + author_html) if author_html else '') + ('' if authors and authors[-1].endswith('.') else '.') + ' La numeración es la que lleva el título y, si no la dice, la de Amazon.'
     if missing:
         facts += ' No están en el catálogo los libros ' + esc(_spanish_list(missing)) + ' de esa numeración.'
     facts += '</p>'
@@ -7657,7 +7697,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
-    outputs = {'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx)}
+    outputs = {'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs)}
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     fases.marca('hubs y portada')
@@ -7821,6 +7861,11 @@ def _construir_y_comparar(args, root):
             if not args.check:
                 target.parent.mkdir(parents=True, exist_ok=True)
                 (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
+    # Un trozo de tarjetas de más no es una página retirada: sobra porque hoy hay menos trozos, y se borra sin más.
+    if not args.check:
+        for target in (root / CATALOGUE_CARDS_DIR).glob('*.json'):
+            if target.relative_to(root).as_posix() not in outputs:
+                target.unlink()
     comparar.marca(f'{len(outputs)} archivos')
     comparar.cierra()
     require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))

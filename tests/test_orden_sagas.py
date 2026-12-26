@@ -83,6 +83,22 @@ class EntregaDelTitulo(unittest.TestCase):
                 self.assertIsNone(orden_sagas.del_titulo(titulo))
 
 
+class NumeroImpreso(unittest.TestCase):
+    def test_el_numero_del_titulo_corrige_el_de_amazon_en_la_misma_serie(self):
+        corrige = orden_sagas.saga_corregida
+        self.assertEqual(corrige('Vinland Saga nº 29 (Manga Seinen)', {'nombre': 'Vinland Saga', 'numero': 28, 'total': 28}),
+                         {'nombre': 'Vinland Saga', 'numero': 29})
+        self.assertEqual(corrige('Autopsia (Doctora Kay Scarpetta 25) (Best Seller)', {'nombre': 'Doctora Kay Scarpetta', 'numero': 20, 'total': 29}),
+                         {'nombre': 'Doctora Kay Scarpetta', 'numero': 25, 'total': 29})
+
+    def test_otra_cuenta_u_otra_serie_deja_el_de_amazon(self):
+        for titulo, nombre in (('La era de Drácula: 127', 'La era de Drácula'), ('Sudokus Nikoli Nivel 4', 'Sudokus Nikoli Nivel'),
+                               ('No abras este libro hasta que cumplas 8 (Varios)', 'No abras este libro hasta que cumplas'),
+                               ('Casa de cielo (Ciudad Medialuna 2)', 'Otra serie'), ('Sin número', 'Sin número')):
+            saga = {'nombre': nombre, 'numero': 1, 'total': 3}
+            self.assertEqual(orden_sagas.saga_corregida(titulo, saga), saga, titulo)
+
+
 class Sagas(unittest.TestCase):
     def test_el_primero_sin_numero_entra_delante_y_el_orden_es_numerico(self):
         libros = [libro('Vigila (La casa 3)'), libro('La casa'), libro('El secreto (La casa 2)'), libro('Otra cosa'),

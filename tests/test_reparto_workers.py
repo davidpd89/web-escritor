@@ -128,7 +128,7 @@ class Repartir(unittest.TestCase):
                 reglas[ruta][nombre] = valor
         self.assertIn('max-age=31556952', reglas['/*']['Strict-Transport-Security'])
         self.assertNotIn('Cache-Control', reglas['/*'])  # el HTML se revalida siempre: enlaza la versión de cada estilo
-        fijas = {'/assets/*.css', '/assets/fonts/*', *(f'/assets/*.{e}' for e in ('webp', 'png', 'jpg', 'svg'))}
+        fijas = {'/assets/*.css', '/assets/fonts/*', '/recomendaciones/tarjetas/*', *(f'/assets/*.{e}' for e in ('webp', 'png', 'jpg', 'svg'))}
         self.assertEqual({r for r in reglas if 'Cache-Control' in reglas[r]}, fijas | set(rw.JS_CON_VERSION))
         self.assertEqual(reglas['/*']['Speculation-Rules'], f'"{rw.REGLAS_PRECARGA}"')
         self.assertEqual(reglas[rw.REGLAS_PRECARGA]['Content-Type'], 'application/speculationrules+json')

@@ -6,6 +6,7 @@ import {readCatalogue, enLaWeb} from './lib/reading-catalogue.mjs';
 import {checkCatalogueDateInput} from './lib/catalogue-date-input.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
 import {librosDelIndice} from './lib/catalogo-indice.mjs';
+import { catalogoListo } from './lib/catalogo-listo.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const BASE = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
@@ -346,6 +347,7 @@ try {
     const setQuery = async value => {
       await query.fill(value);
       await page.waitForFunction(q => new URLSearchParams(location.hash.slice(1)).get('q') === q, value);
+      await catalogoListo(page); // la dirección cambia antes que la lista: la anterior sigue atenuada hasta la nueva
     };
     const visibleIds = () => page.locator('[data-catalogue-book]:visible').evaluateAll(nodes => nodes.map(node => node.dataset.bookId).sort());
     await setQuery('9791388092268');
@@ -360,6 +362,7 @@ try {
     assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('q'), persisted);
     await page.reload();
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
+    await catalogoListo(page);
     assert.equal(await query.inputValue(), persisted);
     assert.deepEqual(await visibleIds(), expected);
     for (const prefix of ['979-13-8809', '9791388092']) {

@@ -46,6 +46,17 @@ process.stdout.write(JSON.stringify({rows: data.rows, hits: input.queries.map(fi
 '''
 
 
+JS_SHARDS = r'''
+const src = require('fs').readFileSync(process.argv[1], 'utf8');
+const shardsSrc = /\n  const shards = [\s\S]*?\n  };/.exec(src); if (!shardsSrc) throw new Error('shards');
+const input = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+const run = new Function('root', 'routeData', 'fullCards', 'let shardOf = null, restCols = null;' + shardsSrc[0] + '\nreturn shards();');
+const cards = input.cards.map(([id, rutas]) => ({dataset: rutas === null ? {bookId: id} : {bookId: id, rutas}}));
+const of = run({dataset: {catalogueTarjetas: String(input.size)}}, {routes: input.routes}, cards);
+process.stdout.write(JSON.stringify(cards.map(card => [card.dataset.bookId, of.get(card)])));
+'''
+
+
 def card_attrs(page):
     return [{name: html.unescape(value) for name, value in ATTR.findall(tag)} for tag in CARD.findall(page)]
 
@@ -64,6 +75,7 @@ class CatalogueIndexTest(unittest.TestCase):
         cls.ctx = builder.hub_context(data, books)
         cls.pages = builder.render_hub_pages(data, books, template, cls.ctx)
         cls.files = builder.catalogue_index_files(data, cls.ctx)
+        cls.cards = builder.catalogue_card_files(cls.ctx, cls.pages)
         cls.raw = cls.files[builder.CATALOGUE_INDEX_PATH]
         base, texts = json.loads(cls.raw), json.loads(cls.files[builder.CATALOGUE_TEXTS_PATH])
         cls.base, cls.texts = base, texts
@@ -204,6 +216,42 @@ class CatalogueIndexTest(unittest.TestCase):
         self.assertIn('pageHtml(lazy.page)', js)
         self.assertIn('pageCache', js)
         self.assertEqual(js.count('readPage('), 3, 'definición, ruta sin índice y página bajo demanda')
+
+    def test_card_files_hold_every_card_once_with_the_html_of_its_page(self):
+        found = {}
+        for path, text in self.cards.items():
+            self.assertRegex(path, r'^recomendaciones/tarjetas/[0-9]+[.]json$')
+            data = json.loads(text)
+            self.assertEqual(data['version'], self.ctx['version'])
+            self.assertTrue(0 < len(data['tarjetas']) <= builder.CATALOGUE_CARDS_SIZE)
+            self.assertFalse(set(found) & set(data['tarjetas']))
+            found.update(data['tarjetas'])
+        self.assertEqual(set(found), {b['id'] for b in self.ctx['books']})
+        pages = ''.join(self.pages)
+        for book, inner in found.items():
+            self.assertIn('>' + inner + '</li>', pages, book)
+            self.assertNotIn('data-catalogue-book', inner, book)
+            self.assertEqual(inner.count('<li'), inner.count('</li>'), book)
+
+    def test_script_finds_each_card_in_the_file_the_builder_wrote(self):
+        # El reparto no se publica: lo calculan las dos partes. Si una cambia sola, el JS pediría ficheros equivocados.
+        node = shutil.which('node')
+        if not node:
+            self.skipTest('sin node')
+        cards = [[a['data-book-id'], a.get('data-rutas')] for page in self.pages for a in card_attrs(page)]
+        payload = json.dumps({'cards': cards, 'size': builder.CATALOGUE_CARDS_SIZE, 'routes': (builder.amazon_routes() or {}).get('routes') or []})
+        out = subprocess.run([node, '-e', JS_SHARDS, str(ROOT / 'assets/reading-catalogue.js')], input=payload, capture_output=True, text=True,
+                             encoding='utf-8', check=False, timeout=60)
+        self.assertEqual(out.returncode, 0, out.stderr)
+        expected = {book: int(Path(path).stem) for path, text in self.cards.items() for book in json.loads(text)['tarjetas']}
+        self.assertEqual(dict(json.loads(out.stdout)), expected)
+
+    def test_card_files_are_generated_and_not_versioned(self):
+        folder = builder.CATALOGUE_CARDS_DIR + '/'
+        self.assertIn('/' + folder, (ROOT / '.gitignore').read_text(encoding='utf-8'))
+        for script in ('scripts/materializar_generados.py', 'scripts/publish-reading-refresh.py', 'scripts/ci_content_lane.py'):
+            self.assertIn(folder, (ROOT / script).read_text(encoding='utf-8'), script)
+        self.assertIn(f'data-catalogue-tarjetas="{builder.CATALOGUE_CARDS_SIZE}"', self.pages[0])
 
     def test_index_is_a_generated_output_of_the_builder_and_is_not_versioned(self):
         self.assertEqual(builder.CATALOGUE_INDEX_PATH, 'recomendaciones/indice-catalogo.json')

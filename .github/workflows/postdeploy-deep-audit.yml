@@ -360,6 +360,13 @@ jobs:
         with:
           hoy: ${{ steps.dia.outputs.hoy }}
 
+      # El despliegue minifica los JS/CSS antes de calcular su huella (t24, #3005): con los originales, cada `?v=` de
+      # producción parecía distinto y la auditoría caía en su primera página (26/12, run 51957954645).
+      - name: Minificar los JS/CSS como el despliegue
+        run: |
+          python scripts/minificar_assets.py --copia "$RUNNER_TEMP/minificado"
+          cp -a "$RUNNER_TEMP/minificado/." .
+
       - name: Audit exact production parity and real-clock freshness
         run: node qa/production-professional-resources-audit.mjs
 

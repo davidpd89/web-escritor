@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {fillSearch} from './lib/catalogue-panel.mjs';
 import {enteroEs} from './lib/numero-es.mjs';
+import {despertarCatalogo} from './lib/catalogo-listo.mjs';
 
 // Cada opción de filtro publicada promete un número de libros en su etiqueta: al elegirla sola,
 // el contador, las tarjetas visibles y el enlace compartible tienen que cumplir esa promesa.
@@ -46,6 +47,7 @@ try {
     assert.deepEqual(result.wrong,[],`${label}: tarjetas que no cumplen el filtro`);
   }
   await page.goto(BASE+route,{waitUntil:'networkidle'});
+  await despertarCatalogo(page);
   const first=options.find(o=>o.facet==='edad')||options[0];
   const box=page.locator(`[data-catalogue-filters] input[data-facet="${first.facet}"][value="${first.value}"]`);
   await box.evaluate(b=>{const d=b.closest('details'); if (d) d.open=true;});

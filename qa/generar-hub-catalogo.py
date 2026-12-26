@@ -17,14 +17,17 @@ b.OWN_TEXTS.update(b.load_own_texts(repo)); b.AUTHOR_TEXTS.update(b.load_author_
 editions, work_of = b.load_works(repo, books)
 b.WORK_EDITIONS.update(editions); b.WORK_OF.update(work_of)
 b.index_categories(data)
+b.EN_SAGA.clear(); b.EN_SAGA.update({i: f'{nombre}|{puesto:04d}' for i, (nombre, _, puesto) in b.saga_index(data).items()})
 template = (repo / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
 ctx = b.hub_context(data, books)
 hubs = b.render_hub_pages(data, books, template, ctx) if 'ctx' in b.render_hub_pages.__code__.co_varnames else b.render_hub_pages(data, books, template)
 outs = {'recomendaciones/index.html': hubs[0]}
 for n, page in enumerate(hubs[1:], start=2):
     outs[b.catalogue_page_url(n).lstrip('/') + 'index.html'] = page
-if hasattr(b, 'catalogue_index'):
+if hasattr(b, 'catalogue_index_files'):
     outs.update(b.catalogue_index_files(data, ctx))
+if hasattr(b, 'catalogue_card_files'):
+    outs.update(b.catalogue_card_files(ctx, hubs))
 for rel, text in outs.items():
     f = out / rel
     f.parent.mkdir(parents=True, exist_ok=True)
