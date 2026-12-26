@@ -65,7 +65,8 @@ def record_retirements(retired, changed, authors, today):
         url = AUTHOR_URL.format(author['slug'])
         heirs = sorted({AUTHOR_URL.format(slugs[n]) for _, old, new in changed if author['nombre'] in old
                         for n in new if n in slugs})
-        if url not in known and heirs:
+        # La ficha nueva puede heredar la misma dirección («Stanislaw Lem» → «Stanisław Lem»): sigue viva, no es una baja.
+        if url not in known and url not in vivas and heirs:
             payload['retiradas'].append({'url': url, 'nombre': author['nombre'], 'retirada': today,
                                          'sustituidaPor': heirs})
     resolve_heir_chains(payload)
@@ -91,24 +92,32 @@ def remove_retired_pages(retired, recorded, root=ROOT):
     return removed
 
 
+PARTICULAS = {'de', 'del', 'la', 'las', 'los'}
+
+
 def misma_persona(palabras):
     """True si las firmas (en palabras plegadas) pueden ser una persona, dado que ya comparten identificador: el mismo
-    apellido final o una que continúa a la otra («Haizea López» / «Haizea López Martínez»). Una firma conjunta
-    («Sonia Calaza López e Ixusko Ordeñana») continúa a la de su primera persona y no es ella."""
+    apellido final y un nombre compatible, o una que continúa a la otra con un apellido más («Haizea López» / «Haizea
+    López Martínez»). Una firma conjunta («Sonia Calaza López e Ixusko Ordeñana», «Milo Manara Jean-Pierre Enard»)
+    continúa a la de su primera persona y no es ella; «Hans» y «Martina Thörn Durefelt» son un matrimonio (26/12)."""
     if any(len(p) < 2 for p in palabras):
         return False
     larga = max(palabras, key=len)
     if any({'y', 'e', 'i', 'and'} & set(larga[len(p):]) for p in palabras):
         return False
-    return len({p[-1] for p in palabras}) == 1 or all(larga[:len(p)] == p for p in palabras)
+    if all(larga[:len(p)] == p and len([w for w in larga[len(p):] if w not in PARTICULAS]) <= 1 for p in palabras):
+        return True
+    return len({p[-1] for p in palabras}) == 1 and (
+        len({p[0][0] for p in palabras}) == 1 or all(set(p) <= set(larga) for p in palabras))
 
 
-def mismo_identificador(authors, cuenta):
+def mismo_identificador(authors, cuenta, firmas=()):
     """{nombre: nombre} de fichas bibliográficas distintas con el mismo Wikidata o el mismo autor de Amazon.
 
     24/12: 15 personas tenían dos fichas con el mismo identificador. El identificador solo no basta: «Kishimoto» (una
     comedia romántica) llevaba el de Masashi Kishimoto. Se pide además que los nombres casen
-    (`misma_persona`); lo demás lo avisa el control y se decide en `AUTORES_UNIFICADOS`. Gana la de más libros."""
+    (`misma_persona`) y que no firmen juntos ningún libro (`firmas`: los autores de cada uno); lo demás lo avisa el
+    control y se decide en `AUTORES_UNIFICADOS`. Gana la de más libros."""
     mapping, avisos = {}, []
     for campo in ('wikidata', 'amazon_autor_id'):
         grupos = collections.defaultdict(list)
@@ -119,7 +128,8 @@ def mismo_identificador(authors, cuenta):
             palabras = [_name_words(a['nombre']) for a in fichas]
             if len(fichas) < 2:
                 continue
-            if misma_persona(palabras):
+            nombres = {a['nombre'] for a in fichas}
+            if misma_persona(palabras) and not any(len(nombres & set(f)) > 1 for f in firmas):
                 best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', -cuenta[a['nombre']], a['nombre']))
                 mapping.update({a['nombre']: best['nombre'] for a in fichas
                                 if a is not best and a.get('tipo') == 'bibliografico'})
@@ -146,7 +156,7 @@ def unify_variants(catalogue, authors):
     mapping = unify_spellings([b['autores'] for b in books], [a['nombre'] for a in authors['autores']],
                               [a['nombre'] for a in authors['autores'] if a.get('tipo') != 'bibliografico'])
     cuenta = collections.Counter(mapping.get(n, n) for b in books for n in b['autores'])
-    iguales, avisos = mismo_identificador(authors, cuenta)
+    iguales, avisos = mismo_identificador(authors, cuenta, [b['autores'] for b in books if len(b['autores']) > 1])
     for aviso in avisos:
         print(f'::warning::Dos fichas de autor con el mismo identificador y nombres distintos ({aviso}): '
               'unirlas en AUTORES_UNIFICADOS o corregir el identificador')
@@ -295,10 +305,11 @@ def main():
     gone = lambda a: a.get('tipo') == 'bibliografico' and a['nombre'] not in used and a['nombre'] in replaced  # noqa: E731
     retired = [a for a in authors['autores'] if gone(a)]
     authors['autores'] = [a for a in authors['autores'] if not gone(a)]
-    for nombre, claves in heredar_datos(retired, changed, authors).items():
-        print(f'{nombre}: recibe de la ficha retirada {claves}')
     update_authors(authors, catalogue, [b for b in catalogue['libros'] if b['id'] in split_ids], date.today().isoformat())
     alta_autores(authors, catalogue, date.today().isoformat())  # las grafías unificadas: ficha desde 2 libros, sin sellos
+    # Después del alta: la ficha que hereda puede ser nueva («Stanisław Lem» en lugar de «Stanislaw Lem»).
+    for nombre, claves in heredar_datos(retired, changed, authors).items():
+        print(f'{nombre}: recibe de la ficha retirada {claves}')
     # Mismo serializador que el refresco de precios: conserva el orden de claves del catálogo.
     catalogue_store.save(cat_path, catalogue)
     write_if_changed(auth_path, authors)

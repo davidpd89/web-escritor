@@ -129,6 +129,23 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertTrue(module.misma_persona(fold("Haizea López", "Haizea López Martínez")))
         self.assertFalse(module.misma_persona(fold("Sonia Calaza López", "Sonia Calaza Lopez E Ixusko Ordeñana Gez")))
         self.assertFalse(module.misma_persona(fold("F. Gómez", "F. Simón")))
+        # 26/12: la unión perdió a dos coautores, Martina Thörn Durefelt y Jean-Pierre Enard.
+        self.assertFalse(module.misma_persona(fold("Hans Thörn Durefelt", "Martina Thörn Durefelt")))
+        self.assertFalse(module.misma_persona(fold("Milo Manara", "Milo Manara Jean-Pierre Enard")))
+        for uno, otro in (("J. H. Elliott", "John H. Elliott"), ("Sheridan Le Fanu", "Joseph Sheridan Le Fanu"),
+                          ("Electra Díaz Ortiz", "Electra D. Ortiz"), ("Lucía Etxebarria", "Lucía Etxebarria de Asteinza"),
+                          ("Luis Tomas Melgar", "Luis Melgar"), ("Fidel Castro", "Fidel Castro Ruz")):
+            self.assertTrue(module.misma_persona(fold(uno, otro)), uno)
+        pareja = {"autores": [ficha("Ana Gil", "Q9"), ficha("Ana Gil Sanz", "Q9")]}
+        dos = {"Ana Gil": 1, "Ana Gil Sanz": 1}
+        self.assertEqual(module.mismo_identificador(pareja, dos, [["Ana Gil", "Ana Gil Sanz"]])[0], {}, "firman juntas un libro")
+        self.assertEqual(len(module.mismo_identificador(pareja, dos)[0]), 1)
+
+    def test_direccion_de_una_ficha_nueva_con_letras_especiales(self):
+        from reading_intake_pipeline import _new_author_slug
+        for nombre, direccion in (("Stanisław Lem", "stanislaw-lem"), ("Søren Kierkegaard", "soren-kierkegaard"),
+                                  ("Ana Peña", "ana-pena")):
+            self.assertEqual(_new_author_slug(nombre, set()), direccion)
 
     def test_la_ficha_que_se_queda_hereda_lo_de_la_retirada(self):
         """26/12: unir «Flavia Company i Navau» con «Flavia Company» tiraba su foto y su biografía."""
@@ -342,6 +359,11 @@ class AuthorSplitTest(unittest.TestCase):
                                       {"autores": [{"nombre": "Rafael", "slug": "rafael"}]}, "2026-12-26")
             self.assertEqual([(r["url"], r["sustituidaPor"]) for r in module.read(module.RETIREMENTS)["retiradas"]],
                              [(module.AUTHOR_URL.format("dr-rafael"), [module.AUTHOR_URL.format("rafael")])])
+            # La ficha corregida conserva la dirección: no es una baja.
+            module.write(module.RETIREMENTS, {"retiradas": []})
+            module.record_retirements([{"nombre": "Stanislaw Lem", "slug": "stanislaw-lem"}], [("x", ["Stanislaw Lem"], ["Stanisław Lem"])],
+                                      {"autores": [{"nombre": "Stanisław Lem", "slug": "stanislaw-lem"}]}, "2026-12-26")
+            self.assertEqual(module.read(module.RETIREMENTS)["retiradas"], [])
 
     def test_heir_chains_resolve_to_live_profiles(self):
         import importlib.util
