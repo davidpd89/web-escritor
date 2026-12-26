@@ -19,17 +19,27 @@ from meta_control import retry_after
 # Gemini pinta los bloques de código en un visor «JSON / Tree / Código» que arranca en el árbol (18/12/2026):
 # innerText solo daba el árbol plegado, el JSON quedaba en un <code> oculto y todos los lotes salían «sin
 # respuesta». Cada bloque cuyo código no aparezca ya en el texto visible se sustituye (o se añade) por su código.
+# Copilot, al terminar, mete el bloque en un visor que solo pinta las primeras líneas (26/12/2026: de 21.800 caracteres
+# visibles a 4.300) y deja el texto entero en un elemento oculto justo delante. Se leían 2 fichas de 20 y se le pedía
+# escribir otra vez las 18 que ya había escrito.
 RESPUESTAS_JS = r'''nodes => {
     const leer = node => {
         let text = node.innerText;
+        const poner = (crudo, lang, visible) => {
+            const fence = '```' + lang + '\n' + crudo + '\n```';
+            text = visible && text.includes(visible) ? text.replace(visible, () => fence) : text + '\n' + fence;
+        };
+        for (const visor of node.querySelectorAll('.scriptor-component-code-block')) {
+            const oculto = (visor.closest('[role="group"]') || visor).previousElementSibling;
+            const crudo = oculto && !oculto.offsetHeight ? oculto.textContent.trim() : '';
+            if (crudo && !text.includes(crudo)) poner(crudo, 'json', (visor.innerText || '').trim());
+        }
         for (const bloque of node.querySelectorAll('code-block, pre')) {
             const code = bloque.querySelector('code[data-code-language]') || bloque.querySelector('code') || bloque;
             const crudo = (code.textContent || '').trim();
             if (!crudo || text.includes(crudo)) continue;
             const lang = code.getAttribute('data-code-language') || '';
-            const fence = '```' + lang + '\n' + crudo + '\n```';
-            const visible = (bloque.innerText || '').trim();
-            text = visible && text.includes(visible) ? text.replace(visible, () => fence) : text + '\n' + fence;
+            poner(crudo, lang, (bloque.innerText || '').trim());
         }
         return text.trim();
     };

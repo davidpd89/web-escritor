@@ -80,6 +80,17 @@ def test_bloque_visible_no_se_duplica():
     assert extract_json(leido['text']) == FICHAS['fichas']
 
 
+def test_visor_de_copilot_que_solo_pinta_las_primeras_lineas():
+    """26/12: Copilot escribía las 20 fichas, su visor dejaba 2 a la vista y se le pedían otra vez las otras 18."""
+    def respuesta(oculto, visible):
+        copia = f'<span style="display:none">{oculto}</span>' if oculto else ''
+        return _leer(f'''<model-response><message-content><div>{copia}<div role="group"><div
+            class="scriptor-component-code-block" style="white-space:pre">{visible}</div></div></div></message-content></model-response>''')['text']
+    assert respuesta(CRUDO, CRUDO[:20]) == f'```json\n{CRUDO}\n```'
+    assert respuesta('', CRUDO) == CRUDO, 'mientras escribe no hay copia oculta: vale lo visible'
+    assert respuesta(CRUDO, CRUDO) == CRUDO, 'si ya se ve entero no se repite'
+
+
 def test_la_lectura_toma_el_codigo_oculto_de_los_visores():
     """Sin navegador: el JS de lectura recorre los bloques de código y usa textContent (que incluye lo oculto)."""
     js = chat_envio.RESPUESTAS_JS
