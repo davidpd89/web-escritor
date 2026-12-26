@@ -553,6 +553,22 @@ class MontajeAplazado(publisher.publication.PrAbierta):
         self.origen = origen
 
 
+class CodigoRelevado(MontajeAplazado):
+    """main cambió las reglas de reparación bajo este proceso. Los datos siguen en `origen`: los monta la siguiente carga."""
+
+    def __init__(self, origen, modulos):
+        publisher.publication.PrAbierta.__init__(self, f'{origen}: main cambió {", ".join(modulos)} durante la carga')
+        self.origen = origen
+
+
+def exigir_reglas_al_dia(origen):
+    """Los contratos corren con el código de main y la cuarentena con el que este proceso cargó al arrancar. El 26/12
+    (run 51870081469) la regla de sinopsis cortada entró 19 min después de arrancar: el contrato nuevo señaló libros que
+    el reparador viejo no sabía arreglar, apartó 281 ya publicados y gastó dos horas. Sin `origen` no hay relevo posible."""
+    if origen and (modulos := modulos_propios.cambiados('reading_quarantine')):
+        raise CodigoRelevado(origen, modulos)
+
+
 def exigir_tiempo(origen, vuelta=0.0):
     """Suelta antes de empezar una vuelta de montaje que no cabe (29/11: solo lo miraban los traslados, así que un
     montaje largo tras una consulta nueva, o una vuelta más de contratos, podía acabar cancelado por GitHub).
@@ -1812,6 +1828,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
     changed_ratings = changed
     guardado = checkpoint or source
     exigir_tiempo(guardado)
+    exigir_reglas_al_dia(guardado)
     anotar(f'Montaje: {len(report["new_books"])} altas, {len(report["updated_books"])} actualizados')
     # Un libro que incumple el contrato sale del lote (o vuelve a su versión publicada) en vez de pararlo.
     held_path = ROOT / reading_quarantine.QUARANTINE

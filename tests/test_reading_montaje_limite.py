@@ -104,6 +104,17 @@ class MontajeLimite(unittest.TestCase):
         self.assertEqual(vueltas, 3)
         self.assertIsInstance(error, FinDePrueba)
 
+    def test_reglas_de_reparacion_nuevas_en_main_relevan_antes_de_montar(self):
+        # 26/12, run 51870081469: con el contrato nuevo y el reparador viejo se apartaron 281 libros publicados.
+        with patch.object(refresh.modulos_propios, 'cambiados', return_value=['reading_sinopsis_corte']):
+            vueltas, error = self.montar(24 * 3600, 60, checkpoint=CP)
+            self.assertEqual(vueltas, 0)
+            self.assertIsInstance(error, refresh.MontajeAplazado)
+            self.assertEqual(error.origen, CP)
+            self.assertIn('reading_sinopsis_corte', str(error))
+            vueltas, _ = self.montar(24 * 3600, 60)  # sin datos a salvo no hay relevo: sigue
+            self.assertEqual(vueltas, 3)
+
     def test_main_lo_da_por_aplazado_y_encarga_la_cadena(self):
         informe = MagicMock()
         with patch.object(refresh, 'refresh', side_effect=refresh.MontajeAplazado(CP, 600, 2700)), \

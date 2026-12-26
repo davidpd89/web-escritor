@@ -7,10 +7,12 @@ viejo: el 25/12/2026 el barrido de precios (run 51669058403) murió al publicar,
 from __future__ import annotations
 
 import ast
+import hashlib
 import importlib
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
+CARGADOS = {}  # módulo -> huella del fichero con el que se cargó
 
 
 def importados(ruta):
@@ -34,9 +36,24 @@ def alcanzables(ruta):
     return vistos
 
 
+def huella(nombre):
+    ruta = RAIZ / f'{nombre}.py'
+    return hashlib.sha256(ruta.read_bytes()).hexdigest() if ruta.is_file() else None
+
+
+def cambiados(nombre):
+    """El módulo y los que alcanza cuyo fichero ya no es el que este proceso tiene en memoria. Vacío sin `cargar`."""
+    if nombre not in CARGADOS:
+        return []
+    alcance = {nombre} | alcanzables(RAIZ / f'{nombre}.py')
+    return sorted(n for n in alcance if CARGADOS.get(n) != huella(n))
+
+
 def cargar(ruta):
     """Importa todos los alcanzables. Uno que no carga solo se avisa: quien lo necesite dará su error de siempre."""
-    for nombre in sorted(alcanzables(ruta)):
+    nombres = alcanzables(ruta)
+    CARGADOS.update({nombre: huella(nombre) for nombre in nombres})
+    for nombre in sorted(nombres):
         try:
             importlib.import_module(nombre)
         except Exception as exc:  # noqa: BLE001
