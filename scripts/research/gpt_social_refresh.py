@@ -127,29 +127,6 @@ def publish() -> int:
 publish.last_result = "none"
 
 
-def materializar_fichas() -> None:
-    """Deja en disco las fichas del sitio (recomendaciones/libros/*/index.html) para los pines de RRSS.
-
-    RRSS (tools/pinterest_landing.py) enlaza cada pin a la ficha que encuentra en este checkout. Tras el corte de la
-    fase 5 las fichas ya no se versionan y el `reset --hard` del runner las borraría; sin ellas, el pin cae al enlace
-    genérico. Antes del corte es un no-op. Nunca tumba el refresco: un fallo solo se anota.
-
-    --asegurar-dia y no --asegurar: el commit social (clon aparte, solo redes-sociales/social-metrics.json) no necesita
-    los generados, y los pines solo necesitan que la ficha exista. Con --asegurar cada `reset --hard` a un main con
-    data/** nuevo reconstruía el catálogo entero (~3,2 GB, ~20 min) cuatro veces al día; así, una vez por día de Madrid.
-    """
-    script = REPO / "scripts" / "materializar_generados.py"
-    try:
-        r = subprocess.run([sys.executable, str(script), "--asegurar-dia"], cwd=REPO, capture_output=True, text=True,
-                           encoding="utf-8", errors="replace", timeout=3600)
-        # El último paso impreso en stdout («  build-x.py») nombra el builder que falló; el final de stderr no lo dice.
-        paso = (r.stdout or "").strip().splitlines()[-1:] or ["?"]
-        log("materializar: ok" if r.returncode == 0 else
-            f"materializar falló rc={r.returncode} en {paso[0].strip()}: {r.stderr[-1200:]}")
-    except (OSError, subprocess.SubprocessError) as exc:
-        log(f"materializar falló: {exc}")
-
-
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--status", action="store_true")
@@ -185,8 +162,6 @@ def main(argv: list[str] | None = None) -> int:
                     status["last_publish"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
                 rc = prc or rc  # publication failure (4) outranks; reauth (2) survives a good publish
                 status["last_exit_code"] = rc
-        if args.publish:
-            materializar_fichas()
         write_status(status)
         log(f"finished rc={rc}")
         return rc
