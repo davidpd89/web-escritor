@@ -549,7 +549,7 @@ def validate(data, root, actual):
         unico(desc_owner, b['descripcion_breve'].strip().casefold(), name, 'descripción duplicada')
         if b.get('sinopsis_breve'):
             require(isinstance(b['sinopsis_breve'], str) and 30 <= len(b['sinopsis_breve']) <= 700, f'{name}: sinopsis inválida')
-            require(b.get('sinopsis_tipo') in {'extracto_editorial', 'resumen_propio'} and https(b.get('sinopsis_fuente_url')), f'{name}: sinopsis sin procedencia')
+            require(b.get('sinopsis_tipo') in {'extracto_editorial', 'resumen_propio', 'resumen_documentado'} and https(b.get('sinopsis_fuente_url')), f'{name}: sinopsis sin procedencia')
         if 'sinopsis_completa' in b:
             require(isinstance(b['sinopsis_completa'], str) and 60 <= len(b['sinopsis_completa']) <= 4500 and https(b.get('sinopsis_fuente_url')), f'{name}: sinopsis completa inválida')
         if b.get('categorias_excluidas'):

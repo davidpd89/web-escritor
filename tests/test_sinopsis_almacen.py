@@ -33,7 +33,8 @@ class Almacen(unittest.TestCase):
     def test_recoge_apunta_lo_que_no_hay_y_no_toca_el_catalogo(self):
         cuenta, almacen = self.recoger({A: ficha(A), B: '', C: None})
         self.assertEqual((cuenta['encontradas'], cuenta['sin_sinopsis'], cuenta['errores']), (1, 1, 1))
-        self.assertEqual(almacen[B], '2027-01-24')
+        self.assertEqual(almacen[B], {'hasta': '2026-12-26', 'mirado': '2026-12-25', 'miradas': ['todostuslibros']},
+                         'sale mañana: se vuelve a mirar el día de su salida, no a los 30 días')
         self.assertNotIn(C, almacen, 'un fallo pasajero vuelve en la próxima pasada')
         self.assertFalse(any('sinopsis_breve' in b for b in self.catalogo['libros']))
         self.assertEqual(self.guardados[-1], almacen)
@@ -60,6 +61,7 @@ class Almacen(unittest.TestCase):
 
     def test_el_estado_de_la_ingesta_conserva_el_fichero(self):
         self.assertIn(sa.NOMBRE, catalogo_estado.AJENOS)
+        self.assertIn('sinopsis-revision.json', catalogo_estado.AJENOS)
 
 
 if __name__ == '__main__':
