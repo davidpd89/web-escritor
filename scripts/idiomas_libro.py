@@ -68,7 +68,7 @@ def en_ficha(libro, etiqueta):
                       f'rel="sponsored nofollow noopener noreferrer" data-gc="traduccion-ficha">{bandera(x["idioma"])}'
                       f'{escape(nombre(x["idioma"]).capitalize())}<span class="sr-only"> (en Amazon, otra pestaña)</span></a></li>'
                       for x in filas)
-    return f'<div class="catalogue-translations"><h3>También en otros idiomas</h3><ul>{enlaces}</ul></div>'
+    return f'<div class="catalogue-translations"><h2>También en otros idiomas</h2><ul>{enlaces}</ul></div>'
 
 
 def fichas_filtro(libro):

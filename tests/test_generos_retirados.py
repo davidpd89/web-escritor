@@ -118,8 +118,6 @@ class FechasTest(unittest.TestCase):
         self.assertEqual(builder.genre_modified(books, '2026-10-15'), '2026-11-01')  # solo la ficha
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class AutoresRetiradosTest(unittest.TestCase):
@@ -153,3 +151,7 @@ class AutoresRetiradosTest(unittest.TestCase):
         self.assertEqual(reglas['/recomendaciones/autores/a/'], '/recomendaciones/autores/')
         self.assertNotIn('/recomendaciones/autores/c/', reglas)
         self.assertEqual(rw.reglas_autores([], retiradas), [])
+
+
+if __name__ == '__main__':
+    unittest.main()

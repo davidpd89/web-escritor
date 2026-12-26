@@ -733,8 +733,6 @@ class AmazonPriceDropTests(unittest.TestCase):
         self.assertEqual(book['formatos_compra'][1]['precio_referencia_centimos'],1000)
 
 
-if __name__=='__main__':
-    unittest.main()
 
 
 def ranked(rank,binding='Paperback',ean='9788498382372'):
@@ -858,3 +856,7 @@ class AmazonApiCoverTests(unittest.TestCase):
                                                               lambda raw:(b'big',b'small',(650,988)),'2026-11-08'))
             self.assertNotIn('portada_sustituida',other)
             self.assertFalse((root/'assets/isbn-9788498382389.webp').exists())
+
+
+if __name__=='__main__':
+    unittest.main()

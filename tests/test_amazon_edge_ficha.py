@@ -173,8 +173,6 @@ class FichaAlCatalogo(unittest.TestCase):
         self.assertEqual(book, {})
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class LectorSinScroll(unittest.TestCase):
@@ -295,3 +293,7 @@ class EdgeColgadoTest(unittest.TestCase):
               r'msedge.exe --user-data-dir="C:\Users\x\AppData\Local\edge-amazon-lector" --gpu']
         self.assertTrue(all(re.search(patron, c) for c in si))
         self.assertFalse(any(re.search(patron, c) for c in no))
+
+
+if __name__ == '__main__':
+    unittest.main()

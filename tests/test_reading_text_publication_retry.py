@@ -82,7 +82,6 @@ class PublisherPreflightTests(unittest.TestCase):
    with self.assertRaises(publisher.publication.StaleMerge):publisher.run('automation/reading-catalogue-textos-test')
    launch.assert_not_called()
 
-if __name__=='__main__':unittest.main()
 
 
 class MainPublisherTests(unittest.TestCase):
@@ -103,3 +102,6 @@ class MainPublisherTests(unittest.TestCase):
    own.run.assert_not_called()
   with tempfile.TemporaryDirectory() as tmp:
    self.assertIs(texts._publisher_of(Path(tmp),own),own)
+
+
+if __name__=='__main__':unittest.main()

@@ -144,8 +144,6 @@ class RealGitConflictsTest(_RepoGit):
         self.assertEqual(len(self.git('ls-tree','-r','--name-only','HEAD','--','pagefind/fragment').splitlines()),401)
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class SoloDatosTest(_RepoGit):
@@ -317,6 +315,57 @@ class CachePorClaveTest(_RepoGit):
                          [f('a', '1'), f('c', '1'), f('x', '3'), f('y', '3')])
         self.assertIsNone(rr.unir_relaciones(b, self.js({'a': 1}), r))
         self.assertIsNone(rr.unir_relaciones(None, m, r))
+
+
+class UnirLibrosTest(unittest.TestCase):
+    """27/12 (#3260): la carga y una tanda de datos tocan los mismos trozos del catálogo."""
+
+    @staticmethod
+    def js(*libros):
+        return rr.catalogue_store.dumps(list(libros))
+
+    def unir(self, b, m, r):
+        return json.loads(rr.unir_libros(self.js(*b), self.js(*m), self.js(*r)))
+
+    def test_cada_lado_aporta_lo_suyo_y_las_altas_de_los_dos(self):
+        b = [{'id': 'a', 'titulo': 'T', 'paginas': 1, 'nota': 'x'}]
+        m = [{'id': 'a', 'titulo': 'T', 'paginas': 2, 'nota': 'x'}, {'id': 'm'}]
+        r = [{'id': 'a', 'titulo': 'T2', 'paginas': 1}, {'id': 'r'}]
+        self.assertEqual(self.unir(b, m, r), [{'id': 'a', 'titulo': 'T2', 'paginas': 2}, {'id': 'r'}, {'id': 'm'}])
+
+    def test_si_chocan_vale_main_y_las_listas_se_unen(self):
+        b = [{'id': 'a', 'paginas': 1, 'cats': ['A', 'B']}]
+        m = [{'id': 'a', 'paginas': 2, 'cats': ['A', 'B', 'M']}]
+        r = [{'id': 'a', 'paginas': 3, 'cats': ['A', 'R']}]
+        self.assertEqual(self.unir(b, m, r), [{'id': 'a', 'paginas': 2, 'cats': ['A', 'M', 'R']}])
+
+    def test_de_la_misma_oferta_queda_la_lectura_mas_reciente(self):
+        def oferta(dia, precio):
+            return {'formato': 'kindle', 'url': 'u', 'fecha_verificacion': dia, 'precio_centimos': precio}
+        for main, rama, queda in ((26, 27, 2), (27, 26, 1), (26, 26, 1)):
+            salida = self.unir([{'id': 'a', 'formatos_compra': [oferta('2026-12-20', 0)]}],
+                               [{'id': 'a', 'formatos_compra': [oferta(f'2026-12-{main}', 1)]}],
+                               [{'id': 'a', 'formatos_compra': [oferta(f'2026-12-{rama}', 2)]}])
+            self.assertEqual([x['precio_centimos'] for x in salida[0]['formatos_compra']], [queda])
+
+    def test_un_libro_no_acaba_con_el_mismo_formato_dos_veces(self):
+        def oferta(formato, url, dia):
+            return {'formato': formato, 'url': url, 'fecha_verificacion': f'2026-12-{dia}'}
+        salida = self.unir([{'id': 'a'}], [{'id': 'a', 'formatos_compra': [oferta('kindle', 'm', 25)]}],
+                           [{'id': 'a', 'formatos_compra': [oferta('kindle', 'r', 26), oferta('bolsillo', 'b', 26)]}])
+        self.assertEqual([(x['formato'], x['url']) for x in salida[0]['formatos_compra']], [('kindle', 'r'), ('bolsillo', 'b')])
+
+    def test_baja_en_un_lado_se_respeta_si_el_otro_no_lo_toco(self):
+        b = [{'id': 'a'}, {'id': 'z', 'n': 1}]
+        self.assertEqual(self.unir(b, [{'id': 'a'}], b), [{'id': 'a'}])
+        self.assertEqual(self.unir(b, b, [{'id': 'a'}]), [{'id': 'a'}])
+        self.assertEqual(self.unir(b, [{'id': 'a'}], [{'id': 'a'}, {'id': 'z', 'n': 2}]), [{'id': 'a'}, {'id': 'z', 'n': 2}])
+
+    def test_lo_que_no_es_un_trozo_de_libros_no_se_une(self):
+        self.assertTrue(rr.es_trozo_de_libros('data/reading-catalogue/libros/07.json'))
+        self.assertFalse(rr.es_trozo_de_libros('data/reading-catalogue/meta.json'))
+        self.assertIsNone(rr.unir_libros('[]', '{}', '[]'))
+        self.assertIsNone(rr.unir_libros(None, '[]', '[]'))
 
 
 class ConflictoSoloFormatoTest(_RepoGit):
@@ -614,3 +663,7 @@ class HerramientasSobreElArbolDeLaRamaTest(unittest.TestCase):
         with patch.dict('os.environ', {'RUNNER_TEMP': ''}):
             self.assertEqual(arbol_de_la_rama.main([str(fuera), str(fuera)]), 2)
             self.assertEqual(arbol_de_la_rama.main([tempfile.gettempdir(), str(fuera)]), 2)  # la raíz misma no
+
+
+if __name__ == '__main__':
+    unittest.main()

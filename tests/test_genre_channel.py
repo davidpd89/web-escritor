@@ -169,7 +169,8 @@ def test_every_genre_group_has_its_own_discord_channel():
 def test_texts_and_cadence():
     g = _group()
     out = B.genre_channel_cta(dict(g, cadence="Todos los días 11:30", topic_label="fantasía"), "book", CONFIG)
-    assert "Novedades de fantasía en Telegram" in out
+    assert "No te pierdas las novedades de fantasía" in out
+    assert "Novedades de fantasía en Telegram" in B.genre_channel_cta(dict(g, topic_label="fantasía"), "genre", CONFIG)
     assert "cada día a las 11:30" in out and "Unirme en Telegram" in out
     out2 = B.genre_channel_cta(dict(g, cadence="cuando haya"), "book", CONFIG)
     assert "Recibe avisos de nuevos libros en Telegram" in out2 and "cuando haya" not in out2

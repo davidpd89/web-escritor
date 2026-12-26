@@ -142,6 +142,18 @@ class DigitalMatchTests(unittest.TestCase):
 
 
 class SearchTests(unittest.TestCase):
+    def test_titulo_para_google_sin_numero_de_coleccion_ni_doble_idioma(self):
+        # 26/12: así salían 447 autores en Google.
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('builder_snippet', Path(__file__).resolve().parents[1] / 'scripts/build-reading-catalogue.py')
+        b = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(b)
+        for dato, esperado in (('El tigre y el lobo: 119', 'El tigre y el lobo'), ('Twisted Love: 1', 'Twisted Love'),
+                               ('Mala fama / Bad Reputation: 1', 'Mala fama'), ('El niño que fuimos / The Child We Were', 'El niño que fuimos'),
+                               ('Nana nº 01/07: 1', 'Nana nº 01/07'), ('1984', '1984'), ('Fahrenheit 451', 'Fahrenheit 451'),
+                               ('Las 4:50 de Paddington', 'Las 4:50 de Paddington'), ('2666', '2666')):
+            self.assertEqual(b._short_title(dato), esperado, dato)
+
     def test_short_title(self):
         for title, short in [('Él te ha sido infiel: No te lo estás imaginando: 3 (28 días)', 'Él te ha sido infiel'),
                              ('Todos los demonios del Cielo: La caída del cielo: Libro 2 (Romantasy)', 'Todos los demonios del Cielo'),

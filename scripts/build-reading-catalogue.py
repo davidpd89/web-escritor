@@ -39,6 +39,7 @@ from panel_catalogo import date_fields, facet_group, filter_panel, filter_sectio
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
 import reading_cover_store as cover_store
 import reading_evidence
+from texto_sin_puestos import sin_puestos
 import edicion_especial
 import seo_grupos
 import portada_provisional
@@ -1121,9 +1122,15 @@ def book_meta_description(data, b):
         seen = {}
         for x in books:
             seen.setdefault(visible_meta(meta_synopsis(x)), set()).add(x['id'])
-        _SHARED_META.update(key=key, shared={text for text, ids in seen.items() if len(ids) > 1})
+        shared = {text for text, ids in seen.items() if len(ids) > 1}
+        titled = Counter(visible_meta(x['titulo'] + ': ' + meta_synopsis(x)) for x in books if visible_meta(meta_synopsis(x)) in shared)
+        _SHARED_META.update(key=key, shared=shared, titled={text for text, n in titled.items() if n > 1})
     text = meta_synopsis(b)
-    return b['titulo'] + ': ' + text if visible_meta(text) in _SHARED_META['shared'] else text
+    if visible_meta(text) not in _SHARED_META['shared']:
+        return text
+    titled = b['titulo'] + ': ' + text
+    # Mismo título y misma contracubierta («Fuente Ovejuna» para ESO en dos ISBN, 26/12): la distingue su edición.
+    return edition_meta(b) if visible_meta(titled) in _SHARED_META['titled'] and (b.get('isbn13') or '').strip() else titled
 TEXTS_DIR = 'data/reading-texts'
 OWN_TEXTS = {}
 # Títulos visibles de cada módulo de orientación (scripts/reading-texts.py decide cuáles admite cada familia).
@@ -1177,6 +1184,9 @@ def load_own_texts(root):
             texto = publishable_prose(x.get('texto', ''))
             if texto is None:
                 print(f"::warning::{path.name}: bloque {x['modulo']} retirado (marcado, nombres internos o tildes sin arreglo)", flush=True)
+                continue
+            # La comparación con otros libros no se toca: sus enlaces se casan con los títulos que nombra.
+            if x['modulo'] != 'lecturas_afines' and not (texto := sin_puestos(texto)):
                 continue
             blocks.append({**x, 'texto': texto})
         if blocks:
@@ -5873,9 +5883,19 @@ def author_role(text):
     return role if role and len(role) <= 60 and role.lower().startswith(_ROLE_STEMS) else ''
 
 
+_SNIPPET_NUMBER = re.compile(r':\s*\d{1,3}$')
+
+
 def _short_title(t, limit=40):
     """Título para un snippet: sin «(ed. actualizada)» y, si es largo, hasta el subtítulo."""
     t = ' '.join(re.sub(r'\((?:ed\.|edición|edicion)[^)]*\)', '', t).split())
+    # 26/12: 447 de 2.942 autores enseñaban en Google «El tigre y el lobo: 119» (número de colección de Amazon) y 116,
+    # «El niño que fuimos / The Child We Were» (el título repetido en inglés por las ediciones de EE. UU.).
+    if (m := _SNIPPET_NUMBER.search(t)) and sum(c.isalpha() for c in t[:m.start()]) >= 2:
+        t = t[:m.start()]
+    idioma, barra, otro = t.partition(' / ')
+    if barra and len(idioma) > 3 and len(otro) > 2:
+        t = idioma.rstrip()
     if len(t) > limit:
         for sep in (':', '. ', ' (', ' - ', ' / '):
             if sep in t and 3 <= t.index(sep) <= limit:
@@ -6154,6 +6174,22 @@ REEDICION = re.compile(r'\b(?:bolsillo|tubolsillo|debolsillo|booket|edicion (?:e
                        r'aniversario|pelicula)|aniversario)\b')
 
 
+def obra_del_libro(title, claves, de_saga=frozenset()):
+    """Clave de la obra de la bibliografía a la que pertenece un libro: la suya o, si Amazon rodea el título con la saga
+    («Rey de la IRA: 1 (Pecados)», «Pecados 6. Rey de la gula. Edición Especial»), la obra más larga que aparezca entera
+    dentro, de dos palabras o más. Ana Huang salía con un libro de 2022 como «Última publicación» (26/12). Con un número
+    de tomo solo vale si la obra es un libro de una saga con otro nombre: «Honey lemon soda 4» es un tomo nuevo de la
+    serie, no otra edición."""
+    clave = edition_key(title)
+    if clave in claves:
+        return clave
+    # El paréntesis es la colección: «Qué drama, Goa (Me llamo Goa)» no es otra edición de «Me llamo Goa».
+    dentro = ' ' + ' '.join(re.findall('[a-z0-9]+', _plain(re.sub('[(][^)]*[)]', ' ', title)))) + ' '
+    casan = [k for k, palabras in claves.items() if ' ' in palabras and f' {palabras} ' in dentro
+             and (k in de_saga or not any(c.isdigit() for c in dentro.replace(palabras, '')))]
+    return max(casan, key=lambda k: len(claves[k]), default=clave)
+
+
 def ultima_obra(past, own):
     """(libro, rótulo) de «Última publicación» de un autor con bibliografía propia. La edición más nueva puede ser el
     bolsillo de un libro anterior: Dani Francis salía con «Élite plateada» (Tubolsillo) y no con su novela nueva (26/12).
@@ -6162,21 +6198,25 @@ def ultima_obra(past, own):
     sitio = {}
     for i, w in enumerate(obras_en_orden(own) if own and own.get('obras') else ()):
         sitio.setdefault(edition_key(w['titulo']), (i, w))
-    _, obra = sitio.get(edition_key(ultimo['titulo']), (0, None))
+    claves = {k: ' '.join(re.findall('[a-z0-9]+', _plain(w['titulo']))) for k, (_, w) in sitio.items()}
+    sagas = {k: ' '.join(re.findall('[a-z0-9]+', _plain(w.get('saga') or ''))) for k, (_, w) in sitio.items()}
+    de_saga = {k for k, s in sagas.items() if s and s not in claves[k] and claves[k] not in s}
+    clave_de = {id(b): obra_del_libro(b['titulo'], claves, de_saga) for _, b in past} if claves else {}
+    propia = clave_de.get(id(ultimo))
+    _, obra = sitio.get(propia, (0, None))
     if not obra:
         return ultimo, 'Última publicación'
 
     def reeditado(b, fecha, anio):
         marca = _plain(' '.join(str(b.get(k) or '') for k in ('titulo', 'editorial', 'edicion', 'formato_edicion')))
         return anio < int(str(fecha)[:4]) and bool(REEDICION.search(marca) or int(str(fecha)[:4]) - anio >= 4)
-    otras = [(sitio[k][0], fecha, b) for fecha, b in past if (k := edition_key(b['titulo'])) in sitio]
-    saga_sigue = obra.get('saga') and any(sitio[edition_key(b['titulo'])][1].get('saga') == obra['saga']
-                                          and i > sitio[edition_key(ultimo['titulo'])][0] for i, _, b in otras)
+    otras = [(sitio[k][0], fecha, b) for fecha, b in past if (k := clave_de[id(b)]) in sitio]
+    saga_sigue = obra.get('saga') and any(sitio[clave_de[id(b)]][1].get('saga') == obra['saga'] and i > sitio[propia][0] for i, _, b in otras)
     if not (saga_sigue or reeditado(ultimo, past[0][0], obra['anio'])):
         return ultimo, 'Última publicación'
     _, fecha, nueva = max(otras, key=lambda x: (x[0], x[1]))
-    clave = edition_key(nueva['titulo'])
-    if clave == edition_key(ultimo['titulo']) or reeditado(nueva, fecha, sitio[clave][1]['anio']):
+    clave = clave_de[id(nueva)]
+    if clave == propia or reeditado(nueva, fecha, sitio[clave][1]['anio']):
         return ultimo, 'Última edición'
     return nueva, 'Última publicación'
 
@@ -6481,10 +6521,21 @@ def build_amazon_sagas(books, anchor):
                     parent[root(i)] = root(first_by_author[name])
                 else:
                     first_by_author[name] = i
+        # «Vicente Raga» y «Vicente Raga Segarra» firman la misma serie: dentro de una misma saga son la misma persona.
+        signed = {name: set(_saga_name_key(name).split()) for name in first_by_author}
+        for name, words in signed.items():
+            for other, longer in signed.items():
+                if len(words) > 1 and words < longer:
+                    parent[root(first_by_author[name])] = root(first_by_author[other])
         components = {}
         for i, b in enumerate(members):
             components.setdefault(root(i), []).append(b)
-        for comp in components.values():
+        # Amazon pone a «Los héroes del Olimpo» (Riordan) en «Mile High» (Tomforde): entre homónimas, si los títulos de
+        # una dicen la serie y los de otra no la nombran nunca, la que no la nombra no tiene página.
+        says = {i: any(key in _saga_name_key(b['titulo']) for b in comp) for i, comp in components.items()}
+        for i, comp in components.items():
+            if any(says.values()) and not says[i]:
+                continue
             by_number = {}
             for b in comp:
                 by_number.setdefault(b['saga_amazon']['numero'], []).append(b)
@@ -6520,6 +6571,9 @@ def build_amazon_sagas(books, anchor):
             slug, n = f'{base}-{n}', n + 1
         used.add(slug)
         saga['slug'] = slug
+    named = Counter(s['nombre'].casefold() for s in sagas)
+    for saga in sagas:
+        saga['homonima'] = named[saga['nombre'].casefold()] > 1
     return sorted(sagas, key=lambda s: s['slug'])
 
 
@@ -6584,7 +6638,7 @@ def render_saga(saga, data, template):
     authors = [a for a in saga['autores'] if a not in COLLECTIVE_AUTHORS][:3]
     by = (' de ' + _spanish_list(authors)) if authors else ''
     heading = 'Saga ' + name + ': orden de lectura'
-    title = name + ': orden de lectura de la saga'
+    title = name + (by if saga.get('homonima') else '') + ': orden de lectura de la saga'
     summary = ('Orden de lectura de la saga «' + name + '»' + by + ': ' + str(count) + ' libros en castellano en el catálogo, '
                'por su número de tomo, con edición, fecha y precio de cada uno.')
     meta_summary = saga_meta_description(name, authors, count)
@@ -6978,6 +7032,12 @@ def build_amazon_categories(data, books):
             genres.append(child)
         item['generos'] = sorted(genres, key=lambda c: (-len(c['libros']), c['nombre'].casefold(), c['slug']))
         tree.append(item)
+    # Dos tipos con un género del mismo nombre («Europea» en Poesía y en Teatro, carga del 26/12) daban el mismo título.
+    repeated = Counter(g['title'] for t in tree for g in t['generos'])
+    for t in tree:
+        for g in t['generos']:
+            if repeated[g['title']] > 1:
+                g['title'] += ' (' + t['nombre'] + ')'
     return tree
 
 

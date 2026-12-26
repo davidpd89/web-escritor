@@ -373,8 +373,6 @@ class MismoChatTest(unittest.TestCase):
         self.assertEqual(nav.nuevas, [])
         self.assertEqual(pagina.gotos, [])
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class LimiteSolicitudesTest(MismoChatTest):
@@ -426,3 +424,7 @@ class EspaciarTest(unittest.TestCase):
             ahora[0] += 1
             copilot_web.espaciar(control, sleep=esperas.append, clock=lambda: ahora[0])
         self.assertEqual(esperas, [copilot_web.ESPACIO_ENVIOS_S - 1])
+
+
+if __name__ == '__main__':
+    unittest.main()

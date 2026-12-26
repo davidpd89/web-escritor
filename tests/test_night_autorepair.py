@@ -1177,8 +1177,6 @@ class CandadoDuplicadas(unittest.TestCase):
         self.assertEqual(na.decidir(run(), e, AHORA, 1), 'esperar_pr')
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class EstadoAislado(unittest.TestCase):
@@ -1214,3 +1212,7 @@ class FetchConRefCompletaTest(unittest.TestCase):
                 self.assertEqual(len(fetches), 2)
                 self.assertIn('+refs/heads/main:refs/remotes/origin/main', fetches[0])
                 self.assertIn('abc1234', fetches[1])
+
+
+if __name__ == '__main__':
+    unittest.main()
