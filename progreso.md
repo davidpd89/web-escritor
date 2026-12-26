@@ -8,3 +8,4 @@
 - 06:04 · min 107 · Montaje: 0 altas, 0 actualizados
 - 06:14 · min 117 · Páginas y buscador
 - 06:26 · min 130 · Contratos
+- 06:39 · min 143 · Vuelta de montaje en 26 min: 1 fallos de datos: test_reading_editorial_shouting.PublishedCatalogueTests.test_no_meta_description_or_card_opens_with_a_shouted_tagline
