@@ -1,6 +1,6 @@
 # Pestañas del catálogo al primer toque y CLS del panel Filtrar (26/12/2026)
 
-Rama `perf/pestanas-medida-2026-12-26` (worktree `.worktrees/pestanas-medida`). PR: ver al final.
+Rama `perf/pestanas-medida-2026-12-26` (worktree `.worktrees/pestanas-medida`). PR: https://github.com/davidpd89/web-escritor/pull/3191 (sin auto-merge, marcada «NO FUSIONAR» hasta que la revise la sesión que la encargó).
 
 ## Problema
 
@@ -71,3 +71,12 @@ Carga del PC (WMI) al empezar/acabar cada tanda: 4G lento antes 21/24 %, despué
 
 - Verlo en la web publicada tras el despliegue (`QA_SOLO=pestanas node qa/recorrido-bugs-movil.mjs publicada`).
 - Tamaño del índice (505 KB) y ~1 s de JS antes de pedir las páginas con CPU 4x: decisión de David si se ataca.
+
+## Continuidad (26/12, 08:30)
+
+- La sesión anterior (log `20261226-064435-401-portodiaz-40332.log`) se quedó parada con los cambios preparados sin commit.
+  Retomada: sin locks rancios (`build-pesado.lock` no existía), commit rebasado sobre origin/main (sin cambios en los ficheros tocados), push y PR #3191.
+- Comprobado de nuevo antes del push: capturas antes/después idénticas, `test-catalogo-trozos.mjs` 8/8, pytest 64 en verde
+  (recorrido nuevo + pruebas obligatorias antes del push), «Contratos en main tras fusionar» en verde (05:56).
+- `puerta_previa.py`: 4 contratos locales no se pueden correr sin construir el catálogo (runtime-scoping, performance-budget-coverage,
+  ci-content-lane, reading-catalogue): los cubre Actions. Veredicto de CI de #3191: pendiente.
