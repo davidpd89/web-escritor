@@ -176,6 +176,7 @@ def unir_textos(ruta: str, base: str | None, main: str | None, rama: str | None)
 # Tablas de relaciones (listas de filas): las de dos ramas se unen como conjuntos. 18/12 (PR #2479, run de
 # regenerar-pr del 18/12 10:51): la carga añadió 1.101 filas de libros nuevos y #2450 reclasificó otros en
 # `libro-categorias.json`, y regenerar-pr abortaba con «Conflictos que no son generados» sin conflicto real.
+NO_ESTA = object()
 RELACIONES = frozenset({'data/reading-catalogue/libro-categorias.json'})
 
 
@@ -203,6 +204,68 @@ def unir_relaciones(base: str | None, main: str | None, rama: str | None) -> str
             continue
         vistas.add(k)
         out.append(fila)
+    texto = catalogue_store.dumps(out)
+    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+
+
+def es_trozo_de_libros(ruta: str) -> bool:
+    return re.fullmatch(re.escape(f'{catalogue_store.SHARDS}/{catalogue_store.BOOKS}') + r'/\d+\.json', ruta) is not None
+
+
+def _unir_lista(base, main, rama):
+    """Tres bandas de una lista: la de main, sin lo que quitó la rama y con lo que añadió. Las filas con `formato` (dónde
+    se compra) son la misma si coinciden formato y enlace, y de las dos lecturas vale la más reciente."""
+    def clave(x):
+        return (x.get('formato'), x.get('url')) if isinstance(x, dict) and 'formato' in x else json.dumps(x, sort_keys=True, ensure_ascii=False)
+
+    b, m, r = ({clave(x): x for x in lado or []} for lado in (base, main, rama))
+    out = []
+    for k, x in m.items():
+        if k not in r:
+            if b.get(k) == x:
+                continue  # la rama la quitó y main no la había tocado
+        elif isinstance(x, dict) and str(r[k].get('fecha_verificacion') or '') > str(x.get('fecha_verificacion') or ''):
+            x = r[k]
+        out.append(x)
+    return out + [x for k, x in r.items() if k not in m and b.get(k) != x]
+
+
+def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Un trozo del catálogo tocado por los dos lados: se une libro a libro y campo a campo.
+
+    27/12 (#3260): la carga (4.125 altas) tardó 90 minutos y mientras se fusionó una tanda de datos (#3256). 64 trozos en
+    conflicto que «resolvía una persona» y de 380 libros tocados por los dos solo chocaban 200 campos, 198 de ellos la misma
+    oferta leída otro día. Lo que cambió un solo lado se toma de él; si chocan, las listas se unen y en lo demás vale main,
+    que ya está publicado. None si no son listas de libros."""
+    if base is None or main is None or rama is None:
+        return None
+    try:
+        lados = [json.loads(x) for x in (base, main, rama)]
+    except ValueError:
+        return None
+    if not all(isinstance(x, list) and all(isinstance(f, dict) and f.get('id') for f in x) for x in lados):
+        return None
+    b, m, r = ({f['id']: f for f in x} for x in lados)
+    out = []
+    for i in [*r, *(k for k in m if k not in r)]:  # el orden de la rama y detrás las altas de main
+        if i not in m or i not in r:
+            unico = m.get(i) or r[i]
+            if i in b and unico == b[i]:
+                continue  # baja en un lado, sin tocar en el otro
+            out.append(unico)
+            continue
+        antes, libro = b.get(i, {}), dict(m[i])
+        for campo in antes.keys() | m[i].keys() | r[i].keys():
+            vb, vm, vr = (x.get(campo, NO_ESTA) for x in (antes, m[i], r[i]))
+            if vr == vb or vr == vm:
+                continue
+            if vm == vb:
+                libro[campo] = vr
+            elif isinstance(vm, list) and isinstance(vr, list):
+                libro[campo] = _unir_lista(vb if isinstance(vb, list) else [], vm, vr)
+            if libro.get(campo) is NO_ESTA:
+                libro.pop(campo)
+        out.append(libro)
     texto = catalogue_store.dumps(out)
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
 
@@ -263,6 +326,8 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
             como = 'caché unida por clave (la fecha más reciente si chocan)'
         elif ruta in RELACIONES and (texto := unir_relaciones(*lados)) is not None:
             como = 'relaciones unidas como conjunto (altas de los dos lados, bajas de cada uno)'
+        elif es_trozo_de_libros(ruta) and (texto := unir_libros(*lados)) is not None:
+            como = 'libros unidos campo a campo'
         elif (de_textos and (ruta == OPINIONES or ruta.startswith(FICHAS_DE_TEXTO))
               and (texto := unir_textos(ruta, *lados)) is not None):
             como = 'tanda de textos: gana la ficha de la rama'
