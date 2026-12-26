@@ -2752,6 +2752,9 @@ RELEVO_LOCK_STALE_S = 5 * 60  # el preparador renueva el cerrojo cada RELEVO_LAT
 RELEVO_LATIDO_S = 30
 RELEVO_REINTENTO_S = 2 * 60   # tras un preparador fallido, antes de lanzar otro (el carril sigue con el relevo que tenga)
 RELEVO_GUARDAR = 3            # relevos por código que se conservan: un carril puede estar leyendo el anterior
+# 26/12 08:23-08:35: tras un cambio de código, Copilot y Gemini pararon 12 min esperando su relevo con uno de hacía 7 min
+# al lado. Se usa el del código anterior mientras se prepara el propio; un texto que ya no valga vuelve a la cola por su hash.
+RELEVO_PRESTADO_S = 60 * 60
 RELEVO_AJENO_S = 12 * 3600    # los de otro código (carriles ya relanzados) se borran pasado esto
 SALIDA_CODIGO_NUEVO = 3       # el código en disco ya no es el del carril: acaba su turno y vuelve con el nuevo
 
@@ -2975,9 +2978,12 @@ class Relevo:
         self.usadas = set()
 
     def mirar(self):
-        """Pasa al relevo más nuevo; True si cambió."""
+        """Pasa al relevo más nuevo; True si cambió. Sin ninguno de este código, presta el último de otro, si es reciente."""
         try:
             nuevos = sorted(self.carpeta.glob(f'{self.codigo}-*.json'), key=_relevo_gen, reverse=True)
+            if not nuevos and self.actual is None:
+                desde = (time.time() - RELEVO_PRESTADO_S) * 1e9
+                nuevos = sorted((m for m in self.carpeta.glob('*-*.json') if _relevo_gen(m) > desde), key=_relevo_gen, reverse=True)
         except OSError:
             return False
         for m in nuevos:
@@ -2989,6 +2995,8 @@ class Relevo:
                 continue  # borrado o a medias: el anterior
             if isinstance(actual, dict) and m.with_suffix('.jsonl').exists():
                 self.actual, self.ruta, self.usadas = actual, m.with_suffix('.jsonl'), set()
+                if self.prestado():
+                    print('Relevo del código anterior mientras se prepara el nuevo', flush=True)
                 return True
         return False
 
@@ -2996,6 +3004,9 @@ class Relevo:
         if campo in ('seen', 'creado', 'dia', 'total', 'cola', 'offsets', 'gen'):
             return None if self.actual is None else self.actual.get(campo)
         raise AttributeError(campo)
+
+    def prestado(self):
+        return self.actual is not None and self.actual.get('codigo') != self.codigo
 
     def tiene(self, clave):
         return self.actual is not None and clave in self.actual['offsets']
@@ -3259,12 +3270,12 @@ class Lotes:
             self.state[e['id']] = {**base, 'errores': list(dict.fromkeys([*base.get('errores', []), *stale]))}
 
     def necesita_relevo(self, con_payload):
-        """Otro relevo antes de que falte: quedan pocos libros con payload y la cola sigue, es de otro día (la urgencia
-        cuenta los días), tiene más de RELEVO_MAX_S o se acabaron sus fichas de autor o de editorial."""
+        """Otro relevo antes de que falte: quedan pocos libros con payload y la cola sigue, es de otro código o de otro día (la
+        urgencia cuenta los días), tiene más de RELEVO_MAX_S o se acabaron sus fichas de autor o de editorial."""
         r = self.relevo
         fichas = getattr(self.args, 'intercalar', 0) or getattr(self.args, 'autores_si_vacio', False)
         agotadas = fichas and any(r.actual.get('fichas', {}).get(t) and r.sin_fichas(t) for t in ('autor', 'editorial'))
-        return bool((con_payload < RELEVO_MINIMO and len(r.cola) < (r.total or 0)) or agotadas
+        return bool((con_payload < RELEVO_MINIMO and len(r.cola) < (r.total or 0)) or agotadas or r.prestado()
                     or time.time() - (r.creado or 0) > RELEVO_MAX_S or r.dia != str(datetime.now(ZoneInfo('Europe/Madrid')).date()))
 
     def esperando_relevo(self):
