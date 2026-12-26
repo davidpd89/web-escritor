@@ -1,5 +1,5 @@
 """El lector de Amazon con menos memoria (26/12/2026) da lo mismo que antes: catálogo con solo CAMPOS_BUCLE, registro
-publicado resumido y guardado por trozos. Medidas: scripts/medir_memoria_lector.py."""
+publicado resumido y guardado por trozos. Medidas: .ci/memoria-lector-carriles-2026-12-26.md."""
 import importlib.util
 import json
 import subprocess

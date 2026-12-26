@@ -7,7 +7,7 @@ cuando el jefe reinicie lector y carriles tras fusionar.
 
 Procesos vivos antes del cambio: lector 975-1.121 MB; carriles 828 / 912 / 933 MB.
 
-### 1. Lector (`scripts/medir_memoria_lector.py`, catálogo entero de origin/main y foto fija de los registros)
+### 1. Lector (`.local/medir/medir_memoria_lector.py`, catálogo entero de origin/main y foto fija de los registros)
 
 | | antes | después | ahorro |
 |---|---|---|---|
@@ -25,7 +25,7 @@ versiones y migas) y `write_json` por trozos (mismos bytes, CRLF incluido).
 
 ### 2. Carriles de textos: NO SE CAMBIA (no llega al 25 % medido)
 
-Con 0,8-1,4 GB libres no se pudo medir el catálogo entero sin arriesgar el equipo: `scripts/medir_memoria_textos.py`
+Con 0,8-1,4 GB libres no se pudo medir el catálogo entero sin arriesgar el equipo: `.local/medir/medir_memoria_textos.py`
 (sin IA, salida temporal) reproduce el carril con 16 y 32 de los 64 trozos (`--trozos`), la misma lógica a escala.
 
 Qué crece (tracemalloc y globales tras cada fase):
