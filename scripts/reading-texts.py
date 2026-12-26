@@ -1081,7 +1081,9 @@ def worn_section(now=None, renovar=False):
 
 
 # Lo que no ayuda a escribir ni a comprobar: en un lote de 20 eran 24.000 de 80.000 caracteres (25/12).
-SIN_USO_PARA_IA = ('isbn13', 'idioma')
+# El puesto de ventas caduca al día siguiente y el peso no ayuda a elegir: con ellos delante, Gemini los metía en el 29 %
+# de sus fichas (27/12, texto_sin_puestos.py). Siguen en `payload` para que el validador acepte lo ya escrito.
+SIN_USO_PARA_IA = ('isbn13', 'idioma', 'medidas_y_peso', 'mas_vendidos_amazon')
 AFINES_PARA_IA = 3
 
 

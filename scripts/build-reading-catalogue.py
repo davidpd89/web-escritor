@@ -38,6 +38,7 @@ from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
 import reading_cover_store as cover_store
 import reading_evidence
+from texto_sin_puestos import sin_puestos
 import edicion_especial
 import seo_grupos
 import portada_provisional
@@ -1176,6 +1177,9 @@ def load_own_texts(root):
             texto = publishable_prose(x.get('texto', ''))
             if texto is None:
                 print(f"::warning::{path.name}: bloque {x['modulo']} retirado (marcado, nombres internos o tildes sin arreglo)", flush=True)
+                continue
+            # La comparación con otros libros no se toca: sus enlaces se casan con los títulos que nombra.
+            if x['modulo'] != 'lecturas_afines' and not (texto := sin_puestos(texto)):
                 continue
             blocks.append({**x, 'texto': texto})
         if blocks:
