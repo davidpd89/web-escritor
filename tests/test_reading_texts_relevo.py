@@ -121,7 +121,8 @@ class Relevo(unittest.TestCase):
         primero = self.libros[0]
         p = payload_falso(self.data, primero)
         rt.write_json(lotes.out / (primero['id'] + '.json'), {'id': primero['id'], 'bloques': [], 'descartados': [],
-                                                             'version': rt.VERSION, 'fuente_hash': rt.source_hash(p)})
+                                                             'version': rt.VERSION, 'encargo': rt.ENCARGO,
+                                                             'fuente_hash': rt.source_hash(p)})
         books, payloads, renovar = lotes.tomar()
         lotes.liberar_lote(books, renovar)
         self.assertNotIn(primero['id'], [x['id'] for x in payloads])

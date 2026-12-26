@@ -53,7 +53,10 @@ RRSS_TOOLS = Path(os.environ.get('RRSS_TOOLS', r'C:\GIT\RRSS_DavidPorto\tools'))
 VERSION = 3
 # Sube cuando cambia lo que se puede esperar de un texto, sin invalidar los ya escritos (eso es VERSION). 2 = 25/12/2026:
 # «Para quién es» abre respondiendo a quien duda; build-reading-catalogue.py lo usa como descripción de la página.
+# 26/12: 17.971 de 30.483 fichas seguían con el anterior y solo se rehacían si cambiaban los datos del libro. Las que
+# están al día salvo en esto van al final de la cola (GRUPO_ENCARGO) y lo guardado vale hasta que haya una completa.
 ENCARGO = 2
+GRUPO_ENCARGO = -2  # detrás de todos los demás de urgencia()
 MAX_ATTEMPTS = 4
 MIN_BLOCKS = 2
 COPY_WORDS = 8  # lo que se le pide a la IA no repetir
@@ -844,6 +847,12 @@ def claim_pending_cache(out, key):
         return books, saved, lock
 
 
+def vigente(summary, h):
+    """El texto guardado corresponde a los datos de hoy y no le falta ni le sobra nada (con el encargo que sea)."""
+    return bool(summary and summary['fuente_hash'] == h and summary['version'] == VERSION and not summary['descartados']
+                and not summary['stale'])
+
+
 def saved_summary(path, p, h):
     """Lo que pending() mira de un texto guardado: firma de la fuente, versión, descartados y bloques que ya no valen.
 
@@ -858,7 +867,7 @@ def saved_summary(path, p, h):
         stale = [f"{x.get('modulo')}: " + '; '.join(errors)
                  for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(full, x, legado=True))]
     return {'fuente_hash': saved.get('fuente_hash'), 'version': saved.get('version'),
-            'descartados': bool(saved.get('descartados')), 'stale': stale, 'h': h}
+            'descartados': bool(saved.get('descartados')), 'stale': stale, 'h': h, 'encargo': saved.get('encargo') or 0}
 
 
 def pending(data, out=OUT, state=None, only=None):
@@ -899,6 +908,8 @@ def urgencia(b, hoy=None):
         dias = (datetime.strptime((b.get('fecha_publicacion') or '')[:10], '%Y-%m-%d').date() - hoy).days
     except ValueError:
         dias = -10 ** 6
+    if b.get('solo_encargo'):
+        return GRUPO_ENCARGO, dias
     # Las entradas del relevo (preparar_relevo) llevan el dato ya calculado en vez de las sinopsis.
     real = b['sinopsis_real'] if 'sinopsis_real' in b else catalogue.has_real_synopsis(b)
     if dias >= -RECIENTE_DIAS:
@@ -963,12 +974,14 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
                     saved_cache[b['id']] = {**summary, 'stamp': stamp}
                     dirty = True
         stale = summary['stale'] if summary else []
-        if (summary and summary['fuente_hash'] == h and summary['version'] == VERSION and not summary['descartados']
-                and not stale):
+        al_dia = vigente(summary, h)
+        if al_dia and summary['encargo'] >= ENCARGO:
             continue
         if stale:  # el motivo llega al prompt como «corregir»
             base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
             state[b['id']] = {**base, 'errores': list(dict.fromkeys([*base.get('errores', []), *stale]))}
+        if al_dia:
+            b = {**b, 'solo_encargo': True}  # viaja con el libro: el lote y el relevo vuelven a preguntar su urgencia
         grupo, cercania = urgencia(b, hoy)
         rows.append((grupo, bool(catalogue.amazon_destination(b)), cercania, modules, b))
     if dirty or lock is not None:  # si dos escriben a la vez, gana uno y el otro recalcula lo suyo
@@ -1499,7 +1512,8 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
         kept = valid_blocks(p, old.get('bloques')) if old and old.get('fuente_hash') == h else []
         # Una reparación completa lo guardado (puede traer solo el módulo que faltaba); una peor no lo sustituye.
         merged = blocks + [x for x in kept if x['modulo'] not in {y['modulo'] for y in blocks}]
-        repaired = old and old.get('fuente_hash') == h and old.get('descartados') and not errors
+        repaired = (old and old.get('fuente_hash') == h and not errors
+                    and (old.get('descartados') or (old.get('encargo') or 0) < ENCARGO))
         blocks = merged if blocks and (len(merged) > len(kept) or repaired) else []
         if not blocks:  # se reintenta con los motivos hasta MAX_ATTEMPTS
             rejected += 1
@@ -2896,6 +2910,7 @@ def _escribir_relevo(out, carpeta, codigo, de_main, horizonte, fichas):
             entradas.append({'id': b['id'], 'autores': b.get('autores', []), 'saga': b.get('saga'),
                              'coleccion': b.get('coleccion'), 'fecha_publicacion': b.get('fecha_publicacion'),
                              'sinopsis_real': catalogue.has_real_synopsis(b), 'h': source_hash(p),
+                             'solo_encargo': bool(b.get('solo_encargo')),
                              'stale': estado.get(b['id'], {}).get('errores', []), 'stamp': _sello(out / (b['id'] + '.json'))})
         fases['payloads'], t = time.time() - t, time.time()
         anterior = Relevo(out, codigo)
@@ -3258,8 +3273,7 @@ class Lotes:
         if p is None:
             return None  # sin payload no se puede juzgar ni enviar
         summary = saved_summary(path, lambda: p, e['h'])
-        if (summary and summary['fuente_hash'] == e['h'] and summary['version'] == VERSION and not summary['descartados']
-                and not summary['stale']):
+        if vigente(summary, e['h']) and summary['encargo'] >= ENCARGO:
             return None
         return summary['stale'] if summary else []
 
