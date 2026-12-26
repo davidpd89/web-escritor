@@ -443,6 +443,38 @@ class Desplegar(unittest.TestCase):
         self.assertLess(orden.index('POST routes:example.com/x/a*'), orden.index('deploy core'))
         self.assertLess(orden.index('deploy core'), orden.index('DELETE r9'))
 
+    def test_todos_los_ficheros_suben_antes_de_activar_el_primero(self):
+        """26/12: fichas nuevas cinco minutos sin su hoja de estilos, que salía con el núcleo, el último."""
+        eventos = []
+        with tempfile.TemporaryDirectory() as tmp, \
+                unittest.mock.patch.dict(rw.os.environ, {'CLOUDFLARE_ACCOUNT_ID': 'A'}):
+            def subir(_r, w, _res):
+                eventos.append(f'sube {w}')
+                if w == 'frag-01':  # un Worker que aún no existe no tiene versiones: lo sube el despliegue
+                    raise rw.subprocess.CalledProcessError(1, 'wrangler')
+            rw.desplegar(self._repartido(tmp), 't', api=self._api(eventos), subir=subir,
+                         wrangler=lambda r, w, res: eventos.append(f'deploy {w}'))
+        self.assertEqual({e for e in eventos[:2]}, {'sube frag-01', 'sube core'})
+        self.assertEqual([e for e in eventos if e.startswith('deploy')], ['deploy frag-01', 'deploy core'])
+
+    def test_un_fragmento_que_falla_no_deja_salir_el_nucleo(self):
+        hechos = []
+
+        def wrangler(_r, w, _res):
+            hechos.append(w)
+            if w == 'f3':
+                raise OSError('sin red')
+        with tempfile.TemporaryDirectory() as tmp:
+            rep = self._repartido(tmp)
+            resumen = json.loads((rep / 'reparto.json').read_text(encoding='utf-8'))
+            resumen['workers'] = {**{f'f{n}': 1 for n in range(1, 7)}, 'core': 1}
+            resumen['rutas'] = {}
+            (rep / 'reparto.json').write_text(json.dumps(resumen), encoding='utf-8')
+            with unittest.mock.patch.object(rw, 'validar_resumen', side_effect=lambda r: r), self.assertRaises(OSError):
+                rw.desplegar(rep, 't', api=self._api([]), wrangler=wrangler)
+        self.assertIn('f3', hechos)
+        self.assertNotIn('core', hechos)
+
     def test_any_interruption_of_the_core_restores_dns(self):
         for error in (KeyboardInterrupt(), OSError('npx no existe')):
             eventos = []

@@ -31,6 +31,7 @@ import tempfile
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -42,6 +43,7 @@ RETIRADOS = ROOT / 'config' / 'generos-retirados.json'
 AUTORES_RETIRADOS = ROOT / 'data' / 'reading-author-retirements.json'
 API = 'https://api.cloudflare.com/client/v4'
 WRANGLER = 'wrangler@4.169.0'
+A_LA_VEZ = 4  # Workers que suben en paralelo
 MAX_BYTES_FICHERO = 25 * 1024 * 1024  # límite de Workers Static Assets por fichero
 NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler los interpreta, no los sirve
 
@@ -625,15 +627,39 @@ def asegurar_https(resumen, token, api=_api):
                 f'en {resumen["zona"]}; sin él http:// no sube a https')
 
 
-def desplegar(repartido, token, api=_api, wrangler=None):
+def _a_la_vez(tarea, workers):
+    """tarea(w) para cada Worker: el primero solo (npx instala wrangler) y el resto de A_LA_VEZ en A_LA_VEZ. Si uno
+    falla, lo que no ha empezado no empieza y se lanza su error."""
+    if not workers:
+        return
+    tarea(workers[0])
+    with ThreadPoolExecutor(A_LA_VEZ) as grupo:
+        list(grupo.map(tarea, workers[1:]))
+
+
+def adelantar_ficheros(repartido, resumen, subir):
+    """Sube los ficheros de todos los Workers como versión sin activar: al desplegar ya están en Cloudflare.
+
+    26/12: con las 31.000 fichas cambiadas, la subida duró cinco minutos. Las fichas nuevas ya se servían y su hoja de estilos,
+    que sale con el núcleo, daba 404 hasta el final. Solo acorta ese hueco: si falla (un Worker que aún no existe), el
+    despliegue sube lo que falte, como antes."""
+    def una(w):
+        try:
+            subir(repartido, w, resumen)
+        except (OSError, subprocess.SubprocessError) as exc:
+            print(f'::warning::{w}: ficheros sin adelantar ({exc}); los sube el despliegue')
+    _a_la_vez(una, list(resumen['workers']))
+
+
+def desplegar(repartido, token, api=_api, wrangler=None, subir=None):
     repartido = Path(repartido)
     resumen = validar_resumen(json.loads((repartido / 'reparto.json').read_text(encoding='utf-8')))
     registro = repartido / REGISTRO_DNS
+    adelantar_ficheros(repartido, resumen, subir or (_subir_version if wrangler is None else lambda *_: None))
     wrangler = wrangler or _wrangler
     # Orden sin hueco: fragmentos, rutas nuevas o movidas (apuntan a Workers que ya tienen sus ficheros), núcleo y,
     # al final, las rutas sobrantes. Si algo falla antes del núcleo, el núcleo anterior sigue entero.
-    for w in [w for w in resumen['workers'] if w != resumen['nucleo']]:
-        wrangler(repartido, w, resumen)
+    _a_la_vez(lambda w: wrangler(repartido, w, resumen), [w for w in resumen['workers'] if w != resumen['nucleo']])
     for linea in sincronizar_rutas(resumen, token, api=api, fase='crear'):
         print(linea)
     for r in liberar_host(resumen, token, registro, api=api):
@@ -653,14 +679,19 @@ def desplegar(repartido, token, api=_api, wrangler=None):
     return resumen
 
 
-def _wrangler(repartido, w, resumen):
-    print(f'::group::wrangler deploy {w} ({resumen["workers"][w]} ficheros)')
+def _subir_version(repartido, w, resumen):
+    _wrangler(repartido, w, resumen, orden=('versions', 'upload'))
+
+
+def _wrangler(repartido, w, resumen, orden=('deploy',)):
     npx = shutil.which('npx')  # npx.cmd en Windows: ruta completa, sin shell
     if not npx:
         raise FileNotFoundError('npx no está en PATH')
-    subprocess.run([npx, '--yes', WRANGLER, 'deploy', '--config', str(Path(repartido) / w / 'wrangler.jsonc')],
-                   check=True)
-    print('::endgroup::')
+    hecho = subprocess.run([npx, '--yes', WRANGLER, *orden, '--config', str(Path(repartido) / w / 'wrangler.jsonc')],
+                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding='utf-8', errors='replace')
+    # De una vez: van varios en paralelo y las líneas se mezclarían.
+    print(f'::group::wrangler {" ".join(orden)} {w} ({resumen["workers"][w]} ficheros)\n{hecho.stdout}\n::endgroup::', flush=True)
+    hecho.check_returncode()
 
 
 # Tras liberar el DNS del host (corte Pages -> Workers, #1825) el resolvedor del runner tarda en ver el registro nuevo:
