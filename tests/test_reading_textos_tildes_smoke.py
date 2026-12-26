@@ -43,6 +43,11 @@ class ProsaSinTildes(unittest.TestCase):
         self.assertEqual(texts['a']['bloques'], [{'modulo': otro, 'texto': 'En esta edición.'}])
         self.assertEqual(set(texts), {'a', 'b'})
 
+    def test_el_nombre_de_una_linea_tambien_recupera_su_tilde(self):
+        """26/12 (run 51968988277): la línea «INGLES» de un sello dejó en rojo los índices de main."""
+        self.assertEqual(builder.repair_text_record({'lineas': [{'nombre': 'INGLES'}, {'nombre': 'Sagas'}]}),
+                         {'lineas': [{'nombre': 'INGLÉS'}, {'nombre': 'Sagas'}]})
+
     def test_fichas_de_autor_y_sello(self):
         autor = {'slug': 'x', 'identificado': True, 'intro': 'Tambien escribe.', 'biografia': 'Uno.\n\nDos.',
                  'por_donde_empezar': [{'titulo': 'Linea nigra', 'motivo': 'Linea nigra es breve.'}],
