@@ -388,8 +388,14 @@ class ReadingTextsTest(unittest.TestCase):
         block = {'modulo': 'lecturas_afines', 'evidencias': ['afines_catalogo'],
                  'texto': f'Comparte el interés por la creación literaria con {afin}, que estudia los recursos de la poesía.'}
         self.assertEqual(texts.validate_block(p, block), [])
-        fuera = {**block, 'texto': block['texto'] + ' Tiene un ritmo propio.'}
-        self.assertIn('valoración: ritmo', texts.validate_block(p, fuera))
+        fuera = {**block, 'texto': block['texto'] + ' Tiene un ritmo ágil.'}
+        self.assertIn('valoración: ritmo ágil', texts.validate_block(p, fuera))
+        # 26/12: calificado o elogiado opina; como hecho del libro o de la lectura, no.
+        for frase in ('Un caso sostiene el ritmo', 'con buen ritmo', 'a un ritmo muy rápido', 'ritmo de acción'):
+            self.assertTrue(texts.OPINION.search(frase), frase)
+        for frase in ('Conviene avanzar al ritmo del niño', 'reconocer el ritmo de los versos', 'La naturaleza marca el ritmo',
+                      'con otro ritmo de lectura', 'los distintos ritmos de maduración'):
+            self.assertFalse(texts.OPINION.search(frase), frase)
 
     def test_git_output_is_read_as_utf8_whatever_the_console_codepage(self):
         # Un trozo del catálogo troceado: lo que se prueba es la decodificación de la salida de git, no la forma.

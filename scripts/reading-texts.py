@@ -75,7 +75,13 @@ GENERIC_NAMES = {'isbn', 'kindle', 'amazon', 'ebook', 'pdf', 'epub', 'audible', 
 CLAIMS = re.compile(r'premi(?!sa)|galard|best ?seller|superventas|millones de|ejemplares vendidos|adaptaci|netflix|película|serie de televisi|'
                     r'la crítica(?! (?:de|del|a|al|social)\b)|aclamad|traducid[oa] a|obra maestra|he leído|me encant|nuestra opinión|mi opinión|lo recomiendo', re.I)
 # Valoraciones: la ficha orienta con hechos, no opina.
-OPINION = re.compile(r'\britmo|trepidante|adictiv|apasionant|imprescindible|magistral|brillante|cautivador|emocionante|fascinante|inolvidable|'
+# «Ritmo» solo opina si se califica («ritmo ágil») o se elogia («sostiene el ritmo»). «Al ritmo del niño» o «el ritmo de los
+# versos» son hechos, y la palabra suelta devolvía decenas de fichas al día (26/12).
+_RITMO = (r'\b(?:buen|gran|excelente|mejor|mucho) ritmo\b|'
+          r'\britmo (?:(?:muy|más|tan|bastante|siempre|narrativo) )*(?:ágil|rápido|vertiginos|frenétic|intens|endiablad|envolvent|'
+          r'constante|perfect|impecable|excelente|dinámic|vibrante|vivo|cinematográfic|imparable|de (?:acción|vértigo|thriller|infarto))|'
+          r'\b(?:sost|mant)(?:iene|ienen|ener|eniendo) (?:el |su |un )?ritmo|\bsin (?:perder|bajar) (?:el )?ritmo|\britmo que no (?:decae|cesa|da)')
+OPINION = re.compile(_RITMO + r'|trepidante|adictiv|apasionant|imprescindible|magistral|brillante|cautivador|emocionante|fascinante|inolvidable|'
                      r'absorbente|conmovedor|impresionante|maravillos|increíble|engancha|no te (puedes|puedas) perder|perfect[oa] para|'
                      r'ideal para|recomendamos|te encantar|una joya|bien escrit|prosa (cuidada|exquisita)', re.I)
 DEL_LIBRO = {'ritmo', 'magistral', 'brillante'}
@@ -1242,7 +1248,8 @@ def validate_block(p, x, legado=False):
         errors.append('afirmaciones sin respaldo: ' + ', '.join(sorted(claims)))
     # «conversación magistral», «protagonista brillante», «ritmo rápido»: si lo dice la sinopsis es un dato del libro.
     if opinion := next((m for m in OPINION.finditer(plain)
-                        if m.group(0).lower() not in DEL_LIBRO or m.group(0).lower() not in source.lower()), None):
+                        if (v := 'ritmo' if 'ritmo' in m.group(0).lower() else m.group(0).lower()) not in DEL_LIBRO
+                        or v not in source.lower()), None):
         errors.append('valoración: ' + opinion.group(0).lower())
     known = set(words(sin_tildes(cited + ' ' + own)))
     # Mayúscula a mitad de frase = nombre propio: tiene que venir de las evidencias citadas.
