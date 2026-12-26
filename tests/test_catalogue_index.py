@@ -160,10 +160,12 @@ class CatalogueIndexTest(unittest.TestCase):
 
     def test_script_paints_from_the_view_and_falls_back_to_the_whole_index(self):
         js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
-        self.assertIn("readIndex(beforeParse, '/recomendaciones/indice-catalogo-vista.json')", js)
+        self.assertIn("VIEW_PATH = '/recomendaciones/indice-catalogo-vista.json'", js)
+        self.assertIn("REST_PATH = '/recomendaciones/indice-catalogo-resto.json'", js)
+        self.assertIn('await readIndex(beforeParse, VIEW_PATH)', js)
         self.assertIn("if (!data) { try { data = await readIndex(beforeParse); } catch { data = null; } }", js,
                       'sin vista (despliegue viejo, caché) se lee el índice entero')
-        self.assertIn("fetchIndex('/recomendaciones/indice-catalogo-resto.json')", js)
+        self.assertRegex(js, r'(fetch|read)Index\([^()]*REST_PATH\)', 'el resto se pide por su ruta')
         self.assertIn('if (restCols && needsRest(v))', js, 'un filtro que necesita el resto lo espera')
 
     def test_size_scales_with_the_number_of_books(self):
