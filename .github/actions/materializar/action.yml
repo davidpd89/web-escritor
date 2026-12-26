@@ -22,6 +22,9 @@ outputs:
   cache-hit:
     description: true si vino de la caché
     value: ${{ steps.restore.outputs.cache-hit == 'true' || steps.restore2.outputs.cache-hit == 'true' }}
+  huella:
+    description: huella de las fuentes (día de Madrid + ficheros versionados) con la que se buscó o guardó la caché
+    value: ${{ steps.huella.outputs.huella }}
 runs:
   using: composite
   steps:
@@ -65,10 +68,15 @@ runs:
     # «Generados en main» guarde la caché en main (scripts/esperar_cache_main.py). Fase 2a: en una PR esperan al
     # job `construir` de «Required merge gate», que la guarda en refs/pull/N/merge. Sin productor, sin permiso
     # `actions: read` o con el plazo vencido, se construye aquí, como antes.
+    # 26/12: también lo lanzado a mano o por cron sobre main. Recommendations browser QA (run 51920769544) se lanzó 6 s
+    # después de la fusión de add503e6 y construyó 569 s mientras «Generados en main» (run 51920774259) construía lo
+    # mismo para ese commit. Sin productor activo para el SHA, esperar_cache_main.py no espera y se construye aquí.
     - id: esperar
       if: >-
         steps.estado.outputs.versionado != 'true' && steps.restore.outputs.cache-hit != 'true' && (
         (github.event_name == 'push' && github.ref == 'refs/heads/main' && github.workflow != 'Generados en main') ||
+        ((github.event_name == 'workflow_dispatch' || github.event_name == 'schedule') &&
+        github.ref == 'refs/heads/main' && github.workflow != 'Generados en main') ||
         (github.event_name == 'pull_request' && inputs.esperar-en-pr == 'true' && github.workflow != 'Required merge gate'))
       shell: bash
       env:

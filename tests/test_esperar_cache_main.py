@@ -238,6 +238,10 @@ class Accion(unittest.TestCase):
         texto = (RAIZ / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
         self.assertIn('scripts/esperar_cache_main.py', texto)
         self.assertIn("github.event_name == 'push' && github.ref == 'refs/heads/main'", texto)
+        # 26/12 (run 51920769544): la QA lanzada a mano sobre main construía 569 s a la vez que el productor del mismo
+        # commit. Lo lanzado a mano o por cron en main también espera; en otra rama no hay productor que esperar.
+        self.assertIn("(github.event_name == 'workflow_dispatch' || github.event_name == 'schedule') &&\n"
+                      "        github.ref == 'refs/heads/main'", texto)
         self.assertIn("github.workflow != 'Generados en main'", texto)
         self.assertIn("steps.restore2.outputs.cache-hit != 'true'", texto)
         # En PR solo quien lo pide, y nunca la propia puerta (se esperaría a sí misma hasta el plazo).
