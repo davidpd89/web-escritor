@@ -214,15 +214,6 @@ def test_main_delega_en_actions_por_encima_del_umbral(tmp_path: Path, monkeypatc
     assert 'DELEGADO' not in capsys.readouterr().out
 
 
-if __name__ == '__main__':
-    import tempfile
-    for prueba in (test_workflow_nuevo_alcanza_registro_y_transversales, test_tocado_y_modulo_por_import,
-                   test_js_publico_corre_los_verificadores_que_la_pr_ya_no_corre,
-                   test_py_modificado_corre_los_trinquetes_de_su_carpeta):
-        with tempfile.TemporaryDirectory() as d:
-            prueba(Path(d))
-    test_claves_de_un_modulo_de_paquete()
-    print('ok test_puerta_previa')
 
 
 def test_los_hilos_caben_en_la_memoria_libre() -> None:
@@ -233,3 +224,14 @@ def test_los_hilos_caben_en_la_memoria_libre() -> None:
     assert pp.hilos_que_caben(4, 30.0) == 4
     assert pp.hilos_que_caben(12, None) == 12
     assert (pp.memoria_libre_gb() or 1) > 0
+
+
+if __name__ == '__main__':
+    import tempfile
+    for prueba in (test_workflow_nuevo_alcanza_registro_y_transversales, test_tocado_y_modulo_por_import,
+                   test_js_publico_corre_los_verificadores_que_la_pr_ya_no_corre,
+                   test_py_modificado_corre_los_trinquetes_de_su_carpeta):
+        with tempfile.TemporaryDirectory() as d:
+            prueba(Path(d))
+    test_claves_de_un_modulo_de_paquete()
+    print('ok test_puerta_previa')
