@@ -366,7 +366,9 @@ def payload(data, b, con_afines=True):
                                      'publico': audience({c['id'] for c in cats}) or 'sin indicar'},
             'afines_ids': {x['titulo']: x['id'] for x, _ in affines},
             # Lo que aún citan los textos ya publicados: valid_blocks no los retira, el prompt y el hash no lo ven.
-            'legado': {'modulos': [m for m, _ in ok_modules if m in RETIRED_MODULES], 'evidencias': legacy}}
+            # `textos_afines` va aquí porque source_hash no mira `legado`: suelto mandaría reescribir todos los textos.
+            'legado': {'modulos': [m for m, _ in ok_modules if m in RETIRED_MODULES], 'evidencias': legacy,
+                       'textos_afines': {x['id']: f"{x['titulo']} {' '.join(x['autores'])} {source_text(x)}" for x, _ in affines}}}
 
 
 _RUTAS_DE = {'data': None}
@@ -1219,6 +1221,8 @@ def validate_block(p, x, legado=False):
     cited = ' '.join(as_text(evidence[k]) for k in keys)
     if x['modulo'] == 'lecturas_afines':  # nombrar un afín trae su título y su autoría aunque no cite afines_catalogo
         cited += ' ' + as_text(evidence.get('afines_catalogo', []))
+    de_afines = respaldo_de_afines(p, text) if x['modulo'] == 'lecturas_afines' or 'afines_catalogo' in keys else ''
+    cited += ' ' + de_afines
     own = evidence.get('titulo', '') + ' ' + as_text(evidence.get('autores', ''))
     source = evidence['sinopsis_editorial']
     # Los títulos de los afines también son nombres: una saga cuya sinopsis cita el otro volumen no es copia.
@@ -1237,7 +1241,7 @@ def validate_block(p, x, legado=False):
         errors.append('cifras sin respaldo: ' + ', '.join(sorted(numbers)))
     spans = title_spans(p, text)
     claims = {m.group(0).lower() for m in CLAIMS.finditer(text) if not any(a <= m.start() and m.end() <= b for a, b in spans)}
-    claims -= {m.group(0).lower() for m in CLAIMS.finditer(source)}
+    claims -= {m.group(0).lower() for m in CLAIMS.finditer(source + ' ' + de_afines)}
     if claims:
         errors.append('afirmaciones sin respaldo: ' + ', '.join(sorted(claims)))
     # «conversación magistral», «protagonista brillante», «ritmo rápido»: si lo dice la sinopsis es un dato del libro.
@@ -1310,6 +1314,15 @@ def linked(p, text):
     propio, text = p['evidencias'].get('titulo', ''), COMILLAS.sub('', text)
     return [i for title, i in afines.items() if any(
         re.search(rf'(?<!\w){re.escape(f)}(?!\w)', text) and f not in propio for f in formas_naturales(title))]
+
+
+def respaldo_de_afines(p, text):
+    """Lo que el catálogo dice de los afines que el texto nombra. La IA recibe un resumen de cada uno, pero la conversación
+    y lo que sabe del libro le dan más: de 420 textos devueltos el 26/12 por «nombres sin respaldo», 279 daban nombres que
+    están en la sinopsis de ese afín («Izuku Midoriya», «San Petersburgo»). Un nombre de fuera se sigue devolviendo."""
+    textos = (p.get('legado') or {}).get('textos_afines') or {}
+    ids = linked(p, text) or (list(textos) if compara_tomos(p, text) else [])
+    return ' '.join(textos.get(i, '') for i in ids)
 
 
 def compara_tomos(p, text):

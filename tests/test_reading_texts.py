@@ -383,6 +383,20 @@ class ReadingTextsTest(unittest.TestCase):
                  'texto': 'Quien haya seguido Diario de Greg 21, de Jeff Kinney, encontrará aquí otro diario escolar con humor y torpezas cotidianas.'}
         self.assertEqual(texts.validate_block(p, block), [])
 
+    def test_los_nombres_del_afin_nombrado_tienen_respaldo_en_su_sinopsis(self):
+        """26/12: 279 de 420 devoluciones por «nombres sin respaldo» eran nombres de la sinopsis del afín nombrado."""
+        base = {**self.payload, 'afines_ids': {'Noches Blancas (Clásicos)': 'noches', 'Gyo (Novela gráfica)': 'gyo'},
+                'evidencias': {**self.payload['evidencias'], 'afines_catalogo': ['«Noches Blancas», de Dostoievski: Dos jóvenes se encuentran.']}}
+        p = {**base, 'legado': {**self.payload['legado'], 'textos_afines': {
+            'noches': 'Noches Blancas Fiódor Dostoievski Nástenka pasea cada noche por San Petersburgo.', 'gyo': 'Gyo Tadashi huye de Okinawa.'}}}
+        bloque = {'modulo': 'lecturas_afines', 'evidencias': ['afines_catalogo'],
+                  'texto': 'Quien haya leído Noches Blancas recordará los paseos de Nástenka por San Petersburgo; aquí el encuentro ocurre de día.'}
+        self.assertEqual(texts.validate_block(p, bloque), [])
+        self.assertTrue(any('nombres sin respaldo' in e for e in texts.validate_block(base, bloque)))
+        ajeno = {**bloque, 'texto': bloque['texto'].replace('Nástenka', 'Tadashi')}  # de otro afín, que el texto no nombra
+        self.assertEqual(texts.validate_block(p, ajeno), ['nombres sin respaldo: Tadashi'])
+        self.assertEqual(texts.source_hash(p), texts.source_hash(base), 'la huella no cambia: nadie reescribe por esto')
+
     def test_cited_titles_neither_count_as_sentences_nor_as_copied_words(self):
         # 18/12: Copilot quedaba atrapado en correcciones por títulos de afines con puntos internos
         # o que aparecen en la sinopsis (otro volumen de la misma obra).
