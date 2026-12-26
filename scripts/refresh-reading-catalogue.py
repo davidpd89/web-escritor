@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
 import modulos_propios
+import push_rama
 import gh_listas
 from ci import proceso  # git con plazo en red y árbol entero
 import reading_cover_store as cover_store
@@ -88,8 +89,10 @@ def push(*refspec, root=ROOT, timeout=PUSH_TIMEOUT, attempts=PUSH_ATTEMPTS):
         else:
             if proc.returncode == 0:
                 return
-            last = (err or out).decode(errors='replace').strip()[-300:]
+            last = (err or out).decode(errors='replace').strip()[-600:]
         print(f'::warning::git push {refspec[0][:60]} intento {attempt}/{attempts} falló: {last}', flush=True)
+        if push_rama.rechazo_por_workflow(last or ''):
+            break  # repetir el mismo commit da el mismo rechazo
         if attempt < attempts:
             time.sleep(15 * attempt)
     raise RuntimeError(f'git push {refspec[0][:60]} falló tras {attempts} intentos: {last}')
@@ -299,9 +302,24 @@ def save_checkpoint(day, root=ROOT, branch=None):
     commit = git('commit-tree', tree, '-p', 'HEAD', '-m', 'Datos consultados de la carga ' + day, root=root).decode().strip()
     forzar = '+' if branch else ''
     branch = branch or publisher.publication.fresh_branch(CHECKPOINT_PREFIX + day + '-', cwd=root)
-    push(f'{forzar}{commit}:refs/heads/{branch}', root=root)
+    try:
+        push(f'{forzar}{commit}:refs/heads/{branch}', root=root)
+    except RuntimeError as exc:
+        if not push_rama.rechazo_por_workflow(str(exc)):
+            raise
+        # 26/12 (run 51970588339): main cambió un workflow a mitad de la carga, GitHub rechazó la rama y se perdieron 80 min.
+        print('::notice::main cambió un workflow durante la carga: los datos se reaplican sobre el main de ahora', flush=True)
+        push(f'+{sobre_main(commit, root)}:refs/heads/{branch}', root=root)
     print('Datos guardados en ' + branch, flush=True)
     return branch
+
+
+def sobre_main(commit, root=ROOT):
+    """El mismo cambio de datos con el main de ahora como padre, sin tocar ni HEAD ni el árbol de trabajo."""
+    git('fetch', '--quiet', 'origin', '+refs/heads/main:refs/remotes/origin/main', root=root)
+    tree = git('merge-tree', '--write-tree', '--merge-base=' + commit + '^', 'origin/main', commit, root=root).decode().split()[0]
+    mensaje = git('log', '-1', '--format=%B', commit, root=root).decode().strip()
+    return git('commit-tree', tree, '-p', 'origin/main', '-m', mensaje, root=root).decode().strip()
 
 
 def guardar_apartados(checkpoint):
