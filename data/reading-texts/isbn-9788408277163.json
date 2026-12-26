@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clásico ilustrado para primeros lectores y familias que busquen una entrada ágil al universo de Lewis Carroll. Condensa la persecución del conejo blanco y el encuentro con criaturas excéntricas en 160 páginas.",
+      "texto": "Lectores jóvenes y adultos atraídos por el disparate verbal hallan aquí una entrada ilustrada de 160 páginas. Lewis Carroll arma el descenso tras el conejo blanco con traducción de Juan Gabriel López Guix. Ofrece tapa dura y Kindle.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Funciona bien para iniciar en la fantasía sin perder el hilo de los enigmas ni el desparpajo de sus personajes. También cuenta con edición en Kindle.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
         "formatos_disponibles"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Austral Editorial reúne el clásico en tapa dura ilustrada con versión de Juan Gabriel López Guix. Su extensión de 160 páginas mantiene un volumen manejable. Acerca el texto a lectores en formación.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se presta a lecturas compartidas donde comentar acertijos, inversión de reglas y diálogos con la Liebre de Marzo o el Sombrerero. Sirve para jugar con el doble sentido. No exige orden rígido por capítulos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A través del espejo desplaza el juego al tablero especular tras la primera visita. Alicia en el Pais de las Maravillas N/e prioriza el encuadre didáctico frente al paseo ilustrado.",
+      "texto": "Frente a A través del espejo, concebido como partida de ajedrez, aquí el recorrido nace de la caída por la madriguera. Alicia reúne un panorama más amplio del autor. Esta edición destaca por su traza ilustrada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468200392",
         "isbn-9788493869243"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a8325dd68d6a0724",

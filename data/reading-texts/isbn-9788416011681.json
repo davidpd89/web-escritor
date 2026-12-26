@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "64 páginas forman Una historia crepuscular: 69, de Stefan Zweig, entre clásicos, narrativa contemporánea y novela juvenil. Editorial Acantilado lo publicó en castellano el 22 de julio de 2015.",
+      "texto": "Un relato de 64 páginas para quienes disfruten del tránsito adolescente entre misterio y deseo. Stefan Zweig sigue a Bob en un verano escocés, traducido por Joan Fontcuberta i Gel. Encaja con gustos por el cuento atmosférico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Junto a Novela de ajedrez: 10, de Stefan Zweig, comparte brevedad editorial, pero cambia el ajedrez por una historia crepuscular. Miedo: 85 (Cuadernos) nombra una emoción concreta y pertenece a Cuadernos.",
+      "modulo": "encaje_documentado",
+      "texto": "Un encuentro nocturno en el jardín escocés y la posterior desaparición de la joven activan un enigma íntimo en 64 páginas. Stefan Zweig sitúa el conflicto en la desorientación de Bob ante emociones adultas sin brújula. Resuelve con economía de medios y sin subrayados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Confusión de sentimientos, articulada en torno a la devoción universitaria hacia un catedrático, aquí el despertar ocurre durante un verano de campo. Conserva la intimidad vigilada de Stefan Zweig, con un marco más breve y ligero de 100 g.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
+        "medidas_y_peso"
       ],
       "enlaces": [
-        "isbn-9788495359452",
-        "isbn-9788416748969"
+        "isbn-9788415689973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c022f01cedc8d1de",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fb8039f961dd69f2",
+  "origen": "gemini-web"
 }

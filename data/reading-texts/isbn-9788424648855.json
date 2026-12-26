@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños que empiezan a pintar y escribir sobre los Reyes Magos, como propone Pinta y escribe los Reyes Magos: 61, de Anna Canyelles, con 24 páginas en castellano. La editorial la incluye en infantil y en ocio y aficiones, en tapa blanda de La Galera. No encaja con quien busque una novela larga o una historia sin actividad.",
+      "texto": "De 4 a 6 años, Pinta y escribe los Reyes Magos interesa a niños que quieren participar en un cuento mediante dibujos y escritura. Melchor, Gaspar y Baltasar preparan su noche de trabajo mientras alguien hace desaparecer los colores. El libro invita a colorear las escenas y completar una carta dirigida a los Reyes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "formato_edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición de La Galera en tapa blanda. Con 24 páginas, resulta ligero para manos pequeñas y para usar con lápices de colores.",
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación de 4 a 6 años corresponde a un cuaderno de 24 páginas con ilustraciones de Roser Calafell. El relato sobre Melchor, Gaspar y Baltasar incorpora espacios para colorear y una carta al final. La actividad combina reconocimiento de la tradición de Reyes, expresión gráfica y primeros ejercicios de escritura.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Pinta Y Escribe. Las Navidades: 63, de Anna Canyelles, en planteamiento de pintar y escribir propio de la colección. Se diferencia de El ratoncito Pérez: 67 (Tradiciones), de Anna Canyelles, centrado en otra tradición y no en los Reyes Magos.",
+      "texto": "Pinta y Escribe. Las Navidades también propone colorear un cuento relacionado con las fiestas de invierno. Allí Daniel y Paula recorren celebraciones como Nochebuena y Nochevieja; Pinta y escribe los Reyes Magos concentra la actividad en la noche de Reyes y añade una carta. Ambos permiten intervenir directamente sobre las ilustraciones.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788424649388",
-        "isbn-9788424637941",
         "isbn-9788424665616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25350c5dfe9e5432",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7a97209f2e56d1cc",
+  "origen": "copilot-web"
 }

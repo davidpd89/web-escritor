@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que quieren acercarse a Vincent Van Gogh en cómic y novela gráfica, con Francesco Barilli como autor. No encaja con quien busque una biografía solo en texto, sin viñetas.",
+      "texto": "Lectores de biografías ilustradas que toleren retratos duros encontrarán en Francesco Barilli un cuerpo a cuerpo con Vincent Van Gogh. Traducido por Rosa Barbany Puig e ilustrado por Roberta Sacchi, recorre su vínculo con Theo y el choque con Gauguin.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vincent Van Gogh: La tristeza durará para siempre, de Francesco Barilli, tiene 124 páginas y consta en tapa blanda y Kindle. En papel se aprecia el paso de página propio del cómic y se presta sin depender de una cuenta; en pantalla se lleva en el móvil o en un lector y no ocupa sitio en la bolsa. Para leerlo de una sentada en casa encaja el papel, y para trayectos encaja el Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro articula la vida del pintor como una conversación continua con su propio desgarro psíquico. Sin suavizar episodios como la mutilación de la oreja ni el desenlace, expone el coste de su obra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sócrates, de Francesco Barilli, comparte autoría con Vincent Van Gogh: La tristeza durará para siempre y cambia el personaje histórico del título, así que la comparación sirve para seguir al mismo autor entre dos figuras distintas. Beethoven: el manga: 0, de Jun Matsuura, también pone un nombre propio al frente, pero se anuncia como manga y cambia de autor. Quien busque continuidad de autoría mirará el primero; quien busque otro formato gráfico mirará el segundo.",
+      "texto": "Sócrates repite el enfoque biográfico de Francesco Barilli, aunque allí pesa la ética política en la cárcel frente al abismo íntimo de este volumen. Gaudí. La Sagrada Familia y el éxtasis desplaza el retrato creador hacia la arquitectura y la ciudad.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416763948",
-        "isbn-9788416763443"
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5c4c1fcf9f5661c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c1215fd98f701ce",
+  "origen": "gemini-web"
 }

@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles que disfrutan de la fantasía y el misterio en un volumen de 296 páginas. No encaja con quien busque un cuento breve para leer en pocos minutos.",
+      "texto": "Seguidores de Gravity Falls que disfrutan descifrando pistas hallarán en Disney y Alex Hirsch el cuaderno del Autor. Reúne 296 páginas de notas, criaturas y secretos en tapa dura y tapa blanda.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ayuda a conservar sus 296 páginas con un uso frecuente y al prestarlo. Pesa más que una edición flexible, algo a tener en cuenta para llevarlo encima.",
+      "modulo": "edad_y_formato",
+      "texto": "Dirigido de 9 a 11 años, su volumen de 296 páginas funciona como libro de consulta lúdica más que como novela lineal. Las ediciones en tapa dura o blanda aguantan relecturas con códigos.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agente Stitch 5. Los roedores de Roswell, de Disney, comparte firma editorial y un misterio anunciado en su descripción. Enredados. Voy a leer: Un cuento para leer solo se diferencia por presentarse como cuento para leer solo.",
+      "texto": "El arte de Gravity Falls comparte el universo de la serie, pero prioriza el detrás de cámaras visual frente al diario de campo. Agente Stitch 5. Los roedores de Roswell orienta el misterio hacia una aventura más lineal.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387901943",
-        "isbn-9791387901790"
+        "isbn-9791387902377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "303395e9b1b134a4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cf9988235143cfbe",
+  "origen": "gemini-web"
 }

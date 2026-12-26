@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Gallagher pone a Max Miau ante la duda de quedarse sin poderes en esta entrega infantil de Ficción Kids. El título lo identifica como el n.º 2, así que corresponde leerlo después del arranque de la serie.",
+      "texto": "Para lectores de 7 a 10 años aficionados a los cómics de superhéroes protagonizados por animales y con humor. El segundo volumen de Max Miau resulta especialmente adecuado para quienes disfrutaron de la primera aventura del gato protagonista. La amistad y las responsabilidades heroicas aportan conflictos reconocibles junto a la acción fantástica.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada es de 7 a 10 años y el libro pertenece a la segunda entrega de MAX MIAU. Tiene 120 páginas y está disponible en tapa blanda y Kindle. El formato de cómic, unido a una aventura de superhéroes con animales, encaja con lectores infantiles que prefieren narraciones apoyadas en imágenes.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
+        "formatos_disponibles",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland, comparte formato de novela gráfica infantil y arranque de serie. Difiere en el centro de la historia: una profecía frente al superhéroe gatuno de John Gallagher.",
+      "texto": "Max Miau 1 - El superhéroe gatuno presenta el origen de los poderes del protagonista y su dificultad para atender a sus amigos. Max Miau 2 continúa esa tensión entre obligaciones heroicas y amistad, con nuevas amenazas para Gatópolis. Ambos comparten humor y aventuras de superhéroes, pero el segundo desarrolla una situación ya conocida por los lectores de la serie.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788427223516"
+        "isbn-9788427232488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56ea11458eafe4a2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1b1eb48251f53f1c",
+  "origen": "copilot-web"
 }

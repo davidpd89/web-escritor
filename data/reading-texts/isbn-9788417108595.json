@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piotr Socha dedica Árboles (Libros para los que aman los libros) a mirar los árboles en 76 páginas de Ediciones Maeva. La colección Libros para los que aman los libros y esa extensión breve marcan una lectura para lectores pequeños que se acercan a la naturaleza por un solo tema.",
+      "texto": "Pensado desde 8 años para lectores curiosos por la botánica y los bosques. Piotr Socha arma un álbum de gran formato, con traducción de Katarzyna Moloniewicz y Abel Antolín Murcia Soriano, que responde a preguntas concretas sin tono de texto escolar.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "edad_recomendada",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 8 años encaja con su formato de álbum grande, de 76 páginas y tapa dura, que pesa 945 gramos. Es un libro de mesa y consulta visual, poco práctico para llevar encima pero cómodo para mirar con calma.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 76 páginas en tapa dura, la edición de Maeva Ediciones es el único formato registrado. Quien lo busque en Kindle o audiolibro no encontrará esas opciones entre los formatos disponibles.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Abejas (Libros para los que aman los libros) repite autor, Piotr Socha, y colección, pero cambia el tema a las abejas. La vuelta al mundo en 80 árboles (Fuera de Colección), de Ben Lerwill, coincide en los árboles y se separa por autor y colección.",
+      "texto": "Comparte formato de álbum y serie con Abejas, de Piotr Socha, centrado en la colmena y la apicultura. Árboles traslada esa misma curiosidad enciclopédica a la longevidad de los ejemplares, las semillas y el papel ecológico del bosque.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788416690060",
-        "isbn-9788411206457"
+        "isbn-9788416690060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "846dc2089bba5a7d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "34ccaffb72a00749",
+  "origen": "gemini-web"
 }

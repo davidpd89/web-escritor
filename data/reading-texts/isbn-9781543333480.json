@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en infantil un título breve para comparar dos lugares de ocio. ¿La playa o la piscina? (Yo Opino), de Andrés Pi Andreu, cuenta con 20 páginas y pertenece a infantil; no encaja si se espera un libro de actividades o un cuento largo.",
+      "texto": "Niños de 5 a 8 años elegirán entre jugar con olas y arena o agua tranquila y limpia de piscina. Andrés Pi Andreu pregunta directamente qué prefieres en español e inglés.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 20 páginas en la edición de Vista Higher Learning. Ese formato de tapa blanda facilita llevarlo a la playa o a la piscina y releerlo en ratitos cortos.",
+      "modulo": "edad_y_formato",
+      "texto": "Veinte páginas en tapa blanda para 5 a 8 años encajan en lectura compartida breve. Playa con olas frente a piscina calmada se plantea como preferencia, sin argumentos largos.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se agrupa en el catálogo con ¿Debemos comer carne? (Yo Opino) y ¿Jugar en línea o al aire libre? (Yo Opino), ambos de Andrés Pi Andreu. Comparten autor, colección Yo Opino y extensión corta; se diferencian en el dilema que plantean, comida frente a tipo de juego frente a lugar de baño.",
+      "texto": "¿Jugar en línea o al aire libre? debate beneficios de parque y videojuegos con razones. ¿Debemos comer carne? trata salud y medio ambiente, frente a elegir arena o piscina tranquila.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781543333503",
-        "isbn-9781543333510"
+        "isbn-9781543333510",
+        "isbn-9781543333503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "deeac28c9d9b141a",
+  "encargo": 2,
+  "fuente_hash": "8df5441bae6bf84f",
   "origen": "meta-web"
 }

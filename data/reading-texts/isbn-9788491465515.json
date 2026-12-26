@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Snoopy y Carlitos 1967-1968 nº 09/25: 9 (Cómics Clásicos), de Charles M. Schulz, en tapa dura de 352 páginas. Interesa a lector de humor gráfico que sigue la serie por años. No sirve a quien quiere novela romántica o ensayo.",
+      "texto": "Las tiras de 1967-1968 interesan a lectores desde los 9 años que desean conocer una etapa anterior de Snoopy y Carlitos. Charles M. Schulz reúne situaciones cómicas de su grupo de personajes. La recopilación permite observar cómo evolucionaban las relaciones y el dibujo durante esos años.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa dura en Planeta Cómic, con 352 páginas. El volumen resiste bien el uso continuado y luce como tomo 9 en estantería. Al no haber Kindle, no se lleva en el móvil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad mínima recomendada es de 9 años para estas tiras de humor publicadas en 1967 y 1968. El contenido presenta escenas cotidianas protagonizadas por Carlitos y su entorno. La comicidad procede de comportamientos y relaciones humanas, sin que se describan situaciones de violencia o contenido especialmente delicado.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen reúne las tiras de Carlitos correspondientes a 1967 y 1968 dentro de una colección cronológica. Las escenas breves muestran situaciones humanas mediante humor gráfico. La continuidad de los personajes permite apreciar cambios en su representación y en el estilo de Charles M. Schulz durante ese periodo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Snoopy y Carlitos 1963-1964 nº 07/25: 7 (Cómics Clásicos), de Charles M. Schulz, comparte autor y tono de humor diario, cambia el bienio recopilado. Con Snoopy y Carlitos 1961-1962 nº 06/25: 6 (Cómics Clásicos), de Charles M. Schulz, mismo público de coleccionista y mismo formato, distinta etapa de la tira.",
+      "texto": "Snoopy y Carlitos 1971-1972 continúa el recorrido histórico de la serie después de las tiras de 1967-1968. El volumen posterior incorpora aventuras de campamento y la identidad de Joe Cool; el de 1967-1968 permite observar una etapa anterior del humor de Carlitos. Ambos conservan el formato de historietas breves.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788491465485",
-        "isbn-9788491465492"
+        "isbn-9788491465539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b18e35780f836f46",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd50ca652820024e",
+  "origen": "copilot-web"
 }

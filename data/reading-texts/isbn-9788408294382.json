@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navidad y romcom en Nueva York gustarán a lectoras de rivales con planes cruzados. Parker quiere enamorar y apartar a Hallie Ross mientras ruedan película navideña; ella impedirlo a toda costa.",
+      "texto": "Desde los 17 años, encaja a quien lee romcom navideña de rivales en Nueva York. Parker quiere enamorar a Hallie Ross mientras ruedan una película de Navidad; ella quiere impedirlo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 17 años. Hay rivalidad laboral, planes cruzados para quitarse de en medio y romance en el mundo del cine, sin advertencia de contenido explícito.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Parker acepta trabajar con su mayor rival, la señorita perfección Hallie, y trama dejar que se confíe. Ella también tiene un plan, y los guiones de películas de Navidad empujan el destino.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Daytona presenta a un protagonista que no acepta órdenes, choque distinto al de Parker y Hallie Ross, rivales obligados a trabajar en una película de Navidad en Nueva York. Bound by love pone lealtad y deseo entre Summer y Gabriel, sin planes cruzados ni guiones navideños.",
+      "texto": "La noche que encendimos Nueva York comparte ciudad y latido rápido, también de Cristina Prada. Manual de tácticas amorosas añade rodaje navideño, grinches, elfos y dos planes rivales entre Parker y Hallie.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408319948"
+        "isbn-9788408326823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ff494d09cfca10e0",
+  "fuente_hash": "805e088dd740101d",
   "origen": "meta-web"
 }

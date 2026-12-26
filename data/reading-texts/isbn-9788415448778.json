@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mirza Delibasic. El último romántico (Baloncesto para leer) encaja con lectores adultos de biografías y de baloncesto que quieren seguir a Mirza Delibasic en 288 páginas de Juan Francisco Escudero Sánchez. Quien no siga este deporte encontrará un tema muy específico.",
+      "texto": "Aficionados al baloncesto europeo conocerán a Mirza Delibasic desde su elegancia, su pase botando y su tiro desde la esquina. Juan Francisco Escudero Sánchez recoge también su decisión de quedarse en Sarajevo durante la guerra en Bosnia.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones JC es en tapa blanda, de 288 páginas, publicada el 2024-12-17. En papel es un volumen medio para leer, conservar en la estantería y prestar sin cubierta dura.",
+      "modulo": "esta_edicion",
+      "texto": "Ediciones JC lo incluye en Baloncesto para leer, en tapa blanda de 288 páginas. Vladimir Stanković aporta el testimonio citado y Nenad Markovic firma el epílogo, dos voces cercanas al jugador.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "titulo",
         "numero_paginas",
-        "fecha_publicacion"
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Talento en la cancha y lealtad a su raja, el grupo de amigos de Sarajevo, forman el retrato central. La guerra en Bosnia convierte esa permanencia, pese a poder salir, en el rasgo que define al último romántico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con 12 canastas: 1 (Autor), de Carlos Álvarez, por la referencia a las canastas. Se diferencia porque Mirza Delibasic. El último romántico (Baloncesto para leer) se centra en Mirza Delibasic.",
+      "texto": "12 canastas reúne a varias personalidades del baloncesto en torno a emoción, memoria y aprendizaje. Mirza Delibasic. El último romántico se concentra en un solo jugador y en Sarajevo durante la guerra.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387719883"
@@ -36,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56b4e0379c2b22c4",
+  "encargo": 2,
+  "fuente_hash": "eca3482deb9d0874",
   "origen": "meta-web"
 }

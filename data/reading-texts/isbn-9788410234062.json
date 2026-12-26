@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "William. H. Gass reúne en Sonata cartesiana y otros relatos varias piezas en un volumen de 360 páginas. Quien busca una sola novela continua encontrará aquí una estructura de relatos.",
+      "texto": "Lectores de prosa exigente y giro filosófico encuentran en 360 páginas un muestrario de William. H. Gass. La traducción de Ce Santiago traslada al español cuentos de carga alegórica y áspera. Pide paciencia con la sátira y el desborde mental antes que con la intriga lineal.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Enfrenta conceptos abstractos y manías domésticas, desde un Dios escritor hasta el coleccionismo asfixiante en Illinois. Los relatos tensan la frontera entre devoción estética, horror y ridiculez. La Navaja Suiza Editores sostiene un tono incómodo de principio a fin.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos del vacío, de Andrés Riquelme Peña, comparte la forma breve con Sonata cartesiana y otros relatos. El último de la estirpe (Andanzas), de Fleur Jaeggy, ofrece otro contraste de autoría frente a William. H. Gass.",
+      "texto": "Con Antología del cuento grotesco comparte la deformación inquietante, aunque aquí todo responde a una sola voz obsesiva. Frente a Cinco cuentos, abandona el retrato costumbrista amable para internarse en alegorías morales y satánicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560116789",
-        "isbn-9788411078085"
+        "isbn-9788467026191",
+        "isbn-9788419981035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8af854b7bbd16b5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "62e65b73a82c02bb",
+  "origen": "gemini-web"
 }

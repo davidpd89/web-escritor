@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1560 páginas reúne Novelas: 220, de Stefan Zweig, incluido en novela juvenil y romance. Editorial Acantilado lo publicó el 21 de noviembre de 2012 como un volumen de novelas, no como una pieza breve.",
+      "texto": "Un compendio monumental de 1560 páginas para quienes deseen reunir en un solo lomo las novelas largas y nouvelles de Stefan Zweig. Ofrece material de sobra para leer por etapas, traducido por Berta Vias Mahou y Roberto Bravo de la Varga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Agrupa piezas de distinto aliento bajo la misma atención a los matices afectivos y a los giros interiores. El interés no reside en la intriga lineal, sino en la recurrencia de ciertos dilemas morales. Pide lectura de largo recorrido.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Confusión de sentimientos: 235, este volumen agrupa Novelas en 1560 páginas y no una sola confusión de sentimientos. Novela de ajedrez: 10 se limita en su título a una novela vinculada al ajedrez.",
+      "texto": "A diferencia de Novela de ajedrez, que aísla un duelo en una travesía, este volumen de Editorial Acantilado permite cotejar la evolución de sus tramas. Mantiene el pulso de biblioteca de autor, pero con un peso de 1620 g.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415689973",
-        "isbn-9788495359452"
+        "isbn-9788418933523"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f5fe5e969cc7f50",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "82225bbda71c2d4a",
+  "origen": "gemini-web"
 }

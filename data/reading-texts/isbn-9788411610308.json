@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien empieza My Hero Academia y prefiere tres tomos de una vez. El pack suma 592 páginas, tres postales de regalo y la entrada de Izuku Midoriya en la Academia.",
+      "texto": "Quien empieza My Hero Academia desde cero tiene tres primeros tomos juntos. Kohei Horikoshi presenta mundo de superhéroes y supervillanos e Izuku Midoriya, normal sin poder que quiere formarse.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Nueve años sirven de referencia para academia de héroes y poderes optimizados. Supervillanos y entrenamiento implican peleas, aunque el arranque se centra en excepción de Izuku.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La premisa opone un mundo lleno de superhéroes y supervillanos a una minoría normal sin poderes. Izuku quiere ser la excepción y formarse donde los mejores humanos entrenan para optimizar sus poderes.",
+      "texto": "Pack de 592 páginas con tres postales de regalo ordena entrada a la serie sin comprar suelto. Minoría sin poder frente a mejores humanos entrenados plantea mérito contra don.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 37 es un tomo avanzado de superhéroes, muy lejos de este arranque en pack. Crazy Zoo nº 03/05 cambia la Academia de Héroes por una serie de zoo en cinco entregas.",
+      "texto": "My Hero Academia nº 37 ya combate a Shigaraki con Deku y Dynamight en crisis. Crazy Zoo nº 04/05 acerca a Shiina a romper maldición, frente a este inicio con Izuku sin poder.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411401876",
-        "isbn-9788491747178",
+        "isbn-9788491747185",
         "isbn-9791388102493",
         "isbn-9791388100284"
       ]
@@ -36,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "06eadff68bedf13c",
+  "fuente_hash": "5f5091ca2e81aac9",
   "origen": "meta-web"
 }

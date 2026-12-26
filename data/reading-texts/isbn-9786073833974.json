@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "San Jorge Y El Dragon encabeza un Quino inédito de Quino identificado en el título como el n.º 21. Tiene 115 páginas en castellano y Lumen lo fecha el 2024-01-23. El número ayuda a situarlo dentro de Quino Inédito.",
+      "texto": "Las viñetas inéditas de Quino interesan a lectores de humor gráfico con crítica política y social. El autor utiliza situaciones cotidianas para cuestionar la desigualdad, el militarismo y la corrupción. La recopilación también incluye observaciones sobre las contradicciones del comportamiento humano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "115 páginas en tapa blanda forman Quino inédito / Quino unpublished: San Jorge Y El Dragon (Quino Inédito, 21). Lumen lo fecha el 2024-01-23, en castellano, sin Kindle ni audiolibro disponibles. La referencia 9786073833974 corresponde a ese impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "La vida de oficina, las apariencias sociales y el abandono de antiguos ideales revolucionarios sirven como escenarios para la sátira. Quino convierte comportamientos reconocibles en críticas de las estructuras de poder. El humor permite presentar conflictos políticos y morales mediante escenas breves e independientes.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "isbn13"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mundo Quino anuncia un panorama del mundo de Quino y comparte autor. Este volumen, en cambio, se presenta como Quino Inédito, 21 y lleva San Jorge Y El Dragon en el título. Uno se ordena por autor; el otro, por entrega numerada.",
+      "texto": "Mundo Quino también reúne humor gráfico del autor y permite conocer su manera de observar las contradicciones sociales. Quino inédito incorpora material recuperado y concentra su crítica en cuestiones como la corrupción y el fanatismo. ¡Amigos para siempre! utiliza a Mafalda para desarrollar reflexiones sobre las relaciones personales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788426431158"
+        "isbn-9788426431158",
+        "isbn-9788426433008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "368c9e701b3f9ce7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "40434d5ae3651527",
+  "origen": "copilot-web"
 }

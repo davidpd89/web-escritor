@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roxana Méndez publica Las bañistas como poemario de 47 páginas vinculado al Premio Internacional de Poesía José Hierro. Es una lectura poética breve, con las bañistas como imagen central.",
+      "texto": "Seguidores del Premio Internacional de Poesía José Hierro y coleccionistas de plaquettes hallan aquí el volumen 33. Roxana Méndez concentra el cuaderno en 47 páginas y 150 g en tapa blanda.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las bañistas sale solo en tapa blanda, con 47 páginas de poesía de Roxana Méndez. Lo edita el Ayuntamiento de San Sebastíán de los Reyes y no consta Kindle ni tapa dura. Es un poemario corto vinculado al Premio Internacional de Poesía José Hierro.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuaderno de certamen fechado en 2022 que privilegia la pieza breve sobre el desarrollo narrativo o el prólogo. Ayuntamiento de San Sebastíán de los Reyes lo publica en tirada acotada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dido: 32 (Premio Nacional de Poesía José Hierro), de Carmen Palomo Pinel, se sitúa en la misma línea de premios José Hierro que Las bañistas. Credo del ardor: 30 (Premio Nacional de Poesía José Hierro), de Julio César Jiménez, también comparte ese marco.",
+      "texto": "Junto a Dido, mantiene la extensión de 47 páginas y el marco del premio, variando la voz autoral. Con En sí ni un solo momento comparte la brevedad de colección, pero cambia de convocatoria anual.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416731091",
-        "isbn-9788416731138"
+        "isbn-9788416731114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33965e9d324ffd76",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ac050accc3b2ac83",
+  "origen": "gemini-web"
 }

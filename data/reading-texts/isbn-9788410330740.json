@@ -1,37 +1,33 @@
 {
   "id": "isbn-9788410330740",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ed Brubaker y Tom King aparecen en Coleccionable Joker: Biografía no autorizada vol. 02 de 10: El hombre que ríe. El título lo identifica como el vol. 02 de 10, así que conviene situarlo dentro de ese coleccionable de Joker.",
+      "texto": "Coleccionistas del Joker encontrarán primer caso con edificio de cadáveres pálidos, pelo verde y rictus sonriente. Ed Brubaker y Doug Mahnke enfrentan a Batman novato con Príncipe Payaso del Crimen recién llegado.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "ECC Ediciones presenta este vol. 02 de 10 en tapa dura con 144 páginas. Salió el 25 de septiembre de 2024 en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Acertijo propone alianza a recién llegado Joker mientras Gotham teme primera de muchas batallas. Tom King añade comienzo de guerra de bromas y acertijos en segundo año de Batman.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coleccionable Joker: Biografía no autorizada vol. 03 de 10: La guerra de bromas y acertijos sigue en numeración a Coleccionable Joker: Biografía no autorizada vol. 02 de 10: El hombre que ríe. Comparten coleccionable y a Tom King, pero cambian el subtítulo y el número de volumen.",
+      "texto": "Coleccionable Joker: Biografía no autorizada vol. 03 de 10: La guerra de bromas y acertijos enfrenta a ambos villanos contra Batman. Este volumen presenta primer caso del Joker, cadáveres sonrientes y alianza propuesta por Acertijo. Origen del enfrentamiento frente a guerra ya declarada entre bromas y acertijos.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788410330771",
         "isbn-9788410330757",
         "isbn-9788410330818"
       ]
@@ -39,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b460ecf82a23639d",
+  "encargo": 2,
+  "fuente_hash": "6810c2870c1768bc",
   "origen": "meta-web"
 }

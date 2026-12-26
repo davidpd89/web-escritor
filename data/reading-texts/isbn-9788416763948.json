@@ -4,32 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sócrates es el personaje que da título a la obra de Francesco Barilli publicada por La Otra H el 2025-03-25. Quien busca ese nombre en una obra dibujada, y no en un ensayo firmado por otro autor, encuentra aquí esa combinación de personaje, autor y editorial.",
+      "texto": "Interesados en el tramo final de Sócrates hallarán en Francesco Barilli una reconstrucción gráfica de su condena en Atenas. Con traducción de Antoni Martínez Riu e ilustraciones de Alessandro Ranghiasci, sigue su defensa ante el jurado y su rechazo a huir de prisión.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas tiene la tapa blanda de Sócrates publicada por La Otra H. El mismo título de Francesco Barilli también está en Kindle, así que la elección queda entre esa edición impresa de 160 páginas y la versión en Kindle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La acusación por impiedad y corrupción juvenil abre un debate sobre disidencia y fidelidad cívica en el 399 a.C. El relato concentra el foco en la celda y el diálogo con allegados antes de asumir la cicuta.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vincent Van Gogh: La tristeza durará para siempre, de Francesco Barilli, comparte autor con Sócrates pero cambia el personaje del título a Vincent Van Gogh. Aristóteles, de Alecos Papadatos, pone a Aristóteles como título y cambia de autor.",
+      "texto": "Vincent Van Gogh: La tristeza durará para siempre comparte el pulso biográfico y la firma de Francesco Barilli, pero cambia el tribunal cívico por un cara a cara íntimo con la enfermedad mental. Aristóteles traslada la filosofía griega a un registro escolar más panorámico.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416763900",
@@ -39,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06c64adc7cf27eb5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "40a1c4fcade46ec9",
+  "origen": "gemini-web"
 }

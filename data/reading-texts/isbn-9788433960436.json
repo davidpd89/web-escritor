@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en crímenes reales y en la historia de una montaña del Pirineo. Sus 368 páginas piden una lectura seguida; quien busque una novela inventada encontrará aquí un caso presentado como real.",
+      "texto": "La disputa por una montaña de Tor interesa a lectores de crónica criminal sobre conflictos vecinales prolongados. Carles Porta investiga las consecuencias de un pacto de propiedad firmado en 1896. El proyecto de construir una estación de esquí en 1976 reactivó rivalidades que terminaron vinculadas a un asesinato sin resolver.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de bolsillo de Editorial Anagrama. Con 368 páginas, ese formato resulta manejable para llevarlo fuera de casa y para leerlo en trayectos largos.",
+      "modulo": "encaje_documentado",
+      "texto": "Los vecinos de Tor intentaron conservar colectivamente su montaña mediante una sociedad creada a finales del siglo XIX. Décadas después, los intereses inmobiliarios y las disputas judiciales transformaron aquel acuerdo en un conflicto violento. Carles Porta reconstruye testimonios obtenidos durante años para examinar las contradicciones de un crimen pendiente de esclarecer.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Tor, del mismo Carles Porta, porque ambos giran en torno a esa montaña y a tres muertes. Frente a Tor: El fuego que no se apaga, también de Carles Porta, este volumen se presenta como edición de bolsillo de 368 páginas.",
+      "texto": "Tor: El fuego que no se apaga retoma la investigación sobre las trece familias propietarias de una montaña y los asesinatos relacionados. Tor. La montaña maldita se centra en los antecedentes del conflicto y los testimonios recogidos tras el reportaje de 1997. El fuego que no se apaga incorpora una reconstrucción histórica más amplia y nuevos hallazgos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388137006",
-        "isbn-9788418897757"
+        "isbn-9788418897757",
+        "isbn-9791388137006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14d99ad49a05be8c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "02a7f68312d46381",
+  "origen": "copilot-web"
 }

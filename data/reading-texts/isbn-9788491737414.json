@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor en Cómic y novela gráfica y sigue a Charles M. Schulz; no encaja con quien quiere novela larga o relato continuo. How to be a Grrrrrl (Cómics Clásicos) concentra su propuesta en 96 páginas de Editorial Planeta, propio de la tira breve.",
+      "texto": "Desde los 9 años, puede recomendarse a lectores que disfruten con personajes infantiles de carácter fuerte y humor descarado. Lucy van Pelt protagoniza una guía humorística sobre cómo expresar opiniones y defender convicciones. Su personalidad mandona y su seguridad convierten los consejos en situaciones cómicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está listado en Tapa dura, con 96 páginas en la edición de Editorial Planeta. Ese acabado protege las páginas en la relectura, queda bien a la vista y funciona como regalo; al no haber Kindle ni audiolibro, es la vía única para leerlo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de 9 años. El contenido aborda la autoafirmación y la defensa de las propias ideas mediante el carácter provocador de Lucy. Su tendencia a imponer opiniones puede interpretarse como parte de la exageración humorística, no necesariamente como un modelo literal de comportamiento.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lucy van Pelt ocupa el centro de una propuesta que transforma su personalidad dominante en una serie de consejos para hacerse escuchar. El conflicto humorístico nace de su mezcla de seguridad, mal genio y afán de tener razón. Frente a una recopilación cronológica de aventuras, el libro adopta el planteamiento de una guía de actitud personal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos), que comparte autor Charles M. Schulz y colección Cómics Clásicos, pero aquel es un recopilatorio cronológico y este es un volumen temático. Con Snoopy y Carlitos 1957-1958 nº 04/25: 4 (Cómics Clásicos) coincide en humor de tira y autor, y se diferencia en el periodo que cubre cada entrega.",
+      "texto": "Snoopy y Carlitos 1961-1962 comparte el universo de personajes y el humor basado en sus relaciones, pero presenta distintas situaciones mediante tiras recopiladas por años. How to be a Grrrrrl concentra la atención en Lucy y organiza su carácter alrededor de consejos. La diferencia principal está entre seguir las aventuras del grupo y disfrutar de una voz protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491465430",
-        "isbn-9788491465461"
+        "isbn-9788491465485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3bf869edda73f1d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3b939d259b9ac0fb",
+  "origen": "copilot-web"
 }

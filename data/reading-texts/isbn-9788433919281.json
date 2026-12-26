@@ -1,34 +1,29 @@
 {
   "id": "isbn-9788433919281",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Violeta encaja con quien busque poesía de Aurora H. Camero en un libro breve de 64 páginas, publicado en 2023. Esa extensión permite leerlo de una sentada o volver a poemas sueltos sin compromiso de novela larga. Quien prefiera narrativa extensa o ensayo encontrará otro género y un tamaño mucho menor.",
+      "texto": "Interesa a lectores de poesía fragmentaria sobre identidad, cuerpo y madres e hijas. Aurora H. Camero debuta en 64 páginas con ternura, deseo, crudeza y violencia conviviendo, accésit del Premio Ana Santos Payán.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda queda un volumen breve de 64 páginas para guardar o regalar. En Kindle se lleva en el móvil sin cargar el ejemplar.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Poemas cuentan viaje de vida entre madriguera, alimento, cobijo, niña que se fue y niña que no se fue. Preguntas sobre cuerpo, tallo o polvo, nombres dichos en herida y sexo violeta se forjan en quiebres.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La vía sutil, también de Aurora H. Camero, por compartir autoría y ámbito poético. Violeta se distingue por su título de una sola palabra y por sus 64 páginas, una extensión breve para acercarse a su poesía. Quien ya conozca a la autora encontrará continuidad de firma con otro libro concreto.",
+      "texto": "La vía sutil pone erótica personal y deseo invertido en centro, sensualidad y sexualidad inseparables. Violeta pregunta por sexo, identidad, cuerpo y linaje materno en debut breve de 64 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ],
       "enlaces": [
@@ -38,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22d8726b7cb51196",
+  "encargo": 2,
+  "fuente_hash": "4f7cc22dc7bf10be",
   "origen": "meta-web"
 }

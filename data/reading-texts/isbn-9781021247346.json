@@ -4,35 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comisión Científica aparece como autora de Gaceta Médica De México, Volume 44..., con 466 páginas. Es una gaceta médica adulta seriada, y el Volume 44 lo sitúa en un punto concreto de la colección de esa cabecera.",
+      "texto": "Médicos y especialistas en consulta hallan aquí una recopilación científica de 466 páginas con trabajos sobre oncología, pediatría y medicina interna. La Comisión Científica reúne aportaciones vinculadas a corporaciones médicas de México.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "466 páginas en tapa blanda forman Gaceta Médica De México, Volume 44..., de Comisión Científica. Legare Street Press lo editó el 2023-07-18 en castellano y es el único formato disponible.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gaceta Médica De México, Volume 4..., de Comisión Científica, comparte cabecera y autoría colectiva con este título. Aquí el volumen es Volume 44, con 466 páginas, mientras el afín corresponde a Volume 4.",
+      "texto": "En paralelo a Gaceta Médica de México, Volume 4, conserva el formato de miscelánea sanitaria periódica, aunque este tomo agrupa 466 páginas frente a las 522 del otro volumen y detalla especialidades concretas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781021251626"
@@ -41,6 +26,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b9a0f70a30cb140",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c30beac0edd1970",
+  "origen": "gemini-web"
 }

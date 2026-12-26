@@ -4,45 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Bastien Vives y busca cómic y novela gráfica en castellano. No encaja con quien busca relato escrito largo, porque son 144 páginas en tapa dura de cómic y novela gráfica.",
+      "texto": "Cómic de 144 páginas con escasos diálogos para lectores que valoren la elipsis y la atmósfera cerrada. Bastien Vives concentra la obra en tapa dura de 700 g bajo Diabolo Ediciones. Resulta más afín a quien disfrute de la secuencia visual que de tramas conversadas.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "titulo",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 144 páginas aguantan mejor la relectura y el regalo. Es el único formato para esta edición de Diabolo Ediciones.",
-      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
+        "medidas_y_peso",
         "editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Una piscina cubierta y un grupo reducido de figuras sostienen una aproximación sensorial al inicio del enamoramiento. El conflicto nace de la distancia, el agua y las miradas más que de la réplica verbal. Pide una lectura atenta al encuadre y al ritmo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Amistad estrecha (Sin coleccion), de Bastien Vives, ambos en cómic y novela gráfica de Bastien Vives. Frente a En mis ojos (Sin coleccion), de Bastien Vives, El gusto del cloro (Sin coleccion) mantiene a Bastien Vives pero en edición de Diabolo Ediciones de 144 páginas en tapa dura.",
+      "texto": "A diferencia de La verdad sobre el caso vivès, prescinde del sarcasmo público para trabajar la contención lírica. Con Amistad estrecha comparte el estudio del deseo, pero reduce aún más el peso de la palabra.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788493793364",
-        "isbn-9788493742263"
+        "isbn-9788419790897",
+        "isbn-9788493793364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b46fb23bd0320b7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f8a9ed641d030d10",
+  "origen": "gemini-web"
 }

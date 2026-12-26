@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón de siete leguas: 213 (Largo recorrido) pertenece a la narrativa contemporánea y está firmado por Katharina Winkler. El título lo identifica con el número 213 de Largo recorrido, por lo que permite reconocer su ubicación editorial dentro de esa colección. Su clasificación corresponde a ficción contemporánea para adultos.",
+      "texto": "Novela en verso de alta dureza emocional, indicada para lectores que toleran el testimonio descarnado sobre violencia intrafamiliar. Katharina Winkler traduce en monólogo el rastro del abuso. Resulta próxima a quien busca prosa poética sin concesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Corazón de siete leguas: 213 (Largo recorrido) tiene 256 páginas en tapa blanda. Editorial Periférica publica esta edición en castellano de la obra de Katharina Winkler. El volumen incorpora la identificación 213 (Largo recorrido), que permite localizar esta edición concreta dentro del catálogo editorial.",
+      "modulo": "encaje_documentado",
+      "texto": "El contraste entre el habla infantil de cuento y la memoria adulta expone el peso de un padre abusador y una madre distante. El conflicto no es de acción, sino de supervivencia psíquica. Avanza por acumulación de fracturas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Niño parabólico: 215 (Largo recorrido) comparte con Corazón de siete leguas: 213 (Largo recorrido) su pertenencia a Largo recorrido y su presentación como narrativa de la misma línea editorial. Constantino Molina firma el título identificado con el número 215, mientras que Katharina Winkler firma el 213. Los títulos utilizan imágenes distintas, una relacionada con lo parabólico y otra con la expresión siete leguas, sin establecer una continuidad argumental entre ambas obras.",
+      "texto": "Basta con vivir comparte el interés por experiencias femeninas marcadas por la adversidad, pero apuesta por la solidaridad coral en vez del monólogo traumático. El corazón indómito de las mujeres aborda secretos íntimos desde una narrativa más convencional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410171633"
+        "isbn-9788423352876",
+        "isbn-9791387788209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1187bad32a198e85",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "550bf9d5eb14f2a8",
+  "origen": "gemini-web"
 }

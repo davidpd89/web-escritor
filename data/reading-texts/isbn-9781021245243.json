@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volume 2 sitúa Libro De Lectura No. 1-[3], Volume 2... como continuación dentro de la serie de Luis Felipe Mantilla. Tiene sentido para quien ya sigue ese Libro De Lectura y quiere el tramo siguiente, no el inicio.",
+      "texto": "Para niños de 7 a 8 años, así como para padres y docentes en aula, este segundo volumen reúne textos sobre fauna, paisaje y oficios. Ofrece 346 páginas de Luis Felipe Mantilla en tapa blanda, con 485 g y medidas de 15.6 × 1.83 × 23.39 cm.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "346 páginas reúne Libro De Lectura No. 1-[3], Volume 2... de Luis Felipe Mantilla en la edición de Legare Street Press del 2023-07-18. El ISBN 9781021245243 corresponde a esa presentación en castellano y en Tapa blanda. No hay Kindle ni audiolibro para este Volume 2, así que la compra es ese tomo impreso concreto.",
+      "modulo": "contenido_y_uso",
+      "texto": "Combina textos sobre naturaleza, animales y oficios con ejercicios y actividades de comprensión lectora para niños de 7 a 8 años. Sirve como apoyo de aula o práctica guiada en casa dentro de la tradición escolar colombiana. Cuenta con 346 páginas de Luis Felipe Mantilla en tapa blanda, con 485 g.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Libro De Lectura No. 1-[3], Volume 1..., también de Luis Felipe Mantilla, es el antecedente directo por numeración. Frente a ese Volume 1, el Volume 2 ocupa el lugar posterior de la misma serie de lectura.",
+      "texto": "Frente a Libro de Lectura No. 1-[3], Volume 1, pensado para iniciación en español de niños y adultos, este segundo volumen consolida la lectura en la franja de 7 a 8 años. Ambos mantienen el enfoque de relatos con actividades de comprensión de Luis Felipe Mantilla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021299499"
@@ -39,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6aa253742a45a0c0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4db20db56d0e4c9c",
+  "origen": "gemini-web"
 }

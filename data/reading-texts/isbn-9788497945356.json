@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El terror clásico de Bram Stoker constituye el principal interés de Drácula: 65 (Piel de clásicos). La presentación de Edimat Libros reúne 350 páginas en castellano dentro de su colección de clásicos.",
+      "texto": "Drácula interesa a lectores de terror gótico que buscan una historia de vampirismo y amenaza sobrenatural. Bram Stoker construye una atmósfera de seducción, violencia y miedo vinculada al conde de los Cárpatos. La novela combina elementos macabros con una tensión sexual que conviene tener presente al recomendarla a lectores jóvenes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 10 años figura como edad recomendada para esta edición de Drácula, aunque su contenido incluye violencia y sexualidad inquietante. La seducción de mujeres jóvenes por fuerzas diabólicas, las referencias a la necrofilia y la amenaza vampírica pueden resultar perturbadoras. La recomendación requiere especial atención a la madurez y sensibilidad del lector.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los Cárpatos rumanos proporcionan el trasfondo geográfico de una historia donde el vampirismo mezcla deseo, muerte y dominio sobrenatural. Bram Stoker elaboró esa ambientación mediante lecturas y testimonios, sin visitar personalmente la región. La novela convierte la atracción ejercida por Drácula en una fuente constante de amenaza física y moral.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Piel de clásicos distingue este volumen de Drácula, otra presentación de la misma obra de Bram Stoker. Cuentos góticos (Álbumes ilustrados) amplía la lectura del autor hacia la narrativa breve de tradición gótica, junto a textos de Mary Shelley y Edgar Allan Poe.",
+      "texto": "Drácula, en su versión de Clásicos a Medida, comparte el conflicto vampírico, pero presenta la historia desde el viaje inicial de Jonathan Harker a Transilvania. Esta edición conserva el enfoque gótico asociado a la seducción y la violencia sobrenatural. Cuentos góticos ofrece relatos de distintos autores y permite explorar esas inquietudes mediante historias independientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408326816",
-        "isbn-9788414073575"
+        "isbn-9788414073575",
+        "isbn-9791399090185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1da6ca8eaddf7d55",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6713d38e3a0af6e3",
+  "origen": "copilot-web"
 }

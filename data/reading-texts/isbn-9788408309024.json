@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para público infantil que lee cuentos de Los Pitufos con aventuras breves. Sus 32 páginas no encajan con quien busque una historia juvenil desarrollada en capítulos largos.",
+      "texto": "Interesa a niños desde 3 años sensibles a complejos sobre aspecto físico. Fortachón cree que nariz explica desatención de Pitufina, desoye a Papá Pitufo y se infiltra con otros en choza de Gargamel buscando reducirla.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los Pitufos. Una cuestión de narices: Cuento consta solo en tapa dura, en Planeta Junior. Sus 32 páginas hacen un cuento corto para leer de una sentada y releer sin que se deteriore la cubierta. Para una mochila pequeña, el dato clave es la rigidez: protege, pero ocupa como un álbum breve.",
+      "modulo": "edad_y_formato",
+      "texto": "32 páginas en tapa dura permiten contar complejo, infiltración en choza de Gargamel, poción y efecto secundario sin alargar. Nariz enorme con vida propia succionando todo da peligro visual comprensible desde 3 años.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Pitufos. Papá Pitufo abandona el nido: Cuento comparte personajes y presentación como cuento. Los Pitufos. Una cuestión de narices: Cuento se diferencia por poner las narices en el centro del título y reunir 32 páginas.",
+      "texto": "Los Pitufos. Papá Pitufo abandona el nido expulsa a Papá Pitufo tras cambiar cuerpo con gorrión y quedar irreconocible. Una cuestión de narices pone peligro dentro de aldea por poción aplicada a Fortachón acomplejado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408309017"
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f719a51ec8c42d45",
+  "encargo": 2,
+  "fuente_hash": "9fa01cc706465d85",
   "origen": "meta-web"
 }

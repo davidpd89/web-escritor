@@ -4,28 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Objetos olvidados (SIN COLECCION), de Anna Gasol, Teresa Blanch, Giselfust, encaja con niños que empiezan a leer con álbumes ilustrados de pocas páginas. No encaja con quien busque una novela juvenil larga o un libro de texto.",
+      "texto": "Niños desde 10 años curiosos por inventos conocerán teléfono, molinillo de café y máquina de escribir de Mark Twain. Anna Gasol, Teresa Blanch y Giselfust cuentan objetos olvidados que fueron revolucionarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 40 páginas. Esa encuadernación aguanta bien la lectura repetida y la consulta en casa o en el aula.",
+      "modulo": "edad_y_formato",
+      "texto": "Cuarenta páginas en tapa dura desde 10 años sirven para curiosidades breves de historia cotidiana. Preguntas sobre creación de teléfono o molinillo ordenan objetos que marcaron antes y después.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las Profesiones olvidadas (DIVULGACION), de Teresa Blanch, Anna Gasol, Gisela Fuster, comparte autoría y la idea de lo olvidado, pero Los Objetos olvidados (SIN COLECCION) se centra en objetos, no en profesiones. También se distingue de Los BuscaPistas 1 - El caso del castillo encantado (Jóvenes lectores), de Teresa Blanch, José Ángel Labari, porque no plantea un caso de misterio por resolver.",
+      "texto": "Las Profesiones olvidadas pregunta quién era sereno y rescata oficios revolucionarios en su época. Los BuscaPistas 1 investiga librero con secretos en castillo encantado, frente a objetos como teléfono y molinillo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467945744",
@@ -35,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc869384eeab8799",
+  "encargo": 2,
+  "fuente_hash": "a9ea168ee6c7fdd2",
   "origen": "meta-web"
 }

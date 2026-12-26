@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Club de la Buena Estrella (Edición 30.º aniversario) es una novela de Amy Tan clasificada como narrativa contemporánea y vinculada editorialmente a la temática familiar. Esta presentación conmemorativa permite leer la obra en una edición identificada expresamente con su aniversario.",
+      "texto": "En 352 páginas corales, conecta con lectores de ficción familiar atraídos por silencios generacionales y herencias de exilio. Amy Tan cuenta con traducción de Jordi Fibla.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Club de la Buena Estrella (Edición 30.º aniversario) figura en tapa dura y Kindle. La edición impresa de Editorial Planeta tiene 352 páginas, está publicada en castellano y corresponde a abril de 2019. Kindle constituye la alternativa electrónica de esta novela de Amy Tan.",
+      "modulo": "encaje_documentado",
+      "texto": "Ocupar el asiento materno tras un fallecimiento abre relatos ocultos que tensan el reproche y la comprensión. La distancia entre San Francisco y el origen marca el conflicto.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Conmemorativa de las tres décadas de la novela, esta edición en tapa dura de Planeta figura con el nº 9467 en Ficción contemporánea el 26 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "edicion",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo que dejan las madres (Autores Españoles e Iberoamericanos) y El Club de la Buena Estrella (Edición 30.º aniversario) comparten el interés por las relaciones familiares y la figura materna. La obra de Sara Desirée Ruiz anuncia ese vínculo desde su título, mientras que la novela de Amy Tan se presenta en una edición conmemorativa de su aniversario.",
+      "texto": "La tercera vida de Grange Copeland comparte el peso multigeneracional y las fracturas domésticas, pero se sitúa en la Georgia rural. El paisaje es un grito aborda la migración desde la deportación y el territorio.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408289043"
+        "isbn-9788418504907",
+        "isbn-9791388306273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6179e0bdb0bcfda",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "88d81c21d3a6913b",
+  "origen": "gemini-web"
 }

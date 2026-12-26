@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Amigo Chirel, Novela, de Camba Francisco, se presenta como una obra de ficción centrada nominalmente en Chirel. Su identificación expresa como novela y su clasificación dentro de la narrativa contemporánea delimitan el tipo de lectura.",
+      "texto": "Aficionados a la narrativa social española encontrarán una historia centrada en las inquietudes de un protagonista de clase obrera. Su búsqueda de identidad permite acercarse a las desigualdades y aspiraciones personales presentes en la sociedad española del siglo XX.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 324 páginas de El Amigo Chirel, Novela corresponden a una edición en tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021289070 y tiene fecha editorial del 18 de julio de 2023.",
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de un lugar propio en la sociedad constituye el conflicto personal que sostiene la novela. La condición obrera del protagonista vincula sus decisiones y preocupaciones individuales con cuestiones colectivas relacionadas con la identidad y la justicia social.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alborada: Novela Original, de José Quilis, comparte con El Amigo Chirel, Novela, de Camba Francisco, su presentación explícita como novela, pero utiliza una referencia temporal en el título en lugar de identificar a un personaje. El alma de la raza: Novela inédita, de José María Vargas Vila, también se presenta como novela, aunque anuncia una cuestión colectiva, mientras que El Amigo Chirel destaca una figura individual.",
+      "texto": "El alma de la raza comparte el interés por examinar la sociedad mediante una historia literaria de carácter crítico. El Amigo Chirel concreta esa preocupación en la trayectoria de un trabajador y en los problemas de identidad y justicia dentro de la España del siglo XX.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021259585",
         "isbn-9781021241337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfe6410eab5bb674",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cb255fa211ca0ccf",
+  "origen": "chatgpt-web"
 }

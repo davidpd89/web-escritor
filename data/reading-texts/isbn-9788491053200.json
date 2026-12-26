@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela extensa de José María Eça de Queirós, con 496 páginas. No encaja con quien busca una lectura breve ni con quien evita asuntos religiosos, presentes en su clasificación.",
+      "texto": "Indicada para quienes buscan realismo portugués con filo anticlerical y conflicto moral. José María Eça de Queirós sigue a Amado Vieira en una parroquia de Leiria a lo largo de 496 páginas.",
       "evidencias": [
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda en libro de bolsillo de Penguin Clásicos, lo que reduce el tamaño de una novela de 496 páginas de José María Eça de Queirós. En papel se puede marcar el punto de lectura, subrayar y retomarla durante varios días sin pantalla. No hay opción digital para quien prefiera letra ajustable o llevar varias novelas en un solo dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "Construye la tensión sobre la manipulación de Amélia por un sacerdote que mezcla devoción y apetito carnal. La novela expone el escándalo de 1875 mediante el contraste entre fachada piadosa y conducta privada.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Clásicos presenta este libro de bolsillo con introducción de José Luís Peixoto y traducción de Damián Álvarez Villalaín. El ejemplar reúne 496 páginas y 363 gramos en un formato compacto para relecturas.",
+      "evidencias": [
         "edicion",
         "editorial",
+        "medidas_y_peso",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La tragedia de la calle de las Flores, también de José María Eça de Queirós, por compartir autoría. Se diferencia de Agua viva (Contemporánea | Narrativa), de Clarice Lispector, porque cambia la autoría.",
+      "texto": "Comparte el entorno eclesiástico con Diario de un cura rural, pero Bernanos mira la pobreza y la gracia interior desde Francia. El crimen del Padre Amaro enfatiza el escándalo social y la hipocresía en la Leiria decimonónica.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412927726",
-        "isbn-9788466381703"
+        "isbn-9786316925022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fa3ebe8c9f955ab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d83728dec0d91a1e",
+  "origen": "gemini-web"
 }

@@ -4,33 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo y ocio y aficiones en torno a fromsoftware, como anuncia el subtítulo Historias en el corazón de fromsoftware, y con quien ya conoce ese universo de juego. Sus 192 páginas y la firma de Eva Cid lo plantean como lectura de análisis, no como partida guiada. No encaja con quien prefiera una novela o una guía práctica paso a paso.",
+      "texto": "Jugadores de FromSoftware hallarán un ensayo de Eva Cid sobre historias bajo Demon's Souls, Dark Souls y Bloodborne. Sekiro y Elden Ring completan un recorrido de Boletaria a Lothric en 192 páginas.",
       "evidencias": [
-        "categorias",
-        "titulo",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Mortalidad, sacrificio y redención se entrelazan en personajes y escenarios de mundos en ruina. Eva Cid lee misterios y metáforas narrativas de Boletaria a Lothric, sin convertirlo en guía de juego.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Dolmen Games es en tapa dura, con 192 páginas, pensada para consultarla a menudo y guardarla en estantería junto a otros libros de ocio. La cubierta rígida protege mejor en mochila y al prestarla, aunque pesa más que una blanda de igual extensión. También es la opción más presentable si se compra para regalar.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Tras esa montaña está la orilla, porque ambas obras llevan la firma de Eva Cid y permiten seguir a la misma autora en otro título. La diferencia está en el objeto anunciado: Niebla y ruinas: Historias en el corazón de fromsoftware se presenta como ensayo de ocio y aficiones, con 192 páginas en tapa dura. Quien llegue por la autora puede contrastar así tema y formato antes de elegir.",
+      "texto": "Tras esa montaña está la orilla también es de Eva Cid, pero novela de planeta inhabitable y robots. Niebla y ruinas analiza juegos de FromSoftware y sus temas de sacrificio.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788494704345"
@@ -39,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3226694cd56ad0da",
+  "encargo": 2,
+  "fuente_hash": "8670a93ab19ade75",
   "origen": "meta-web"
 }

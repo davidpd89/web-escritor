@@ -1,29 +1,39 @@
 {
   "id": "isbn-9781963744477",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sara narra su infancia marcada por separación y miedo como hija de Jesús y María Magdalena. Aurora Moreno Olmo presenta el relato como historia canalizada de amor, pérdida y aprendizaje.",
+      "texto": "Lectores atraídos por la ficción esotérica y el autoconocimiento hallarán 204 páginas firmadas por Aurora Moreno Olmo. Plantea una voz en primera persona vinculada a Jesús y María Magdalena.",
       "evidencias": [
         "sinopsis_editorial",
+        "numero_paginas",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Infancia marcada por la ausencia, esencias florales, danza y armonía sostienen un recorrido entre duelo y memoria. Deja abierta la frontera entre invención y creencia personal.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Yo Soy Amor: Renace de la sombra, regresa a tu alma y expande la verdad de tu corazón se anuncia desde el alma y el corazón. El mensaje de Sara sigue recuerdos concretos de Sara junto a Jesús y María Magdalena.",
+      "texto": "Sabiduría espiritual para Dummies ofrece un manual divulgativo de interpretación vital, mientras aquí el mensaje se canaliza mediante un personaje de filiación legendaria. Camino de perfección pertenece a la mística cristiana clásica, frente a una propuesta híbrida de autoayuda y ficción.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409944774"
+        "isbn-9791254990957",
+        "isbn-9788428575942"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "035e43c1bab289a6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7cf5f6320853ab03",
+  "origen": "gemini-web"
 }

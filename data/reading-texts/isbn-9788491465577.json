@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue la cronología de Snoopy y Carlitos y quiere el tramo 1979-1980 en un tomo de 352 páginas. No es para quien busca una novela sin viñetas, porque Planeta Cómic lo edita como cómic y novela gráfica.",
+      "texto": "El volumen de 1979-1980 de Snoopy y Carlitos interesa a lectores desde los 9 años que quieren seguir la serie por épocas. Charles M. Schulz reúne tiras de esos dos años en una colección cronológica. Las historietas presentan pequeñas situaciones humanas mediante humor y personajes recurrentes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, con 352 páginas que resisten mejor el paso de páginas y el préstamo. Ese cartoné conserva planas completas de Charles M. Schulz sin doblarse.",
+      "modulo": "esta_edicion",
+      "texto": "Las tiras de Snoopy y Carlitos correspondientes a 1979 y 1980 se reúnen en 352 páginas de tapa dura. Olga Marín Sierra firma la traducción española. La recopilación mantiene el orden temporal de las historietas y permite observar los cambios gráficos y narrativos de Charles M. Schulz durante ese periodo.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion",
         "numero_paginas",
-        "titulo",
         "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 9 años son la edad mínima recomendada para esta colección de 352 páginas de tiras cómicas. Las historias breves permiten leer episodios independientes de Carlitos y sus compañeros. La recopilación abarca 1979 y 1980 y combina humor cotidiano con observaciones sobre las relaciones entre personajes.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Snoopy y Carlitos 1971-1972 nº 11/25 (Cómics Clásicos), de Charles M. Schulz, mantiene autoría y colección, cambiando solo el periodo 1979-1980. Respecto a Snoopy y Carlitos 1981-1982 nº 16/25 (Cómics Clásicos), de Charles M. Schulz, ofrece la misma fórmula de tiras diarias y dominicales con otro bienio.",
+      "texto": "Snoopy y Carlitos 1981-1982 continúa el recorrido cronológico después de las tiras reunidas en 1979-1980. Ambos volúmenes presentan historietas independientes y permiten observar la evolución del universo de Carlitos. La diferencia principal es el periodo de publicación que recoge cada recopilación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491465584"
@@ -38,6 +47,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c825e38432ca1c8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d52022253062a067",
+  "origen": "copilot-web"
 }

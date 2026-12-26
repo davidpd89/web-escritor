@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 9 a 12 años, Nemo recibe en Aburrilandia un paquete que tiembla, lanza chispas y explota. Charlotte Habersack convierte la salida de algo blanco y peludo que mordisquea todo en una caza con ayuda de sus amigos.",
+      "texto": "Niñas y niños de 9 a 12 años que quieren aventura corta seguirán a Nemo en Aburrilandia, donde nunca pasa nada. Un paquete misterioso tiembla, lanza chispas, explota y suelta algo blanco y peludo.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "80 páginas para 9 a 12 años, ilustradas por Fréderic Bertrand, concentran la caza del yeti que mordisquea todo. Charlotte Habersack plantea la persecución con Nemo y sus amigos tras la explosión del paquete.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "otros_papeles",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "80 páginas concentran la llegada del yeti y el intento de atraparlo, con humor y fantasía para 9 a 12 años. La brevedad deja el conflicto en Aburrilandia y en el paquete misterioso de Nemo.",
-      "evidencias": [
-        "numero_paginas",
-        "edad_recomendada",
-        "genero_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "¡Atrapa a ese - Slime! ¡Un monstruo muy viscoso! (Ficción Kids) comparte serie y criatura descontrolada, pero con un slime en lugar de un yeti. LEGO® Ninjago - El dragón Riyu pone cazadores tras un dragón que aún no vuela, otro tipo de persecución.",
+      "texto": "¡Atrapa a ese - Slime! ¡Un monstruo muy viscoso! cambia el yeti peludo por una criatura viscosa de Charlotte Habersack. Isadora Moon y la Aventura en Bici sigue a una niña mitad hada, mitad vampiro, sin paquete explosivo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788427252769",
-        "isbn-9788427255470",
-        "isbn-9780241837993"
+        "isbn-9788427255470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "db76a85d5ea5cdfa",
   "origen": "meta-web"
 }

@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la belleza y el arte de las flores. Quien busque una guía de jardinería paso a paso encontrará una exploración de Colvin con otro planteamiento.",
+      "texto": "Amantes de flores que quieren más que cuidados hallarán 72 fichas con origen, características y curiosidades. Colvin cruza botánica, historia y símbolo en un volumen ilustrado de 200 páginas.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Cinco Tintas es en tapa dura, con 200 páginas sobre la belleza y el arte de las flores. La cubierta rígida protege un libro pensado para hojear en casa, dejar a la vista y regalar sin que se doble en el transporte. No consta en tapa blanda ni en digital entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Cinco Tintas lo presenta en tapa dura con ilustraciones detalladas de David Octane. Cada especie se distingue por ficha propia, lenguaje de las flores, cultura popular y mitos perdurados.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edicion",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Significados, emociones y tradiciones se leen junto a cuidados y rasgos botánicos de cada flor. El enfoque es sensorial e histórico: mirar apariencia, mensaje cultural y leyenda en la misma ficha.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Aves, nidos y huevos: Los más extraordinarios hogares de las aves por mirar la naturaleza con atención visual. Aquí el centro son las flores; allí, las aves y sus hogares.",
+      "texto": "De Saturno a la locura también cruza ciencia y arte, buscando secretos en cuadros del Museo del Prado. Floripedia aplica esa mirada a 72 flores, su lenguaje simbólico y sus cuidados.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410380226"
+        "isbn-9788419964472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0420790483155cf8",
+  "encargo": 2,
+  "fuente_hash": "436a8a764be10693",
   "origen": "meta-web"
 }

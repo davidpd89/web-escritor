@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Damn Them All nº 01: 1 (Terror) abre la serie con Charlie Adlard y Simon Spurrier. El título lo identifica como el n.º 01: 1 y lo marca como Terror.",
+      "texto": "Punto de partida de Damn Them para lectores desde 14 años atraídos por el ocultismo sucio y el trazo de Charlie Adlard. Recopila los números 1 a 6 en 192 páginas y ocupó el nº 431 en Cómics y novelas gráficas de acción y aventura el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "edad_recomendada",
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo publica en tapa dura con 192 páginas. No constan tapa blanda, Kindle ni audiolibro para este primer volumen.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a partir de 14 años, mezcla exorcismos improvisados, agua bendita, martillazos y amenazas demoníacas con sequedad irónica. El tono es macabro y de acción continua, propio del cómic de terror adulto-juvenil. En 192 páginas, la crudeza se apoya más en el oficio de trazo que en el realismo clínico.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La muerte del mago Alfie deja sueltos a los setenta y dos demonios del Ars Goetia y obliga a Ellie Hawthorne a cazarlos uno a uno. Simon Spurrier y Charlie Adlard abren la serie reuniendo los números 1 a 6 con ritmo de encargo sobrenatural. El conflicto mezcla inventario de cacería y choque de caracteres.",
+      "evidencias": [
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Damn Them All nº 02: 2 (Terror) continúa este arranque con Charlie Adlard y Simon Spurrier. The Walking Dead nº 05/08: 5 (Terror) comparte a Charlie Adlard, pero lo firma junto a Robert Kirkman.",
+      "texto": "Damn Them All nº 02: 2 prosigue el recorrido de Charlie Adlard y Simon Spurrier, pero gira hacia la disputa por el cadáver del tío. The walking dead n? 07/08 conserva el dibujo de Adlard en un apocalipsis de zombis.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411615556",
-        "isbn-9788410471184"
+        "isbn-9788410471221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7008be37746fdb93",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "21eeb75ff38c3225",
+  "origen": "gemini-web"
 }

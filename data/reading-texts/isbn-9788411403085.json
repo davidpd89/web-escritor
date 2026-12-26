@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector que sigue a Hiroto Wada y busca cómic y novela gráfica de aventuras y ciencia ficción en castellano; Stitch y el samurai nº 02/03: 2 (Disney Manga) continúa una serie con 176 páginas en tapa blanda. No encaja con quien quiere solo texto sin viñetas o una historia autoconclusiva sin relación con Disney Manga.",
+      "texto": "El segundo tomo de Stitch y el samurai continúa la historia de Stitch y Yamato en el Japón feudal. Interesa a lectores desde los 8 años que conocen el inicio de la trilogía. Jumba y Pleakley llegan para capturar al fugitivo, mientras un fantasma ocupa el castillo y complica los planes políticos del samurái.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 176 páginas que en manga facilitan la lectura de derecha a izquierda y el repaso de escenas. Para esta edición de Planeta Cómic, ese formato aguanta el paso entre tomos y el préstamo entre hermanos.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 8 años, este segundo volumen de Stitch y el samurai ofrece 176 páginas de manga. Forma parte de una serie de tres tomos y cuenta con traducción de Andrea Bernal Asensio. La edición en tapa blanda mantiene la historia de Stitch en el Japón feudal, con persecuciones alienígenas y elementos sobrenaturales.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "saga_amazon",
+        "traduccion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título lo identifica como el n.º 02/03 y enlaza directo con Stitch y el samurai nº 01/03: 1 (Disney Manga), de Hiroto Wada, misma autoría y serie, con avance de trama respecto al inicio. Frente a Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack, comparte ciencia ficción y formato de cómic infantil, con universos y personajes distintos.",
+      "texto": "Stitch y el samurai nº 01/03 presenta el encuentro inicial entre Stitch y Yamato, mientras este segundo tomo desarrolla la persecución de Jumba y Pleakley. Quena y el Sacramús vol. 7 también mezcla criaturas extraterrestres y aventuras, pero traslada sus conflictos a distintos escenarios espaciales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788411129688",
-        "isbn-9788427222823"
+        "isbn-9788419740526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f63fbd6a530c0a19",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "db55ba36c4258e3a",
+  "origen": "copilot-web"
 }

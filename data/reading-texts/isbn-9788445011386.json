@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía que siguen a Raistlin como mago guerrero. Sus 512 páginas piden constancia, así que no encaja con quien busca una lectura breve o empieza sin conocer ese mundo.",
+      "texto": "A partir de 14 años, encaja con quienes continúan el segundo volumen de cuatro en La forja de un Túnica Negra. Traducida por Mila López y editada en 512 páginas, sigue la maduración de Raistlin y Caramon.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "saga_amazon",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa blanda de Minotauro, con 512 páginas en un solo volumen. Resulta práctica para leer en casa o llevar en la mochila, aunque un tomo así se resiente más con el uso diario.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada desde los 14 años, combina rivalidades familiares y presión de un cónclave arcano ante una guerra inminente. La exigencia de la Prueba y el vocabulario del rol resultan más densos que en un cuento juvenil.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La llamada a la Torre de la Alta Hechicería de Wayreth tensa las alianzas forjadas con Kitiara, un kender, un enano y un semielfo. El conflicto mide si Raistlin está listo para servir como arma.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La forja de un Túnica Negra nº 01/02 Raistlin El aprendiz de mago (NE): 1 (D&D Dragonlance), también de Margaret Weis, porque comparte protagonista y serie. La diferencia está en el momento del personaje: aprendiz en ese título y mago guerrero en este.",
+      "texto": "A diferencia de La forja de un Túnica Negra nº 01/02 Raistlin El aprendiz de mago, da el salto hacia el umbral de consagración. Con Los dragones de Caos comparte el tablero de Krynn, pero reduce el coro a la órbita de los Majere.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445020319"
+        "isbn-9788445020319",
+        "isbn-9788445011492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee5bc78ac26b483b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0259769c2cb4e633",
+  "origen": "gemini-web"
 }

@@ -1,44 +1,39 @@
 {
   "id": "isbn-9788412070187",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan arte y diseño o ensayo en Desde los bloques: 1, de Zoan, publicado por Ediciones Fatcap en 222 páginas. No encaja con quien busque una novela con trama, un cómic infantil o una biografía narrada como historia de vida.",
+      "texto": "Desde los bloques interesa a lectores de cultura urbana que buscan una aproximación personal a la vida del graffiti. Zoan relaciona madrugadas, alcohol y muros pintados con experiencias acumuladas en la calle. La presentación gráfica incorpora una inversión deliberada de las cubiertas para expresar el carácter contradictorio de esta actividad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Ediciones Fatcap, con 222 páginas en castellano. El papel facilita hojearlo en orden o por partes, marcar una página con un papel y volver a consultarlo sin pantalla, aunque no hay opción digital para llevarlo en el móvil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las noches dedicadas al graffiti sirven para construir un relato de experiencias urbanas. Zoan presenta los muros como superficies de creación y las madrugadas como momentos cargados de historias personales. El diseño invierte la portada y la contraportada para trasladar al objeto físico la idea de oposición que asocia con esta cultura.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde los bloques 2: 8 es la comparación más directa porque también es de Zoan y comparte el arranque del título. Desde los bloques: 1 se diferencia por el número que muestra su propio título.",
+      "texto": "Desde los bloques y Desde los bloques 2 comparten la mirada de Zoan sobre el graffiti como experiencia vital. El primero se concentra en noches de pintura, alcohol y recuerdos callejeros; el segundo continúa en los mismos espacios con nuevos encuentros y dificultades. Ambos convierten la contradicción en un elemento visible mediante sus cubiertas invertidas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399084801"
+        "isbn-9791399084801",
+        "isbn-9791399200744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48ded4a7c4d60b2d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2429f707d402576e",
+  "origen": "copilot-web"
 }

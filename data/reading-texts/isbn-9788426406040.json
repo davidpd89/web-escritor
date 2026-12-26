@@ -4,49 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de literatura clásica interesados en historias centradas en animales y en ediciones ilustradas. Su planteamiento se aleja de los manuales sobre el cuidado de perros y de las guías prácticas sobre animales domésticos.",
+      "texto": "Quien busca a Virginia Woolf en clave íntima y con humor tiene aquí la vida de Flush contada desde el perro. El cocker spaniel acompaña a Elizabeth Barrett, siente celos de Robert Browning y viaja hasta Italia.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una biografía reconstruida desde cartas se convierte en novela de emociones caninas y humanas. El amor incondicional de Flush choca con el noviazgo de su dueña y luego se abre a la libertad italiana.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición ilustrada de Lumen reúne 168 páginas encuadernadas en tapa dura. La edición está firmada por Virginia Woolf e Iratxe López de Munáin y presenta el texto en castellano.",
+      "texto": "Iratxe López de Munáin ilustra esta edición de Flush, con traducción de Rafael Vázquez Zamora. El formato ilustrado de 168 páginas refuerza el tono tierno y humorístico de la reconstrucción de Woolf.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "autores",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar esta edición ilustrada o destinarla a regalo. Sus 168 páginas permiten reunir texto e ilustraciones en un volumen de extensión moderada.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Flush (FICCIÓN), que también presenta la historia de Flush, mientras que este volumen se distingue por su edición ilustrada. La señora Dalloway (edición especial limitada con cantos tintados) comparte la firma de Virginia Woolf, pero centra su atención en una jornada de la vida de una mujer.",
+      "texto": "Orlando es la novela más popular y escandalosa de Virginia Woolf, con un protagonista humano y cambiante. Flush reduce la escala a un spaniel y a su vínculo con Elizabeth Barrett Browning.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419990921",
-        "isbn-9788491057031"
+        "isbn-9788490623831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74d691d0dc2b28d1",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "c2fe739696fe1a53",
+  "origen": "meta-web"
 }

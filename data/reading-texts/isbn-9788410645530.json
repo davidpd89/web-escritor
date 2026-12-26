@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de más de 7 años siguen a un grupo de amigos entre murciélagos en el instituto y Zombis en su aldea de Minecraft. Crónicas de la Espada plantea la misión de salvar a los Aldeanos sin exigir conocimientos previos del videojuego.",
+      "texto": "Desde los 7 años, los aficionados a Minecraft encontrarán una aventura que combina el entorno escolar con el universo del videojuego. El ataque simultáneo de murciélagos y Zombis plantea un misterio cuya resolución requiere la colaboración de un grupo de amigos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Numerosas ilustraciones acompañan las 144 páginas de esta novela de Nick Eliopulos y Mojang AB. La misión consiste en descubrir quién provoca las invasiones y cómo salvar a los Aldeanos.",
+      "texto": "La misión de rescatar a los Aldeanos se desarrolla mediante una historia narrativa que puede seguirse sin haber jugado previamente a Minecraft. Los conocimientos sobre las mecánicas del videojuego no son un requisito para comprender las situaciones que afrontan los personajes.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La aventura ilustrada está recomendada para edades comprendidas entre los 7 y los 12 años. Sus 144 páginas y los dibujos de Luke Flowers ofrecen una extensión intermedia para niños que empiezan a familiarizarse con novelas infantiles más desarrolladas que un cuento breve.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft Oficial: Enciclopedia de los exploradores (La guía definitiva de los biomas de Minecraft) explica los biomas como guía de consulta. La noche de los murciélagos narra en cambio una invasión de murciélagos y Zombis que los amigos deben resolver.",
+      "texto": "Minecraft oficial: Atrapa al creeper permite explorar el mismo universo mediante búsquedas visuales de criaturas. Minecraft Oficial: Enciclopedia de los exploradores aporta información sobre sus biomas, mientras que La noche de los murciélagos utiliza ese escenario para desarrollar un misterio protagonizado por amigos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410646070",
         "isbn-9788410645622",
+        "isbn-9788410646070",
         "isbn-9788410645776",
         "isbn-9788410645844"
       ]
@@ -36,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f463d5c74ca366f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "06236512bbee246b",
+  "origen": "chatgpt-web"
 }

@@ -1,44 +1,42 @@
 {
   "id": "isbn-9781021218971",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Islas Filipinas constituyen el ámbito geográfico de Islas Filipinas, de P Pedro Chirino. La obra pertenece al género histórico y concentra su interés en este territorio insular, por lo que responde a una búsqueda de lecturas sobre su historia.",
+      "texto": "Crónica jesuita del archipiélago y geografía de época orientan este tomo hacia lectores de historia colonial. Ofrece 274 páginas de P Pedro Chirino en tapa dura y blanda, con 386 g y medidas de 15.6 × 1.47 × 23.39 cm.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Islas Filipinas tiene 274 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021218971 y tiene fecha editorial del 18 de julio de 2023.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recuento histórico y geográfico de las islas Filipinas en el siglo XVII articula el testimonio del jesuita Pedro Chirino. Predomina la memoria misional, la exploración y el registro documental sobre la biografía de un solo mando. Ilustra la literatura colonial española desde su archivo de época.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diccionario Geográfico, Estadístico, Histórico De Las Islas Filipinas, Dedicado A S.m. El Rey, Volume 1..., de Manuel Buzeta y Felipe Bravo, comparte con Islas Filipinas, de P Pedro Chirino, el territorio estudiado. El primero organiza su contenido como diccionario geográfico, estadístico e histórico y se identifica como el volumen 1; la obra de P Pedro Chirino se presenta bajo el título general Islas Filipinas.",
+      "texto": "Frente a Memoria-biografía del Excmo. Sr. General D. José Manso y Solá, centrado en una carrera militar concreta, aquí el marco es un archipiélago en expansión. Coincide con Huelva Ilustrada en el gusto por la memoria local, aunque con otro horizonte geográfico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021186638"
+        "isbn-9781021292537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02fe7a5cf95d5a1a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f6eaa7c782f92b92",
+  "origen": "gemini-web"
 }

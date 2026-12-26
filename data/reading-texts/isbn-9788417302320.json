@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Killing Eve (Ficción), de Luke Jennings, combina misterio con elementos de aventuras y romance. Esta combinación permite identificar una ficción que reúne distintas líneas narrativas dentro del thriller, en lugar de limitarse exclusivamente a la investigación de un enigma.",
+      "texto": "Novela corta de 200 páginas y 100 gramos, interesa a seguidores del espionaje que buscan un pulso directo entre analista y sicaria. Luke Jennings contrapone la rutina de Eve en el MI5 con el lujo de Villanelle.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "medidas_y_peso",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Killing Eve (Ficción) se presenta en tapa blanda, con 200 páginas en castellano. La edición de Libros del Lince corresponde al ISBN 9788417302320 y tiene como fecha de publicación el 2018-11-19.",
+      "modulo": "encaje_documentado",
+      "texto": "La persecución encadena gobiernos corruptos y mafias hasta un desenlace abierto, con el nº 222 en Thrillers militares el 26 de diciembre de 2026. Prioriza la escaramuza psicológica sobre la jerga técnica.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover), de Emma Colt, comparte con Killing Eve (Ficción) la combinación de misterio y romance, pero incorpora páginas selladas como rasgo editorial distintivo. El acecho (Ficción), de Natasha Preston, también pertenece al ámbito del suspense, aunque su título plantea una amenaza de acecho más concreta.",
+      "texto": "El club Dumas comparte el ritmo de thriller literario y la sofisticación, pero traslada el enigma al comercio de libros antiguos. Autopsia cambia el tablero de espías por la investigación forense.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427255876",
-        "isbn-9788408321347"
+        "isbn-9791387871000",
+        "isbn-9788490628348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1fcfa6d852e6a4f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "6ca3d14795a9bb79",
+  "origen": "gemini-web"
 }

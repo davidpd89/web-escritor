@@ -4,27 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y humor que buscan un volumen breve de Simon Hanselmann, de 132 páginas. No encaja con quien prefiera humor infantil o una novela gráfica extensa.",
+      "texto": "Para seguidores de Simon Hanselmann que quieren la versión definitiva en color. Reúne historias del periodo y Hail Satan en un libro doble de extenso, diez años después.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, con 132 páginas, un formato resistente para un cómic breve que se hojea y se relee. La cubierta rígida lo protege mejor si se guarda junto a otros tomos.",
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se apoya en una historia editorial accidentada: blanco y negro, limbo legal y coloreado posterior. Ese recorrido convierte el volumen en pieza de canon para quien sigue la saga.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con A calzón quitado (La Volátil), de Agustina Guerrero, porque ambos se sitúan en el cómic de humor. Se diferencia por la autoría de Simon Hanselmann y por su título en inglés.",
+      "texto": "A calzón quitado presenta a su treintañera en tono tierno y desinhibido. Hail Satan Redux se mueve en humor underground y en la recuperación coloreada de una historia larga de Hanselmann.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
@@ -34,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b48242a30e7a6197",
+  "encargo": 2,
+  "fuente_hash": "c8894e6afbec88d3",
   "origen": "meta-web"
 }

@@ -4,19 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gastón Leroux publicó El Fantasma de la Ópera (Spanish) originalmente como Le Fantôme de l'opéra en 1910, dato clave para quien busca un clásico francés. Sus 244 páginas se sitúan entre romance gótico, paranormal y terror gótico.",
+      "texto": "El clásico gótico de Gastón Leroux interesa a lectores que buscan una combinación de misterio, terror y romanticismo. Publicada originalmente en 1910, la novela forma parte de la producción de un escritor vinculado también a la narrativa policiaca. Esta presentación en español ofrece una opción para acercarse a su obra más conocida.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "numero_paginas",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "París aparece ligado a Gastón Leroux, nacido allí en 1868, y su trayectoria incluye novelas policiacas como El misterio del cuarto amarillo. Esa combinación explica una lectura de misterio clásico con componente gótico, no una novela contemporánea.",
+      "texto": "El fantasma de la ópera ofrece una lectura de misterio y terror con una dimensión romántica, propia de la narrativa gótica. La inquietud y la pasión conviven en una obra que también participa de la tradición policiaca cultivada por Gastón Leroux. Su publicación original en 1910 la sitúa entre los clásicos de principios del siglo XX.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial",
         "genero_amazon"
@@ -24,19 +24,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) comparte romance y misterio sobrenatural, pero abre una saga actual de Anaís Serrada. Frente a ese inicio seriado, Gastón Leroux aporta una obra cerrada de 1910.",
+      "texto": "Cozy love y crímenes navideños también combina romance y misterio, pero incorpora un asesinato que debe resolverse antes de Navidad. El Fantasma de la Ópera pertenece al gótico clásico y añade una dimensión de terror. La sangre que anhelamos: parte dos comparte la vertiente romántica oscura, aunque forma parte de una serie contemporánea de novelas interconectadas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409912780"
+        "isbn-9788410116214",
+        "isbn-9791387864408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "0c6bf9a2ce5f5df2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

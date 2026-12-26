@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las visitas que recibe Ebenezer Scrooge permiten leer una historia navideña sobre la avaricia y sus consecuencias. Interesa a lectores adultos que buscan un relato corto con fantasmas y una dimensión social concreta. Bob Cratchit y Tiny Tim representan las dificultades familiares que el protagonista había preferido ignorar.",
+      "texto": "Accesible desde los 10 años, esta edición también puede interesar a adultos que busquen una lectura navideña breve. El cambio de actitud de Scrooge permite abordar la generosidad y las consecuencias de vivir de espaldas a las necesidades ajenas.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Puede leerse a partir de los 10 años, teniendo presentes las apariciones fantasmales y las referencias a la muerte. La enfermedad infantil, las dificultades económicas y las visiones de un futuro solitario aportan momentos de especial intensidad emocional.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La enfermedad de Tiny Tim y las dificultades económicas de Bob Cratchit dan contenido social al recorrido sobrenatural de Scrooge. Las apariciones lo enfrentan tanto a sus decisiones anteriores como a un futuro marcado por el aislamiento. El cambio del protagonista se expresa mediante actos de ayuda hacia quienes lo rodean.",
+      "texto": "La visita de varios espíritus obliga a un hombre avaro a examinar su trayectoria y las consecuencias de su comportamiento. El recurso fantástico sostiene una historia de transformación personal y responsabilidad hacia los demás.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canción de Navidad cuenta el mismo episodio de Scrooge y Jacob Marley, por lo que constituye otra edición de la historia, no una lectura complementaria. Cuento de Navidad, de Pequeños Placeres, comparte también la ambientación navideña. Esta versión permite seguir el conflicto familiar de Bob Cratchit y Tiny Tim.",
+      "texto": "Canción de Navidad presenta la misma historia de Scrooge y su rechazo de las celebraciones navideñas. Un cuento de Navidad constituye otra edición de la narración e incorpora un prólogo, mientras que este volumen presenta la historia en una extensión de 86 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791388398025",
         "isbn-9791399221107",
+        "isbn-9791388577000",
         "isbn-9791370192709"
       ]
     }
@@ -33,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e5761697b8b27873",
-  "origen": "copilot-web"
+  "fuente_hash": "2728a6a7e3b4484f",
+  "origen": "chatgpt-web"
 }

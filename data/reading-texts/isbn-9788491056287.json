@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores adultos de novela extensa familiar y judicial. Fiódor Pávlovich Karamázov y sus cuatro hijos ocupan 1112 páginas de odio, amor, crueldad y compasión. Dmitri es juzgado y condenado por asesinato paterno.",
+      "texto": "Las novelas familiares de contenido filosófico tienen en los Karamázov un conflicto centrado en personalidades enfrentadas. La lectura permite examinar distintas posiciones morales y religiosas a través de las relaciones entre un padre autoritario y sus hijos.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dmitri violento, Iván intelectual materialista, Aliosha religioso y Smerdiakov resentido forman el conflicto. Relaciones perversas con un padre borracho y corrompido desembocan en asesinato. Sentimientos contrarios se enfrentan hasta el juicio.",
+      "texto": "Las diferencias de temperamento entre Dmitri, Iván, Aliosha y Smerdiakov configuran una familia atravesada por el resentimiento y las rivalidades. El asesinato del padre añade una dimensión judicial a una narración donde las relaciones afectivas se entrelazan con cuestiones de culpa y responsabilidad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial en tapa dura usa traducción de José Laín Entralgo. Incluye introducción de David McDuff, traductor y crítico especialista en Fiódor Dostoievski. Esos dos nombres distinguen el volumen de Penguin Clásicos.",
+      "texto": "La traducción de José Laín Entralgo se acompaña de una introducción escrita por David McDuff, especialista en la producción literaria de Dostoievski. Penguin Clásicos reúne ambos materiales en una edición especial de tapa dura con 1112 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion"
+        "autores",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pequeño héroe sigue a un niño de once años en finca aristocrática de fiestas y paseos. Los hermanos Karamázov amplía a padre, cuatro hijos, asesinato y condena de Dmitri. Cambia mirada infantil por familia adulta enfrentada.",
+      "texto": "Crimen y castigo permite continuar la reflexión sobre la culpa y sus consecuencias morales. Los hermanos Karamázov incorpora esa preocupación a un entramado familiar más amplio, donde las diferencias religiosas, intelectuales y afectivas condicionan la interpretación de un asesinato.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388472176"
+        "isbn-9788491056270",
+        "isbn-9791370093303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "d8a7701556e7930e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,41 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere Snoopy y Carlitos 1973-1974 nº 12/25 (Cómics Clásicos), de Charles M. Schulz, en tapa dura de 352 páginas. Encaja con lector de humor que colecciona por tramos. No encaja con quien busca novela histórica o poesía.",
+      "texto": "Las tiras de 1973-1974 interesan a lectores desde los 9 años que disfrutan del humor deportivo de Snoopy y Carlitos. El volumen incluye partidos de tenis, la participación de Rerun en béisbol y una competición de patinaje. También recupera la aventura de Carlitos en un campamento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa dura en Editorial Planeta, con 352 páginas. El cartoné aguanta bien la consulta repetida de tiras. No hay opción Kindle ni tapa blanda para este número.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 9 años marcan la edad mínima recomendada para estas historietas de humor cotidiano. Las situaciones giran alrededor de deportes, escuela y campamentos, con personajes como Sally, Marcie y Peppermint Patty. El contenido utiliza conflictos infantiles y situaciones cómicas sin plantear amenazas graves.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las historias de 1973 y 1974 presentan a Snoopy y Woodstock jugando al tenis, a Rerun incorporándose al béisbol y a Marcie ayudando a Peppermint Patty con el patinaje. Carlitos protagoniza además una estancia en un campamento. El conjunto utiliza actividades escolares y deportivas como escenarios de humor.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La introducción de Billie Jean King acompaña esta recopilación de Snoopy y Carlitos, donde el tenis tiene una presencia destacada. El volumen reúne 352 páginas de tiras correspondientes a 1973 y 1974. Olga Marín Sierra firma la traducción española de esta edición en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "traduccion",
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Snoopy y Carlitos 1961-1962 nº 06/25: 6 (Cómics Clásicos), de Charles M. Schulz, mismo autor y misma colección Cómics Clásicos. Con Snoopy y Carlitos 1963-1964 nº 07/25: 7 (Cómics Clásicos), de Charles M. Schulz, continuidad numerada dentro de la misma serie.",
+      "texto": "Snoopy y Carlitos 1971-1972 precede a este volumen y presenta aventuras de campamento protagonizadas por Carlitos, Snoopy y sus amigos. La recopilación de 1973-1974 continúa ese tipo de humor e incorpora tenis, béisbol y patinaje. Ambas muestran actividades infantiles como punto de partida de situaciones cómicas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491465485",
-        "isbn-9788491465492"
+        "isbn-9788491465539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86fce98c67c01000",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7ff441711d702cf6",
+  "origen": "copilot-web"
 }

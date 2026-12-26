@@ -4,34 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Qué libro más tonto!: 2 (Los nenúfares), de Sergio Ruzzier, pertenece a la literatura infantil y tiene una extensión de 36 páginas. Su título plantea una valoración del propio libro y lo identifica como el n.º 2 de Los nenúfares. La obra figura también en narrativa contemporánea.",
+      "texto": "Desde los 4 años, ¡Qué libro más tonto! interesa a niños que empiezan a descubrir qué pueden expresar las palabras. Sergio Ruzzier relaciona lectura, imágenes y emociones mediante un recorrido imaginativo. El cuento muestra cómo una historia puede provocar alegría, tristeza, tranquilidad o inquietud.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Qué libro más tonto!: 2 (Los nenúfares) se presenta en tapa dura, con 36 páginas. Liana Editorial publicó esta edición en castellano el 2019-05-08, con Sergio Ruzzier como autor. El título identifica el volumen como el n.º 2 de Los nenúfares.",
+      "modulo": "edad_y_formato",
+      "texto": "Los 4 años marcan la edad mínima recomendada para este álbum de 36 páginas. El relato relaciona palabras e imágenes con sensaciones diferentes y presenta la lectura como una experiencia imaginativa. Su extensión breve permite compartirlo durante las primeras etapas de familiarización con los libros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No, dijo Custard la ardilla comparte con ¡Qué libro más tonto!: 2 (Los nenúfares) la autoría de Sergio Ruzzier y una propuesta narrativa que juega con las expectativas. La diferencia está en el foco: No, dijo Custard la ardilla trata el rechazo de las expectativas ajenas y la afirmación de la propia identidad, mientras que ¡Qué libro más tonto! introduce desde su título una valoración del propio libro. Este último pertenece a Los nenúfares.",
+      "texto": "No, dijo Custard la ardilla comparte con ¡Qué libro más tonto! el humor de Sergio Ruzzier y su interés por experiencias infantiles. Custard cuestiona las expectativas ajenas sobre cómo debe comportarse; ¡Qué libro más tonto! se centra en las emociones que provocan las palabras y las imágenes. Ambos utilizan situaciones imaginativas para desarrollar una reflexión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410158252"
@@ -40,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0abcff248dd694b5",
+  "encargo": 2,
+  "fuente_hash": "83065d7e69e8f21c",
   "origen": "copilot-web"
 }

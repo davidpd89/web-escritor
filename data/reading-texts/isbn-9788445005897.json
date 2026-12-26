@@ -4,35 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuaderno de bocetos de Alan Lee se centra en la representación gráfica de El Señor de los Anillos. Pertenece a la Biblioteca Tolkien y está clasificado como arte y diseño, por lo que su contenido se orienta al interés por las ilustraciones vinculadas a esta obra.",
+      "texto": "Alan Lee explica cómo creó sus ilustraciones a quien colecciona Tolkien y libros de fantasía ilustrados. Esos dibujos inspiraron la trilogía cinematográfica de Peter Jackson.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El cuaderno de bocetos de Alan Lee tiene 192 páginas y se publica en tapa dura. Editorial Planeta ofrece esta edición en castellano, publicada en abril de 2019 e integrada en la Biblioteca Tolkien.",
+      "modulo": "esta_edicion",
+      "texto": "Ian McKellen firma la introducción y Manuel Mata Álvarez-Santullano la traducción de este cuaderno en tapa dura. Reúne gran parte del material creado para la trilogía de Peter Jackson.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Imágenes y palabras muestran el proceso de Alan Lee hasta las ilustraciones conocidas de El Señor de los Anillos. El Oscar de la Academia aparece ligado a ese trabajo para el cine.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Hobbit Cuaderno de bocetos (Biblioteca J. R. R. Tolkien) es el paralelo más cercano a El Señor de los Anillos. Cuaderno de bocetos (Biblioteca J. R. R. Tolkien): ambos pertenecen a la misma biblioteca y comparten el trabajo gráfico de Alan Lee. La diferencia está en la obra de referencia: uno se dedica a El Hobbit y el otro a El Señor de los Anillos.",
+      "texto": "El Hobbit Cuaderno de bocetos aplica el mismo formato ilustrado a El Hobbit, no a la trilogía. Hadas reúne a Brian Froud y Alan Lee entre bosques y criaturas, fuera del mundo de Tolkien.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788445008997"
@@ -41,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c39c474fa0cef59b",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e55d7280e8cc36e9",
+  "origen": "meta-web"
 }

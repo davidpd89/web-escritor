@@ -1,36 +1,42 @@
 {
   "id": "isbn-9798991197502",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Karina Berihuete firma Buenas noches Nux, libro infantil de 38 páginas publicado por Rio Editores el 2024-07-24. El saludo nocturno y el nombre Nux centran el título. Su brevedad lo sitúa en una lectura corta antes de dormir.",
+      "texto": "De 1 a 7 años, para familias que leen rutinas de noche con elefantes. Nux recibe a Papá tras trabajo, cena con oración y se baña jugando con él. Cuento acurrucado entre ambos padres cierra día curioso y alegre.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "38 páginas en tapa blanda forman Buenas noches Nux, de Karina Berihuete, en la edición de Rio Editores de 2024-07-24. El libro infantil va en castellano y los formatos disponibles se limitan a Tapa blanda. Para el momento de buenas noches que anuncia el título, la opción es ese impreso corto.",
+      "modulo": "edad_y_formato",
+      "texto": "Treinta y ocho páginas en tapa blanda encajan en lectura breve antes de dormir para 1 a 7 años. Ilustración de Sara Uribe Ospina acompaña cena, baño, cepillado y cuento en cama. Despedida cálida deja descanso reparador y aventuras para mañana.",
       "evidencias": [
         "numero_paginas",
-        "edicion",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "otros_papeles",
         "sinopsis_editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Buenas noches, coches! prepara vehículos para dormir al caer la noche en cuento infantil. Buenas noches Nux sigue a elefantito curioso desde llegada de Papá y cena familiar. Baño divertido, dientes y cuento entre padres hacen rutina más doméstica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448874049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f61404dbf85f813a",
+  "encargo": 2,
+  "fuente_hash": "cc323b28165509c6",
   "origen": "meta-web"
 }

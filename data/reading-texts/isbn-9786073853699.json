@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que buscan una novela de Sophie Jordan de 399 páginas. No encaja con quien evite el romance dentro de la fantasía o prefiera libros mucho más breves.",
+      "texto": "Primer tomo de dos para quien lee romantasy de matrimonio forzado. Tamsyn, princesa y sirvienta en la corte, debe casarse con Fell, la Bestia de las Tierras Fronterizas, dejando a Stig.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dragones extinguidos, brujas desterradas y magia muriendo dejan un reino hambriento de poder. Tamsyn acepta el engaño como falsa esposa de un guerrero cruel que la ve enemiga, con secretos por salir.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La cicatriz en el hueso (A Fire in the Sky 2) (Lo más visto), de Sophie Jordan, porque el título afín se identifica como el n.º 2. Se diferencia en que Fuego en el cielo / A Fire in the Sky abre ese recorrido para quien empieza.",
+      "texto": "La maldición del dragón deja una sola ciudad humana en pie, Vinguard, tras el azote. Fuego en el cielo parte de dragones extinguidos y pone a Tamsyn entre la corte, Stig y el matrimonio con Fell.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387724160"
+        "isbn-9791387749095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c9e376d31684510",
+  "encargo": 2,
+  "fuente_hash": "847c8ab8365f9e0b",
   "origen": "meta-web"
 }

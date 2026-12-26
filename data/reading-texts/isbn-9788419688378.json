@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores aprendices desde 7 años que siguen Colegio de poderes secretos en su quinto libro. Axel y Lola caen en la trampa de Arkanus y sus mascotas intentan liberarlos.",
+      "texto": "De 7 a 10 años, los aficionados a las misiones de rescate pueden disfrutar del protagonismo de Trece y Goliat. La aventura concede a las mascotas la responsabilidad de enfrentarse a una trampa mágica para ayudar a sus amigos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Colegio de poderes secretos 4 - El Gran Torneo es la entrega anterior de la misma colección de mascotas parlantes. El laberinto mágico pone el rescate en Trece y Goliat, con Axel y Lola atrapados.",
+      "modulo": "edad_y_formato",
+      "texto": "La amenaza de Arkanus se desarrolla en una aventura de 128 páginas concebida para lectores infantiles en formación. El lenguaje sencillo y las imágenes en color ayudan a seguir los peligros y las intervenciones de los distintos personajes.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Gran Torneo y Álex y Catorce sitúan El laberinto mágico dentro de la continuidad de Colegio de poderes secretos. Esta entrega intermedia cambia el protagonismo habitual de los alumnos al confiar a sus animales una misión de liberación.",
+      "evidencias": [
+        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419507457"
+        "isbn-9788419507457",
+        "isbn-9788410190856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f1e284947e77d2a6",
-  "origen": "meta-web"
+  "fuente_hash": "c24f6aab71543ad5",
+  "origen": "chatgpt-web"
 }

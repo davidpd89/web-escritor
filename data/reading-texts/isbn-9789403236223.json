@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para niños que quieran pintar con agua dibujos bajo el océano, dentro de la serie que nombra el título de BALLON. Sus 16 páginas se dedican a la actividad de colorear, no a seguir un cuento con texto. Por eso no encaja con quien busque una historia para leer en voz alta.",
+      "texto": "Niños que pintan sin pigmentos ni manchas hallarán en BALLON un cuaderno de 16 páginas y 240 gramos. En tapa blanda y traducido por Aurora Burgués, gira en torno a escenas submarinas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, pero la edición de Ballon se describe en encuadernación en espiral, útil para abrir sus 16 páginas en plano sobre la mesa. Esa apertura facilita pintar sin sujetar el cuadernillo con la otra mano. No es un libro para leer en el móvil, porque el uso está en mojar y colorear el papel.",
+      "modulo": "como_se_utiliza",
+      "texto": "Basta cargar el rotulador con agua para revelar el color, responder las preguntas de cada lámina y repetir cuando se evapora. Sirve para mesas de restaurante o esperas sin limpiar superficies.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Mi primer bloc de juegos-los animales, de BALLON, también infantil y de actividad en el catálogo. Pinto con agua-bajo el océano (Mis dibujos mágicos-pinto con agua) se diferencia porque se pinta con agua y el tema es el océano.",
+      "texto": "Mis dibujos mágicos - coloreo con agua - ¡Feliz navidad! comparte la técnica de revelado hídrico, pero cambia el océano por motivos festivos. Mi primer bloc de juegos-los animales exige lápiz y razonamiento lógico en vez de pincel.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9789403247557",
         "isbn-9789403237619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ba46ee92400e3b1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "70295acaa33ff97f",
+  "origen": "gemini-web"
 }

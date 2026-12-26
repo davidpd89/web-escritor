@@ -4,27 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela gráfica interesados en Palestina y en el trabajo de Joe Sacco. No encaja con quien busca ficción de aventuras o una lectura infantil, porque el título y el formato apuntan a un relato gráfico para adultos.",
+      "texto": "Palestina está indicada desde los 14 años para lectores que buscan comprender un conflicto político mediante el cómic documental. Joe Sacco reconstruye sus experiencias durante un viaje realizado a principios de los años noventa. La obra combina crónica personal, observación social y contexto histórico sobre Oriente Medio.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 328 páginas se leen en papel y se pueden prestar o guardar en la estantería. En Kindle, la novela gráfica se lleva en un dispositivo, aunque el papel facilita volver atrás entre páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La vida cotidiana en Palestina constituye el punto de partida de una reflexión sobre historia, política y representación periodística. Sacco utiliza sus propias vivencias para construir una crónica ilustrada de la época. El resultado relaciona la observación de una sociedad concreta con las tensiones geopolíticas de Oriente Medio.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Gorazde (Novela gráfica), también de Joe Sacco, por autoría y por formato. Se diferencian en el lugar que nombra cada título, Palestina frente a Gorazde.",
+      "texto": "Palestina y Gorazde utilizan la novela gráfica para documentar las consecuencias de conflictos armados sobre la población civil. Palestina recoge las experiencias de Joe Sacco en territorios palestinos a principios de los años noventa; Gorazde se centra en una ciudad bosnia aislada durante la guerra. Cambian el escenario, el alcance territorial y las circunstancias de la población retratada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7820ae8354f0dcb5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "be905f79e6c5d557",
+  "origen": "copilot-web"
 }

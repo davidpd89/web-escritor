@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La experiencia de Maite como enfermera interesa a lectores de ficción espiritual sobre la muerte y el acompañamiento. Tras jubilarse, una parada cardíaca la devuelve a la UCI donde trabajó y la enfrenta a los recuerdos de pacientes fallecidos. Sus cuadernos reúnen encuentros con una figura invisible para otros y experiencias que cuestionan los límites entre la vida y la muerte.",
+      "texto": "Novela de 260 páginas para lectores de ficción hospitalaria con matiz sobrenatural que sigan el relevo entre una enfermera jubilada y su nieta Irene. Tamara Blanca sitúa el arranque en Madrid.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras un infarto en ambulancia, Maite revisa tres cuadernos de hule negro donde anotó visitas invisibles en la UCI. El conflicto enfrenta el miedo a quedarse ante la muerte con asuntos pendientes entre vivos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Los médicos del cielo combina una experiencia cercana a la muerte con recuerdos de décadas de trabajo hospitalario. Maite conserva tres cuadernos donde registró apariciones y situaciones relacionadas con pacientes moribundos. El conflicto incorpora a Irene, su nieta estudiante de Enfermería, cuya primera pérdida profesional plantea preguntas sobre la vocación y la capacidad de acompañar a quienes mueren.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "A solas con Jesús y Buda comparte la presencia de figuras religiosas y preguntas espirituales, mientras que Los médicos del cielo sitúa esas inquietudes en la experiencia de una enfermera. La narración utiliza pacientes, apariciones y recuerdos hospitalarios para explorar la muerte. El interés se desplaza de la reflexión espiritual general al acompañamiento de personas en sus últimos momentos.",
+      "texto": "Mantiene la firma de Tamara Blanca y el umbral espiritual de A solas con Jesús y Buda, pero despliega una trama coral de hospital y familia. Contrasta con Dejar la ciudad y vivir en el campo por sustituir el ensayo sobre el ruido por ficción visionaria.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798235564817"
+        "isbn-9798235564817",
+        "isbn-9798237750447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "e654e20220b8e1e1",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

@@ -1,39 +1,38 @@
 {
   "id": "isbn-9789203058261",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "SSR-6 es la referencia que deben aplicar gobiernos, autoridades competentes y organizaciones que mueven bultos radiactivos por tierra, agua o aire. IAEA reúne ahí requisitos que luego pasan a reglamentos nacionales y normas internacionales obligatorias.",
+      "texto": "Reglamento técnico de 216 páginas dirigido a administraciones, operadores y gestores de cargas radiactivas. IAEA actualiza la publicación SSR-6 para expediciones terrestres, marítimas y aéreas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "SSR-6 ordena cómo deben prepararse los bultos radiactivos y qué controles siguen hasta su entrega, pasando por esperas intermedias y descarga. Ese marco alimenta normas de Naciones Unidas, reglas marítimas IMDG y prescripciones aéreas de la OACI.",
+      "modulo": "contenido_y_uso",
+      "texto": "Cubre diseño y mantenimiento de embalajes, expedición, almacenamiento en tránsito y recepción, enlazado con códigos IMDG y OACI. Opera como texto normativo de consulta y cumplimiento.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Instalaciones de Disposición Final Geológica de Desechos Radiactivos (Colección de Normas de Seguridad del OIEA No.) trata emplazamiento y cierre de instalaciones, no bultos en tránsito. Gestión de Residuos que Contienen Material Radiactivo de Origen Natural Procedentes de la Producción de Uranio y de Otras Actividades se limita a residuos NORM y su marco reglamentario.",
+      "texto": "Instalaciones de Disposición Final Geológica de Desechos Radiactivos regula el destino final de residuos, mientras este manual gobierna el traslado y los bultos. Gestión de Residuos que Contienen Material Radiactivo de Origen Natural trata materias NORM, frente a un estándar multimodal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789203252256",
-        "isbn-9789203254250"
+        "isbn-9789203252256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71c96fa2fd763d05",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2b48bbca15eb03c8",
+  "origen": "gemini-web"
 }

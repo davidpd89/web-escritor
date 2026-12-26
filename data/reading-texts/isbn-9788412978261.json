@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bibi pregunta Y tú, ¿qué monstruo eres? (Ilustres ilustrados) en un libro clasificado en Infantil y juvenil. Gribaudo Kids lo edita con 40 páginas, medida propia de álbum infantil.",
+      "texto": "Desde los 5 años, Y tú, ¿qué monstruo eres? interesa a niños que disfrutan de Halloween y de elegir disfraces. Suca imagina cómo sería convertirse en fantasma, bruja u hombre lobo. La historia utiliza esas posibilidades para plantear una pregunta sobre la identidad y la comodidad con la propia elección.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bibi publica Y tú, ¿qué monstruo eres? (Ilustres ilustrados) en Gribaudo Kids solo en Tapa dura. Son 40 páginas en castellano, clasificado en Infantil y juvenil, con fecha 2025-10-08 y sin formato digital registrado.",
+      "modulo": "edad_y_formato",
+      "texto": "Y tú, ¿qué monstruo eres? está recomendado a partir de los 5 años y tiene 40 páginas en tapa dura. El formato cuadrado de 25 × 25 cm acompaña una historia breve sobre disfraces de Halloween. La ilustración de Bibi y la traducción de Silvia Iriso forman parte de esta edición.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "otros_papeles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinosaurios contra alienígenas (Ilustres ilustrados), de Andrea Castellani, comparte la colección Ilustres ilustrados indicada en el título. Y tú, ¿qué monstruo eres? (Ilustres ilustrados) se diferencia al formular una pregunta sobre ser un monstruo.",
+      "texto": "Y tú, ¿qué monstruo eres? y El callejón Susto son libros infantiles centrados en Halloween y sus personajes fantásticos. El primero utiliza la elección de disfraces para hablar de identidad; El callejón Susto propone sorpresas mediante elementos desplegables. Uno desarrolla un cuento sobre Suca y el otro prioriza la interacción visual.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412763164"
+        "isbn-9788408315186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83396f4345b8fc15",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4d40a9d3e7c4bf8c",
+  "origen": "copilot-web"
 }

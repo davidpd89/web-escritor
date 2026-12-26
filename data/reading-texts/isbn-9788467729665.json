@@ -1,50 +1,41 @@
 {
   "id": "isbn-9788467729665",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 32 páginas firmadas por Sara Torrico, Los tres cerditos figura en el tramo infantil de Susaeta Ediciones. El volumen publicado el 19 de mayo de 2014 reúne el cuento tradicional en castellano con extensión breve.",
+      "texto": "De 3 a 6 años, Los tres cerditos interesa a niños que comienzan a leer cuentos tradicionales con animales. Los protagonistas deben construir sus casas mientras un lobo intenta atraparlos. La historia combina una tarea cotidiana reconocible con una amenaza que introduce tensión y permite hablar de precaución.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura · Susaeta Ediciones es la única presentación registrada para Los tres cerditos, con 32 páginas en castellano. Quien busque una edición en rústica o en formato digital no encontrará alternativa en este catálogo.",
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 3 a 6 años corresponde a un cuento de 32 páginas incluido en Empiezo a LEER con Susaeta, nivel 1. Eva María Gey figura como ilustradora. La brevedad y el conflicto entre los cerditos y el lobo permiten seguir una narración con protagonistas y objetivo claramente identificables.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Principito, de Sara Torrico: El Principito, de Sara Torrico comparte el mismo sello de Susaeta Ediciones y la firma de Sara Torrico, pero se aleja del relato breve de 32 páginas de Los tres cerditos. Frente a Heidi, de Sara Torrico: Heidi, de Sara Torrico, el enfoque se concentra en una pieza de extensión reducida.",
+      "texto": "La bella durmiente comparte con Los tres cerditos la estructura de cuento tradicional construido alrededor de una amenaza. En el primero, una princesa debe afrontar una maldición; en Los tres cerditos, el peligro procede de un lobo que quiere devorar a los protagonistas. Ambos presentan conflictos sencillos para primeros lectores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467739879",
-        "isbn-9788467739848"
+        "isbn-9788467729658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "638339fb1936b4b4",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "24fad2aa1e766918",
+  "origen": "copilot-web"
 }

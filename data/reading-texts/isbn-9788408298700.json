@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ray Bradbury y Víctor Santos firman Fahrenheit 451 en versión de novela gráfica. Sus 160 páginas lo orientan a quien busca ese título en formato gráfico, no como novela solo en texto.",
+      "texto": "Aficionados a la distopía ilustrada hallarán en Víctor Santos una lectura visual de la novela de Ray Bradbury. Guy Montag, bombero encargado de quemar volúmenes, duda del sistema tras conocer a Clarisse.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial publica Fahrenheit 451 (novela gráfica), de Ray Bradbury y Víctor Santos, en tapa blanda con 160 páginas. Es el único formato registrado para esta edición en castellano. Su fecha de publicación es el 19 de febrero de 2025.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, el cómic aborda quema de libros, alienación tecnológica y un episodio traumático. No es una aventura ligera: exige digerir la dureza de una sociedad conformista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un oficio invertido sirve de detonante para cuestionar la obediencia y el valor de la memoria escrita. El conflicto crece cuando el contacto con lo prohibido fractura la rutina del protagonista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Otras crónicas marcianas, de Ray Bradbury, comparte autor con Fahrenheit 451. La diferencia visible está en el formato: este título se anuncia expresamente como novela gráfica, con Víctor Santos también acreditado.",
+      "texto": "Otras crónicas marcianas prolonga el imaginario especulativo de Ray Bradbury, pero en relatos breves sin el cerco de la censura. Recuerdo: correspondencia seleccionada de Ray Bradbury (Biblioteca Ray Bradbury) ofrece el taller epistolar del autor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399205572"
+        "isbn-9791399205572",
+        "isbn-9788445017302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ad49008ae1f0153",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8bdba756df94be2e",
+  "origen": "gemini-web"
 }

@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlo M. Cipolla concentra en 100 páginas una historia económica de la Europa preindustrial editada por Alianza Editorial en 1992. Amazon la ubica en Universitarios, en Negocios y finanzas, y la editorial la incluye en economía.",
+      "texto": "Útil para estudiantes de historia económica, sociología y humanidades que necesiten 100 páginas de síntesis firmadas por Carlo M. Cipolla. Alianza Editorial edita el volumen en tapa dura para consulta de curso o repaso. Conviene como introducción breve antes de abordar series estadísticas extensas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "genero_amazon",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sintetiza las bases económicas de la Europa preindustrial cruzando demografía, oficio y organización social. La descripción conservada remite a un ejemplar de 1979 de Revista de Occidente con subrayados y firma de propietario. El enfoque prioriza el marco estructural de larga duración.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia económica de la población mundial (Libros de Historia) comparte autor, Carlo M. Cipolla, y el enfoque histórico económico. La diferencia está en el objeto: población mundial en aquel volumen y Europa preindustrial en Historia economica de la Europa preindustrial, de 100 páginas.",
+      "texto": "Historia económica de la población mundial abarca desde la revolución agrícola hasta hoy, mientras este volumen acota el estudio a la Europa preindustrial. La decadencia económica de los imperios indaga en el colapso de grandes potencias, frente a un marco de historia social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491991908"
+        "isbn-9788491991908",
+        "isbn-9788413626666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a557ecd92c339024",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1e8a4f48fe2f10d5",
+  "origen": "gemini-web"
 }

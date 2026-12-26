@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia y psicología interesados en El sello indeleble: Pasado, presente y futuro del ser humano (Imago Mundi), de Juan Luis Arsuaga, Manuel Martín-Loeches. Quien busque una lectura breve encontrará un volumen extenso, de 512 páginas.",
+      "texto": "Ensayo de 512 páginas en tapa blanda o Kindle, dirigido a lectores de divulgación que busquen unir fósiles, cerebro y cultura. Juan Luis Arsuaga y Manuel Martín-Loeches firman este volumen en Ediciones Destino.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
         "autores",
+        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 512 páginas se leen en papel con opción de anotar y consultar el índice físico. En Kindle se lleva entero en el móvil o el lector electrónico, ventaja clara en un libro de esta extensión.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo la competencia grupal y el entorno moldearon el lenguaje, el engaño y la imaginación humana. El enfoque cruza biología evolutiva y psicología sin renunciar a la extensión panorámica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La conciencia contada por un sapiens a un neandertal (De un sapiens a un neandertal) (Hispánica), de Juan José Millás, Juan Luis Arsuaga, por compartir a Juan Luis Arsuaga. Frente a La respuesta (Imago Mundi), de Juan Luis Arsuaga, este título abarca pasado, presente y futuro del ser humano.",
+      "texto": "Frente a Nuestro cuerpo, volcado en la anatomía evolutiva de siete millones de años, aquí pesa más la dimensión cognitiva y social. Amplía el diálogo de La conciencia contada por un sapiens a un neandertal en un tratado sistemático.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420471228",
-        "isbn-9788423369898"
+        "isbn-9788423370061",
+        "isbn-9788420471228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce413297de0383a1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a9787ae3adfe2017",
+  "origen": "gemini-web"
 }

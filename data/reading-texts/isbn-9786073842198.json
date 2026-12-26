@@ -3,30 +3,38 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, edición de Grijalbo. Para 794 páginas, la cubierta flexible reduce rigidez al sostenerlo y al abrirlo por una parte concreta de la antología. Sigue siendo un volumen grueso para llevar a diario, más de mesa y consulta que de bolsillo, y no consta Kindle.",
+      "modulo": "para_quien",
+      "texto": "Estudiosos del oficio periodístico y lectores de crónica política hallan 794 páginas de Julio Scherer García. La antología abarca de marzo de 1948 a un cierre póstumo en 2015. Sirve para rastrear cómo el reportaje fiscaliza al poder.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne notas, entrevistas y reportajes publicados en La Extra, Excélsior y Proceso junto a intervenciones sobre ética y corrupción. El enfoque combina memoria documental con criterio de redacción. Grijalbo lo ofrece en tapa blanda, Kindle y audiolibro.",
+      "evidencias": [
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido. Ambos miran la actualidad reciente; este reúne periodismo de Julio Scherer García y aquel se presenta como conversaciones.",
+      "texto": "Con Periodismo con identidad social coincide en interrogar la función cívica de la prensa, aunque aquí domina el archivo vivo del autor frente al debate teórico. Frente a 25 de 25, cambia el diálogo coral reciente por décadas de fiscalización.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419892713",
         "isbn-9788419132697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6541de3ebd92e159",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a1a856419d1b6089",
+  "origen": "gemini-web"
 }

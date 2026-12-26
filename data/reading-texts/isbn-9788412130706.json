@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Marín Trechera firma Memento mori (Habeas Corpus), clasificada por Apache Libros en fantasía, terror, misterio. Sus 340 páginas sitúan la lectura en una novela extensa de género, no en un relato breve.",
+      "texto": "Como cierre del díptico iniciado con Ora Pro Nobis, interesa a lectores que desean continuar aquella historia de terror religioso. La segunda entrega recupera a Esaú Falconi, Ismael Nero y Ángela de Ory dentro de un conflicto sobrenatural cuyas raíces se remontan a milenios atrás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los sacrificios rituales, la pornografía, la web oscura y los niños salvajes configuran una vertiente perturbadora del terror. La lucha religiosa contra el mal incorpora una dimensión temporal en la que la mortalidad de los protagonistas contrasta con la permanencia de sus adversarios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ora Pro nobis (Habeas corpus), también de Rafael Marín Trechera, comparte la referencia Habeas Corpus presente en Memento mori (Habeas Corpus). Mundo de dioses, del mismo autor, no lleva esa referencia en el título, por lo que la comparación directa es con Ora Pro nobis (Habeas corpus).",
+      "texto": "Ora Pro nobis presenta a los mismos protagonistas y establece su misión como brazo armado de una organización religiosa enfrentada al mal. Memento mori desarrolla esa premisa hasta completar el conflicto del díptico, por lo que ambos títulos forman una secuencia narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788494930324",
-        "isbn-9788498890181"
+        "isbn-9788494930324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fc2cde910552d30",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "003a41a6e4cbf7df",
+  "origen": "chatgpt-web"
 }

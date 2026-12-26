@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Django Wexler plantea convertirse en el Señor Oscuro y morir en el intento, en OZ NEBULA. La mezcla de fantasía, aventuras y humor, con clasificación de novela juvenil, define su lector antes que una fantasía solemne.",
+      "texto": "El número 1 de Señor Oscuro espera a lectores desde 16 años de fantasía humorística con bucles. Davi ha intentado ser heroína cientos de veces contra el Señor Oscuro y decide cambiar de bando.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cómo convertirse en el Señor Oscuro y morir en el intento (OZ NEBULA) se puede elegir en tapa blanda o Kindle. Oz Editorial publica el impreso de Django Wexler con 408 páginas en castellano. La fecha citada es 2025-09-08 y el audiolibro no aparece entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Muertes repetidas de Davi, a veces en un pispás y otras con calma, marcan una fantasía desde 16 años. Ejércitos, discursos épicos y derrotas constantes se cuentan con humor, no con gore descrito.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bucle temporal que siempre la pilla convierte la heroína en aspirante a Señor Oscuro. Si el villano siempre gana, Davi busca salir del bucle pasándose al lado victorioso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo derrotar a un rey demonio en diez sencillos pasos, de Andrew Rowe, comparte la fórmula de instrucciones frente a una figura oscura, pero cambia rey demonio por Señor Oscuro. Tres enanos y pico: 2, de Ángel Sanchidrián, anuncia una entrega numerada y un grupo de enanos en el título.",
+      "texto": "Cómo derrotar a un rey demonio en diez sencillos pasos apela a perdedores con mando entre manos. Konosuba sigue a Kazuma reencarnado con una diosa problemática, frente a este bucle de Davi contra el Señor Oscuro.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408171133",
+        "isbn-9791399119398",
         "isbn-9791388322440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ab6de41017899a9",
+  "encargo": 2,
+  "fuente_hash": "77f247a0bab63302",
   "origen": "meta-web"
 }

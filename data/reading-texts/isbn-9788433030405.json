@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi diario de las emociones en clase: 0 (Aprender a ser) de Juan Lucas Onieva López encaja con docentes y familias que quieren trabajar emociones en el aula con 224 páginas en castellano. No encaja con quien busca novela de aventuras o misterio, porque su enfoque es psicología y ensayo juvenil.",
+      "texto": "Útil para docentes y orientadores que trabajan desde los 12 años: Juan Lucas Onieva López reúne 187 actividades de educación emocional. El manual combina dibujo, escritura y color sobre seis emociones primarias, dos secundarias y un cierre.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, y sus 224 páginas de Desclée de Brouwer permiten escribir y usarlo a diario en clase. Ese formato facilita tenerlo abierto sobre la mesa y compartir ejercicios sin pantalla.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada propuesta se aplica en sesión de aula para identificar y poner palabras a estados como alegría, ira, miedo, sorpresa, tristeza, asco, calma y vergüenza. Desclée de Brouwer lo publica en 224 páginas en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja desde 12 años encaja con un cuaderno de trabajo de 224 páginas y 15 por 21 centímetros, pensado para anotar y colorear. El 26 de diciembre de 2026 ocupa el nº 41 en Asesoramiento para la gestión de crisis escolares.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Amigos de verdad, de Iris Pérez-Bonaventura, comparte el tema de la construcción de la personalidad en niños y adolescentes y un tono de apoyo en clase. Con Mis miedos y yo: 0 (Triceratops), de Lucía Romero, coincide en público escolar y en trabajar emociones, pero Mi diario de las emociones en clase ofrece formato diario de 224 páginas de Juan Lucas Onieva López.",
+      "texto": "Amigos de verdad aborda vínculos y crecimiento adolescente, pero desde la ficción en lugar del ejercicio guiado. Mis miedos y yo se centra en la ansiedad infantil a través de un personaje, sin el repertorio de dinámicas de grupo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387994532",
@@ -40,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31af1bc963da6f67",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3351de18c864649d",
+  "origen": "gemini-web"
 }

@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica interesados en Antonio Hitos y en una obra de 128 páginas. Tensión de rotura (Aristas Gráfica), en edición de Aristas Martínez, se lee atendiendo a la página como unidad visual. Quien busque solo prosa narrativa, sin dibujo, encontrará un planteamiento distinto.",
+      "texto": "Lectores de tebeo de autor que acepten el contraste entre el chiste gráfico y el duelo hallarán aquí la propuesta de Antonio Hitos. El fotón funciona como emblema para pensar la ausencia sin renunciar a escenas disparatadas.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa dura de Aristas Martínez, con 128 páginas. La cubierta rígida protege mejor las páginas gráficas al hojear, guardar en estantería o regalar. Para llevarlo a diario con poco peso, una tapa blanda sería más flexible, pero no consta esa opción.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, el volumen trata pérdidas, aislamiento y recuerdos con un reparto de estética cartoon. La mezcla de ternura y excentricidad puede resultar desconcertante si se espera un drama lineal o un humor ligero.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Une reflexión íntima sobre lo que se pierde con episodios cómicos de trazo desbordado. El conflicto no gira en torno a una trama cerrada, sino a la convivencia entre la melancolía y el impulso lúdico del medio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Alice desde el espacio núm. 01: 1, de Kiko Urino, por situarse también en el terreno gráfico. Se diferencia en autoría, ya que Tensión de rotura (Aristas Gráfica) es de Antonio Hitos.",
+      "texto": "Contigo bajo la lluvia se acerca en la contención emocional y el peso del tiempo tras una ruptura, aunque allí domina el drama cotidiano. Este título introduce un registro cartoon más estrambótico y simbólico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387885755"
+        "isbn-9791043304194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d3df8e35699ca33",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4d542b225e055b64",
+  "origen": "gemini-web"
 }

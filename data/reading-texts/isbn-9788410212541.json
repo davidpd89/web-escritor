@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Especialmente indicado para lectores de poesía narrativa que prefieren las imágenes cotidianas a la abstracción. Los poemas de Jorge del Río Pérez observan la vulnerabilidad humana a través de encuentros corrientes, experiencias hospitalarias y situaciones de precariedad.",
+      "texto": "La poesía narrativa de Jorge del Río Pérez se dirige a lectores interesados en la dimensión emocional de lo cotidiano. Su escritura combina ironía y ternura para observar la enfermedad, las pérdidas personales y las dificultades económicas a través de experiencias reconocibles.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una conversación de bar, una empleada de gimnasio y una anciana frente a una cajera protagonizan algunas escenas del poemario. Estos episodios permiten explorar la vulnerabilidad física, las desigualdades cotidianas y la persistencia de los recuerdos mediante una escritura directa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El poemario incorpora un prólogo firmado por Nadia Fabo Andrés que precede a los textos de Jorge del Río Pérez. Se publica dentro de El Semillero, en un volumen de 68 páginas encuadernado en tapa blanda.",
+      "texto": "El prólogo de Nadia Fabo Andrés acompaña este poemario centrado en la vulnerabilidad humana y las experiencias ordinarias. Publicado dentro de El Semillero, el volumen reúne 68 páginas en tapa blanda.",
       "evidencias": [
         "sinopsis_editorial",
         "edicion",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con gusto derramada comparte la atención poética al cuerpo, aunque Carilda Oliver Labra concede especial protagonismo al deseo femenino. Cuerpos desnudos desplaza esa mirada hacia la enfermedad, las pérdidas y las circunstancias materiales de la existencia.",
+      "texto": "Con gusto derramada comparte la atención poética al cuerpo como espacio de experiencia personal. Mientras Carilda Oliver Labra explora especialmente la expresión del deseo femenino, Cuerpos desnudos observa la corporalidad desde la enfermedad, la precariedad y las relaciones humanas cotidianas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
@@ -33,10 +40,7 @@
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: «transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3d8de1cc8d05af38",

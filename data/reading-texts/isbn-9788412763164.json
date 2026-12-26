@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dinosaurios y alienígenas se enfrentan ya desde el título de Andrea Castellani, una combinación pensada para público infantil. Ilustres ilustrados acoge esta propuesta de aventuras y fantasía en 48 páginas, extensión corta frente a una novela infantil por capítulos.",
+      "texto": "Interesa a lectores desde 5 años que ríen con batallas imposibles. Andrea Castellani enfrenta dinosaurios enormes a alienígenas que eligen la Tierra para vacaciones con sus naves espaciales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gribaudo Kids lo edita en tapa dura y también en Kindle, sin audiolibro entre los formatos disponibles. La edición impresa de Dinosaurios contra alienígenas (Ilustres ilustrados) tiene 48 páginas en castellano y data del 2024-03-13.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 48 páginas en tapa dura casi cuadrada, de 25,81 por 25,5 centímetros, se lee como álbum grande y breve. La edad orientativa parte de 5 años y el tono busca risa, como en Piratas contra vikingos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aventuras de Rafi y Wen lleva unas vacaciones a un rincón mágico del planeta en relato familiar. Misión K-Pop. Idols vs. Demonios deja elegir destino cazando demonios, frente a esta lucha entre dinosaurios y alienígenas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388335037",
+        "isbn-9788408319252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2c88d11c2e2278a",
+  "encargo": 2,
+  "fuente_hash": "a28a74d741849b35",
   "origen": "meta-web"
 }

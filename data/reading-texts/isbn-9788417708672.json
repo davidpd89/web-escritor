@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana de las tejas verdes: Novela Gráfica presenta una obra clásica en formato de cómic, dentro del ámbito infantil y juvenil. Mariah Marsden y Brenna Thummler firman este volumen de 240 páginas, cuya propuesta narrativa se identifica expresamente como novela gráfica.",
+      "texto": "Novela gráfica firmada por Mariah Marsden y Brenna Thummler para lectores de 8 a 10 años que quieren recorrer Avonlea en viñetas. Traducida por José Calles Vales, traslada el malentendido de adopción en Las Tejas Verdes. Facilita entrar en el clásico con apoyo visual.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "traduccion",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 240 páginas de Ana de las tejas verdes: Novela Gráfica corresponden a la edición en tapa blanda de Maeva Ediciones. El título también figura en formato Kindle, de modo que existen una opción impresa y otra digital para esta obra de Mariah Marsden y Brenna Thummler.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 240 páginas en tapa blanda y Kindle piden cierta constancia, aunque la viñeta aligera el paso para la franja de 8 a 10 años. Resulta manejable para quienes ya leen cómics largos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frágiles comparte con Ana de las tejas verdes: Novela Gráfica la participación de Brenna Thummler, aunque el segundo título adapta un clásico literario. También puede compararse con El club de las canguro 16: Kristy y el desastre con patas (Novela gráfica), de Ellen T. Crenshaw, por su presentación gráfica; la diferencia identificable es que Ana de las tejas verdes: Novela Gráfica pertenece además al ámbito de los clásicos.",
+      "texto": "Con Frágiles comparte la sensibilidad gráfica de Brenna Thummler hacia chicas con mundos interiores intensos, pero aquí no hay fantasmas sino un enredo de acogida. Frente a Luces, prescinde del misterio oculto para centrarse en la fricción doméstica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418809835",
-        "isbn-9791388136375"
+        "isbn-9788410264342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4aee698694bcf4bd",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5b366a6286851e47",
+  "origen": "gemini-web"
 }

@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antígona (Clásica), de Sophocles y Luis Gil, pertenece al teatro clásico. Su edición de 144 páginas en castellano permite identificar una obra dramática breve, vinculada a la tradición literaria clásica y publicada por Debolsillo.",
+      "texto": "Conviene a quienes buscan tragedia griega con aparato crítico: Sófocles enfrenta el deber familiar de Antígona a la autoridad de Creonte en 144 páginas. Debolsillo publica esta edición en tapa blanda.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Debolsillo publicó Antígona (Clásica) en tapa blanda, con 144 páginas. El volumen de Sophocles y Luis Gil está editado en castellano y se identifica mediante el ISBN 9788484504542.",
+      "modulo": "encaje_documentado",
+      "texto": "El choque entre normas religiosas y mandatos del Estado sostiene un drama breve de 140 gramos, estrenado en 442 a.C. Su conflicto se apoya en figuras arquetípicas más que en peripecia.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Luis Gil firma traducción y prólogo, y Jordi Balló y Xavier Pérez añaden un epílogo sobre comunicación audiovisual. Salió el 1 de septiembre de 2009 y figura como nº 694 en Teatro antiguo y clásico el 26 de diciembre de 2026.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "idioma",
-        "isbn13"
+        "fecha_publicacion",
+        "mas_vendidos_amazon",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres sombreros de copa (Serie roja(+14)), de Miguel Mihura, comparte con Antígona (Clásica) su pertenencia al teatro. La diferencia identificable está en el marco editorial: Antígona (Clásica) se presenta como un clásico, mientras que Tres sombreros de copa incorpora la indicación Serie roja(+14), que señala una referencia de edad en su propia denominación.",
+      "texto": "Ricardo II comparte el drama de poder y legitimidad, pero se sitúa en la corona inglesa. Abre el ojo conserva el teatro en verso, aunque cambia la tragedia por la comedia de enredo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420470238"
+        "isbn-9788498162158",
+        "isbn-9788467023909"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e255d0ee00735837",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "75b9b7fcc36e5699",
+  "origen": "gemini-web"
 }

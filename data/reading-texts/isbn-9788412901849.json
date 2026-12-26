@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sé morir, de Elena Mesa, se presenta como narrativa contemporánea y también como novela juvenil en la clasificación editorial. Su título en primera persona marca el tono de partida para quien busque una novela breve.",
+      "texto": "Lectores adultos de escritura poética y descarnada seguirán a un joven que a los dieciocho años deja su casa por un monasterio. Quiere soledad y silencio para el resto de su vida, muere un año después y la novela vuelve a su infancia hostil en 152 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Sótano, madre con olor a aguardiente, incendio e insomnio marcan una infancia devastadora señalada desde 14 años. La muerte atribuida a la guerrilla y la pregunta por acabar con todo exigen madurez.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Tránsito lo da en tapa blanda con 152 páginas y también en Kindle. La diferencia está entre el impreso de 152 páginas y la lectura digital de Sé morir.",
+      "modulo": "encaje_documentado",
+      "texto": "Hermana como única tierra firme, casetes y rostro buscado a las montañas sostienen los recuerdos infantiles. El monasterio aparece como intento de salir de lugares que rompieron, pero la fragilidad de la existencia persiste.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madelaine antes del alba, de Sandrine Collette, pone un nombre propio al frente, frente al verbo de Sé morir. Riesgo para la salud, de Mathilde Forget, desplaza el foco hacia la salud ya desde el título.",
+      "texto": "Julia recorre recuerdos en una noche de insomnio buscando sentido a infelicidad y miedos. Coto privado de infancia es novela cruda sobre infancia, frente a este monasterio y muerte a los diecinueve años.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399017120",
-        "isbn-9791399070156"
+        "isbn-9788408283843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2139a6839a9420a2",
+  "encargo": 2,
+  "fuente_hash": "a9fc25099e11bf8e",
   "origen": "meta-web"
 }

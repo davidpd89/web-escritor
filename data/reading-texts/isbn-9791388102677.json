@@ -4,14 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de Star Wars entran en Janix, planeta laberíntico de neones más allá del alcance del Imperio. El capitán Brander Lawson y el droide 2-BOT enfrentan jefes criminales sin saber de Maul.",
+      "texto": "A partir de 12 años, convence a seguidores de Star Wars que buscan el contexto previo a Maul, señor de las sombras. Este tomo de 128 páginas, traducido por Víctor Manuel García de Isusi, figura en el nº 2247 en Novelas gráficas de ciencia ficción el 26 de diciembre de 2026.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 12 años marcan el acceso a jefes criminales, sombras urbanas y la amenaza oculta de Maul, Señor de las Sombras. Lawson intenta seguir reglas en un lugar que carece de ellas.",
+      "texto": "Recomendado desde los 12 años, el relato transcurre en un mundo sin ley dominado por sindicatos y amenazas letales. Predomina la intriga de bajos fondos y el choque armado propio de la franquicia.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -19,22 +23,21 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Lawson patrulla Janix con 2-BOT entre jefes criminales, lejos del Imperio, mientras Maul acecha sin ser detectado. Son cinco números reunidos como precuela de la serie de Disney+ sobre Maul, señor de las sombras.",
+      "texto": "Recopila los números 1 a 5 de Star Wars: The Shadow of Maul en el planeta laberíntico de Janix. El conflicto sigue al capitán Brander Lawson y al droide 2-BOT intentando mantener normas bajo la sombra de Maul.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars Boba Fett: Blanco, negro y rojo antologa historias monocromáticas con Boba Fett entre Imperio y rebeldes extremistas. Star Wars Clásicos Marvel USA nº 01 vuelve a 1977; Lawson patrulla Janix ante Maul.",
+      "texto": "Con Star Wars Boba Fett: Blanco, negro y rojo comparte el pulso de cazarrecompensas y facciones, pero aquí manda una precuela continua en Janix. Frente a Star Wars: Obi-Wan Kenobi, abandona la adaptación directa para explorar un conflicto lateral.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388100932",
-        "isbn-9791388545917",
-        "isbn-9791387918255"
+        "isbn-9791388545917"
       ]
     }
   ],
@@ -42,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "87a89ea39bb14142",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

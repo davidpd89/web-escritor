@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que ya conocen a Agustina Guerrero y quieren sus memorias dibujadas más recientes. No encaja con quien busca una historia infantil o un texto sin viñetas.",
+      "texto": "Quienes leen novelas gráficas sobre experiencias cotidianas encontrarán en Hoy una historia desarrollada durante una sola jornada en Barcelona. Agustina Guerrero plantea qué ocurre cuando se abandonan los planes y las obligaciones habituales. El recorrido por la ciudad transforma una decisión aparentemente pequeña en una experiencia de observación personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Puede elegirse en tapa dura o en Kindle, con 232 páginas en papel. La tapa dura favorece el dibujo y el regalo; Kindle facilita leerlo fuera de casa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La hiperconexión, la necesidad de control y la acumulación de tareas aparecen como obstáculos para prestar atención al presente. La protagonista sustituye su planificación habitual por un paseo abierto a encuentros imprevistos. Barcelona funciona como escenario de una reflexión gráfica sobre el tiempo, la memoria y la percepción cotidiana.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La referencia cercana es El viaje (La Volátil), de Agustina Guerrero, por compartir autora y universo dibujado. Este se presenta desde el presente de su título y aquel desde un desplazamiento.",
+      "texto": "Hoy y El viaje presentan desplazamientos que modifican la relación de sus protagonistas con sus propias preocupaciones. Hoy transcurre durante un día improvisado en Barcelona; El viaje sigue una estancia en Japón marcada por los temores de La Volátil. Una historia se organiza alrededor de la observación urbana y la otra combina turismo e introspección.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788426407559"
@@ -35,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c8e94f4f709dd5c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "85e29193de90a73e",
+  "origen": "copilot-web"
 }

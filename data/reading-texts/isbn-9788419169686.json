@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de cómic de aventuras que ya han leído entregas anteriores de la serie. El título lo identifica como el n.º 3, sitúa la acción en una noche en el safari y alcanza 192 páginas.",
+      "texto": "A partir de 7 años, para lectores de manga infantil que prefieren aprender ciencia mediante situaciones peligrosas. En esta tercera aventura, Jio y sus compañeros quedan encerrados de noche en un safari. Los animales salvajes obligan al grupo a buscar soluciones basadas en sus conocimientos.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda resulta manejable para sus 192 páginas y para prestarlo entre lectores infantiles. En Kindle ocupa menos espacio en viajes, aunque se pierde el contacto con el papel.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad indicada comienza en los 7 años. El volumen tiene 192 páginas y está disponible en tapa blanda y Kindle. Su presentación como aventura manga combina narración gráfica y divulgación científica, con escenas de peligro protagonizadas por animales que pueden inquietar a lectores sensibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie y autores con Sobrevive en el mundo submarino (Sobrevive en... 2), del que se aleja por el safari nocturno frente al escenario submarino. También se diferencia de Sobrevive en el museo prehistórico (Sobrevive en... 1) porque su título lo sitúa más adelante en la serie.",
+      "texto": "Sobrevive en el museo prehistórico y Sobrevive en el mundo submarino comparten la fórmula de aventuras manga resueltas mediante conocimientos científicos. El primero traslada el peligro a un museo poblado de criaturas prehistóricas; el segundo, a las profundidades marinas. Aquí la amenaza procede de los animales de un safari nocturno.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419085900",
-        "isbn-9788418949265"
+        "isbn-9788418949265",
+        "isbn-9788419085900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5be9d1d307b816e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5555299928efa157",
+  "origen": "copilot-web"
 }

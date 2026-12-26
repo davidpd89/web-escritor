@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que buscan una extensión breve, de 192 páginas. Quien prefiera relatos contemporáneos o una novela extensa encontrará aquí otro planteamiento, situado en un tiempo anterior según el título.",
+      "texto": "Las historias familiares transmitidas entre generaciones interesan a lectores de relatos sobre memoria y personajes olvidados. Mario Crespo López reúne episodios de aviadores, deportistas, vecinos y viajeros de otras épocas. La colección mezcla figuras anónimas con nombres como Carlos Gardel y Federico García Lorca.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los recuerdos escuchados, imaginados o transmitidos por otras personas forman la materia de La bigornia. La colección recupera vidas y sucesos que permanecen en la memoria familiar, desde aviadores desaparecidos hasta sacerdotes que viajaban en biscúter. El conjunto utiliza pequeñas historias para reconstruir fragmentos de un tiempo anterior.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Tres Hermanas, así que la elección es entre leerlo en papel o no leerlo en digital. Con 192 páginas, el ejemplar cabe en una bolsa pequeña y se sostiene con una mano en trayectos cortos. Para regalarlo o guardarlo en estantería, conviene asumir una cubierta flexible, menos rígida que una tapa dura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Mario Crespo López, con Donde Álvaro Pombo, centrado en la figura de Álvaro Pombo. Frente a ese acercamiento biográfico, La bigornia: Retablo de un tiempo anterior: 69 (Tierras de la Nieve Roja) se presenta como novela histórica.",
+      "texto": "El perfil de la azucena comparte con La bigornia el interés por conservar la memoria de figuras vinculadas a la cultura del siglo XX. La primera obra reconstruye la trayectoria de José María de Cossío; La bigornia reúne relatos sobre personajes conocidos y anónimos. La diferencia está en la biografía individual frente a la colección de recuerdos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433951083"
+        "isbn-9791388381492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2701983854e4d171",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c8c6f3a073620891",
+  "origen": "copilot-web"
 }

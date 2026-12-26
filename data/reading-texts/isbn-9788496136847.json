@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Balzac, Dickens y Dostoievski ocupan los tres retratos que Stefan Zweig reúne en Tres maestros: Balzac, Dickens, Dostoievski: 101. Son 232 páginas publicadas por Editorial Acantilado el 2011-05-18. La editorial lo incluye en biografías y memorias y también en ensayo.",
+      "texto": "Tres estudios en 232 páginas para lectores que quieran comparar temperamentos novelísticos del siglo XIX. Stefan Zweig contrasta a Balzac, Dickens y Dostoievski, traducido por Joan Fontcuberta i Gel. Encaja con gustos por la crítica de autor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Plantea cada figura como un modo distinto de edificar mundos épicos y leyes vitales. El contraste entre los tres retratos busca definir qué hace singular a un gran novelista. Combina afinidad personal con análisis.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La lucha contra el demonio (Hölderlin - Kleist - Nietzsche): 16 agrupa a Hölderlin, Kleist y Nietzsche, otro trío de Stefan Zweig. Montaigne: 160 se centra en una sola figura, frente a Balzac, Dickens y Dostoievski.",
+      "texto": "A diferencia de La lucha contra el demonio, centrada en crisis trágicas de creadores, aquí el foco se ordena como tríptico complementario de narrativa decimonónica. Comparte el interés psicológico de Stefan Zweig.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788495359049",
-        "isbn-9788496834293"
+        "isbn-9788495359049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c74d00f3c250b12",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "65983d5b5888f34d",
+  "origen": "gemini-web"
 }

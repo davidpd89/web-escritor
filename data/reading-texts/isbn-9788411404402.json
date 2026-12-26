@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para lectores de manga romántico con ciencia ficción onírica de Ana Oncina. Valentina vive en cabaña del bosque con su perra Sopa y sueña cada noche con Ane en otro planeta.",
+      "texto": "Desde los 9 años, lectores jóvenes atraídos por romances con aire enigmático siguen aquí a Valentina y su perra Sopa. Ana Oncina plantea un retiro forestal con ecos de ciencia ficción. Pide atención al giro.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcada a partir de 9 años, su misterio descansa en el silencio y la duda sobre un vínculo nocturno, sin sustos gráficos. Puede resultar algo extraña para quien busca trama lineal. Sensibilidad moderada.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Contrapone la rutina de Valentina y su perra Sopa en una cabaña forestal a un planeta blanco y silencioso donde convive con Ane. El conflicto surge de la duda nocturna sobre si ese vínculo y ese espacio son un sueño o una realidad paralela. El relato de Ana Oncina mantiene la ambigüedad sin resolverla de golpe.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Autonomía en la naturaleza contrasta con realidad alternativa demasiado blanca y silenciosa. La duda es si Ane es real y hasta qué punto ese planeta aislado es sueño, en obra premiada en Celsius 2024.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cofre 5º Aniversario Planeta Manga reúne esta historia en edición coleccionista limitada con extras. Planeta Manga: Just Friends (Integral) cambia planeta soñado por historias cortas de Ana Oncina.",
+      "texto": "Forma parte del mismo conjunto que Cofre 5º Aniversario Planeta Manga, pero se centra solo en la incógnita de Valentina. Frente a Planeta Manga: Just Friends, cambia el campamento coral por el aislamiento.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7801c43ebded1fbd",
-  "origen": "meta-web"
+  "fuente_hash": "d8a8711f38a409be",
+  "origen": "gemini-web"
 }

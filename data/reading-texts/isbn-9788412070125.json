@@ -1,47 +1,41 @@
 {
   "id": "isbn-9788412070125",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde las alturas: 3 corresponde a lectores adultos interesados en publicaciones de arte y diseño. Monge firma este volumen, cuyo título lo identifica como el n.º 3. Su vinculación editorial con el arte y el ensayo sitúa la obra dentro de ese ámbito de creación y reflexión.",
+      "texto": "Seguidores de la cultura de muro y del testimonio en primera persona hallarán en Monge una charla sin filtros sobre pintar de madrugada. Suma 146 páginas en tapa blanda y 200 gramos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Desde las alturas: 3 tiene 146 páginas en tapa blanda. Ediciones Fatcap publicó esta edición de Monge en castellano en enero de 2025, con ISBN 9788412070125. El volumen mantiene la numeración indicada en su título.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro contrasta la adrenalina de intervenir espacios vetados con la soledad del trazo bajo las estrellas. Su enfoque prioriza motivaciones, dudas y camaradería antes que un catálogo cronológico de piezas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde los trenes al estudio. Graffiti Life: 4 comparte con Desde las alturas: 3 su vinculación con publicaciones numeradas relacionadas con la creación artística. Doshermanos identifica expresamente el graffiti y el paso de los trenes al estudio, mientras que Monge presenta un volumen titulado Desde las alturas. El título del primero lo identifica como el n.º 4 y el segundo como el n.º 3.",
+      "texto": "Desde los bloques: 1 comparte el pulso nocturno del grafiti y la calle, pero enfatiza el recorrido vital entre excesos y muros. Desde el alma: 11 abre el foco hacia la memoria obrera y vecinal de un barrio madrileño.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412070194"
+        "isbn-9788412070187",
+        "isbn-9791399084856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b51cff0484d588f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "61fa320012ecd817",
+  "origen": "gemini-web"
 }

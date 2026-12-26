@@ -4,47 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aficionados al cine que buscan miradas personales más que un canon cerrado. Ricardo Martínez Llorca recorre sesenta películas, de El gabinete del doctor Caligari a Cafarnaúm, en 294 páginas.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Tapa blanda publicada por Villa de Indianos con prólogo de Ricardo Martínez Llorca. El propio arranque aclara que no levanta un catálogo definitivo ni un ranking, sino un conjunto de impresiones.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "autores",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El recorrido cruza títulos como El tercer hombre, Centauros del desierto, París, Texas y Calabuch desde la anécdota. Prioriza el ángulo subjetivo y el detalle que reabre una película conocida en primera persona.",
+      "texto": "El comentario cinematográfico de carácter personal interesa a espectadores que disfrutan revisitando películas desde otras perspectivas. Ricardo Martínez Llorca incorpora sus propias impresiones y experiencias a la reflexión sobre las obras seleccionadas.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El cine que prefiguró a Hitler examina un foco histórico y político muy acotado sobre el cine alemán de los años veinte. Esta obra reparte la atención en sesenta películas de épocas y tonos distintos, con tono de charla.",
+      "modulo": "esta_edicion",
+      "texto": "El volumen reúne comentarios sobre sesenta películas, entre ellas El tercer hombre y París, Texas. Su prólogo explica el criterio de selección: ofrecer impresiones personales sobre las obras sin convertirlas en una clasificación jerárquica del cine.",
       "evidencias": [
-        "afines_catalogo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La experiencia subjetiva del espectador determina la manera de interpretar películas tan distintas como Fargo y Calabuch. El análisis cinematográfico incorpora recuerdos y anécdotas personales para explorar detalles que pueden modificar la percepción de una obra.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine y jazz comparte la voluntad de examinar películas desde una perspectiva temática. Carlos Aguilar organiza su estudio mediante entradas alfabéticas centradas en la relación entre música y cine, mientras Ricardo Martínez Llorca desarrolla reflexiones personales sobre una selección cinematográfica diversa.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399268737"
+        "isbn-9788437633404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "89c616bdf6f6f1cd",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

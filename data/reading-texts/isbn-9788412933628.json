@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "744 páginas marcan la extensión de De cuervos y lobos: 1, de Zahara C. Ordóñez. El título lo identifica como el n.º 1 y la editorial lo sitúa entre aventuras, fantasía y novela juvenil.",
+      "texto": "Jóvenes de 12 a 18 años de fantasía épica larga tienen 744 páginas con dios castigado y venganza antigua. Zahara C. Ordóñez enfrenta Oscuridad eterna a alas de cuervo y dientes de lobo.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Sueños de la duquesa de Erisias, cielo púrpura en Duin-Trágh y amenaza de derramar sangre del linaje de Hérenthor crean clima de muerte sostenida. La Dama de los Mil nombres puede aniquilar almas y traer Oscuridad eterna, en 744 páginas. Conviene a la franja de 12 a 18 años si ya tolera fantasía oscura larga, no como primera novela juvenil.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nadiackus fue castigado por amar lo prohibido y por llenar la tierra de Mal, Envidia, Destrucción, Dolor y Muerte, y ahora prepara venganza. Su espada será Ella, Dama de los Mil nombres, capaz de aniquilar almas y hacer colapsar todo. Frente a Ynshe-ran en el viento, Bien y Luz se alzan con alas de cuervo y dientes de lobo cuando parece tarde.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "744 páginas hacen de De cuervos y lobos: 1 un tomo extenso, y Uzanza Editorial lo presenta en tapa blanda en castellano. No consta Kindle ni audiolibro entre sus formatos. Su fecha editorial, 2024-10-23, y el ISBN 9788412933628 ayudan a distinguir esta salida.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Dos reinos oscuros: 3 (Coronas oscuras), de Kendare Blake, también forma parte de una serie numerada de fantasía. De cuervos y lobos: 1 se diferencia en su punto de partida, porque el título lo identifica como el n.º 1 frente al n.º 3 del otro.",
+      "texto": "Wynd nº 03 ofrece acción juvenil en cómic, con trono en el cielo y lectura por viñetas más rápida. De cuervos y lobos exige 744 páginas de novela con dios castigado, duquesa de Erisias, Duin-Trágh y Oscuridad eterna. Quien quiera épica breve visual irá a Wynd; quien busque inmersión larga y sombría, a Zahara C. Ordóñez.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419467805"
+        "isbn-9788411611565"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29bf1c3e733a58f6",
+  "encargo": 2,
+  "fuente_hash": "6101b66caccac8c4",
   "origen": "meta-web"
 }

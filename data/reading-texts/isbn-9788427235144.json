@@ -4,43 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "111 cosas que podrías hacer en lugar de depilarte convierte esa enumeración en el centro del libro de Alexis Ortiz. Molino lo presenta como No ficción juvenil y lo clasifica en juvenil y humor, en 128 páginas.",
+      "texto": "Lectores desde los 12 años con humor feminista tienen 111 ideas de Alexis Ortiz para emplear el tiempo. Comunicarse en memes, hacer papiroflexia o batir un récord Guinness sustituyen a quitarse los pelos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "111 cosas que podrías hacer en lugar de depilarte (111 cosas) (No ficción juvenil), de Alexis Ortiz, tiene 128 páginas en Molino. Publicado el 2023-02-16 en castellano, consta en tapa blanda y Kindle, sin tapa dura ni audiolibro citados.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 12 años marcan un libro que bromea con la ouija y el espíritu de Marie Curie. También habla de derribar el patriarcado y de pelos en las piernas, temas que pueden dar conversación en casa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada idea convierte el rato de depilarse en creatividad, diversión o un buen momento. El humor se apoya en propuestas disparatadas, como romper huevos con la cabeza para un récord Guinness.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Rocío Vidal ilustra esta edición de Molino en tapa blanda, también en Kindle. Son 128 páginas dentro de la serie 111 cosas, en no ficción juvenil.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hasta el toto: 30 cosas por las que ya no paso, de Sara López (Sarusqui), también cuenta cosas en el título, 30 frente a 111. La filosofía de Deadpool (No ficción friki), de Marvel, cambia la depilación por Deadpool.",
+      "texto": "Cómo ligar en Prime Time pone a Ernesto en un programa de citas júnior de televisión. Alexis Ortiz no cuenta una historia seguida, sino que acumula 111 ocurrencias contra el tiempo perdido depilándose.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387809102",
-        "isbn-9788445009628"
+        "isbn-9788468383613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "354802f0e0301999",
+  "encargo": 2,
+  "fuente_hash": "be21f47478e7a34a",
   "origen": "meta-web"
 }

@@ -4,28 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee cómic y fantasía, en un volumen de 104 páginas de Joris Chamblain y Lucile Thibaudier. No encaja con quien busca solo texto sin viñetas.",
+      "texto": "Con 6 años cumplidos, los lectores de cómic fantástico pueden comenzar las aventuras de Enola y sus pacientes mitológicos. La veterinaria atiende centauros, fénix y gárgolas desde una consulta escondida en el Museo de Historia Natural. Maneki y los inventos de Archibald la acompañan en sus intervenciones.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 104 páginas aguantan mejor el uso repetido y el regalo. En Kindle se lleva en una pantalla y se lee sin cargar el álbum.",
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación desde los 6 años corresponde a un cómic de 104 páginas protagonizado por una veterinaria de criaturas legendarias. Las aventuras presentan problemas relacionados con centauros, fénix, gárgolas y otros seres fantásticos. La combinación de imágenes y situaciones concretas permite seguir los casos de Enola y sus compañeros.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Los diarios de Cereza 1 - El zoo petrificado, de Joris Chamblain y Aurélie Neyret, por compartir autor y cómic infantil. Se diferencia porque Enola y los animales extraordinarios nº 01: 1 (Cómic infantil juvenil) cuenta con Lucile Thibaudier.",
+      "texto": "Los diarios de Cereza 1 - El zoo petrificado comparte con Enola y los animales extraordinarios el protagonismo de una niña vinculada a situaciones poco habituales. Cereza sueña con escribir y desarrolla sus propias aventuras; Enola ejerce de veterinaria para criaturas de cuentos y leyendas. Ambas propuestas utilizan el cómic para lectores infantiles.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788420486291",
@@ -35,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a6d14a9bb9f76bd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d83ae6a7a48fe7ae",
+  "origen": "copilot-web"
 }

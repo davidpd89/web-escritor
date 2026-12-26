@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "54 páginas bastan para Aquel incendio, poemario de Xisco Rojo publicado en 2022. Quien quiera poesía en un volumen corto, centrado en la imagen del incendio del título, no encontrará aquí una recopilación extensa. Ediciones Venera - Colectivo Laika lo presenta como libro único de poesía.",
+      "texto": "Aquel incendio interesa a lectores de poesía contemporánea que busquen un poemario breve de Xisco Rojo. Sus 54 páginas reúnen una propuesta publicada mediante la colaboración entre el Colectivo Laika y Ediciones Venera. Forma parte de la misma iniciativa editorial que anteriormente publicó AZCA, de Alba Flores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aquel incendio sale solo en tapa dura con Ediciones Venera - Colectivo Laika. El contraste es claro: encuadernación dura para apenas 54 páginas de poesía de Xisco Rojo. No hay tapa blanda ni Kindle en los formatos registrados.",
+      "modulo": "encaje_documentado",
+      "texto": "Aquel incendio se presenta como un poemario de pequeña extensión dentro de una colaboración editorial dedicada a la poesía. Xisco Rojo participa en un proyecto que ya había publicado AZCA, de Alba Flores. La obra se integra así en una línea de publicaciones poéticas breves impulsada por el Colectivo Laika y Ediciones Venera.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo que debe estar roto, de Fabián D. Cuesta, se acerca a Aquel incendio por su planteamiento poético breve. Azca, de Alba Flores Robla, es otra alternativa cercana, distinta en autoría y en el motivo que anuncia su título.",
+      "texto": "Contemplando el día reúne poemas distribuidos entre asuntos amorosos, paisajes, recuerdos y expectativas de futuro, mientras Aquel incendio se presenta como un poemario breve sin una división temática detallada. Algo que debe estar roto también trabaja con textos de carácter lírico, pero recopila letras de canciones compuestas por Fabián entre 2006 y 2019.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788494853524",
-        "isbn-9788494853517"
+        "isbn-9788410051751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eeaf459395439dbe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d36f269399d26ccf",
+  "origen": "copilot-web"
 }

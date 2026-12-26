@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca consultar nombres en un volumen amplio de 350 páginas de Luis Tomas Melgar Valero, dentro de una obra de referencia. Es útil para buscar entradas concretas en momentos puntuales, por ejemplo al elegir un nombre. No encaja con quien quiere una historia seguida, una novela o un libro breve para leer en pocas sesiones.",
+      "texto": "Elegir el nombre de un bebé es una de las principales razones para consultar este volumen. También interesa a quienes sienten curiosidad por el significado de su propio nombre y por las interpretaciones simbólicas que distintas culturas y creencias atribuyen a la identidad personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura conviene en un libro de consulta de 350 páginas que se va a abrir repetidamente en casa. Mantiene mejor la forma del ejemplar y resiste el uso frecuente sobre una mesa. Para llevarlo fuera resulta menos cómodo que una edición flexible.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre el nombre y la individualidad se examina desde una perspectiva cultural y simbólica. El autor concede importancia a las creencias que asocian determinadas denominaciones personales con características de la personalidad y con la manera de entender la identidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La Enciclopedia de las Motos, de Luis Tomas Melgar Valero, por compartir autor y uso de consulta. Se diferencia en el asunto tratado, los nombres frente a las motos.",
+      "texto": "Mitología Dioses y Héroes comparte con El Gran Libro de los Nombres el interés por los significados que las culturas atribuyen a sus símbolos. Las leyendas sobrenaturales ocupan el centro del primero, mientras que el segundo examina las creencias vinculadas a las denominaciones personales.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466214100"
+        "isbn-9788466242097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e4b30a9cc039654",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cf818dcbf027430a",
+  "origen": "chatgpt-web"
 }

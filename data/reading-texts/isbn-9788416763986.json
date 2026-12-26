@@ -4,45 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roberto Grossi firma La gran negación, cómic y novela gráfica de 212 páginas con mención juvenil en su clasificación editorial. El título plantea una negación a gran escala como eje.",
+      "texto": "Quien busque un cómic sobre la crisis climática tiene aquí un ensayo visual de Roberto Grossi. Cruza datos científicos, historia, política y vivencias personales para examinar por qué cuesta mirar de frente el deterioro ambiental.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Otra H edita La gran negación, de Roberto Grossi, en tapa blanda con 212 páginas. Es un cómic y novela gráfica en castellano, con fecha de 2025-04-01. No registra Kindle ni tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa gira en torno a la ceguera colectiva ante el calentamiento global y su desgaste democrático. Con traducción de Rosa Barbany Puig, el conflicto nace del choque entre la urgencia ecológica y la resistencia social a asumirla.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Insurrección (MEMORIA GRAFICA), de Jordi Peidro, comparte el terreno gráfico con La gran negación. Nana nº 04/07: 4 (Manga Shojo), de Ai Yazawa, se diferencia por la numeración de serie y el rótulo Manga Shojo frente al título sin número de Roberto Grossi.",
+      "texto": "La vida secreta de la ropa se acerca en su voluntad de rastrear el impacto ecológico de lo cotidiano, pero allí el hilo es el consumo textil. Este título amplía el radio hacia la política y la supervivencia colectiva.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412835694",
-        "isbn-9791387780364"
+        "isbn-9788410255449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c869d2c4f970698",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3b731200270fc8ce",
+  "origen": "gemini-web"
 }

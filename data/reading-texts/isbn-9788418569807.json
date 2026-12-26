@@ -4,42 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un Movimiento Mágico subtitula Universo Sandman - El Sueño Vol. 03: Un Movimiento Mágico, de Simon Spurrier, dentro de Universo Sandman. El Vol. 03 presupone los volúmenes anteriores de El Sueño y se sitúa después de Universo Sandman - El Sueño Vol. 2: Cáscaras Vacías en la numeración afín. Es cómic y novela gráfica de 200 páginas en castellano, publicado por ECC Ediciones el 2021-03-09.",
+      "texto": "Tercer volumen de El Sueño para aficionados a la fantasía coral y el cómic de autor. Reúne 200 páginas firmadas por Simon Spurrier y figuró en el nº 15334 en Cómics y novelas gráficas el 26 de diciembre de 2026. Pide familiaridad con el reparto onírico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "200 páginas en tapa dura forman Universo Sandman - El Sueño Vol. 03: Un Movimiento Mágico, de Simon Spurrier, en la edición de ECC Ediciones. Tapa dura es el único formato disponible, con ISBN 9788418569807, fecha 2021-03-09 y texto en castellano. Su extensión de 200 páginas y el Vol. 03 del título son las dos referencias para no confundirlo con Universo Sandman - El Sueño Vol. 2: Cáscaras Vacías.",
+      "modulo": "encaje_documentado",
+      "texto": "Una inteligencia artificial llamada Wan gobierna el Reino de los Sueños con lógica devastadora, obligando a Abel, Dora, Lucien y Rose Walker a actuar. La tensión mezcla amenaza existencial con ajustes de cuentas personales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "idioma",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Universo Sandman - El Sueño Vol. 2: Cáscaras Vacías precede a este Vol. 03 dentro de El Sueño. Universo Sandman - Los Libros De La Magia Vol. 03: Habitar en La posibilidad comparte Universo Sandman pero cambia a Los Libros De La Magia.",
+      "texto": "Universo Sandman - El Sueño Vol. 2: Cáscaras Vacías conserva el mismo territorio onírico y a Simon Spurrier, pero abre el arco previo antes del dominio de Wan. Coda cambia la mitología del Sueño por un viaje posapocalíptico más seco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419279231",
+        "isbn-9788418955877",
         "isbn-9788418293504",
         "isbn-9788418742477",
         "isbn-9788419163059"
@@ -48,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ca9d4cbe0c65c44",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b5b83d57db1a136e",
+  "origen": "gemini-web"
 }

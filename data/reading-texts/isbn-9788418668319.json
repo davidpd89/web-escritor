@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Le pont des arts: El puente de las artes: 40, de Catherine Meurisse, encaja con lectores de cómic y novela gráfica interesados en arte y diseño que quieren una obra breve de 112 páginas. No encaja con quien busca solo texto o una historia larga para varios días. Su extensión permite leerlo de una sentada o volver a hojearlo por partes.",
+      "texto": "Entretiene a lectores de cómic de no ficción sobre arte y literatura. Catherine Meurisse cruza a Baudelaire, Breton, Man Ray, Proust, Zola, Cézanne, George Sand y Delacroix en anécdotas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y suma 112 páginas, así que se hojea con facilidad en casa y se transporta sin apenas peso. Al ser cómic y novela gráfica, conviene leerlo sobre una superficie plana para ver cada página completa. No es el formato más resistente si va a circular mucho entre manos.",
+      "modulo": "encaje_documentado",
+      "texto": "La Gioconda desaparece y Picasso y Apollinaire aparecen como principales sospechosos de su robo. Cada encuentro plantea una obra, Vista de Delft o El baño turco, desde la vida de quienes la miraron.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a La joven y el mar, de Catherine Meurisse, por compartir autoría. Se diferencia de Humana, demasiado humana, también de Catherine Meurisse, en el tema que anuncia el título, centrado aquí en las artes.",
+      "texto": "La joven y el mar es un desplazamiento personal a Japón para volver a dibujar. Le pont des arts recorre siglos de arte europeo con parejas de artistas y escritores en escenas breves.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788418668715",
-        "isbn-9788419581327"
+        "isbn-9788418668715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02740c8128c874cd",
+  "encargo": 2,
+  "fuente_hash": "351129dcd16ad039",
   "origen": "meta-web"
 }

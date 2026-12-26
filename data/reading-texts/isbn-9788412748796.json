@@ -3,32 +3,35 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "332 páginas en tapa blanda componen la edición de Editorial Traveler del libro de Carlos B. Díaz Llorca. El volumen en castellano es el único formato registrado.",
+      "modulo": "para_quien",
+      "texto": "Interesa a mandos que quieren liderar por competencias y no por carisma. Carlos B. Díaz Llorca ofrece herramientas aplicables y análisis de situaciones para transformar equipos e impulsar rendimiento.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El líder estoico: Lecciones de sabiduría para triunfar en los negocios y en la vida (Liderazgo y gestión) comparte el liderazgo, pero lo vincula al estoicismo según su título. El líder sistémico: Domina las presiones cruzadas que determinan el éxito o el fracaso de las empresas de hoy (Liderazgo y gestión) pone el acento en presiones cruzadas, distinto del valor que anuncia Carlos B. Díaz Llorca.",
+      "modulo": "temas_y_enfoque",
+      "texto": "En un entorno cambiante y competitivo, liderar se plantea como necesidad estratégica. El enfoque busca resultados con principios comprobados e impacto real en la organización, en 332 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Liderazgo cuántico parte de que las habilidades tradicionales no bastan ante la complejidad actual. E liderazgo de los capaces responde con competencias, herramientas y análisis de situaciones concretas de equipo.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387513238",
-        "isbn-9791387513054"
+        "isbn-9788410907683"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8db7de47dd248206",
+  "encargo": 2,
+  "fuente_hash": "e34eab63c18c691a",
   "origen": "meta-web"
 }

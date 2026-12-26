@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 8 años, La máscara naranja: Libro de detectives para niños de 8 años: Hay que resolver los casos con una lupa descifradora: 2 (Comisario Caramba) plantea una lectura centrada en resolver casos de detectives. La lupa descifradora convierte la búsqueda de soluciones en una actividad que acompaña al texto, y el título identifica el libro como el n.º 2 de Comisario Caramba.",
+      "texto": "Para lectores de 6 a 12 años, este segundo título del comisario Caramba sigue a El calcetín rojo. Cajero que come yogurt, cliente con máscara naranja y visita al dentista abren casos.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 6 a 12 años, 124 páginas en tapa dura y Kindle se reparten en casos cerrados por capítulo, manejables para leer uno y resolver su pregunta sin seguir una novela larga. La lupa incluida descifra la respuesta cifrada y convierte comprensión lectora en juego de detective con Ursel Scheffler y Hannes Gerber como ilustrador. Es segundo título tras El calcetín rojo, antes de La maleta amarilla.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El manubrio lila - Resuelve los casos de detectives: Cada capítulo es un caso para resolver con una lupa descifradora: 5 (Comisario Caramba) comparte con La máscara naranja la resolución de casos mediante una lupa descifradora y la autoría de Ursel Scheffler. La diferencia explícita está en la estructura: El manubrio lila presenta un caso por capítulo, mientras que La máscara naranja destaca la resolución de casos para niños de 8 años. Los títulos los identifican como los números 5 y 2 de Comisario Caramba, respectivamente.",
+      "texto": "El manubrio lila es quinto volumen de Caramba, con músico sospechoso, ladrón con pijama, lechero peligroso y huésped invisible, manteniendo pregunta final y lupa cifrada. Los BuscaPistas 1 lleva a Pepa Pistas y Maxi Casos a secretos del librero de su barrio en castillo encantado, aventura continuada sin descifrado. La máscara naranja queda antes en la serie y resuelve banco, figuritas robadas y balneario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788494611582"
+        "isbn-9788494611582",
+        "isbn-9788415580706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "917ce0730354d69d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "36dbae3d1d2093de",
+  "origen": "meta-web"
 }

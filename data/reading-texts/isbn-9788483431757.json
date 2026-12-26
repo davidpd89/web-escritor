@@ -1,45 +1,47 @@
 {
   "id": "isbn-9788483431757",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El descubrimiento del Lejano Oeste es el eje de En tierra de indios. El descubrimiento del Lejano Oeste (Descubridores), de Philippe Nessmann. La obra combina aventura y ambientación histórica para lectores infantiles y juveniles, dentro de la colección Descubridores, con el territorio del Lejano Oeste como referencia principal.",
+      "texto": "Interesa a lectores de 11 a 17 años de aventura histórica: Philippe Nessmann sigue en 1804 a capitanes Lewis y Clark hacia Lejano Oeste. Sacagawea, 16 años y embarazada, guía entre indios, bisontes y osos grises.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tierra de indios. El descubrimiento del Lejano Oeste (Descubridores) reúne 184 páginas en tapa blanda. Editorial Bambú publica esta edición en castellano de Philippe Nessmann, fechada el 2012-12-30 y perteneciente a la colección Descubridores.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "De 11 a 17 años, con guía de 16 años embarazada atravesando tierras de indios, bisontes y osos grises. Peligro natural y embarazo adolescente piden mediación si lector es de 9 a 12 años según género.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Expedición explora Lejano Oeste dependiendo de joven squaw discreta y valiente para atravesar territorio desconocido. Aventura histórica pone guía indígena en centro, no solo capitanes Lewis y Clark.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las flechas de los siux: ¡Viaja por el tiempo con el reloj descifrador y descubre los siux! Libros para niños y niñas a partir de 10 años.: 5 (Los Exploradores del Tiempo) comparte con En tierra de indios. El descubrimiento del Lejano Oeste (Descubridores) el interés por los pueblos indígenas norteamericanos. La obra de Jordi Ortiz Casas incorpora viajes temporales y un reloj descifrador; Philippe Nessmann sitúa su propuesta en el descubrimiento histórico del Lejano Oeste.",
+      "texto": "La catedral, de César Mallorquí, envía a Telmo Yáñez a Gran Bretaña a construir catedral con misterios terribles. Nara parte de verano de 1938, época cercana frente a expedición de 1804 en Oeste.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419898593"
+        "isbn-9788467593532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e738adc50b763283",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2530dbde2e68ea4f",
+  "origen": "meta-web"
 }

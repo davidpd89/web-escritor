@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Don Voorhees reúne las cosas menos importantes que nunca necesitaras saber, según el subtítulo en castellano. Quien busca datos prescindibles encuentra aquí ese planteamiento desde el título.",
+      "texto": "Adecuado para aficionados a trivia y datos sueltos: Don Voorhees encadena curiosidades sin jerarquía en 288 páginas. Funciona para picotear entre anécdotas históricas y científicas.",
       "evidencias": [
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Desde prohibiciones culturales hasta anatomía y marcas comerciales, el texto acumula listas breves con edad recomendada desde 18 años. Penguin Publishing Group lo edita en tapa blanda y Kindle con 209 gramos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Calendario agricultura biodinámica 2027: El original desde hace 65 años. ofrece un calendario agrícola, frente a los datos inútiles de Don Voorhees. Sé el humano que tu perro necesita. Cuida su salud, alimentación y bienestar (Estilo de vida) trata el cuidado del perro, un uso práctico distinto.",
+      "texto": "Enganchados al fútbol comparte el gusto por las cifras y registros, pero se concentra en palmarés deportivos. Warhammer Age of Sigmar. La guía visual definitiva exige inmersión en un universo de fantasía.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425362989",
-        "isbn-9788418919619"
+        "isbn-9780241838044",
+        "isbn-9782489786118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ceedd7a1270fb80",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "89cdfdd75291b4c7",
+  "origen": "gemini-web"
 }

@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las voces de Jano: 17 (Premio Nacional de Poesía Joven Félix Grande) pertenece a la poesía y está firmado por María Domínguez del Castillo. El título incorpora la referencia a Jano y vincula el libro al Premio Nacional de Poesía Joven Félix Grande, con el número 17.",
+      "texto": "Quien sigue la poesía joven premiada encuentra aquí el XVII Premio Nacional de Poesía Joven. María Domínguez del Castillo reúne su trabajo en un volumen breve de 50 páginas de 2021.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las voces de Jano: 17 (Premio Nacional de Poesía Joven Félix Grande) tiene 50 páginas en tapa blanda. El Ayuntamiento de San Sebastíán de los Reyes publicó esta edición en castellano el 2021-03-01, identificada con el ISBN 9788416731121.",
+      "modulo": "encaje_documentado",
+      "texto": "Las voces de Jano se presenta como poemario premiado en la edición de 2021 del certamen Félix Grande. Sus 50 páginas lo dejan como una lectura corta, centrada en la voz de María Domínguez del Castillo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande) comparte con Las voces de Jano: 17 (Premio Nacional de Poesía Joven Félix Grande) su pertenencia al ámbito del mismo premio de poesía joven. La diferencia aparece en sus referentes: Cenotafios alude a monumentos funerarios, mientras que Las voces de Jano invoca una figura de la mitología romana.",
+      "texto": "Historia del tacto es el siguiente premio, el XVIII, también con 50 páginas y edición de 2022. Cenotafios fue el XVI, de German García Martorell, con 74 páginas, así que este queda entre ambos en la serie.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788416731145",
         "isbn-9788416731107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0072aaed87abdddf",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "628e78156efbb87d",
+  "origen": "meta-web"
 }

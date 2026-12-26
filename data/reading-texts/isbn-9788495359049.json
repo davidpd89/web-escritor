@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hölderlin, Kleist y Nietzsche ocupan las 336 páginas de La lucha contra el demonio (Hölderlin - Kleist - Nietzsche): 16, de Stefan Zweig. Editorial Acantilado lo incluye en ensayo y religión y espiritualidad, en tapa blanda. Tres figuras comparten volumen, como Balzac, Dickens y Dostoievski en Tres maestros: Balzac, Dickens, Dostoievski: 101.",
+      "texto": "Tríptico de 336 páginas para lectores atraídos por biografías intelectuales de quiebra y vértigo. Stefan Zweig examina a Hölderlin, Kleist y Nietzsche en traducción de Joaquín Verdaguer. Pide disposición por la densidad.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "autores",
-        "editorial",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Contrapone la contención circular de Goethe a la parábola ascendente y abrupta de tres creadores poseídos por el caos. El enfoque lee la obra como pulso vital desbordado. Aproxima psicología y crítica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres maestros: Balzac, Dickens, Dostoievski: 101 también agrupa tres nombres, Balzac, Dickens y Dostoievski, frente a Hölderlin, Kleist y Nietzsche. Freud: Esbozo del alma: 14 (seriecero) concentra el interés en Freud, con Stefan Zweig como autor común. Montaigne: 160 reduce igualmente el foco a una sola figura, Montaigne.",
+      "texto": "A diferencia de Tres maestros, centrado en novelistas del siglo XIX como prototipos épicos, aquí la tensión se extrema en el abismo filosófico y vital. Conserva la mirada de Stefan Zweig.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788496136847",
-        "isbn-9791399083750",
-        "isbn-9788496834293"
+        "isbn-9788496136847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6756ba75919c6e08",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3c0aa99b98fc18b9",
+  "origen": "gemini-web"
 }

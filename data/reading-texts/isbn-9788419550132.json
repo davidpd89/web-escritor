@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee relatos y narrativa contemporánea y quiere Al otro lado: 10 (Centellas), de Can Xue, en 224 páginas. No encaja con quien busque una novela larga con una sola trama continuada o un libro infantil ilustrado.",
+      "texto": "Interesa a quien entra en Can Xue por relatos y no por una novela larga. Al otro lado reúne 224 páginas de una voz innovadora de la literatura china contemporánea, finalista del International Booker Prize 2021.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda de Aristas Martínez, en castellano y con 224 páginas de relatos. El papel permite leer una pieza, cerrar el libro y retomar otra en otro momento, marcando el punto con un papel sin depender de pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 16 años para esta colección de relatos. La traducción de Tyra Díez y Teresa Tejeda Martín trae a Can Xue, finalista del International Booker Prize 2021, en 224 páginas.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es colección de relatos, no fábula única, dentro de Centellas. Su lugar se marca por el International Booker Prize 2021 y por la traducción compartida de Tyra Díez y Teresa Tejeda Martín.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hojas rojas: 2 (Centellas) y Bajos fondos: 15 (centellas) comparten autoría con Al otro lado: 10 (Centellas), porque los tres son de Can Xue. Se diferencian por el título y por el número que cada uno muestra.",
+      "texto": "Hojas rojas selecciona relatos capitales de Can Xue con paranoia, pájaros de nieve, urracas y hombres sombra. Al otro lado también reúne relatos, en 224 páginas y traducción de Tyra Díez y Teresa Tejeda Martín, y llega como finalista del International Booker Prize 2021.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "numero_paginas",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788419550217",
-        "isbn-9788419550231"
+        "isbn-9788419550217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aeb0bbf070743bac",
+  "encargo": 2,
+  "fuente_hash": "0997a9b90f25db46",
   "origen": "meta-web"
 }

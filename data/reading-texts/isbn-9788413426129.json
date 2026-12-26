@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kevin Panetta y Savanna Ganucheau firman Bloom nº 01, pensado para lectores jóvenes que siguen historias dibujadas por entregas. El título lo identifica como el n.º 01 y la lectura se extiende durante 368 páginas.",
+      "texto": "Juvenil con primer amor entre hornos: conviene a quien busque un cómic de Kevin Panetta y Savanna Ganucheau. Ari quiere dejar atrás la panadería familiar para irse a la ciudad con su banda, pero entrevistar a su relevo lo cruza con Héctor, un chico que sí disfruta del oficio.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, se publica en tapa blanda por Planeta Cómic, ISBN 9788413426129. Son 368 páginas en castellano, con fecha 2022-06-01, una extensión larga para un n.º 01. No consta Kindle junto a ese volumen impreso, así que la opción recogida es la tapa blanda de 368 páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Doce años marca el punto de partida de esta novela gráfica de Planeta Cómic, centrada en un romance juvenil sin estridencias. El conflicto gira en torno a decisiones equivocadas y al choque con su padre por el futuro del negocio, más que a escenas crudas.",
+      "evidencias": [
+        "edad_recomendada",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Recetas compartidas y dudas sobre qué hacer tras la preparatoria sostienen el avance de Bloom. La tensión nace de la química entre Ari y Héctor mientras el protagonista intenta convencer a su padre de que lo deje marcharse.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Honey lemon soda 1 (Shôjo) también abre numeración, pero se presenta como Shôjo frente a Cómic infantil juvenil de Bloom nº 01 (Cómic infantil juvenil). Hace falta más que una cara bonita para enamorarme nº 08: 8 (Manga Shojo) sitúa el enamoramiento ya en el título y va por el nº 08.",
+      "texto": "Cercana a Fangirl por su tono afectivo y el tránsito hacia la madurez, aquí el foco se desplaza del fanatismo literario al trabajo diario en el obrador. Con Heartstopper comparte el peso del vínculo juvenil, aunque la trama se apoya en el relevo de la panadería.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387918286",
-        "isbn-9791387962203"
+        "isbn-9788411619592",
+        "isbn-9788408323075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5a5b475c58e357f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cfde2b197dce5526",
+  "origen": "gemini-web"
 }

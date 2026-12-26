@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con quien lee en voz alta un cuento breve de 44 páginas de Ricardo Súa Campo. Para un lector juvenil que busque una novela larga, la extensión se quedará corta.",
+      "texto": "De 3 a 8 años, lectores iniciales sensibles al humor suave y a las escenas mínimas tienen aquí un refugio breve. Ricardo Súa Campo y la ilustradora Laura Súa Campo sitúan a una niña sobre un gigante. Pide calma.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En la cabeza de un gigante, de Ricardo Súa Campo, viene en tapa dura con 44 páginas. Esa cubierta protege un libro infantil que se abre, se cierra y se vuelve a pedir en lectura compartida. También funciona mejor como regalo y para guardarlo en una estantería infantil sin que se doble con facilidad.",
+      "modulo": "edad_y_formato",
+      "texto": "Cuarenta y cuatro páginas en tapa dura, de 24 por 17 centímetros y 320 gramos, encajan en la franja de 3 a 8 años. Su ancho apaisado acomoda bien los planos silenciosos. Lectura corta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El ladrón de islas, de Ricardo Súa Campo y José Manuel Córdoba, por compartir autor y público infantil. En la cabeza de un gigante firma solo Ricardo Súa Campo y suma 44 páginas.",
+      "texto": "Complementa a El ladrón de islas con el mismo pulso visual y afectivo, pero sustituye la búsqueda de territorios perdidos por una convivencia apacible. Menos peripecia y más observación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412967388"
@@ -38,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54243a02bde2b7ff",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b71f14749d2b8eb0",
+  "origen": "gemini-web"
 }

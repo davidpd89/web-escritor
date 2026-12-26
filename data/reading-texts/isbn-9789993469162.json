@@ -1,41 +1,38 @@
 {
   "id": "isbn-9789993469162",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poesía breve en español con 80 páginas de René Rodríguez Soriano. No encaja con quien espere novela o ensayo largo, porque su formato apuesta por la concisión lírica.",
+      "texto": "La musicalidad del lenguaje atraerá a lectores de poesía que disfrutan recitando los textos en voz alta. René Rodríguez Soriano explora las posibilidades sonoras de la palabra mediante composiciones que se aproximan a la canción y juegan con imágenes sensoriales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 80 páginas invitan a lectura pausada y a marcar versos; en Kindle se lleva entera en el móvil y se consulta rápido. Papel para regalo y biblioteca, digital para viajes ligeros.",
+      "modulo": "encaje_documentado",
+      "texto": "Las imágenes acuáticas, el placer y los pequeños instantes cotidianos alimentan una escritura de carácter sensorial. La relación entre el ritmo verbal y la voz convierte la lectura oral en una forma especialmente adecuada de apreciar las composiciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y tono lírico con Canciones rosa para una niña gris metal, de René Rodríguez Soriano, aunque Rumor de pez mantiene su identidad propia dentro de la obra del autor. Con El mal del tiempo, también de René Rodríguez Soriano, coincide en autoría individual y en público de poesía, cambiando el tema central.",
+      "texto": "Bitácora de un instante explora experiencias fugaces que permanecen en la memoria. Rumor de pez comparte la atención poética a los momentos breves, pero desarrolla su dimensión sensorial mediante el ritmo, las imágenes acuáticas y la proximidad entre poema y canción.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780557080427",
-        "isbn-9781458382955"
+        "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98036e1a10b71f43",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "206523dd8ea280b7",
+  "origen": "chatgpt-web"
 }

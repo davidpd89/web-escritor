@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Líneas fugaces, de José Cabezas Romero, salió el 2025-03-20 en In-verso Ediciones de Poesía. Quien busca un poemario breve en castellano, sin numeración de colección en el título, encuentra aquí esa combinación de autor, editorial y fecha.",
+      "texto": "De 15 a 18 años, para quien empieza poesía breve de instantes cotidianos en 66 páginas. José Cabezas Romero captura gestos, silencios y miradas furtivas donde efímero deja huella.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
         "autores",
-        "fecha_publicacion",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "66 páginas suma la tapa blanda de In-verso Ediciones de Poesía. Es el único formato listado para Líneas fugaces.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica de 15 a 18 años, con emociones, luces y sombras sin escenas duras señaladas. Poemas de momentos que parecen escaparse piden lectura pausada más que edad por contenido delicado.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Recorrido por escenarios cotidianos vueltos reveladores mediante palabras precisas. Cada poema fija instante, gesto o silencio y lo deja resonando, en juego de luces y sombras de 66 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor divino: 16 (Libros Inútiles), de Ángela Segovia, lleva numeración y colección en el título, a diferencia de Líneas fugaces. Entonces y ahora: 40 (Cálamo poesía), de Carlos Pujol, pertenece a Cálamo poesía.",
+      "texto": "Pocas palabras recorre amor, memoria y sentimientos cotidianos en clave íntima. Líneas fugaces comparte brevedad y cotidiano, pero ordena mirada en instantes, gestos y silencios que se escapan.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495291660",
-        "isbn-9788419964465"
+        "isbn-9791388356155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31ad02ee18d11ede",
+  "encargo": 2,
+  "fuente_hash": "eb6a8746120b4eef",
   "origen": "meta-web"
 }

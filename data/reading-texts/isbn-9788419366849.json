@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuphead y un lío en la feria abren la serie Jóvenes lectores con Ron Bates como autor. El título lo identifica como el n.º 1, el punto de entrada antes de seguir con el siguiente volumen.",
+      "texto": "De 9 a 12 años, para quienes quieran empezar las novelas interactivas de Cuphead por su primera entrega. La búsqueda de un regalo de cumpleaños conduce a los protagonistas hasta una feria repleta de trampas. El relato añade pistas escondidas en las imágenes para mantener activa la atención.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alfaguara publica Cuphead 1 - Lío en la feria (Jóvenes lectores) solo en tapa dura. El volumen alcanza 272 páginas, una extensión larga para un cómic infantil.",
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura combina las aventuras de Cuphead y Mugman en una feria con la búsqueda de pistas ocultas en las ilustraciones. El lector debe observar las imágenes para encontrar el tesoro escondido mientras sigue los intentos de los protagonistas por conseguir un regalo de cumpleaños. Las atracciones, los ladrones y los engaños forman parte del recorrido narrativo.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Está destinado a lectores de 9 a 12 años y contiene 272 páginas. Puede adquirirse en tapa dura o Kindle. Las ilustraciones forman parte de la actividad propuesta, por lo que no funcionan únicamente como acompañamiento decorativo del texto.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuphead 2 - Una montaña de problemas (Jóvenes lectores), de Ron Bates, continúa directamente a este primer volumen. Cambia el escenario del conflicto: una montaña de problemas allí, el lío en la feria aquí.",
+      "texto": "Cuphead 2 - Una montaña de problemas mantiene el componente interactivo y cambia los engaños de la feria por conflictos entre campistas y un gigante. Chorigato 2 - Persecución en San Poncho y algo más comparte el humor aventurero, aunque presenta a un protagonista mitad gato y mitad ladrón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419366863"
+        "isbn-9788419366863",
+        "isbn-9791387724962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bd401cad37d1564",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6b14747099cc7d25",
+  "origen": "copilot-web"
 }

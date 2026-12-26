@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela fantástica breve de Andrés Zelada, de 80 páginas, y acepta empezar una serie en vez de cerrar la historia en un tomo. El título lo identifica como el n.º 1 y la edición de Sugaar Editorial lo vincula a aventuras y fantasía. No encaja con quien busque una novela larga y autoconclusiva.",
+      "texto": "Atraerá a aficionados a la fantasía militar interesados en las consecuencias políticas y éticas de la guerra. El conflicto enfrenta a una sociedad que ha reglamentado estrictamente los combates con un adversario que desconoce esas limitaciones, poniendo a prueba la experiencia de una general.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en Sugaar Editorial, con 80 páginas y sin edición para el móvil. Es ligero para llevar, leer en pocas sesiones y guardar junto a entregas posteriores si se sigue la serie. Quien prefiera pantalla tendrá que conformarse con el papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La tensión nace del choque entre dos maneras incompatibles de entender la guerra. Las convenciones militares de la Hélade dejan de garantizar la protección de sus habitantes ante una invasión, obligando a Hipólita a afrontar una amenaza que cuestiona los fundamentos de su formación y su posición política.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Relatos de la Sección Oculta, donde figura Andrés Zelada entre varios autores. Se diferencia en que este es novela fantástica de autor único y aquel reúne relatos con autoría compartida.",
+      "texto": "El oso y la serpiente presenta territorios amenazados por la aparición de un antiguo peligro. Las furias guíen tu firme brazo también parte de una amenaza exterior, aunque desarrolla su conflicto alrededor de la ruptura de las normas militares y de las consecuencias de combatir contra un enemigo que las ignora.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412890709"
+        "isbn-9788498891638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41335fdfac58f692",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6a77e90205b93ddf",
+  "origen": "chatgpt-web"
 }

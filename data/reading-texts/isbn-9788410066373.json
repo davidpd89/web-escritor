@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a investigadores, estudiantes de archivística y lectores interesados en el patrimonio documental eclesiástico. Su especialización técnica lo aleja de las introducciones generales a la historia de las órdenes militares.",
+      "texto": "Archiveros e historiadores de Extremadura encontrarán aquí un cuadro y un inventario del fondo alcantarino. Agustín Vivas Moreno, Guadalupe Pérez Ortiz y Sonia López Ortiz recorren de lo general a lo específico los Archivos Eclesiásticos de Mérida-Badajoz, con un apéndice documental y guía de consulta.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Aula Magna Proyecto Clave Mcgraw Hill publica este volumen de 220 páginas en abril de 2025, con tapa blanda y formato Kindle. Incluye capítulos sobre el marco institucional en Extremadura, el cuadro de clasificación y un apéndice con piezas destacadas del fondo.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la organización archivística de los documentos pertenecientes a la Orden de Alcántara. El estudio se centra en su clasificación y descripción dentro de los Archivos Eclesiásticos de Mérida-Badajoz, desde una perspectiva documental e histórica.",
+      "texto": "La documentación eclesiástica de la Orden de Alcántara se estudia desde técnicas archivísticas, documentales e históricas. El recorrido enlaza la trayectoria de Mérida-Badajoz con la actividad institucional de la orden en territorio pacense.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y anotar sus 220 páginas durante el trabajo de investigación. La edición Kindle facilita llevar el estudio en un dispositivo electrónico sin añadir otro volumen físico a la documentación de trabajo.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte metodología y parte de la autoría con El Archivo de la Catedral de Badajoz: Clasificación y descripción del fondo capitular (Ciencias y técnicas de la cultura). Ambos estudian fondos eclesiásticos, pero se distinguen por el patrimonio documental analizado: el de una orden militar frente al de un cabildo catedralicio.",
+      "texto": "El Archivo de la Catedral de Badajoz comparte con este trabajo el rigor descriptivo sobre fondos extremeños y la firma de Agustín Vivas Moreno y Guadalupe Pérez Ortiz. Cambia el foco: allí pesa el fondo capitular catedralicio, mientras aquí manda el inventario alcantarino.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410263505"
@@ -42,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e93c4a4babd6a132",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "d1f74b35c87ad0f4",
+  "origen": "gemini-web"
 }

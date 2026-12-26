@@ -4,34 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tom Strong: Libro 02 (de 3), de Alan Moore, Geoff Johns, Peter Hogan, encaja con quien busca cómic y novela gráfica en castellano de 304 páginas. No encaja con quien quiera novela sin ilustración o ensayo, porque la editorial lo incluye en cómic.",
+      "texto": "Segundo de tres tomos para seguidores del cómic de aventuras que disfrutan del guiño pulp. Reúne los números 15 a 25 en 304 páginas bajo el sello de ECC Ediciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Encadena episodios de ciencia ficción retro —criaturas subterráneas, insectos alienígenas, una trampa bidimensional y misiones en la Luna— donde el protagonista responde con fuerza e ingenio. Alan Moore, Geoff Johns y Peter Hogan articulan el volumen en entregas sucesivas.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 304 páginas, resulta adecuado para lectura por capítulos y para conservar en estantería. La edición de ECC Ediciones de 2017 permite apreciar viñeta y rotulación en papel.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Superman: ¿Qué fue del hombre del mañana? (Grandes Novelas Gráficas DC), de Alan Moore, Dave Gibbons, Curt Swan, Rick Veitch, George Perez, del mismo autor Alan Moore, Tom Strong es segundo volumen de trilogía de 304 páginas. Uno es historia autoconclusiva de superhéroe y el otro, entrega intermedia de serie.",
+      "texto": "Comparte el gusto por el mito superheróico reelaborado con Superman: ¿Qué fue del hombre del mañana?, de tono más recogido y elegíaco. Tom Strong apuesta por el serial aventurero y el homenaje a la ficción popular.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410330542"
@@ -40,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "403344c205cbf908",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d4be7ebde0f3da83",
+  "origen": "gemini-web"
 }

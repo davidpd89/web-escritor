@@ -4,32 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un volumen amplio, de 242 páginas. Quien prefiera narrativa o un poemario muy breve encontrará aquí otra propuesta.",
+      "texto": "La exposición del dolor íntimo interesa a lectores de poesía simbólica sobre vulnerabilidad y memoria. Alberte Momán Noval utiliza imágenes de vísceras, sangre y tejidos para representar aquello que permanece oculto. El lenguaje corporal transforma la experiencia del sufrimiento en una reflexión sobre supervivencia, desaparición y construcción del mito.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tripas, de Alberte Momán Noval, solo consta en tapa blanda, sin opción en Kindle entre los formatos disponibles. Con 242 páginas es un poemario impreso de cierto grosor, flexible para llevar y abrir por cualquier página en casa o fuera. Encaja peor para quien lee poesía en el móvil o busca una edición en tapa dura para regalar y conservar.",
+      "modulo": "encaje_documentado",
+      "texto": "Tripas convierte el interior del cuerpo en una imagen de la intimidad que normalmente se protege de las miradas ajenas. La sangre, los tejidos y el frío funcionan como símbolos de exposición y daño. Alberte Momán Noval relaciona esa vulnerabilidad con la necesidad de dejar memoria del sufrimiento, incluso cuando el recuerdo termina transformándose en mito.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Las que duermen sobre la paja porque ambos títulos son de Alberte Momán Noval, así que sirve para seguir con el mismo autor. Se diferencia porque este volumen es Tripas, se presenta como poesía y tiene 242 páginas, una extensión amplia para un poemario. Quien ya conozca al autor por el otro título encontrará aquí otra obra suya, no una continuación señalada en el título.",
+      "texto": "Las que duermen sobre la paja también explora experiencias dolorosas y realidades marginales, pero sitúa su conflicto en el Ferrol de la reconversión naval y la presencia de la heroína. Tripas prescinde de ese marco social concreto y trabaja mediante imágenes corporales y simbólicas. Ambas aproximaciones relacionan el sufrimiento con aquello que permanece oculto o silenciado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781326569884"
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3469751e93b271fd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8883dea78e8c9ac1",
+  "origen": "copilot-web"
 }

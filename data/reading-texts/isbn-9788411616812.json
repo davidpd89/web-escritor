@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y ciencia ficción que siguen Star Wars II Tomo nº 08: El camino de la luz: 8 (Star Wars: Cómics Tomo Marvel). No encaja con quien prefiera una novela en prosa o empezar sin contexto de la serie.",
+      "texto": "Desde los 9 años, El camino de la luz interesa a lectores de cómics de Star Wars que siguen la evolución de Luke Skywalker. Este octavo tomo muestra su preparación para enfrentarse a Darth Vader y la búsqueda de entrenamiento entre los Sith. También desarrolla las consecuencias judiciales de las acciones pasadas de Lando Calrissian.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El camino de la luz está recomendado a partir de los 9 años y contiene enfrentamientos vinculados a los Sith y a Darth Vader. Luke se prepara para combatir a un adversario superior, mientras Lando afronta acusaciones de crímenes contra la Alianza. Sus 240 páginas corresponden a un tomo de aventuras gráficas con conflictos bélicos y judiciales.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un tomo de 240 páginas pensado para conservar y releer. Pesa más que una edición flexible, así que encaja mejor en casa que para llevar a diario.",
+      "modulo": "encaje_documentado",
+      "texto": "Luke Skywalker necesita aprender técnicas de combate antes de su encuentro con Darth Vader y busca ayuda entre quienes conocen el lado oscuro. Esa decisión introduce nuevas amenazas y posibles traiciones. Paralelamente, Lando Calrissian debe responder por actuaciones anteriores ante la Alianza, con Vader implicado también en su situación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. High Republic III: Pruebas de los Jedi (novela) (Star Wars: Novelas), de Charles Soule, comparte autor y universo en el título. Este volumen se diferencia porque es cómic en tapa dura y el título lo identifica como tomo nº 08.",
+      "texto": "El camino de la luz y Star Wars Darth Vader nº 08 comparten el universo de los cómics Marvel y la presencia de Darth Vader. El camino de la luz sigue la preparación de Luke y los problemas judiciales de Lando; Star Wars Darth Vader nº 08 desarrolla una crisis provocada por droides asesinos en la nave insignia de Vader. Cambian los protagonistas y el conflicto central.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411619622"
+        "isbn-9788411613095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2681350dcee2e327",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f7d3746481eb7703",
+  "origen": "copilot-web"
 }

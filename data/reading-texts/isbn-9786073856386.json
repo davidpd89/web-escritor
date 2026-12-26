@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores juveniles atraídos por la fantasía breve hallarán en este libro de Ransom Riggs una colección vinculada al universo de Miss Peregrine. Su estructura en piezas cortas se ajusta a quien prefiere historias cerradas dentro de un mismo ciclo narrativo. Quien espere una novela continua con un único arco argumental notará el formato episódico.",
+      "texto": "De 12 a 17 años, los lectores de cuentos fantásticos inquietantes encontrarán historias vinculadas al universo de Miss Peregrine. Aparecen princesas de lengua bífida, caníbales amables y mujeres relacionadas con fantasmas. Los relatos también aportan información sobre el mundo peculiar y pistas para localizar bucles temporales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Cuentos extraños para niños peculiares está recomendado entre los 12 y los 17 años e incorpora elementos perturbadores del folclore fantástico. Sus historias incluyen caníbales, fantasmas y personajes de apariencia extraordinaria. La atmósfera sobrenatural puede inquietar a quienes son sensibles a las criaturas extrañas y los cuentos oscuros.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción listada para esta edición de Penguin Random House Grupo Editorial. Suma 224 páginas en castellano bajo el ISBN 9786073856386. No constan otras presentaciones en este catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "Los cuentos tradicionales sirven como estructura para revelar aspectos desconocidos del mundo peculiar. Entre sus protagonistas aparecen criaturas fantásticas que transmiten información útil para sus habitantes. Algunas historias contienen indicios sobre bucles temporales, de modo que los relatos amplían el universo de Miss Peregrine mediante episodios independientes.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la forma de narración breve Leyendas de Bécquer: Ilustradas por Teresa Guzmán (Biblioteca Infantil y Juvenil), de María Teresa Guzmán Ruiz, con un registro cercano a la tradición fantástica. Once relatos mitológicos y uno más de propina: 1 (Cuatrovientos +12), de Tony Llacay, Montserrat Viladevall ofrece otro conjunto de piezas cortas orientadas a lectores jóvenes. Se aparta de ambos en que Cuentos extraños para niños peculiares / Tales of the Peculiar (Miss Peregrine's Peculiar Children / El hogar de Miss Peregrine para niños peculiares) pertenece al ciclo de Ransom Riggs.",
+      "texto": "Cuentos extraños para niños peculiares y Cuentos de hadas para adultos reúnen relatos con personajes y situaciones fantásticas. Ransom Riggs presenta criaturas peculiares y pistas sobre bucles temporales. Jean Qui Rit incorpora príncipes, hadas, dioses y animales prodigiosos en historias que se apartan de los cuentos tradicionales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410286641",
-        "isbn-9788408099093"
+        "isbn-9788417430597",
+        "isbn-9788411367561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "927fefc16fdaa8e2",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "017d0851821d3642",
+  "origen": "copilot-web"
 }

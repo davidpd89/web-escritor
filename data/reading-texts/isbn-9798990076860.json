@@ -4,47 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hacer amigos da título y tema al libro infantil de Tracy M Dayment, publicado por Dayment Legacy Books. Sus 33 páginas lo sitúan como una lectura breve para público infantil. La edición en castellano apareció el 13 de febrero de 2025.",
+      "texto": "Familias y docentes que abordan el autismo y las relaciones sociales en la infancia encontrarán en Tracy M Dayment un relato cercano contado por Arianna. Sus 33 páginas en tapa blanda ofrecen un apoyo breve para conversar sobre cómo acercarse a otros.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Dayment Legacy Books publica Haciendo Amigos en tapa blanda, con 33 páginas en castellano. Es el único formato entre los disponibles para el título de Tracy M Dayment. Su fecha editorial es el 13 de febrero de 2025.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Lilly Bug y Amigos: Las Catarinas Rojas Se Vuelven Verdes, de Kevin Manly, también pone la amistad en el título. Haciendo Amigos, de Tracy M Dayment, se limita a ese asunto en 33 páginas, sin catarinas en su título.",
+      "modulo": "edad_y_formato",
+      "texto": "Orientado de 4 a 12 años, su tapa blanda de 20,96 por 20,96 centímetros y 95 gramos pesa poco y cabe en carpetas escolares. Las 33 páginas permiten leerlo de principio a fin en una sola sesión o releerlo con niños más pequeños. La franja amplia hace que los menores de 4 a 12 años necesiten distinto nivel de acompañamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pocket Peaches, 1. Operación Amistad (BOKATA BOOKS - Primeros lectores) comparte el tema de hacer amigos, pero lo lleva a una trama de misterio y repostería. Cinco pequeños dinosaurios (PRIMEROS LECTORES) opta por el juego rítmico sin foco en neurodivergencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798993258591",
-        "isbn-9798994889619"
+        "isbn-9791388490330",
+        "isbn-9788491459774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1afcc843cdab8abf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "49a0da21d24f6d3a",
+  "origen": "gemini-web"
 }

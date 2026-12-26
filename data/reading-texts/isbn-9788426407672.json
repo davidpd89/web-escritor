@@ -1,45 +1,37 @@
 {
   "id": "isbn-9788426407672",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soy Albalez pone al propio Albalez en el título y en la autoría, en un libro de 160 páginas. Lumen lo incluye en cómic y novela gráfica y en humor. Salió el 2021-04-15 con esa presentación en primera persona del título.",
+      "texto": "Interesa a lectoras millennials antirrománticas que se ríen de madrugar, trabajar y los lunes. Albalez se apoya en Netflix, pizza y amigas, mientras los líos amorosos de ellas chocan con su idea de que el amor romántico no existe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas reúne el tapa blanda de Lumen fechado el 2021-04-15. Kindle es la alternativa a ese impreso de Soy Albalez.",
+      "modulo": "encaje_documentado",
+      "texto": "Albalez imagina un planeta biológico sin madrugar, sin trabajar y sin lunes, frente a vida moderna que no soporta. Las amigas y sus líos de amor provocan daños degenerativos a una antirromántica divertida.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lola Vendetta. Una habitación propia con wifi, de Raquel Riba Rossy, nombra a Lola Vendetta frente al Albalez del título propio. Guerra y paz (La pequeña filosofía de Mafalda), de Quino, se apoya en Mafalda y en su colección La pequeña filosofía de Mafalda.",
+      "texto": "La vida según Mafalda comparte mirada breve e irónica, citada al llamar a Albalez Mafalda del siglo XXI. Cómo domesticar a un humano descubre secretos de gatos amos, frente a millennial, pizza y amigas enamoradizas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426407658",
-        "isbn-9788426433954"
+        "isbn-9788426428851",
+        "isbn-9788426425553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61bb422a0c22f644",
+  "encargo": 2,
+  "fuente_hash": "8ae1e2b42587c224",
   "origen": "meta-web"
 }

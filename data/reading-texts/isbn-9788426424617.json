@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Toni Morrison que quieran un texto breve de 120 páginas en castellano dentro de Narrativa contemporánea. No encaja con quien busque una novela extensa o manual, porque Las dos amigas (un recitativo) (Narrativa) se presenta como recitativo corto.",
+      "texto": "Quienes busquen prosa experimental breve sobre raza y vínculo hallan en 120 páginas el único relato de Toni Morrison. La traducción de Carlos Mayor Ortega acompaña el reencuentro de dos mujeres.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las dos amigas (un recitativo) (Narrativa) de Toni Morrison figura solo en Tapa blanda en formatos disponibles, con edición de Lumen y 120 páginas. Ese formato facilita lectura de una sentada y conservarlo en estantería, sin edición Kindle o audiolibro listada aquí.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos niñas unidas en un centro de acogida reaparecen años después en bandos opuestos de la vida pública, con un puesto destacable el 26 de diciembre de 2026 en Ficción negro y afroamericano. Propone una lectura concentrada en el contraste simbólico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Incorpora un epílogo de Zadie Smith sobre la arquitectura del texto, en el sello Lumen y versión de Carlos Mayor Ortega. Su extensión de 120 páginas la distingue como pieza breve dentro del catálogo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Beloved (Narrativa), de Toni Morrison, Las dos amigas (un recitativo) (Narrativa) mantiene la autoría de Toni Morrison pero en 120 páginas frente a una novela larga. Respecto a Amor: 320 (Contemporánea | Narrativa), de Toni Morrison, comparte sello contemporáneo y autora, con distinta extensión y planteamiento.",
+      "texto": "En el cruce con Amor: 320 por el lazo femenino atravesado por el rencor, reduce la escala a un recitativo de 120 páginas. Cambia frente a Corderito, más cercano a la autoficción humorística de memoria.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788497935333",
-        "isbn-9788426409379"
+        "isbn-9788403526372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b2c6ed971a2da3d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2656f108bc336347",
+  "origen": "gemini-web"
 }

@@ -4,18 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, aficionados al fútbol que consultan marcas, selecciones y copas tienen aquí un anuario visual. Miguel Trujillo Fernández reúne 224 páginas de datos y fotografías. Consulta directa.",
+      "texto": "A partir de 12 años, sirve a aficionados al fútbol que consulten marcas históricas, Eurocopas y torneos de selecciones en formato ilustrado. Miguel Trujillo Fernández reúne 224 páginas en tapa dura para Montena.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "genero_amazon"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ordena datos, fotografías y efemérides de selecciones y estrellas de la temporada 2026 con vocación de almanaque. El enfoque prioriza el golpe de consulta sobre la crónica narrativa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de World Football Records 2027 por el corte de temporada y la actualización de registros. Con World Football Records Libro 2016 comparte el formato de repertorio fotográfico, pero cambia el ciclo histórico.",
+      "texto": "Frente a World Football Records 2027, actúa como corte anual previo con el mismo repertorio estadístico. Se diferencia de World Football Records Libro 2016 por cubrir una década posterior de marcas y torneos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,10 +35,7 @@
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: «la ficha» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c2afda914bf2bb1f",

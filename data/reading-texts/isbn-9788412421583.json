@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nosotros matamos a Stella, de Marlen Haushofer, anuncia en el título una muerte y un nosotros que la asume. Es narrativa contemporánea breve, con 112 páginas en Editorial Contraseña.",
+      "texto": "Quien busca novela corta e implacable tiene 112 páginas de Marlen Haushofer publicadas en 1958. Anna escribe sola, con Richard, Wolfgang y Annette fuera, sobre la llegada de Stella y su muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nosotros matamos a Stella, de Marlen Haushofer, ocupa 112 páginas en la tapa blanda de Editorial Contraseña del 2024-02-14. Es una edición breve en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Culpa por no enfrentar lo que ocurría delante de ella empuja la narración de Anna. La armonía burguesa, hecha de apariencias y silencios, se rompe con Stella hasta el accidente de tráfico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un puñado de vida, también de Marlen Haushofer, comparte autoría, pero su título no nombra a una persona muerta. Andar, de Thomas Bernhard, reduce su título a un infinitivo, frente a la frase completa de Nosotros matamos a Stella.",
+      "texto": "Un puñado de vida también vuelve a una mujer que abandonó a su familia y a una casa cargada de pasado. Nosotros matamos a Stella se encierra en meses de convivencia y en la culpa de Anna.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788412856729",
-        "isbn-9788412856750"
+        "isbn-9788412856729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8670d806ab149744",
+  "encargo": 2,
+  "fuente_hash": "eeb615345a09d143",
   "origen": "meta-web"
 }

@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mala fama / Bad Reputation: 1 (Sin límites) abre con el n.º 1 la presencia de Adriana Criado en Sin límites. Alfaguara lo publica con 456 páginas, fechado el 2023-04-13. El título bilingüe y ese número lo sitúan antes de los volúmenes 2 y 3 citados como afines.",
+      "texto": "Lectoras de 12 a 17 años que empiezan una trilogía romántica tienen el primer volumen de Cliché. Adriana Criado presenta a Spencer Haynes mudándose a casa de su hermanastro Jordan y conociendo a Nate.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "456 páginas en tapa blanda tiene Mala fama / Bad Reputation: 1 (Sin límites) en Alfaguara. Kindle es el otro formato citado, sin audiolibro. Adriana Criado y la fecha 2023-04-13 identifican esta entrega.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Spencer, Jordan y Nate se mueven en un romance para 12 a 17 años, con 456 páginas. Lo delicado está en la atracción prohibida por la regla número 3, la mudanza forzada y el peso de una mala fama.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tres reglas ordenan la convivencia de Spencer: casa de amigos, silencio y nada de enrollarse con ellos. Nate, de ojos azules, pone en peligro la tercera y obliga a decidir si empezar de cero es posible.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pobre diabla (Trilogía Cliché 2) (Sin límites), de Adriana Criado, comparte colección Sin límites con Mala fama. La numeración cambia: Mala fama lleva 1 y Pobre diabla se presenta como Trilogía Cliché 2.",
+      "texto": "Querida enemiga cierra la Trilogía Cliché con Trinity y Jordan fingiendo una relación. Mala fama abre la serie con Spencer llegando a casa de Jordan y rompiendo el equilibrio por Nate.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419507068"
+        "isbn-9788419507181"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "852d81b06ca99435",
+  "encargo": 2,
+  "fuente_hash": "5b75807830102538",
   "origen": "meta-web"
 }

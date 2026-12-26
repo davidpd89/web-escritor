@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología, poesias; precedida de la historia de mis libros, de Rubén Darío, encaja con quien lee poesía y quiere una antología de 162 páginas con un texto previo del autor. Quien busque novela o ensayo encontrará aquí otra forma de lectura.",
+      "texto": "Lectores de Rubén Darío que quieran poesía escogida con contexto del propio autor. La antología de 162 páginas va precedida por la historia de sus libros y reúne obras reconocidas del modernismo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Antología, poesias; precedida de la historia de mis libros, de Rubén Darío, se ofrece en tapa blanda de Legare Street Press. Con 162 páginas en castellano, reúne la historia de sus libros y una selección de poemas que se puede leer por poemas y releer sin seguir un orden fijo. Esta ficha no lista Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Antes de los poemas, Rubén Darío cuenta la historia de sus libros, de modo que la selección se lee como balance de su trayectoria. Las poesías antologadas son obras reconocidas del modernismo, reunidas en un volumen breve de 162 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de grandes autores: En letra grande. Adaptados para personas mayores., de Antonio Machado, Benito Pérez Galdós, Joaquín Dicenta, Gustavo Adolfo Bécquer, Emilia Pardo Bazán, José Alcalá Galiano, Rubén Darío, Juan Valera, comparte autor con Antología, poesias; precedida de la historia de mis libros. La diferencia está en la forma: una antología poética de Rubén Darío frente a cuentos de varios autores en letra grande.",
+      "texto": "20 poemas para ser leídos en el tranvía reúne veinte piezas de Girondo Oliverio en formato de lectura urbana. Antología, poesias de Rubén Darío selecciona modernismo reconocido y añade historia de sus libros.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9798286963409"
+        "isbn-9781021176967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3d51e7bb0204bfc",
+  "encargo": 2,
+  "fuente_hash": "342478be446c13b2",
   "origen": "meta-web"
 }

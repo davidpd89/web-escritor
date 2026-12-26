@@ -4,30 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía o ciencia ficción en un volumen largo de 604 páginas. No encaja con quien prefiera una sola voz autoral, porque firman Alejandro Marín, Borja Alonso, Carlos Calleja, Fran Montero.",
+      "texto": "Para lectores de space opera larga que aceptan 604 páginas y revolución por spam. Alys, holopublicista en Zyra, hackea lentes oculares y queda envuelta en giro radical.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La ceguera de Zyra, de Alejandro Marín, Borja Alonso, Carlos Calleja, Fran Montero, se ofrece en tapa blanda y en Kindle, con 604 páginas. La tapa blanda deja un volumen grueso, más cómodo para leer en casa y conservarlo en la estantería. El Kindle evita cargar ese grosor y permite continuar en el móvil durante trayectos o esperas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Malasangre: 29 (Insólita), de Borja Alonso, comparte uno de los nombres de la portada. La ceguera de Zyra se diferencia por reunir a Alejandro Marín, Borja Alonso, Carlos Calleja, Fran Montero.",
+      "modulo": "encaje_documentado",
+      "texto": "Publicidad implantada en ojos detona rebelión en planeta Zyra bajo reglas físicas inquebrantables. No viajar más rápido que luz ni alterar tiempo enmarca aventura de Alys.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Malasangre pone a aspirante a genio criminal atracando botica con ballesta. La ceguera de Zyra cambia atraco por hackeo de lentes, spam planetario y revolución.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788412682083"
@@ -36,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b39e9cf161b293f",
+  "encargo": 2,
+  "fuente_hash": "e4ee0b8736988472",
   "origen": "meta-web"
 }

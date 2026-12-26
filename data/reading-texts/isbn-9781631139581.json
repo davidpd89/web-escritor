@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para familias y aulas que buscan poesía breve en castellano para infancia como Todo es canción: antología poética. No encaja con quien quiere novela juvenil extensa, porque son 146 páginas de poemas seleccionados.",
+      "texto": "Entre los 5 y los 11 años, los poemas de Alma Flor Ada interesan a niños que aprenden vocabulario mediante juegos literarios. La antología organiza los versos por asuntos escolares, como números, vocales, animales y alimentación. También ofrece recursos a docentes de educación bilingüe y bicultural.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 146 páginas, Todo es canción: antología poética se hojea por poemas y se presta en clase. En Kindle, también disponible, esas 146 páginas se llevan en la tableta y permiten ajustar letra para lectura en voz alta.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los poemas se agrupan por contenidos curriculares para facilitar su incorporación a actividades escolares. El profesorado puede seleccionar versos sobre el cuerpo, los números, la familia o la naturaleza según el vocabulario trabajado. La lectura oral y el juego permiten relacionar expresión poética y aprendizaje lingüístico.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación comprende de 5 a 11 años y el volumen reúne 146 páginas de poesía infantil. Los textos están clasificados por temas, desde vocales y animales hasta campo y ciudad. Esta organización permite utilizar poemas concretos según la edad, el contenido escolar y el nivel de vocabulario.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Pio Peep! Traditional Spanish Nursery Rhymes: Bilingual English-Spanish, de Alma Flor Ada, ambos son antologías infantiles en verso de la misma autora, pero Todo es canción: antología poética es en castellano y Pio Peep! es bilingüe de nanas. Con Un reino perfecto, también de Alma Flor Ada, comparte autora y sello, aunque uno es antología poética y otro relato infantil breve.",
+      "texto": "Pio Peep! Traditional Spanish Nursery Rhymes comparte con Todo es canción el uso de poesía infantil vinculada al aprendizaje bilingüe. Pio Peep! reúne rimas tradicionales en inglés y español; Alma Flor Ada organiza sus propios poemas por contenidos escolares. La segunda propuesta facilita seleccionar textos según objetivos de vocabulario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780688160197",
-        "isbn-9781543323382"
+        "isbn-9780688160197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9cc8423d6e47378",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9534e72fd45b99a7",
+  "origen": "copilot-web"
 }

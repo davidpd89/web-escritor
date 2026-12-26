@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título identifica El sol y su sombra (La noche y su luna 2) (Sin límites), de Piper CJ, como la entrega 2 de La noche y su luna. La obra combina fantasía y romance dentro de la narrativa juvenil, por lo que su lectura se vincula tanto a los elementos fantásticos como a las relaciones románticas.",
+      "texto": "La segunda entrega de La noche y su luna está destinada a lectores desde los 16 años aficionados a la fantasía romántica. La separación de Nox y Amaris obliga a ambas a buscar nuevas alianzas y desarrollar sus capacidades mágicas para intentar reunirse.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 656 páginas de El sol y su sombra (La noche y su luna 2) (Sin límites) corresponden a un volumen en tapa blanda de Alfaguara. Esta edición en castellano, identificada con el ISBN 9788419688040, se publicó en noviembre de 2023.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 16 años. Entre los contenidos que pueden resultar delicados figuran las heridas físicas, las amenazas contra la supervivencia de las protagonistas y la participación de una organización de asesinos en los conflictos entre reinos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las trayectorias separadas de Nox y Amaris sostienen una historia donde las relaciones afectivas se entrelazan con la estabilidad política de los reinos. Las nuevas alianzas y el desarrollo de sus poderes mágicos condicionan la posibilidad de recuperar la vida que desean compartir.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Duskbound (Trilogía Esprithean 2) (Sin límites), de Parker Lennox y Bree Grenwich, comparte con El sol y su sombra (La noche y su luna 2) (Sin límites) su identificación como segunda entrega y su pertenencia a Sin límites. La diferencia está en las series: Piper CJ continúa La noche y su luna, mientras que Duskbound se presenta como parte de la Trilogía Esprithean.",
+      "texto": "La explosión del Fuegoeterno comparte la necesidad de establecer alianzas entre grupos enfrentados dentro de un mundo fantástico. Allí el conflicto gira alrededor de la unión de distintos pueblos bajo una causa común, mientras que El sol y su sombra vincula la estabilidad política con el reencuentro amoroso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387949198"
+        "isbn-9788410116092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d71d50bcd6a4281",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "472c95609fdb293f",
+  "origen": "chatgpt-web"
 }

@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatrovientos +12 identifica La música del viento: 1 (Cuatrovientos +12) como una lectura juvenil vinculada a esa colección. El título incorpora el número 1, aunque por sí solo no establece el orden de lectura de otros libros. Jordi Jordi Sierra i Fabra firma esta obra de 224 páginas.",
+      "texto": "La música del viento interesa a lectores desde los 12 años que buscan ficción juvenil sobre injusticias sociales. Un periodista encuentra una petición de ayuda escondida en una alfombra procedente de la India. El mensaje de Iqbal, un niño de Madurai, convierte la explotación infantil en una responsabilidad personal para quien lo recibe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planetalector publica La música del viento: 1 (Cuatrovientos +12) en tapa blanda, con 224 páginas en castellano. La edición está fechada el 13 de enero de 2011 y corresponde al ISBN 9788408099086.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 12 años y la historia trata la explotación laboral de menores. El mensaje de socorro de Iqbal transmite una situación de sufrimiento y desamparo. La existencia de niños obligados a trabajar puede resultar especialmente dura para lectores sensibles a la violencia social y a la vulnerabilidad infantil.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una alfombra llegada de la India contiene un mensaje que altera la vida de un periodista. La petición procede de Iqbal, un niño de Madurai sometido a una situación de explotación. El conflicto contrapone la posibilidad de ignorar una injusticia lejana con la obligación moral de responder cuando la víctima tiene nombre y procedencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dumbo. El circo de los sueños: La novela (Disney. Otras propiedades) y La música del viento: 1 (Cuatrovientos +12) comparten su presencia entre las lecturas juveniles del catálogo. La diferencia identificable está en sus referencias: el primero remite a Dumbo y Disney, mientras que el segundo lleva la identificación Cuatrovientos +12 y la firma de Jordi Jordi Sierra i Fabra.",
+      "texto": "La Ciudad de las Bestias comparte con La música del viento la presencia de una aventura vinculada a un territorio alejado del entorno habitual del protagonista. La primera sigue las experiencias de Alexander Cold, mientras que la segunda parte de una petición de auxilio relacionada con el trabajo infantil en la India. El conflicto social ocupa aquí el centro de la narración.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417529369"
+        "isbn-9788466359603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b9d78cda0b158f4",
+  "encargo": 2,
+  "fuente_hash": "1bf62afbff966387",
   "origen": "copilot-web"
 }

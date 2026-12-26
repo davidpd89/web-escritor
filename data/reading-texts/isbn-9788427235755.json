@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nora García propone 111 cosas que podrías hacer en lugar de mirar el móvil para público juvenil. Es no ficción juvenil de ocio y aficiones, organizada alrededor de alternativas al móvil.",
+      "texto": "Interesa a lectores juveniles desde 12 años que quieren planes sin mirar el móvil: Nora García propone 111 ideas. Festival de Eurovisión casero, herbario, urban sketching y lengua de signos caben en 128 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas para 111 cosas que podrías hacer en lugar de mirar el móvil (111 cosas) (No ficción juvenil), de Nora García, dejan un reparto muy breve por propuesta. Molino lo publica en tapa blanda y en Kindle, en castellano, con ISBN 9788427235755 y fecha 2023-03-23. Está en juvenil y ocio y aficiones, y la marca No ficción juvenil lo separa de una novela. En papel es un volumen corto de 128 páginas; en Kindle se consultan las 111 cosas en pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Doce años marcan el arranque juvenil de propuestas de creatividad, self-care y potingues de belleza. Supervivencia al apocalipsis aparece como juego de trucos, junto a herbario, urban sketching y lengua de signos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada idea sustituye pantalla por hacer algo: organizar, montar, practicar, aprender o descubrir trucos. Cultivar creatividad y disfrutar tiempo libre sin cargar batería ordena las 111 propuestas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Este libro lo escribes tú (Libros de entretenimiento), de Carlos García Miranda, también pide participación del lector juvenil. Frente a ese título, Nora García centra la propuesta en dejar de mirar el móvil.",
+      "texto": "¡Hoy cocino yo! Cocina para adolescentes da 111 recetas exprés para pasar del scroll al sabor. Memoria de elefante propone 100 ejercicios para séniors que mantienen la mente activa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408221265"
+        "isbn-9781970904031",
+        "isbn-9791388279805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f13c25e931aa8eeb",
+  "encargo": 2,
+  "fuente_hash": "ecebe0b0bbc2b566",
   "origen": "meta-web"
 }

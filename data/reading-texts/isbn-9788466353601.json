@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ari Folman y Lena Guberman firman Dónde está Anne Frank (Best Seller | Ficción), un cómic juvenil sobre Anne Frank. Sus 168 páginas lo hacen un volumen gráfico breve frente a una novela en prosa.",
+      "texto": "Jóvenes de 12 a 17 años que conocen el Diario seguirán a Kitty, amiga imaginaria de Anne Frank. Ari Folman y Lena Guberman la despiertan en el Museo Anne Frank de Ámsterdam.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "168 páginas en tapa dura forman Dónde está Anne Frank (Best Seller | Ficción), de Ari Folman y Lena Guberman. Penguin Bolsillo, con fecha 2021-09-16, añade Kindle al impreso en castellano de este cómic juvenil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 12 y los 17 años se aborda el destino de la familia Frank y la barbarie nazi. Kitty descubre realidades duras en Ámsterdam actual que conectan con aquel pasado.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un rayo rompe el cristal del diario manuscrito y Kitty cobra vida de su tinta. Sin saber cuántas décadas pasaron, busca a Anne entre presente y pasado por calles de Ámsterdam.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El diario de Anne Frank (novela gráfica) (Best Seller | Ficción), de Anne Frank, comparte protagonista y formato gráfico. Dónde está Anne Frank (Best Seller | Ficción) lleva en cambio las firmas de Ari Folman y Lena Guberman y formula una pregunta en el título.",
+      "texto": "El diario de Anne Frank adapta gráficamente el testimonio original, sin Kitty caminando hoy. El pack une Diario y esta continuación imaginaria, útil para leer primero la voz de Anne.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466358460"
+        "isbn-9788466358460",
+        "isbn-9788466374217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4be01801dc8a5bd6",
+  "encargo": 2,
+  "fuente_hash": "0d2d80fe53095bd0",
   "origen": "meta-web"
 }

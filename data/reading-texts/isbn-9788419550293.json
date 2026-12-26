@@ -3,34 +3,43 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aristas Martínez fechó el 2025-10-20 Los misterios de Hagar: 16 (centellas) en tapa blanda. Fergus Hume suma 160 páginas en castellano. El 16 de centellas y las 160 páginas permiten distinguir este ejemplar dentro de la colección.",
+      "modulo": "para_quien",
+      "texto": "Para lectores de misterio clásico curiosos por primera detective romaní inglesa. Fergus Hume reúne cuatro primeras entregas de Hagar Stanley en Londres del siglo XIX.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Matrimonio forzado del que Hagar escapa, muerte de tío Jacob e intrigas oscuras piden desde 12 años. Londres brutal y sucio, sin sentimentalismo, endurece ambiente de casa de empeños.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hagar pasa de refugiada bajo custodia en Lambeth a gerente de decadente casa de empeños. Clientes excéntricos y reliquias enigmáticas alimentan intrigas desde mostrador, caso tras caso.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Diablo entre nosotros: 17 (Centellas), de Elisabeth Sanxay Holding, comparte Centellas y sigue en numeración al 16 de Fergus Hume. Misterio en Abantos: La séptima puerta del infierno (Los Misterios de Maen), de Enrique R. Casas, sitúa el misterio en Abantos.",
+      "texto": "Cita en Hampstead sitúa desaparición de Elisa en 2010, entre Torrevieja y mafias del Este. Los misterios de Hagar retrocede a Lambeth decimonónico, empeños, reliquias y detective romaní.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419550309",
-        "isbn-9788409949557"
+        "isbn-9791388449321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56a3a23732bd2838",
+  "encargo": 2,
+  "fuente_hash": "958d5644269ae65d",
   "origen": "meta-web"
 }

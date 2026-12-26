@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Bomberos al rescate! (ALBUMES ILUSTRADOS), de R.w. Alley, es una lectura infantil centrada en los bomberos y las intervenciones de rescate. Su título anuncia una situación de emergencia y lo vincula a ALBUMES ILUSTRADOS. Tiene 40 páginas, una extensión breve dentro de la literatura infantil.",
+      "texto": "Niños de 5 a 9 años curiosos por camiones seguirán a los bomberos de Valle Alegre por su ciudad. Escaleras, hachas y mangueras aparecen en rescates y fuegos, incluso con la heladería en peligro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 40 páginas de ¡Bomberos al rescate! (ALBUMES ILUSTRADOS) se presentan en tapa dura. Editorial Juventud publica esta edición en castellano, con fecha del 2025-01-01. El volumen pertenece a ALBUMES ILUSTRADOS y está firmado por R.w. Alley.",
+      "modulo": "edad_y_formato",
+      "texto": "Valle Alegre y sus vehículos sostienen un álbum ilustrado de 40 páginas pensado para mirar detalles. Las páginas interactivas finales amplían lo aprendido sobre equipamiento, camiones y el interior del parque de bomberos.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camiones también acerca la labor de los bomberos, pero con 10 pop ups como reclamo principal. Aquí manda una historia por la ciudad, con información sobre herramientas y parque integrada en las escenas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428573979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ac04a0b0716e91e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "16d0466ab97115e8",
+  "origen": "meta-web"
 }

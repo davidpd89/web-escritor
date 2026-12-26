@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía flamenca reúne a Martinez y Grande en un volumen de poesía centrado en lo flamenco que anuncia su título. Sus 160 páginas lo sitúan como lectura poética breve frente a antologías más extensas.",
+      "texto": "Interesa a lectores atraídos por el cruce entre poesía y flamenco en un volumen de mayor aliento. Martinez y Grande figuran en una edición de 2010 de 160 páginas. Su peso de 200 gramos lo separa del folleto breve.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece un cuerpo lírico denso de 160 páginas, con margen para sostener motivos y variaciones. La coautoría indicada sugiere un diálogo de voces. Conviene a quien busca continuidad temática.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "SAN Sebastian de los Reyes publica Poesía flamenca en tapa blanda, con 160 páginas en castellano. No consta una alternativa en Kindle o audiolibro para esta edición.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Composiciones de lugar, de Andrés Catalán, Poesía flamenca acota su asunto a lo flamenco desde el título. Ambos comparten el terreno poético, pero el de Martinez y Grande suma esa referencia concreta que el otro no anuncia.",
+      "texto": "Frente a Composiciones de lugar, de 56 páginas, o Gnomon, de 96, este volumen duplica o supera su extensión. La señal se queda en 84 páginas. Aquí el espacio permite un desarrollo más sostenido.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495710574"
+        "isbn-9788495710574",
+        "isbn-9788495710437",
+        "isbn-9788495710659"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2367b8f1a0cefb78",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ce75f15937e568b8",
+  "origen": "gemini-web"
 }

@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien lee ensayo sobre poesía y quiere un texto breve de Ben Lerner, de 96 páginas. El odio a la poesía: 90 (Héroes Modernos) se sitúa entre ensayo y poesía, pero no funciona como poemario para leer versos sueltos. Quien busque una novela del autor o una antología de poemas encontrará una reflexión corta y concentrada.",
+      "texto": "Poetas y lectores de poesía que se pregunten por su desprestigio encontrarán a Ben Lerner en 96 páginas. Parte de Marianne Moore y su frase sobre que también le desagrada.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda de Ediciones Alpha Decay, con 96 páginas. Su brevedad lo hace cómodo para llevar encima, leer en una tarde y releer pasajes concretos con marcas en el margen. No consta formato digital, así que la lectura en pantalla no es una alternativa en esta edición.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Prestigio milenario y rechazo público conviven en la poesía, incluso entre poetas. Lerner recorre desde Platón y su República hasta la expresión individual para buscar función actual al género.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Las luces, de Ben Lerner, descrito con versos y prosas. El odio a la poesía: 90 (Héroes Modernos) se sitúa en el ensayo, así que la lectura es argumentativa frente a una escritura más mezclada.",
+      "texto": "Las luces es poesía de Ben Lerner con versos, prosas y mensajes de voz, no ensayo sobre el género. El instituto Topeka es novela en Kansas, frente a Marianne Moore, Platón y el odio a la poesía.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433951151"
+        "isbn-9788433951151",
+        "isbn-9788439738282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07dbbea8ff0d4218",
+  "encargo": 2,
+  "fuente_hash": "3d0942dd1f5da8e9",
   "origen": "meta-web"
 }

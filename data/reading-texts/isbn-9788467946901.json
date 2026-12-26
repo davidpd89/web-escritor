@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Hugo Pratt y busca aventuras en formato cómic y novela gráfica con componente de viajes. No encaja con quien espera una novela larga en prosa, porque son 156 páginas en tapa dura.",
+      "texto": "Aficionados al cómic de aventuras con atmósfera histórica hallarán una pieza central de CORTO MALTES. Hugo Pratt envía al marino hacia Kafiristán y Samarcanda para rescatar a Rasputín.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 156 páginas de Corto Maltes. La Casa dorada De Samarcanda. Ed Color: 8 de Hugo Pratt. Ese soporte sostiene bien la edición en color de Norma Editorial y la relectura.",
+      "modulo": "encaje_documentado",
+      "texto": "En 156 páginas (tapa dura, tapa blanda o Kindle), enlaza búsqueda de tesoro, intriga política y encuentros con su doble. La peripecia avanza entre alianzas ambiguas y enclaves remotos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Corto Maltés: Bajo El Signo de capricornio (Color): Edición en color, de Hugo Pratt, comparte autoría de Hugo Pratt y cambia de arco dentro de la serie. Con Pack - grandes maestros del cómic, de Hugo Pratt, Milo Manara, coincide en la presencia de Hugo Pratt y se diferencia porque reúne a dos autores.",
+      "texto": "Con 6. Corto Maltés en Siberia comparte la geografía extrema y el tono crepuscular, pero aquí el viaje se centra en el rescate de Rasputín. Frente a Corto Maltés. Las Etiópicas. Color, cambia el escenario colonial africano por Kafiristán y Samarcanda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467938098",
-        "isbn-9791388441301"
+        "isbn-9788467944372",
+        "isbn-9788467943221",
+        "isbn-9788467938098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b780da753a22e874",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "afcba42e49021a53",
+  "origen": "gemini-web"
 }

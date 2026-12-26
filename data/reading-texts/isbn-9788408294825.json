@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para niños interesados en el cuerpo humano dentro de la serie Aprende con Mon, de Paul Mason. Quien busque un cuento o un libro largo encontrará 32 páginas de ciencia infantil.",
+      "texto": "Desde los 6 años, los niños que preguntan cómo funciona su cuerpo pueden aprenderlo con Mon durante una competición deportiva. El cuento explica por qué se acelera el corazón al correr, cómo percibimos sonidos y qué función tiene el cerebro. Las preguntas permiten relacionar esas explicaciones con experiencias físicas habituales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se publica solo en tapa blanda con Planeta Junior, con 32 páginas sobre el cuerpo humano. Su formato breve facilita hojearlo en casa, volver a una página cuando surge una pregunta y llevarlo en la mochila sin el peso de un álbum grande. La tapa blanda se marca antes que una dura si se usa a diario, así que para clase conviene guardarlo plano y no doblar la cubierta.",
+      "modulo": "como_se_utiliza",
+      "texto": "La competición deportiva que presencia Mon permite observar distintas funciones del cuerpo humano. Durante la lectura pueden responderse las preguntas sobre oído, corazón y cerebro. El glosario final sirve para revisar las explicaciones y relacionarlas con acciones como correr o escuchar sonidos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 32 páginas están recomendadas desde los 6 años y presentan conceptos de fisiología mediante una historia con preguntas. El escenario deportivo permite comprender ejemplos como el aumento del pulso al correr. La extensión y el glosario facilitan una primera aproximación al cuerpo humano sin explicaciones técnicas prolongadas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Aprende ciencia con Mon. Hábitats (Aprende con Mon), de Paul Mason, comparte serie y planteamiento científico. La diferencia está en el asunto: el cuerpo humano frente a los hábitats.",
+      "texto": "Aprende ciencia con Mon. Hábitats comparte con El cuerpo humano el aprendizaje de ciencias naturales mediante una historia protagonizada por Mon y preguntas intercaladas. Hábitats estudia los lugares donde viven los animales y cómo encuentran alimento; El cuerpo humano explica la audición, el ritmo cardíaco y las señales cerebrales durante una competición deportiva.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408295723"
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbab4e9789a7ef15",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "774f0ec3b155a454",
+  "origen": "copilot-web"
 }

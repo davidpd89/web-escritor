@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Korsario Beltza - Fresado, de Emilio Salgari, se sitúa en juvenil, aventuras y narrativa juvenil. Desclée de Brouwer lo publica en 112 páginas en castellano, una extensión breve para una aventura juvenil. El título añade Fresado junto a Korsario Beltza.",
+      "texto": "Jóvenes lectores de Emilio Salgari en formato breve tienen aquí Korsario Beltza en 112 páginas. Es una edición en tapa blanda de Desclée de Brouwer, manejable para una primera aproximación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa blanda edita Desclée de Brouwer desde el 2008-04-02. Korsario Beltza - Fresado, de Emilio Salgari, queda en castellano en esa sola encuadernación impresa. No hay Kindle ni audiolibro entre sus formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Aventura clásica de Emilio Salgari en volumen corto es el encaje que sostiene esta edición de 19x12 cm. Sus 112 páginas en tapa blanda lo acercan a una lectura juvenil breve y guiada.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "medidas_y_peso",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sandokán. Los tigres de Mompracem: 1 (Clásicos Libres), de Emilio Salgari, comparte autor con Korsario Beltza - Fresado. El título afín nombra a Sandokán y a los tigres de Mompracem, frente al korsario de este volumen.",
+      "texto": "Sandokán. Los tigres de Mompracem es otro Salgari de piratas y selva, con héroe muy conocido. Korsario Beltza ofrece al mismo autor en una edición breve de 112 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370197803"
@@ -42,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c068042a0012b1c",
+  "encargo": 2,
+  "fuente_hash": "20eb07834ca9f9a8",
   "origen": "meta-web"
 }

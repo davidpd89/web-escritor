@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una fábula corta de Richard Bach, de 144 páginas, incluida por Penguin Bolsillo en narrativa contemporánea. No encaja con quien busca una novela extensa de varios cientos de páginas o un manual sobre ornitología.",
+      "texto": "En clave de fábula breve de 144 páginas, conecta con lectores que buscan relatos simbólicos sobre autonomía y vuelo. Richard Bach cuenta con traducción de CAROL HOWELL y fotografías de Russell Munson.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "autores",
+        "traduccion",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, edición de libro de bolsillo de Penguin Bolsillo con 144 páginas, se subraya y se presta sin peso. En Kindle se lleva entero en el móvil y permite volver rápido al capítulo final inédito que cita el título y a las fotografías de Russell Munson.",
+      "modulo": "encaje_documentado",
+      "texto": "El choque entre el instinto de supervivencia de la bandada y la vocación de perfeccionar el vuelo sostiene la parábola. El cierre añadido reorienta el alcance del trayecto.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Este bolsillo de 12,6 por 19 centímetros incorpora un capítulo final inédito y las fotografías de Russell Munson. Registra el nº 6 en Ficción metafísica y visionaria el 26 de diciembre de 2026.",
+      "evidencias": [
+        "edicion",
+        "medidas_y_peso",
         "titulo",
-        "editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Biplano (Best Seller | No Ficción), de Richard Bach, que comparte autor y querencia por volar, Juan Salvador Gaviota: La fábula más inspirada de nuestro tiempo. Con capítulo final inédito y fotografías de Russell Munson. (Best Seller | Ficción) se mueve en la ficción alegórica. Con Uno (Best Seller | No Ficción), también de Richard Bach, coincide en la voz del mismo autor, pero este es ficción y no no ficción.",
+      "texto": "El Principito comparte la dimensión alegórica apta para distintas edades, pero se apoya en acuarelas y otro registro de fábula. Viajes con Puff conserva la voz de Richard Bach, aunque en crónica real de vuelo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498726220",
-        "isbn-9788498725636"
+        "isbn-9788490709054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d36b76f55251133d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "27819c5aef54af8c",
+  "origen": "gemini-web"
 }

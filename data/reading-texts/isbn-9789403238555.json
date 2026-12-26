@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro sonoro infantil sobre la naturaleza, de BALLON, con solo 10 páginas para manipular y escuchar. Encaja con los primeros lectores que aún necesitan apoyo sonoro y sesiones muy cortas. No sirve para quien busque un texto largo para leer en silencio o una historia desarrollada.",
+      "texto": "Pequeños curiosos por paisajes y fauna hallarán en BALLON un volumen de 10 páginas en tapa dura y 250 gramos. Traducido por Aurora Burgués, mide 26 por 2 por 16 centímetros para manipularlo con comodidad.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "traduccion",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se recorre levantando solapas vinculadas a hábitats como el océano, el bosque o la jungla para disparar sonidos. Encaja como juego compartido antes de dormir o en ratos tranquilos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Ballon, resistente para que niños pequeños manipulen sus 10 páginas sin doblarlas con facilidad. El componente sonoro que anuncia el título forma parte del ejemplar físico. No consta una edición para móvil que sustituya esa escucha integrada.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Descubro y escucho - los transportes (Descubro y escucho - libro sonoro), de BALLON, por compartir serie y formato sonoro. Este volumen se diferencia porque el tema es la naturaleza, según su título.",
+      "texto": "Descubro y escucho - los transportes (Descubro y escucho - libro sonoro) mantiene el mismo sistema de solapas y audio, pero cambia el paisaje por motores y calles. Mi primer bloc de juegos-los animales pasa del estímulo sonoro a rompecabezas y conteo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789403238562"
+        "isbn-9789403238562",
+        "isbn-9789403237619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4007ca963730d9b3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "afb307a0d6b25c94",
+  "origen": "gemini-web"
 }

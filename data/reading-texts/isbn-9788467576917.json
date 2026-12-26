@@ -4,16 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que empiezan con cuentos de 80 páginas tienen un paquete sospechoso en el buzón de una granja. El cartero lo deja muy temprano y el temor a una bomba arma el lío, antes de aparecer un bebé pájaro y un padre perro. Carmen Posadas lo orienta al cariño de una familia única en su especie.",
+      "texto": "Primeros lectores de 6 a 7 años que dan el salto a capítulos cortos encuentran aquí una historia cálida de Carmen Posadas. Ilustrado por Miguel Tanco y Antonio Tello Gil, pertenece a El Barco de Vapor Blanca.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores",
+        "otros_papeles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ochenta páginas y 172 g en tapa blanda dan un tomo ligero para la franja de 6 a 7 años. Editado por Ediciones SM en 13,8 × 0,7 × 21 cm con ilustraciones de Miguel Tanco y Antonio Tello Gil, admite lectura compartida en voz alta o en solitario.",
+      "evidencias": [
         "numero_paginas",
-        "autores"
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hoy caviar, mañana sardinas se anuncia para disfrutar en todos los sentidos, lectura adulta frente a este bebé pájaro con padre perro. Las Mitford sigue a seis hermanas, lejos de la granja infantil.",
+      "texto": "Frente a Las Mitford, cambia las intrigas de adultos por un enredo doméstico pensado para iniciarse. Con Hoy caviar, mañana sardinas comparte el humor de familia, sin el aire de crónica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "63d833d3b074d101",
-  "origen": "meta-web"
+  "fuente_hash": "f289963f04d4b354",
+  "origen": "gemini-web"
 }

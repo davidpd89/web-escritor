@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de cuentos clásicos y relatos de fantasía. Quien busque una sola historia larga encontrará una recopilación vinculada a las mil y una noches.",
+      "texto": "Niños de 5 a 12 años que escuchan cuentos largos seguirán a Sherezade contando noche tras noche para salvar su vida. Martina Forti reúne a Aladino, Alí Babá y Simbad el Marino en 160 páginas ilustradas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Gribaudo Kids es en tapa dura, con 160 páginas de cuentos. La cubierta rígida aguanta mejor la lectura repetida, el préstamo y el manejo por lectores pequeños que una tapa blanda. Al no constar en digital, la lectura compartida será con el libro abierto entre las manos.",
+      "modulo": "edad_y_formato",
+      "texto": "Sherezade y el sultán sostienen una franja amplia, de 5 a 12 años, en tapa dura de 160 páginas. Silvia Forzani ilustra hadas, genios y alfombras voladoras para pausar entre Aladino y Simbad.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Heroínas de la historia (Mitos y leyendas), de Lorenza Cingoli y Martina Forti. Ambos miran a relatos tradicionales, pero este se centra en las mil y una noches.",
+      "texto": "Las aventuras de Marco Polo también viaja a Oriente, hasta el imperio de Kublai Kan en el siglo XIII. Cuentos de las mil y una noches encadena relatos de Sherezade con Aladino y Alí Babá.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412763188"
+        "isbn-9788412978254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "696df17c0ff28a39",
+  "encargo": 2,
+  "fuente_hash": "c80560f738bd7bca",
   "origen": "meta-web"
 }

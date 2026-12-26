@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juveniles desde 12 años abren primer Enola Holmes viajando a Londres tras madre desaparecida. Secuestro de joven marqués y hermanos que quieren internado obligan a descifrar enigmas maternos.",
+      "texto": "Primero de seis, Enola Holmes viaja a Londres para lectores de 10 a 14 años que siguen misterios. Hermana pequeña de Sherlock Holmes, busca a su madre desaparecida y enigmas dejados por ella.",
       "evidencias": [
-        "genero_amazon",
         "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 10 a 14 años encajan 224 páginas en tapa dura y Kindle para una primera aventura completa. El secuestro de un joven marqués y los hermanos que quieren llevarla a un internado ocupan ese recorrido por Londres.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Secretos entre huesos presenta a Flavia de Luce, once años y pasión por química. Enola Holmes 1 huye de internado en Londres entre marqués secuestrado y enigmas de madre.",
+      "texto": "Las aventuras de Enola Holmes 3 - El caso de los extraños ramos de flores continúa con otro misterio de la hermana de Sherlock. Secretos entre huesos presenta a Flavia de Luce, de once años y aficionada a la química.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788427258259",
         "isbn-9791387752194"
       ]
     }
@@ -27,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a172604a2a6bdbec",
+  "fuente_hash": "b4d947a03411b90d",
   "origen": "meta-web"
 }

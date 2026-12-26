@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años, quienes buscan el relato fundacional de Antoine de Saint-Exupéry hallan aquí la historia del aviador varado en el desierto. El encuentro con el principito articula una reflexión sobria sobre vínculos y responsabilidad.",
+      "texto": "Desde los 7 años, El Principito permite acercarse a cuestiones de amistad, amor y responsabilidad mediante una fábula. Antoine de Saint-Exupéry parte del encuentro entre un aviador aislado en el Sahara y un niño que le pide dibujar un cordero. La historia utiliza situaciones sencillas para plantear preguntas sobre los vínculos humanos y el sentido de la existencia.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Orientado desde 7 años, Salamandra lo ofrece en tapa dura de 96 páginas y 130 g con 11,3 × 0,61 × 17,93 cm el 18 de enero de 2008, disponible en rústica, Kindle y audiolibro. Figura en el puesto nº 1 en Relatos breves sobre ciencia ficción el 26 de diciembre de 2026.",
+      "texto": "La lectura se recomienda desde los 7 años y ocupa 96 páginas, una extensión que permite compartirla por capítulos o leerla de forma autónoma. El encuentro en el desierto del Sahara sirve de entrada a una historia que combina diálogo, imaginación y preguntas filosóficas. Esta presentación conserva las acuarelas originales de Antoine de Saint-Exupéry.",
       "evidencias": [
         "edad_recomendada",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "medidas_y_peso",
-        "fecha_publicacion",
-        "mas_vendidos_amazon"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Principito (edición de lujo con cantos pintados) adopta un tamaño de bolsillo manejable con las acuarelas originales. Con El Principito (Pop-up Edition) prescinde de desplegables para conservar la lectura corrida.",
+      "texto": "El Principito en edición de lujo conserva las acuarelas del autor, pero añade cantos pintados, detalles dorados y un formato mayor. La edición Pop-up también mantiene el texto completo e incorpora ilustraciones desplegables. Esta versión de Salamandra presenta la obra con las acuarelas originales, en un volumen de 96 páginas orientado a la lectura del relato.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788418797453",
@@ -41,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "743f5600af0f3aa4",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

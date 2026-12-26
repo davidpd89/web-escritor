@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde la adolescencia temprana hasta adultos, para lectores de cuentos filosóficos con humor. Una veintena de clásicos va de Kipling a Tolstoi, pasando por Pirandello, Galdós y Jack London.",
+      "texto": "Quienes leen narrativa breve buscando dilemas éticos hallan en 250 páginas una veintena de clásicos con hilo filosófico. Abre el texto de Miguel de Unamuno que da nombre al tomo junto a firmas como Rubén Darío, Galdós o Stevenson.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mecanópolis, de Unamuno, abre una reflexión sobre automatización y deshumanización que hoy suena a inteligencia artificial. Dilemas éticos, dignidad y misterio de la vida unen filosofía y literatura.",
+      "texto": "La fricción entre automatización y dignidad humana atraviesa piezas escritas hace un siglo con eco en la actualidad. Alterna ironía, desconcierto y fábula moral sin exigir continuidad argumental.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de los dieciocho reúne cuentos de Chéjov, Baroja, Cortázar y Allende con protagonistas niños o adolescentes. Mecanópolis ordena su antología por preguntas filosóficas, de Unamuno a Oscar Wilde.",
+      "texto": "Comparte el formato antológico con Antes de los dieciocho. Antología de cuentos, pero cambia el foco en la infancia y adolescencia por el cruce entre literatura y filosofía. Con Madera de cedro se distancia por reunir clásicos de varias épocas en lugar de un certamen reciente.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788418657733",
         "isbn-9788408309819"
       ]
     }
@@ -32,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "309d23efe573f686",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

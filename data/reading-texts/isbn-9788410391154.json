@@ -1,48 +1,37 @@
 {
   "id": "isbn-9788410391154",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A siete años de ti, de Ashley Poston, marca siete años de distancia en el título y suma 320 páginas. Titania lo clasifica en romance, con publicación el 2025-06-03 en castellano. Es una novela de extensión media dentro de ese estante.",
+      "texto": "Una opción para aficionados al romance contemporáneo que disfruten de premisas sobrenaturales vinculadas al duelo. La relación sentimental depende de un apartamento capaz de conectar dos momentos separados por siete años, mientras la protagonista intenta recuperar la confianza después de una pérdida familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Titania ofrece A siete años de ti en tapa blanda de 320 páginas y también en Kindle. La fecha recogida es 2025-06-03, en castellano. No figura audiolibro entre los formatos disponibles de Ashley Poston.",
+      "modulo": "encaje_documentado",
+      "texto": "La dificultad amorosa nace de una incompatibilidad temporal: los protagonistas coinciden físicamente, pero pertenecen a momentos distintos. El componente mágico se integra en una historia de reconstrucción emocional donde volver a establecer vínculos afectivos supone asumir el riesgo de sufrir otra pérdida.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jardín de algún día, también de Ashley Poston, cambia los siete años por un jardín de algún día. Un amor de novela, de Ashley Poston, nombra el amor y la novela en el título frente a la distancia temporal de A siete años de ti.",
+      "texto": "Un amor de novela vincula el interés romántico con la fascinación de su protagonista por las historias de final feliz. A siete años de ti desarrolla el componente extraordinario mediante un apartamento que conecta épocas diferentes y concede especial importancia al duelo y al miedo a enamorarse.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410391598",
         "isbn-9788410391208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28379d2837bfa7d9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "47a391dafb825772",
+  "origen": "chatgpt-web"
 }

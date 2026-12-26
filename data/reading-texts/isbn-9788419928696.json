@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con adultos que leen con ellos un cuento breve de 32 páginas. Quien busque una novela larga para adultos no encontrará esa extensión en Nery Santos Gómez y Pedro Gabriel Gómez.",
+      "texto": "De 6 a 12 años, familias que buscan fábulas breves con guiño filosófico hallan en Nery Santos Gómez y Pedro Gabriel Gómez 32 páginas en tapa blanda. Grupo Editorial Sial Pigmalión reúne el viaje de Horacio en un ejemplar bilingüe de 113 g.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Salto de Horacio: Horacio's Leap solo consta en tapa blanda de Grupo Editorial Sial Pigmalión. Con 32 páginas, el papel facilita compartirlo entre adulto y niño, señalar dibujos o palabras y guardarlo en una carpeta o mochila pequeña.",
+      "modulo": "edad_y_formato",
+      "texto": "Entre 6 y 12 años encaja como fábula breve de 32 páginas para conversar sobre el miedo, la curiosidad y el salto de Horacio hacia la luz. Su edición bilingüe pesa 113 g y mide 17,78 × 0,2 × 25,4 cm en tapa blanda, fácil de manejar en casa o en aula. Grupo Editorial Sial Pigmalión concentra el relato en una sola sesión.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La vaca que quería ser un pez, de Nery Santos Gómez y Pedro Gabriel Gómez Santos, porque comparten autoría y un animal en el título. La diferencia es el protagonista que anuncia cada título: Horacio frente a la vaca.",
+      "texto": "Frente a La vaca que quería ser un pez, que trabaja la autoestima desde el prado, aquí el impulso nace de abandonar la oscuridad acuática. Con Almazuela comparte la firma de Nery Santos Gómez, pero sustituye la miscelánea por una fábula infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419928535"
+        "isbn-9788419928535",
+        "isbn-9788418888182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "634a6d19b69afea9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a04588982b61b4fc",
+  "origen": "gemini-web"
 }

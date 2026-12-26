@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en infantil un título corto para debatir sobre alimentación. ¿Debemos comer carne? (Yo Opino), de Andrés Pi Andreu, tiene 22 páginas y está incluido en infantil y juvenil; no encaja si se busca una historia narrativa con personajes continuos.",
+      "texto": "Niños de 7 a 11 años que pregunten por carne oirán a niño omnívoro y niña vegetariana argumentar. Andrés Pi Andreu plantea miles de años comiendo carne frente a problemas de salud y medio ambiente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 22 páginas en la edición de Vista Higher Learning. Al ser tapa blanda, pesa poco y se abre plano para leer en mesa, sin versión en Kindle ni en tapa dura en este catálogo.",
+      "modulo": "edad_y_formato",
+      "texto": "Veintidós páginas bilingües para 7 a 11 años sirven para debatir en clase con razones. Salud, medio ambiente y costumbre de miles de años se exponen sin resolver por el lector.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección Yo Opino con ¿Jugar en línea o al aire libre? (Yo Opino) y con ¿La playa o la piscina? (Yo Opino), ambos de Andrés Pi Andreu, y se distingue por llevar el debate a la alimentación.",
+      "texto": "¿Jugar en línea o al aire libre? compara videojuegos y beneficios de parque con dos opiniones. ¿La playa o la piscina? se queda en olas y arena o agua limpia, sin salud ni medio ambiente.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781543333510",
@@ -38,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31734ea2c9fe66a7",
+  "encargo": 2,
+  "fuente_hash": "de1dcee8e4c29d86",
   "origen": "meta-web"
 }

@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segunda parte de Strange, 800 páginas, atraerá a lectores juveniles de experimentos crueles y atracción. MANTIS persigue a trece niños del proyecto STRANGE y quiere recuperar al número uno.",
+      "texto": "La segunda entrega de Strange interesa a lectores desde los 16 años que ya conocen el proyecto STRANGE y sus protagonistas. Alex Mírez continúa la persecución de los jóvenes sometidos a experimentos por MANTIS. La novela desarrolla los misterios anteriores mientras mantiene las relaciones sentimentales y los conflictos entre los personajes.",
       "evidencias": [
         "saga_amazon",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, esta continuación presenta persecuciones, experimentación cruel con menores y situaciones de cautiverio. Los trece niños del proyecto STRANGE siguen amenazados por MANTIS, mientras otros personajes viven como refugiados en un lugar opresivo. Sus 800 páginas desarrollan un conflicto prolongado de suspense y violencia institucional.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ax, Vyd y chica número dos reúnen hermanos para luchar y liberarse de MANTIS. Mack y Nolan viven refugiados en lugar parecido a cárcel, ligado a Godric Cavalier, padre difunto.",
+      "texto": "MANTIS intenta recuperar al número uno y obliga a Ax, Vyd y sus aliados a reunir a los supervivientes del proyecto STRANGE. Paralelamente, Mack y Nolan investigan un refugio relacionado con Godric Cavalier. La narración combina persecución, secretos familiares y dudas sobre la realidad de los acontecimientos, con varios conflictos que avanzan simultáneamente.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mentiras y secretos cambia experimentos por Jude, fiestas y hermanos Cash en universidad elitista. Peligros y verdades desvela secretos en Tangus, sin MANTIS ni trece niños STRANGE.",
+      "texto": "Peligros y verdades comparte con Strange. Libro 2 la combinación de secretos, atracción y personajes sometidos a relaciones de poder. En Tangus, el misterio gira alrededor de los hermanos Cash; en Strange, la amenaza procede de MANTIS y sus experimentos con menores. El segundo incorpora una persecución organizada y elementos de ciencia ficción.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788413145211",
         "isbn-9788413145228"
       ]
     }
@@ -35,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "175875bfd2332bcc",
-  "origen": "meta-web"
+  "fuente_hash": "b604100835bddb35",
+  "origen": "copilot-web"
 }

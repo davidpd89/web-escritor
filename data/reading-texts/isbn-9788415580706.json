@@ -4,16 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños que empiezan serie detectivesca ilustrada de 96 páginas. Primer caso: Pepa y Maxi abren agencia en casita de Pulgas e investigan castillo Vamp.",
+      "texto": "Recomendado para niños de 6 a 8 años que empiezan una colección: el primer volumen abre la agencia de Pepa y Maxi en la casita de Pulgas con el enigma del castillo de la familia Vamp. Son 96 páginas editadas por Montena.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 6 a 8 años recomendados casan con un tomo de 140 gramos, letra grande e ilustraciones en tapa blanda, Kindle y audiolibro. El 26 de diciembre de 2026 figura como nº 3 en Libros de suspense para niños.",
+      "evidencias": [
+        "edad_recomendada",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los BuscaPistas 3 - El caso del robo de la Mona Louisa ya parte de agencia en marcha y pluma en museo. Los BuscaPistas 4 - El caso del cementerio embrujado oye chillidos; castillo encantado presenta librero y secretos.",
+      "texto": "Los BuscaPistas 4 - El caso del cementerio embrujado mantiene el formato breve y la complicidad de los protagonistas, pero desplaza el foco a unos gritos nocturnos. Los BuscaPistas 3 - El caso del robo de la Mona Louisa propone un robo en museo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fb497926696e9e05",
-  "origen": "meta-web"
+  "fuente_hash": "846bbaa67e3dc900",
+  "origen": "gemini-web"
 }

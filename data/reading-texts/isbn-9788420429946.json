@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angel Lertxundi Esnal publica en Alfaguara, dentro de Hispanica, una novela de 256 páginas clasificada también como novela juvenil. Quien busca narrativa juvenil en esa colección de Alfaguara tiene aquí autor, extensión y colección delimitados en la ficha.",
+      "texto": "Interesa a seguidores de Angel Lertxundi Esnal y a bibliotecas que busquen 256 páginas en tapa dura de Alfaguara. El ejemplar de 279 g y 13,2 × 21,5 cm ofrece un formato estable para lectura reposada. Encaja si se valora la presencia física de colección por encima de la portabilidad.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
         "editorial",
-        "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Se inscribe en el catálogo Hispanica de Alfaguara como novela de extensión media, con referencia editorial de 249 páginas en rústica. Propone un avance sostenido por el ritmo de la frase más que por giros de intriga.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Limbo (Hispánica) y Nocilla Experience (Hispánica) comparten la colección Hispánica indicada en sus fichas, mientras este volumen de Angel Lertxundi Esnal figura en Hispanica. Las dos comparaciones son de Agustín Fernández Mallo, así que el parecido es de colección y el cambio principal es de autor.",
+      "texto": "Don Juan Tenorio despliega un drama romántico en verso sobre el más allá, mientras esta novela se inscribe en la ficción contemporánea en tapa dura. Contigo bajo la lluvia, 5 sigue un vínculo juvenil de manga, frente a una pieza narrativa de catálogo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420415918",
-        "isbn-9788420473581"
+        "isbn-9788467799088",
+        "isbn-9791043304194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a18b453441883bf8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6fd577b19f3d33fd",
+  "origen": "gemini-web"
 }

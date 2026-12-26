@@ -4,20 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien quiere leer a don Quijote sin tropezar con la lengua antigua encuentra aquí capítulos seleccionados en castellano actual. Andrés Trapiello suma introducción y actividades, con un planteamiento pensado para estudiar cómo se reescribe un clásico.",
+      "texto": "Como antología comentada de 384 páginas, sirve a quienes quieren acercarse a la versión de Andrés Trapiello con apoyo didáctico. Facilita el paso del castellano clásico a una lectura guiada por capítulos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Su premisa no es la inmersión continua en la novela, sino examinar cómo se reescribe un clásico. Las actividades y el prólogo ponen en primer plano el oficio de actualizar la lengua.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha, en la versión íntegra de Andrés Trapiello, ofrece el texto completo puesto en castellano actual. Aquí, en cambio, hay una selección de capítulos con introducción y actividades, más orientada al estudio que a la lectura seguida.",
+      "texto": "Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello ofrece el texto completo sin aparato escolar, en un tomo de gran extensión. Luciérnagas abandona la reescritura cervantina por la ficción posbélica.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788423344048",
         "isbn-9788423349647"
       ]
     }
@@ -25,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9a246eca108185a4",
-  "origen": "meta-web"
+  "fuente_hash": "1ed8bd07e38b98d2",
+  "origen": "gemini-web"
 }

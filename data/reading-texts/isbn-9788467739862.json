@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los buscadores de tesoros apunta a público infantil interesado en Aventuras. Olga M. Yuste lo firma en una edición de Susaeta Ediciones de 72 páginas.",
+      "texto": "Desde los 10 años, Los buscadores de tesoros acerca a lectores infantiles a la narrativa de aventuras vinculada a Edith Nesbit. La presentación destaca el humor y la combinación de situaciones cotidianas con elementos imaginativos característicos de sus libros. Esta versión de Olga M. Yuste permite conocer su literatura en un volumen breve.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
+        "titulo",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 10 años y el libro tiene 72 páginas. La edición incorpora ilustraciones de Carlos Fernandez y se presenta en tapa dura. Su extensión permite abordar una obra de aventuras infantil en varias sesiones sin la longitud de una novela extensa.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "otros_papeles",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible para Los buscadores de tesoros. Esa edición de Susaeta Ediciones suma 72 páginas y salió el 21 de enero de 2015.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Colmillo Blanco (Nuevos clásicos juveniles) comparte autora, Olga M. Yuste, con Los buscadores de tesoros. Uno se presenta desde los tesoros del título y el otro desde Colmillo Blanco, dentro de Nuevos clásicos juveniles.",
+      "texto": "Alicia en el país de las maravillas comparte con Los buscadores de tesoros el interés por las aventuras infantiles alejadas del realismo estricto. La primera desarrolla situaciones fantásticas sin una enseñanza moral explícita. La segunda se relaciona con la tradición narrativa de Edith Nesbit, caracterizada por mezclar humor, experiencias cotidianas e imaginación.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342647"
+        "isbn-9788467739831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52cba289cd36ade5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cf41814b297e6de9",
+  "origen": "copilot-web"
 }

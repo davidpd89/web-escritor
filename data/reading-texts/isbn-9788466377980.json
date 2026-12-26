@@ -4,31 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las notas sobre arte escritas entre 2020 y 2022 constituyen el contenido de Un viaje aventurado. Notas de arte (2020-2022) (Contemporánea | Ensayo). José Francisco Yvars presenta una obra para lectores interesados en la reflexión artística mediante textos vinculados a un periodo concreto.",
+      "texto": "Aficionados a crítica de arte moderno leerán artículos de José Francisco Yvars publicados mayormente en La Vanguardia durante pandemia. Lucio Fontana, Lucian Freud, Alberto Giacometti y Artemisa Gentileschi ordenan viaje panorámico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 216 páginas de Un viaje aventurado. Notas de arte (2020-2022) (Contemporánea | Ensayo) se ofrecen en tapa blanda. El volumen de Penguin Bolsillo corresponde a una edición de bolsillo en castellano, con encuadernación flexible.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tiempo suspendido pandémico se remonta a exposiciones y movimientos precisos, con memoria del crítico como hilo. Diálogo implícito con Giorgio Agamben, Thomas Mann, Elias Canetti y Jean Cocteau amplía obras.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiempos críticos: Escritos sobre artes, literatura y libertad (Contemporánea | Narrativa) comparte con Un viaje aventurado. Notas de arte (2020-2022) (Contemporánea | Ensayo) el formato de escritos dedicados a cuestiones artísticas. George Orwell amplía su temática a la literatura y la libertad, mientras José Francisco Yvars concentra sus notas en el arte durante 2020-2022.",
+      "texto": "Tiempos críticos reúne a George Orwell sobre artes, literatura y política. Un viaje aventurado se queda en artistas modernos, exposiciones y memoria crítica de Yvars.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466363099"
@@ -37,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "989e06199ecd4e04",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3f6b94e435910afd",
+  "origen": "meta-web"
 }

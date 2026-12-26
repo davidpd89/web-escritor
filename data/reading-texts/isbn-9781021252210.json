@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Honorato de Saleta Y Cruxent firma la memoria-biografía del general José Manso Y Solá, Conde De Llobregat, en solo 32 páginas. Quien busca un retrato breve de un militar con título nobiliario tiene aquí ese perfil acotado. La extensión impide una biografía detallada de toda una vida.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "32 páginas bastan para esta memoria en tapa blanda de Legare Street Press. Es un texto muy breve en castellano, sin formato alternativo recogido.",
+      "texto": "Quienes rastrean la carrera castrense española del siglo XIX disponen de una semblanza de 32 páginas sobre el conde de Llobregat. Ofrece tapa dura y tapa blanda, con 59 g y medidas de 15.6 × 0.18 × 23.39 cm. Redacta Honorato de Saleta y Cruxent.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "medidas_y_peso",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El itinerario de mando de José Manso y Solá sirve para asomarse al ejército decimonónico. Funciona como síntesis breve de servicio antes que como estudio exhaustivo. Destaca el perfil institucional del biografiado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biografía De Don Santiago De Masarnau..., de Josep Maria Quadrado, ofrece otra vida individual en formato biográfico. Aquí el retratado es José Manso Y Solá, general y Conde De Llobregat, según Honorato de Saleta Y Cruxent. La comparación sirve para elegir entre dos protagonistas y dos trayectorias distintas.",
+      "texto": "A diferencia de El Caudillo de Morella, volcado en la épica de las Guerras Carlistas, aquí el retrato es más conciso y de trazo inicial. Comparte con Biografía de Don Santiago de Masarnau el formato de semblanza decimonónica, pero cambia el mundo financiero por el militar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9781021294241",
         "isbn-9781021238757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0850bbf74b9ae489",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dceaba9f27ac47dc",
+  "origen": "gemini-web"
 }

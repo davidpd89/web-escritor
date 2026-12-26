@@ -4,33 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que lee fantasía y aventuras en series, ya que el título lo identifica como el n.º I de una bilogía. No encaja con quien busca un libro autoconclusivo o una historia sin componente fantástico.",
+      "texto": "Interesa a lectores juveniles de fantasía romántica con dioses y muertos. Lucía Gárdez y Max Ross abren bilogía seis meses después de cruzar a otro mundo y enfrentarse a gigantes y elfos oscuros.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Robar un alma a la diosa de los muertos deja un precio por pagar y recuerdos cubiertos de escarcha. Frío diario, susurros en cada esquina y pesadillas amenazan a la pareja elegida sobre reinos y secretos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Numak Ediciones, publicada el 2024-04-23, con 404 páginas en castellano. Al ser el título identificado como BILOGÍA DE LA PROFECÍA OLVIDADA I, el ejemplar físico se coloca junto a la continuación y se relee antes de seguir la serie. No consta Kindle, por lo que esas 404 páginas de fantasía juvenil se transportan en papel, con más peso que un lector electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es La Voz de Artemisa: BILOGÍA DE LA PROFECÍA OCULTA I, también de Lucía Gárdez y planteada como inicio de bilogía. Cambia el título de la serie y la coautoría, Maya Ross frente a Max Ross.",
+      "texto": "La Voz de Artemisa presenta a Vyx, al servicio de la Orden Arktoi y renegando de Artemisa y su código. Aquí el conflicto nace de Hela y un alma robada, con bosques sagrados y enemigos inesperados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412639025"
@@ -39,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf2fcc9190ff6e2a",
+  "encargo": 2,
+  "fuente_hash": "35191d4482e480c6",
   "origen": "meta-web"
 }

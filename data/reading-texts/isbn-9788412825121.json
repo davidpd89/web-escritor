@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con misterio y acepta una novela larga, de 500 páginas, para seguir durante bastantes sesiones. La firma de Laura Blanco Villalba y el título Los Averni (VALKIRIA) ayudan a ubicarla frente a otras propuestas fantásticas más breves. No encaja con quien prefiera realismo contemporáneo o una lectura corta para terminar en un fin de semana.",
+      "texto": "Novela de 500 páginas para lectores de terror gótico con intriga de sociedades secretas y trasfondo histórico. Laura Blanco Villalba ocupó el nº 1514 en Fantasía oscura el 26 de diciembre de 2026. Pide atención a un reparto amplio y desplazamientos europeos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Valhalla Ediciones es en tapa blanda, y en una obra de 500 páginas eso aligera el manejo frente a una cubierta rígida. Aun así, por grosor y peso conviene sobre todo para leer en casa o llevarla en mochila con espacio. La cubierta flexible se marca antes, así que para prestarla o transportarla a diario ayuda una funda.",
+      "modulo": "encaje_documentado",
+      "texto": "Investigaciones sobre los crímenes de Maxwell Gilles coinciden con una guerra interna en la logia vampírica de Boston y la creación del Collegium Averni. El conflicto enfrenta innovación industrial y límites morales.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con En compañía de monstruos. Bestiario sobrenatural, cercano por lo sobrenatural y porque entre sus firmas figura Laura Blanco Villalba. Se diferencia porque este título es una novela firmada solo por Laura Blanco Villalba.",
+      "texto": "En compañía de monstruos. Bestiario sobrenatural comparte el interés por criaturas y la firma de Laura Blanco Villalba, pero fragmenta el terror en relatos breves. Casa de tierra y sangre desplaza lo sobrenatural a una fantasía urbana contemporánea.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399038194"
+        "isbn-9791399038194",
+        "isbn-9788466396073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f82832fbff822622",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "46c795a8805dfcd1",
+  "origen": "gemini-web"
 }

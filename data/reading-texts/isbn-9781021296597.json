@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos reunidos para el viaje dan título a Cuentos Para El Viaje..., de Federico Degetau Y González. Quien prefiere relatos breves frente a una novela larga encuentra aquí esa estructura de cuentos.",
+      "texto": "Antología de piezas breves en prosa ágil, encaja con viajeros que buscan alternar humor y melancolía en desplazamientos largos. Cuenta con 252 páginas de Federico Degetau y González en tapa dura y blanda, con 358 g y 15.6 × 1.35 × 23.39 cm.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "252 páginas ocupa Cuentos Para El Viaje... en tapa blanda. Legare Street Press no ofrece otro formato disponible para esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "El contraste entre piezas cómicas y trágicas permite leer a saltos durante desplazamientos largos. Federico Degetau y González apoya su eficacia en personajes y situaciones directas antes que en una trama continua. Cuenta con 252 páginas en tapa dura y blanda, 358 g y 15.6 × 1.35 × 23.39 cm.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cuentos para Niños de 6 Años, concebido para la infancia temprana, reúne registros amplios para trayectos adultos. Difiere de Acurrúcate a mi lado por su variedad de tonos y no por el cuento sereno de arrullo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788367484770",
+        "isbn-9781836066385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ad4f952a4b36bf6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "77e86ce45cbe13e4",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Anatol Lapifia en el volumen 4, reunido desde Leoleo y Tiroliro en formato libro. Su pelopincho, su grupo de amigos y el patio del cole sostienen aventuras descabelladas a ritmo endiablado. Petruska Gulominof debe estar bien atenta durante 96 páginas de desastres encadenados.",
+      "texto": "El cuarto volumen de Anatol Lapifia se recomienda a lectores desde los 7 años aficionados al humor de colegio y a personajes que siempre encuentran nuevas formas de meterse en problemas. Las aventuras giran alrededor de Anatol, sus amigos y una profesora que intenta controlar sus ocurrencias. Es una continuación para quienes disfrutan del ritmo disparatado de la serie.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación es a partir de 7 años y corresponde al cuarto volumen de una serie de diez. Sus 96 páginas en tapa blanda incluyen ilustraciones de Clément Devaux. El formato de cómic y las situaciones escolares humorísticas se sitúan en la franja de lectura infantil de 6 a 8 años indicada en su clasificación.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatol Lapifia Vol.3 ¡Nadie A La Vista! encadena desastres con la profesora Petruska Gulominof vigilando. Anatol Lapifia Vol.5 !Ultramegasecreto! suma robot loco y cajas de zanahorias a las travesuras.",
+      "texto": "Anatol Lapifia Vol.3 ¡Nadie A La Vista! desarrolla el mismo tipo de humor basado en las ocurrencias de un colegial y sus amigos. El cuarto volumen continúa esas aventuras dentro del entorno escolar, sin que cambie el conflicto general de las travesuras. La comparación se sostiene en la continuidad de personajes, tono y posición dentro de la colección.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412399721",
-        "isbn-9788419183149"
+        "isbn-9788412399721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d98776edbbb9f677",
-  "origen": "meta-web"
+  "fuente_hash": "ceed38ed62029853",
+  "origen": "copilot-web"
 }

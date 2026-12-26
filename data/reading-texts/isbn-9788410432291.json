@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Feliciano De Silva firma Cuarta parte de Florisel de Niquea (Libro segundo): 45, una pieza clásica de aventuras y fantasía. El título lo identifica como el n.º 45, dato clave para situarlo dentro de su conjunto.",
+      "texto": "Cuarta parte de Florisel de Niquea ofrece desde los 16 años una lectura destinada a interesados en los libros de caballerías. Este segundo libro de la cuarta parte cuenta con su primera edición crítica moderna. El estudio introductorio y la comparación de testimonios antiguos añaden valor para estudiantes e investigadores del Siglo de Oro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los Libros de Rocinante edita Cuarta parte de Florisel de Niquea (Libro segundo): 45 en tapa blanda. Son 400 páginas y no consta Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Cuarta parte de Florisel de Niquea está recomendada a partir de 16 años y presenta un texto caballeresco del siglo XVI. Sus 400 páginas incluyen un estudio introductorio y una edición crítica basada en testimonios históricos. La dificultad principal documentada es la naturaleza clásica y filológica de la lectura, sin detalles sobre contenidos sensibles específicos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El segundo libro de la cuarta parte de Florisel de Niquea recupera una obra de Feliciano De Silva que carecía de edición moderna. El texto crítico se establece mediante la comparación de ejemplares publicados en 1551 y 1568. Un estudio inicial examina sus características literarias y su posición dentro de la narrativa española del Siglo de Oro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Florando de Inglaterra (Partes I-II): 46 sigue en numeración a Cuarta parte de Florisel de Niquea (Libro segundo): 45. Ambos comparten el marco clásico de aventuras, pero cambian el protagonista nombrado en el título, Florisel de Niquea frente a Florando de Inglaterra.",
+      "texto": "Cuarta parte de Florisel de Niquea y El Héroe de las Eras comparten su pertenencia a narraciones extensas organizadas en entregas. La primera recupera críticamente un libro caballeresco del siglo XVI mediante testimonios antiguos; El Héroe de las Eras es una tercera entrega de fantasía publicada también en edición ilustrada. Sus contextos literarios son diferentes.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410432277"
+        "isbn-9788418037290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "244dbb4279d27210",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "62eb50a897570f92",
+  "origen": "copilot-web"
 }

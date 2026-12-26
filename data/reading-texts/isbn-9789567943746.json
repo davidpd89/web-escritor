@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "88 páginas reúne Raquiduam Taiñ ad Mapu, de Ediciones Ucsc, incluido por la editorial en ensayo, poesía y relatos. Esa mezcla de géneros breves define su encaje para quien busca textos cortos en castellano.",
+      "texto": "Para lectores de poesía mapuche e interculturalidad, se recopilan poemas de estudiantes de Educación Media y Universitaria. Participaron en concurso Rakiduam Taiñ ad Mapu y escriben en español con insertos en mapudungun.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Junio de 2017 marca la salida en tapa blanda de Raquiduam Taiñ ad Mapu bajo Ediciones Ucsc, registrada con ISBN 9789567943746. El volumen suma 88 páginas en castellano y no tiene en esta ficha una counterpartida en tapa dura ni en formato digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Difundir poesía mapuche bajo contexto intercultural ordena antología breve de 88 páginas. Palabras y conceptos en mapudungun conviven con traducción completa al mapudungun de cada poema.",
       "evidencias": [
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "isbn13",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Edición en tapa blanda de Ediciones Ucsc presenta textos en español traducidos completamente al mapudungun. Esa doble versión distingue volumen frente a antología solo en español de estudiantes concursantes.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Antología de la poesía taiwanesa contemporánea (Ediciones Especiales), de Luisa Shu-Ying Chang y Luisa Cheng-Fan Chen, se acerca por la poesía, pero se anuncia como antología taiwanesa contemporánea. Raquiduam Taiñ ad Mapu, en cambio, combina ensayo, poesía y relatos en 88 páginas.",
+      "texto": "El amor, las mujeres y la vida reúne mejores poemas de amor de Mario Benedetti, autor único consagrado. La belleza de la palabra poética, de Concha García, pregunta cuándo palabra es poética, ensayo frente a antología.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387745615"
+        "isbn-9788466389341",
+        "isbn-9791387753719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaf62571440533e7",
+  "encargo": 2,
+  "fuente_hash": "545ed38a821acb06",
   "origen": "meta-web"
 }

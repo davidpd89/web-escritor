@@ -4,38 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mezclilla, de Alas Leopoldo, suma 404 páginas y se clasifica en Ensayo. La edición en castellano de Legare Street Press lo sitúa en lectura adulta de ensayo, con el título breve Mezclilla como única indicación temática.",
+      "texto": "Mezclilla interesa a lectores del realismo español que buscan observar la conducta humana a través de las relaciones cotidianas. Leopoldo Alas sitúa la narración en una pequeña ciudad, donde los vínculos personales sirven para examinar a sus habitantes. El interés recae en la caracterización social y psicológica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mezclilla, de Alas Leopoldo, se clasifica en Ensayo y ocupa 404 páginas en tapa blanda. La edición consignada es Tapa blanda · Legare Street Press, en castellano, con fecha de publicación 2023-07-18. Entre los formatos disponibles solo figura tapa blanda, sin Kindle ni audiolibro para este volumen de 404 páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La convivencia en una localidad española permite estudiar las relaciones entre sus habitantes y las motivaciones de su conducta. Leopoldo Alas emplea una perspectiva realista, centrada en las personas y sus interacciones. El entorno urbano reducido funciona como marco para observar comportamientos y tensiones sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ars-verba, de José María Vargas Vila, comparte con Mezclilla la brevedad del título y el terreno ensayístico. Cambia la autoría, de Alas Leopoldo a José María Vargas Vila, y también la palabra que encabeza cada volumen.",
+      "texto": "Ars-verba también se interesa por la literatura, pero lo hace mediante una reflexión sobre sus relaciones con el arte. Mezclilla desarrolla personajes y vínculos sociales mediante una narración realista. La diferencia está entre examinar las ideas sobre la creación literaria y representar la conducta humana a través de situaciones cotidianas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021255334"
@@ -44,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "380102ed11581da3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dbd74588a3177b06",
+  "origen": "copilot-web"
 }

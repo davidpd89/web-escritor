@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Lafourcade firma De todas las flores / Of All the Flowers, con título bilingüe y 224 páginas. Quien sigue su trayectoria y busca un libro firmado por ella, entre biografías y memorias y arte y diseño, tiene aquí esa pieza concreta.",
+      "texto": "Un cuaderno de taller en 224 páginas para seguidores de Natalia Lafourcade que quieran revisar letras, fotos y génesis de disco. Reúne materiales ampliados y charla con Elvira Liceaga. Sirve como acompañamiento de escucha.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial lo publica solo en tapa blanda, con 224 páginas en castellano. No hay Kindle ni audiolibro entre los formatos de De todas las flores / Of All the Flowers.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Documenta cómo se arma un álbum entre boleros, cumbias y notas de estudio sin limitarse a la biografía cronológica. El enfoque privilegia el archivo íntimo y la conversación sobre el repertorio. Combina memoria y partitura.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Amaia: plano secuencia, planteada como aproximación externa a una carrera, aquí la propia compositora abre su cuaderno de trabajo. Conserva el interés por la canción contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb77409716afe6b3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "49e2594efccd2e73",
+  "origen": "gemini-web"
 }

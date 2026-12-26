@@ -4,30 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de lectura para primeros lectores firmado por Luis Felipe Mantilla. Libro De Lectura No. 1-[3], Volume 1..., con 136 páginas, no conviene a quien busque novela juvenil o lectura para adultos.",
+      "texto": "Primer tramo de una serie de tres volúmenes para aprender español, sirve a niños y adultos que comienzan con relatos y ejercicios. Cuenta con 136 páginas de Luis Felipe Mantilla en tapa blanda, con 200 g y medidas de 15.6 × 0.74 × 23.39 cm.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato manejable para usar las 136 páginas en lectura guiada o en casa. La edición de Legare Street Press permite avanzar por lecturas cortas y repetirlas.",
-      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Libro De Lectura No. 1-[3], Volume 2... es la continuación directa de la misma serie de Luis Felipe Mantilla. El primer volumen abre el conjunto, mientras el segundo prosigue con nuevas lecturas.",
+      "texto": "Con Libro de Lectura No. 1-[3], Volume 2 comparte método, autor y base de cuentos con ejercicios, pero aquí el lector arranca desde el primer peldaño de la serie de tres volúmenes. Resulta más introductorio para quienes empiezan en español que el tramo destinado a 7 y 8 años.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021245243"
@@ -36,6 +27,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8f7235e63623bc4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "895be2ae60cf5885",
+  "origen": "gemini-web"
 }

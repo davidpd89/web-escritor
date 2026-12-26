@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peques de 6 a 8 años siguen Magic Animals 8 en fábrica de galletas de Blim sin ingrediente de la mandrina. Susanna Isern hace desaparecer al señor Semillas y mete al grupo entre plantas voraces.",
+      "texto": "Desde los 6 años, los pequeños lectores que disfrutan de misterios con plantas y criaturas fantásticas pueden seguir esta octava aventura. La investigación de una desaparición relacionada con una fábrica de galletas combina peligros vegetales, poderes animales y una estructura narrativa apoyada en imágenes.",
       "evidencias": [
-        "genero_amazon",
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El trabajo gráfico de Carles Dalmau combina ilustraciones en color y secuencias realizadas en formato de cómic. Los pasajes narrativos presentan un vocabulario ajustado a lectores principiantes y una composición tipográfica con letras de gran tamaño.",
+      "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Tapa blanda de 128 páginas con capítulos breves, letra grande, narrativa y cómic a todo color de Carles Dalmau. Formato de primeros lectores de 6 a 8 años dentro de serie de 12.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 128 páginas están destinadas a lectores desde los 6 años y combinan narración escrita con viñetas ilustradas. La colección emplea capítulos de extensión reducida y letra grande para favorecer la comprensión lectora. El volumen se comercializa en tapa blanda y Kindle.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "saga_amazon"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals 11. El tesoro del laberinto trae globo enigmático sobre Blim. Magic Animals 7. El secreto de la isla va a isla secreta en verano; este 8 investiga galleta mandrina y plantas voraces.",
+      "texto": "La Ciudad Prohibida incorpora una criatura luminosa que habita en el fondo de un lago. Una trampa carnívora conserva el componente fantástico de Magic Animals, aunque traslada el peligro al mundo vegetal y plantea una investigación relacionada con el abastecimiento de una fábrica de galletas.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408316763",
-        "isbn-9788408288718"
+        "isbn-9788408297895"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c5012f7efeeea2b0",
-  "origen": "meta-web"
+  "fuente_hash": "a2564d09b811be04",
+  "origen": "chatgpt-web"
 }

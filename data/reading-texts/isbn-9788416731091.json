@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Credo del ardor: 30 (Premio Nacional de Poesía José Hierro) es una obra poética de Julio César Jiménez cuyo título relaciona el credo con el ardor. Pertenece a la colección Premio Nacional de Poesía José Hierro y lleva el número 30 en su denominación. Su extensión es de 78 páginas.",
+      "texto": "Seguidores del Premio Nacional de Poesía José Hierro hallarán a Julio César Jiménez en su edición de 2019. Setenta y ocho páginas recogen el poemario distinguido como XXX en esa convocatoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Edición de 2019 y 78 páginas definen poemario premiado de Julio César Jiménez. Lugar XXX en serie José Hierro permite leerlo en secuencia con años vecinos.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Credo del ardor: 30 (Premio Nacional de Poesía José Hierro) se publica en tapa blanda, con 78 páginas en castellano. Ayuntamiento de San Sebastíán de los Reyes editó este volumen de Julio César Jiménez en diciembre de 2019. La obra pertenece a la colección Premio Nacional de Poesía José Hierro.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "En sí ni un solo momento: 31 (Premio Nacional de Poesía José Hierro) comparte con Credo del ardor: 30 (Premio Nacional de Poesía José Hierro) su pertenencia a la misma colección poética. Carmen Crespo sitúa el momento como referencia de su título, mientras que Julio César Jiménez utiliza el credo y el ardor. Los títulos los identifican con los números 31 y 30, respectivamente.",
+      "texto": "En sí ni un solo momento es XXXI premio, edición 2020 y 42 páginas de Carmen Crespo. Dido es XXXII premio, edición 2021 y 47 páginas de Carmen Palomo Pinel, después de Credo del ardor.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416731114"
@@ -42,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afa78346352c8fd1",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "bf04825f1ce7a504",
+  "origen": "meta-web"
 }

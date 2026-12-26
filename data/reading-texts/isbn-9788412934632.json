@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien lee fantasía en relatos, como indica La ciudad dormida y otros relatos (Los apócrifos cimerios), de Rodolfo Martínez. No encaja con quien busque una novela única y continuada.",
+      "texto": "Volumen de fantasía oscura y relatos, indicado para quienes buscan conspiraciones de frontera, rituales cruentos y tronos disputados. Rodolfo Martínez reúne piezas en torno a Conan, Gault y Zenobia. Resulta próximo a seguidores del apéndice heroico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La ciudad dormida y otros relatos (Los apócrifos cimerios), de Rodolfo Martínez, se ofrece en tapa blanda de Spórtula, con 234 páginas manejables para leer un relato y cerrar el libro sin perder el hilo de una novela. El papel facilita saltar entre piezas y volver a una concreta. No hay alternativa en pantalla ni en audio dentro de los formatos disponibles, así que la lectura queda ligada al ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa alterna el saqueo junto a las murallas de Yaralet con alianzas en el Pantano Fantasma y tensiones cortesanas en Aquilonia. El conflicto gira en torno a traiciones políticas y choques de linaje. Funciona como mosaico de episodios duros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con La sabiduría de los muertos (Los archivos perdidos de Sherlock Holmes), de Rodolfo Martínez. La diferencia está en la forma: este reúne otros relatos de Los apócrifos cimerios y aquel se presenta dentro de Los archivos perdidos de Sherlock Holmes.",
+      "texto": "Las huellas del poeta comparte el taller apócrifo de Rodolfo Martínez, pero cambia el mundo hibóreo por una misión de espionaje en el siglo XX. La sabiduría de los muertos sustituye la guerra fronteriza por enigmas de sociedades secretas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788412934649",
         "isbn-9788412309287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4e2d1beea8b4724",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5e27e60224bc5b98",
+  "origen": "gemini-web"
 }

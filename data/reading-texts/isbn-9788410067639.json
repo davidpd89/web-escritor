@@ -4,21 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dieciséis narraciones de Stefan Zweig reunidas en dos volúmenes permiten recorrer su ficción psicológica breve. Interesa a lectores que buscan historias sobre decisiones personales, deseo, miedo y culpa. El primer tomo contiene seis novelas cortas, entre ellas Carta de una desconocida y Novela de ajedrez; el segundo reúne diez relatos.",
+      "texto": "Un estuche doble de 704 páginas para quienes deseen entrar en el pulso psicológico de Stefan Zweig. Reúne seis novelas cortas y diez relatos en traducción de Juan-José Marcos García y Marta Reyes Seco. Conviene a lectores de anatomías íntimas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "autores",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los giros nacen del temblor silencioso, no del estruendo: desde Carta de una desconocida hasta Mendel el librero. Cada pieza expone cómo una decisión o una omisión quiebra una existencia. Pide lectura pausada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los ojos del hermano eterno. Amok reúne dos narraciones que también aparecen en este estuche, pero permite leerlas juntas sin el resto de la selección. Cuentos completos amplía el recorrido por la narrativa breve de Zweig. El pack combina seis novelas cortas con diez relatos, entre ellos Mendel el librero y La colección invisible.",
+      "texto": "Frente a Cuentos completos, este conjunto acota la selección en dos tomos con frontera clara entre novela breve y cuento. Conserva la mirada clínica sobre el silencio, con mayor peso de estuche temático.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411485890",
         "isbn-9788483933251"
       ]
     }
@@ -26,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "02e2260fa70d2d77",
-  "origen": "copilot-web"
+  "fuente_hash": "d7f3e78c33dc9cd8",
+  "origen": "gemini-web"
 }

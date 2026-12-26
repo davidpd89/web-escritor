@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Observar las estrellas. Una guía completa de las 88 constelaciones (DIVULGACIÓN), de Sara Gillingham, encaja con quien mira el cielo y quiere identificar las 88 constelaciones. Sus 216 páginas funcionan como guía de consulta. Quien busque un relato de astronomía encontrará aquí una guía, no una narración.",
+      "texto": "A partir de 10 años, este atlas de Sara Gillingham sirve a quienes quieren localizar las 88 constelaciones sin perderse en tecnicismos. Traducido por Montserrat Asensio Fernández, reúne 216 páginas con mapas, leyendas y pautas de campo. Funciona tanto para una primera salida nocturna como para consulta en casa.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, de Cinco Tintas, con 216 páginas. La tapa dura resiste la consulta repetida y el uso fuera de casa. Para regalar a quien empieza a observar estrellas, el formato protege la guía.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cruza astronomía observacional y relato mitológico mediante una presentación triple: silueta geométrica, mapa relativo y figura ilustrada. El enfoque prioriza el reconocimiento visual rápido y el contraste lumínico frente al tratado astrofísico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Explorar el universo: Una guía completa del cosmos (CONOCIMIENTO), de Isabel Thomas y Sara Gillingham, este libro comparte autora y enfoque de guía completa. Se diferencian en el alcance: aquí las 88 constelaciones; allí el cosmos en general. Quien quiera identificar constelaciones puede quedarse en este; quien quiera panorama general, en el otro.",
+      "texto": "Con Explorar el universo comparte la mirada didáctica sobre el cielo y la firma de Sara Gillingham, pero aquí el catálogo se centra en agrupar estrellas y mitos en lugar de recorrer todo el cosmos. Frente a Reconocer Fácilmente los Hongos, cambia el terreno de campo hacia la bóveda celeste.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419043900"
@@ -36,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05daeafe59608628",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20e3e7baf2d1e72f",
+  "origen": "gemini-web"
 }

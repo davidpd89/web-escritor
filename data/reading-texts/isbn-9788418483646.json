@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee aventuras en cómic y novela gráfica de Invictor y Mayo. El título lo identifica como el n.º 1, así que no es el punto para empezar por un volumen posterior.",
+      "texto": "Entre los 8 y los 10 años, los seguidores de Los Compas tienen aquí una aventura protagonizada por Invictor y Mayo. El robo de una esmeralda desencadena una misión para impedir que el científico Malus Malunfus adquiera un poder capaz de destruir el planeta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de Montena, con 192 páginas de Invictor y Mayo 1 - En busca de la esmeralda perdida. Es un tomo para llevar en la mochila y leer por partes, más largo que un álbum breve pero sin el peso de una tapa dura. Como el título lo identifica como el n.º 1, en papel también sirve para empezar a guardar la serie en orden.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 192 páginas de esta primera aventura están destinadas a lectores de 8 a 10 años. La historia comienza con un robo en el laboratorio Force Atomic Company y desarrolla una misión compartida por los protagonistas para recuperar la esmeralda.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids) por la aventura seriada para público infantil. Se diferencia por sus protagonistas, Invictor y Mayo, frente a la protagonista que anuncia el otro título.",
+      "texto": "4 cobayas mutantes. La bestia de las profundidades comparte la combinación de personajes insólitos, peligros y misiones de aventura. Las cobayas investigan un misterio bajo las cloacas, mientras Invictor y Mayo emprenden un viaje para impedir los planes destructivos de un científico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427222823"
+        "isbn-9788418279614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3578bd0e3647d7b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b7b6c02571c00075",
+  "origen": "chatgpt-web"
 }

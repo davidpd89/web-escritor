@@ -4,45 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "848 páginas convierten El año de la langosta, de Terry Hayes, en una lectura larga de misterio dentro de Crimen y misterio. Quien decide por extensión tiene ahí el dato clave frente a thrillers de la mitad de páginas. Booket lo publicó el 2025-05-14 en castellano.",
+      "texto": "Acertado para lectores de espionaje de gran metraje que busquen acción fronteriza y tablero internacional. Terry Hayes, traducido por María José Díez Pérez, despliega 848 páginas tras la pista de Kane.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una infiltración en la frontera entre Pakistán, Irán y Afganistán escala hasta convertirse en carrera contra una extinción. El conflicto cruza supervivencia sobre el terreno con diplomacia y sabotaje.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de bolsillo en tapa blanda, con 848 páginas, es la presentación de Booket para El año de la langosta. Esa combinación importa porque el volumen de Terry Hayes es extenso y aun así se vende en bolsillo. La fecha recogida es 2025-05-14.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Demonios bajo la cama (SUSPENSE / THRILLER), de Javier Chicote, comparte el terreno del thriller con El año de la langosta. Terry Hayes lo sitúa en Crimen y misterio, mientras aquel título anuncia suspense en su propio paréntesis.",
+      "texto": "Comparte con El persa (Novela (Best Seller)) la tensión en torno a Irán y el espionaje, pero amplía el radio hacia operaciones de choque en varias capitales. Frente a Langley, séptimo piso (Novela (Best Seller)), prioriza el despliegue geográfico sobre el topo en sede.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410645615"
+        "isbn-9791387640330",
+        "isbn-9791387928612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42df4c385faa1f8a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "494514b4861fb3dc",
+  "origen": "gemini-web"
 }

@@ -1,37 +1,28 @@
 {
   "id": "isbn-9788493405304",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santiago Eximeno publicó Imágenes en Ediciones Parnaso como novela juvenil, según la clasificación editorial. La fecha es 2009-01-01 y el título se reduce a Imágenes, sin subtítulo que concrete lugar o personaje.",
+      "texto": "Apto para lectores desde los 12 años interesados en historias inquietantes sobre identidad, sufrimiento y aislamiento. Santiago Eximeno presenta escenarios como un hospital psiquiátrico y una mina asturiana para sugerir conexiones entre experiencias dolorosas. Resulta especialmente atractivo para quienes disfrutan de narraciones con preguntas abiertas y una realidad difícil de interpretar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "180 páginas componen Imágenes en tapa blanda. Ediciones Parnaso publica la edición en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Imágenes relaciona situaciones de enfermedad, soledad y fracaso mediante una pregunta sobre lo que se oculta detrás del sufrimiento. Los escenarios mencionados incluyen una institución psiquiátrica, una explotación minera y una familia afectada por la enfermedad. El conflicto se proyecta hacia la identidad personal y la posibilidad de que la percepción de uno mismo resulte engañosa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En los acantilados comparte autor, Santiago Eximeno, y sitúa su título en los acantilados. Imágenes se presenta como novela juvenil y concentra su título en las imágenes, sin un lugar nombrado.",
+      "texto": "En los acantilados también explora la vulnerabilidad humana desde una perspectiva inquietante, pero hace del abandono y la falta de ayuda el centro de su horror. Imágenes dirige sus preguntas hacia la identidad, la enfermedad y las conexiones entre distintos sufrimientos. Ambos atraen a lectores de ficción perturbadora, aunque sus focos emocionales son diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412754704"
@@ -40,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f783ea974d8410aa",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7bea0fbd1a88acda",
+  "origen": "copilot-web"
 }

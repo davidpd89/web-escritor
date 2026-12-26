@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como si nunca hubieran sido (Reservoir Gráfica), de Javier Gallego y Juan Gallego, se sitúa entre la poesía, el arte y la novela gráfica. Su pertenencia a Reservoir Gráfica permite identificar una propuesta vinculada a la expresión visual y literaria, con una extensión de 72 páginas.",
+      "texto": "Como poema ilustrado de 72 páginas y 722 gramos, interpela a lectores que buscan crónica gráfica sobre las muertes en el Mediterráneo. Javier Gallego y Juan Gallego parten de titulares de 2015.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "medidas_y_peso",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 72 páginas de Como si nunca hubieran sido (Reservoir Gráfica) están encuadernadas en tapa dura. Penguin Random House publicó esta edición en castellano el 15 de noviembre de 2018, bajo el sello de colección Reservoir Gráfica indicado en el título.",
+      "modulo": "encaje_documentado",
+      "texto": "Sin trama episódica, sostiene una elegía sobre los más de 35.000 fallecidos en dos décadas, con el nº 151 en Derechos civiles el 26 de diciembre de 2026. Su peso recae en el duelo colectivo y el testimonio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con la mirada: -Poemas-, de Emiliano Martín, comparte con Como si nunca hubieran sido (Reservoir Gráfica) su vinculación con la poesía, pero se identifica expresamente como un libro de poemas. La obra de Javier Gallego y Juan Gallego pertenece además a Reservoir Gráfica y figura entre los títulos de cómic y novela gráfica, lo que introduce una dimensión editorial y visual diferente.",
+      "texto": "El estado que guardan las cosas comparte la meditación sobre ruinas y pérdida, pero prescinde del cómic y del foco migratorio. Las últimas serán las primeras explora el aforismo con humor y ternura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781300042952"
+        "isbn-9791388449109",
+        "isbn-9791399156201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f5171665e276632",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "7f0398cb5c35bca5",
+  "origen": "gemini-web"
 }

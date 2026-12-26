@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor interesados en poder y política. Quien busque una novela larga o una historia sin ese enfoque político tendrá solo 32 páginas y otro tipo de lectura.",
+      "texto": "Apunta a adultos afines al humor grotesco y a la sátira política que buscan un cuaderno de colorear provocador. Pedro F. Medina, Don Julio y Rubén Solas suman 32 páginas en cartoné con galería de firmas invitadas. Clave irreverente.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Fandogamia Editorial, C.b. Con 32 páginas, es un volumen corto de cómic y humor sobre poder y política, y la tapa dura lo protege mejor si se regala, se presta o se guarda junto a otros cómics. Para leerlo de una sentada no hace falta buscar otro formato.",
+      "modulo": "encaje_documentado",
+      "texto": "Convierte figuras históricas infames en láminas para intervenir con lápices o rotuladores, acompañadas de un prólogo de financiación editorial. El conflicto no es narrativo, sino de burla frontal. Objeto gamberro.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Corrupcionario: Diccionario en viñetas de corrupción española (Random Cómics), de Bernardo Vergara, por el cruce de viñetas y política. Se diferencia en autoría, con Pedro F. Medina, Don Julio y Rubén Solas, y en su extensión de 32 páginas.",
+      "texto": "Cercano a Corrupcionario por el uso del chiste gráfico como ajuste de cuentas público, pero cambia el retrato de corruptelas por el cuaderno para colorear. Frente a Crónicas de yerkh, abandona la fantasía coral.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788410126596",
         "isbn-9788417247003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d54afd90bb3fcd4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "01e54f52f5f909ce",
+  "origen": "gemini-web"
 }

@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juveniles desde 12 años leen en 64 páginas la adaptación gráfica con Rocinante y Sancho Panza. Don Quijote confunde posada con castillo y molinos con gigantes hasta enfrentarse al caballero de la Blanca Luna.",
+      "texto": "De 12 a 18 años, para lectores que prefieren descubrir los clásicos mediante adaptaciones gráficas. Este Quijote presenta las aventuras del hidalgo y su escudero en 64 páginas e incorpora un dosier sobre Cervantes y su época. La combinación de cómic y contextualización histórica lo hace adecuado como primera aproximación escolar a la obra.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edición está recomendada para lectores de 12 a 18 años. Incluye enfrentamientos de caballería, confusiones entre realidad y fantasía y situaciones en las que el protagonista interpreta equivocadamente lo que ve. El tratamiento corresponde a una adaptación juvenil de aventuras clásicas. El dosier final ayuda a situar la historia en su contexto cultural e histórico.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combates que cree heroicos se cierran con dosier final sobre autor y obra en su contexto histórico, artístico, literario, económico y social. La aventura gráfica sirve así también como entrada escolar al clásico.",
+      "texto": "La adaptación gráfica sigue a don Quijote y Sancho Panza en una sucesión de aventuras provocadas por la visión caballeresca del protagonista. Las confusiones entre objetos cotidianos y amenazas imaginadas generan los episodios centrales. El volumen añade un dosier que relaciona la obra con las circunstancias históricas, artísticas y sociales de Cervantes.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "QUIJOTE Liberado multiplica entradas con fotonovela, QR y 832 páginas de recursos. Este cómic de 64 páginas va directo a posada, molinos y Blanca Luna, con dosier de época al final.",
+      "texto": "Los tres mosqueteros (cómic) también convierte una novela clásica de aventuras en una narración gráfica. Don Quijote de la Mancha (cómic) introduce además el contraste humorístico entre imaginación caballeresca y realidad cotidiana. Ambos acercan textos literarios conocidos al público juvenil, aunque uno se apoya en los ideales de caballería y el otro en la aventura de capa y espada.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419654328"
+        "isbn-9788408286172",
+        "isbn-9788466242851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "94869f110e012b42",
-  "origen": "meta-web"
+  "fuente_hash": "d988c8f99bf485e6",
+  "origen": "copilot-web"
 }

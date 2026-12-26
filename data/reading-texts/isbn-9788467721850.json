@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un capitán de quince años encaja con público infantil que busca aventuras, con Adaptación de Consuelo Delgado. Sus 72 páginas no encajan con quien busque un cuento corto ni una novela adulta extensa.",
+      "texto": "Para lectores a partir de 10 años, Consuelo Delgado adapta viaje de protagonista de quince años lleno de datos de Verne. Navegación, geografía, historia, animales y plantas se transmiten dentro de aventura.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Un capitán de quince años consta solo en tapa dura, en edición de Susaeta Ediciones y en castellano. Sus 72 páginas dan un libro de aventuras transportable para público infantil, con cubierta resistente para mochila y estantería. No resuelve la lectura en móvil ni la escucha, porque no constan esos formatos.",
+      "modulo": "edad_y_formato",
+      "texto": "72 páginas en tapa dura con ilustraciones de Jon Ander Azaola encajan de 9 a 12 años como clásico juvenil breve. Datos científicos de Verne quedan en relato corto, no en novela extensa completa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "otros_papeles",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Lazarillo de Tormes comparte Adaptación de Consuelo Delgado. Aquí el título anuncia a Un capitán de quince años y un marco de aventuras, frente al personaje de El Lazarillo de Tormes.",
+      "texto": "El Lazarillo de Tormes cambia viaje marítimo por cambio de amos y sátira social anónima de 1554. Susaeta - La vuelta al mundo en 80 días parte de Londres, 1872, carrera contrarreloj frente a travesía formativa.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467721805"
@@ -40,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83a572235052703e",
+  "encargo": 2,
+  "fuente_hash": "a0beb02dafe22bed",
   "origen": "meta-web"
 }

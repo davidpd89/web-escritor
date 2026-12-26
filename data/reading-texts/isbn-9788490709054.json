@@ -4,34 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Richard Bach titula Viajes con Puff un libro de no ficción situado en viajes, con Puff nombrado como eje del recorrido. Sus 304 páginas le dan una extensión de relato viajero desarrollado, no de guía práctica breve. La edición de Penguin Bolsillo es de 2019-06-06.",
+      "texto": "Como crónica aérea de 304 páginas, convoca a quienes leen literatura de viajes con tono meditativo sobre el rumbo vital. Richard Bach narra su ruta desde Florida hasta Washington con traducción de Juan José Estrella González.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "304 páginas forman el libro de bolsillo de Penguin Bolsillo en tapa blanda. Viajes con Puff (Best Seller | No Ficción) aparece solo en esa edición impresa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "A bordo de un hidroavión Easton SeaRey bautizado Puff, examina la ilusión de seguridad y la respuesta ante imprevistos. Figura con el nº 2263 en Literatura de viaje el 26 de diciembre de 2026.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biplano (Best Seller | No Ficción), también de Richard Bach, comparte la etiqueta de no ficción y el mundo del vuelo sugerido por su título. Viajes con Puff (Best Seller | No Ficción) se distingue por nombrar a Puff como compañero de viaje.",
+      "texto": "Biplano mantiene el avión como metáfora de libertad, pero prescinde de la travesía costera de punta a punta. Uno desplaza la crónica hacia una especulación metafísica sobre mundos paralelos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788498726220"
@@ -40,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b24ee97aa30207d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b19e39b6006a9201",
+  "origen": "gemini-web"
 }

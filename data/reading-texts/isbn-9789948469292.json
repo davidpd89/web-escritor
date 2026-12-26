@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro en castellano de Shiekh Sultan Al Qasimi y una pieza corta de 56 páginas. No encaja si quieres novela o un manual de arte y diseño con contenido técnico.",
+      "texto": "Adecuada para lectores atraídos por el teatro documental con base en crónicas del califato abasí. Repartida en cinco capítulos y 56 páginas, la obra de Shiekh Sultan Al Qasimi exige interés previo por disputas religiosas y políticas. No es una introducción ligera al género.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 56 páginas en la edición de Alqasimi Publications. Formato manejable para lectura de atril y para anotar el texto dramático sin cargar peso en la bolsa.",
+      "modulo": "encaje_documentado",
+      "texto": "Toma el choque entre qarmatianos y el califato abasí como detonante para advertir sobre la deriva de ciertos movimientos hacia el terrorismo. Su prólogo enlaza la memoria del saber científico abasí, desde el año 132, con tensiones actuales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Muy cercano a Dahis y al-Ghabra`a por autor, editorial y colección en tapa blanda de Alqasimi Publications; La piedra negra duplica casi la extensión con 56 páginas. Con La causa comparte también autor y género teatral, cambiando el tema histórico tratado.",
+      "texto": "Frente a La causa, ofrece un anclaje cronológico e institucional más detallado, apoyado en fechas y figuras históricas precisas. Con Alia e Issam contrasta por su densidad argumental y polémica, lejos de la brevedad lírica del desierto.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789948469247",
-        "isbn-9789948469209"
+        "isbn-9789948469209",
+        "isbn-9789948469230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da856314442af317",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "518fef230231a31c",
+  "origen": "gemini-web"
 }

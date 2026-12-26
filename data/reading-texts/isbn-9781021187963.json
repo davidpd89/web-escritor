@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poema En Tres Cantos define la lectura de El Amor Y El Rio Piedra, de Ramón de Campoamor, en solo 64 páginas. Quien busca poesía breve con estructura en tres partes y un río nombrado en el título encuentra esa forma cerrada.",
+      "texto": "Para lectores de Ramón de Campoamor que prefieren poema único y breve. Tres cantos exploran vida, amor, muerte y relación entre hombre y naturaleza en 64 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "64 páginas en tapa blanda contienen los tres cantos de Ramón de Campoamor, sin Kindle ni audiolibro entre los formatos disponibles. Legare Street Press fecha esta única opción impresa el 2023-07-18.",
+      "modulo": "encaje_documentado",
+      "texto": "Amor y río Piedra se despliegan en poema de tres cantos, no en colección suelta. Vida, muerte y naturaleza enmarcan relación humana con entorno en lectura corta.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cantos Pastorales..., de Alexander Pope, comparte la palabra cantos, pero anuncia un marco pastoral. El Amor Y El Rio Piedra une amor y Rio Piedra en un poema en tres cantos de Ramón de Campoamor.",
+      "texto": "El Peso-duro: Poema Epico... cuenta pirata español que lucha contra ingleses en el Caribe. El Amor y el Rio Piedra, Poema en Tres Cantos; se centra en amor, vida, muerte y naturaleza sin aventura pirata.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021290861"
+        "isbn-9781021215666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f38648fcbf08f442",
+  "encargo": 2,
+  "fuente_hash": "7c42b15d8489d341",
   "origen": "meta-web"
 }

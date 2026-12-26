@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños que leen cuentos de magia conocerán a Twig en Sidwell, pueblo que cree en monstruos. Su familia soporta desde hace doscientos años la maldición de una bruja.",
+      "texto": "A partir de 9 años, lectores de magia acompañan a Twig en Sidwell durante 200 páginas. Maldición de bruja de hace doscientos años, luna roja, manzanas rosas y hombres alados marcan aventura.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Edad recomendada desde 9 años encaja con 200 páginas en tapa blanda o Kindle. Traducción de Julio Hermoso Oliveras y tamaño 13.97 × 21.59 cm facilitan lectura autónoma infantil.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de la magia práctica cierra una serie de brujas y maldición amorosa para lectoras adultas. Magia práctica abre ese mundo como clásico contemporáneo, lejos del cuento de una niña solitaria.",
+      "texto": "Magia práctica presenta clásico sobre brujas de Alice Hoffman para público mayor. Pájaro de medianoche lleva maldición de bruja a Twig, niña solitaria de Sidwell desde 9 años.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9791387749187",
         "isbn-9788410085831"
       ]
     }
@@ -25,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0b6ecaf2791639da",
+  "fuente_hash": "4f63caf420ccf339",
   "origen": "meta-web"
 }

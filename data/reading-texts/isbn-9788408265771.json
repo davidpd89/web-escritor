@@ -1,44 +1,47 @@
 {
   "id": "isbn-9788408265771",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Milo protagoniza Milo. Mi primer libro con puzles, propuesta infantil de Planeta Junior publicada el 2023-11-22. Los puzles definen la actividad y el primer libro marca su lugar de inicio. Todo se concentra en 8 páginas.",
+      "texto": "Desde los 3 años, para pequeños que disfrutan montando puzles y sienten curiosidad por las profesiones. Milo y sus amigos presentan actividades tan diferentes como pilotar coches de carreras, practicar alpinismo o dirigir un crucero.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Junior edita Milo. Mi primer libro con puzles en tapa dura. El librito consta de 8 páginas y no suma formato digital en la lista.",
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura se alterna con la resolución de puzles relacionados con las profesiones que descubre Milo. Las situaciones permiten acompañar el juego con preguntas sobre los distintos trabajos y conversar acerca de cuál despierta mayor curiosidad en el niño.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 8 páginas de cartón están pensadas para combinar la lectura temprana con actividades manipulativas. El formato permite compartir sesiones breves de juego alrededor de las cuatro profesiones presentadas por los personajes.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Academia Unicornio. La guía mágica se presenta como guía mágica, mientras Milo. Mi primer libro con puzles se presenta como libro con puzles. Ambos se dirigen al público infantil con actividades nombradas distintas.",
+      "texto": "Dora. Vamos a explorar. Libro con solapas comparte la participación activa del pequeño durante la lectura y el descubrimiento acompañado por personajes. Dora utiliza solapas para explorar su aventura, mientras que Milo incorpora puzles relacionados con el mundo laboral.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408314721"
+        "isbn-9788408312796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd9753379711d10d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8b1c4febe80d2a57",
+  "origen": "chatgpt-web"
 }

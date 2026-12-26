@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de José María Vargas Vila interesados en una novela de 250 páginas con fondo histórico. Quien busque una lectura muy breve o una historia contemporánea en sentido estricto puede encontrarla demasiado extensa.",
+      "texto": "Quienes disfrutan de la narrativa introspectiva y la prosa poética pueden acercarse a esta historia de destino trágico. Su dimensión espiritual permite reflexionar sobre la mortalidad, los sentimientos humanos y la posibilidad de redención.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se vende en tapa blanda, en la edición de Legare Street Press en castellano publicada el 2023-07-18. Sus 250 páginas dan para una lectura repartida en varios días, sin ser un volumen de consulta pesado. Para llevarla fuera, entra en bolso o mochila y se puede retomar donde quedó sin perder el hilo.",
+      "modulo": "encaje_documentado",
+      "texto": "El destino de un hombre cuya figura presenta atributos divinos articula una narración de carácter trágico. La expresión poética acompaña una exploración interior en la que confluyen la experiencia amorosa, la muerte y la búsqueda de redención.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El maestro: Novela inédita por compartir autor, editorial y condición de novela de José María Vargas Vila. La Tragedia Del Cristo se diferencia por su extensión de 250 páginas, frente a una novela mucho más breve como El maestro: Novela inédita.",
+      "texto": "Némesis comparte con La Tragedia del Cristo la importancia del destino en la existencia individual. El maestro también incorpora el amor como elemento narrativo, aunque lo relaciona con la venganza y sitúa su conflicto en el París del siglo XIX.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021195104"
+        "isbn-9781021195104",
+        "isbn-9781021217745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3f46ec0c2d38794",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cbcc68de017a9b72",
+  "origen": "chatgpt-web"
 }

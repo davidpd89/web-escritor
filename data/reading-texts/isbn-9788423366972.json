@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un manifiesto breve a favor de la insurrección pacífica, de Stéphane Hessel y 64 páginas. Quien busque una novela o un análisis extenso encontrará un texto corto y directo en su planteamiento.",
+      "texto": "Interesados en 15M y movimientos sociales leen manifiesto breve de Stéphane Hessel. Veterano activista francés escribió a noventa y tres años llamada a insurrección pacífica contra mercados y trato a inmigrantes. Austral Editorial lo reedita quince años después en 64 páginas traducidas por Telmo Moreno Lanaspa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición de Austral Editorial de 64 páginas con el manifiesto de Stéphane Hessel a favor de la insurrección pacífica. Es un ejemplar muy ligero para leer de una sentada, llevar en el bolsillo o prestar. Por su brevedad también se presta a regalarlo, y no consta Kindle si se busca pantalla.",
-      "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Dictadura de mercados, trato a inmigrantes y dificultad para vida digna se enfocan desde rebelión pacífica. Quince años después, texto se sitúa cuando indignados alcanzaron poder político en España.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Indignaos!: El mayor alegato a favor de la insurrección pacífica que sigue inspirando a los movimientos sociales (Referentes), también de Stéphane Hessel, es su afín directo. Comparten autor y alegato; cambia la edición y el subtítulo con el que se presenta.",
+      "texto": "Artículos (1990-1999) construye teoría de sociedad capitalista desde crítica del valor de Robert Kurz. ¡Indignaos! condensa protesta pacífica en manifiesto breve de Stéphane Hessel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788423357499"
+        "isbn-9788423357499",
+        "isbn-9788492026449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e90574442f3354d",
+  "encargo": 2,
+  "fuente_hash": "295b0ccb53429db1",
   "origen": "meta-web"
 }

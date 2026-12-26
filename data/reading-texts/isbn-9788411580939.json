@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los colores y los vehículos son los contenidos de ¡A volar!: Un Libro Sobre Los Colores: 2 (Vehículos Pop-Up), de Matt Hunt. Su planteamiento infantil combina el aprendizaje de los colores con el formato desplegable Pop-Up y una extensión de 12 páginas.",
+      "texto": "Entre 1 y 3 años, los más pequeños tienen aquí una puerta directa a los colores mediante aviones y naves. Matt Hunt plantea una introducción breve en versión de Georgina Mercader, pensada para mirar y señalar en compañía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El formato Pop-Up de ¡A volar!: Un Libro Sobre Los Colores: 2 (Vehículos Pop-Up) permite explorar los vehículos mediante elementos desplegables. La actividad se centra en observar los colores mientras se recorren sus 12 páginas; el título lo identifica como el n.º 2 de Vehículos Pop-Up.",
+      "texto": "Cada página despliega un vehículo tridimensional para acompañar el reconocimiento inicial de tonos y formas en voz alta. El formato compacto de 16,51 cm de lado facilita que el adulto sostenga el ejemplar mientras el niño levanta las piezas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Combel Editorial presenta ¡A volar!: Un Libro Sobre Los Colores: 2 (Vehículos Pop-Up) en tapa dura. Esta edición en castellano tiene 12 páginas y pertenece a la serie Vehículos Pop-Up, cuyo formato desplegable forma parte de la propuesta del libro.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 12 páginas y encuadernación en tapa dura, este ejemplar de 236 g encaja en la franja de 1 a 3 años que pide recorridos breves. Solo figura en tapa dura, sin edición digital alternativa en el catálogo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡A conducir!: Un libro sobre los numeros: 1 (Vehículos Pop-Up) comparte con ¡A volar!: Un Libro Sobre Los Colores: 2 (Vehículos Pop-Up) el autor Matt Hunt y la serie de vehículos desplegables. El primero trabaja los números y lleva el n.º 1 en el título; el segundo se centra en los colores y está identificado como n.º 2.",
+      "texto": "Frente a ¡A conducir!, del mismo autor y con idéntica mecánica desplegable, este volumen desplaza la atención del asfalto al cielo. Ambos comparten el formato reducido y la didáctica inicial, aunque aquí mandan los colores ligados al vuelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788411580915"
@@ -47,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b21ca8527ab046c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1fb9e01985c3d1fa",
+  "origen": "gemini-web"
 }

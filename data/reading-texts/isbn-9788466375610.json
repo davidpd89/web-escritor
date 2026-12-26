@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que buscan una novela de Ashley Poston de 352 páginas en edición de bolsillo. No encaja igual con quien prefiera ciencia ficción, ensayo o una historia infantil.",
+      "texto": "Los aficionados al romance paranormal con protagonistas vinculados al mundo editorial tienen aquí una historia sobre el desengaño sentimental. Su personaje principal escribe novelas románticas por encargo y posee la capacidad de ver fantasmas, dos circunstancias que terminan complicando tanto su carrera como su vida afectiva.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 352 páginas se llevan bien para leer fuera de casa sin mucho peso. En Kindle, la novela se lee en el móvil o en un lector y no ocupa sitio junto a otros títulos de Ashley Poston.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Florence Day a su localidad natal coincide con una crisis profesional y la aparición del fantasma de su editor. La situación sobrenatural obliga a una escritora desencantada del romanticismo a reconsiderar sus convicciones mientras intenta cumplir con una entrega literaria pendiente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con A siete años de ti (Titania fresh), de Ashley Poston, porque comparte autoría y terreno romántico, aunque cambia el título y la edición. También se acerca a El jardín de algún día (Titania fresh), de la misma autora, para quien quiera seguir con su obra.",
+      "texto": "A siete años de ti comienza con una pérdida familiar que altera la estabilidad emocional de su protagonista. El amor ha muerto comparte ese vínculo entre ausencia y reconstrucción afectiva, incorporando además la presencia de fantasmas y las dificultades profesionales de una escritora que ha perdido la fe en el romanticismo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789566402756",
-        "isbn-9788410391154",
-        "isbn-9788410391598"
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e84734f31e9c8b35",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9bc0fa4ad5addbf7",
+  "origen": "chatgpt-web"
 }

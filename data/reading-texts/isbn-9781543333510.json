@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en infantil un título breve sobre elegir entre juego en línea o al aire libre. ¿Jugar en línea o al aire libre? (Yo Opino), de Andrés Pi Andreu, se mueve en 22 páginas y en la serie Yo Opino; no encaja si se busca una novela larga o una trama de ficción continuada.",
+      "texto": "Niños de 7 a 11 años que debatan videojuegos o parque oirán a niña de jugar en línea y niño de aire libre. Andrés Pi Andreu les hace exponer opinión sustentada con varias razones en español e inglés.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 22 páginas en la edición de Vista Higher Learning. Ese formato ligero se guarda en la mochila y se maneja con una mano, pensado para lectura corta en papel.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee comparando beneficios de aire libre frente a videojuegos que sirven para más que entretenerse. Cada postura trae razones para que el lector opine si una opción es mejor que otra.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Veintidós páginas en tapa blanda para 7 a 11 años sirven para aula y debate breve bilingüe. Niña en línea y niño al aire libre argumentan sin novela larga ni ganador impuesto.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie Yo Opino con ¿Debemos comer carne? (Yo Opino) y con ¿La playa o la piscina? (Yo Opino), ambos de Andrés Pi Andreu, y se diferencia porque plantea juego frente a comida y lugar de baño.",
+      "texto": "¿Debemos comer carne? enfrenta niño omnívoro y niña vegetariana con razones de salud y medio ambiente. ¿La playa o la piscina? pregunta por olas y arena o agua tranquila, debate más ligero que videojuegos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781543333503",
@@ -38,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49edaf2372e102e2",
+  "encargo": 2,
+  "fuente_hash": "6e9396de400f239d",
   "origen": "meta-web"
 }

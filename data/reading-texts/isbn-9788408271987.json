@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minecraft. El gran libro de los trucos, de Stéphane Pilet, encaja con niños y niñas que juegan a Minecraft y quieren aprender trucos. Quien no juegue a Minecraft encontrará aquí un libro muy específico, de 72 páginas, ligado a ese juego.",
+      "texto": "Jugadores de Minecraft de 7 a 11 años que quieren dejar de ser noob tienen más de 300 trucos. Stéphane Pilet explica domesticar un ocelote, explorar cuevas de espeleotemas y craftear un pararrayos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 72 páginas se prestan a consultarlo junto a la pantalla mientras se juega. En Kindle, el mismo texto se lleva entero en el móvil y permite buscar un truco concreto con rapidez.",
+      "modulo": "como_se_utiliza",
+      "texto": "Ocelote, espeleotemas y pararrayos sirven como entradas rápidas para consultar mientras se juega. La guía se abre por el truco buscado y permite probar facetas escondidas sin leerla de principio a fin.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Minecraft se resume en 72 páginas de formato grande, 21.6 × 27 cm, para 7 a 11 años. Más de 300 trucos en poco espacio piden lectura de consulta breve, con saltos entre temas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La enciclopedia de Minecraft: El manual definitivo para saberlo todo sobre Minecraft, de Stéphane Pilet, comparte autor y juego con Minecraft. El gran libro de los trucos, de Stéphane Pilet. La diferencia está en el uso: el libro de trucos se centra en trucos y la enciclopedia en saberlo todo sobre Minecraft.",
+      "texto": "La enciclopedia de Minecraft, también de Stéphane Pilet, reúne el saber general sobre el juego en formato de manual. El gran libro de los trucos se concentra en más de 300 consejos prácticos, como domesticar un ocelote o craftear un pararrayos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408299486"
@@ -34,6 +44,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b15e89e5cd24560a",
+  "encargo": 2,
+  "fuente_hash": "924f3dcdb4787f4e",
   "origen": "meta-web"
 }

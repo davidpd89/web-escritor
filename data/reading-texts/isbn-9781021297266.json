@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unos papeles de un desconocido sostienen Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido..., de Benjamin Constant. Quien lee narrativa presentada como anécdota hallada encuentra aquí ese marco desde el título.",
+      "texto": "Lectores de ficción psicológica contenida que prefieren el conflicto íntimo a la peripecia hallan aquí 152 páginas. Benjamin Constant sigue a Adolfo y la Condesa F en tapa blanda de 222 g.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "152 páginas ocupa Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido... en tapa blanda. Legare Street Press lo publica en castellano sin otro formato disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Confesión de un vínculo asfixiante entre Adolfo y la Condesa F en formato breve de 152 páginas y 222 g. Impresa en tapa blanda de 15,6 × 0,84 × 23,39 cm el 18 de julio de 2023, desplaza el escenario hacia la ambigüedad moral del narrador.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alborada: Novela Original se anuncia como novela original, sin papeles ni desconocido. Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido... se presenta en cambio como anécdota hallada entre papeles.",
+      "texto": "Frente a Amok, comparte el retrato de una fijación destructiva, pero sustituye el trópico colonial por el duelo sentimental. Con El Judio Errante abandona el mito errante por una disección de alcoba.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021259585"
+        "isbn-9781021174123",
+        "isbn-9781021186362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7953d52d44f4ab79",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "52f47c067c58e64f",
+  "origen": "gemini-web"
 }

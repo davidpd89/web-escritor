@@ -3,28 +3,35 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Profesionales y administradores de comunidades que consultan la Ley 49/1960 tienen aquí su vademécum de 2026. Reúne en 754 páginas normas, obras, humedades, procedimientos judiciales y actividades molestas o peligrosas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "Normas reguladoras, procedimientos judiciales, protección de datos y regulación en Cataluña amplían el foco. Actividades insalubres, nocivas y peligrosas se abordan como conflictos típicos de la comunidad.",
+      "texto": "Humedades, obras y actividades insalubres, nocivas o peligrosas se tratan desde la norma que rige las comunidades de propietarios. Se añaden protección de datos, procedimientos judiciales y regulación en Cataluña.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vademecum | IRPF organiza la consulta práctica 2026 en torno al impuesto sobre la renta. Vademecum | PROPIEDAD HORIZONTAL usa ese formato para humedades, obras y convivencia entre propietarios.",
+      "texto": "Vademecum | CONCURSAL desglosa la Ley Concursal con reformas como la Ley 16/2022, en el mismo formato práctico. Vademecum | LABORAL analiza contrato, despido y Seguridad Social, frente a este foco en comunidades y Ley 49/1960.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370117405"
+        "isbn-9791370117146",
+        "isbn-9791370117467"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e1c5592c5f11ba65",

@@ -1,35 +1,38 @@
 {
   "id": "isbn-9788411001212",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "256 páginas recorre Bruce Chatwin en En la Patagonia, libro de viajes publicado por Booket en 2022. La Patagonia es el territorio que ordena la lectura, por encima de cualquier trama. Quien busque literatura de viaje centrada en un lugar concreto tiene aquí ese foco.",
+      "texto": "En la Patagonia interesa a lectores de literatura viajera centrada en las personas y las huellas del pasado. Bruce Chatwin recorre el territorio buscando historias de exiliados, personajes excéntricos y descendientes de antiguos viajeros. Las observaciones del paisaje se mezclan con encuentros y episodios históricos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket edita En la Patagonia en libro de bolsillo, registrado como tapa blanda, con 256 páginas. No consta Kindle ni tapa dura para este título de Bruce Chatwin. Es la edición de bolsillo de 2022.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La Patagonia aparece como un territorio donde los desplazamientos humanos han dejado historias difíciles de separar del paisaje. Chatwin presta atención a quienes llegaron desde otros lugares, a sus descendientes y a personajes que parecen pertenecer a épocas anteriores. El viaje se convierte en una exploración de memoria, desarraigo y supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En busca de un personaje comparte el interés por las figuras humanas que dan forma a un relato de viaje, aunque se presenta mediante dos diarios africanos. Acropolis también sigue rastros históricos durante un recorrido geográfico, en su caso por Grecia y Asia Menor. En la Patagonia concentra esa búsqueda en exiliados y personajes singulares del sur americano.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399163681",
+        "isbn-9791370204013"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3f2c0c9216c1f26",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "12b2fabaa85ca3da",
+  "origen": "copilot-web"
 }

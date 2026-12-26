@@ -1,40 +1,41 @@
 {
   "id": "isbn-9788445019597",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público adulto interesado en el tarot y en la casa del dragón que anuncia Tarot La casa del dragón, de Tomás Hijo, como objeto para usar o coleccionar. No es para quien busque una novela, un ensayo de lectura continuada o un libro de muchas páginas, porque consta de 1 página.",
+      "texto": "Estuche de colección pensado para seguidores de La Casa del Dragón que deseen una baraja oficial con iconografía de Rider-Waite. Tomás Hijo, traducido por Jaume Muñoz Cunill, reúne 78 cartas en tapa dura y 487 g.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, adecuada para guardar y manipular Tarot La casa del dragón con más protección sobre una mesa o en una estantería. Su 1 página confirma que no se elige para leer un texto largo, sino como pieza física vinculada al tarot.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Reinterpreta arcanos mayores y menores con figuras de la serie y acompaña el mazo con un cuaderno de tiradas básicas. Su enfoque es lúdico y devocional-estético, orientado a consulta recreativa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Dagón y otros relatos, de Tomás Hijo y H. P. Lovecraft, por compartir a Tomás Hijo en la autoría. Se diferencia porque este título es un tarot, frente a los relatos que anuncia el otro.",
+      "texto": "Frente a Tarot El Señor de los Anillos, cambia la iconografía vinculada a Tolkien por la de La Casa del Dragón. Con Dagón y otros relatos comparte el trazo del ilustrador, pero pasa de la ficción narrativa al mazo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788445013786",
         "isbn-9788445019856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4167ba2a9cab7260",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "81f173d2f45cf8ef",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan ciencia ficción en una novela de 392 páginas. Puede no encajar con quien prefiere lectura infantil, relatos cortos o historias sin componente especulativo.",
+      "texto": "A partir de 14 años, convoca a lectores de ciencia ficción ágil que mezclan infiltración mental y cuentas pendientes. Ana B. Nieto arma 392 páginas en tapa blanda o Kindle. Figura en el puesto 1508 en Ciencia ficción humorística el 26 de diciembre de 2026.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece Proyecto Karón en papel, con 392 páginas para leer por sesiones y prestar. Kindle permite llevar la novela de Ana B. Nieto en el móvil y seguirla fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años encaja con un secuestro militar y fricciones emocionales entre exparejas dentro de recuerdos simulados. No presenta violencia explícita extrema. Mantiene el pulso de aventura juvenil.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un agricultor del desierto de Mojave debe conectarse al Karón para salvar a Lena Gradavi y proteger Quimera. El rencor con su antigua pareja complica cada escenario. Funciona como thriller tecnológico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La casa del hilo rojo por compartir autoría de Ana B. Nieto. Se diferencia en el planteamiento, porque Proyecto Karón se sitúa en ciencia ficción y narrativa juvenil.",
+      "texto": "Frente a Luz de Candelas, ambientada en el Madrid decimonónico, aquí la acción salta a entornos virtuales. Manuela. La novela de Acacias 38 sigue otro registro costumbrista. Esta entrega apuesta por el ritmo de misión.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410346864"
+        "isbn-9788466341059",
+        "isbn-9788435064200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58904911a33d0634",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ceaf4d4522de3059",
+  "origen": "gemini-web"
 }

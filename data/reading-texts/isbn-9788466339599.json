@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan misterio y romance en una historia vinculada a una serie, como indica el título. No encaja igual con quien prefiera una obra independiente de pantalla o una extensión corta, porque son 512 páginas.",
+      "texto": "Cierre de bilogía para seguidores del thriller televisivo que quieran volver al caso de Javier Morey y Fátima. Salva Rubio adapta en 512 páginas, con Penguin Bolsillo, la segunda temporada de El Príncipe.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Penguin Bolsillo, en libro de bolsillo, para una novela de 512 páginas de Salva Rubio. Ese tamaño facilita llevarla en trayectos y leerla fuera de casa, aunque un volumen tan extenso ocupará más en la bolsa que una novela breve. En casa se guarda en la estantería sin la rigidez de una cubierta dura y se puede prestar con facilidad.",
+      "modulo": "encaje_documentado",
+      "texto": "Combina intriga del CNI, sospechas sobre la cédula Akrab y traiciones internas con el dilema sentimental de Khaled y Fátima. Incluye el desenlace oficial junto a tres finales alternativos.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Salva Rubio, con Gaudí. La Sagrada Familia y el éxtasis, pero ese título se centra en Gaudí según su nombre. La bibliotecaria de Auschwitz (novela gráfica) suma a Antonio Iturbe y Loreto Aroca y se presenta en otro formato.",
+      "texto": "Se acerca a La guerra de Audrey en el pulso dramático bajo presión extrema, aunque aquel se despliega como novela gráfica sobre la ocupación nazi. El Príncipe 2 sostiene el espionaje contemporáneo y el melodrama.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387969332",
-        "isbn-9788408298717"
+        "isbn-9788413419435",
+        "isbn-9788411618007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1ca2494afe0166e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "483ee5a897a33358",
+  "origen": "gemini-web"
 }

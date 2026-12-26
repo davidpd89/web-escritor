@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paola Alejandra Sarmiento Vargas firma un libro que Ediciones Letra Dorada incluye en autoayuda. Son 152 páginas en castellano, una extensión breve dentro de ese apartado editorial.",
+      "texto": "Interesa a lectores que buscan orientación vocacional a través de piezas breves: Paola Alejandra Sarmiento Vargas mezcla anécdotas, cuentos y poemas en 152 páginas. Ediciones Letra Dorada lo ofrece en tapa blanda y Kindle con 249 gramos.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El índice de felicidad personal, de Javier Rodríguez Merino, este volumen de Paola Alejandra Sarmiento Vargas se sitúa en autoayuda sin anunciar un índice en su título. También se distingue de 90 reflexiones, de Sofía López Martín, cuyo título presenta el contenido como reflexiones numeradas.",
+      "texto": "Cambiar para Vivir comparte el propósito de autoayuda, pero expone pautas didácticas sobre mente y oportunidades en vez de recurrir a poesía. Como ganar amigos desplaza el foco hacia el trato social y el vínculo interpersonal.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410908048",
-        "isbn-9791388226502"
+        "isbn-9791399210880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0385ef77749fc65a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f962792ed4ffe524",
+  "origen": "gemini-web"
 }

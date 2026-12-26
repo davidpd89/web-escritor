@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fran Garcerá firma Egwyddor: 5 (Multiverso), un libro de 60 páginas clasificado en Poesía por Kaótica Libros. El título lo identifica como el n.º 5 y sitúa Multiverso entre paréntesis, dos datos que lo distinguen dentro de la obra de Fran Garcerá. La fecha editorial es 2025-01-01.",
+      "texto": "Lectores de poesía breve con componente visual tienen aquí 60 páginas de versos de Fran Garcerá. Fito Conesa convierte su ritmo en una ilustración con forma de partitura, así que la lectura combina texto e imagen musical.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "60 páginas en tapa blanda forman Egwyddor: 5 (Multiverso) en la salida de Kaótica Libros fechada el 2025-01-01. Fran Garcerá es el autor de esta edición en castellano, con ISBN 9788412855876. Kindle y audiolibro no están entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Egwyddor es interpelado directamente en el verso citado sobre las plagas, en un poemario de extensión contenida. La partitura de Fito Conesa no ilustra una escena: traslada melodía, ritmo y sentido de los versos a otro lenguaje.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
         "sinopsis_editorial",
-        "isbn13"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Javier Sánchez Aguilar: Antología poética de Javier Sánchez Aguilar se presenta como antología, mientras Egwyddor: 5 (Multiverso) se identifica con un número y la palabra Multiverso. Pruebas de haber vivido de Francisco Manuel Ruiz Ramos comparte vecindad poética y cambia de autor y de título.",
+      "texto": "100 poemas para matar el tiempo ofrece un regreso extenso a la poesía tras décadas de silencio de Manuel Vivanco. Egwyddor es mucho más breve y añade la partitura visual de Fito Conesa como parte de la experiencia.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781470909178",
-        "isbn-9791388292194"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d46f54682272ca5",
+  "encargo": 2,
+  "fuente_hash": "2a65fe713aba19c9",
   "origen": "meta-web"
 }

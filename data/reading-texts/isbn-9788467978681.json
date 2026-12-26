@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de cómic de fantasía y aventuras dentro de Thorgal saga. El título lo identifica como Shaigan: 1, de Fred Duval y Corentin Rouge.",
+      "texto": "Un álbum de 96 páginas para seguidores de Thorgal que quieran recorrer su etapa amnésica como saqueador. Fred Duval y Corentin Rouge arman una caza en alta mar. Exige conocer el universo previo.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, edición de Norma Editorial, con 96 páginas. Es un tomo breve y rígido, pensado para conservarse junto a otros de Thorgal saga sin que se doblen las cubiertas. No consta tapa blanda ni Kindle, así que quien lea en pantalla no tiene esa vía.",
+      "modulo": "encaje_documentado",
+      "texto": "Aceptar el trato de un hechicero —Fiskhkryggr, la espada del rey Halvdan el Negro, a cambio de recuerdos— abre una travesía de 96 páginas llena de emboscadas. El conflicto enfrenta a Shaigan el Despiadado y Kriss de Valnor a traiciones y amenazas sobrenaturales. Es aventura de continuidad en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Thorgal saga. Wendigo: 1, de Fred Duval y Corentin Rouge. Comparten autores y saga; este lleva Shaigan en el título y 96 páginas, y aquel Wendigo. La diferencia para decidir es el arco anunciado en cada título, con el mismo equipo creativo.",
+      "texto": "Con Thorgal saga. Wendigo comparte el marco de expansión firmado por Fred Duval y Corentin Rouge para Norma Editorial. Cambia el naufragio y el enigma forestal por el saqueo marítimo y la traición, con menor extensión (96 frente a 136 páginas).",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
+        "editorial",
         "numero_paginas"
       ],
       "enlaces": [
@@ -37,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ab5e6b0cf2bd678",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ba1c13105c8ee8d7",
+  "origen": "gemini-web"
 }

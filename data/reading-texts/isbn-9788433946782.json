@@ -1,49 +1,37 @@
 {
   "id": "isbn-9788433946782",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amarilis es un libro de poesía de Natalia Litvinova, publicado por La Bella Varsovia. Con 88 páginas, presenta una extensión breve dentro del género poético y está editado en castellano.",
+      "texto": "Los lectores de poesía simbólica y mitológica encontrarán una exploración del deseo entendido como fuerza desbordante. La experiencia amorosa adquiere una dimensión teatral mediante cuatro figuras poéticas que relacionan la vulnerabilidad femenina con imágenes animales, vegetales y referencias clásicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amarilis cuenta con una edición en tapa blanda de 88 páginas publicada por La Bella Varsovia y también figura en formato Kindle. La edición impresa tiene el ISBN 9788433946782 y fecha de publicación 2025-06-04.",
+      "modulo": "encaje_documentado",
+      "texto": "Una voz femenina intenta comprender las consecuencias de una pasión que la ha sometido. El diálogo simbólico con un toro, un coro ancestral y una flor articula una experiencia poética donde la identidad cambia de forma y la expresión del sufrimiento adquiere resonancias mitológicas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amarilla, de Marta Sanz, y Amarilis, de Natalia Litvinova, aparecen vinculados a la poesía en este catálogo. La diferencia identificable está en sus autorías y títulos: Amarilis es el volumen de 88 páginas publicado por La Bella Varsovia, mientras que Amarilla corresponde a Marta Sanz.",
+      "texto": "A la entrada de la noche también convierte el deseo en materia poética, relacionándolo con la memoria y la búsqueda de luz. Frente a su presentación bilingüe, Amarilis desarrolla una estructura de resonancias teatrales en la que distintas figuras mitológicas encarnan las consecuencias de la pasión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788433947727"
+        "isbn-9789591023100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35dc47f5eb3e6b4a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e9674b25560fb881",
+  "origen": "chatgpt-web"
 }

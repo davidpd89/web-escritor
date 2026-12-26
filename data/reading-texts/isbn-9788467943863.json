@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un cómic europeo de Antonio Altarriba y Keko de misterio y thriller. No encaja con quien quiere un libro infantil de conocimiento religioso, porque consta de 164 páginas y se encuadra en cómic y novela gráfica.",
+      "texto": "El cierre de la trilogía del Yo interesa a quienes han leído Yo, asesino y Yo, loco y desean completar el recorrido. Antonio Altarriba y Keko trasladan el conflicto al ámbito de la política española mediante una investigación criminal relacionada con dirigentes implicados en casos de corrupción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Norma Editorial de Yo, Mentiroso (COMIC EUROPEO) de Antonio Altarriba y Keko resguarda 164 páginas en castellano dentro de misterio y thriller y cómic y novela gráfica. Al ser el único formato disponible de 2020, conserva mejor las páginas dobles y el arte para biblioteca personal.",
+      "modulo": "encaje_documentado",
+      "texto": "Las esferas de vidrio que contienen las cabezas de dirigentes políticos introducen el componente macabro del misterio. El ascenso profesional de Adrián dentro del partido gobernante conecta los crímenes con las luchas internas por el poder y el deterioro de su esfera personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Yo, loco (Comic europeo), también de Antonio Altarriba y KEKO, este es Yo, Mentiroso con distinta historia dentro de la misma serie. Con El perdón y la furia (Comic europeo) comparte autores y género de cómic, pero cambia de título y de foco narrativo.",
+      "texto": "Yo, loco precede a Yo, Mentiroso dentro de la trilogía y sitúa su conflicto profesional en un observatorio de trastornos mentales vinculado a una farmacéutica. La última entrega desplaza las intrigas institucionales hacia un gabinete de comunicación política y las consecuencias de la corrupción.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467948868",
         "isbn-9788467936377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c359a73d091d1ed",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "62a8aaad98c60929",
+  "origen": "chatgpt-web"
 }

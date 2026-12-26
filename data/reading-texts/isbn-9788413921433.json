@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles de Dan Diésel que siguen la serie en su segundo libro. Dan vive en Terra Prima con su tío Marc y acompaña una misión en Gondwana.",
+      "texto": "Segunda entrega de Dan Diésel, pensada para lectores de 10 a 12 años que quieran continuar explorando Terra Prima. Combina misiones de espionaje, dinosaurios y poderes difíciles de controlar con el aprendizaje personal de su protagonista.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja recomendada es de 10 a 12 años. Incluye referencias a la pérdida de un padre, amenazas relacionadas con armas peligrosas, manipulación mental y situaciones de riesgo propias de una aventura de agentes secretos.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Artes marciales con Gabriela, poder aún sin dominar, thugs y Caleb Gruck reparten la misión entre isla de dinosaurios y enigma personal. Khan, controlador de mentes, busca el Artefacto C.",
+      "texto": "Una misión en Gondwana amplía el universo de la serie mediante criaturas prehistóricas y desplazamientos entre dimensiones. El conflicto enfrenta a Dan con Khan mientras el muchacho todavía intenta dominar sus propias capacidades.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La estrategia del parásito vigila y espía todo lo que hace y dice su huésped, en intriga juvenil sin dinosaurios. Dan Diésel 2 se mueve por portales transdimensionales, agentes secretos y superpoderes en Terra Prima.",
+      "texto": "La estrategia del parásito comparte la inquietud ante un enemigo capaz de observar a sus víctimas sin ser descubierto. Esa amenaza oculta contrasta con las expediciones, los dinosaurios y los enfrentamientos contra un controlador de mentes de En poder de Khan.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -32,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "198cfc2a09c2b71d",
-  "origen": "meta-web"
+  "fuente_hash": "7cb472d5643ec993",
+  "origen": "chatgpt-web"
 }

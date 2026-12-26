@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Exploradores infantiles recorren 80 árboles entre secuoyas milenarias y araucarias imponentes. Ben Lerwill muestra savia roja y mangles con raíces gruesas en agua. Son 80 páginas sobre especies y ayuda humana.",
+      "texto": "Interesa a lectores de 9 a 12 años que coleccionan especies vegetales extremas. Ben Lerwill presenta 80 árboles, de secuoyas milenarias y araucarias a savia roja y mangles con raíces en agua.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "80 páginas en tapa dura grande, 23,5 × 28,5 cm, encajan en consulta por especies para 9 a 12 años. Secuoyas, araucarias, savia roja, mangles y beneficios para nosotros dan variedad sin lectura lineal obligada.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo bajo tierra vive bajo pies entre suelo pisado y subterráneos. El mundo de noche despierta cuando duermes entre criaturas nocturnas. Árboles mundiales producen savia y hunden raíces acuáticas.",
+      "texto": "El mundo de noche recorre hábitats, caza y ciudades mientras dormimos, pensado desde edad menor. La vuelta al mundo en 80 árboles sube a 9 a 12 años y ordena naturaleza por especies concretas y rincones.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788414074114",
         "isbn-9788414065167"
       ]
     }
@@ -28,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f2725d8cc0456ddd",
+  "fuente_hash": "f384ddf3fa8a4664",
   "origen": "meta-web"
 }

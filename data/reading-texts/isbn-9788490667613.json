@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes prefieren relatos breves sobre la dificultad de establecer vínculos afectivos encontrarán aquí una historia centrada en la soledad. Tony Takitani crece entre el aislamiento escolar y las ausencias de su padre músico, hasta que un encuentro sentimental modifica su existencia cotidiana.",
+      "texto": "La soledad de Tony Takitani interesa a lectores de relatos contemporáneos sobre aislamiento y relaciones afectivas. Haruki Murakami sigue a un ilustrador que creció con un padre ausente por sus giras de jazz. Su encuentro con una trabajadora editorial introduce una posibilidad de vínculo después de años de distancia emocional.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La independencia profesional del protagonista contrasta con su escasa experiencia afectiva. El encuentro con una empleada de una editorial aficionada a los vestidos introduce una relación personal en una vida acostumbrada al aislamiento y permite explorar la necesidad humana de compañía.",
+      "texto": "Tony Takitani ha construido una vida profesional estable como ilustrador, pero sus relaciones personales están marcadas por el aislamiento. La ausencia frecuente de su padre y las burlas durante la infancia explican parte de esa distancia. El encuentro con una mujer aficionada a los vestidos altera su rutina y plantea la necesidad de afecto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La ciudad y sus muros inciertos comparte la preocupación por los límites que separan a una persona del mundo que habita. Frente a la imagen de las murallas y la posibilidad de franquearlas, Tony Takitani desarrolla esa cuestión mediante el aislamiento cotidiano de un profesional y sus relaciones afectivas.",
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones de Ignasi Font acompañan el relato Tony Takitani de Haruki Murakami en esta publicación de 80 páginas. La presentación en tapa dura combina texto narrativo e imágenes. El componente gráfico aporta una dimensión visual a la historia de un ilustrador cuya vida está marcada por la soledad.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Retratos de jazz comparte con Tony Takitani la presencia de la música de jazz en el universo literario de Murakami. Retratos de jazz se centra en la relación del autor con ese género musical; Tony Takitani incorpora a un padre trompetista cuyas giras condicionan la infancia del protagonista. La música funciona aquí como parte de una historia sobre ausencia familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411078337"
+        "isbn-9788411078771"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: empieza con una fórmula gastada («La edición en»): abre con el dato propio de este libro",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6e5e97729fc0b173",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

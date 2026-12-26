@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hannibal Lecter aparece numerado en el título de El dragón rojo (Hannibal Lecter 1) (Best Seller | Ficción), de Thomas Harris, como entrega inicial de esa serie. Penguin Bolsillo lo publicó el 2003-03-11 en castellano, con 416 páginas.",
+      "texto": "La primera novela de Hannibal Lecter encaja con aficionados al suspense criminal de componente psicológico. Thomas Harris presenta una investigación en la que Will Graham debe abandonar su retiro y colaborar en la búsqueda de un asesino responsable de varios crímenes familiares.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "416 páginas en libro de bolsillo componen la opción en tapa blanda de Penguin Bolsillo. El ISBN 9788497594929 identifica esa edición de El dragón rojo (Hannibal Lecter 1) (Best Seller | Ficción), sin Kindle ni audiolibro asociados.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de un investigador retirado a una investigación criminal constituye el punto de partida del suspense. Su experiencia previa con Hannibal Lecter adquiere relevancia ante un caso que exige comprender la personalidad del responsable de unos asesinatos especialmente violentos.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ceguera asesina (Jack Stapleton y Laurie Montgomery 1) (Best Seller | Ficción) también abre una serie numerada, con Jack Stapleton y Laurie Montgomery en el título y Robin Cook como autor. La Reina del Sur (Best Seller | Ficción), de Arturo Pérez-Reverte, no anuncia número de serie en su título.",
+      "texto": "El gabinete del Dr. Leng comparte la investigación de crímenes cometidos por un asesino en serie. El dragón rojo concede especial importancia al análisis psicológico y abre la serie Hannibal Lecter, mientras aquella novela pertenece a una etapa avanzada de las investigaciones del inspector Pendergast.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788497931045",
-        "isbn-9788490626597"
+        "isbn-9788466389006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb70032c3dfe040b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4102dffefb2bab6f",
+  "origen": "chatgpt-web"
 }

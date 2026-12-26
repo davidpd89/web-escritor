@@ -3,21 +3,28 @@
   "familia": "practico",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Primer volumen para quien quiere fórmulas prácticas de inversión, protección patrimonial y reducción legal de impuestos. Juan Haro explica sociedades, herramientas de inversión y trucos para la declaración de la renta.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "contenido_y_uso",
-      "texto": "Sus 92 trucos cubren creación de sociedades, vulnerabilidad del patrimonio, herramientas de inversión y ahorro en la declaración de la renta. En 320 páginas sirve como mapa inicial de la serie antes de pasar al volumen de inmuebles y rentas.",
+      "texto": "Reúne 92 trucos en 320 páginas para multiplicar dinero, proteger ahorros y minimizar impuestos legalmente. También aborda vulnerabilidad ante bancos o acreedores y cómo afectan las sociedades al patrimonio.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los trucos de los ricos 2ª parte aplica el enfoque a inmuebles y rentas pasivas. Protege tu patrimonio después de los 50 ordena testamento y jubilación; este volumen es la base general.",
+      "texto": "Los trucos de los ricos 2ª parte se especializa en comprar inmuebles y vivir de rentas, un paso más concreto. Protege tu patrimonio después de los 50 ordena testamento, herencia y jubilación en siete pasos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788423440658",
@@ -25,12 +32,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8d6fc3b12cb4cd03",
+  "fuente_hash": "2492ca05ca55f5c5",
   "origen": "meta-web"
 }

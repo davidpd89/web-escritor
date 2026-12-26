@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando de Rojas firma La Celestina, clasificada en teatro y presentada en 348 páginas. Quien quiera acercarse a esa obra en castellano encuentra aquí una edición extensa, no una versión abreviada por extensión.",
+      "texto": "La relación entre Calisto, Melibea y Celestina permite estudiar cómo el deseo se convierte en instrumento de manipulación. Esta lectura interesa a jóvenes que empiezan a trabajar los conflictos de la literatura clásica española. El enfrentamiento entre pasión, interés económico y engaño conduce a consecuencias trágicas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pages Planet Publishing ofrece tapa dura y Kindle para las 348 páginas de La Celestina. La elección queda entre el volumen impreso de esa editorial y la lectura digital del mismo título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años marcan la edad recomendada para esta edición de La Celestina. La historia contiene relaciones amorosas manipuladas, traiciones, codicia y un desenlace trágico. Conviene tener en cuenta que el conflicto no presenta el amor como una experiencia inocente, sino como una relación atravesada por intereses y decisiones perjudiciales.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Calisto recurre a Celestina para conseguir el afecto de Melibea, y esa intervención altera las relaciones entre los personajes. La obra desarrolla una cadena de engaños en la que el deseo individual entra en conflicto con la ambición ajena. Su dimensión trágica procede de las decisiones humanas y de sus efectos acumulados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casa de muñecas / Hedda Gabler: Edición con prólogo y notas, de Henrik Ibsen, reúne dos piezas con aparato de prólogo y notas. La casa de Bernarda Alba (Contemporánea | Narrativa), de Federico García Lorca, aporta otro título teatral, mientras La Celestina se presenta sola y sin ese subtítulo editorial.",
+      "texto": "Bodas de sangre comparte con La Celestina el peso del deseo prohibido y la progresión hacia una tragedia. En la obra de Federico García Lorca, el conflicto se vincula a una boda y a rivalidades anteriores. Fernando de Rojas sitúa el desencadenante en la intervención de una alcahueta y en los intereses que rodean a los amantes.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788416827961",
-        "isbn-9788410907652",
-        "isbn-9788466337854"
+        "isbn-9791388389054",
+        "isbn-9788416827961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36e7d099438a22ad",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "33d8c3d67035035f",
+  "origen": "copilot-web"
 }

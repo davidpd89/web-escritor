@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El comienzo de The High Republic interesa a lectores que desean explorar una etapa anterior a la saga del Imperio. La aventura sigue a una aprendiz jedi cuya formación queda condicionada por una decisión que enfrenta sus aspiraciones personales con la protección de otras vidas.",
+      "texto": "A partir de los 9 años, Star Wars. The High Republic nº 01 permite comenzar esta serie de cómics ambientada siglos antes de los Skywalker. La padawan Keeve Trennis debe decidir entre completar su formación jedi o auxiliar a personas amenazadas. El volumen introduce el Faro Starlight, nuevos territorios y la amenaza de los Nihil.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La Alta República se presenta en un cómic de 136 páginas recomendado desde los 9 años. La historia incluye situaciones de peligro para inocentes, decisiones difíciles y enemigos descritos como aterradores. La tensión procede principalmente de la aventura espacial y de los riesgos que afronta Keeve Trennis durante su formación.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La expansión territorial de la República coincide con la preparación del Faro Starlight y la aparición de nuevas amenazas. Keeve Trennis debe elegir entre culminar su formación como jedi o intervenir para proteger a personas en peligro, mientras surgen dudas sobre la fiabilidad de sus aliados.",
+      "texto": "Keeve Trennis afronta una prueba decisiva para convertirse en caballero jedi mientras el Faro Starlight se prepara para su inauguración. La necesidad de proteger a inocentes entra en conflicto con su progreso personal. La expansión de la República y la aparición de los Nihil proporcionan el marco político y aventurero de esta primera entrega.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. The High Republic nº 02 prolonga la etapa galáctica presentada en este primer volumen. La lectura inicial establece el contexto de expansión de la República, introduce sus amenazas y sitúa la formación de Keeve Trennis entre los conflictos centrales de la aventura.",
+      "texto": "Star Wars. The High Republic nº 02 continúa los acontecimientos de esta etapa y desplaza el conflicto hacia los drengir y nuevas alianzas. Star Wars. Yoda comparte el universo jedi, pero gira alrededor de un personaje ya conocido. El primer tomo de The High Republic introduce a Keeve Trennis y su dilema entre deber personal y protección de otros.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411121354",
+        "isbn-9788411611879",
         "isbn-9788411121156"
       ]
     }
@@ -34,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5abfd22b10cab2e0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e1f017bdf99d03b3",
+  "origen": "copilot-web"
 }

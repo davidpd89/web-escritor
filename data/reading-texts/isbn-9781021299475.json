@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amazon lo coloca en Historia y ensayo > Religión y Legare Street Press lo incluye en historia y religión y espiritualidad. Es una obra de Anónimo de 62 páginas, publicada el 18 de julio de 2023.",
+      "texto": "Devocionario breve en torno a Jesús y María, sirve a quienes buscan rezo guiado y recogimiento. Contiene 62 páginas en tapa dura y blanda, con 100 g y medidas de 15.6 × 0.33 × 23.39 cm.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La oración devota dedicada a los Santos Corazones de Jesús y María articula un itinerario de consuelo. Prioriza el uso litúrgico y espiritual en momentos difíciles frente a la exposición teológica o histórica. Contiene 62 páginas en tapa dura o blanda, con 100 g y medidas de 15.6 × 0.33 × 23.39 cm.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novena De La Gloriosa Santa Escolastica Virgen De La Orden Del Glorioso Padre Y Patriarca San Benito, de Anónimo, comparte la forma de novena indicada en ambos títulos. Se diferencia en el destinatario nombrado: Santa Escolastica y la Orden de San Benito frente a Jesus y Maria en este volumen.",
+      "texto": "A diferencia de Curso Superior de Religion, planteado como temario con ejercicios, aquí el texto acompaña el rezo cotidiano. Tampoco coincide con La Biblia Vulgata Latina por no ofrecer exégesis anotada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021219138"
+        "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64051dedccefa410",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9fd9df8349cd60b4",
+  "origen": "gemini-web"
 }

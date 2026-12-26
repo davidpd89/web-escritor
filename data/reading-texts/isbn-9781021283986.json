@@ -1,46 +1,39 @@
 {
   "id": "isbn-9781021283986",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Christiada, de Diego De Hojeda, pertenece al ámbito de la poesía de temática religiosa. Su clasificación reúne poesía y espiritualidad, dos aspectos que definen el tipo de lectura al que pertenece esta obra.",
+      "texto": "Se recomienda a lectores de historia religiosa de México y Revolución mexicana. Diego De Hojeda relata enfrentamiento entre gobierno y fuerzas cristianas por libertad religiosa en 424 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Christiada ocupa 424 páginas en la edición de tapa blanda de Legare Street Press. Este volumen en castellano fue publicado el 18 de julio de 2023 y está identificado con el ISBN 9781021283986.",
+      "modulo": "encaje_documentado",
+      "texto": "Gobierno mexicano y fuerzas cristianas se enfrentan por libertad religiosa en conflicto armado. Heroísmo y sacrificio frente a poder gubernamental militarizado dan tono emocional a la crónica.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Cristiada..., de Hojeda, es la referencia más próxima a La Christiada, de Diego De Hojeda, por la semejanza de sus títulos y la coincidencia del apellido atribuido a sus autores. Proverbios Morales Y Consejos Christianos Muy Provechosos Para Concierto Y Espejo De Vida ... Y Enigmas Philosoficas ... Adornadas Con Trece Emblemas ..., de Cristóbal Pérez de Herrera, comparte la dimensión religiosa, pero presenta consejos morales, enigmas y emblemas en lugar de identificarse como poesía.",
+      "texto": "Proverbios Morales y Consejos Christianos Muy Provechosos para Concierto y Espejo de Vida ... Y Enigmas Philosoficas ... Adornadas con Trece Emblemas ... reúne consejos espirituales y emblemas para reflexionar con sabiduría. La Christiada narra conflicto armado mexicano por libertad religiosa, con heroísmo y sacrificio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021252326",
         "isbn-9781021289582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ee8246ece6e3b78",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5bf34e4e49487241",
+  "origen": "meta-web"
 }

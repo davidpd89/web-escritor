@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Genes; escribiendo el guión de la vida (Ensayo y divulgación) pone los genes en el centro desde el título. Adrian (Coordinador) Villalba coordina un volumen de 448 páginas de Divulgación científica.",
+      "texto": "Genes interesa a lectores de divulgación científica que quieren entender las aplicaciones actuales de la genética. Quince especialistas explican desde el funcionamiento del ADN hasta la edición mediante CRISPR. El recorrido incluye cultivos transgénicos, seguimiento de bacterias, recuperación de especies extintas y dilemas sobre modificación genética humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Genes; escribiendo el guión de la vida (Ensayo y divulgación), coordinado por Adrian (Coordinador) Villalba, sale en Guadalmazán solo en Tapa blanda. Son 448 páginas en castellano de Divulgación científica, publicadas el 2025-10-07, sin formato digital registrado.",
+      "modulo": "esta_edicion",
+      "texto": "Genes reúne aportaciones de quince divulgadores especializados y está coordinado por Adrián Villalba. Incorpora ilustraciones de Cirenia Arias Baldrich y organiza 448 páginas sobre avances genéticos del último medio siglo. La combinación de voces permite abordar aplicaciones médicas, agrícolas y biotecnológicas desde distintas perspectivas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La revolución genética se explica mediante problemas concretos que afectan a medicina, agricultura y conservación de especies. Los autores examinan el uso de CRISPR, la fabricación de ADN artificial y la posibilidad de recuperar animales extinguidos. También plantean cuestiones éticas sobre la modificación del genoma y el destino de la información genética personal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Así se forjan las pandemias. Animales, virus y epidemias (Divulgación Científica), de Pedro Rubio Nistal, centra su título en virus y epidemias. Genes; escribiendo el guión de la vida (Ensayo y divulgación) se diferencia por poner los genes como asunto principal.",
+      "texto": "Genes y La vida en cuatro letras explican la importancia del ADN para comprender los seres vivos. Genes reúne quince especialistas que estudian CRISPR, transgénicos y desextinción; Carlos López-Otín relaciona el genoma con el origen de la vida, la diversidad y las enfermedades. Ambos acercan la genética al público general desde enfoques complementarios.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387941116"
+        "isbn-9788408238140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50e6d58ac4b23623",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bd8c1aa42ae1ea90",
+  "origen": "copilot-web"
 }

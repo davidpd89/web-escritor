@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michelle C. Harvey usa la letra A en A es por Activo: aventuras en finanzas, un libro infantil de 36 páginas. Introduce finanzas desde el concepto de activo anunciado en el título.",
+      "texto": "Para niños de 1 a 8 años que comienzan a familiarizarse con el dinero y el alfabeto. Las letras convertidas en personajes y las aventuras narradas mediante rimas introducen conceptos económicos relacionados con el trabajo y las decisiones financieras.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Financial Letteracy, Inc. lo publica en tapa blanda, en castellano. Son 36 páginas en el único formato disponible.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 36 páginas presentan un recorrido rimado por el alfabeto, con un concepto financiero asociado a cada letra. Recomendado entre 1 y 8 años, cuenta con ilustraciones de Elijah Tan y se publica en tapa blanda.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Qué es ser pobre y qué es ser rico, de Kristina Scharmacher- Schreiber, este libro parte de la palabra Activo y de aventuras en finanzas. Difiere de Cálculo aplicado a la empresa y los negocios, de Alfonso Herrero de Egaña Espinosa de los Monteros, Mariano Matilla García, Alberto Muñoz Cabanes, porque su planteamiento es infantil y alfabético.",
+      "texto": "Introducción a las finanzas comparte el propósito de enseñar conceptos económicos, aunque desarrolla fundamentos empresariales y decisiones de inversión y financiación. A es por Activo traslada el aprendizaje financiero al público infantil mediante personajes, letras y rimas.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788412975444",
-        "isbn-9788410409767"
+        "isbn-9788499614946"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72525a557a6ba139",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cd668a45720ffece",
+  "origen": "chatgpt-web"
 }

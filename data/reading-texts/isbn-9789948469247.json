@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro breve en castellano de Shiekh Sultan Al Qasimi y lecturas de 24 páginas sobre historia y conflicto. No encaja si esperas novela histórica extensa o un libro de arte y diseño con ilustraciones a toda página.",
+      "texto": "Atrae a aficionados al teatro histórico interesados en conflictos tribales previos a la misión del Profeta Mahoma. Con apenas 24 páginas, concentra la acción en la fractura entre Abs y Zebian en Qassim.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dahis y al-Ghabra`a solo está en Tapa blanda, con 24 páginas en castellano en la edición de Alqasimi Publications. Es un cuadernillo fino que se lee en una sentada, permite subrayar acotaciones para ensayo y ocupa poco en la estantería. Al ser tapa blanda de 24 páginas, resulta más ligero de llevar que un tomo grueso de teatro.",
+      "modulo": "encaje_documentado",
+      "texto": "Situada cincuenta años antes de la misión del Profeta Mahoma, la obra enfrenta lealtades de linaje y disputas materiales. El peso de la sangre humana frente al dinero marca el pulso dramático.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se emparenta con La piedra negra por autor, editorial y teatro breve en rústica de Alqasimi Publications; ambos llevan la firma de Shiekh Sultan Al Qasimi. Con Alejandro Magno también coincide en autor y género teatral, cambiando el episodio histórico que pone en escena.",
+      "texto": "Alejandro Magno cambia el escenario tribal por la crónica biográfica de un conquistador con ecos contemporáneos. La realidad... Es una réplica adopta un tono más doctrinal sobre la unidad islámica.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9789948469278",
-        "isbn-9789948469292"
+        "isbn-9789948469261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd4d4c4865eab314",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "08db6c7b9da7bfe5",
+  "origen": "gemini-web"
 }

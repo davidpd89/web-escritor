@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, para lectores que prefieren resolver pistas antes que seguir una trama fija: Carlos G. Gurpegui abre la serie con la agencia De Pista en Pista. Pepe, Guille y Lis exigen elegir qué capítulo abrir.",
+      "texto": "Desde los 9 años, para lectores que disfrutan investigando misterios y participando en el desarrollo de una aventura. La primera entrega de Abre el misterio propone resolver enigmas para determinar el orden de apertura de los capítulos y avanzar en la investigación.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "A partir de 9 años, sus 200 páginas en tapa blanda y Kindle sostienen el arranque de una serie de dos entregas. Editado por Molino, el formato por enigmas pide avanzar a saltos según cada decisión.",
+      "texto": "Las 200 páginas de la edición en tapa blanda incorporan capítulos sellados que condicionan el recorrido narrativo. A partir de los nueve años, este planteamiento permite alternar la lectura autónoma con pausas dedicadas a interpretar pistas y resolver problemas.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "saga_amazon",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Abre el misterio 2 - ¡Esto huele a trampa! comparte mecánica de páginas selladas y agencia, pero este primer volumen arranca con el robo de las croquetas. Frente a Cazadores de leyendas 1 - El Dragón de Sierra Morena, cambia el mito por un caso cotidiano.",
+      "texto": "Abre el misterio 2 - ¡Esto huele a trampa! continúa la propuesta de investigación mediante capítulos sellados, trasladando la acción a una competición escolar. Cazadores de leyendas 1 - El Dragón de Sierra Morena comparte la participación del lector, aunque orientada a decidir el desarrollo de una aventura.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788427257283",
@@ -39,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "98a492c04a59731a",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

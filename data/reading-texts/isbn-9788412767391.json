@@ -1,47 +1,39 @@
 {
   "id": "isbn-9788412767391",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel Martínez titula Francisca un libro de poesía de 74 páginas publicado por Bookman Poesía. El nombre propio concentra el título, sin subtítulo que añada tema o lugar. Salió el 2025-05-29 en castellano, en un volumen breve para leer de una sentada o por partes.",
+      "texto": "La voz poética imaginada de Francisca interesa a lectores de poesía biográfica sobre mujeres, memoria y exilio. Ángel Martínez reconstruye mediante versos una trayectoria entre Montanejos, España y Francia durante las primeras décadas del siglo XX. La obra presenta la maternidad, el trabajo y las pérdidas desde una perspectiva íntima.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bookman Poesía presenta Francisca en tapa blanda con 74 páginas y fecha 2025-05-29. El texto está en castellano. Los formatos disponibles no incluyen Kindle ni audiolibro, así que la elección queda en ese volumen impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Francisca recibe una voz literaria a través de poemas que imaginan los versos que podría haber dejado. El recorrido abarca infancia, amor, resistencia y desplazamiento forzoso. Ángel Martínez combina esa reconstrucción con colaboraciones poéticas y fragmentos vinculados a La Española de Montmartre, de José María Goñi.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A solas, de María Jesús Martínez Ramos, titula desde la soledad frente al nombre propio Francisca. Almendro Amargo, de Ángel Guinda, sustituye ese nombre por un almendro calificado como amargo.",
+      "texto": "La madeja de ariadna comparte con Francisca el interés por los vínculos humanos, la fragilidad y el desgaste de la memoria. El poemario de Prudencio Tercero Nieto reflexiona sobre el acompañamiento y el paso del tiempo; Ángel Martínez construye una voz femenina situada entre la España y la Francia de principios del siglo XX.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410907539",
-        "isbn-9791399002584"
+        "isbn-9791388290084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea86c1e820d361ea",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "637d399b9187f705",
+  "origen": "copilot-web"
 }

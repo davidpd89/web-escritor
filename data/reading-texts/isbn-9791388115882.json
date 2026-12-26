@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes de humanidades y lectores que revisan los fundamentos del racionalismo cuentan en Discurso del método con un tratado breve de 112 páginas. René Descartes articula la duda metódica, la relación mente-cuerpo y la existencia de Dios.",
+      "texto": "Quien empiece con Descartes dispone de 112 páginas publicadas en 1637. Duda metódica y razón buscan conocimiento verdadero. Traduce Luis Arenas, con audiolibro también disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El criterio de certeza y el examen crítico de las creencias heredadas estructuran un texto publicado en 1637. Su enfoque procede por pasos racionales para fijar un camino de indagación filosófica.",
+      "texto": "Naturaleza del conocimiento, mente y cuerpo y existencia de Dios ordenan el tratado. Pienso, luego existo funda racionalismo y pensamiento crítico. Cuestionar creencias propias es el gesto inicial.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Meditaciones metafísicas: 1 (Clásicos Libres) retoma el proyecto epistemológico de René Descartes, mientras que Discurso del método presenta el planteamiento metodológico inicial del autor. ¿Qué es metafísica? (El libro de bolsillo - Filosofía) concentra la pregunta en el ser y la nada, con otro marco conceptual.",
+      "texto": "Meditaciones metafísicas pregunta qué se conoce con absoluta certeza. Tratado de la naturaleza humana duda de la razón ante sentimientos. Discurso del método expone el procedimiento antes que las meditaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370196042",
-        "isbn-9791370093914"
+        "isbn-9781806985623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "357be72128cecaf2",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

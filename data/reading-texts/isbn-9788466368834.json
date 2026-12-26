@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ruptura (Best Seller | Ficción) reúne los intereses de quienes leen narrativa contemporánea y literatura romántica. Es una obra de Elena Poniatowska publicada dentro de la colección de ficción de bolsillo.",
+      "texto": "Interesa a lectores de comedia romántica de ruptura y amistad: Ally se queda sin novia, casa, amigos y trabajo. Elena Poniatowska firma en portada un volumen de 304 páginas ambientado en Sheffield.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "edicion"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ally vuelve a casa de su padre con Malcolm, gato de Emily técnicamente secuestrado, y Jeremy regresa con corazón roto. Media maratón local y entrenadora Jo sirven para impresionar a exparejas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor en juego (Best Seller | Ficción) comparte con La ruptura (Best Seller | Ficción) su presentación dentro de la ficción de bolsillo. Los títulos apuntan a perspectivas sentimentales diferentes: el amor y la ruptura, respectivamente.",
+      "texto": "El mejor error de Anna es romance de segundas oportunidades de Marian Keyes en pueblo pequeño. Corazón indomable parte de dar una segunda oportunidad y volver a fallar, sin maratón ni gato secuestrado.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466374446"
+        "isbn-9788466390668",
+        "isbn-9788466379434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42bb489f2291f53a",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "6adc6a1e1bf6504f",
+  "origen": "meta-web"
 }

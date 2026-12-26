@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo y último tomo para lectores desde los 12 años que ya conocen a Depresión, Cáncer e Insomnio en Lunáticos a Bordo. Depresión se gradúa sin interés por decidir su vida, Cáncer trabaja en hamburguesas ignorando avisos del hospital e Insomnio sigue en desastre. Heridas viejas y amistades rotas vuelven fuera de la escuela.",
+      "texto": "A partir de 12 años, interesa a lectores de narrativa juvenil que aborda la salud mental y las dificultades de crecer. La segunda entrega sigue a Depresión, Cáncer e Insomnio cuando abandonan el entorno escolar y deben afrontar las consecuencias de sus decisiones. Es el cierre de una historia desarrollada en dos volúmenes.",
       "evidencias": [
-        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, trata la depresión, el cáncer, los problemas de salud mental y la proximidad de la muerte. Las dificultades personales de los protagonistas, las amistades deterioradas y las heridas emocionales ocupan un lugar central, por lo que algunos pasajes pueden resultar duros para lectores sensibles a estos asuntos.",
+      "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Avisos del hospital ignorados por Cáncer, heridas viejas y amistades rotas marcan el cierre desde los 12 años. Enfermedad, muerte y amor piden respeto, no miedo, según su planteamiento.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Crecer fuera de la escuela no deja atrás el pasado ni las consecuencias de decisiones anteriores. Personas que creían haber dejado atrás vuelven a ponerlos frente a lo no enfrentado.",
+      "texto": "El paso a la vida adulta se presenta a través de tres personajes que deben convivir con sus enfermedades fuera del entorno que los protegía. Depresión afronta la incertidumbre sobre su futuro, Cáncer evita sus obligaciones hospitalarias e Insomnio continúa tomando decisiones que complican su vida. El conflicto combina vínculos personales y salud mental.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "EPTYE: Escuela para trastornos y enfermedades 1 presenta el Club de Consejeros dentro de Lunáticos a Bordo. Cuenta atrás para salvarte es misterio romántico de pueblo con secretos y páginas selladas.",
+      "texto": "EPTYE: Escuela para trastornos y enfermedades 1 comparte sus protagonistas vinculados a diagnósticos de salud y la relación entre identidad y enfermedad. Esta segunda entrega desplaza el conflicto hacia la salida de la escuela y las responsabilidades adultas, por lo que ambas lecturas forman un recorrido narrativo continuado.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073881777",
-        "isbn-9788427255876"
+        "isbn-9786073881777"
       ]
     }
   ],
@@ -43,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3376d049b543f2cf",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles desde 12 años que leyeron Las Lágrimas de Shiva y buscan su continuación. Cuatro años después, en el verano de 1973, aparece un segundo fantasma que da miedo.",
+      "texto": "Quienes hayan disfrutado de Las lágrimas de Shiva encontrarán aquí su continuación, recomendada desde los 14 años. El regreso de las apariciones sobrenaturales conduce esta vez hacia una organización secreta y un misterio de carácter más amenazador.",
       "evidencias": [
-        "genero_amazon",
         "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a lectores desde los 14 años, presenta una aparición fantasmal hostil y una secta de carácter siniestro. Estos elementos intensifican la sensación de amenaza y pueden resultar inquietantes para adolescentes sensibles al suspense sobrenatural.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Beatriz Obregón olía a nardos y ayudó a hallar un collar perdido setenta años; el nuevo espíritu es menos amable. Mansión Kraken y Círculo Escarlata desplazan el misterio hacia una secta siniestra.",
+      "texto": "Ambientada durante el verano de 1973, la novela recupera al narrador de la entrega anterior y lo enfrenta a una aparición mucho menos benévola. La Mansión Kraken y el Círculo Escarlata articulan un misterio marcado por lo desconocido.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las lágrimas de Shiva (Nueva edición) abre con el primer fantasma y el collar hallado gracias a él. El Círculo Escarlata vuelve cuatro años después, con mansión, secta antigua y espíritu hostil.",
+      "texto": "Las lágrimas de Shiva relata el encuentro del narrador con un espíritu que le ayuda a recuperar un collar desaparecido. El Círculo Escarlata continúa sus experiencias sobrenaturales cuatro años después, con una aparición hostil y el misterio de una antigua secta.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788423675104",
         "isbn-9788468372198",
         "isbn-9788468372181"
       ]
@@ -34,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c442d5e83765dbe1",
-  "origen": "meta-web"
+  "fuente_hash": "7ec7cc81bdf136df",
+  "origen": "chatgpt-web"
 }

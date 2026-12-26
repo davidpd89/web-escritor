@@ -4,25 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a fieles católicos, grupos parroquiales y personas en catequesis que necesitan notas históricas junto al texto bíblico. La edición latinoamericana prioriza la consulta continuada y el regalo en confirmaciones o sacramentos.",
+      "texto": "La Biblia de Jerusalén en su Edición Latinoamericana interesa a lectores católicos que desean profundizar en las Escrituras. Su planteamiento permite combinar la lectura personal con actividades de formación religiosa, catequesis y encuentros de grupos parroquiales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Origen presenta esta tirada en simil piel rosada con cinta marcadora y página de dedicatoria pensada para celebraciones. Sus 1152 páginas actualizan la disposición tipográfica sobre el aparato crítico de la Biblia de Jerusalén.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La cubierta rosada de símil piel distingue esta presentación de la Biblia de Jerusalén, que incorpora una tipografía renovada. La cinta marcadora facilita recuperar pasajes concretos y la página destinada a la dedicatoria permite personalizar el ejemplar cuando se entrega como regalo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "Combina Escritura y comentarios orientados a situar pasajes en su marco espiritual y documental. El planteamiento sirve tanto para el estudio pausado como para acompañar celebraciones familiares.",
+      "texto": "Las anotaciones de la traducción católica permiten relacionar los pasajes bíblicos con sus circunstancias históricas y su significado espiritual. Este aparato explicativo complementa la lectura del texto sagrado y aporta elementos para interpretar las Escrituras dentro de su tradición religiosa.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
@@ -30,10 +27,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Nuevo Testamento, abarca el canon completo con anotaciones de estudio más amplias. Frente a Biblia RVR 1960 letra grande, responde a la tradición católica y cambia el énfasis hacia el comentario contextual.",
+      "texto": "Nuevo Testamento ofrece una aproximación centrada en los libros que componen la segunda parte de las Escrituras. Biblia de Jerusalén Latinoamericana amplía el recorrido al conjunto del texto bíblico y añade anotaciones que ayudan a situar los pasajes en su contexto histórico y religioso.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788428574594"
@@ -43,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2b57950f13934cdd",
-  "origen": "gemini-web"
+  "fuente_hash": "cca7110c0f5acd96",
+  "origen": "chatgpt-web"
 }

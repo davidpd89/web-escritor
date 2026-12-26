@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Félix Vega Encina y Francisco Ortega firman Los fantasmas de Pinochet (Novela gráfica) en Planeta Cómic. Pinochet y los fantasmas del título sitúan la novela gráfica en un terreno histórico y político.",
+      "texto": "A partir de 14 años, resulta de interés para lectores de crónica histórica en viñetas que abordan crímenes y memoria. Félix Vega Encina y Francisco Ortega reconstruyen en 136 páginas la detención en Londres. Planeta Cómic lo edita en tapa blanda y Kindle.",
       "evidencias": [
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica Los fantasmas de Pinochet (Novela gráfica), de Félix Vega Encina y Francisco Ortega, en tapa blanda y en Kindle. El impreso suma 136 páginas en castellano, con fecha 2023-11-02 e ISBN 9789569994524. La decisión está entre leer la novela gráfica en papel o en Kindle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años delimita un relato atravesado por crímenes de lesa humanidad, espectros y violencia histórica. El peso testimonial de las víctimas exige madurez lectora. Sus 17 × 0.8 × 26 cm pesan 434 g.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encierro judicial en la capital inglesa desencadena un recorrido mental por culpas y episodios pasados. El conflicto enfrenta la memoria oficial con el ajuste de cuentas íntimo. Sus 136 páginas sostienen un tono sombrío.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Palestina (Novela gráfica), de Joe Sacco, comparte la etiqueta Novela gráfica con Los fantasmas de Pinochet (Novela gráfica). Gorazde (Novela gráfica), también de Joe Sacco, se diferencia por centrar el título en Gorazde frente a Pinochet.",
+      "texto": "Respecto a Rebelión en la granja, fábula alegórica sobre el poder, aquí el ajuste de cuentas se ancla en un expediente histórico concreto. Se aleja de Queridos difuntos por centrarse en una figura dictatorial antes que en vidas anónimas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410492783",
-        "isbn-9788411618458"
+        "isbn-9788494980879",
+        "isbn-9791388454004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d589f2e8042198c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0c1f55743ca41911",
+  "origen": "gemini-web"
 }

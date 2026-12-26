@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Visitador, de José Milla, pertenece a la novela histórica y aparece bajo la denominación Obras Completas. La obra interesa a lectores de ficción histórica que busquen este título concreto dentro de la producción narrativa del autor.",
+      "texto": "La vigilancia religiosa de los pueblos de Guatemala sostiene el conflicto de El Visitador, de José Milla. Interesa a lectores de novela histórica sobre las relaciones entre autoridad y sociedad. El recorrido de un monje encargado de inspeccionar la conducta de la población permite observar las tensiones entre las normas y la vida cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Obras Completas: El Visitador tiene 514 páginas en la edición de tapa blanda publicada por Legare Street Press. El volumen está en castellano, lleva el ISBN 9781021225320 y tiene fecha editorial del 18 de julio de 2023.",
+      "modulo": "encaje_documentado",
+      "texto": "Un monje visita distintas localidades guatemaltecas con la misión de examinar sus prácticas religiosas y su comportamiento moral. Esa función de vigilancia introduce el conflicto entre la autoridad y las comunidades inspeccionadas. La ambientación histórica permite abordar el peso de la religión en la organización social.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Visitador (novela histórica), de Salomé (José Milla) Jil, comparte con Obras Completas: El Visitador el mismo título principal y la identificación como novela histórica. La diferencia está en su presentación editorial: José Milla figura como autor de un volumen denominado Obras Completas, mientras que el título afín identifica directamente la novela.",
+      "texto": "El Visitador, publicado bajo la autoría de Salomé (José Milla) Jil, comparte la ambientación guatemalteca y el asunto de las inspecciones coloniales, aunque su descripción destaca la corrupción administrativa. La hija del adelantado también transcurre en Guatemala, pero desarrolla una relación amorosa situada en el siglo XVI.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021301918"
+        "isbn-9781021301918",
+        "isbn-9781021301536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eadc0352e9e9443e",
+  "encargo": 2,
+  "fuente_hash": "837fb966e8f410db",
   "origen": "copilot-web"
 }

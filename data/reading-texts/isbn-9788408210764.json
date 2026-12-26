@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlota da nombre a El diario violeta de Carlota (Punto de encuentro), de Gemma Gemma Lienas. Son 176 páginas de novela juvenil en Punto de encuentro, con el diario como forma anunciada en el título.",
+      "texto": "A partir de los 12 años, se recomienda a lectores que empiezan a cuestionar los estereotipos de género. Las observaciones de Carlota permiten examinar convenciones aparentemente cotidianas, desde la asignación de colores hasta las expectativas dentro de las relaciones amorosas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "176 páginas tiene El diario violeta de Carlota (Punto de encuentro) en Editorial Planeta. Editorial Planeta lo edita en tapa blanda y en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La metáfora de las gafas violetas propone observar las situaciones habituales desde una perspectiva crítica de género. El texto alterna el humor con la indignación para identificar desigualdades y comportamientos condicionados por modelos sociales aprendidos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diario azul de Carlota prolonga la reflexión sobre las desigualdades mediante un examen específico de la violencia de género. Feminismo para torpes aborda preocupaciones y contradicciones del feminismo contemporáneo desde un planteamiento inspirado en el monólogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408121527",
+        "isbn-9788427049741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d33c9918386f73c5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "44195ebd75a34157",
+  "origen": "chatgpt-web"
 }

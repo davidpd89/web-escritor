@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción y aventuras que buscan una novela larga de Charles Soule. Sus 480 páginas no encajan con quien prefiera lecturas breves o cómic.",
+      "texto": "Desde los 9 años, Pruebas de los Jedi interesa a seguidores de Star Wars que quieren leer el desenlace de la guerra contra los Nihil. Charles Soule reúne a nueve Jedi bajo el liderazgo de Avar Kriss y Elzar Mann para investigar a los Sin Nombre. La misión desemboca en un enfrentamiento decisivo con Marchion Ro y amenaza la supervivencia de la Fuerza.",
       "evidencias": [
-        "categorias",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Pruebas de los Jedi está recomendado a partir de los 9 años, aunque desarrolla una guerra con numerosas víctimas y amenazas de destrucción. Los Sin Nombre provocan terror entre los Jedi al alimentarse de la Fuerza. Sus 480 páginas y la continuidad del conflicto con los Nihil hacen recomendable cierta experiencia con novelas extensas de ciencia ficción.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda tienes el ejemplar físico de Planeta Cómic, con 480 páginas para leer en casa, marcar el avance y dejarlo junto a otros volúmenes. En Kindle llevas la novela entera en el móvil o en el lector, una ventaja clara en viajes o si se lee en transporte. La tapa blanda sirve mejor para regalar o prestar; Kindle evita cargar el grosor de una novela larga. La elección depende de si se prioriza el objeto físico o la portabilidad diaria.",
+      "modulo": "encaje_documentado",
+      "texto": "La República y la Orden Jedi afrontan las consecuencias de una guerra prolongada contra Marchion Ro. Avar Kriss y Elzar Mann encabezan una expedición al planeta de origen de los Sin Nombre para comprender su relación con la Fuerza. La novela combina una misión de investigación peligrosa con el desenlace militar de un conflicto galáctico.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars II Tomo nº 08: El camino de la luz: 8 (Star Wars: Cómics Tomo Marvel), de Charles Soule, comparte autor y referencia a Star Wars. Esta entrega se diferencia porque el título la presenta como novela y suma 480 páginas.",
+      "texto": "Pruebas de los Jedi y El ojo de la oscuridad pertenecen a la tercera fase de High Republic y desarrollan el conflicto galáctico de Star Wars. Pruebas de los Jedi se concentra en la ofensiva final contra los Nihil y el misterio de los Sin Nombre; El ojo de la oscuridad forma parte de la misma etapa narrativa. La continuidad favorece leer primero las entregas anteriores.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411616812"
+        "isbn-9791387918330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2cf76e9c2245b4b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5363f5953ea6251a",
+  "origen": "copilot-web"
 }

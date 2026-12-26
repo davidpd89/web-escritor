@@ -1,48 +1,37 @@
 {
   "id": "isbn-9788494901362",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde el barrio: 7, de Anteno, entra en arte y diseño según Ediciones Fatcap. El título lo identifica como el n.º 7, con el barrio como palabra central frente a otros títulos de la serie. Sus 162 páginas sitúan la extensión de esta entrega fechada el 2025-09-11.",
+      "texto": "Lectores adultos interesados en el graffiti madrileño volverán a mediados de los 80 con Anteno. Chavales de barrio firmaban paredes inspirados por Muelle, Bleck la Rata y bandas heavys.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Fatcap firma la tapa blanda de 162 páginas de Desde el barrio: 7, de Anteno. El ISBN 9788494901362 y la fecha 2025-09-11 corresponden a esa edición en castellano. Arte y diseño es la materia editorial de este impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Almodóvar y McNamara, rock radikal vasco y La Polla Records enmarcan firmas antes de conocer la palabra graffiti. Pesadilla de la limpieza municipal, aquellas pintadas formaron parte del decorado urbano.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "isbn13",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde los bloques: 1, de Zoan, repite la fórmula Desde y un número en el título, como Desde el barrio: 7. Desde las alturas: 3, de Monge, cambia el barrio por las alturas y el n.º 7 por el n.º 3.",
+      "texto": "Desde el alma recuerda el Barrio del Pilar desde los sesenta, con luchas vecinales e identidad obrera. Desde el uno de enero plantea el reto más complicado a un graffitero, frente a esta memoria de firmas ochenteras.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412070125",
-        "isbn-9788412070187"
+        "isbn-9788494901355",
+        "isbn-9791399084856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fcd24ef429e39e0",
+  "encargo": 2,
+  "fuente_hash": "1c4eabaa763c818d",
   "origen": "meta-web"
 }

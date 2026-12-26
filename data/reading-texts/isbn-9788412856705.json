@@ -1,45 +1,38 @@
 {
   "id": "isbn-9788412856705",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo e historia interesados en los crímenes que anuncia el título de Rebeca Martín, en 448 páginas de Editorial Contraseña. No encaja con quien busca una novela de misterio con una trama cerrada. Su extensión pide una lectura continuada y con anotaciones.",
+      "texto": "Interesa a lectores de historia social atraídos por crímenes reales. Rebeca Martín reconstruye cinco casos de los siglos XVIII y XIX en España peninsular y colonial, con su repercusión pública.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Contraseña contiene 448 páginas en un solo volumen. Es la única opción para leer este ensayo extenso en papel y marcar pasajes. No consta Kindle para aligerar el peso de esas 448 páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada crimen sirve para mirar esclavitud, prejuicios étnicos, violencia de género, tortura, pena capital y prensa. El enfoque entiende el delito como escenario donde una sociedad representa sus tensiones.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1927: La revolución de la cultura (Historia), comparte el interés por la historia en formato de ensayo. Este título, de Rebeca Martín y con 448 páginas, se centra en crímenes según su nombre. El otro anuncia un año concreto, 1927, y un cambio cultural.",
+      "texto": "El infinito en un junco recorre la invención de los libros en el mundo antiguo con materiales cambiantes. Ni oriente ni occidente explora raíces andaluzas, frente a estos procesos judiciales y romances de ciego.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430631100"
+        "isbn-9788417860790",
+        "isbn-9788410523906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e80a77bb416894ef",
+  "encargo": 2,
+  "fuente_hash": "a3609465c4fb3817",
   "origen": "meta-web"
 }

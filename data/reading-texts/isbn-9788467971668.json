@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y misterio de Rei Hiroe que ya siguen la serie. El título lo identifica como el n.º 13, por lo que no es el punto de entrada natural.",
+      "texto": "Número 13 de BLACK LAGOON para quien sigue la serie y quiere el nuevo integrante de la tienda Sudachi. Jabara ya está a salvo de aquella maldición de sangre, y el primo de Mao se suma al grupo rumbo a la Capital Real.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Black lagoon 13 se ofrece en tapa blanda de Norma Editorial, con 144 páginas. Es fácil de transportar y de alinear con Black lagoon 12 en la estantería por compartir serie y autor, Rei Hiroe. No hay Kindle para leerlo en pantalla ni tapa dura más rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa pregunta qué fue del héroe tras derrotar al villano y lo sitúa entre compañeros de tienda en quienes confiar. El destino inmediato es la ciudad más grande del continente, con tono desternillante según la presentación.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Black lagoon 12, de Rei Hiroe, precede a Black lagoon 13 por numeración y comparte editorial en las lecturas afines. Devorar al casuario, de Hiya Kuraichi, ofrece otra autoría fuera de la serie. La elección es continuar el orden de Rei Hiroe o cambiar de serie y autor.",
+      "texto": "Black lagoon 12 vuelve con Rei Hiroe y un caso de asesinas en Roanapura investigado por Rock, muy distinto de la tienda Sudachi. Shadow House, vol. 20 trabaja memoria recuperada y relaciones pasadas, mientras aquí el grupo crece y viaja.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467971651",
-        "isbn-9791388495250"
+        "isbn-9791388495397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0ed90c45cae4fb5",
+  "encargo": 2,
+  "fuente_hash": "c227d33540c7ef75",
   "origen": "meta-web"
 }

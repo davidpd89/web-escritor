@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror y misterio que prefieren una novela de 216 páginas de Fran Moreno. Quien evite el terror o busque romance contemporáneo no encontrará aquí su género habitual.",
+      "texto": "Librojuego de 216 páginas para aficionados al terror interactivo que prefieren tomar decisiones en lugar de seguir un relato lineal. Alcanzó el nº 5066 en Thrillers sobrenaturales el 26 de diciembre de 2026. Aunque admite lectura suelta, dialoga con un título previo.",
       "evidencias": [
-        "autores",
-        "categorias",
         "numero_paginas",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, práctica para leer sus 216 páginas en varias sesiones y llevarla fuera de casa. No figura una edición digital entre los formatos disponibles, así que la lectura es en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una estancia marcada por amenazas sobrenaturales donde el avance depende de elecciones del lector. Amplía el universo de Motel Discordia con un suspense de supervivencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Motel Discordia, también de Fran Moreno, por autoría y por repetir la palabra motel en el título. Frente a El horror acecha, del mismo autor, la diferencia visible está en el escenario que anuncia cada título.",
+      "texto": "Motel Discordia comparte la autoría de Fran Moreno y el escenario de carretera nocturna, pero funciona como base previa recomendada. El horror acecha lleva el miedo de Fran Moreno hacia una huida por el bosque.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399246902",
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e7b45ad2e5d988c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "caa2e7cbe3837365",
+  "origen": "gemini-web"
 }

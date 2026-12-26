@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan humor en una historia de 136 páginas de Agustín Sánchez Aguilar. No encaja con quien busca una novela juvenil larga o un relato sin tono humorístico.",
+      "texto": "Desde 8 años, un enredo cómico para chavales que disfruten del absurdo cotidiano. Agustín Sánchez Aguilar pone a Valentín a lidiar con un cerdo gigante en casa. Sus 136 páginas se leen de un tirón.",
       "evidencias": [
-        "categorias",
+        "edad_recomendada",
+        "autores",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura aguanta mejor el uso repetido de un lector infantil y sirve bien como regalo. En Kindle se lleva en el móvil o en un lector electrónico, sin cargar con el ejemplar de 136 páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura manejable pensada a partir de 8 años, con capítulos breves y cartas que aligeran el avance. El contraste entre el piso y el animal sostiene la gracia sin exigir lecturas largas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Mitos y leyendas de Latinoamérica, también de Agustín Sánchez Aguilar, por compartir autoría. Se diferencia porque aquel título anuncia mitos y leyendas, mientras que este plantea salvar a Carmelo.",
+      "texto": "A diferencia de Mitos y leyendas de Latinoamérica, abandona el archivo ancestral por un desajuste doméstico inmediato. Comparte la voz cercana del autor, pero con comedia de situación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399073034"
@@ -34,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e6e861cb2ee3503",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d1c56e9d358d87ec",
+  "origen": "gemini-web"
 }

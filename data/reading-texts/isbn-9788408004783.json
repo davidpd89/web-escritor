@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mio Cid y otras leyendas de España (Cuatrovientos +12) reúne leyendas de España en Cuatrovientos +12, con el Mio Cid al frente del título. Tony Llacay y Montserrat Viladevall firman este volumen juvenil de Relatos publicado por Planetalector. España y Mio Cid delimitan el repertorio legendario anunciado.",
+      "texto": "Desde los 12 años, resulta adecuado para lectores interesados en las leyendas, los seres fantásticos y las tradiciones populares. La recopilación permite descubrir relatos españoles donde los acontecimientos históricos conviven con personajes sobrenaturales y sucesos extraordinarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas reúne Mio Cid y otras leyendas de España (Cuatrovientos +12) en tapa blanda de Planetalector. Planetalector publicó esta edición en castellano el 2012-05-22, con ISBN 9788408004783. Tony Llacay y Montserrat Viladevall quedan en Cuatrovientos +12 con tapa blanda.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial comienza a los 12 años. Las narraciones incorporan enfrentamientos bélicos, brujas, espíritus y criaturas fantásticas, elementos que pueden despertar inquietud en lectores especialmente sensibles a las historias sobrenaturales o de combate.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La tradición popular española proporciona el marco de una recopilación donde los sucesos históricos adquieren dimensiones legendarias. Batallas, figuras religiosas y criaturas sobrenaturales permiten explorar diferentes manifestaciones de la imaginación colectiva.",
+      "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Once relatos mitológicos y uno más de propina: 1 (Cuatrovientos +12) comparte autores, Tony Llacay y Montserrat Viladevall, y colección Cuatrovientos +12. Mio Cid y otras leyendas de España (Cuatrovientos +12) nombra al Mio Cid y leyendas de España, frente a relatos mitológicos.",
+      "texto": "Once relatos mitológicos y uno más de propina recupera narraciones clásicas relacionadas con las emociones humanas. Mio Cid y otras leyendas de España comparte el interés por las historias tradicionales, situando su atención en el patrimonio legendario español y su relación con la historia.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408099093"
@@ -41,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6de0c93acbeeda50",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9beadb14acd9850b",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las doce llaves llega a su entrega identificada en el título como la n.º 3 con Lienzo de sangre, de María Villamayor. Sus 592 páginas combinan novela histórica, misterio y arte, un planteamiento para seguir la serie en orden.",
+      "texto": "Tercera entrega de Las doce llaves para lectores de intrigas de infiltración y venganza. Alejandra Ferrer asume una identidad falsa en el mercado del arte para investigar a Augusto Fonfría.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "592 páginas en libro de bolsillo definen la edición de Booket de Lienzo de sangre: Las doce llaves, 3 (Novela), de María Villamayor. Salió el 2025-07-09 en tapa blanda y no hay otro formato disponible para esta tercera entrega identificada en el título.",
+      "modulo": "encaje_documentado",
+      "texto": "La investigación encubierta de Alejandra y Sara contra la asociación INACFA mueve un conflicto de sobornos y represalias. Valencia sirve de escenario a una trama de persecuciones donde el vínculo entre hermanas queda a prueba.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lienzo de sangre (Autores Españoles e Iberoamericanos), también de María Villamayor, es la referencia más cercana dentro de su propia serie. Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, ofrece otro cruce de historia y misterio con una protagonista y una época distintas.",
+      "texto": "Respecto a Lienzo de sangre, esta edición de Booket se presenta como tercera entrega de la serie con el mismo núcleo de intriga. Con La noche cae sobre Shanghái coincide en el pulso de conspiración, aunque aquí el foco está en el entorno de INACFA.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408286233",
-        "isbn-9788408326649"
+        "isbn-9788401036361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "585ca90c215f0dd0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7dc88501d9208079",
+  "origen": "gemini-web"
 }

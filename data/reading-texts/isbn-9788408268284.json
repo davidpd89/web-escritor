@@ -4,28 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que aceptan una novela larga, de 720 páginas, de Camilla Läckberg y Henrik Fexeus. No encaja con quien busca una lectura corta o alejada del crimen.",
+      "texto": "Aficionados al thriller nórdico extenso tienen 720 páginas con Mina Dabiri y el mentalista Vincent Walder. Camilla Läckberg y Henrik Fexeus abren la serie con un cadáver atravesado por espadas cerca de Estocolmo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda, que reduce el peso de un libro de 720 páginas frente a una cubierta rígida. Por volumen, se lee mejor en casa o en trayectos donde no importe cargar un ejemplar grueso.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con La secta: 2 (Crimen y misterio), de Camilla Läckberg y Henrik Fexeus. Se diferencia porque el título lo identifica como el n.º 1, mientras que La secta: 2 (Crimen y misterio) aparece identificado con el n.º 2.",
+      "modulo": "encaje_documentado",
+      "texto": "Códigos, símbolos y trampas numéricas convierten cada asesinato en un acertijo ligado al ilusionismo. Mina aporta método policial y Vincent lectura de indicios, en una cuenta atrás ante un asesino en serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La secta continúa el juego de Dabiri y Walder como segunda entrega de la misma pareja investigadora. El mentalista presenta su alianza desde el caso de la caja con espadas en un parque de atracciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408286080"
@@ -34,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cb8947a07082503",
+  "encargo": 2,
+  "fuente_hash": "3372e72d7ee46164",
   "origen": "meta-web"
 }

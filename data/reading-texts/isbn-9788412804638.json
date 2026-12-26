@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un joven solitario encuentra una posibilidad de amor durante sus paseos por San Petersburgo. Interesa a lectores juveniles de historias románticas centradas en la imaginación y los encuentros inesperados. La conversación con Nastenka introduce una relación que debe enfrentarse a un secreto y a las expectativas del protagonista.",
+      "texto": "Desde 12 años, para jóvenes que entran en Dostoievski por un solitario de San Petersburgo y Nastenka. Él pasea al crepúsculo, la encuentra llorando junto al río y acuerda verla la noche siguiente.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La indicación parte de 12 años, con soledad, existencia vacía y una muchacha que llora y guarda un secreto. El enamoramiento es romántico y breve, en 112 páginas, sin violencia documentada.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El protagonista lleva ocho años viviendo en San Petersburgo sin establecer vínculos personales. Sus paseos al atardecer alimentan una vida imaginaria que cambia cuando encuentra a Nastenka llorando junto al río. La promesa de volver a verse abre una relación donde el enamoramiento convive con información que ella todavía no ha revelado.",
+      "texto": "La imaginación salva al protagonista de no tener relaciones tras ocho años en la ciudad, hasta que la realidad supera el ensueño. La conversación con la desconocida convierte paseos y fantasía en vínculo real.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Noches blancas · El pequeño héroe reúne dos obras tempranas de Dostoievski sobre soledad, esperanza y desencanto sentimental. Esta publicación se concentra en el encuentro del joven soñador con Nastenka. Noches blancas: Novela sentimental presenta la misma historia mediante otra edición, con el conflicto entre ilusión amorosa y realidad como eje.",
+      "texto": "Noches blancas · El pequeño héroe añade otra pieza temprana sobre un niño enamorado, ampliando melancolía y desencanto. El doble pone a un hombre frente a su doble, un conflicto de identidad distinto del secreto de Nastenka.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408305019",
-        "isbn-9786129964829"
+        "isbn-9786129964829",
+        "isbn-9788491058571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e56fae57af7a35a8",
-  "origen": "copilot-web"
+  "fuente_hash": "112bb65c6b8a0581",
+  "origen": "meta-web"
 }

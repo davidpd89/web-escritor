@@ -4,47 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tim Harford dirige este trabajo a lectores interesados en cómo los datos y la estadística ayudan a interpretar fenómenos cotidianos. Con 336 páginas en castellano, responde a quienes buscan argumentos numéricos accesibles más allá de la crónica puntual.",
+      "texto": "Para lectores que quieren interpretar estadísticas de prensa y debates públicos sin formación matemática avanzada. Tim Harford explica cómo examinar cifras utilizadas en información política, económica y social. Su propuesta combina curiosidad y razonamiento para evitar conclusiones precipitadas ante los datos.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción) examina el papel de las cifras en la toma de decisiones y la lectura de hechos. Su enfoque cruza economía y divulgación científica bajo el sello Penguin Bolsillo desde el 2023-01-19.",
+      "texto": "El libro trata la relación entre números, información y comprensión de la realidad. Su punto de partida es la necesidad de cuestionar los datos presentados como evidencias en la actualidad. Defiende una aproximación accesible a la estadística basada en la paciencia, el sentido común y la curiosidad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de bolsillo · Penguin Bolsillo reúne las 336 páginas de la edición en tapa blanda identificada con el ISBN 9788466368216. No figuran alternativas en tapa dura, audiolibro ni formato digital.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los innovadores: Los genios que inventaron el futuro (Best Seller | Ficción), de Walter Isaacson recorre trayectorias tecnológicas, mientras que El hombre y su mundo, de Batzuk reúne ciencia y tecnología. Este libro prioriza el método cuantitativo para evaluar sucesos.",
+      "texto": "El ascenso y la caída de la nación petrolera Venezuela también intenta explicar procesos políticos y económicos, pero mediante la historia de un país. Los innovadores estudia cómo surgen avances tecnológicos y colaboraciones creativas. Frente a esos análisis temáticos, 10 reglas para comprender el mundo enseña a examinar la información estadística.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
+        "isbn-9783032288875",
         "isbn-9788466359917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ded9e32d862cfd51",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7eaa0ee1b7cf6fb1",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La inflación alemana. Crónicas 1923-1924 encaja con quien busque historia y economía a través de crónicas de Josep Pla. Sus 416 páginas y el periodo señalado en el título piden interés por un momento concreto, no una lectura ligera de ficción. Quien prefiera novela breve o poesía encontrará un libro más extenso y de otro género.",
+      "texto": "La inflación alemana interesa a lectores de historia europea y periodismo que buscan testimonios de la crisis monetaria de entreguerras. Josep Pla recorrió Alemania como corresponsal de La Publicitat y describió sus consecuencias cotidianas. Las crónicas también registran el ambiente político y la aparición de figuras como Adolf Hitler.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en edición de Ediciones Destino de 2023, con 416 páginas. Ese formato permite subrayar y llevar el volumen, aunque su grosor se nota en una bolsa pequeña. Si la prioridad es leer en un dispositivo, la lista de formatos recoge solo el ejemplar físico.",
+      "modulo": "esta_edicion",
+      "texto": "La inflación alemana reúne por primera vez en un libro 88 artículos escritos por Josep Pla durante sus viajes de 1923 y 1924. Incluye la traducción de Victoria Pradilla y un prólogo de Josep M. Fradera sobre el trabajo del corresponsal. La recopilación permite leer conjuntamente crónicas originalmente publicadas en La Publicitat.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El hundimiento de la moneda alemana se presenta a través de sus efectos sobre la sociedad después de la Primera Guerra Mundial. Pla y Eugeni Xammar recorren el país para observar la crisis más allá de Berlín y de sus instituciones políticas. El enfoque periodístico combina economía, vida cotidiana y radicalización nacionalista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Israel en 1957: Un reportaje y con Calendario sin fechas: Selección y prólogo de Xavier Febrés, de Josep Pla. La coincidencia es la autoría; La inflación alemana. Crónicas 1923-1924 señala otro asunto y otros años.",
+      "texto": "La inflación alemana e Israel en 1957 muestran a Josep Pla como observador de países atravesados por transformaciones históricas. Las crónicas alemanas describen una crisis económica y sus consecuencias políticas; el reportaje israelí estudia la construcción de un Estado y sus tensiones regionales. Ambos utilizan la observación directa como base narrativa.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423362325",
         "isbn-9788423368907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a4103c5e99b0efb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f1746eac6e5a9b0f",
+  "origen": "copilot-web"
 }

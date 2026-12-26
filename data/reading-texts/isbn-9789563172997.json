@@ -1,41 +1,39 @@
 {
   "id": "isbn-9789563172997",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vicente Huidobro firma Últimos poemas, un título que sitúa los textos al final de su producción poética. Quien lee poesía en volúmenes breves tiene 86 páginas en castellano.",
+      "texto": "Los versos de Vicente Huidobro interesan a quienes buscan poesía sobre la conciencia de la propia muerte. El volumen presenta una voz que se examina a sí misma ante el final de la existencia, con un lenguaje lírico intenso y una reflexión que nace de la experiencia íntima.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mago Editores ofrece tapa blanda y Kindle para Últimos poemas. La impresa suma 86 páginas, frente a la lectura digital del mismo título.",
+      "modulo": "encaje_documentado",
+      "texto": "La cercanía de la muerte organiza una meditación poética sobre la lucidez y el conocimiento de uno mismo. Vicente Huidobro recurre al monólogo interior para explorar ese momento en que la conciencia contempla su propio límite. El interés reside en la intensidad de la voz, más que en una sucesión de acontecimientos.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poemas de juventud (1943-1946): 336 (Marginales), de Ida Vitale, remite a una etapa juvenil fechada, al contrario que Últimos poemas. Poemas de amor para Álvaro, de Gilda Espinoza Valenzuela, anuncia un destinatario y un tema amoroso.",
+      "texto": "Como si nunca nada, de Ada Salas, comparte el interés por una poesía de reflexión íntima, aunque reúne una trayectoria mediante una antología. Últimos poemas concentra su atención en la conciencia de la muerte. Amor y filosofía, de Gerardo Mora Pérez, ofrece una aproximación más abierta a los sentimientos y las emociones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560115768",
-        "isbn-9788411077996"
+        "isbn-9788412885422",
+        "isbn-9781387112449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a928cad4c92c06cf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2a796bf60f723b70",
+  "origen": "copilot-web"
 }

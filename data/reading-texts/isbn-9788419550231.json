@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajos fondos: 15 (centellas), de Can Xue, encaja con lectores que buscan un volumen breve en castellano para leer por entregas. Sus 128 páginas se leen en ratos cortos. Quien busque una novela extensa encontrará aquí otro formato.",
+      "texto": "Interesa a quien lee fábula experimental china con narradora animal. Wei Qi, rata carismática desahuciada del valle de sus ancestros, cuenta su subsistencia en un extenso barrio de chabolas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas pesan poco y se llevan bien en el bolso o la mochila. Es la única opción disponible entre los formatos de este libro. Sirve para lecturas breves fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 12 años, aunque Wei Qi subsiste en un extenso barrio de chabolas tras ser desahuciada del valle de sus ancestros. Humanos, alimañas y espectros viven atados a duras condiciones entre resignación y esperanza, en una crónica de lirismo y absurdo traducida por Tyra Díez.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Can Xue mezcla temperamento filosófico y crónica singular de vínculos erráticos. La rata Wei Qi forja relaciones con habitantes vivos o espectros bajo las imposiciones de los bajos fondos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Al otro lado: 10 (Centellas), de Can Xue, este libro comparte autora y colección, aunque tiene 128 páginas y una extensión distinta. Con Hojas rojas: 2 (Centellas), de Can Xue, comparte autora y colección, aunque cada volumen presenta contenidos distintos. Quien busque la entrega más breve de la colección encontrará aquí una opción directa.",
+      "texto": "Al otro lado reúne relatos de Can Xue y fue finalista del International Booker Prize 2021. Bajos fondos, en cambio, sostiene una sola fábula: la rata Wei Qi narra sus peripecias en el barrio de chabolas y los vínculos erráticos con humanos, alimañas y espectros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419550132",
-        "isbn-9788419550217"
+        "isbn-9788419550132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2d6ae6773ebd14d",
+  "encargo": 2,
+  "fuente_hash": "cb2e33a272be374e",
   "origen": "meta-web"
 }

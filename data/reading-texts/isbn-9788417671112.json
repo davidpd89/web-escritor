@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sátira sobre los títulos académicos y el acceso al cargo de Ministro es el eje de ¿Quién se ha llevado mi máster?: Claves para ser Ministro sin estudiar en el intento (No ficción ilustrados). Tomás Fuentes trata este asunto desde el humor político, con una orientación juvenil y referencias a cuestiones de actualidad.",
+      "texto": "A partir de 16 años, quien sigue la sátira política española entra por los másteres de ministros y alcaldes. Tomás Fuentes nombra a Pedro Sánchez, Cristina Cifuentes, Pedro Casado y la ministra Montón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 128 páginas de ¿Quién se ha llevado mi máster?: Claves para ser Ministro sin estudiar en el intento (No ficción ilustrados) se presentan en tapa blanda. Montena publicó esta edición en castellano el 2018-12-04, con el ISBN 9788417671112 y la identificación No ficción ilustrados en el título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación parte de los 16 años para una crítica de corrupción, fraude, sobornos y blanqueo de dinero. Nombres reales de políticos y acusaciones de tesis plagiada piden contexto para lectores jóvenes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El caso sin resolver de quién se llevó el máster ordena una crítica irreverente del contexto político. Ministros, alcaldes y funcionarios de media España aparecen ligados a trapicheos y fraude.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Juegos reunidos feministas (temas de hoy), de Ana Galvañ y Patricia Escalona, presenta cuestiones sociales mediante una propuesta organizada alrededor de juegos. ¿Quién se ha llevado mi máster?: Claves para ser Ministro sin estudiar en el intento (No ficción ilustrados) comparte esa búsqueda de una presentación distinta del ensayo convencional, pero adopta la estructura anunciada de unas claves. La diferencia para el lector está entre participar en juegos y seguir una exposición formulada como instrucciones.",
+      "texto": "Corrupcionario explica la corrupción española en viñetas de Bernardo Vergara, como diccionario gráfico. Ortografía jurídica busca en comedia política una Constitución perdida en el baño de un bar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788499987149"
+        "isbn-9788410483606",
+        "isbn-9788417247003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a35c342614ea7c7",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "06c1ea56838d2800",
+  "origen": "meta-web"
 }

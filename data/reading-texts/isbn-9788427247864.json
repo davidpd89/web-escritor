@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reino de garras (De las cenizas 2) (Ficción crossover) corresponde a lectores juveniles interesados en fantasía con elementos románticos. El título lo identifica como el n.º 2 de De las cenizas, por lo que la numeración importa para situarlo dentro de la serie. Demi Winters firma esta obra vinculada a la fantasía y el romance.",
+      "texto": "Cierre de De las cenizas, dirigido a quienes siguen fantasía romántica con mercenarios y cortes en guerra. Demi Winters entrelaza la huida de Silla Nordvig junto a Reynir con el plan de Saga Volsik frente a la Reina Signe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reino de garras (De las cenizas 2) (Ficción crossover) tiene 656 páginas en tapa blanda. Molino publicó esta edición de Demi Winters en castellano en febrero de 2025, con ISBN 9788427247864. El volumen mantiene en su título la referencia a De las cenizas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, la novela mezcla traiciones, heridas, amenazas de matrimonio forzado y tensiones románticas. Su extensión de 656 páginas en tapa blanda y Kindle exige sostener tramas paralelas densas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos frentes —la supervivencia mágica en Iseldur y el tablero palaciego— empujan el desenlace de la bilogía. El conflicto enfrenta secretos familiares y lealtades divididas en medio del caos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hija de la tierra (Historias de Cathalian 1) (Sin límites) comparte con Reino de garras (De las cenizas 2) (Ficción crossover) la presentación de una historia vinculada a una serie de fantasía. Andrea Longarela identifica su obra mediante Historias de Cathalian, mientras que Demi Winters utiliza De las cenizas. Los títulos identifican respectivamente el n.º 1 y el n.º 2, aunque pertenecen a series diferentes.",
+      "texto": "La tejedora del viento: El reino de los vestigios 1 comparte el peso del romance fantástico y las profecías, pero arranca una historia nueva en vez de cerrar ciclo. Hoy no, Satán (Ficción crossover) desplaza el choque hacia lo sobrenatural urbano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419507402"
+        "isbn-9788427256408",
+        "isbn-9788419988577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d09856b9ac39fb02",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "66901e9892eb9f5d",
+  "origen": "gemini-web"
 }

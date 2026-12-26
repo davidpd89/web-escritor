@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres tentaciones dan estructura nominal a la novela de José Ramón Villaverde García en Editorial Amarante. Su clasificación combina misterio y thriller con ciencia ficción en 396 páginas.",
+      "texto": "Para lectores de detective en horas bajas mezclado con metáfora de Pasión. José Ramón Villaverde García pone a Dios y Diablo a proponer juego escabroso en 396 páginas de tapa blanda.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "396 páginas en tapa blanda publica Editorial Amarante para Las tres tentaciones, de José Ramón Villaverde García. La edición en castellano está fechada en 2022.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Tres años figura como edad recomendada, dato que choca con detective, Diablo y juego escabroso. Adulto que lo compre para niño debería revisar contenido antes por esa contradicción editorial.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tres tentaciones trasladan Pasión de Jesucristo a realidad detectivesca contemporánea. Dios y Diablo no observan desde lejos: proponen partida que pone a prueba al protagonista caído.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Disolución (Ciencia Ficción) declara su género en el propio título. Las tres tentaciones, en cambio, anuncia un conflicto numerado en tres y combina misterio con ciencia ficción según su clasificación.",
+      "texto": "El último viajero plantea conspiración que desafía tiempo y fe desde vida ordinaria de Joseph Nazan. Don Quijote 4.0 cruza betatester manchego Alonso Quijorna con diseñador de videojuegos, sin detective tentado por Dios y Diablo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445021941"
+        "isbn-9788417391256",
+        "isbn-9788410218949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d1b24b643f23a9f",
+  "encargo": 2,
+  "fuente_hash": "767ead49336f4719",
   "origen": "meta-web"
 }

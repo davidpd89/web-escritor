@@ -1,44 +1,38 @@
 {
   "id": "isbn-9788494574573",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pintoras, de Ángeles Caso, encaja con quien busca arte y diseño en formato breve, con 84 páginas. No encaja con quien quiere una biografía extensa o novela, pues es volumen ilustrado corto.",
+      "texto": "A partir de 11 años, quien quiere conocer pintoras entra por Angelica Kauffmann en portada y 25 vidas con autorretratos. Ángeles Caso nombra a Sofonisba Anguissola, Artemisia Gentileschi y Frida Khalo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pintoras, de Ángeles Caso, está en tapa dura de Libros de la Letra Azul con 84 páginas en castellano. El cartoné lo hace resistente para biblioteca y para uso con público infantil. Con tan pocas páginas, resulta un volumen breve para regalo visual.",
+      "modulo": "como_se_utiliza",
+      "texto": "Tras leer vidas y mirar autorretratos de 25 pintoras, el juego propone hacer el propio autorretrato inspirándose en sus cuadros. También invita a investigar obras y época de cada artista, de Berthe Morisot a Tamara de Lempicka.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antoni Gaudí - ¡Mira qué artista! comparte el foco en arte y diseño para acercar un creador. Con A Mateo le gusta el Bolero de Ravel (MUSICA MAESTRO) coincide en formato ilustrado de iniciación artística, pero centrado en música.",
+      "texto": "Dibuja con Itspoli enseña a dibujar paso a paso, sin vidas de pintoras ni autorretratos históricos. A Mateo le gusta el Bolero de Ravel entra en la música, no en Sofonisba Anguissola ni Artemisia Gentileschi.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388310805",
-        "isbn-9788411583152"
+        "isbn-9788410646797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78244bce2ace0050",
+  "encargo": 2,
+  "fuente_hash": "a8b613e1c5d4ad10",
   "origen": "meta-web"
 }

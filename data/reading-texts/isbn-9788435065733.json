@@ -4,18 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, recomendable para aficionados a la Marina de época con intriga diplomática. Patrick O'Brian sitúa en 432 páginas a Aubrey y Maturin, en traducción de Aleida Lama Montes de Oca.",
+      "texto": "Novena entrega de Patrick O'Brian para lectores de novela marítima que disfrutan del espionaje y la rutina de puerto. A partir de 16 años, exige paciencia con los códigos de época y el pulso diplomático.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "traduccion"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Marcada desde los 16 años, sostiene la tensión mediante vigilancia de inteligencia, traiciones encubiertas y códigos militares. La densidad histórica exige paciencia en el detalle.",
+      "texto": "Indicada a partir de 16 años, sin crudeza gráfica desmedida ni gore moderno. El principal escollo es la densidad histórica y la desconfianza política que rodea a la señora Fielding en la Malta ocupada.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -23,14 +22,15 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mientras La Surprise espera reparaciones en Malta, la cercanía con la señora Fielding introduce la duda sobre un posible espionaje francés. El conflicto mezcla camaradería y cautela.",
+      "texto": "Con la Surprise en dique seco, la intriga se desplaza de la batalla naval a la sospecha entre aliados y redes francesas. Aubrey y Maturin miden lealtades mientras la isla revela sus fricciones.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El sitio de Calais el rigor bélico y la recreación de época, pero cambia las campañas terrestres por el puerto y el contraespionaje. A diferencia de La batalla del grial (II), traslada el foco a la era naval.",
+      "texto": "Respecto a La batalla del grial (II), este tomo cambia el barro medieval y las cargas de arqueros por intrigas de rada y salón. Tampoco replica el choque frontal de El sitio de Calais, al priorizar el contraespionaje.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3c3975662b665315",
+  "fuente_hash": "ecd62167e666210d",
   "origen": "gemini-web"
 }

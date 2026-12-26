@@ -1,33 +1,40 @@
 {
   "id": "isbn-9781965296011",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué es el evangelio? plantea directamente una cuestión sobre el significado del evangelio. Greg Gilbert firma esta obra de religión y espiritualidad, publicada por Poiema Publicaciones en castellano, cuyo enfoque parte de una pregunta doctrinal concreta.",
+      "texto": "La identidad de Jesús y el significado de seguirlo constituyen las preguntas centrales de este libro de Greg Gilbert. Interesa a lectores que desean examinar los fundamentos del mensaje cristiano. Su planteamiento se concentra en explicar qué representa el evangelio para la fe y la vida de quienes se consideran seguidores de Cristo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El evangelio se examina como núcleo de la identidad y las creencias cristianas. Greg Gilbert plantea la relación entre conocer a Jesús, comprender su mensaje y asumir sus implicaciones religiosas. El enfoque busca recuperar las cuestiones fundamentales de la fe antes de abordar aspectos particulares de la práctica eclesial.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La teología bíblica: Cómo la iglesia enseña fielmente el evangelio (Edificando iglesias sanas) comparte con ¿Qué es el evangelio? el interés por el contenido del evangelio. El título de Nick Roark y Robert Cline aborda su enseñanza dentro de la iglesia, mientras Greg Gilbert formula una pregunta centrada en definir el propio concepto.",
+      "texto": "La comunidad centrada en el evangelio también sitúa a Jesucristo en el centro de la vida cristiana, pero estudia su aplicación a una comunidad. ¿Qué es el evangelio? comienza por el contenido del mensaje y su significado para el creyente. La evangelización desarrolla el paso posterior: comunicar ese mensaje a otras personas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781950417124"
+        "isbn-9781955182805",
+        "isbn-9781944586591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b40b1b326230563b",
+  "encargo": 2,
+  "fuente_hash": "ff71c79cad82e178",
   "origen": "copilot-web"
 }

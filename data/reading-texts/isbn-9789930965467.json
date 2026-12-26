@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan relatos de fantasía en un volumen de 278 páginas de Rod Saturnine. No encaja con quien prefiera una sola novela larga o una lectura infantil.",
+      "texto": "De 8 a 18 años, quien lee cuentos fantásticos de Costa Rica tiene once historias de Rod Saturnine. Niño en unicornio por Tilarán y adolescentes contra duendes de Escazú abren mapa.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Editorial Ascendente protege mejor las 278 páginas de Los mundos elusivos si se va a releer, prestar o regalar. El Kindle, en cambio, evita el peso del ejemplar y permite leer los relatos en el móvil en ratos sueltos. La elección queda entre conservar el objeto físico y ganar ligereza en pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica de 8 a 18 años, rango amplio para almas recién fallecidas y viajes astrales involuntarios. Voces sin origen, sueños hasta lucidez y pasajes a mundos escondidos marcan inquietud.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Estudiante de medicina se vuelve vocera de almas fallecidas y amigas resuelven viajes astrales. Primera entrega de El Ciclo de las Semillas Sagradas mezcla naturaleza costarricense y fantasía.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo se acerca a Paraíso Dragontino, de Rod Saturnine, por compartir autoría. Los mundos elusivos se diferencia porque la ficha lo incluye también en relatos, además de fantasía.",
+      "texto": "La oscuridad sobre mí (Ethisiel) continúa saga con Clara, hija de La Muerte, demonios y aquelarre de Baba Malú en novela larga. Los mundos elusivos cambia a once cuentos sueltos entre unicornio en Tilarán, duendes de Escazú, almas fallecidas, viajes astrales y luciérnagas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789930989906"
+        "isbn-9789930965450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a1e2a2832efe6f3",
+  "encargo": 2,
+  "fuente_hash": "4eb868702c95d3f3",
   "origen": "meta-web"
 }

@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con jóvenes lectores que quieren aprender ajedrez con un método de Rey Enigma, en 256 páginas pensadas para practicar y volver sobre las explicaciones. El subtítulo habla de futuros maestros del ajedrez, así que apunta a quien ya tiene interés por el tablero. No encaja con quien busca un cuento, una novela de aventuras o un libro infantil para leer antes de dormir.",
+      "texto": "Principiantes desde 8 años que quieren sistematizar aperturas, finales y hábitos de tablero tienen aquí 256 páginas. Rey Enigma combina lecciones diarias, decálogo de deportividad, entrevistas, curiosidades y soluciones comentadas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Alfaguara es en tapa dura y es el único formato disponible para sus 256 páginas. La tapa dura ayuda si el libro se abre junto al tablero, se consulta muchas veces o se regala a un joven lector. No consta versión digital, así que la práctica se hace con el ejemplar físico al lado.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se trabaja a razón de un concepto por jornada, alternando ejercicios prácticos con entrevistas y curiosidades. Las ilustraciones de David M. Buisán apoyan la lectura de posiciones.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura o Kindle, 478 g y 15,7 × 1,9 × 23,5 cm dan un manual de escritorio resistente para consultar junto al tablero. Alfaguara mantiene 256 páginas ilustradas por David M. Buisán sin perder claridad didáctica.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "editorial",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se pone junto a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) por dirigirse a jóvenes lectores con retos. Se diferencia en la actividad: aquí manda el ajedrez y allí descifrar casos.",
+      "texto": "Frente a Tácticas de ajedrez para niños, suma decálogo de actitud y entrevistas a la práctica sobre el tablero. Con Cómo ganar a tu papá al ajedrez comparte el gancho familiar, pero prioriza el método progresivo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419982919"
+        "isbn-9791399289213",
+        "isbn-9791399289206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0130b1d14852096",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e384e5c56e0bf199",
+  "origen": "gemini-web"
 }

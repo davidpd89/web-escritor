@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan narrativa contemporánea en forma de diario, como sugiere El diario azul de Carlota (Punto de encuentro). No encaja con quien busca una novela adulta o una lectura muy breve, porque tiene 272 páginas.",
+      "texto": "Desde los 12 años, resulta adecuado para adolescentes interesados en comprender distintas manifestaciones de la violencia. Carlota recopila testimonios e información proporcionada por personas de su entorno para elaborar un diario que combina experiencias y orientación práctica.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la decisión es leer El diario azul de Carlota (Punto de encuentro) en papel o esperar a otra edición. Con 272 páginas, ese formato se lleva en la mochila, se abre por cualquier entrada del diario y permite marcar fechas o frases con un papelito. Para quien lee en trayectos cortos, no depende de batería ni de ajustar el tamaño de letra en una pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 12 años. El contenido aborda situaciones de violencia contra las mujeres, agresiones en el entorno escolar y violencia hacia menores, asuntos que pueden requerir acompañamiento adulto cuando guardan relación con experiencias personales del lector.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las aportaciones de la madre, la abuela y la tía Octavia se integran en la investigación que realiza Carlota. La combinación de elementos ficticios y documentales permite incorporar recursos destinados a reconocer circunstancias peligrosas y responder ante ellas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es El diario violeta de Carlota (Punto de encuentro), de Gemma Gemma Lienas, por compartir autora y protagonista en el título. El diario azul de Carlota (Punto de encuentro) se diferencia por el color que nombra su título y por ser otro diario de Carlota.",
+      "texto": "El diario violeta de Carlota examina las expectativas sociales que condicionan el comportamiento de chicos y chicas, especialmente en las relaciones afectivas. El diario azul de Carlota desplaza esa reflexión hacia situaciones concretas de violencia y los recursos disponibles para afrontarlas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408210764"
@@ -36,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "730cf02ee261f386",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "06d993814576591d",
+  "origen": "chatgpt-web"
 }

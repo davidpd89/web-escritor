@@ -4,47 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un cuento de Navidad interesa a lectores del clásico sobrenatural de Charles Dickens que buscan una edición con prólogo. Óscar J. Barroso introduce un relato organizado en cinco estrofas, desde la aparición del fantasma de Marley hasta su desenlace. La estructura permite seguir por etapas las visitas de los espíritus.",
+      "texto": "Para lectores que quieren Dickens navideño ilustrado por Arthur Rackham en 156 páginas. Cinco estrofas ordenan Marley, tres espíritus y final de historia. Prólogo de Óscar J. Barroso abre tapa blanda de Ediciones Danto.",
       "evidencias": [
+        "otros_papeles",
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El fantasma de Marley abre una narración dividida en cinco estrofas que avanzan mediante sucesivas apariciones sobrenaturales. Tres espíritus ocupan las partes centrales y preparan el desenlace. La organización del relato convierte cada visita en una etapa diferenciada del conflicto moral que atraviesa el protagonista.",
+      "texto": "Estructura en estrofas sigue fantasma de Marley y tres espíritus sucesivos. Lectura breve de 156 páginas mantiene arco completo hasta final de historia. Ilustraciones de Arthur Rackham refuerzan tono clásico navideño.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El prólogo de Óscar J. Barroso distingue esta presentación de Un cuento de Navidad. El volumen reúne las cinco estrofas del relato de Charles Dickens en 156 páginas, con una organización que identifica por separado la aparición de Marley y las visitas posteriores. Se publica en tapa blanda.",
+      "texto": "Ediciones Danto publica tapa blanda con ilustraciones de Arthur Rackham. Prólogo de Óscar J. Barroso y cinco estrofas de espíritus distinguen esta versión navideña. Son 156 páginas frente a conjuntos navideños más extensos.",
       "evidencias": [
+        "editorial",
+        "otros_papeles",
         "sinopsis_editorial",
-        "numero_paginas",
-        "edicion",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canción de Navidad y Un cuento de Navidad corresponden al mismo relato de Charles Dickens. Cuento de Navidad, de Clásicos Libres, ofrece otra presentación editorial. La versión de Ediciones Danto incorpora un prólogo de Óscar J. Barroso y divide expresamente la narración en cinco estrofas.",
+      "texto": "Cuento de Navidad nombra a Scrooge, Marley y espíritus de Navidad pasada en adelante. Un cuento de Navidad destaca Rackham, prólogo de Barroso y cinco estrofas. Ilustración clásica y estructura por estrofas diferencian lectura de 156 páginas.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
+        "otros_papeles",
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791370192709",
-        "isbn-9788408292074",
         "isbn-9789361909955",
-        "isbn-9791399221107"
+        "isbn-9791399221107",
+        "isbn-9791370192709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "c42db525b76afe15",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

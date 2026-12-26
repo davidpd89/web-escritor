@@ -4,50 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Hijos de Húrin pertenece a la fantasía de Tolkien y cuenta con ilustraciones de Alan Lee. Su contenido se centra en la historia identificada por el título, dentro de Biblioteca Tolkien, y combina la narración literaria con una aportación artística acreditada.",
+      "texto": "Desde 14 años, lectores de Primera Edad que buscan tragedia contra Morgoth tienen relato de hijos de Húrin. Elfos, hombres, enanos, orcos y dragones pueblan amores imposibles y guerras sin cuartel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Alan Lee figura como ilustrador de Los Hijos de Húrin, una característica que distingue expresamente esta versión. Editorial Planeta la publicó el 29 de octubre de 2019 y la incorporó a Biblioteca Tolkien.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los Hijos de Húrin se presenta en tapa dura, con 304 páginas en castellano. Editorial Planeta identifica esta edición mediante el ISBN 9788445006498, dentro de Biblioteca Tolkien.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica desde 14 años, con tragedia, pasiones incomprendidas, amores imposibles y guerra entre Bien y Mal. Morgoth encarna mal en Primera Edad, con dragones y orcos en 304 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Relato fundacional mencionado en El Señor de los Anillos y El Silmarillion junto a Beren y Lúthien. Heroísmo y tragedia se prueban cuando elfos, hombres y enanos llevan pocos siglos sobre tierra.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Nueva cubierta sigue estética de Beren y Lúthien y La Caída de Gondolin, con ilustraciones de Alan Lee. Traducción de Estela Gutiérrez Torres y tapa dura, blanda o Kindle completan edición.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) comparte con Los Hijos de Húrin la autoría de Tolkien y las ilustraciones de Alan Lee. El primero se identifica como una obra de cuentos, mientras que el segundo concentra su contenido en los Hijos de Húrin.",
+      "texto": "La Caída de Gondolin cierra relatos de El Silmarillion con ciudad escondida y Morgoth atacando. Los Hijos de Húrin concentra tragedia familiar de Primera Edad, amores imposibles y guerras sin cuartel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445019467"
+        "isbn-9788445006092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d5fd575064192ec",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "2e7c3b1514852b02",
+  "origen": "meta-web"
 }

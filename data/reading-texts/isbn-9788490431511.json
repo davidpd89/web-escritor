@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños detectives con historias de 96 páginas e ilustraciones. Quinto caso lleva a Pepa y Maxi a Isla de los caimanes tras intenciones del doctor Musgó.",
+      "texto": "Apropiado para lectores de 6 a 8 años que disfrutan de villanos de historieta: la quinta entrega enfrenta a Pepa y Maxi al doctor Musgó en la Isla de los caimanes. Teresa Blanch y José Ángel Labari condensan la intriga en 96 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad de 6 a 8 años encaja con un tomo de 140 gramos, letra grande e ilustraciones en tapa blanda, Kindle y audiolibro. El 26 de diciembre de 2026 figura como nº 88 en Libros de suspense para niños.",
+      "evidencias": [
+        "edad_recomendada",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los BuscaPistas 6 - El caso del monstruo de los cereales usa cajas como pista en supermercado. Los BuscaPistas 3 - El caso del robo de la Mona Louisa busca ladrón de museo; aquí peligro se traslada a isla.",
+      "texto": "Los BuscaPistas 4 - El caso del cementerio embrujado mantiene la fórmula de caso breve, pero cambia la isla por un camposanto. Los BuscaPistas 6 - El caso del monstruo de los cereales lleva el misterio siguiente a un supermercado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490431528",
-        "isbn-9788490430040"
+        "isbn-9788490430057",
+        "isbn-9788490431528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7066f5b4e6680d96",
-  "origen": "meta-web"
+  "fuente_hash": "39bdb717a7da9585",
+  "origen": "gemini-web"
 }

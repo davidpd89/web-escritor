@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarto y último volumen de InvestiGators: conviene a quienes ya siguen el enredo de Mango y Zas en 208 páginas a color. Traducido por Mariola Cortés-Cros, incorpora un relevo mecánico lleno de averías.",
+      "texto": "Cuarto tomo de InvestiGators para lectores desde 7 años que ya conocen el humor detectivesco de John Patrick Green. Ante la baja de Zas, Mango y RoboZas afrontan una plaga de hormigas gigantes en 208 páginas a todo color.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Doscientas ocho páginas, 15 × 23 cm y 340 g en tapa blanda o Kindle sostienen una lectura ágil para infancia media. Alfaguara publica esta entrega con traducción de Mariola Cortés-Cros, manteniendo viñetas densas en gags visuales.",
+      "evidencias": [
         "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "editorial",
         "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con InvestiGators 3 - Hasta luego, cocodrilo comparte la amenaza de escala urbana, pero aquí el giro pasa por la sustitución de Zas por RoboZas. Frente a InvestiGators 1 - Agentes con muchos dientes, abandona la presentación del dúo para centrarse en un asedio de hormigas.",
+      "texto": "Frente a InvestiGators 3 - Hasta luego, cocodrilo, cambia el regreso de Crackerdilo por un relevo robótico ante una plaga. Con InvestiGators 2 - De cabeza al váter mantiene el tono de agencia disparatada, sin repetir caso.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410190139",
         "isbn-9788410489165",
+        "isbn-9788410489455",
         "isbn-9798890988461",
         "isbn-9798890988478"
       ]
@@ -30,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e71ce5af504d18dc",
+  "fuente_hash": "acd9aa66d6e61780",
   "origen": "gemini-web"
 }

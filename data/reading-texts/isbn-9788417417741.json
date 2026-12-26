@@ -1,49 +1,37 @@
 {
   "id": "isbn-9788417417741",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Galápagos, de Fátima Vélez, es narrativa contemporánea de 280 páginas publicada por Caballo de Troya el 2024-02-01. Quien busca una novela actual en castellano, de extensión media y con un topónimo como título, tiene aquí esos rasgos concretos. Su clasificación no es ensayo ni relatos.",
+      "texto": "La escritura poética y la exploración física de la enfermedad definen esta novela para lectores de narrativa literaria. El deterioro corporal de un pintor permite abordar el deseo, la creación artística y la resistencia ante la desaparición, con espacio para el humor y el absurdo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Caballo de Troya ofrece Galápagos en tapa blanda con 280 páginas y también en Kindle. La elección es entre el ejemplar impreso de Fátima Vélez y la versión digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Los desplazamientos de Lorenzo entre Bogotá, París y las islas Galápagos acompañan la transformación de su cuerpo enfermo. La narración explora la experiencia del sida desde la materialidad corporal, las relaciones afectivas y la tensión entre continuar creando y aceptar el deterioro.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dugongo, de Ale Oseguera, comparte con Galápagos un título breve de resonancia marina. Fátima Vélez nombra Galápagos, un topónimo, frente al animal que da título a Dugongo. Además, Galápagos se clasifica en Narrativa contemporánea y suma 280 páginas en Caballo de Troya.",
+      "texto": "Altasangre y Galápagos exploran experiencias inquietantes mediante ambientaciones vinculadas a América Latina. La primera combina elementos vampíricos con las tradiciones afrocaribeñas del carnaval de Barranquilla, mientras que la segunda se concentra en la enfermedad, el deseo y la percepción del cuerpo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ],
       "enlaces": [
-        "isbn-9788417417925"
+        "isbn-9780063514218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cad95dfd9019439",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "84a1d6269cfd46fd",
+  "origen": "chatgpt-web"
 }

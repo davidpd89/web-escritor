@@ -1,48 +1,38 @@
 {
   "id": "isbn-9781951409340",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Norge Luis Labrada reúne su poesía en Poses, publicado por Bluebird Editions en castellano. El volumen suma 102 páginas, extensión breve para un poemario. Quien busca poesía en un libro corto tiene aquí esa medida concreta.",
+      "texto": "Poses interesa a lectores de poesía contemporánea que buscan una reflexión sobre la imagen personal y su representación. Norge Luis Labrada relaciona el universo de los selfis y las redes sociales con la experiencia poética. El cuaderno explora cómo las personas que participan en esos espacios también encuentran una forma de presencia en los versos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bluebird Editions editó Poses en tapa blanda con fecha 2025-12-24. Son 102 páginas en castellano de Norge Luis Labrada. Los formatos disponibles se quedan en esa edición impresa, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "La relación entre los selfis y la poesía sirve para examinar distintas maneras de construir una presencia ante los demás. Poses distingue la representación fotográfica de la elaboración poética, aunque ambas comparten referentes humanos y culturales. La lectura se articula alrededor de esa conexión entre imagen pública, interacción y escritura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yo es Otro, de Frank Alejandro Cuesta, se compara con Poses por el juego con la identidad que sugiere su título. Poses, de Norge Luis Labrada, pone el acento en las poses y suma 102 páginas. Ambos títulos breves se distinguen por ese foco: el yo frente a las poses.",
+      "texto": "Poses y Dios me hizo el agujero de la boca comparten el interés por la relación entre expresión personal y lenguaje poético. Norge Luis Labrada parte de la representación en redes sociales y su vínculo con los poemas; Kaveh Akbar desarrolla una meditación sobre el cuerpo, la palabra, la memoria y las tensiones entre fe y duda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781951409258"
+        "isbn-9791387748777"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05d50e397355ce65",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6afe15fe7587ef0c",
+  "origen": "copilot-web"
 }

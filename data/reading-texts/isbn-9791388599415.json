@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas de amor de Lucía Ramírez Reina sobre un corazón roto que vuelve a florecer marcan el tono de Amorfosis. Son 126 páginas en versos, con pérdida y ausencia al inicio, no una novela de pareja.",
+      "texto": "Acompaña a quienes buscan poemas breves sobre rupturas y recomposición afectiva. Lucía Ramírez Reina firma texto e ilustración, con colaboración de Juan Molina, en un recorrido de tono íntimo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La lluvia, la luz y la floración ordenan el recorrido en tres etapas nombradas en el libro. Primero lágrimas por la ausencia, después claridad que entra por las grietas y al final nuevas ilusiones y amor.",
-      "evidencias": [
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Rizoma también parte de un corazón que aprende a crecer de nuevo, pero Amorfosis lo ordena en lluvia, luz y floración. Mordiendo la tierra en la era de la IA amplía el foco a memoria, naturaleza y condición humana, más allá de la ruptura amorosa.",
+      "modulo": "encaje_documentado",
+      "texto": "Tres movimientos —lluvia, luz y floración— estructuran el tránsito desde el desgarro hacia nuevos vínculos. Aliar 2015 Ediciones publica 126 páginas y 172 g en tapa blanda, con formato compacto de 15 × 0.7 × 19 cm.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde la sed se concentra en la ausencia y el tramo final de la vida, mientras aquí la pérdida abre paso a una etapa de vínculo. Después del corazón plantea una interrogación más abierta sobre lo que queda.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399291742",
-        "isbn-9791388445682"
+        "isbn-9791387951368",
+        "isbn-9791388391095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "5f3ad7d2585f4988",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

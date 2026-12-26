@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario Avanzado Ruso: Ruso-español español-ruso: 0 (fuera de colección), de Marc Ruiz-Zorrilla, cubre las dos direcciones entre ruso y español con nivel avanzado. Sus 984 páginas en Herder Editorial lo sitúan como obra de consulta amplia, no como diccionario básico.",
+      "texto": "Pensado para estudiantes avanzados de ruso que consultan verbos y acento a diario. Marc Ruiz-Zorrilla reúne parejas aspectuales, sílaba tónica y americanismos en un solo tomo bidireccional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "984 páginas en tapa dura suma Diccionario Avanzado Ruso: Ruso-español español-ruso: 0 (fuera de colección) en Herder Editorial, fechado el 2022-10-18. No hay Kindle registrado para consultar en digital este diccionario ruso-español y español-ruso.",
+      "modulo": "esta_edicion",
+      "texto": "Herder lo presenta en tapa dura de 984 páginas y casi un kilo, con 80.000 entradas y 110.000 subentradas. Añade gramática, conjugaciones regulares e irregulares y fonética de ruso y español.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada lema acota acepciones y suma locuciones, refranes y términos técnicos con ejemplos frecuentes. Lo intraducible ligado a cada cultura recibe definición explicativa, no equivalencia forzada de una palabra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diccionario básico Árabe (Español - Árabe), de Collins Collins, también es bilingüe con el español, pero básico y de árabe. El de Marc Ruiz-Zorrilla es avanzado y trabaja entre ruso y español.",
+      "texto": "Diccionario Pocket Plus Francés sirve al estudiante con gramática bilingüe, en formato de bolsillo frente a este ruso avanzado. Diccionario tarahumara de samachique recoge vocablos de Samachique, en Chihuahua, con alcance local.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425343704"
+        "isbn-9788425346675",
+        "isbn-9786079164089"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82e313b945391b15",
+  "encargo": 2,
+  "fuente_hash": "196c708fcaf541b7",
   "origen": "meta-web"
 }

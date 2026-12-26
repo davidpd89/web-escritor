@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que siguen a Antonio Segura y José Ortiz y buscan el cierre indicado por el título. Quien empiece desde cero debe saber que el título lo identifica como el n.º 2 de 2.",
+      "texto": "El cierre de Hombre reúne material para lectores de cómic posapocalíptico y seguidores de la historieta española. Corresponde al volumen 2 de 2 de una saga que combina el western con la ciencia ficción para explorar la supervivencia tras la desaparición del orden social.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de ECC Ediciones, sin edición en tapa blanda entre los formatos disponibles. Sus 272 páginas de cómic de Antonio Segura y José Ortiz quedan mejor protegidas para conservar el volumen y releerlo. El peso será mayor que el de un tomo flexible si se lee fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Las guerras, el agotamiento energético y los desastres naturales configuran un mundo donde la supervivencia individual sustituye a las antiguas estructuras sociales. El planteamiento traslada los conflictos propios del western a una civilización destruida por sucesivas crisis.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las páginas originales de José Ortiz han servido de base para restaurar el material gráfico de este volumen. Reúne las historias en color de la saga, incorpora un epílogo de Alfonso Font y añade ilustraciones y bocetos que permanecían inéditos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Hombre vol. 1 de 2, de Antonio Segura, porque precede a este volumen según sus títulos. También se diferencia de Kraken, de Antonio Segura, al cerrar una serie de dos entregas.",
+      "texto": "Burton & Cyb comparte la vertiente de ciencia ficción de Antonio Segura, con una orientación narrativa más acelerada y desinhibida. Hombre concentra su conflicto en la subsistencia tras el derrumbe de la civilización y recurre a elementos característicos del western.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419972965",
-        "isbn-9791388003042"
+        "isbn-9791370520144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c773ae15d3ea0ddb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3eee3a20a67437c3",
+  "origen": "chatgpt-web"
 }

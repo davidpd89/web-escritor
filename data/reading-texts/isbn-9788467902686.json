@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca cómic y novela gráfica breve con tono de misterio y humor. No es una novela extensa, porque Investigacion en el paraiso consta de 48 páginas.",
+      "texto": "Los lectores adultos de cómic satírico encontrarán en Investigacion en el paraiso una aventura sobre los paraísos fiscales. René Pétillon utiliza situaciones humorísticas para retratar territorios donde es posible depositar dinero sin justificar su procedencia. La investigación sirve como vehículo para una crítica de la opacidad financiera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura con 48 páginas. La dura mantiene planas las páginas ilustradas y resiste el uso repetido, mejor que una blanda para un álbum corto.",
+      "modulo": "encaje_documentado",
+      "texto": "El secreto sobre el origen del dinero constituye el centro del conflicto humorístico. La aventura traslada la investigación a países que permiten mantener capitales sin explicar su procedencia. René Pétillon construye la sátira mediante situaciones cómicas que ponen de manifiesto las contradicciones de esos mecanismos financieros.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Investigacion en el paraiso, InvestiGators 1 - Agentes con muchos dientes (Misterios y risas) comparte la etiqueta de misterio y humor pero dentro de serie infantil. InvestiGators 2 - De cabeza al váter (Misterios y risas) mantiene el mismo planteamiento de misterios y risas con otro caso.",
+      "texto": "The Fable, 7 también combina actividades relacionadas con el delito y situaciones humorísticas, pero sigue a un sicario que intenta comportarse como un ciudadano corriente. Investigacion en el paraiso utiliza la investigación para satirizar los paraísos fiscales. Ambos incorporan humor a asuntos criminales, aunque uno desarrolla una historia de acción y el otro una sátira económica.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410190139",
-        "isbn-9788410489455",
-        "isbn-9798890988461"
+        "isbn-9782811699178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6760b091f3fdd35c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "93b14ccd8adee2ea",
+  "origen": "copilot-web"
 }

@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Arte del Azote (SIN COLECCION), de Milo Manara Jean-Pierre Enard, pertenece al cómic y la novela gráfica. Su título sitúa el azote como asunto de la obra y la identifica como una publicación independiente de colección, con una extensión de 96 páginas.",
+      "texto": "Milo Manara ilustra un relato erótico sobre el azote para lectores adultos de cómic europeo. Jean-Pierre Enard acompaña un volumen breve de 96 páginas en tapa dura.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Arte del Azote (SIN COLECCION) se presenta en tapa dura, con 96 páginas en castellano. Norma Editorial publicó esta edición el 2019-03-22, con el ISBN 9788467935783. La presentación corresponde a la obra atribuida a Milo Manara Jean-Pierre Enard.",
+      "modulo": "encaje_documentado",
+      "texto": "El azote se defiende como arte refinada frente a quien lo ve castigo infantil o manía ridícula. Esa provocación ordena el relato erótico dibujado por Milo Manara.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Norma Editorial publica en tapa dura estas 96 páginas de Milo Manara y Jean-Pierre Enard. El formato grande, de 22.5 por 30.6 cm, da espacio al dibujo erótico.",
+      "evidencias": [
+        "edicion",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección Manara 9. Proyección Privada (SIN COLECCION), de Milo Manara, comparte con El Arte del Azote (SIN COLECCION) su vinculación con la obra gráfica de Manara. La primera se identifica mediante una colección numerada y anuncia una proyección privada, mientras que la segunda está atribuida a Milo Manara Jean-Pierre Enard y centra su título en el azote. La comparación distingue una entrega de colección de una obra presentada sin colección.",
+      "texto": "Colección milo manara 8. Odiseas iniciáticas sigue a monjes budistas en un ensueño místico. Odisea adapta el poema de la tradición occidental, lejos del azote como tema erótico de Milo Manara.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467939224"
+        "isbn-9788467937381",
+        "isbn-9788426434494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9320a85bc6a2a2b8",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c40e1fb2a9261e5c",
+  "origen": "meta-web"
 }

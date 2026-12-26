@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan cómic y novela gráfica en formato infantil, con historias centradas en la amistad. No encaja con quien espera novela con solo texto o una lectura de muchas páginas.",
+      "texto": "El sexto curso de Shannon ofrece una historia sobre amistad y popularidad para lectores desde los 9 años. Su pertenencia a El Grupo depende de normas sociales que cambian continuamente. El cómic examina cómo las preferencias musicales, las conversaciones y los primeros amores influyen en las relaciones escolares.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Planeta Cómic con 256 páginas que recoge Mejores amigas (Cómic infantil juvenil) de Shannon Hale. Es un volumen manejable para llevar en mochila y leer a ratos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 9 años son la edad mínima recomendada para esta novela gráfica. La presión por conservar amistades, las jerarquías escolares y los primeros intereses románticos constituyen sus principales conflictos. Las situaciones de exclusión y la necesidad de aprobación pueden resultar cercanas a lectores que comienzan a afrontar cambios de grupo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Shannon pertenece al grupo más popular de sexto, pero su posición depende de reglas que nunca terminan de aclararse. Jen dirige las relaciones entre compañeras y condiciona lo que resulta aceptable. La historia utiliza esas situaciones para plantear el conflicto entre mantener la pertenencia al grupo y desarrollar criterios propios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amigas para siempre (Cómic infantil juvenil), de Shannon Hale comparte autora y colección con Mejores amigas (Cómic infantil juvenil). Ambos son cómic infantil juvenil de Shannon Hale, por lo que la continuidad es directa si ya se conoce el anterior.",
+      "texto": "Amigas para siempre continúa las dificultades sociales de Shannon cuando llega a secundaria. Mejores amigas se concentra en las normas de popularidad de sexto curso y en su relación con Jen. La otra entrega amplía el conflicto hacia la inseguridad personal y el malestar emocional, manteniendo el formato de cómic.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411403702"
@@ -37,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a22d48fc864eb651",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5ca2be4dada1fc1b",
+  "origen": "copilot-web"
 }

@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras de Los Pitufos en un libro breve de 64 páginas. Quien prefiera una lectura larga o sin relación con la película encontrará aquí una propuesta muy distinta.",
+      "texto": "Interesa a niños desde 6 años que quieren aventura de película con rescate. Pitufina lidera viaje interdimensional por mundo humano tras secuestro de Papá Pitufo por Razamel, hermano malvado de Gargamel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, un formato que protege mejor sus 64 páginas ante el uso repetido y el regalo. Al ser breve, también se transporta sin que el peso de la cubierta resulte un problema.",
+      "modulo": "edad_y_formato",
+      "texto": "64 páginas en tapa dura piden seguimiento mayor desde 6 años que cuento breve, con salida de aldea segura. Nuevos enemigos, aliados, secretos de familia y significado de ser Pitufo amplían rescate.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Los Pitufos. Papá Pitufo abandona el nido: Cuento, también de Los Pitufos, por compartir personajes y público infantil. Se diferencia porque este volumen se presenta como el libro de la película, frente al formato de cuento del otro título.",
+      "texto": "Los Pitufos. Una cuestión de narices amenaza aldea desde dentro con nariz succionadora tras poción de Gargamel. El libro de la película sale a mundo humano para rescatar a Papá Pitufo secuestrado y salvar universo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408309017"
+        "isbn-9788408309024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1d360ca8fe5cb50",
+  "encargo": 2,
+  "fuente_hash": "31e9110ffa1b80de",
   "origen": "meta-web"
 }

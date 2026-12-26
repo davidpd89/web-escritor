@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Okura firma el tomo que el título identifica como el nº 05 de Creo que nuestro hijo es gay, dentro de Manga Seinen. Quien sigue esa serie encuentra aquí la continuación numerada, no un volumen de inicio.",
+      "texto": "Cierre de Creo que nuestro hijo es gay, recomendado para lectores de drama familiar sutil que siguen la mirada de Tomoko. Traducido por Karla Fuji, reúne 130 páginas en tapa blanda y 169 gramos.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "autores",
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica este nº 05 con 130 páginas en tapa blanda. No consta otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, trata identidad afectiva, dinámicas escolares y reencuentro conyugal sin estridencias. Su fuerza reside en la contención y el matiz doméstico antes que en el giro dramático.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Con el regreso de Akiyoshi y los cambios de Hiroki en su club y con Asumi, la madre mide cuándo intervenir y cuándo callar. El conflicto es interior: acompañar sin invadir.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La esposa de mi hermano nº 08: 8 (Manga Seinen), de Kuzushiro, comparte la etiqueta Manga Seinen y la numeración avanzada de serie. Difiere en autor y en el vínculo familiar que anuncia su título, frente al hijo al que alude Creo que nuestro hijo es gay nº 05: 5 (Manga Seinen).",
+      "texto": "Emma y Capuchina 5. Un verano demasiado corto comparte la observación de la vida familiar cotidiana, pero se sitúa en un viaje estival. Eslabón débil aborda el cómic contemporáneo desde otro registro de memoria y vínculos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388100321"
+        "isbn-9791388439087",
+        "isbn-9788419981165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fff21b716e4f9546",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bb76da9d908c1f74",
+  "origen": "gemini-web"
 }

@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Serie roja(+14) sitúa Tres sombreros de copa, de Miguel Mihura, a partir de los 14 años que marca la propia serie. Santillana Educación lo clasifica en juvenil, clásicos, humor y teatro, de modo que se lee como texto teatral y no como novela. Sus 152 páginas corresponden a esa edición juvenil en castellano.",
+      "texto": "Lectores desde 14 años que estudian teatro español tienen aquí la comedia de Miguel Mihura en Serie roja. La edición escolar suma prólogo y estudio para leerla con apoyo en clase.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "152 páginas tiene el impreso en tapa blanda de Santillana Educación para Tres sombreros de copa (Serie roja(+14)). Kindle y audiolibro completan las opciones junto a la tapa blanda. Miguel Mihura puede leerse así en papel o en Kindle, o escucharse en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Comedia teatral contemporánea en colección de clásicos es el encaje de esta pieza de Mihura, 1905-1977. Sus 152 páginas la hacen abordable como lectura dramática completa en secundaria.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Manuel Longares firma el prólogo y Anselmo Rosales Montero el estudio de esta Serie roja ilustrada. Ese aparato distingue la edición escolar de una simple reimpresión del texto teatral.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todo Ubú: 7 (Artes escénicas), de Alfred Jarry, comparte el ámbito escénico con Tres sombreros de copa (Serie roja(+14)). Miguel Mihura figura aquí en una serie roja(+14), dato que no aparece en el título de Alfred Jarry.",
+      "texto": "Ensalada de sainetes reúne piezas breves de José Cedena Sánchez-Cabezudo pensadas para interpretarse. Tres sombreros de copa es una sola comedia de Mihura con prólogo y estudio escolar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410476400"
+        "isbn-9791387638818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30a53179b57bddde",
+  "encargo": 2,
+  "fuente_hash": "a8152cfdad1d2669",
   "origen": "meta-web"
 }

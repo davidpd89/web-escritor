@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para coleccionistas de Tezuka que buscan el cuarto tomo recopilatorio de Astro Boy en tapa dura. Son 752 páginas de aventuras del robot que popularizó el manga y la animación japonesa en occidente.",
+      "texto": "Cuarto tomo de Astro Boy sobre siete, convoca a lectores desde los 14 años interesados en el origen del manga moderno. Osamu Tezuka reúne episodios clave con traducción de Daruma Serveis Lingüistics S.L.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Funciona como recopilatorio histórico de aventuras que influenciaron el manga en la segunda mitad del siglo XX. Su interés está en acumular episodios del poderoso robot, no en un único caso cerrado.",
-      "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Oda a Kirihito nº 01 es seinen médico sobre una rara afección investigada por un doctor. Bomba! Tezuka se presenta como exploración de la mente humana, frente a este cuarto tomo de aventuras recopiladas de Astro Boy.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 14 años, su formato ómnibus de 752 páginas y 1470 gramos exige paciencia lectora por densidad y peso. El conflicto heroico mantiene el pulso clásico de la serie sin rebajar su escala.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Opera como antología seriada de aventuras robóticas más que como arco cerrado de un solo volumen. Marca el nº 44 en Libros juveniles de superhéroes el 26 de diciembre de 2026.",
+      "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bomba! Tezuka conserva la firma del autor, pero abandona la aventura juvenil hacia un suspense psicológico más áspero. Oda a Kirihito nº 01 cambia el heroísmo robótico por el drama médico y la intriga adulta.",
+      "evidencias": [
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5307b8b9936647e5",
-  "origen": "meta-web"
+  "fuente_hash": "6f3a88f2b0875678",
+  "origen": "gemini-web"
 }

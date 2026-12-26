@@ -1,46 +1,42 @@
 {
   "id": "isbn-9788467729733",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Olga M. Yuste firma La Bella y la Bestia para lectores infantiles de Fantasía. Son 48 páginas en la edición de Susaeta Ediciones publicada el 19 de mayo de 2014.",
+      "texto": "Desde los 8 años, La Bella y la Bestia interesa a lectores infantiles de cuentos fantásticos sobre los sentimientos. La historia presenta a una criatura de apariencia monstruosa cuya capacidad de amar contradice los prejuicios que despierta. Olga M. Yuste desarrolla el contraste entre el aspecto exterior y la manera de relacionarse.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La lectura está recomendada desde los 8 años y se desarrolla en 48 páginas. La edición incluye ilustraciones de Carmen Guerra y se presenta en tapa dura. Su extensión permite seguir el cuento completo en pocas sesiones, con una historia fantástica centrada en los vínculos afectivos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
+        "otros_papeles",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "48 páginas componen el ejemplar en Tapa dura de La Bella y la Bestia. Es el único formato que figura entre los formatos disponibles de Susaeta Ediciones.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Blancanieves también es de Olga M. Yuste y pertenece a Fantasía e Infantil y juvenil. La diferencia visible está en el título: Blancanieves frente a La Bella y la Bestia.",
+      "texto": "La sirenita comparte con La Bella y la Bestia la presencia de criaturas fantásticas y relaciones condicionadas por su naturaleza extraordinaria. El primer cuento incorpora sirenas capaces de hechizar a los marineros mediante su canto. La Bella y la Bestia concentra su conflicto en los prejuicios sobre la apariencia y en la capacidad de reconocer sentimientos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467729740"
+        "isbn-9788467729719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53a8137c05d086bb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d121afbeb353775a",
+  "origen": "copilot-web"
 }

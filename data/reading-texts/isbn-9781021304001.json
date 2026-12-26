@@ -3,29 +3,35 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, que hace más cómodas las 434 páginas en la lectura seguida. La edición de Legare Street Press sirve para leer la novela sin el peso de una edición encuadernada.",
+      "modulo": "para_quien",
+      "texto": "Atraerá a lectores de literatura centrada en mujeres que reivindican su independencia frente a las jerarquías sociales. La historia de la baronesa permite examinar las desigualdades entre hombres y mujeres desde el conflicto personal de su protagonista.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La aspiración de la protagonista a decidir sobre su propia existencia sostiene el conflicto narrativo. Su enfrentamiento con una sociedad organizada alrededor de la autoridad masculina convierte la historia individual en una reflexión sobre las relaciones de poder y la igualdad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesías De La Señorita Da. Gertrudis Gomez De Avellaneda comparte la autoría de Gertrudis Gómez Avellaneda de Arteaga, pero cambia la forma: verso frente a novela. Quien disfrute la voz de la autora en prosa encontrará en los poemas otro registro.",
+      "texto": "Literatas examina las barreras que encontraron las mujeres para acceder al reconocimiento institucional de su actividad literaria. La Baronesa de Joux desarrolla una preocupación semejante por la desigualdad, trasladándola a una ficción centrada en la independencia de su protagonista.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021250537"
+        "isbn-9791399016130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e4afc0f27dde57f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ebb71e7d945f1a2f",
+  "origen": "chatgpt-web"
 }

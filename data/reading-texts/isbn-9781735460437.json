@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Don Gateau, un gato de tres patas de Seborga, es el protagonista que da título al libro infantil de Diane Kane. La historia se identifica por un personaje animal con una característica física concreta y por su vinculación con Seborga. Su extensión de 30 páginas corresponde a un volumen infantil breve.",
+      "texto": "Cuento en verso de Diane Kane para primeros lectores y familias que buscan una historia breve sobre acogida en Seborga. Con ilustraciones de Linda McCluskey, narra cómo un gato callejero encuentra hogar tras una caída. Su ritmo pausado acompaña bien la lectura nocturna.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "otros_papeles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Don Gateau el Gato de Tres Patas de Seborga tiene 30 páginas en tapa dura. Diane Kane Publishing publicó esta edición en castellano el 5 de noviembre de 2020, con Diane Kane como autora. El ISBN 9781735460437 identifica esta publicación infantil centrada en Don Gateau.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 30 páginas en tapa dura o tapa blanda cubren de 4 a 9 años, aunque la rima sencilla funciona mejor en voz alta con los más pequeños. El formato corto facilita terminarlo sin fatiga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "isbn13"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aletas, patas y garras (Huellas) comparte con Don Gateau el Gato de Tres Patas de Seborga el interés por los animales y sus características físicas. El título de Susaeta Ediciones reúne distintas partes del cuerpo animal, mientras que Diane Kane centra su libro en Don Gateau, un gato de tres patas asociado a Seborga. La diferencia está entre una temática animal amplia y un personaje individual.",
+      "texto": "Con Cigoñino comparte el protagonismo de un animal distinto que busca su sitio, pero este título suaviza el conflicto con un desenlace doméstico. Frente a El copo de nieve, cambia la espera contemplativa por el encuentro con una artista local.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370343859"
+        "isbn-9791388310058",
+        "isbn-9788417497828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffcd49fb8d8ce646",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3cb0d85dddda3102",
+  "origen": "gemini-web"
 }

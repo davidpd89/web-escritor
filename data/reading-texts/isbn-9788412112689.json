@@ -4,31 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con lectura compartida en voz alta, en solo 36 páginas de Gastón Hauviller. Su brevedad lo hace adecuado para una sesión corta y para releerlo entero sin que se haga largo. No encaja con quien busca un libro de capítulos, una novela infantil extensa o muchas historias en un solo volumen.",
+      "texto": "La salida de mamá de casa desencadena una pequeña contradicción entre lo que el protagonista dice sentir y lo que realmente experimenta. Este cuento infantil interesa a familias que quieren hablar sobre las separaciones cotidianas. El humor aparece en la insistencia del personaje en asegurar que mantiene la calma.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Tres Tigres Tristes es en tapa dura y es el único formato disponible para sus 36 páginas. La tapa dura protege un álbum breve que se hojea muchas veces y se comparte con niños pequeños. No consta versión digital, así que la lectura se hace con el ejemplar físico entre manos.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Pequeño emocionario instantáneo (ALBUMES ILUSTRADOS), también de Gastón Hauviller, por compartir autoría y terreno infantil ilustrado. Aquel se presenta como un emocionario, centrado en nombrar emociones; este se titula Cuando te vas (SIN COLECCION), con el acento en una despedida. Sirven para comparar dos usos distintos del álbum breve del mismo autor.",
+      "texto": "Pequeño emocionario instantáneo también invita a reconocer sentimientos que pueden resultar difíciles de expresar. Cuando te vas concentra esa exploración en la ausencia temporal de la madre y en la reacción del niño. El primero utiliza las investigaciones de JJ Lacabre para presentar distintas emociones; el segundo parte de una situación doméstica concreta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412347036"
@@ -37,6 +23,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e0248efef8a292d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bcded28ac122d98c",
+  "origen": "copilot-web"
 }

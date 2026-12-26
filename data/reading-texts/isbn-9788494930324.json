@@ -4,26 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apache Libros publica Ora Pro nobis (Habeas corpus) como novela de terror de Rafael Marín Trechera, en 218 páginas. Su clasificación editorial añade misterio y novela juvenil, una combinación que conviene tener presente frente a un terror sin esa segunda etiqueta.",
+      "texto": "El terror religioso con protagonistas dedicados a combatir entidades malignas encuentra aquí una vertiente de acción sobrenatural. Esaú Falconi, Ismael Nero y Ángela de Ory representan una forma de intervención eclesiástica que actúa cuando el exorcismo convencional resulta insuficiente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La condición de agentes secretos de la Curia introduce una dimensión clandestina en la lucha contra las fuerzas malignas. El conflicto enfrenta la consideración sagrada de sus protagonistas con la violencia despiadada que ejercen en cumplimiento de su misión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memento mori (Habeas Corpus) comparte con Ora Pro nobis (Habeas corpus) autor, Apache Libros y la mención Habeas Corpus en el título. La diferencia visible está en la clasificación: este se anuncia como terror y aquel como fantasía, con 218 páginas frente a una extensión distinta en el otro volumen.",
+      "texto": "Memento mori recupera a Esaú Falconi, Ismael Nero y Ángela de Ory para convertirlos en objetivos de una conspiración milenaria. Ora Pro nobis presenta su actividad como ejecutores contra las criaturas malignas, estableciendo el cometido que comparten los tres personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "genero_amazon",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788412130706"
@@ -32,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a33938af14ce644",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3dab77c5e85c74a5",
+  "origen": "chatgpt-web"
 }

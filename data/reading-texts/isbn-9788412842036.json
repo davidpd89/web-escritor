@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan una novela donde se crucen romance y misterio. No encaja igual con quien quiera solo una historia romántica sin intriga, ni con quien prefiera un thriller sin componente sentimental.",
+      "texto": "Interesa a lectoras de romance contemporáneo breve y sugerente, de encuentros que cambian una rutina. Un desconocido con una caja de cereales marca un martes que deja de ser un día cualquiera en 246 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 246 páginas en un ejemplar manejable para leer en casa o llevar fuera. El Kindle permite seguir la lectura en el móvil y cambiar de dispositivo sin perder el punto.",
+      "modulo": "encaje_documentado",
+      "texto": "Lectura de giro íntimo más que de grandes acontecimientos: un ruido inesperado o un gesto mínimo reordenan una vida. El título convierte el martes en señal repetida, entre azar, deseo y memoria de ese comienzo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cada tarde a las ocho, de Víctor M. del Pozo, comparte el interés por una cita o un momento que se repite en el título. Aquí el título remite a un martes concreto y la propuesta combina romance y misterio, con autoría de Lola Roda.",
+      "texto": "Crimen antes de Navidad propone abrir ventanas diarias y resolver un crimen en diciembre. Él me dijo que era martes comparte cita con el calendario, pero cambia enigma por transformación sentimental pausada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412957297"
+        "isbn-9788408324683"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dc6cb714ae500ac",
+  "encargo": 2,
+  "fuente_hash": "11c7ee8c5ec2cd14",
   "origen": "meta-web"
 }

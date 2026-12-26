@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eversand recibe de nuevo al lector en el segundo de cuatro volúmenes de Victor Dixen, de 416 páginas. Entrar es fácil y escapar es otra historia: ese aviso marca a quien ya leyó La doncella y sigue el misterio violento de la saga.",
+      "texto": "El segundo libro de Los misterios de Eversand está pensado para lectores que han terminado La doncella. La prometida continúa la historia en un lugar donde entrar resulta sencillo, pero marcharse plantea dificultades. La serie mantiene el suspense mediante secretos y apariencias poco fiables.",
       "evidencias": [
-        "sinopsis_editorial",
         "saga_amazon",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Escapar de Eversand se plantea como problema central en La prometida, segundo volumen de cuatro. El lugar de apariencias engañosas mantiene el misterio violento señalado para la saga, con la entrada ya hecha y la salida como conflicto.",
+      "texto": "La prometida ocupa la segunda posición de una narración dividida en cuatro entregas. Eversand conserva su carácter de espacio enigmático y difícil de abandonar. El conflicto se desarrolla mediante la continuidad de una historia donde la información sobre el lugar permanece sometida a incertidumbre.",
       "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial",
-        "genero_amazon",
-        "titulo",
-        "saga_amazon"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los misterios de Eversand 1. La doncella presenta la entrada en Eversand y conviene leerlo antes. La prometida es el segundo volumen de Victor Dixen y desplaza el foco a escapar de ese lugar, antes de La esposa y La hereje.",
+      "texto": "Los misterios de Eversand 1. La doncella introduce la serie mediante la llegada de Birdie Baker a un empleo en Rhode Island. La prometida continúa esa historia como segundo volumen. Los misterios de Eversand 3. La esposa prosigue después, por lo que las tres entregas forman parte de una misma secuencia narrativa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408332886",
         "isbn-9788408331506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "d7671fe2715cb6f5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

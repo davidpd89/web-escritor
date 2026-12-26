@@ -1,36 +1,37 @@
 {
   "id": "isbn-9791387689421",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bernat Bauzá cruza cómic y novela gráfica con misterio y thriller en Café calor. Son 56 páginas publicadas por Novela Gráfica el 2025-08-14, así que la historia se lee en viñetas y en una sentada corta. Quien busque prosa narrativa extensa encontrará aquí el formato contrario.",
+      "texto": "Quien lee novela gráfica negra breve tiene aquí el incendio del Café Calor como arranque. David, policía recién destinado, investiga en 56 páginas una ciudad turística con drogas, prostitución y corrupción.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La duda entre accidente e incendio provocado abre una red clandestina bajo la prosperidad turística. Los pobres son explotados y quien se sale de su rol es puesto en su sitio, según plantea Bernat Bauzá.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA), de Hervé Bourhis, anuncia Hollywood en el título. Café calor, de Bernat Bauzá, se queda en 56 páginas y en el cruce de cómic con misterio y thriller.",
+      "texto": "La séptima función del lenguaje también usa la novela gráfica para un thriller, con Laurent Binet entre sus autores. Café calor se concentra en un policía novato, David, y en una ciudad turística corrupta tras un incendio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410264779"
+        "isbn-9791387918071"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54506cda740a2b4a",
+  "encargo": 2,
+  "fuente_hash": "087069f436670b9f",
   "origen": "meta-web"
 }

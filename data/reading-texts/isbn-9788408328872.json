@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de sagas familiares y ficción histórica con memoria política hallan en este estuche de 824 páginas dos relatos cruzados por la represión. Reúne la novela ganadora y la finalista del Premio Planeta 2026 en un solo volumen de tapa blanda.",
+      "texto": "Las dos novelas del Premio Planeta 2026 interesan a lectores de ficción histórica sobre amor, represión y memoria. Isabel Allende sigue a Alba bajo una dictadura y Sergio Hernández sitúa a Julia Ferré en la Barcelona franquista. Ambas historias relacionan los vínculos sentimentales con secretos familiares y consecuencias políticas que perduran durante décadas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "genero_amazon",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La dictadura y el exilio sostienen el conflicto de ambas obras, desde la resistencia de Alba hasta el giro de Julia Ferré en la Barcelona de 1959. El contraste entre memoria íntima y legado familiar atraviesa los dos textos.",
+      "texto": "La hora antes del alba y La añoranza plantean dos formas de enfrentarse a un pasado marcado por la violencia política. Alba intenta proteger su futuro de un antiguo captor y de la herencia familiar, mientras Julia descubre durante la Transición secretos relacionados con Bastian Ballard y Antonio Machado. El estuche reúne conflictos íntimos condicionados por la historia colectiva.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editado por Editorial Planeta en noviembre de 2026, este estuche junta La hora antes del alba, de Isabel Allende, y La añoranza, de Sergio Hernández. Evita comprar por separado la ganadora y la finalista del Premio Planeta 2026.",
+      "texto": "El estuche del Premio Planeta 2026 reúne La hora antes del alba, novela ganadora de Isabel Allende, y La añoranza, finalista de Sergio Hernández. Permite leer conjuntamente dos historias independientes que relacionan amor y memoria con periodos de represión política. La presentación agrupa ambas obras en un solo conjunto de 824 páginas.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a La hora antes del alba, el estuche suma el recorrido de Julia Ferré y Bastian Ballard en torno a la Transición y el pasado ligado a Antonio Machado. Con Estuche La casa de los espíritus | Mi nombre es Emilia del Valle comparte el formato de pack, pero cambia el reparto de títulos.",
+      "texto": "La Hora Antes del Alba permite leer por separado la novela ganadora incluida en este estuche. Estuche La casa de los espíritus | Mi nombre es Emilia del Valle también reúne dos obras de Isabel Allende vinculadas a un mismo universo narrativo. El Premio Planeta 2026 combina, en cambio, novelas de dos autores y dos conflictos históricos diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466381161",
@@ -45,6 +46,7 @@
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "92c904eec3cd0b13",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

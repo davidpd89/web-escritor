@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores que llegan a Jane Austen desde la nueva adaptación de Netflix. Elizabeth Bennet y el señor Darcy se enfrentan entre orgullo, distancia social, malentendidos y juicios apresurados.",
+      "texto": "Orgullo y prejuicio interesa a lectores de romances clásicos construidos mediante diálogos irónicos y conflictos sociales. Jane Austen enfrenta las primeras impresiones de Elizabeth Bennet y el señor Darcy con las convenciones matrimoniales de su entorno. La novela combina el desarrollo sentimental con una crítica de las diferencias de clase.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,29 +12,31 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Inglaterra rural de principios del XIX ordena clase, matrimonio y diferencias de carácter con ingenio. Astucia e hipocresía llevan al escándalo y al dolor, pero también a comprensión y amor verdadero.",
+      "texto": "La llegada del señor Darcy altera las relaciones sociales de la familia Bennet y enfrenta a Elizabeth con sus propios juicios. Los malentendidos y las diferencias de posición económica complican el acercamiento entre ambos. Jane Austen sitúa estos conflictos en la Inglaterra rural de principios del XIX para examinar cómo el orgullo condiciona las relaciones personales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Dolly Alderton, guionista de la adaptación de Netflix, aporta un prólogo inédito y cartel de serie. José C. Vales traduce un texto que Alderton lee como comedia romántica contemporánea.",
+      "texto": "Orgullo y prejuicio incorpora un texto introductorio de Dolly Alderton, responsable del guion de la nueva versión de Netflix. La escritora relaciona los conflictos sentimentales de Jane Austen con los recursos de la comedia romántica actual. Esta publicación utiliza la traducción de José C. Vales y se presenta en formato de bolsillo con un cartel de la serie.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion",
-        "titulo"
+        "titulo",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lata Jane Austen suma Emma y Sentido y sensibilidad en estuche, para seguir con tres novelas. Orgullo y Prejuicio en Clásicos Universales subraya crítica a convenciones sociales sin prólogo de Alderton.",
+      "texto": "Orgullo y Prejuicio y esta edición de Orgullo y prejuicio contienen la misma novela de Jane Austen sobre las convenciones sociales y el matrimonio. La edición de Booket añade un prólogo de Dolly Alderton vinculado a la adaptación de Netflix. Ese complemento permite relacionar la ironía del clásico con la comedia romántica contemporánea.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788491058229",
         "isbn-9788491057345",
         "isbn-9788466246187"
       ]
@@ -44,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9147326729964906",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

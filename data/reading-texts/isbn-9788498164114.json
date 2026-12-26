@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Faetonte lleva la firma de Pedro Calderón de la Barca y se lee como texto dramático, no como novela. Linkgua Ediciones lo publicó el 2005-01-01 en castellano, con 168 páginas en su presentación impresa.",
+      "texto": "La disputa sobre el origen de Faetón sitúa esta pieza de Pedro Calderón de la Barca en la mitología clásica. Interesa a lectores de teatro que busquen conflictos familiares protagonizados por figuras divinas. Épafo cuestiona su ascendencia y obliga al protagonista a reclamar una confirmación de Apolo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "168 páginas en tapa blanda componen la opción impresa de Linkgua Ediciones, con ISBN 9788498164114. Kindle es la alternativa para El Faetonte, sin audiolibro entre las opciones asociadas.",
+      "modulo": "encaje_documentado",
+      "texto": "Épafo pone en duda que Faetón sea realmente descendiente de Apolo, y esa acusación desencadena la búsqueda de una respuesta. Clímene remite a su hijo al propio dios, que reconoce su paternidad y le ofrece satisfacer un deseo. El conflicto combina identidad familiar, orgullo y autoridad divina.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Gran Comedia El Pintor De Su Deshonra comparte autor, Pedro Calderón de la Barca, y anuncia comedia en el título. El dueño de las estrellas: 342 (Teatro), de Juan Ruiz de Alarcón y Mendoza, cambia de autor manteniendo Teatro en el título.",
+      "texto": "La fiera, el rayo y la piedra comparte con El Faetonte la tradición teatral de Pedro Calderón de la Barca. Las cadenas del demonio también desarrolla un conflicto protagonizado por personajes de condición elevada, como Irene, hija del rey Polemón. El Faetonte centra su tensión en la filiación divina.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9781021218131",
-        "isbn-9788498162943"
+        "isbn-9788498164244",
+        "isbn-9788498164398"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9153ee68ec83d10",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6a6fc2936f165a21",
+  "origen": "copilot-web"
 }

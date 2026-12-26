@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Olaf Stapledon firma Hacedor de estrellas como ciencia ficción en castellano. Quien busca ese género con una escala sugerida por las estrellas del título encuentra aquí su referencia.",
+      "texto": "Para lectores de ciencia ficción clásica interesados en escalas cósmicas, desde los 14 años. Olaf Stapledon sigue a un hombre que, tras una noche de amargura en una colina, recorre en viaje astral el nacimiento y el ocaso galácticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Olaf Stapledon queda en tapa blanda con Hacedor de estrellas, publicado por Minotauro en castellano con 368 páginas de ciencia ficción. La edición consta como Tapa blanda · Minotauro, de 2024-06-19. Kindle y audiolibro no aparecen entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, el peso está en la amargura inicial y en preguntas existenciales sobre la fuerza primigenia. No gira sobre violencia cercana, sino sobre inmensidad temporal y espacial.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "categorias",
-        "edicion",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una colina nocturna abre un desplazamiento por toda la galaxia en busca del hacedor de estrellas. La lectura funciona como cosmogonía y fábula científica, con el tiempo como protagonista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anfitrión cero: 17 (Quasar), de Antonio Arteaga, se acerca a Hacedor de estrellas por un título de resonancia espacial, anfitrión cero frente a hacedor de estrellas. Difieren en autoría, Antonio Arteaga frente a Olaf Stapledon, y en que Anfitrión cero: 17 (Quasar) lleva número y colección Quasar.",
+      "texto": "Las naves negras plantea ópera espacial con la Unión como civilización galáctica dominante. Hacedor de estrellas prescinde de flotas y conflictos políticos para mirar el origen y el fin cósmicos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412985993"
+        "isbn-9781834451350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bbbd07086427954",
+  "encargo": 2,
+  "fuente_hash": "c891f34493ad417a",
   "origen": "meta-web"
 }

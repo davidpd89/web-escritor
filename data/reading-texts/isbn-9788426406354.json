@@ -4,45 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La chica / Girl (Narrativa) es una novela de Edna O'Brien situada editorialmente entre la narrativa contemporánea y la novela histórica. Su título bilingüe identifica a una figura femenina como referencia central, dentro de una obra de 224 páginas publicada en la colección Narrativa.",
+      "texto": "En prosa lírica de 224 páginas, atrae a lectores de ficción contemporánea atentos a relatos de resistencia y lazos familiares. Edna O'Brien sigue el trayecto de Maryam junto a su hijo y una compañera.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La chica / Girl (Narrativa) tiene una edición de 224 páginas en tapa blanda publicada por Lumen. El volumen de Edna O'Brien está escrito en castellano y apareció en septiembre de 2019. Su presentación conserva el título bilingüe y la identificación de la colección Narrativa.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso a la aldea materna no cierra la amenaza, sino que abre nuevas fricciones en torno al amparo y la culpa. Alcanza el nº 1368 en Herencia cultural de ficción el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las palabras de la noche (Narrativa) comparte con La chica / Girl (Narrativa) su pertenencia a la colección Narrativa y una orientación hacia la ficción literaria. Natalia Ginzburg introduce la noche y las palabras como motivos de su título, mientras que Edna O'Brien centra el suyo en una chica y utiliza una denominación bilingüe.",
+      "texto": "El cielo está vacío comparte la intensidad dramática entre entornos hostiles, pero se aleja del viaje de retorno rural. Estaré sola y sin fiesta cambia el trayecto de supervivencia por una exploración contemporánea en España.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426432711"
+        "isbn-9788426431363",
+        "isbn-9788466395106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f71976415aa56d4d",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "aecdf37b92e97c2b",
+  "origen": "gemini-web"
 }

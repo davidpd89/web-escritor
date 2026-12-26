@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brie Spangler titula El corazón de la bestia: Amor sin prejuicios una novela juvenil de romance publicada por Montena. Sus 352 páginas desarrollan ese amor sin prejuicios anunciado en el subtítulo.",
+      "texto": "Desde los 12 años, la historia de Dylan y Jamie trata el primer amor junto a la identidad y la aceptación personal. Ambos se conocen durante una terapia y establecen una relación que despierta burlas entre los amigos de Dylan. La novela combina sentimientos adolescentes con el conflicto entre la propia identidad y la mirada ajena.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El corazón de la bestia: Amor sin prejuicios, de Brie Spangler, consta en Montena desde el 16 de febrero de 2017 con 352 páginas en tapa blanda. También está en Kindle, mientras que no aparecen tapa dura ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 12 años en adelante. El relato incluye inseguridad corporal, dificultades de aceptación y burlas relacionadas con una relación amorosa transgénero. La presión del entorno sobre Jamie y Dylan puede resultar delicada para lectores sensibles al rechazo social y a los comentarios sobre la identidad personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dylan considera que su cuerpo lo hace destacar de una manera que le incomoda. Su encuentro con Jamie transforma esa percepción, pero también lo enfrenta a las reacciones de sus amigos. El conflicto romántico plantea hasta qué punto una relación puede sostenerse cuando las expectativas sociales chocan con la identidad de quienes la viven.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer amor (Love Army 1) (Wattpad), de Elsa M.R., comparte el amor como eje con El corazón de la bestia: Amor sin prejuicios. Seguimos siendo tú y yo (Love Army 2) (Wattpad) se diferencia porque el título lo identifica como el n.º 2 de Love Army.",
+      "texto": "La inevitable conexión de los corazones rotos comparte el interés por las relaciones sentimentales y las oportunidades de cambio. El corazón de la bestia sitúa el conflicto en la adolescencia y lo vincula a la identidad de género, la imagen corporal y las burlas del entorno. La dimensión social tiene aquí tanto peso como el romance.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417671471",
-        "isbn-9788417671761"
+        "isbn-9788408331315"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a00bae0323f0b1e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "567f49bd2737333c",
+  "origen": "copilot-web"
 }

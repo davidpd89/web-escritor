@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, para niños que exploran Alola y quieren datos de sus Pokémon. Reúne características de más de 250, desde Araquanid hasta Zygarde, con movimientos, tipos y evoluciones.",
+      "texto": "De 6 a 9 años, esta guía interesa a niños que quieren conocer los Pokémon de Alola y sus características. Reúne información sobre más de 250 criaturas, desde Araquanid hasta Zygarde. Los apartados dedicados a movimientos, tipos y evoluciones permiten consultar datos concretos durante el juego.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La franja indicada es de 6 a 9 años, aunque la descripción también recomienda la guía desde los 9. Sus 320 páginas permiten consultar más de 250 Pokémon sin seguir una lectura lineal. La edición en tapa blanda, traducida por Estudio Fénix, reúne datos de Alola sobre movimientos, tipos y evoluciones.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Guía definitiva de la región Paldea hace lo mismo con la región inspirada en la península ibérica. Esta guía se queda en Alola y sus más de 250 Pokémon, mientras Guía de los Pokémon legendarios y singulares filtra solo míticos y legendarios.",
+      "texto": "Guía definitiva de la región Paldea también reúne información sobre Pokémon de un territorio concreto, pero se centra en Escarlata y Púrpura. Guía de los pokémon de Alola detalla las características y evoluciones de más de 250 criaturas. Guía de los Pokémon legendarios y singulares amplía el recorrido a varias regiones, pero limita su selección a Pokémon excepcionales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419169013",
-        "isbn-9788419650443"
+        "isbn-9788419650443",
+        "isbn-9788419169013"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "537e47bddf700876",
-  "origen": "meta-web"
+  "fuente_hash": "6699c79955665580",
+  "origen": "copilot-web"
 }

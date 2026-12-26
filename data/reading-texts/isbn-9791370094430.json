@@ -4,51 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los romances de desarrollo gradual y las protagonistas que se equivocan definen el perfil de lector de esta novela. Emma Woodhouse afronta sus propios prejuicios sentimentales mientras intenta dirigir la vida amorosa de su entorno.",
+      "texto": "Emma se recomienda a lectores de comedia romántica clásica que disfrutan de los malentendidos y la ironía social. Jane Austen construye la historia alrededor de una joven convencida de comprender los sentimientos ajenos. Sus intentos de organizar matrimonios provocan conflictos que cuestionan su criterio y su conocimiento de sí misma.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La ironía social sostiene una comedia de malentendidos en la que las conversaciones tienen tanto peso como los acontecimientos. Los bailes y las visitas permiten a Jane Austen explorar las convenciones del cortejo y las interpretaciones equivocadas de los gestos ajenos.",
+      "texto": "Emma Woodhouse disfruta interviniendo en las relaciones de sus conocidos, especialmente en la vida sentimental de Harriet. Sus decisiones desencadenan confusiones que afectan tanto a su amiga como a ella misma. La novela utiliza bailes, visitas y conversaciones para desarrollar una comedia sobre el orgullo, la interpretación de los gestos y el reconocimiento del amor.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen la edición especial de Emma publicada por Alianza Editorial, que incorpora color a los bordes de las páginas como elemento decorativo. El volumen reúne 540 páginas en castellano, encuadernadas en tapa dura. A diferencia del Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen), presenta esta novela en un volumen independiente.",
+      "texto": "Emma aparece en una edición especial de tapa dura con cantos tintados y traducción de Jose Luis Lopez Muñoz. Sus 540 páginas contienen la comedia sentimental de Jane Austen protagonizada por Emma Woodhouse. El tratamiento decorativo de los bordes constituye el rasgo distintivo de esta presentación.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "edicion",
+        "traduccion",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma: 16 (Club Victoria) presenta la misma historia de una joven acomodada cuya seguridad condiciona sus relaciones personales. El Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen) permite acceder a esa misma novela dentro de una selección de obras de la autora, en lugar de adquirirla por separado.",
+      "texto": "Persuasión y Emma exploran las relaciones sentimentales condicionadas por las expectativas sociales. Persuasión se centra en el regreso de un antiguo amor, mientras Emma desarrolla una comedia de equívocos provocados por una protagonista que pretende decidir las parejas de sus conocidos. La primera privilegia el arrepentimiento; la segunda, la ironía y los malentendidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388220203",
-        "isbn-9788491058311",
-        "isbn-9791399167603",
-        "isbn-9788491058304",
-        "isbn-9788408305200"
+        "isbn-9791370094447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "b382fe0bfbf4399e",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "W. Bruce Cameron firma La razón de estar contigo, novela en la que se basó la película Tu mejor amigo. Quien llega desde esa película encuentra aquí el texto narrativo citado en el propio título, con 320 páginas.",
+      "texto": "Una ficción amable para lectores que disfruten de historias de perros con vocación sentimental. W. Bruce Cameron reparte varias existencias caninas en 320 páginas. Funciona mejor si se acepta su tono de fábula cercana.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "W. Bruce Cameron aparece en Roca Bolsillo como libro de bolsillo, con tapa blanda y Kindle entre los formatos disponibles. La razón de estar contigo suma 320 páginas en castellano y se publicó el 2025-09-10. El audiolibro no figura como opción para esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "Observar hogares y afectos desde el olfato de un animal ordena toda la novela. La premisa repite ciclos de apego y despedida con voluntad luminosa. Quien busca drama seco notará un subrayado emocional constante.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casas y tumbas (Best Seller | Ficción), de Bernardo Atxaga, comparte colección con La razón de estar contigo, pero su título remite a casas y tumbas. Distintas formas de mirar el agua (Best Seller | Ficción), de Julio Llamazares, cambia la referencia cinematográfica por el agua como imagen central.",
+      "texto": "Frente a Babilonia, que aprieta una cena vecinal en clave coral, este volumen dilata el tiempo a través de distintas etapas de vida. Conserva el interés por los lazos domésticos, con un tono mucho más blando.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466355605",
-        "isbn-9788466330015"
+        "isbn-9788466382328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d5669cb211416e1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d9a9be65bcfae726",
+  "origen": "gemini-web"
 }

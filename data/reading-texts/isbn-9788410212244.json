@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Suspender literatura es la broma que plantea Cómo suspender literatura, de Celia Corral Cañas, clasificado en humor. Quien busca narrativa contemporánea con ese punto de partida escolar tiene 210 páginas.",
+      "texto": "Sátira universitaria para lectores habituados a la ironía sobre el mundillo editorial y los estudios de Filología. Celia Corral Cañas arma 210 páginas de parodia y figuró en el nº 14967 en Ficción contemporánea el 26 de diciembre de 2026. Requiere gusto por el chiste metaliterario.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cómo suspender literatura ocupa 210 páginas en tapa blanda en La Consentida Editorial, con fecha 2024-12-10. Celia Corral Cañas se lee en esa edición impresa en castellano; Kindle y audiolibro no aparecen entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos alumnos de último curso de Filología inventan a un autor misterioso para burlar su racha de fracasos y el engaño se desborda. La tensión surge del prestigio inflado que rodea a la farsa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Barbarismos: 200 (Voces / Literatura), de Andrés Neuman, pone el foco en los barbarismos y en la literatura. 50 sombras de Luisi (Biblioteca Ángel Sanchidrián), de Ángel Sanchidrián, juega con Luisi en el título, mientras Celia Corral Cañas juega con suspender literatura.",
+      "texto": "Lazarillo de tormes comparte el recurso picaresco del engaño para sobrevivir, pero cambia la sátira filológica por un clásico adaptado a viñetas. ¿Pero qué es esto? mantiene el humor corrosivo sobre las grietas sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483932001",
-        "isbn-9788445019191"
+        "isbn-9791387661779",
+        "isbn-9788492615568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7b4d898912daa91",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8810494bef9164b9",
+  "origen": "gemini-web"
 }

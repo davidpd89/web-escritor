@@ -1,32 +1,40 @@
 {
   "id": "isbn-9781955182850",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elisabeth Elliot firma La marca de un hombre, publicado por Poiema Publicaciones el 2024-10-17. El título pone en primer plano qué marca define a un hombre, dentro de religión y espiritualidad.",
+      "texto": "Interesa a hombres cristianos que buscan identidad de fe en la vida diaria. Elisabeth Elliot plantea llevar la marca de Cristo como transformación personal, no solo como creencia declarada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Llevar la marca de Cristo se plantea como identidad de hombre de fe vivida a diario, no como etiqueta dominical. Elisabeth Elliot une transformación personal y conducta cotidiana en clave cristiana. El enfoque es formativo y directo: qué significa esa marca cuando ordena decisiones y carácter.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comunidad centrada en el evangelio desplaza la atención hacia la comunidad, según anuncia su propio título. Frente a ese planteamiento colectivo, La marca de un hombre se concentra en una figura singular, la de un hombre.",
+      "texto": "Discipular es guía práctica y bíblica para ayudar a otros a seguir a Jesús y crecer en fe transformadora. La marca de un hombre mira antes al propio hombre: identidad, vida diaria y marca de Cristo. Uno forma discípulos ajenos; otro examina la coherencia personal de quien cree.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781955182805"
+        "isbn-9781944586560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4149c9df1a36d85",
+  "encargo": 2,
+  "fuente_hash": "60697d574f671a5b",
   "origen": "meta-web"
 }

@@ -1,41 +1,40 @@
 {
   "id": "isbn-9788410390188",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic de aventuras y humor y busca el tramo Sammy 1978-1981, de Raoul Cauvin. No encaja con quien prefiera historias actuales o solo texto, porque se presenta como cómic.",
+      "texto": "Seguidores de la historieta franco-belga de enredo tienen 168 páginas de Raoul Cauvin entre 1978 y 1981. El tomo reúne tres aventuras largas y piezas breves de Sammy y Jack Attaway. Encaja con quien busque sátira física sin continuidad dramática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ayuda a conservar Sammy 1978-1981, de Raoul Cauvin, como tramo fechado de una serie que se suele guardar por años. Sus 168 páginas se hojean bien en casa y aguantan mejor las relecturas que una edición flexible llevada a diario.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un científico convertido en batería atómica en el Polo Norte, un partido de fútbol y Hollywood sostienen el gag. El conflicto nace de cumplir encargos imposibles bajo presión. Fuera Borda lo reúne en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Sammy 1976-1978, también con Raoul Cauvin, por compartir personaje y continuidad de años en el título. La diferencia es el periodo recogido, 1978-1981 frente a 1976-1978.",
+      "texto": "Con Sammy 1976-1978 conserva el equipo de guardaespaldas y el slapstick, pero desplaza el chiste hacia el deporte y el cine. Frente a Casacas azules 2011 - 2013, cambia el uniforme militar por el desmadre urbano de entreguerras.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410031104"
+        "isbn-9788410031104",
+        "isbn-9788419740694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d42a630890d9d609",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "493fd4744c2ac3fb",
+  "origen": "gemini-web"
 }

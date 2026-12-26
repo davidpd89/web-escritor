@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños lectores de música tienen biografía de 38 páginas en tapa dura sobre cantante estadounidense del siglo XX. Creación del Rockabilly, voz inconfundible, forma de bailar y carisma explican leyenda.",
+      "texto": "Niños de 5 a 8 años que empiecen con música conocerán a Elvis Presley, cantante estadounidense popular del siglo XX. Voz inconfundible, forma de bailar, carisma y creación del Rockabilly sostienen su leyenda.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Treinta y ocho páginas en tapa dura para 5 a 8 años permiten lectura compartida y repaso visual. La carrera de Elvis Presley, su voz, su forma de bailar y su carisma se resumen sin detalles adultos de la fama.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Freddie Mercury. La leyenda de Queen presenta a Farrokh Bulsara, vocalista y autor de Bohemian Rhapsody. Elvis Presley. El Rey del Rock & Roll presenta creador de Rockabilly con baile y carisma como rasgos centrales.",
+      "texto": "Freddie Mercury. La leyenda de Queen presenta a Farrokh Bulsara, vocalista de Queen y autor de Bohemian Rhapsody. Historia de la Giralda cambia cantante por torre sevillana de ochocientos años.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417936488"
+        "isbn-9788417936488",
+        "isbn-9788417936679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a65f882c82c7ddbd",
+  "fuente_hash": "2b4687b7c3f2aa87",
   "origen": "meta-web"
 }

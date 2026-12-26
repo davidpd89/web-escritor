@@ -4,46 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro sobre capos del narcotráfico y mafias policiales con impunidad política en el oasis vasco y quiere una lectura de 248 páginas. No encaja con quien busque ficción o una guía breve, porque el título apunta a investigación sobre narcotráfico y policía con anclaje político.",
+      "texto": "El narco-oasis vasco está dirigido a lectores de investigación periodística sobre delincuencia organizada y corrupción institucional. Ahoztar Zelaieta examina la presencia de redes de narcotráfico en Euskal Herria. El recorrido comienza con un bilbaíno vinculado a la mafia italiana de Nueva York y se extiende a conexiones policiales y políticas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata del narco-oasis vasco, con capos del narcotráfico y mafias policiales con impunidad política según el título El narco-oasis vasco: Capos del narcotráfico y mafias policiales con impunidad política (ORREAGA). El enfoque es ensayístico y está incluido en poder y política por Txalaparta.",
+      "texto": "La investigación cuestiona la escasa atención pública recibida por las redes de narcotráfico asentadas en territorio vasco. El autor revisa conexiones entre organizaciones criminales, confidentes, agentes y responsables políticos. También recupera investigaciones periodísticas anteriores y casos de personas investigadas o condenadas por su relación con el tráfico de drogas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en la edición de Txalaparta, con 248 páginas. El papel permite anotar al margen y mantener el índice a mano durante la lectura continuada, y el lomo de ese grosor queda visible en estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El Pradalismo: El ocaso de los JoBuBi (ORREAGA), del mismo autor Ahoztar Zelaieta Zamakona, comparte sello y colección ORREAGA, pero cambia el objeto del narcotráfico al pradalismo. Frente a La Ertzaintza que viene: Tecnología de hipervigilancia y capitalismo de consultoría (ORREAGA), coincide en crítica policial, pero este título se centra en el narcotráfico.",
+      "texto": "El narco-oasis vasco y La Ertzaintza que viene analizan relaciones entre actividad policial, instituciones y agentes externos. El narco-oasis vasco investiga vínculos con organizaciones dedicadas al tráfico de drogas; La Ertzaintza que viene estudia la implantación de tecnologías de vigilancia mediante empresas y consultoras. Sus investigaciones se ocupan de riesgos institucionales diferentes.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410246652",
         "isbn-9788419319906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c06da7ec42282c08",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d4ef60f720563bbc",
+  "origen": "copilot-web"
 }

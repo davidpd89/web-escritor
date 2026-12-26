@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frederick Luis Aldama firma Labyrinths Borne como novela gráfica juvenil de ciencia ficción. Quien busca ese cruce entre viñeta y especulación, sin pasar a una novela en prosa, encuentra aquí el formato central.",
+      "texto": "Entre los 15 y los 18 años, Labyrinths Borne plantea una distopía ecológica protagonizada por jóvenes supervivientes. El hielo negro y una enfermedad desconocida amenazan a la humanidad, mientras un grupo refugiado en un búnker busca alternativas mediante la ciencia y el arte. La relación entre Cassie y Papá introduce una dimensión familiar y política.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ad Astra Media, LLC publica Labyrinths Borne en tapa blanda con 94 páginas. No consta otra opción entre los formatos disponibles, así que la elección se limita a esa edición en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación de 15 a 18 años corresponde a una historia de supervivencia marcada por una enfermedad devastadora y el deterioro ambiental. Los personajes afrontan la posibilidad de una catástrofe humana y la muerte próxima de Papá. También aparecen referencias al colonialismo, el patriarcado y el autoritarismo, tratadas desde una perspectiva crítica.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un grupo de jóvenes refugiados intenta imaginar una sociedad distinta mientras el planeta sufre una crisis ecológica y sanitaria. Las cartas y diarios de Papá conectan la experiencia de Cassie con conflictos históricos relacionados con la dominación política. La historia utiliza referencias filosóficas para plantear la cooperación, la creatividad y el conocimiento como respuestas al colapso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saga nº 01: 1 (Ciencia ficción) comparte con Labyrinths Borne la novela gráfica de ciencia ficción. La diferencia visible está en la autoría: Brian K. Vaughan y Fiona Staples firman Saga nº 01: 1 (Ciencia ficción), mientras Frederick Luis Aldama firma Labyrinths Borne.",
+      "texto": "Mecanoscrito del segundo origen también presenta una historia de ciencia ficción sobre la supervivencia humana después de una ruptura del mundo conocido. Labyrinths Borne añade una reflexión explícita sobre colonialismo, autoritarismo y reconstrucción ecológica. El Protocolo comparte el escenario de colapso planetario, aunque aquí la relación entre Cassie y Papá ocupa el centro emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468478876"
+        "isbn-9788411615907",
+        "isbn-9788412944020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f88273f4fd610d43",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "47ad64d38dd66086",
+  "origen": "copilot-web"
 }

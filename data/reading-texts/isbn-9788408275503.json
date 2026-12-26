@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores infantiles que empiezan a explorar relatos breves en tapa dura. No encaja con quien busca crónica larga para adultos, porque Las historias de Áfrika (Baobab) de Xavier Aldekoa consta de 48 páginas y se incluye en infantil.",
+      "texto": "Áfrika, una leona de peluche viajera, acerca desde los 3 años las aspiraciones de varios niños africanos. El cuento presenta a Marceline, Hawa, Catherine y Giovanna mediante las historias que Áfrika cuenta a Lena. Sus experiencias permiten conversar sobre la escuela, las profesiones y los proyectos personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Las historias de Áfrika (Baobab) con 48 páginas aguanta el uso infantil y queda bien como regalo. En Kindle, el mismo contenido de Xavier Aldekoa de 48 páginas se lleva en tableta para lectura en viaje.",
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones de Mercedes Palacios acompañan los relatos que Xavier Aldekoa construye alrededor de Áfrika y Lena. Esta presentación ilustrada permite seguir visualmente las historias de Marceline, Hawa, Catherine y Giovanna. El volumen pertenece a la colección Baobab y combina narración infantil con referencias a distintas experiencias de la infancia africana.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 3 años son el punto de partida recomendado para este cuento ilustrado de 48 páginas. Su extensión permite repartir la lectura entre las distintas historias que Áfrika relata a Lena. Las imágenes de Mercedes Palacios acompañan las experiencias de niñas que sueñan con escribir, fotografiar o cantar.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hijos del Nilo (Viajes) es del mismo autor, Xavier Aldekoa, pero con enfoque para adultos, frente a Las historias de Áfrika (Baobab) en tapa dura infantil. Quijote en el Congo (Viajes) también es de Xavier Aldekoa, con crónica viajera para adultos, distinto del formato infantil.",
+      "texto": "Hijos del Nilo y Quijote en el Congo también acercan realidades africanas a través de los viajes de Xavier Aldekoa, pero son relatos de viaje para otro público. Las historias de Áfrika transforma esa mirada en un cuento infantil protagonizado por una leona de peluche. Las aspiraciones de varios niños sustituyen aquí al recorrido geográfico como hilo conductor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788499428512",
@@ -38,6 +45,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58392ba437f0f793",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b0fc00ac16d7bbe2",
+  "origen": "copilot-web"
 }

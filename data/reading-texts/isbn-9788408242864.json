@@ -4,14 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Clone Wars. Enciclopedia de personajes interesa a seguidores infantiles de Las Guerras Clon que quieren conocer mejor su reparto. El libro cubre las siete temporadas de la serie y reúne perfiles de héroes, villanos, alienígenas y droides. Las imágenes y los datos de cada personaje permiten consultar detalles de sus apariciones.",
+      "texto": "Interesa a seguidores de siete años en adelante que ya conocen Las Guerras Clon. Recorre héroes, villanos, droides y alienígenas de las siete temporadas con fichas más específicas que una enciclopedia general.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 176 páginas y 611 g en tapa dura, resulta un volumen de mesa más denso que un cuento breve. La franja recomendada desde los siete años encaja con perfiles detallados y datos poco habituales.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Enciclopedia júnior de personajes y The Clone Wars. Enciclopedia de personajes comparten el formato de guía ilustrada sobre protagonistas galácticos. La primera reúne más de 100 figuras de las películas. La segunda delimita su contenido a las siete temporadas de Las Guerras Clon e incorpora perfiles específicos de sus droides y alienígenas.",
+      "texto": "En comparación con Star Wars. Enciclopedia júnior de personajes, estrecha el foco en la serie animada y en sus siete temporadas. Con Star Wars. Atlas galáctico comparte universo, pero cambia la cartografía por el retrato de cada figura.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -24,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "928988e0daadec3e",
-  "origen": "copilot-web"
+  "fuente_hash": "159c11c0e2c134c1",
+  "origen": "gemini-web"
 }

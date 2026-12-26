@@ -1,47 +1,38 @@
 {
   "id": "isbn-9786316689306",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Liliana Heker centra Intimidad de un oficio en el oficio que nombra el título, dentro de Ensayo. Ediciones Godot lo publica en castellano con 90 páginas, por lo que la decisión es un ensayo breve y no un volumen extenso.",
+      "texto": "Intimidad de un oficio interesa a escritores y lectores que quieren conocer cómo se forma una vocación narrativa. Liliana Heker reconstruye su relación con la ficción desde la imaginación infantil hasta la madurez literaria. El ensayo aborda la página en blanco, la persistencia creativa y la escritura como manera de comprender la realidad.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Intimidad de un oficio, de Liliana Heker, consta en Ediciones Godot en Tapa blanda y Kindle. La edición impresa tiene 90 páginas en castellano y fecha 2025-10-08; Kindle queda como alternativa digital a ese mismo título.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La escritura se presenta como una práctica que transforma la manera de observar y habitar el mundo. Liliana Heker recorre las primeras experiencias imaginativas y el desarrollo de una conciencia narrativa propia. El enfoque combina memoria personal y reflexión sobre las dificultades del oficio, especialmente la incertidumbre anterior a comenzar un cuento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antídotos contra la ansiedad, de Federico Lorenz, pone la ansiedad en primer plano desde el título. Intimidad de un oficio, de Liliana Heker, cambia ese foco por la intimidad de un oficio.",
+      "texto": "Intimidad de un oficio y Conversaciones sobre la escritura examinan el trabajo literario desde la experiencia de sus autores. Liliana Heker reconstruye su formación y su relación con la página vacía; Andrea Camilleri y Manuel Vázquez Montalbán dialogan sobre la creación de historias y personajes. Cambian el ensayo autobiográfico y la conversación entre escritores.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786316689054"
+        "isbn-9791387938802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2347be9e2ccc13d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f302b7f5766756c9",
+  "origen": "copilot-web"
 }

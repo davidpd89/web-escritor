@@ -1,47 +1,47 @@
 {
   "id": "isbn-9783986612214",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volumen 18 para lectores de true crime que prefieren casos cerrados por capítulos y seguimiento largo. Doce crímenes van de Lombardía a Calabria, con hechos, investigaciones y juicios reconstruidos.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Edición en español traducida del alemán dentro de True Crime International, en tapa blanda o dura. Adrian Langenscheid, Caja Berg y C. K. Jennar firman la reconstrucción de los doce casos.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "edicion",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Alterna desapariciones como Emanuela Orlandi y Elisa Claps, secuestro de John Paul Getty III y Monstruo de Florencia. El enfoque sigue lo que vino después, a veces durante décadas.",
+      "texto": "Lectores de crímenes reales pueden recorrer doce casos italianos, de Lombardía a Calabria. Están Emanuela Orlandi, Yara Gambirasio, John Paul Getty III y el Monstruo de Florencia, con juicios y secuelas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Cada caso reconstruye hechos, investigación y proceso, a veces durante décadas. La desaparición de Elisa Claps en Potenza y el asesinato de Giulia Cecchettin muestran registros muy distintos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "True Crime International lo publica traducido del alemán, en tapa dura y tapa blanda, con 278 páginas. Adrian Langenscheid, Caja Berg y C. K. Jennar firman un volumen de la serie dedicado por completo a doce casos ocurridos en Italia, de Roma a las colinas de Florencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "True Crime Best of selecciona asesinatos, secuestros y traiciones sin limitarse a Italia. Inocentes se centra en condenas injustas; este volumen recorre doce casos italianos concretos.",
+      "texto": "True Crime Best of reúne casos de varios países, incluido un médico secuestrado y abandonado ante un juzgado francés. Este volumen se queda en Italia y enlaza Roma, Florencia, Verona, Avetrana y Potenza, siguiendo investigaciones y juicios a veces durante décadas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783986612665",
-        "isbn-9788466387996"
+        "isbn-9783986612665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bac75506e1f985af",
+  "fuente_hash": "dfe54589435e0985",
   "origen": "meta-web"
 }

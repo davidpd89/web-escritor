@@ -4,14 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lector recomendado quiere fantasmas victorianos más allá de Dickens. Recopila por primera vez trece cuentos de periódicos y revistas navideñas, de autores como Conan Doyle y otros anónimos u olvidados, editados por Tara Moore.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La tradición era imprimir historias de fantasmas en temporada navideña para leer en invierno junto a chimenea o velas. Son 352 páginas de gama amplia de autores, con traducción de Loredana Volpe, no una novela única.",
+      "texto": "Trece historias de aparecidos reunidas por Tara Moore atraen a quienes buscan el lado sombrío de las fiestas decembrinas. El tomo de 352 páginas llega con traducción de Loredana Volpe y rescata piezas de Conan Doyle junto a firmas olvidadas.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas",
@@ -19,14 +12,22 @@
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La costumbre decimonónica de leer espectros junto al fuego sostiene una antología de atmósfera contenida y sabor de época. El conflicto rara vez busca el sobresalto rápido y prefiere el presagio doméstico.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cuéntame un cuento espeluznante mezcla brujas, fantasmas sensibles y zombis bailarines con humor y terror amable. Cuentos victorianos va a tradición de revista navideña, con Conan Doyle y autores olvidados.",
+      "texto": "Coincide en el formato de antología de terror con Cthulhu 34, pero cambia el horror cósmico por el folclore invernal de prensa. Frente a Cuéntame un cuento espeluznante, abandona el humor infantil para sostener un suspense clásico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786313075041"
+        "isbn-9786313075041",
+        "isbn-9791387995454"
       ]
     }
   ],
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f1ea452ed1517a05",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano de Josefina Martos Peregrín, Ejemplares vivos a la luz de la luna, con 284 páginas. Es novela adulta de extensión media, para leer por sesiones. No encaja con quien quiere un libro infantil, muy breve o de no ficción práctica.",
+      "texto": "Quienes buscan prosa simbólica y fragmentaria hallarán una novela de Josefina Martos Peregrín. Dos mujeres que se ocultan y reflejan articulan escenas entre el Tíbet y el Sáhara, con buitres, espejismos y curanderos en 284 páginas.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
         "autores",
-        "titulo",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 284 páginas. Conviene para leer en papel y guardarlo sin el peso de una tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Construye una indagación especular a partir de espejos, cine, fotografía y relatos incrustados en 284 páginas en tapa blanda (320 g). El conflicto enfrenta apariencia, sombra y paso del tiempo sin cerrar una trama lineal.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Estampas japonesas: 37 (Arrayanes), de Josefina Martos Peregrín, por compartir autora. Se diferencia porque este se titula Ejemplares vivos a la luz de la luna.",
+      "texto": "Con Estampas japonesas comparte el pulso viajero y lírico de la autora, pero esta novela multiplica voces y enigmas especulares. Frente a Cinco maneras de volver a casa, sustituye la comedia coral por una indagación onírica.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387911676"
+        "isbn-9791387911676",
+        "isbn-9791388220210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8121a0f005c4b68a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9cb584d1f5e4e9aa",
+  "origen": "gemini-web"
 }

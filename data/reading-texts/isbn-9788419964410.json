@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafa Melero Rojo firma El coleccionista: 11 (SeisDoble), una propuesta de misterio de 200 páginas. La numeración de SeisDoble permite ubicarla dentro de esa colección antes de empezar.",
+      "texto": "Para seguidores de sagas detectivescas que aceptan entrar en entrega 11 de SeisDoble. Rafa Melero Rojo hace volver a detective Sonia Ruiz en 200 páginas de novela negra.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El coleccionista: 11 (SeisDoble), de Rafa Melero Rojo, llega en tapa blanda de Menoscuarto Ediciones con 200 páginas. Quien lo busque en Kindle o audiolibro no tiene esa alternativa entre los formatos disponibles de esta edición en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 14 años encaja por género negro y saga de detective, sin detalle argumental que permita afinar escenas. Quien evite crimen debería saber que premisa policial manda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone caso de Sonia Ruiz donde nada será lo que parece, según presentación editorial. Brevedad y protagonista recurrente favorecen lectura de intriga continuada dentro de colección compartida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pudimos ser héroes: 10 (SeisDoble), de Graziella Moreno, es el referente más cercano por compartir colección y numeración consecutiva. Frente a ese título, El coleccionista: 11 (SeisDoble) cambia de autor y pone el acento en la figura que anuncia su nombre.",
+      "texto": "Pudimos ser héroes es entrega 10 de SeisDoble, con Graziella Moreno creando historia para Sonia Ruiz. El coleccionista continúa colección en número 11, cambiando autor a Rafa Melero Rojo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788419964342"
@@ -38,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eb84006a5e0404f",
+  "encargo": 2,
+  "fuente_hash": "5d637fb939801009",
   "origen": "meta-web"
 }

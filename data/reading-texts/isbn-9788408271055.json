@@ -4,14 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars. Enciclopedia júnior de personajes interesa a niños que quieren identificar a los protagonistas de las películas. La guía reúne más de 100 personajes, entre ellos Yoda, Luke Skywalker, Leia, Rey y Chewbacca. Su organización alfabética permite consultar nombres y conocer detalles de sus apariciones cinematográficas.",
+      "texto": "Conviene a lectores pequeños que buscan un repaso rápido de personajes. Reúne más de cien figuras de Star Wars, de Obi-Wan Kenobi a Rey, con notas sacadas de las películas para resolver dudas al vuelo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Pensada para los seis años en adelante, esta edición de 160 páginas pesa 502 g y llega en tapa dura y Kindle. El formato de consulta facilita hojear fichas breves sin exigir lectura seguida.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. The Clone Wars. Enciclopedia de personajes y Star Wars. Enciclopedia júnior de personajes utilizan perfiles para conocer a los habitantes de la saga. La primera se concentra en las siete temporadas de Las Guerras Clon. La segunda abarca más de 100 personajes de las películas y los organiza alfabéticamente, con anécdotas sobre sus historias.",
+      "texto": "Frente a Star Wars. The Clone Wars. Enciclopedia de personajes, aquí manda el abanico general de la franquicia y no el desglose por temporadas televisivas. También se acerca a Star Wars. Atlas galáctico, aunque prioriza perfiles individuales frente al mapa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -24,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dd8e810235cd2746",
-  "origen": "copilot-web"
+  "fuente_hash": "73564dc42dcbb477",
+  "origen": "gemini-web"
 }

@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) está destinado al público infantil interesado en los pulpos y los animales. La obra de Luca Paltrinieri, Karlos Aizpurua Paltrinieri y Eneko Aizpurua Falcón pertenece a la serie Mis libros SOBRE ANIMALES, centrada en temáticas zoológicas.",
+      "texto": "Niños de 6 a 12 años curiosos por los pulpos encuentran datos ilustrados sobre cefalópodos. Luca Paltrinieri, Karlos Aizpurua Paltrinieri y Eneko Aizpurua Falcón cuentan hábitat, comida y defensas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Club de la Lucha Creativa publica Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) en tapa blanda. El volumen contiene 130 páginas en castellano y corresponde a la edición del 2022-08-01.",
+      "modulo": "edad_y_formato",
+      "texto": "El tramo de 6 a 12 años se acompaña de 130 páginas ilustradas en formato grande. Hay tapa dura y tapa blanda, dentro de la serie Mis libros SOBRE ANIMALES.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) comparte con Aprendo y juego con Jorán y Mariana descubren los animales del mar su interés por la fauna marina dentro de la literatura infantil. El primero concentra su temática en los pulpos, mientras que el libro de Claudia Morales Zalazar presenta una aproximación más amplia a los animales del mar mediante Jorán y Mariana.",
+      "texto": "Animales apuesta por un pop-up XXL para explorar fauna en general. Mi libro sobre PULPOS se queda en un solo animal, con sus 3 corazones, su sangre azul y más de 300 especies.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788409945184"
+        "isbn-9788428575133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87a2c7b5f2816f60",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "faaa76e9ad88f0b3",
+  "origen": "meta-web"
 }

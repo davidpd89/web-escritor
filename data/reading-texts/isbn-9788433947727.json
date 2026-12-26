@@ -1,35 +1,28 @@
 {
   "id": "isbn-9788433947727",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que prefieren libros breves para releer por partes. Amarilla, de Marta Sanz, tiene 96 páginas, así que no encaja con quien busca una novela de la autora.",
+      "texto": "Quienes buscan poesía sobre la experiencia corporal y su dimensión política encontrarán aquí una exploración de la intimidad. Los versos relacionan las huellas de la enfermedad, el deseo y el envejecimiento con la memoria y las experiencias cotidianas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amarilla, de Marta Sanz, consta en tapa blanda y en Kindle. La tapa blanda reúne sus 96 páginas de poesía en un volumen fino, fácil de llevar y de abrir por un poema concreto. Kindle permite consultar poemas sueltos en el móvil sin cargar el ejemplar en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "El cuerpo funciona como registro de las experiencias acumuladas y de las heridas que deja el tiempo. La escritura poética transforma asuntos íntimos, como la enfermedad y el deseo, en una reflexión que vincula la vulnerabilidad personal con su exposición pública.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Susana y los viejos (Compactos), de Marta Sanz, por compartir autoría. La diferencia es clara para quien lee: Amarilla es poesía, mientras que Susana y los viejos (Compactos) se presenta como novela coral sobre la familia.",
+      "texto": "Susana y los viejos examina el deseo y la doble moral mediante una novela de carácter coral. Amarilla comparte el interés por la dimensión social de las experiencias íntimas, pero recurre al lenguaje poético para explorar el cuerpo, la memoria y la enfermedad.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788433952011"
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4beb4581d5cc1705",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cb26e40e03d4cc59",
+  "origen": "chatgpt-web"
 }

@@ -4,49 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en comenzar una serie literaria de Elena Ferrante. El título lo identifica como el n.º 1 de Dos amigas, por lo que responde menos a quienes prefieren evitar las lecturas organizadas en varias entregas.",
+      "texto": "La amiga estupenda abre la saga Dos amigas, formada por cuatro novelas sobre Lenù y Lila en la Nápoles del siglo XX. Interesa a lectores de narrativa social centrada en amistades complejas y desigualdad. La relación entre ambas protagonistas se desarrolla en un barrio donde el poder y la astucia condicionan las oportunidades personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lenù y Lila crecen en un barrio humilde de Nápoles donde las relaciones personales están condicionadas por las jerarquías sociales. Su amistad combina cercanía, rivalidad y una búsqueda de autonomía frente a las expectativas del entorno. La novela utiliza ese vínculo para representar las tensiones cotidianas y las dificultades de dos jóvenes que intentan decidir sobre sus propias vidas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial incorpora cantos pintados y encuadernación en tapa dura, dos características físicas que distinguen su presentación. Penguin Bolsillo publica el volumen en castellano con una extensión de 392 páginas.",
+      "texto": "La amiga estupenda se presenta en una edición especial de tapa dura con cantos pintados. Incorpora la traducción de Celia Filipetto Isicato y reúne 392 páginas. Es el primer volumen de la tetralogía Dos amigas, centrada en la relación entre Lenù y Lila.",
       "evidencias": [
         "titulo",
         "edicion",
-        "editorial",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 392 páginas con cantos pintados y cubiertas rígidas. Estas características aportan una presentación diferenciada para regalo o conservación en una biblioteca personal, a cambio de una encuadernación menos flexible durante el transporte.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "traduccion",
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Los días del abandono (Best Seller | Ficción) y Las deudas del cuerpo (Dos amigas 3) (Best Seller | Ficción). La diferencia respecto a este último está en la numeración de la serie Dos amigas: los títulos identifican los volúmenes como el n.º 1 y el n.º 3, respectivamente.",
+      "texto": "La amiga estupenda y Las deudas del cuerpo siguen la relación de Lenù y Lila dentro de Dos amigas. La primera presenta su juventud en un barrio humilde de Nápoles; la tercera entrega muestra trayectorias adultas divergentes, entre conflictos laborales y vida intelectual. La continuidad de personajes y acontecimientos hace recomendable respetar el orden de la saga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466344371",
-        "isbn-9788466353571"
+        "isbn-9788466344371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a393c2dc70b22d3",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f672ec97c1afd0ad",
+  "origen": "copilot-web"
 }

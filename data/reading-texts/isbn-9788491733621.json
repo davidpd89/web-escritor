@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Jose Fonollosa en 72 páginas en tapa dura de Planeta Cómic, publicado el 18 de septiembre de 2018. Encaja con lectores juveniles de humor en cómic; no encaja con quien busque novela sin ilustración.",
+      "texto": "A partir de 14 años, quien juega al videojuego de moda se ríe con las situaciones locas de Jose Fonollosa. Son 72 páginas en tapa dura de anécdotas que parecían solo tuyas en los E-Games.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta solo en Tapa dura, con 72 páginas. La encuadernación rígida resiste el paso de manos y conserva bien la ilustración.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja parte de los 14 años para un humor de videojuego sin contenido delicado señalado. Situaciones desternillantes del juego ocupan 72 páginas pensadas para lectores juveniles que ya juegan.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Anécdotas reconocibles del videojuego de moda ordenan las viñetas de Jose Fonollosa, sin guía de estrategia. El chiste está en descubrir que lo que te pasaba jugando también le pasa a otros.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo está Go!: ¡La parodia más descarada de Pokémon Go! (Biblioteca Planeta), también de Jose Fonollosa. Fornait (Biblioteca Planeta) y Go!: ¡La parodia más descarada de Pokémon Go! (Biblioteca Planeta) comparten autor y público juvenil aficionado al humor gráfico, con historias independientes.",
+      "texto": "Go! parodia Pokémon Go con Jose Fonollosa, cambiando batallas por caza con móvil en la calle. La Chica Bona, de Mercè Bona, pasa a maternidad y supervivencia con humor cotidiano.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416816736"
+        "isbn-9788418040283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d44f47f0c4403ab",
+  "encargo": 2,
+  "fuente_hash": "0bf0d2ba9c3270e8",
   "origen": "meta-web"
 }

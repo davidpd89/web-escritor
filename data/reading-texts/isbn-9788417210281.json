@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los 5 y los 6 años, El coche amarillo: En letra MAYÚSCULA y de imprenta: libros para niños de 5 y 6 años: 8 (Aprender a leer en letra MAYÚSCULA e imprenta), de Joan Rosell, está planteado para practicar la lectura inicial. Combina mayúsculas y letra de imprenta, y el título lo identifica como el n.º 8 de la colección.",
+      "texto": "A partir de 3 años, octavo título de una serie graduada para quienes consolidan el paso de la mayúscula a la minúscula. Joan Rosell y Laia Guerrero Bosch sitúan el relato en un vehículo de ocasión.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 24 páginas de El coche amarillo: En letra MAYÚSCULA y de imprenta: libros para niños de 5 y 6 años: 8 (Aprender a leer en letra MAYÚSCULA e imprenta) se presentan en tapa blanda. Editorial el Pirata publica esta edición en castellano de Joan Rosell, fechada el 2019-09-25.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 24 páginas repiten el mismo texto en imprenta arriba y en mayúsculas abajo para facilitar el salto lector. El tomo mide 17,15 por 20,96 centímetros y alcanza el nº 18 en Libros sobre la adopción para niños el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos para criar con amor y respeto, de Armando Bastida, comparte con El coche amarillo su vinculación con la infancia, pero plantea una perspectiva distinta. El primero relaciona los cuentos con la crianza y el trato respetuoso; Joan Rosell presenta una lectura cuyo título gira alrededor de un coche amarillo y cuya colección trabaja el reconocimiento de letras.",
+      "texto": "Daniel el bombero pertenece a la misma colección graduada, pero ocupa el escalón inicial con menor complejidad. Aprendo a leer con cómics Disney - Toy Story 5 traslada la práctica en mayúsculas al formato de viñeta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417605865"
+        "isbn-9788417210212",
+        "isbn-9788419487704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f8cfc875207dc5e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3d46d27a5627ffae",
+  "origen": "gemini-web"
 }

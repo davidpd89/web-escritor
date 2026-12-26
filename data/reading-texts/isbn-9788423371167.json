@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elisa y Antonio sostienen el debut novelístico de Marcos Díez, centrado en un matrimonio aparentemente perfecto y una hija ausente. Una mancha en un cuaderno revela que Antonio lee el diario que Elisa escribe desde los dieciocho años.",
+      "texto": "Debut novelístico indicado para lectores de dramas domésticos contenidos en 256 páginas. Marcos Díez construye un pulso íntimo a partir de un cuaderno manchado. Funciona mejor si atrae el desgaste silencioso que la intriga externa.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un diario usado durante décadas para decirse la verdad se vuelve el campo de un duelo silencioso entre Elisa y Antonio. Ella evita la confrontación y empieza a introducir ficción en los cuadernos, con riesgo para su propia realidad.",
+      "texto": "Al notar que Antonio ha leído sus cuadernos de décadas, Elisa convierte el diario en una ficción que desestabiliza su realidad. El duelo por una hija ausente tensa el matrimonio. El conflicto es psicológico y de control.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "CASA VALER: Una familia, una decepción, una verdad encubierta también gira en torno a secretos familiares guardados durante años. Una soledad familiar (Áncora & Delfín) concentra ese secreto en el diario de Elisa y la lectura de Antonio.",
+      "texto": "Comparte la grieta marital de All Your Perfects, aunque allí el peso recae en una promesa antigua y no en la lectura clandestina de cuadernos. Con CASA VALER coincide en el secreto familiar, con otro escenario.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
+        "isbn-9781668267042",
         "isbn-9791399046236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "57f74ad32e94dd04",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

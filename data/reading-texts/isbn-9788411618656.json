@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue manga de romance por tomos numerados. El título lo identifica como el n.º 04, así que no es el punto de entrada si se busca empezar la serie desde el principio.",
+      "texto": "La cuarta entrega de La lavandería de Minato corresponde a lectores interesados en la evolución de sus vínculos sentimentales. Una promesa incumplida pone a prueba la amistad entre los protagonistas y obliga a reconsiderar las expectativas que cada uno deposita en esa relación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Planeta Cómic consta solo en tapa blanda, con 160 páginas, el tamaño habitual de tomo para alinear con el resto de la serie. Se lee en papel, se presta y se guarda en la estantería, pero no hay alternativa en pantalla entre los formatos disponibles. Quien coleccione los números anteriores mantendrá la misma presentación.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Aunque la editorial lo sitúa a partir de los 12 años, conviene considerar la diferencia de edad entre sus protagonistas. Un estudiante de secundaria expresa sentimientos amorosos hacia un hombre treintañero, quien decide mantener la relación dentro de los límites de la amistad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una relación afectiva con expectativas desiguales constituye el centro del conflicto. El distanciamiento provocado por una promesa rota convierte la posibilidad de recuperar la amistad en la cuestión principal de este volumen, con especial atención a los límites sentimentales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La lavandería de Minato nº 05: 5 (Manga Boys Love) por compartir serie y autoría de Yuzu Tsubaki y Sawa Kanzume. Se diferencia en el número de tomo, este es el n.º 04 y aquel el siguiente.",
+      "texto": "No puedo ser solo tu amigo también parte de una confesión sentimental dentro de una amistad, pero sus protagonistas comienzan una relación de pareja. La lavandería de Minato examina una situación diferente: la dificultad de conservar el vínculo cuando los sentimientos amorosos no son correspondidos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387779856"
+        "isbn-9788410471795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd04fbf11a4bac69",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b8896521e0d3152a",
+  "origen": "chatgpt-web"
 }

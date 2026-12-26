@@ -4,33 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en una novela de 382 páginas, con recorrido para sostener la intriga durante varias sesiones. La firma de Martín Altés Fernández y el título Salvaje son las referencias para ubicarla frente a otras obras del mismo autor. No encaja con quien prefiera fantasía, romance o una lectura breve sin tensión.",
+      "texto": "Salvaje interesa a lectores de ficción contemporánea sobre presión laboral y dificultades personales. Teresa Prieto acepta un empleo en la inmobiliaria de su tío Esteban y debe reformar y vender un piso en un plazo exigente. La historia relaciona ese desafío con sus emociones, contradicciones y capacidad para superar obstáculos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Editorial Letra R, con 382 páginas. Para ese grosor, la cubierta flexible se maneja y se transporta mejor que una rígida, y permite leer en casa o llevarla en un bolso grande. A cambio, se marca antes si se presta o se guarda apretada en la mochila.",
+      "modulo": "encaje_documentado",
+      "texto": "Teresa Prieto afronta un encargo inmobiliario que exige reformar y vender una vivienda en un tiempo muy limitado. La presión procede de su tío Esteban, responsable de la empresa donde trabaja. El relato combina dificultades profesionales con una exploración psicológica de los tropiezos y logros inesperados de la protagonista.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Letal, porque ambas son de Martín Altés Fernández y se mueven en el mismo terreno de misterio y thriller. La diferencia práctica para elegir es de título y extensión: Salvaje suma 382 páginas en tapa blanda, así que pide algo más de tiempo de lectura. Quien ya haya leído una puede usar la otra como siguiente paso con el mismo autor.",
+      "texto": "Salvaje y Letal presentan protagonistas sometidas a situaciones que afectan a su equilibrio personal. Salvaje desarrolla el reto laboral de Teresa Prieto en una inmobiliaria; Letal sigue a Susana Wild durante una investigación por envenenamiento en Oviedo. La primera utiliza un conflicto cotidiano y la segunda una trama criminal.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412781298"
@@ -39,6 +30,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb6e94102452b0d5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5f86e0646cac5d37",
+  "origen": "copilot-web"
 }

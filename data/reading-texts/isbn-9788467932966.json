@@ -4,47 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Menudo dia! A jugar es una obra infantil de Ackland Nick centrada, desde su título, en el juego. Su extensión de 14 páginas la sitúa entre los libros infantiles muy breves. Norma Editorial también la vincula con el ámbito del cómic y la novela gráfica.",
+      "texto": "De 3 a 5 años, Menudo dia! A jugar interesa a niños que están aprendiendo las rutinas cotidianas mediante cuentos. Nick Ackland y Christine Gore combinan narración e ilustraciones dentro de una colección de cuatro historias. El juego sirve como punto de entrada a los hábitos del día a día.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Menudo dia! A jugar tiene una edición de 14 páginas en tapa dura publicada por Norma Editorial. El libro de Ackland Nick está escrito en castellano y apareció en mayo de 2019. Esta encuadernación corresponde al volumen infantil identificado con el ISBN 9788467932966.",
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones de Christine Gore acompañan el texto de Nick Ackland en Menudo dia! A jugar. El volumen pertenece a una colección de cuatro cuentos dedicados a las rutinas infantiles. Esta presentación en tapa dura reúne 14 páginas para lectores de 3 a 5 años.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "edicion",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "numero_paginas",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación de 3 a 5 años corresponde a un cuento de 14 páginas. Su brevedad y las ilustraciones de Christine Gore acompañan una propuesta sobre rutinas cotidianas. El formato permite una lectura compartida centrada en reconocer actividades habituales mediante una historia infantil.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En Un tarro de Cristal (SIN COLECCION) comparte con Menudo dia! A jugar su presencia entre las lecturas infantiles del catálogo. La diferencia más visible está en sus motivos centrales: el título de Deborah Marcero remite a un tarro de cristal, mientras que Ackland Nick sitúa el juego en primer plano y presenta una obra de 14 páginas.",
+      "texto": "Ariol 10. Bailarines por un día comparte con Menudo dia! A jugar la utilización de una actividad reconocible como centro de una historia infantil. Ariol se acerca al baile; Menudo dia! A jugar pertenece a una colección sobre rutinas diarias. Ambos parten de experiencias concretas, aunque el segundo está dirigido a una edad más temprana.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788467943375"
+        "isbn-9791387744236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01cc5b0e516a5d97",
+  "encargo": 2,
+  "fuente_hash": "b376805131f6a6ee",
   "origen": "copilot-web"
 }

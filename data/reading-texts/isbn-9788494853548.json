@@ -4,46 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "56 páginas de poesía componen El silencio una piel, de Aye Pín, publicado el 2025-05-07 por Ediciones Venera - Colectivo Laika. El silencio del título y la brevedad lo orientan a una lectura poética concentrada, no a un poemario extenso. Quien busque narrativa o ensayo encontrará aquí solo poesía en castellano.",
+      "texto": "La poesía de Aye Pín interesa a quienes buscan una exploración íntima de los secretos familiares y la infancia. Su voz contenida se aproxima a la angustia de una niña que percibe las consecuencias de aquello que los adultos mantienen oculto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Venera - Colectivo Laika publica El silencio una piel en tapa dura, con 56 páginas en castellano desde el 2025-05-07. Aye Pín no aparece en Kindle ni en tapa blanda entre los formatos disponibles. La elección es ese volumen breve en tapa dura o ningún otro formato de esta edición.",
+      "modulo": "encaje_documentado",
+      "texto": "El secreto familiar funciona como hilo narrativo que conecta los poemas y sostiene la tensión del conjunto. La escritura rodea aquello que resulta difícil nombrar y convierte el silencio, el cuerpo y la incertidumbre en formas de expresar el sufrimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En silencio, un cuerpo en guerra, de Sheila Calonge, comparte el silencio como palabra central del título. El silencio una piel, de Aye Pín, lo vincula a una piel y se presenta en 56 páginas.",
+      "texto": "Caminar sobre la tierra y otros intentos comparte la atención poética al cuerpo y las huellas de la memoria. La vida bruta también cuestiona las certezas familiares, mientras que El silencio una piel concentra esa inquietud en las consecuencias de un secreto durante la infancia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399177541"
+        "isbn-9791399092509",
+        "isbn-9780998843735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b42742ac85b5f02",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e655339117ee4262",
+  "origen": "chatgpt-web"
 }

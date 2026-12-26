@@ -1,44 +1,37 @@
 {
   "id": "isbn-9786079915285",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Sí se puede! se dirige a lectores interesados en publicaciones relacionadas con el tiempo libre y las aficiones. La obra de Raymundo Guerra aparece vinculada editorialmente a ese ámbito y cuenta con 142 páginas. No puede equipararse por su clasificación a una novela de ficción ni a un manual técnico especializado.",
+      "texto": "Los Vaqueros de la Liga Pequeña de Béisbol Guadalupe Linda Vista protagonizan unas memorias para aficionados al béisbol. Raymundo Guerra recoge el campeonato mundial logrado en Williamsport, Pennsylvania.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Sí se puede! se presenta en tapa blanda y tiene 142 páginas. Es una edición física de Editorial T&r, publicada en castellano, que puede transportarse sin el volumen propio de obras mucho más extensas. El formato permite conservar el ejemplar en papel y consultarlo sin depender de dispositivos electrónicos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El 25 Aniversario del título mundial ordena el recuerdo de cuatro protagonistas. La hazaña se cuenta en seis entradas y se abre a los orígenes internacionales y nacionales de las Ligas Pequeñas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Sí se puede! figura entre las lecturas relacionadas con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín. La obra de Raymundo Guerra está clasificada en el ámbito del tiempo libre, mientras que el título de Maite Martín identifica una recopilación de historias vinculadas al Rayo. La comparación sirve para distinguir una clasificación general de ocio de un título centrado en historias deportivas.",
+      "texto": "Las Estrellas Orientales explica cómo el béisbol cambió San Pedro de Macoris, con nombres dominicanos muy conocidos. Aquí el centro es un equipo infantil mexicano y su camino hasta Williamsport.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418735479"
+        "isbn-9781594485145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "740712d016657cd8",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "fe90f14952640625",
+  "origen": "meta-web"
 }

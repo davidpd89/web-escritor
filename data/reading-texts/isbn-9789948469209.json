@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La causa, de Shiekh Sultan Al Qasimi, encaja con quien lee teatro en textos breves de 64 páginas y quiere una obra completa en una sesión. La edición de Alqasimi Publications en castellano se lee de una sentada y conviene para la lectura en voz alta o el estudio. Quien busque una novela larga o un ensayo no encontrará aquí ese formato.",
+      "texto": "Pensada para lectores que buscan teatro breve de corte elegíaco sobre la historia árabe e islámica. En 64 páginas, Shiekh Sultan Al Qasimi proyecta episodios pasados sobre el sufrimiento actual. Pide afinidad con la tragedia política antes que con la acción lineal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Alqasimi Publications en tapa blanda reúne 64 páginas en castellano. Esa extensión permite leer la obra completa en una sesión y volver a pasajes concretos para estudiarlos. La tapa blanda la hace ligera para llevar en el bolso y para guardarla junto a otras obras del mismo autor.",
+      "modulo": "encaje_documentado",
+      "texto": "Construye un espejo entre derrotas y heridas antiguas y las tensiones recientes de la región. El conflicto descansa en esa simetría dolorosa, más que en el desarrollo psicológico de un protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Alejandro Magno, de Shiekh Sultan Al Qasimi, comparte autoría y formato teatral breve, pero La causa es una obra distinta del mismo autor. También se distingue de La piedra negra, de Shiekh Sultan Al Qasimi, por título y por obra, aunque ambas sean piezas breves.",
+      "texto": "Con Alejandro Magno comparte la lectura política del pasado, pero reduce el foco a un lamento más homogéneo sobre el presente. Frente a La realidad... Es una réplica, insiste menos en la consigna de futuro y más en la continuidad del duelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789948469278",
-        "isbn-9789948469292"
+        "isbn-9789948469261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c5517e7a7f781b8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ca991a1bbd58ba60",
+  "origen": "gemini-web"
 }

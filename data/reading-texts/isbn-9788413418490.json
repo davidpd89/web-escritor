@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cómic y novela gráfica de fantasía y aventuras de Akira Toriyama, el título lo identifica como el n.º 01/34. No encaja con quien evita el manga shonen en tapa blanda o no quiere iniciar una colección larga.",
+      "texto": "Dragon Ball Ultimate ofrece en su primer volumen un punto de inicio para lectores de 9 a 14 años. Abre una colección de 34 entregas con el encuentro entre Son Goku y Bulma, cuyos diferentes intereses terminan vinculándolos a una búsqueda fantástica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 228 páginas se leen con el dibujo a tamaño original y aguantan la colección; en Kindle, el mismo Dragon Ball Ultimate nº 01/34: 1 (Manga Shonen) se lleva entero en el móvil para consultas rápidas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La infancia solitaria de Son Goku tras el fallecimiento de su abuelo forma parte del contexto de este manga para edades de 9 a 14 años. La fuerza extraordinaria del protagonista y las propiedades sobrenaturales de las esferas sitúan sus experiencias dentro de un marco fantástico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El interés de Bulma por reunir las siete esferas mágicas contrasta con la satisfacción de Son Goku con su existencia en el bosque. La aventura nace de esa diferencia de objetivos y de la necesidad de convencer al muchacho para que participe en la expedición.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Dragon Ball Color Origen nº 2/8 (Manga Shonen), de Akira Toriyama, comparte autor y universo, pero cambia la edición y el punto de entrada. Con Dragon Ball Super nº 01: 1 (Manga Shonen), de Akira Toriyama, mantiene el tono de aventuras, aunque Super continúa la historia más allá del arco original.",
+      "texto": "Dragon Ball Color Origen y Red Ribbon nº 01/08 recupera en color la etapa inicial del manga original. Comparte con este primer volumen de Dragon Ball Ultimate el punto de entrada a las aventuras de Son Goku, por lo que constituye una alternativa de presentación para comenzar la historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416889884",
-        "isbn-9788491460008"
+        "isbn-9788416889792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0598ecc8a0578d3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d893dc0596c57a9c",
+  "origen": "chatgpt-web"
 }

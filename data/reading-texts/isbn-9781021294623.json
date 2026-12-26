@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calila É Dymna, De Abdallah Ben Al-mocaffa... llega con Pascual De Gayangos como autor recogido y solo 64 páginas. Es para quien quiere relatos breves ligados a Abdallah Ben Al-mocaffa, en una edición de Legare Street Press en castellano. La brevedad marca la experiencia: una pieza corta, no una colección voluminosa.",
+      "texto": "Las fábulas de animales de Calila É Dymna interesan a lectores de literatura clásica que disfrutan de relatos breves con enseñanzas morales. La versión castellana presentada por Pascual de Gayangos permite acercarse a una tradición literaria árabe. Sus 64 páginas ofrecen una introducción concisa a historias que utilizan conductas animales para reflexionar sobre la vida humana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Calila É Dymna reúne fábulas protagonizadas por animales que representan comportamientos y conflictos humanos. Cada relato utiliza situaciones narrativas para transmitir reflexiones morales. La obra pertenece a la tradición literaria árabe y propone una lectura de carácter ejemplar, organizada en piezas breves en lugar de una trama novelesca única.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "64 páginas forman el librito en tapa blanda de Legare Street Press. Su brevedad contrasta con otros volúmenes de la misma editorial en castellano.",
+      "modulo": "esta_edicion",
+      "texto": "Pascual de Gayangos presenta la traducción castellana de esta recopilación clásica de fábulas árabes. Legare Street Press publica el texto en un volumen de 64 páginas, disponible en tapa dura y tapa blanda. La edición permite leer en español relatos de animales que transmiten enseñanzas sobre el comportamiento humano.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Mil Y Un Dias: Cuentos Persas, Indios, Turcos Y Chinos. Ed., Ilustrada... reúne cuentos de varias tradiciones. Calila É Dymna, De Abdallah Ben Al-mocaffa... se presenta ligado a un solo nombre en el título.",
+      "texto": "Los Mil y un Dias también reúne narraciones procedentes de tradiciones orientales y permite conocer relatos transmitidos entre culturas. Calila É Dymna se diferencia por su estructura de fábulas animales con enseñanzas morales. Ambos ofrecen literatura clásica de raíz oriental, pero uno presenta cuentos y leyendas variados y el otro concentra su sentido en la conducta humana.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021230836"
@@ -38,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c389b3c001177b2d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3defcd08c0656a14",
+  "origen": "copilot-web"
 }

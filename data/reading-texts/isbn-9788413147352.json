@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a Steve Alten y quieren Megalodón (Best Seller | Ficción), novela de 352 páginas con criatura marina. No es para quien rechace historias con depredador y tensión en el mar.",
+      "texto": "Aventura náutica con depredador prehistórico para lectores de thriller de monstruos. Steve Alten saca de la zona abisal del Pacífico un tiburón de más de 20 metros y 20 toneladas; científicos quieren capturarlo vivo y el ejército eliminarlo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda y Kindle. La edición en libro de bolsillo de 352 páginas resulta cómoda para llevar; en Kindle ocupa poco y se lee en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Científicos quieren capturarlo vivo y el ejército acabar con la amenaza mientras devora lo que cruza. La cacería enfrenta dos objetivos sobre un depredador creído extinto hace millones de años.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Del mismo autor que Goliat. El fin de los mares (Best Seller | Ficción). Megalodón (Best Seller | Ficción) presenta la caza del tiburón gigante, mientras Goliat. El fin de los mares (Best Seller | Ficción) traslada el peligro a un conflicto en los mares con tecnología.",
+      "texto": "Goliat. El fin de los mares pone a Steve Alten en conspiración con submarino nuclear y gobierno chino. Megalodón cambia la política por un animal de 20 toneladas suelto en el Pacífico.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788498727685"
@@ -36,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a29fba75c2a6eaa",
+  "encargo": 2,
+  "fuente_hash": "6faf8d1b1cb5560c",
   "origen": "meta-web"
 }

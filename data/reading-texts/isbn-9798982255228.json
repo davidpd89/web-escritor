@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños que leen viajes en voz alta y quieren llegar a París en tren desde Ámsterdam. Felipe, de nueve años, espera con Macio a que anochezca para ver brillar la Torre Eiffel.",
+      "texto": "De 6 a 12 años, Felipe y Macio el Elefante ofrece una aventura por monumentos reales de París. El recorrido incluye la Torre Eiffel, el Louvre, Notre-Dame, Versalles y Montmartre, con un elefante de peluche como compañero del protagonista. La historia permite reconocer lugares de la ciudad mediante situaciones familiares y observaciones infantiles.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 6 y los 12 años, este relato de 68 páginas permite conocer París mediante una lectura compartida o autónoma. Felipe tiene nueve años y viaja con su familia y su elefante de peluche, Macio, desde Ámsterdam hasta la capital francesa. La extensión permite recorrer varios monumentos y terminar con el trayecto en Eurostar hacia Londres.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Felipe y Macio el Elefante Exploran Holanda pasa cinco días entre tulipanes, canales y un T-Rex morado. En París aparecen la pirámide del Louvre, Versalles con sus espejos y crêpes frente a Notre-Dame.",
+      "texto": "Felipe y Macio el Elefante Exploran Holanda comparte protagonistas y formato de viaje familiar, pero se concentra en canales, tulipanes y molinos de los Países Bajos. Felipe y Macio el Elefante Vuelan a Ámsterdam presenta el inicio de su recorrido europeo. La aventura de París continúa ese itinerario con museos, monumentos y un desplazamiento final hacia Londres.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798982255211"
+        "isbn-9798982255211",
+        "isbn-9798982255204"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "406cbe9de5817256",
-  "origen": "meta-web"
+  "fuente_hash": "e2d512bda32fff17",
+  "origen": "copilot-web"
 }

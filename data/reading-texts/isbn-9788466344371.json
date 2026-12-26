@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 3 de Dos amigas, de Elena Ferrante, con 480 páginas en castellano. Va para quien sigue la saga napolitana y quiere continuar la historia; quien busque volumen autoconclusivo o poesía quedará fuera.",
+      "texto": "Las deudas del cuerpo es la tercera entrega de Dos amigas y continúa las vidas adultas de Elena y Lila. Interesa a quienes han seguido su amistad desde la infancia en Nápoles y quieren conocer las consecuencias de sus decisiones. Una afronta conflictos obreros y la otra desarrolla una trayectoria intelectual y familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle; la blanda de 480 páginas de Penguin Bolsillo funciona para subrayar y prestar, el Kindle permite llevar la saga completa en el móvil. La elección depende de si se prefiere papel o lectura portátil.",
+      "modulo": "encaje_documentado",
+      "texto": "Lila ha abandonado un matrimonio acomodado y participa en conflictos laborales mientras vive en condiciones precarias. Elena ha continuado sus estudios, publicado una novela y formado una familia vinculada al ámbito universitario. La distancia entre sus vidas contrasta con la influencia persistente del barrio napolitano donde crecieron.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se entiende mejor junto a La amiga estupenda (Dos amigas 1) (edición especial con cantos pintados): Edición Con Cantos Pintados/ Sprayed Edges Edition (Campaña | Edición con cantos tintados), que abre la tetralogía con las mismas protagonistas. Frente a Los días del abandono (Best Seller | Ficción), novela independiente de la misma Elena Ferrante, este tercer tomo exige seguir el orden de la saga.",
+      "texto": "Las deudas del cuerpo y La amiga estupenda muestran etapas distintas de la amistad entre Elena y Lila. La primera entrega presenta su juventud en un entorno humilde de Nápoles; la tercera desarrolla sus caminos adultos, separados por decisiones familiares, laborales y educativas. Leerlas en orden permite seguir la evolución de sus diferencias y vínculos.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466360593",
-        "isbn-9788466353571"
+        "isbn-9788466360593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17a40d7651983e5a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "edebfb9d62b2e3a4",
+  "origen": "copilot-web"
 }

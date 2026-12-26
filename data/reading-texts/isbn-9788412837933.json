@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Román Aday firma Cuando me disuelva, una obra de 198 páginas publicada por Editorial Dieciséis en 2024. Su extensión breve la sitúa entre las lecturas contemporáneas que se abordan sin una saga previa ni un volumen extenso.",
+      "texto": "Para lectores de amistades intensas contadas por una sola voz en ambiente lluvioso. Arturo y Lola se relacionan, huyen y se salvan entre angustias, responsabilidades e incertidumbre existencial. En 198 páginas, refugio mutuo y paz buscada pesan más que romance.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "198 páginas componen Cuando me disuelva en tapa blanda, con Editorial Dieciséis como sello de esta edición en castellano. No figuran Kindle ni audiolibro entre los formatos disponibles para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Amistad rara, casi impuesta y sin elección clara, sostiene una historia de dos narrada por una voz. Incertidumbre existencial y refugio mutuo pesan más que romance o aventura externa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Broma, de Lucía Marín, comparte catálogo contemporáneo con Cuando me disuelva, de Román Aday. Frente a ese título de Lucía Marín, aquí el dato editorial concreto es Editorial Dieciséis y una extensión de 198 páginas.",
+      "texto": "Comerás flores indaga espejismos de relaciones, duelo y amistad como refugio. Cuando me disuelva pone ese refugio entre Arturo y Lola, con huida, salvación mutua y ambiente lluvioso.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412837995"
+        "isbn-9788410178595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "056d7c21de9f7970",
+  "encargo": 2,
+  "fuente_hash": "f3b84a7feb3806f7",
   "origen": "meta-web"
 }

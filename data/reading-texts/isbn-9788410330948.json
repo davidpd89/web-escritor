@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Batman: Un mal día está pensado para lectores interesados en las historias de Batman escritas por Tom King. El título sitúa un mal día como elemento central de la propuesta, mientras que sus 554 páginas anuncian una lectura de mayor extensión que la de un cómic breve. ECC Ediciones lo publica en castellano.",
+      "texto": "Quien busque un recorrido por los adversarios de Batman tiene aquí 554 páginas con historias de distintas etapas de su carrera. El volumen reúne trabajos de Tom King, Mitch Gerads y Tom Taylor sobre figuras como el Acertijo, Catwoman y Ra’s al Ghul. ECC Ediciones lo publica en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Batman: Un mal día reúne 554 páginas en tapa dura. ECC Ediciones publicó esta edición en castellano en octubre de 2024. El volumen mantiene el título Batman: Un mal día y presenta una extensión considerable dentro de las publicaciones de cómic de la editorial.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada pieza examina qué fractura empuja al crimen a ladrones, terroristas o perfiles obsesivos. La estructura antológica permite leer por personajes sin depender de un único arco continuo. El volumen grueso responde a un interés enciclopédico por el antagonismo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman/Elmer Fudd permite comparar Batman: Un mal día con otra obra de Tom King que incorpora a Batman en su título. La diferencia identificable está en el planteamiento anunciado: Batman/Elmer Fudd reúne expresamente a Batman y Elmer Fudd, mientras que Batman: Un mal día centra su denominación en una situación adversa del personaje.",
+      "texto": "Frente a Joker/Batman: La carta ganadora, centrada en un duelo policial con asesino avisado, este tomo abre el foco a varios rostros de la ciudad. Comparte con Batman: Tiempo muerto el protagonismo de los villanos, aunque aquí prima el mosaico sobre el golpe único.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417276874"
+        "isbn-9788410330078",
+        "isbn-9788419972859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c842cb49ab4021f",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "26f8e55de5878232",
+  "origen": "gemini-web"
 }

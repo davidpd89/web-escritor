@@ -4,46 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ripley da nombre a La máscara de Ripley: 4 (Compactos), de Patricia Highsmith, con el título identificado como el n.º 4. Editorial Anagrama lo sitúa en misterio dentro de Compactos, con 352 páginas.",
+      "texto": "La máscara de Ripley interesa a lectores de suspense psicológico que quieren continuar la historia de Tom Ripley. Es la segunda entrega de la serie y recupera al personaje años después de El talento de Mr. Ripley. Su nueva vida cerca de París queda comprometida por un negocio de cuadros falsificados y la desaparición de un pintor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Anagrama presenta La máscara de Ripley: 4 (Compactos) como libro de bolsillo en tapa blanda, con 352 páginas en castellano. El ISBN 9788433977953 identifica esa edición de Patricia Highsmith, publicada el 2022-05-04.",
+      "modulo": "encaje_documentado",
+      "texto": "Tom Ripley disfruta de una posición social acomodada cuando sus contactos de la Buckmaster Gallery solicitan su intervención. Un comprador sospecha que una obra atribuida a Derwatt es falsa, pero el artista ha muerto. El suspense nace de la necesidad de sostener una apariencia de normalidad mientras se acumulan las consecuencias del engaño.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El temblor de la falsificación (Compactos), de Patricia Highsmith, comparte Compactos y autora, sin Ripley en el título. La ratonera, de Agatha Christie, cambia de autora dentro del misterio.",
+      "texto": "El temblor de la falsificación comparte el interés por personajes sometidos a conflictos morales y por la fragilidad de sus certezas. La máscara de Ripley incorpora una intriga concreta sobre cuadros atribuidos a Derwatt y operaciones de la Buckmaster Gallery. Aquí el suspense depende especialmente de las maniobras de Tom Ripley para proteger su posición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433951939",
-        "isbn-9788467065244"
+        "isbn-9788433951939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "445ef4f26f6c2335",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6c6365469a9cf6b2",
+  "origen": "copilot-web"
 }

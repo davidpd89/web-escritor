@@ -4,24 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés universitario por las matemáticas y la dimensión científica del pensamiento de Gottfried Wilhelm Leibniz define el perfil lector de este volumen. Editorial Comares publica estos escritos en castellano, en un tomo de 496 páginas situado también en el ámbito del ensayo filosófico.",
+      "texto": "Los escritos matemáticos de Leibniz interesan a investigadores de historia de la ciencia y del pensamiento matemático. El volumen pertenece a un proyecto de recuperación de textos publicados, correspondencia y manuscritos del autor. Su contenido exige familiaridad con la matemática histórica y con el contexto intelectual en que se desarrolló.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "genero_amazon",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La producción matemática de Gottfried Wilhelm Leibniz se estudia a través de sus publicaciones y de la posterior recuperación de sus manuscritos. El recorrido incluye revistas como Acta Eruditorum y obras como De Arte Combinatoria. También sitúa la investigación infinitesimal dentro de los proyectos editoriales dedicados a ordenar su legado científico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Monadología: La obra clave para entender el pensamiento metafísico de Leibniz (No Ficción) permite estudiar la vertiente metafísica de Gottfried Wilhelm Leibniz, mientras que Escritos matemáticos Vol. 7A corresponde a su producción matemática. La diferencia entre ambos volúmenes reside en el ámbito del pensamiento que presentan: la filosofía metafísica y las matemáticas.",
+      "texto": "Monadología permite estudiar el pensamiento metafísico de Leibniz mediante una exposición concentrada de sus ideas filosóficas. Escritos matemáticos Vol. 7A se orienta hacia su producción científica y el contexto documental de sus investigaciones. Ambos pertenecen al legado intelectual del autor, pero requieren aproximaciones diferentes: filosofía sistemática y matemática histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388115875"
@@ -30,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e85a72a4467ae88",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e07c6352b5dda60c",
+  "origen": "copilot-web"
 }

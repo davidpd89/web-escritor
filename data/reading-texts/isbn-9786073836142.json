@@ -3,32 +3,37 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grijalbo lo publicó el 2024-04-23 en tapa blanda, con 608 páginas en castellano. Es el único formato disponible para esta biografía de Sergio Marchi sobre Gustavo Cerati. La decisión, por tanto, no es entre soportes, sino asumir ese volumen impreso de 608 páginas.",
+      "modulo": "para_quien",
+      "texto": "Interesa a seguidores de Soda Stereo y de la etapa solista de Cerati. Sergio Marchi recorre en 608 páginas al músico argentino y al hijo de familia trabajadora llegado a Buenos Aires.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "autores",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La búsqueda de perfección, la experimentación con rock, pop y electrónica y las trampas de la fama articulan el retrato. Entrevistas exclusivas y archivo personal sostienen una mirada luminosa sin cerrar enigmas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antoni Gaudí, vida y obra (Biografía) también recorre una vida y una obra en formato biográfico. Algún tiempo atrás se ocupa de Gustavo Cerati; Antoni Gaudí, vida y obra (Biografía) se ocupa de Antoni Gaudí.",
+      "texto": "Número cero aproxima a Bob Dylan como hombre invisible y camaleónico en formato breve. Pink Floyd - Kaleidoscope Conundrums se centra en una banda innovadora, frente a esta vida completa de Cerati.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387833732"
+        "isbn-9791388056192",
+        "isbn-9791387848118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bef8f3515e46f78",
+  "encargo": 2,
+  "fuente_hash": "61c5e20e19355671",
   "origen": "meta-web"
 }

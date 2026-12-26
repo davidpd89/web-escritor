@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marie Curie. Ciencia y vida (Biografías) está dirigida a lectores adultos interesados en las biografías de figuras científicas. Eugenio Manuel Fernández Aguilar aborda la relación entre ciencia y trayectoria vital en una obra de 240 páginas. No responde a quien busca un manual técnico de ciencias, ya que su enfoque editorial combina biografía y divulgación.",
+      "texto": "Convoca a quienes buscan la trayectoria de Marie Curie en formato de novela gráfica y divulgación. Recorre su paso de la Polonia controlada por el Imperio ruso a la Sorbona y sus dos premios Nobel.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Marie Curie. Ciencia y vida (Biografías) se publica en tapa blanda, con 240 páginas. La edición de Editorial Pinolia reúne en papel el contenido biográfico y científico, de modo que puede leerse de forma continuada o consultarse por motivos de estudio personal. La encuadernación flexible facilita transportarlo frente a un volumen equivalente de tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido entrelaza las dificultades económicas y de salud de su juventud con el contexto científico del cambio de siglo. Voces de especialistas y periodistas amplían el foco hacia otras investigadoras y el legado de los Curie.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marie Curie. Ciencia y vida (Biografías) puede compararse con Alessandro Volta (1745-1827): El triunfo de la electricidad (Divulgación Científica). Ambas obras toman como referencia figuras vinculadas a la ciencia, pero la primera, de Eugenio Manuel Fernández Aguilar, relaciona una vida con su actividad científica, mientras que la segunda, de Antonio Moreno, destaca la electricidad desde el propio título.",
+      "texto": "El universo espiritual de Einstein comparte el interés por una figura científica clave, pero se centra en su relación con la filosofía y el cosmos. La arbonauta desplaza la biografía hacia el trabajo de campo en copas de árboles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387941017"
+        "isbn-9791387605797",
+        "isbn-9791388075469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed126d5accd5d86a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "1a2341ad3694e051",
+  "origen": "gemini-web"
 }

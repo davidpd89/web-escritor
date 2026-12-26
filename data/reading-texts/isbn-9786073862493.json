@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tumbas de sangre / Blood-Soaked Graves, de Xavier M. Sotelo, pertenece al terror juvenil con elementos de misterio y fantasía. Su clasificación editorial también la relaciona con las aventuras, por lo que combina varias líneas de ficción juvenil. El título introduce las tumbas y la sangre como motivos asociados al miedo.",
+      "texto": "Desde los 12 años, para lectores juveniles de terror con investigación policial en pueblo minero. Xavier M. Sotelo reabre minas cerradas tras el derrumbe de 1937 y pone a Yesenia García ante homicidios brutales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad desde 12 años con desapariciones y asesinatos brutales tras reabrir las minas de Minerías. La inspectora deshonrada y la amenaza de pueblo fantasma añaden presión adulta al misterio.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tumbas de sangre / Blood-Soaked Graves cuenta con 448 páginas en tapa blanda. Penguin Random House Grupo Editorial publica esta edición de Xavier M. Sotelo en castellano. La fecha de publicación editorial es 2026-01-06.",
+      "modulo": "encaje_documentado",
+      "texto": "Thriller juvenil de pueblo minero: Minerías reabre minas abandonadas desde el derrumbe de 1937 y empiezan desapariciones seguidas de asesinatos brutales. Yesenia García, inspectora municipal deshonrada, investiga contrarreloj y crea alianzas inesperadas. Lo oscuro bajo tierra amenaza con convertir otra vez el lugar en pueblo fantasma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El instituto de los muertos, de Rubén Benítez Bravo, comparte con Tumbas de sangre / Blood-Soaked Graves el uso de la muerte como motivo central del título. La diferencia está en el escenario anunciado: Rubén Benítez Bravo sitúa la referencia en un instituto, mientras que Xavier M. Sotelo recurre a tumbas ensangrentadas. Tumbas de sangre pertenece al terror juvenil con componentes de misterio.",
+      "texto": "La sepultura 142 mezcla fantasma, desaparición y secreto enterrado en el Madrid más oscuro. Tumbas de sangre comparte muerte y misterio juvenil, pero cambia capital por Minerías, minas reabiertas, trabajadores recién llegados desaparecidos y una inspectora municipal al frente. El peligro es colectivo y minero, no solo una sepultura concreta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409937332"
+        "isbn-9788414364260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58e812e770b1d7f8",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "80a5b5a4c106290e",
+  "origen": "meta-web"
 }

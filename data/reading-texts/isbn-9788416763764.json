@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosa parks: 0, de MariaPaola Pesce, acerca una biografía en cómic a quien busca una vida concreta contada gráficamente. La Otra H lo sitúa entre biografías y memorias y cómic y novela gráfica.",
+      "texto": "La lucha por los derechos civiles interesa aquí a lectores de biografías históricas contadas mediante el cómic. La negativa de Rosa a ceder su asiento permite acercarse a las consecuencias colectivas de un acto individual de resistencia contra la discriminación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rosa parks: 0, de MariaPaola Pesce, se edita en tapa blanda por La Otra H. Son 128 páginas en castellano, con fecha de 2022-02-15. El ISBN 9788416763764 identifica ese único formato impreso, sin Kindle ni audiolibro recogidos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La distribución racial de los asientos en los autobuses permite comprender el funcionamiento cotidiano de la segregación en Alabama. La narración relaciona esas normas discriminatorias con el posterior boicot de Montgomery, encabezado por Martin Luther King.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Angela Davis: 0, de Mel Zohar, sigue el mismo patrón de nombre propio seguido de 0, pero cambia a Rosa parks por Angela Davis. Beethoven: el manga: 0, de Jun Matsuura, también se centra en una figura nombrada, aunque lo anuncia expresamente como el manga.",
+      "texto": "Angela Davis ofrece otra aproximación biográfica mediante el cómic a partir de las preguntas que se plantea su protagonista durante la adolescencia. Rosa parks concentra la atención en un episodio concreto de desobediencia civil y en su repercusión sobre la movilización colectiva contra la segregación.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "afines_catalogo"
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788416763665",
-        "isbn-9788416763443"
+        "isbn-9788416763665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71a93d5213ebf5a7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "04d1ca0ce6b4f0d3",
+  "origen": "chatgpt-web"
 }

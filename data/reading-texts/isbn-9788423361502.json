@@ -4,51 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y clásicos en castellano que busquen una novela de 304 páginas. No se ajusta a quienes prefieran ensayos, obras técnicas o libros fuera de la ficción narrativa.",
+      "texto": "La voz de Andrea interesa a lectores de novelas sobre la independencia personal y las relaciones familiares. Carmen Laforet construye su experiencia universitaria mediante una prosa directa que permite conocer las contradicciones entre sus expectativas juveniles y el entorno doméstico en el que debe vivir.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 15 años, Nada contiene situaciones de violencia y relaciones familiares marcadas por una fuerte tensión emocional. El malestar de los personajes y los enfrentamientos dentro de la vivienda de la abuela forman parte del contenido que puede resultar delicado para lectores adolescentes.",
+      "evidencias": [
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Barcelona universitaria y la vivienda familiar constituyen dos espacios enfrentados dentro de la experiencia de Andrea. Su amistad con Ena abre una posibilidad de relación distinta, mientras la progresiva conexión entre ambos ambientes intensifica el conflicto y condiciona su búsqueda de autonomía.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Nada: Prólogo de Elvira Lindo, firmada por Carmen Laforet, reúne su texto en castellano bajo el sello Austral Editorial con fecha de publicación del 2022-05-18. Añade el Prólogo de Elvira Lindo como rasgo distintivo frente a otras reimpresiones del título. Se ofrece en tapa dura con 304 páginas y código ISBN 9788423361502.",
+      "texto": "El prólogo de Elvira Lindo distingue esta presentación de Nada y añade una lectura introductoria a la novela. El volumen en tapa dura reúne ese texto preliminar con la narración de Andrea, permitiendo acceder al clásico de Carmen Laforet acompañado de la perspectiva de otra escritora.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 304 páginas resisten mejor el uso repetido, la estantería y el regalo que una edición rústica. Resulta menos cómoda que un lector digital si se busca ligereza en desplazamientos largos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialoga con El libro de Carmen Laforet: Vista por sí misma (Imago Mundi), de Agustín Cerezales, Carmen Laforet por la presencia de Carmen Laforet. La diferencia para quien lee es el registro: Nada: Prólogo de Elvira Lindo es una obra narrativa, mientras que el volumen afín se aproxima a la figura desde una perspectiva documental y biográfica.",
+      "texto": "La casa de Bernarda alba comparte con Nada el interés por las experiencias femeninas dentro de un entorno doméstico conflictivo. La primera desarrolla su tragedia mediante el lenguaje teatral y una ambientación rural, mientras que la novela de Laforet incorpora la perspectiva universitaria y urbana de Andrea.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423359844"
+        "isbn-9788419237774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ec3b494df866497",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "7f3436736e139459",
+  "origen": "chatgpt-web"
 }

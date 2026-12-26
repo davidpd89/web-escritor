@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel de Cervantes llega aquí en la Edición de la RAE, adaptada por Arturo Pérez-Reverte. Su inclusión juvenil y en CLASICOS orienta Don Quijote de la Mancha: Edición de la RAE, adaptada por Arturo Pérez-Reverte (CLASICOS) a lectores jóvenes.",
+      "texto": "Desde los 16 años, esta edición del Quijote está pensada para estudiantes que necesitan seguir la trama principal. Arturo Pérez-Reverte y la Real Academia Española han preparado un texto que conserva los episodios fundamentales de Cervantes. La supresión de determinadas digresiones facilita una lectura continuada sin alterar el tono general de la novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "592 páginas en tapa blanda publica Santillana Educación para esta Edición de la RAE de Don Quijote de la Mancha, en CLASICOS y en castellano. Tapa blanda es el único formato que consta, con fecha 2014-11-29 e ISBN 9788468025384. Miguel de Cervantes, Arturo Pérez-Reverte y Real Academia Española figuran como autores de esta presentación impresa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada desde los 16 años y se dirige especialmente al ámbito escolar. El principal reto es comprender el lenguaje y las referencias culturales de una novela clásica extensa. Esta edición reorganiza algunos capítulos y elimina pasajes secundarios para facilitar el seguimiento de la historia, conservando sus episodios esenciales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "isbn13"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La narración principal del Quijote se mantiene mediante una selección de episodios que evita determinadas interrupciones del original. La Real Academia Española conserva el tono y la organización general de la novela, aunque modifica la distribución de algunos capítulos. El resultado permite estudiar la obra de Cervantes mediante una lectura continuada y adaptada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha: 1 (Cómic Clásico) comparte título principal, pero se presenta como Cómic Clásico frente a la Edición de la RAE, adaptada por Arturo Pérez-Reverte. Entremeses: Edición y guía de lectura de Jacobo Sanz Hermida (Clásica) cambia de obra de Miguel de Cervantes y añade guía de lectura en el título.",
+      "texto": "QUIJOTE Liberado comparte con esta edición el propósito de facilitar el acceso a la novela de Cervantes. La versión preparada por la Real Academia Española y Arturo Pérez-Reverte tiene una finalidad escolar y reduce digresiones para mantener la continuidad narrativa. Ambas presentan el clásico mediante planteamientos editoriales diferentes, con especial atención a su lectura actual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467028461",
-        "isbn-9788466242851"
+        "isbn-9788419654328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06b6dbff0ff4e958",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3a59c201d4f2039e",
+  "origen": "copilot-web"
 }

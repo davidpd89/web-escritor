@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles que leen cómic, como indica Golondrinas de verano (Cómic infantil juvenil). Quien busque solo texto sin viñetas o una novela para adultos encontrará otro formato.",
+      "texto": "A partir de 6 años, lectores sensibles a los retratos familiares encuentran en Sara Aguilar Perea 88 páginas en tapa dura y Kindle. Planeta Cómic edita este cómic, en el puesto 134 de Libros sobre abuelos para niños el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Planeta Cómic protege las 88 páginas de Sara Aguilar Perea si Golondrinas de verano (Cómic infantil juvenil) se va a releer, pasar de mano en mano o regalar a un lector infantil o juvenil. El Kindle ocupa menos en la mochila y sirve para leer en pantalla en viajes, aunque se pierde el álbum en papel para compartir viñetas señalando con el dedo. Para uso repetido en casa o en clase, la tapa dura aguanta mejor el trajín.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 6 años acompaña el paso a historias gráficas con carga emocional sin exigir un texto largo. Sus 29,5 × 1,5 × 21,8 cm y 627 g dan presencia de álbum ilustrado grande en tapa dura o Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Emma y Capuchina 5. Un verano demasiado corto, de Jérôme Hamon, porque ambos títulos sitúan el verano en primer plano. La diferencia está en la autoría y en que Sara Aguilar Perea presenta golondrinas en el título.",
+      "texto": "Con Emma y Capuchina 5 comparte el marco vacacional en familia, pero aquí el verano gira en torno a la ausencia de un abuelo y un secreto del pasado. Frente a Lucía, la ilusionante fragancia de las palabras, ancla el realismo mágico en el duelo cotidiano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388439087"
+        "isbn-9791388206122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c004fbff39d20130",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "83a42b2c3c1aea36",
+  "origen": "gemini-web"
 }

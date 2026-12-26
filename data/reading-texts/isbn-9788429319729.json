@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apropiado para quienes leen los Evangelios buscando claves de asimilación ante golpes vitales. Anselm Grün comenta parábolas y encuentros en 176 páginas, traducido por Isidro Arias Pérez. Lectura devocional pausada.",
+      "texto": "Las parábolas de Jesús interesan aquí a lectores cristianos que buscan relacionar los Evangelios con sus dificultades personales. Anselm Grün interpreta relatos de curación, encuentros y enseñanzas como recursos para comprender experiencias dolorosas. La lectura combina reflexión bíblica y acompañamiento espiritual.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción de Isidro Arias Pérez presenta en español este estudio de Anselm Grün sobre las enseñanzas de Jesús. El volumen pertenece a la colección Pozo de Siquem y reúne 176 páginas. Su contenido combina parábolas, episodios de curación y discursos evangélicos examinados desde una perspectiva espiritual.",
+      "evidencias": [
+        "traduccion",
+        "titulo",
         "numero_paginas",
-        "traduccion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Lee dichos y relatos de curación bíblicos como vías para elaborar adversidades y fortalecer la autonomía. Vincula exégesis y experiencia personal. Enfoque terapéutico-espiritual.",
+      "texto": "La sanación interior se examina mediante las palabras y actuaciones de Jesús recogidas en los Evangelios. Grün interpreta las parábolas como instrumentos para reconocer el sufrimiento y elaborar experiencias difíciles. El análisis concede especial importancia a la esperanza, la libertad personal y la transformación espiritual.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Palabras Duras en la Biblia, privilegia escenas de acogida y relato antes que provocaciones textuales. Con Espiritualidad Desde abajo comparte el horizonte de madurez, pero aquí el eje es evangélico.",
+      "texto": "Palabras Duras en la Biblia también propone interpretar textos bíblicos desde una perspectiva espiritual. Mientras ese volumen se ocupa de pasajes difíciles y provocadores, Fuerza Sanadora de las Parabolas de Jesus examina relatos y enseñanzas relacionados con la curación interior. Ambos utilizan la interpretación religiosa para abordar inquietudes humanas actuales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427713376",
         "isbn-9788429325416"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: «2011-12-01» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d6be719df01075a5",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores atraídos por la cronología ilustrada de la música y la cultura popular británica. Hervé Bourhis repasa en 272 páginas seis décadas de discos, escenas y giros políticos hasta el Brexit.",
+      "texto": "Una lectura para melómanos que desean situar sus referencias musicales dentro de la evolución cultural británica. Su organización por años permite relacionar movimientos musicales, tendencias juveniles y transformaciones sociales a lo largo de seis décadas de influencia internacional.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El recorrido año a año por la proyección exterior de la música y la estética británicas. Alterna guiños irónicos con un inventario visual de movimientos como los mods o los Sleaford Mods.",
+      "texto": "La capacidad de la cultura británica para proyectarse internacionalmente vertebra este recorrido por la música y las tendencias populares. Desde los mods hasta los Sleaford Mods, Hervé Bourhis combina perspectiva histórica y humor para explicar la continuidad de ese fenómeno creativo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de El pequeño libro de la ecologia, aquí el hilo conductor es el archivo musical y social de una isla a lo largo de sesenta años. Mantiene el pulso sintético del autor, pero despliega un atlas cultural más extenso.",
+      "texto": "El pequeño libro de la ecologia emplea una cronología dibujada para recorrer la evolución de las preocupaciones medioambientales. Paul. La resurrección de James Paul mccartney parte de la separación de los Beatles, mientras que El britbook amplía el foco hacia varias generaciones de creadores y movimientos culturales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467949193"
+        "isbn-9788467949193",
+        "isbn-9788467986426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "c9c289d8fc9632a7",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

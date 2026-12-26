@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El embrujo de Shanghai (Narrativa), de Juan Marsé, encaja con quien lee narrativa contemporánea en novelas de extensión media. Quien busque ensayo o relatos breves encontrará otra propuesta.",
+      "texto": "Fábula sombría para lectores que buscan el cruce entre crónica de barrio y relato de aventuras incrustado. Juan Marsé teje en 280 páginas el encuentro entre el capitán Blay, Daniel y la familia de Susana. Lumen la publica en cuatro formatos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El embrujo de Shanghai (Narrativa), de Juan Marsé, solo está en tapa blanda en la edición de Lumen en castellano. Sus 280 páginas forman un volumen manejable para leer en casa, en transporte o de vacaciones sin cargar una novela muy gruesa. Quien lea en pantalla tendrá que pasar a este ejemplar físico.",
+      "modulo": "encaje_documentado",
+      "texto": "La convalecencia de una adolescente sirve de marco para que Forcat relate el periplo de Kim en Shanghai. El conflicto opone el desamparo real de la ciudad derrotada a la épica imaginaria. Sus 280 páginas condensan el clima de la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guarda relación con Rabos de lagartija (Narrativa), de Juan Marsé, por firma, colección y editorial compartidas en la ficha. Se diferencia en el título, con Shanghai como referencia visible, y en una extensión de 280 páginas en tapa blanda. Rabos de lagartija (Narrativa) anuncia otro asunto desde el título, aunque mantiene al mismo autor.",
+      "texto": "Respecto a Rabos de lagartija, aquí el contrapunto fantástico no nace de un narrador nonato sino de una historia oral de espías. Cambia frente a Últimas tardes con Teresa por su atmósfera espectral y su desdoblamiento geográfico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426429001"
+        "isbn-9788426429001",
+        "isbn-9788426428974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2136efa1af05ba0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bec853d31308780f",
+  "origen": "gemini-web"
 }

@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil desde los 12 años para quien busca supervivencia tras un colapso total. La Muerte Blanca arrasa la Tierra, la economía se hunde y el ejército abandona poblaciones. Álex, Tomás y Sara huyen sin saber bien adónde.",
+      "texto": "Los jóvenes interesados en la supervivencia tras una catástrofe mundial encontrarán una historia sobre decisiones difíciles. El recorrido de Álex, Tomás y Sara permite explorar cómo la desaparición de las estructuras sociales transforma a quienes sobreviven.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La Muerte Blanca sitúa a los personajes ante una pandemia devastadora en una novela recomendada de 14 a 17 años. La pobreza generalizada, la pérdida de seguridad y la necesidad de abandonar las poblaciones pueden resultar angustiosas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Distopía de camino donde huir y construir un mundo nuevo son la misma tarea. La miseria posterior al virus cambia también a los tres jóvenes que emprenden la marcha. No hay regreso a lo anterior: queda decidir cómo seguir.",
+      "texto": "El abandono de las ciudades por parte del ejército convierte el desplazamiento de los protagonistas en una necesidad inmediata. La aventura combina la incertidumbre del camino con una reflexión sobre la posibilidad de establecer una sociedad diferente tras el derrumbe de la anterior.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El visitante prodigioso hace caer la nave de Ónix en la Tierra durante una persecución a Borbak. El fin de los tiempos parte de un virus que ya arrasó el planeta y obliga a huir. Llegada extraterrestre frente a sociedad humana deshecha.",
+      "texto": "El visitante prodigioso también presenta una situación extrema de supervivencia dentro de la ciencia ficción. Allí el peligro afecta a un ser extraterrestre que necesita un huésped humano; El fin de los tiempos extiende la amenaza al conjunto de la humanidad.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -32,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6f4a5baa2a0d90a6",
-  "origen": "meta-web"
+  "fuente_hash": "ba659f87743a1755",
+  "origen": "chatgpt-web"
 }

@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El primer tomo de Atención sanitarIA interesa a médicos y enfermeras que necesitan utilizar IA con criterio clínico. Enseña a formular instrucciones para modelos de lenguaje, comprobar sus respuestas y proteger los datos sanitarios. Incluye ejemplos y listas de verificación para consultas, hospitalización y seguimiento de pacientes.",
+      "texto": "Los médicos, las enfermeras y los gestores asistenciales que ya usan modelos de lenguaje en su consulta o en la planta obtienen criterios para auditar las salidas. Ana Zugasti Murillo, Andrea Bonetti y Emilio Soria Olivas estructuran el primer tomo de SanitarIA en torno a los riesgos reales de su trabajo diario.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Las alucinaciones de los modelos de lenguaje y las referencias incorrectas constituyen riesgos centrales del uso clínico de la IA. El manual explica cómo evaluar resultados, seleccionar herramientas y reconocer situaciones en las que conviene prescindir de ellas. Combina procedimientos prácticos con obligaciones éticas y regulatorias relacionadas con los datos de salud.",
+      "texto": "Cubre desde la elección de modelo y la redacción de instrucciones hasta la verificación de citas y límites regulatorios en datos de salud. Prioriza listas de comprobación y cautela frente a alucinaciones antes que demostraciones técnicas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "IA en sanidad es la continuación temática de IA en la práctica clínica. El primer tomo enseña a seleccionar modelos, redactar instrucciones y verificar respuestas durante la asistencia sanitaria; el segundo se concentra en construir asistentes personalizados y desarrollar investigaciones. Ambos mantienen la supervisión profesional como requisito de uso.",
+      "texto": "Con IA en sanidad comparte el anclaje en entornos asistenciales, pero este primer volumen se concentra en la operación diaria y la prudencia clínica más que en levantar herramientas o proyectos. Frente a Desarrollo Multiplataforma con Inteligencia Artificial, deja de lado la programación multiplataforma para centrarse en gobernanza sanitaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388573286"
+        "isbn-9791388573286",
+        "isbn-9786630450613"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ca6f48923c91de4d",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

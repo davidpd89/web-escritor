@@ -4,28 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puesta en servicio y operación de instalaciones solares térmicas define el contenido del MF0604 de Jose Cano Pina. Quien necesita esa fase concreta, y no el replanteo previo, tiene aquí 120 páginas dedicadas a ella.",
+      "texto": "Orientado a instaladores y técnicos que deben arrancar y regular sistemas solares térmicos con pautas verificables. Jose Cano Pina reúne en 120 páginas una guía operativa de campo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cano Pina S.l. publica el MF0604 Puesta en servicio y operación de instalaciones solares térmicas (SIN COLECCION) en tapa blanda. No consta otra opción entre los formatos citados y el impreso tiene 120 páginas.",
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye comprobaciones previas, ensayos de estanquidad y presión, ajuste de captadores, bombas y válvulas, además de tablas de protocolo. Sirve como apoyo directo durante la puesta en marcha y el control.",
       "evidencias": [
-        "edicion",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "MF0601 Replanteo de instalaciones solares térmicas (SIN COLECCION) trata la fase de replanteo, mientras MF0604 Puesta en servicio y operación de instalaciones solares térmicas (SIN COLECCION) aborda la puesta en servicio y la operación. Comparten instalaciones solares térmicas y se distinguen por el momento del trabajo que nombra cada título.",
+      "texto": "Continúa el itinerario técnico de MF0601 Replanteo de instalaciones solares térmicas, centrado en radiación y componentes. Puesta en servicio y operación de instalaciones solares térmicas avanza hacia las pruebas y maniobras finales.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -35,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4d9a46ffc9dad52",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "43d09fc91e66b835",
+  "origen": "gemini-web"
 }

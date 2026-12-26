@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buck Jones: 1 (GRAN OESTE) pertenece al cómic de aventuras y lleva la firma de Alberto Breccia. El título lo identifica como el n.º 1 de GRAN OESTE, una referencia útil para localizarlo dentro de esa colección. Sus 208 páginas permiten conocer la extensión de esta entrega.",
+      "texto": "Primer volumen de Gran Oeste, orientado a aficionados al cómic clásico del Oeste y a coleccionistas de Alberto Breccia. La recopilación recupera historietas publicadas originalmente por la editorial británica Fleetway que hasta entonces no habían sido reunidas en una edición española.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 208 páginas de Buck Jones: 1 (GRAN OESTE) se publican en tapa blanda bajo el sello de Laramie Ediciones. La edición en castellano apareció el 1 de junio de 2025 y se identifica mediante el ISBN 9788412858471.",
+      "modulo": "encaje_documentado",
+      "texto": "La lectura reúne historietas del Oeste pertenecientes al fondo editorial de Fleetway y recuperadas para una nueva colección. Su planteamiento permite acercarse a una faceta de Alberto Breccia vinculada al wéstern y a la recuperación de materiales dispersos del cómic clásico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Buck Jones: 1 (GRAN OESTE) comparte con El Dorado: El delirio de Lope de Aguirre (Sillón Orejero) la firma de Alberto Breccia y una orientación hacia la aventura. La diferencia temática está en sus referentes: Buck Jones se identifica con GRAN OESTE, mientras que El Dorado sitúa su asunto en Lope de Aguirre y la búsqueda de El Dorado.",
+      "texto": "Informe sobre Ciegos y El corazón delator y otros relatos extraordinarios de E. A. Poe muestran el trabajo de Alberto Breccia trasladando obras literarias al lenguaje del cómic. Buck Jones permite explorar una vertiente diferente de su producción mediante la recuperación de historietas pertenecientes al género wéstern.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387927127"
+        "isbn-9788415163206",
+        "isbn-9788417575953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7355c173d70a6880",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3e03b76fc2dafe59",
+  "origen": "chatgpt-web"
 }

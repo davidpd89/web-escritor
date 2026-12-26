@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que también disfrutan de las aventuras y los elementos de misterio. Sus 576 páginas requieren mayor dedicación que una lectura breve y su naturaleza narrativa la diferencia de los libros destinados al estudio de la historia.",
+      "texto": "La perspectiva de la muerte como narradora interesa a lectores de ficción histórica con estructuras narrativas poco convencionales. La experiencia de una niña que descubre el valor de los libros permite acercarse a las consecuencias humanas de la guerra desde la infancia.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La experiencia cotidiana durante la guerra se cuenta a través de personajes que encuentran refugio en las palabras y la música. La presencia de la muerte como voz narrativa introduce una dimensión simbólica en una historia centrada en la supervivencia y los vínculos humanos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de la edición especial por el 20º aniversario, publicada por Lumen en octubre de 2025. El volumen contiene 576 páginas en castellano y presenta una encuadernación en tapa blanda.",
+      "texto": "La edición del vigésimo aniversario incorpora material inédito sobre la elaboración de la novela. Incluye declaraciones de Markus Zusak, fotografías y dibujos relacionados con su proceso creativo. La traducción corre a cargo de Laura Martín de Dios.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite disponer de las 576 páginas en un volumen físico con cubierta flexible. Su encuadernación facilita el manejo durante sesiones prolongadas de lectura y permite conservar el ejemplar conmemorativo del aniversario.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Tres perros salvajes (Narrativa), también de Markus Zusak. Frente a ese título, esta obra pertenece a la novela histórica e incorpora elementos de misterio y aventuras, además de presentarse en una edición conmemorativa.",
+      "texto": "Tres perros salvajes también concede importancia a los vínculos afectivos en circunstancias difíciles, aunque desde la experiencia autobiográfica de una familia que adopta animales abandonados. La ladrona de libros desarrolla esos afectos mediante personajes ficticios cuya convivencia está condicionada por la guerra.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788426431738"
@@ -49,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31ec811ec704c518",
+  "encargo": 2,
+  "fuente_hash": "5629a0d9da50952c",
   "origen": "chatgpt-web"
 }

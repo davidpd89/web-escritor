@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La televisión en España es el objeto declarado de La historia de la televisión en España (fuera de colección), de Manuel Palacio. Ese marco nacional y ese medio concreto delimitan la lectura desde el título.",
+      "texto": "Ensayo de 208 páginas en tapa blanda o Kindle, útil para estudiantes de comunicación y lectores interesados en cómo la pantalla fijó recuerdos desde 1956. Manuel Palacio publica este volumen en Herder Editorial.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Herder Editorial publica los 208 folios en tapa blanda. Figura fuera de colección y no suma otro formato en esta edición en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Analiza el cruce entre formatos y épocas para explicar qué emisiones pasaron de efímeras a símbolos públicos. El enfoque privilegia la lectura histórica de géneros sobre el anecdotario suelto.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia del cine en España: El nacimiento de una industria cultural (1896-1931): 47 (Hispanoscope) comparte España y un medio audiovisual, pero se centra en el cine y en 1896-1931. Manuel Palacio cambia ese objeto por la televisión en España.",
+      "texto": "Frente a Rita Hayworth en la España de Franco, centrada en una figura y su recepción franquista, aquí el arco abarca décadas de programación. Cambia el recorrido patrimonial de El camino de Santiago por amor al arte por un archivo audiovisual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399033120"
+        "isbn-9788428843652",
+        "isbn-9788466939621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a727d3e27390d7a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "954815438690452f",
+  "origen": "gemini-web"
 }

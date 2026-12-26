@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan novela histórica en formato de novela gráfica, como indica La bibliotecaria de Auschwitz (novela gráfica). Con 144 páginas, de Antonio Iturbe, Salva Rubio y Loreto Aroca, no encaja con quien busque solo texto sin dibujo.",
+      "texto": "Lectores de no ficción gráfica histórica hallarán en Salva Rubio y Loreto Aroca el relato de Dita Adlerova sosteniendo una biblioteca secreta en Auschwitz. La obra parte de la historia de Antonio Iturbe sobre una superviviente del campo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La bibliotecaria de Auschwitz (novela gráfica), de Antonio Iturbe, Salva Rubio y Loreto Aroca, está en tapa blanda de Austral Editorial. Sus 144 páginas se leen con comodidad en la mochila o en clase y el formato flexible facilita abrirlo para seguir las viñetas, aunque se dobla antes que una cubierta rígida con uso intensivo. Para regalarlo o guardarlo mucho tiempo conviene asumir esa menor protección, porque no figura otra presentación entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicado desde los 14 años, el relato transcurre en un campo de exterminio bajo amenaza de muerte y la vigilancia de Mengele. La dureza histórica exige acompañamiento si se lee en aula o familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Proteger un puñado de libros se vuelve un acto de resistencia y alivio mental para presos de distintas edades. El conflicto nace del riesgo constante de ser descubiertos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La guerra de Audrey (novela gráfica), de Salva Rubio y Loreto Aroca, también presentada como novela gráfica. Gaudí. La Sagrada Familia y el éxtasis, de Salva Rubio y Agustin Comotto, cambia el escenario histórico por el que anuncia su título.",
+      "texto": "La guerra de Audrey: 1 (Novela gráfica) comparte el marco de la Segunda Guerra Mundial y la ocupación nazi, aunque sigue la supervivencia en Países Bajos. Gaudí. La Sagrada Familia y el éxtasis cambia el testimonio bélico por el retrato artístico.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387969332",
+        "isbn-9788411618007",
         "isbn-9788413419435",
-        "isbn-9788411618007"
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dab6725d8505d62",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b67c41175a9a38e3",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 28 páginas, El Egoismo... concentra en muy poco espacio una lectura de filosofía, historia y ensayo firmada como Anónimo. Quien busca un texto breve sobre el egoísmo, sin desarrollo extenso, tiene aquí esa extensión reducida en la edición de Legare Street Press.",
+      "texto": "Conviene a quien busca una defensa breve y polémica del egoísmo como motor individual y social. Despliega su argumento en 28 páginas, disponible en tapa dura y tapa blanda. Se lee de una sentada como pieza de debate filosófico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La tensión entre el provecho personal y el bien común guía este ensayo breve. Examina motivaciones y acciones humanas con voluntad provocadora y de réplica. Plantea el interés propio como factor relevante para el individuo y la sociedad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Libro Rey: O Sean Pensamientos Y Máximas Escogidas De Aristóteles, Bacon, Chateanbriand, Cervantes, Ciceron, Martínez De La Rosa, Byron, Seneca, Napoleon, Quevedo, Mariana, Talleirand, Etc, Etc..., que reúne máximas de muchos nombres, El Egoismo... se centra en un solo asunto en 28 páginas. Ambos figuran como de Anónimo, pero uno acumula voces y el otro mantiene el foco en el egoísmo.",
+      "texto": "Frente a Dhammapada, volcado en máximas éticas de raíz budista, este texto discute el interés propio en clave argumentativa. Se aparta de Los arcanos mayores del Tarot por prescindir del simbolismo hermético.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021297396"
+        "isbn-9788425451317",
+        "isbn-9788491050711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6cab1a7549ea0a3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "472ca39098cb699a",
+  "origen": "gemini-web"
 }

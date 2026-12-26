@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de misterio en cómic que ya conocen la serie o quieren una entrega breve. El título lo identifica como el n.º 02 y tiene 72 páginas; no encaja con quien prefiera historias largas en texto.",
+      "texto": "Niños desde 6 años en segunda entrega seguirán a Sarah, Tobías y Watson tras monstruo suelto por West End. Artistas de teatros musicales pierden voz de repente y coincidencia huele a caso.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 72 páginas quedan mejor protegidas para relectura y para guardar junto a otros tomos. En Kindle gana en ligereza para desplazamientos, pero pierde el manejo compartido del álbum en papel.",
+      "modulo": "edad_y_formato",
+      "texto": "Setenta y dos páginas en tapa dura mantienen misterio musical breve para primeros lectores de cómic. Amistad y números musicales suavizan monstruo londinense sin quitar intriga.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Queda entre Sarah Holmes nº 01: Y las agujas del Big Ben: 1 (Cómic infantil juvenil) y Sarah Holmes nº 03: Y el London Eye: 3 (Cómic infantil juvenil), de Inma Almansa González y Luis Ponce Segura. Se diferencia de Brigada Felina 1 - Los guardianes de isla Brumosa (Mi primer cómic) porque aquí manda el misterio anunciado en el título.",
+      "texto": "Sarah Holmes nº 03 persigue a Morty ya descubierto, con Londres y familia en peligro junto a London Eye. Sarah Holmes nº 02 investiga monstruo suelto y artistas de teatros que pierden voz de repente. Captura final frente a misterio musical con coincidencia sospechosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491749202",
-        "isbn-9788411404228",
-        "isbn-9788448873226"
+        "isbn-9788411404228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d214ea4e1c559de",
+  "encargo": 2,
+  "fuente_hash": "f1812ce7f22d644e",
   "origen": "meta-web"
 }

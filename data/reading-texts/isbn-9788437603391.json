@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos títulos en un mismo volumen de Ediciones Cátedra: La invención de Morel y El gran Serafín, en 320 páginas. Quien prefiere leer a Adolfo Bioy Casares con relatos y narrativa contemporánea reunidos, en la colección Letras Hispánicas, tiene aquí esa combinación.",
+      "texto": "Lectores interesados en el cruce entre humor seco y especulación hallarán una edición doble. Reúne la novela La invención de Morel y los relatos de El gran Serafín.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Con 320 páginas en tapa blanda, el tomo contrasta un relato extenso con piezas cortas sobre circunstancias humanas. El humor y el cálculo formal rebajan cualquier solemnidad fantástica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con La invención de Morel (El Libro De Bolsillo - Bibliotecas De Autor - Biblioteca Bioy Casares), este tomo suma El gran Serafín y crece en extensión. Diario de la Guerra del Cerdo (Contemporánea | Narrativa) mantiene a Adolfo Bioy Casares, pero se presenta como un único título.",
+      "texto": "Con La invención de Morel coincide en el título principal, pero este volumen añade cuentos y aparato de colección. Frente a Clave para un Amor, ofrece un abanico más amplio de registros breves.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420638393",
-        "isbn-9788466360296"
+        "isbn-9789500305419",
+        "isbn-9788420638393"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ad44827edfed39b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4fa1d86aeeeaebb6",
+  "origen": "gemini-web"
 }

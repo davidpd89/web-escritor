@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños y niñas a partir de 5 años que aprenden a leer con cuentos cortos ilustrados en mayúscula. No encaja con lectores que ya lean textos largos en minúscula, porque reúne 20 cuentos para dormir.",
+      "texto": "Niños de 4 a 6 años que empiezan a leer solos encontrarán 20 cuentos breves en mayúscula para la hora de dormir. Ilustraciones a color y lenguaje sencillo refuerzan confianza, en familia o con educadores.",
       "evidencias": [
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Bubbles Books Spain, con 42 páginas y 20 cuentos infantiles ilustrados. En papel se comparte a la hora de dormir, se señala la letra en mayúscula y un niño a partir de 5 años puede seguir la lectura. No consta formato digital, así que su uso es el de un libro físico para leer acompañado o empezar a leer solo.",
+      "modulo": "edad_y_formato",
+      "texto": "Cuarenta y dos páginas en tapa blanda permiten una historia por noche sin alargar la rutina de sueño. La mayúscula facilita lectura autónoma a primeros lectores, aunque el título apunte desde 5 años.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Los cuentos de Agatha por reunir cuentos para público infantil. Se diferencia de Las historias más bellas de la mitología griega (Mitos y leyendas), centrado en mitología, frente a estos cuentos con valores para dormir.",
+      "texto": "40 Cuentos de Semana Santa para 40 Noches de Cuaresma organiza la noche por calendario religioso, de Ceniza a Ramos. SUEÑOS MÁGICOS reparte valores y amor en 20 piezas en mayúscula para aprender a leer.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788417127015",
-        "isbn-9789801882763"
+        "isbn-9788496870987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24062fba26581a29",
+  "encargo": 2,
+  "fuente_hash": "a84de4b721e3445f",
   "origen": "meta-web"
 }

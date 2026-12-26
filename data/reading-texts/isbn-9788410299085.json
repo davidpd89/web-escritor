@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de memorias de André Aciman adolescente exiliado en Roma, 1960. Llega de Alejandría con madre, hermano pequeño y treinta y dos maletas y baúles, padre en Egipto.",
+      "texto": "Lectores de memorias literarias sobre desarraigo hallarán en André Aciman su llegada a Roma en 1960. Traducido por Núria Molines Galarza, narra cómo la lectura acompaña su tránsito a la madurez tras dejar Alejandría.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alfaguara publica 448 páginas en tapa blanda y Kindle, con el sello de su colección Literaturas. Su prosa sostenida rescata la precariedad doméstica de aquel piso romano sin perder lirismo.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La pérdida de Alejandría y las treinta y dos maletas en el puerto de Roma abren una reflexión sobre el desarraigo y la idea de hogar. André Aciman observa su tránsito a la madurez desde un piso que antes fue burdel, donde el padre queda en Egipto. La lectura funciona como refugio íntimo frente a la caída del estatus familiar.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Apartamento usado antes como burdel, estatus perdido y cabeza de familia adolescente marcan desarraigo. Literatura leída en habitación abre Roma y redefine hogar frágil y luminoso.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Idilio inventa cuatro novelas cortas de amor, de un hotel en la costa amalfitana a una monja y un aristócrata del siglo XVII. Mi año romano vuelve a un hecho recordado: la huida de Alejandría, las treinta y dos maletas y baúles y el apartamento romano antes usado como burdel.",
+      "texto": "Llámame por tu nombre (Best Seller | Ficción) comparte la sensibilidad italiana y el deseo formativo, pero opera como ficción estival. Encuéntrame (Literaturas) prolonga el universo afectivo del autor desde otro arco vital.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420476902"
+        "isbn-9788466372046",
+        "isbn-9788420439402"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: empieza con una fórmula gastada («Esta edición de»): abre con el dato propio de este libro",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3d495ae0fc075c8f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

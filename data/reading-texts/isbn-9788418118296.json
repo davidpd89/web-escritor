@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Modern love: Historias reales de amor, pérdida y reconciliación (Relatos) reúne experiencias reales relacionadas con los vínculos afectivos. Daniel Jones presenta el amor, la pérdida y la reconciliación como asuntos centrales, por lo que se orienta a lectores adultos interesados en testimonios y relatos sobre relaciones personales. Su carácter de historias reales distingue el planteamiento de una novela romántica de ficción.",
+      "texto": "Selección editada por Daniel Jones para lectores atraídos por crónicas breves sobre vínculos reales y quiebres. Con traducción de José Carlos Ramos, sus 288 páginas van del ghosting a las cartas de despedida. Encaja mejor en lecturas fragmentadas que en una trama continua.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Modern love: Historias reales de amor, pérdida y reconciliación (Relatos) tiene 288 páginas en tapa blanda. Diana publicó esta edición en castellano el 2020-11-17, con Daniel Jones como autor. El ISBN 9788418118296 identifica este volumen de relatos centrados en experiencias reales de amor y relaciones personales.",
+      "modulo": "encaje_documentado",
+      "texto": "Reúne piezas nacidas en la columna Modern Love que examinan cómo se sostiene o se rompe el afecto en situaciones límite. El interés reside en el testimonio íntimo y la variedad de registros, no en una tesis sociológica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El amanecer de un marido comparte la atención a la vida conyugal y sus grietas, aunque este volumen multiplica voces y desenlaces breves. Frente a Novela en nueve cartas y otros cuentos, prescinde de la ficción literaria cerrada para apoyarse en relatos testimoniales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786287824874",
+        "isbn-9791388032509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c66f68007849d14",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c989ff84143f815d",
+  "origen": "gemini-web"
 }

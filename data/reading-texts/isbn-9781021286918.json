@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las antigüedades de Menorca desde los tiempos más remotos hasta el siglo IV. No encaja con quien busque un relato de viajes actual, porque el libro de Joan Ramis I Ramis es un estudio histórico sobre la isla.",
+      "texto": "Se recomienda a lectores de culturas antiguas del Mediterráneo occidental y arqueología menorquina. Joan Ramis i Ramis recopila hallazgos desde tiempos remotos hasta siglo IV en 160 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 160 páginas lo hacen un volumen breve para la consulta y para una primera aproximación a las antigüedades celticas de Menorca.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Varones Ilustres De Menorca Y Noticia De Los Apellidos Que Mas Se Han Distinguido En Ella, aunque aquel se centra en personas y apellidos y este en antigüedades. Ambos sirven para conocer Menorca desde la historia, cada uno con un objeto distinto.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cultura e historia celta de Menorca se reconstruyen con hallazgos y descubrimientos insulares. Arco temporal amplísimo, de orígenes remotos a siglo IV cristiano, ordena la referencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Varones Ilustres de Menorca y Noticia de los Apellidos que Mas Se Han Distinguido en Ella trata hombres destacados y apellidos distinguidos de la isla. Antiguedades Celticas de la Isla de Menorca retrocede a época celta y hallazgos hasta siglo IV.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021300638"
@@ -35,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6805a82c6e455ec",
+  "encargo": 2,
+  "fuente_hash": "450370f00f1c48a6",
   "origen": "meta-web"
 }

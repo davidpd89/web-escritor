@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores juveniles de fantasía que aceptan una novela larga, de 762 páginas. Quien busque una lectura breve o contemporánea sin elementos fantásticos encontrará aquí otro tipo de propuesta.",
+      "texto": "A quien lee fantasía juvenil de espíritus y demonios, de 12 a 18 años, le encaja tercer Ethisiel de cuatro. Clara, hija de La Muerte, vuelve a casa, no recobra vida añorada y afronta profecía de abuela con aquelarre de Baba Malú.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial Ascendente, en castellano y con 762 páginas. Al ser una novela juvenil de fantasía tan extensa, el papel obliga a leerla por sesiones y a transportarla en mochila, sin alternativa en pantalla ni en audio para avanzar fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica de 12 a 18 años, con demonios que salen a jugar, profecía de abuela cumpliéndose y mundo de espíritus. Elegir entre seguir reglas de espíritus o salvar a vivos sostiene 762 páginas de carrera contra tiempo por equilibrio amenazado.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Antiguo aquelarre de Baba Malú ayuda a Clara en carrera contra tiempo para restaurar equilibrio antes de desmoronarse. Regreso al mundo de espíritus pone luz propia frente a demonios, profecía de abuela y elección entre reglas espirituales o salvar vivos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los mundos elusivos y Paraíso Dragontino comparten autoría con La oscuridad sobre mí (Ethisiel), porque los tres son de Rod Saturnine. La diferencia visible está en el título y en que este volumen suma 762 páginas.",
+      "texto": "Los mundos elusivos reúne once cuentos de Costa Rica con unicornio en Tilarán, duendes de Escazú y vocera de almas fallecidas. La oscuridad sobre mí sostiene novela de 762 páginas con Clara, Baba Malú, demonios y profecía de abuela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9789930965467",
-        "isbn-9789930989906"
+        "isbn-9789930965467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf55f47dda44b897",
+  "encargo": 2,
+  "fuente_hash": "279337835bc69b0d",
   "origen": "meta-web"
 }

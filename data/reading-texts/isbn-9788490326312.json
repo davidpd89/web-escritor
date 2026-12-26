@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue El Atlético Invisible (Mundodisco 37) (Best Seller | Ficción) de Terry Pratchett y busca Fantasía con Humor. Encaja con quien disfruta de sagas largas, porque consta de 464 páginas y pertenece a una serie extensa; no encaja con quien evita el humor fantástico.",
+      "texto": "La entrega 37 de Mundodisco interesa a aficionados a la fantasía satírica y a la cultura del fútbol. Dentro de una serie de 41 novelas, esta historia utiliza las dificultades económicas de una universidad de magos para examinar las costumbres que rodean al deporte colectivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 464 páginas de Penguin Bolsillo se sostienen bien para relectura y préstamo. En Kindle, el mismo texto se lee entero en el móvil y ocupa menos espacio en la estantería.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El conflicto futbolístico admite una lectura compartida entre jóvenes y adultos, con distintos niveles de interpretación. Las presiones económicas, las relaciones laborales y la autoridad política de Vetinari aportan un trasfondo satírico que puede apreciarse mejor con cierta madurez lectora.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La prohibición de utilizar hechizos durante el partido obliga a los magos de la Universidad Invisible a depender de sus trabajadores. Las historias personales de Trev, Juliet, Glenda y el señor Huebo amplían el conflicto deportivo hacia cuestiones de identidad y reconocimiento social.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Corona de Hielo (Mundodisco 35) (Best Seller | Ficción) comparte autor, Terry Pratchett, y sello Best Seller | Ficción con El Atlético Invisible (Mundodisco 37) (Best Seller | Ficción). El título lo identifica como el n.º 35 y el otro como el n.º 37, dentro de la misma serie larga.",
+      "texto": "La Corona de Hielo comparte el interés por los problemas humanos trasladados a situaciones fantásticas dentro de Mundodisco. Aquella novela desarrolla conflictos relacionados con el amor y la adolescencia, mientras que El Atlético Invisible dirige su mirada satírica hacia el fútbol y sus repercusiones sociales.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788490622759"
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aea331df3939e39d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "50dd45d860210146",
+  "origen": "chatgpt-web"
 }

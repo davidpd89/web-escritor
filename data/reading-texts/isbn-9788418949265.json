@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras en cómic con un museo prehistórico como escenario. El título lo identifica como el n.º 1 y suma 160 páginas, por lo que sirve como puerta de entrada a la serie.",
+      "texto": "Desde los 7 años, para quienes buscan iniciarse en la serie Sobrevive en mediante una aventura de ciencia y criaturas prehistóricas. El primer volumen encierra a Jio y sus amigos en un museo donde los animales cobran vida. La supervivencia depende de aplicar conocimientos sobre esas criaturas.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita llevar sus 160 páginas a cualquier sitio, mientras que Kindle permite leerlo en pantalla sin cargar el volumen. Para regalo, el ejemplar físico deja ver que es un cómic infantil de aventuras.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 160 páginas están recomendadas a partir de 7 años. La obra pertenece al manga infantil y se ofrece en tapa blanda y Kindle, con traducción de Ainhoa Urquía Asensio. Los encuentros con depredadores introducen tensión fantástica dentro de una aventura que utiliza la ciencia como recurso narrativo.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Sobrevive en el mundo submarino (Sobrevive en... 2) en autores y planteamiento de supervivencia, pero cambia el museo prehistórico por el mundo submarino. Frente a Sobrevive en una noche en el safari (Sobrevive en... 3), este volumen abre la serie según indica su título.",
+      "texto": "Sobrevive en una noche en el safari conserva la mezcla de riesgo y ciencia, pero cambia las criaturas prehistóricas por animales de un safari nocturno. Sobrevive en el mundo submarino plantea otra situación de encierro, esta vez en un submarino accidentado. El museo ofrece el punto de partida de la serie.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788419085900",
-        "isbn-9788419169686"
+        "isbn-9788419169686",
+        "isbn-9788419085900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b671b71747979c78",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ee5663cc894b5634",
+  "origen": "copilot-web"
 }

@@ -4,41 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Ensayo y Arte y diseño que siguen el cruce entre inteligencia artificial y artes visuales. Ojo al dato: Inteligencia artificial y artes visuales (Vegap Contextos), de Valerio Rocco Lozano y otros, no encaja con quien busca un manual técnico de herramientas.",
+      "texto": "Gestores culturales, creadores visuales y juristas interesados en el impacto de la IA tienen 136 páginas en tapa blanda. Coordinan Valerio Rocco Lozano, Daniel Innerarity, Daniel Canogar, Antón Patiño y Javier Gutiérrez Vicén, con puesto 147 en Mercado del arte el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "autores",
-        "categorias"
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la inteligencia artificial aplicada a las artes visuales dentro de la colección Vegap Contextos. El enfoque es coral, con cinco autores de Trama Editorial, S.l., y articula ciencia y arte y diseño.",
+      "texto": "Cruza sociología, filosofía, práctica de taller y regulación europea para medir qué altera la inteligencia artificial en las artes visuales. Las aportaciones de Antón Patiño, Valerio Rocco Lozano, Daniel Innerarity, Daniel Canogar y Javier Gutiérrez Vicén evitan tanto el entusiasmo mágico como el catastrofismo. El volumen de Vegap Contextos sitúa el debate en el capitalismo informacional y la tutela de autoría.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 136 páginas permiten lectura de ensayo con marcadores y notas al margen. Al ser volumen único en castellano de Trama Editorial, S.l., se transporta bien y sirve para trabajo de clase.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a ¿Quién hace todo esto?: Generación de patrimonio contemporáneo: 4 (Vegap Contextos), comparte colección Vegap Contextos y la presencia de Javier Gutiérrez Vicén entre los autores de Trama Editorial. Con Una teoría crítica de la inteligencia artificial- rústica (Ensayo), de Daniel Innerarity, coincide en el interés por inteligencia artificial y artes visuales desde el ensayo, pero Ojo al dato: Inteligencia artificial y artes visuales (Vegap Contextos) lo centra en artes visuales según su propio título.",
+      "texto": "Frente a Una teoría crítica de la inteligencia artificial, centrada en la decisión democrática, aquí el debate se acota a la obra plástica y su tutela. Con ¿Quién hace todo esto? comparte el marco de Vegap Contextos, pero enfoca el problema en la automatización generativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399112252",
@@ -48,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9b7300313244154",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0eb4b947ac3ca71c",
+  "origen": "gemini-web"
 }

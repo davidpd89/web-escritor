@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Debolsillo publica en 280 páginas a Nazareth Castellanos dentro de ciencia, psicología y ensayo. El título bilingüe suma The Bridge Where Butterflies Dwell a El puente donde habitan las mariposas.",
+      "texto": "Interesa a lectores de neurociencia divulgativa que prefieren 280 páginas de tono ensayístico en Debolsillo. Nazareth Castellanos enlaza anatomía respiratoria y memoria en un ejemplar ligero de 218 g.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas",
+        "editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Apoyándose en los tres pilares de Martin Heidegger, lee cada inspiración y espiración como puente entre entorno e identidad. Combina biología cerebral y experiencia personal sin recurrir a recetarios técnicos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Neurociencia del cuerpo (Best Seller | Ficción) anuncia que la revolución de la neurociencia empieza en el cuerpo. El cerebro en danza: 39 (ensayo) incorpora a Joaquín de Luz, ausente en esta edición de Debolsillo.",
+      "texto": "Comparte la indagación somática con Neurociencia del cuerpo, pero estrecha el foco hacia la mecánica respiratoria y su huella mental. Con El puente donde habitan las mariposas: Biosofía de la respiración coincide en tesis y cambia el sello de bolsillo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466394703",
-        "isbn-9788418657887"
+        "isbn-9788466393317",
+        "isbn-9791387688219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "511358814587bd7f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ede6f233b8eb6dc5",
+  "origen": "gemini-web"
 }

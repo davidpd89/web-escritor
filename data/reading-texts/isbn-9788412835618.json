@@ -4,35 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y novela gráfica con un vampiro como centro, según el título. No encaja con quien busque una novela solo en texto o evite el terror.",
+      "texto": "Desde 16 años, lectores de cómic de terror acceden a John William Polidori en viñetas. Miguel Babiano y Domingo Giner adaptan El vampiro en 152 páginas, con prólogo de Sergio Mars. Propuesta de Lord Byron en 1816 sitúa origen junto a Frankenstein.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, práctica para hojear sus 152 páginas y llevarlo en la mochila sin un volumen rígido. Ese formato facilita abrirlo, releer viñetas y prestarlo entre lectores jóvenes. A cambio, la cubierta flexible protege menos si se transporta a diario o se guarda entre otros libros.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Edad recomendada: a partir de 16 años para adaptación gráfica de relato de miedo. Mansión suiza, alta sociedad inglesa y vampirismo fundacional pueden inquietar a menores. Tapa blanda de 152 páginas mantiene terror clásico en viñetas modernas.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Adaptación gráfica parte de propuesta de Lord Byron en verano de 1816 entre alta sociedad inglesa. De aquella reunión salieron Frankenstein y El vampiro como ficciones fundacionales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición Desfiladero Ediciones presenta adaptación en viñetas de Miguel Babiano y Domingo Giner. Tapa blanda de 17 × 1.3 × 24 cm y 350 g incluye prólogo de Sergio Mars. Colección Otranto grafica enmarca clásico de John W. Polidori.",
+      "evidencias": [
+        "edicion",
+        "autores",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Tales OF audry´s Manor 2, donde también figura Miguel Babiano entre los autores. El vampiro de j. W. Polidori (Otranto grafica) se diferencia por centrar su título en ese vampiro.",
+      "texto": "Frankenstein, de David Sala y Mary Shelley, adapta gráficamente obra nacida en reunión de 1816. El vampiro adapta a John William Polidori, otra ficción gestada tras propuesta de Lord Byron. Monstruo creado frente a vampirismo fundacional, ambos en cómic.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409911035"
+        "isbn-9791387927578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a61451b57c096c8",
+  "encargo": 2,
+  "fuente_hash": "047019d81fe8684c",
   "origen": "meta-web"
 }

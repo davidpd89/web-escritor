@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores infantiles de biografías descubren a Marie Curie, María Zambrano, Clara Campoamor, Agatha Christie y Rosalía de Castro. Son 100 mujeres que rompieron barreras de su época en 208 páginas.",
+      "texto": "A partir de 7 años, es recomendable para niños y niñas que quieran descubrir referentes femeninos de distintas épocas y profesiones. Presenta cien trayectorias vinculadas a la ciencia, la filosofía, la política y la literatura. Las historias de Marie Curie, María Zambrano o Clara Campoamor permiten relacionar sus logros con las dificultades que afrontaron.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad indicada comienza a los 7 años. Sus 208 páginas en tapa dura reúnen cien historias biográficas, una estructura que favorece la lectura por personajes sin necesidad de seguir una narración continua. El volumen incorpora ilustraciones de Cuchu y puede utilizarse tanto para descubrir figuras históricas como para consultar trayectorias concretas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "genero_amazon"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "101 mujeres que cambiaron el mundo suma una mujer más e incorpora a Rosalía como artista. 100 mujeres que cambiaron el mundo mantiene en cambio a María Zambrano y Rosalía de Castro en su selección.",
+      "texto": "101 mujeres que cambiaron el mundo comparte el interés por las biografías femeninas, mientras que Hicieron historia amplía el foco a hombres y mujeres relacionados con la historia de España. Este volumen reúne cien figuras de distintos campos y destaca los obstáculos que superaron. Encaja mejor cuando se buscan referentes femeninos de alcance diverso.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427256729"
+        "isbn-9788427256729",
+        "isbn-9791388328107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dfa596c5aea022e0",
-  "origen": "meta-web"
+  "fuente_hash": "4c97f921d7b2b8d3",
+  "origen": "copilot-web"
 }

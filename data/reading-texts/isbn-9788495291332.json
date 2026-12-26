@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores del teatro sagrado de Angélica Liddell: Lucrecia, Tandy y Salmos se reúnen en 218 páginas. El diario La novia del sepulturero muestra el andamiaje mental donde nacen las obras.",
+      "texto": "Lectores de Angélica Liddell que quieran trilogía y diario juntos tienen San Pablo, Tandy y Lucrecia en 218 páginas. Salmos de amor y La novia del sepulturero muestran andamiaje mental de las obras.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Violación de Lucrecia, poder del sexo sobre voluntad, herejía, vanidad y silencio de Dios atraviesan 218 páginas. Sagrado y sacrílego se exploran pasionalmente en mística salvaje ajena a ortodoxia y religión. Desde 16 años pide tolerar corrección política ausente y cuerpos transformados.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Primera carta de San Pablo a los corintios, Tandy inspirado en Winesburg, Ohio y You are my destiny sobre Lucrecia forman trilogía pasional. Amor, silencio de Dios, vanidad, herejía, sexo y transformaciones mágicas se exploran como mística salvaje ajena a ortodoxia.",
+      "texto": "Tandy bebe de Winesburg, Ohio de Sherwood Anderson y You are my destiny revisa Lucrecia tras llenar el Odéon parisino. Amor, vanidad, cuerpos transformados y herejía se meditan pasionalmente.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía del infinito guerrea por la nostalgia de la belleza en una Eneida delirante en busca de lo sagrado. Ciclo de las Resurrecciones, en 218 páginas, añade Salmos de amor y diario La novia del sepulturero para observar el andamiaje mental de las obras.",
+      "texto": "Trilogía del infinito se rebela contra racionalismo como Eneida delirante entre carne, espada y Génesis. Ciclo de las Resurrecciones suma San Pablo a corintios, Tandy, Lucrecia, Salmos y diario del sepulturero. Guerra por belleza sagrada frente a resurrecciones, amor cantado y andamiaje mental.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788495291462"
@@ -34,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "252230c27fb2b9ba",
+  "fuente_hash": "ac4037be61825b04",
   "origen": "meta-web"
 }

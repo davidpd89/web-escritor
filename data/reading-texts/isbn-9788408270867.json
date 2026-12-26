@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes desde 12 años que prefieran a Ulises en viñetas tienen su vuelta a Ítaca en 64 páginas. Calipso, Nausícaa, cíclopes, Circe y sirenas se suceden antes de luchar contra los pretendientes de Penélope.",
+      "texto": "Lectores de 12 a 17 años que prefieren los clásicos en cómic seguirán a Ulises hasta Ítaca en 64 páginas. Calipso, Nausícaa, los cíclopes, Circe y las sirenas marcan el regreso antes del choque con los pretendientes de Penélope.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Troya queda atrás y Ulises afronta peligros en un cómic señalado de 12 a 17 años. La cólera de los dioses, los cíclopes y la lucha contra los pretendientes de Penélope concentran la violencia.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Ítaca se alcanza tras la cólera de los dioses del Olimpo y una cadena de peligros gráficos. Un dosier final sitúa a Homero en su contexto histórico, artístico, literario, económico y social.",
+      "texto": "La cólera de los dioses del Olimpo convierte el regreso desde Troya en una cadena de peligros para Ulises. Al llegar a Ítaca se reencuentra con Telémaco y aún debe liberar su reino, mientras un dosier final sitúa a Homero en su época.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Leo solito la Odisea baja a lectores desde 3 años, con un planteamiento didáctico infantil. ODISEA Liberada mantiene el texto homérico ilustrado por Calpurnio, frente a esta adaptación gráfica breve.",
+      "texto": "La Isla del Tesoro adapta en cómic una novela de piratas, con aventura marítima como punto común. La vuelta al mundo en 80 días combina humor y heroísmo en un viaje frenético, frente a los peligros mitológicos de Ulises.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788469646137",
-        "isbn-9788410323995",
-        "isbn-9789361905452"
+        "isbn-9788408270874",
+        "isbn-9788408270898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fe0e6c17d961ba0d",
+  "fuente_hash": "57c11342d24ebba9",
   "origen": "meta-web"
 }

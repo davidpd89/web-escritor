@@ -4,47 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lobo y el cachorro (Manhua), de Ma Wei, es cómic y novela gráfica juvenil de 168 páginas con fantasía y romance en su clasificación editorial. Planeta Cómic lo publicó el 2025-07-16 en castellano, con el lobo y el cachorro como pareja del título.",
+      "texto": "El vínculo entre un lobo que dirige su manada y un cachorro interesa a lectores de manhua desde los 12 años. La historia se centra en cómo cambia la vida del protagonista al asumir el cuidado de otro ser. El componente afectivo tiene más peso en la premisa que los enfrentamientos propios de otras historias de fantasía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "edad_recomendada",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic edita El lobo y el cachorro (Manhua), de Ma Wei, en tapa blanda desde 2025-07-16. Son 168 páginas en castellano y no figura otra presentación entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 12 años marcan la edad recomendada para este manhua sobre un lobo que se hace responsable de un cachorro. La historia parte de un encuentro inesperado y desarrolla una relación de cuidado entre ambos. Su enfoque afectivo y las ilustraciones acompañan una lectura centrada en los vínculos y la responsabilidad.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El liderazgo de la manada y la atención a un cachorro inesperado definen el conflicto del protagonista. La historia explora cómo una responsabilidad personal modifica la vida de quien está acostumbrado a dirigir a otros. El manhua desarrolla esa transformación mediante una relación de cuidado, con un tono principalmente afectivo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cherry Blossoms After Winter nº 01: 1 (Manhwa), de Bamwoo, comparte lectura gráfica seriada, con manhwa frente al manhua de Ma Wei. Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, se presenta como cómic infantil juvenil.",
+      "texto": "Honey lemon soda comparte con El lobo y el cachorro el interés por los vínculos afectivos y los cambios personales. El primero sitúa las nuevas amistades y emociones en un entorno escolar, mientras el manhua de Ma Wei utiliza la relación entre un líder de manada y un cachorro para explorar el cuidado y la responsabilidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788413426129",
-        "isbn-9788411619585"
+        "isbn-9791387962685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50959672dbaa9dae",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dbcc49b5ca54c444",
+  "origen": "copilot-web"
 }

@@ -4,46 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El maestro de la inocencia (NARRATIVA), de Tracy Chevalier, se presenta como una novela de ambientación histórica que también se relaciona con la ficción juvenil y contemporánea. Sus 376 páginas permiten identificarla como una narración extensa, publicada por Lumen en castellano. La combinación de esas vertientes sitúa la obra entre la ficción histórica y los relatos dirigidos a lectores jóvenes.",
+      "texto": "Lectores de novela histórica biográfica encontrarán a Tracy Chevalier en traducción de José Luis López Muñoz. Son 376 páginas en tapa dura con sobrecubierta ilustrada, dentro de la colección Narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lumen publicó El maestro de la inocencia (NARRATIVA) en tapa dura, con 376 páginas y texto en castellano. Esta edición de la novela de Tracy Chevalier tiene fecha de publicación del 29 de febrero de 2008. El formato registrado corresponde a un volumen encuadernado en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Burning bright es el título original que esta edición vierte al castellano como El maestro de la inocencia. Su encaje es la ficción histórica de corte biográfico, en volumen extenso y cerrado.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "José Luis López Muñoz traduce Burning bright para esta tapa dura de Lumen con sobrecubierta ilustrada. La edición se presenta en la colección Narrativa y ocupa 376 páginas.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El maestro de azúcar (Autores Españoles e Iberoamericanos), de Mayte Uceda, es una referencia cercana a El maestro de la inocencia (NARRATIVA) dentro de las novelas asociadas a una ambientación histórica. La diferencia comprobable está en la autoría y la identificación editorial de ambas obras: Tracy Chevalier publica su título en Lumen, mientras que el de Mayte Uceda figura bajo Autores Españoles e Iberoamericanos.",
+      "texto": "Ahora que estamos juntos separa a los gemelos Tòfol y Tian al estallar la Guerra Civil. El maestro de la inocencia se mueve en la novela histórica biográfica de Tracy Chevalier, lejos de ese escenario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408282358"
+        "isbn-9788408214854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f9b135ab6469e99",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3f5c1eed65ec3f84",
+  "origen": "meta-web"
 }

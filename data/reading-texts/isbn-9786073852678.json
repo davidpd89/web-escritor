@@ -3,28 +3,45 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción es tapa blanda, con 168 páginas de Chavo Del Toro, y no consta Kindle entre los formatos disponibles. En papel, las viñetas se leen sin ampliar pantalla y el volumen se lleva en una mochila sin gran grosor. Para regalar o releer, conviene asumir que una cubierta flexible protege menos las esquinas que una rígida.",
+      "modulo": "para_quien",
+      "texto": "Quien sigue política mexicana en viñetas conoce a 70 políticos que definirán futuro de México. Chapulines acusados, recomendados, tránsfugas y aprovechados forman el circo alrededor de la Presidenta.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dime con quién anda ordena retratos de conocidos y desconocidos que definirán futuro de México durante seis años. Chapulines acusados, recomendados, tránsfugas y aprovechados rodean a la Presidenta, y hasta un fantasma será clave, anuncia Chavo del Toro en 168 páginas con prólogos de Magú y Paco Calderón.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Corrupcionario: Diccionario en viñetas de corrupción española (Random Cómics), de Bernardo Vergara, por unir viñetas y política. Se diferencia en autoría y en planteamiento: diccionario frente a Todos los hombres de la Presidenta / All the President's Men.",
+      "texto": "Corrupcionario explica corrupción española en viñetas de Bernardo Vergara. Todos los hombres de la Presidenta retrata a 70 políticos mexicanos, entre chapulines y tránsfugas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417247003"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Magú y Paco Calderón firman los prólogos de esta edición en tapa blanda de Penguin Random House Grupo Editorial. Son 168 páginas, también en Kindle, para retratar a 70 políticos de México.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61ccd5f7860cc418",
+  "encargo": 2,
+  "fuente_hash": "11f7128e3c27a097",
   "origen": "meta-web"
 }

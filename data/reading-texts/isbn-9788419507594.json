@@ -4,45 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, lectores juveniles pueden entrar en Dickens con texto íntegro e ilustraciones. Ebenezer Scrooge, empresario avaro y amargado, recibe en Nochebuena a tres fantasmas de Pasado, Presente y Futuro.",
+      "texto": "Pensada para acercar la literatura clásica a lectores desde los 10 años mediante una edición ilustrada. La aventura sobrenatural de Scrooge ofrece una introducción a cuestiones como la empatía y la generosidad sin prescindir de la narración original.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad de referencia es de 10 años en adelante. Las visitas de los fantasmas y las revelaciones sobre la vida del protagonista pueden provocar cierta inquietud, aunque el relato se orienta hacia la empatía y la transformación personal.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Amor, empatía e importancia de compartir resumen el espíritu navideño que transforma a Scrooge. La aventura es entrañable y visual, pensada para disfrutar y dejar volar la imaginación.",
+      "texto": "Tres visitantes sobrenaturales muestran a un empresario avaro diferentes momentos de su existencia. La sucesión de visiones convierte una noche navideña en una oportunidad para reconsiderar sus prioridades y su relación con otras personas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Laurablue Ferrer y Paula Zamudio ilustran la colección Alfaguara Clásicos en tapa dura. Lara Miquel Brecia traduce un texto íntegro de 128 páginas con preciosas ilustraciones para lectores juveniles.",
+      "texto": "Alfaguara presenta el texto completo en 128 páginas, con traducción de Lara Miquel Brecia e ilustraciones de Laurablue Ferrer y Paula Zamudio. La presentación en tapa dura acompaña una propuesta de acercamiento infantil a la literatura clásica.",
       "evidencias": [
-        "otros_papeles",
-        "traduccion",
+        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "traduccion",
+        "otros_papeles",
+        "numero_paginas",
+        "edicion",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos góticos reúne a Mary Shelley, Edgar Allan Poe, Bram Stoker y Dickens entre otros. Canción de Navidad se presenta como cuento navideño más popular, sin este aparato ilustrado juvenil.",
+      "texto": "Cuentos góticos permite explorar la vertiente inquietante de la literatura clásica mediante una recopilación de distintos autores. Cuento de Navidad concentra sus elementos sobrenaturales en una sola historia cuyo propósito principal es la transformación moral del protagonista.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788414073575",
-        "isbn-9788408292074"
+        "isbn-9791399221107",
+        "isbn-9791370192709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4d804a4093e7702e",
-  "origen": "meta-web"
+  "fuente_hash": "93f7d27fb0f8b219",
+  "origen": "chatgpt-web"
 }

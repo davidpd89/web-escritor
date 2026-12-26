@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rhodesia firma Tres Amores, un libro breve de 48 páginas clasificado en poesía. Quien busca una lectura poética corta en castellano tiene aquí esa extensión y ese tema amoroso anunciado en el título.",
+      "texto": "Los sonetos de Rhodesia interesan a lectores de poesía amorosa con una dimensión espiritual. La antología distingue tres formas de afecto: el dirigido a Dios, el que une a las personas y el amor propio. La estructura inspirada en el soneto shakespeariano permite explorar esas experiencias mediante composiciones breves.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ukiyoto Publishing edita Tres Amores en tapa blanda con 48 páginas. No consta otro formato para esta edición de Rhodesia.",
+      "modulo": "encaje_documentado",
+      "texto": "El amor se presenta como una experiencia capaz de producir alegría y sufrimiento, pero también de sostener vínculos duraderos. Rhodesia distribuye esa reflexión entre la fe, las relaciones personales y la aceptación de uno mismo. La forma del soneto proporciona un marco poético común para las tres dimensiones.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Campos de Castilla (Letras Hispánicas), de Antonio Machado, sitúa la poesía en Castilla dentro de Letras Hispánicas. Tres Amores, de Rhodesia, concentra en cambio su título en tres amores y suma 48 páginas.",
+      "texto": "21 de Marzo también utiliza la poesía para expresar sentimientos personales. Tres Amores delimita su reflexión mediante sonetos sobre la fe, los demás y la propia identidad. Antología poética ofrece una aproximación más amplia a la expresión lírica, mientras Rhodesia mantiene un asunto central reconocible.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788437608662"
+        "isbn-9788408216605",
+        "isbn-9791388519314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7596547e53c88a45",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a23305d6f0400c4b",
+  "origen": "copilot-web"
 }

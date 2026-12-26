@@ -1,45 +1,44 @@
 {
   "id": "isbn-9788415580614",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La isla Fénix (Secret Academy 1) pertenece a la narrativa infantil de aventuras de Isaac Palmiola. El título lo identifica como el n.º 1 de Secret Academy, por lo que constituye la entrega numerada con la que se presenta esta serie. La isla Fénix aparece como referencia central de la aventura.",
+      "texto": "A partir de 12 años, primer volumen de Secret Academy admite a Lucas en escuela misteriosa en isla que no aparece en mapa. Isaac Palmiola suma a Úrsula y Rowling entre alumnos cuidadosamente elegidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La isla Fénix (Secret Academy 1) figura en tapa blanda y Kindle. La edición impresa de Montena tiene 256 páginas en castellano y se publicó en marzo de 2014. Kindle ofrece la alternativa electrónica de esta obra de Isaac Palmiola.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "256 páginas en tapa blanda o Kindle abren serie de cinco volúmenes para juvenil desde 12 años. Misterios, trampas y prohibición de hablar fuera sostienen lectura por capítulos sin cerrar enigmas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Detectives de barrio 1 - ¿Quién es el loro Culo? comparte con La isla Fénix (Secret Academy 1) la autoría de Isaac Palmiola y su orientación hacia las aventuras infantiles. Detectives de barrio 1 - ¿Quién es el loro Culo? plantea un misterio relacionado con un loro, mientras que La isla Fénix (Secret Academy 1) sitúa una isla en el centro de su propuesta. Ambos títulos se identifican con el número 1 de sus respectivas series.",
+      "texto": "LeGENdarios. La llamada del lobo combina narrativa con páginas de cómic, cambiaformas y experimentos secretos. Detectives de barrio 2 mezcla misterio y humor buscando Quijote mangado, escala barrial frente a isla exclusiva.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387809508"
+        "isbn-9791388493058",
+        "isbn-9791387972042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08bd4f519bbfe798",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "143e794760e391c0",
+  "origen": "meta-web"
 }

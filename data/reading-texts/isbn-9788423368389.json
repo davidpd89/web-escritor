@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Germán Delibes Caballero escribe El abuelo Delibes (Imago Mundi) desde el vínculo familiar que anuncia el título. Quien busca memorias sobre Delibes contadas por su nieto encuentra ese punto de vista.",
-      "evidencias": [
-        "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El abuelo Delibes (Imago Mundi), de Germán Delibes Caballero, se ofrece en tapa dura y en Kindle con Ediciones Destino. El volumen impreso de Imago Mundi tiene 264 páginas, ISBN 9788423368389 y fecha 2025-10-15. No figura tapa blanda ni audiolibro, por lo que en papel la única encuadernación es la dura.",
+      "texto": "Conviene a lectores de Miguel Delibes que busquen su lado doméstico más allá de la obra publicada. Germán Delibes Caballero reúne recuerdos de tenis, bicicleta, caza y Sedano en 264 páginas por Ediciones Destino.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Recorre la convivencia entre nietos y abuelo, incluidas las tensiones previas al Premio Cervantes, desde una crónica cercana y sin solemnidad. El enfoque privilegia el detalle doméstico sobre la biografía cronológica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Borges: Edición al cuidado de Daniel Martino (Imago Mundi) comparte colección y el retrato de un escritor en el título. El abuelo Delibes (Imago Mundi) añade la relación de abuelo, ausente en aquel otro título.",
+      "texto": "Comparte con Dostoievski, mi marido la intimidad conyugal o familiar de un creador, aunque aquí la voz pertenece a un nieto y no a la pareja. Cambia la gravedad histórica de Las trece últimas horas en la vida de García Lorca por escenas de juego y sobremesa.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423370498"
+        "isbn-9791399078251",
+        "isbn-9788410940208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf4b390a7732cbc5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c256038de2636f75",
+  "origen": "gemini-web"
 }

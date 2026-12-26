@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calle peligro ofrece una obra de cómic de Tom King cuyo título sitúa el peligro en un entorno urbano. La publicación pertenece al catálogo de ECC Ediciones y está escrita en castellano. Su denominación identifica una historia propia, sin presentarla como una entrega numerada de otra serie.",
+      "texto": "Atrae a seguidores del cómic de superhéroes que prefieren secundarios olvidados antes que el escaparate habitual de la Liga de la Justicia. Tom King rescata en 368 páginas a Warlord, Metamorfo, Starman, Atlas, Manhunter y Creeper.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 368 páginas de Calle peligro se presentan en tapa dura. ECC Ediciones publicó esta versión en castellano en octubre de 2024. La edición se identifica mediante el título Calle peligro, sin una denominación adicional de colección.",
+      "modulo": "encaje_documentado",
+      "texto": "Invocar a Darkseid para ganarse un sitio en la Liga de la Justicia desata el conflicto de este volumen de 368 páginas. Warlord, Metamorfo, Starman, Atlas, Manhunter y Creeper chocan en un rescate de 1st Issue Special. Publicado por ECC Ediciones en tapa dura y 890 g, funciona como coral de consecuencias imprevisibles.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman: Un mal día comparte con Calle peligro la autoría de Tom King y una referencia a una situación adversa en el título. La diferencia está en el foco anunciado: Batman: Un mal día identifica expresamente a Batman, mientras que Calle peligro sitúa el peligro en una calle sin nombrar a un protagonista concreto.",
+      "texto": "Frente a Blanco humano, centrada en los encargos de suplantación de Christopher Chance, aquí el riesgo nace de una reunión coral tras invocar a Darkseid. Con FOCUS - Jorge Fornés: Rorschach comparte mirada áspera, aunque cambia el caso policial por la escala de DC Comics.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410330948"
+        "isbn-9788410134386",
+        "isbn-9788419811073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57c7ea048cbc5e98",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "5b207cbf0caced98",
+  "origen": "gemini-web"
 }

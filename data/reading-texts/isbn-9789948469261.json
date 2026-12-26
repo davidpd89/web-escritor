@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La realidad... Es una réplica, de Shiekh Sultan Al Qasimi, encaja con quien lee teatro breve en textos de 72 páginas. Quien busque una novela larga o un ensayo no encontrará aquí ese formato.",
+      "texto": "En formato dramático breve de 72 páginas, convoca a lectores atentos a la memoria histórica del mundo islámico. Plantea la cohesión y el pulso colectivo como respuesta a etapas adversas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Alqasimi Publications en tapa blanda reúne 72 páginas en castellano. Esa extensión permite leer la obra completa en una sesión y volver a pasajes concretos para estudiarlos. La tapa blanda la hace ligera para llevar en el bolso y para guardarla junto a otras obras del mismo autor.",
+      "modulo": "encaje_documentado",
+      "texto": "La pieza articula un discurso de exhortación y despertar más que una intriga costumbrista. Su conflicto reside en sostener la mirada hacia el porvenir frente a crisis pasadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La causa, de Shiekh Sultan Al Qasimi, comparte autoría y formato teatral breve, pero La realidad... Es una réplica es una obra distinta del mismo autor. También se distingue de Alejandro Magno, de Shiekh Sultan Al Qasimi, porque no gira en torno a una figura histórica.",
+      "texto": "La causa mantiene el anclaje en la historia árabe e islámica de Shiekh Sultan Al Qasimi, con un giro más directo hacia el referente histórico. Dahis y al-Ghabra`a desplaza el marco hacia rivalidades tribales en Qassim antes del islam.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789948469278",
-        "isbn-9789948469209"
+        "isbn-9789948469209",
+        "isbn-9789948469247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8220e3f690d49fe8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a2e1dfce5605ae4d",
+  "origen": "gemini-web"
 }

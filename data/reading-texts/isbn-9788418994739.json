@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea y clásicos en 244 páginas, con firma de Andrei Platonovich Platonov. No encaja con quien busque no ficción actual o una lectura breve de pocas páginas.",
+      "texto": "Alegoría política de los años treinta, indicada para lectores que toleran una sintaxis áspera y una sátira feroz de la utopía estatal. Andrei Platonovich Platonov expone el derrumbe tras la excavación. Resulta próxima a seguidores de clásica disidente.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La zanja: 53 (Narrativa), de Andrei Platonovich Platonov, consta solo en tapa blanda, en la edición de Armaenia Editorial de 244 páginas. Es una novela para leer en papel por sesiones, con un volumen que se lleva en una bolsa sin la rigidez de la tapa dura. Quien lea habitualmente en lector electrónico tendrá que cambiar de hábito con este título.",
+      "modulo": "encaje_documentado",
+      "texto": "Una cuadrilla abre los cimientos de un palacio socialista que termina pareciendo una fosa. El conflicto enfrenta la fe doctrinaria con el desgaste material y verbal. Avanza como parábola sombría sobre el aparato.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Traducción de Marta Sánchez-Nieves Fernández en Armaenia Editorial con posfacio de Robert Chandler y Olga Meerson, más introducción de Robert Chandler. Incorpora un apéndice con pasajes suprimidos por el autor. Reúne 244 páginas en tapa blanda.",
+      "evidencias": [
+        "traduccion",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "otros_papeles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 1+1 Clásicos POP, de Varios autores, por la referencia a los clásicos. Se diferencia en que La zanja: 53 (Narrativa) es una obra firmada por Andrei Platonovich Platonov, no una recopilación de varios autores.",
+      "texto": "El edificio comparte el motivo del espacio constructivo como espejo, pero cambia la alegoría estalinista por la rutina de un administrativo solitario. El paseo infinito plantea el encierro en altura desde la metaliteratura.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9791388234590",
+        "isbn-9788494209710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0299ec16c980ca9c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a25d3f4eabed7fc2",
+  "origen": "gemini-web"
 }

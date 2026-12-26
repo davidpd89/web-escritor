@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la aventura y de las leyendas históricas. Quien busque una novela histórica adulta con aparato crítico encontrará aquí una versión adaptada para jóvenes.",
+      "texto": "Desde 16 años, una recreación épica para quienes quieran ir más allá del episodio del destierro. Agustín Sánchez Aguilar cubre juventud, conflictos y leyenda póstuma de Rodrigo Díaz. Sus 200 páginas avanzan con pulso directo.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La Leyenda del Cid (Colección Cucaña), de Agustín Sánchez Aguilar, tiene 200 páginas y se publicó en castellano con Editorial Vicens Vives. El volumen resulta manejable para leer en clase o en casa y para llevarlo en la mochila. Quien prefiera avanzar por capítulos, con pausas entre sesiones, encontrará aquí un formato cómodo para lectores juveniles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a partir de 16 años, concentra batallas, rivalidades familiares y muertes en campaña. Quienes rechacen la violencia bélica de crónica medieval encontrarán pasajes ásperos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ampliar el arco vital del héroe convierte un poema conocido en aventura de largo aliento. El choque con el padre de Jimena y la toma de Valencia dan relieve dramático. Es relato de gesta, no manual escolar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jason Y Los Argonautas (Clásicos Adaptados) - 9788468201092 comparte con La Leyenda del Cid (Colección Cucaña) la autoría de Agustín Sánchez Aguilar y la aventura para lectores jóvenes. Cada título recrea su propia leyenda, por lo que se leen de forma independiente.",
+      "texto": "Frente a Jason y los Argonautas, desplaza el ciclo mitológico hacia la figura histórica de Rodrigo Díaz y el Cantar de Mio Cid. Conserva la lectura de gesta en prosa, con mayor anclaje en la crónica.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788468201092"
@@ -40,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51cd9c0414859e3c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd4e6e9a2a8826c6",
+  "origen": "gemini-web"
 }

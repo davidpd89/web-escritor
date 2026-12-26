@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anne Dyk y Betty Stoudt firman Vocabulario Mixteco de San Miguel el Grande, una obra de consulta léxica sobre el mixteco vinculado a San Miguel el Grande. Sus 136 páginas y su ubicación en guías y referencia lo alejan de una lectura narrativa. Resulta pertinente para consultar vocabulario de esa variedad concreta.",
+      "texto": "Indicado para lingüistas, traductores y personas vinculadas a San Miguel el Grande: Anne Dyk y Betty Stoudt ofrecen un repertorio bidireccional mixteco-castellano. Son 136 páginas concebidas para consulta puntual.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Instituto Lingüístico de Verano lo edita en tapa blanda con 136 páginas. Vocabulario Mixteco de San Miguel el Grande consta solo en esa presentación impresa.",
+      "modulo": "esta_edicion",
+      "texto": "El Instituto Lingüístico de Verano publica este volumen en tapa blanda el 13 de marzo de 2012, con 213 gramos de peso. Añade apéndices gramaticales y campos específicos como números, dinero y topónimos.",
       "evidencias": [
         "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Acepciones múltiples, derivados como subentradas y breves ejemplos articulan una obra de referencia centrada en el habla de Oaxaca. Su utilidad es documental y de consulta, no narrativa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diccionario tarahumara de samachique comparte el carácter de obra léxica de consulta. Se diferencia en la lengua y el lugar del título, tarahumara de samachique frente a mixteco de San Miguel el Grande.",
+      "texto": "Diccionario tarahumara de samachique comparte la vocación bilingüe de lenguas indígenas mexicanas, pero documenta otra variante y región. Diccionario Avanzado Ruso multiplica el volumen de entradas y frases para un idioma europeo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786079164089"
+        "isbn-9786079164089",
+        "isbn-9788425425929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88381b5eea44a50f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "af7adf220d6bb863",
+  "origen": "gemini-web"
 }

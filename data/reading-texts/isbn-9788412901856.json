@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hielo de los suyos corresponde a lectores adultos interesados en ficción histórica con elementos de aventura. Montse Sánchez Alonso firma una obra clasificada dentro de ambos géneros, cuyo título relaciona el hielo con un grupo identificado como los suyos. La combinación de historia y aventura define su orientación narrativa.",
+      "texto": "Lectores de ficción histórica de supervivencia encontrarán en Montse Sánchez Alonso el viaje ártico de Ada Blackjack en 1921. Contratada en Nome para cocinar y coser en una expedición a Wrangell, queda sola con la gata Vic.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El hielo de los suyos ofrece tapa blanda y Kindle. La edición impresa de Editorial Tránsito tiene 336 páginas y se publicó en castellano en marzo de 2025, con ISBN 9788412901856. Kindle constituye la alternativa digital de la obra de Montse Sánchez Alonso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 14 años, la novela expone hambre, frío extremo, amenazas de osos polares y violencia colonial. El abandono forzoso de su hijo enfermo y la muerte de los expedicionarios añaden dureza emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Parte de un encargo con tintes imperiales para convertir la intemperie en un proceso de recuperación identitaria. El conflicto enfrenta la precariedad material de la noche polar con el legado de despojo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El trono vacante (VIII) -: Sajones, vinkingos y normandos: 514 comparte con El hielo de los suyos su vinculación con la novela histórica y las aventuras. Bernard Cornwell identifica expresamente a sajones, vinkingos y normandos como referencias históricas, mientras que Montse Sánchez Alonso utiliza el hielo y la pertenencia a un grupo como elementos del título. La diferencia está en el marco histórico anunciado frente a una referencia temática más abierta.",
+      "texto": "El botín comparte el marco histórico y el peso de las potencias coloniales sobre vidas singulares, pero se despliega en rutas mercantiles del siglo XVIII. Northumbria, el último reino cambia el Ártico por la crónica bélica altomedieval.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435021685"
+        "isbn-9788410340268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3af82588c3b2f3bb",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "a953b56df7045109",
+  "origen": "gemini-web"
 }

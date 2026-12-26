@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Réquiem por una mujer (Contemporánea | Narrativa) pone a una mujer en el centro del título de William Faulkner. Penguin Bolsillo lo clasifica en narrativa contemporánea y lo presenta en 256 páginas.",
+      "texto": "Conecta con lectores de narrativa exigente dispuestos a seguir voces alternadas y forma dramática. Retoma a Temple Drake y Gowan Stevens tras el asesinato de su hija y la condena de la niñera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Exige atención a un montaje híbrido entre novela y escena donde el juicio moral pesa más que el giro policial. La súplica tardía de Temple examina cómo el pasado condiciona la justicia local.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas componen Réquiem por una mujer (Contemporánea | Narrativa) en Penguin Bolsillo, con fecha 2023-02-23. Figura como libro de bolsillo en tapa blanda y en castellano, sin Kindle ni audiolibro citados.",
+      "modulo": "lecturas_afines",
+      "texto": "Por contraposición a Una extraña velada, sustituye el encierro urbano contemporáneo por una tragedia sureña con eco de tribunal. Con Antíoco y Seleuco comparte el pulso teatral, pero abandona el verso clásico por la prosa polifónica.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "edicion",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387521509",
+        "isbn-9788498168365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9f018bd46e7bd7d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "645ec871e9a524b3",
+  "origen": "gemini-web"
 }

@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil interesado en un libro de Patry Jordan vinculado al ocio y al arte y diseño. No encaja con quien busca una novela juvenil de ficción o un manual de dibujo paso a paso.",
+      "texto": "Desde los 12 años, Secretos de chicas ofrece consejos de belleza para jóvenes interesadas en experimentar con su imagen. Patry Jordan reúne propuestas de peinados, maquillaje, moda y decoración de uñas. El contenido relaciona esas elecciones con el conocimiento de los propios gustos y la seguridad personal.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se llevan con facilidad en una mochila para consultarlas fuera de casa. En Kindle se lee en el móvil sin cargar el volumen impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 12 años y el contenido se centra en el cuidado estético y la imagen personal. Los consejos sobre maquillaje, moda y apariencia pueden despertar inquietudes relacionadas con la aceptación del propio cuerpo. Patry Jordan insiste en sentirse cómoda con una misma antes de elegir cómo presentarse.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los peinados, las uñas y el maquillaje se presentan como recursos para construir un estilo personal. La guía de Patry Jordan combina propuestas prácticas con reflexiones sobre la confianza en la propia apariencia. Su enfoque permite explorar distintas opciones estéticas sin desarrollar una narración ni seguir una historia de personajes.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Aprende a dibujar personajes en 50 modelos. Guías de dibujo paso a paso en su orientación práctica y juvenil hacia actividades creativas. Se diferencia porque aquel enseña dibujo de personajes, mientras este es un libro de Patry Jordan titulado Secretos de chicas.",
+      "texto": "Arte para niños y no tan niños comparte con Secretos de chicas el interés por experimentar con colores y técnicas creativas. La guía de Mirian Picón se concentra en la aplicación artística del color, mientras que Patry Jordan traslada esa experimentación al maquillaje, las uñas y la moda. Ambas proponen actividades relacionadas con la expresión visual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788410650664"
+        "isbn-9788498748161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "409a02cb784afb1e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7aac84872cd13b9a",
+  "origen": "copilot-web"
 }

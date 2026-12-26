@@ -4,38 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de humor en viñetas que se reconocen en la etapa universitaria anunciada en el título. Quien busque una novela en prosa encontrará un cómic de 144 páginas.",
+      "texto": "Estudiantes universitarios que reconozcan el estrés de los exámenes, las entregas y las jornadas de estudio encontrarán humor sobre su propia rutina. Las viñetas exageran la procrastinación, el cansancio y la dependencia del café. La propuesta busca provocar identificación y risa, sin presentarse como un método para gestionar la ansiedad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 144 páginas de humor en cómic. La cubierta rígida protege las viñetas al hojearlo muchas veces, dejarlo sobre la mesa o regalarlo a quien vive la etapa universitaria del título. Para llevarlo en un bolso pequeño resulta más rígido que un tomo flexible.",
+      "modulo": "encaje_documentado",
+      "texto": "La vida universitaria aparece como una sucesión de obligaciones que chocan con las ganas de descansar o distraerse. El conflicto cómico surge de intentar cumplir con los estudios mientras se acumulan el cansancio y las excusas. Las viñetas y frases breves convierten experiencias reconocibles en situaciones exageradas, con un tono de autoironía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diario de una ansiosa: Historias de mi supuesta vida adulta (Random Cómics), de Beth Evans, comparte el tono personal y la colección indicada en el título. A calzón quitado (La Volátil), de Agustina Guerrero, cambia de autora y de colección.",
+      "texto": "Diario de una ansiosa comparte el uso del cómic para representar preocupaciones personales, aunque aborda la ansiedad dentro de una vida adulta más amplia. Universitaria estresada limita su escenario a los estudios superiores y explota situaciones como los exámenes y los aplazamientos. El parecido está en reírse de dificultades cotidianas mediante experiencias reconocibles.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426403377",
         "isbn-9788417247010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfb7a5a39391b87b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "af34d22cb468e032",
+  "origen": "copilot-web"
 }

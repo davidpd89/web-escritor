@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que siguen a John Wagner, Alan Grant y Chris Lowder. El título lo identifica como el vol. 4, así que no encaja igual con quien quiera empezar una serie desde el principio.",
+      "texto": "El cuarto volumen de Perro de estroncio interesa a lectores de cómic de ciencia ficción que siguen a Johnny Alpha y Wulf Sternhammer. Sus misiones los llevan al planeta de los Gronks y al mundo de Nomi. La recopilación mantiene el conflicto entre impartir justicia y obtener recompensas económicas.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Albion, así que la decisión no es entre formatos sino si se quiere el tomo físico de 192 páginas. La cubierta rígida protege mejor un vol. 4 pensado para guardarse junto a otros volúmenes y releerse sin que se deteriore la esquina. A cambio, pesa más que una edición flexible y resulta menos cómodo para llevar a diario en la mochila.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Perro de estroncio vol. 5, de John Wagner y Alan Grant, porque comparte serie y dos autores. También se acerca a Batman/Juez Dredd por esa misma autoría, aunque cambia el personaje del título.",
+      "modulo": "encaje_documentado",
+      "texto": "Johnny Alpha y Wulf Sternhammer trabajan como cazarrecompensas en una galaxia donde las misiones pueden enfrentar sus intereses económicos con la justicia. En este volumen deben proteger a los Gronks de antiguos compañeros traidores. Otra aventura los conduce a la Isla de los Muertos Vivientes, situada en Nomi.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perro de estroncio vol. 5 continúa la recopilación de aventuras de Johnny Alpha después de este cuarto tomo. Pack 2 - perro de estroncio permite retroceder hasta el origen del personaje. Ambos comparten las misiones galácticas de cazarrecompensas, pero corresponden a momentos diferentes de su trayectoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788418225925",
-        "isbn-9791388074851",
-        "isbn-9791388074066"
+        "isbn-9791388074066",
+        "isbn-9791388074868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc2af7eb63e95183",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0a4a38ddf7315628",
+  "origen": "copilot-web"
 }

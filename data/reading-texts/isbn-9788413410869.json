@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alba Cardona adapta en novela gráfica La chica invisible de Blue Jeans para público juvenil. Quien ya conoce la novela encuentra aquí la misma historia contada en dibujos.",
+      "texto": "Desde los 14 años, interesa a lectores de misterio juvenil que prefieren seguir una investigación mediante viñetas. Alba Cardona adapta la novela de Blue Jeans sobre la muerte de Aurora Ríos en el instituto Rubén Darío. Julia Plaza intenta esclarecer el crimen a partir de las circunstancias del hallazgo y una brújula encontrada junto al cadáver.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic ofrece La chica invisible (novela gráfica): Basado en la novela de Blue Jeans en tapa dura y en Kindle. La versión impresa tiene 168 páginas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La muerte violenta de Aurora Ríos marca el contenido de esta lectura recomendada desde los 14 años. El cadáver aparece en un vestuario escolar con una lesión grave en la cabeza. El aislamiento social de la adolescente y la investigación de su asesinato pueden resultar delicados para lectores sensibles a la violencia y la muerte entre menores.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El asesinato de Aurora Ríos convierte el instituto Rubén Darío en escenario de una investigación entre compañeros. Julia Plaza busca explicaciones sobre una estudiante que apenas mantenía relaciones sociales. La brújula hallada cerca del cuerpo introduce una pista concreta en un misterio construido alrededor del aislamiento de la víctima y las circunstancias de su muerte.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La chica invisible, de Blue Jeans, comparte título y firma de Blue Jeans con La chica invisible (novela gráfica): Basado en la novela de Blue Jeans, donde también figura Alba Cardona. El puzle de cristal: 2, de Blue Jeans, lleva un 2 en el título y no indica novela gráfica.",
+      "texto": "La chica invisible es la novela original que Alba Cardona transforma aquí en relato gráfico. Ambas versiones comparten el asesinato de Aurora Ríos y la investigación de Julia Plaza, pero esta edición desarrolla el misterio mediante ilustraciones y secuencias visuales. El campamento también plantea una muerte sospechosa entre jóvenes, aunque cambia el instituto por un campamento.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
         "isbn-9788408184782",
-        "isbn-9788408205692"
+        "isbn-9788408254966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eb54839e47bb74d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9c334c0900a2d422",
+  "origen": "copilot-web"
 }

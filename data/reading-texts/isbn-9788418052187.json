@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic de aventuras y ciencia ficción firmado por Alejandro Jodorowsky y Juan Giménez. Sus 624 páginas lo alejan de quien prefiere una lectura breve o una novela sin dibujos.",
+      "texto": "La genealogía de los Metabarones interesa a lectores adultos de ciencia ficción gráfica con violencia y conflictos familiares. Alejandro Jodorowsky y Juan Giménez presentan cinco generaciones de guerreros sometidos a ritos de mutilación y parricidio. La historia combina tecnología, luchas de poder y elementos de tragedia familiar.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura de Reservoir Books. Con 624 páginas, ese formato protege mejor un volumen grueso pensado para conservarse y releerse en casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Los Metabarones transmiten su posición mediante una prueba que exige matar al padre y sustituir partes del cuerpo por implantes cibernéticos. El descubrimiento de la epifita, capaz de alterar la gravedad, introduce un conflicto económico y político con el imperio. La narración desarrolla una saga familiar marcada por la violencia heredada y el destino impuesto.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La casta de los Metabarones se presenta en un volumen de 624 páginas que reúne la extensa historia del linaje guerrero. Las ilustraciones de Juan Giménez representan los escenarios tecnológicos, los personajes y sus transformaciones corporales. Julia Calzada García firma la traducción de esta edición, que permite seguir la genealogía en una recopilación amplia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Antes del Incal, también de Alejandro Jodorowsky, aunque allí el dibujo corre a cargo de Zoran Janjetov. Frente a El Incal (Integral), de Alejandro Jodorowsky y MOEBIUS, este título cambia de dibujante y se centra en la casta indicada en su título.",
+      "texto": "El Incal comparte con La casta de los Metabarones la combinación de ciencia ficción, aventura y reflexión filosófica propia de Alejandro Jodorowsky. El primero desarrolla una exploración de escenarios y conflictos metafísicos; el segundo se concentra en un linaje de guerreros sometidos a violencia ritual. Ambos utilizan mundos tecnológicos para plantear cuestiones sobre poder y destino.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788418052613",
         "isbn-9788416709298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd030bc230226431",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8844214f4025a687",
+  "origen": "copilot-web"
 }

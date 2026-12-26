@@ -1,48 +1,39 @@
 {
   "id": "isbn-9788494901355",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde el uno de enero: 6, de Spen73, se sitúa en arte y diseño y lleva el 6 en el título. Son 173 páginas de Ediciones Fatcap, dentro de una serie de volúmenes numerados con títulos que empiezan por Desde.",
+      "texto": "Interesa a quien sigue graffiti como disciplina diaria y no como pieza suelta de fin de semana. Spen73 afronta un graffiti cada día durante todo un año y ese reto ordena las 173 páginas, del arranque el uno de enero a sostener la constancia cuando pintar deja de ser novedad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Desde el uno de enero: 6, de Spen73, lo edita Ediciones Fatcap en tapa blanda con 173 páginas. La edición en castellano tiene fecha de 2025-05-22 y mantiene el 6 en el título. Solo figura esa tapa blanda entre los formatos disponibles, sin alternativa digital registrada.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La pregunta de fondo es qué empuja a un graffitero a imponerse el reto más complicado posible: pintar a diario un año entero. El enfoque no es una antología de muros, sino la constancia desde el uno de enero, con el cansancio y la obligación autoimpuesta como tensión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde el barrio: 7, de Anteno, continúa la numeración inmediata tras el 6 de Spen73 y mantiene el arranque Desde. Desde los bloques: 1, de Zoan, remite al inicio de esa serie numerada, con otro autor y otro espacio nombrado en el título.",
+      "texto": "Desde los bloques recorre madrugadas, graffiti y alcohol con muros como lienzos. Desde el uno de enero ordena esa vida callejera en un reto fechado: una pieza diaria durante un año.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788494901362",
         "isbn-9788412070187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82cc332e5b1b223a",
+  "encargo": 2,
+  "fuente_hash": "2373cd152841e5e8",
   "origen": "meta-web"
 }

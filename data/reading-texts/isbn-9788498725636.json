@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen a Richard Bach en su vertiente más introspectiva y fabulada. No encaja con quien espere guía de viajes práctica, porque Uno (Best Seller | No Ficción) se incluye en fantasía con 256 páginas de ficción filosófica.",
+      "texto": "Como exploración especulativa de 256 páginas, orienta a quienes buscan ficción filosófica sobre el sentido de las elecciones. Richard Bach articula el viaje fuera de coordenadas temporales habituales.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda como libro de bolsillo, sus 256 páginas de Penguin Bolsillo permiten lectura reposada. Al figurar solo ese formato, es la opción para tener Uno (Best Seller | No Ficción) en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La multiplicidad de escenarios y vidas sirve para contrastar responsabilidad individual frente a fatalismo. Alcanza el nº 81 en Ficción metafísica y visionaria el 26 de diciembre de 2026.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del catálogo comparte autor con Vuela conmigo (Best Seller | No Ficción), también de Richard Bach, pero Vuela conmigo se centra en aventuras aéreas y este en un viaje interior. Frente a Juan Salvador Gaviota: La fábula más inspirada de nuestro tiempo, mantiene a Richard Bach y la fábula filosófica con tono introspectivo.",
+      "texto": "Viajes con Puff aterriza el tono contemplativo en una travesía geográfica concreta. Biplano mantiene la mirada aérea del autor, sin el salto a realidades alternativas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788490707432",
-        "isbn-9788498722031"
+        "isbn-9788490709054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ba4e9c884ae70f0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3fdd9e7ecc93459b",
+  "origen": "gemini-web"
 }

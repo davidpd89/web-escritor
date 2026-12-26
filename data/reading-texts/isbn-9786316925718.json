@@ -4,43 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un escritor parisino, Durtal, entra en iglesias atraído por el canto de difuntos y reconoce las torpezas del coro. Lleva años sin confesarse y apenas sabe empezar a rezar. El padre Gévresin le aconseja pasar unos días en una abadía trapense.",
+      "texto": "Retiro espiritual de un escritor interesa a lectores atraídos por la liturgia, el silencio monástico y el examen de conciencia. Joris Karl Huysmans despliega 414 páginas en Editorial Stauros.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Oído y mirada guían la conversión de Durtal, hombre de letras acostumbrado a juzgar cantos y templos. En la abadía trapense, oficios de madrugada, silencio y hermano Siméon prueban su fe. La confesión cercana ordena la tensión de las 414 páginas.",
+      "texto": "El tránsito de la curiosidad estética hacia la confesión marca una lectura pausada donde el canto litúrgico, el silencio y el diálogo con el hermano Siméon ponen a prueba a Durtal. La tensión es interior y doctrinal más que argumental. Editorial Stauros publica 414 páginas de 476 g y 13.97 × 2.34 × 21.59 cm en tapa blanda.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Stauros incluye prefacio del autor y traducción del francés de Carlos M. Larroque. Son 414 páginas.",
+      "texto": "Volumen en tapa blanda de Editorial Stauros que incorpora prefacio del autor y traducción del francés de Carlos M. Larroque dentro de su catálogo de clásicos católicos. Publicado el 1 de diciembre de 2026, reúne 414 páginas con 476 g.",
       "evidencias": [
+        "edicion",
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas"
+        "traduccion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La catedral instala a Durtal en Chartres tras su conversión, entrando cada mañana en el templo. En ruta lo muestra antes, sin confesarse desde hace años y camino de una abadía trapense. Leerlos en ese orden sigue su paso de la duda parisina a la vida junto a la catedral.",
+      "texto": "La catedral retoma el itinerario posterior de Durtal en Chartres, prolongando la continuidad de personaje que aquí arranca en el retiro trapense. Diario de un cura rural traslada la crisis espiritual a una parroquia modesta con tono más austero.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786316925749"
+        "isbn-9786316925749",
+        "isbn-9786316925022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "9245c8275ecb9be9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

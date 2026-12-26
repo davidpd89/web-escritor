@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Bernasconi presenta a un capitán en 32 páginas pensadas para público infantil y ciencia. Quien busque una novela larga o lectura juvenil de capítulos extensos necesitará otro libro.",
+      "texto": "De 7 a 10 años, para niños curiosos por máquinas para volar antes de los hermanos Wright. Pablo Bernasconi presenta un diario de 1780 con bocetos, garabatos y anotaciones técnicas de Arsenio.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "32 páginas en tapa blanda grande encajan con mirar bocetos y decidir éxitos o fracasos entre 7 y 10 años. El formato breve deja peso en dibujos de proyectos ingenuos y prodigiosos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Miniburundi. Opuestos comparte autoría con Pablo Bernasconi y se dirige a los más pequeños. El diario del capitán Arsenio / Diary of Captain Arsenio cambia los opuestos por un diario de capitán vinculado a la ciencia.",
+      "texto": "Abejas asombra con un libro amplio sobre esos insectos para amantes de libros ilustrados. El diario del capitán Arsenio cambia naturaleza por aviación antigua y máquinas dibujadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388343070"
+        "isbn-9788416690060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c16e1e16efa3e05a",
+  "encargo": 2,
+  "fuente_hash": "6db50a65211c8e55",
   "origen": "meta-web"
 }

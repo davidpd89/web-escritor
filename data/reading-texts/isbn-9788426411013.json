@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de Agustina Guerrero interesados en sus memorias dibujadas y en la figura de la compañera que anuncia el título. Sus 232 páginas piden una lectura más seguida que un álbum breve de chistes gráficos, con tiempo para entrar en el tono autobiográfico. Quien busque humor infantil, una novela sin imágenes o una guía práctica encontrará otro tipo de lectura.",
+      "texto": "La compañera interesa a lectores de cómic autobiográfico que siguen el universo de La Volátil. Agustina Guerrero presenta una obra de no ficción dentro de su trayectoria gráfica, vinculada a un personaje que también protagoniza historias sobre maternidad y viajes personales. El volumen permite continuar la lectura de esa línea narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "genero_amazon",
+        "afines_catalogo",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa dura, con 232 páginas, un volumen pensado para leer en casa, conservar y releer por escenas. La cubierta rígida protege el dibujo y da presencia al libro si se regala o se coloca junto a otros de Agustina Guerrero. Para llevarlo a diario resulta más aparatoso que una tapa blanda, y al no constar en Kindle no hay opción ligera para el móvil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La compañera forma parte de La Volátil, una línea de narrativa gráfica de Agustina Guerrero. Su clasificación como cómic de no ficción permite situarla en un registro próximo a la experiencia personal. El viaje y La Volátil Mamma Mia! muestran otros ámbitos de esa trayectoria, como la recuperación de intereses propios y la maternidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "saga_amazon",
+        "genero_amazon",
+        "afines_catalogo",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El viaje (La Volátil), de Agustina Guerrero, por autora, personaje y formato dibujado. La diferencia está en el tema anunciado: aquí manda la figura de la compañera y allí el viaje.",
+      "texto": "El viaje comparte con La compañera su pertenencia al universo de La Volátil y el formato de narración gráfica. El viaje desarrolla una experiencia en Japón relacionada con la recuperación personal después de la maternidad. La compañera se presenta como cómic de no ficción, dentro de la misma línea de trabajo de Agustina Guerrero.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "saga_amazon",
+        "genero_amazon",
         "autores"
       ],
       "enlaces": [
@@ -36,6 +38,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bde96cb837665bfb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e98d3a4a459373cb",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de humor gráfico que siguen a Charles M. Schulz y quieren el tramo 1957-1958 de Snoopy y Carlitos 1957-1958 nº 04/25: 4 (Cómics Clásicos). No encaja con quien busca novela con texto continuo, porque son tiras breves reunidas en 352 páginas.",
+      "texto": "El cuarto volumen de Snoopy y Carlitos interesa a lectores desde los 9 años y coleccionistas de Peanuts. Reúne las tiras publicadas durante 1957 y 1958, incluidas muchas que llevaban décadas sin reeditarse. Snoopy protagoniza episodios relacionados con Linus, sus imitaciones y su nueva costumbre de dormir sobre la caseta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 352 páginas, lo que protege bien las tiras en relecturas y como ejemplar de colección. Al ser tapa dura de Editorial Planeta se sostiene abierto y aguanta el paso de manos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura está recomendada desde los 9 años y utiliza el humor cotidiano de los personajes de Peanuts. Los episodios muestran pequeñas inseguridades, como la envidia de Snoopy hacia la tranquilidad que Linus encuentra en su manta. El tono es cómico y las situaciones descritas no presentan contenidos especialmente delicados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Snoopy experimenta distintas maneras de relacionarse con sus compañeros y de ocupar su propio espacio. Participa en un equipo de voleibol, realiza imitaciones y acaba adoptando el tejado de su caseta como lugar de descanso. Las situaciones funcionan como episodios breves que construyen humor mediante gestos y comportamientos cotidianos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos) comparte autor Charles M. Schulz y colección Cómics Clásicos, pero recoge los primeros años en lugar de 1957-1958. Snoopy y Carlitos 1961-1962 nº 06/25: 6 (Cómics Clásicos) continúa la misma línea cronológica, por lo que cambia el momento de los personajes aunque mantiene tira breve y humor.",
+      "texto": "Snoopy y Carlitos 1961-1962 continúa la recopilación cronológica de Peanuts con tiras de una etapa posterior. Snoopy y Carlitos 1957-1958 permite conocer episodios anteriores, como el comienzo de la costumbre de Snoopy de dormir sobre su caseta. Ambos mantienen la estructura de tiras independientes y permiten seguir la evolución de los personajes.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491465430",
         "isbn-9788491465485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9184b59d253917a6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5b5932020a8aeefa",
+  "origen": "copilot-web"
 }

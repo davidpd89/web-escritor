@@ -4,39 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas interesadas en organizar sus comidas sin perder de vista el presupuesto. Su atención a la composición de menús económicos lo distingue de los libros centrados en la historia gastronómica o en la gestión profesional de restaurantes.",
+      "texto": "Recomendado para quienes arman menús semanales ajustando presupuesto: Maria Aldave adapta fichas combinables de entrantes, principales y postres en 256 páginas. Libsa lo entrega en tapa dura de 95 gramos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Maria Aldave centra el contenido en la preparación de menús que combinan el interés culinario con el ahorro. El volumen de 256 páginas puede utilizarse como material de consulta para decidir qué comidas preparar teniendo en cuenta el gasto alimentario.",
+      "texto": "La estructura de libro-atril de fácil montaje se apoya en pie sobre la encimera para seguir pasos sin manchar las 256 páginas. Sus fichas de entrantes, principales y postres se combinan según presupuesto o despensa, en un formato de tapa dura de 95 gramos y 20,96 por 22,86 centímetros.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Libsa reúne 256 páginas dedicadas a los menús económicos. La cubierta rígida ofrece mayor protección frente al desgaste de la consulta frecuente, especialmente cuando el ejemplar se utiliza en la cocina.",
-      "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés culinario con Cocina Carmela / Carmela Cooks, de Gaby Ruiz, pero incorpora expresamente el criterio económico a la elección de menús. Frente a El chef migrante: La vida y los tiempos de Lalo García / The Migrant Chef: The Life and Times of Lalo García, su finalidad es práctica y no biográfica.",
+      "texto": "El chef migrante comparte el universo gastronómico, pero ofrece una biografía de superación en vez de fichas de cocina. Cocina Carmela / Carmela Cooks cruza recetas con arte y testimonio.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786073867474",
@@ -46,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d683e2ebe6a1eb4",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e49a2d99464be848",
+  "origen": "gemini-web"
 }

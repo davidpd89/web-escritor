@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca aventuras basadas en hechos reales, como anuncia el subtítulo de Las tinieblas del corazón (Narrativa basada en hechos reales). No encaja con quien prefiera una lectura breve, porque tiene 376 páginas.",
+      "texto": "Las expediciones europeas en busca de pueblos africanos interesan a lectores de aventuras históricas y crítica antropológica. Albert Sánchez Piñol reconstruye las trayectorias de exploradores como Paul Du Chaillu y Georg Schweinfurth. El libro examina cómo una antigua confusión literaria influyó durante siglos en la manera de representar a los habitantes de la selva.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Alfaguara en tapa blanda aligera un libro de aventuras de 376 páginas, pensado para leer durante varios días. Resulta más práctica para viajar o leer en la cama que una tapa dura, aunque por extensión sigue siendo un tomo que se agradece apoyar sobre una mesa.",
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de los pueblos denominados pigmeos permite revisar una tradición de errores nacida de la interpretación de Homero. Exploradores, artistas y antropólogos viajan a África con expectativas condicionadas por mitos anteriores. Albert Sánchez Piñol utiliza sus experiencias para mostrar la distancia entre las ideas europeas sobre esos pueblos y las personas que encuentran.",
       "evidencias": [
-        "editorial",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción de Noemí Sobregués Arias acompaña esta publicación en tapa blanda de Las tinieblas del corazón. El volumen presenta en castellano el relato de Albert Sánchez Piñol sobre expediciones históricas y mitos antropológicos. La obra reúne las trayectorias de exploradores, artistas e investigadores que viajaron a África en busca de pueblos rodeados de leyendas.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La piel fría (Hispánica), de Albert Sánchez Piñol, por compartir autor. También puede ponerse junto a Pandora en el Congo (Hispánica), del mismo autor, frente al planteamiento de hechos reales de este título.",
+      "texto": "Pandora en el Congo comparte con Las tinieblas del corazón el escenario africano y la reflexión sobre las historias que construyen los europeos acerca de otros pueblos. Pandora utiliza una ficción de aventuras y un escritor encargado de reconstruir un crimen; Las tinieblas del corazón parte de expediciones reales y errores antropológicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420412139",
         "isbn-9788420422794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee7dc01385f8bd0e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "10b15ea1885c624b",
+  "origen": "copilot-web"
 }

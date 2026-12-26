@@ -3,40 +3,49 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "La Eneida De Virgilio, Traducida En Verso Castellano Por Gregorio Hernández De Velasco ...... es la edición de Legare Street Press del 2023-07-18. Viene en tapa blanda, en castellano y con 492 páginas.",
+      "modulo": "para_quien",
+      "texto": "La traducción en verso castellano de La Eneida interesa a lectores de poesía épica y estudiantes de literatura clásica que desean acercarse a Virgilio mediante una versión histórica. Gregorio Hernández de Velasco traslada el poema al castellano. Sus 492 páginas permiten dedicar una lectura extensa a esta obra fundamental de la tradición latina.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Eneida se presenta como un poema épico de la literatura clásica latina trasladado al verso castellano. Su lectura se organiza alrededor de la forma poética y de la transmisión de un texto antiguo mediante una traducción. La propuesta corresponde a una obra literaria clásica, no a una reconstrucción histórica en prosa.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Gregorio Hernández de Velasco firma la traducción al verso castellano que identifica esta publicación de La Eneida. Legare Street Press la ofrece en tapa blanda y con una extensión de 492 páginas. El rasgo distintivo es la elección de una versión poética castellana del texto de Virgilio, frente a otras traducciones posibles del clásico.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda, una opción práctica para estudiar o releer un volumen de 492 páginas sin el peso de la tapa dura. Quien quiera llevarlo en el móvil no tiene Kindle en esta ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con ENEIDA Liberada, de Virgilio, por remitir al mismo poema, aunque aquí la traducción en verso castellano es de Gregorio Hernández De Velasco. La Odisea, de Homer, ofrece otro clásico de aventuras en verso, pero con autor y poema distintos.",
+      "texto": "La Eneyda de Publio Virgilio Maron también presenta la traducción de Gregorio Hernández de Velasco, pero su título especifica el uso de octava rima y una versión reformada. La Eneida de Virgilio, Traducida en Verso Castellano destaca de forma más general la traducción poética. Ambas permiten estudiar la recepción castellana del poema latino desde formulaciones editoriales distintas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388154690",
-        "isbn-9789361905452",
-        "isbn-9788427255982"
+        "isbn-9781021226372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b4a73437ca53069",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "43bc67ea7d6f4203",
+  "origen": "copilot-web"
 }

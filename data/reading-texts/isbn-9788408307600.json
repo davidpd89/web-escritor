@@ -4,53 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fermentos (Técnicas culinarias), firmado por Basque Culinary Center, figura catalogado en cocina y juvenil dentro de Planeta Gastro. Quien busque una referencia centrada en procesos de fermentación en español encuentra aquí el dato base de su ficha.",
+      "texto": "La fermentación alimentaria se explica desde sus fundamentos científicos hasta sus aplicaciones en cocina. El manual del Basque Culinary Center interesa a profesionales gastronómicos y aficionados que quieran elaborar fermentos. Incluye métodos de trabajo relacionados con bacterias, levaduras y enzimas, además de ejemplos tradicionales y contemporáneos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El volumen de Basque Culinary Center reúne 528 páginas dedicadas a la ciencia y la práctica de la fermentación. Su edición en tapa dura presenta contenidos desarrollados con especialistas de investigación y cocina contemporánea. Combina fundamentos técnicos con referencias culturales y metodologías para trabajar con alimentos fermentados.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Las técnicas culinarias aplicadas a la fermentación articulan este volumen de 528 páginas en castellano. Sirve como obra de consulta vinculada a la cocina y a la publicación fechada el 2026-01-08.",
+      "texto": "Pan, vino, yogur, kimchi, chucrut y miso sirven como ejemplos de procesos fermentativos desarrollados en distintas culturas. El libro explica la intervención de microorganismos y proporciona herramientas para transformar ingredientes. Su aplicación abarca la modificación de sabores y texturas, la conservación y la experimentación gastronómica.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Gastro publica Fermentos (Técnicas culinarias) en tapa dura de 528 páginas y también en Kindle. La edición impresa se identifica como Tapa dura · Planeta Gastro, mientras que la alternativa digital ofrece lectura electrónica sin cambio de título.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comprender el vino. Edición especial con cantos tintados comparte el foco gastronómico de Fermentos (Técnicas culinarias), aunque se centra en vinos españoles y en una edición especial con cantos tintados. Frente a 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs), el volumen de Basque Culinary Center acota su materia a la fermentación en 528 páginas.",
+      "texto": "Conservar también estudia métodos tradicionales para transformar y preservar alimentos, aunque abarca técnicas más allá de la fermentación. Cocina en casa como un chef combina explicaciones técnicas con recetas de restaurante. Fermentos concentra su contenido en la acción de microorganismos y en las posibilidades culinarias de ese proceso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408327158",
-        "isbn-9788408327356"
+        "isbn-9791387934163",
+        "isbn-9788466356657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37e0437a004731fd",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2d6eaabaafdfa985",
+  "origen": "copilot-web"
 }

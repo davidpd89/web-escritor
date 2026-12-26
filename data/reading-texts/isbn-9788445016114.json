@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Assassin's Creed cumple 15 aniversario en el título de este volumen de Ubisoft Entertainment Inc. y Alex Calvin. Quien sigue la saga y quiere saber cómo se hizo tiene 240 páginas dedicadas a ese aniversario.",
+      "texto": "Recomendable desde los 14 años para aficionados a Assassin's Creed interesados en descubrir cómo se desarrollaron sus videojuegos. Las entrevistas con sus responsables y la recopilación de ilustraciones permiten conocer la evolución creativa de la franquicia desde dentro.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Minotauro lo publica en tapa dura con 240 páginas. Es el único formato disponible, sin edición en tapa blanda ni en Kindle.",
+      "modulo": "esta_edicion",
+      "texto": "La publicación conmemora el 15 aniversario de Assassin's Creed mediante una retrospectiva ilustrada de su desarrollo. Minotauro presenta el volumen en tapa dura, con 240 páginas y traducción al castellano de Paz Pruneda.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dungeons & Dragons - Mundos y reinos: Aventuras Desde Greyhawk Hasta Faerun Y Mas Alla (No ficción ilustrados), de Adam Lee, también se presenta como no ficción ilustrada en el propio título. Aquel recorre mundos y reinos desde Greyhawk hasta Faerun, mientras este se concentra en Assassin's Creed.",
+      "texto": "El arte de Assassin's Creed Shadows profundiza en la representación visual del Japón feudal dentro de la franquicia. Frente a ese estudio de una ambientación concreta, el volumen conmemorativo ofrece una perspectiva histórica más amplia sobre el desarrollo de los videojuegos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410396623"
+        "isbn-9788445020487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f787c8f26295d2c7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a6de4aa43bcf19b3",
+  "origen": "chatgpt-web"
 }

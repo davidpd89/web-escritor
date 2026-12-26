@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con bebés y niños pequeños para el momento de dormir, con rimas y 41 páginas. Quien busque un cuento largo para lectores autónomos encontrará una propuesta breve de Emily Johnson.",
+      "texto": "De 0 a 5 años, orienta a familias con bebés o niños pequeños que busquen un paseo rimado para acostarse. Emily Johnson y Sandra Castro Fernández firman estas 41 páginas en Threeglav.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Buenas noches, Ártico: Un cuento dulce infantil con rimas para dormir, perfecto para niños pequeños y bebés (Buenas Noches, Naturaleza), de Emily Johnson, tiene 41 páginas y se ofrece en tapa blanda o en Kindle. La tapa blanda permite hojearlo en la cama, señalar las páginas con el niño o la niña y repetir la lectura nocturna en papel. El Kindle sirve para llevarlo en el móvil en viajes y leerlo sin cargar el ejemplar cuando cambia la rutina de dormir.",
+      "modulo": "edad_y_formato",
+      "texto": "De 0 a 5 años, este cuento de 41 páginas y 118 g en formato cuadrado de 20,96 × 20,96 cm cabe en cualquier rutina de lectura compartida. Publicado por Threeglav en tapa blanda o Kindle con traducción de Sandra Castro Fernández, permite recorrer los diecisiete animales del Ártico sin fatiga. Funciona para cerrar el día en voz alta antes de que el cansancio corte la atención.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es Buenas noches, bosque: Un cuento tierno infantil con rimas para dormir, ideal para bebés y niños pequeños (Buenas Noches, Naturaleza), de Emily Johnson. Ambos comparten autora, rimas para dormir y serie, y cambian el escenario del título.",
+      "texto": "Con respecto a Buenas noches, bosque, mantiene la colección Buenas Noches, Naturaleza y la cadencia de arrullo, pero sustituye la arboleda por el hielo. Conserva la misma extensión para compartir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9783912159028"
@@ -36,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e04f19e1393165d4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "15f4decb79223b4b",
+  "origen": "gemini-web"
 }

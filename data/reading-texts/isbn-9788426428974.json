@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Últimas tardes con Teresa (Narrativa), de Juan Marsé, encaja con lectores de narrativa contemporánea dispuestos a una novela de 512 páginas. No encaja con quien busque una lectura breve o relatos sueltos.",
+      "texto": "Clásico de la narrativa urbana para lectores atraídos por el choque de clases y la memoria de posguerra. Juan Marsé cruza en 512 páginas a Teresa y al Pijoaparte. Lumen lo publica en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Últimas tardes con Teresa (Narrativa), de Juan Marsé, se ofrece en tapa blanda y en Kindle, en castellano, con edición de Lumen publicada el 2024-02-01. En papel son 512 páginas: un tomo consistente para leer en casa, guardar junto a otros títulos de Juan Marsé o prestar, pero pesado para llevar a diario. En Kindle se lleva entero en el móvil, se retoma en trayectos cortos y se puede agrandar la letra sin cargar el volumen físico.",
+      "modulo": "encaje_documentado",
+      "texto": "El romance entre una universitaria burguesa y un inmigrante murciano expone el autoengaño ideológico y la herida social. El conflicto avanza entre aspiraciones de ascenso y desencanto. Sus 512 páginas sostienen un fresco amplio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El embrujo de Shanghai (Narrativa), de Juan Marsé, por autoría y colección. Se diferencia en la extensión, con 512 páginas frente a una novela más corta de su catálogo afín.",
+      "texto": "Frente a Si te dicen que caí, de arquitectura coral y fragmentaria, aquí manda una pareja emblemática como eje dramático. Se distingue de El embrujo de Shanghai por anclar el conflicto en la fricción social antes que en la fábula.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788426428998",
         "isbn-9788426429896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "254bfd8b625f16e7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aa234ed50a00b676",
+  "origen": "gemini-web"
 }

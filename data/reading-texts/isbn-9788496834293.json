@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "112 páginas dedica Stefan Zweig a Montaigne en Editorial Acantilado. Figura en biografías y memorias, ensayo e historia, y estuvo nº 1 en Crítica literaria francesa el 2026-12-23.",
+      "texto": "Un ensayo inconcluso de 112 páginas para lectores que busquen defensa de la autonomía frente al gregarismo. Stefan Zweig lee a Montaigne desde el desgarro europeo, en traducción de Joan Fontcuberta Gel. Evita el tono académico árido.",
       "evidencias": [
         "numero_paginas",
         "autores",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Subraya la voluntad de conservar juicio propio cuando el entorno se vuelve violento y uniforme. El texto funciona como diálogo íntimo entre dos épocas de crisis. Su carácter inacabado acentúa la gravedad del cierre.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres maestros: Balzac, Dickens, Dostoievski: 101 reparte el interés entre Balzac, Dickens y Dostoievski, no solo Montaigne. Nietzsche (Clásicos) comparte autor, Stefan Zweig, con Nietzsche como centro.",
+      "texto": "Frente a Mendel el de los libros, que encarna la exclusión en un café de Viena, aquí el refugio es filosófico y ensayístico. Conserva la cercanía del autor con el lector habitual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388182563",
-        "isbn-9788496136847"
+        "isbn-9788496834903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "177ec110a1f695a9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "55dcd685870842c2",
+  "origen": "gemini-web"
 }

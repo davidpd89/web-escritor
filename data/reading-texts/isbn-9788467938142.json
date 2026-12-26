@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vincent sitúa a un santo en la época de los mosqueteros en formato de cómic y novela gráfica. Dufaux y Jamar firman esta obra clasificada también en historia y biografías y memorias.",
+      "texto": "La combinación de investigación detectivesca y ambientación histórica interesa a lectores de cómic europeo. Vincent protagoniza una aventura inspirada en su trayectoria biográfica, situada en el París del siglo XVII y vinculada a su labor de asistencia a los desfavorecidos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El acceso del protagonista a los círculos poderosos le permite buscar recursos para quienes viven en la miseria. La oposición de quienes pretenden mantener separados ambos grupos sociales desencadena una intriga que adopta la estructura de una investigación policial.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial edita Vincent. Un santo En La Época De Los mosqueteros (SIN COLECCION) en tapa dura. Tiene 80 páginas.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Djinn. Integral 2 comparte a Dufaux con Vincent. Un santo En La Época De Los mosqueteros (SIN COLECCION). Vincent se presenta como integral numerado en aquel caso y como relato de un santo entre mosqueteros en este.",
+      "texto": "Murena nº 13 desarrolla intrigas relacionadas con el poder y la traición dentro de una ambientación romana. Vincent. Un santo En La Época De Los mosqueteros comparte el interés por las relaciones de poder, trasladando la investigación al entorno social del París del siglo XVII.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467944365"
+        "isbn-9791387779788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ee1ded18d3a4e3d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "99115703748c7034",
+  "origen": "chatgpt-web"
 }

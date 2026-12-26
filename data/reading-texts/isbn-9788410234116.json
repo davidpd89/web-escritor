@@ -4,43 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es PA ÑO la, con esa grafía separada en el título, es la obra de Bárbara Espinosa publicada el 2025-03-19 por La Navaja Suiza Editores. Quien busca una novela en castellano de esa autora, fuera de una colección numerada en el título, encuentra aquí esa referencia.",
+      "texto": "Quien lee novela sobre trabajo doméstico y migración interna sigue a Verónica entre cuarto sin ventanas y uniforme. Aprendiz de peluquería, vendedora y limpiadora aeroportuaria rehace camino al norte madrileño.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "232 páginas alcanza el volumen en tapa blanda identificado por 9788410234116. La Navaja Suiza Editores no añade Kindle ni audiolibro a Es PA ÑO la, así que la decisión se reduce a esa edición impresa en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "De 07:30 a 21:30, delantal blanco, moño con horquillas y camisa azul marino la vuelven marioneta. Norte idealizado oculta infierno bajo jardines, peor que desierto madrileño de origen.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
-        "editorial",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuántas noches son esta noche, de Juan Domingo Aguilar, comparte catálogo de narrativa contemporánea con Es PA ÑO la. El cobertizo, de Pablo Gutiérrez, aporta otro título breve y concreto, distinto del juego gráfico del título de Bárbara Espinosa.",
+      "texto": "Memorias del subsuelo encierra a antiguo funcionario en cuarto de Petersburgo discutiendo con lectores imaginarios. Es PA ÑO la encierra a Verónica sin ventanas tras jornada de uniforme, ancianos y niños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410234086",
-        "isbn-9788410234123"
+        "isbn-9786316925763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "084203125603bf6d",
+  "encargo": 2,
+  "fuente_hash": "e1c6a437f436b871",
   "origen": "meta-web"
 }

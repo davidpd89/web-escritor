@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos de Mario Vargas Llosa que buscan un volumen amplio, de 304 páginas, con dos títulos reunidos, Los cachorros y Los jefes. Permite leer piezas separadas y compararlas dentro del mismo ejemplar. No encaja con quien prefiere una sola novela larga y continuada ni con quien busca una lectura muy breve.",
+      "texto": "Quienes quieran rastrear los orígenes técnicos de Mario Vargas Llosa tienen aquí siete piezas tempranas, entre ellas Los jefes y Los cachorros. El volumen reúne 304 páginas centradas en personajes que chocan con entornos estrechos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, práctica para transportar un libro de relatos de 304 páginas y leerlo por piezas fuera de casa. La cubierta flexible reduce la rigidez de un volumen ya considerable. Si se va a consultar o prestar mucho, se marcará antes que una edición en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Espacios cerrados y códigos de grupo empujan a los protagonistas a sostener una fachada pública. El conflicto nace de la distancia entre esa máscara exigida y la intimidad que no encaja.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La ciudad y los perros, de Mario Vargas Llosa, por compartir autor. Frente a Cinco Esquinas (Contemporánea | Narrativa), también de Mario Vargas Llosa, este reúne relatos.",
+      "texto": "Los cachorros (Láurea) coincide en el retrato de la presión juvenil, pero se lee como pieza aislada frente al conjunto de siete textos. La verdad de las mentiras (Hispánica) ofrece el reverso ensayístico sobre el oficio narrativo.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466343121",
-        "isbn-9788418052095"
+        "isbn-9791387975685",
+        "isbn-9788410496088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5f86c833966f13f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "708f9f8e2e68d200",
+  "origen": "gemini-web"
 }

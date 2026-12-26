@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en aventuras, viajes y el viaje de Shackleton al Polo Sur en 400 páginas. No encaja con quien busque una novela inventada o una guía práctica de viaje actual.",
+      "texto": "Crónica de supervivencia para quienes buscan relatos reales de resistencia extrema en entornos hostiles. Alfred Lansing reconstruye la odisea del Endurance con traducción de Elena de Grau y alcanzó el nº 3 en Literatura de viaje el 26 de diciembre de 2026. Sus 400 páginas sostienen un pulso documental.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "traduccion",
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, manejable para un libro de 400 páginas de lectura seguida. Se presta a leerlo en casa por capítulos sin el peso de una edición grande.",
+      "modulo": "encaje_documentado",
+      "texto": "Atrapados en el hielo del mar de Weddell tras fracasar el cruce hacia el Polo Sur, veintiocho hombres afrontan una marcha de más de 2.000 kilómetros. El conflicto nace del choque entre el hielo y la disciplina colectiva.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 6. Corto Maltés En Siberia (B/N), comparte el atractivo del viaje y los territorios fríos que sugieren ambos títulos. Se diferencia en autoría y forma: Alfred Lansing firma Endurance. La prisión blanca: El legendario viaje de Shackleton al Polo Sur (Contemporánea), mientras que Hugo Pratt y Álvaro Pons firman el otro.",
+      "texto": "Hacia rutas salvajes comparte la no ficción de intemperie y decisiones límite, pero examina un retiro solitario frente a una tripulación encadenada. Corto Maltés. Las Etiópicas. B/N traslada el viaje a la historieta colonial de entreguerras.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467944372",
-        "isbn-9788467938098"
+        "isbn-9788413141220",
+        "isbn-9788467943238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "129a558f094a69e7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "9ac0fa461cdcf06f",
+  "origen": "gemini-web"
 }

@@ -4,53 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michelle Volt, David Green, Alejandro R. Gallegos y Josué Martínez encabezan la nómina de Brumas y engranes. Quien busca una obra colectiva de Letraria Editorial, con varios autores, tiene esa autoría múltiple desde la ficha.",
+      "texto": "Pensado de 14 a 18 años para quienes disfruten de relatos breves con dirigibles, máquinas y ucronías de aventura. Reúne 188 páginas firmadas por un elenco coral y apuesta por escenarios variados. Conviene entrar esperando estampas rápidas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 14 y los 18 años, combina persecuciones con autómatas y revueltas maquinizadas sin detenerse en crudeza realista. El tono privilegia la acción de época.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Letraria Editorial publicó Brumas y engranes en castellano el 2024-10-27. La lista de autores, de Michelle Volt a Federico Guardado, marca una lectura coral frente a una novela de firma única.",
+      "texto": "Salta entre el Londres victoriano, Neotetepetl, andenes ferroviarios y una Revolución mexicana alterada por ingenios mecánicos. El conflicto varía en cada pieza.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "188 páginas en tapa blanda forman Brumas y engranes, la obra colectiva de Letraria Editorial con Michelle Volt, David Green y Alejandro R. Gallegos entre sus autores. El ISBN 9786076987438 salió en castellano el 2024-10-27. No hay tapa dura, Kindle ni audiolibro registrados.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "autores",
-        "isbn13",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nivel 7: Mundos en juego, de Letraria Editorial y Varios autores, comparte editorial y autoría colectiva. Brumas y engranes detalla nombres como Michelle Volt y David Green, mientras Nivel 7: Mundos en juego se atribuye a Varios autores.",
+      "texto": "Nivel 7: Mundos en juego comparte el formato colectivo de Letraria Editorial, pero cambia el vapor histórico por la ficción ligada a videojuegos. Crónicas de los Reinos Olvidados lleva la antología hacia territorios marginales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789709608434"
+        "isbn-9789709608434",
+        "isbn-9786076943298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91ef7bbdbf549822",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2f5d04c67c0a6644",
+  "origen": "gemini-web"
 }

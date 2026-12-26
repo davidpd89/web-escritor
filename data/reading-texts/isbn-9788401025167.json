@@ -4,46 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El desastre climático y las soluciones ya disponibles articulan el libro de Bill Gates. Sus 320 páginas se dirigen a quien quiere examinar qué avances faltan todavía, según anuncia el subtítulo.",
+      "texto": "Quienes prefieran edición de sobremesa o bolsillo amplio sobre transición ecológica encontrarán en Bill Gates un inventario de retos y tecnologías. Con traducción de Carlos Abreu Fetter, suma 320 páginas en tapa dura, blanda, Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Las soluciones que ya tenemos y los avances que aún necesitamos marca el enfoque de Bill Gates ante el desastre climático. La cuestión no es solo el problema, sino qué respuestas existen y cuáles quedan pendientes.",
+      "texto": "A partir de una década de consultas con especialistas, ordena el problema por fuentes de emisión y costes de despliegue. Prioriza soluciones escalables y decisiones regulatorias sobre el gesto individual aislado.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Plaza & Janés ofrece este título de Bill Gates en tapa dura y tapa blanda, con 320 páginas en la edición citada. Kindle y Audiolibro completan un total de cuatro formatos.",
-      "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de la esperanza climática: Una guía para quienes no quieren rendirse frente a la crisis / The Book of Climate Hope comparte la preocupación climática, con Pablo Montano como autor. Bill Gates, en cambio, ordena su propuesta entre soluciones existentes y avances necesarios.",
+      "texto": "Código fuente: Mis inicios (Obras diversas) ofrece el lado íntimo y formativo del autor, mientras este ensayo aborda su agenda industrial. La levedad de las libélulas: Hacia la medicina de la salud. Un nuevo enfoque para lograr el equilibrio físico y mental (Contextos) dirige la divulgación hacia la biología y el bienestar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073862417"
+        "isbn-9788401036064",
+        "isbn-9788449343032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20fc7761030ce548",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "47e3db38bd61ee25",
+  "origen": "gemini-web"
 }

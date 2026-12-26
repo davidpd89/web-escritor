@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Napoleón centra las 464 páginas de Napoleón: Vida Y Momorias, de Stendhal, en Penguin Clásicos. La clasificación en historia y ensayo, política, y en biografías y memorias, poder y política, lo sitúa en lectura sobre poder, no en novela.",
+      "texto": "Reuniendo dos manuscritos inconclusos en 464 páginas, atrae a quienes leen biografía histórica desde la mirada de un novelista. Stendhal oscila entre el entusiasmo militar de 1817 y el desencanto político de 1832.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "autores",
-        "editorial",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Rojo y negro-grandes clasicos-alba (Sin coleccion) es del mismo Stendhal, pero figura como novela frente a Napoleón: Vida Y Momorias. Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, mantiene el marco biográfico cambiando el personaje histórico a Adolfo Suárez.",
+      "modulo": "esta_edicion",
+      "texto": "Este bolsillo de Penguin Clásicos suma la introducción de Ignacio Echevarría a la versión de Consuelo Berges y registra el nº 718 en Estructuras y procesos políticos el 26 de diciembre de 2026.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "edicion",
+        "traduccion",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Contrasta la experiencia de campaña con la reflexión sobre el mito de Bonaparte y la tensión entre tiranía y grandeza poética. Sus 340 gramos mantienen un manejo cómodo pese al volumen.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rojo y negro-grandes clasicos-alba mantiene el pulso de Stendhal sobre la ambición posnapoleónica, pero en ficción de costumbres. Los Últimos Titanes cambia el retrato individual por una biografía paralela de estadistas del siglo XX.",
+      "evidencias": [
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788483360927",
-        "isbn-9788430628537"
+        "isbn-9786076393314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d81a6c0e4b1ef0eb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8588f8d080844757",
+  "origen": "gemini-web"
 }

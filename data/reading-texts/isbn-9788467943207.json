@@ -4,34 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de Cuphead es el asunto central de El Arte De Cuphead, firmado por Eli Cymet y Tyler Moldenhauer. La obra pertenece al ámbito del arte y el diseño, y sus 264 páginas la distinguen de una guía breve de iniciación al dibujo.",
+      "texto": "Fans de Cuphead y animación clásica hallarán arte original de juego de plataformas corre y dispara. Eli Cymet y Tyler Moldenhauer vuelven a época dorada de animación de década de 1930 en 264 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Arte De Cuphead figura en tapa dura y Kindle. La edición impresa de Norma Editorial tiene 264 páginas y se publicó en castellano el 2020-12-11; Kindle constituye la alternativa digital del mismo título.",
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura de Norma Editorial reúne cientos de ilustraciones exclusivas y vistazo entre bambalinas. Desarrollo y proceso de animación de Cuphead se muestran con ilustraciones detalladas, no solo imágenes finales.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Creación de videojuego y homenaje a animación de 1930 se explican desde arte original y proceso. Secretos de desarrollo ocupan centro, para mirar cómo se construyó estilo clásico de Cuphead.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de cuphead IN the delicious last course: 1 es la referencia más próxima a El Arte De Cuphead: ambos libros están firmados por Eli Cymet y Tyler Moldenhauer y se ocupan del universo visual de Cuphead. El segundo título delimita su contenido a The Delicious Last Course y a su proceso de creación, mientras que El Arte De Cuphead presenta el arte de Cuphead sin esa delimitación en el título.",
+      "texto": "El arte de cuphead IN the delicious last course celebra última expansión The Delicious Last Course en estilo años 1930. Kpop Demon Hunters reúne más de trescientas ilustraciones conceptuales y fotogramas, frente a Cuphead original.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467984422"
@@ -40,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "128041c5b3fdf730",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "e43d2297fd8c5b3c",
+  "origen": "meta-web"
 }

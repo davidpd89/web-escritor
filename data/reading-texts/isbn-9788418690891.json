@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "112 páginas abren el Catálogo a ciegas de Barrett con el deseo de tener un hogar cuando la vivienda se ha vuelto un privilegio. Lo firma Anónimo y se lee como carta de amor a la pertenencia, no como tratado jurídico pese a su clasificación en Derecho privado.",
+      "texto": "Lectores de poesía breve con filo social hallan 112 páginas en el arranque de Catálogo a ciegas. Editorial Barrett presenta una pieza anónima en tapa blanda. Conviene a quienes busquen protesta íntima en formato mínimo.",
       "evidencias": [
-        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Poesía del siglo XXI y sociedad y cultura conviven en su clasificación, y el texto redefine idealista como quien sueña con un techo y también como engañado o seducido. Esa triple definición marca una lectura breve sobre precariedad habitacional.",
+      "texto": "Formula el anhelo de techo propio como carta de amor y réplica a un mercado de la vivienda hostil. El conflicto nace de la distancia entre arraigo y exclusión. Se edita en tapa blanda.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El momento es ahora: Un manifiesto contra la resignación también habla a una generación precaria, pero en forma de manifiesto directo. Idealista*: 1 (Catálogo a ciegas) concentra esa precariedad en un solo anhelo, encontrar un espacio donde crear un hogar.",
+      "texto": "Con El momento es ahora comparte la impugnación directa, pero aquí el tono adopta la forma de súplica lírica sobre el hogar. Frente a Regla de San Agustín y Constituciones para las Hermanas Religiosas de la Visitación..., cambia la norma comunitaria por desahogo urbano.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467085174"
+        "isbn-9788467085174",
+        "isbn-9781021232694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "82fff03f88b90697",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

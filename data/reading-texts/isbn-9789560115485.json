@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Tim Conderoga presenta una narración articulada alrededor de las aventuras del personaje que da nombre al libro. Hugo Krauss Rotter sitúa a Tim Conderoga en el centro de una obra de 206 páginas, identificada por su título y clasificación con la narrativa de aventuras.",
+      "texto": "Relato de viaje amable para lectores que buscan aventuras luminosas ligadas a la escucha y el afecto. Hugo Krauss Rotter sigue en 206 páginas a Tim Conderoga por mares del sur. RIL Editores lo publica en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las aventuras de Tim Conderoga se presenta en tapa blanda, con una extensión de 206 páginas. La edición de RIL Editores está publicada en castellano desde enero de 2024 y se identifica mediante el ISBN 9789560115485.",
+      "modulo": "encaje_documentado",
+      "texto": "Recorrer costas de Chile y escenas en torno al curanto convierte la aventura en evocación nostálgica. El conflicto es ligero y privilegia el asombro cotidiano sobre el peligro. Sus 15.01 × 1.32 × 23.01 cm pesan 281 g.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aventuras de Huckeleberry Finn: 1 (Clásica) comparte con Las aventuras de Tim Conderoga una presentación narrativa centrada en las aventuras de un personaje identificado por su nombre. Mark Twain firma el primero, incluido en la colección Clásica, mientras que Hugo Krauss Rotter presenta las peripecias de Tim Conderoga en un volumen publicado por RIL Editores. La diferencia identificable está en sus protagonistas y en la edición.",
+      "texto": "A diferencia de Corto Maltés: Bajo El Signo de capricornio, de épica gráfica y enigma histórico, aquí predomina la calidez memorística. Se separa de El jardín mágico de las Pequeflores por situar el encanto en travesías marítimas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467023350"
+        "isbn-9788467938098",
+        "isbn-9788448873813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bbb14e1bda4e19c",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c1b686bab5b92bb4",
+  "origen": "gemini-web"
 }

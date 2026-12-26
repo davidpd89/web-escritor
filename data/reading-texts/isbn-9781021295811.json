@@ -1,43 +1,38 @@
 {
   "id": "isbn-9781021295811",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Persia es el territorio de Historia De La Persia..., de Louis Dubeux. Quien quiere una historia centrada en ese nombre, en un solo volumen de 544 páginas, tiene aquí su referencia.",
+      "texto": "Lectores que buscan una historia general de Persia, de sus orígenes a la era moderna, la encuentran en Louis Dubeux. El volumen suma 544 páginas y atiende también a culturas y costumbres, útil además para acercarse al mundo musulmán.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "544 páginas en tapa blanda reúne Historia De La Persia..., de Louis Dubeux, publicado por Legare Street Press el 2023-07-18. Está en castellano y es el único formato disponible, un solo volumen extenso dedicado a Persia.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Persia se cuenta enumerando sus eventos cruciales y describiendo las culturas y costumbres surgidas a lo largo de los siglos. Esa combinación une la trayectoria histórica con las formas de vida y sitúa el país dentro del mundo musulmán.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antiguedades Celticas De La Isla De Menorca Desde Los Tiempos Mas Remotos Hasta El Siglo Iv De La Era Cristiana, Persia marca un ámbito distinto de la Isla De Menorca. Además, aquel título fija un límite en el Siglo Iv y este no anuncia fechas.",
+      "texto": "Los Tudor y sus Consejeros traslada la historia general a Inglaterra, con sus eventos, personajes y culturas. Historia de Galicia se centra en los pueblos septentrionales y occidentales de la España anterior a su conquista por los romanos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021286918"
+        "isbn-9781021295323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "575eb1e7fe8e9fbc",
+  "encargo": 2,
+  "fuente_hash": "d732e993f2621573",
   "origen": "meta-web"
 }

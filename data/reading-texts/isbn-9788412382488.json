@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "México centra las 56 páginas de Estampas de México (SYL-LABA), de Antonio Chicharro Chamorro, publicado por Alhulia en 2021. Quien busca un texto breve situado entre ensayo e historia, y no una novela extensa sobre México, encuentra aquí esa escala concreta.",
+      "texto": "Lectores de piezas muy breves de viaje hallarán 37 relatos cortos en solo 56 páginas. Antonio Chicharro Chamorro parte de sus vivencias en México, así que conviene a quien quiera estampas personales rápidas, no una novela ni una guía ordenada del país.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "México aparece filtrado por vivencias del autor en 37 relatos cortos, con formato de estampas y extensión total de 56 páginas. El enfoque es experiencia directa y fragmentaria: sirve para asomarse a momentos vividos, no para obtener historia, itinerario ni explicación sistemática de lugares mexicanos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Notas de otoño y asombro: 16 (SYL-LABAM), también de Antonio Chicharro Chamorro, comparte autor y una colección de nombre cercano, SYL-LABAM frente a SYL-LABA. La diferencia visible está en el objeto nombrado: México en Estampas de México (SYL-LABA) y el otoño en Notas de otoño y asombro: 16 (SYL-LABAM).",
+      "texto": "Antonio Machado y Baeza a través de la crítica estudia recepción machadiana, no vivencias mexicanas. Antonio Machado y Andalucía recuerda el centenario de su llegada a Baeza y un congreso conmemorativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399224764"
+        "isbn-9788433816382",
+        "isbn-9788479932442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97f61fc06eab3f05",
+  "encargo": 2,
+  "fuente_hash": "b69e26891fc02982",
   "origen": "meta-web"
 }

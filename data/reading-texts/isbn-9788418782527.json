@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores del teatro de Angélica Liddell sobre vejez: Dämon interroga amor, muerte, miedo y arte en 104 páginas. Demencia, memoria que falla y soledad se preguntan sin consuelo ni respuesta cerrada.",
+      "texto": "Lectores de Angélica Liddell que aceptan interrogatorio frontal sobre amor, muerte, miedo y arte tienen 104 páginas sin consuelo. Preguntas sobre vejez, memoria y soledad se acumulan hasta pedir misericordia.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Mierda, vejez, derrames, manchas blancas en el cerebro y aspecto repulsivo hacen dura la lectura pese al desde 14 años. Demencia, enfermedad y desamparo se nombran sin eufemismo ni salida amable.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "La lectura avanza por preguntas directas sobre vestirse, asearse, olvidar palabras y perder lucidez. El conflicto es arreglar lo que no tiene arreglo cuando fama, belleza y poder ya no sirven.",
+      "texto": "Arreglar lo que no tiene arreglo se convierte en cadena de qué haréis cuando falte tiempo, fama, belleza y lucidez. Vestirse, asearse y recordar palabras se vuelven tareas extenuantes ante desconocidos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía del infinito plantea una guerra por la nostalgia de la belleza en tres textos amplios. Dämon reduce el foco a vejez, demencia y miedo, con preguntas que acorralan al lector.",
+      "texto": "Kuxmmannsanta inventa territorio donde belleza nace de injuria, con lirismo, brutalidad, piedad y humor en 528 páginas. Dämon reduce el golpe a 104 páginas de preguntas sobre vejez, derrames, memoria perdida y soledad desvalida. Uno desborda interioridad; el otro interroga directamente a quien teme envejecer.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788495291462"
+        "isbn-9788418782183"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4c58b2453714985e",
+  "fuente_hash": "89c49a87f5eb865e",
   "origen": "meta-web"
 }

@@ -4,18 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Crazy Zoo y llega al tercer tomo de una miniserie de cinco. Shishido ya está integrado en el grupo cuando un visitante del acuario de Ushimi lo revuelve todo.",
+      "texto": "Tercera entrega de cinco conviene a lectores desde 9 años ya en el zoo. Shishido, león revoltoso, por fin se integra y un visitante del acuario de Ushimi lo pone patas arriba.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 192 páginas en tapa blanda manga, se lee como tomo intermedio breve. La duda de si raptaron de nuevo a Igarashi empuja a seguir miniserie previa a My Hero Academia.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crazy Zoo nº 04/05 continúa la miniserie en el tomo siguiente, ya el cuarto de cinco. My Hero Academia nº 37 cambia el zoo de Shishido por un manga de superhéroes en un número muy avanzado.",
+      "texto": "Crazy Zoo nº 04/05 lleva a Hana de vuelta a clase y a Shiina cerca de romper maldición. My Hero Academia nº 37 pelea contra Shigaraki, frente a este visitante de acuario y rapto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491747185",
@@ -28,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "971cfed753a0e021",
+  "fuente_hash": "db613400f8b7f31b",
   "origen": "meta-web"
 }

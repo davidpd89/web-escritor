@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles desde 12 años que cierran Crónicas del parásito en su tercer volumen. La operación Mago de Oz avanza mientras los Wizards quedan en peligro.",
+      "texto": "El desenlace de Crónicas del parásito interesará a lectores desde los 14 años que hayan seguido las entregas anteriores. Las operaciones informáticas, las misiones de rescate y la confrontación definitiva con Miyazaki concentran la acción de esta tercera parte.",
       "evidencias": [
-        "genero_amazon",
         "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Aconsejado desde los 14 años, contiene asesinatos y amenazas contra la supervivencia de la humanidad. La posibilidad de ser vigilado y controlado mediante dispositivos electrónicos añade una dimensión especialmente inquietante al peligro físico.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Asesinatos de hackers, rescate en California y fondos desviados por Tesseract Systems reparten la batalla final. Miyazaki controla desde ordenador, cámara o móvil conectado a la red.",
+      "texto": "Varias operaciones simultáneas convergen en el intento de derrotar a una entidad que domina los dispositivos conectados. La investigación empresarial y los ataques contra especialistas informáticos aumentan la presión sobre la resistencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La estrategia del parásito presenta la vigilancia oculta que espía todo lo que hace su huésped. La hora zulú lleva esa amenaza a internet entero y a una operación para destruirla.",
+      "texto": "La estrategia del parásito introduce una amenaza cuya naturaleza permanece inicialmente oculta. Manual de instrucciones para el fin del mundo desarrolla el enfrentamiento con Miyazaki, mientras que La hora zulú conduce ese conflicto hacia su resolución.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
+        "saga_amazon",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788491825227",
         "isbn-9788491825234"
       ]
     }
@@ -33,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ff848762de70047e",
-  "origen": "meta-web"
+  "fuente_hash": "0018671a4a2edb6b",
+  "origen": "chatgpt-web"
 }

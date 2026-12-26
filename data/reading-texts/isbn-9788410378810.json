@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antoine de Saint-Exupéry y Pedro Oyarbide aparecen en El principito (Literatura ilustrada). La referencia a Literatura ilustrada distingue esta presentación de una edición solo textual.",
+      "texto": "Desde los 7 años, sirve para leer a Saint-Exupéry con ilustraciones nuevas de Pedro Oyarbide. Un aviador averiado en el Sáhara conoce a un niño de cabellos dorados que le pide un cordero.",
       "evidencias": [
-        "autores",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "104 páginas en tapa dura ofrece Lunwerg Editores para El principito (Literatura ilustrada), de Antoine de Saint-Exupéry y Pedro Oyarbide. También hay Kindle, así que la alternativa es entre el impreso ilustrado en tapa dura y la edición digital.",
+      "modulo": "edad_y_formato",
+      "texto": "Se indica a partir de 7 años, con 104 páginas y tapa dura, blanda o Kindle. Pedro Oyarbide, de las portadas de Blackwater, reinterpreta los planetas y el desierto con imágenes vibrantes y detalladas.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El rayo que no cesa (Literatura ilustrada) comparte colección y a Pedro Oyarbide, pero su autor es Miguel Hernández. El principito: Incluye las acuarelas del autor se centra en las acuarelas de Antoine de Saint-Exupéry, rasgo que no anuncia El principito (Literatura ilustrada).",
+      "texto": "Mi primer Principito se dirige desde los 6 años a un planeta minúsculo en álbum ilustrado. Esta versión sube a 7 años, suma 104 páginas y cambia las acuarelas conocidas por la reinterpretación de Pedro Oyarbide.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "edad_recomendada",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387761905",
-        "isbn-9788418797453",
-        "isbn-9788408317449"
+        "isbn-9788469607923"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73b87d66d0be8c31",
+  "encargo": 2,
+  "fuente_hash": "ae7ee96f1c17e166",
   "origen": "meta-web"
 }

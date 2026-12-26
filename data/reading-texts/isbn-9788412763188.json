@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en heroínas, mitos y leyendas, en un libro de Lorenza Cingoli y Martina Forti. Sus 192 páginas lo sitúan lejos de un álbum muy breve y también de una novela de aventuras al uso.",
+      "texto": "Desde los 8 años, este libro acerca a los lectores infantiles las historias de mujeres que destacaron en distintas épocas. Incluye figuras como Nefertiti, Hipatia, Juana de Arco y Pocahontas. Sus trayectorias permiten hablar de las dificultades que encontraron para participar en ámbitos tradicionalmente dominados por hombres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, adecuada para consultar y conservar sus 192 páginas. Es un formato práctico para regalar y para que el libro aguante lecturas repetidas en casa.",
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación comienza a los 8 años y el volumen reúne 192 páginas en tapa dura. Las historias de Nefertiti, la reina de Saba e Hipatia ofrecen entradas independientes a distintas épocas. La traducción de Marià Pitarque permite acceder en español a esta recopilación de figuras femeninas.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Las aventuras de Marco Polo (Mitos y leyendas), donde también aparecen Martina Forti y Lorenza Cingoli entre las autorías. Aquel título se centra en Marco Polo; este reúne heroínas de la historia en plural.",
+      "texto": "Las aventuras de Marco Polo también presenta una figura del pasado mediante una narración accesible para lectores jóvenes. Heroínas de la historia reúne varias trayectorias femeninas de épocas diferentes. Las historias más bellas de la mitología griega comparte el interés por personajes antiguos, pero se centra en relatos mitológicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788417127015",
         "isbn-9788412978254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae780e16d4bf94c2",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ca5f8082e2e1a84e",
+  "origen": "copilot-web"
 }

@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars. Estrellas Perdidas nº 02/03 (manga): 2 (Star Wars: Manga) es el título que lo identifica como el n.º 2, con Claudia Gray y Yusaku Komiyama. Quien sigue Estrellas Perdidas en manga debe leerlo en ese punto de la serie.",
+      "texto": "Segundo tomo de Estrellas Perdidas para lectores desde 8 años que ya conocen el arranque de la adaptación. Claudia Gray y Yusaku Komiyama sostienen el vínculo entre Thane y Ciena en 208 páginas, con traducción de Daruma Serveis Lingüistics S.L.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Claudia Gray y Yusaku Komiyama firman las 208 páginas en tapa blanda de este manga de Star Wars en Planeta Cómic. La edición en castellano es de 2022-03-23 y es el segundo tomo de Estrellas Perdidas. El formato impreso es la única presentación recogida para seguir la serie.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 8 años, el conflicto gira en torno a deserciones, combates espaciales y noticias de destrucción planetaria. Pesa 262 g en tapa blanda o Kindle, con traducción de Daruma Serveis Lingüistics S.L.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "medidas_y_peso",
         "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La caída de Alderaan y la noticia sobre la Estrella de la Muerte tensan una historia de amor a contracorriente en el universo de Star Wars. Planeta Cómic prioriza el drama de lealtades y el rechazo al Imperio sobre la acción aislada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Estrellas Perdidas nº 03/03 (manga): 3 (Star Wars: Manga) continúa la misma serie con Claudia Gray y Yusaku Komiyama. Star Wars. Rebels nº 01 (manga): 1 (Star Wars: Manga) comparte universo y colección, pero cambia el título central a Rebels.",
+      "texto": "Frente a Star Wars. Estrellas Perdidas nº 03/03 (manga), deja el choque decisivo para el cierre y se detiene en el quiebre moral. Con Star Wars: Historias de la Estrella de la Muerte comparte el eco imperial, pero ancla la trama en la pareja.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411121330",
-        "isbn-9788411121941"
+        "isbn-9791388100253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "578a4a058d37f759",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a11d10800dd48237",
+  "origen": "gemini-web"
 }

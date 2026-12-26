@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de fantasía, misterio y aventuras; el título lo identifica como el n.º 2. Quien busque realismo sin elementos fantásticos encontrará otra propuesta en sus 144 páginas.",
+      "texto": "El segundo libro de Lina Lupina interesa a niños desde los 7 años aficionados a vampiros, objetos mágicos y aventuras con humor. La visita a Vamp City se complica por un anillo que concede poderes y provoca una maldición. La historia puede leerse sola e incluye actividades interactivas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lina Lupina 2. Misterio en Vamp City, de Antonio Sachs y Lourdes Navarro, está en tapa blanda con 144 páginas en la edición de Destino Infantil & Juvenil. Ese formato se maneja bien en manos infantiles, cabe en la mochila y aguanta el préstamo entre lectores. En Kindle se lleva en un lector o tableta junto a otras entregas, útil si se lee la serie seguida en pantalla.",
+      "modulo": "como_se_utiliza",
+      "texto": "El misterio del anillo de El Cajón Desastre se desarrolla mediante una narración acompañada de cómic y juegos. Durante la lectura pueden resolverse búsquedas visuales, laberintos y elecciones de recorrido. La visita a la mansión de Florina Vena proporciona el escenario para estas actividades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 144 páginas y una recomendación desde los 7 años, el libro combina texto breve, ilustraciones y retos. La maldición vampírica introduce un misterio que se resuelve dentro del mismo volumen. Las actividades visuales permiten alternar lectura autónoma y juego sin depender de entregas anteriores.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Lina Lupina 1. Aventura en Lobo City, de Antonio Sachs y Lourdes Navarro, por compartir serie y autoría. También sigue Lina Lupina 3. Desventuras en Monstruo City, de Antonio Sachs, con otra ciudad en el título.",
+      "texto": "Lina Lupina 1. Aventura en Lobo City comparte con Misterio en Vamp City la presencia de objetos mágicos procedentes de El Cajón Desastre. El primer libro gira alrededor de un espejo y una vampira que pide ayuda; el segundo utiliza un anillo maldito y una visita a Vamp City. Ambos combinan humor y actividades interactivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408282648",
-        "isbn-9788408291398"
+        "isbn-9788408282648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73f3daac4f1df3a9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8b9fec0b0c2847ec",
+  "origen": "copilot-web"
 }

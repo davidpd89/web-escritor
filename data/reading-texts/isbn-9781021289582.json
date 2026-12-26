@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de proverbios morales y consejos cristianos, con enigmas y emblemas según el título de Cristóbal Pérez de Herrera. No encaja con quien espera una historia seguida o consejos sin marco religioso.",
+      "texto": "Proverbios y consejos cristianos para lectores de moral antigua en piezas breves. Cristóbal Pérez de Herrera añade enigmas filosóficas y trece emblemas para espejo de vida en 396 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 396 páginas de proverbios morales, consejos cristianos, enigmas y emblemas de Cristóbal Pérez de Herrera. Se presta a leer por piezas cortas, subrayar un proverbio y volver a consultarlo sin leer el libro entero. Para quien busca lectura seguida de una sentada, su extensión pide varias sesiones.",
+      "modulo": "encaje_documentado",
+      "texto": "Reflexionar la vida con sabiduría cristiana se propone mediante proverbios, consejos, enigmas y emblemas. La lectura es fragmentaria y meditativa, para concierto de conducta más que narración seguida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El profeta por su tono de consejo y reflexión en piezas breves. Se diferencia porque este se anuncia como proverbios morales y consejos cristianos de Cristóbal Pérez de Herrera.",
+      "texto": "El profeta ofrece sabiduría espiritual en clásico breve de Khalil Gibran. Proverbios Morales y Consejos Christianos habla a cristianos con enigmas filosóficas y trece emblemas de Cristóbal Pérez de Herrera.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411191296",
-        "isbn-9791388147357"
+        "isbn-9788411191296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84449c0315eb42de",
+  "encargo": 2,
+  "fuente_hash": "3d1d4ba8ea4be530",
   "origen": "meta-web"
 }

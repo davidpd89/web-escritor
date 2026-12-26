@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el mismo techo es el volumen que el título identifica como Juntos y revueltos 3, romance de Eleanor Rigby de 568 páginas. Conviene llegar con los anteriores de la serie en mente antes de este tercero. Penguin Bolsillo lo publicó en 2022 dentro de Best Seller | Ficción.",
+      "texto": "El tercer libro de Juntos y revueltos interesa a lectores de comedia romántica con convivencia forzada. La relación entre Susana Márquez, madre soltera, y Elliot, jefe de estudios de su hijo, combina atracción y enfrentamientos. Los vecinos del número 13 de la calle Julio Cortázar añaden cotilleos y situaciones cómicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "568 páginas en libro de bolsillo forman la edición de Penguin Bolsillo de Bajo el mismo techo. Figura como tapa blanda y es el único formato, sin Kindle registrado. Para un romance de Eleanor Rigby tan largo, el bolsillo resulta voluminoso.",
+      "modulo": "encaje_documentado",
+      "texto": "Susana Márquez y Elliot mantienen una relación marcada por sus prejuicios mutuos y una atracción que ninguno consigue ignorar. Un accidente doméstico altera su convivencia y favorece un acercamiento que despierta la curiosidad del edificio. El conflicto romántico se desarrolla entre discusiones, secretos y situaciones cotidianas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desde mi ventana (Juntos y revueltos 2) (Best Seller | Ficción) precede en la serie a Bajo el mismo techo y comparte autora, Eleanor Rigby. Amor en juego (Best Seller | Ficción), de Elena Armas, queda fuera de esa serie.",
+      "texto": "Desde mi ventana comparte el edificio de la calle Julio Cortázar y el humor construido alrededor de sus vecinos. Allí el romance nace de la timidez de Eli y su interés por Óscar; en Bajo el mismo techo, Susana y Elliot parten de una hostilidad recíproca. Ambas historias pertenecen a Juntos y revueltos, aunque presentan parejas diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788413145884",
-        "isbn-9788466374446"
+        "isbn-9788413145884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d84cb4729ceeaac6",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6dfa35463473ce6a",
+  "origen": "copilot-web"
 }

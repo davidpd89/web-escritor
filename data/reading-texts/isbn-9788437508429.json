@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil de libros breves, aquí de 52 páginas. No encaja con quien quiera una historia larga por capítulos o lectura adulta.",
+      "texto": "Para niños de 3 a 7 años y adultos que quieran conversar con ellos sobre los secretos que producen malestar. La experiencia de una niña que pierde su facilidad para expresarse después de presenciar algo perturbador permite abordar la dificultad de compartir determinadas preocupaciones.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en Fondo de Cultura Económica de España, con 52 páginas y sin alternativa para pantalla. Es un formato resistente para releer, regalar y guardar en la estantería infantil sin que se doble la cubierta. Para uso repetido, protege mejor que un ejemplar blando.",
+      "modulo": "como_se_utiliza",
+      "texto": "Durante una lectura compartida, se puede observar cómo cambia la capacidad de Amalia para comunicarse y conversar sobre las emociones que experimenta. El relato ofrece un punto de partida para distinguir entre guardar una confidencia y soportar en silencio una situación que provoca angustia.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Este álbum ilustrado de 52 páginas, publicado en tapa dura, está recomendado entre los 3 y los 7 años. Su historia aborda una dificultad emocional compleja mediante las experiencias de una niña pequeña, lo que permite acompañar la lectura con explicaciones ajustadas a la comprensión infantil.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La vida sin Santi (Los Especiales de la A la Orilla del Viento), de Andrea Maturana Reichenstein, por compartir autoría y colección. Se diferencia en el título, secreto frente a vida sin Santi.",
+      "texto": "La vida sin Santi aborda el malestar infantil provocado por la separación de dos personas cercanas. Secreto examina otra dificultad emocional durante la infancia: la angustia que surge cuando una experiencia desconcertante resulta demasiado difícil de explicar a quienes podrían escucharla.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788437508436"
@@ -35,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49924db76849a339",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d8b473de8ad207a1",
+  "origen": "chatgpt-web"
 }

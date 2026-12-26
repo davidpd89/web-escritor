@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las personas que se distinguieron en Menorca y en sus apellidos. No encaja con quien busque una novela, porque el libro de Joan Ramis I Ramis se presenta como noticia de varones ilustres y de apellidos destacados.",
+      "texto": "Se recomienda a lectores de Islas Baleares e historia familiar menorquina. Joan Ramis i Ramis detalla hombres destacados, apellidos distinguidos y familias importantes en 280 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, así que la decisión no es entre formatos sino entre comprarlo o no para consultar Varones Ilustres De Menorca Y Noticia De Los Apellidos Que Mas Se Han Distinguido En Ella. Con 280 páginas, el ejemplar de Joan Ramis I Ramis se presta a abrirlo por una persona o un apellido concreto y a dejarlo en la estantería como obra de referencia. Al ser un volumen de consulta, conviene un sitio fijo donde encontrarlo cuando surja una duda sobre Menorca.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Historia de Menorca se cuenta por varones destacados y por los apellidos que más se han distinguido en la isla. Joan Ramis i Ramis suma familias importantes y visión detallada de la isla española, en enfoque biográfico y genealógico de 280 páginas pensado también para interesados en Baleares.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Antiguedades Celticas De La Isla De Menorca Desde Los Tiempos Mas Remotos Hasta El Siglo Iv De La Era Cristiana, aunque aquel trata de antigüedades y este de varones ilustres. Ambos miran a Menorca, uno desde los restos antiguos y otro desde las personas y los apellidos.",
+      "texto": "Antiguedades Celticas de la Isla de Menorca desde los Tiempos Mas Remotos hasta el Siglo Iv de la Era Cristiana estudia cultura celta y hallazgos hasta siglo IV. Varones Ilustres de Menorca se centra en hombres destacados, apellidos y familias de la isla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021286918"
@@ -37,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3a1c9c65baf20a0",
+  "encargo": 2,
+  "fuente_hash": "a7d7ab26cc1b9081",
   "origen": "meta-web"
 }

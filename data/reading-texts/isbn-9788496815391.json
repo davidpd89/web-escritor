@@ -4,46 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paco Roca firma Arrugas [Español], una obra de 104 páginas publicada por Astiberri Ediciones en 2021. Quien busca cómic y novela gráfica en castellano encuentra aquí ese formato editorial concreto.",
+      "texto": "Quienes buscan ficción gráfica intimista sobre vejez y deterioro cognitivo hallarán la obra de Paco Roca. Emilio ingresa en una residencia tras una crisis de Alzheimer y entabla vínculo con Miguel.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "idioma"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "104 páginas en tapa dura forman el ejemplar de Astiberri Ediciones fechado el 2021-03-22. Arrugas [Español], de Paco Roca, se ofrece en castellano y no figura en Kindle ni en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "En 104 páginas en tapa dura (500 g), sigue horarios, medicación y convivencia diaria sin recurrir a la caricatura. El conflicto enfrenta la pérdida de recuerdos con el temor a pasar a la planta de impedidos.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "autores",
-        "idioma"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cisneros, de Gol. Jota y Juan Alvarez, comparte terreno gráfico con Arrugas [Español], pero su título remite a Cisneros frente a las arrugas de Paco Roca. Danubio rojo, de Óscar Ezquerra, desplaza el referente al Danubio, mientras este libro se nombra desde Arrugas.",
+      "texto": "Con 200 de psa comparte el relato cercano ante la enfermedad, pero aquí la mirada se abre a una comunidad institucional y no al testimonio de un solo enfermo en casa. Frente a La lavandería de Minato nº 05, cambia el romance cotidiano por el drama geriátrico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399295290",
-        "isbn-9791399175837"
+        "isbn-9791387779856",
+        "isbn-9788467985665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "269317995c90a791",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6f985eafcbbdb104",
+  "origen": "gemini-web"
 }

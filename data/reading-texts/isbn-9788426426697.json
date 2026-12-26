@@ -1,48 +1,44 @@
 {
   "id": "isbn-9788426426697",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cyril Connolly queda reunido en Obra selecta (Narrativa), una selección de 1016 páginas publicada por Lumen. La editorial la incluye en ensayo, aunque la colección se llama Narrativa. Su extensión la convierte en una lectura de conjunto sobre el autor, no en un solo texto aislado.",
+      "texto": "Lectores de ensayo erudito y hemeroteca cultural hallan en Cyril Connolly 1016 páginas en tapa blanda. Traducen Jordi Fibla Feito y Mauricio Bach Juncadella para Lumen un tomo de 1240 g, en el puesto 1035 de Crítica literaria británica e irlandesa el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
+        "traduccion",
+        "editorial",
+        "medidas_y_peso",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "1016 páginas en tapa blanda es el formato de Obra selecta (Narrativa), de Cyril Connolly, en Lumen. La edición en castellano está fechada el 2024-05-23 y lleva el ISBN 9788426426697. No consta una versión en Kindle para este volumen de ensayo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne piezas híbridas entre memoria y crítica, el opúsculo sobre Guy Burgess y Donald Maclean y artículos sobre autores y ciudades. Predomina la digresión elegante y el gusto literario sobre la sistematización académica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de leer: Ensayos literarios (Narrativa), de W. H. Auden, comparte con Obra selecta (Narrativa) la marca Narrativa y el terreno del ensayo literario. Una es una selección de Cyril Connolly y la otra se anuncia como ensayos sobre el arte de leer.",
+      "texto": "Frente a El pie de la letra, acotado al corpus ensayístico de un poeta español, este volumen abarca décadas de prosa crítica y crónica británica. Con Historia de la literatura española contada en una hora comparte el amor por los libros, pero cambia la síntesis panorámica por el archivo de autor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426426260"
+        "isbn-9788426432971",
+        "isbn-9791387799373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaeffedfcc56a41f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4878e96db777dcbd",
+  "origen": "gemini-web"
 }

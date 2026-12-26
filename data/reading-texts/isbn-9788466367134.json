@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea y busca una novela breve de Ana Iris Simón. No encaja con quien busque un ensayo o un libro infantil, porque Feria (Best Seller | Ficción) consta de 200 páginas y se incluye en narrativa contemporánea.",
+      "texto": "Para quien dejó pueblo por Madrid y duda del café de diseño. Ana Iris Simón escribe desde familia obrera, rama feriante y otra campesina, en 200 páginas de recuerdos y diálogos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La protagonista llega a Madrid para triunfar como escritora y concluye que la vida de pantallas y cafés de diseño no es para ella. Infancia libre, familia feriante y campesina y juventud de replanteamientos sostienen ese choque.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en libro de bolsillo de Penguin Bolsillo reúne las 200 páginas de Feria (Best Seller | Ficción), de Ana Iris Simón, una novela de narrativa contemporánea que se lee en pocas sentadas. En tapa blanda se lleva en el bolso y se lee en casa, y en Kindle cabe entera en el móvil para leerla en trayectos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Vidas low cost: Ser joven entre dos crisis: 843 (Mayor), de Jaime Aja Valle, Izaskun Artegui-Alcaide, José Hernández Ascanio, Ana Iris Simón, Xavier Martínez-Celorrio, Sara Montero, Javier Pueyo, Eduardo Sánchez Iglesias, Elsa Santamaría-López, comparte la presencia de Ana Iris Simón entre sus autoras. Feria (Best Seller | Ficción) es una novela de una sola autora, mientras el otro es un libro colectivo.",
+      "texto": "Vidas low cost pregunta por jóvenes entre dos crisis y paro, en volumen colectivo con la propia Simón. El cuarto de atrás mezcla memorias, ensayo y novela tras conversación íntima, sin feria familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413522647"
+        "isbn-9788413522647",
+        "isbn-9788466381819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6260b45ebf51b77",
+  "encargo": 2,
+  "fuente_hash": "d7eeab4714c65812",
   "origen": "meta-web"
 }

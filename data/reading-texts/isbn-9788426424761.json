@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escritoras: Una historia de amistad y creación reúne a Ana Jarén y Carmen G. de la Cueva en torno a escritoras unidas por amistad y creación. Lumen lo sitúa entre biografías y memorias, en un volumen de 232 páginas.",
+      "texto": "Conviene a lectores de no ficción ilustrada atraídos por la historia intelectual española. Sigue los lazos de Emilia Pardo Bazán, Carmen Martín Gaite, Elena Fortún y otras autoras entre redes y exilio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Recorre espacios como la Residencia de Señoritas y el Lyceum Club Femenino para mostrar cómo se sostuvo la creación. Combina memoria colectiva y viñetas en 232 páginas sin adoptar el formato de biografía única.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "232 páginas tiene Escritoras: Una historia de amistad y creación, de Ana Jarén y Carmen G. de la Cueva en Lumen desde el 2023-02-23. Consta en tapa dura y también en Kindle, sin audiolibro citado.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Almudena. Una biografía: Una biografía / A Biography, de Ana Jarén y Aroa Moreno Durán, se centra en Almudena frente a varias escritoras. Jane. Una biografía literaria de Jane Austen: Una Biografía Literaria/ a Literary Biography, de Cristina Oñoro y Ana Jarén, pone el foco en Jane Austen.",
+      "texto": "En relación con Almudena, abandona el retrato centrípeto de una sola figura para tejer un coro generacional. Frente a Fuera de mí, desplaza el foco hacia las redes de amistad y creación vinculadas a la Residencia de Señoritas y el exilio.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426426536",
-        "isbn-9788426431929"
+        "isbn-9791388220173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6481e8fedb1cec11",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7aff4c4088eb1c63",
+  "origen": "gemini-web"
 }

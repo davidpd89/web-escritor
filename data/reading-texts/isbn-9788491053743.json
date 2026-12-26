@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de teatro de Molière que quieren reunir Georges Dandin, El avaro y El enfermo imaginario en un solo volumen. También incluye El burgués gentilhombre y Las mujeres sabias según el título, así que sirve para comparar varias obras sin comprar tomos sueltos. No encaja con quien busca una novela ni con quien prefiere una sola obra breve.",
+      "texto": "Como segundo y último tomo de la selección, interesa a lectores que desean conocer la producción tardía de Molière. Las piezas estrenadas entre 1668 y 1673 examinan asuntos como la ambición social, la codicia y las percepciones individuales de la enfermedad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja como libro de bolsillo pese a sus 448 páginas, adecuado para subrayar, llevar a clase y consultar escenas. En Kindle se lleva entero en el móvil sin cargar el volumen, útil para leer una obra en trayectos. Para estudio repetido el papel facilita marcar páginas; para viajar ligero, la edición digital evita el grosor.",
+      "modulo": "encaje_documentado",
+      "texto": "Las aspiraciones de ascenso social y las pretensiones aristocráticas proporcionan materia para la sátira de estas comedias. Junto al tratamiento humorístico de los defectos humanos, las obras de este periodo incorporan situaciones que se aproximan a una visión trágica de la existencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción de este volumen está acreditada a Julio Gómez de la Serna y Mauro Armiño. Este último también figura como responsable de una edición que incorpora anotaciones y materiales destinados a contextualizar históricamente las piezas dramáticas.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Es el compañero de Teatro I: La escuela de las mujeres / El tartufo / Don Juan / El misántropo / Anfitrión, también de Molière. Se diferencia en las obras reunidas, pues este volumen incluye El avaro y El enfermo imaginario en su título.",
+      "texto": "Teatro I recoge comedias como La escuela de las mujeres y Don Juan, mientras Teatro II aborda la producción de los últimos años del dramaturgo. El enfermo imaginario también aparece como volumen independiente, centrado en las preocupaciones médicas de Argan.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788491053736"
+        "isbn-9788491053736",
+        "isbn-9788483431030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ad7675a68a0972a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "cd3b281e44babf60",
+  "origen": "chatgpt-web"
 }

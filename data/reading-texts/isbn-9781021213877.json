@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer o representar un drama breve de Eugène Sue y Vicente De Lalama. No encaja con quien busque una novela extensa, porque Los misterios de Paris. Segunda parte: Drama en once cuadros tiene 20 páginas y el título lo identifica como segunda parte.",
+      "texto": "Segunda parte para quienes vienen de la primera y quieren cerrar el drama parisino. Eugène Sue y Vicente De Lalama recorren pobreza y desigualdades en once cuadros y 20 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 20 páginas. Esa presentación tan breve permite leer la obra de una sentada y usarla en lecturas o ensayos. No hay en esta ficha otra presentación entre la que elegir.",
+      "modulo": "encaje_documentado",
+      "texto": "Calles de París en pobreza y desesperación sostienen personajes complejos y una trama de desigualdades sociales. Naturaleza humana y contraste social se reflexionan en drama breve de once cuadros y 20 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los misterios de Paris. Primera parte: Drama en once cuadros, de Eugène Sue, Vicente De Lalama, comparte autores y estructura en once cuadros, aunque cada parte cubre otra sección de la obra. Frente a El Judío Errante..., de Eugène Sue, la diferencia está en la forma: aquí el texto es un drama, mientras allí la obra se presenta como novela.",
+      "texto": "El Judío Errante sigue a un hombre obligado a vagar por el mundo hasta la Segunda Venida de Cristo. Los misterios de Paris. Segunda parte se queda en París, pobreza y desigualdad, en 20 páginas.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781021200471",
         "isbn-9781021176714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b19cf814692eb6c5",
+  "encargo": 2,
+  "fuente_hash": "fe11ecbc49bcd23f",
   "origen": "meta-web"
 }

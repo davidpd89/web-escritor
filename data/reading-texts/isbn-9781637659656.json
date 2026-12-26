@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 3 a 8 años es la edad recomendada para escuchar antes de dormir la historia de Rusty en 24 páginas. Su trabajo en la granja de John consiste en cantar fuerte al salir el sol, pero empieza a olvidar cómo hacerlo. John Beckord lo creó para sus hijos desde su infancia en una granja avícola de Iowa.",
+      "texto": "De 3 a 8 años, este cuento para dormir se recomienda a niños que disfrutan de historias breves protagonizadas por animales. Rusty es un gallo que olvida cómo cumplir su tarea de cantar al amanecer. La situación introduce un problema sencillo y humorístico, inspirado en los relatos familiares del autor.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "24 páginas y un formato de 21.59 × 21.59 cm recogen la anécdota de Rusty al amanecer. John Beckord sitúa el origen familiar del cuento en su infancia entre gallos y gallinas en Iowa.",
+      "texto": "La edad indicada comprende de 3 a 8 años y el libro tiene 24 páginas. Se presenta en tapa blanda, con formato cuadrado de 21,59 centímetros. Su brevedad y su origen como historia contada a los hijos del autor encajan con la lectura compartida antes de acostarse.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "medidas_y_peso",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Buenas noches, Conejito (Llena de luz tus sueños), de Anna MILBOURNE, usa troqueles y luz para la hora de dormir. El gallo Rusty se centra en un gallo que olvida cómo cantar al amanecer.",
+      "texto": "Buenas noches, Conejito comparte la función de acompañar la rutina nocturna mediante un animal protagonista, pero incorpora luces y troqueles. El gallo Rusty plantea una dificultad cómica relacionada con la memoria. El superpoder de ser tú también utiliza cuentos para tratar problemas infantiles, aunque se centra en la autoestima.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781806072798"
+        "isbn-9781806072798",
+        "isbn-9788408291442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "b96ce7ccba0eeeb0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

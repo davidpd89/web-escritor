@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca infantil sobre tradiciones para primeras lecturas, firmado por Anna Canyelles. No encaja con quien busca novela juvenil o ensayo por edad y extensión.",
+      "texto": "Entre los 4 y los 7 años, El ratoncito Pérez interesa a niños que conocen la tradición de recoger los dientes caídos. El protagonista está agotado después de viajar a China y Argentina, pero recibe el aviso de una nueva misión. El cuento utiliza el cansancio y las prisas del ratoncito para introducir humor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El ratoncito Pérez: 67 (Tradiciones) solo consta en tapa blanda, con 24 páginas en castellano en edición de La Galera. El papel facilita la lectura compartida en voz alta y el manejo por manos pequeñas en casa.",
+      "modulo": "edad_y_formato",
+      "texto": "El ratoncito Pérez ocupa 24 páginas y está recomendado de 4 a 7 años. Las ilustraciones de Roser Calafell acompañan una aventura breve donde el protagonista debe salir de su escondite para recoger un diente. El argumento permite reconocer la tradición infantil mediante una misión con obstáculos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo está Los Reyes Magos: 117 (Álbumes ilustrados), de Anna Canyelles, misma autora y línea de tradiciones. El ratoncito Pérez: 67 (Tradiciones) se centra en el ratoncito Pérez y el otro en los Reyes Magos, ambos como álbumes ilustrados de tradiciones.",
+      "texto": "Pinta y escribe los Reyes Magos comparte con El ratoncito Pérez el protagonismo de personajes tradicionales encargados de visitar a los niños. Los Reyes preparan regalos y ofrecen una actividad de colorear; el ratoncito debe recoger un diente pese al cansancio. Ambos transforman una costumbre infantil en una pequeña aventura.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788424648855",
         "isbn-9788424665616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb45704ff2aef4f0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "bd64be3a40540d0d",
+  "origen": "copilot-web"
 }

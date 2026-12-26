@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iris Murdoch reúne amigos y amantes en Amigos y amantes (Narrativa), clasificado también en misterio. Sus 544 páginas plantean una lectura larga centrada en relaciones entre personajes.",
+      "texto": "Los lectores de suspense literario con interés por los dilemas morales encontrarán una novela de relaciones personales entrecruzadas. Una muerte misteriosa permite examinar los afectos, las contradicciones y los secretos de un grupo de personajes reunidos alrededor de un matrimonio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amigos y amantes (Narrativa), de Iris Murdoch, suma 544 páginas en tapa blanda y en castellano. Lumen lo publicó el 2025-09-25 y entre los formatos disponibles figura esa edición impresa, sin versión Kindle recogida.",
+      "modulo": "encaje_documentado",
+      "texto": "La intriga alrededor de un funcionario fallecido conecta a personajes cuyas relaciones familiares y sentimentales esconden conflictos. Los recursos del suspense se combinan con situaciones de comedia para explorar las contradicciones entre la conducta pública, los deseos privados y la responsabilidad moral.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mariposas de sangre combina el misterio policial con preguntas sobre la identidad, los recuerdos y las pasiones. Amigos y amantes utiliza igualmente una muerte como origen de la intriga, aunque desarrolla sus conflictos morales mediante una comedia de equívocos entre personajes relacionados sentimentalmente.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418985652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0683ea2e3b1dda4b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e7fcfdba4d0636a6",
+  "origen": "chatgpt-web"
 }

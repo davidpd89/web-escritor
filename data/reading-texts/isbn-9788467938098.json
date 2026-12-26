@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Corto Maltés: Bajo El Signo de capricornio (Color): Edición en color, de Hugo Pratt, en cómic y novela gráfica de aventuras y viajes. Con 148 páginas de tapa dura pide lector de álbum europeo; no encaja con quien quiere novela histórica extensa o texto infantil.",
+      "texto": "Seguidores de la historieta de aventuras con trasfondo esotérico hallarán seis relatos de Hugo Pratt fechados entre 1916 y 1917. El marino recorre desde Brasil y el Amazonas hasta Belice y las Antillas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura Corto Maltés: Bajo El Signo de capricornio (Color): Edición en color. Con 148 páginas, la tapa dura en color conserva el dibujo y facilita la lectura en mesa; es una edición pensada para conservar y regalar.",
+      "modulo": "encaje_documentado",
+      "texto": "En 148 páginas en tapa dura (980 g), confronta a Corto Maltés con magia negra, ritos y relatos de la región americana. El conflicto mezcla ruta geográfica y atmósfera de misterio.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa dura a color de Norma Editorial, presentada como edición en color del ciclo. Reúne las seis piezas breves posteriores a La balada del mar salado.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack - grandes maestros del cómic, de Hugo Pratt, Milo Manara reúne obra de Hugo Pratt y Milo Manara, por lo que comparte autor con Corto Maltés: Bajo El Signo de capricornio (Color): Edición en color. Aporta contexto sobre su trayectoria en cómic y novela gráfica, mientras este título es un álbum concreto de aventuras.",
+      "texto": "Con 6. Corto Maltés en Siberia comparte el protagonismo del marino en entornos extremos, pero aquí el recorrido se abre a seis episodios americanos y no a una travesía invernal unitaria. Frente a Corto Maltés. Las Etiópicas. Color, cambia el teatro colonial africano por cultos y selvas de Brasil, el Amazonas, Belice y las Antillas.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388441301"
+        "isbn-9788467944372",
+        "isbn-9788467943221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1baf0721167de237",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "19eea41b259b5d9e",
+  "origen": "gemini-web"
 }

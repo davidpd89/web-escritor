@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan humor sobre autoayuda y tiempo libre en formato breve. El libro de Jason Hazeley, Joel Morris tiene 64 páginas y está en tapa dura, dentro de Pequeños Clásicos Ilustrados. No encaja con quien espera un manual práctico de mindfulness ni con quien evita la parodia.",
+      "texto": "Mindfulness ofrece humor para adultos sobre la obsesión contemporánea con la calma y el bienestar. Jason Hazeley y Joel Morris imitan los antiguos manuales educativos para presentar consejos deliberadamente absurdos. El contraste entre la serenidad aparente de las ilustraciones y las situaciones descritas construye la sátira.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La práctica de permanecer quieto y en silencio se convierte en motivo de burla mediante instrucciones contradictorias. Los autores exageran las dificultades de encontrar tranquilidad en la vida cotidiana y presentan la inactividad como una disciplina solemne. El humor nace de aplicar explicaciones infantiles a comportamientos adultos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa dura, con 64 páginas de Debolsillo. Ese formato de tapa dura conserva mejor las ilustraciones y funciona como regalo de sobremesa. No hay edición Kindle ni audiolibro listados para este título.",
+      "modulo": "esta_edicion",
+      "texto": "Los dibujos al óleo y los textos breves reproducen la estética de antiguos libros destinados a enseñar conductas básicas. La colección Pequeños Clásicos Ilustrados reutiliza esa presentación para comentar hábitos actuales. Esta entrega, publicada en tapa dura, dedica sus páginas a una interpretación humorística del mindfulness.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El trastero (Pequeños Clásicos Ilustrados), de Jason Hazeley, Joel Morris, comparte autores y colección con Mindfulness (Pequeños Clásicos Ilustrados). Ambos están editados por Debolsillo en tapa dura y suman 64 páginas cada uno. La diferencia es el tema que parodia, mindfulness en uno y trastero en otro.",
+      "texto": "El trastero comparte autores, colección y procedimiento humorístico: explicaciones aparentemente educativas que terminan retratando conductas absurdas. Mindfulness centra la ironía en las prácticas de relajación y la inactividad, mientras que El trastero examina los usos sociales y privados de un espacio doméstico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466337625"
@@ -42,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1063eabd43e9c565",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "91f4434d1b2c1b4d",
+  "origen": "copilot-web"
 }

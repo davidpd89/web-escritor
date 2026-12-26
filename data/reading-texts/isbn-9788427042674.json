@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela contemporánea íntima siguen divorcio de Mavi y Agustín en 272 páginas. Hijos, techo, ilusiones y sinsabores compartidos no evitaron sensación de fracaso, rencor e incertidumbre.",
+      "texto": "Lectores de drama doméstico centrados en crisis de pareja y reconciliación tienen 272 páginas en Booket. Jesús Sánchez Adalid abandona aquí el registro histórico de otras entregas.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El divorcio de Mavi y Agustín expone el desgaste tras hijos, techo y proyectos compartidos. La trama gira en torno al rencor inicial y a la posibilidad de pactar un cierre habitable.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres halcones para Tamerlán viaja de Segovia 1403 a Samarcanda con Alvar. Buscando la luz pregunta por muerte y conciencia; La mediadora se queda en ruptura, acuerdos y perdón cotidiano.",
+      "texto": "Cambia por completo de horizonte frente a Tres halcones para Tamerlán, ambientada en la Segovia de 1403. La mediadora traslada la tensión a la intimidad cotidiana y al conflicto legal del hogar.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788429333312",
         "isbn-9788410640344"
       ]
     }
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "82a58c808bdb8027",
-  "origen": "meta-web"
+  "fuente_hash": "c6913d0868779a7a",
+  "origen": "gemini-web"
 }

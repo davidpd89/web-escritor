@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matthew Townend ofrece una breve introducción a la Tierra Media en Tolkien. Breve introducción a la Tierra Media. Quien se acerque a Tolkien desde el ensayo tiene Tierra Media nombrada en portada.",
+      "texto": "Adecuado para lectores que ya conocen la Tierra Media y buscan el taller filológico detrás. Matthew Townend repasa lenguas, estudios y biografía sin pedir tesis previas. Ayuda a situar el origen de los mitos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tolkien. Breve introducción a la Tierra Media, de Matthew Townend, aparece en tapa blanda de Editorial Alfabeto con 200 páginas y también en Kindle. El ISBN 9788417951603 identifica el impreso en castellano fechado el 2025-09-17, incluido en ensayo y ciencia ficción. Kindle es el segundo formato listado junto a esa tapa blanda de 200 páginas sobre la Tierra Media.",
+      "modulo": "esta_edicion",
+      "texto": "Editado en tapa blanda por Editorial Alfabeto en septiembre de 2025, suma 200 páginas y añade un prólogo de Miguel Salas. Ese texto inicial enlaza el universo del autor con claves filosóficas y simbólicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "isbn13",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido cruza biografía, pasiones lingüísticas e influencias culturales antes que resumir tramas. Sirve para seguir cómo se formaron las ideas detrás de El Hobbit, El Señor de los Anillos y El Silmarillion.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cántico de la Tierra (Ensayo), de Stefano Mancuso, comparte ensayo y la palabra Tierra en el título. Conflicto, de Luis Bodoque Gómez, se diferencia por un título de una palabra sin referencia a Tolkien ni a Tierra Media.",
+      "texto": "Más introductorio que Las lecturas modernas de Tolkien, prioriza el anclaje filológico y vital del autor. Cambia el debate sobre recepciones tardías por un mapa de origen.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468592442",
-        "isbn-9791388019845"
+        "isbn-9788427151154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7ec8de3a61d619c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2281b341296682a8",
+  "origen": "gemini-web"
 }

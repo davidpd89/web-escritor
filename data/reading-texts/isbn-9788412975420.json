@@ -1,44 +1,43 @@
 {
   "id": "isbn-9788412975420",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Erich Fried firma un título infantil de 40 páginas en Grandes Momentos. El equívoco pone un malentendido en el centro ya desde la cubierta. Lóguez Ediciones lo sitúa entre sus álbumes breves en castellano.",
+      "texto": "A partir de 7 años, para pequeños lectores interesados en cuentos de animales con desenlaces inquietantes. La historia permite conversar sobre la confianza, las apariencias y las diferencias entre las buenas intenciones atribuidas a alguien y sus verdaderos propósitos.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura forman la salida de Lóguez Ediciones del 2025-09-02. El ISBN 9788412975420 identifica esa presentación en castellano. Kindle y audiolibro no aparecen para Grandes Momentos en este título.",
+      "modulo": "edad_y_formato",
+      "texto": "El cuento consta de 40 páginas en tapa dura, con ilustraciones de Ignasi Blanch y traducción de Lorenzo Rodríguez López. Indicado desde los 7 años, presenta un desenlace que insinúa una amenaza contra los animales mediante la imagen de un cuchillo.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "titulo"
+        "otros_papeles",
+        "traduccion",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comer un lobo (Pequeñológuez), de Cédric Ramadier, comparte editorial infantil con El equívoco (Grandes Momentos). La diferencia está en la colección y en el título: un equívoco frente a comer un lobo.",
+      "texto": "Los cuentos de Mamiluna reúne historias ilustradas relacionadas con la autoestima, la autenticidad y la empatía. El equívoco también ofrece situaciones sobre las que reflexionar, aunque desarrolla un único conflicto alrededor de la desconfianza y recurre a un desenlace amenazante.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788494565304"
+        "isbn-9791388537691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ae5ec46543df519",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eceda0153cc54de1",
+  "origen": "chatgpt-web"
 }

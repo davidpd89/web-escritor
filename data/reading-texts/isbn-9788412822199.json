@@ -1,48 +1,38 @@
 {
   "id": "isbn-9788412822199",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "640 páginas de terror sitúan El reformatorio: 41, de Tananarive Due, también vinculado a novela histórica. Quien busca una novela larga de terror con un reformatorio en el título tiene aquí esa extensión en La biblioteca de Carfax. El 41 del título lo identifica dentro de su serie editorial.",
+      "texto": "El terror vinculado a la violencia institucional interesará a lectores que buscan historias con un trasfondo histórico real. El encierro de Robbie Stephens permite examinar el miedo provocado por un sistema que discrimina a los menores negros y pone en peligro sus vidas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La biblioteca de Carfax edita El reformatorio: 41, de Tananarive Due, en tapa blanda y en castellano. Son 640 páginas, con fecha editorial 2025-11-17, para esta novela de terror. Solo constan en ese formato, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Las leyes Jim Crow condicionan el conflicto de una novela situada en el sur de los Estados Unidos durante los años cincuenta. La tensión combina la vulnerabilidad del niño recluido con los esfuerzos urgentes de su hermana y su madrina para conseguir su liberación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Terror: Una novela basada en la historia real de la expedición Franklin (Best Seller | Ficción) comparte el terror, pero se basa en la expedición Franklin. Cosamala (Novela Gótica) / Wicked Thing (a Gothic Novel) se presenta como novela gótica frente al reformatorio.",
+      "texto": "Cosamala comparte con El reformatorio el recurso a hechos reales para construir una narración inquietante de trasfondo histórico. La primera transforma un crimen de la guerra civil en una historia de brujas; la segunda sitúa la amenaza en un centro de reclusión infantil marcado por el racismo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073948531",
-        "isbn-9788410381971"
+        "isbn-9788432251436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f6024df43f2a2d5",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5f48d5f17752b4ad",
+  "origen": "chatgpt-web"
 }

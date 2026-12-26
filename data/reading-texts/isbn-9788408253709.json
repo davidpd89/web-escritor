@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de aventuras y ciencia ficción que siguen a Hermanos Tremending. El título lo identifica como el n.º 2 y se incluye en infantil, por lo que no encaja con quien busca narrativa adulta sin trama de influencers.",
+      "texto": "Niños de 6 años en adelante que siguen a Hermanos Tremending encuentran su segunda aventura. Lara, Niko y Violeta viajan a Japón con Paqui la Guapi escondida en la maleta y acaban ante una enorme sala de videojuegos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 144 páginas, edición de Destino Infantil & Juvenil del 27 de abril de 2022. La tapa dura protege mejor un libro de 144 páginas pensado para manos jóvenes y para regalo.",
+      "modulo": "como_se_utiliza",
+      "texto": "Japón funciona como escenario de una lectura seguida, no de actividades sueltas. El deseo de quedarse jugando para siempre se vuelve problema y la pregunta es si Paqui ayudará a Lara, Niko y Violeta a regresar al mundo real.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 6 años marcan el arranque de una aventura de 144 páginas en tapa dura o Kindle. La extensión permite seguir el viaje, el hallazgo de la sala y el reto de demostrar quién juega mejor sin una trama larga.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Hermanos Tremending 1. Hermanos Tremending y el efecto mariposa (Jóvenes influencers), del mismo Hermanos Tremending, comparte autoría y colección, pero el título lo identifica como el 2 y continúa la historia. Frente a Hermanos Tremending 3. Estrellas de Hollywood (Jóvenes influencers), también de Hermanos Tremending, mantiene tono de aventuras e influencers, aunque aquel avanza a otro escenario.",
+      "texto": "Hermanos Tremending 1 comparte protagonistas y trastadas, aunque allí un experimento de ciencia de Lara provoca un desbarajuste espacio-temporal. En Atrapados en la red el salto es a Japón y el peligro nace de quedarse dentro de los videojuegos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408249290",
-        "isbn-9788408264002"
+        "isbn-9788408249290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "025baa427acb147f",
+  "encargo": 2,
+  "fuente_hash": "0db28f6f9c25bf08",
   "origen": "meta-web"
 }

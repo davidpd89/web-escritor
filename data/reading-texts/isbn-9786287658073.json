@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren un ensayo breve sobre el budismo firmado por Jorge Luis Borges y Alicia Jurado. Sus 125 páginas no sirven a quien busca una novela de Borges.",
+      "texto": "Indicada para lectores de ensayo y seguidores de Jorge Luis Borges que quieran rastrear cómo el budismo alimentó sus paradojas. Suma 125 páginas nacidas de conferencias de 1976 y alcanzó el nº 1888 en Budismo el 26 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, suficiente para un volumen de 125 páginas que se lee en pocas sesiones. No hay Kindle entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Recorre desde los orígenes históricos del Buddha hasta la reencarnación, cuestionando el Yo y el tiempo lineal. El enfoque es introductorio y literario, en coautoría con Alicia Jurado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El aprendizaje del escritor (Ensayo), de Jorge Luis Borges, por autoría y forma ensayística. La diferencia es el asunto: aquí el budismo y allí el aprendizaje del escritor.",
+      "texto": "El aprendizaje del escritor comparte la voz de Jorge Luis Borges, pero enfoca su taller narrativo y sus ficciones. Textos recobrados reúne piezas breves de hemeroteca sin el eje doctrinal.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388364020",
         "isbn-9788426431714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5410affbc686a970",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d712ddf02b26a31c",
+  "origen": "gemini-web"
 }

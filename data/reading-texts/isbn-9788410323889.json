@@ -1,48 +1,42 @@
 {
   "id": "isbn-9788410323889",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Te quiero tanto (Joyas de Asia), de Saeko Inui, es un título infantil de Blackie Little con 40 páginas. La colección Joyas de Asia y esa extensión breve lo colocan entre los álbumes cortos para primeros lectores, en castellano.",
+      "texto": "Para niños desde 4 años a quienes leer en voz alta palabras amables y momentos cotidianos. Saeko Inui usa animales tiernos para ayudar a expresar amor con frases bonitas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Te quiero tanto (Joyas de Asia), de Saeko Inui, se publica el 2025-10-22 en tapa dura de Blackie Little, con 40 páginas en castellano. Al ser un título infantil breve de Joyas de Asia, la decisión no es entre encuadernaciones: los formatos disponibles se limitan a ese álbum en tapa dura, sin tapa blanda ni Kindle.",
+      "modulo": "edad_y_formato",
+      "texto": "40 páginas en tapa dura, formato cuadrado de 20 × 20 cm y 200 g, encajan en manos pequeñas y lectura compartida breve. No exige seguir conflicto largo: calidez cotidiana y animales sostienen atención desde 4 años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El hueso prodigioso (Grandes Álbumes), de William Steig, comparte el formato de álbum infantil breve. Te quiero tanto (Joyas de Asia) se diferencia por pertenecer a Joyas de Asia y por la autoría de Saeko Inui.",
+      "texto": "Animales reúne seis cuentos ilustrados protagonizados por animales, con historias separadas. Te quiero tanto encadena pequeños momentos y palabras amables para decir amor, más álbum afectivo que cuentario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388154317"
+        "isbn-9791370341589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9446f225b102c669",
+  "encargo": 2,
+  "fuente_hash": "e141941497d00b9e",
   "origen": "meta-web"
 }

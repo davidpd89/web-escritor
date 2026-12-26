@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Once Around the Block / Una Vuelta a La Manzana presenta su título en inglés y castellano, un rasgo central para familias que buscan lectura infantil bilingüe en la portada. Jos Lozano firma un álbum breve, de 32 páginas, centrado en esa vuelta a la manzana.",
+      "texto": "Entre 5 y 6 años, familias y aulas que practiquen español e inglés hallan en 32 páginas un abecedario coral. Jos Lozano reúne viñetas breves en torno al vecindario de Amelia, Benito y Zacarías.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cinco Puntos Pr lo edita en tapa blanda con 32 páginas. Esa única encuadernación define el ejemplar de este ISBN, sin alternativa en tapa dura, Kindle o audiolibro entre los formatos citados.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 32 páginas y medidas de 27,94 × 19,05 cm, encaja en la franja de 5 a 6 años para compartir en voz alta. Figura en tapa dura y tapa blanda, con 272 g de peso.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi Familia Calaca / My Skeleton Family: A Mexican Folk Art Family in English and Spanish (First Concepts in Mexican Folk Art) comparte el título en inglés y castellano, aunque su tema es la familia calaca y el arte popular mexicano. Charro Claus and the Tejas Kid se aparta de ese bilingüismo visible y pone el foco en Charro Claus.",
+      "texto": "Comparte con Abecedarios: Mexican Folk Art ABCs in English and Spanish el recurso bilingüe del alfabeto, pero cambia la fotografía artesanal por escenas cómicas de calle. Difiere de Daniel, El Bombero, estructurada como lectura gradual por entregas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781933693873",
-        "isbn-9781941026342"
+        "isbn-9781643796345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0e41ec8885670e0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d035494f3d59bf04",
+  "origen": "gemini-web"
 }

@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Once días conmigo: Un viaje de caos, reflexión y redescubrimiento personal encaja con quien busca romance y reflexión en formato muy breve, 94 páginas de Lidia Bonilla. El propio título marca un arco de once días, útil si se quiere una lectura íntima y rápida entre libros largos. No encaja con quien espera novela extensa, ensayo académico o intriga con muchos personajes.",
+      "texto": "Cuaderno breve pensado para lectores de prosa íntima que buscan reflexiones sobre pérdida, lectura y vejez. Lidia Bonilla reúne en 94 páginas el impulso de Elena tras la muerte de Andrew en un asilo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Once días conmigo: Un viaje de caos, reflexión y redescubrimiento personal, de Lidia Bonilla, está en tapa blanda y en Kindle. En papel, sus 94 páginas forman un ejemplar ligero para llevar, regalar o leer en la cama marcando frases; en Kindle se lee en el móvil en esperas y no ocupa sitio si ya se cargan otros libros. No consta audiolibro, así que no sirve para escuchar esa reflexión caminando o conduciendo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Los poemas y relatos compartidos dan paso a una recopilación personal atravesada por el cansancio y la nostalgia. En tapa blanda y 177 g, el conflicto reside en dar forma a lo no dicho.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Contigo ni al fin del mundo: [Salud mental & Romance] por unir romance y salud mental en el título afín. Se diferencia de Sueño de Orfeo en autoría y en el planteamiento de once días que anuncia este libro.",
+      "texto": "Frente a Bajo la luna del viejo Shekou, mezcla diario y evocación vital en vez de centrarse en el poemario. Se separa de En el tercer cajón del invierno al renunciar al relato sobrenatural.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409949373",
-        "isbn-9789807967105"
+        "isbn-9789978874257",
+        "isbn-9791399020144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73edbe39ea55e136",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "50b80a58a47bc681",
+  "origen": "gemini-web"
 }

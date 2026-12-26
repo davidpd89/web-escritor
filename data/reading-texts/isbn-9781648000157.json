@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias crueles: Cuentos de Perrault sin censura, de Charles Perrault, encaja con quien quiere relatos de fantasía en versión sin suavizar. No encaja con quien busca álbum infantil ilustrado, porque son 104 páginas de cuentos en tapa blanda.",
+      "texto": "Adultos que recuerdan Caperucita Roja edulcorada hallarán ocho relatos de Charles Perrault sin censura. Publicados en 1697 en Francia, devuelven misterio y humor negro a Gato con Botas, Cenicienta y Pulgarcito.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Historias crueles: Cuentos de Perrault sin censura, de Charles Perrault, está en tapa blanda y en Kindle. La tapa blanda tiene 104 páginas y deja subrayar y anotar los cuentos. El Kindle lo deja entero en el móvil para buscar un pasaje o llevarlo sin peso.",
+      "modulo": "encaje_documentado",
+      "texto": "Caperucita se desnuda, entra en cama y pregunta por brazos grandes de abuela en salto de cama. Héroes imperfectos chocan con versiones recortadas por pacatería cambiante y somnífero para niños pequeños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Nueva traducción publicada en 2020 procura devolver los ocho relatos a su estado original de 1697. Ciento cuatro páginas en tapa blanda separan esta lectura adulta de adaptaciones infantiles recortadas por censura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Cuentos de hadas (Clásicos ilustrados), de Charles Perrault, Historias crueles: Cuentos de Perrault sin censura mantiene autor y fondo de fantasía pero con enfoque sin censura. Uno es edición ilustrada en tapa dura; el otro, texto breve en tapa blanda y Kindle.",
+      "texto": "Cuentos completos reúne acervo occidental de Perrault en edición de bolsillo más amplia. Barba Azul es álbum ilustrado por Gabriel Pacheco de un solo cuento oscuro, frente a ocho relatos sin censura.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417430597"
+        "isbn-9788491043799",
+        "isbn-9788414023372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79c11c4c35a2870c",
+  "encargo": 2,
+  "fuente_hash": "215ac8f8311781b1",
   "origen": "meta-web"
 }

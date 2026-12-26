@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Félix empieza encerrado en un maletero, un arranque para lectores juveniles de odiseas desbordadas. Lo que buscaba era amor y destino, y acaba entre hippies, una hechicera de feria y un mafioso tuerto.",
+      "texto": "Entre los 15 y los 17 años, puede interesar a quienes disfrutan de aventuras imprevisibles con personajes excéntricos. El viaje sentimental de Félix adquiere la estructura de una odisea en la que el peligro altera constantemente sus planes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado de 15 a 17 años, incluye una amenaza de asesinato y encuentros con personajes del mundo delictivo. El peligro físico y la incertidumbre sobre la supervivencia del protagonista sostienen buena parte de la tensión.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un ladronzuelo budista, un ciego que predice el futuro y bailarinas con voz de sirena pueblan el recorrido. La premisa mezcla viaje amoroso y peligro mortal, con estructura de encuentros sucesivos.",
+      "texto": "La situación de Félix, encerrado en el maletero de un vehículo, plantea el interrogante de cómo ha terminado allí. La sucesión de encuentros insólitos convierte una búsqueda amorosa en una aventura de resonancias mitológicas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Mansión Dax también pone a un ladrón en el centro, con venganza y traición como motores. Félix se mueve en una odisea de hippies, una hechicera de feria, un ciego que predice el futuro y un mafioso tuerto.",
+      "texto": "La Mansión Dax también presenta a un protagonista cuya trayectoria queda marcada por el contacto con el mundo delictivo. El viajero perdido incorpora encuentros extravagantes y una búsqueda sentimental, frente al protagonismo del oficio de ladrón en la primera.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -32,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e20c3bf0e2fae600",
-  "origen": "meta-web"
+  "fuente_hash": "10abe9dbb7a2f9e8",
+  "origen": "chatgpt-web"
 }

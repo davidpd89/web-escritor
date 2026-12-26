@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antoinette, de catorce años, choca con su madre en el París de entreguerras mientras los Kampf buscan reconocimiento social. Publicada en 1930, la novela cruza crítica social y conflicto adolescente.",
+      "texto": "Lectores de novela breve psicológica atraídos por el choque generacional en el París de entreguerras encuentran aquí 172 páginas. Sigue el pulso entre los Kampf, obsesionados con el prestigio, y su hija Antoinette, de catorce años.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Un gran baile para consagrar la posición de los Kampf concentra ambición, prestigio y distancia afectiva. Irène Némirovsky cuestiona así la riqueza frente al afecto.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Ediciones Espuela de Plata rescata la traducción española aparecida por entregas en Medina en 1941. Repone fragmentos censurados, actualiza el texto y suma 172 páginas.",
-      "evidencias": [
-        "editorial",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La preparación de una gran recepción para entrar en la alta sociedad desnuda la frialdad doméstica. El conflicto nace del desfase entre el exhibicionismo familiar y el rencor adolescente.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta rústica de 234 g rescata la primera traducción al español, publicada por entregas en 1941, reconstruyendo pasajes censurados. Incorpora actualización textual y labor redactora de Miguel Soler Gallo.",
+      "evidencias": [
+        "edicion",
+        "otros_papeles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "David Golder: 14 (Clásicos) comparte autora, Irène Némirovsky, y colección de clásicos en su presentación. El baile se centra en Antoinette, los Kampf y un baile parisino de entreguerras.",
+      "texto": "Comparte el retrato de la adolescencia en un entorno opresivo con Film hablado, aunque concentra la acción en una sola velada familiar. Frente a David Golder, reduce el fresco de fortuna y negocios a un duelo íntimo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387563806",
         "isbn-9791387624613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "9b4812cd53628227",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

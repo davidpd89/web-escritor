@@ -4,40 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manos de primavera: Antología poética (No ficción ilustrados) reúne poesía de Federico García Lorca con Aitor Saraiba. Montena lo incluye en clásicos, poesía e infantil.",
+      "texto": "A partir de 9 años, quien se acerca por primera vez a Federico García Lorca lo hace con poemas ilustrados. Aitor Saraiba pone color y trazos a mariposas, guitarras y noches.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada parte de los 9 años para una antología breve de 128 páginas en tapa dura. Amor y muerte atraviesan los versos, temas que pueden pedir acompañamiento en lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Palabra e imagen dialogan en páginas de acuarelas, manchas y escritura manual. Paisajes, amor y muerte se leen también mirando, con pausas para observar cada poema de Lorca.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa dura forman la edición de Montena de Manos de primavera: Antología poética (No ficción ilustrados). No consta otro formato entre los disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Aitor Saraiba ilustra esta antología de Montena en tapa dura, pensada para lectores jóvenes. Su mirada libre y expresiva distingue el volumen de una edición solo con texto.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "autores",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología poética (Contemporánea), de Federico García Lorca, comparte la antología poética sin nombrar a Aitor Saraiba. Poeta en Nueva York (Clásicos ilustrados) sitúa Nueva York en el título, mientras Manos de primavera: Antología poética (No ficción ilustrados) anuncia primavera.",
+      "texto": "Romancero gitano se concentra en un solo libro de Lorca ilustrado por Ilu Ros. Federico Garcia Lorca para Niños ordena poemas por capítulos como Canciones y ritmos o Naturaleza, sin un único ilustrador central.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408216605",
-        "isbn-9788410206632"
+        "isbn-9788426434173",
+        "isbn-9788430593026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0a70ead88a121f4",
+  "encargo": 2,
+  "fuente_hash": "d83ac0242892bf19",
   "origen": "meta-web"
 }

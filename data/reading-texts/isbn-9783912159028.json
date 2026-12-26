@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con bebés y niños pequeños a los que se lee antes de dormir, con rimas y el bosque como escenario nocturno. Quien busque una historia larga para lectores autónomos encontrará solo 41 páginas y un planteamiento de cuento breve.",
+      "texto": "De 0 a 5 años, acompaña a bebés y peques en el cierre del día con dieciséis animales del bosque. Emily Johnson firma este cuento de 41 páginas traducido por Sandra Castro Fernández para Threeglav.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 41 páginas se manejan bien para leer en voz alta y repetir la rutina nocturna. En Kindle, el cuento queda guardado en el móvil o la tableta para llevarlo de viaje sin cargar otro libro.",
+      "modulo": "edad_y_formato",
+      "texto": "Cuarenta y una páginas cuadradas de 20,96 cm en tapa blanda o Kindle permiten leerlo de corrido antes de apagar la luz. Encaja con la franja de 0 a 5 años por su ritmo breve y sin giro brusco.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Buenas noches, Ártico: Un cuento dulce infantil con rimas para dormir, perfecto para niños pequeños y bebés (Buenas Noches, Naturaleza), también de Emily Johnson. Ambos usan rimas para dormir y la serie Buenas Noches, Naturaleza; cambia el entorno, del bosque al Ártico.",
+      "texto": "Con respecto a Buenas noches, Ártico, comparte la serie Buenas Noches, Naturaleza y la rima de arrullo, pero cambia la banquisa por el arbolado. Mantiene idéntica extensión de lectura compartida.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9783912159011"
@@ -34,6 +39,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc49cb4ff225a093",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "051a0f066323ba0a",
+  "origen": "gemini-web"
 }

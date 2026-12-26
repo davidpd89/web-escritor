@@ -4,35 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alexander Pope firma estos Cantos Pastorales en castellano para quien lee poesía pastoril en un volumen breve. Sus 112 páginas concentran esa propuesta sin convertirla en antología amplia.",
+      "texto": "Los cantos pastorales de Alexander Pope interesan a lectores de poesía inglesa del siglo XVIII. El volumen permite acercarse a una composición poética de un autor que vivió entre 1688 y 1744. La versión electrónica incorpora un índice interactivo para acceder a sus distintas secciones sin recorrer el texto completo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "112 páginas tiene Cantos Pastorales... tanto en tapa blanda como en Kindle, los dos formatos disponibles de Legare Street Press. El ISBN 9781021290861 corresponde a la edición impresa en castellano del 2023-07-18, mientras el Kindle ofrece el mismo título de Alexander Pope en digital. No figura audiolibro para estos cantos.",
+      "modulo": "encaje_documentado",
+      "texto": "Cantos pastorales ofrece una lectura poética vinculada con la tradición pastoril inglesa. Su interés se concentra en la composición literaria de Alexander Pope, autor del siglo XVIII. El texto puede leerse de forma continua o consultarse por secciones mediante el índice interactivo de la versión electrónica.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Amor Y El Rio Piedra, Poema En Tres Cantos; organiza un poema en tres cantos, mientras Cantos Pastorales se anuncia en plural pastoril. Ramón de Campoamor firma aquella y Alexander Pope esta.",
+      "texto": "El Amor y el Rio Piedra también está escrito en cantos y relaciona los sentimientos humanos con la naturaleza, aunque desarrolla un poema narrativo de tres partes. Cantos pastorales pertenece a la poesía inglesa del siglo XVIII. Antología, poesias ofrece una selección más variada, vinculada con el modernismo de Rubén Darío.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021187963"
@@ -41,6 +35,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eae12624581c670",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2756a7725cf7c0fc",
+  "origen": "copilot-web"
 }

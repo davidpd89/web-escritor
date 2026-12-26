@@ -4,35 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Goliat. El fin de los mares (Best Seller | Ficción) encaja con lectores de misterio y aventuras que buscan una novela extensa. Steve Alten firma una obra de 520 páginas que también se sitúa dentro de la narrativa contemporánea. No está orientada a quien prefiere lecturas breves o libros de carácter documental.",
+      "texto": "Conspiración naval de 520 páginas para lectores de thriller político y espionaje. Steve Alten boicotea con el gobierno chino la construcción del submarino nuclear estadounidense más temible.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Goliat. El fin de los mares (Best Seller | Ficción) puede leerse en tapa blanda o Kindle. La edición física de Penguin Bolsillo reúne sus 520 páginas en formato de bolsillo, mientras que Kindle permite llevar la novela en un dispositivo compatible sin transportar el volumen impreso. La elección depende de si se prefiere leer en papel o en pantalla.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Defensa nacional y soberanía ajena chocan cuando un submarino nuclear se vuelve objeto de boicot. La duda crece sobre hasta dónde pueden ir los países violando límites de otras potencias.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Megalodón (Best Seller | Ficción) es una comparación directa para quien busca otra obra de Steve Alten. Ambos títulos comparten autoría y aparecen vinculados a la ficción, aunque Goliat. El fin de los mares (Best Seller | Ficción) se presenta como una novela de misterio y aventuras de 520 páginas. La coincidencia de autor permite compararlos sin presuponer que desarrollan la misma historia.",
+      "texto": "Megalodón libera un depredador prehistórico en el Pacífico y divide a científicos y ejército. Goliat. El fin de los mares sustituye al animal por tecnología militar y conflicto entre potencias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788413147352"
@@ -41,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "658f51bd66ec07ba",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "ca5cca1a694afe0b",
+  "origen": "meta-web"
 }

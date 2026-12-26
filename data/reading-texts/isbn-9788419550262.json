@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 288 páginas de Sonia Rayos. Quien prefiera ensayo, poesía o una lectura breve encontrará otro encaje.",
+      "texto": "A partir de 16 años, llega a quienes valoran la autoficción de pulso lento y la atención al gesto mínimo. Sonia Rayos teje en 288 páginas, bajo Aristas Martínez, un regreso a lugares y afectos. Conviene si se busca prosa reflexiva sobre cuerpo y memoria más que intriga.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nido para aves de paso: 53 (Colección Pulpas), de Sonia Rayos, está disponible en tapa blanda en Aristas Martínez. Sus 288 páginas se manejan bien fuera de casa, en una bolsa o mochila, y permiten marcar pasajes y volver a ellos con marcadores durante la lectura. El formato flexible resulta más ligero que una tapa dura para sesiones largas de narrativa contemporánea en desplazamientos. Al no figurar Kindle ni audiolibro, quien lo elija debe asumir la lectura en papel como única opción.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los 16 años, se apoya en una noticia disruptiva y en el examen de vínculos cercanos sin recurrir al golpe de efecto. El debut de Sonia Rayos trata ausencias y cambios en el entorno familiar desde una mirada contenida. Su estructura fragmentaria pide paciencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pequeñas escenas sobre movimiento, danza y arquitectura ordenan una búsqueda de identidad en 288 páginas y 300 g. En tapa blanda y formato cuadrado de 20 × 20 cm, el relato enlaza historias mínimas con ecos de Joan Didion. El conflicto nace de reinterpretar el propio pasado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es El pacto, también de Sonia Rayos, por compartir autoría. Nido para aves de paso: 53 (Colección Pulpas) se diferencia por pertenecer a esa colección y por su título ligado a aves de paso.",
+      "texto": "Con El pacto comparte sensibilidad contemporánea, pero aquí el motor es la memoria íntima y no un acuerdo entre vecinos. Se aleja de Entre lobos al eludir la crónica contracultural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467084566"
+        "isbn-9788467084566",
+        "isbn-9791388051227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d0efe0a515c1abe",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "31142e73328ceb31",
+  "origen": "gemini-web"
 }

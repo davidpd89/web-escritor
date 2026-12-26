@@ -4,44 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ese extraño angelito corresponde a lectores infantiles interesados en historias de fantasía y aventuras. Jimmy Huston presenta una obra cuyo título identifica a un angelito caracterizado como extraño. La combinación de ese personaje anunciado y su clasificación fantástica sitúa la lectura en el ámbito de la ficción infantil.",
+      "texto": "De 5 a 18 años, los lectores de fantasía sobre personajes vulnerables pueden acercarse a un ángel que carece de hogar y familia. Jimmy Huston plantea una situación en la que incluso las alas resultan una ayuda incierta. La premisa permite reflexionar sobre el desamparo y la dificultad de encontrar un lugar propio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 92 páginas y la recomendación de 5 a 18 años sitúan la historia en un intervalo amplio de lectura. El protagonista es un ángel que no tiene casa, familia ni escuela, una situación que introduce cuestiones de desamparo. La extensión permite desarrollar esa premisa más allá de un cuento infantil breve.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ese extraño angelito tiene 92 páginas en tapa blanda. Cosworth Publishing publicó esta edición de Jimmy Huston en castellano en febrero de 2025, con ISBN 9781965153383. El volumen presenta la historia infantil en esa encuadernación.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La Maga Blue 1. Descubre la Magia comparte con Ese extraño angelito la presencia de elementos mágicos o fantásticos en una lectura infantil. Mireia Aleu presenta una figura identificada como maga y una referencia expresa a la magia, mientras que Jimmy Huston utiliza la figura de un angelito extraño. La diferencia está en el tipo de personaje anunciado por cada título.",
+      "texto": "Eyeris y la distorsión comparte con Ese extraño angelito la fantasía protagonizada por personajes que afrontan circunstancias extraordinarias. Eyeris relaciona una alteración del mundo con la valentía y el trabajo en equipo; Jimmy Huston presenta a un ángel sin hogar cuya propia capacidad de volar aparece cuestionada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388217234"
+        "isbn-9786125258212"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "275025eb65560c3a",
+  "encargo": 2,
+  "fuente_hash": "eaec7c30354c5e2a",
   "origen": "copilot-web"
 }

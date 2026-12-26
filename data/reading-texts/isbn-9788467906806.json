@@ -4,43 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una vez dicho esto... combina cómic y novela gráfica con humor en 176 páginas firmadas por J. C. Bonache. Norma Editorial lo publicó en castellano el 28 de octubre de 2011, con relatos como clasificación editorial añadida al cómic.",
+      "texto": "Las Gaviotas macho abandonadas y Furor Ochentero apuntan a quien ya conoce el humor bruto de J. C. Bonache. El volumen recopila lo mejor de sus tiras, pensado para leer a saltos y volver a los chistes conocidos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Son tiras cómicas irreverentes, no una historia continuada con un único conflicto. El efecto buscado es la risa inmediata mezclada con la sorpresa ante lo animal de cada ocurrencia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura · Norma Editorial identifica la presentación con ISBN 9788467906806, fechada el 28 de octubre de 2011 y compuesta por 176 páginas. No consta tapa blanda, Kindle ni audiolibro, de modo que esa encuadernación impresa es la única opción registrada.",
-      "evidencias": [
-        "edicion",
-        "isbn13",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Investigacion en el paraiso, de Petillon, se coloca junto a Una vez dicho esto... en el terreno del cómic del catálogo. Petillon nombra una investigación en el paraíso; J. C. Bonache deja su título en una frase interrumpida con puntos suspensivos.",
+      "texto": "El último libro de Calvin y Hobbes también recoge tiras con un mundo propio, pero su humor es más entrañable y dialogado. Bonache trabaja con homenajes a lo bruto y personajes como las Gaviotas macho abandonadas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467902686"
+        "isbn-9791387927165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "647cc91548a6298e",
+  "encargo": 2,
+  "fuente_hash": "35cee9bccb71c02f",
   "origen": "meta-web"
 }

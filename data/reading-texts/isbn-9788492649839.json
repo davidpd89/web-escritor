@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fouché, retrato de un hombre político, ocupa 288 páginas de Stefan Zweig en Editorial Acantilado. La editorial lo incluye en historia, en castellano y solo en tapa blanda, desde el 29 de diciembre de 2011. Quien busque una figura política concreta tiene aquí un solo protagonista, frente a las memorias de El mundo de ayer: memorias de un europeo: 44.",
+      "texto": "Un perfil de 288 páginas para lectores interesados en la anatomía del poder sin principios fijos. Stefan Zweig sigue la supervivencia de Joseph Fouché entre regímenes, en traducción de Carlos Fortea Gil. Conviene a gustos por la intriga estatal.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "autores",
-        "editorial",
         "sinopsis_editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la lealtad camaleónica de un ministro capaz de servir a revoluciones, imperios y restauraciones. El enfoque desarma la épica ideológica para mostrar el cálculo frío. Lectura de carácter más que de crónica bélica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "María Estuardo: 263 también pone a una figura histórica, María Estuardo, al frente de un libro de Stefan Zweig. El mundo de ayer: memorias de un europeo: 44 cambia el retrato ajeno por memorias propias.",
+      "texto": "Frente a María Estuardo, donde pesa el destino trágico de una corona, aquí domina la astucia administrativa y el acomodo. Mantiene el pulso biográfico de Stefan Zweig, con un protagonista más cínico.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788495359490",
-        "isbn-9788415689294",
-        "isbn-9788410313835"
+        "isbn-9788415689294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "348bcfba3f40e936",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "68c1dceed4b6fbe3",
+  "origen": "gemini-web"
 }

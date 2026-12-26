@@ -1,42 +1,38 @@
 {
   "id": "isbn-9788417496616",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo que siguen a Luna Miguel y quieren pensar la lectura desde el título Leer mata: 1. Sus 140 páginas permiten una lectura seguida o por partes, con pausas para subrayar y volver sobre ideas concretas. No encaja con quien espera ficción narrativa, personajes o una trama que avance por escenas.",
+      "texto": "Leer mata interesa a lectores de ensayo literario que examinan su relación personal con los libros. Luna Miguel construye distintas identidades lectoras para explorar cómo la literatura interviene en el deseo, la amistad y la percepción del propio cuerpo. La escritura combina reflexión, memoria y recursos narrativos.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, en la edición de Bastardilla, así que no hay alternativa en pantalla entre los formatos disponibles. Con 140 páginas resulta ligero para llevar, subrayar con lápiz y releer fragmentos sin cargar un volumen grueso. Quien lo quiera para regalo debe contar con cubierta flexible, no con tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Bulímica, Enfermiza, Sumisa, Somática y Amorosa representan formas distintas de experimentar la lectura. Estas voces permiten relacionar los libros con la construcción de la identidad y las experiencias afectivas. Luna Miguel utiliza el desdoblamiento narrativo para examinar una práctica lectora intensa, sin separar completamente ficción y recuerdos personales.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La tumba del marinero, de Luna Miguel, por compartir autoría. La diferencia está en el planteamiento, pues Leer mata: 1 se presenta como ensayo y aquel título se vincula a Los estómagos y El arrecife de las sirenas.",
+      "texto": "Pensamientos estériles comparte con Leer mata la atención al cuerpo, el deseo y las experiencias difíciles de expresar. El primero plantea esas cuestiones desde la poesía; Leer mata las desarrolla mediante un ensayo narrativo poblado de identidades lectoras. La diferencia principal está en cómo cada forma literaria organiza la experiencia personal.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433951397"
+        "isbn-9788433951403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a18142cfd345c2c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c8a175c02df4858d",
+  "origen": "copilot-web"
 }

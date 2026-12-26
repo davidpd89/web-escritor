@@ -4,31 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dorayaki, de Durian Sukegawa, se sitúa en narrativa contemporánea con un título de una sola palabra que nombra el dorayaki. Quien busque una novela contemporánea breve tiene aquí 196 páginas en la edición de Chai Editora. Esa extensión contenida y el foco del título marcan el encaje frente a novelas contemporáneas más largas.",
+      "texto": "Relato sereno para lectores que buscan vínculos discretos, memoria y oficio cotidiano en el Japón actual. Durian Sukegawa reúne en 196 páginas a Sentaro y Tokue, traducidos por Amalia Sato. Chai Editora lo publica en tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Chai Editora publica Dorayaki en tapa blanda, con 196 páginas en castellano y fecha del 28 de diciembre de 2023. Durian Sukegawa firma esa edición blanda, única recogida en los formatos disponibles. La decisión se limita a ese tomo de 196 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "Aprender la receta de judías azuki abre un diálogo silencioso sobre el rechazo y el paso de las estaciones. El conflicto nace de convivir con heridas pasadas sin perder la dignidad. Sus 196 páginas sostienen una emoción contenida.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Primera traducción al español a cargo de Amalia Sato, en tapa blanda de 196 páginas y 14 × 1.5 × 21 cm. Chai Editora incorpora también edición Kindle. Acerca al público hispanohablante una novela breve de ritmo pausado.",
+      "evidencias": [
+        "traduccion",
+        "edicion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Las gratitudes, enfocada en la deuda afectiva hacia quienes cuidan, aquí el lazo se construye en torno a un mostrador. Cambia respecto a Confesión en la Piedra del Sol por evitar el ajuste de cuentas familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433980830",
+        "isbn-9791388058400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8e2cbc6ea4a8765",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8f9f53005aef3142",
+  "origen": "gemini-web"
 }

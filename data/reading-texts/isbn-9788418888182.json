@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la escritura de Nery Santos Gómez y en un título que habla de fronteras desdibujadas. Quien busque un cuento infantil breve puede encontrar otro planteamiento en sus 174 páginas.",
+      "texto": "De 12 a 18 años, Almazuela interesa a lectores de textos breves que abordan conflictos sociales y emociones difíciles. Nery Santos Gómez combina cuentos, poemas y ensayos sobre inmigración, guerra, amor y violencia contra las mujeres. La variedad de formatos permite reflexionar sobre experiencias personales y colectivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Almazuela: Fronteras desdibujadas II solo consta en tapa blanda de Grupo Editorial Sial Pigmalión. Sus 174 páginas en papel permiten volver a un pasaje de Nery Santos Gómez con marcapáginas y notas, algo menos inmediato si se buscaba leer en pantalla.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Almazuela está recomendado para lectores de 12 a 18 años y trata cuestiones como maltrato hacia las mujeres, guerra y obesidad. Los relatos parten de situaciones inspiradas en experiencias reales y pueden resultar emocionalmente intensos. La obra también incorpora reflexiones sobre inmigración, amor y naturaleza desde una perspectiva de recuperación personal.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Almazuela reúne piezas de ficción y reflexión que funcionan como fragmentos de una misma exploración de la condición humana. Los cuentos, poemas y ensayos relacionan problemas sociales con experiencias íntimas. Nery Santos Gómez utiliza esa diversidad para plantear preguntas sobre las heridas personales y la posibilidad de comprenderlas mediante la escritura.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con ¡Pruébame!: Desdibujando fronteras, de Nery Santos Gómez, porque ambos títulos comparten la idea de fronteras. Se diferencia en que este se presenta como Fronteras desdibujadas II.",
+      "texto": "Almazuela y ¡Pruébame! mezclan poesía, prosa y reflexión para explorar experiencias humanas desde formatos diferentes. Almazuela se concentra en inmigración, violencia, amor y recuperación emocional; ¡Pruébame! continúa la trilogía y examina la lectura como creación personal. Ambas permiten acercarse a los textos como piezas independientes.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +41,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e59751273192087",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a24cf1311f91ade5",
+  "origen": "copilot-web"
 }

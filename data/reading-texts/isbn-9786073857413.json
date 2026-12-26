@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere reunir la obra poética de Julio Cortázar en un solo tomo de 824 páginas en tapa blanda. Encaja con lectores que buscan poesía completa para consulta y relectura; no encaja con quien prefiera libro breve de una tarde.",
+      "texto": "Quien conoce las ficciones de Julio Cortázar y apenas ha transitado su poesía tiene aquí el conjunto reunido en 824 páginas. Incluye lo publicado y poemas inéditos hallados en el Fondo Daniel Devoto y María Beatriz Valle-Inclán.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 824 páginas. Con ese grosor, la rústica mantiene el peso contenido y permite llevar el volumen completo sin cartoné.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "En este catálogo aparece Prosa del observatorio (Hispánica), también de Julio Cortázar. Poesía completa Julio Cortázar / Complete Poetry by Julio Cortazar reúne poemas, mientras Prosa del observatorio (Hispánica) se mueve hacia el ensayo breve, ambos con la misma firma autoral.",
+      "modulo": "encaje_documentado",
+      "texto": "La lectura propone seguir una faceta secreta durante años: Cortázar se decía viejo poeta en 1969 y firmó su primer poemario en 1971. Los textos unen historia y utopía, experimentación y compromiso, desde los márgenes y con atención al lenguaje.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El perseguidor ofrece un Cortázar narrativo concentrado en un logro literario concreto, frente a esta amplitud de poesía completa e inédita. La vuelta al día en ochenta mundos se lee como collage de invenciones y retratos, mientras aquí el hilo es solo el verso.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420419633"
+        "isbn-9791399205565",
+        "isbn-9788432321917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dcd89f9331f0b86",
+  "encargo": 2,
+  "fuente_hash": "1efb97a34a60f962",
   "origen": "meta-web"
 }

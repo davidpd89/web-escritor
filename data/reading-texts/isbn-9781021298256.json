@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thérèse D'Avila figura como autora de este volumen de 504 páginas orientado a quienes buscan una recopilación de escritos atribuidos a Santa Teresa de Jesus. Encaja con lectores dispuestos a consultar un corpus reunido en lugar de una síntesis breve.",
+      "texto": "Obra reunida de Santa Teresa de Ávila para lectores de mística y literatura española. Incluye Autobiografías, Camino de Perfección e Interior Castillo en edición completísima de 504 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Obras De Santa Teresa De Jesus: Edicion Completisima Formada Con Vista De Las Mas Acreditadas Asi Nacionales Como Estranjeras De Las Publicadas Hasta El Dia... se presenta como compilación de textos con criterio editorial histórico. Legare Street Press la publica en castellano el 2023-07-18.",
+      "texto": "Vida espiritual y mística se expresan con belleza poética y profundidad filosófica en la obra de Santa Teresa de Ávila. Autobiografías, Camino de Perfección e Interior Castillo forman recorrido completo en 504 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Legare Street Press comercializa Obras De Santa Teresa De Jesus: Edicion Completisima Formada Con Vista De Las Mas Acreditadas Asi Nacionales Como Estranjeras De Las Publicadas Hasta El Dia... en tapa blanda, con 504 páginas en castellano y fecha de 2023-07-18. El ISBN 9781021298256 concentra la compilación en un solo volumen de encuadernación flexible, sin edición electrónica ni de tapa dura registrada. Resulta práctico para quien busca un corpus impreso manejable sin dividir la obra en tomos separados.",
+      "modulo": "lecturas_afines",
+      "texto": "Libro de la vida es primer texto en prosa de Santa Teresa de Jesús, centrado en su trayectoria. Obras de Santa Teresa de Jesus amplía a edición completísima con Camino de Perfección e Interior Castillo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428575942",
+        "isbn-9788491050858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02dab4b83541788a",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "c3d5c7c3dab1ed34",
+  "origen": "meta-web"
 }

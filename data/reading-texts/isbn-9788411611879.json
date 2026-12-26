@@ -4,38 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de Juvenil, Aventuras, Ciencia ficción y Cómic y novela gráfica interesados en Yoda. Quien busque una novela solo en texto encontrará un cómic de 256 páginas.",
+      "texto": "Seguidores de la franquicia que prefieren introspección sobre batallas hallan en Cavan Scott y Marc Guggenheim 256 páginas en tapa dura y Kindle. Traduce Víctor Manuel García de Isusi para Planeta Cómic, en el puesto 181 de Novelas gráficas de ciencia ficción el 26 de diciembre de 2026.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "editorial",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa dura de Planeta Cómic, que protege mejor las 256 páginas del cómic. Es el formato adecuado para conservarlo en una estantería, releerlo y regalarlo sin que se doble la cubierta. Al no constar tapa blanda ni Kindle, la elección queda en ese volumen rígido.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años encaja con el peso del exilio, la derrota y las secuelas de las Guerras Clon. No hay gore explícito, pero el tono es más sombrío que en aventuras juveniles ligeras.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En los pantanos de Dagobah, una voz conocida obliga a Yoda a revisar episodios de la Alta República y la guerra. El conflicto es más de conciencia y legado que de acción lineal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. The High Republic nº 01 (Star Wars: Cómics Tomo Marvel), de Cavan Scott, comparte universo y autoría parcial. Star Wars. The High Republic nº 02: 2 (Star Wars: Cómics Tomo Marvel) continúa esa línea de cómics.",
+      "texto": "Frente a Star Wars. The High Republic nº 01, volcado en la expansión coral de una era, este tomo concentra el arco en un solo maestro retirado. Con Transformers / regreso al futuro comparte el cruce de franquicias, pero cambia el guiño lúdico por el duelo interno.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788413422961",
-        "isbn-9788411121354",
+        "isbn-9788467948011",
         "isbn-9788411121156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de6395aa583dce5c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ef20019d9b364a6d",
+  "origen": "gemini-web"
 }

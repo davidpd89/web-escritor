@@ -1,48 +1,38 @@
 {
   "id": "isbn-9788412945157",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crush: 28, de Richard Siken, es poesía en 96 páginas de Ultramarinos Editorial, también vinculada a relatos. Quien busca un poemario breve identificado con el 28 tiene aquí esa edición en castellano, con fecha 2025-11-14. Su extensión lo sitúa lejos de una antología extensa.",
+      "texto": "La poesía que convierte el cuerpo en expresión del conflicto humano encuentra aquí una voz de intensidad visceral. Interesará a lectores atentos tanto a la fuerza emocional de las imágenes como a los procedimientos formales que construyen esa sensación de peligro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ultramarinos Editorial edita Crush: 28, de Richard Siken, solo en tapa blanda. Las 96 páginas salieron en castellano con fecha 2025-11-14. No figuran Kindle ni audiolibro entre los formatos disponibles para este poemario.",
+      "modulo": "encaje_documentado",
+      "texto": "La crudeza corporal aproxima el imaginario de Crush a referencias cinematográficas como La piel que habito. Su escritura combina una expresión emocional desbordante con una elaboración formal calculada, de manera que la intensidad también nace de la construcción del poema.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El siglo: 37 comparte la numeración en el título, pero cambia Crush por El siglo. Antología de la poesía taiwanesa contemporánea (Ediciones Especiales) se diferencia porque reúne poesía taiwanesa contemporánea en antología.",
+      "texto": "Como si nunca hubieran sido comparte con Crush el empleo de un lenguaje lírico para transmitir experiencias humanas dolorosas. El primero recurre al cómic y a la denuncia de las muertes de refugiados; Crush desarrolla su intensidad mediante la expresión poética de la experiencia corporal.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412945140",
-        "isbn-9791387745615"
+        "isbn-9788417511036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cdbbdc51411f51c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "28b021d01333bfd7",
+  "origen": "chatgpt-web"
 }

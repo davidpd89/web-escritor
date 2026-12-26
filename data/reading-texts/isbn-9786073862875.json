@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público juvenil desde los 12 años encontrará una lectura que combina fantasía, aventuras y elementos religiosos. Este volumen de Rick Riordan desarrolla esas temáticas a lo largo de 440 páginas.",
+      "texto": "El martillo de Thor es el segundo libro de la trilogía Magnus Chase y los dioses de Asgard. Dirigido a edades de 10 a 14 años, continúa la historia de Magnus con una misión para recuperar el arma del dios del trueno. La intervención de Loki introduce un acuerdo peligroso del que depende la seguridad de los nueve mundos.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja de 10 a 14 años corresponde a esta aventura protagonizada por Magnus Chase. El robo de un arma divina amenaza con desencadenar ataques de gigantes y una destrucción generalizada. Las situaciones de peligro, los enemigos sobrenaturales y las consecuencias de negociar con Loki constituyen sus principales elementos de tensión.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El arma de Thor ha terminado en poder de sus enemigos y Magnus debe recuperarla antes de que los gigantes ataquen. La misión exige recurrir a Loki, cuya ayuda implica un coste elevado. Rick Riordan combina una búsqueda de objetos mitológicos con decisiones difíciles y la amenaza del Ragnarok como consecuencia del fracaso.",
+      "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su continuación por numeración es El barco de los muertos / The Ship of the Dead: 3 (Serie Magnus Chase y los Dioses de Asgard / Magnus Chase and the Gods of Asgard Series). Ambos pertenecen al ciclo de Magnus Chase, aunque este volumen ocupa una posición anterior dentro de la serie.",
+      "texto": "El barco de los muertos continúa directamente esta historia y traslada la amenaza contra Asgard a una expedición por Jotunheim y Niflheim. El héroe perdido también inicia aventuras vinculadas a la mitología, pero pertenece a Los héroes del Olimpo. El martillo de Thor se distingue por la recuperación del arma divina y la negociación con Loki.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9786073862882"
+        "isbn-9786073862882",
+        "isbn-9786073878395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4827d1c68ccef4a0",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e118dee37448ef96",
+  "origen": "copilot-web"
 }

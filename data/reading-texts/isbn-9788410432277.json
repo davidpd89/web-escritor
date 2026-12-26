@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stefano Neri aparece como autor de Florando de Inglaterra (Partes I-II): 46, dentro de los clásicos de aventuras y fantasía. El título lo identifica como el n.º 46 y reúne las Partes I-II.",
+      "texto": "Desde los 16 años, Florando de Inglaterra interesa a lectores de narrativa caballeresca del siglo XVI. Este volumen reúne las partes I y II, publicadas en Lisboa el 20 de febrero de 1545. La tercera apareció el 20 de abril en el mismo taller, completando una obra dividida originalmente en dos volúmenes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "392 páginas en tapa blanda reúnen las Partes I-II de Florando de Inglaterra (Partes I-II): 46, de Stefano Neri. Los Libros de Rocinante lo publicó el 22 de diciembre de 2025 en castellano. Los formatos disponibles se limitan a esa encuadernación impresa, sin Kindle ni audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Florando de Inglaterra está recomendado a partir de los 16 años y pertenece a la tradición de los libros de caballerías. Sus 392 páginas contienen las dos primeras partes de una obra publicada originalmente en 1545. Su antigüedad y extensión hacen aconsejable cierta familiaridad con la narrativa clásica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Florando de Inglaterra conserva una división histórica en tres partes, aunque su primera publicación se distribuyó en dos volúmenes. Las partes iniciales aparecieron en febrero de 1545 y la última en abril. La continuidad de la foliación y las características materiales muestran que las tres integraban una misma obra.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuarta parte de Florisel de Niquea (Libro segundo): 45 precede en numeración a Florando de Inglaterra (Partes I-II): 46. Se parecen en el planteamiento clásico de aventuras; se distinguen por el héroe del título y porque este volumen agrupa las Partes I-II.",
+      "texto": "Florando de Inglaterra y La leyenda del navegante presentan aventuras organizadas en varios libros. Florando pertenece a la narrativa caballeresca publicada en Lisboa en 1545, mientras que La leyenda del navegante comienza con un volumen titulado Crisei. La primera ofrece una obra clásica dividida históricamente en tres partes.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410432291"
+        "isbn-9788478130948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33bfb31d4b9137ca",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5808c687263a434c",
+  "origen": "copilot-web"
 }

@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en cocina y fotografía, los dos ejes del título de Bernd H. Knöller y Xavier Mollà i Revert. Quien busque solo recetas sin componente visual encontrará aquí una propuesta mixta.",
+      "texto": "Para lectores de cocina y fotografía, Bernd H. Knöller del restaurante valenciano RiFF crea platos comentados. Xavier Mollà i Revert fotografía paisaje, gente, materia prima e interior del restaurante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Unánime: Cocina y fotografía viene en tapa dura, con 372 páginas que combinan cocina y fotografía de Bernd H. Knöller y Xavier Mollà i Revert. La cubierta rígida protege el volumen al consultarlo en casa, apoyarlo para mirar las imágenes y regalarlo. Es una edición para tener presente en la estantería o en la cocina, no para llevar a diario.",
+      "modulo": "esta_edicion",
+      "texto": "Edición de lujo en tapa dura, en castellano con traducción al inglés y tirada de sólo 2.000 ejemplares. Dan Gill traduce textos de un volumen de 372 páginas citado en los Gourmand Cookbook Awards 2019.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Cinco capítulos van de entrevistas de oficios a platos de Bernd H. Knöller con historia y porqué. Al final, recetas y proceso de elaboración permiten cocinar lo fotografiado por Xavier Mollà.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "720 retrats, de Xavier Mollà i Revert, comparte uno de los autores y pone el acento en los retratos. El padrino: El libro de cocina de la familia Corleone (Sin coleccion) comparte el terreno de la cocina con otra autoría.",
+      "texto": "El padrino: El libro de cocina de la familia Corleone cocina desde la trilogía cinematográfica, no desde RiFF. 720 retrats, de Xavier Mollà i Revert, se centra en retrato fotográfico sin recetas.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412678802",
-        "isbn-9788467935516"
+        "isbn-9788467935516",
+        "isbn-9788412678802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66b7a6ef80cc869b",
+  "encargo": 2,
+  "fuente_hash": "93acfbab63eb6085",
   "origen": "meta-web"
 }

@@ -1,47 +1,38 @@
 {
   "id": "isbn-9788412837940",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adrián Daine titula Illo su obra de narrativa contemporánea en Editorial Dieciséis. No lleva subtítulo ni número de serie en el título recogido. Quien busque narrativa contemporánea de autor único, frente a antologías, puede partir de esa presentación escueta.",
+      "texto": "Interesa a lectores de novela sevillana áspera sobre venganza, barrio arrebatado y padre asesinado. Adrián Daine sigue a Julian Albareda de Triana a Los Bermejales contra los Verdugo, en una ciudad vendida al turismo. Madre y hermana huyeron; él sigue cegado por respeto y adoración al padre.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Illo se presenta en Editorial Dieciséis con 220 páginas. Salió el 2024-10-21 en tapa blanda y en castellano. No consta otro formato disponible para la obra de Adrián Daine.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Padre asesinado, madre y hermana huidas y adoración ciega empujan a Julián por una Sevilla vendida al turismo. Piedad y Mariluz enfrentan temores pasados sin esperar que él cambie.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Broma, de Lucía Marín, comparte con Illo el título de una sola palabra y la ausencia de subtítulo. Fragmentos (Sin coleccion), de Mara Mahía, en cambio anuncia fragmentación ya en el título. Illo, de Adrián Daine, se diferencia de ambas por su palabra concreta y por publicarse en Editorial Dieciséis.",
+      "texto": "Bajo el agua parte de Marissa perdiendo a su madre a los seis años y mudándose a una isla tailandesa del mar de Andamán. Illo no se traslada a un paraíso: Julian recorre Sevilla turística buscando venganza contra los Verdugo por barrio y padre. Una mira duelo infantil; otra, rabia adulta y pasado familiar sin cerrar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412837995",
-        "isbn-9788412573879"
+        "isbn-9791387596590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06c607dbbcb346ca",
+  "encargo": 2,
+  "fuente_hash": "64e506e0de5c729c",
   "origen": "meta-web"
 }

@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coleccionistas de EC encuentran las últimas historietas de ciencia ficción de la editorial en un solo volumen. Yo, robot de Joe Orlando convive con El elegido, Adaptabilidad, Empezar de cero y Barrera.",
+      "texto": "Con 240 páginas en tapa dura de Diabolo Ediciones, este rescate interesa a aficionados a la historieta de mediados del siglo XX que buscan especulación moral antes que acción vacía. Reúne números de Weird Science-Fantasy y Incredible Science Fiction, nº 1663 en Ciencia ficción el 25 de diciembre de 2026.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Imaginación, crítica social y reflexión sobre el futuro humano se reparten entre historias breves de EC. Cada relato anticipa cosas del futuro desde la madurez narrativa y artística de la editorial.",
+      "texto": "Agrupa historietas publicadas entre enero de 1955 y febrero de 1956, incluida la adaptación de Yo, robot por Joe Orlando, junto a El elegido y Adaptabilidad. El conflicto gira en torno a las consecuencias humanas de futuros que el tebeo anticipó.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Diabolo Ediciones lo reúne en tapa dura con prólogo de Mark Evanier. Contiene Weird Science-Fantasy 27 al 29 e Incredible Science Fiction 30 al 33, publicados entre enero de 1955 y febrero de 1956.",
+      "texto": "Tapa dura de 240 páginas y 1240 g, fechada el 4 de diciembre de 2026, con prólogo de Mark Evanier y traducción atribuida a 01240. Reúne en un solo tomo los cierres de dos cabeceras de EC.",
       "evidencias": [
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Two-fisted tales volumen 4 reúne relatos de guerra y aventura de EC, frente a ciencia ficción futurista. Nivel 7: Mundos en juego cruza videojuegos como refugio y memoria en siete historias actuales.",
+      "texto": "Con Two-fisted tales volumen 4 comparte la arqueología de revistas clásicas de EC, pero traslada el foco de la guerra y la aventura al futuro especulativo. Frente a Cthulhu 34, cambia el horror cósmico por la parábola tecnológica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789709608434",
-        "isbn-9791387995423"
+        "isbn-9791387995423",
+        "isbn-9791387995454"
       ]
     }
   ],
@@ -41,5 +49,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0cff5883818a6299",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

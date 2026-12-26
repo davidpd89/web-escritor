@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores de 6 a 8 años siguen tercer Magic Animals en acampada para fotografiar criatura especial de Blim. Susanna Isern mezcla capítulos breves, letra grande, narrativa y cómic a todo color.",
+      "texto": "Adecuado para niños de 8 a 10 años que disfrutan explorando la naturaleza y descubriendo criaturas imaginarias. La tercera entrega de Magic Animals combina una competición escolar de fotografía animal con enfrentamientos mágicos y situaciones de rivalidad entre compañeros.",
       "evidencias": [
-        "genero_amazon",
+        "edad_recomendada",
         "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Carles Dalmau ilustra la aventura mediante dibujos en color y páginas estructuradas como historietas. La presentación combina esos recursos visuales con fragmentos narrativos de vocabulario adaptado y una división en capítulos breves, características del diseño de Magic Animals.",
+      "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Tapa blanda de Destino Infantil & Juvenil con ilustraciones a todo color y páginas de cómic de Carles Dalmau. 128 páginas con lenguaje adaptado distinguen entrega de ardilla vampira dentro de serie de 12.",
+      "modulo": "edad_y_formato",
+      "texto": "Para esta aventura se indica una edad de 8 a 10 años. Sus 128 páginas incorporan narración escrita, ilustraciones y secuencias de cómic, con una tipografía pensada para primeros lectores. El título está disponible tanto en tapa blanda como en Kindle.",
       "evidencias": [
-        "edicion",
-        "sinopsis_editorial",
-        "autores",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo",
-        "saga_amazon"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals 1. El poder del amuleto abre serie de niños, magia y animales en Blim. Magic Animals 2. La invasión de las ranas gigantes pone peligro animal en pueblo; el tercero compite por fotografiar criatura insólita.",
+      "texto": "La invasión de las ranas gigantes comparte el universo de aventuras infantiles con animales fantásticos de Magic Animals. La ardilla vampira introduce como elemento particular una investigación escolar basada en fotografiar criaturas singulares, junto a conflictos de rivalidad y engaño entre los participantes.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408271833",
         "isbn-9788408271840"
       ]
     }
@@ -40,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "20b48b92580ace4e",
-  "origen": "meta-web"
+  "fuente_hash": "2518d383dbfa4dc7",
+  "origen": "chatgpt-web"
 }

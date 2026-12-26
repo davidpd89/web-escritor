@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Giulio Mazarino firma Breviario para políticos, un ensayo de Penguin Clásicos vinculado también a filosofía e historia. Sus 152 páginas lo sitúan como un texto breve sobre política frente a tratados más extensos.",
+      "texto": "Las estrategias de poder de Giulio Mazarino interesan a lectores de pensamiento político e historia de las ideas. El cardenal expone consejos para obtener influencia y conservarla, incluso mediante conductas moralmente cuestionables. Su análisis de las motivaciones humanas permite estudiar una concepción pragmática de la política.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Clásicos lo ofrece en libro de bolsillo de 152 páginas. La alternativa registrada es Kindle, mientras que no constan tapa dura ni audiolibro.",
+      "modulo": "esta_edicion",
+      "texto": "El prefacio de Umberto Eco introduce la lectura del tratado político de Giulio Mazarino. La traducción de Maria Pons Irazazábal presenta en español sus recomendaciones sobre el ejercicio del poder. Penguin Clásicos publica el texto en formato de bolsillo, acompañado de esa interpretación contemporánea de su contenido.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
+        "traduccion",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La adquisición y conservación del poder se estudian mediante recomendaciones directas sobre el comportamiento humano. Mazarino privilegia la eficacia política y examina actuaciones que entran en conflicto con los principios morales. El resultado es una visión instrumental de las relaciones personales y de las decisiones públicas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Príncipe: Introducción de Manuel Arias Maldonado, de Nicolás Maquiavelo, comparte el foco político que anuncia Breviario para políticos. La diferencia está en la autoría, Giulio Mazarino frente a Nicolás Maquiavelo, y en esa introducción firmada.",
+      "texto": "Corruptos. Los males de la vida pública analiza las distintas manifestaciones de corrupción política. Breviario para políticos adopta otra perspectiva: presenta las estrategias de un gobernante para conseguir y mantener influencia. Ambos permiten reflexionar sobre la relación entre poder y moral, pero uno diagnostica sus abusos y el otro expone su funcionamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491055891"
+        "isbn-9791387860639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d025402e014a094f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8a987cc26d9a377a",
+  "origen": "copilot-web"
 }

@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Mansión Encantada da escenario a LOL Retos Divertidos 2. Escape Book: La Mansión Encantada (Jóvenes influencers). Destino Infantil & Juvenil lo publica como aventura infantil de 144 páginas.",
+      "texto": "Desde los 6 años, La Mansión Encantada interesa a niños que disfrutan resolviendo enigmas y participando en aventuras. Chiqui y Libi necesitan la intervención del lector para recorrer las habitaciones y averiguar quién los ha invitado. La segunda entrega de LOL Retos Divertidos combina una historia misteriosa con pruebas visuales y juegos de palabras.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La Mansión Encantada convierte al lector en participante de la aventura junto a Chiqui y Libi. Para avanzar por sus habitaciones debe resolver laberintos, acertijos, diferencias y juegos lingüísticos. Las pruebas están integradas en la investigación sobre las invitaciones misteriosas, de modo que cada actividad contribuye al recorrido.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 6 años marcan la edad mínima recomendada para este escape book infantil. Sus 144 páginas reúnen actividades de observación, lógica y lenguaje dentro de una aventura protagonizada por Chiqui y Libi. La combinación de enigmas visuales y acertijos permite alternar distintos tipos de pruebas durante la lectura.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Destino Infantil & Juvenil presenta La Mansión Encantada en tapa dura, con 144 páginas en castellano. El ISBN 9788408253716 identifica este Escape Book de Jóvenes influencers, publicado el 2022-04-13.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black - Escape Book: El secreto de la mansión Black: Un libro lleno de enigmas y acertijos (Juan Gómez-Jurado y Bárbara Montes) comparte escape book y mansión. Modo carrera 1. Tercera división: Crea tu club (Libros de entretenimiento) cambia los enigmas por crear un club.",
+      "texto": "La mansión de los enigmas comparte el escenario de una construcción misteriosa y el uso de acertijos para poner a prueba el ingenio. La Mansión Encantada añade una aventura participativa junto a Chiqui y Libi, mientras el otro libro presenta 201 desafíos. Ambos combinan entretenimiento y resolución de problemas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419048172",
-        "isbn-9788408295266"
+        "isbn-9788420487694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c8aee180a504a90",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "570393a48906f00e",
+  "origen": "copilot-web"
 }

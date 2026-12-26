@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector juvenil que sigue manga de romance y ya conoce los tomos anteriores. El título lo identifica como el n.º 05, por lo que quien empiece aquí entrará con la serie avanzada.",
+      "texto": "El quinto tomo interesa a seguidores del manga romántico que conocen la relación entre Shin y Minato. Tras cerrar una etapa sentimental anterior, los personajes afrontan nuevas conversaciones sobre sus afectos, la convivencia familiar y las posibilidades académicas de Shin.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 168 páginas. Sirve para completar la colección en papel, sin opción de lectura en el móvil entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La indicación editorial establece los 12 años como edad de inicio. Entre las situaciones afectivas aparecen un antiguo enamoramiento adolescente hacia un profesor, la insistencia romántica de Shin y una relación sentimental fingida para evitar posibles estafas durante un viaje.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las expectativas sentimentales se desarrollan mediante encuentros familiares y decisiones relacionadas con el futuro académico. La visita prevista a una universidad y las confidencias sobre un viaje permiten explorar diferentes maneras de entender la cercanía afectiva y el compromiso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La lavandería de Minato nº 04: 4 (Manga Boys Love) porque comparten serie, manga de romance y autoría de Yuzu Tsubaki y Sawa Kanzume. La diferencia práctica es el orden: este título se identifica como el n.º 05 y aquel como el n.º 04, con 168 páginas frente a la entrega anterior. Leerlos al revés adelanta hechos de la serie.",
+      "texto": "Good Morning Sunshine plantea el tránsito desde la admiración hacia sentimientos amorosos más profundos. La lavandería de Minato desarrolla una relación que ya cuenta con un recorrido previo y dedica este volumen a los encuentros familiares, las experiencias sentimentales anteriores y los planes de futuro.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788411618656"
+        "isbn-9791388102455",
+        "isbn-9791388545061"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fb04945480e3ddb",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3bb9287a5eeb5f88",
+  "origen": "chatgpt-web"
 }

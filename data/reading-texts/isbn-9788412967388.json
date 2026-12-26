@@ -4,35 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que empiezan con cuentos cortos, en 32 páginas de Ricardo Súa Campo y José Manuel Córdoba. Quien busque una historia larga por capítulos encontrará una extensión mucho menor.",
+      "texto": "Entre 3 y 8 años, familias que disfrutan de cuentos ilustrados simbólicos hallan aquí una fábula sobre recuerdos y lugares. Ricardo Súa Campo y José Manuel Córdoba cuentan con las ilustraciones de Laura Súa Campo. Invita a leer despacio.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El ladrón de islas, de Ricardo Súa Campo y José Manuel Córdoba, se ofrece en tapa dura con 32 páginas. La cubierta rígida aguanta mejor el manejo infantil y las relecturas cortas en casa o en el aula. La edición de Editorial Fanes en castellano es la única recogida en los formatos disponibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Treinta y dos páginas en tapa dura, con 21 por 29,7 centímetros y 300 gramos, se adaptan al rango de 3 a 8 años. El formato vertical favorece las láminas amplias. Duración breve para una tarde.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con En la cabeza de un gigante, de Ricardo Súa Campo, porque ambos comparten autor y público infantil en tapa dura. La diferencia está en la firma y la extensión: El ladrón de islas suma a José Manuel Córdoba y tiene 32 páginas, frente a un título firmado solo por Ricardo Súa Campo. Para elegir entre los dos, pesa si se busca el cuento más breve o el otro relato del mismo autor.",
+      "texto": "Cercano a En la cabeza de un gigante por su tono poético y el equipo creativo, pero cambia la altura contemplativa por la desaparición de islas. Allí manda la quietud; aquí, el robo de memoria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412967395"
@@ -41,6 +36,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cbc44e631673c68",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "52e8ead57b5972bd",
+  "origen": "gemini-web"
 }

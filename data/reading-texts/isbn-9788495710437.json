@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gnomon, de Jose Ivan Suarez, es un poemario de título breve publicado por SAN Sebastian de los Reyes. Su clasificación en poesía marca el tipo de lectura, sin subtítulo que la matice.",
+      "texto": "Lectores de poesía joven premiada encuentran aquí una pieza breve. El volumen, editado en 2023 por SAN Sebastian de los Reyes con 96 páginas, recoge el IV Premio Nacional de Poesía Joven Félix Grande.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gnomon, de Jose Ivan Suarez, se publica en tapa blanda con 96 páginas en SAN Sebastian de los Reyes. La edición en castellano lleva fecha 2023-11-01 e ISBN 9788495710437. Es un poemario impreso, sin versión Kindle recogida.",
+      "modulo": "encaje_documentado",
+      "texto": "Edición de 2008 recuperada en tapa blanda, Gnomon se presenta como una entrega concisa dentro del ciclo Félix Grande. Su brevedad favorece una lectura seguida, centrada en el pulso del poemario más que en el desarrollo narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fábulas de un tiempo nuevo, de Julio Alfredo Egea, se acerca a Gnomon por su presencia en el mismo entorno poético de SAN Sebastian de los Reyes. Se aparta en el planteamiento del título, centrado en fábulas y un tiempo nuevo.",
+      "texto": "Con Composiciones de lugar comparte un formato breve y el mismo sello editorial, aunque allí la edición es de 2010 y tiene 56 páginas. Frente a ¿Te duele?, cambia la voz poética y la extensión de 64 páginas, con una edición de 2009.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788495710161"
+        "isbn-9788495710574",
+        "isbn-9788495710512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cafe004f0cc8456c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd3ec77a7891e4b8",
+  "origen": "gemini-web"
 }

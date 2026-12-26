@@ -1,36 +1,39 @@
 {
   "id": "isbn-9788410390959",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isaac Sánchez firma Buena gente para Novela Grafica, incluido en cómic y novela gráfica. Quien busque ese lenguaje gráfico en castellano encuentra una obra breve de 112 páginas. La fecha editorial es 2025-04-03.",
+      "texto": "La competición por demostrar quién es la mejor persona de un pueblo interesa a lectores de cómic satírico y humor negro. Isaac Sánchez sitúa la historia en Benquerencia del Río durante los años sesenta. La posibilidad de ganar una fortuna convierte la bondad aparente en una lucha de popularidad, codicia y venganza.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un suceso trágico desencadena en Benquerencia del Río una competición para elegir al vecino considerado más bondadoso. La posibilidad de obtener una gran fortuna altera las relaciones y favorece las apariencias interesadas. Isaac Sánchez utiliza esa rivalidad para examinar la hipocresía, la codicia y la venganza en una comunidad rural durante los años sesenta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A calzón quitado (La Volátil), de Agustina Guerrero, permite comparar Buena gente dentro del cómic. Isaac Sánchez se presenta en Novela Grafica, mientras que aquel título lleva el rótulo La Volátil.",
+      "texto": "Malicia y Caos 1 - Malos supermalos comparte con Buena gente el humor construido alrededor de personajes que actúan de forma poco ejemplar. El primero presenta una pareja de villanos en un entorno fantástico infantil; Isaac Sánchez desarrolla una sátira adulta sobre vecinos que compiten por aparentar bondad y obtener dinero.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788426403377"
+        "isbn-9788427223554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08478e08d7e0973d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b5dd74316536551a",
+  "origen": "copilot-web"
 }

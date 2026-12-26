@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere probar a José María Vargas Vila sin comprometerse con una novela larga. Sus 24 páginas se leen en una sesión; no encaja con quien busca personajes y tramas con mucho desarrollo.",
+      "texto": "Los lectores de narrativa sobre la emancipación femenina encontrarán en Nora una protagonista que reivindica su independencia. Su conflicto permite examinar las limitaciones impuestas a las mujeres por la sociedad colombiana del siglo XIX.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Puede elegirse en tapa blanda o en Kindle. La tapa blanda sirve para tener el ejemplar físico de Legare Street Press y el Kindle para llevar sus 24 páginas en el móvil sin cargar peso.",
+      "modulo": "encaje_documentado",
+      "texto": "La autonomía personal de Nora constituye el centro de una ficción donde los sentimientos chocan con las exigencias colectivas. El cuestionamiento de las normas religiosas y sociales convierte su historia amorosa en una reflexión sobre la libertad individual.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, editorial y formato breve con La Sembradora del mal: Novela inédita, de José María Vargas Vila. Nora: Novela inédita se distingue por su propio título y argumento, mientras La Sembradora del mal: Novela inédita ofrece otra novela inédita corta del mismo autor.",
+      "texto": "El alma de la raza comparte el cuestionamiento de las estructuras sociales presente en Nora. Némesis introduce otra dimensión del conflicto individual mediante la venganza y el destino, mientras que Nora concede mayor importancia a la independencia femenina.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021299147"
+        "isbn-9781021241337",
+        "isbn-9781021217745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2cd3bf1f78ba5afd",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3b4644466d2d3c5e",
+  "origen": "chatgpt-web"
 }

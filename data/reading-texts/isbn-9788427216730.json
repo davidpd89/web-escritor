@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan humor en formato cómic y aventuras en castellano, dentro de la serie Nate el Grande [Cómic]. No encaja con quien quiere novela sin imágenes o una historia autoconclusiva larga, porque ¡A todo volumen! (Nate el Grande [Cómic] 2) (Ficción Kids) es la entrega 2 y pide conocer la serie.",
+      "texto": "El segundo volumen de Nate el Grande interesa desde los 9 años a lectores de humor sobre amistades y aspiraciones musicales. La negativa de sus compañeros a dejarle cantar en el grupo pone a prueba la confianza de un protagonista convencido de su propia condición de estrella.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda de Molino, con 224 páginas en castellano y edición del 19 de septiembre de 2019. Para ¡A todo volumen! (Nate el Grande [Cómic] 2) (Ficción Kids) de Lincoln Peirce, el blando aligera el tomo para llevar en mochila y pasar páginas entre viñetas. Con 224 páginas mantiene el formato de Ficción Kids sin sumar peso.",
+      "modulo": "edad_y_formato",
+      "texto": "Las tiras de publicación diaria de Lincoln Peirce se reúnen aquí en 224 páginas destinadas a lectores desde los 9 años. Su origen periodístico permite abordar el volumen mediante secuencias breves, con situaciones humorísticas que pueden leerse en sesiones cortas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "titulo",
-        "autores"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a En la cima del mundo (Nate el Grande [Cómic] 1) (Ficción Kids), comparte autor Lincoln Peirce y colección Ficción Kids, pero ¡A todo volumen! (Nate el Grande [Cómic] 2) (Ficción Kids) continúa como n.º 2. Con ¡Allá vamos! (Nate el Grande [Cómic]) (Ficción Kids) coincide en tono humorístico y formato cómic del mismo autor, con diferente entrega de la misma familia.",
+      "texto": "En la cima del mundo inaugura la recopilación de tiras que continúa en ¡A todo volumen! Ambos volúmenes conservan la estructura breve de su publicación original, aunque esta segunda entrega concede especial atención al deseo de Nate de convertirse en cantante de su grupo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427216440",
-        "isbn-9788427223004"
+        "isbn-9788427216440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71c9e7302c0f8d0c",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "097be05d30c3a69f",
+  "origen": "chatgpt-web"
 }

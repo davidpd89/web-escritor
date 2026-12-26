@@ -3,29 +3,41 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Anotaciones conforme a los Santos Padres y expositores católicos articulan el texto bíblico en este volumen. La editorial vincula la obra con la religión, la espiritualidad y la historia.",
+      "modulo": "para_quien",
+      "texto": "Volumen 2 para lectores católicos que estudian la Vulgata Latina en español anotada. Felipe Scio de San Miguel sigue el sentido de los Santos Padres y expositores católicos.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define la edición disponible de La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 2. Comprende 600 páginas en el catálogo de Legare Street Press.",
+      "modulo": "esta_edicion",
+      "texto": "Traducción española de la Vulgata Latina con anotación conforme a Santos Padres y expositores católicos define este Volume 2. Legare Street Press lo edita en tapa blanda de 600 páginas y 830 g, tomo intermedio para completar el conjunto de Felipe Scio de San Miguel.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "medidas_y_peso",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Textos sagrados se interpretan con fidelidad erudita según Santos Padres y expositores católicos. El enfoque busca comprensión y apreciación de la fe cristiana desde la Vulgata Latina.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 3, de Felipe Scio De San Miguel conserva el mismo aparato anotado, pero modifica la extensión respecto a este volumen. Con La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 1, de Anónimo comparte el orden de la serie y varía la atribución en el catálogo.",
+      "texto": "La Biblia Vulgata Latina Traducia en Espanõl, en su Volume 3, continúa la misma traducción anotada de Felipe Scio de San Miguel. Este Volume 2 debe leerse como pieza intermedia de ese conjunto, no como biblia completa suelta.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9781021173331",
@@ -35,6 +47,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4d51f2e4952144e",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "fc2d64100b194ed3",
+  "origen": "meta-web"
 }

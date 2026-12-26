@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere reunir en un solo volumen las novelas de Walter Scott y leerlas en orden propio, en 250 páginas. No encaja con quien busque una sola novela suelta, porque Novelas Completas De Sir Walter Scott se presenta como conjunto de sus novelas.",
+      "texto": "Se recomienda a lectores de novela histórica romántica que quieran comparar varios Walter Scott en un solo volumen. Ivanhoe, Rob Roy, Waverley y otros títulos se recopilan en 250 páginas en tapa blanda, con estilo aventurero del siglo XIX.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Estilo romántico, histórico y aventurero une novelas inglesas del siglo XIX de Scott. La recopilación permite comparar Ivanhoe, Rob Roy y Waverley sin buscar cada título por separado.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Legare Street Press, con 250 páginas. Ese formato permite tener el conjunto a mano para la consulta y la lectura por novelas, sin buscar cada título por separado.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Anticuario, de Walter Scott, este volumen ofrece el conjunto de las novelas de Walter Scott en lugar de un solo título. Quien quiera probar al autor puede empezar por El Anticuario; quien ya lo conoce y quiere el conjunto encontrará aquí la reunión de sus novelas.",
+      "texto": "El Anticuario explora historia y arqueología de Escocia alrededor de ruinas de una abadía. Novelas Completas de Sir Walter Scott reúne Ivanhoe, Rob Roy, Waverley y otros relatos históricos aventureros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021176004"
@@ -36,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1d1f5f9e241bd21",
+  "encargo": 2,
+  "fuente_hash": "2a139950212c94ae",
   "origen": "meta-web"
 }

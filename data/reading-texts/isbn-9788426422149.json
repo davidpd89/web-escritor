@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea breve de 160 páginas en castellano. No encaja con quien espera una novela extensa de misterio o un libro gráfico, porque Annie John (Narrativa) se encuadra en narrativa contemporánea.",
+      "texto": "Lectores de relatos de formación marcados por la fricción familiar hallan en 160 páginas el paso a la madurez de Annie John. Héctor Silva Míguez traduce esta novela de Jamaica Kincaid.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "traduccion",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 160 páginas que se llevan fácil en bolso y se abren cómodas para subrayar. La edición es de Lumen en tapa blanda, pensada para lectura seguida sin el peso de la tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "La metamorfosis del afecto materno en rivalidad durante la etapa escolar vertebra la trama, con presencia el 26 de diciembre de 2026 en Ficción negro y afroamericano. Propone una lectura escueta y de carga íntima.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Mi hermano (Narrativa), de Jamaica Kincaid, dentro de la misma línea de narrativa contemporánea. Frente a esa otra entrega de Jamaica Kincaid, Annie John (Narrativa) mantiene las 160 páginas en tapa blanda como lectura breve.",
+      "texto": "Comparte con Mi hermano la constelación familiar caribeña y la tensión en torno a la madre, pero opera como ficción de infancia frente a la memoria de duelo. Se separa de Los cuadernos de Gala, centrada en el impacto de un suicidio juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426422002"
+        "isbn-9788426422002",
+        "isbn-9791388391125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15bef55bc9abed46",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "aa16d9a9dc066176",
+  "origen": "gemini-web"
 }

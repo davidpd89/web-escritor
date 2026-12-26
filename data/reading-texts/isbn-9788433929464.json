@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Balada de los esqueletos corresponde a lectores adultos interesados en la poesía de Allen Ginsberg. El título identifica una balada y utiliza los esqueletos como imagen central. La obra figura dentro de la poesía y también aparece vinculada editorialmente al ensayo.",
+      "texto": "Poema largo indicado para lectores de sátira combativa que disfrutan del choque entre humor grotesco y crítica social. Allen Ginsberg reúne en 96 páginas el proyecto tardío que ideó junto a Paul McCartney y Philip Glass.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Esqueletos que encarnan tanto el abuso como el desgaste de la vida moderna sostienen una farsa cercana al Día de los Muertos. En tapa blanda y 145 g, su fuerza reside en la ironía corrosiva más que en la trama.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La Bella Varsovia publica en abril de 2025 esta edición bilingüe en tapa blanda, con traducción de Andrés Neuman. Incorpora los grabados de José Guadalupe Posada que acompañaron el asombro poético del autor.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "edicion",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Balada de los esqueletos ofrece tapa blanda y Kindle. La edición impresa de La Bella Varsovia tiene 96 páginas y se publicó en castellano en abril de 2025, con ISBN 9788433929464. Kindle es la alternativa digital de la obra de Allen Ginsberg.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "De las cosas pálidas comparte con Balada de los esqueletos el uso de imágenes relacionadas con la apariencia física dentro de la poesía. Alberto Santamaría recurre a la palidez como cualidad de las cosas, mientras que Allen Ginsberg identifica los esqueletos como figura central de una balada. La diferencia está en una característica visual general frente a una imagen corporal concreta.",
+      "texto": "Frente a Los árboles se han ido, cambia la antología lírica breve por un solo poema satírico de largo aliento. Con Si les dejas, te matarán comparte filo contestatario, pero sustituye la crónica confesional por la máscara carnavalesca.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433947116"
+        "isbn-9791388306570",
+        "isbn-9791387745424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f25bf0d5d946ff9a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "3af4ced68641a340",
+  "origen": "gemini-web"
 }

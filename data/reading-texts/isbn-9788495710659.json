@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La señal: 8 (Premio Nacional de Poesía Joven Félix Grande) es un libro de poesía de Jacob Lorenzo. El título lo vincula al Premio Nacional de Poesía Joven Félix Grande y lo identifica con el número 8, dentro de una publicación del Ayuntamiento de San Sebastíán de los Reyes.",
+      "texto": "Seguidores del Premio Nacional de Poesía Joven Félix Grande hallarán La señal de Jacob Lorenzo, VIII edición de 2012. Sus 84 páginas lo sitúan entre los primeros ganadores de la serie, antes de las ediciones recientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 84 páginas de La señal: 8 (Premio Nacional de Poesía Joven Félix Grande) están encuadernadas en tapa blanda. El Ayuntamiento de San Sebastíán de los Reyes publicó esta edición en castellano el 2021-03-01, con ISBN 9788495710659.",
+      "modulo": "encaje_documentado",
+      "texto": "Señal como título y premio joven de 2012 definen un poemario de 84 páginas para rastrear inicios de Jacob Lorenzo. Su interés principal es lugar en serie de premiados, no tema detallado en ficha.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia del tacto: 18 (Premio Nacional de Poesía Joven Félix Grande) comparte con La señal: 8 (Premio Nacional de Poesía Joven Félix Grande) su vinculación con el mismo premio de poesía joven. Los títulos sugieren enfoques distintos: Historia del tacto remite a la percepción táctil, mientras que La señal utiliza una referencia más abierta a la comunicación o la indicación.",
+      "texto": "Composiciones de lugar es VI premio, edición 2010 y 56 páginas de Andrés Catalán. Las voces de Jano es XVII premio, edición 2021 y 50 páginas, casi una década después de La señal.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416731145"
+        "isbn-9788495710574",
+        "isbn-9788416731121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a8d283cf2c932f4",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "071552804c97c11f",
+  "origen": "meta-web"
 }

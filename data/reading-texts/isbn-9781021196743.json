@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es la puerta de entrada para quien quiera empezar Los Anales De Cayo Cornelio Tácito, Volume 1... de Cayo Cornelio Tácito en castellano. Sus 492 páginas exigen tiempo, así que no encaja con quien busque una lectura corta o una síntesis.",
+      "texto": "Lectores de historia antigua que empiezan los Anales tienen aquí el Volume 1 de Cayo Cornelio Tácito. Sus 492 páginas se centran en los primeros años del reinado de Tiberio, tras la muerte de Augusto.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, que facilita manejar las 492 páginas en la lectura diaria. La edición de Legare Street Press resulta práctica para quien quiera anotar y releer sin depender de una edición de consulta.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Roma se registra minuciosamente desde la muerte del emperador Augusto hasta la de Nerón en el conjunto de los Anales. Este primer volumen detalla los primeros años de Tiberio en el corazón del Imperio Romano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Anales De Cayo Cornelio Tácito, Volume 2... continúa la misma obra de Cayo Cornelio Tácito y comparte su materia histórica. El primer volumen abre la serie, mientras el segundo la prosigue.",
+      "texto": "Los Anales de Cayo Cornelio Tácito, Volume 2 continúa la crónica exhaustiva del imperio romano tras este primer tomo. Los Anales de Cayo Cornelio Tácito, Volume 4 abarca los reinados de Augusto, Tiberio, Calígula y Claudio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021247117"
+        "isbn-9781021247117",
+        "isbn-9781021290793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01a3ebca10c3e773",
+  "encargo": 2,
+  "fuente_hash": "67efbb3e71a91707",
   "origen": "meta-web"
 }

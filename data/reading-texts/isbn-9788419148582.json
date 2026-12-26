@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen la novela gráfica y quieren continuar Bolchoi Arena con su segunda entrega. No encaja con quien busque empezar la historia desde cero, porque Bolchoi Arena - 2: La Sonámbula (NOVELA GRAFICA) de Aseyn, Boulet Esteban se presenta como el volumen 2 y tiene 168 páginas.",
+      "texto": "Segundo de dos, La Sonámbula pide lectores desde 14 años de ciencia ficción virtual ya iniciados en Bolchoi Arena. Marje sigue atrapada en la red global entre Titanica y Bogi, y cada interacción reduce su vuelta a la realidad en 168 páginas.",
       "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 168 páginas, cómoda para leer el álbum seguido y guardarlo en la estantería de cómics. El formato blando hace el volumen más ligero, aunque una tapa dura protegería mejor las páginas ilustradas con el uso repetido.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, el riesgo es quedar atrapada y perder posibilidades de volver a la realidad. Intereses empresariales y expectativas de allegados presionan a Marje dentro de la red global.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada interacción con el Bolchoi reduce la salida de Marje mientras Titanica y Bogi se disputan el conflicto. La red sirve para entretenimiento y realización, pero también encierra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bolchoi Arena - 3: Revoluciones (NOVELA GRAFICA), de Aseyn, BOULET, este segundo volumen continúa la misma serie con los mismos autores, mientras el tercero avanza un paso más en la historia. Quien ya va por La Sonámbula encontrará en Revoluciones la continuación directa, no una historia independiente.",
+      "texto": "Bolchoi Arena - 3: Revoluciones abre tras la caída de BOGI con crisis económica, conflictos sociales y represión violenta en la Tierra. La Sonámbula es anterior y más íntima: Marje atrapada, corporaciones en pugna y allegados esperando fuera de la red.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410287013"
@@ -34,6 +43,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4cc988b740a78ea",
+  "encargo": 2,
+  "fuente_hash": "a592a96c5bfc9c67",
   "origen": "meta-web"
 }

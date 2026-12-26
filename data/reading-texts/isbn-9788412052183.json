@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kristina Schamacher-Schreiber explica el cambio climático a lector joven en ¿Cuánto Calor Es Un Grado Más. Son 96 páginas infantiles de divulgación científica en Lóguez Ediciones, fechadas el 2025-08-20. La pregunta del título convierte un grado en el problema central.",
+      "texto": "De 7 a 10 años, un manual breve de 96 páginas para chavales que pregunten cómo funciona el clima. Kristina Schamacher-Schreiber enlaza zonas térmicas y rutinas en traducción de L. Rodríguez López. Sirve para resolver dudas en casa.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "96 páginas en tapa dura componen ¿Cuánto Calor Es Un Grado Más: ¿Qué pasa con el cambio climático? (Lector Joven). Lóguez Ediciones registra ISBN 9788412052183 y fecha 2025-08-20. No consta tapa blanda ni edición digital.",
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura de 16,51 × 22,23 cm y 345 g pensada de 7 a 10 años, con esquemas visuales y bloques cortos. La extensión facilita consultas puntuales sin saturar. Mantiene un manejo cómodo en mesa.",
       "evidencias": [
+        "edad_recomendada",
+        "medidas_y_peso",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Basura: Todo Sobre La Cosa Mós Molesta Del Mundo/ Everything About the Most Troubling Thing in the World, de Gerda Raidt, aborda otro problema ambiental. ¿Cuánto Calor Es Un Grado Más se concentra en el cambio climático y en Lector Joven.",
+      "texto": "Frente a Basura, centrada en el problema de los residuos, este volumen de 96 páginas abarca el sistema climático, el efecto invernadero y su historia. Conserva la divulgación accesible para lectores de 7 a 10 años, con tapa dura de Lóguez Ediciones y traducción de L. Rodríguez López.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "editorial",
+        "traduccion"
       ],
       "enlaces": [
         "isbn-9788412052138"
@@ -40,6 +42,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa764272f05a225e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "707118bdc85f6e1b",
+  "origen": "gemini-web"
 }

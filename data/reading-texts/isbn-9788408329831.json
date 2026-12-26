@@ -4,48 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, Mañana volverás a perder plantea una novela romántica juvenil de Dara Kelton sin finales limpios. Crossbooks la vincula a la convocatoria Nuevos Talentos Crossbooks 2026.",
+      "texto": "A partir de 16 años, lectores juveniles que busquen dramas sin consuelo fácil hallan en Dara Kelton una voz áspera. La novela rehúye finales limpios o redenciones inmediatas. Encaja con quienes acepten fricciones afectivas duras.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es a partir de 16 años para sus 368 páginas. El tono descrito rechaza la salvación y los golpes de luz, un dato a tener en cuenta ante temas sociales y familiares.",
+      "texto": "Indicada desde 16 años, plantea un tono desgarrador que renuncia a golpes de luz o salvaciones. Su carga emocional puede resultar pesada para quien busque romance ligero. Crossbooks la edita en 368 páginas y 505 g.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial",
-        "genero_amazon"
+        "editorial",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Romántica juvenil con ficción literaria y temas sociales y familiares: esa es la combinación que sitúa la novela de Dara Kelton. La historia se presenta sin promesa de final limpio.",
+      "texto": "Propone una ficción juvenil de corte descarnado centrada en el desgaste de vínculos y expectativas. El conflicto no se resuelve mediante alivio rápido sino en la persistencia del golpe. Funciona como lectura cruda dentro del catálogo.",
       "evidencias": [
-        "genero_amazon",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La noche que encendimos Nueva York, de Cristina Prada, comparte el eje romántico juvenil. Mañana volverás a perder se diferencia por su planteamiento sin salvación ni finales limpios, frente al latido rápido que anuncia aquel título.",
+      "texto": "Con La noche que encendimos Nueva York comparte el pulso romántico juvenil, pero este título rehúye el arrebato luminoso en favor del desgarro. Frente a Crimen antes de Navidad, sustituye el enigma de temporada por una intimidad áspera.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408324683",
         "isbn-9788408326823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "d5d059acf3568386",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

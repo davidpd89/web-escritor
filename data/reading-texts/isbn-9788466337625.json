@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor breve sobre la vida doméstica y el tiempo libre, en formato ilustrado de 64 páginas. No encaja con quien espera una novela o un manual práctico extenso.",
+      "texto": "El trastero interesa a adultos que disfrutan del humor absurdo aplicado a las costumbres domésticas. Jason Hazeley y Joel Morris convierten este espacio en objeto de observación social. Las situaciones exageradas y los dibujos de apariencia infantil sirven para ridiculizar comportamientos y convenciones contemporáneas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura. Con sus 64 páginas, de Jason Hazeley, Joel Morris, resulta manejable para tener a mano y hojear.",
+      "modulo": "encaje_documentado",
+      "texto": "Un espacio destinado a guardar objetos se transforma en escenario de actividades disparatadas. La taxidermia autodidacta de Antonio es uno de los ejemplos utilizados para exagerar los usos privados del trastero. El contraste entre ilustraciones inocentes y situaciones adultas sostiene una sátira de las costumbres sociales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Pequeños Clásicos Ilustrados recupera la apariencia de los antiguos libros educativos mediante dibujos al óleo y explicaciones deliberadamente simples. El trastero aplica ese formato a una sátira doméstica para adultos. Esta entrega se presenta en tapa dura y conserva la estructura breve característica de la colección.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mindfulness (Pequeños Clásicos Ilustrados), de Jason Hazeley, Joel Morris comparte autores y colección con El trastero (Pequeños Clásicos Ilustrados), por lo que mantiene formato corto e ilustrado, aunque cambia el tema del trastero al mindfulness. 50 sombras de mami: Ser mujer, amiga, amante... y la madre que los parió (Guías ilustradas) también tira de humor sobre familia y crianza, pero con enfoque de guía ilustrada más personal.",
+      "texto": "Mindfulness pertenece a la misma colección y utiliza dibujos de aspecto inocente para satirizar una práctica contemporánea. El trastero mantiene ese contraste visual, pero traslada la burla a los espacios privados y sus usos extravagantes. Ambos convierten comportamientos cotidianos en situaciones de humor absurdo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466335928",
-        "isbn-9788417858001"
+        "isbn-9788466335928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5800815418f4aa6a",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "811316be9b037960",
+  "origen": "copilot-web"
 }

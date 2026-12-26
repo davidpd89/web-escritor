@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela corta para lectores que empiezan con capítulos y disfruta de historias cercanas. Lo que sabe Alejandro (Nandibú), de Andrés Pi Andreu, se lee en pocas sentadas y no encaja con quien espera álbum ilustrado muy breve o ensayo adulto.",
+      "texto": "Niños desde 8 años cansados de que adultos digan que no saben de la vida seguirán a Alejandro. Con libreta de ojos y oídos quiere cambiar color horrible de paredes y que le oigan.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 112 páginas de Lo que sabe Alejandro (Nandibú) se manejan con facilidad en clase o en casa. Al estar solo en tapa blanda, no hay edición en tapa dura, Kindle o audiolibro para este título.",
+      "modulo": "edad_y_formato",
+      "texto": "Ciento doce páginas ilustradas por Luis Castro Enjamio para desde 8 años dan novela infantil con humor y ternura. Alejandro tiene ocho años y medio y anota lo que piensa cuando algo le sucede.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "titulo"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con No Sé Dibujar, de Andrés Pi Andreu, Lo que sabe Alejandro (Nandibú) comparte autor y línea infantil con trama propia. Frente a ¿Debemos comer carne? (Yo Opino), de Andrés Pi Andreu, deja el formato debate y se mantiene como narrativa.",
+      "texto": "¿Debemos comer carne? es debate breve entre omnívoro y vegetariana con razones. ¿Jugar en línea o al aire libre? opone videojuegos y parque, frente a libreta de Alejandro contra adultos que mandan callar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781478893837",
-        "isbn-9781543333503"
+        "isbn-9781543333503",
+        "isbn-9781543333510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b9a41c88c73ed42",
+  "encargo": 2,
+  "fuente_hash": "506e3880e6bdef06",
   "origen": "meta-web"
 }

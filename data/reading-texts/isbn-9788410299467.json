@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee misterio en novela de 384 páginas de Claudia Piñeiro. No encaja con quien busque lectura breve o infantil, por extensión y por género.",
+      "texto": "Conviene a lectores de intriga que busquen un cruce entre tensión doméstica y enredos de poder. Claudia Piñeiro arma en 384 páginas un relato de actualidad con ramificaciones políticas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Alfaguara de 384 páginas, sin alternativa en pantalla entre los formatos disponibles. Es un volumen para leer en casa o llevar en bolsa, con sitio para marcar páginas y prestarlo después. Quien suela leer en el móvil tendrá que cargar el ejemplar.",
+      "modulo": "encaje_documentado",
+      "texto": "Claudia Piñeiro plantea en 384 páginas un suspense donde las fricciones domésticas pesan tanto como los cálculos políticos. El conflicto avanza mediante secretos y lealtades en disputa, sin depender de persecuciones clásicas. Disponible en tapa blanda, Kindle y audiolibro, sostiene una tensión de actualidad más cercana al tablero de poder que al enigma policial.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El canto invisible (Hispánica), de Claudia Piñeiro, por compartir autoría y colección en el título. Se diferencia en el asunto anunciado para aquel, duelo y amistad, frente al misterio de este.",
+      "texto": "A diferencia de El canto invisible, volcado en el duelo y los silencios íntimos, aquí la tensión se abre hacia el tablero político. Tampoco replica el tono de Escribir un silencio, centrado en piezas de no ficción.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387975753"
+        "isbn-9791387975753",
+        "isbn-9788420477893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5703a2643ec3b00f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f757a970bc3fcda7",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, según la clasificación Juvenil (desde 12 años), El muchacho inca se lee en 144 páginas dentro de La cuna de Ulises. Rafael Marín Trechera firma esta novela juvenil de Miraguano Ediciones de 1993, con un muchacho inca como figura que da título al libro.",
+      "texto": "Desde los 12 años, El muchacho inca se recomienda a lectores de narrativa juvenil. Publicado en castellano dentro de La cuna de Ulises, el volumen cuenta con 144 páginas y pertenece a una colección vinculada a la literatura para jóvenes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "genero_amazon",
         "sinopsis_editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La leyenda del navegante. Libro primero: Crisei (Futuropolis) comparte autor, Rafael Marín Trechera, pero se presenta como Libro primero de una leyenda y en Futuropolis. Mundo de dioses prescinde en el título de un protagonista joven concreto, mientras aquí el muchacho inca y La cuna de Ulises marcan el encuadre juvenil.",
+      "modulo": "encaje_documentado",
+      "texto": "El muchacho inca se sitúa dentro de la literatura juvenil vinculada al ámbito educativo. Publicado en 1993, ocupa el número 19 de La cuna de Ulises, colección que incorpora títulos destinados a la formación literaria de lectores jóvenes.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hal Foster: Una épica post-romántica estudia la figura del héroe dentro de la tradición del cómic de aventuras. El muchacho inca ofrece una propuesta de creación literaria para público juvenil, frente al análisis de la narrativa gráfica que desarrolla aquel ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788478130948",
-        "isbn-9788498890181"
+        "isbn-9788495634443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76fa9c41da727b42",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d36c8468719a2f99",
+  "origen": "chatgpt-web"
 }

@@ -3,34 +3,37 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Thomas (a Kempis) y Nieremberg aparecen juntos en la salida en tapa blanda con ISBN 9781021251459. Legare Street Press la fechó el 2023-07-18 y suma 592 páginas en castellano. Esa es la única encuadernación disponible para los cuatro libros.",
+      "modulo": "para_quien",
+      "texto": "Para creyentes cristianos interesados en trasladar las enseñanzas de Cristo a sus decisiones cotidianas. Tomás de Kempis reúne consejos y reflexiones espirituales expresados con sencillez, adecuados para una lectura dedicada al examen de la propia conducta.",
       "evidencias": [
         "autores",
-        "formatos_disponibles",
-        "isbn13",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La figura de Cristo funciona como modelo de conducta dentro de una reflexión sobre la existencia cristiana. Las orientaciones prácticas y las meditaciones relacionan el desarrollo de la fe con las decisiones personales y el cultivo de la vida interior.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Quatro Libros De La Imitación De Christo Y Menosprecio Del Mundo comparte autor, Thomas (a Kempis), y la división en cuatro libros. De La Imitacion De Cristo Y Menosprecio Del Mundi En Cuatro Libros... añade a Nieremberg entre los autores, diferencia visible frente a aquella.",
+      "texto": "Los Quatro Libros de la Imitación de Christo y Menosprecio del Mundo presenta el mismo núcleo espiritual mediante meditaciones y orientaciones prácticas. La imitación de Cristo: Edicion Lux ofrece otra presentación de esta tradición textual, diferenciada por su encuadernación ornamental en cartoné.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788428575935",
         "isbn-9781021287076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29db7e21d05f03ea",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e2c7715a5eb954de",
+  "origen": "chatgpt-web"
 }

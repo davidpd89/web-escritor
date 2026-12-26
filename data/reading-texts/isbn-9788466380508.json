@@ -4,49 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Boyne aparece aquí en una edición limitada firmada de El niño con el pijama de rayas. Quien ya conoce la novela y busca esa presentación concreta de Penguin Bolsillo encuentra el rasgo distintivo en la propia cubierta editorial.",
+      "texto": "Desde los 13 años, los lectores de narrativa histórica pueden seguir la experiencia de Bruno, un niño de nueve años. John Boyne construye la historia alrededor de una mudanza familiar a una casa próxima a una cerca. La perspectiva infantil permite abordar una realidad histórica violenta sin anticipar sus acontecimientos principales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bruno se traslada con su familia a un lugar desconocido y observa una cerca que condiciona su nueva vida. La novela utiliza su edad y su conocimiento limitado del entorno para desarrollar una historia sobre separación y violencia. El contraste entre la mirada infantil y la realidad que la rodea sostiene la tensión narrativa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Campaña | Libros firmados identifica esta tirada de Penguin Bolsillo fechada el 2025-04-03. El título añade edición limitada, dato que la separa de una edición corriente de El niño con el pijama de rayas.",
+      "texto": "Esta edición limitada de El niño con el pijama de rayas se presenta en tapa dura y utiliza la traducción de Gemma Rovira Ortega. Sus 224 páginas conservan la historia de Bruno y su llegada a una casa junto a una cerca. La encuadernación y su pertenencia a una campaña de libros firmados distinguen esta publicación.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo presenta El niño con el pijama de rayas en tapa dura, con 224 páginas y fecha de 2025-04-03. El ISBN 9788466380508 corresponde a esa edición limitada de Campaña | Libros firmados en castellano. No consta tapa blanda, Kindle ni audiolibro, así que quien quiera el ejemplar firmado debe aceptar la encuadernación rígida.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
+        "traduccion",
         "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Soldados de Salamina (edición limitada) (Campaña | Libros firmados), de Javier Cercas, coincide en campaña y carácter limitado. Frente a John Boyne, Javier Cercas firma otro título histórico, con autor y asunto distintos pese a compartir presentación.",
+      "texto": "Invisible comparte con El niño con el pijama de rayas el interés por experiencias infantiles dolorosas y situaciones de vulnerabilidad. La novela de John Boyne sitúa el conflicto en un contexto histórico de separación y violencia, mientras Invisible se presenta como una historia emocional contemporánea. Ambas recurren a una perspectiva próxima a la infancia.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788466381345"
+        "isbn-9788416588435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "296fd6a5d5efde4d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8a77bedfadcdc549",
+  "origen": "copilot-web"
 }

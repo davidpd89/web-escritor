@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "NOVELAS GRAFICAS DC BLACK LABEL identifica esta versión de Batman y el Joker: El Dúo Mortífero de Marc Silvestri. Quien busca el título en volumen, y no en entregas numeradas, encuentra esa presentación.",
+      "texto": "Batman y el Joker deben colaborar para investigar una amenaza que afecta a Harley Quinn y Jim Gordon. La novela gráfica de Marc Silvestri interesa a lectores de superhéroes con conflictos criminales y violencia explícita. Los monstruos que aparecen en Gotham y las mutilaciones introducen elementos de horror en la investigación.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "208 páginas en tapa dura componen el tomo de ECC Ediciones. Esa extensión contrasta con las entregas sueltas del mismo título en el catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "El secuestro de Harley Quinn y la desaparición de Jim Gordon obligan a Batman a considerar una alianza con su enemigo habitual. La investigación se complica por la presencia de criaturas semejantes al Joker que atacan en Gotham. Marc Silvestri utiliza esta situación para examinar la desconfianza entre ambos personajes dentro de una conspiración violenta.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Batman y el Joker: El Dúo Mortífero núm. 6 de 7 es una entrega numerada de Marc Silvestri, frente a este volumen NOVELAS GRAFICAS DC BLACK LABEL. Cyberforce: Libro uno también es de Marc Silvestri, pero sustituye a Batman y el Joker por Cyberforce.",
+      "texto": "Batman y el Joker: El Dúo Mortífero núm. 5 de 7 pertenece a la misma historia y lleva a sus protagonistas a las catacumbas de Gotham. El volumen completo presenta el conflicto desde el secuestro de Harley Quinn y la desaparición de Jim Gordon. La diferencia principal es la continuidad de la lectura frente a una entrega individual de la serie.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419920485",
         "isbn-9788419866967",
-        "isbn-9791387953751"
+        "isbn-9788419920485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bffca81bc12bc33",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eab712cb34d0a9f5",
+  "origen": "copilot-web"
 }

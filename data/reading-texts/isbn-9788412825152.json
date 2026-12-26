@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que aceptan una novela extensa, de 566 páginas. Quien busque una lectura breve o relatos sueltos encontrará aquí un único título de Nacho Ruiz Hens, Arzan Cuernoscuro (Valkiria).",
+      "texto": "Desde los 14 años, los lectores de fantasía épica encontrarán en Arzan Cuernoscuro el inicio de El Canto de las Cuatro Alas. La narración en primera persona recorre viajes por territorios malditos, encuentros con criaturas y decisiones que comprometen amistades. El protagonista presenta su trayectoria como una leyenda todavía inconclusa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para esta aventura fantástica de 566 páginas. La historia incluye monstruos, cautiverio, traiciones, lugares amenazantes y sufrimiento sentimental. El enfrentamiento con criaturas peligrosas y la condena de un amigo al abismo introducen situaciones oscuras dentro de un relato de formación y viajes.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 566 páginas. Es el formato a elegir para leerla en papel y guardarla en casa, ya que no figura otra opción entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Arzan Cuernoscuro cuenta sus propias experiencias como aprendiz, mercenario y héroe, pero también reconoce sus traiciones. El viaje atraviesa mares extraordinarios, una ciudad de cristal y una fortaleza de hielo y sombras. La aventura combina desafíos físicos con decisiones morales y relaciones afectivas que dejan consecuencias duraderas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con El guardián de Chamberí: Relatos de terror y misterio, donde también figura Nacho Ruiz Hens entre varios autores. La diferencia es clara: aquel reúne relatos de terror y misterio, mientras que Arzan Cuernoscuro (Valkiria) se presenta como fantasía y aventuras de un solo autor.",
+      "texto": "Cuatro lunas 4: Sombras de plata comparte con Arzan Cuernoscuro la fantasía de aventuras y los obstáculos que separan a sus personajes de sus objetivos. La historia de Nivalan y Milo se sitúa en el cierre de una serie, mientras Arzan inicia su propia leyenda mediante viajes, criaturas peligrosas y conflictos de lealtad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387643645"
+        "isbn-9788410557703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf93a4a3b44c4343",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a072f7f16b030168",
+  "origen": "copilot-web"
 }

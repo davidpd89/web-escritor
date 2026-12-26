@@ -4,30 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en cocinar recetas vinculadas a series, como indica el título 25 Recetas de tus Series Favoritas: 2 (Recetas Animadas). No encaja con quien busque una novela o un recetario extenso, porque tiene 64 páginas.",
+      "texto": "25 Recetas de tus Series Favoritas interesa a aficionados a las series que desean reproducir platos asociados a sus personajes. María Mañeru Cámara presenta elaboraciones con ingredientes, accesorios e instrucciones detalladas. Cada receta incorpora consejos prácticos y una fotografía con una propuesta de presentación.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Libsa, pensada para abrir y cerrar muchas veces un recetario infantil de 64 páginas sin que la cubierta se resienta. Para cocinar con menores o para regalar 25 Recetas de tus Series Favoritas: 2 (Recetas Animadas), esa rigidez ayuda a apoyarlo y a conservarlo mejor que una edición flexible.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas), también de María Mañeru Cámara, por compartir autoría y el planteamiento de recetas que anuncian ambos títulos. La diferencia está en la palabra que cambia en el título: Series en 25 Recetas de tus Series Favoritas: 2 (Recetas Animadas) y Pelis en el otro.",
+      "texto": "25 Recetas de tus Series Favoritas y 25 Recetas de tus Pelis Favoritas reúnen preparaciones culinarias relacionadas con personajes de ficción. El primero se centra en platos de personajes de series y el segundo en recetas asociadas a protagonistas de pelis. Ambos incluyen ingredientes, utensilios, instrucciones de elaboración y fotografías de presentación.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +25,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7f5e83b32d47213",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "50fca8f043b2d5c6",
+  "origen": "copilot-web"
 }

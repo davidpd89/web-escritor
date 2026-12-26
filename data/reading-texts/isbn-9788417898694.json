@@ -1,23 +1,31 @@
 {
   "id": "isbn-9788417898694",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un actor que permanece sin voz propia interesará a lectores de textos dramáticos centrados en la construcción de la identidad. Markos Pe se manifiesta mediante los personajes que interpreta y los testimonios de quienes lo conocen, sin ofrecer una explicación directa de sí mismo.",
+      "texto": "Interesa a quien lee teatro sobre identidad e interpretación, no una trama de acción. Alba Ramírez Guijarro plantea a Markos Pe conocido solo a través de cuatro personajes que hablan por él.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Markos Pe permanece en escena sin voz propia mientras otros lo interpretan y lo describen. Esa tensión entre presencia física y ausencia convierte cada intervención en una pieza sobre cómo se construye una persona.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ruleta suiza comparte la presencia de una figura vinculada a las artes cuya identidad debe comprenderse mediante circunstancias indirectas. Allí una bailarina afronta una acusación penal, mientras Markos Pe plantea un conflicto de representación entre un actor y los personajes a los que presta su voz.",
+      "texto": "Secuestrados, también de Alba Ramírez Guijarro, encierra a sus personajes en la bodega de un transatlántico sin salida clara. La ruleta suiza cambia a una bailarina acusada de un delito, con conflicto penal en lugar de silencio actoral.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788494546242",
         "isbn-9788412633788"
       ]
     }
@@ -25,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "da87730502e93a62",
-  "origen": "chatgpt-web"
+  "fuente_hash": "03250deda2621f4b",
+  "origen": "meta-web"
 }

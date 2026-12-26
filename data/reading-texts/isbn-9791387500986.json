@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic con humor que continúan la serie en el volumen que el título identifica como el n.º 05. No encaja como primera lectura si se busca empezar la serie desde el principio.",
+      "texto": "El quinto tomo de Bocchi The Rock interesa a lectores que siguen una comedia manga sobre música y dificultades para hacer amigos. Goto Hitori aspira a formar parte de una banda, aunque su timidez condiciona sus relaciones. Aki Hamazi utiliza la convivencia con otros músicos para desarrollar ese contraste entre talento y seguridad personal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en Editorial Ivrea, con 120 páginas que se leen como un tomo breve en una sesión o en dos. En papel se conserva con el resto de volúmenes numerados y se hojea hacia atrás sin menús ni zooms. Los formatos disponibles no incluyen Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Goto Hitori practica la guitarra con dedicación, pero su inseguridad le impide relacionarse con facilidad. La búsqueda de una guitarrista por parte de Ijichi Nijika introduce una oportunidad para participar en un proyecto musical colectivo. El manga utiliza ese objetivo para tratar la amistad y la confianza mediante humor.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bocchi The Rock 03, de Aki Hamazi, por compartir autoría y serie de cómic con humor. Este va después en la numeración que muestra el título, del 03 al 05, y suma 120 páginas en Editorial Ivrea. Entre ambos queda un número intermedio si se sigue el orden completo.",
+      "texto": "Bocchi The Rock 06 continúa la historia después de este quinto tomo. Bocchi The Rock 02 pertenece a una fase anterior del recorrido de Goto Hitori, centrado en la guitarra y la integración en una banda. Ambos permiten seguir el mismo conflicto entre dedicación musical y timidez desde momentos distintos de la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410388239"
+        "isbn-9791387619602",
+        "isbn-9788410258907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42460ed88edcafe9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5df136a185cb3315",
+  "origen": "copilot-web"
 }
