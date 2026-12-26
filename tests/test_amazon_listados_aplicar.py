@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import amazon_listados_aplicar as aplicar  # noqa: E402
+import reading_amazon_market  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from amazon_listados import isbn_de_asin  # noqa: E402
 
@@ -83,7 +84,7 @@ class RegistroTest(unittest.TestCase):
         r = aplicar.registro(FILA)
         self.assertEqual(r['estado'], 'ok')
         self.assertEqual(r['amazon'], {'tapa-blanda': ASIN, 'ebook': 'B0TESTKND1', 'audiolibro': 'B0TESTAUD1'})
-        precios = {'tapa-blanda': 1757, 'ebook': 999, 'audiolibro': 0}
+        precios = {'tapa-blanda': 1757, 'ebook': 999}  # el de Audible en la tarjeta es el de socio: no entra
         self.assertEqual(r['ficha'], {'precios': precios, 'precios_fecha': dict.fromkeys(precios, FILA['visto']), 'pvp_centimos': 1850})
         self.assertEqual(r['valoracion'], {'puntuacion': 4.6, 'numero_valoraciones': 497})
         self.assertEqual(r['portada_amazon'], 'https://m.media-amazon.com/images/I/81abcDEF12L.jpg')
@@ -106,7 +107,7 @@ class RegistroTest(unittest.TestCase):
                  'ficha': {'precios': {'tapa-blanda': 1800}}, 'valoracion': {'puntuacion': 4.4, 'numero_valoraciones': 300}}
         junto = aplicar.unir(ficha, aplicar.registro(FILA))
         # El precio del listado es posterior al de la ficha: gana (25/12); con la ficha más reciente, el suyo.
-        self.assertEqual(junto['ficha']['precios'], {'tapa-blanda': 1757, 'ebook': 999, 'audiolibro': 0})
+        self.assertEqual(junto['ficha']['precios'], {'tapa-blanda': 1757, 'ebook': 999})
         self.assertEqual(junto['ficha']['pvp_centimos'], 1850)
         self.assertEqual(set(junto['amazon']), {'tapa-blanda', 'ebook', 'audiolibro'})
         self.assertEqual(junto['valoracion']['numero_valoraciones'], 497)  # el listado la vio después
@@ -115,6 +116,17 @@ class RegistroTest(unittest.TestCase):
         vieja = aplicar.unir({**ficha, 'fecha': '2026-12-22T10:00:00'}, aplicar.registro(FILA))
         self.assertEqual(vieja['valoracion']['numero_valoraciones'], 300)
         self.assertEqual(vieja['ficha']['precios']['tapa-blanda'], 1800)
+
+    def test_el_audiolibro_solo_toma_el_precio_de_su_ficha(self):
+        fila = {**FILA, 'formatos': [{**f, 'precio_centimos': 1379} for f in FILA['formatos']]}
+        self.assertNotIn('audiolibro', aplicar.registro(fila)['ficha']['precios'])
+        opcion = {'formato': 'audiolibro', 'url': 'https://www.amazon.es/dp/B0TESTAUD1?tag=x', 'precio_centimos': 1379,
+                  'fuente_url': 'https://www.amazon.es/dp/B0TESTAUD1', 'fecha_verificacion': '2026-12-25'}
+        ficha = {'estado': 'ok', 'asin': ASIN, 'fecha': '2026-12-24', 'amazon': {'audiolibro': 'B0TESTAUD1'}}
+        for precios, esperado in (({}, 1379), ({'audiolibro': 1970}, 1970), ({'audiolibro': 1500}, 1379)):
+            libro = {'titulo': 'Prueba', 'formatos_compra': [dict(opcion)]}
+            reading_amazon_market.apply_audit(libro, {**ficha, 'ficha': {'precios': precios}}, 'x')
+            self.assertEqual(libro['formatos_compra'][0]['precio_centimos'], esperado)
 
     def test_la_insignia_mas_vendido_es_el_numero_uno_de_su_departamento(self):
         fila = {**FILA, 'insignia': 'Más vendido', 'insignia_tipo': 'BEST_SELLER', 'insignia_en': 'Novela negra'}

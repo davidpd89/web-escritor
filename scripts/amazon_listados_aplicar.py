@@ -132,7 +132,9 @@ def registro(fila, arbol=None):
         amazon[fmt] = f['asin']
         if f.get('suscripcion') and fmt in ('ebook', 'audiolibro'):  # las filas anteriores al 25/12 no lo dicen: solo suma
             incluidos[fmt] = True
-        if isinstance(f.get('precio_centimos'), int):
+        # La tarjeta da de Audible el precio de socio (26/12: 322 de 1.094 audiolibros publicados enseñaban justo el 70 %
+        # del público). El de compra solo está en la ficha del audiolibro (audible_public_price): el de aquí no se usa.
+        if fmt != 'audiolibro' and isinstance(f.get('precio_centimos'), int):
             precios[fmt] = f['precio_centimos']
         if f['asin'] == asin and isinstance(f.get('pvp_centimos'), int):
             pvp = f['pvp_centimos']
@@ -169,14 +171,13 @@ def unir(ficha, listado):
     junto = dict(ficha)
     junto['amazon'] = {**listado['amazon'], **(ficha.get('amazon') or {})}
     datos = dict(ficha.get('ficha') or {})
-    # El precio más reciente de los dos, con su fecha y solo si es el mismo ASIN. El del audiolibro en la tarjeta suele ser
-    # el de socio de Audible (1.379 por 1.970): el de la ficha no se pisa.
+    # El precio más reciente de los dos, con su fecha y solo si es el mismo ASIN (el listado no da precio de audiolibro).
     dia = str(ficha.get('fecha') or '')[:10]
     precios = dict(datos.get('precios') or {})
     fechas = {f: dia for f in precios}
     for fmt, centimos in listado['ficha']['precios'].items():
         visto = listado['ficha']['precios_fecha'][fmt]
-        if fmt not in precios or (fmt != 'audiolibro' and visto > dia and listado['amazon'].get(fmt) == junto['amazon'].get(fmt)):
+        if fmt not in precios or (visto > dia and listado['amazon'].get(fmt) == junto['amazon'].get(fmt)):
             precios[fmt], fechas[fmt] = centimos, visto
     datos.update(precios=precios, precios_fecha=fechas)
     if not datos.get('pvp_centimos') and listado['ficha'].get('pvp_centimos'):
