@@ -325,3 +325,87 @@ def test_las_ordenes_de_resenas_existen(monkeypatch):
         cmd = cu.orden_resenas(accion)
         with pytest.raises(KeyboardInterrupt):
             rl.main(cmd[cmd.index(accion):])
+
+
+# ---------------------------------------------------------------- clasificación en el carril (26/12/2026)
+
+def test_clasificacion_una_franja_por_hora_que_sobrevive_al_reinicio_y_solo_si_cabe(tmp_path):
+    ahora, plazos = [1000.0], []
+
+    def lanzar(plazo):
+        plazos.append(plazo)
+        return 0
+    c = cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: ahora[0], memoria=lambda: None)
+    assert c.paso(99999) == [('clasificar', 0)]
+    assert plazos == [cu.CLASIF_PLAZO_S]
+    ahora[0] += 600
+    assert c.paso(99999) == []  # aún no ha pasado una hora
+    assert cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: ahora[0], memoria=lambda: None).paso(99999) == []  # ni tras reiniciar
+    ahora[0] += 3600
+    assert cu.Clasificacion(tmp_path / 'x.json', lanzar=lanzar, reloj=lambda: ahora[0], memoria=lambda: None).paso(cu.CLASIF_PLAZO_S - 1) == []
+    assert cu.CLASIF_PLAZO_S > cu.CLASIF_MIN * 60  # el último lote de la franja cabe en el plazo
+
+
+def test_clasificacion_espera_a_tener_memoria_sin_gastar_la_franja(tmp_path):
+    libre, lanzadas = [cu.CLASIF_MEMORIA_MB - 1], []
+    c = cu.Clasificacion(tmp_path / 'c.json', lanzar=lambda plazo: lanzadas.append(plazo) or 0,
+                         reloj=lambda: 1000.0, memoria=lambda: libre[0])
+    assert c.paso(99999) == [] and not lanzadas
+    libre[0] = cu.CLASIF_MEMORIA_MB
+    assert c.paso(99999) == [('clasificar', 0)]
+
+
+@pytest.mark.parametrize('falla', ['excepcion', 'codigo', 'sin_cupo'])
+def test_un_fallo_de_la_clasificacion_no_para_los_textos(tmp_path, monkeypatch, falla):
+    """La clasificación cae (no arranca, sale con error o sin cupo de ChatGPT): el carril sigue con turnos de fichas."""
+    monkeypatch.setattr(cu, 'LOCAL', tmp_path)
+    monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
+    reloj, visto = [0.0], []
+
+    def turno(ia, out, horas):
+        visto.append(ia.nombre)
+        reloj[0] += 3600
+        return 0
+
+    def lanzar(plazo):
+        visto.append('clasificacion')
+        reloj[0] += 60
+        if falla == 'excepcion':
+            raise OSError('no arranca')
+        return 1 if falla == 'codigo' else 76
+    c = cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: reloj[0], memoria=lambda: None)
+    cu.servir(types.SimpleNamespace(hasta=3, out=tmp_path), ias=(cu.IAS[2],), turno=turno, reloj=lambda: reloj[0],
+              dormir=lambda s: None, clasificacion=c)
+    assert visto == ['clasificacion', 'chatgpt'] * 3  # cada hora su turno de fichas, aunque la franja caiga
+    assert not (tmp_path / 'carril-pausas-chatgpt.json').read_text(encoding='utf-8').strip('{}\n')  # sin pausa por ella
+
+
+def test_la_franja_y_las_fichas_nunca_a_la_vez(tmp_path, monkeypatch):
+    """Mismo proceso y en serie: mientras clasifica no hay turno de fichas abierto (un solo Edge, el 9240)."""
+    monkeypatch.setattr(cu, 'LOCAL', tmp_path)
+    monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
+    reloj, abierto, solapes = [0.0], [], []
+
+    def turno(ia, out, horas):
+        abierto.append('fichas')
+        reloj[0] += 3600
+        abierto.pop()
+        return 0
+
+    def lanzar(plazo):
+        solapes.append(list(abierto))
+        return 0
+    cu.servir(types.SimpleNamespace(hasta=3, out=tmp_path), ias=(cu.IAS[2],), turno=turno, reloj=lambda: reloj[0],
+              dormir=lambda s: None, clasificacion=cu.Clasificacion(tmp_path / 'c.json', lanzar=lanzar, reloj=lambda: reloj[0], memoria=lambda: None))
+    assert solapes and all(s == [] for s in solapes)
+
+
+def test_la_orden_de_clasificacion_la_entiende_el_revisor(monkeypatch):
+    va = cargar('va_orden_carril', 'scripts/reading-classification-verdicts.py')
+    cmd = cu.orden_clasificacion()
+    assert cmd[2].endswith('reading-classification-verdicts.py')
+    visto = {}
+    monkeypatch.setattr(va, 'run', lambda a: visto.setdefault('args', a) and 0)
+    va.main(cmd[3:])
+    assert visto['args'].carril and visto['args'].minutos == cu.CLASIF_MIN
+    assert not any('9262' in x for x in cmd)  # ni el Edge 9262 ni ningún otro: el del carril

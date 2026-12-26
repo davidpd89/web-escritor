@@ -57,6 +57,13 @@ RESENAS_N = 6
 RESENAS_CADA_S = 3600
 RESENAS_PLAZO_S = 40 * 60
 RESENAS_PUBLICAR = 20  # una PR al día desde esta hora: antes que la de las fichas
+# 26/12/2026: la clasificación (reading-classification-verdicts.py) era una tarea aparte con su Edge 9262 (~1,9 GB) a la
+# vez que los carriles y hubo que pararla. Ahora, una franja tras cada turno de ChatGPT: ~8 lotes de 30 libros
+# (~120 veredictos) a cambio de ~45 fichas de ChatGPT por hora (de ~150-200/h); las otras tres IA no se tocan.
+CLASIF_CADA_S = 3600
+CLASIF_MIN = 15
+CLASIF_MEMORIA_MB = 1800  # la franja carga el catálogo entero (~850 MB) y los demás carriles necesitan sus 900
+CLASIF_PLAZO_S = (CLASIF_MIN + 15) * 60  # la franja no empieza lotes pasado CLASIF_MIN; el último acaba en 10 min como mucho
 
 
 @dataclass(frozen=True)
@@ -298,9 +305,52 @@ class Resenas:
         return hecho
 
 
+# ---------------------------------------------------------------- clasificación
+
+def orden_clasificacion():
+    return [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(ROOT / 'scripts/reading-classification-verdicts.py'),
+            'run', '--carril', f'--minutos={CLASIF_MIN}']
+
+
+def lanzar_clasificacion(plazo_s):
+    hijo = subprocess.Popen(orden_clasificacion(), cwd=ROOT, stdin=subprocess.DEVNULL, stdout=sys.stdout, stderr=sys.stderr,
+                            env={**os.environ, 'PYTHONIOENCODING': 'utf-8'},
+                            creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    try:
+        return esperar_hijo(hijo, plazo_s)
+    finally:
+        if hijo.poll() is None:
+            subprocess.run(['taskkill', '/PID', str(hijo.pid), '/T', '/F'], capture_output=True, timeout=30)
+
+
+class Clasificacion:
+    """Una franja de veredictos de clasificación entre dos turnos de fichas, con el mismo Edge y conductor (9240). Su
+    estado sigue en .local/clasificacion-veredictos/ y lo publica la publicación de las 21 h como antes. Un fallo aquí
+    nunca para las fichas: lo recoge servir() y el turno siguiente es de fichas."""
+
+    def __init__(self, ruta, lanzar=lanzar_clasificacion, reloj=time.time, memoria=memoria_libre_mb):
+        self.ruta, self.lanzar, self.reloj, self.memoria = Path(ruta), lanzar, reloj, memoria
+        try:
+            self.ultima = json.loads(self.ruta.read_text(encoding='utf-8')).get('ultima')
+        except (OSError, ValueError, AttributeError):
+            self.ultima = None
+
+    def paso(self, quedan):
+        """Hace la franja que toca; devuelve [('clasificar', código)] o [] si no toca."""
+        ahora = self.reloj()
+        if (self.ultima is not None and ahora - self.ultima < CLASIF_CADA_S) or quedan < CLASIF_PLAZO_S:
+            return []
+        if (libre := self.memoria()) is not None and libre < CLASIF_MEMORIA_MB:
+            return []  # sin gastar la franja: se vuelve a mirar tras el turno siguiente
+        self.ultima = ahora  # antes de lanzar: una franja que cae no se repite en bucle tras cada turno
+        atomic_json(self.ruta, {'ultima': self.ultima})
+        return [('clasificar', self.lanzar(CLASIF_PLAZO_S))]
+
+
 # ---------------------------------------------------------------- bucle
 
-def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resenas=None, memoria=memoria_libre_mb):
+def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resenas=None, clasificacion=None,
+           memoria=memoria_libre_mb):
     fin = reloj() + args.hasta * 3600
     ruta = LOCAL / ('carril-pausas.json' if len(ias) > 1 else f'carril-pausas-{ias[0].nombre}.json')
     frenado = False
@@ -309,13 +359,15 @@ def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resen
     except (OSError, ValueError):
         pausas = {}
     while (quedan := fin - reloj()) > 600:
-        if resenas is not None:
+        for nombre, extra in (('reseñas', resenas), ('clasificación', clasificacion)):
+            if extra is None:
+                continue
             try:
-                if hecho := resenas.paso(quedan):
-                    aviso('reseñas: ' + ', '.join(f'{accion} ({codigo})' for accion, codigo in hecho))
+                if hecho := extra.paso(quedan):
+                    aviso(f'{nombre}: ' + ', '.join(f'{accion} ({codigo})' for accion, codigo in hecho))
                     quedan = fin - reloj()
-            except Exception as exc:  # noqa: BLE001 - las reseñas nunca paran las fichas
-                aviso(f'reseñas sin hacer: {type(exc).__name__}: {str(exc)[:200]}')
+            except Exception as exc:  # noqa: BLE001 - las reseñas y la clasificación nunca paran las fichas
+                aviso(f'{nombre} sin hacer: {type(exc).__name__}: {str(exc)[:200]}')
         ia = elegir(ias, pausas, reloj())
         if ia is None:
             pronto = min(p['hasta'] for p in pausas.values())
@@ -353,12 +405,16 @@ def carril(ia, args):
     try:
         with file_lock(LOCAL / f'carril-{ia.nombre}.lock', blocking=False):
             # Las reseñas escriben con ChatGPT: van en su carril, entre turno y turno, y no abren otro a la vez.
-            resenas = None
+            resenas = clasificacion = None
             if ia.nombre == 'chatgpt':
                 resenas = Resenas(LOCAL / 'carril-resenas.json')
                 if resenas.ultima is None:
                     resenas.ultima = time.time()  # primero un turno de fichas: al arrancar pasaba 40 min con reseñas
-            return servir(args, ias=(ia,), resenas=resenas)
+                # La clasificación también escribe con ChatGPT: su franja va en este carril, nunca con otro Edge.
+                clasificacion = Clasificacion(LOCAL / 'carril-clasificacion.json')
+                if clasificacion.ultima is None:
+                    clasificacion.ultima = time.time()
+            return servir(args, ias=(ia,), resenas=resenas, clasificacion=clasificacion)
     except BlockingIOError:
         aviso(f'ya hay un carril de {ia.nombre} en marcha')
         return 0

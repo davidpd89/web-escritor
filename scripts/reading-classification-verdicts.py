@@ -15,13 +15,20 @@ estado.json: una ejecución cortada (PC apagado) sigue donde iba sin repetir con
 `fusionar()`, rederiva el catálogo y regenera; el veredicto guarda `h` (huella de la ficha), `m` (método) y
 `v` (versión del prompt). Un veredicto cuya `h` ya no casa con la ficha vuelve a la cola; los antiguos sin `h` valen.
 
+Desde el 26/12/2026 corre dentro del carril de ChatGPT (scripts/textos_carril_unico.py), entre dos turnos de fichas:
+`run --carril --minutos M` pregunta con el conductor de los textos (reading-texts.py `chat`, Edge 9240, su turno de
+navegador y sus pausas) durante M minutos como mucho y sale; la siguiente franja sigue donde iba. Antes era una
+tarea aparte (00:30) con su propio Edge 9262 (~1,9 GB) a la vez que los carriles: no cabía en memoria.
+
     python scripts/reading-classification-verdicts.py estado
+    python scripts/reading-classification-verdicts.py run --carril --minutos 15     (lo lanza el carril de ChatGPT)
     python scripts/reading-classification-verdicts.py run [--puerto 9262] [--pestanas 2] [--lote 30] [--max-libros N]
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -49,6 +56,10 @@ FICCION = {'misterio-y-thriller', 'fantasia', 'romance', 'ciencia-ficcion', 'ter
 INTENTOS = 2        # desempates fallidos con la misma ficha antes de dejarla con las reglas
 REINTENTOS_FASE = 2  # respuestas inválidas de un libro en una fase antes de dejarlo para otra ejecución
 LOTE = 30
+CARRIL_PUERTO = 9240    # Edge del carril de ChatGPT: solo a través de su conductor (reading-texts.py chat)
+CARRIL_ESPERA_MIN = 10  # un lote de 30 tarda 2-4 min; más de 10 es una respuesta colgada
+SIN_CUPO = 76           # misma salida que reading-texts.py --salir-sin-cupo: el carril descansa
+FASES_CARRIL = {'r4': 0, 'r3': 1, 'r2': 2}  # en franjas cortas, antes los libros a medias: cada lote cierra veredictos
 
 CRITERIOS = """CRITERIOS por género: «aventuras» SOLO si la aventura/viaje/acción define el libro; «relatos» SOLO colección de cuentos o relatos independientes (nunca una novela); «narrativa» = novela o ficción literaria/contemporánea SIN género más concreto (si es thriller, romance, fantasía…, usa ese); «narrativa-juvenil» SOLO novela en prosa para jóvenes (nunca cómic/manga); «romance» solo si la historia de amor es el eje; «romance»+«fantasia» si el romance es central en una fantasía; «terror» solo si el miedo es el eje; «misterio-y-thriller» incluye policíaca, negra, suspense; «familia-y-crianza» SOLO guías para padres, embarazo y educación de hijos; «desarrollo-personal» autoayuda y hábitos; «infantil» libro para niños (álbum, primeros lectores, actividades); cómics y mangas: «comic-y-novela-grafica» + el género de su historia; «biografias-y-memorias» biografía, memorias, diarios; «guias-y-referencia» diccionarios, atlas, enciclopedias; cuadernos, agendas y libros de colorear → «ocio-y-aficiones»; la divulgación es para público general, lo profesional o universitario es «manuales-y-formacion»."""
 
@@ -184,8 +195,19 @@ def orden(ids, semilla: str) -> list[str]:
 def urgentes_primero(ids, libros: dict, hoy: date) -> list[str]:
     """Delante, los libros que se anuncian ya (de hace 3 días a dentro de 40), sin deshacer el barajado: con 3.186 en
     cola (25/12/2026) salían al azar y 75 de los 93 anunciados ese día llegaron al canal sin veredicto."""
+    return sorted(ids, key=lambda i: not es_urgente(libros.get(i), hoy))
+
+
+def es_urgente(libro: dict | None, hoy: date) -> bool:
     desde, hasta = (hoy - timedelta(days=3)).isoformat(), (hoy + timedelta(days=40)).isoformat()
-    return sorted(ids, key=lambda i: not desde <= str((libros.get(i) or {}).get('fecha_publicacion') or '') <= hasta)
+    return desde <= str((libro or {}).get('fecha_publicacion') or '') <= hasta
+
+
+def prioridad(ids, libros: dict, hoy: date, con_veredicto) -> list[str]:
+    """Urgentes delante (urgentes_primero, sin cambios) y, detrás, los que no tienen ningún veredicto antes que los que
+    lo tienen caducado: ese se sigue aplicando mientras tanto (apply_verdicts no mira la huella). 26/12/2026: 14.943 en
+    cola tenían uno caducado (11.632 solo porque su ficha ganó sinopsis) y tapaban a 2.895 sin ninguno."""
+    return urgentes_primero(sorted(ids, key=lambda i: i in con_veredicto), libros, hoy)
 
 
 def etiqueta_txt(gen, pub) -> str:
@@ -351,6 +373,37 @@ def preguntar(texto_prompt: str, puerto: int, proceso: str = 'veredictos-clasifi
     return r.stdout
 
 
+class CarrilSinCupo(RuntimeError):
+    """ChatGPT sin sesión, sin cupo o en pausa por actividad inusual: la franja acaba y el carril descansa."""
+
+
+ESPERAS_CARRIL = {'ChatGPTLoginRequired', 'ChatGPTUnusualActivity', 'SinCupo', 'QuietHoursError'}
+
+
+def textos():
+    """scripts/reading-texts.py: su conductor de ChatGPT (`chat`) con el Edge 9240 del carril."""
+    if 'reading_texts_clasificacion' not in sys.modules:
+        spec = importlib.util.spec_from_file_location('reading_texts_clasificacion', ROOT / 'scripts/reading-texts.py')
+        modulo = importlib.util.module_from_spec(spec)
+        sys.modules['reading_texts_clasificacion'] = modulo
+        spec.loader.exec_module(modulo)
+    return sys.modules['reading_texts_clasificacion']
+
+
+def preguntar_carril(texto_prompt: str) -> str:
+    """Una consulta en conversación nueva por el conductor de los textos: mismo Edge (9240), mismo turno de navegador y
+    mismas pausas que las fichas, sin un segundo explorador. '' si falla; CarrilSinCupo si ChatGPT no puede contestar."""
+    vistas = []
+    try:
+        textos().chat(texto_prompt, CARRIL_PUERTO, CARRIL_ESPERA_MIN, lambda respuesta, _n: vistas.append(respuesta))
+    except Exception as exc:  # noqa: BLE001 - un lote fallido no para la franja; la falta de sesión o cupo, sí
+        if type(exc).__name__ in ESPERAS_CARRIL:
+            raise CarrilSinCupo(f'{type(exc).__name__}: {str(exc)[:200]}') from exc
+        print(f'  carril: {type(exc).__name__}: {str(exc)[:200]}', flush=True)
+        return ''
+    return vistas[-1] if vistas else ''
+
+
 # ---------------------------------------------------------------- bucle
 
 def catalogo_main() -> dict:
@@ -365,36 +418,59 @@ def veredictos_main() -> dict:
     return json.loads(r.stdout.decode('utf-8')) if r.returncode == 0 else read_json(ROOT / VERDICTS, {})
 
 
-def en_ventana(pool, fn, items, ventana: int):
-    """Como pool.map pero con `ventana` tareas en vuelo como mucho: al parar no queda la cola entera lanzada."""
+def en_ventana(pool, fn, items, ventana: int, seguir=lambda: True):
+    """Como pool.map pero con `ventana` tareas en vuelo como mucho: al parar no queda la cola entera lanzada.
+    Si `seguir()` da False no se lanza ninguna más (fin de la franja del carril): solo acaban las que van en vuelo."""
     pend, it = deque(), iter(items)
     for x in islice(it, max(1, ventana)):
         pend.append(pool.submit(fn, x))
     while pend:
         r = pend.popleft().result()
-        for x in islice(it, 1):
+        for x in islice(it, 1 if seguir() else 0):
             pend.append(pool.submit(fn, x))
         yield r
 
 
 def run(args) -> int:
+    """Una sola ejecución a la vez sobre el estado (la franja del carril y una ejecución a mano no se pisan)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from meta_control import file_lock
+    try:
+        with file_lock(ESTADO.parent / 'run.lock', blocking=False):
+            return _run(args)
+    except BlockingIOError:
+        print('ya hay una clasificación en marcha', flush=True)
+        return 0
+
+
+def _run(args) -> int:
+    carril = getattr(args, 'carril', False)
+    minutos = getattr(args, 'minutos', 0) or 0
+    fin = time.monotonic() + minutos * 60 if minutos else None
+    def queda() -> bool:
+        return fin is None or time.monotonic() < fin
     data = catalogo_main()
     gen = taxonomia(data)
     v = version_prompt(gen)
     libros = publicados(data)
     reglas = etiquetas_reglas(data)
     estado = read_json(ESTADO, {})
-    cola = pendientes(data, {**veredictos_main(), **aceptados(estado)}, estado)
-    cola = urgentes_primero(cola, libros, date.today())
+    en_main = veredictos_main()
+    cola = pendientes(data, {**en_main, **aceptados(estado)}, estado)
+    if carril:  # solo los que no tienen ninguno: releer los 14.943 caducados daba lo mismo en el 85 % de los casos
+        cola = [i for i in cola if i not in en_main]
+    cola = prioridad(cola, libros, date.today(), en_main)
     if args.max_libros:
         cola = cola[:args.max_libros]
-    print(f'{len(cola)} libros sin veredicto (prompt v{v})', flush=True)
+    print(f'{len(cola)} libros sin veredicto (prompt v{v})' + (f'; franja de {minutos} min en el carril' if carril else ''),
+          flush=True)
     if not cola:
         print('FIN: catálogo con veredictos')
         return 0
-    if not edge_vivo(args.puerto):
+    if not carril and not edge_vivo(args.puerto):  # en el carril, el Edge lo abre y lo cierra su conductor
         print(f'Edge {args.puerto} no responde', flush=True)
         return 3
+    pestanas = 1 if carril else args.pestanas
     for i in cola:  # ficha nueva: se empieza de cero con ella
         h = huella(libros[i])
         if (estado.get(i) or {}).get('h') != h:
@@ -419,12 +495,18 @@ def run(args) -> int:
             elif e.get('fallos_' + paso[0], 0) < REINTENTOS_FASE:
                 trabajo[paso[0]].append(i)
         write_json(ESTADO, estado)
+        if not queda():  # después de decidir: lo respondido en la franja queda aceptado y listo para las 21 h
+            print('fin de la franja del carril', flush=True)
+            break
         lotes = []
         for fase, ids in trabajo.items():
-            ids = urgentes_primero(orden(ids, f'{date.today()}:{fase}:{vuelta}'), libros, date.today())
+            ids = prioridad(orden(ids, f'{date.today()}:{fase}:{vuelta}'), libros, date.today(), en_main)
             lotes += [(fase, ids[k:k + args.lote]) for k in range(0, len(ids), args.lote)]
         if not lotes:
             break
+        if carril:  # con 15 min por franja, los r2 de 16.000 libros no dejarían llegar nunca a r3 y r4
+            lotes.sort(key=lambda lote: (not any(es_urgente(libros.get(i), date.today()) for i in lote[1]),
+                                         FASES_CARRIL[lote[0]]))
         print(f'vuelta {vuelta + 1}: ' + ', '.join(f'{f} {len(i)}' for f, i in trabajo.items() if i), flush=True)
 
         def consultar(fase_ids):
@@ -433,7 +515,8 @@ def run(args) -> int:
             mapa = dict(zip(tids, ids))
             opciones = {t: opciones_r4(f'{date.today()}:{mapa[t]}', estado[mapa[t]]) for t in tids} if fase == 'r4' else None
             texto_prompt = prompt(fase, [(t, libros[mapa[t]]) for t in tids], gen, opciones)
-            res = validar(fase, preguntar(texto_prompt, args.puerto), tids, gen)
+            respuesta = preguntar_carril(texto_prompt) if carril else preguntar(texto_prompt, args.puerto)
+            res = validar(fase, respuesta, tids, gen)
             if fase == 'r4':
                 for t, r in res.items():  # «elige» se guarda como la fase elegida, no como la letra barajada
                     e = estado[mapa[t]]
@@ -441,9 +524,9 @@ def run(args) -> int:
                     r['elige'] = {'A': 'r2' if a_es_r2 else 'r3', 'B': 'r3' if a_es_r2 else 'r2'}.get(r['elige'], 'propia')
             return fase, mapa, res
 
-        pool = ThreadPoolExecutor(max_workers=args.pestanas)
+        pool = ThreadPoolExecutor(max_workers=pestanas)
         try:
-            for fase, mapa, res in en_ventana(pool, consultar, lotes, args.pestanas):
+            for fase, mapa, res in en_ventana(pool, consultar, lotes, pestanas, queda):
                 for t, i in mapa.items():
                     if t in res:
                         estado[i][fase] = res[t]
@@ -459,6 +542,9 @@ def run(args) -> int:
         except ConductorRoto as e:
             print(f'conductor roto, paro: {e}', flush=True)
             salida = 5
+        except CarrilSinCupo as e:
+            print(f'ChatGPT no contesta en el carril, paro la franja: {e}', flush=True)
+            salida = SIN_CUPO
         finally:
             pool.shutdown(cancel_futures=True)
         if salida:
@@ -544,12 +630,15 @@ def main(argv=None) -> int:
     r.add_argument('--pestanas', type=int, default=2)
     r.add_argument('--lote', type=int, default=LOTE)
     r.add_argument('--max-libros', type=int, default=0, help='0 = todos')
+    r.add_argument('--carril', action='store_true',
+                   help='dentro del carril de ChatGPT: su conductor y su Edge (9240), una pestaña')
+    r.add_argument('--minutos', type=float, default=0, help='no empezar lotes nuevos pasados estos minutos (0 = sin plazo)')
     sub.add_parser('estado')
     pu = sub.add_parser('publicar', help='(lo llama reading-texts.py publish en el árbol de main)')
     pu.add_argument('--estado', default=str(ESTADO))
     a = p.parse_args(argv)
-    if getattr(a, 'puerto', 0) == 9240:
-        p.error('9240 es el Edge de los textos')
+    if getattr(a, 'puerto', 0) == 9240 and not getattr(a, 'carril', False):
+        p.error('9240 es el Edge de los textos: a él solo se llega con --carril (su conductor y su turno)')
     return {'run': run, 'estado': estado_cmd, 'publicar': publicar_cmd}[a.cmd](a)
 
 

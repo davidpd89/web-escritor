@@ -4,6 +4,7 @@ Cubre la parte que no necesita ChatGPT: validación de respuestas, reglas de dec
 de la ficha y fusión con lo publicado sin pisar veredictos vigentes."""
 import importlib.util
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -203,6 +204,129 @@ class Parada(unittest.TestCase):
                 va.preguntar('p', 9262)
         with patch.object(va.subprocess, 'run', return_value=salida(1, "Cannot find module 'x' MODULE_NOT_FOUND")):
             self.assertEqual(va.preguntar('p', 9262), '')
+
+
+
+class Carril(unittest.TestCase):
+    """26/12/2026: la clasificación corre en el carril de ChatGPT (Edge 9240, su conductor) por franjas de minutos."""
+
+    def correr(self, responder, minutos=0, estado=None, n=90, reloj=None, en_main=None):
+        import argparse
+        from unittest.mock import patch
+        data = catalogo(*[libro(f'isbn-{k:03d}') for k in range(n)], rels=[(f'isbn-{k:03d}', 'fantasia') for k in range(n)])
+        llamadas = []
+
+        def falso(texto):
+            llamadas.append(texto)
+            return responder(texto)
+
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(va, 'ESTADO', Path(tmp) / 'estado.json'), patch.object(va, 'METRICAS', Path(tmp) / 'm.jsonl'), \
+                patch.object(va, 'catalogo_main', return_value=data), \
+                patch.object(va, 'veredictos_main', return_value=en_main or {}), \
+                patch.object(va, 'edge_vivo', side_effect=AssertionError('en el carril no se abre ningún Edge')), \
+                patch.object(va, 'preguntar', side_effect=AssertionError('en el carril no se usa gpt-consulta')), \
+                patch.object(va, 'preguntar_carril', side_effect=falso), \
+                patch.object(va.time, 'monotonic', side_effect=reloj or (lambda: 0.0)):
+            if estado:
+                va.write_json(va.ESTADO, estado(data))
+            args = argparse.Namespace(puerto=9262, pestanas=2, lote=30, max_libros=0, carril=True, minutos=minutos)
+            rc = va.run(args)
+            return rc, llamadas, va.read_json(va.ESTADO, {})
+
+    @staticmethod
+    def todos_fantasia(texto):
+        ids = re.findall(r'^(b\d\d) \|', texto, re.M)
+        return json.dumps({'libros': [{'id': i, 'pub': 'a', 'gen': ['fantasia']} for i in ids]})
+
+    def test_acepta_con_su_conductor_sin_abrir_edge(self):
+        rc, llamadas, estado = self.correr(self.todos_fantasia)
+        self.assertEqual((rc, len(llamadas)), (0, 3))
+        self.assertTrue(all(e['aceptado']['m'] == 'r2' for e in estado.values()))
+
+    def test_no_relee_los_que_ya_tienen_veredicto_aunque_este_caducado(self):
+        en_main = {f'isbn-{k:03d}': {'gen': ['fantasia'], 'pub': 'a', 'h': 'vieja'} for k in range(60)}
+        rc, llamadas, estado = self.correr(self.todos_fantasia, en_main=en_main)
+        self.assertEqual((rc, len(llamadas)), (0, 1))  # 30 sin veredicto = un lote; los 60 caducados no gastan consultas
+        self.assertEqual(set(estado), {f'isbn-{k:03d}' for k in range(60, 90)})
+
+    def test_no_empieza_lotes_pasada_la_franja(self):
+        t = [0.0]
+
+        def lento(texto):
+            t[0] += 6 * 60  # cada lote, 6 min
+            return self.todos_fantasia(texto)
+        rc, llamadas, estado = self.correr(lento, minutos=10, n=300, reloj=lambda: t[0])
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(llamadas), 2)  # el de 0 min y el de 6 min; a los 12 ya no empieza otro
+        self.assertEqual(sum(1 for e in estado.values() if e.get('aceptado')), 60)  # lo hecho queda guardado
+
+    def test_sin_cupo_acaba_la_franja_con_76(self):
+        def sin_cupo(_texto):
+            raise va.CarrilSinCupo('ChatGPTUnusualActivity')
+        rc, llamadas, _ = self.correr(sin_cupo)
+        self.assertEqual((rc, len(llamadas)), (va.SIN_CUPO, 1))
+
+    def test_antes_los_libros_a_medias_que_los_nuevos(self):
+        """Con franjas cortas, r3 y r4 van delante de r2: si no, 16.000 r2 no dejarían cerrar ningún veredicto."""
+        def a_medias(data):
+            out = {}
+            for b in data['libros'][:30]:  # 30 libros ya con r2 distinto de las reglas: les toca r3
+                out[b['id']] = {'h': va.huella(b), 'intentos': 0, 'r2': {'gen': ['romance'], 'pub': 'a', 'dudoso': False}}
+            return out
+        rc, llamadas, _ = self.correr(self.todos_fantasia, estado=a_medias, n=90)
+        self.assertEqual(rc, 0)
+        self.assertTrue(all(f'Tisbn-{k:03d} |' in llamadas[0] for k in range(30)))  # el primer lote es el de r3
+
+    def test_conductor_del_carril_distingue_sin_cupo_de_un_lote_fallido(self):
+        from unittest.mock import patch
+
+        class ChatGPTUnusualActivity(RuntimeError):
+            pass
+
+        def chat_que(exc=None, respuesta='{"libros": []}'):
+            def chat(texto, puerto, espera, seguir):
+                self.assertEqual(puerto, 9240)
+                if exc:
+                    raise exc
+                seguir(respuesta, 1)
+            return type('rt', (), {'chat': staticmethod(chat)})
+
+        with patch.object(va, 'textos', return_value=chat_que()):
+            self.assertEqual(va.preguntar_carril('p'), '{"libros": []}')
+        with patch.object(va, 'textos', return_value=chat_que(RuntimeError('pestaña cerrada'))):
+            self.assertEqual(va.preguntar_carril('p'), '')
+        with patch.object(va, 'textos', return_value=chat_que(ChatGPTUnusualActivity('pausa'))):
+            with self.assertRaises(va.CarrilSinCupo):
+                va.preguntar_carril('p')
+
+    def test_el_conductor_del_carril_existe_en_reading_texts(self):
+        import inspect
+        self.assertEqual(list(inspect.signature(va.textos().chat).parameters)[:4], ['question', 'port', 'wait_min', 'follow_up'])
+
+    def test_9240_solo_con_carril(self):
+        from unittest.mock import patch
+        with self.assertRaises(SystemExit):
+            va.main(['run', '--puerto', '9240'])
+        with patch.object(va, 'run', return_value=0) as run:
+            self.assertEqual(va.main(['run', '--carril', '--minutos', '15']), 0)
+            self.assertTrue(run.call_args[0][0].carril)
+
+    def test_sin_veredicto_antes_que_caducado_y_urgentes_delante(self):
+        from datetime import date
+        hoy = date(2026, 12, 26)
+        libros = {'a': {}, 'b': {}, 'c': {'fecha_publicacion': '2026-12-30'}, 'd': {}}
+        self.assertEqual(va.prioridad(['a', 'b', 'c', 'd'], libros, hoy, {'a', 'c'}), ['c', 'b', 'd', 'a'])
+
+    def test_una_sola_ejecucion_a_la_vez(self):
+        import argparse
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as tmp, patch.object(va, 'ESTADO', Path(tmp) / 'estado.json'), \
+                patch.object(va, '_run', side_effect=AssertionError('no debe correr')):
+            sys.path.insert(0, str(ROOT / 'scripts'))
+            from meta_control import file_lock
+            with file_lock(Path(tmp) / 'run.lock', blocking=False):
+                self.assertEqual(va.run(argparse.Namespace()), 0)
 
 
 if __name__ == '__main__':

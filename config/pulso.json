@@ -10,11 +10,6 @@
    "max_horas": 3
   },
   {
-   "nombre": "tarea web-escritor-clasificacion",
-   "tarea": "web-escritor-clasificacion",
-   "max_horas": 26
-  },
-  {
    "nombre": "tarea web-escritor-expertos",
    "tarea": "web-escritor-expertos",
    "max_horas": 26
@@ -61,7 +56,8 @@
   },
   {
    "nombre": "progreso clasificador",
-   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-classification-review/bucle.log",
+   "_motivo": "26/12: la clasificación corre en el carril de ChatGPT (franja tras cada turno) y escribe en su registro; la tarea web-escritor-clasificacion y su Edge 9262 se retiran.",
+   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/carril-chatgpt.log",
    "patron": "clasificador",
    "max_horas": 30
   },
