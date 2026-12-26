@@ -94,7 +94,8 @@ def main() -> int:
     print(motivo)
     try:
         repo = os.environ['GITHUB_REPOSITORY']
-        sha = publicado(_gh_json(f'repos/{repo}/actions/workflows/{DESPLIEGUE}/runs?branch=main&status=success&per_page=10')['workflow_runs'])
+        sha = publicado(gh_listas.rest_ultimas(_gh_json, f'repos/{repo}/actions/workflows/{DESPLIEGUE}/runs?branch=main&status=success',
+                                               'workflow_runs', 10))
     except (subprocess.CalledProcessError, KeyError, json.JSONDecodeError) as exc:
         print(f'::warning::No se sabe qué commit está publicado ({exc}); se audita la punta de main.')
         sha = ''
