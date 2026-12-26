@@ -55,7 +55,7 @@ from reading_amazon_market import (AMAZON_COVER_BASIS, FORMAT_ORDER, AccessDenie
 from reading_amazon_radar import BOOKS_NODE, SPANISH  # noqa: E402
 from fecha_cercana import lejana  # noqa: E402
 from reading_ratings_refresh import isbn13, key  # noqa: E402
-from reading_taxonomy import department_genre, node_audience, node_root, non_reading_reason  # noqa: E402
+from reading_taxonomy import CHILD_IMPRINT, department_genre, node_audience, node_root, non_reading_reason  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 from reading_titles import proper_words, tidy_title, titulo_legible  # noqa: E402,F401
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -167,6 +167,25 @@ def broad_subjects(nodes):
     if any(STUDY_NODES.match(k) for k in keys):
         return []
     return list(dict.fromkeys(BROAD_SUBJECTS[k] for k in keys if k in BROAD_SUBJECTS))
+
+
+# Un ensayo o una guía de sello general que Amazon solo tiene en la rama universitaria (Penguin Bolsillo, Aguilar,
+# Gestión 2000: 26/12). El manual de estudio de verdad ya lo ha parado antes non_reading_reason.
+UNIVERSITY = key('Libros universitarios y de estudios superiores')
+UNIVERSITY_SUBJECTS = {key(rama): materia for rama, materia in {
+    'Negocios y finanzas': 'Economía', 'Medicina y ciencias de la salud': 'Salud', 'Educación': 'Ensayo',
+    'Ciencias sociales': 'Ensayo', 'Humanidades': 'Ensayo', 'Derecho': 'Derecho', 'Ciencias': 'Ciencia',
+    'Informática': 'Guías y referencia', 'Ingeniería': 'Ciencia'}.items()}
+
+
+def materia_de_estudio(rutas, publisher):
+    """Último recurso: la rama universitaria dice la materia; «Libros de texto» a secas en un sello infantil es un libro
+    infantil (Peppa Pig en Beascoa). Lo demás sigue yendo a revisión."""
+    partes = [[key(p) for p in r.split(' > ')] for r in rutas or ()]
+    hechas = [UNIVERSITY_SUBJECTS[p[1]] for p in partes if len(p) > 1 and p[0] == UNIVERSITY and p[1] in UNIVERSITY_SUBJECTS]
+    if not hechas and partes and (CHILD_IMPRINT.search(key(publisher)) or key(publisher) == 'beascoa'):
+        return ['Infantil']
+    return list(dict.fromkeys(hechas))
 
 
 def materia_de_rutas(rutas):
@@ -1124,7 +1143,7 @@ def reencolar(day, deferred, rejected, previous=None, pending=None):
     for record in rejected:
         for asin in record_asins(record):
             pending[asin] = row_of(record, asin)
-            schedule(pending, asin, day, 'rechazado al aplicar (ver fallos del día)')
+            schedule(pending, asin, day, 'rechazado al aplicar: ' + (record.get('rechazo') or 'ver fallos del día'))
     write_json(pending_path(), pending)
     return len(deferred), len(rejected)
 
@@ -1775,7 +1794,9 @@ def to_record(entry, day, proper=None):
     record = {
         'isbn13': isbn, 'asin': asin, 'titulo': title, 'autores': authors, 'editorial': publisher,
         'encuadernacion': binding_text[:1].upper() + binding_text[1:], 'formato_edicion': fmt,
-        'materias': record_subjects(item, materias), 'palabras_clave': [], 'nodos': nodes[:12],
+        # Quitar el público nunca deja al libro sin nada: con una sección de Amazon reconocida, esa es su materia.
+        'materias': record_subjects(item, materias) or materia_de_rutas(entry.get('categorias')) or materias
+        or materia_de_estudio(entry.get('categorias'), publisher), 'palabras_clave': [], 'nodos': nodes[:12],
         'fecha_publicacion_edicion': published[:10], 'precision_fecha': 'dia',
         'numero_paginas': pages if isinstance(pages, int) and 2 < pages < 10000 else None,
         'portada_fuente_url': f'https://www.amazon.es/dp/{asin}', 'cover_use_basis': COVER_BASIS,
@@ -2162,6 +2183,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
             catalogue['libro_categorias'] += [{'libro_id': book['id'], 'categoria_id': c} for c in dict.fromkeys(categories)]
             added[book['id']] = (path, image, small, record)
         except Exception as exc:  # noqa: BLE001 - el lote sigue; el motivo queda registrado
+            record['rechazo'] = str(exc)[:80]  # a la cola con su porqué: 410 esperaban portada y no se sabía (26/12)
             failures.append({'asin': record.get('asin'), 'isbn13': record.get('isbn13'), 'fase': 'aplicar',
                              'motivo': f'{type(exc).__name__}: {exc}'[:200]})
     # Microcorrección: formatos y precio para libros ya publicados que no tenían enlace directo. Cada uno se
@@ -2202,6 +2224,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
         catalogue['libros'] = [b for b in catalogue['libros'] if b['id'] != book_id]
         catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias'] if r['libro_id'] != book_id]
         path, _, _, record = added.pop(book_id)
+        record['rechazo'] = reason[:80]
         for relative in (path, path.replace('.webp', '-320.webp')):
             (root / relative.lstrip('/')).unlink(missing_ok=True)
         failures.append({'asin': record.get('asin'), 'isbn13': record['isbn13'], 'fase': 'validar', 'motivo': reason[:200]})
