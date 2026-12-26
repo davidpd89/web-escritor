@@ -125,6 +125,19 @@ class EdicionEnOtraLengua(unittest.TestCase):
         self.assertIsNone(idioma.detecta_sinopsis_idioma(libro))
         self.assertIsNone(idioma.cola_traducida(f'{es} --- {es}'), 'dos partes en castellano no se cortan')
 
+    def test_la_traduccion_delante_deja_solo_el_castellano(self):
+        """26/12: «Artefactos mágicos» enseñaba la sinopsis inglesa delante de la española."""
+        en = ('The book opens the doors to a universe of enchanted objects drawn from the cultures and the traditions of the '
+              'world, with their origins, their powers and the legends that surround them in this visual inventory.')
+        es = ('Este libro te invita a recorrer las espadas indestructibles y los amuletos protectores que han alimentado la '
+              'imaginación de las culturas de todo el mundo, con el origen de cada objeto y los poderes que se le atribuyen.')
+        libro = {'titulo': 'Artefactos mágicos', 'idioma': 'es', 'sinopsis_completa': f'{en} ___ {es}'}
+        self.assertIsNotNone(idioma.detecta_sinopsis_idioma(libro))
+        idioma.repara_sinopsis_idioma(libro)
+        self.assertEqual(libro['sinopsis_completa'], es)
+        self.assertIsNone(idioma.detecta_sinopsis_idioma(libro))
+        self.assertIsNone(idioma.cabeza_traducida(f'{es} ___ {en}'))
+
     def test_la_ficha_desmiente_la_lengua_de_amazon(self):
         """26/12: con la lengua de Amazon a secas la carga retiró «Steve McQueen. 66-76-26», en castellano."""
         castellana = ('La obra de este pintor no puede adscribirse claramente a un movimiento, porque en ella se unen las '

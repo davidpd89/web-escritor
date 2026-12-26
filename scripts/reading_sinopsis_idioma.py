@@ -97,11 +97,26 @@ def cola_traducida(texto):
     return None
 
 
+def cabeza_traducida(texto):
+    """Posición donde empieza el castellano si delante va su traducción y una raya («Magical Artifacts… ___ ¿Y si los
+    grandes mitos…», 26/12); None si no la hay."""
+    if not isinstance(texto, str):
+        return None
+    rayas = list(SEPARADOR_DE_LENGUAS.finditer(texto))
+    for raya, fin in zip(rayas, [r.start() for r in rayas[1:]] + [len(texto)]):
+        detras = texto[raya.end():fin]
+        if idioma_de(texto[:raya.start()]) and len(PALABRAS.findall(detras)) >= MINIMO_PALABRAS and not idioma_de(detras):
+            return raya.end()
+    return None
+
+
 def detecta_sinopsis_idioma(book):
     """Motivo si alguna sinopsis del libro está en otro idioma o lleva detrás su traducción; None si cumple."""
     for campo in CAMPOS:
         if cola_traducida(book.get(campo)) is not None:
             return f'{campo} con una traducción detrás'
+        if cabeza_traducida(book.get(campo)) is not None:
+            return f'{campo} con una traducción delante'
     for campo in CAMPOS:
         idioma = idioma_de(book.get(campo))
         if idioma:
@@ -245,6 +260,9 @@ def repara_sinopsis_idioma(book, ctx=None):
     edición entera está en esa lengua, lo anota (marca_lengua). Devuelve los campos retirados."""
     retirados = int(marca_lengua(book))
     for campo in CAMPOS:
+        if (inicio := cabeza_traducida(book.get(campo))) is not None:
+            book[campo] = book[campo][inicio:].lstrip()
+            retirados += 1
         corte = cola_traducida(book.get(campo))
         if corte is not None:
             book[campo] = book[campo][:corte].rstrip()
