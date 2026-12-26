@@ -10,8 +10,10 @@
 //   --origen solo admite la web publicada (Sonar S5144: el proxy no pide nada fuera de ella).
 import { createServer } from 'node:http';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join, resolve, sep } from 'node:path';
 import { gzipSync } from 'node:zlib';
+import { RAIZ, rutaSalidaSegura } from './lib/salida-qa.mjs';
 
 const arg = (name, fallback) => { const i = process.argv.indexOf('--' + name); return i > 0 ? process.argv[i + 1] : fallback; };
 const args = name => process.argv.flatMap((a, i) => a === '--' + name ? [process.argv[i + 1]] : []);
@@ -19,8 +21,10 @@ const PUERTO = Number(arg('puerto', '8791'));
 const PUBLICADA = ['https://davidportodiaz.com', 'https://www.davidportodiaz.com'];
 const ORIGEN = PUBLICADA.find(o => o === arg('origen', PUBLICADA[0]));
 if (!ORIGEN) throw new Error('--origen tiene que ser ' + PUBLICADA.join(' o '));
-const DIR = arg('dir', '') || arg('partir', '');
-const DIRS = [...new Set([...args('dir'), ...args('partir')])];
+const segura = dir => rutaSalidaSegura(dir, RAIZ, [tmpdir()]); // dentro del repo o de la carpeta temporal
+const PEDIDO = arg('dir', '') || arg('partir', '');
+const DIR = PEDIDO && segura(PEDIDO);
+const DIRS = [...new Set([...args('dir'), ...args('partir')].map(segura))];
 const TIPOS = { '.json': 'application/json', '.js': 'application/javascript; charset=utf-8', '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8' };
 const comprimible = tipo => /^(text\/|application\/(json|javascript|xml|manifest)|image\/svg)/.test(tipo || '');
 const cache = new Map();

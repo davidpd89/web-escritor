@@ -37,6 +37,9 @@ from reading_taxonomy import non_reading_reason  # noqa: E402
 
 ISBN_ESPANOL = ('97884', '97913')  # solo ordena la lectura: si un libro entra lo dicen su idioma y su editorial
 PUBLICAR_CADA = 3600     # segundos entre subidas de las fichas listas
+# Opiniones con las que un libro del fondo se lee aunque su autor no esté en la web: «Patria» o «El asesinato de
+# Pitágoras» no habrían entrado nunca (7.359 así el 26/12/2026).
+MUY_LEIDO = 50
 ATRAS = 7               # días hacia atrás que se leen antes que el fondo
 TANDA = 16              # fichas por petición con el lector ligero
 # Libros leídos que esperan a la carga: con estos no se abre más fondo, y no se suben más. Son unos 4 KB cada uno y la
@@ -154,7 +157,9 @@ def cola_de(fondo, en_web, hoy, autores, atras=ATRAS):
         fila = fondo[isbn]
         fecha = str(fila.get('fecha') or '')
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha):
-            continue
+            if opiniones(fila) < MUY_LEIDO:
+                continue
+            fecha = ''  # el listado no siempre la da; con tantas opiniones ya salió, y su ficha sí la trae
         if fecha >= desde:
             if not lejana(fecha, hoy):
                 cerca.append((isbn, fila))
@@ -162,24 +167,34 @@ def cola_de(fondo, en_web, hoy, autores, atras=ATRAS):
             viejos.append((suyo, isbn, fila))
     leidos = Counter()  # opiniones de los libros de cada autor
     for autor, _, fila in viejos:
-        leidos[autor] += int(fila.get('opiniones') or 0)
+        leidos[autor] += opiniones(fila)
 
     def turno(autor):
         """Por la semana de su libro más próximo y, dentro de ella, antes los más leídos. Los que no publican, juntos."""
-        tramo, dias = autores[autor]
+        tramo, dias = autores.get(autor, (3, 0))
         return (dias // 7 if tramo < 2 else 9999, -leidos[autor], autor)
-    viejos.sort(key=lambda x: x[2]['fecha'], reverse=True)  # dentro de cada autor, lo último primero
+    viejos.sort(key=lambda x: str(x[2].get('fecha') or ''), reverse=True)  # dentro de cada autor, lo último primero
     viejos.sort(key=lambda x: turno(x[0]))
     return sorted(cerca, key=lambda x: orden(*x, hoy)) + [(i, f) for _, i, f in viejos]
 
 
+def opiniones(fila):
+    return int(fila.get('opiniones') or 0)
+
+
 def del_fondo(isbn, fila, autores):
-    """El autor de la web al que completa un libro ya salido, o None si no se lee: en español por su ISBN, con cubierta y
-    a la venta (sin precio en el listado suele ser un descatalogado, que en la web no se podría comprar)."""
+    """El autor de la web al que completa un libro ya salido, o el suyo si es de los MUY_LEIDO; None si no se lee: en
+    español por su ISBN, con cubierta y a la venta (sin precio en el listado suele ser un descatalogado, que en la web no
+    se podría comprar)."""
     if not isbn.startswith(ISBN_ESPANOL) or not fila.get('precio_centimos') or not portada_real(fila.get('imagen')):
         return None
     suyos = [k for a in fila.get('autores') or [] if (k := author_key(a.get('nombre') or '')) in autores]
-    return min(suyos, key=lambda k: (autores[k], k)) if suyos else None
+    if suyos:
+        return min(suyos, key=lambda k: (autores[k], k))
+    firmas = [a.get('nombre') or '' for a in fila.get('autores') or []]
+    if opiniones(fila) < MUY_LEIDO or sobra(isbn, fila.get('titulo'), autores=firmas):
+        return None
+    return next((author_key(n) for n in firmas if may_have_card(n)), None)
 
 
 def autores_por_cercania(libros, hoy):

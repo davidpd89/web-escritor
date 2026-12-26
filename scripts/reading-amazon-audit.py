@@ -31,6 +31,7 @@ import push_rama  # noqa: E402
 import amazon_fichas_completas  # noqa: E402
 import amazon_fichas_planas  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
+import orden_sagas  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, contradice_castellano, idioma_de  # noqa: E402
@@ -322,7 +323,9 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                         con_id = {author_key(a['nombre']) for a in json.loads(en_main)['autores'] if a.get('amazon_autor_id')}
                         autores.poner_busquedas(data.get('libros') or [], con_id, now.date().isoformat())
                 if lotes is not None:
-                    lotes.poner_cola(data.get('libros') or [], now.date().isoformat())
+                    import amazon_lotes
+                    fuera = [] if altas_en_pausa() else amazon_lotes.de_la_carga({b.get('isbn13') for b in data.get('libros') or []})
+                    lotes.poner_cola(data.get('libros') or [], now.date().isoformat(), fuera)
                 if sueltos is not None:  # libros publicados sin ruta de Amazon
                     sueltos.poner_cola(data.get('libros') or [], now.date().isoformat(),
                                        amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records))
@@ -709,7 +712,7 @@ def apply_ficha(book, record, asins=None):
     if not book.get('numero_paginas') and type(paginas) is int and 8 <= paginas <= 5000:
         book['numero_paginas'] = paginas
         puestos.append('paginas')
-    saga = saga_ficha(ficha.get('saga'))
+    saga = orden_sagas.saga_corregida(book.get('titulo') or '', saga_ficha(ficha.get('saga')))
     if saga and book.get('saga_amazon') != saga:
         book['saga_amazon'] = saga
         puestos.append('saga')
@@ -929,7 +932,7 @@ def apply_author_sagas(books, sagas_autor):
         if book.get('estado') != 'publicado' or book.get('saga_amazon') or not book.get('isbn13'):
             continue
         if saga := saga_ficha((sagas_autor or {}).get(book['isbn13'])):
-            book['saga_amazon'] = saga
+            book['saga_amazon'] = orden_sagas.saga_corregida(book.get('titulo') or '', saga)
             puestas += 1
     return puestas
 

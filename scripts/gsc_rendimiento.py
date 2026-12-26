@@ -191,6 +191,40 @@ def inspeccionar(token, url):
             'en_sitemap': len(idx.get('sitemap') or [])}
 
 
+# Tandas de fichas por días desde su alta. El fondo entra por miles: si Google deja de indexar lo nuevo se ve aquí, y no en
+# la muestra del sitemap entero, donde lo antiguo lo tapa (26/12/2026).
+TANDAS = ((8, 14), (15, 28), (29, 60))
+
+
+def tandas_de_altas(altas, urls, hoy, n, semilla):
+    """{(desde, hasta): hasta `n` URL al azar} de las fichas dadas de alta hace esos días. `altas` es `items` de
+    data/reading-intake-state.json; la ficha se encuentra en el sitemap por el ISBN en que acaba su dirección."""
+    por_isbn = {u.rstrip('/')[-13:]: u for u in urls if '/recomendaciones/libros/' in u}
+    out = {t: [] for t in TANDAS}
+    for a in altas.values():
+        url = por_isbn.get(str(a.get('isbn13') or ''))
+        try:
+            dias = (hoy - dt.date.fromisoformat(str(a.get('publicado_en'))[:10])).days
+        except ValueError:
+            continue
+        for t in TANDAS:
+            if url and t[0] <= dias <= t[1]:
+                out[t].append(url)
+    azar = random.Random(str(semilla))  # noqa: S311  # nosec B311 - elegir una muestra, no es criptografía
+    return {t: azar.sample(sorted(u), min(n, len(u))) for t, u in out.items()}
+
+
+def tabla_de_tandas(tandas, inspecciones):
+    """Porcentaje de cada tanda que Google ya tiene indexado."""
+    estado = {i['url']: i for i in inspecciones}
+    out = ['', '## Fichas nuevas: ¿las indexa Google?', '', '| Días desde el alta | Fichas miradas | Indexadas |', '|---|---|---|']
+    for (desde, hasta), urls in tandas.items():
+        vistas = [estado[u] for u in urls if u in estado]
+        si = sum(i['veredicto'] == 'PASS' for i in vistas)
+        out.append(f'| {desde}-{hasta} | {len(vistas)} | ' + (f'{si} ({100 * si / len(vistas):.0f} %)' if vistas else 'sin altas') + ' |')
+    return '\n'.join(out) + '\n'
+
+
 def por_tipo(inspecciones):
     """Recuento de estados de cobertura por tipo de página y canónicas elegidas por Google distintas de la propia."""
     tabla = {}
@@ -255,6 +289,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--muestra', type=int, default=int(os.environ.get('GSC_MUESTRA') or 40),
                     help='URL al azar del sitemap que se inspeccionan además de las fijas (0 = solo las fijas; -1 = sin inspección)')
+    ap.add_argument('--altas', type=Path, help='data/reading-intake-state.json: mide también las fichas nuevas por tandas')
+    ap.add_argument('--por-tanda', type=int, default=60, help='fichas nuevas que se inspeccionan de cada tanda')
     ap.add_argument('--salida', type=Path, help='JSON con todo el detalle')
     args = ap.parse_args(argv)
     token = os.environ.get('GSC_TOKEN', '').strip()
@@ -271,17 +307,26 @@ def main(argv=None):
         cruce = todas_las_paginas(token, inicio, fin, dimensiones=('query', 'page'))
         ia = rendimiento_ia(token, inicio, fin)
         _avance('Search Analytics hecho; sitemap publicado')
-        urls = muestra(urls_del_sitemap(), args.muestra, hoy.isocalendar()[:2]) if args.muestra >= 0 else []
+        todas_las_urls = urls_del_sitemap() if args.muestra >= 0 else []
+        urls = muestra(todas_las_urls, args.muestra, hoy.isocalendar()[:2]) if args.muestra >= 0 else []
+        tandas = {}
+        if args.altas and args.altas.is_file():
+            altas = json.loads(args.altas.read_text(encoding='utf-8')).get('items') or {}
+            tandas = tandas_de_altas(altas, todas_las_urls, hoy, args.por_tanda, hoy.isocalendar()[:2])
+        urls_nuevas = [u for grupo in tandas.values() for u in grupo if u not in urls]
         inspecciones = []
         for n, u in enumerate(urls, 1):
             inspecciones.append(inspeccionar(token, u))
             if n % 20 == 0 or n == len(urls):
                 _avance(f'inspeccionadas {n}/{len(urls)}')
+        nuevas = [inspeccionar(token, u) for u in urls_nuevas]
     except HTTPError as e:
         print(f'Search Console respondió {e.code}: {e.read()[:300].decode("utf-8", "replace")}', file=sys.stderr)
         return 1
     opps = oportunidades(consultas)
     texto = informe(totales, consultas, paginas, opps, inspecciones, ia)
+    if tandas:
+        texto += tabla_de_tandas(tandas, inspecciones + nuevas)
     print(texto)
     resumen = os.environ.get('GITHUB_STEP_SUMMARY')
     if resumen:
@@ -293,7 +338,7 @@ def main(argv=None):
             print(f'--salida debe quedar dentro del directorio de trabajo: {salida}', file=sys.stderr)
             return 2
         salida.write_text(json.dumps({'desde': inicio, 'hasta': fin, 'totales': totales, 'consultas': consultas,
-                                           'paginas': paginas, 'oportunidades': opps, 'inspecciones': inspecciones,
+                                           'paginas': paginas, 'oportunidades': opps, 'inspecciones': inspecciones, 'inspecciones_altas': nuevas,
                                            'ia': ia, 'todas_las_paginas': todas, 'consultas_paginas': cruce},
                                           ensure_ascii=False, indent=1), encoding='utf-8')
     return 0

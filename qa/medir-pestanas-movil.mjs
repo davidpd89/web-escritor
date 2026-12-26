@@ -23,7 +23,9 @@
 //   paginas     peticiones de HTML de /pagina/N/ para el contenido de las tarjetas
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
+import { tmpdir } from 'node:os';
 import { pathToFileURL } from 'node:url';
+import { RAIZ, rutaSalidaSegura } from './lib/salida-qa.mjs';
 
 const require = createRequire(pathToFileURL(process.cwd() + '/').href);
 const { chromium, devices } = require('playwright');
@@ -37,10 +39,11 @@ const CPU = Number(arg('cpu', '4'));
 const RED = arg('red', '4g-lento');
 const TABS = arg('tabs', 'proximos,novedades,todos').split(',');
 const WAIT = Number(arg('wait', '800'));
-const OUT = arg('json', '');
+const salida = ruta => ruta && rutaSalidaSegura(ruta, RAIZ, [tmpdir()]); // dentro del repo o de la carpeta temporal
+const OUT = salida(arg('json', ''));
 // --capturas DIR: al acabar cada pasada, ya asentada (panel, red en reposo, portadas y fuentes), captura del móvil en
 // DIR/<pestaña>-<pasada>.png: con el mismo HTML, antes y después del cambio deben salir idénticas.
-const CAPTURAS = arg('capturas', '');
+const CAPTURAS = salida(arg('capturas', ''));
 if (CAPTURAS) mkdirSync(CAPTURAS, { recursive: true });
 const REDES = {
   '4g-lento': { latency: 150, downloadThroughput: 1.6e6 / 8, uploadThroughput: 750e3 / 8 },

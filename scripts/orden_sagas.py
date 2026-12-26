@@ -92,6 +92,42 @@ def del_titulo(titulo):
     return dicho and dicho[:2]
 
 
+# Un número tras «Nivel», «Parte» o «hasta que cumplas» no es el del tomo.
+OTRA_CUENTA = re.compile(r'\b(?:parte|nivel|cumplas)\W*$')
+
+
+def saga_corregida(titulo, saga):
+    """`saga_amazon` con el número que lleva impreso el libro cuando su título nombra la misma serie y dice otro.
+
+    Amazon numera por el orden en que tiene los tomos: «Vinland Saga nº 29» era el 28 y «Tomie» 1 y 2 iban cruzados (47
+    de 1.405 el 26/12/2026). «La era de Drácula: 127» es el número de la colección: tras dos puntos no cuenta."""
+    if not isinstance(saga, dict) or type(saga.get('numero')) is not int or es_pack(titulo):
+        return saga
+    for patron in (PARENTESIS, TOMO):
+        for m in patron.finditer(titulo):
+            if nombre_serie(m.group(1)) != nombre_serie(saga.get('nombre') or ''):
+                continue
+            numero = int(m.group(2))
+            if (numero < 1 or numero == saga['numero'] or ':' in titulo[m.end(1):m.start(2)] or OTRA_CUENTA.search(_plain(m.group(1)))):
+                return saga
+            nueva = {**saga, 'numero': numero}
+            if type(nueva.get('total')) is int and nueva['total'] < numero:
+                del nueva['total']
+            return nueva
+    return saga
+
+
+def corrige_numeros(libros):
+    """Pasa `saga_corregida` a los libros ya guardados. Devuelve cuántos cambian."""
+    cambiados = 0
+    for libro in libros:
+        saga = libro.get('saga_amazon')
+        if saga and (nueva := saga_corregida(libro.get('titulo') or '', saga)) != saga:
+            libro['saga_amazon'] = nueva
+            cambiados += 1
+    return cambiados
+
+
 def es_pack(titulo):
     """Estuche o pack de varias entregas: no es un tomo de la saga."""
     return bool(PACK.search(_plain(titulo)))

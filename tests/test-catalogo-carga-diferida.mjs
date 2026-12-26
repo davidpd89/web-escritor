@@ -122,3 +122,34 @@ test('el día de Madrid de los descuentos se calcula una vez por minuto, con el 
   for (let i = 0; i < 100; i++) api.current(day(1));
   assert.ok(formats <= 2, `${formats} formateos del día para 106 comprobaciones`);
 });
+
+// «Sagas» enciende «Incluir próximamente» y al quitarla lo apaga, salvo que el visitante lo haya puesto a mano (QA de #3216).
+// Cada paso es lo que hace la página: onBox al marcar o desmarcar, el conmutador cambia el campo y luego apply() → sagaLeft().
+const sagaEnv = () => new Function(`
+  const view = {value: ''}, saga = {checked: false, dataset: {facet: 'saga'}}, fields = [];
+  const viewField = () => view, values = () => ({estado: view.value}), effectiveView = v => v.estado || 'publicados', boxesOf = () => [saga];
+  let sagaView = false;
+  ${block('onBox')}
+  ${line('sagaLeft')}
+  const apply = () => sagaLeft();
+  return {
+    saga: on => { saga.checked = on; onBox(saga); apply(); return view.value; },
+    toggle: () => { view.value = view.value === 'todos' ? '' : 'todos'; apply(); return view.value; },
+  };`)();
+
+test('«Sagas» apaga al irse el «Incluir próximamente» que puso ella, nunca el puesto a mano', () => {
+  let p = sagaEnv();
+  assert.equal(p.saga(true), 'todos', 'Sagas lo enciende');
+  assert.equal(p.saga(false), '', 'y al quitarla lo apaga');
+  p = sagaEnv();
+  p.toggle(); p.saga(true);
+  assert.equal(p.saga(false), 'todos', 'ya puesto a mano antes de Sagas: sigue');
+  p = sagaEnv();
+  p.saga(true); p.toggle(); p.toggle();
+  assert.equal(p.saga(false), 'todos', 'apagado y vuelto a poner a mano con Sagas marcada: sigue');
+  p = sagaEnv();
+  p.saga(true); p.toggle();
+  assert.equal(p.saga(false), '', 'apagado a mano: sigue apagado');
+  assert.equal(p.saga(true), 'todos', 'y volver a marcar Sagas lo enciende otra vez');
+  assert.equal(p.saga(false), '');
+});

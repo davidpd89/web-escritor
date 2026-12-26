@@ -151,6 +151,31 @@ class GscRendimientoTest(unittest.TestCase):
         self.assertIn('Clics 10', salida.getvalue())
         self.assertNotIn('Funciones de IA', salida.getvalue())
 
+    def test_las_fichas_nuevas_se_miden_por_dias_desde_su_alta(self):
+        hoy = gsc.dt.date(2026, 12, 26)
+        ficha = 'https://davidportodiaz.com/recomendaciones/libros/obra-{}/'.format
+        altas = {i: {'isbn13': i, 'publicado_en': dia} for i, dia in (
+            ('9788400000001', '2026-12-18'), ('9788400000002', '2026-12-12'), ('9788400000003', '2026-12-05'),
+            ('9788400000004', '2026-12-25'), ('9788400000005', None), ('9788400000006', '2026-12-10'))}
+        urls = [ficha(f'978840000000{n}') for n in range(1, 6)] + ['https://davidportodiaz.com/']  # la 6 no está en el sitemap
+        tandas = gsc.tandas_de_altas(altas, urls, hoy, 60, 's')
+        self.assertEqual({t: sorted(u) for t, u in tandas.items()},
+                         {(8, 14): [ficha('9788400000001'), ficha('9788400000002')], (15, 28): [ficha('9788400000003')], (29, 60): []})
+        tabla = gsc.tabla_de_tandas(tandas, [{'url': ficha('9788400000001'), 'veredicto': 'PASS'},
+                                             {'url': ficha('9788400000002'), 'veredicto': 'NEUTRAL'}])
+        self.assertIn('| 8-14 | 2 | 1 (50 %) |', tabla)
+        self.assertIn('| 29-60 | 0 | sin altas |', tabla)
+
+    def test_con_el_registro_de_altas_el_informe_lleva_la_tabla(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            altas = Path(tmp) / 'altas.json'
+            altas.write_text(json.dumps({'items': {}}), encoding='utf-8')
+            with mock.patch.dict('os.environ', {'GSC_TOKEN': 'x', 'GITHUB_STEP_SUMMARY': ''}), mock.patch.object(gsc, 'llamar', falsa), \
+                    mock.patch.object(gsc, 'urls_del_sitemap', lambda: ['https://davidportodiaz.com/']), \
+                    mock.patch('sys.stdout', io.StringIO()) as salida:
+                self.assertEqual(gsc.main(['--muestra', '0', '--altas', str(altas)]), 0)
+        self.assertIn('Fichas nuevas', salida.getvalue())
+
     def test_fallo_de_api_sale_con_1_y_sin_token_con_2(self):
         def rota(*_a, **_k):
             raise HTTPError('u', 403, 'prohibido', {}, io.BytesIO(b'sin permiso'))
