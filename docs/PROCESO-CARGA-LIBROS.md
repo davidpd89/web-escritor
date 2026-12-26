@@ -49,6 +49,8 @@ Del fondo solo se leen libros en español, con portada y precio, de autores que 
 
 El lector abre cada categoría de Libros de amazon.es, en español y por fecha.
 
+Los libros de editoriales españolas que la carga aparcó porque la API no daba su materia, su autor o su fecha se preguntan una vez al mes, de 16 en 16 (`amazon_lotes.py`). Entran en el listado y siguen el mismo camino que los demás.
+
 | Dato de la tarjeta | Dónde se usa |
 |---|---|
 | ISBN o ASIN | Identifica el libro |
