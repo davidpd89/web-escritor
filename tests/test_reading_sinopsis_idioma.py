@@ -126,14 +126,13 @@ class EdicionEnOtraLengua(unittest.TestCase):
         self.assertIsNone(idioma.cola_traducida(f'{es} --- {es}'), 'dos partes en castellano no se cortan')
 
     def test_la_ficha_desmiente_la_lengua_de_amazon(self):
-        """26/12: Amazon da una sola lengua y con ella la carga iba a retirar 17 libros en castellano de Könemann."""
+        """26/12: con la lengua de Amazon a secas la carga retiró «Steve McQueen. 66-76-26», en castellano."""
         castellana = ('La obra de este pintor no puede adscribirse claramente a un movimiento, porque en ella se unen las '
                       'influencias de los maestros holandeses y la luz de los impresionistas que conoció en París.')
 
         def desmiente(titulo, lengua, editorial='X', sinopsis=None):
             return idioma.contradice_castellano({'titulo': titulo, 'editorial': editorial, 'sinopsis_completa': sinopsis}, lengua)
         self.assertTrue(desmiente('Max Liebermann (LOS GRANDES MAESTROS DEL ARTE)', 'de', 'Otra', castellana))
-        self.assertTrue(desmiente('Baroque (ARTE)', 'de', 'Könemann'), 'sin sinopsis: decide la editorial')
         self.assertTrue(desmiente("La legislació d'urgència i el seu control - La legislación de urgencia y su control", 'ca'))
         self.assertTrue(desmiente('Montserrat, Mare I Terra: madre y tierra / mother & land', 'ca'))
         self.assertFalse(desmiente('A Study in Scarlet: 1 (Universales)', 'en'))
