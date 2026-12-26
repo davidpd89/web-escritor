@@ -74,8 +74,19 @@ class FullSynopsisTests(unittest.TestCase):
         self.assertEqual(bad, [])
 
     def test_month_only_publication_date_still_reaches_the_book_schema(self):
-        page = (ROOT / 'recomendaciones/libros/eva-esta-dormida-9788410171817/index.html').read_text(encoding='utf-8')
-        self.assertIn('"datePublished": "2026-04"', page)
+        # Sin libro fijo: la carga completa las fechas (26/12: «Eva está dormida» pasó de «2026-04» al día exacto y
+        # dejó main en rojo). Edición sintética y, en las páginas, los libros que hoy solo tienen mes.
+        edition = {'slug': 'libro-de-prueba', 'fecha_publicacion_parcial': '2026-04', 'fecha_actualizacion': '2026-12-01'}
+        self.assertEqual(builder.edition_example(edition, '2026-12-01')['datePublished'], '2026-04')
+        self.assertEqual(builder.edition_example(dict(edition, fecha_publicacion='2026-04-20'), '2026-12-01')['datePublished'],
+                         '2026-04-20')
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        partial = [b for b in data['libros'] if not b.get('fecha_publicacion')
+                   and (b.get('fecha_publicacion_parcial') or '9') <= b['fecha_actualizacion']]
+        pages = [(b, p) for b in partial if (p := ROOT / 'recomendaciones/libros' / b['slug'] / 'index.html').is_file()]
+        for book, page in pages[:5]:
+            with self.subTest(book['id']):
+                self.assertIn(f'"datePublished": "{book["fecha_publicacion_parcial"]}"', page.read_text(encoding='utf-8'))
 
     def test_too_short_text_is_not_a_synopsis(self):
         self.assertEqual(editorial_synopsis('<p>Novela negra.</p>'), '')
