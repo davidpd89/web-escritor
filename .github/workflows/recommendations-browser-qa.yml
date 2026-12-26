@@ -47,15 +47,21 @@ jobs:
         with:
           node-version: '22'
       - name: Materializar generados
+        id: materializar
         uses: ./.github/actions/materializar
       # Día del catálogo y huella de las fuentes (git ls-files + contenido): las partes fijan el mismo día y no
       # usan lo restaurado si su huella no es esta.
       - name: Huella de lo materializado
         id: huella
+        env:
+          HUELLA: ${{ steps.materializar.outputs.huella }}
+          ACIERTO: ${{ steps.materializar.outputs.cache-hit }}
         run: |
+          marca=$(cat .local/materializado.huella)
+          echo "Materializado para $GITHUB_SHA, día $CATALOGO_HOY, huella $HUELLA (árbol $marca, caché $ACIERTO)"
+          [ "$marca" = "$HUELLA" ] || { echo "::error::El árbol materializado no es de la huella $HUELLA"; exit 1; }
           echo "dia=$CATALOGO_HOY" >> "$GITHUB_OUTPUT"
-          echo "huella=$(cat .local/materializado.huella)" >> "$GITHUB_OUTPUT"
-          echo "Materializado para $GITHUB_SHA, día $CATALOGO_HOY, huella $(cat .local/materializado.huella)"
+          echo "huella=$HUELLA" >> "$GITHUB_OUTPUT"
 
   recommendations:
     needs: construir
@@ -139,8 +145,8 @@ jobs:
         env:
           HUELLA: ${{ needs.construir.outputs.huella }}
           ACIERTO: ${{ steps.materializar.outputs.cache-hit }}
+          actual: ${{ steps.materializar.outputs.huella }}
         run: |
-          actual=$(python3 scripts/materializar_generados.py --huella | sed -n 's/^huella=//p')
           marca=$(cat .local/materializado.huella)
           echo "construir=$HUELLA parte=$actual árbol=$marca caché=$ACIERTO"
           if [ "$actual" != "$HUELLA" ] || [ "$marca" != "$actual" ]; then

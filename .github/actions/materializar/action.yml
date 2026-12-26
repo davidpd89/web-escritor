@@ -22,6 +22,9 @@ outputs:
   cache-hit:
     description: true si vino de la caché
     value: ${{ steps.restore.outputs.cache-hit == 'true' || steps.restore2.outputs.cache-hit == 'true' }}
+  huella:
+    description: huella de las fuentes (día de Madrid + ficheros versionados) con la que se buscó o guardó la caché
+    value: ${{ steps.huella.outputs.huella }}
 runs:
   using: composite
   steps:
