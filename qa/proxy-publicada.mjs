@@ -7,13 +7,16 @@
 //   Con --partir DIR, antes de servir escribe en DIR la vista y el resto sacados del indice-catalogo.json publicado.
 import { createServer } from 'node:http';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
+import { RAIZ, rutaSalidaSegura } from './lib/salida-qa.mjs';
 
 const arg = (name, fallback) => { const i = process.argv.indexOf('--' + name); return i > 0 ? process.argv[i + 1] : fallback; };
 const PUERTO = Number(arg('puerto', '8791'));
 const ORIGEN = arg('origen', 'https://davidportodiaz.com');
-const DIR = arg('dir', '') || arg('partir', '');
+const PEDIDO = arg('dir', '') || arg('partir', '');
+const DIR = PEDIDO && rutaSalidaSegura(PEDIDO, RAIZ, [tmpdir()]); // dentro del repo o de la carpeta temporal
 const TIPOS = { '.json': 'application/json', '.js': 'application/javascript; charset=utf-8', '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8' };
 const comprimible = tipo => /^(text\/|application\/(json|javascript|xml|manifest)|image\/svg)/.test(tipo || '');
 const cache = new Map();
