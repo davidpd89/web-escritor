@@ -1,5 +1,6 @@
 """Reparto del sitio en Workers Static Assets: cada URL la atiende un Worker que tiene su fichero."""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -127,9 +128,23 @@ class Repartir(unittest.TestCase):
                 reglas[ruta][nombre] = valor
         self.assertIn('max-age=31556952', reglas['/*']['Strict-Transport-Security'])
         self.assertNotIn('Cache-Control', reglas['/*'])  # el HTML se revalida siempre: enlaza la versión de cada estilo
-        self.assertEqual({r for r in reglas if 'Cache-Control' in reglas[r]}, {'/assets/*.css', '/assets/fonts/*'})
+        fijas = {'/assets/*.css', '/assets/fonts/*', *(f'/assets/*.{e}' for e in ('webp', 'png', 'jpg', 'svg'))}
+        self.assertEqual({r for r in reglas if 'Cache-Control' in reglas[r]}, fijas | set(rw.JS_CON_VERSION))
+        self.assertEqual(reglas['/*']['Speculation-Rules'], f'"{rw.REGLAS_PRECARGA}"')
+        self.assertEqual(reglas[rw.REGLAS_PRECARGA]['Content-Type'], 'application/speculationrules+json')
         for ruta in ('/*.txt', '/*.md', '/*.ics'):
             self.assertIn('charset=utf-8', reglas[ruta]['Content-Type'])
+
+    def test_el_js_guardado_no_mezcla_versiones(self):
+        """Solo se guarda el JS clásico: un módulo importa a otros sin versión y quedaría uno nuevo con otro viejo."""
+        for ruta in rw.JS_CON_VERSION:
+            codigo = (rw.ROOT / ruta[1:]).read_text(encoding='utf-8')
+            self.assertIsNone(re.search(r'^\s*(import|export)\b(?!\s*\()', codigo, re.M), ruta)
+
+    def test_reglas_de_precarga(self):
+        reglas = json.loads((rw.ROOT / rw.REGLAS_PRECARGA[1:]).read_text(encoding='utf-8'))
+        self.assertEqual([r['eagerness'] for r in reglas['prefetch']], ['moderate'])
+        self.assertIn({'not': {'href_matches': '/api/*'}}, reglas['prefetch'][0]['where']['and'])
 
     def test_workers_have_no_script_so_they_cannot_spend_quota(self):
         """Protocolo de cupo (a): un Worker con `main` gasta invocaciones (100.000/día en el plan Free, después 1027 en

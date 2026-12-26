@@ -61,10 +61,26 @@ MAX_REGLAS_DINAMICAS = 100   # ídem, con comodín o marcador (`*`, `:slug`)
 # Cabeceras del sitio (`_headers`). Workers sirve por defecto todo con `max-age=0, must-revalidate` y sin juego de caracteres:
 # - Estilos y tipografías bloquean el pintado y cada página preguntaba por una veintena. Los estilos se piden con `?v=huella`;
 #   una hora fresca (más un día sirviendo lo guardado mientras se renueva) limita lo que dura un descuadre entre despliegues.
-# - El JS NO entra: los módulos se importan entre sí sin versión y mezclar uno nuevo con otro guardado los rompe.
+# - El JS que se pide con `?v=huella` y no importa a otros, igual que los estilos (JS_CON_VERSION, 26/12: cada página
+#   preguntaba por una decena). Los módulos NO entran: se importan sin versión y mezclar uno nuevo con otro guardado los rompe.
+# - Imágenes: un día. La portada que cambia trae otro nombre (`-v<huella>`).
+# - `Speculation-Rules`: el navegador pide la página de un enlace al ir a tocarlo (Chrome y Edge; los demás lo ignoran).
+#   Por cabecera vale para todo el sitio sin tocar el HTML ni la CSP. Servir assets no gasta cupo.
 # - `/*` va la última y una sola vez: `repartir` le añade noindex, y un segundo bloque `/*` borra el primero (wrangler dev, 25/12).
 # - Texto sin `charset` se lee como ISO-8859-1 en muchos clientes: llms.txt salía «David Porto DÃ­az».
-CABECERAS_SITIO = '''
+JS_CON_VERSION = ('/script.js', *(f'/assets/{n}.js' for n in (
+    'reading-catalogue', 'v1-shell', 'v1-editorial', 'v1-editorial-interior-v4', 'v1-portal', 'guia-web', 'newsletter-general',
+    'newsletter-popup', 'email-reveal')))
+REGLAS_PRECARGA = '/assets/reglas-precarga.json'
+CABECERAS_SITIO = ''.join(f'''
+{ruta}
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+''' for ruta in JS_CON_VERSION) + ''.join(f'''
+/assets/*.{ext}
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+''' for ext in ('webp', 'png', 'jpg', 'svg')) + f'''
+{REGLAS_PRECARGA}
+  Content-Type: application/speculationrules+json
 /assets/*.css
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
@@ -83,6 +99,7 @@ CABECERAS_SITIO = '''
 /*
   Strict-Transport-Security: max-age=31556952
   X-Content-Type-Options: nosniff
+  Speculation-Rules: "{REGLAS_PRECARGA}"
 '''
 CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x (rutas_publicas), /x.html -> /x 301 y generos retirados.\n'
 
