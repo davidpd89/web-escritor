@@ -36,6 +36,7 @@ from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, idioma_de  # noqa: E402
 from campos_ficha_amazon import PERSONAS_CON_FUENTE  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from cerrojo_build_pesado import pid_vivo  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
 RECORD = LOCAL / 'audit.json'
@@ -258,15 +259,13 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
     records = read_json(RECORD, {})
     listing, turno_de, de_autores = False, 0, False
     deadline = time.time() + args.hours * 3600
-    backoff, publishing, last, data, loaded, vistos = 0, None, '', None, 0, {}
+    backoff, last, data, loaded, vistos = 0, '', None, 0, {}
     while time.time() < deadline:
         now = datetime.now(MADRID)
-        if publishing is not None and publishing.poll() is not None:
-            print(f'Publicación terminada ({publishing.returncode})', flush=True)
-            publishing = None
-        if publishing is None and now.hour in args.publish_at and now.strftime('%Y-%m-%d %H') != last and (records or planas is not None):
-            publishing, last = start_publish(), now.strftime('%Y-%m-%d %H')
-            print('Publicación lanzada en segundo plano', flush=True)
+        if now.hour in args.publish_at and now.strftime('%Y-%m-%d %H') != last and (records or planas is not None):
+            last = now.strftime('%Y-%m-%d %H')
+            if start_publish():
+                print('Publicación lanzada aparte (sigue aunque el lector se reinicie)', flush=True)
         if data is None or time.time() - loaded > 1800:  # libros nuevos de la ingesta
             try:
                 git('fetch', '-q', 'origin', 'main')
@@ -384,8 +383,6 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
             autores.publicar(forzar=True)
         except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
             print(f'Autores sin publicar: {exc}', flush=True)
-    if publishing is not None:
-        publishing.wait()
 
 
 def publicados_en_main():
@@ -420,15 +417,136 @@ def fichas_planas(ligero=None):
         hilos=amazon_fichas_planas.HILOS_LIGERO if ligero else 1)
 
 
+# Publicación aparte del lector y de una en una (26/12, PR #3148). Era hija del lector (Popen): al reiniciarse la tarea,
+# amazon-edge-limpiar.ps1 cierra el lector con `taskkill /T` y se llevaba la publicación de 20-40 min a medias, con la
+# PR abierta y sin auto-merge. Ahora la lanza un intermedio que sale en el acto: la publicación no cuelga del árbol del
+# lector (ni, si Windows lo deja, de su trabajo) y un cerrojo con su PID impide que el lector reiniciado, la
+# autorreparación o una mano lancen otra mientras siga viva.
+TECHO_PUBLICACION_S = 10 * 3600  # espera a la carga (4 h) + preparación + CI de la PR; más viejo, el PID ya es de otro
+DETACHED_PROCESS, CREATE_NEW_PROCESS_GROUP, CREATE_BREAKAWAY_FROM_JOB = 0x8, 0x200, 0x01000000
+# El intermedio, sin importar este módulo (arranca en décimas): [orden, log, cwd, flags] en argv[1].
+SOLTAR = """
+import json, os, subprocess, sys
+orden, log, cwd, flags = json.loads(sys.argv[1])
+with open(log, 'a', encoding='utf-8') as salida:
+    kw = dict(cwd=cwd, stdin=subprocess.DEVNULL, stdout=salida, stderr=salida, close_fds=True)
+    if os.name != 'nt':
+        subprocess.Popen(orden, start_new_session=True, **kw)
+    else:
+        try:
+            subprocess.Popen(orden, creationflags=flags[0] | flags[1], **kw)
+        except OSError:  # el trabajo de la tarea no deja salir de él: basta con no colgar del árbol del lector
+            subprocess.Popen(orden, creationflags=flags[0], **kw)
+"""
+
+
+def orden_publicacion():
+    return [sys.executable, '-u', str(Path(__file__).resolve()), 'publish']
+
+
+def _creado(pid):
+    """Hora (epoch) a la que nació el proceso `pid`, o None si no se sabe."""
+    try:
+        if os.name == 'nt':
+            import ctypes
+            k32 = ctypes.windll.kernel32
+            h = k32.OpenProcess(0x1000, False, int(pid))  # PROCESS_QUERY_LIMITED_INFORMATION
+            if not h:
+                return None
+            try:
+                tiempos = [ctypes.c_ulonglong() for _ in range(4)]
+                if not k32.GetProcessTimes(h, *[ctypes.byref(t) for t in tiempos]):
+                    return None
+                return tiempos[0].value / 1e7 - 11644473600  # FILETIME (100 ns desde 1601) a epoch
+            finally:
+                k32.CloseHandle(h)
+        campos = Path(f'/proc/{int(pid)}/stat').read_text().rsplit(')', 1)[1].split()
+        arranque = next(float(linea.split()[1]) for linea in Path('/proc/stat').read_text().splitlines() if linea.startswith('btime'))
+        return arranque + int(campos[19]) / os.sysconf('SC_CLK_TCK')
+    except (OSError, ValueError, IndexError, StopIteration, AttributeError):
+        return None
+
+
+def _cerrojo():
+    return LOCAL / 'publish.lock'
+
+
+def dueno_publicacion():
+    """{pid, desde} de la publicación en marcha, o None si no hay ninguna viva.
+
+    Rancio (no cuenta): PID muerto, más viejo que TECHO_PUBLICACION_S o un PID que hoy es de un proceso nacido después
+    del cerrojo (Windows reutiliza los PID). Un cerrojo recién creado y aún vacío cuenta como vivo un minuto."""
+    ruta = _cerrojo()
+    try:
+        datos = json.loads(ruta.read_text(encoding='utf-8'))
+        pid, desde = int(datos['pid']), float(datos['desde'])
+    except FileNotFoundError:
+        return None
+    except (OSError, ValueError, KeyError, TypeError):
+        try:
+            return {'pid': None, 'desde': None} if time.time() - ruta.stat().st_mtime < 60 else None
+        except OSError:
+            return None
+    nacido = _creado(pid)
+    if time.time() - desde > TECHO_PUBLICACION_S or not pid_vivo(pid) or (nacido is not None and nacido > desde + 5):
+        return None
+    return {'pid': pid, 'desde': desde}
+
+
+def tomar_cerrojo():
+    """True si esta publicación queda como la única en marcha; un cerrojo rancio se sustituye."""
+    ruta = _cerrojo()
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    for _ in range(2):
+        try:
+            fd = os.open(ruta, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        except FileExistsError:
+            if dueno_publicacion():
+                return False
+            try:
+                ruta.unlink()
+            except OSError:
+                return False
+            continue
+        with os.fdopen(fd, 'w', encoding='utf-8') as f:
+            json.dump({'pid': os.getpid(), 'desde': time.time()}, f)
+        return True
+    return False
+
+
+def soltar_cerrojo():
+    try:
+        if json.loads(_cerrojo().read_text(encoding='utf-8')).get('pid') == os.getpid():
+            _cerrojo().unlink()
+    except (OSError, ValueError, AttributeError):
+        pass
+
+
 def start_publish():
+    """Lanza la publicación aparte del lector; False si ya hay una viva o no se pudo lanzar."""
+    if dueno := dueno_publicacion():
+        print(f'Publicación ya en marcha (PID {dueno["pid"]}): no se lanza otra', flush=True)
+        return False
     LOCAL.mkdir(parents=True, exist_ok=True)
-    log = open(LOCAL / 'publish.log', 'a', encoding='utf-8')
-    log.write(f'--- {datetime.now(MADRID):%Y-%m-%d %H:%M} publicación\n')
-    log.flush()
-    # Con su propio log y sin heredar el stdin/stdout del lector (bucle.log): ver anotar_pid_lector.
-    return subprocess.Popen([sys.executable, '-u', str(Path(__file__).resolve()), 'publish'], cwd=ROOT,
-                            stdin=subprocess.DEVNULL, stdout=log, stderr=log, close_fds=True,
-                            creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    log = LOCAL / 'publish.log'
+    with open(log, 'a', encoding='utf-8') as f:
+        f.write(f'--- {datetime.now(MADRID):%Y-%m-%d %H:%M} publicación\n')
+    # Sin heredar el stdin/stdout del lector (bucle.log): ver anotar_pid_lector.
+    intermedio = subprocess.Popen(
+        [sys.executable, '-I', '-c', SOLTAR,
+         json.dumps([orden_publicacion(), str(log), str(ROOT), [DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP, CREATE_BREAKAWAY_FROM_JOB]])],
+        cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, close_fds=True, text=True,
+        creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    try:
+        _, error = intermedio.communicate(timeout=120)  # sale en cuanto arranca la publicación
+    except subprocess.TimeoutExpired:
+        intermedio.kill()
+        print('Publicación sin lanzar: el intermedio no terminó en 120 s', flush=True)
+        return False
+    if intermedio.returncode:
+        print(f'Publicación sin lanzar: {error.strip()[-300:]}', flush=True)
+        return False
+    return True
 
 
 PIDS_LECTOR = ROOT / '.local/amazon-edge/lector.pids'
@@ -955,9 +1073,126 @@ def esperar_a_la_carga(gh, tope=ESPERA_CARGA_S, cada=300, dormir=time.sleep):
     return False
 
 
+def reading_quarantine_build():
+    """El builder (build-reading-catalogue.py) tal como lo carga la cuarentena de la carga."""
+    import reading_quarantine
+    return reading_quarantine.build
+
+
+class _Texto:
+    """Lo único que load_author_records pide a su ruta: read_text()."""
+
+    def __init__(self, texto):
+        self.texto = texto
+
+    def read_text(self, encoding=None):
+        return self.texto
+
+
+def autores_validados(payload, previo):
+    """(payload, avisos): las fichas de autor que no pasan `build.load_author_records` (el validador del builder) se
+    apartan: una ya publicada vuelve a su versión de main (`previo`) y una nueva sale hasta la pasada siguiente.
+
+    25/12 (PR #3148): una ficha «Autor sin fuentes» tumbó la construcción de la PR en Actions; dos regeneraciones
+    fallidas y la PR huérfana. Un fichero roto entero (esquema) no es un registro: lanza ValueError y para."""
+    build = reading_quarantine_build()
+
+    def valida(fichas):
+        build.load_author_records(_Texto(json.dumps({**payload, 'autores': fichas}, ensure_ascii=False)))
+    try:
+        valida(payload['autores'])
+        return payload, []
+    except (ValueError, KeyError, TypeError) as exc:
+        if not isinstance(payload, dict) or set(payload) != {'schema_version', 'autores'} or not isinstance(payload['autores'], list):
+            raise ValueError(f'reading-authors.json no pasa el validador del builder: {exc}') from exc
+
+    def motivo(ficha):
+        try:
+            valida([ficha])
+            return None
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            return str(exc) or type(exc).__name__
+    de_main = {a.get('slug'): a for a in (previo or {}).get('autores') or [] if isinstance(a, dict)}
+    fichas, avisos, nombres, slugs = [], [], set(), set()
+    for ficha in payload['autores']:
+        clave = ficha.get('slug') if isinstance(ficha, dict) else None
+        why = motivo(ficha)
+        if why is None and (ficha['slug'] in slugs or ficha['nombre'] in nombres):
+            why = 'Autor duplicado o slug inválido'
+        if why is None:
+            elegida = ficha
+        else:
+            vieja = de_main.get(clave)
+            elegida = vieja if vieja is not None and motivo(vieja) is None and vieja['slug'] not in slugs and vieja['nombre'] not in nombres else None
+            avisos.append(f'autor {clave or "(sin slug)"}: {why}; ' + ('vuelve a su versión de main' if elegida else 'apartado hasta la pasada siguiente'))
+        if elegida is not None:
+            fichas.append(elegida)
+            slugs.add(elegida['slug'])
+            nombres.add(elegida['nombre'])
+    limpio = {**payload, 'autores': fichas}
+    valida(fichas)  # lo que queda pasa entero; si no, es la regla y la publicación para
+    return limpio, avisos
+
+
+def catalogo_validado(data, previo, raiz):
+    """(data, avisos): el catálogo pasa por `build.validate` con la misma cuarentena que la carga
+    (reading_quarantine.isolate): un libro ya publicado que falla vuelve a su versión de main (`previo`) y uno nuevo
+    sale. Una regla rota o demasiados apartados lanzan ValidationError: la publicación para con el motivo."""
+    import reading_quarantine
+    limpio, apartados = reading_quarantine.isolate(data, raiz, previo)
+    return limpio, [f'libro {h["libro"].get("id")}: {h["motivo"]}; vuelve a su versión de main o sale' for h in apartados]
+
+
+def validar_antes_de_pr(tree, catalogo_main, autores_main):
+    """Avisos de lo apartado en el árbol por el validador del builder (catálogo y fichas de autor); reescribe lo que cambie."""
+    avisos = []
+    ruta_catalogo = tree / 'data/reading-catalogue.json'
+    if ruta_catalogo.exists():
+        limpio, de_libros = catalogo_validado(catalogue_store.load(ruta_catalogo), catalogo_main, tree)
+        if de_libros:
+            catalogue_store.save(ruta_catalogo, limpio)
+        avisos += de_libros
+    ruta_autores = tree / 'data/reading-authors.json'
+    if ruta_autores.exists():
+        limpio, de_autores = autores_validados(read_json(ruta_autores, {}), autores_main)
+        if de_autores:  # mismo formato que apply_records
+            ruta_autores.write_text(json.dumps(limpio, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
+                                    encoding='utf-8', newline='\n')
+        avisos += de_autores
+    for aviso in avisos:
+        print(f'::warning::Apartado por el validador del builder: {aviso}', flush=True)
+    return avisos
+
+
+PREFIJO_PR = 'automation/reading-catalogue-amazon-'
+
+
+def retomar_huerfana(gh, publisher, textos):
+    """True si una PR de Amazon abierta y sin auto-merge (la publicación que la abrió murió o su regeneración falló)
+    se regeneró y fusionó; así no se abre otra. Si no se puede retomar, se cierra y sale una publicación nueva
+    (validada antes de abrir su PR)."""
+    abiertas = gh_listas.lista(gh, 'pr', 'list', '--state', 'open', '--json', 'number,headRefName,autoMergeRequest')
+    for pr in abiertas:
+        if not pr['headRefName'].startswith(PREFIJO_PR) or pr.get('autoMergeRequest'):
+            continue
+        print(f'Retomando la PR #{pr["number"]} sin auto-merge ({pr["headRefName"]})', flush=True)
+        try:
+            textos.regenerar_en_actions(gh, pr['number'])
+            publisher.run(pr['headRefName'])
+            return True
+        except Exception as exc:  # noqa: BLE001 - sea cual sea el fallo, la huérfana no debe bloquear cada pasada
+            print(f'::warning::La PR #{pr["number"]} no se pudo retomar ({type(exc).__name__}: {exc}): sale una nueva', flush=True)
+            gh('pr', 'close', str(pr['number']), '--comment',
+               f'No se pudo retomar ({type(exc).__name__}); la sustituye una publicación nueva validada antes de abrir su PR.')
+    return False
+
+
 def publish():
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
     esperar_a_la_carga(publisher.publication.gh)  # antes de leer: lo que el lector traiga en esas horas también sale
+    textos = load_module('reading_texts', 'scripts/reading-texts.py')
+    if retomar_huerfana(publisher.publication.gh, publisher, textos):
+        return True
     records = amazon_fichas_planas.mas_reciente(amazon_fichas_planas.publicables(read_json(RECORD_PLANO, {})), read_json(RECORD, {}))
     filas = amazon_listados_aplicar.filas_locales()
     if not records and not filas:
@@ -965,6 +1200,9 @@ def publish():
         return False
     tree = publisher.clean_main_tree(ROOT, TREE)
     config = read_json(tree / 'data/reading-intake-config.json')
+    # Lo de main, para devolver a su versión lo que el validador del builder rechace (validar_antes_de_pr).
+    catalogo_main = catalogue_store.load(ruta) if (ruta := tree / 'data/reading-catalogue.json').exists() else None
+    autores_main = read_json(tree / 'data/reading-authors.json', {})
     import amazon_autores
     stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
                           arbol=amazon_listados_aplicar.arbol_local(),
@@ -974,6 +1212,10 @@ def publish():
     # Una persona con una grafía, el mismo paso que da la carga (assemble): con una ficha por autor, un libro que lo escribe
     # de otra forma no la enlazaba y tumbaba el contrato (25/12: «José María» y «José Maria Beneyto»).
     subprocess.run([sys.executable, str(tree / 'scripts/normalize-reading-authors.py')], cwd=tree, check=True)
+    # El validador del builder antes de abrir la PR (26/12, #3148): un registro que lo rompe se aparta con aviso y el
+    # resto sale, en vez de tumbar la construcción en Actions y dejar la PR huérfana.
+    apartados = validar_antes_de_pr(tree, catalogo_main, autores_main)
+    del catalogo_main
     # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
     # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía
     # sin PR a las 00:30. Los contratos de datos corren en la CI de la PR, tras regenerar.
@@ -984,7 +1226,7 @@ def publish():
     outside = [p for p in paths if not publisher.allowed_path(p)]
     if outside:
         raise ValueError('Cambios fuera de los artefactos permitidos: ' + str(outside))
-    branch = 'automation/reading-catalogue-amazon-' + datetime.now(MADRID).strftime('%Y-%m-%d-%H%M%S')
+    branch = PREFIJO_PR + datetime.now(MADRID).strftime('%Y-%m-%d-%H%M%S')
     title = (f"Amazon: {stats['formats_added']} formatos, {stats['covers_replaced']} portadas y "
              f"{stats['synopses_added']} sinopsis, {stats['ages_added']} edades y {stats['pvps_added']} PVP; "
              f"registro de {len(records)} fichas y {len(filas)} libros de listados")
@@ -997,13 +1239,14 @@ def publish():
                     'añade los formatos que Amazon vende y la web no mostraba, cambia las portadas generadas por la real '
                     f'y actualiza {PUBLISHED}. Los listados de Amazon (novedades y fondo, scripts/amazon_listados_aplicar.py) '
                     'rellenan formatos, precios que faltan, PVP, valoraciones y portadas de los libros del catálogo. '
-                    'Los precios los pone el barrido nocturno de la API.\n', encoding='utf-8')
+                    'Los precios los pone el barrido nocturno de la API.\n'
+                    + (f'\nApartado por el validador del builder ({len(apartados)}; sale en la pasada siguiente si se corrige):\n'
+                       + ''.join(f'- {a}\n' for a in apartados[:50]) if apartados else ''), encoding='utf-8')
     for old in gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--json', 'number,headRefName'):
-        if old['headRefName'].startswith('automation/reading-catalogue-amazon-'):
+        if old['headRefName'].startswith(PREFIJO_PR):
             publisher.publication.gh('pr', 'close', str(old['number']), '--comment', 'Sustituida por una auditoría más reciente.')
     url = publisher.publication.gh('pr', 'create', '--base', 'main', '--head', branch, '--title', title, '--body-file', str(body))
     git('switch', '-q', '--detach', cwd=tree)
-    textos = load_module('reading_texts', 'scripts/reading-texts.py')
     textos.regenerar_en_actions(publisher.publication.gh, textos.numero_pr(url))
     publisher.run(branch)
     return True
@@ -1098,11 +1341,18 @@ def main(argv=None):
                 hilo.join(120)
             amazon_edge.cerrar()
     else:
-        # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).
-        import estado_local
-        with estado_local.vigilado('publicacion-amazon', LOCAL / 'publish.log',
-                                   [sys.executable, '-u', str(Path(__file__).resolve()), 'publish'], ROOT):
-            publish()
+        # Antes de vigilar: una segunda publicación no pisa en estado_local el «en marcha» de la que sigue viva.
+        if not tomar_cerrojo():
+            dueno = dueno_publicacion() or {}
+            print(f'Otra publicación de Amazon sigue en marcha (PID {dueno.get("pid")}): esta no sale', flush=True)
+            return
+        try:
+            # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).
+            import estado_local
+            with estado_local.vigilado('publicacion-amazon', LOCAL / 'publish.log', orden_publicacion(), ROOT):
+                publish()
+        finally:
+            soltar_cerrojo()
 
 
 if __name__ == '__main__':

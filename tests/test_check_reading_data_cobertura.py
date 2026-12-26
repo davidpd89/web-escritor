@@ -19,6 +19,8 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Muestra de 40 libros con uno roto a propósito: la validación previa de la publicación de Amazon aparta ese libro.
+    'test_amazon_publicacion_robusta.CatalogoValidadoAntesDeLaPR.test_el_libro_que_falla_vuelve_a_main_y_el_resto_sale',
     # Libros sintéticos a y n1: comprueba la sonda de la bisección con las páginas ignoradas por git.
     'test_biseccion_carga.SondaConPaginasTest.test_con_las_paginas_ignoradas_por_git_se_prueba_que_el_contrato_ya_fallaba_en_main',
     # Libros sintéticos con la forma de una ficha real (solo copian su estructura): contrato de las páginas de saga.
