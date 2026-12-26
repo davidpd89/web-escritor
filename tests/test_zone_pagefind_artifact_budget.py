@@ -5,6 +5,9 @@ El peso total crece con el catálogo: un tope fijo (32 MiB) tumbó la carga 4621
 índice sano. Lo que delata un índice inflado (páginas enteras o menús indexados) es el peso por página, así que el
 presupuesto se mide en bytes por página indexada (`page_count` de pagefind-entry.json). Referencia de main el 29/11:
 32 194 557 bytes / 14 578 páginas ≈ 2,2 KB por página.
+
+26/12: con sinopsis, texto propio y reseñas en las fichas, el índice sano pesa 130 178 365 bytes / 31 456 páginas ≈ 4,1 KB
+por página (4,2 con las 9.025 fichas de #3223) y el tope de 4 KB dejó en rojo main y la PR de textos. Tope: 6 KB.
 """
 import json
 from pathlib import Path
@@ -12,7 +15,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / 'pagefind'
-MAX_POR_PAGINA = 4 * 1024
+MAX_POR_PAGINA = 6 * 1024
 MAX_ENTRY = 512 * 1024
 
 
