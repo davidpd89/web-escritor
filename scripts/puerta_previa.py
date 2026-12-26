@@ -315,10 +315,12 @@ def umbral(hilos: int, media: float | None = None) -> int:
 def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dict[str, str], int]:
     """(lo que se corre en local, contratos delegados a Actions): lo tocado directamente (contratos tocados y
     verificadores tras fusionar) más ANTES_DE_PUSH y, hasta `limite`, los más cercanos al cambio: los que recorren
-    los workflows y los que nombran un fichero tocado. #2461 perdió una vuelta de CI (18/12) porque se delegaron
+    los workflows o la carpeta de lo tocado y los que nombran un fichero tocado. #2461 perdió una vuelta de CI (18/12) porque se delegaron
     test_workflow_policy (añadía un workflow) y el contrato que nombraba el script tocado; en local tardaban 40 s.
     Entre los que nombran, primero los de un fichero que nombran pocos: con reading-amazon-audit.py (40 contratos) por
-    delante en orden alfabético, los de un módulo pequeño no entraban nunca. El resto de lo elegido es lo delegado."""
+    delante en orden alfabético, los de un módulo pequeño no entraban nunca. Los que recorren la carpeta de un fichero
+    tocado entran en el mismo reparto: #3216 (26/12) añadió un servidor en qa/ sin el resolutor común y su contrato, que
+    recorre qa/, se dejaba fuera siempre; main quedó en rojo tres veces. El resto de lo elegido es lo delegado."""
     propios = {c: m for c, m in elegidos.items()
                if m == 'tocado' or m.startswith(('verificador tras fusionar', MOTIVO_DE_LOTE))}
     for c in ANTES_DE_PUSH:
@@ -326,7 +328,7 @@ def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dic
             propios.setdefault(c, 'ANTES DE CADA PUSH')
     veces = collections.Counter(elegidos.values())
     cercanos = sorted((c for c, m in elegidos.items() if c not in propios
-                       and (m == 'recorre los workflows' or m.startswith('nombra '))),
+                       and m.startswith(('recorre ', 'nombra '))),
                       key=lambda c: (elegidos[c] != 'recorre los workflows', veces[elegidos[c]], c))
     for c in cercanos[:max(0, limite - len(propios))]:
         propios[c] = elegidos[c]

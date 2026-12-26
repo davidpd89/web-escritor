@@ -162,6 +162,13 @@ def test_recortar_prefiere_los_contratos_de_lo_que_nombran_pocos(tmp_path: Path)
     assert 'tests/test_z.py' in puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 2)[0]
 
 
+def test_recortar_no_olvida_los_que_recorren_la_carpeta(tmp_path: Path) -> None:
+    """#3216 (26/12): un servidor nuevo en qa/ rompió el contrato que recorre qa/ y la PR salió en verde."""
+    elegidos = {f'tests/test_a{i}.py': 'nombra scripts/grande.py' for i in range(9)}
+    elegidos['tests/test_servidores.py'] = 'recorre qa/ y hay ficheros nuevos'
+    assert 'tests/test_servidores.py' in puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 2)[0]
+
+
 def _con_contrato(tmp_path: Path, monkeypatch, en_base: str, ahora: str) -> None:
     raiz = _repo(tmp_path, {'tests/test_algo.py': en_base, 'data/x.json': '{}', 'assets/x.css': '',
                             'scripts/run-unittest-contract.py': 'import runpy, sys\nrunpy.run_path(sys.argv[1])\n'})
