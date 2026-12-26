@@ -710,7 +710,7 @@ def apply_ficha(book, record, asins=None):
     if not book.get('numero_paginas') and type(paginas) is int and 8 <= paginas <= 5000:
         book['numero_paginas'] = paginas
         puestos.append('paginas')
-    saga = orden_sagas.saga_corregida(book['titulo'], saga_ficha(ficha.get('saga')))
+    saga = orden_sagas.saga_corregida(book.get('titulo') or '', saga_ficha(ficha.get('saga')))
     if saga and book.get('saga_amazon') != saga:
         book['saga_amazon'] = saga
         puestos.append('saga')
