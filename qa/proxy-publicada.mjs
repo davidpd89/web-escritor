@@ -2,25 +2,35 @@
 // Para medir un cambio de datos del catálogo (p. ej. el índice partido) contra el HTML real antes de desplegarlo, con la
 // red limitada de CDP (qa/medir-pestanas-movil.mjs --url http://127.0.0.1:PUERTO/recomendaciones/): lo de fuera se pide
 // una vez a la web y se guarda en memoria; todo sale de aquí con gzip, así que «antes» y «después» pagan lo mismo.
-// Uso: node qa/proxy-publicada.mjs [--puerto 8791] [--origen https://davidportodiaz.com] [--dir DIR]
-//   DIR/recomendaciones/indice-catalogo-vista.json sustituye a /recomendaciones/indice-catalogo-vista.json, etc.
+// Uso: node qa/proxy-publicada.mjs [--puerto 8791] [--origen https://davidportodiaz.com] [--dir DIR] [--dir DIR2 ...]
+//   DIR/recomendaciones/indice-catalogo-vista.json sustituye a /recomendaciones/indice-catalogo-vista.json, etc.;
+//   DIR/recomendaciones/index.html, a /recomendaciones/.
+//   Con varios --dir, cada uno en su puerto (8791, 8792…) y con la MISMA copia de la web (antes/después, 26/12).
 //   Con --partir DIR, antes de servir escribe en DIR la vista y el resto sacados del indice-catalogo.json publicado.
+//   --origen solo admite la web publicada (Sonar S5144: el proxy no pide nada fuera de ella).
 import { createServer } from 'node:http';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, resolve, sep } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
 const arg = (name, fallback) => { const i = process.argv.indexOf('--' + name); return i > 0 ? process.argv[i + 1] : fallback; };
+const args = name => process.argv.flatMap((a, i) => a === '--' + name ? [process.argv[i + 1]] : []);
 const PUERTO = Number(arg('puerto', '8791'));
-const ORIGEN = arg('origen', 'https://davidportodiaz.com');
+const PUBLICADA = ['https://davidportodiaz.com', 'https://www.davidportodiaz.com'];
+const ORIGEN = PUBLICADA.find(o => o === arg('origen', PUBLICADA[0]));
+if (!ORIGEN) throw new Error('--origen tiene que ser ' + PUBLICADA.join(' o '));
 const DIR = arg('dir', '') || arg('partir', '');
+const DIRS = [...new Set([...args('dir'), ...args('partir')])];
 const TIPOS = { '.json': 'application/json', '.js': 'application/javascript; charset=utf-8', '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8' };
 const comprimible = tipo => /^(text\/|application\/(json|javascript|xml|manifest)|image\/svg)/.test(tipo || '');
 const cache = new Map();
 
+// Solo rutas de la propia web: la petición sale siempre a ORIGEN (nunca a otro host que traiga la ruta).
+const aOrigen = path => { const url = new URL(path, ORIGEN); if (url.origin !== ORIGEN || !path.startsWith('/') || path.startsWith('//')) throw new Error('ruta fuera de la web: ' + path); return url; };
+
 async function upstream(path) {
   if (!cache.has(path)) cache.set(path, (async () => {
-    const r = await fetch(ORIGEN + path, { redirect: 'manual', headers: { 'user-agent': 'medida-local' } });
+    const r = await fetch(aOrigen(path), { redirect: 'manual', headers: { 'user-agent': 'medida-local' } });
     const body = Buffer.from(await r.arrayBuffer()), tipo = r.headers.get('content-type') || 'application/octet-stream';
     return { status: r.status, tipo, location: r.headers.get('location'), body, gz: comprimible(tipo) && body.length > 512 ? gzipSync(body) : null };
   })().catch(error => { cache.delete(path); throw error; }));
@@ -41,11 +51,12 @@ if (process.argv.includes('--partir')) {
   console.log(`vista y resto de ${d.total} libros (versión ${d.version}) en ${DIR}`);
 }
 
-createServer(async (req, res) => {
+const servir = (dir, puerto) => createServer(async (req, res) => {
   try {
-    const path = req.url, local = DIR ? join(DIR, decodeURIComponent(path.split('?')[0])) : '';
+    const path = req.url, ruta = decodeURIComponent(path.split('?')[0]), local = dir ? join(dir, ruta.endsWith('/') ? ruta + 'index.html' : ruta) : '';
     let r;
-    if (local && /\.[a-z]+$/.test(local) && existsSync(local)) {
+    // Nada fuera de DIR («/../»): esa ruta va a la web, como cualquier otra que DIR no tenga.
+    if (local && resolve(local).startsWith(resolve(dir) + sep) && /\.[a-z]+$/.test(local) && existsSync(local)) {
       const body = readFileSync(local), tipo = TIPOS[local.slice(local.lastIndexOf('.'))] || 'application/octet-stream';
       r = { status: 200, tipo, body, gz: comprimible(tipo) ? gzipSync(body) : null };
     } else r = await upstream(path);
@@ -53,4 +64,5 @@ createServer(async (req, res) => {
     const headers = { 'content-type': r.tipo, 'cache-control': 'no-store', ...(r.location ? { location: r.location.replace(ORIGEN, '') } : {}), ...(gz ? { 'content-encoding': 'gzip' } : {}) };
     res.writeHead(r.status, headers); res.end(gz ? r.gz : r.body);
   } catch (error) { res.writeHead(502); res.end(String(error)); }
-}).listen(PUERTO, '127.0.0.1', () => console.log(`http://127.0.0.1:${PUERTO}/ → ${ORIGEN}${DIR ? ' (con ' + DIR + ')' : ''}`));
+}).listen(puerto, '127.0.0.1', () => console.log(`http://127.0.0.1:${puerto}/ → ${ORIGEN}${dir ? ' (con ' + dir + ')' : ''}`));
+(DIRS.length ? DIRS : ['']).forEach((dir, i) => servir(dir, PUERTO + i));

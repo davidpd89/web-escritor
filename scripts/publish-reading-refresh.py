@@ -39,6 +39,7 @@ def allowed_path(path):
         r'recomendaciones/(?:autores/|editoriales/|(?:autores|editoriales)/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
         r'recomendaciones/categorias/(?:[a-z0-9-]+/){0,2}index\.html|'
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'
+        r'recomendaciones/tarjetas/[0-9]+\.json|'
         r'recomendaciones/bot-books/[0-9]{2}\.json|'  # trozos del índice de bots (scripts/build-bot-index.py)
         r'editoriales/[a-z0-9-]+/index\.html|'
         r'assets/reading-covers/isbn-97[89][0-9]{10}(?:-(?:ebook|audiolibro))?(?:-v[0-9a-f]{8})?(?:-320)?\.webp|'  # formato (format_cover_path) y -vHASH (fresh_name)
