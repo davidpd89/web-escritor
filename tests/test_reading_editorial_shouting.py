@@ -100,6 +100,14 @@ class PublishedCatalogueTests(unittest.TestCase):
         self.assertIsNone(re.match(self.SHOUT, out), out)
         self.assertIn("la batalla contra Guild", out)
 
+    def test_glued_label_that_ate_the_first_words_drops_the_broken_sentence(self):
+        """26/12: «MANGA PARA ADULTOSro de 3.000 años…» (por «Dentro de») en dos fichas de Amazon."""
+        out = strip_shouting("MANGA PARA ADULTOSro de 3.000 años, el Señor del Mal volverá en el cuerpo de un joven. "
+                             "Amano, un chico medio demonio, viaja al mundo humano en busca de quien pueda evitarlo.")
+        self.assertTrue(out.startswith("Amano, un chico medio demonio"), out)
+        sano = "La NASA y la ESA buscan vida. Una historia que recorre medio siglo de exploración del espacio y sus gentes."
+        self.assertEqual(strip_shouting(sano), sano)
+
     def test_broken_caps_title_is_normalised_before_it_reaches_the_card(self):
         """Un título gritado salvo la inicial («dERMATOLOGÍA GENERAL BÁSICA») lo rechaza este contrato por su racha
         de 2+ mayúsculas; el normalizador de altas (tidy_title) debe verlo igual y arreglarlo, no solo los enteros

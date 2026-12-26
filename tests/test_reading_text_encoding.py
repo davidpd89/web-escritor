@@ -50,6 +50,14 @@ class ReadingTextEncodingTest(unittest.TestCase):
         self.assertTrue(suspicious({'autores': ['Ana �']}))
         self.assertFalse(suspicious({'titulo': 'El origen de los Ásanas', 'autores': ['Isabel Hernández']}))
 
+    def test_a_broken_piece_inside_a_healthy_text_is_repaired(self):
+        """26/12: con tildes buenas alrededor, el texto entero no se podía releer y se dejaba roto."""
+        from reading_titles import fix_mojibake
+        control = chr(0xC2) + chr(0x8F)
+        self.assertEqual(fix_mojibake('descubrirás: —' + control + ' La noche'), 'descubrirás: — La noche')
+        self.assertEqual(fix_mojibake('todos sus sueñosâ€¦ y más'), 'todos sus sueños… y más')
+        self.assertEqual(fix_mojibake('El origen de los Âsanas, según él'), 'El origen de los Âsanas, según él')
+
     def test_sanskrit_and_uppercase_letters_are_not_mojibake(self):
         # Transliteración del sánscrito y mayúsculas portuguesas: letras reales, no codificación rota.
         for texto in ('El origen de los Âsanas', 'Mândûkyakârikâ', 'SÃO PAULO', 'Âtman'):

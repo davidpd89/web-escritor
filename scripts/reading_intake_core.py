@@ -628,7 +628,15 @@ def _is_shout(word: str) -> bool:
 _PEGADO = re.compile(r"([A-ZÁÉÍÓÚÑÜ]{2,}[!?.:;,»”\"')]+)(?=[a-záéíóúñü])")
 
 
+# Rótulo sin signo que se comió el principio de la frase («MANGA PARA ADULTOSro de 3.000 años, el Señor…», por «Dentro»;
+# 26/12, dos fichas de Amazon): lo perdido no se puede rehacer, así que se empieza en la frase siguiente.
+_ROTULO_PEGADO = re.compile(r"^(?:[A-ZÁÉÍÓÚÑÜ]{2,} ){2,}[A-ZÁÉÍÓÚÑÜ]{2,}[a-záéíóúñü][^.!?…]*[.!?…]+\s+(?=[A-ZÁÉÍÓÚÑÜ¿¡«])")
+
+
 def _despegar(text: str) -> str:
+    m = _ROTULO_PEGADO.match(text.replace(".000", "_000"))  # el punto de «3.000» no acaba la frase
+    if m and len(text[m.end():].split()) >= 10:
+        text = text[m.end():]
     return _PEGADO.sub(r"\1 ", text)
 
 

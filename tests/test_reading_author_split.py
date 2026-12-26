@@ -275,7 +275,8 @@ class AuthorSplitTest(unittest.TestCase):
         slugs = {a["slug"] for a in registro}
         heir_name = {a["slug"]: a["nombre"] for a in registro}
         libros = catalogue_store.load(ROOT / "data/reading-catalogue.json")["libros"]
-        autores_publicados = {n for b in libros if b.get("estado") == "publicado" for n in b.get("autores", [])}
+        from portada_provisional import en_la_web  # un autopublicado o sin portada real tampoco tiene página
+        autores_publicados = {n for b in libros if en_la_web(b) for n in b.get("autores", [])}
         for record in retired["retiradas"]:
             old = record["url"].strip("/").split("/")[-1]
             self.assertNotIn(old, slugs, record["url"])
