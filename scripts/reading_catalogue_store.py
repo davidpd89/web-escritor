@@ -121,9 +121,12 @@ def split(data):
     return files
 
 
-def join(read, names, quitar=()):
+def join(read, names, quitar=(), campos=None):
     """Rearma el catálogo. `read(rel)` devuelve el texto de un fichero; `names`, los trozos de `libros/`.
-    `quitar`: campos de libro que el llamador no usa; se sueltan trozo a trozo y no llegan a sumar al pico."""
+    `quitar`: campos de libro que el llamador no usa; se sueltan trozo a trozo y no llegan a sumar al pico.
+    `campos`: lo contrario, los únicos campos de libro que se quedan, y sin `libro_categorias`; para un proceso que solo
+    hace colas con unos pocos (el lector de Amazon, 26/12/2026: 19 de 66 campos, menos de la mitad de memoria)."""
+    campos = None if campos is None else frozenset(campos) | {'id'}
     meta = json.loads(read(META))
     info = meta.pop('troceado', None)
     if not isinstance(info, dict) or info.get('formato') != FORMAT:
@@ -133,6 +136,8 @@ def join(read, names, quitar=()):
         for book in json.loads(read(f'{BOOKS}/{name}')):
             for k in quitar:
                 book.pop(k, None)
+            if campos is not None:
+                book = {k: v for k, v in book.items() if k in campos}
             if book['id'] in books:
                 raise ValueError(f'Libro {book["id"]} repetido entre trozos del catálogo')
             if shard_name(book['id']) != name:
@@ -149,7 +154,8 @@ def join(read, names, quitar=()):
         if key == 'libros':
             data[key] = [books[i] for i in order]
         elif key == 'libro_categorias':
-            data[key] = json.loads(read(RELATIONS))
+            if campos is None:
+                data[key] = json.loads(read(RELATIONS))
         else:
             data[key] = meta[key]
     return data
@@ -274,16 +280,26 @@ def convert(path):
     return data
 
 
-def from_git(root, ref, quitar=()):
-    """Catálogo de una revisión en cualquiera de las dos formas, o None si esa revisión no lo tiene."""
+def from_git(root, ref, quitar=(), campos=None):
+    """Catálogo de una revisión en cualquiera de las dos formas, o None si esa revisión no lo tiene. `quitar` y
+    `campos`, como en `join`."""
     with candado():
-        return _from_git(Path(root), ref, quitar)
+        return _from_git(Path(root), ref, quitar, campos)
 
 
-def _from_git(root, ref, quitar):
+def _solo_campos(data, campos):
+    if campos is None:
+        return data
+    campos = frozenset(campos) | {'id'}
+    data.pop('libro_categorias', None)
+    data['libros'] = [{k: v for k, v in b.items() if k in campos} for b in data.get('libros') or []]
+    return data
+
+
+def _from_git(root, ref, quitar, campos=None):
     shown = subprocess.run(['git', 'show', f'{ref}:{LEGACY}'], cwd=root, capture_output=True)
     if shown.returncode == 0:
-        return _soltar(json.loads(shown.stdout), quitar)
+        return _solo_campos(_soltar(json.loads(shown.stdout), quitar), campos)
     listed = subprocess.run(['git', 'ls-tree', '-r', '-z', '--name-only', ref, '--', SHARDS + '/'],
                             cwd=root, capture_output=True)
     rels = [n.decode('utf-8')[len(SHARDS) + 1:] for n in listed.stdout.split(b'\0') if n] if listed.returncode == 0 else []
@@ -305,7 +321,7 @@ def _from_git(root, ref, quitar):
     def read(rel):
         start, size = blobs[rel]
         return out[start:start + size].decode('utf-8')
-    return join(read, names, quitar)
+    return join(read, names, quitar, campos)
 
 
 def tracked_files(root):

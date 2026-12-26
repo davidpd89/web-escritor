@@ -115,7 +115,29 @@ def mas_lentas(n=8):
     return '  más lentas: ' + ', '.join(f'{k} {t:.0f}s' for t, k in lentas) if lentas else ''
 
 
-def run_scripts(root=ROOT, names=None, workers=4):
+# Fuera de Actions, cuántos hijos a la vez según la memoria libre: cada uno carga el catálogo (unos 700 MB). 26/12: en
+# local abría uno por CPU (12) y dejó el equipo con 0,2 GB libres y al lector de Amazon sin responder. En Actions
+# (máquina propia) y con PUERTA_PROCESOS, lo de siempre.
+MB_POR_PROCESO = 900
+MB_RESERVA = 1024  # lo que se deja libre para los demás procesos del equipo
+
+
+def procesos(por_defecto, libre_mb=None):
+    """Hijos a la vez: `por_defecto` en Actions; fuera, los que caben en la memoria libre menos MB_RESERVA (al menos 1)."""
+    if os.environ.get('PUERTA_PROCESOS'):
+        return int(os.environ['PUERTA_PROCESOS'])
+    if os.environ.get('GITHUB_ACTIONS') == 'true':
+        return por_defecto
+    if libre_mb is None:
+        try:
+            import psutil
+            libre_mb = psutil.virtual_memory().available / 2 ** 20
+        except ImportError:
+            return por_defecto
+    return max(1, min(por_defecto, int((libre_mb - MB_RESERVA) // MB_POR_PROCESO)))
+
+
+def run_scripts(root=ROOT, names=None, workers=None):
     """Corre los contratos en script de 4 en 4; devuelve [{test, texto}] de los que fallan (vacío si pasan)."""
     def one(name):
         with tempfile.TemporaryDirectory() as tmp:
@@ -130,7 +152,7 @@ def run_scripts(root=ROOT, names=None, workers=4):
                 return None
             libros = json.loads(fichero.read_text(encoding='utf-8')) if fichero.is_file() else {}
             return {'test': 'tests/' + name, 'tipo': FALLO, 'texto': (done.stdout + done.stderr)[-1500:], **libros}
-    with ThreadPoolExecutor(workers) as pool:
+    with ThreadPoolExecutor(workers or procesos(4)) as pool:
         puesto = orden_de_lentos(root)
         names = sorted(script_contracts(root) if names is None else names, key=lambda n: puesto.get(Path(n).stem, len(puesto)))
         return [f for f in pool.map(cronometrada(one), names) if f]
@@ -173,7 +195,7 @@ def comprobaciones_del_artefacto(root=None):
     return list(dict.fromkeys(out))
 
 
-def run_artefacto(names, root=None, workers=4):
+def run_artefacto(names, root=None, workers=None):
     """Corre esos comprobadores; [{test, tipo, texto}] de los que fallan. El texto lleva la salida entera (hasta
     ARTEFACTO_TEXTO): cada libro se atribuye por su propia línea (reading_quarantine.split_flagged)."""
     root = root or ROOT
@@ -186,7 +208,7 @@ def run_artefacto(names, root=None, workers=4):
         if done.returncode == 0:
             return None
         return {'test': name, 'tipo': FALLO, 'texto': (done.stdout + done.stderr)[-ARTEFACTO_TEXTO:]}
-    with ThreadPoolExecutor(workers) as pool:
+    with ThreadPoolExecutor(workers or procesos(4)) as pool:
         return [f for f in pool.map(cronometrada(one), names) if f]
 
 
@@ -322,7 +344,7 @@ def run_units(names, workers=None, root=None):
                                                               + done.stderr[-2000:]}]
             return data['corridos'], data['fallos'], (done.stderr if data['fallos'] else '')
     corridos, todos = 0, []
-    workers = workers or int(os.environ.get('PUERTA_PROCESOS') or 0) or max(2, os.cpu_count() or 2)
+    workers = workers or procesos(max(2, os.cpu_count() or 2))
     with ThreadPoolExecutor(workers) as pool:
         def medido(group):
             return cronometrada(lambda _: one(group))(group[0].split('.')[0])
