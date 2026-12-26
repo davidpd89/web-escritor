@@ -1571,8 +1571,9 @@ def load_author_texts(root):
     return texts
 
 
-# Campos de las fichas de autor y de sello que son prosa propia (los títulos, nombres y URL se publican como vienen).
-PROSE_KEYS = ('intro', 'biografia', 'historia', 'motivo', 'descripcion', 'pregunta', 'respuesta')
+# Campos de las fichas de autor y de sello que son prosa propia (los títulos y URL se publican como vienen). El nombre
+# entra desde el 26/12: una línea «INGLES» dejó en rojo los índices de main (run 51968988277).
+PROSE_KEYS = ('intro', 'biografia', 'historia', 'motivo', 'descripcion', 'pregunta', 'respuesta', 'nombre')
 
 
 def publishable_prose(text, titles=()):
