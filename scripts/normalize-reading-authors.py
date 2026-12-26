@@ -55,6 +55,10 @@ def resolve_heir_chains(payload):
 def record_retirements(retired, changed, authors, today):
     slugs = {a['nombre']: a['slug'] for a in authors['autores']}
     payload = read(RETIREMENTS) if RETIREMENTS.exists() else {'retiradas': []}
+    # Una ficha que vuelve a estar viva ya no es una baja. Con «Rafael» retirado a favor de «Dr. Rafael» y al día siguiente al
+    # revés, las dos se quedaban sin sustituta y las dos direcciones acababan en el índice de autores (26/12).
+    vivas = {AUTHOR_URL.format(slug) for slug in slugs.values()}
+    payload['retiradas'] = [r for r in payload['retiradas'] if r['url'] not in vivas]
     known = {r['url'] for r in payload['retiradas']}
     for author in retired:
         url = AUTHOR_URL.format(author['slug'])

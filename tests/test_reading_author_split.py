@@ -294,6 +294,21 @@ class AuthorSplitTest(unittest.TestCase):
                 if heir_name[heir.strip("/").split("/")[-1]] in autores_publicados:
                     self.assertTrue((ROOT / heir.strip("/") / "index.html").exists(), heir)
 
+    def test_una_ficha_que_vuelve_deja_de_ser_baja(self):
+        import importlib.util
+        import tempfile
+        spec = importlib.util.spec_from_file_location("normalize_authors_vuelta", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as tmp:
+            module.RETIREMENTS = Path(tmp) / "bajas.json"
+            module.write(module.RETIREMENTS, {"retiradas": [{"url": module.AUTHOR_URL.format("rafael"), "nombre": "Rafael",
+                         "retirada": "2026-12-25", "sustituidaPor": [module.AUTHOR_URL.format("dr-rafael")]}]})
+            module.record_retirements([{"nombre": "Dr. Rafael", "slug": "dr-rafael"}], [("x", ["Dr. Rafael"], ["Rafael"])],
+                                      {"autores": [{"nombre": "Rafael", "slug": "rafael"}]}, "2026-12-26")
+            self.assertEqual([(r["url"], r["sustituidaPor"]) for r in module.read(module.RETIREMENTS)["retiradas"]],
+                             [(module.AUTHOR_URL.format("dr-rafael"), [module.AUTHOR_URL.format("rafael")])])
+
     def test_heir_chains_resolve_to_live_profiles(self):
         import importlib.util
         spec = importlib.util.spec_from_file_location("normalize_authors", ROOT / "scripts/normalize-reading-authors.py")
