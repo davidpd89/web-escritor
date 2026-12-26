@@ -109,6 +109,7 @@ test('listener: el catálogo distingue tarjeta (portada, título, formato, botó
     [[cat, '.catalogue-format'], 'comprar-amazon-recomendaciones-ficha-formato'],
     [[cat, '.catalogue-buy-link'], 'comprar-amazon-recomendaciones-ficha-boton'],
     [[cat], 'comprar-amazon-recomendaciones-ficha'],
+    [['.bk-fija', '.catalogue-buy-link'], 'comprar-amazon-recomendaciones-ficha-barra'],
   ];
   for (const [inside, name] of cases) {
     assert.deepEqual(runClick({ href: product, page: '/recomendaciones/', inside }), [name]);

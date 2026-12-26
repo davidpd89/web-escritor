@@ -1,5 +1,6 @@
 """La ficha de libro por bloques (diseño aprobado por David el 26/12): orden, lo que ya no sale y los carruseles.
 Libros sintéticos: nada de la carga real."""
+import ast
 import re
 import unittest
 from pathlib import Path
@@ -78,6 +79,15 @@ class FichaPorBloques(unittest.TestCase):
         self.assertEqual(re.findall(r'El faro \d(?=</)', fila), ['El faro 1', 'El faro 2', 'El faro 3'])
         self.assertEqual(fila.count('aria-current="page"'), 1)
         self.assertNotIn(f'href="{builder.url(saga[2])}"', fila)
+
+    def test_ningun_nombre_del_generador_se_define_dos_veces(self):
+        """El 26/12 un segundo BESTSELLER_TOP bajó de 100 a 50 la insignia «Más vendido» y un segundo SPECIAL_EDITION rompió el panel."""
+        vistos = {}
+        for n in ast.parse((ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')).body:
+            names = [n.name] if isinstance(n, (ast.FunctionDef, ast.ClassDef)) else [t.id for t in getattr(n, 'targets', []) if isinstance(t, ast.Name)]
+            for name in names:
+                vistos.setdefault(name, []).append(n.lineno)
+        self.assertEqual({k: v for k, v in vistos.items() if len(v) > 1 and k != 'HOY'}, {})  # HOY se fija al arrancar
 
     def test_carruseles_sin_repetir_y_con_cinco_o_mas(self):
         def puestos(*xs):

@@ -4706,7 +4706,7 @@ def amazon_edition_rows(b):
     return rows
 
 
-BESTSELLER_TOP = 50  # un puesto peor no dice nada a quien está eligiendo
+HEAD_RANK_TOP = 50  # un puesto peor no dice nada a quien está eligiendo
 
 
 def best_ranks(b):
@@ -4717,7 +4717,7 @@ def best_ranks(b):
 def bestseller_line(b):
     """Insignia «Nº 3 más vendido en Thrillers sobrenaturales»: el mejor puesto, si está entre los 50 primeros; con su fecha en la ficha técnica."""
     best = next(iter(best_ranks(b)), None)
-    if not best or best['puesto'] > BESTSELLER_TOP:
+    if not best or best['puesto'] > HEAD_RANK_TOP:
         return ''
     return f'<span class="bk-puesto"><strong>Nº {best["puesto"]} más vendido</strong> en {esc(best["categoria"])}</span>'
 
@@ -5872,9 +5872,6 @@ def author_text_sections(a, t, selected, related_by_name, editions=('author-book
     return nav_html, before, after
 
 
-SPECIAL_EDITION = re.compile(r'edici[oó]n(?:es)? (?:limitad|especial|de lujo|coleccionista|aniversario)|black friday|estuche|cantos? (?:pintad|tintad)', re.I)
-
-
 def author_start_card(own, selected, anchor):
     """«Empieza aquí» en la cabecera del autor (diseño aprobado por David, 26/12): portada, motivo y compra del primer libro
     recomendado, con el resto a un toque. Solo si ese libro está en el catálogo, ya ha salido y se puede comprar."""
@@ -5887,7 +5884,7 @@ def author_start_card(own, selected, anchor):
         return ''
     # La edición corriente antes que la limitada o de regalo («Marfil», 26/12), y de esas la más leída.
     votes = audit_ratings()
-    b = min(editions, key=lambda x: (bool(SPECIAL_EDITION.search(x['titulo'])), -(votes.get(x['id']) or (0, 0))[1]))
+    b = min(editions, key=lambda x: (special_edition(x), -(votes.get(x['id']) or (0, 0))[1]))
     reason = re.split(r'(?<=[.!?])\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', first['motivo'].strip())[0]
     return ('<aside class="catalogue-start-card" aria-label="Por dónde empezar">'
             + '<a class="catalogue-start-card__cover" href="' + url(b) + '" tabindex="-1" aria-hidden="true">' + image(b, True, '96px', 'catalogue-start-card__img', '') + '</a>'
