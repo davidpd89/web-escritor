@@ -106,9 +106,9 @@ class JsonLdFormatosTest(unittest.TestCase):
 
     def test_saga_de_amazon_con_y_sin_numero(self):
         node = book_node(render(ficha('amazon', [], saga_amazon={'nombre': 'Serie Amazon', 'numero': 3, 'total': 5})))
-        self.assertEqual((node['isPartOf']['name'], node['position']), ('Serie Amazon', 3))
+        self.assertEqual((node['isPartOf']['name'], node['position']), ('Amazon', 3))
         node = book_node(render(ficha('amazon-sin', [], saga_amazon={'nombre': 'Serie Amazon'})))
-        self.assertEqual(node['isPartOf']['name'], 'Serie Amazon')
+        self.assertEqual(node['isPartOf']['name'], 'Amazon')
         self.assertNotIn('position', node)
 
     def test_sin_saga_no_hay_ispartof(self):

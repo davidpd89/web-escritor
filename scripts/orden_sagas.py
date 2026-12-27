@@ -13,6 +13,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
+from reading_titles import enlaces_en_minuscula
+
 AQUI = Path(__file__).resolve().parent
 # «(Serie Pecados, 3)», «(La asistenta 2)», «(Crimson Moth. Libro 2)», «(Juego de canastas #1)»: nombre sin cifras y número.
 PARENTESIS = re.compile(r'\(([^()\d]*[^\W\d_][^()\d]*?)[\s,.:;#-]*(\d{1,3})\)')
@@ -58,6 +60,8 @@ def nombre_serie(texto):
 
 
 BORDE = ' ,.:;#-–—(["«'
+# «CHICOS DE TOMMEN, LOS», «Chica Lobo, La/Wolf Girl»; «Perla, la súper perrita» no lleva el artículo pospuesto.
+POSPUESTO = re.compile(r'^([^,]+), (el|la|los|las)(?=$|/)', re.I)
 DELANTE = frozenset(('serie', 'saga', 'colección', 'coleccion'))
 DETRAS = frozenset(('libro', 'tomo', 'vol', 'volumen', 'volume', 'num', 'núm', 'numero', 'número', 'n', 'nº', 'n°', 'no', 'parte'))
 
@@ -65,13 +69,49 @@ DETRAS = frozenset(('libro', 'tomo', 'vol', 'volumen', 'volume', 'num', 'núm', 
 def nombre_visible(texto):
     """El nombre de la serie como se enseña: sin «Serie», «Libro», «vol.» ni la puntuación de alrededor."""
     palabras = texto.strip(BORDE).split()
-    if len(palabras) > 1 and palabras[0].lower() in DELANTE:
+    if len(''.join(palabras[1:])) > 2 and palabras[0].lower() in DELANTE:  # «Saga Y» no se queda en «Y»
         palabras = palabras[1:]
     if len(palabras) > 1 and palabras[-1].lower().replace('.', '').replace('?', '') in DETRAS:
         palabras = palabras[:-1]
     t = ' '.join(palabras).strip(BORDE)
     if t.isupper() and len(t) > 6:  # «HERO ORGANIZATION»; «MAD» o «GOAT» se quedan
         t = t.lower()
+    return t[:1].upper() + t[1:]
+
+
+def _mismo_largo(texto):
+    """Sin tildes y en minúsculas, letra por letra: lo que se encuentre aquí está en la misma posición del original."""
+    return ''.join((unicodedata.normalize('NFD', c)[0].lower() or c)[:1] for c in texto)
+
+
+def nombre_saga(amazon, textos=()):
+    """El nombre de la serie de Amazon como se enseña: el artículo delante («CHICOS DE TOMMEN, LOS») y sin gritar.
+    Las mayúsculas y las tildes salen de cómo lo escriben el título y la sinopsis de sus propios libros («HARRY POTTER» →
+    «Harry Potter», «LA BENDICION…» → «La bendición…»); si no lo nombran, mayúscula inicial y los nombres propios que usen."""
+    t = POSPUESTO.sub(lambda m: f'{m.group(2)} {m.group(1)}', amazon.strip())
+    if not t.isupper():
+        return enlaces_en_minuscula(nombre_visible(t))  # «Vuelo Y Gloria» → «Vuelo y Gloria»
+    corto, textos = len(t) <= 6, [unicodedata.normalize('NFC', x) for x in textos if x]
+    t = t if corto else nombre_visible(t)
+    votos, planos = {}, [(x, _mismo_largo(x)) for x in textos]
+
+    def escrito(trozo, dentro):
+        """Cómo escriben los textos este trozo; con `dentro`, solo a mitad de frase: la inicial no la obliga el punto."""
+        antes = r'(?<=[a-z,] )' if dentro else r'\b'
+        patron = re.compile(antes + re.escape(_mismo_largo(trozo)) + r'\b')
+        votos.clear()
+        for original, plano in planos:
+            for m in patron.finditer(plano):
+                v = original[m.start():m.end()]
+                if not v.isupper():
+                    votos[v] = votos.get(v, 0) + 1
+        return max(sorted(votos), key=votos.get) if votos else ''
+    if entero := escrito(t, dentro=False):
+        return entero[:1].upper() + entero[1:]
+    if corto:
+        return t
+    palabras = [escrito(p, dentro=True) or p if len(p) > 3 else p for p in t.split()]
+    t = ' '.join(palabras)
     return t[:1].upper() + t[1:]
 
 
@@ -235,7 +275,7 @@ def con_nombre(libros, autores, textos, b=None):
             grupos.setdefault((autor, dicho[0]), {}).setdefault(dicho[1], []).append(libro)
             votos = nombres.setdefault((autor, dicho[0]), {})
             amazon, titulo = (libro.get('saga_amazon') or {}).get('nombre') or '', _dice(libro['titulo'])
-            for nombre, peso in ((nombre_visible(del_texto), 100), (nombre_visible(amazon), 10),
+            for nombre, peso in ((nombre_visible(del_texto), 100), (nombre_saga(amazon, (libro['titulo'], libro.get('sinopsis'), *libro['autores'])), 10),
                                  (nombre_visible(titulo[2]) if titulo else '', 1)):
                 if nombre and nombre_serie(nombre) == dicho[0]:
                     votos[nombre] = votos.get(nombre, 0) + peso
