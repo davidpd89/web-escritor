@@ -415,7 +415,8 @@ def weak_parts(p, text):
     if len(faq) < 3 or min(words(x['respuesta']) for x in faq) < MIN_ANSWER:
         weak.append('faq: de 3 a 5 preguntas concretas sobre este autor, cada respuesta de 15 a 50 palabras con datos (año, título, premio)')
     start = text.get('por_donde_empezar', [])
-    if len(start) < 2 or min(words(x['motivo']) for x in start) < MIN_REASON + 2:
+    # Con un solo libro en la web puede no haber escrito otro: 46 de 358 fichas gastaban ahí sus dos mejoras (27/12).
+    if len(start) < min(2, len(p.get('libros_en_la_web', []))) or min((words(x['motivo']) for x in start), default=0) < MIN_REASON + 2:
         weak.append('por_donde_empezar: de 2 a 3 obras, cada motivo de 15 a 40 palabras (qué la hace buena entrada)')
     if len(text.get('obras', [])) < min(3, len(p.get('libros_en_la_web', []))):
         weak.append('obras: lista sus libros principales con el año de primera publicación (hay más en nuestra web)')
@@ -494,7 +495,7 @@ def converse_with(p, port, wait_min, send, check, prompt, proceso, weak=None):
     rt.instant_power = high_power if gpt_modo(proceso) == 'high' else INSTANT_POWER
     instant = gpt_modo(proceso) == 'instant'
     result = {'text': None, 'errors': ['sin respuesta'], 'weak': []}
-    passes = {'n': 0, 'active': False}
+    passes = {'n': 0, 'active': False, 'flojas': None}
 
     def rank(text, flaws):
         # Identificada gana a «no identificada»; luego menos partes flojas; luego más completa.
@@ -503,6 +504,10 @@ def converse_with(p, port, wait_min, send, check, prompt, proceso, weak=None):
     def improvement(n):
         if not (instant and weak and result['weak'] and passes['n'] < IMPROVE_PASSES):
             return None
+        # Si la mejora anterior no quitó ninguna parte floja, otra igual tampoco: 128 de 171 segundas (27/12).
+        if result['text'].get('identificado') is not False and passes['flojas'] is not None and len(result['weak']) >= passes['flojas']:
+            return None
+        passes['flojas'] = len(result['weak'])
         passes['n'] += 1
         passes['active'] = True
         print(f'  turno {n + 1}: mejora {passes["n"]}/{IMPROVE_PASSES} ({len(result["weak"])} partes flojas)', flush=True)

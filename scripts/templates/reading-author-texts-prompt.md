@@ -27,7 +27,7 @@ Responde con un único bloque ```json con este objeto, sin texto fuera del bloqu
 
 Reglas:
 - `identificado`: false si no encuentras con seguridad a esta persona (homónimos, autor sin rastro en internet). En ese caso deja el resto vacío: es mejor no publicar que inventar.
-- `por_donde_empezar`: 2 o 3 obras. Prioriza las que están en nuestra lista de libros si son buena entrada; usa el título exacto de nuestra lista cuando coincida.
+- `por_donde_empezar`: 2 o 3 obras (una, si solo ha publicado una). Prioriza las que están en nuestra lista de libros si son buena entrada; usa el título exacto de nuestra lista cuando coincida.
 - `obras`: sus libros principales (hasta 30) con el año de la PRIMERA publicación original, no el de la edición española. Sin antologías de otros ni prólogos. En obras antiguas, el año de composición aproximado más aceptado, en negativo si es antes de Cristo (-400); nunca dejes una obra fuera por no tener año exacto.
 - `sagas`: solo si existen, con los libros en orden de lectura. Si no tiene, lista vacía.
 - `parecidos`: de 2 a 4, elegidos SOLO entre los candidatos dados, con el nombre escrito igual. Si ninguno se parece de verdad, lista vacía.

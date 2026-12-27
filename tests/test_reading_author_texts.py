@@ -205,9 +205,9 @@ class ImprovePassTest(unittest.TestCase):
         self.assertNotIn('faq: ', sent[0].split('parecidos')[0])
         self.assertEqual(len(text['parecidos']), 2)
 
-    def test_como_mucho_dos_pasadas_extra(self):
+    def test_sin_mejorar_nada_no_se_pide_otra(self):
         text, errors, sent = self.run_turns([json.dumps(answer())] * 6)
-        self.assertEqual((errors, len(sent)), ([], rat.IMPROVE_PASSES))
+        self.assertEqual((errors, len(sent)), ([], 1), 'si la primera no quita ninguna parte floja no se pide otra')
 
     def test_una_mejora_rota_o_peor_no_pisa_la_ficha_valida(self):
         peor = answer(parecidos=[])  # mismas partes flojas y menos completa
