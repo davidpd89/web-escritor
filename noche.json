@@ -1,113 +1,17 @@
 {
- "dia": "2026-12-27",
+ "dia": "2026-12-28",
  "intentos": [
   {
-   "run": 52028166419,
+   "run": 52186576262,
    "intento": 1,
-   "sha": "cab914d318152cd3fda1c47dd473f54e337ce296",
-   "motivo": "cadena",
-   "inicio": "2026-12-27T00:20:17Z",
-   "fin": "2026-12-27T00:58:09Z",
-   "resultado": "aplazado",
-   "clase": null,
-   "firma": null,
-   "codigo": "e46e7501809b28db365aefdc0120ab09c3684ba8"
-  },
-  {
-   "run": 52030764875,
-   "intento": 1,
-   "sha": "cab914d318152cd3fda1c47dd473f54e337ce296",
-   "motivo": "cadena",
-   "inicio": "2026-12-27T00:59:15Z",
-   "fin": "2026-12-27T03:59:44Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "regla: contratos sin resolver",
-   "codigo": "e46e7501809b28db365aefdc0120ab09c3684ba8"
-  },
-  {
-   "run": 52038244945,
-   "intento": 1,
-   "sha": "7fb9eb7537e722bd478fc07231cc9f37c4c4003f",
-   "motivo": "cron",
-   "inicio": "2026-12-27T04:01:44Z",
-   "fin": "2026-12-27T04:38:00Z",
-   "resultado": "cancelado",
-   "clase": null,
-   "firma": null,
-   "codigo": "803261d52cbc0089993dbb1d7f15f66c5c2729de"
-  },
-  {
-   "run": 52040424785,
-   "intento": 1,
-   "sha": "5aeed7aefe353a80095e127c83d15b78f056a605",
+   "sha": "147743e9618a3527fd2947d1d1e063ad1078d639",
    "motivo": "respaldo",
-   "inicio": "2026-12-27T04:38:53Z",
-   "fin": "2026-12-27T07:51:06Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "regla: contratos sin libro",
-   "codigo": "251b2f9228325dc2fe3911ad6f82a3127f6570d6"
-  },
-  {
-   "run": 52085200966,
-   "intento": 1,
-   "sha": "4d6e2305d4d9f4dc55695f962e6a94109c04c383",
-   "motivo": "manual",
-   "inicio": "2026-12-27T09:04:14Z",
-   "fin": "2026-12-27T09:19:59Z",
-   "resultado": "fallido",
+   "inicio": "2026-12-27T23:32:03Z",
+   "fin": null,
+   "resultado": "en_curso",
    "clase": null,
    "firma": null,
-   "codigo": "c0fa5d9e36d43d5282632d7e8286686cea7a8759"
-  },
-  {
-   "run": 52093405049,
-   "intento": 1,
-   "sha": "27a34887d9731860f8072c99af40292b5c2d2379",
-   "motivo": "manual",
-   "inicio": "2026-12-27T10:16:18Z",
-   "fin": "2026-12-27T11:07:15Z",
-   "resultado": "fallido",
-   "clase": null,
-   "firma": null,
-   "codigo": "9ac4bf13a762a50c4647663df7eaa6b2d6ac6f89"
-  },
-  {
-   "run": 52105111456,
-   "intento": 1,
-   "sha": "b24572179caa3832463955d357e84c69bbcc7c42",
-   "motivo": "manual",
-   "inicio": "2026-12-27T12:18:09Z",
-   "fin": "2026-12-27T13:48:10Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "regla: contratos sin resolver",
-   "codigo": "16f64f1214b6b6bcb52f4821e4a151e87cf198ec"
-  },
-  {
-   "run": 52122301930,
-   "intento": 1,
-   "sha": "0d8a165684bd751392f21895e0e4e674aa0da8c9",
-   "motivo": "manual",
-   "inicio": "2026-12-27T14:25:28Z",
-   "fin": "2026-12-27T17:53:17Z",
-   "resultado": "aplazado",
-   "clase": null,
-   "firma": null,
-   "codigo": "8efd519e3691e8c6e9c814998e03756747795ed3"
-  },
-  {
-   "run": 52144340407,
-   "intento": 1,
-   "sha": "0d8a165684bd751392f21895e0e4e674aa0da8c9",
-   "motivo": "mediodia",
-   "inicio": "2026-12-27T17:55:11Z",
-   "fin": "2026-12-27T18:26:53Z",
-   "resultado": "cancelado",
-   "clase": null,
-   "firma": null,
-   "codigo": "8efd519e3691e8c6e9c814998e03756747795ed3"
+   "codigo": "575f3fdcabd5f5a525d4f1b0fc16a3b1a5fbd0e6"
   }
  ]
 }
