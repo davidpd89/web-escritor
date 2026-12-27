@@ -105,3 +105,49 @@ Pendiente:
 - `test_reading_card_contract` (2) necesita la web construida: la cubre Actions. CI de la PR sin seguir.
 - Cuando #3269 entre en main, la unión será trivial. Si cambia antes, se resuelve la línea de `faq` en `render_author`.
 - David: ver capturas `final-*` y decidir si fusiona.
+
+## Remate 2 (27/12/2026)
+
+Mismo árbol y PR (#3268, sigue **NO FUSIONAR** hasta que David vea las capturas `final2-*`). Unido main dos veces
+(primero con #3272, luego hasta `cd0f047cebc`, con #3269 ya dentro). Commits `6396e81223c` (unión + remate) y `0a7c8bf1d64`.
+
+Hecho:
+1. Sombra de las portadas: las de Ivrea son imágenes cuadradas (259×259) con margen blanco y la sombra (`drop-shadow`)
+   dibujaba el cuadrado. El catálogo ya tenía la regla (`markWideCover` → `data-cover-wide` → sin sombra), pero solo
+   dentro de `[data-reading-catalogue]`. Ahora corre en toda la página (`reading-catalogue.js`), así que vale para las
+   tarjetas de las filas, de «Libros» del autor y de las fichas de libro, en escritorio y en el móvil. No hay regla CSS
+   nueva. El hueco de arriba y abajo de una portada cuadrada sigue ahí, como en el catálogo (caja 2:3).
+2. Sello sin logo: abanico de sus tres libros más vendidos (`best_selling_works`: la regla de `best_selling`, una
+   edición por obra, las portadas de verdad antes que las nuestras), cada uno con enlace a su ficha, el más vendido
+   delante. Mismo ancho que la foto (200 px, 160 px en tablet, 84–100 px en el móvil). Marco 2:3 con `object-fit:cover`:
+   recorta el margen blanco y la sombra va pegada a la portada. Fuera `publisher_initial`. El autor sigue con su foto o sus
+   iniciales.
+3. Una sola línea en el autor: «Nació: Yate, 31 de julio de 1965 · Reino Unido» (`life_line(a, birthplace=True)` de #3272
+   más el país, que no se repite si ya va en el lugar). Fuera el `<p class="bk-pais">`. JSON-LD: el de main
+   (birthPlace/nationality).
+4. «Por dónde empezar»: si la cabecera enseña «Empieza aquí», el primero de la lista sale sin la frase que ya se lee
+   arriba (solo lo que añade detrás, o el título si no hay más). El resto, igual (`start_reason`).
+5. Filas deslizantes (próximos y novedades): llevan las flechas del carrusel de la ficha de libro (mismo marcado
+   `data-related-carousel`, mismo JS; `carousel_controls` común, `ficha_fila`). Salen solo si la fila no cabe; en el
+   móvil se esconden como en la ficha de libro y se desliza con el dedo.
+
+Comprobado (muestra real pintada con el builder de la rama y con el de origin/main `cd0f047cebc`):
+- Fichas de libro: 28/28 idénticas a main salvo el `data-barra="Comprar este libro"` que añadió p19 (byte a byte con eso
+  normalizado). Autor y sello: 0 enlaces internos perdidos (8 páginas), JSON-LD idéntico, Amazon 0 sin tag ni sponsored
+  (`C:/GIT/web-escritor/.ci/capturas-fichas/comparacion-final2.md`).
+- Edge sin ventana, perfil temporal, cerrado (PID comprobado muerto), 1366, 390 y 320 px, 5 fichas: 0 errores de consola,
+  0 imágenes rotas, sin desborde horizontal, desplegables abiertos. Portadas casi cuadradas con sombra: 0 (de 41 en Ivrea,
+  12 en Rowling). Escritorio: flechas visibles en Ivrea y Rowling y la fila avanza al pulsar. Abanico: 3 portadas (2 en
+  3 Capibaras), 200 px, sin salirse del recuadro. «Empieza aquí» repetido: 0. `pruebas-final2.json`.
+- Tests: `test_fichas_perfil_remate2.py` (nuevo, 4), lote de fichas/sagas/guía/puerta rápida de la norma (173 ok) y
+  `test_reading_publisher_pages` + `_texts` (27 ok con `recomendaciones/index.html` prestado del checkout principal y
+  quitado después). `import-reading-sheet --check` OK. `puerta_previa`: 412 contratos, la cubre Actions (norma: más de 50).
+- Capturas `final2-*` en `C:/GIT/web-escritor/.ci/capturas-fichas/` (entera, desplegada, barra, `-fila` y
+  `-cabecera-1366/390` del sello).
+
+Pendiente:
+- A 320×640 los flotantes (?, chat, volver arriba) tapan un momento el botón de Amazon de la caja de cabecera en 3 de 5
+  fichas (a 390 px, 0). No lo he tocado: son los flotantes de todo el sitio.
+- En Rowling el primero de «Por dónde empezar» enlaza a «…Edición con marcapáginas de regalo» y la cabecera a la edición
+  normal (`author_title_link` coge la primera edición que encuentra). Ya pasaba antes.
+- CI de la PR sin seguir (la sigue el jefe).
