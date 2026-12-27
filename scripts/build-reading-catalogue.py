@@ -4827,6 +4827,16 @@ def min_age(b):
 _RELATED_POOL = {}
 
 
+def suelo_novedad(b, ancla):
+    """Cifras de valoraciones que se le suponen como mínimo a un libro reciente: 3 (cientos) si salió o sale en 45 días y 2
+    (decenas) hasta los 120 de publicado. Desempata entre libros igual de parecidos; un superventas sigue por delante."""
+    f = b.get('fecha_publicacion') or ''
+    if not f or not ancla:
+        return 0
+    dias = (date.fromisoformat(ancla[:10]) - date.fromisoformat(f)).days
+    return 3 if abs(dias) <= 45 else 2 if 0 < dias <= 120 else 0
+
+
 def related_pool(data):
     """Rasgos de los libros publicados (categorías activas, público, edad) y cuántos tiene cada categoría.
 
@@ -4856,9 +4866,11 @@ def related_pool(data):
     # Desempate calculado una vez por libro y no en cada comparación de cada ficha: antes los más leídos (órdenes de
     # magnitud de valoraciones en Amazon) y, a igualdad, un reparto fijo. 25/12: era el título, y un libro de humor
     # recomendaba «100% Jaimito», «101 maneras…», «111 cosas…» y «15 consejos…».
-    votos = audit_ratings()
+    # 27/12: una novedad aún no tiene valoraciones y perdía siempre ese desempate: los libros del último mes recibían 8 enlaces
+    # desde otras fichas y los de más de un año 24, cuando el 82 % de los clics de Google es de los últimos 90 días.
+    votos, ancla = audit_ratings(), data_anchor(books)
     pool.update(by_cat=by_cat, by_author=by_author, palabras=related_words(books), ties=[
-        (-len(str((votos.get(x['id']) or (0, 0))[1])), zlib.crc32(x['id'].encode()), x['id']) for x in books])
+        (-max(len(str((votos.get(x['id']) or (0, 0))[1])), suelo_novedad(x, ancla)), zlib.crc32(x['id'].encode()), x['id']) for x in books])
     if indexed:
         _RELATED_POOL.clear()
         _RELATED_POOL.update(pool, index=CATEGORY_INDEX)
