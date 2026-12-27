@@ -5,7 +5,9 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import os
 import re
+import tempfile
 from decimal import Decimal
 from datetime import date, timedelta
 import sys
@@ -571,6 +573,15 @@ def ensure_disjoint_ids(items, watchlist):
         raise ValueError(f"dataset: ids repetidos entre items y watchlist: {overlapping_ids}")
 
 
+def acotar(ruta):
+    """--data y --out, solo dentro del repo o del temporal (Sonar S8707: ruta de argv sin acotar)."""
+    real = Path(ruta).resolve()
+    for base in (Path(__file__).resolve().parents[1], os.environ.get("RUNNER_TEMP"), tempfile.gettempdir()):
+        if base and real.is_relative_to(Path(base).resolve()):
+            return real
+    raise SystemExit(f"build-radar-opportunities: {ruta} fuera del repo y del temporal")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data", required=True)
@@ -578,9 +589,10 @@ def main():
     parser.add_argument("--today", default=site_today().isoformat())
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    items = load_items(args.data)
-    watchlist = load_watchlist(args.data)
-    unconfirmed = load_items(args.data, "unconfirmed")
+    data = acotar(args.data)
+    items = load_items(data)
+    watchlist = load_watchlist(data)
+    unconfirmed = load_items(data, "unconfirmed")
     ensure_disjoint_ids(items, watchlist)
     ensure_disjoint_ids(items + watchlist, unconfirmed)
     today = iso_date(args.today, "today")
@@ -588,7 +600,7 @@ def main():
         states = {name: sum(state(item, today) == name and item.get("published") for item in items) for name in ("open", "closing_soon", "stale", "expired")}
         print(f"OK items={len(items)} active={states['open'] + states['closing_soon']} watch={len(watch_items(watchlist, today))} stale={states['stale']} expired={states['expired']}")
         return
-    out = Path(args.out)
+    out = acotar(args.out)
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(build_html(items, today, watchlist, unconfirmed), encoding="utf-8", newline="\n")
     (out / "opportunities.json").write_text(public_json(items, today, watchlist, unconfirmed), encoding="utf-8", newline="\n")
