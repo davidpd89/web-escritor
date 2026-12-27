@@ -35,7 +35,9 @@ class FichaPorBloques(unittest.TestCase):
         return page[page.index('<main'):page.index('</main>')]
 
     def test_orden_de_los_bloques(self):
-        main = self.principal(libro(1, 'Una novela'))
+        audio = {'formato': 'audiolibro', 'url': amazon(9), 'precio_centimos': 1799, 'fecha_verificacion': HOY}
+        b = libro(1, 'Una novela')
+        main = self.principal({**b, 'formatos_compra': [*b['formatos_compra'], audio]})  # las pruebas solo salen si tiene el formato
         marcas = ['class="book-breadcrumb"', 'class="catalogue-cover-panel"', '<h1>', 'id="formatos"', 'class="catalogue-buy-link"', 'class="bk-pruebas"',
                   'class="catalogue-synopsis"', 'class="bk-datos"', 'class="bk-pestanas"', 'id="ficha-tecnica"', 'id="book-faq"']
         pos = [main.index(m) for m in marcas]
@@ -52,8 +54,14 @@ class FichaPorBloques(unittest.TestCase):
         js = (ROOT / 'assets/v1-editorial-interior-v4.js').read_text(encoding='utf-8')
         self.assertIn('/recomendaciones/libros/', js[js.index('buildSiblingPager'):])
 
-    def test_la_mencion_de_afiliacion_sigue_en_la_pagina(self):
-        self.assertRegex(self.principal(libro(1, 'Una novela')), r'(?i)afiliad')
+    def test_la_afiliacion_va_en_el_aviso_legal(self):
+        """David, 27/12: ni una frase de afiliados en las páginas; el aviso legal, enlazado en el pie, las cubre todas."""
+        page = self.pagina(libro(1, 'Una novela'))
+        self.assertNotRegex(self.principal(libro(1, 'Una novela')), r'(?i)afiliad')
+        self.assertIn('aviso-legal', page)
+        aviso = (ROOT / 'aviso-legal.html').read_text(encoding='utf-8')
+        for programa in ('Amazon', 'Viator', 'afiliad'):
+            self.assertIn(programa, aviso)
 
     def test_sinopsis_recortada_entera_en_el_html(self):
         main = self.principal(libro(1, 'Una novela'))

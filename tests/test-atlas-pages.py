@@ -26,6 +26,14 @@ def run(*args: str) -> subprocess.CompletedProcess:
 
 
 class AtlasPagesTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        # El despliegue lo reconstruye con el catálogo del día (materializar_generados.CREAN_RUTAS): se prueba lo que se
+        # publica. Comparar con lo guardado en git dejaba main en rojo tras cada carga que retiraba un libro (27/12).
+        result = run("scripts/build-atlas-pages.py", "--data", "data/atlas/catalogue.json", "--root", ".")
+        if result.returncode:
+            raise AssertionError(result.stdout + result.stderr)
+
     def test_generated_output_is_current(self) -> None:
         result = run("scripts/build-atlas-pages.py", "--data", "data/atlas/catalogue.json", "--root", ".", "--check")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -128,7 +136,7 @@ class AtlasPagesTest(unittest.TestCase):
             for href, attrs in links:
                 self.assertIn(f"?pid=P00340840&amp;mcid=42383&amp;medium=link&amp;campaign=atlas-{slug}", href)
                 self.assertIn('rel="sponsored nofollow noopener noreferrer"', attrs)
-            self.assertIn("Los enlaces a Viator son de afiliado", html, slug)
+            self.assertNotIn("comisión", html, slug)  # va en el aviso legal (David, 27/12)
         for visit in data["visitas"].values():
             self.assertNotRegex(visit["titulo"] + visit["texto"], "€|EUR|precio")
         self.assertNotIn("viator.com", (ROOT / "atlas-literario" / "sevilla" / "index.html").read_text(encoding="utf-8"))

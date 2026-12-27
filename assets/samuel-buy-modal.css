@@ -71,7 +71,6 @@
   color:var(--sam-blue);font-family:'Yellowtail','Samuel Yellowtail Fallback',cursive;font-size:1rem;text-decoration:none;border:0
 }
 #buy-dialog .buy-dialog-note .text-link:hover,#buy-dialog .buy-dialog-note .text-link:focus-visible{color:var(--sam-blue-deep)}
-#buy-dialog .buy-dialog-affiliate-note{margin:10px 0 0;color:var(--sam-neutral);font-size:.76rem;line-height:1.45}
 @media(max-width:420px){
   #buy-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px)}
   #buy-dialog .buy-dialog-inner{padding:1.9rem 1rem 1.3rem}

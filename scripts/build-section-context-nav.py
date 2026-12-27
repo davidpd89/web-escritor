@@ -227,7 +227,10 @@ def find_context(current_path: str) -> Context | None:
 # Rutas que pertenecen a la familia de otro enlace: desde el 09/12 «Editoriales»
 # lleva a las fichas de sellos del catálogo y el directorio antiguo (/editoriales/)
 # sigue marcándolo.
-FAMILY_ALIASES = {"/recomendaciones/editoriales/": ("/editoriales/",)}
+FAMILY_ALIASES = {
+    "/recomendaciones/editoriales/": ("/editoriales/",),
+    "/recomendaciones/autores/": tuple(f"/recomendaciones/{x}/" for x in ("traductores", "ilustradores", "narradores", "actores", "directores", "musicos")),
+}
 
 
 def score_links(context: Context, current_path: str) -> tuple[list[dict], dict | None]:

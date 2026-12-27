@@ -30,13 +30,14 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
          'sitemap.xml', 'editoriales-sitemap.xml', 'editoriales/index.html', 'editoriales/editoriales-data.json', 'metodologia-editorial/index.html',
          # Cifras de la web (nº de libros, autores…): build-human-site-stats.py las deriva del catálogo y las inyecta
          # en autor.html; cualquier PR que cambie el catálogo cambia estas cifras al regenerarse (#1980).
+         'recomendaciones/menu.json',  # desplegables de la barra (menu_libros)
          'autor.html', 'data/site-human-stats.generated.html', 'data/site-human-stats.generated.json'}
 
 
 def allowed_path(path):
     return path in EXACT or bool(re.fullmatch(
         r'(?:data/reading-catalogue/(?:meta|libro-categorias|libros/[0-9]{2})\.json|'
-        r'recomendaciones/(?:libros|autores|editoriales|sagas|parecidos)/[a-z0-9-]+/index\.html|'
+        r'recomendaciones/(?:libros|autores|editoriales|sagas|parecidos|en-pantalla|traductores|ilustradores|narradores|actores|directores|musicos|proximos-lanzamientos)/(?:[a-z0-9-]+/)?index\.html|'
         r'recomendaciones/(?:autores/|editoriales/|(?:autores|editoriales)/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
         r'recomendaciones/categorias/(?:[a-z0-9-]+/){0,2}index\.html|'
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'

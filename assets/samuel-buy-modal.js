@@ -75,7 +75,6 @@
           </a>
         </div>
         <p class="buy-dialog-note">Amazon ofrece 30 días de devolución en papel. ¿Prefieres probarlo antes? <a href="/fragmento/" class="text-link" data-gc="fragmento-desde-modal">Lee el capítulo 1 gratis →</a></p>
-        <p class="buy-dialog-affiliate-note">Algunos enlaces son de afiliado; no cambian el precio.</p>
       </div>`;
     document.body.appendChild(d);
 

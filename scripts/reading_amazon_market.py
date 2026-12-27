@@ -164,6 +164,46 @@ def prune_foreign_editions(book):
     return len(options)-len(kept)
 
 
+def completar_familia(books):
+    """Dos ediciones publicadas que Amazon reúne en la misma ficha enseñan los mismos formatos. «El palacio del agua» de
+    bolsillo tenía la tapa dura, el Kindle y el audiolibro; la de tapa dura, solo el suyo (27/12). La prueba es de Amazon:
+    una edición trae entre sus formatos el ASIN de la otra. Solo se añaden formatos que faltan y con precio, nunca los
+    apuntados como ajenos o de terceros. Devuelve cuántos formatos se han añadido."""
+    propio={}
+    for b in books:
+        if b.get('estado')=='publicado' and (asin:=isbn10(isbn13(b.get('isbn13')) or '') or asin_from_url(b.get('fuente_bibliografica_url'))):
+            propio.setdefault(asin,b)
+    vecinos={}
+    for b in books:
+        if b.get('estado')!='publicado':
+            continue
+        for o in b.get('formatos_compra') or []:
+            otra=propio.get(asin_from_url(o.get('url')))
+            if otra is not None and otra is not b and otra.get('idioma')==b.get('idioma'):
+                vecinos.setdefault(b['id'],{})[otra['id']]=otra
+                vecinos.setdefault(otra['id'],{})[b['id']]=b
+    por_id={b['id']:b for b in books if b.get('id') in vecinos and b.get('estado')=='publicado'}
+    antes={i:[dict(o) for o in b.get('formatos_compra') or []] for i,b in por_id.items()}
+    total=0
+    for i,b in por_id.items():
+        tiene={o['formato'] for o in antes[i]}
+        terceros=set((b.get('formatos_solo_terceros') or {}).get('formatos') or ())
+        fuera=set(b.get('asin_ajenos') or ())|{asin_from_url(o.get('url')) for o in antes[i]}  # ni la misma edición con otro nombre
+        nuevos={}
+        for v in sorted(vecinos[i]):
+            for o in antes[v]:
+                if (o.get('precio_centimos') and o['formato'] not in tiene|terceros and asin_from_url(o.get('url')) not in fuera
+                        and o.get('fecha_verificacion','')>nuevos.get(o['formato'],{}).get('fecha_verificacion','')):
+                    nuevos[o['formato']]=dict(o)
+        unidos=[*antes[i],*nuevos.values()]
+        for raro in price_outliers({**b,'formatos_compra':unidos}):  # «Bodas de sangre», 318 € de un vendedor externo
+            nuevos.pop(raro['formato'],None)
+        if nuevos:
+            b['formatos_compra']=sorted([*(b.get('formatos_compra') or []),*nuevos.values()],key=lambda o:FORMAT_ORDER.index(o['formato']))
+            total+=len(nuevos)
+    return total
+
+
 def verified_formats(book):
     known={asin:fmt for o in book.get('formatos_compra',[])
            if not foreign_edition(book,(fmt:=o['formato']),(asin:=asin_from_url(o.get('url'))))}

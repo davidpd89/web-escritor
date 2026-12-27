@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
     'assets/page-order.generated.js', 'recomendaciones/page-order/*', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt', 'recomendaciones/llms/*',
-    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-catalogo-vista.json', 'recomendaciones/indice-catalogo-resto.json', 'recomendaciones/indice-textos.json', 'recomendaciones/indice-autores.json', 'recomendaciones/indice-autores-textos.json', 'recomendaciones/indice-editoriales.json', 'recomendaciones/indice-editoriales-textos.json', 'recomendaciones/tarjetas/*.json', 'recomendaciones/bot-books.json', 'recomendaciones/bot-books/*', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
+    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-catalogo-vista.json', 'recomendaciones/indice-catalogo-resto.json', 'recomendaciones/indice-textos.json', 'recomendaciones/indice-autores.json', 'recomendaciones/indice-autores-textos.json', 'recomendaciones/indice-editoriales.json', 'recomendaciones/indice-editoriales-textos.json', 'recomendaciones/tarjetas/*.json', 'recomendaciones/bot-books.json', 'recomendaciones/menu.json', 'recomendaciones/bot-books/*', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
 CREAN_RUTAS = (
@@ -37,6 +37,8 @@ CREAN_RUTAS = (
     # del commit y una convocatoria que vencía ayer seguía publicada hasta que radar-clock-refresh fusionaba (17/12:
     # Post-deploy deep audit rojo, «diversidad-entre-piratas-2026: expired»). Sin --today manda site_today()/CATALOGO_HOY.
     ('build-radar-opportunities.py', '--data', 'data/radar-opportunities.json', '--out', 'convocatorias-escritores'),
+    # El Atlas enlaza libros y autores del catálogo: sin esto seguía enlazando los retirados tras cada carga (27/12: 25 enlaces rotos).
+    ('build-atlas-pages.py', '--data', 'data/atlas/catalogue.json', '--root', '.'),
     ('build-page-order.py',),
 )
 INDEXAN = (
@@ -56,7 +58,7 @@ FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py',
            'scripts/genre_families.py', 'scripts/generos_jerarquia.py', 'config/generos-jerarquia.json', 'config/generos-a-amazon.json', 'config/categorias-amazon-seo.json', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/orden_sagas.py', 'scripts/huella_assets.py', 'scripts/minificar_assets.py', 'scripts/reading_author_links.py', 'scripts/idiomas_libro.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
            'scripts/reading_catalogue_publishers.py', 'scripts/author_names.py', 'scripts/cerrojo_build_pesado.py','scripts/fecha_es.py', 'scripts/idiomas_libro.py', 'scripts/panel_catalogo.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
-           'scripts/editoriales_wikidata.py', 'scripts/texto_sin_puestos.py', 'scripts/texto_fuentes.py', 'scripts/reading_taxonomy.py', 'scripts/edicion_especial.py', 'scripts/amazon_rutas_catalogo.py', 'scripts/canales_comunidad.py', 'scripts/pruebas_amazon.py', 'scripts/extras_amazon.py', 'scripts/reading_titles.py', 'scripts/reading_evidence.py', 'scripts/seo_grupos.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
+           'scripts/editoriales_wikidata.py', 'scripts/texto_sin_puestos.py', 'scripts/texto_fuentes.py', 'scripts/reading_taxonomy.py', 'scripts/edicion_especial.py', 'scripts/amazon_rutas_catalogo.py', 'scripts/canales_comunidad.py', 'scripts/pruebas_amazon.py', 'scripts/extras_amazon.py', 'scripts/obras_pantalla.py', 'scripts/oficios_libro.py', 'scripts/reading_titles.py', 'scripts/reading_evidence.py', 'scripts/seo_grupos.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
            'scripts/templates/**', 'assets/reading-market.json',  # puestos de venta: portada de cada género (P10-3)
            '**/*.html.tmpl', '**/*.html')
 TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado sigue en git (antes del corte)

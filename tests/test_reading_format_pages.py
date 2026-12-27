@@ -107,14 +107,16 @@ class FormatPagesTest(unittest.TestCase):
         self.assertIn('data-gc="telegram-canal-audiolibros"', audio)
         for block in (kindle, audio):
             # 27/12 (David): sin la línea «Publicidad · Enlace de afiliado…»; la renovación, en el nombre del botón, y la
-            # afiliación, en la línea al pie del listado.
+            # afiliación, solo en el aviso legal y en la política, enlazados en el pie.
             self.assertNotIn('Publicidad', block)
             self.assertIn('comprarlos? Pulsa el precio', block)
             self.assertIn('se renueva de pago', block)
         for page in (self.hub, *self.pages.values()):
-            pie = re.search(r'<p class="catalogue-afiliacion">(.*?)</p>', page)[1]
-            self.assertIn('son de afiliado', pie)
-            self.assertIn('se renuevan de pago', pie)
+            self.assertNotIn('comisión', page)
+            self.assertNotIn('son de afiliado', page)
+        legal = (ROOT / 'aviso-legal.html').read_text(encoding='utf-8')
+        for dato in ('Amazon', 'Viator', 'pasan a ser de pago', 'comisión'):
+            self.assertIn(dato, legal)
 
     def test_cells_are_tagged_with_their_format_and_audio_keeps_the_purchase(self):
         offer = {'formato': 'audiolibro', 'precio_centimos': 1299, 'url': 'https://www.amazon.es/dp/B0AAAAAAAA?tag=davidporto-21'}
