@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import collections
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -111,6 +112,15 @@ def misma_persona(palabras):
         len({p[0][0] for p in palabras}) == 1 or all(set(p) <= set(larga) for p in palabras))
 
 
+def letra_perdida(nombre, entero):
+    """True si `nombre` es `entero` sin sus letras con tilde o eñe: «Eva Muoz» / «Eva Muñoz», «Ana Prez» / «Ana Pérez
+    (nacídramática)». Solo entre fichas con el mismo identificador: «Mara Torres» y «María Torres» son dos personas
+    (27/12)."""
+    def solo_ascii(n):
+        return [c for c in re.sub(r'\([^)]*\)', '', n).casefold() if c.isascii() and c.isalpha()]
+    return nombre.isascii() and not entero.isascii() and solo_ascii(nombre) == solo_ascii(entero)
+
+
 def mismo_identificador(authors, cuenta, firmas=()):
     """{nombre: nombre} de fichas bibliográficas distintas con el mismo Wikidata o el mismo autor de Amazon.
 
@@ -129,6 +139,16 @@ def mismo_identificador(authors, cuenta, firmas=()):
             if len(fichas) < 2:
                 continue
             nombres = {a['nombre'] for a in fichas}
+            # La grafía entera gana aunque tenga menos libros.
+            rotas = {a['nombre']: b['nombre'] for a in fichas for b in fichas
+                     if a.get('tipo') == 'bibliografico' and letra_perdida(a['nombre'], b['nombre'])}
+            if rotas:
+                mapping.update(rotas)
+                fichas = [a for a in fichas if a['nombre'] not in rotas]
+                nombres -= rotas.keys()
+                palabras = [_name_words(a['nombre']) for a in fichas]
+                if len(fichas) < 2:
+                    continue
             if misma_persona(palabras) and not any(len(nombres & set(f)) > 1 for f in firmas):
                 best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', -cuenta[a['nombre']], a['nombre']))
                 mapping.update({a['nombre']: best['nombre'] for a in fichas
