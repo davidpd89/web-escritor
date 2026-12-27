@@ -859,7 +859,29 @@ def apply_ficha_completa(book, record, ficha, asins):
         book.setdefault('anio_publicacion', int(fecha[:4]))
         book.pop('fecha_publicacion_parcial', None)
         puestos.append('fecha')
+    elif fecha_movida(book, record, fecha):
+        book.update(fecha_publicacion=fecha, anio_publicacion=int(fecha[:4]))
+        puestos.append('fecha_movida')
     return puestos
+
+
+FECHA_MOVIDA_MAX = 183      # días: un salto mayor es otra edición u otro dato, no un lanzamiento que se mueve
+FECHA_MOVIDA_RECIENTE = 120  # días: los libros que salieron antes de esto ya no cambian de fecha
+
+
+def fecha_movida(book, record, fecha):
+    '''¿Amazon ha cambiado el día de lanzamiento de ESTA edición? 27/12: solo se rellenaban las fechas vacías, así que un
+    libro que se retrasaba seguía «a la venta» en la web («El palacio del agua» de bolsillo: 27/12/2026 aquí, 14/01/2027 en
+    Amazon). Solo con el mismo ISBN en la ficha leída: el ASIN de otro formato trae la fecha de otra edición.'''
+    actual, leida = str(book.get('fecha_publicacion') or ''), str(record.get('fecha') or '')[:10]
+    if not book.get('isbn13') or (record.get('ficha') or {}).get('isbn13') != book['isbn13'] or not isinstance(fecha, str):
+        return False
+    try:
+        antes, ahora, lectura = (date.fromisoformat(x) for x in (actual, fecha, leida))
+    except ValueError:
+        return False
+    return (antes != ahora and abs((ahora - antes).days) <= FECHA_MOVIDA_MAX and (lectura - antes).days <= FECHA_MOVIDA_RECIENTE
+            and not fecha_publicacion_imposible({'fecha_publicacion': fecha}))
 
 
 RELACIONADOS_MAX = 12
