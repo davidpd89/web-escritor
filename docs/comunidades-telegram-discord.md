@@ -37,6 +37,9 @@ Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 ho
 
 - **Reparto por la categoría de la web.** `scripts/canales_comunidad.py` (`canal_de`) lleva cada libro al canal de su primera ruta de `data/reading-amazon-rutas.json` (subgénero, género o tipo), según `rutas` de cada grupo en `data/communities.json`. Las `categories` antiguas quedan de respaldo. El botón de la ficha usa la misma función, así que lleva al canal donde sale el libro.
 - **Kindle.** `scripts/telegram_kindle.py` corre en el PC (Amazon no responde a Actions), comprueba precio, idioma y nota de cada ficha y lanza el workflow con la entrada `kindle`. El worker solo publica una selección con fecha de hoy.
+- **Audiolibros.** Desde el 27/12/2026 van en la misma pasada de las 17:30: el selector abre la ficha de cada candidato del catálogo y solo pasa si existe, es de audio, está en español, ya ha salido y es el mismo título. El envío de las 11:30 no los publica.
+- **Sin coletilla.** Los mensajes de Kindle y audiolibros acaban en los dos enlaces: ni «precio comprobado hoy» ni aviso de renovación (David, 27/12/2026).
+- **Cambiar un libro de canal no lo repite.** Si una regla nueva lo mueve, lo ya publicado en otro canal temático no sale otra vez.
 - **Avisos entre canales.** `anuncios` en `data/communities.json` publica un aviso una sola vez por canal entre dos fechas.
 - «Ofertas de hoy» y «Los más votados» se retiraron (canales borrados en Telegram y Discord).
 - Descripción del libro: la sinopsis si la hay; si no, la ficha de la edición (`edition_note`: formato, páginas y cómo la clasifica la editorial).

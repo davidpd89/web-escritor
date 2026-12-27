@@ -48,6 +48,7 @@ class CanalPorCategoria(unittest.TestCase):
             ('economia', ('estudio-y-trabajo', 'derecho', ''), ['manuales-y-formacion', 'derecho'], 'a'),
             ('estudio', ('historia-y-ensayo', 'arte-y-fotografia', 'arquitectura'), ['manuales-y-formacion'], 'a'),
             ('arte-ocio', ('historia-y-ensayo', 'arte-y-fotografia', 'musica'), ['guias-y-referencia'], 'a'),
+            ('ocio', ('ocio-y-viajes', 'deportes', 'entrenamiento-y-coaching'), ['manuales-y-formacion'], 'a'),
             ('aventuras', ('novela', 'accion-y-aventura', 'aventuras-nauticas'), ['novela-historica', 'aventuras'], 'a'),
         )
         for esperado, ruta, gen, pub in casos:
@@ -70,6 +71,41 @@ class CanalPorCategoria(unittest.TestCase):
         for esperado, ruta, categorias, titulo in casos:
             with self.subTest(titulo):
                 self.assertEqual(canal([ruta], categorias, titulo), esperado)
+
+    def test_una_guia_va_al_tema_de_la_guia(self):
+        """La guía de GTA VI salió en «Estudio, idiomas y oposiciones» el 27/12/2026."""
+        juego = ('estudio-y-trabajo', 'informatica', cc.VIDEOJUEGOS)
+        for esperado, ruta, propias, titulo in (
+            ('ocio', juego, ['guias-y-referencia'], 'Guía de estrategia no oficial'),
+            ('ciencia', ('estudio-y-trabajo', 'informatica', 'redes-y-administracion-de-sistemas'),
+             ['guias-y-referencia', 'manuales-y-formacion'], '¿Te espía tu teléfono?'),
+            ('biografias', ('estudio-y-trabajo', 'consulta', 'enciclopedias-y-obras-de-consulta'),
+             ['guias-y-referencia', 'biografias-y-memorias'], 'Una vida'),
+            ('estudio', ('ocio-y-viajes', 'hogar-y-manualidades', 'jardineria'), ['manuales-y-formacion'], 'SEA_A_1698_06. Muestreo'),
+            ('estudio', ('estudio-y-trabajo', 'idiomas-y-lengua', ''), ['manuales-y-formacion'], 'Inglés B2'),
+        ):
+            with self.subTest(titulo):
+                self.assertEqual(canal([ruta], propias, titulo), esperado)
+        self.assertEqual((cc.nombre_genero(juego, {}), cc.emoji(cc.clave_genero(juego))), ('Videojuegos', '🎮'))
+
+    def test_el_teatro_sin_revisar_va_a_teatro(self):
+        """Comedias del Siglo de Oro que las reglas mandaban a Juvenil, Terror, Humor, Arte e Histórica."""
+        for otra in ('juvenil', 'terror', 'humor', 'arte-y-diseno', 'historia'):
+            with self.subTest(otra):
+                self.assertEqual(canal([('novela', 'clasicos', '')], [otra, 'tema-arte-y-diseno', 'teatro'], 'Una comedia'), 'poesia')
+
+    def test_cambiar_de_canal_no_repite_lo_ya_publicado(self):
+        config = [c for c in canales() if c['group'] in {'ocio', 'estudio'}]
+        libro = {'asin': '1234567890', 'title': 'Uno', 'author': 'Autora', 'isbn13': '9780000000002', 'genres': [], 'cover_url': None,
+                 'release_date': '2026-12-27', 'categories': ['guias-y-referencia'], 'synopsis': '', 'source_url': 'x',
+                 'amazon_url': 'https://www.amazon.es/dp/1234567890', 'rutas': [('estudio-y-trabajo', 'idiomas-y-lengua', '')]}
+        with tempfile.TemporaryDirectory() as tmp:
+            base, catalogo = Path(tmp) / 'd.db', {'demo': False, 'books': [libro], 'channels': config}
+            enviar = Formatos().enviar
+            self.assertEqual([c for c, _t in enviar(catalogo, base)], ['@estudio'])
+            libro['rutas'] = [('ocio-y-viajes', '', '')]
+            self.assertEqual(enviar(catalogo, base), [])
+            self.assertEqual([c for c, _t in enviar(catalogo, Path(tmp) / 'nueva.db')], ['@ocio'])
 
     def test_los_cuadernos_escolares_no_son_ensayo(self):
         """«Refuerzo 3.º de Primaria» salió en Ensayo, política y sociedad el 25/12/2026."""
@@ -142,29 +178,33 @@ class Formatos(unittest.TestCase):
                                      'precio_centimos': 999}], **mas}
 
     def lista(self, libros):
-        return cc.audiolibros(libros, HOY, 'davidporto-21', lambda b: None, lambda b: 'Terror', asin_from_url)
+        return cc.audiolibros(libros, HOY, lambda b: 'Terror', asin_from_url)
+
+    def seleccion(self, libros):
+        return cc.leer_audiolibros(json.dumps({'fecha': HOY.isoformat(), 'libros': [], 'audiolibros': self.lista(libros)}), HOY, 'davidporto-21')
 
     def test_audiolibros_recientes_y_comprobados(self):
         viejo = self.audio(2, fecha_publicacion='2026-01-10')
         futuro = self.audio(3, fecha_publicacion='2027-01-10')
         sin_comprobar = self.audio(4)
         sin_comprobar['formatos_compra'][0]['fecha_verificacion'] = '2026-12-01'
-        self.assertEqual([b['title'] for b in self.lista([self.audio(1), viejo, futuro, sin_comprobar])], ['Libro 1'])
+        self.assertEqual([b['titulo'] for b in self.lista([self.audio(1), viejo, futuro, sin_comprobar])], ['Libro 1'])
 
     def test_no_salen_audiolibros_eroticos(self):
         libro = {**self.audio(1), 'id': 'x'}
         rutas = {'x': [('novela-y-literatura', 'romantica-y-erotica', 'erotica')]}
-        self.assertEqual(cc.audiolibros([libro], HOY, 't', lambda b: None, lambda b: '', asin_from_url, rutas), [])
+        self.assertEqual(cc.audiolibros([libro], HOY, lambda b: '', asin_from_url, rutas), [])
         rutas['x'] = [('novela-y-literatura', 'romantica-y-erotica', '')]
-        self.assertEqual(len(cc.audiolibros([libro], HOY, 't', lambda b: None, lambda b: '', asin_from_url, rutas)), 1)
+        self.assertEqual(len(cc.audiolibros([libro], HOY, lambda b: '', asin_from_url, rutas)), 1)
 
     def test_texto_del_audiolibro(self):
-        texto = cc.texto_audiolibro(self.lista([self.audio(1)])[0], tg.euros, tg.shorten)
+        texto = cc.texto_audiolibro(self.seleccion([self.audio(1)])[0], tg.euros, tg.shorten)
         self.assertIn('#publicidad', texto)
         self.assertIn('/hz/audible/mlp/mfpdp/B0AUDIO001?actionCode=', texto)
         self.assertIn('tag=davidporto-21', texto)
         self.assertIn('Algo &lt;pasa&gt;.', texto)
-        self.assertIn('se renueva de pago', texto)
+        self.assertNotIn('se renueva', texto)
+        self.assertTrue(texto.endswith('Escucha este audiolibro</a>'), 'sin coletilla final')
         self.assertLess(texto.index('/hz/audible/mlp/'), texto.index('/dp/B0AUDIO001'), 'primero la prueba')
         self.assertNotIn('9,99', texto)
         self.assertLessEqual(tg.visible_length(texto), tg.CAPTION_LIMIT)
@@ -186,10 +226,43 @@ class Formatos(unittest.TestCase):
     def test_no_pasa_del_numero_del_dia_ni_repite_aunque_el_ciclo_se_repita(self):
         with tempfile.TemporaryDirectory() as tmp:
             catalogo = {'demo': False, 'books': [], 'channels': [c for c in canales() if c['group'] == 'audiolibros'],
-                        'audiolibros': self.lista([self.audio(n) for n in range(cc.AUDIO_AL_DIA + 3)])}
+                        'audiolibros': self.seleccion([self.audio(n) for n in range(cc.AUDIO_AL_DIA + 3)])}
             base = Path(tmp) / 'd.db'
             self.assertEqual(len(self.enviar(catalogo, base)), cc.AUDIO_AL_DIA)
             self.assertEqual(self.enviar(catalogo, base), [])
+
+    def test_solo_salen_audiolibros_que_hoy_se_pueden_escuchar_en_espanol(self):
+        """27/12/2026: de cinco publicados, uno daba 404 y otro era la edición francesa."""
+        libro = self.lista([self.audio(1)])[0]
+        datos = {'titulo': 'Libro 1', 'detalles': {'Idioma': 'Español', 'Narrador': 'Ana', 'Fecha de publicación': '8 enero 2026'},
+                 'firma': [{'nombre': 'Ana', 'rol': 'Autor Narrador'}], 'portada': 'abc'}
+
+        def ver(**cambios):
+            pagina = f'<script type="application/json" id="edge-extract">{json.dumps({**datos, **cambios})}</script>'
+            return tk.ficha_audio(libro, HOY, lambda _u: pagina)
+
+        self.assertEqual((ver()['narradores'], ver()['portada']), ('Ana', 'https://m.media-amazon.com/images/I/abc._SL800_.jpg'))
+        for detalles in ({'Idioma': 'Francés', 'Narrador': 'Ana'}, {'Idioma': 'Español'},
+                         {'Idioma': 'Español', 'Narrador': 'Ana', 'Fecha de publicación': '8 enero 2027'}):
+            self.assertIsInstance(ver(detalles=detalles), str, detalles)
+        self.assertIsInstance(ver(titulo='Otra cosa distinta'), str)
+        with self.assertRaises(OSError):
+            ver(captcha=True)
+
+        def caida(codigo):
+            def leer(url):
+                raise tk.HTTPError(url, codigo, 'x', {}, None)
+            return leer
+        self.assertEqual(tk.ficha_audio(libro, HOY, caida(404)), 'ya no está en Amazon')
+        with self.assertRaises(OSError):
+            tk.ficha_audio(libro, HOY, caida(503))
+
+    def test_el_selector_salta_los_enviados_y_los_que_no_valen(self):
+        candidatos = [{'asin': f'B0AUDIO{n:03d}'} for n in range(9)]
+        libros, fuera = tk.seleccionar_audio({'audio-B0AUDIO000': '2026-12-01'}, candidatos, HOY,
+                                             lambda b, _h: 'no está en español' if b['asin'].endswith('1') else b)
+        self.assertEqual([b['asin'] for b in libros], [f'B0AUDIO{n:03d}' for n in range(2, 2 + cc.AUDIO_AL_DIA)])
+        self.assertEqual(fuera, [('B0AUDIO001', 'no está en español')])
 
     def test_el_aviso_sale_una_vez_por_canal_y_no_en_los_anunciados(self):
         comunidades = {'groups': [{'id': 'kindle', 'name': 'Kindle', 'description': 'Gratis', 'invite': 'https://t.me/x'}],
@@ -228,7 +301,7 @@ class Kindle(unittest.TestCase):
         self.assertEqual(tk.prueba_kindle(lambda _u: '<b>Kindle+</b> <span>2 meses</span> por 0,00&nbsp;€'), '2 meses')
         self.assertEqual(tk.prueba_kindle(lambda _u: '<p>Disfruta de 30 días gratis</p>'), '30 días')
         self.assertEqual(tk.prueba_kindle(lambda _u: '<p>3 meses por 0,99 €</p>'), '')
-        datos = {'fecha': HOY.isoformat(), 'hora': '17:30', 'prueba': '2 meses', 'libros': [self.LIBRO]}
+        datos = {'fecha': HOY.isoformat(), 'prueba': '2 meses', 'libros': [self.LIBRO]}
         libro = cc.leer_kindle(json.dumps(datos), HOY, 'davidporto-21')[0]
         self.assertIn('prueba gratis de 2 meses</a>', cc.texto_kindle(libro, tg.euros, tg.shorten))
         with self.assertRaises(ValueError):
@@ -238,16 +311,16 @@ class Kindle(unittest.TestCase):
              'genero': 'Terror', 'nota': '4,2 (90 valoraciones)', 'portada': 'https://m.media-amazon.com/images/I/abc.jpg'}
 
     def leer(self, fecha='2026-12-28', **cambios):
-        return cc.leer_kindle(json.dumps({'fecha': fecha, 'hora': '17:30', 'libros': [{**self.LIBRO, **cambios}]}), HOY, 'davidporto-21')
+        return cc.leer_kindle(json.dumps({'fecha': fecha, 'libros': [{**self.LIBRO, **cambios}]}), HOY, 'davidporto-21')
 
     def test_texto(self):
         gratis = cc.texto_kindle(self.leer()[0], tg.euros, tg.shorten)
         self.assertIn('GRATIS', gratis)
         self.assertIn('https://www.amazon.es/dp/B0KINDLE01?tag=davidporto-21', gratis)
-        self.assertIn('comprobado hoy a las 17:30', gratis)
+        self.assertNotRegex(gratis, 'comprobado|puede cambiar|se renueva')
+        self.assertTrue(gratis.endswith('(no necesitas suscripción)'), 'sin coletilla final')
         self.assertIn('prueba gratis</a>', gratis)
         self.assertLess(gratis.index('/kindle-dbs/hz/signup'), gratis.index('/dp/B0KINDLE01'), 'primero la prueba')
-        self.assertIn('se renueva de pago', gratis)
         rebajado = cc.texto_kindle(self.leer(precio_centimos=299, antes_centimos=999)[0], tg.euros, tg.shorten)
         self.assertIn('antes 9,99', rebajado)
         self.assertNotIn('GRATIS', rebajado)
