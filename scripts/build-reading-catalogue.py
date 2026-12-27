@@ -1967,6 +1967,13 @@ def novelty(b, fallback):
     return '<span class="catalogue-novelty" data-release-label="' + esc(b.get('fecha_publicacion', '')) + '" hidden>Novedad</span>'
 
 
+def title_that_fits(options, limit=62):
+    """La primera forma que cabe (o la última). 62: con «: página 12» detrás no llega a 75, que es donde
+    render_detail_page corta el <title> y le pega un código (27/12: «Libros parecidos a Comunismo queer… · 4da78b71»)."""
+    options = list(options)
+    return next((t for t in options if len(t) <= limit), options[-1])
+
+
 def short_titles(title):
     """Versiones cada vez más cortas del título: sin la nota de edición, sin la serie entre paréntesis y sin subtítulo."""
     out = [title]
@@ -2067,6 +2074,15 @@ def book_title(b, books=()):
     cut = b['titulo'][:74-len(stub)].rsplit(' ', 1)[0].rstrip(' -–—:.,')
     if len(cut) >= 12 and not any(t.startswith(cut.casefold()) for t in clash | lead_clash | stub_clash):
         return cut + '…' + stub
+    # 27/12: dos ediciones de la misma obra se distinguen por el sello, no por el ISBN («Antifrágil · Nassim Nicholas Taleb ·
+    # Booket»), si ninguna otra ficha del mismo firmante y sello puede acabar con el mismo título.
+    house = b.get('editorial') or ''
+    rivals = {t.casefold() for x in books if x['id'] != b['id'] and (x.get('editorial') or '').casefold() == house.casefold()
+              for t in [x['titulo'], *short_titles(x['titulo']), *short_titles(display_title(x['titulo']))]}
+    for name in names if house else ():
+        title = name + ' · ' + b['autores'][0] + ' · ' + house
+        if len(title) <= 75 and name.casefold() not in rivals:
+            return title
     suffix = ' · ' + (b.get('isbn13') or hashlib.sha256(b['id'].encode()).hexdigest()[:8])
     # Con hermanos de título casi idéntico y firma larga, la forma corta del autor acompaña al ISBN: nunca queda sin autor.
     tail = next((t for t in [*tails, stub] if len(t) <= 31), '')
@@ -6481,8 +6497,7 @@ def publisher_title(p, news):
     name = p['nombre'].rstrip('. ')
     also = ' y novedades' if news else ' y autores'
     long = name + ('' if PUBLISHER_SAYS_SO.search(name) else ', editorial') + ': catálogo de libros' + also
-    # 62: con «: página 12» sigue sin pasar de 75, que es donde render_detail_page corta y pega un código.
-    return next((t for t in (long, name + ': catálogo de libros', name + ': libros') if len(t) <= 62), name)
+    return title_that_fits((long, name + ': catálogo de libros', name + ': libros', name))
 
 
 def render_publisher(p, data, books, template, author_names=(), authors=(), page_number=1):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
@@ -6826,7 +6841,8 @@ def render_saga(saga, data, template):
     authors = [a for a in saga['autores'] if a not in COLLECTIVE_AUTHORS][:3]
     by = (' de ' + _spanish_list(authors)) if authors else ''
     heading = 'Saga ' + name + ': orden de lectura'
-    title = name + (by if saga.get('homonima') else '') + ': orden de lectura de la saga'
+    own_name = name + (by if saga.get('homonima') else '')
+    title = title_that_fits(own_name + tail_ for tail_ in (': orden de lectura de la saga', ': orden de lectura', ' en orden'))
     summary = ('Orden de lectura de la saga «' + name + '»' + by + ': ' + str(count) + ' libros en castellano en el catálogo, '
                'por su número de tomo, con edición, fecha y precio de cada uno.')
     meta_summary = saga_meta_description(name, authors, count)
@@ -7085,7 +7101,7 @@ def render_parecidos(b, picks, data, template):
     by = (' de ' + _spanish_list(authors)) if authors else ''
     genres = _genre_names(set().union(*(s for _, _, s in picks)), nombres)
     heading = 'Si te gustó «' + shown + '»: libros parecidos'
-    title = 'Libros parecidos a ' + shown
+    title = title_that_fits('Libros parecidos a ' + t for t in short_titles(shown))
     otros = sum(kind == 'franja' for _, kind, _ in picks)
     bands = parecidos_rutas(data)[0].get(b['id'], ((), ()))[1]
     band_names = sorted(n for x in bands if x not in VAGUE_GENRES and (n := nombres.get('tipo', {}).get(x)))

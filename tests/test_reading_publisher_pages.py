@@ -76,6 +76,12 @@ class PublisherPagesTest(unittest.TestCase):
                     self.assertTrue(titulo.startswith(nombre) and len(titulo) <= 75, titulo)
                     self.assertNotRegex(titulo, r'· [0-9a-f]{8}$')
 
+    def test_parecidos_y_sagas_acortan_por_palabras(self):
+        cabe = builder.title_that_fits
+        titulo = 'Comunismo queer: Notas para una subversión de la heterosexualidad'
+        self.assertEqual(cabe('Libros parecidos a ' + t for t in builder.short_titles(titulo)), 'Libros parecidos a Comunismo queer')
+        self.assertEqual(cabe(['x' * 90, 'y' * 80]), 'y' * 80)
+
     def test_la_descripcion_nombra_a_los_autores_mas_valorados(self):
         books = libros(6, autores=6)
         with mock.patch.object(builder, 'amazon_ratings', return_value={'5': (4.5, 900), '3': (4.0, 50)}):
