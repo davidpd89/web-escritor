@@ -70,6 +70,9 @@ html.v1 .bk-perfil :is(.bk-ranking,.catalogue-tags) small{flex:none;margin-left:
 html.v1 .bk-perfil .bk-bloque>p+h3{margin-top:1.2rem;}
 
 /* Páginas 2 y siguientes: solo el título y la vuelta a la ficha. */
+/* Actores, directores y músicos: el papel va debajo del nombre; «Severus Snape, «Harry Potter y…»» no cabe al lado. */
+html.v1 .bk-perfil .bk-ranking--papel li{flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding:.3rem 0;}
+html.v1 .bk-perfil .bk-ranking--papel small{flex:initial;margin:0;line-height:1.35;}
 html.v1 .bk-perfil .bk-continuacion{margin:0 0 1.5rem;}
 html.v1 .bk-perfil .bk-continuacion h1{margin:0 0 .4rem;color:var(--catalogue-blue);font:700 clamp(1.4rem,2.4vw,2rem)/1.2 var(--font-ui);}
 
@@ -92,3 +95,4 @@ html.v1 .bk-perfil .bk-continuacion h1{margin:0 0 .4rem;color:var(--catalogue-bl
 }
 html.v1 .bk-perfil .bk-bloque.bk-caja>p+p{margin-top:.85rem;}
 html.v1 .bk-perfil .bk-bloque.bk-caja>p{max-width:75ch;}
+html.v1 .bk-perfil section[aria-labelledby="lanzamientos-generos"]{margin:0 0 1.5rem;}

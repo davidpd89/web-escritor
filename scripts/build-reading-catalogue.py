@@ -7664,8 +7664,8 @@ def render_pantalla_personas(oficio, gente, data, template):
         'actores': 'con sus personajes', 'directores': 'con lo que han dirigido', 'musicos': 'con sus bandas sonoras'}[oficio] + ' y los libros de cada una.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
             + '<header class="bk-continuacion"><h1>' + esc(o['muchos']) + '</h1><p>' + esc(summary) + '</p>' + oficios_enlaces(data, oficio) + '</header>'
-            + ficha_seccion('oficio-mas', 'Con más películas y series', '<ul class="bk-ranking">' + ''.join(fila(p) for p in gente[:20]) + '</ul>', 'bk-caja')
-            + ''.join(ficha_seccion('letra-' + l.lower(), l, '<ul class="bk-ranking">' + ''.join(fila(p) for p in ps) + '</ul>') for l, ps in sorted(letras.items()))
+            + ficha_seccion('oficio-mas', 'Con más películas y series', '<ul class="bk-ranking bk-ranking--papel">' + ''.join(fila(p) for p in gente[:20]) + '</ul>', 'bk-caja')
+            + ''.join(ficha_seccion('letra-' + l.lower(), l, '<ul class="bk-ranking bk-ranking--papel">' + ''.join(fila(p) for p in ps) + '</ul>') for l, ps in sorted(letras.items()))
             + '</main>')
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': o['titulo'], 'description': summary, 'inLanguage': 'es', 'mainEntity': {'@id': canonical + '#lista'}},
@@ -8240,7 +8240,7 @@ def render_launches_hub(slugs, books, data, template):
     return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
 
 
-MENU_PATH = 'recomendaciones/menu.json'  # lo lee assets/menu-libros.js en la barra de «Libros recomendados»
+MENU_PATH = 'recomendaciones/menu.json'  # lo lee buildLibraryMenus (assets/v1-editorial-interior-v4.js) en la barra de «Libros recomendados»
 
 
 def menu_libros(data, books, launches, en_pantalla):
@@ -8740,7 +8740,7 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     heading = spec['h1'] if first else f"{spec['h1']}: página {page_number}"
     root_attrs = (f' data-reading-catalogue data-catalogue-total="{len(rows)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-tarjetas="{HUB_CARDS_SIZE}"' if first else '') + f' data-catalogue-version="{version}" data-catalogue-base="{base}" data-noun-one="{noun1}" data-noun-many="{nounn}" data-catalogue-market="off" data-catalogue-hub="{spec["key"]}"'
     main = (f'<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue {spec["hub_class"]}"{root_attrs} data-family="recomendaciones">'
-            f'<header class="catalogue-heading"><h1>{heading}</h1></header>'
+            f'<header class="catalogue-heading"><h1>{heading}</h1>{spec.get("botones", "") if first else ""}</header>'
             + catalogue + quiz + f'<p class="catalogue-intro">{spec["lead"]}</p><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
             + '<p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a> · ' + spec['other_link'] + '</p></main>')
     title = spec['title'] if first else f"{spec['title'].split(' | ')[0]}: página {page_number} | David Porto Díaz"
@@ -8775,7 +8775,9 @@ def author_hub_spec():
 
 def render_authors_index(authors, books, template, data=None, page_number=1, publishers=()):
     rows = una_vez('filas-autores', (authors, books, data, publishers), lambda: author_rows(authors, books, data, publishers, data_anchor(books)))
-    return render_hub_index(author_hub_spec(), rows, books, template, data, page_number)
+    # Traductores, voces o reparto tienen índice propio: se pasa de uno a otro desde la cabecera, como en ellos.
+    botones = oficios_enlaces(data, 'autores') if data and page_number == 1 else ''
+    return render_hub_index({**author_hub_spec(), 'botones': botones}, rows, books, template, data, page_number)
 
 
 PUBLISHERS_BASE = '/recomendaciones/editoriales/'
