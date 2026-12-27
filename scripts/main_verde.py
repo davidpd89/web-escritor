@@ -38,6 +38,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import confirmar_fallos  # noqa: E402
 import gh_listas  # noqa: E402
+import git_estado  # noqa: E402
 
 FLUJO = 'main-contratos.yml'
 ACTIVOS = ('in_progress', 'queued', 'waiting', 'pending', 'requested')
@@ -294,6 +295,19 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
     return 0
 
 
+def limpiar_arbol(raiz, imprimir=print):
+    """Deja el checkout como estaba antes de repetir los contratos. Alguno reconstruye la web en el propio árbol y, si se
+    corta por tiempo, deja sus restos: la carga manual del 27/12 (run 52085200966) murió justo después con «exige un
+    checkout limpio», sin consultar nada. Lo ignorado por git se queda. Devuelve las rutas que había cambiadas."""
+    rutas = git_estado.rutas(raiz, untracked='normal')
+    if rutas:
+        imprimir(f'::notice::Los contratos repetidos dejaron {len(rutas)} ruta(s) cambiadas ({", ".join(rutas[:8])}): '
+                 'se restaura el checkout.')
+        subprocess.run(['git', 'reset', '--quiet', '--hard', 'HEAD'], cwd=raiz, check=True, timeout=300)
+        subprocess.run(['git', 'clean', '--quiet', '-fd'], cwd=raiz, check=True, timeout=300)
+    return rutas
+
+
 if __name__ == '__main__':
     if '--esperar' in sys.argv[1:]:  # job aparte: solo espera, no decide (reading-catalogue-sync.yml)
         try:
@@ -304,4 +318,7 @@ if __name__ == '__main__':
         # Con otro reloj detrás no se esperan 45 min: si main no se comprueba en ESPERA_CON_SIGUIENTE_MIN, intake difiere.
         esperar(espera_min=ESPERA_CON_SIGUIENTE_MIN if queda_otro_reloj(os.environ) else ESPERA_MIN)
         sys.exit(0)
-    sys.exit(comprobar())
+    codigo = comprobar()
+    if os.environ.get('GITHUB_ACTIONS') == 'true':  # en local, nunca: borraría cambios sin guardar
+        limpiar_arbol(Path(__file__).resolve().parents[1])
+    sys.exit(codigo)
