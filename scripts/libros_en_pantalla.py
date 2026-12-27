@@ -1,23 +1,26 @@
 #!/usr/bin/env python3
-"""Qué libros del catálogo tienen película, serie o banda sonora en Amazon España → data/reading-pantalla.json.
+"""Películas, series, documentales y bandas sonoras de los libros del catálogo → data/reading-pantalla.json.
 
-  python scripts/libros_en_pantalla.py [--max N] [--dias 30]
+Trabaja solo, dentro del lector diario de Amazon (scripts/reading-amazon-audit.py):
+1. Wikidata, una vez al mes y en un hilo aparte (`refrescar_wikidata`), por el espejo QLever: qué se ha rodado a partir de
+   qué obra, con dirección, reparto, duración y música.
+2. Cruce con el catálogo por título Y autor. El título puede ser el del libro, el de la adaptación, el de la saga o el de
+   otro tomo de ella: así aparece la serie que no se llama como el libro («Juego de tronos» en cada tomo de la saga).
+3. Un turno de cada TURNO_CADA del lector (`Pantalla.turno`) busca un título en Prime Video o en la música de Amazon. Solo
+   vale el resultado de Prime Video con el título y el año de una adaptación conocida; Amazon rellena con otras cosas.
+4. Al publicar, `escribir` deja el fichero en el árbol y la PR de Amazon lo lleva a main. La ficha lo pinta extras_amazon.py.
 
-1. Wikidata (por el espejo QLever; la consulta oficial va a una petición por minuto) dice qué película o serie «está
-   basada en» qué obra y quién la escribió.
-2. Se cruza con el catálogo por título Y autor: solo por título casarían obras distintas con el mismo nombre.
-3. Se busca cada título en Prime Video y en la música de Amazon. Un resultado solo vale si es de Prime Video y coinciden
-   título y año con una adaptación conocida; Amazon rellena con otras películas y con libros cuando no la tiene.
-
-Lo buscado se guarda por título con su fecha y no se repite hasta pasados `--dias`. Si Amazon frena (503 o página
-corta) se espera cada vez más; al tercer freno seguido la pasada para, conserva lo hecho y la siguiente continúa.
+  python scripts/libros_en_pantalla.py wikidata            # refresca lo de Wikidata ahora
+  python scripts/libros_en_pantalla.py amazon [--max N]    # busca en Amazon con el Edge del lector, sin esperar a sus turnos
+  python scripts/libros_en_pantalla.py escribir            # reúne lo que hay en data/reading-pantalla.json
 """
 import argparse
-import glob
 import html
 import json
+import random
 import re
 import sys
+import threading
 import time
 import unicodedata
 import urllib.error
@@ -29,18 +32,27 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / 'scripts'))
-SALIDA = RAIZ / 'data/reading-pantalla.json'
-CACHE = RAIZ / '.local/pantalla-busquedas.json'
-WIKIDATA = RAIZ / '.local/pantalla-wikidata.json'
-QLEVER = 'https://qlever.dev/api/wikidata?'
+DATOS = 'data/reading-pantalla.json'
+LOCAL = RAIZ / '.local/reading-amazon-audit'  # el mismo estado que el lector: sobrevive a rehacer su worktree
+QLEVER = 'https://qlever.dev/api/wikidata'
 PREFIJOS = ('PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX wd: <http://www.wikidata.org/entity/> '
-            'PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> ')
-SERIES = {'Q5398426', 'Q1259759', 'Q581714', 'Q63952888', 'Q117467246'}
-TIPOS = sorted(SERIES | {'Q11424', 'Q24862', 'Q506240', 'Q202866', 'Q29168811', 'Q93204', 'Q229390'})
+            'PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wikibase: <http://wikiba.se/ontology#> '
+            'PREFIX schema: <http://schema.org/> ')
+TIPOS = {
+    'Q11424': 'Película', 'Q229390': 'Película', 'Q506240': 'Telefilme', 'Q24862': 'Cortometraje',
+    'Q202866': 'Película de animación', 'Q29168811': 'Película de animación', 'Q93204': 'Documental',
+    'Q5398426': 'Serie', 'Q1259759': 'Miniserie', 'Q581714': 'Serie de animación', 'Q117467246': 'Serie de animación', 'Q63952888': 'Anime',
+}
+PRIORIDAD = ['Anime', 'Serie de animación', 'Miniserie', 'Película de animación', 'Telefilme', 'Documental', 'Cortometraje', 'Serie', 'Película']
+SERIES = {'Serie', 'Miniserie', 'Serie de animación', 'Anime'}
 ARTICULO = re.compile(r'^(el|la|los|las|un|una|the|a|an) ')
-PAUSA = 7
-ESPERAS = (120, 420)  # segundos tras el primer y el segundo freno seguidos de Amazon
-TITULOS_POR_OBRA = 4
+SEPARADOR = re.compile(r':| [-–|/] ')
+WIKIDATA_DIAS = 30
+AMAZON_DIAS = 30       # un título buscado no se repite hasta entonces: el catálogo de Prime cambia cada mes
+PIEZAS_POR_OBRA = 8
+BUSQUEDAS_POR_OBRA = 4
+TURNO_CADA = 6
+PAGINAS_PESTANA = 100
 
 
 def norm(texto):
@@ -49,8 +61,10 @@ def norm(texto):
 
 
 def claves(titulo):
-    """Las formas en que el título de una edición puede nombrar la obra: entero, sin subtítulo y sin número de tomo."""
-    formas = {norm(titulo), norm(titulo.split(':')[0]), norm(re.split(r' [-–|/] ', titulo)[0])}
+    """Las formas en que el título de una edición puede nombrar la obra: entero, sin subtítulo, sin número de tomo y sin la
+    saga delante («Los juegos del hambre 2 - En llamas»). El autor también tiene que casar."""
+    trozos = SEPARADOR.split(titulo)
+    formas = {norm(titulo), norm(trozos[-1]), norm(titulo.split(':')[0]), norm(re.split(r' [-–|/] ', titulo)[0])}
     return {f for f in formas | {re.sub(r' \d+$', '', f) for f in formas} if len(f) > 2}
 
 
@@ -59,108 +73,201 @@ def mismo_autor(uno, otro):
     return min(len(a), len(b)) > 1 and (a <= b or b <= a)
 
 
-def consulta(cuerpo, intentos=12):
+def _leer(ruta, vacio):
+    try:
+        return json.loads(ruta.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return vacio
+
+
+def _guardar(ruta, valor):
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    nuevo = ruta.with_suffix('.nuevo')
+    nuevo.write_text(json.dumps(valor, ensure_ascii=False), encoding='utf-8')
+    nuevo.replace(ruta)
+
+
+# --- Wikidata -------------------------------------------------------------------------------------------------------
+
+def consulta(cuerpo, intentos=15):
     """Filas de Wikidata. QLever reparte 600 s de consulta por hora y al agotarlos dice cuánto esperar: se espera eso."""
-    peticion = urllib.request.Request(QLEVER + urllib.parse.urlencode({'query': PREFIJOS + cuerpo}),
+    peticion = urllib.request.Request(QLEVER, data=urllib.parse.urlencode({'query': PREFIJOS + cuerpo}).encode(),
                                       headers={'User-Agent': 'catalogo-libros/1.0', 'Accept': 'application/sparql-results+json'})
     for intento in range(1, intentos + 1):
         try:
-            with urllib.request.urlopen(peticion, timeout=120) as respuesta:
+            with urllib.request.urlopen(peticion, timeout=180) as respuesta:
                 filas = json.load(respuesta)['results']['bindings']
             return [{k: v['value'].rsplit('/entity/', 1)[-1] for k, v in fila.items()} for fila in filas]
         except urllib.error.HTTPError as exc:
             espera = exc.headers.get('Retry-After') or ''
             if exc.code != 429 or intento == intentos or not espera.isdigit():
                 raise
-            print(f'QLever pide esperar {espera} s', flush=True)
             time.sleep(int(espera) + 5)
+    return []
 
 
-def filas_wikidata(dias):
-    """{relación, autores, títulos y fechas}. Cada consulta se guarda al llegar: si el cupo se agota no se repiten todas."""
-    guardado = json.loads(WIKIDATA.read_text(encoding='utf-8')) if WIKIDATA.is_file() else {}
-    limite = (date.today() - timedelta(days=dias)).isoformat()
-    pieza = '?f wdt:P31 ?tipo ; wdt:P144 ?w . VALUES ?tipo { ' + ' '.join('wd:' + t for t in TIPOS) + ' } '
-    idiomas = 'FILTER(LANG(?l)="es" || LANG(?l)="en")'
-    consultas = {
-        'relacion': 'SELECT DISTINCT ?f ?tipo ?w WHERE { ' + pieza + '}',
-        'autores': 'SELECT DISTINCT ?w ?l WHERE { ' + pieza + '?w wdt:P50 ?a . ?a rdfs:label ?l . FILTER(LANG(?l)="es") }',
-        'obras': 'SELECT DISTINCT ?w ?l WHERE { ' + pieza + '?w rdfs:label ?l . ' + idiomas + ' }',
-        'titulos': 'SELECT DISTINCT ?f ?l (LANG(?l) AS ?i) WHERE { ' + pieza + '?f rdfs:label ?l . ' + idiomas + ' }',
-        'estrenos': 'SELECT DISTINCT ?f ?l WHERE { ' + pieza + '?f wdt:P577 ?l . }',
-        'inicios': 'SELECT DISTINCT ?f ?l WHERE { ' + pieza + '?f wdt:P580 ?l . }',
-    }
-    WIKIDATA.parent.mkdir(parents=True, exist_ok=True)
-    for nombre, cuerpo in consultas.items():
-        if guardado.get(nombre, {}).get('fecha', '') < limite:
-            guardado[nombre] = {'fecha': date.today().isoformat(), 'filas': consulta(cuerpo)}
-            WIKIDATA.write_text(json.dumps(guardado, ensure_ascii=False), encoding='utf-8')
-            print(nombre, len(guardado[nombre]['filas']), flush=True)
-    return {nombre: guardado[nombre]['filas'] for nombre in consultas}
+_TIPO = '?f wdt:P31 ?tipo . VALUES ?tipo { ' + ' '.join('wd:' + t for t in TIPOS) + ' } '
+_DE = _TIPO + '{ ?f wdt:P144 ?w } UNION { ?w wdt:P4969 ?f } '
+_IDIOMAS = 'FILTER(LANG(?l)="es" || LANG(?l)="en")'
+CONSULTAS = {
+    'relacion': 'SELECT DISTINCT ?f ?tipo ?w WHERE { ' + _DE + '}',
+    'autores': 'SELECT DISTINCT ?w ?l WHERE { ' + _DE + '?w wdt:P50 ?a . ?a rdfs:label ?l . ' + _IDIOMAS + ' }',
+    'nombres': 'SELECT DISTINCT ?w ?l (LANG(?l) AS ?i) WHERE { ' + _DE + '?w rdfs:label ?l . ' + _IDIOMAS + ' }',
+    # Los tomos de una serie de libros adaptada: «Festín de cuervos» → «Canción de hielo y fuego».
+    'tomos': 'SELECT DISTINCT ?w ?l WHERE { ' + _DE + '?t wdt:P179 ?w ; rdfs:label ?l . ' + _IDIOMAS + ' }',
+    'titulos': 'SELECT DISTINCT ?f ?l (LANG(?l) AS ?i) WHERE { ' + _DE + '?f rdfs:label ?l . ' + _IDIOMAS + ' }',
+    'estrenos': 'SELECT DISTINCT ?f ?l WHERE { ' + _DE + '{ ?f wdt:P577 ?l } UNION { ?f wdt:P580 ?l } }',
+    'fama': 'SELECT DISTINCT ?f ?l WHERE { ' + _DE + '?f wikibase:sitelinks ?l . }',
+    # «Basada en una obra de X», sin decir cuál: vale si se llama como un libro de X.
+    'de_autor': 'SELECT DISTINCT ?f ?tipo ?l WHERE { ' + _TIPO + '?f wdt:P1877 ?a . ?a rdfs:label ?l . ' + _IDIOMAS + ' }',
+    'de_autor_titulos': 'SELECT DISTINCT ?f ?l (LANG(?l) AS ?i) WHERE { ' + _TIPO + '?f wdt:P1877 ?a ; rdfs:label ?l . ' + _IDIOMAS + ' }',
+    'de_autor_estrenos': 'SELECT DISTINCT ?f ?l WHERE { ' + _TIPO + '?f wdt:P1877 ?a ; wdt:P577 ?l . }',
+    'de_autor_fama': 'SELECT DISTINCT ?f ?l WHERE { ' + _TIPO + '?f wdt:P1877 ?a ; wikibase:sitelinks ?l . }',
+}
+DETALLES = {
+    # El título del artículo en español: «Luna nueva» cuando la ficha de Wikidata solo lo trae en inglés.
+    'titulo_es': '?p schema:about ?f ; schema:isPartOf <https://es.wikipedia.org/> ; schema:name ?l .',
+    'direccion': '?f wdt:P57 ?p . ?p rdfs:label ?l . FILTER(LANG(?l)="es")',
+    'creacion': '?f wdt:P170 ?p . ?p rdfs:label ?l . FILTER(LANG(?l)="es")',
+    'musica': '?f wdt:P86 ?p . ?p rdfs:label ?l . FILTER(LANG(?l)="es")',
+    # Con oficio de actor (cine, televisión, teatro o doblaje): hay personajes mal enlazados, como san Juan Diego en un reparto.
+    'reparto': '?f wdt:P161 ?p . VALUES ?oficio { wd:Q33999 wd:Q10800557 wd:Q10798782 wd:Q2259451 wd:Q2405480 } '
+               '?p wdt:P106 ?oficio ; rdfs:label ?l ; wikibase:sitelinks ?n . FILTER(LANG(?l)="es")',
+    'pais': '?f wdt:P495 ?p . ?p rdfs:label ?l . FILTER(LANG(?l)="es")',
+    'minutos': '?f wdt:P2047 ?l .',
+}
+_REFRESCO = threading.Lock()
 
 
-def adaptaciones(filas):
-    """{obra: {'titulos', 'autores', 'piezas': {id: {'titulos', 'anios', 'serie'}}}}"""
+def _filas(guardado, nombre, cuerpo, limite, clave=''):
+    """La consulta guardada o hecha ahora. Una a una: si el servicio falla a medias, lo ya traído no se repite."""
+    previo = guardado.get(nombre) or {}
+    if previo.get('fecha', '') <= limite or previo.get('clave', '') != clave:
+        filas = consulta(cuerpo)
+        if not filas and previo.get('filas'):
+            raise ValueError(f'Wikidata devolvió «{nombre}» vacía; se conserva la anterior')
+        guardado[nombre] = {'fecha': date.today().isoformat(), 'clave': clave, 'filas': filas}
+        _guardar(LOCAL / 'pantalla-wikidata.json', guardado)
+        print(f'Películas: Wikidata, {nombre}: {len(filas)}', flush=True)
+    return guardado[nombre]['filas']
+
+
+def refrescar_wikidata(libros, dias=WIKIDATA_DIAS):
+    """Trae lo que falte o tenga más de `dias`. Los detalles, solo de las piezas que van a salir en alguna ficha."""
+    with _REFRESCO:
+        guardado = _leer(LOCAL / 'pantalla-wikidata.json', {})
+        limite = (date.today() - timedelta(days=dias)).isoformat()
+        for nombre, cuerpo in CONSULTAS.items():
+            _filas(guardado, nombre, cuerpo, limite)
+        obras = adaptaciones(guardado)
+        piezas = sorted({p for o in usadas_en(cruce(obras, libros)) for p in elegidas(obras[o])})
+        # Los libros cambian cada día y las piezas con ellos: solo se vuelven a pedir si faltan detalles de alguna.
+        pedidas = set((guardado.get('direccion') or {}).get('clave', '').split())
+        clave = ' '.join(sorted(pedidas | set(piezas))) if set(piezas) - pedidas else (guardado.get('direccion') or {}).get('clave', '')
+        for nombre, cuerpo in DETALLES.items():
+            _filas(guardado, nombre, 'SELECT DISTINCT ?f ?l' + (' ?n' if nombre == 'reparto' else '') + ' WHERE { VALUES ?f { '
+                   + ' '.join('wd:' + p for p in clave.split()) + ' } ' + cuerpo + ' }', limite, clave)
+
+
+def adaptaciones(guardado):
+    """{obra: {'nombre', 'propios', 'tomos', 'titulos', 'autores', 'piezas': {id: {...}}}} con lo guardado de Wikidata; {} si aún no hay nada."""
+    if not guardado.get('relacion'):
+        return {}
+    filas = lambda nombre: (guardado.get(nombre) or {}).get('filas') or ()  # noqa: E731
     piezas = {}
-    obras = defaultdict(lambda: {'titulos': set(), 'autores': set(), 'piezas': {}})
-    for f in filas['relacion']:
-        pieza = piezas.setdefault(f['f'], {'titulos': {}, 'anios': set(), 'serie': False})
-        pieza['serie'] |= f['tipo'] in SERIES
-        obras[f['w']]['piezas'][f['f']] = pieza
-    for f in filas['autores']:
-        if f['w'] in obras:
-            obras[f['w']]['autores'].add(f['l'])
-    for f in filas['obras']:
-        if f['w'] in obras:
-            obras[f['w']]['titulos'].add(norm(f['l']))
-    for f in filas['titulos']:
+    obras = defaultdict(lambda: {'nombre': '', 'propios': set(), 'tomos': set(), 'titulos': set(), 'autores': set(), 'piezas': {}})
+
+    def pieza(f):
+        p = piezas.setdefault(f['f'], {'titulos': {}, 'anios': set(), 'tipo': '', 'fama': 0})
+        tipo = TIPOS[f['tipo']]
+        if not p['tipo'] or PRIORIDAD.index(tipo) < PRIORIDAD.index(p['tipo']):
+            p['tipo'] = tipo
+        return p
+
+    for f in filas('relacion'):
+        obras[f['w']]['piezas'][f['f']] = pieza(f)
+    for f in filas('de_autor'):
+        obras['de-' + f['f']]['piezas'][f['f']] = pieza(f)
+        obras['de-' + f['f']]['autores'].add(f['l'])
+    for f in (*filas('titulos'), *filas('de_autor_titulos')):
         if f['f'] in piezas:
-            piezas[f['f']]['titulos'][f['i']] = f['l']
-    for f in filas['estrenos'] + filas['inicios']:
+            piezas[f['f']]['titulos'][f['i']] = re.sub(r'\s*\([^)]*\)$', '', f['l'])  # «Magic Tree House (película)»
+    for f in filas('titulo_es'):
+        if f['f'] in piezas:
+            piezas[f['f']]['titulos'].setdefault('es', re.sub(r'\s*\([^)]*\)$', '', f['l']))
+    for f in (*filas('estrenos'), *filas('de_autor_estrenos')):
         if f['l'][:4].isdigit() and f['f'] in piezas:
             piezas[f['f']]['anios'].add(int(f['l'][:4]))
+    for f in (*filas('fama'), *filas('de_autor_fama')):
+        if f['f'] in piezas:
+            piezas[f['f']]['fama'] = int(f['l'])
+    for f in filas('autores'):
+        if f['w'] in obras:
+            obras[f['w']]['autores'].add(f['l'])
+    for f in filas('nombres'):
+        if f['w'] in obras:
+            obras[f['w']]['propios'].add(norm(f['l']))
+            if f['i'] == 'es' or not obras[f['w']]['nombre']:
+                obras[f['w']]['nombre'] = re.sub(r'\s*\([^)]*\)$', '', f['l'])
+    for f in filas('tomos'):
+        if f['w'] in obras:
+            obras[f['w']]['tomos'].add(norm(f['l']))
+    hoy = date.today().year
     for obra in obras.values():
-        obra['titulos'] |= {norm(p['titulos'].get('es')) for p in obra['piezas'].values()}
-        obra['titulos'].discard('')
+        # Lo anunciado para otro año aún no se puede ver, y sin artículo en ninguna Wikipedia no hay quien lo confirme.
+        obra['piezas'] = {k: p for k, p in obra['piezas'].items() if p['anios'] and min(p['anios']) <= hoy and p['fama']}
+        obra['titulos'] = (obra['propios'] | {norm(p['titulos'].get('es')) for p in obra['piezas'].values()}) - {''}
+        obra['tomos'] -= obra['titulos'] | {''}
     return {k: o for k, o in obras.items() if o['autores']}
 
 
-def cruce(obras):
-    """{id de libro: [obras]} de los libros que están en la web. Deja en obra['libro'] los títulos con los que casó."""
+def cruce(obras, libros):
+    """{id de libro: {'libro': [obras], 'saga': [obras]}}: adaptaciones de ese libro y, aparte, las de su saga, que no son
+    lo mismo para quien lee («Leal» no tiene película; «Divergente», sí). Deja en obra['libro'] los títulos con los que casó."""
     import portada_provisional
-    indice = defaultdict(set)
+    indice, de_tomo = defaultdict(set), defaultdict(set)
     for clave, obra in obras.items():
         for titulo in obra['titulos']:
             indice[titulo].add(clave)
+        for titulo in obra['tomos']:
+            de_tomo[titulo].add(clave)
     salida = {}
-    for fichero in sorted(glob.glob(str(RAIZ / 'data/reading-catalogue/libros/*.json'))):
-        for libro in json.loads(Path(fichero).read_text(encoding='utf-8')):
-            if not portada_provisional.en_la_web(libro):
-                continue
-            halladas = set()
-            for titulo in claves(libro['titulo']):
-                for o in indice.get(titulo, ()):
+    for libro in libros:
+        if libro.get('estado') != 'publicado' or not portada_provisional.en_la_web(libro):
+            continue
+        propias, saga = claves(libro['titulo']), claves((libro.get('saga_amazon') or {}).get('nombre') or '')
+        halladas = {'libro': set(), 'saga': set()}
+        for donde, titulos, tabla in (('libro', propias - saga, indice), ('saga', saga, indice), ('saga', propias, de_tomo)):
+            for titulo in titulos:
+                for o in tabla.get(titulo, ()):
                     if any(mismo_autor(a, b) for a in libro.get('autores') or [] for b in obras[o]['autores']):
-                        halladas.add(o)
-                        obras[o].setdefault('libro', set()).add(titulo)
-            if halladas:
-                salida[libro['id']] = sorted(halladas)
+                        halladas[donde].add(o)
+                        if tabla is indice:
+                            obras[o].setdefault('libro', set()).add(titulo)
+        # «Dune» es el libro y la saga: sin número, o con el 1, la obra es el libro.
+        if (libro.get('saga_amazon') or {}).get('numero') in (None, 1):
+            halladas['libro'] |= {o for t in propias & saga for o in halladas['saga'] if t in obras[o]['titulos']}
+        halladas['saga'] -= halladas['libro']
+        if halladas['libro'] or halladas['saga']:
+            salida[libro['id']] = {k: sorted(v) for k, v in halladas.items() if v}
     return salida
 
 
-class Frenado(Exception):
-    """Amazon pide captcha o corta."""
+def usadas_en(asignados):
+    return sorted({o for v in asignados.values() for obras in v.values() for o in obras})
 
 
-def pagina(texto, indice):
-    from reading_amazon_market import fetch_amazon_page
-    try:
-        cuerpo = fetch_amazon_page('https://www.amazon.es/s?' + urllib.parse.urlencode({'k': texto, 'i': indice}))
-    except OSError as exc:
-        raise Frenado(f'{texto}: {exc}') from exc
-    if 's-search-results' not in cuerpo and 'data-asin' not in cuerpo:
-        raise Frenado(f'{texto}: respuesta sin resultados ({len(cuerpo)} bytes)')
-    return cuerpo
+def elegidas(obra):
+    """Las adaptaciones que se enseñan: con título y año, las más conocidas; un corto, solo si no hay otra cosa."""
+    validas = {k: p for k, p in obra['piezas'].items() if p['titulos'] and p['anios']}
+    largas = {k: p for k, p in validas.items() if p['tipo'] != 'Cortometraje'}
+    return sorted(largas or validas, key=lambda k: (-(largas or validas)[k]['fama'], k))[:PIEZAS_POR_OBRA]
+
+
+# --- Amazon ---------------------------------------------------------------------------------------------------------
+
+def direccion(texto, indice):
+    return 'https://www.amazon.es/s?' + urllib.parse.urlencode({'k': texto, 'i': indice})
 
 
 def resultados(cuerpo):
@@ -195,6 +302,7 @@ def leer_musica(cuerpo):
             if 'Música MP3' in texto and re.search(r'soundtrack|banda sonora|music from|original score|bso\b', t, re.I)]
 
 
+LECTORES = {'v': ('instant-video', leer_video), 'm': ('digital-music', leer_musica)}
 TEMPORADA = re.compile(r'\s*[-–:,(]*\s*(?:temporada|season|miniserie|la serie|serie completa)\b.*$', re.I)
 
 
@@ -203,7 +311,7 @@ def casa_video(hallado, pieza, titulos_obra=()):
     titulos = ({norm(t) for t in pieza['titulos'].values()} | set(titulos_obra)) - {''}
     if norm(TEMPORADA.sub('', hallado['titulo'])) not in titulos or not hallado['anio'] or not pieza['anios']:
         return False
-    if pieza['serie']:
+    if pieza['tipo'] in SERIES:  # Amazon da el año de la temporada
         return min(pieza['anios']) - 1 <= hallado['anio'] <= max(pieza['anios']) + 12
     return any(abs(hallado['anio'] - a) <= 1 for a in pieza['anios'])
 
@@ -213,95 +321,204 @@ def casa_musica(hallado, pieza):
     return norm(antes) in {norm(t) for t in pieza['titulos'].values()} - {''}
 
 
-def titulos_a_buscar(obra):
-    """El título del libro y los de sus adaptaciones, los más repetidos y recientes primero."""
-    peso, forma = defaultdict(lambda: [0, 0]), {}
-    for pieza in obra['piezas'].values():
-        titulo = pieza['titulos'].get('es') or pieza['titulos'].get('en')
-        if titulo and pieza['anios']:
-            clave = norm(titulo)
-            forma.setdefault(clave, titulo)
-            peso[clave][0] += 1
-            peso[clave][1] = max(peso[clave][1], *pieza['anios'])
-    propios = sorted(obra.get('libro', ()), key=len)[:2]
-    otros = sorted((c for c in peso if c not in propios), key=lambda c: peso[c], reverse=True)
-    return propios + [forma[c] for c in otros[:TITULOS_POR_OBRA - 1]]
+def por_buscar(obras, usadas, cache, hoy, dias=AMAZON_DIAS):
+    """[(clave, texto)] sin buscar en los últimos `dias`. El vídeo va delante y, dentro, lo que nunca se ha buscado."""
+    limite = (date.fromisoformat(hoy) - timedelta(days=dias)).isoformat()
+    cola = {}
+    for o in usadas:
+        obra = obras[o]
+        piezas = [obra['piezas'][p] for p in elegidas(obra)]
+        titulos = sorted(obra.get('libro', ()), key=len)[:2] + [p['titulos'].get('es') or p['titulos'].get('en') for p in piezas]
+        for titulo in list(dict.fromkeys(t for t in titulos if t))[:BUSQUEDAS_POR_OBRA + 1]:
+            cola.setdefault('v:' + norm(titulo), titulo)
+        for p in piezas[:2]:
+            titulo = p['titulos'].get('en') or p['titulos'].get('es')
+            cola.setdefault('m:' + norm(titulo), titulo + ' soundtrack')
+    faltan = [(c, t) for c, t in cola.items() if (cache.get(c) or {}).get('fecha', '') <= limite]
+    return sorted(faltan, key=lambda x: (x[0][0] != 'v', (cache.get(x[0]) or {}).get('fecha', '')))
 
 
-def buscar(obras, usadas, maximo, dias):
-    cache = json.loads(CACHE.read_text(encoding='utf-8')) if CACHE.is_file() else {}
-    limite = (date.today() - timedelta(days=dias)).isoformat()
-    pendientes = []
-    for clave in usadas:
-        for titulo in titulos_a_buscar(obras[clave]):
-            pendientes.append(('v:' + norm(titulo), titulo, 'instant-video', leer_video))
-        originales = [p['titulos'].get('en') or p['titulos'].get('es') for p in
-                      sorted(obras[clave]['piezas'].values(), key=lambda p: max(p['anios'] or {0}), reverse=True)]
-        for titulo in list(dict.fromkeys(t for t in originales if t))[:2]:
-            pendientes.append(('m:' + norm(titulo), titulo + ' soundtrack', 'digital-music', leer_musica))
-    vistas = set()
-    pendientes = [p for p in pendientes if not (p[0] in vistas or vistas.add(p[0]))
-                  and cache.get(p[0], {}).get('fecha', '') < limite]
-    # El vídeo va primero: es lo que tienen casi todas las obras; la música solo unas pocas.
-    pendientes.sort(key=lambda p: p[2] != 'instant-video')
-    print(f'por buscar {len(pendientes)}', flush=True)
-    CACHE.parent.mkdir(parents=True, exist_ok=True)
-    hoy = date.today().isoformat()
-    for i, (clave, texto, indice, lector) in enumerate(pendientes[:maximo], 1):
-        for espera in (*ESPERAS, None):
+class Pantalla:
+    """Los turnos de películas del lector diario, con la misma forma que amazon_lotes.Lotes."""
+
+    def __init__(self, lector, pausa=(1.0, 2.5)):
+        self.lector, self.pausa = lector, pausa
+        self.cache = _leer(LOCAL / 'pantalla-busquedas.json', {})
+        self.cola, self.paginas, self.turnos, self.hilo, self.dia = [], 0, 0, None, ''
+
+    def poner_cola(self, libros, hoy):
+        """Lo que falta por buscar, una vez al día. Wikidata se refresca en un hilo: sus esperas no paran al lector."""
+        if self.dia == hoy:
+            return len(self.cola)
+        def refrescar():
             try:
-                cache[clave] = {'fecha': hoy, 'r': lector(pagina(texto, indice))}
-                break
-            except Frenado as exc:
-                print(f'{i}: Amazon frena ({exc}); ' + (f'espero {espera} s' if espera is not None else 'paro'), flush=True)
-                if espera is not None:
-                    time.sleep(espera)
-        if clave not in cache or cache[clave]['fecha'] != hoy:
-            print(f'::warning::Pasada parada en {i} de {len(pendientes)}; la siguiente continúa', flush=True)
-            break
-        if i % 10 == 0:
-            CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding='utf-8')
-            print(i, 'buscados', flush=True)
-        time.sleep(PAUSA)
-    CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding='utf-8')
-    return cache
+                refrescar_wikidata(libros)
+            except (OSError, ValueError, KeyError) as exc:
+                print(f'Películas: Wikidata sin refrescar: {exc}', flush=True)
+        if self.hilo is None or not self.hilo.is_alive():
+            self.hilo = threading.Thread(target=refrescar, name='pantalla-wikidata', daemon=True)
+            self.hilo.start()
+        obras = adaptaciones(_leer(LOCAL / 'pantalla-wikidata.json', {}))
+        self.dia = hoy if obras else ''  # la primera vez, hasta que Wikidata termine
+        usadas = usadas_en(cruce(obras, libros))
+        self.cola = por_buscar(obras, usadas, self.cache, hoy)
+        print(f'Películas y bandas sonoras: {len(self.cola)} búsquedas pendientes de {len(usadas)} obras', flush=True)
+        return len(self.cola)
+
+    def toca(self):
+        """Uno de cada TURNO_CADA turnos del bucle, mientras quede algo por buscar."""
+        self.turnos += 1
+        return bool(self.cola) and self.turnos % TURNO_CADA == 0
+
+    def turno(self, hoy):
+        """Una búsqueda: 'captcha', 'pantalla' o None si no queda nada. OSError si se pierde la pestaña (sigue en cola)."""
+        if not self.cola:
+            return None
+        import amazon_barrido
+        clave, texto = self.cola[0]
+        indice, leer = LECTORES[clave[0]]
+        try:
+            if self.lector.ws is None or self.paginas >= PAGINAS_PESTANA:  # una pestaña vieja acumula memoria
+                self.lector.cerrar()
+                self.lector.abrir()
+                self.paginas = 0
+            amazon_barrido.cargar_rapido(self.lector, direccion(texto, indice))
+            self.paginas += 1
+            cuerpo = self.lector.evaluar('document.documentElement.outerHTML') or ''
+        except Exception as exc:  # noqa: BLE001 - websocket cerrado a mitad
+            self.lector.cerrar()
+            raise OSError(f'Edge lector: {exc!r}') from exc
+        if 'validateCaptcha' in cuerpo:
+            return 'captcha'
+        self.cola.pop(0)
+        if 'data-asin' not in cuerpo and not re.search(r'no hay resultados|no se han encontrado', cuerpo, re.I):
+            self.cola.append((clave, texto))  # página a medias: al final de la cola
+            raise OSError(f'búsqueda sin resultados legibles: {texto}')
+        self.cache[clave] = {'fecha': hoy, 'r': leer(cuerpo)}
+        _guardar(LOCAL / 'pantalla-busquedas.json', self.cache)
+        if len(self.cola) % 25 == 0:
+            print(f'Películas y bandas sonoras: quedan {len(self.cola)} búsquedas', flush=True)
+        time.sleep(random.uniform(*self.pausa))
+        return 'pantalla'
 
 
-def por_obra(obra, cache):
-    video, musica = {}, {}
-    todos = sorted({norm(t) for p in obra['piezas'].values() for t in p['titulos'].values()} | obra.get('libro', set()))
+# --- Salida ---------------------------------------------------------------------------------------------------------
+
+def ficha_obra(obra, detalles, cache):
+    """{'piezas': [...], 'musica': [...]}: las adaptaciones elegidas, con su enlace si está en Prime Video."""
+    titulos = sorted({norm(t) for p in obra['piezas'].values() for t in p['titulos'].values()} | obra.get('libro', set()))
+    vistos = {}
+    for t in titulos:
+        guardado = cache.get('v:' + t) or {}
+        for h in guardado.get('r', ()):
+            posibles = [k for k, p in obra['piezas'].items() if p['tipo'] != 'Cortometraje' and casa_video(h, p, obra['propios'])]
+            clave = min(posibles, key=lambda k: (min(abs(h['anio'] - a) for a in obra['piezas'][k]['anios']), k), default=None)
+            previo = vistos.get(clave)
+            if clave and (previo is None or (h['prime'], guardado['fecha']) > (previo['prime'], previo['visto'])):
+                vistos[clave] = {**h, 'visto': guardado['fecha']}
     palabras = {p for t in obra['titulos'] for p in t.split() if len(p) > 3}
-    for clave in todos:
-        for hallado in cache.get('v:' + clave, {}).get('r', ()):
-            pieza = next((p for p in obra['piezas'].values() if casa_video(hallado, p, obra['titulos'])), None)
-            if pieza:
-                video[hallado['asin']] = {**hallado, 'serie': pieza['serie'], 'visto': cache['v:' + clave]['fecha']}
-        for hallado in cache.get('m:' + clave, {}).get('r', ()):
-            if any(casa_musica(hallado, p) for p in obra['piezas'].values()):
-                musica[hallado['asin']] = {**hallado, 'visto': cache['m:' + clave]['fecha']}
-    # Primero las incluidas con Prime; entre ellas, la que se llama como el libro («Donkey Xote» no abre la del Quijote).
-    orden = sorted(video.values(), key=lambda v: (v['prime'], norm(v['titulo']) in obra['titulos'],
-                                                  bool(palabras & set(norm(v['titulo']).split())), v['anio']), reverse=True)
-    return {k: v for k, v in (('video', orden[:4]), ('musica', list(musica.values())[:2])) if v}
+    piezas = []
+    for k in dict.fromkeys([*elegidas(obra), *vistos]):
+        p, visto = obra['piezas'][k], vistos.get(k)
+        titulo = p['titulos'].get('es') or p['titulos'].get('en')
+        en_amazon = TEMPORADA.sub('', visto['titulo']) if visto else ''
+        # El de Amazon si es el del libro o si no hay otro en español; nunca a gritos («LA ASISTENTA»).
+        if en_amazon and not en_amazon.isupper() and (norm(en_amazon) in obra['titulos'] or norm(titulo) == norm(p['titulos'].get('en'))):
+            titulo = en_amazon
+        pieza = {'id': k, 'titulo': titulo, 'anio': min(p['anios']), 'tipo': p['tipo'], **(detalles.get(k) or {})}
+        original = p['titulos'].get('en')
+        if original and norm(original) != norm(titulo):
+            pieza['original'] = original
+        if visto:
+            pieza.update(asin=visto['asin'], prime=visto['prime'], visto=visto['visto'])
+        parecida = (norm(titulo) in obra['titulos'], bool(palabras & set(norm(titulo).split())))
+        piezas.append(((bool(visto), bool(visto and visto['prime']), *parecida, p['fama']), pieza))
+    # Primero las que se pueden ver; entre ellas, la que se llama como el libro («Donkey Xote» no abre la del Quijote).
+    piezas = [p for _o, p in sorted(piezas, key=lambda x: x[0], reverse=True)][:PIEZAS_POR_OBRA]
+    musica = {}
+    for t in titulos:
+        guardado = cache.get('m:' + t) or {}
+        for h in guardado.get('r', ()):
+            if any(casa_musica(h, p) for p in obra['piezas'].values()):
+                musica.setdefault(h['asin'], {**h, 'visto': guardado['fecha']})
+    return {k: v for k, v in (('nombre', obra['nombre']), ('piezas', piezas), ('musica', list(musica.values())[:2])) if v}
+
+
+def leer_detalles(guardado):
+    """{pieza: {'direccion': [...], 'reparto': [...], 'musica': [...], 'pais': [...], 'minutos': n}}"""
+    salida = defaultdict(dict)
+    orden = {'reparto': lambda f: -int(f.get('n') or 0)}
+    for nombre, tope in (('direccion', 2), ('creacion', 2), ('musica', 1), ('reparto', 4), ('pais', 2)):
+        for f in sorted((guardado.get(nombre) or {}).get('filas') or (), key=orden.get(nombre, lambda f: f['l'])):
+            lista = salida[f['f']].setdefault(nombre, [])
+            if len(lista) < tope and f['l'] not in lista:
+                lista.append(f['l'])
+    for f in (guardado.get('minutos') or {}).get('filas') or ():
+        try:
+            minutos = round(float(f['l']))
+        except ValueError:
+            continue
+        if 20 <= minutos <= 400:
+            salida[f['f']]['minutos'] = max(minutos, salida[f['f']].get('minutos', 0))
+    return dict(salida)
+
+
+def reunir(libros):
+    """El contenido de data/reading-pantalla.json con lo que haya ahora; None si Wikidata aún no se ha leído."""
+    guardado = _leer(LOCAL / 'pantalla-wikidata.json', {})
+    obras = adaptaciones(guardado)
+    if not obras:
+        return None
+    cache, detalles, asignados = _leer(LOCAL / 'pantalla-busquedas.json', {}), leer_detalles(guardado), cruce(obras, libros)
+    fichas = {o: f for o in usadas_en(asignados) if (f := ficha_obra(obras[o], detalles, cache)).get('piezas')}
+    asignados = {i: {k: r for k, os in v.items() if (r := [o for o in os if o in fichas])} for i, v in sorted(asignados.items())}
+    return {'obras': fichas, 'libros': {i: v for i, v in asignados.items() if v}}
+
+
+def escribir(arbol, libros):
+    """Deja el fichero en el árbol que se publica. Sin datos, o con la mitad de libros que antes, no toca el que hay."""
+    nuevo, ruta = reunir(libros), Path(arbol) / DATOS
+    antes = _leer(ruta, {'libros': {}})
+    if nuevo is None or len(nuevo['libros']) < len(antes['libros']) / 2:
+        print(f'Películas: sin escribir ({0 if nuevo is None else len(nuevo["libros"])} libros frente a {len(antes["libros"])})', flush=True)
+        return 0
+    ruta.write_text(json.dumps(nuevo, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
+    en_prime = sum(any(p.get('asin') for o in usadas_en({0: v}) for p in nuevo['obras'][o]['piezas']) for v in nuevo['libros'].values())
+    print(f'Películas: {len(nuevo["libros"])} libros con adaptación, {en_prime} con alguna en Prime Video y '
+          f'{sum(any(nuevo["obras"][o].get("musica") for o in usadas_en({0: v})) for v in nuevo["libros"].values())} con banda sonora', flush=True)
+    return len(nuevo['libros'])
 
 
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--max', type=int, default=2000)
-    ap.add_argument('--dias', type=int, default=30)
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('accion', choices=('wikidata', 'amazon', 'escribir'))
+    ap.add_argument('--max', type=int, default=5000)
     args = ap.parse_args()
-    obras = adaptaciones(filas_wikidata(args.dias))
-    libros = cruce(obras)
-    usadas = sorted({o for v in libros.values() for o in v})
-    print(f'{len(obras)} obras adaptadas; {len(libros)} libros del catálogo, {len(usadas)} obras', flush=True)
-    cache = buscar(obras, usadas, args.max, args.dias)
-    fichas = {o: f for o in usadas if (f := por_obra(obras[o], cache))}
-    asignados = {i: [o for o in v if o in fichas] for i, v in libros.items()}
-    asignados = {i: v for i, v in sorted(asignados.items()) if v}
-    SALIDA.write_text(json.dumps({'obras': fichas, 'libros': asignados}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
-    print(f'{len(asignados)} libros con algo en Amazon; vídeo {sum("video" in f for f in fichas.values())} obras, '
-          f'música {sum("musica" in f for f in fichas.values())}')
+    import reading_catalogue_store
+    libros = reading_catalogue_store.load(RAIZ / 'data/reading-catalogue.json')['libros']
+    if args.accion == 'wikidata':
+        refrescar_wikidata(libros)
+    elif args.accion == 'escribir':
+        escribir(RAIZ, libros)
+    else:
+        import amazon_edge
+        lector, espera = amazon_edge.LectorLigero(), 0
+        pantalla = Pantalla(lector)
+        pantalla.poner_cola(libros, date.today().isoformat())
+        try:
+            for _n in range(args.max):
+                try:
+                    que = pantalla.turno(date.today().isoformat())
+                except OSError as exc:
+                    print(exc, flush=True)
+                    que = 'error'
+                if que is None:
+                    break
+                espera = min(max(espera * 2, 300), 3600) if que == 'captcha' else 0
+                time.sleep(espera or (10 if que == 'error' else 0))
+        finally:
+            lector.cerrar()
 
 
 if __name__ == '__main__':

@@ -1,14 +1,14 @@
 """Servicios de Amazon que encajan con un libro concreto: su película o serie en Prime Video, la banda sonora en Amazon
 Music, Prime Student en los universitarios y las listas de nacimiento y de boda en las guías de eso (David, 27/12/2026:
-«que se asignen a donde haya»).
+«que se asignen a donde haya»). Aquí se decide a quién le toca y se pintan los botones de la ficha, el apartado «En la
+pantalla», las casillas del catálogo y el aviso que sale al marcarlas, como el de Kindle.
 
-Solo sale lo comprobado: la película, por título y año (scripts/libros_en_pantalla.py → data/reading-pantalla.json); lo demás,
-por la categoría de Amazon o el título del libro. Un libro sin nada propio no lleva bloque.
+Solo sale lo comprobado: las adaptaciones, de data/reading-pantalla.json (scripts/libros_en_pantalla.py); lo demás, por la
+categoría de Amazon, la edad, el título o la sinopsis. Un libro sin nada propio no lleva bloque.
 
-Lo que paga cada enlace (afiliados.amazon.es/help/operating/promotions, 27/12/2026): 3 € por alta en Prime, Prime Video,
-Prime Student o Music Unlimited, 1,50 € por lista de nacimiento, 3,50 € por lista de boda y un 5 % de lo alquilado o
-comprado en vídeo y música. El alta solo cuenta desde la página de cada promoción: por eso, además de la película, sale
-la prueba de Prime.
+Lo que paga cada enlace (afiliados.amazon.es/help/operating/promotions, 27/12/2026): 3 € por alta en Prime, Prime Student o
+Music Unlimited, 1,50 € por lista de nacimiento, 3,50 € por lista de boda y un 5 % de lo alquilado o comprado en vídeo y
+música. El alta solo cuenta desde la página de cada promoción: por eso, además de la película, sale la prueba de Prime.
 """
 from __future__ import annotations
 
@@ -19,24 +19,36 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
+import orden_sagas
+
 RAIZ = Path(__file__).resolve().parents[1]
 DATOS = 'data/reading-pantalla.json'
 AMAZON = 'https://www.amazon.es'
+PRIME = AMAZON + '/pruebaprime'
+STUDENT = AMAZON + '/joinstudent'
+MUSICA_PRUEBA = AMAZON + '/gp/dmusic/promotions/AmazonMusicUnlimited'
+LISTA_BEBE = AMAZON + '/baby-reg/homepage'
+LISTA_BODA = AMAZON + '/wedding/'
 VIGENCIA_DIAS = 60  # «Incluida con Prime» caduca: sin volver a verla en este plazo solo se dice que está en Prime Video
 MAX_VIDEOS = 2
-EN_PANTALLA = 'en-prime-video'
-CON_MUSICA = 'con-banda-sonora'
+A_LA_VISTA = 3  # adaptaciones antes del desplegable
+EN_PANTALLA, EN_PRIME, CON_MUSICA, BEBES = 'con-adaptacion', 'en-prime-video', 'con-banda-sonora', 'embarazo-y-bebes'
+SERIES = {'Serie', 'Miniserie', 'Serie de animación', 'Anime'}
+MASCULINO = {'Telefilme', 'Documental', 'Cortometraje', 'Anime'}
 
 UNIVERSIDAD = 'Libros universitarios y de estudios superiores'
 MUSICA = 'Arte y fotografía > Música'
-BEBE = re.compile(r'\bembaraz|\blactancia|\breci[eé]n nacido|\bbebés?\b|\bmamayoga|\bdoula\b|\bcrianza\b', re.I)
+FAMILIA = ('Salud, familia y desarrollo personal', UNIVERSIDAD + ' > Ciencias sociales > Psicología',
+           UNIVERSIDAD + ' > Medicina y ciencias de la salud', UNIVERSIDAD + ' > Educación', 'Ciencias, tecnología y medicina')
+BEBE = re.compile(r'\bembaraz|\blactancia|\breci[eé]n nacid|\bbebés?\b|\bposparto|\bmatrona|\bdoula\b|\bcrianza\b|\bparto\b', re.I)
 BEBE_REGALO = re.compile(r'libros? para bebés|libro de tela|bebé feliz|libro de recuerdos de tu bebé|bienvenido, bebé|de alto contraste', re.I)
+BEBE_EDAD = re.compile(r'(?:de )?[01] a [123] años', re.I)
+BEBE_MENCIONES = 5  # en la sinopsis, para una guía que no lo dice en el título
 # Temas en los que ofrecer una lista de nacimiento haría daño, o que solo comparten la palabra.
-BEBE_NO = re.compile(r'duelo|p[eé]rdida|perinatal|aborto|subrogad|\bno maternidad|quedarse embarazada|infertil|fertilidad|prematuro|diabetes'
-                     r'|adolescen|separaci[oó]n|ensayos? contra|políticas|derecho|historia', re.I)
-FAMILIA = ('Salud, familia y desarrollo personal', 'Libros universitarios y de estudios superiores > Ciencias sociales > Psicología > Psicología evolutiva',
-           'Libros universitarios y de estudios superiores > Medicina y ciencias de la salud > Enfermería > Clínica > Maternidad')
+BEBE_NO = re.compile(r'duelo|p[eé]rdida|aborto|subrogad|\bno maternidad|quedarse embarazada|infertil|fertilidad|prematuro|depresi'
+                     r'|adolescen|separaci[oó]n|ensayos? contra|políticas|derecho|historia|protocolos|antología|aterrador', re.I)
 BODA = re.compile(r'supervivencia nupcial|(?:organizar?|organizador|agenda|planifica\w*|preparar?|gu[ií]a)\b.{0,30}\bbodas?\b|nuestra boda', re.I)
+FICCION = re.compile('ficción|Romántica|Erótica|Cómics|Infantil|Juvenil|Policíaca|Poesía')
 
 
 @functools.lru_cache(maxsize=4)
@@ -46,20 +58,29 @@ def _datos(raiz):
 
 
 def en_pantalla(libro, raiz=RAIZ):
-    """{'video': [...], 'musica': [...]} de las obras de este libro, sin repetir título."""
+    """{'piezas': [...], 'musica': [...], 'saga': nombre o ''}, sin repetir y con lo que se puede ver en Prime Video delante.
+    Si el propio libro no se ha adaptado pero su saga sí, salen las de la saga y 'saga' lleva su nombre."""
     datos = _datos(str(raiz))
-    salida = {'video': [], 'musica': []}
-    for obra in datos['libros'].get(libro['id'], ()):
-        for clase, vistos in salida.items():
-            for pieza in datos['obras'][obra].get(clase, ()):
-                if all(pieza['asin'] != v['asin'] for v in vistos):
-                    vistos.append(pieza)
-    salida['video'].sort(key=lambda v: not v['prime'])  # estable: conserva el orden de libros_en_pantalla.py
-    return salida
+    suyas = datos['libros'].get(libro['id']) or {}
+    piezas, musica = {}, {}
+    obras = suyas.get('libro') or suyas.get('saga') or ()
+    for obra in obras:
+        for p in datos['obras'][obra].get('piezas', ()):
+            piezas.setdefault(p['id'], p)
+        for m in datos['obras'][obra].get('musica', ()):
+            musica.setdefault(m['asin'], m)
+    # sorted es estable: dentro de cada grupo queda el orden de libros_en_pantalla.py.
+    return {'piezas': sorted(piezas.values(), key=lambda p: (not p.get('asin'), not p.get('prime')))[:8], 'musica': list(musica.values()),
+            'saga': '' if suyas.get('libro') or not obras else _nombre_saga(libro) or datos['obras'][obras[0]].get('nombre', '')}
 
 
-def _con_prime(video, hoy):
-    return video['prime'] and (date.fromisoformat(hoy) - date.fromisoformat(video['visto'])).days <= VIGENCIA_DIAS
+def _nombre_saga(libro):
+    nombre = (libro.get('saga_amazon') or {}).get('nombre') or ''
+    return nombre and (orden_sagas.nombre_saga(nombre, orden_sagas.textos_de(libro)) or nombre)
+
+
+def _con_prime(pieza, hoy):
+    return bool(pieza.get('prime')) and (date.fromisoformat(hoy) - date.fromisoformat(pieza['visto'])).days <= VIGENCIA_DIAS
 
 
 def _rutas(libro):
@@ -67,31 +88,74 @@ def _rutas(libro):
 
 
 def lista_nacimiento(libro):
-    titulo = libro['titulo']
+    """Guías de embarazo, lactancia y crianza (por el título o porque la sinopsis no habla de otra cosa) y libros de 0 a 3 años."""
+    titulo, rutas = libro['titulo'], _rutas(libro)
     if BEBE_NO.search(titulo):
         return False
-    return bool(BEBE_REGALO.search(titulo) or BEBE.search(titulo) and any(r.startswith(FAMILIA) for r in _rutas(libro)))
+    if BEBE_REGALO.search(titulo) or any(r.startswith('Infantil') for r in rutas) and BEBE_EDAD.match(libro.get('edad_recomendada') or ''):
+        return True
+    if not any(r.startswith(FAMILIA) for r in rutas) or any(FICCION.search(r) for r in rutas):
+        return False
+    sinopsis = libro.get('sinopsis_completa') or ''
+    return bool(BEBE.search(titulo)) or len(BEBE.findall(sinopsis)) >= BEBE_MENCIONES and not BEBE_NO.search(sinopsis)
 
 
 def lista_boda(libro):
-    return bool(BODA.search(libro['titulo'])) and not any('ficción' in r for r in _rutas(libro))
+    return bool(BODA.search(libro['titulo'])) and not any(FICCION.search(r) for r in _rutas(libro))
+
+
+def es_universitario(libro):
+    return any(r.startswith(UNIVERSIDAD) for r in _rutas(libro))
 
 
 def tokens(libro):
-    """[(grupo, valor)] para el filtro del catálogo."""
+    """[(grupo, valor)] para los filtros del catálogo."""
     hay = en_pantalla(libro)
-    return ([('pantalla', EN_PANTALLA)] if hay['video'] else []) + ([('pantalla', CON_MUSICA)] if hay['musica'] else [])
+    return ([('pantalla', v) for v, si in ((EN_PANTALLA, hay['piezas']), (EN_PRIME, any(p.get('asin') for p in hay['piezas'])),
+                                           (CON_MUSICA, hay['musica'])) if si]
+            + ([('tema', BEBES)] if lista_nacimiento(libro) else []))
 
 
-OPCIONES = [(EN_PANTALLA, 'Con película o serie en Prime Video'), (CON_MUSICA, 'Con banda sonora en Amazon Music')]
+GRUPOS = [('pantalla', 'Película, serie o música', [(EN_PANTALLA, 'Con película o serie'), (EN_PRIME, 'Con película o serie en Prime Video'),
+                                                   (CON_MUSICA, 'Con banda sonora en Amazon Music')]),
+          ('tema', 'Embarazo y bebés', [(BEBES, 'Embarazo, crianza y primeros libros')])]
 
 
-def _que_es(video):
-    return 'Serie' if video['serie'] else 'Película'
+# (faceta=valor, pregunta, botón, página, medición, servicio, explicación, se renueva de pago)
+AVISOS = [
+    (f'pantalla={EN_PRIME}', '¿Aún no tienes Prime?', 'Pruébalo gratis', PRIME, 'prime-prueba-vista', 'Amazon Prime',
+     'Las marcadas como «incluida con Prime» se ven sin pagar más. Las demás se alquilan o se compran.', True),
+    (f'pantalla={CON_MUSICA}', '¿Quieres la banda sonora mientras lees?', 'Prueba Amazon Music gratis', MUSICA_PRUEBA, 'amazon-music-prueba-vista',
+     'Amazon Music Unlimited', 'En la ficha de cada libro está el disco de su película o serie.', True),
+    (f'pantalla={EN_PANTALLA}', '¿Las quieres ver en casa?', 'Prueba Prime gratis', PRIME, 'prime-prueba-vista', 'Amazon Prime',
+     'La ficha de cada libro dice qué se ha rodado y si está en Prime Video.', True),
+    (f'tema={BEBES}', '¿Esperáis un bebé?', 'Crea tu lista de nacimiento', LISTA_BEBE, 'lista-nacimiento-vista', 'Amazon',
+     'Es gratis: añadís lo que os hace falta, libros incluidos, y la compartís con la familia.', False),
+    ('tipo=universitarios', '¿Estudias en la universidad?', 'Prueba Prime Student gratis', STUDENT, 'prime-student-vista', 'Prime Student',
+     'Envíos rápidos y Prime Video a precio de estudiante.', True),
+]
 
 
-def titulo_limpio(titulo):
-    return re.sub(r'\s*[-–:,(]*\s*(?:temporada|season)\b.*$', '', titulo, flags=re.I)
+def avisos_filtro(tag):
+    """Avisos ocultos que reading-catalogue.js enseña al marcar su casilla; el mismo aspecto que los de Kindle y Audiolibros."""
+    salida = ''
+    for filtro, pregunta, boton, pagina, gc, servicio, explica, renueva in AVISOS:
+        salida += (f'<div class="catalogue-format-intro" data-filter-intro="{filtro}" hidden><p class="catalogue-format-intro__step"><strong>{escape(pregunta)}</strong> '
+                   f'<a class="catalogue-format-intro__trial" href="{pagina}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{gc}">'
+                   f'{escape(boton)} <span aria-hidden="true">↗</span><span class="sr-only"> ({servicio}; otra pestaña)</span></a></p>'
+                   f'<p class="catalogue-format-intro__step">{escape(explica)}</p><p class="catalogue-format-intro__notice"><small>Publicidad · Enlace de afiliado.'
+                   + (' Prueba gratis para usuarios elegibles. Después, renovación automática de pago salvo cancelación.' if renueva else '') + '</small></p></div>')
+    return salida
+
+
+def titulo_y_anio(pieza):
+    return f'{pieza["titulo"]} ({pieza["anio"]})'
+
+
+def _donde(pieza, hoy):
+    if not _con_prime(pieza, hoy):
+        return f'{pieza["tipo"]} en Prime Video'
+    return pieza['tipo'] + (' incluido' if pieza['tipo'] in MASCULINO else ' incluida') + ' con Prime'
 
 
 def enlaces(libro, tag, hoy):
@@ -99,32 +163,32 @@ def enlaces(libro, tag, hoy):
     if not tag:
         return []
     hay, bloques = en_pantalla(libro), []
-    if hay['video']:
+    videos = [p for p in hay['piezas'] if p.get('asin')]
+    if videos:
         # Dos botones como mucho: la incluida con Prime y su prueba o, si ninguna lo está, hasta dos títulos.
-        gratis = _con_prime(hay['video'][0], hoy)
-        elegidos, filas = hay['video'][:1 if gratis else MAX_VIDEOS], []
-        for v in elegidos:
-            nombre = titulo_limpio(v['titulo']) + (f' ({v["anio"]})' if v['anio'] else '')
-            filas.append(('video', 'prime-video-obra-ficha', f'{AMAZON}/dp/{v["asin"]}?tag={tag}', nombre,
-                          _que_es(v) + (' incluida con Prime' if _con_prime(v, hoy) else ' en Prime Video'), False))
+        gratis = _con_prime(videos[0], hoy)
+        elegidos = videos[:1 if gratis else MAX_VIDEOS]
+        filas = [('video', 'prime-video-obra-ficha', f'{AMAZON}/dp/{v["asin"]}?tag={tag}', titulo_y_anio(v), _donde(v, hoy), False) for v in elegidos]
         if gratis:
-            filas.append(('prime', 'prime-prueba-obra-ficha', f'{AMAZON}/pruebaprime?tag={tag}', 'Prime', 'Míralo gratis con la prueba', True))
-        clases = {_que_es(v) for v in elegidos}
-        bloques.append(('La película y la serie del libro' if len(clases) == 2 else 'La serie del libro' if 'Serie' in clases else 'La película del libro', filas))
+            filas.append(('prime', 'prime-prueba-obra-ficha', f'{PRIME}?tag={tag}', 'Prime', 'Míralo gratis con la prueba', True))
+        clases = {v['tipo'] in SERIES for v in elegidos}
+        de = ' de la saga' if hay['saga'] else ' del libro'
+        cual = 'La película y la serie' if len(clases) == 2 else ('Las series' if clases == {True} else 'Las películas') if len(elegidos) > 1 else 'La serie' if clases == {True} else 'La película'
+        bloques.append((cual + de, filas))
     if hay['musica']:
         bloques.append(('La banda sonora', [('music', 'amazon-music-obra-ficha', f'{AMAZON}/dp/{hay["musica"][0]["asin"]}?tag={tag}',
                                              'Amazon Music', 'Escucha la banda sonora', False)]))
     elif any(r.startswith(MUSICA) for r in _rutas(libro)):
-        bloques.append(('Mientras lees', [('music', 'amazon-music-prueba-ficha', f'{AMAZON}/gp/dmusic/promotions/AmazonMusicUnlimited?tag={tag}',
+        bloques.append(('Mientras lees', [('music', 'amazon-music-prueba-ficha', f'{MUSICA_PRUEBA}?tag={tag}',
                                            'Amazon Music Unlimited', 'Pon su música con la prueba gratis', True)]))
     if lista_nacimiento(libro):
-        bloques.append(('¿Esperáis un bebé?', [('bebe', 'lista-nacimiento-ficha', f'{AMAZON}/baby-reg/homepage?tag={tag}',
+        bloques.append(('¿Esperáis un bebé?', [('bebe', 'lista-nacimiento-ficha', f'{LISTA_BEBE}?tag={tag}',
                                                'Lista de nacimiento', 'Créala gratis en Amazon y añade este libro', False)]))
     elif lista_boda(libro):
-        bloques.append(('¿Preparas tu boda?', [('boda', 'lista-boda-ficha', f'{AMAZON}/wedding/?tag={tag}',
+        bloques.append(('¿Preparas tu boda?', [('boda', 'lista-boda-ficha', f'{LISTA_BODA}?tag={tag}',
                                                'Lista de boda', 'Créala gratis en Amazon', False)]))
-    elif any(r.startswith(UNIVERSIDAD) for r in _rutas(libro)):
-        bloques.append(('¿Estudias en la universidad?', [('student', 'prime-student-ficha', f'{AMAZON}/joinstudent?tag={tag}',
+    elif es_universitario(libro):
+        bloques.append(('¿Estudias en la universidad?', [('student', 'prime-student-ficha', f'{STUDENT}?tag={tag}',
                                                          'Prime Student', 'Envíos rápidos con la prueba gratis', True)]))
     return bloques
 
@@ -141,18 +205,64 @@ def bloque(libro, tag, hoy):
     return salida
 
 
+def _lista(nombres):
+    return nombres[0] if len(nombres) == 1 else ', '.join(nombres[:-1]) + (' e ' if re.match(r'h?i(?!e)', nombres[-1], re.I) else ' y ') + nombres[-1]
+
+
+def _duracion(minutos):
+    horas, resto = divmod(minutos, 60)
+    return (f'{horas} h' if horas else '') + (' ' if horas and resto else '') + (f'{resto} min' if resto else '')
+
+
+def titulo_seccion(libro):
+    """«Película», «Serie» o «Películas y series»: el nombre de la pestaña; '' si no hay ninguna."""
+    piezas = en_pantalla(libro)['piezas']
+    series = sum(p['tipo'] in SERIES for p in piezas)
+    cine = len(piezas) - series
+    if not piezas:
+        return ''
+    if series and cine:
+        return 'Películas y series'
+    return ('Serie' if series == 1 else 'Series') if series else 'Película' if cine == 1 else 'Películas'
+
+
+def seccion(libro, titulo, tag, hoy):
+    """Apartado de la ficha con cada adaptación: qué es, de cuándo, quién la hizo y dónde verla."""
+    hay = en_pantalla(libro)
+    if not hay['piezas']:
+        return ''
+    fichas = []
+    for p in hay['piezas']:
+        datos = [(k, _lista(p[c])) for k, c in (('Dirección', 'direccion'), ('Creación', 'creacion'), ('Reparto', 'reparto'), ('Música', 'musica')) if p.get(c)]
+        meta = [p['tipo'], *([', '.join(p['pais'])] if p.get('pais') else []), *([_duracion(p['minutos'])] if p.get('minutos') and p['tipo'] not in SERIES else [])]
+        boton = ''
+        if p.get('asin') and tag:
+            boton = (f'<a class="bk-pantalla__ver" href="{AMAZON}/dp/{p["asin"]}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="prime-video-seccion-ficha">'
+                     + ('Incluida con Prime' if _con_prime(p, hoy) else 'Ver en Prime Video')
+                     + f'<span class="sr-only">: {escape(titulo_y_anio(p))}, en Prime Video (otra pestaña)</span></a>')
+        fichas.append(f'<li><h3>{escape(titulo_y_anio(p))}</h3><p class="bk-pantalla__meta">{escape(" · ".join(meta))}</p>'
+                   + (f'<p class="bk-pantalla__original">Título original: {escape(p["original"])}</p>' if p.get('original') else '')
+                   + ('<dl>' + ''.join(f'<div><dt>{k}</dt><dd>{escape(v)}</dd></div>' for k, v in datos) + '</dl>' if datos else '') + boton + '</li>')
+    vista = A_LA_VISTA if len(fichas) > A_LA_VISTA + 1 else len(fichas)  # nunca un desplegable para una sola
+    return (f'<section class="bk-caja bk-pantalla" aria-labelledby="en-la-pantalla"><h2 id="en-la-pantalla">{escape(hay["saga"] or titulo)} en la pantalla</h2><ul>{"".join(fichas[:vista])}</ul>'
+            + (f'<details><summary>Ver otras {len(fichas) - vista} adaptaciones</summary><ul>{"".join(fichas[vista:])}</ul></details>' if fichas[vista:] else '') + '</section>')
+
+
 def pregunta(libro, titulo, hoy):
     """(pregunta, respuesta) sobre su película o serie, o None."""
-    videos = en_pantalla(libro)['video']
-    if not videos:
+    hay = en_pantalla(libro)
+    piezas = hay['piezas']
+    if not piezas:
         return None
-    clases = {_que_es(v).lower() for v in videos}
-    que = 'película o serie' if len(clases) == 2 else clases.pop()
-    una = videos[0]
-    nombres = [f'«{titulo_limpio(v["titulo"])}» ({v["anio"]})' for v in videos]
-    lista = nombres[0] if len(nombres) == 1 else ', '.join(nombres[:-1]) + ' y ' + nombres[-1]
-    respuesta = f'Sí. En Prime Video {"está" if len(nombres) == 1 else "están"} {lista}.'
-    if _con_prime(una, hoy):
-        respuesta += (' Cuando lo comprobamos, ' + ('estaba incluida' if len(nombres) == 1 else f'{nombres[0]} estaba incluida')
-                      + ' con la suscripción a Prime; conviene confirmarlo, porque el catálogo cambia.')
+    clases = {p['tipo'] in SERIES for p in piezas}
+    que = 'película o serie' if len(clases) == 2 else 'serie' if clases == {True} else 'película'
+    nombres = [f'«{p["titulo"]}» ({p["tipo"].lower()}, {p["anio"]})' for p in piezas[:4]]
+    respuesta = f'Sí: {_lista(nombres)}.' + (f' En la ficha hay {len(piezas)} adaptaciones.' if len(piezas) > 4 else '')
+    if videos := [p for p in piezas if p.get('asin')]:
+        en = [f'«{p["titulo"]}» ({p["anio"]})' for p in videos[:3]]
+        respuesta += f' En Prime Video {"está" if len(en) == 1 else "están"} {_lista(en)}.'
+        if _con_prime(videos[0], hoy):
+            respuesta += f' {en[0]} estaba incluida con Prime cuando lo comprobamos; conviene confirmarlo, porque el catálogo cambia.'
+    if hay['saga'] and hay['saga'].casefold() != titulo.casefold():
+        return f'¿Hay {que} de la saga «{hay["saga"]}»?', respuesta
     return f'¿Hay {que} de {titulo}?', respuesta

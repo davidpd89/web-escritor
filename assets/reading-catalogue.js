@@ -950,6 +950,12 @@ const readingOffers = (() => {
     const canonical = document.querySelector('link[rel=canonical]'); if (canonical) { const href = new URL(route.url, canonical.href).href; if (canonical.href !== href) canonical.href = href; }
     if (mode) { if (root.dataset.formatMode !== mode) root.dataset.formatMode = mode; } else delete root.dataset.formatMode;
     for (const intro of root.querySelectorAll('[data-format-intro]')) { const hide = intro.dataset.formatIntro !== mode; if (intro.hidden !== hide) intro.hidden = hide; }
+    // Un aviso como mucho: el del formato manda y, si no, el de la primera casilla marcada que tenga uno (extras_amazon.AVISOS).
+    let shown = Boolean(mode);
+    for (const intro of root.querySelectorAll('[data-filter-intro]')) {
+      const [k, value] = intro.dataset.filterIntro.split('='), on = !shown && [].concat(v[k] || []).includes(value);
+      shown ||= on; if (intro.hidden === on) intro.hidden = !on;
+    }
     // Dentro de la vista solo se ofrece el precio y el orden por precio de su formato.
     const pf = priceField();
     for (const o of [...(sortField?.options || [])].filter(o => /^precio_/.test(o.value)).concat([...(pf?.options || [])].filter(o => o.value))) {

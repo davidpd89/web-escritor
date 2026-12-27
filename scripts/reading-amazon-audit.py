@@ -261,6 +261,17 @@ def lote_turn(lotes, today):
         return 'error'
 
 
+def pantalla_turn(pantalla, today):
+    """Una búsqueda de película, serie o banda sonora (scripts/libros_en_pantalla.py), uno de cada TURNO_CADA turnos."""
+    if pantalla is None or not pantalla.toca():
+        return None
+    try:
+        return pantalla.turno(today)
+    except OSError as exc:
+        print(f'Película sin buscar: {exc}', flush=True)
+        return 'error'
+
+
 # Libros que faltan en la web por cada página de listado, autor o impreso. Con 1, el 25/12 abría unos 80 por hora y
 # quedaban 1.300: el presente y el futuro son lo primero (David). Sin libros pendientes el turno pasa al siguiente.
 NUEVOS_POR_TURNO = 3
@@ -277,7 +288,7 @@ def nuevo_turn(nuevos, today):
     return nuevos.turno(today) if nuevos.pendiente(today) else None
 
 
-def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None, planas=None, nuevos=None, lotes=None):
+def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None, planas=None, nuevos=None, lotes=None, pantalla=None):
     """Fichas por auditar, intercaladas con una página de listado, una de autor y la de un impreso sin ISBN que sale
     ahora o pronto, mientras quede trabajo de cada uno: listado, ficha, autor, ficha, impreso, ficha, listado... Lo que
     no tiene trabajo cede su turno al siguiente (o a la ficha).
@@ -328,6 +339,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                     import amazon_lotes
                     fuera = [] if altas_en_pausa() else amazon_lotes.de_la_carga({b.get('isbn13') for b in data.get('libros') or []})
                     lotes.poner_cola(data.get('libros') or [], now.date().isoformat(), fuera)
+                if pantalla is not None:
+                    pantalla.poner_cola(data.get('libros') or [], now.date().isoformat())
                 if sueltos is not None:  # libros publicados sin ruta de Amazon
                     sueltos.poner_cola(data.get('libros') or [], now.date().isoformat(),
                                        amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records))
@@ -348,8 +361,10 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
         de_autores = not de_autores and getattr(autores, 'ligero', None) is not None
         if de_autores and author_turn(autores, today) is not None:
             continue
-        result = lote_turn(lotes, today)
-        if result == 'lote':
+        result = pantalla_turn(pantalla, today)
+        if result is None:
+            result = lote_turn(lotes, today)
+        if result in ('lote', 'pantalla'):
             backoff = 0
             continue
         leyendo = planas is not None and planas.activa
@@ -428,7 +443,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
 CAMPOS_BUCLE = ('id', 'estado', 'isbn13', 'titulo', 'autores', 'formatos_compra', 'formato_edicion', 'url_amazon_afiliada',
                 'fuente_publicacion_url', 'portadas_formato', 'portada_sustituida', 'portada_fuente_url',
                 'autorizacion_o_base_uso', 'fecha_publicacion', 'fecha_publicacion_parcial', 'categorias_amazon',
-                'sinopsis_breve', 'sinopsis_completa', 'sinopsis_tipo')
+                'sinopsis_breve', 'sinopsis_completa', 'sinopsis_tipo', 'saga_amazon')
 
 
 def resumen_publicado(publicados):
@@ -1311,6 +1326,8 @@ def publish():
                           sagas_autor=amazon_autores.sagas_por_isbn(almacen := amazon_autores._leer(amazon_autores.SALIDA, {})),
                           almacen_autores=almacen)
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
+    import libros_en_pantalla
+    libros_en_pantalla.escribir(tree, catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'])
     # Una persona con una grafía, el mismo paso que da la carga (assemble): con una ficha por autor, un libro que lo escribe
     # de otra forma no la enlazaba y tumbaba el contrato (25/12: «José María» y «José Maria Beneyto»).
     subprocess.run([sys.executable, str(tree / 'scripts/normalize-reading-authors.py')], cwd=tree, check=True)
@@ -1425,6 +1442,7 @@ def main(argv=None):
         import amazon_listados
         import amazon_isbn_sueltos
         import amazon_lotes
+        import libros_en_pantalla
         anotar_pid_lector()
         # En pausa todo el Edge es para los publicados: ni categorías, ni novedades, ni ISBN sueltos: buscan libros que no van a entrar.
         pausa_altas = altas_en_pausa()
@@ -1448,7 +1466,7 @@ def main(argv=None):
                  if args.listados else None,
                  lector_autores,
                  amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None, planas, nuevos,
-                 amazon_lotes.Lotes(turnos) if args.fichas else None)
+                 amazon_lotes.Lotes(turnos) if args.fichas else None, libros_en_pantalla.Pantalla(turnos) if args.fichas else None)
         finally:
             if planas is not None:
                 planas.terminar()

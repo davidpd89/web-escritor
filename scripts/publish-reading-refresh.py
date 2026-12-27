@@ -24,6 +24,7 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
          'data/reading-reglas-por-reparar.json',
          # normalize-reading-authors.RETIREMENTS: fichas de autor retiradas al unificar grafías (run 50567045622, 20/12).
          'data/reading-author-retirements.json',
+         'data/reading-pantalla.json',  # películas, series y bandas sonoras (scripts/libros_en_pantalla.py)
          'data/content-registry.json', 'recomendaciones/index.html', 'recomendaciones/autores/index.html',
          'recomendaciones/editoriales/index.html', 'recomendaciones/novedades-de-la-semana/index.html', 'recomendaciones/kindle/index.html', 'recomendaciones/audiolibros/index.html','recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-catalogo-vista.json', 'recomendaciones/indice-catalogo-resto.json', 'recomendaciones/indice-textos.json', 'recomendaciones/indice-autores.json', 'recomendaciones/indice-autores-textos.json', 'recomendaciones/indice-editoriales.json', 'recomendaciones/indice-editoriales-textos.json', 'recomendaciones/bot-books.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
          'sitemap.xml', 'editoriales-sitemap.xml', 'editoriales/index.html', 'editoriales/editoriales-data.json', 'metodologia-editorial/index.html',

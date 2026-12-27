@@ -3967,8 +3967,9 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
         facets += facet_group('saga', 'Sagas', [(DE_SAGA, 'Libros de una saga, en orden')], counts=counts)
     if counts is None or counts.get(('suscripcion', KINDLE_UNLIMITED), 0):
         facets += facet_group('suscripcion', 'Kindle Unlimited', [(KINDLE_UNLIMITED, 'Incluidos en Kindle Unlimited')], counts=counts)
-    if screen := [(v, t) for v, t in extras_amazon.OPCIONES if (counts or {}).get(('pantalla', v), 0)]:
-        facets += facet_group('pantalla', 'En la pantalla', screen, counts=counts)
+    for key, label, options in extras_amazon.GRUPOS:
+        if options := [(v, t) for v, t in options if (counts or {}).get((key, v), 0)]:
+            facets += facet_group(key, label, options, counts=counts)
     if languages := idiomas_libro.opciones_filtro(counts):
         facets += facet_group('idioma', 'Traducido a', languages, counts=counts)
     # El panel aprobado ordena tipo, género, formato y precio, páginas y fecha de publicación.
@@ -4488,7 +4489,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
              + view_switch()
              + ''.join(f'<a class="catalogue-views__format" href="{"/recomendaciones/" if f == fmt else FORMAT_PAGES[f]["url"]}" role="button" aria-pressed="{"true" if f == fmt else "false"}" data-format-view="{f}" data-gc="vista-{FORMAT_PAGES[f]["slug"]}">{esc(FORMAT_PAGES[f]["name"])}</a>' for f in FORMAT_PAGES)
-             + '</nav>' + ''.join(format_intro(f, fmt, audiolibro_de_muestra(books)) for f in FORMAT_PAGES))
+             + '</nav>' + ''.join(format_intro(f, fmt, audiolibro_de_muestra(books)) for f in FORMAT_PAGES) + extras_amazon.avisos_filtro(AUTHOR_TAG))
     # Sin enlace «Ver los próximos»: la pestaña «Próximamente» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
     upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana</a>' + catalogue_channel_links(icons=True) + '</div>'
@@ -4852,9 +4853,10 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     buy_text='Ver en Amazon'+(' · '+money(offer['precio_centimos']) if offer else '')
     buy_label=buy_text+(' · '+FORMATS[fmt] if (fmt:=primary_format(b)) else '')
     button=boton_amazon(destination,buy_text,buy_label) if destination else ''
+    tag,today=book_tag(b, {o['formato']: o for o in purchase_formats(b)}),HOY or site_clock.site_today().isoformat()
     formats,trials,rest=format_box(b, anchor=anchor).partition('<div class="bk-pruebas">')
     # data-barra: nombre accesible de la barra de compra del móvil (reading-catalogue.js la crea desde esta caja).
-    buy='<div class="bk-compra" data-barra="Comprar este libro">'+formats+button+trials+rest+extras_amazon.bloque(b, book_tag(b, {o['formato']: o for o in purchase_formats(b)}), HOY or site_clock.site_today().isoformat())+languages_box(b)+'</div>'
+    buy='<div class="bk-compra" data-barra="Comprar este libro">'+formats+button+trials+rest+extras_amazon.bloque(b, tag, today)+languages_box(b)+'</div>'
     cover=image(b, sizes='(max-width: 700px) 32vw, 250px')
     amazon_href = amazon_destination(b)
     if amazon_href:
@@ -4880,10 +4882,11 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     saga_row,review=saga_carousel(data,b),reader_review_section(b)
     viewed,related,sold=book_carousels(data,b)
     near=viewed or related
-    tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('ficha-tecnica','Ficha técnica',True),('resena','Reseña',review),
+    screen=extras_amazon.seccion(b,faq_title(b),tag,today)
+    tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('ficha-tecnica','Ficha técnica',True),('en-la-pantalla',extras_amazon.titulo_seccion(b),screen),('resena','Reseña',review),
                                ('vieron' if viewed else 'related-books','Libros parecidos',near),('book-faq','Preguntas',True)) if on]
     main+=ficha_pestanas(tabs)
-    main+=saga_row+compare+edition_data_section(b,technical_rows(data,b))+review+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
+    main+=saga_row+compare+edition_data_section(b,technical_rows(data,b))+screen+review+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
     main+=(related if viewed else '')+parecidos_link(data,b)+sold
     main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+'</main>'
     authors=author_records()

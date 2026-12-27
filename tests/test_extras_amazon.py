@@ -1,5 +1,6 @@
 """Servicios de Amazon por libro (película, banda sonora, estudiantes, listas): solo donde los hay de verdad."""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -11,18 +12,23 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import extras_amazon as extras  # noqa: E402
 import libros_en_pantalla as pantalla  # noqa: E402
 
-HOY = '2026-12-27'
-VIDEO = {'asin': 'B0CBLFGBBW', 'titulo': 'Mujercitas', 'anio': 2019, 'prime': True, 'serie': False, 'visto': HOY}
-DATOS = {'obras': {'Q1': {'video': [VIDEO], 'musica': [{'asin': 'B0092LKAYO', 'titulo': 'Little Women (Soundtrack)', 'visto': HOY}]}},
-         'libros': {'isbn-1': ['Q1']}}
+HOY, TAG = '2026-12-27', 'davidporto-21'
+CINE = {'id': 'F1', 'titulo': 'Mujercitas', 'anio': 2019, 'tipo': 'Película', 'direccion': ['Greta Gerwig'], 'reparto': ['Saoirse Ronan', 'Emma Watson'],
+        'minutos': 135, 'original': 'Little Women', 'asin': 'B0CBLFGBBW', 'prime': True, 'visto': HOY}
+VIEJA = {'id': 'F2', 'titulo': 'Las cuatro hermanitas', 'anio': 1933, 'tipo': 'Película'}
+SERIE = {'id': 'F3', 'titulo': 'Juego de tronos', 'anio': 2011, 'tipo': 'Serie'}
+DATOS = {'obras': {'Q1': {'nombre': 'Mujercitas', 'piezas': [VIEJA, CINE], 'musica': [{'asin': 'B0092LKAYO', 'titulo': 'Little Women (Soundtrack)', 'visto': HOY}]},
+                   'Q2': {'nombre': 'Canción de hielo y fuego', 'piezas': [SERIE]}},
+         'libros': {'isbn-1': {'libro': ['Q1']}, 'isbn-3': {'saga': ['Q2']}}}
+FAMILIA = ['Salud, familia y desarrollo personal > Familia y relaciones']
 
 
-def libro(titulo='Mujercitas', rutas=(), clave='isbn-1'):
-    return {'id': clave, 'titulo': titulo, 'categorias_amazon': list(rutas)}
+def libro(titulo='Mujercitas', rutas=(), clave='isbn-1', **mas):
+    return {'id': clave, 'titulo': titulo, 'categorias_amazon': list(rutas), **mas}
 
 
-def pieza(titulos, anios, serie=False):
-    return {'titulos': dict(zip(('es', 'en'), titulos)), 'anios': set(anios), 'serie': serie}
+def pieza(titulos, anios, tipo='Película', fama=5):
+    return {'titulos': dict(zip(('es', 'en'), titulos)), 'anios': set(anios), 'tipo': tipo, 'fama': fama}
 
 
 class Extras(unittest.TestCase):
@@ -32,38 +38,79 @@ class Extras(unittest.TestCase):
         self.addCleanup(parche.stop)
 
     def test_pelicula_con_su_enlace_y_la_prueba_de_prime(self):
-        html = extras.bloque(libro(), 'davidporto-21', HOY)
+        html = extras.bloque(libro(), TAG, HOY)
         self.assertIn('https://www.amazon.es/dp/B0CBLFGBBW?tag=davidporto-21', html)
         self.assertIn('Película incluida con Prime', html)
         self.assertIn('/pruebaprime?tag=davidporto-21', html)
-        self.assertEqual(html.count('rel="sponsored nofollow noopener noreferrer"'), html.count('<a '))
+
+    def test_todo_enlace_lleva_la_etiqueta_y_va_marcado_como_publicidad(self):
+        rutas = [extras.UNIVERSIDAD + ' > Derecho']
+        html = (extras.bloque(libro(rutas=rutas), TAG, HOY) + extras.seccion(libro(), 'Mujercitas', TAG, HOY) + extras.avisos_filtro(TAG)
+                + extras.bloque(libro('Mi agenda de embarazo', FAMILIA, 'x'), TAG, HOY))
+        enlaces = re.findall(r'<a [^>]*>', html)
+        self.assertGreater(len(enlaces), 8)
+        for a in enlaces:
+            self.assertRegex(a, r'href="https://www\.amazon\.es/[^"?]+\?tag=davidporto-21"')
+            self.assertIn('rel="sponsored nofollow noopener noreferrer"', a)
 
     def test_incluida_con_prime_caduca(self):
-        html = extras.bloque(libro(), 'davidporto-21', '2027-04-01')
+        html = extras.bloque(libro(), TAG, '2027-04-01') + extras.seccion(libro(), 'Mujercitas', TAG, '2027-04-01')
         self.assertIn('Película en Prime Video', html)
-        self.assertNotIn('incluida', html)
+        self.assertNotIn('ncluida', html)
         self.assertNotIn('pruebaprime', html)
 
     def test_sin_etiqueta_o_sin_nada_propio_no_hay_bloque(self):
         self.assertEqual(extras.bloque(libro(), '', HOY), '')
-        self.assertEqual(extras.bloque(libro(clave='isbn-2'), 'davidporto-21', HOY), '')
+        self.assertEqual(extras.bloque(libro(clave='isbn-2'), TAG, HOY), '')
+        self.assertEqual(extras.seccion(libro(clave='isbn-2'), 'Otro', TAG, HOY), '')
+        self.assertEqual(extras.titulo_seccion(libro(clave='isbn-2')), '')
+
+    def test_seccion_con_todas_las_adaptaciones(self):
+        html = extras.seccion(libro(), 'Mujercitas', TAG, HOY)
+        self.assertIn('Mujercitas en la pantalla', html)
+        self.assertLess(html.index('Mujercitas (2019)'), html.index('Las cuatro hermanitas (1933)'))  # la que se puede ver, delante
+        for dato in ('Greta Gerwig', 'Saoirse Ronan y Emma Watson', '2 h 15 min', 'Título original: Little Women'):
+            self.assertIn(dato, html)
+        self.assertEqual(html.count('bk-pantalla__ver'), 1)
+        self.assertEqual(extras.titulo_seccion(libro()), 'Películas')
+
+    def test_muchas_adaptaciones_en_desplegable(self):
+        for cuantas, plegadas in ((4, 0), (6, 3)):
+            with mock.patch.object(extras, 'en_pantalla', lambda b, n=cuantas: {'piezas': [VIEJA] * n, 'musica': [], 'saga': ''}):
+                html = extras.seccion(libro(), 'Mujercitas', TAG, HOY)
+            self.assertEqual(html.count('<li>'), cuantas)
+            self.assertEqual(html.partition('<details>')[2].count('<li>'), plegadas)
+
+    def test_la_serie_de_la_saga_no_se_atribuye_al_tomo(self):
+        tomo = libro('Festín de cuervos', clave='isbn-3', autores=['George R. R. Martin'], saga_amazon={'nombre': 'Canción de hielo y fuego', 'numero': 4})
+        self.assertIn('Canción de hielo y fuego en la pantalla', extras.seccion(tomo, 'Festín de cuervos', TAG, HOY))
+        self.assertEqual(extras.pregunta(tomo, 'Festín de cuervos', HOY)[0], '¿Hay serie de la saga «Canción de hielo y fuego»?')
+        self.assertEqual(extras.titulo_seccion(tomo), 'Serie')
+        self.assertEqual(extras.bloque(tomo, TAG, HOY), '')  # sin enlace en Prime Video no hay botón
 
     def test_pregunta_solo_si_hay_pelicula(self):
-        self.assertIn('¿Hay película de Mujercitas?', extras.pregunta(libro(), 'Mujercitas', HOY))
+        pregunta, respuesta = extras.pregunta(libro(), 'Mujercitas', HOY)
+        self.assertEqual(pregunta, '¿Hay película de Mujercitas?')
+        self.assertIn('En Prime Video está «Mujercitas» (2019)', respuesta)
         self.assertIsNone(extras.pregunta(libro(clave='isbn-2'), 'Otro', HOY))
 
-    def test_filtro(self):
-        self.assertEqual(extras.tokens(libro()), [('pantalla', extras.EN_PANTALLA), ('pantalla', extras.CON_MUSICA)])
+    def test_filtros_y_avisos_van_a_la_par(self):
+        self.assertEqual(extras.tokens(libro()), [('pantalla', v) for v in (extras.EN_PANTALLA, extras.EN_PRIME, extras.CON_MUSICA)])
+        casillas = {f'{grupo}={v}' for grupo, _t, valores in extras.GRUPOS for v, _n in valores}
+        self.assertEqual(casillas, {a[0] for a in extras.AVISOS} - {'tipo=universitarios'})
 
-    def test_nacimiento_en_guias_y_nunca_en_duelo_ni_en_cuentos_con_bebes(self):
-        familia = ['Salud, familia y desarrollo personal > Familia y relaciones']
-        self.assertTrue(extras.lista_nacimiento(libro('Mi agenda de embarazo', familia)))
-        self.assertTrue(extras.lista_nacimiento(libro('MI MANZANITA. Libro de tela. (LIBROS PARA BEBÉS)', ['Infantil'])))
+    def test_nacimiento_en_guias_y_primeros_libros(self):
+        for uno in (libro('Mi agenda de embarazo', FAMILIA), libro('MI MANZANITA. Libro de tela. (LIBROS PARA BEBÉS)', ['Infantil']),
+                    libro('Toca, toca', ['Infantil > Animales'], edad_recomendada='de 0 a 3 años'),
+                    libro('Somos la leche', FAMILIA, sinopsis_completa='lactancia ' * 6)):
+            self.assertTrue(extras.lista_nacimiento(uno), uno['titulo'])
+
+    def test_nacimiento_nunca_en_duelo_ni_en_cuentos_con_bebes(self):
         for titulo in ('Maternidad, Duelo Perinatal y Protección Laboral', 'Bebés que no llegan: la pérdida gestacional',
-                       'Cómo quedarse embarazada de forma natural', 'El negocio de los bebés: La gestación subrogada'):
-            self.assertFalse(extras.lista_nacimiento(libro(titulo, familia)), titulo)
+                       'Cómo quedarse embarazada de forma natural', 'El negocio de los bebés: La gestación subrogada', 'El pájaro que bebe lágrimas'):
+            self.assertFalse(extras.lista_nacimiento(libro(titulo, FAMILIA)), titulo)
+        self.assertFalse(extras.lista_nacimiento(libro('Brazos vacíos', FAMILIA, sinopsis_completa='bebé ' * 8 + 'un duelo')))
         self.assertFalse(extras.lista_nacimiento(libro('Erizos Bebés (El Principio de los)', ['Infantil > Animales y mascotas > Mamíferos'])))
-        self.assertFalse(extras.lista_nacimiento(libro('El pájaro que bebe lágrimas', familia)))
 
     def test_boda_no_sale_en_novelas(self):
         self.assertTrue(extras.lista_boda(libro('Guía de supervivencia nupcial: Organiza tu boda paso a paso')))
@@ -71,29 +118,54 @@ class Extras(unittest.TestCase):
             self.assertFalse(extras.lista_boda(libro(titulo)), titulo)
 
 
-class Pantalla(unittest.TestCase):
+class Cruce(unittest.TestCase):
+    def obras(self, **tablas):
+        base = {'relacion': [{'f': 'F1', 'tipo': 'Q11424', 'w': 'Q1'}], 'titulos': [{'f': 'F1', 'i': 'es', 'l': 'Blade Runner (película)'}],
+                'estrenos': [{'f': 'F1', 'l': '1982-06-25'}], 'fama': [{'f': 'F1', 'l': '90'}], 'autores': [{'w': 'Q1', 'l': 'Philip K. Dick'}],
+                'nombres': [{'w': 'Q1', 'i': 'es', 'l': '¿Sueñan los androides con ovejas eléctricas?'}]}
+        return pantalla.adaptaciones({k: {'filas': v} for k, v in {**base, **tablas}.items()})
+
+    def casar(self, obras, *libros):
+        with mock.patch('portada_provisional.en_la_web', lambda b: True):
+            return pantalla.cruce(obras, [{'estado': 'publicado', **b} for b in libros])
+
+    def test_encuentra_la_que_se_llama_de_otra_forma(self):
+        hallado = self.casar(self.obras(), {'id': 'a', 'titulo': '¿Sueñan los androides con ovejas eléctricas?', 'autores': ['Philip K. Dick']},
+                             {'id': 'b', 'titulo': 'Blade Runner: edición ilustrada', 'autores': ['Philip K. Dick']},
+                             {'id': 'c', 'titulo': 'Blade Runner', 'autores': ['Otra Persona']})
+        self.assertEqual(hallado, {'a': {'libro': ['Q1']}, 'b': {'libro': ['Q1']}})
+
+    def test_ni_sin_estrenar_ni_sin_articulo(self):
+        for tabla in ({'estrenos': [{'f': 'F1', 'l': '2999-01-01'}]}, {'fama': []}):
+            self.assertEqual(self.obras(**tabla)['Q1']['piezas'], {}, tabla)
+
+    def test_los_tomos_llevan_la_serie_de_su_saga(self):
+        obras = self.obras(tomos=[{'w': 'Q1', 'l': 'Ubik'}])
+        self.assertEqual(self.casar(obras, {'id': 'a', 'titulo': 'Ubik', 'autores': ['Philip K. Dick']}), {'a': {'saga': ['Q1']}})
+
+    def test_la_saga_delante_del_titulo(self):
+        self.assertLessEqual({'en llamas', 'juegos del hambre'}, pantalla.claves('Los Juegos del Hambre 2 - En llamas'))
+
+    def test_mismo_autor(self):
+        self.assertTrue(pantalla.mismo_autor('Louisa May Alcott', 'Louisa Alcott'))
+        self.assertFalse(pantalla.mismo_autor('Alcott', 'Louisa May Alcott'))
+        self.assertFalse(pantalla.mismo_autor('Charlotte Brontë', 'Emily Brontë'))
+
+
+class EnAmazon(unittest.TestCase):
     def test_solo_vale_el_mismo_titulo_y_anio(self):
         p = pieza(('Mujercitas', 'Little Women'), [2019])
-        self.assertTrue(pantalla.casa_video(VIDEO, p))
+        self.assertTrue(pantalla.casa_video({'titulo': 'Mujercitas', 'anio': 2019}, p))
         for titulo, anio in (('Mujercitas', 1994), ('La Navidad de una mujercita', 2019), ('Mujercitas', None)):
             self.assertFalse(pantalla.casa_video({'titulo': titulo, 'anio': anio}, p), titulo)
 
     def test_la_pelicula_que_se_llama_como_el_libro(self):
-        p = pieza(('Canción de Navidad', 'A Christmas Carol'), [1984])
-        hallado = {'asin': 'B0', 'titulo': 'Un cuento de Navidad', 'anio': 1984, 'prime': True}
+        p, hallado = pieza(('Canción de Navidad', 'A Christmas Carol'), [1984]), {'titulo': 'Un cuento de Navidad', 'anio': 1984}
         self.assertTrue(pantalla.casa_video(hallado, p, {'cuento de navidad'}))
         self.assertFalse(pantalla.casa_video({**hallado, 'anio': 2009}, p, {'cuento de navidad'}))
 
-    def test_primero_la_que_se_llama_como_el_libro(self):
-        burro = {'asin': 'B1', 'titulo': 'Donkey Xote', 'anio': 2007, 'prime': True}
-        hidalgo = {'asin': 'B2', 'titulo': 'El caballero Don Quijote', 'anio': 2002, 'prime': True}
-        obra = {'titulos': {'don quijote de la mancha'}, 'piezas': {'A': pieza(('Donkey Xote', 'Donkey Xote'), [2007]),
-                                                                  'B': pieza(('El caballero Don Quijote', ''), [2002])}}
-        cache = {'v:donkey xote': {'fecha': HOY, 'r': [burro, hidalgo]}}
-        self.assertEqual([v['asin'] for v in pantalla.por_obra(obra, cache)['video']], ['B2', 'B1'])
-
     def test_temporada_de_una_serie(self):
-        p = pieza(('Los Buddenbrook', 'Buddenbrooks'), [2008], serie=True)
+        p = pieza(('Los Buddenbrook', 'Buddenbrooks'), [2008], 'Miniserie')
         self.assertTrue(pantalla.casa_video({'titulo': 'Los Buddenbrook - Temporada 1', 'anio': 2008}, p))
         self.assertFalse(pantalla.casa_video({'titulo': 'Los Buddenbrook', 'anio': 1979}, p))
 
@@ -102,29 +174,66 @@ class Pantalla(unittest.TestCase):
         self.assertTrue(pantalla.casa_musica({'titulo': "Bram Stoker's Dracula: Original Motion Picture Soundtrack"}, p))
         self.assertFalse(pantalla.casa_musica({'titulo': 'Dracula Untold (Original Motion Picture Soundtrack)'}, p))
 
-    def test_mismo_autor(self):
-        self.assertTrue(pantalla.mismo_autor('Louisa May Alcott', 'Louisa Alcott'))
-        self.assertFalse(pantalla.mismo_autor('Alcott', 'Louisa May Alcott'))
-        self.assertFalse(pantalla.mismo_autor('Charlotte Brontë', 'Emily Brontë'))
+    def test_primero_la_que_se_llama_como_el_libro(self):
+        obra = {'nombre': 'Don Quijote', 'propios': {'don quijote de la mancha'}, 'titulos': {'don quijote de la mancha'},
+                'piezas': {'A': pieza(('Donkey Xote', 'Donkey Xote'), [2007]), 'B': pieza(('El caballero Don Quijote', ''), [2002])}}
+        cache = {'v:donkey xote': {'fecha': HOY, 'r': [{'asin': 'B1', 'titulo': 'Donkey Xote', 'anio': 2007, 'prime': True},
+                                                      {'asin': 'B2', 'titulo': 'El caballero Don Quijote', 'anio': 2002, 'prime': True}]}}
+        self.assertEqual([p['asin'] for p in pantalla.ficha_obra(obra, {}, cache)['piezas']], ['B2', 'B1'])
 
-    def test_un_corte_de_amazon_conserva_lo_buscado(self):
-        obra = {'titulos': {'mujercitas'}, 'autores': {'x y'}, 'piezas': {'F1': pieza(('Mujercitas', 'Little Women'), [2019])}}
-        respuestas = [pantalla.Frenado('captcha'), [VIDEO], *[pantalla.Frenado('captcha')] * 3]
+    def test_titulo_en_espanol_y_sin_gritos(self):
+        obra = {'nombre': 'X', 'propios': {'asistenta'}, 'titulos': {'asistenta', 'casa de los espiritus'},
+                'piezas': {'A': pieza(('La asistenta', 'The Housemaid'), [2025]), 'B': pieza(('La casa de los espíritus', 'The House of the Spirits'), [1993])}}
+        cache = {'v:asistenta': {'fecha': HOY, 'r': [{'asin': 'B1', 'titulo': 'LA ASISTENTA', 'anio': 2025, 'prime': True},
+                                                    {'asin': 'B2', 'titulo': 'The House of the Spirits', 'anio': 1993, 'prime': False}]}}
+        self.assertEqual([p['titulo'] for p in pantalla.ficha_obra(obra, {}, cache)['piezas']], ['La asistenta', 'La casa de los espíritus'])
 
-        def pagina(_texto, _indice):
-            r = respuestas.pop(0)
-            if isinstance(r, Exception):
-                raise r
-            return r
 
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(pantalla, 'CACHE', Path(d) / 'c.json'), \
-                mock.patch.object(pantalla, 'pagina', pagina), mock.patch.object(pantalla, 'leer_video', lambda c: c), \
-                mock.patch.object(pantalla, 'PAUSA', 0), mock.patch.object(pantalla, 'ESPERAS', (0, 0)):
-            cache = pantalla.buscar({'Q1': obra}, ['Q1'], 10, 30)
-            self.assertEqual(list(cache), ['v:mujercitas'])
-            self.assertEqual(respuestas, [])
-            self.assertEqual(json.loads((Path(d) / 'c.json').read_text(encoding='utf-8')), cache)
-        self.assertEqual(pantalla.por_obra(obra, cache)['video'][0]['asin'], 'B0CBLFGBBW')
+class Turnos(unittest.TestCase):
+    """La búsqueda va dentro del lector diario: un freno de Amazon o un corte no pierden lo buscado ni lo pendiente."""
+
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.local = Path(d.name)
+        for parche in (mock.patch.object(pantalla, 'LOCAL', self.local), mock.patch('amazon_barrido.cargar_rapido', lambda *a: None)):
+            parche.start()
+            self.addCleanup(parche.stop)
+        self.lector = mock.Mock(ws=object())
+        self.p = pantalla.Pantalla(self.lector, pausa=(0, 0))
+        self.p.cola = [('v:mujercitas', 'Mujercitas')]
+
+    def test_un_captcha_lo_deja_en_cola(self):
+        self.lector.evaluar.return_value = '<form action="/errors/validateCaptcha">'
+        self.assertEqual(self.p.turno(HOY), 'captcha')
+        self.assertEqual(len(self.p.cola), 1)
+
+    def test_una_pagina_a_medias_vuelve_al_final(self):
+        self.lector.evaluar.return_value = '<html></html>'
+        self.assertRaises(OSError, self.p.turno, HOY)
+        self.assertEqual(len(self.p.cola), 1)
+
+    def test_guarda_lo_leido_y_lo_quita_de_la_cola(self):
+        self.lector.evaluar.return_value = ('<div data-asin="B0CBLFGBBW" data-component-type="s-search-result"><h2>Mujercitas</h2> 2019 '
+                                            'Prime Video 0,00 € con una suscripción a Prime</div>')
+        self.assertEqual(self.p.turno(HOY), 'pantalla')
+        self.assertIsNone(self.p.turno(HOY))
+        guardado = json.loads((self.local / 'pantalla-busquedas.json').read_text(encoding='utf-8'))
+        self.assertEqual(guardado['v:mujercitas']['r'], [{'asin': 'B0CBLFGBBW', 'titulo': 'Mujercitas', 'anio': 2019, 'prime': True}])
+
+    def test_uno_de_cada_seis_turnos(self):
+        self.assertEqual(sum(self.p.toca() for _ in range(12)), 2)
+        self.p.cola = []
+        self.assertFalse(any(self.p.toca() for _ in range(12)))
+
+    def test_sin_datos_o_con_la_mitad_no_toca_lo_publicado(self):
+        ruta = self.local / pantalla.DATOS
+        ruta.parent.mkdir()
+        ruta.write_text(json.dumps(DATOS), encoding='utf-8')
+        for nuevo in (None, {'obras': {}, 'libros': {}}):
+            with mock.patch.object(pantalla, 'reunir', lambda libros, n=nuevo: n):
+                self.assertEqual(pantalla.escribir(self.local, []), 0)
+        self.assertEqual(json.loads(ruta.read_text(encoding='utf-8')), DATOS)
 
 
 if __name__ == '__main__':
