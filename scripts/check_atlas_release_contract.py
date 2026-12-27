@@ -27,6 +27,29 @@ FORBIDDEN_PUBLIC_TERMS = (
 )
 
 
+_PUBLISHED: dict[str, frozenset] = {}
+
+
+def published_book_urls(root: Path) -> frozenset:
+    """URL de las fichas de libro publicadas según data/reading-catalogue (sin red, sin escribir nada)."""
+    key = str(root)
+    if key not in _PUBLISHED:
+        import sys
+        sys.path.insert(0, str(root / "scripts"))
+        try:
+            import portada_provisional
+        except ImportError:
+            _PUBLISHED[key] = frozenset()
+            return _PUBLISHED[key]
+        urls = set()
+        for path in sorted((root / "data" / "reading-catalogue" / "libros").glob("*.json")):
+            for book in json.loads(path.read_text(encoding="utf-8")):
+                if portada_provisional.en_la_web(book):
+                    urls.add(f"/recomendaciones/libros/{book['slug']}/")
+        _PUBLISHED[key] = frozenset(urls)
+    return _PUBLISHED[key]
+
+
 class Inspect(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -190,7 +213,9 @@ def audit(root: Path, manifest: dict) -> list[str]:
                     errors.append(url + " enlace a libro con ruta no canónica: " + parsed.path)
                 else:
                     book_html = root / parsed.path.lstrip("/") / "index.html"
-                    if not book_html.is_file():
+                    # Sin el HTML del catálogo en el checkout (ADR 0002: lo generado no va en git), vale si el libro
+                    # está publicado según los datos (misma regla que la web: portada_provisional.en_la_web).
+                    if not book_html.is_file() and parsed.path not in published_book_urls(root):
                         errors.append(url + " enlaza a libro sin HTML: " + parsed.path)
 
     # No indexable atlas route may be silently omitted from the approved manifest.

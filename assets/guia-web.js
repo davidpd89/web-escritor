@@ -119,8 +119,8 @@
       ruta: /^\/atlas-literario\/?$/,
       pasos: [
         ['header.catalogue-hero', 'El atlas literario', 'Lugares reales donde pasan los libros: para leer antes de viajar o viajar sin moverte.'],
-        ['#atlas-search-form', 'Busca un lugar', 'Escribe una ciudad, un libro o un autor, o elige un país.'],
-        ['ul.atlas-grid', 'Los lugares', 'Toca un lugar para ver qué libros pasan allí y qué es real y qué inventado.'],
+        ['.catalogue-search-area', 'Busca una ciudad', 'Escribe una ciudad, un autor o un libro, o filtra por país.'],
+        ['ul.atlas-grid', 'Las ciudades', 'Toca una ciudad para ver sus autores, los libros que pasan en ella y sus lugares.'],
       ],
     },
     {

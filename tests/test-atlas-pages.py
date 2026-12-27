@@ -52,24 +52,57 @@ class AtlasPagesTest(unittest.TestCase):
         self.assertIn('"atlas-literario/"', (ROOT / "scripts" / "build-public-dist.py").read_text(encoding="utf-8"))
 
     def test_hub_lists_every_approved_place_and_hides_unverified_claims(self) -> None:
+        # 26/12/2026 (David): el índice va por ciudades. Cada lugar aprobado sigue publicado: en el índice o en la
+        # página de su destino o de su ruta.
         catalogue = json.loads((ROOT / "data" / "atlas" / "catalogue.json").read_text(encoding="utf-8"))
         hub = (ROOT / "atlas-literario" / "index.html").read_text(encoding="utf-8")
+        pages = {p.parent.name: p.read_text(encoding="utf-8") for p in (ROOT / "atlas-literario").glob("*/index.html")}
+        routes = {pid: r["slug"] for r in catalogue["routes"] for pid in r["place_ids"]}
         for place in catalogue["places"]:
-            if place["status"] == "approved":
-                self.assertIn(place["name"].replace("'", "&#x27;"), hub, place["id"])
-        # Una asociación popular sin verificar nunca llega a la ficha pública del catálogo.
-        molinos = next(c for c in hub.split("<li ") if 'data-title="Molinos de Campo de Criptana"' in c)
-        self.assertIn('data-obra=""', molinos)
-        self.assertNotIn("Aparece en la obra", molinos)
-        self.assertNotIn("popular_claim", hub)
-        for facet in ("pais", "destino", "tipo", "vinculo", "obra", "autor", "visita"):
+            if place["status"] != "approved":
+                continue
+            name = place["name"].replace("'", "&#x27;")
+            where = [hub, pages.get(place["slug"], ""), pages.get(place["destination_id"], ""), pages.get(routes.get(place["id"], ""), "")]
+            # Con ficha propia (enlazada desde el índice) o nombrado en el índice, su destino o su ruta.
+            own = place["slug"] in pages and f'href="/atlas-literario/{place["slug"]}/"' in hub
+            self.assertTrue(own or any(name in html for html in where), place["id"])
+        # Una asociación popular sin verificar nunca llega a una página pública.
+        self.assertFalse(any("popular_claim" in html for html in [hub, *pages.values()]))
+        for facet in ("pais", "tiene"):
             self.assertIn(f'data-facet-group="{facet}"', hub)
+
+    def test_city_pages_carry_sources_and_tagged_amazon_links(self) -> None:
+        cities = json.loads((ROOT / "data" / "atlas" / "ciudades.json").read_text(encoding="utf-8"))["ciudades"]
+        self.assertTrue(cities)
+        for city in cities:
+            for item in city["autores"] + city["libros"]:
+                self.assertTrue(str(item.get("fuente") or "").startswith("https://"), (city["slug"], item))
+            # 27/12 (David): un lugar es una entrada con sus libros dentro; cada relación conserva su fuente.
+            names = [p["nombre"] for p in city["lugares"]]
+            self.assertEqual(len(names), len(set(names)), city["slug"])
+            for place in city["lugares"]:
+                self.assertTrue(place["fuentes"] and all(u.startswith("https://") for u in place["fuentes"]), (city["slug"], place["nombre"]))
+            # Mínimo útil para tener página: 5 autores y 5 libros, o 5 autores y 4 lugares (salvo las fichas de antes).
+            if city["publicada"] and not city["pagina_existente"]:
+                self.assertTrue(len(city["autores"]) >= 5 and (len(city["libros"]) >= 5 or len(city["lugares"]) >= 4), city["slug"])
+            if not city["publicada"]:
+                self.assertFalse((ROOT / "atlas-literario" / city["slug"] / "index.html").exists(), city["slug"])
+        html = (ROOT / "atlas-literario" / "barcelona" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Sant Jordi", html)  # el texto de la ficha que ya existía se conserva
+        self.assertIn("Libros ambientados en Barcelona", html)
+        self.assertIn("<h1>Barcelona en los libros: novelas, autores y lugares</h1>", html)
+        self.assertIn("Sagrada Familia", html)
+        self.assertNotIn(">Fuente</a>", html)  # un solo «De dónde salen estos datos» por sección
+        self.assertIn("tag=davidporto-21", html)
+        self.assertIn('rel="sponsored nofollow noopener noreferrer"', html)
 
     def test_every_page_in_manifest_is_in_the_catalogue_data(self) -> None:
         editorial = json.loads(DATA.read_text(encoding="utf-8"))
+        cities = json.loads((ROOT / "data" / "atlas" / "ciudades.json").read_text(encoding="utf-8"))["ciudades"]
         manifest = json.loads((ROOT / "data" / "atlas-routes-manifest.json").read_text(encoding="utf-8"))
         urls = {r["url"] for r in manifest["routes"]}
-        self.assertEqual(urls, {"/atlas-literario/"} | {f"/atlas-literario/{s}/" for s in editorial["pages"]})
+        expected = {"/atlas-literario/"} | {f"/atlas-literario/{s}/" for s in editorial["pages"]}
+        self.assertEqual(urls, expected | {f"/atlas-literario/{c['slug']}/" for c in cities if c["publicada"]})
 
 
 if __name__ == "__main__":
