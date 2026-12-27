@@ -4795,7 +4795,7 @@ def technical_rows(data, b):
     rows = [('Autor' if len(b['autores']) == 1 else 'Autores', Marca(author_links(b))), ('Editorial', Marca(publisher_link(b))),
             ('Publicación', publication_date_label(b)), ('Formato', b['edicion'].split(' · ')[0]), ('Páginas', str(b.get('numero_paginas') or '')),
             ('Idioma', LANGUAGES.get(b.get('idioma'), b.get('idioma'))), ('ISBN', b.get('isbn13')), ('Edad recomendada', b.get('edad_recomendada')), ('Saga', en_saga),
-            *((k, oficio_enlazado(data, b, {'Traducción': 'traductores', 'Narración del audiolibro': 'narradores'}[k])) if k in ('Traducción', 'Narración del audiolibro') else (k, v)
+            *((k, oficio_enlazado(data, b, {'Traducción': 'traductores', 'Narración del audiolibro': 'narradores'}[k])) if k in ('Traducción', 'Narración del audiolibro') else (k, acento_enlazado(b, v) if k == 'Voz del audiolibro' else v)
               for k, v in (*(r for r in edition_data_rows(b) if r[0] != 'Publicación'), *([('Ilustración', oficio_enlazado(data, b, 'ilustradores'))] if b.get('ilustradores') else []), *amazon_edition_rows(b))),
             ('País del autor' if len(b['autores']) == 1 else 'País de la autoría', ', '.join(countries))]
     return [(k, v) for k, v in rows if v]
@@ -5399,13 +5399,13 @@ def book_carousels(data, book):
     return seen_html, related_html, ''
 
 
-def carousel_facts(b):
-    """Nota y precio de un libro del carrusel, como en Casa del Libro o Amazon."""
+def carousel_facts(b, formato=None):
+    """Nota y precio de un libro del carrusel, como en Casa del Libro o Amazon; con `formato`, el precio de ese formato."""
     hit = amazon_rating_fresh(b)
     nota = (f'<p class="catalogue-rating-line"><span class="catalogue-rating-line__icons" data-half="{round(hit[0] * 2)}" aria-hidden="true"></span>'
             f'<span>{rating_facts(hit)[0]}<span class="sr-only"> de 5 en Amazon</span> ({miles(hit[1])})</span></p>') if hit else ''
-    offer = main_offer(b, HOY or site_clock.site_today().isoformat())
-    return nota + (f'<p class="bk-precio">{money(offer["precio_centimos"])}</p>' if offer else '')
+    offer = digital_offer(b, formato) if formato else main_offer(b, HOY or site_clock.site_today().isoformat())
+    return nota + (f'<p class="bk-precio">{money(offer["precio_centimos"])}</p>' if offer and offer.get('precio_centimos') else '')
 
 
 def carousel_badge(b):
@@ -5419,7 +5419,7 @@ def carousel_controls(ident, which):
             f'<button type="button" data-related-next aria-controls="{ident}-list" aria-label="Ver libros {which} siguientes">→</button></div>')
 
 
-def carousel(ident, heading, label, which, books, authors=True, full=False, here=None, more=''):
+def carousel(ident, heading, label, which, books, authors=True, full=False, here=None, more='', formato=None):
     """Fila de portadas con flechas; `books`: [(libro, motivo o None)]. `full` (ficha de libro): insignia, nota y precio;
     `here`: id de la ficha abierta, que se marca y no se enlaza; `more`: enlace detrás de la fila."""
     def item(x, why):
@@ -5431,7 +5431,7 @@ def carousel(ident, heading, label, which, books, authors=True, full=False, here
             head = f'<a class="catalogue-related__cover" href="{url(x)}" tabindex="-1" aria-hidden="true">{badge}{cover}</a><a href="{url(x)}">{title}</a>'
         who = '<p>' + esc(', '.join(x['autores'])) + '</p>' if authors else ''
         return ('<li' + (' class="bk-aqui"' if x['id'] == here else '') + '>' + head + who + (f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')
-                + (carousel_facts(x) if full else '') + '</li>')
+                + (carousel_facts(x, formato) if full else '') + '</li>')
     items = ''.join(item(x, why) for x, why in books)
     return (f'<section class="catalogue-related" data-related-carousel aria-labelledby="{ident}">'
             f'<div class="catalogue-related__head"><h2 id="{ident}">{esc(heading)}</h2>' + carousel_controls(ident, which) + '</div>'
@@ -8282,6 +8282,7 @@ def menu_libros(data, books, launches, en_pantalla):
     novedades = [['Libros de esta semana', WEEK_URL], *([['Todos los próximos lanzamientos', LAUNCHES_BASE]] if launches else []),
                  *([LAUNCH_GENRES[x]['nombre'][:1].upper() + LAUNCH_GENRES[x]['nombre'][1:], f'{LAUNCHES_BASE}{x}/'] for x in launches)]
     formatos = [[FORMAT_PAGES[f]['title'], FORMAT_PAGES[f]['url']] for f in FORMAT_PAGES if format_page_books(books, f)]
+    formatos += [[ACCENT_PAGES[k][1], ACCENT_BASE + ACCENT_PAGES[k][0] + '/'] for k in accent_slugs(books)]
     if en_pantalla:
         formatos.append(['Del libro a la pantalla', PANTALLA_BASE])
     formatos.append(['Con película o serie', '/recomendaciones/#pantalla=' + extras_amazon.EN_PANTALLA])
@@ -8305,6 +8306,70 @@ FORMAT_PAGES = {
                    'h1': 'Audiolibros: novedades y próximos lanzamientos', 'heading': 'Audiolibros',
                    'thing': 'audiolibro', 'slug': 'audiolibros'},
 }
+
+
+# Audiolibros por acento (27/12): «en castellano» o «en español latino» es lo que se pregunta antes de escuchar, y Amazon no lo
+# dice en la lista. El dato es el de Audible (data/reading-audiolibros.json).
+ACCENT_BASE = '/recomendaciones/audiolibros/'
+ACCENT_PAGES = {'castellano': ('en-castellano', 'Audiolibros en castellano', 'con voces de España'),
+                'latino': ('en-espanol-latino', 'Audiolibros en español latino', 'con voces de América')}
+ACCENT_MIN, ACCENT_ROW = 60, 16
+
+
+def accent_books(books, acento):
+    """Los audiolibros de ese acento, del más vendido al menos; cada grabación una vez, aunque la enlacen varias ediciones."""
+    suyos = [b for b in books if acento_audiolibro(b) == ACENTOS_AUDIOLIBRO[acento]]
+    grabacion = lambda b: digital_offer(b, 'audiolibro')['url'].split('?')[0]  # noqa: E731
+    return list({grabacion(b): b for b in reversed(best_selling_works(suyos, len(suyos)))}.values())[::-1]
+
+
+def acento_enlazado(b, texto):
+    """«Español latino» en la ficha técnica, con enlace a los demás audiolibros de ese acento."""
+    pagina = next((p for k, p in ACCENT_PAGES.items() if ACENTOS_AUDIOLIBRO[k] == acento_audiolibro(b)), None)
+    return Marca(f'<a href="{ACCENT_BASE}{pagina[0]}/">{esc(texto)}</a>') if pagina else texto
+
+
+def accent_slugs(books):
+    return una_vez('acentos', (books,), lambda: [k for k in ACCENT_PAGES if len(accent_books(books, k)) >= ACCENT_MIN])
+
+
+def render_accent(acento, books, data, template):
+    slug, nombre, voces = ACCENT_PAGES[acento]
+    canonical, anchor, libros = SITE + ACCENT_BASE + slug + '/', data_anchor(books), accent_books(books, acento)
+    porque = lambda b: ' · '.join(x for x in ('Lo narra ' + b['narradores'][0] if b.get('narradores') else '',  # noqa: E731
+                                              duracion_texto(b['duracion_audiolibro_min']) if b.get('duracion_audiolibro_min') else '') if x)
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Audiolibros', FORMAT_PAGES['audiolibro']['url']), (nombre, ACCENT_BASE + slug + '/')]
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + esc(nombre) + '</li>'
+    summary = f'{miles(len(libros))} {nombre[:1].lower() + nombre[1:]}, {voces}: quién los narra, cuánto duran y cómo escuchar el primero gratis.'
+    otros = [k for k in accent_slugs(books) if k != acento]
+    cruce = ''.join(f'<p class="bk-ver-todo"><a href="{ACCENT_BASE}{ACCENT_PAGES[k][0]}/">¿Los prefieres {ACENTOS_AUDIOLIBRO[k].split(" (")[0].replace("castellano", "en castellano").replace("español latino", "en español latino")}? Ver {ACCENT_PAGES[k][1][:1].lower() + ACCENT_PAGES[k][1][1:]}</a></p>' for k in otros)
+    fila = lambda ident, titulo, lista: carousel('audio-' + ident, titulo, titulo + ', los más vendidos', 'de ' + titulo.lower(), [(b, porque(b)) for b in lista[:ACCENT_ROW]], full=True, formato='audiolibro')  # noqa: E731
+    filas, puestos = fila('vendidos', 'Los más vendidos', libros), {b['id'] for b in libros[:ACCENT_ROW]}
+    for genero, g in LAUNCH_GENRES.items():
+        suyos = [b for b in libros if g['ruta'] in {c['ruta'] for c in amazon_genres(b)}]
+        if len(suyos) >= 6:
+            filas += fila(genero, g['nombre'][:1].upper() + g['nombre'][1:], suyos)
+            puestos |= {b['id'] for b in suyos[:ACCENT_ROW]}
+    resto = sorted((b for b in libros if b['id'] not in puestos), key=lambda b: display_title(b['titulo']).casefold())
+    lista = ('<details class="bk-caja bk-plegada"><summary><h2>Otros ' + miles(len(resto)) + ' ' + esc(nombre[:1].lower() + nombre[1:]) + '</h2></summary><ul class="bk-ranking">' + ''.join(
+        '<li><a href="' + url(b) + '">' + esc(display_title(b['titulo'])) + '</a> <small>' + esc(', '.join(x for x in (', '.join(b['autores'][:2]), porque(b)) if x)) + '</small></li>' for b in resto) + '</ul></details>') if resto else ''
+    voz = Counter(n for b in libros for n in b.get('narradores') or []).most_common(5)
+    faq = [('¿Cómo sé si un audiolibro está en castellano o en español latino?', 'En la ficha de cada libro está el dato «Voz del audiolibro», tomado de Audible. Muchos superventas tienen dos grabaciones, una para cada público, y en Amazon se venden por separado: conviene escuchar la muestra antes de elegir.'),
+           ('¿Se puede escuchar uno gratis?', 'Sí, con el mes de prueba de Audible, que incluye el catálogo de su suscripción. Al acabar se renueva de pago si no se cancela antes.')]
+    if voz and voz[0][1] > 2:
+        faq.append((f'¿Quién narra más {nombre[:1].lower() + nombre[1:]}?', 'En este catálogo, ' + _spanish_list([f'{n} ({c})' for n, c in voz]) + '.'))
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + '<header class="bk-continuacion"><h1>' + esc(nombre) + '</h1><p>' + esc(summary) + '</p>' + cruce + '</header>'
+            + extras_amazon.aviso('data-audio-prueba', 'audible', '¿Aún no tienes Audible?', 'Escucha tu primer audiolibro con la prueba.', 'Pruébalo gratis 30 días',
+                                  audible_trial_url(digital_offer(libros[0], 'audiolibro'), AUTHOR_TAG), 'audible-prueba-acento', 'Audible', renueva=True, visible=True)
+            + filas + lista + ficha_preguntas('audio-faq', 'Preguntas', ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
+            + f'<div class="catalogue-end"><a class="text-action" href="{FORMAT_PAGES["audiolibro"]["url"]}">Todos los audiolibros, con filtros</a></div></main>')
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': nombre, 'description': summary, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': canonical + '#lista'}},
+        {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': len(libros), 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(libros[:50])]}, _breadcrumb_schema(trail)]}
+    page = render_detail_page(template, main, canonical, f'{nombre}: los más vendidos y quién los narra | David Porto Díaz', summary, schema, libros[0])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
 
 
 def format_page_books(books, f):
@@ -8909,6 +8974,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, publi
     if publisher_links:
         block += '<details class="directory-reading-books"><summary>Ver editoriales del catálogo</summary><ul class="directory-list">' + publisher_links + '</ul></details>'
     view_links = '<li><a href="' + WEEK_URL + '">Libros que salen esta semana</a></li>' + ''.join('<li><a href="' + FORMAT_PAGES[f]['url'] + '">' + esc(FORMAT_PAGES[f]['title']) + '</a></li>' for f in FORMAT_PAGES if format_page_books(books, f))
+    view_links += ''.join(f'<li><a href="{ACCENT_BASE}{ACCENT_PAGES[k][0]}/">{ACCENT_PAGES[k][1]}</a></li>' for k in accent_slugs(books))
     if launches:
         view_links += f'<li><a href="{LAUNCHES_BASE}">Próximos lanzamientos de libros</a></li>'
     view_links += ''.join(f'<li><a href="{LAUNCHES_BASE}{x}/">Próximos lanzamientos de {esc(LAUNCH_GENRES[x]["nombre"])}</a></li>' for x in launches)
@@ -9120,6 +9186,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     launches = [slug for slug in launch_slugs(data, books) if (page := render_launches(slug, books, data, template)) and outputs.update({f'{LAUNCHES_BASE.strip("/")}/{slug}/index.html': page}) is None]
     if launches:
         outputs[LAUNCHES_BASE.strip('/') + '/index.html'] = render_launches_hub(launches, books, data, template)
+    for acento in accent_slugs(books):
+        outputs[ACCENT_BASE.strip('/') + '/' + ACCENT_PAGES[acento][0] + '/index.html'] = render_accent(acento, books, data, template)
     outputs[MENU_PATH] = menu_libros(data, books, launches, en_pantalla)
     format_pages = {}
     for f in FORMAT_PAGES:
@@ -9155,6 +9223,9 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += pantalla_registry_entries(en_pantalla)
     registry['entries'] += oficio_registry_entries(gente)
     registry['entries'] += category_registry_entries(categories_with_page)
+    registry['entries'] += [{'id': 'reading-index-audiolibros-' + ACCENT_PAGES[k][0], 'url': ACCENT_BASE + ACCENT_PAGES[k][0] + '/', 'label': ACCENT_PAGES[k][1], 'shortLabel': ACCENT_PAGES[k][1],
+                             'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary',
+                             'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': ACCENT_BASE.lstrip('/') + ACCENT_PAGES[k][0] + '/index.html'} for k in accent_slugs(books)]
     if launches:
         registry['entries'].append({'id': 'reading-index-lanzamientos', 'url': LAUNCHES_BASE, 'label': 'Próximos lanzamientos de libros', 'shortLabel': 'Próximos lanzamientos', 'type': 'article',
                                     'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'],

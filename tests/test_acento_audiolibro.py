@@ -39,6 +39,13 @@ class AcentoAudiolibro(unittest.TestCase):
         self.assertEqual([o['formato'] for o in libro['formatos_compra']], ['tapa-blanda'])
         self.assertNotIn('narradores', libro)
 
+    def test_la_pagina_del_acento_lista_cada_grabacion_una_vez(self):
+        libro = self.libro()
+        with mock.patch.object(builder, '_acentos_audiolibro', lambda: {self.codigo(libro): 'latino'}):
+            self.assertEqual([b['id'] for b in builder.accent_books([libro, {**libro, 'id': 'otra-edicion'}], 'latino')], [libro['id']])
+            self.assertEqual(builder.accent_books([libro], 'castellano'), [])
+            self.assertIn('/audiolibros/en-espanol-latino/', builder.acento_enlazado(libro, 'Español latino'))
+
     def test_el_fichero_solo_tiene_acentos_conocidos(self):
         datos = json.loads((builder.ROOT / 'data/reading-audiolibros.json').read_text(encoding='utf-8'))
         self.assertTrue(datos)
