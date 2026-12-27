@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import puerta_previa  # noqa: E402
+pp = puerta_previa
 
 
 def _repo(raiz: Path, ficheros: dict) -> Path:
@@ -224,6 +225,42 @@ def test_los_hilos_caben_en_la_memoria_libre() -> None:
     assert pp.hilos_que_caben(4, 30.0) == 4
     assert pp.hilos_que_caben(12, None) == 12
     assert (pp.memoria_libre_gb() or 1) > 0
+
+
+def test_una_pagina_se_nombra_por_su_carpeta():
+    """27/12, #3262: «index.html» a secas elegía 587 contratos."""
+    assert pp.claves('convocatorias-escritores/index.html') == ['convocatorias-escritores/index.html', 'convocatorias-escritores']
+    assert pp.claves('index.html') == ['index.html', 'index.html']
+    assert not any(pp._nombra("ROOT / 'autor/index.html'", c) for c in pp.claves('convocatorias-escritores/index.html'))
+    assert any(pp._nombra("ROOT / 'convocatorias-escritores' / 'index.html'", c) for c in pp.claves('convocatorias-escritores/index.html'))
+
+
+def test_al_agotar_el_plazo_no_quedan_nietos(tmp_path, monkeypatch):
+    """Un contrato cortado deja de trabajar del todo: el nieto no llega a escribir su testigo."""
+    import time
+    testigo = tmp_path / 'vivo.txt'
+    nieto = f"import time, pathlib; time.sleep(4); pathlib.Path({str(testigo)!r}).write_text('x')"
+    (tmp_path / 'tests').mkdir()
+    (tmp_path / 'tests' / 'test-lento.py').write_text(
+        f'import subprocess, sys\nsubprocess.run([sys.executable, "-c", {nieto!r}])\n', encoding='utf-8')
+    monkeypatch.setattr(pp, 'PLAZO_S', 2)
+    _, rc, _, _ = pp.correr_uno('tests/test-lento.py', tmp_path, tmp_path)
+    assert rc == 124
+    time.sleep(4)
+    assert not testigo.exists()
+
+
+def test_la_puerta_no_construye_la_web_en_actions(tmp_path, monkeypatch):
+    import pytest
+    import arbol_publicado
+    subprocess.run(['git', 'init', '-q', str(tmp_path)], check=True)
+    (tmp_path / 'scripts').mkdir()
+    (tmp_path / 'scripts' / 'materializar_generados.py').write_text('raise SystemExit(3)\n', encoding='utf-8')
+    monkeypatch.setenv('GITHUB_ACTIONS', 'true')
+    monkeypatch.setenv('WEB_ESCRITOR_LLAMANTE', 'puerta_previa')
+    with pytest.raises(RuntimeError) as aviso:
+        arbol_publicado._materializar_si_falta(tmp_path)
+    assert pp.LEE_GENERADO.search(str(aviso.value))
 
 
 if __name__ == '__main__':
