@@ -40,6 +40,26 @@ class SobreElAutorTests(unittest.TestCase):
         self.assertFalse(tildes.unaccented_prose(frase))
 
 
+class FuentesDeEditorialTests(unittest.TestCase):
+    """27/12, run 52126683796: la ficha del sello cita sus fuentes con el título de la página externa tal como viene."""
+
+    FUENTE = '<ul><li><a href="https://example.org/">Telenovela: historias para el corazon - Librería Papelería Santander</a></li></ul>'
+
+    def escanea(self, slug, extra=''):
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / 'index.html'
+            page.write_text(self.FUENTE + extra, encoding='utf-8')
+            return [x[2] for x in tildes.scan(f'recomendaciones/editoriales/{slug}/index.html', page)]
+
+    def test_titulo_de_fuente_del_sello_no_es_falta(self):
+        self.assertIn('corazon', tildes.own_title_words('recomendaciones/editoriales/100-acres/index.html'))
+        self.assertEqual(self.escanea('100-acres'), [])
+
+    def test_otro_sello_y_la_prosa_propia_siguen_señalándose(self):
+        self.assertEqual(self.escanea('no-existe'), ['corazon'])
+        self.assertEqual(self.escanea('100-acres', '<p>Tambien publica novela.</p>'), ['tambien'])
+
+
 class ContextTests(unittest.TestCase):
     def flagged(self, text):
         return [w for w in tildes.WORD_RE.findall(text)
