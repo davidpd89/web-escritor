@@ -1685,6 +1685,9 @@ def load_publisher_texts(root):
         if t is None:
             print(f'::warning::{path.name}: texto de editorial ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
             continue
+        # El título de la página citada sale tal cual en «Fuentes»: «historias para el corazon» dejó main en rojo (27/12).
+        for f in t['fuentes']:
+            f['titulo'] = publishable_prose(f['titulo'], ()) or urlparse(f['url']).netloc.removeprefix('www.')
         texts[t['slug']] = t
     return texts
 
@@ -7932,7 +7935,7 @@ def render_week_page(books, data, template):
     faq_html = '<section aria-labelledby="week-faq"><h2 id="week-faq">Preguntas frecuentes</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Novedades de la semana</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Novedades · Libros recomendados</p><h1>Libros que salen esta semana en España (' + esc(label) + ')</h1><p>' + esc(summary) + '</p></header>'
-            + context + days + upcoming_html + faq_html
+            + context + days + upcoming_html + launch_links(launch_slugs(data, books)) + faq_html
             + '<div class="catalogue-end"><a class="text-action" href="' + CATEGORIES_BASE + '">Libros por categoría</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     item_list = {'@type': 'ItemList', '@id': canonical + '#lista', 'name': 'Libros que salen del ' + label, 'numberOfItems': len(shown),
                  'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(shown)]}
@@ -7947,10 +7950,21 @@ def render_week_page(books, data, template):
     return page.replace('</head>', feed + '\n</head>', 1)
 
 
-# Próximos lanzamientos de un género, por semanas (David, 27/12: una de prueba). Una página fija que se renueva sola, no una por
+# Próximos lanzamientos de un género, por semanas (David, 27/12: la de misterio, aprobada; las demás, con el mismo diseño). Una página fija que se renueva sola, no una por
 # mes que caduca: en Google se busca «próximos lanzamientos novela histórica» (posición 7 sin página propia).
 LAUNCHES_BASE = '/recomendaciones/proximos-lanzamientos/'
-LAUNCH_GENRES = {'misterio-y-thriller': {'ruta': ('novela', 'misterio-y-thriller'), 'nombre': 'misterio y thriller', 'de': 'misterio y thriller'}}
+LAUNCH_GENRES = {slug: {'ruta': ruta, 'nombre': nombre, **resto} for slug, ruta, nombre, resto in (
+    ('misterio-y-thriller', ('novela', 'misterio-y-thriller'), 'misterio y thriller', {}),
+    ('novela-romantica', ('novela', 'romantica-y-erotica'), 'novela romántica', {}),
+    ('fantasia', ('novela', 'fantasia'), 'fantasía', {}),
+    ('novela-historica', ('novela', 'historica'), 'novela histórica', {'semanas': 20, 'minimo': 6}),  # salen menos, y es la que ya se busca
+    ('novela-contemporanea', ('novela', 'contemporanea-y-literaria'), 'novela contemporánea y literaria', {}),
+    ('comic-y-manga', ('comic-y-manga', None), 'cómic y manga', {}),
+    ('infantil-y-juvenil', ('infantil-y-juvenil', None), 'literatura infantil y juvenil', {}),
+    ('historia', ('historia-y-ensayo', 'historia'), 'historia', {}),
+    ('biografias-y-memorias', ('historia-y-ensayo', 'biografias-y-memorias'), 'biografías y memorias', {}),
+    ('autoayuda', ('salud-y-crecimiento', 'desarrollo-personal-y-autoayuda'), 'desarrollo personal y autoayuda', {}),
+)}
 LAUNCH_WEEKS = 10
 LAUNCH_ROW = 12  # portadas por semana; las demás, con el enlace al catálogo filtrado
 LAUNCH_REISSUE = re.compile(r'edici[oó]n (?:limitada|especial|coleccionista|conmemorativa|aniversario)|colecci[oó]n especial|campaña|bolsillo|estuche', re.I)
@@ -7960,7 +7974,7 @@ LAUNCH_MIN = 12  # con menos libros con día de salida no es una página, es un 
 def launch_books(data, books, genre, anchor):
     """(nuevos, sagas que siguen, reediciones) del género con día de salida por delante. Reedición: la misma obra o entrega ya
     estaba en la calle, lo dice el título, ya tiene opiniones o su autor murió; un título repetido entre los que vienen (tapa dura y bolsillo) sale una vez."""
-    limite = (date.fromisoformat(anchor) + timedelta(days=7 * LAUNCH_WEEKS)).isoformat()
+    limite = (date.fromisoformat(anchor) + timedelta(days=7 * genre.get('semanas', LAUNCH_WEEKS))).isoformat()
     obra = lambda b: (edition_key(b['titulo']), tuple(sorted(b['autores'])[:1]))  # noqa: E731
     fuera = {obra(b) for b in books if (b.get('fecha_publicacion') or '9') <= anchor}
     muertos = {a['nombre'] for a in author_records() if a.get('fallecimiento')}
@@ -7982,6 +7996,21 @@ def launch_books(data, books, genre, anchor):
     return nuevos, sagas, reediciones
 
 
+def launch_slugs(data, books):
+    """Los géneros que hoy tienen página de próximos lanzamientos."""
+    def vivos():
+        anchor = data_anchor(books)
+        return [slug for slug, genre in LAUNCH_GENRES.items() if anchor and sum(map(len, launch_books(data, books, genre, anchor)[:2])) >= genre.get('minimo', LAUNCH_MIN)]
+    return una_vez('lanzamientos', (books, data), vivos)
+
+
+def launch_links(slugs, sin=None):
+    """Enlaces a los próximos lanzamientos de cada género; '' si no hay ninguno."""
+    filas = ''.join(f'<li><a href="{LAUNCHES_BASE}{x}/">{esc(LAUNCH_GENRES[x]["nombre"][:1].upper() + LAUNCH_GENRES[x]["nombre"][1:])}</a></li>' for x in slugs if x != sin)
+    return ('<section aria-labelledby="lanzamientos-generos"><h2 id="lanzamientos-generos">Próximos lanzamientos ' + ('de otros géneros' if sin else 'por género')
+            + '</h2><ul class="catalogue-tags catalogue-tags--compact">' + filas + '</ul></section>') if filas else ''
+
+
 def render_launches(slug, books, data, template):
     """Calendario de lo que viene de un género: sagas que siguen, novedades por semana y reediciones aparte. None si hay poco."""
     genre, anchor = LAUNCH_GENRES[slug], data_anchor(books)
@@ -7989,14 +8018,14 @@ def render_launches(slug, books, data, template):
         return None
     nuevos, sagas, reediciones = launch_books(data, books, genre, anchor)
     todos = sorted([*nuevos, *(b for b, _ in sagas)], key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold()))
-    if len(todos) < LAUNCH_MIN:
+    if len(todos) < genre.get('minimo', LAUNCH_MIN):
         return None
     canonical, nombre, today = SITE + LAUNCHES_BASE + slug + '/', genre['nombre'], date.fromisoformat(anchor)
     dia = lambda b: _on_date(life_date_label(b['fecha_publicacion'])).removeprefix('el ')  # noqa: E731
     conocidos = Counter(a for b in books for a in b['autores'] if a not in COLLECTIVE_AUTHORS)
     peso = lambda b: (-min(max((conocidos[a] for a in b['autores']), default=0), 20), not has_real_synopsis(b), b['titulo'].casefold())  # noqa: E731
     semanas, grupos, lunes = '', [], today - timedelta(days=today.weekday())
-    for k in range(LAUNCH_WEEKS + 1):
+    for k in range(genre.get('semanas', LAUNCH_WEEKS) + 1):
         first = lunes + timedelta(days=7 * k)
         suyos = [b for b in nuevos if first.isoformat() <= b['fecha_publicacion'] <= (first + timedelta(days=6)).isoformat()]
         if suyos:
@@ -8025,6 +8054,7 @@ def render_launches(slug, books, data, template):
                                                       ('lanzamientos-reediciones', 'Reediciones', reediciones), ('lanzamientos-faq', 'Preguntas', True)) if on])
             + filas_saga + semanas + filas_re
             + ficha_preguntas('lanzamientos-faq', 'Preguntas', ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
+            + launch_links(launch_slugs(data, books), sin=slug)
             + f'<div class="catalogue-end"><a class="text-action" href="{WEEK_URL}">Libros que salen esta semana</a> · <a class="text-action" href="/{ICS_PATH}">Añadir los lanzamientos a tu calendario</a></div></main>')
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': trail[-1][0], 'description': summary, 'inLanguage': 'es', 'dateModified': anchor,
@@ -8623,7 +8653,7 @@ def merge_registry(previous, generated):
     return merged + retired_entries(previous, merged)
 
 
-def render_map(original, books, authors=(), publishers=(), author_pages=1, publisher_index_pages=1, sagas=(), categories=(), author_continuations=()):  # skipcq: PY-R1000
+def render_map(original, books, authors=(), publishers=(), author_pages=1, publisher_index_pages=1, sagas=(), categories=(), author_continuations=(), launches=()):  # skipcq: PY-R1000
     """Bloque del catálogo en el mapa del sitio: listados paginados, editoriales, sagas y categorías.
 
     Ni libro a libro ni autor a autor: con 19 217 fichas el mapa pesaba 4 MB y pa11y lo agotaba en la carga del
@@ -8649,6 +8679,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, publi
     if publisher_links:
         block += '<details class="directory-reading-books"><summary>Ver editoriales del catálogo</summary><ul class="directory-list">' + publisher_links + '</ul></details>'
     view_links = '<li><a href="' + WEEK_URL + '">Libros que salen esta semana</a></li>' + ''.join('<li><a href="' + FORMAT_PAGES[f]['url'] + '">' + esc(FORMAT_PAGES[f]['title']) + '</a></li>' for f in FORMAT_PAGES if format_page_books(books, f))
+    view_links += ''.join(f'<li><a href="{LAUNCHES_BASE}{x}/">Próximos lanzamientos de {esc(LAUNCH_GENRES[x]["nombre"])}</a></li>' for x in launches)
     block += '<details class="directory-reading-books"><summary>Ver novedades y formatos</summary><ul class="directory-list">' + view_links + '</ul></details>'
     if sagas:
         block += '<details class="directory-reading-books"><summary>Ver sagas y su orden de lectura</summary><ul class="directory-list">' + ''.join(f'<li><a href="{saga_url(s)}">{esc(s["nombre"])}</a></li>' for s in sagas) + '</ul></details>'
@@ -8773,7 +8804,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
-        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1])
+        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1], launches=launch_slugs(data, books))
     fases.marca('créditos y mapa')
     slugs_with_books = {book_publisher_slug(b) for b in books}
     require('pagina' not in slugs_with_books, 'Un sello con slug «pagina» chocaría con /recomendaciones/editoriales/pagina/N/')
@@ -8843,7 +8874,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     fases.marca(f'categorías de Amazon ({len(categories_with_page)})')
     if week_page := render_week_page(books, data, template):
         outputs[WEEK_URL.lstrip('/') + 'index.html'] = week_page
-    launches = [slug for slug in LAUNCH_GENRES if (page := render_launches(slug, books, data, template)) and outputs.update({f'{LAUNCHES_BASE.strip("/")}/{slug}/index.html': page}) is None]
+    launches = [slug for slug in launch_slugs(data, books) if (page := render_launches(slug, books, data, template)) and outputs.update({f'{LAUNCHES_BASE.strip("/")}/{slug}/index.html': page}) is None]
     format_pages = {}
     for f in FORMAT_PAGES:
         if format_page_books(books, f):

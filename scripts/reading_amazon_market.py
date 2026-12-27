@@ -15,6 +15,7 @@ from urllib.parse import parse_qs, urlsplit
 from urllib.request import Request, urlopen
 
 from campos_ficha_amazon import codigo_idioma  # noqa: E402
+from reading_sinopsis_idioma import codigo_lengua  # noqa: E402
 from reading_ratings_refresh import isbn13, title_matches, author_matches, key
 import reading_cover_store as cover_store
 
@@ -1521,11 +1522,18 @@ def audit_book(book,fetch,day):
     buybox=euros_cents(caja) if isinstance(caja,str) else None
     if own and buybox and 50<=buybox<=50000 and own not in ficha.get('precios',{}):
         ficha.setdefault('precios',{})[own]=buybox
+    audio=audible_datos(fetch,record['amazon']['audiolibro']) if ficha and record['amazon'].get('audiolibro') else {}
+    lengua=codigo_lengua(audio.pop('idioma_audiolibro',None))
+    if lengua and lengua!='es' and book.get('idioma')=='es':
+        # 27/12: el selector de «Los perversos narcisistas» lleva a la grabación francesa. No es el audiolibro de este libro.
+        record['audiolibro_ajeno']=record['amazon'].pop('audiolibro')
+        for f in ('audiolibro','audiolibro_socio'):
+            ficha.get('precios',{}).pop(f,None)
     if ficha and record['amazon'].get('audiolibro'):
         audible=audible_public_price(fetch,record['amazon']['audiolibro'],ficha.get('precios',{}).get('audiolibro_socio'))
         if audible:
             ficha.setdefault('precios',{})['audiolibro']=audible
-        ficha.update(audible_datos(fetch,record['amazon']['audiolibro']))  # narrador y duración: la misma ficha, ya en caché
+        ficha.update(audio)  # narrador y duración: la misma ficha, ya en caché
     covers=format_covers(book,record['amazon'],asin,document,fetch)
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
             **({'portadas_formato':covers} if covers else {}),
@@ -1601,6 +1609,8 @@ def ficha_audiolibro(data):
                    and (d:=duracion_minutos(v))),None)
     if duracion:
         out['duracion_min']=duracion
+    if isinstance(detalles.get('Idioma'),str):
+        out['idioma_audiolibro']=detalles['Idioma']
     return out
 
 

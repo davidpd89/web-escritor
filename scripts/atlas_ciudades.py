@@ -45,11 +45,13 @@ DATA = ROOT / "data"
 OUT_WD = DATA / "atlas" / "ciudades-wikidata.json"
 OUT_PLACES = DATA / "atlas" / "ciudades-lugares.json"
 OUT_BOOKS = DATA / "atlas" / "ciudades-libros.json"
+IN_DOCUMENTED = DATA / "atlas" / "libros-lugares.json"
 OUT = DATA / "atlas" / "ciudades.json"
 ENDPOINT = "https://query.wikidata.org/sparql"
 # Cliente genérico (norma): sin correo ni nombre de persona.
 USER_AGENT = "atlas-ciudades/1.0 (consulta por lotes de datos CC0 de Wikidata)"
-LANGS = "es,en,ca,gl,eu,pt,fr,it,de"
+# «mul» (igual en todos los idiomas): Wikidata borra el español cuando coincide; sin él salía «Q8337» por «Harry Potter».
+LANGS = "es,mul,en,ca,gl,eu,pt,fr,it,de"
 PAUSE = 2.0
 BATCH = 150
 
@@ -151,7 +153,7 @@ API = "https://www.wikidata.org/w/api.php"
 
 def api_entities(ids: list[str], props: str = "labels|claims|sitelinks") -> dict:
     query = urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(ids), "props": props,
-                                    "languages": "es|en|ca|pt|fr", "sitefilter": "eswiki", "format": "json"})
+                                    "languages": "es|mul|en|ca|pt|fr", "sitefilter": "eswiki", "format": "json"})
     for attempt in range(6):
         request = urllib.request.Request(f"{API}?{query}", headers={"User-Agent": USER_AGENT})
         try:
@@ -181,7 +183,7 @@ def _claim_ids(entity: dict, prop: str) -> list[str]:
 
 def _label(entity: dict) -> str | None:
     labels = entity.get("labels", {})
-    for lang in ("es", "en", "ca", "pt", "fr"):
+    for lang in ("es", "mul", "en", "ca", "pt", "fr"):
         if lang in labels:
             return labels[lang]["value"]
     return None
@@ -449,7 +451,7 @@ SELECT ?c ?es ?pop ?country ?countryLabel ?co WHERE {
  ?c wdt:P31/wdt:P279? wd:Q515 .
  ?c wdt:P17 ?country . OPTIONAL { ?c wdt:P625 ?co }
  ?c rdfs:label ?es FILTER(lang(?es)="es")
- SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+ SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul,en". }
 }""")
         big = {}
         for r in rows:
@@ -612,6 +614,44 @@ def scan(books: list[dict], names: dict) -> list[dict]:
     return hits
 
 
+def _same_place(name: str, country: str) -> tuple[str, str]:
+    return norm(re.sub(r"^Municipio de ", "", name or "")), norm(country or "")
+
+
+def city_index(cache: dict) -> dict:
+    """(nombre, país) -> ciudad más poblada. Con el país dicho no hace falta descartar homónimos ni palabras corrientes."""
+    index: dict[tuple, tuple] = {}
+    places = cache["lugares"]
+    for source in (cache.get("grandes") or {}, places):
+        for q, entry in source.items():
+            q = ALIAS.get(q, q)
+            if q in places:
+                q = city_of(q, places) or q
+            elif source is places:
+                continue
+            key, pop = _same_place(entry.get("label"), entry.get("country_label")), entry.get("pop") or 0
+            if all(key) and pop >= index.get(key, (None, -1))[1]:
+                index[key] = (q, pop)
+    return {key: q for key, (q, _) in index.items()}
+
+
+def documented(books: list[dict], cache: dict, places: dict) -> tuple[list[dict], Counter]:
+    """Lugares comprobados libro a libro, con su fuente (reading-places.py): (coincidencias, ciudades sin identificar)."""
+    index, hits, unknown = city_index(cache), [], Counter()
+    for book in books:
+        seen = set()
+        for place in (places.get(book["id"]) or {}).get("lugares") or []:
+            name = place["ciudad"]
+            q = EXTRA_NAMES.get(name) or index.get(_same_place(name, place["pais"]))
+            if not q:
+                unknown[f"{name} ({place['pais']})"] += 1
+            elif q not in seen:
+                seen.add(q)
+                hits.append({"libro": book["id"], "ciudad": q, "nombre": name, "regla": "documentada",
+                             "que": place["que"], "fuente": place["fuente"]})
+    return hits, unknown
+
+
 def approved_hit(hit: dict, approved: set) -> bool:
     """Un nombre ambiguo necesita además que la regla «ambiguas» esté aprobada."""
     return hit["regla"] in approved and (not hit.get("ambigua") or "ambiguas" in approved)
@@ -642,6 +682,10 @@ def cmd_libros(args) -> int:
         return 0
     approved = set(APPROVED)
     kept = [h for h in hits if approved_hit(h, approved)]
+    proven, unknown = documented(books, cache, (load_json(IN_DOCUMENTED, {}) or {}).get("libros", {}))
+    known = {(h["libro"], h["ciudad"]) for h in kept}
+    kept += [h for h in proven if (h["libro"], h["ciudad"]) not in known]
+    print(f"documentadas libro a libro: {len(proven)}; ciudades sin identificar: {sum(unknown.values())} {unknown.most_common(8)}")
     save_json(OUT_BOOKS, {"fecha": date.today().isoformat(), "reglas_aprobadas": sorted(approved),
                           "precision": PRECISION,
                           "coincidencias": [{k: v for k, v in h.items() if k != "frase"} for h in kept]})
@@ -682,6 +726,14 @@ def site_rows(query_body: str, author_qids: list[str]) -> list[dict]:
             time.sleep(PAUSE)
         rows += done[str(i)]
     return rows
+
+
+def film_name(film: str | None, work: str | None) -> str | None:
+    """«Hamnet» o «Blow-Up (adaptación de Las babas del diablo)». Un código sin nombre (Q123) no se enseña."""
+    named = [None if not x or re.fullmatch(r"Q\d+", x) else x for x in (film, work)]
+    if not named[0]:
+        return None
+    return named[0] if not named[1] or named[0] == named[1] else f"{named[0]} (adaptación de {named[1]})"
 
 
 PLACE_TAIL = """
@@ -725,7 +777,7 @@ def cmd_lugares(args) -> int:
   VALUES ?a { {AUTHORS} }
   ?w wdt:P50 ?a . ?f wdt:P144 ?w ; wdt:P915 ?place .
 """ + PLACE_TAIL + "}", qids):
-        add(r, TYPE_FILM, wd_url(qid(r, "f")), qid(r, "a"), f"{val(r, 'fLabel')} (adaptación de {val(r, 'wLabel')})")
+        add(r, TYPE_FILM, wd_url(qid(r, "f")), qid(r, "a"), film_name(val(r, 'fLabel'), val(r, 'wLabel')))
     print(f"  rodajes: {len(found) - n}", file=sys.stderr)
     # Residencia del autor (P551) que es un edificio o calle, no una ciudad.
     n = len(found)
@@ -740,7 +792,7 @@ def cmd_lugares(args) -> int:
     for r in [] if raw else site_rows("""SELECT DISTINCT ?a ?w ?wLabel ?city WHERE {
   VALUES ?a { {AUTHORS} }
   ?w wdt:P50 ?a ; wdt:P840 ?city .
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul". }
 }""", qids):
         works.append({"autor": qid(r, "a"), "obra": qid(r, "w"), "titulo": val(r, "wLabel"), "ciudad": qid(r, "city")})
     print(f"  obras ambientadas en una ciudad: {len(works)}", file=sys.stderr)
@@ -782,7 +834,7 @@ DISTRICT_QUERY = """SELECT ?city ?l ?lLabel ?alias ?c WHERE {
   FILTER NOT EXISTS { ?l wdt:P31 wd:Q5 }
   OPTIONAL { ?l wdt:P625 ?c }
   OPTIONAL { ?l skos:altLabel ?alias FILTER(lang(?alias) = "es") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul". }
 }"""
 
 
@@ -792,7 +844,7 @@ NEIGHBOURHOOD_QUERY = """SELECT ?city ?l ?lLabel ?alias ?c WHERE {
   FILTER NOT EXISTS { ?l wdt:P31 wd:Q5 }
   OPTIONAL { ?l wdt:P625 ?c }
   OPTIONAL { ?l skos:altLabel ?alias FILTER(lang(?alias) = "es") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul". }
 }"""
 
 
@@ -831,7 +883,7 @@ def landmarks(cities: list[str], cache: dict) -> dict:
   FILTER NOT EXISTS { ?l wdt:P31 wd:Q5 }
   OPTIONAL { ?l wdt:P625 ?c }
   OPTIONAL { ?l skos:altLabel ?alias FILTER(lang(?alias) = "es") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul". }
 }""" % " ".join("wd:" + c for c in chunk)
         try:
             rows = sparql(query, tries=2)

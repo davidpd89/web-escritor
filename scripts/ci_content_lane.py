@@ -76,6 +76,7 @@ CONTENT_GLOBS = (
     'data/reading-author-texts/*.json',
     'data/reading-publisher-texts/*.json',
     'data/reading-screen-texts/*.json',
+    'data/atlas/libros-lugares.json',
     'data/content-registry.json',
     'data/site-human-stats.generated.html',
     'data/site-human-stats.generated.json',

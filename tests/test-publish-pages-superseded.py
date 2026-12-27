@@ -153,6 +153,24 @@ with patch.object(module, 'consultar_ejecucion', lambda r, i: (404, None)),     
     else:
         raise AssertionError('un 404 permanente debe fallar')
 assert sum(esperas) == 25 and esperas[-1] == 5, esperas
+# Avisos lote 20261227-1729: sin red (código 0) tras fusionar se espera hasta el límite del job, no solo 180 s.
+esperas, ahora = [], [0.0]
+intentos = iter([(0, None)] * 60 + [(200, {'databaseId': 3})])
+with patch.object(module, 'consultar_ejecucion', lambda r, i: next(intentos)), \
+        patch.object(module.time, 'monotonic', lambda: ahora[0]), patch.object(module.time, 'sleep', dormir):
+    assert module.ejecucion('o/r', 3, hasta=1800) == {'databaseId': 3}
+assert 180 < sum(esperas) <= 1800, sum(esperas)
+# Sin `hasta`, la falta de red sigue acotada por `espera`.
+esperas, ahora = [], [0.0]
+with patch.object(module, 'consultar_ejecucion', lambda r, i: (0, None)), \
+        patch.object(module.time, 'monotonic', lambda: ahora[0]), patch.object(module.time, 'sleep', dormir):
+    try:
+        module.ejecucion('o/r', 3)
+    except RuntimeError as exc:
+        assert 'HTTP 0' in str(exc), exc
+    else:
+        raise AssertionError('sin red y sin límite del job no se espera para siempre')
+assert sum(esperas) == 180, esperas
 intentos = iter([(0, None), (502, None), (200, {'databaseId': 1})])
 with patch.object(module, 'consultar_ejecucion', lambda r, i: next(intentos)), patch.object(module.time, 'sleep', lambda s: None):
     assert module.ejecucion('o/r', 1) == {'databaseId': 1}

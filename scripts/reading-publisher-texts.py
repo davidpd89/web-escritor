@@ -153,7 +153,7 @@ def pending(data, books, publishers, state=None, out=OUT, today=None):
         n = len(publisher_books(p, books))
         if not n:
             continue
-        h = source_hash(payload(p, data, books))
+        h = source_hash(p)  # solo mira la identidad: montar el payload de cada sello eran 36 minutos del relevo (27/12)
         saved = read_json(out / (p['slug'] + '.json'))
         if saved and saved.get('fuente_hash') == h and not au.rt.tildes.unaccented_prose(f"{saved.get('intro')} {saved.get('historia')}"):
             revised = saved.get('fecha_revision', '')[:10]

@@ -86,7 +86,8 @@ class TextosDePantalla(unittest.TestCase):
 
     def test_el_ciclo_da_la_mitad_de_los_turnos_a_los_autores(self):
         rt = st.rt
-        self.assertEqual([rt.tipo_de_turno(n) for n in range(1, 6)], ['autor', 'editorial', 'autor', 'pantalla', 'autor'])
+        self.assertEqual([rt.tipo_de_turno(n) for n in range(1, 8)],
+                         ['autor', 'editorial', 'autor', 'pantalla', 'autor', 'lugares', 'autor'])
 
     def test_una_lista_corta_gastada_no_pide_otro_relevo(self):
         """27/12: con 260 sellos por escribir, la lista sale corta siempre; pedir otro relevo al gastarla sería no parar de prepararlos."""

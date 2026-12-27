@@ -412,7 +412,9 @@ def consultar_ejecucion(repo, run_id):
 def ejecucion(repo, run_id, hasta=None, espera=180):
     """Estado de una ejecución por su id. Una recién despachada puede dar 404 unos segundos aunque el despacho ya
     devolvió su id (20/11, carga 44792117743: fusionó, despachó Pages y cayó en rojo al leerlo): ese 404 (y un 5xx
-    pasajero) se espera hasta `espera` segundos y nunca más allá de `hasta`, el límite del job (CodeRabbit #1508)."""
+    pasajero) se espera hasta `espera` segundos y nunca más allá de `hasta`, el límite del job (CodeRabbit #1508).
+    Sin respuesta (código 0: red o gh colgados) se espera hasta `hasta` si lo hay: el 25/12 y el 27/12 la publicación
+    de Amazon ya había fusionado y cayó en «fallida» tras 3 plazos de 30 s sin red (avisos lote 20261227-1729)."""
     limite = time.monotonic() + espera
     if hasta is not None:
         limite = min(limite, hasta)
@@ -422,7 +424,8 @@ def ejecucion(repo, run_id, hasta=None, espera=180):
             return run
         if not (codigo in (0, 404) or codigo >= 500):
             raise RuntimeError(f'No se pudo leer la ejecución {run_id}: HTTP {codigo}')
-        restante = limite - time.monotonic()
+        tope = hasta if codigo == 0 and hasta is not None else limite
+        restante = tope - time.monotonic()
         if restante <= 0:
             raise RuntimeError(f'La ejecución {run_id} sigue sin poder leerse (HTTP {codigo})')
         time.sleep(min(10, restante))

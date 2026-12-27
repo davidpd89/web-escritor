@@ -373,6 +373,7 @@ def files():
 
 
 AUTHOR_PAGE = re.compile(r"(?:^|/)recomendaciones/autores/([^/]+)/index\.html$")
+PUBLISHER_PAGE = re.compile(r"(?:^|/)recomendaciones/editoriales/([^/]+)/index\.html$")
 
 
 BOOK_PAGE = re.compile(r"(?:^|/)recomendaciones/libros/[^/]+/index\.html$")
@@ -395,11 +396,19 @@ def own_title_words(rel: str) -> set[str]:
     24/11: la ficha cita obras con su título original («L'ultimo giorno di Roma», «Linea nigra», «Biografia del
     foc»); en italiano o catalán no llevan tilde y no son faltas. Vale para cualquier campo `titulo*` del JSON
     publicado en data/reading-author-texts/, no para una lista de palabras.
+
+    27/12: lo mismo en la ficha de un sello con su JSON de data/reading-publisher-texts/: sus fuentes se citan con el
+    título de la página externa tal como viene («Telenovela: historias para el corazon - Librería Papelería
+    Santander», 100-acres), y la construcción publica títulos y URL sin tocarlos (run 52126683796).
     """
-    match = AUTHOR_PAGE.search(rel.replace("\\", "/"))
+    rel = rel.replace("\\", "/")
+    match = AUTHOR_PAGE.search(rel)
+    folder = "data/reading-author-texts"
+    if not match:
+        match, folder = PUBLISHER_PAGE.search(rel), "data/reading-publisher-texts"
     if not match:
         return set()
-    path = ROOT / "data/reading-author-texts" / f"{match.group(1)}.json"
+    path = ROOT / folder / f"{match.group(1)}.json"
     if not path.is_file():
         return set()
     import json
