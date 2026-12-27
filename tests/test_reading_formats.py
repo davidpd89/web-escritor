@@ -66,7 +66,7 @@ class FormatBoxTest(unittest.TestCase):
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', box)
         card = m.format_box(audio, compact=True)
         self.assertIn('data-gc="audible-prueba-casilla-tarjeta"', card)
-        self.assertIn('<span>Audible</span> <strong>Prueba gratis</strong>', card)
+        self.assertIn('<span>Audible</span> <strong>Prueba gratis', card)
         self.assertIn('el audiolibro cuesta 19,99 €', card)
         self.assertNotIn('bk-pruebas', card)
         # Existe pero aún no se le ha leído el precio: la prueba de ese título vale igual; no hay casilla de compra.
@@ -93,7 +93,7 @@ class FormatBoxTest(unittest.TestCase):
         self.assertEqual(both.count('rel="sponsored nofollow noopener noreferrer"'), 5)
         self.assertEqual(both.count('tag=davidporto-21'), 5)
         card = m.format_box(CON_TODO, compact=True)
-        self.assertIn('<span>Kindle+</span> <strong>Prueba gratis</strong>', card)
+        self.assertIn('<span>Kindle+</span> <strong>Prueba gratis', card)
         self.assertRegex(card, r'data-purchase-format="ebook" data-buy-href="[^"]*/dp/B0TEST1234[^"]*" data-buy-price="10,44 €"')
         # Visto hace demasiado: ya no se afirma.
         self.assertNotIn('kindle-dbs', m.format_box({**CON_TODO, 'formatos_en_suscripcion': {'ebook': '2020-01-01'}}))

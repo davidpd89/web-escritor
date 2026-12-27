@@ -865,8 +865,9 @@ CARD_TITLE_CHARS = 44   # dos líneas de la tarjeta (~22 caracteres por línea a
 # Tarjetas iguales (David, 23/12): la sinopsis llena el hueco hasta los precios y el CSS la corta en la última línea
 # entera (7 líneas como mucho). El texto de origen tiene que sobrar en cualquier ancho: con 200/150 caracteres se
 # quedaba una línea en blanco. La cabecera ya mide lo mismo con o sin «Novedad», así que el corte es el mismo.
+# 27/12 (David, «no autoajustas la sinopsis»): con menos filas de formatos el hueco es mayor y el texto también.
 CARD_SYNOPSIS = 320
-CARD_SYNOPSIS_BADGE = CARD_SYNOPSIS
+CARD_SYNOPSIS_FILAS = {0: 640, 1: 600, 2: 540, 3: 440}
 NOVELTY_DAYS = 30       # «Novedad» desde el día de salida hasta un mes después; antes, «Próximamente»
 
 
@@ -1022,10 +1023,8 @@ def cut(text, limit):
     return text[:limit].rsplit(' ', 1)[0].rstrip(' ,;:-–—') + '…'
 
 
-def card_synopsis(b, limit=None, anchor=None):
+def card_synopsis(b, limit=CARD_SYNOPSIS):
     """Primer tramo de la sinopsis completa, con margen para que llene el hueco de la tarjeta (lo corta el CSS)."""
-    if limit is None:
-        limit = CARD_SYNOPSIS_BADGE if badge(b, anchor) else CARD_SYNOPSIS
     return cut(card_text(b), limit)
 
 
@@ -2517,8 +2516,9 @@ def price_discount(b, o, anchor=None):
     if o['formato'] in DIGITAL_FORMATS and base in paper:
         return None
     # 2026-11-05: ebooks «-70 %» contra 22,39 € (papel de otra edición). Un Kindle no cuesta el 80 % del papel:
-    # esa referencia es la «versión impresa», no un descuento.
-    if o['formato'] == 'ebook' and paper and base * 5 >= min(paper) * 4:
+    # esa referencia es la «versión impresa», no un descuento. Salvo que la rebaja sea pequeña: frente al papel siempre es
+    # grande, y un 5 % es el del propio Kindle (David, 27/12, «El palacio del agua»: 261 libros lo callaban).
+    if o['formato'] == 'ebook' and paper and base * 5 >= min(paper) * 4 and (base - o.get('precio_centimos', 0)) * 10 > base:
         return None
     if not o.get('precio_centimos') or base <= o['precio_centimos']:
         return None
@@ -3127,8 +3127,9 @@ def card_trial_cell(f, o):
     price = money(o['precio_centimos']) if o.get('precio_centimos') else ''
     buy = f' data-purchase-format="{f}" data-buy-href="{esc(amazon_es(o["url"]))}" data-buy-price="{price or "Ver precio"}"'
     what = 'el ebook' if f == 'ebook' else 'el audiolibro'
+    alt = f' <em class="catalogue-format__o" aria-hidden="true">o {price}</em>' if price else ''
     return (f'<li data-cell-format="{f}"><a class="catalogue-format is-trial" data-trial-format="{f}"{buy} data-gc="{gc}" href="{esc(trial_url(f, o))}" '
-            f'target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{name}</span> <strong>Prueba gratis</strong>'
+            f'target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{name}</span> <strong>Prueba gratis{alt}</strong>'
             f'<span class="sr-only"> (suscripción de Amazon que se renueva de pago{f"; {what} cuesta {price}" if price else ""}; otra pestaña)</span></a></li>')
 
 
@@ -4456,8 +4457,10 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
+    formats = format_box(b, compact=True, anchor=anchor)
+    synopsis_html = esc(card_synopsis(b, CARD_SYNOPSIS_FILAS.get(formats.count('<li'), CARD_SYNOPSIS)))
     return card_box(attrs, cover_link, f'<span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}{idiomas_libro.en_portada(b)}</span>',
-                    f'<p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{card_author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}',
+                    f'<p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{card_author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description"><span>{synopsis_html}</span></p>{formats}',
                     url(b), display_title(b["titulo"]), affiliate_cta + share_button(b))
 
 

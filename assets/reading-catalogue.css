@@ -853,6 +853,12 @@ html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audi
 @media(max-width:640px){
 html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-lines:11;}
 }
+/* La sinopsis llena el hueco que quede hasta los formatos (David, 27/12): el corte cuenta las líneas enteras que caben. */
+@supports (-webkit-line-clamp:round(down,100cqh / 1px,1)){
+html.v1 .catalogue-card[data-card="libro"][data-card][data-card] .catalogue-card__description:has(>span){display:block;flex:1 0 calc(var(--syn-min) - .65rem);height:auto;margin-bottom:0;container-type:size;}
+html.v1 .catalogue-card[data-card="libro"][data-card][data-card] .catalogue-card__description:has(>span)>span{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:round(down,100cqh / 1.55em,1);line-clamp:round(down,100cqh / 1.55em,1);}
+}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format__o{color:var(--color-muted);font:400 .7rem/1 var(--font-ui);}
 /* Banderas de las traducciones (David, 25/12): sprite de scripts/idiomas_libro.py, 20x13 por fila. */
 html.v1 .lang-flag{display:block;flex:none;width:20px;height:13px;border-radius:2px;background:url("/assets/banderas-idiomas.png?v=1") 0 0/20px auto no-repeat;box-shadow:0 0 0 1px rgba(23,20,18,.18);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-langs{position:absolute;right:5px;bottom:26%;z-index:2;display:flex;flex-direction:column;align-items:center;gap:4px;}
