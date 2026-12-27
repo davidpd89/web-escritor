@@ -121,31 +121,61 @@ GRUPOS = [('pantalla', 'Película, serie o música', [(EN_PANTALLA, 'Con pelícu
           ('tema', 'Embarazo y bebés', [(BEBES, 'Embarazo, crianza y primeros libros')])]
 
 
-# (faceta=valor, pregunta, botón, página, medición, servicio, explicación, se renueva de pago)
+# (faceta=valor, icono, título, texto, botón, página, medición, servicio, se renueva de pago)
 AVISOS = [
-    (f'pantalla={EN_PRIME}', '¿Aún no tienes Prime?', 'Pruébalo gratis', PRIME, 'prime-prueba-vista', 'Amazon Prime',
-     'Las marcadas como «incluida con Prime» se ven sin pagar más. Las demás se alquilan o se compran.', True),
-    (f'pantalla={CON_MUSICA}', '¿Quieres la banda sonora mientras lees?', 'Prueba Amazon Music gratis', MUSICA_PRUEBA, 'amazon-music-prueba-vista',
-     'Amazon Music Unlimited', 'En la ficha de cada libro está el disco de su película o serie.', True),
-    (f'pantalla={EN_PANTALLA}', '¿Las quieres ver en casa?', 'Prueba Prime gratis', PRIME, 'prime-prueba-vista', 'Amazon Prime',
-     'La ficha de cada libro dice qué se ha rodado y si está en Prime Video.', True),
-    (f'tema={BEBES}', '¿Esperáis un bebé?', 'Crea tu lista de nacimiento', LISTA_BEBE, 'lista-nacimiento-vista', 'Amazon',
-     'Es gratis: añadís lo que os hace falta, libros incluidos, y la compartís con la familia.', False),
-    ('tipo=universitarios', '¿Estudias en la universidad?', 'Prueba Prime Student gratis', STUDENT, 'prime-student-vista', 'Prime Student',
-     'Envíos rápidos y Prime Video a precio de estudiante.', True),
+    (f'pantalla={EN_PRIME}', 'video', '¿Aún no tienes Prime?', 'Las marcadas «Gratis con Prime» van incluidas. Las demás se alquilan o se compran.',
+     'Pruébalo gratis', PRIME, 'prime-prueba-vista', 'Amazon Prime', True),
+    (f'pantalla={CON_MUSICA}', 'music', '¿Lees con música?', 'Cada uno de estos libros tiene la banda sonora de su película o su serie.',
+     'Prueba Amazon Music gratis', MUSICA_PRUEBA, 'amazon-music-prueba-vista', 'Amazon Music Unlimited', True),
+    (f'pantalla={EN_PANTALLA}', 'video', 'Del libro a la pantalla', 'En la ficha de cada libro está su película o su serie, y si puedes verla en Prime Video.',
+     'Prueba Prime gratis', PRIME, 'prime-prueba-vista', 'Amazon Prime', True),
+    (f'tema={BEBES}', 'bebe', '¿Esperáis un bebé?', 'Haced una lista con lo que os falta, libros incluidos, y compartidla con la familia.',
+     'Crea tu lista de nacimiento', LISTA_BEBE, 'lista-nacimiento-vista', 'Amazon, gratis', False),
+    ('tipo=universitarios', 'student', '¿Estudias en la universidad?', 'Envíos rápidos y Prime Video a precio de estudiante.',
+     'Prueba Prime Student gratis', STUDENT, 'prime-student-vista', 'Prime Student', True),
 ]
 
 
+def aviso(atributo, icono, titulo, texto, boton, url, gc, servicio, renueva=False, extra='', visible=False):
+    """El aviso que sale encima de los resultados, igual para todos los filtros y para Kindle y Audiolibros: icono, qué es y un
+    botón. Que se renueva de pago lo dice el nombre accesible del botón; la afiliación, la línea al pie del listado (David, 27/12: sin
+    la línea «Publicidad · Enlace de afiliado…»)."""
+    return (f'<div class="catalogue-aviso catalogue-aviso--{icono}" {atributo}{"" if visible else " hidden"}><div><strong>{escape(titulo)}</strong><p>{escape(texto)}</p>{extra}</div>'
+            f'<a class="catalogue-aviso__boton" href="{escape(url)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{gc}">{escape(boton)}'
+            f'<span class="sr-only"> ({escape(servicio)}{", suscripción que se renueva de pago" if renueva else ""}; otra pestaña)</span></a></div>')
+
+
 def avisos_filtro(tag):
-    """Avisos ocultos que reading-catalogue.js enseña al marcar su casilla; el mismo aspecto que los de Kindle y Audiolibros."""
-    salida = ''
-    for filtro, pregunta, boton, pagina, gc, servicio, explica, renueva in AVISOS:
-        salida += (f'<div class="catalogue-format-intro" data-filter-intro="{filtro}" hidden><p class="catalogue-format-intro__step"><strong>{escape(pregunta)}</strong> '
-                   f'<a class="catalogue-format-intro__trial" href="{pagina}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{gc}">'
-                   f'{escape(boton)} <span aria-hidden="true">↗</span><span class="sr-only"> ({servicio}; otra pestaña)</span></a></p>'
-                   f'<p class="catalogue-format-intro__step">{escape(explica)}</p><p class="catalogue-format-intro__notice"><small>Publicidad · Enlace de afiliado.'
-                   + (' Prueba gratis para usuarios elegibles. Después, renovación automática de pago salvo cancelación.' if renueva else '') + '</small></p></div>')
-    return salida
+    """Avisos ocultos que reading-catalogue.js enseña al marcar su casilla."""
+    return ''.join(aviso(f'data-filter-intro="{filtro}"', icono, titulo, texto, boton, f'{pagina}?tag={tag}', gc, servicio, renueva)
+                   for filtro, icono, titulo, texto, boton, pagina, gc, servicio, renueva in AVISOS)
+
+
+def boton_vista(libros):
+    """«Películas», al lado de Kindle y Audiolibros: marca la casilla «Con película o serie»."""
+    if not any(en_pantalla(b)['piezas'] for b in libros):
+        return ''
+    return (f'<a class="catalogue-views__format" href="#pantalla={EN_PANTALLA}" role="button" aria-pressed="false" data-filter-view="pantalla={EN_PANTALLA}" '
+            'data-gc="vista-peliculas">Películas</a>')
+
+
+def fila_tarjeta(libro, tag, hoy):
+    """Una fila de la tarjeta del catálogo: su película o serie en Prime Video o, si no la hay, su banda sonora."""
+    if not tag:
+        return ''
+    hay = en_pantalla(libro)
+    video = next((p for p in hay['piezas'] if p.get('asin')), None)
+    if video and _con_prime(video, hoy):
+        nombre, texto, url, gc, mas = 'Serie' if video['tipo'] in SERIES else 'Película', 'Gratis con Prime', PRIME, 'prime-prueba-tarjeta', 'prueba de Amazon Prime que se renueva de pago'
+    elif video:
+        nombre, texto, url, gc, mas = 'Serie' if video['tipo'] in SERIES else 'Película', 'Prime Video', f'{AMAZON}/dp/{video["asin"]}', 'prime-video-tarjeta', 'para alquilar o comprar'
+    elif hay['musica']:
+        nombre, texto, url, gc, mas = 'Banda sonora', 'Amazon Music', f'{AMAZON}/dp/{hay["musica"][0]["asin"]}', 'amazon-music-tarjeta', 'en Amazon'
+    else:
+        return ''
+    titulo = f'{titulo_y_anio(video)}, ' if video else ''
+    return (f'<li data-cell-format="pantalla"><a class="catalogue-format is-trial" data-gc="{gc}" href="{url}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer">'
+            f'<span>{nombre}</span> <strong>{texto}</strong><span class="sr-only"> ({escape(titulo)}{mas}; otra pestaña)</span></a></li>')
 
 
 def titulo_y_anio(pieza):

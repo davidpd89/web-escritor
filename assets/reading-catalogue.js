@@ -950,6 +950,10 @@ const readingOffers = (() => {
     const canonical = document.querySelector('link[rel=canonical]'); if (canonical) { const href = new URL(route.url, canonical.href).href; if (canonical.href !== href) canonical.href = href; }
     if (mode) { if (root.dataset.formatMode !== mode) root.dataset.formatMode = mode; } else delete root.dataset.formatMode;
     for (const intro of root.querySelectorAll('[data-format-intro]')) { const hide = intro.dataset.formatIntro !== mode; if (intro.hidden !== hide) intro.hidden = hide; }
+    for (const a of root.querySelectorAll('[data-filter-view]')) {
+      const [k, value] = a.dataset.filterView.split('='), on = String([].concat(v[k] || []).includes(value));
+      if (a.getAttribute('aria-pressed') !== on) a.setAttribute('aria-pressed', on);
+    }
     // Un aviso como mucho: el del formato manda y, si no, el de la primera casilla marcada que tenga uno (extras_amazon.AVISOS).
     let shown = Boolean(mode);
     for (const intro of root.querySelectorAll('[data-filter-intro]')) {
@@ -1003,7 +1007,8 @@ const readingOffers = (() => {
       }
       if (cell.dataset.buyHref) {
         keep(cell, true).setAttribute('href', cell.dataset.buyHref);
-        cell.classList.remove('is-trial'); cell.dataset.gc = 'audiolibro-compra-vista';
+        cell.classList.remove('is-trial'); cell.dataset.gc = (mode === 'ebook' ? 'kindle' : mode) + '-compra-vista';
+        const name = cell.querySelector('span'); if (name) name.textContent = mode === 'ebook' ? 'Kindle' : 'Audiolibro';
         const strong = cell.querySelector('strong'); if (strong && cell.dataset.buyPrice) strong.textContent = cell.dataset.buyPrice;
         const sr = cell.querySelector('.sr-only'); if (sr) sr.textContent = cell.dataset.buyPrice ? ': ' + cell.dataset.buyPrice + ' en Amazon (otra pestaña)' : ' en Amazon (otra pestaña)';
       }
@@ -2059,7 +2064,7 @@ const readingOffers = (() => {
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
   // Un role=switch se acciona también con Espacio (en un enlace solo responde Intro).
-  root.addEventListener('keydown', event => { if (event.key === ' ' && event.target.matches?.('[data-catalogue-toggle], [data-format-view]')) { event.preventDefault(); event.target.click(); } });
+  root.addEventListener('keydown', event => { if (event.key === ' ' && event.target.matches?.('[data-catalogue-toggle], [data-format-view], [data-filter-view]')) { event.preventDefault(); event.target.click(); } });
   // La vista estática (/recomendaciones/kindle/) queda, antes de hidratar, igual que tras pulsar el botón: menú, CTA y ficha.
   if (form && formatRoutes[''] && !hydrated) {
     const v0 = values(), m0 = formatMode(v0);
@@ -2228,6 +2233,16 @@ const readingOffers = (() => {
       const pf = priceField(); if (pf) pf.value = '';
       fitMode(); currentPage = 1; pushNext = true; apply(); pushNext = false;
       a.focus({preventScroll: true});
+    });
+
+    // «Películas»: la misma casilla del panel, a mano junto a Kindle y Audiolibros.
+    root.addEventListener('click', event => {
+      const a = event.target.closest?.('[data-filter-view]');
+      if (!a || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const [k, value] = a.dataset.filterView.split('='), box = boxes.find(b => b.dataset.facet === k && b.value === value);
+      if (!box || box.disabled) return;
+      event.preventDefault(); box.checked = a.getAttribute('aria-pressed') !== 'true';
+      currentPage = 1; pushNext = true; apply(); pushNext = false; a.focus({preventScroll: true});
     });
 
     root.addEventListener('click', event => {

@@ -3,6 +3,7 @@ import importlib.util
 import json
 import re
 import unittest
+from unittest import mock
 from urllib.parse import parse_qs, urlparse
 from pathlib import Path
 import sys
@@ -21,6 +22,11 @@ BOOK = {'id': 'lib-1', 'titulo': 'El volumen del tiempo', 'autores': ['Solvej Ba
         'formatos_compra': [{'formato': 'ebook', 'url': URL, 'precio_centimos': 1044},
                             {'formato': 'tapa-blanda', 'url': URL.replace('B0TEST1234', '8433929000')}]}
 
+AUDIO = {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123')}
+# En Kindle+ (visto hoy) y con audiolibro: los dos servicios tienen este libro.
+CON_TODO = {**BOOK, 'formatos_en_suscripcion': {'ebook': m.HOY or m.site_clock.site_today().isoformat()},
+            'formatos_compra': BOOK['formatos_compra'] + [{**AUDIO, 'precio_centimos': 1999}]}
+
 
 class FormatBoxTest(unittest.TestCase):
     def test_trial_buttons_follow_the_purchase_button(self):
@@ -29,59 +35,68 @@ class FormatBoxTest(unittest.TestCase):
         original = next(b for b in data['libros'] if b['estado'] == 'publicado'
                         and not any(f.get('formato') == 'ebook' for f in b.get('formatos_compra', [])))
         book = {**original, 'formatos_compra': [*original.get('formatos_compra', []), {
-            'formato': 'ebook', 'url': URL, 'precio_centimos': 999}]}
+            'formato': 'ebook', 'url': URL, 'precio_centimos': 999}],
+            'formatos_en_suscripcion': CON_TODO['formatos_en_suscripcion']}
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         # Solo este libro: con el catálogo entero, una ficha suelta repartía los afines de 26.000 (10 min).
         html = m.render_book({**data, 'libros': [book]}, book, template)
         formats = html.index('<section class="catalogue-formats"')
-        trial = html.index('data-gc="kindle-unlimited-prueba-ficha"')
+        trial = html.index('data-gc="kindle-unlimited-incluido-ficha"')
         # Precios, botón de compra y, después, los dos botones de prueba (David, 26/12).
         self.assertLess(formats, html.index('class="catalogue-buy-link"'))
         self.assertLess(html.index('class="catalogue-buy-link"'), trial)
         self.assertEqual(html.count('class="bk-pruebas"'), 1)
-        self.assertEqual(html.count('data-gc="kindle-unlimited-prueba-ficha"'), 1)
+        self.assertEqual(html.count('data-gc="kindle-unlimited-incluido-ficha"'), 1)
         self.assertIn('se renueva de pago', html[trial:trial + 400])
 
     def test_audible_trial_only_with_a_checked_audiobook(self):
-        self.assertNotIn('audible-prueba-ficha', m.format_box(BOOK))
-        audio = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
-            {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]}
+        # 27/12 (David): «que Audible solo salga cuando el libro tenga audiolibro». BOOK no lo tiene.
+        for compact in (True, False):
+            self.assertNotIn('udible', m.format_box(BOOK, compact=compact))
+        audio = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [{**AUDIO, 'precio_centimos': 1999}]}
         box = m.format_box(audio)
         # 20/12 (máximo bonus): el botón de Audible es la prueba de ese título; su casilla, con precio, la compra (26/12).
         self.assertIn('data-gc="audible-prueba-casilla-ficha"', box)
         self.assertIn('<span>Audiolibro</span> <strong>19,99 €</strong>', box)
         self.assertIn('Escúchalo con la prueba gratis', box)
+        self.assertIn('<p>Escúchalo gratis</p>', box)
         self.assertIn('href="https://www.amazon.es/dp/B0AUDIO123?tag=davidporto-21', box)
         # 20/12: plantilla oficial por audiolibro (mfpdp/<ASIN>), el alta desde ese libro cobra el bonus.
         self.assertIn('href="https://www.amazon.es/hz/audible/mlp/mfpdp/B0AUDIO123?actionCode=AMSTM1450129210001&amp;tag=davidporto-21"', box)
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', box)
         card = m.format_box(audio, compact=True)
         self.assertIn('data-gc="audible-prueba-casilla-tarjeta"', card)
-        self.assertIn('>Prueba Audible<', card)
+        self.assertIn('<span>Audible</span> <strong>Prueba gratis</strong>', card)
+        self.assertIn('el audiolibro cuesta 19,99 €', card)
         self.assertNotIn('bk-pruebas', card)
-        no_price = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
-            {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123')}]}
-        # Sin precio comprobado: no se ofrece la prueba del título (mfpdp), sino la genérica, igual que en la tarjeta.
-        self.assertNotIn('audible-prueba-casilla-ficha', m.format_box(no_price))
-        self.assertNotIn('mfpdp', m.format_box(no_price))
-        self.assertIn('data-gc="audible-prueba-casilla-sin-formato-ficha"', m.format_box(no_price))
+        # Existe pero aún no se le ha leído el precio: la prueba de ese título vale igual; no hay casilla de compra.
+        no_price = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [AUDIO]}
+        self.assertIn('mfpdp/B0AUDIO123', m.format_box(no_price))
+        self.assertNotIn('data-purchase-format="audiolibro"', m.format_box(no_price))
+        self.assertIn('data-buy-price="Ver precio"', m.format_box(no_price, compact=True))
 
-    def test_kindle_unlimited_trial_only_with_a_checked_kindle_and_notice(self):
-        box = m.format_box(BOOK)
-        self.assertIn('href="https://www.amazon.es/kindle-dbs/hz/signup?tag=davidporto-21"', box)
-        self.assertIn('data-gc="kindle-unlimited-prueba-ficha"', box)
-        self.assertIn('<strong>Kindle Unlimited</strong> Prueba gratis', box)
-        self.assertIn('se renueva de pago', box)
-        self.assertNotIn('Enlaces de afiliado', box)  # David, 26/12: sin esa frase bajo los botones
-        self.assertNotIn('kindle-unlimited-prueba-ficha', m.format_box(BOOK, compact=True))
-        no_kindle = {**BOOK, 'formatos_compra': [o for o in BOOK['formatos_compra'] if o['formato'] != 'ebook']}
-        self.assertNotIn('data-gc="kindle-unlimited-prueba-ficha"', m.format_box(no_kindle))
-        self.assertIn('data-gc="kindle-unlimited-prueba-casilla-sin-formato-ficha"', m.format_box(no_kindle))
-        both = m.format_box({**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
-            {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]})
+    def test_kindle_plus_trial_only_when_amazon_includes_the_book(self):
+        # 27/12 (David): la prueba, solo si el libro está en Kindle+ (antes Kindle Unlimited); si no, el precio del Kindle.
+        for compact in (True, False):
+            box = m.format_box(BOOK, compact=compact)
+            self.assertNotIn('kindle-dbs', box)
+            self.assertIn('<span>Kindle</span> <strong>10,44 €</strong>', box)
+        both = m.format_box(CON_TODO)
+        self.assertIn('href="https://www.amazon.es/kindle-dbs/hz/signup?tag=davidporto-21"', both)
+        self.assertIn('data-gc="kindle-unlimited-incluido-ficha"', both)
+        self.assertIn('<strong>Kindle+</strong> Incluido: léelo con la prueba gratis', both)
+        self.assertIn('se renueva de pago', both)
+        self.assertNotIn('Enlaces de afiliado', both)  # David, 26/12: sin esa frase bajo los botones
+        # La ficha enseña además la compra del Kindle, aunque esté incluido (David, 27/12).
+        self.assertIn('<span>Kindle</span> <strong>10,44 €</strong>', both)
         # Tres formatos y las dos pruebas: todos con el tag.
         self.assertEqual(both.count('rel="sponsored nofollow noopener noreferrer"'), 5)
         self.assertEqual(both.count('tag=davidporto-21'), 5)
+        card = m.format_box(CON_TODO, compact=True)
+        self.assertIn('<span>Kindle+</span> <strong>Prueba gratis</strong>', card)
+        self.assertRegex(card, r'data-purchase-format="ebook" data-buy-href="[^"]*/dp/B0TEST1234[^"]*" data-buy-price="10,44 €"')
+        # Visto hace demasiado: ya no se afirma.
+        self.assertNotIn('kindle-dbs', m.format_box({**CON_TODO, 'formatos_en_suscripcion': {'ebook': '2020-01-01'}}))
 
     def test_formats_keep_their_order_and_missing_digital_ones_are_left_to_the_trial_buttons(self):
         # Solo casillas de formatos que se compran; Kindle Unlimited y Audible tienen su botón debajo (David, 26/12).
@@ -96,8 +111,8 @@ class FormatBoxTest(unittest.TestCase):
         self.assertNotIn('aria-label="Kindle', box)
         self.assertNotIn('✕', box)
         self.assertNotIn('amazon.es/s?', box)
-        # 2 formatos + prueba Kindle Unlimited (línea) + prueba Audible (casilla del audiolibro que falta)
-        self.assertEqual(box.count('rel="sponsored nofollow noopener noreferrer"'), 4)
+        # Los dos formatos y nada más: ni está en Kindle+ ni tiene audiolibro (27/12).
+        self.assertEqual(box.count('rel="sponsored nofollow noopener noreferrer"'), 2)
         self.assertIn('<h2>Formatos y precios</h2>', box)
         card = m.format_box(BOOK, compact=True)
         self.assertIn('catalogue-formats--card', card)
@@ -143,8 +158,8 @@ class FormatBoxTest(unittest.TestCase):
 
     def test_book_without_amazon_formats_never_claims_they_do_not_exist(self):
         self.assertNotIn('is-missing', m.format_box({**BOOK, 'formatos_compra': []}))
-        # «¡Ya es Navidad!»: tapa dura sin precio barrido. Su formato existe (es el ISBN); Kindle y audiolibro ofrecen
-        # la prueba del servicio y la otra tapa no ocupa hueco: la ficha ya no lleva a búsquedas genéricas (20/12).
+        # «¡Ya es Navidad!»: tapa dura sin precio barrido. Su formato existe (es el ISBN); los demás
+        # no ocupan hueco: la ficha ya no lleva a búsquedas genéricas (20/12).
         book = {**BOOK, 'formatos_compra': [], 'formato_edicion': 'tapa-dura',
                 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=9788410318557&tag=davidporto-21'}
         box = m.format_box(book)
@@ -153,8 +168,7 @@ class FormatBoxTest(unittest.TestCase):
         self.assertIn('data-purchase-format="tapa-dura" href="https://www.amazon.es/s?k=9788410318557&amp;tag=davidporto-21', box)
         self.assertNotIn('is-missing', box)
         self.assertNotIn('i=digital-text', box)
-        self.assertIn('data-gc="kindle-unlimited-prueba-casilla-sin-formato-ficha"', box)
-        self.assertIn('data-gc="audible-prueba-casilla-sin-formato-ficha"', box)
+        self.assertNotIn('bk-pruebas', box)
         self.assertEqual(m.primary_format(book), 'tapa-dura')
 
     def test_sibling_format_without_price_is_searched_not_linked(self):
@@ -170,22 +184,28 @@ class FormatBoxTest(unittest.TestCase):
         # El formato propio sin precio sí se enlaza: su ISBN es esta edición.
         self.assertIn('<strong>Ver precio</strong>', m.format_box(BOOK))
 
-    def test_card_and_detail_offer_the_same_trial_for_missing_digital_formats(self):
-        # 20/12 (David): la ficha llevaba Kindle, audiolibro y tapa sin precio a una búsqueda genérica de Amazon por
-        # título, mientras la tarjeta ofrecía la prueba gratis. Ahora las dos hacen lo mismo con la misma función.
-        book = {**BOOK, 'formatos_compra': [], 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=9788433929000&tag=davidporto-21'}
-        for compact, where in ((True, 'tarjeta'), (False, 'casilla-sin-formato-ficha')):
-            box = m.format_box(book, compact=compact)
-            self.assertNotIn('<strong>Buscar</strong>', box)
+    def test_card_and_detail_offer_the_same_trials(self):
+        # Tarjeta y ficha con la misma regla (trial_offers), sin búsquedas genéricas de Amazon (David, 20/12 y 27/12).
+        sin_nada = {**BOOK, 'formatos_compra': [], 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=9788433929000&tag=davidporto-21'}
+        for compact in (True, False):
+            box = m.format_box(sin_nada, compact=compact)
             self.assertNotIn('data-missing-format', box)
             self.assertNotRegex(box, r'amazon\.es/s\?k=[^"]*&amp;i=')  # ninguna búsqueda por sección
-            enlaces = {gc: href for href, gc in re.findall(r'href="([^"]+)"[^>]*data-gc="([^"]+)"', box)}
-            enlaces.update({gc: href for gc, href in re.findall(r'data-gc="([^"]+)"[^>]*href="([^"]+)"', box)})
-            self.assertEqual(enlaces['kindle-unlimited-prueba-' + where], 'https://www.amazon.es/kindle-dbs/hz/signup?tag=davidporto-21')
-            self.assertTrue(enlaces['audible-prueba-' + where].endswith('actionCode=AMSTM1450129210001&amp;tag=davidporto-21'))
-            self.assertEqual(box.count('Prueba gratis'), 2)
-        # Sin etiqueta de afiliado no se ofrece nada (ni prueba ni búsqueda).
-        self.assertNotIn('bk-pruebas', m.format_box({**BOOK, 'formatos_compra': [], 'amazon_busqueda_isbn': None}))
+            self.assertNotIn('rueba gratis', box)
+            box = m.format_box(CON_TODO, compact=compact)
+            self.assertEqual(box.count('rueba gratis'), 2)
+            self.assertIn('/kindle-dbs/hz/signup?tag=davidporto-21"', box)
+            self.assertIn('/mfpdp/B0AUDIO123?actionCode=AMSTM1450129210001&amp;tag=davidporto-21"', box)
+
+    def test_discounted_kindle_shows_its_price_instead_of_the_trial(self):
+        # El filtro de ofertas promete la insignia: con descuento vigente, la tarjeta enseña el precio rebajado.
+        with mock.patch.object(m, 'price_discount', lambda b, o, anchor=None: (2000, 48) if o['formato'] == 'ebook' else None):
+            book = {**CON_TODO, 'formatos_compra': [{**o, 'fecha_verificacion': '2026-12-27'} for o in CON_TODO['formatos_compra']]}
+            card = m.format_box(book, compact=True, anchor='2026-12-27')
+        self.assertIn('<span>Kindle</span> <strong>10,44 €', card)
+        self.assertIn('-48 %', card)
+        self.assertNotIn('data-trial-format="ebook"', card)
+        self.assertIn('data-trial-format="audiolibro"', card)
 
     def test_card_paper_prices_share_one_line_with_a_dash_when_one_is_missing(self):
         # 20/12 (David): tapa dura y blanda, una fila cada una como Kindle y Audiolibro (antes, dos columnas con hueco).
@@ -207,20 +227,10 @@ class FormatBoxTest(unittest.TestCase):
         # La ficha (no compacta) sigue con las cuatro casillas.
         self.assertNotIn('catalogue-format-pair', m.format_box(both))
 
-    def test_card_offers_kindle_unlimited_and_audible_trials_when_the_book_lacks_them(self):
-        # 15/12 (David): Kindle y Audible no desaparecen de la tarjeta; sin precio, prueba gratis con la etiqueta del libro.
-        card = m.format_box(BOOK, compact=True)  # BOOK tiene Kindle con precio y no tiene audiolibro
-        self.assertIn('<span>Kindle</span> <strong>10,44 €</strong>', card)
-        self.assertNotIn('data-trial-format="ebook"', card)
-        self.assertRegex(card, r'data-trial-format="audiolibro"[^>]*href="https://www\.amazon\.es/hz/audible/[^"]*&amp;tag=davidporto-21"')
-        self.assertIn('<span>Audible</span> <strong>Prueba gratis</strong>', card)
-        no_kindle = {**BOOK, 'formatos_compra': [o for o in BOOK['formatos_compra'] if o['formato'] != 'ebook']}
-        self.assertRegex(m.format_box(no_kindle, compact=True), r'data-trial-format="ebook"[^>]*href="https://www\.amazon\.es/kindle-dbs/hz/signup\?tag=davidporto-21"')
-        untagged = {**no_kindle, 'formatos_compra': [], 'formato_edicion': None, 'amazon_busqueda_isbn': None, 'url_amazon_afiliada': None}
-        self.assertNotIn('data-trial-format', m.format_box(untagged, compact=True))
-        # 20/12 (David): la ficha hace lo mismo que la tarjeta, nada de búsquedas genéricas en Amazon.
-        self.assertIn('data-gc="kindle-unlimited-prueba-casilla-sin-formato-ficha"', m.format_box(no_kindle))
-        self.assertNotIn('amazon.es/s?', m.format_box(no_kindle))
+    def test_card_without_affiliate_tag_offers_no_trial(self):
+        untagged = {**CON_TODO, 'formatos_compra': [{**o, 'url': o['url'].split('?')[0]} for o in CON_TODO['formatos_compra']]}
+        for compact in (True, False):
+            self.assertNotIn('rueba gratis', m.format_box(untagged, compact=compact))
 
     def test_trial_links_always_carry_the_affiliate_tag_and_the_official_shape(self):
         # 15/12 (David): una prueba gratis sin tag no acredita la recompensa; Audible usa la URL de la tabla oficial.
@@ -228,9 +238,7 @@ class FormatBoxTest(unittest.TestCase):
         self.assertIn('/hz/audible/mlp/mfpdp/{asin}?actionCode=AMSTM1450129210001', m.AUDIBLE_TITLE_TRIAL)
         # 20/12: la página de la promoción de Afiliados da signup; el alta por otra página no cobra.
         self.assertEqual(m.KINDLE_UNLIMITED_TRIAL, 'https://www.amazon.es/kindle-dbs/hz/signup')
-        no_kindle = {**BOOK, 'formatos_compra': [o for o in BOOK['formatos_compra'] if o['formato'] != 'ebook']}
-        both = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [{**BOOK['formatos_compra'][0], 'formato': 'audiolibro', 'precio_centimos': 900}]}
-        for html in (m.format_box(BOOK, compact=True), m.format_box(no_kindle, compact=True), m.format_box(both)):
+        for html in (m.format_box(CON_TODO, compact=True), m.format_box(CON_TODO)):
             hrefs = re.findall(r'href="([^"]*(?:kindle-dbs/hz/signup|audible/mlp)[^"]*)"', html)
             self.assertTrue(hrefs)
             for href in hrefs:
@@ -277,10 +285,10 @@ class FormatBoxTest(unittest.TestCase):
                 if audio == 'con-precio':
                     # En la tarjeta la casilla abre la prueba de Audible del título; en la ficha compra y la prueba es su botón.
                     prueba = 'href="https://www.amazon.es/hz/audible/mlp/mfpdp/B0AUDIO123?actionCode=AMSTM1450129210001&tag=davidporto-21"'
-                    self.assertIn('data-purchase-format="audiolibro" data-gc="audible-prueba-casilla-tarjeta" ' + prueba if compact else prueba, html)
+                    self.assertIn('data-gc="audible-prueba-casilla-tarjeta" ' + prueba if compact else prueba, html)
                     if not compact:
                         self.assertIn('data-purchase-format="audiolibro" href="https://www.amazon.es/dp/B0AUDIO123?tag=davidporto-21', html)
-        self.assertGreater(checked, 300)
+        self.assertGreater(checked, 250)
 
     def test_card_byline_keeps_the_full_text_in_title(self):
         book = {**BOOK, 'editorial': 'Editorial con un nombre larguísimo', 'numero_paginas': 321}
