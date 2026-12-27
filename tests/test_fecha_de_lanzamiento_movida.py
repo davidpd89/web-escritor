@@ -30,3 +30,10 @@ def test_solo_la_misma_edicion_y_por_poco(antes, ahora, isbn, cambia):
     assert ('fecha_movida' in puestos) is cambia
     assert book['fecha_publicacion'] == (ahora if cambia else antes)
     assert book['anio_publicacion'] == int(book['fecha_publicacion'][:4])
+
+
+@pytest.mark.parametrize('fecha, isbn, esperadas', [('2027-01-13', ISBN, 624), ('2019-01-13', ISBN, 512), ('2027-01-13', '9788401036620', 512)])
+def test_las_paginas_anunciadas_se_ponen_al_dia(fecha, isbn, esperadas):
+    book = {'id': 'x', 'isbn13': ISBN, 'titulo': 'Uno', 'fecha_publicacion': fecha, 'numero_paginas': 512}
+    m.apply_ficha(book, {'estado': 'ok', 'asin': '8466391177', 'fecha': '2026-12-26', 'ficha': {'paginas': 624, 'isbn13': isbn}}, {})
+    assert book['numero_paginas'] == esperadas

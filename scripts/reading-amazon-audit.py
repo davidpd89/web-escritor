@@ -709,7 +709,9 @@ def apply_ficha(book, record, asins=None):
         book.update(pvp_centimos=pvp, pvp_fecha_verificacion=record['fecha'])
         puestos.append('pvp')
     paginas = ficha.get('paginas')
-    if not book.get('numero_paginas') and type(paginas) is int and 8 <= paginas <= 5000:
+    # 27/12: las páginas anunciadas antes de salir cambian (340 libros recientes): las de la misma edición se ponen al día.
+    if (type(paginas) is int and 8 <= paginas <= 5000 and paginas != book.get('numero_paginas')
+            and (not book.get('numero_paginas') or misma_edicion_reciente(book, record))):
         book['numero_paginas'] = paginas
         puestos.append('paginas')
     saga = orden_sagas.saga_corregida(book.get('titulo') or '', saga_ficha(ficha.get('saga')))
@@ -873,15 +875,23 @@ def fecha_movida(book, record, fecha):
     '''¿Amazon ha cambiado el día de lanzamiento de ESTA edición? 27/12: solo se rellenaban las fechas vacías, así que un
     libro que se retrasaba seguía «a la venta» en la web («El palacio del agua» de bolsillo: 27/12/2026 aquí, 14/01/2027 en
     Amazon). Solo con el mismo ISBN en la ficha leída: el ASIN de otro formato trae la fecha de otra edición.'''
-    actual, leida = str(book.get('fecha_publicacion') or ''), str(record.get('fecha') or '')[:10]
-    if not book.get('isbn13') or (record.get('ficha') or {}).get('isbn13') != book['isbn13'] or not isinstance(fecha, str):
+    if not misma_edicion_reciente(book, record) or not isinstance(fecha, str):
         return False
     try:
-        antes, ahora, lectura = (date.fromisoformat(x) for x in (actual, fecha, leida))
+        antes, ahora = date.fromisoformat(book['fecha_publicacion']), date.fromisoformat(fecha)
     except ValueError:
         return False
-    return (antes != ahora and abs((ahora - antes).days) <= FECHA_MOVIDA_MAX and (lectura - antes).days <= FECHA_MOVIDA_RECIENTE
-            and not fecha_publicacion_imposible({'fecha_publicacion': fecha}))
+    return antes != ahora and abs((ahora - antes).days) <= FECHA_MOVIDA_MAX and not fecha_publicacion_imposible({'fecha_publicacion': fecha})
+
+
+def misma_edicion_reciente(book, record):
+    '''La ficha leída es la de este mismo ISBN y el libro está por salir o salió hace menos de FECHA_MOVIDA_RECIENTE días.'''
+    if not book.get('isbn13') or (record.get('ficha') or {}).get('isbn13') != book['isbn13']:
+        return False
+    try:
+        return (date.fromisoformat(str(record.get('fecha') or '')[:10]) - date.fromisoformat(book.get('fecha_publicacion') or '')).days <= FECHA_MOVIDA_RECIENTE
+    except ValueError:
+        return False
 
 
 RELACIONADOS_MAX = 12
