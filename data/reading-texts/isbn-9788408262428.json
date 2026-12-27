@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La continuación de la historia de Ruby y James interesa a lectores que prefieren romances centrados en las consecuencias de una ruptura. El segundo volumen dedica su conflicto a la dificultad de mantener una decisión cuando los sentimientos todavía contradicen lo que parece razonable.",
+      "texto": "Quien leyó el primer Save sigue desde los 14 años la segunda entrega de Ruby y James tras romperse su relación. Ruby no quiere verlo nunca más, aunque su corazón le dicta algo distinto.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "saga_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendado desde los 14 años, presenta el sufrimiento emocional derivado de una decepción amorosa. La fragilidad de James y la resistencia de Ruby a retomar el contacto introducen cuestiones delicadas sobre la responsabilidad afectiva y el respeto de los límites personales.",
+      "texto": "Los 14 años acompañan la segunda entrega, con Ruby decidida a no volver a ver a James tras lo que considera imperdonable. James está destrozado y su mundo se tambalea, mientras el corazón de Ruby le dicta algo distinto de su decisión. El daño emocional y la duda entre ambos son el contenido delicado.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El conflicto romántico parte de una confianza deteriorada, con dos personajes que atraviesan momentos emocionales diferentes. La incertidumbre reside en la capacidad de Ruby para sostener su postura mientras observa cómo la situación personal de James se desmorona.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Save me establece el comienzo de la relación que continúa en este volumen, mientras que Save us corresponde a su resolución dentro de la trilogía. Save you ocupa el tramo dedicado al desengaño y a la contradicción entre el afecto persistente y la pérdida de confianza.",
+      "texto": "Save 3. Save us cierra la trilogía con Ruby expulsada de Maxton Hall y con James como posible responsable de su expulsión. Save 1. Save me abre con su objetivo de entrar en Oxford, frente a esta ruptura intermedia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408244806"
+        "isbn-9788408262435",
+        "isbn-9788408262411"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: repite otro bloque",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4c133016bce73ba7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7e40df13b068c4e9",
+  "origen": "meta-web"
 }

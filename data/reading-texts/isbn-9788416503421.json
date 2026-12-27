@@ -1,40 +1,47 @@
 {
   "id": "isbn-9788416503421",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición anotada para lectores de diez a dieciocho años que quieren entender el drama junto con su historia escénica. Enfrenta el deseo de libertad de unas mujeres contra normas rígidas de duelo y obediencia.",
+      "texto": "De 10 a 18 años, a los estudiantes de teatro español les espera el drama de mujeres en los pueblos de España. El ansia de vida choca con los prejuicios y con el sacrificio del corazón como norma impuesta.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "otros_papeles"
+        "titulo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El estudio preliminar de Begoña Gómez Sánchez y la dirección de José Luis Alonso de Santos atienden a montajes y estrenos previos. Imágenes y notas sitúan el conflicto en el peso de las costumbres rurales.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada va de los 10 a los 18 años para este cuadro escénico negro de Lorca. El sufrimiento como forma de vida y la costumbre atávica pueden resultar duros para los lectores más jóvenes.",
       "evidencias": [
-        "otros_papeles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La casa funciona como encierro social donde la felicidad se enfrenta al orden reinante. La colección la presenta anotada, con estudios sobre su puesta en escena y sus estrenos más célebres.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Así que pasen cinco años, este volumen ofrece una tragedia de encierro social en lugar de una leyenda onírica. Con Cancionero popular cambia el foco hacia la música y la tradición lírica.",
+      "texto": "Trilogía rural reúne esta obra con Bodas de sangre y Yerma en un solo volumen, útil si se buscan las tres. Así que pasen cinco años cambia el encierro rural por el tiempo y los símbolos oníricos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410909571",
-        "isbn-9791387766283"
+        "isbn-9788408335085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "48439e46ea22959c",
-  "origen": "gemini-web"
+  "fuente_hash": "b8f431f01a3aef25",
+  "origen": "meta-web"
 }

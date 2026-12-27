@@ -3,46 +3,42 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Su brevedad atraerá a lectores interesados en recreaciones históricas concentradas en una decisión humana. La retirada de los soldados españoles durante la Noche Triste permite examinar el conflicto entre conservar una riqueza duramente conseguida y renunciar a ella para sobrevivir.",
-      "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "El desastre militar de Tenochtitlán sirve de marco a una narración centrada en las aspiraciones de un combatiente. El oro que transporta adquiere un significado personal, pues representa las posibilidades de una existencia futura al mismo tiempo que compromete su capacidad de escapar.",
+      "texto": "La retirada del 30 de junio de 1520 obliga a elegir entre botín y vida sobre puentes anegados. El conflicto se estrecha hasta un hombre que sueña su porvenir mientras pelea sin soltar el oro.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La publicación de Penguin Bolsillo reúne en 72 páginas esta narración sobre la conquista de México. Entre sus elementos editoriales figura un prólogo de Pere Gimferrer, que acompaña la recreación literaria del episodio militar y del dilema que afronta su protagonista.",
+      "texto": "El bolsillo de Penguin Bolsillo, de 2017, presenta la narración breve con prólogo de Pere Gimferrer. También está en Kindle, y su extensión de 72 páginas lo deja como lectura de una sentada.",
       "evidencias": [
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cabo Trafalgar comparte la recreación de un enfrentamiento militar perteneciente a la historia española. Su materia narrativa es una batalla naval de alcance internacional, mientras Ojos azules concentra la atención en la retirada terrestre y en el dilema individual de un soldado cargado de riquezas.",
+      "texto": "Cabo Trafalgar recrea otro desastre militar, el combate naval de 1805 frente a la armada británica de Nelson. Línea de fuego se anuncia como epopeya de la Guerra Civil, frente a esta huida nocturna de las huestes de Hernán Cortés.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490626603"
+        "isbn-9788490626603",
+        "isbn-9791387846916"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7e2474891ab7f1c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "32e3ebd66e9af778",
+  "origen": "meta-web"
 }

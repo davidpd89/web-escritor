@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, encaja con los aficionados a las comedias urbanas sobre sus mudanzas, sus oficinas y sus afectos cruzados. Catherine Kalengula sigue a Emily Cooper cuando deja Chicago para empezar su vida en París.",
+      "texto": "Desde los 16 años, para quien quiere la primera novela oficial del éxito de Netflix en primera persona. Emily Cooper, ejecutiva de marketing de Chicago, acepta el trabajo de sus sueños en París.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Indicada a partir de 16 años, su fricción principal es el vértigo de adaptarse a un entorno desconocido y el desajuste entre ilusión y rutina. No plantea conflictos oscuros ni dramas graves.",
+      "texto": "A partir de los 16 años, el conflicto es encajar en un sitio nuevo cuando la realidad no se ajusta al sueño idealizado. Trabajo, amistad y amor se compagina entre croissants y luces de noche.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,17 +21,18 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una crónica ligera de aprendizaje profesional y sentimental donde la ciudad actúa como estímulo y prueba. El conflicto nace de sostener el entusiasmo cuando el día a día no coincide con la postal.",
+      "texto": "Emily narra desde el taxi, con mariposas ante cada edificio, y admite estar un poco asustada. La traducción de Noemí Sobregués Arias mantiene ese tono de diario entusiasta en 240 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Biblioteca Rosa. Miraculous, 4.Huelo problemitas comparte la firma de Catherine Kalengula, pero apuesta por el enredo infantil con superhéroes; aquí domina el debut laboral adulto-juvenil. Vida la Veterinaria. Rayito no puede dormir se dirige a un público mucho más pequeño.",
+      "texto": "La Biblioteca Rosa. Miraculous, 4.Huelo problemitas también transcurre en París, pero cambia el trabajo y el amor de Emily por las aventuras de Ladybug contra un perfume peligroso. Vida la Veterinaria. Rayito no puede dormir se dirige a un público infantil con una historia de animales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -43,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8ba82e8c47b9904a",
-  "origen": "gemini-web"
+  "fuente_hash": "6530685a8f338076",
+  "origen": "meta-web"
 }

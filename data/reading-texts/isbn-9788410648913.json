@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 11 años, el tercer libro de El Sendero del Guardabosques conviene a quien sigue a Lasgol en su instrucción. Las pruebas del campamento ya son misiones reales mientras el rey Uthar prepara la batalla del norte.",
+      "texto": "Desde 11 años, encaja con lectores de El Sendero del Guardabosques que ya conocen el campamento y buscan un salto de riesgo. Esta tercera entrega lleva el tercer año de instrucción de Lasgol hacia misiones reales.",
       "evidencias": [
         "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "saga_amazon"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada parte de los 11 años, con guerra, traiciones y misiones donde Lasgol y sus compañeros se juegan la vida. El Señor Oscuro del Hielo se ha retirado al Continente Helado, pero la amenaza sigue presente.",
+      "texto": "La franja desde 11 años acompaña batallas abiertas, traiciones y pruebas donde la vida queda expuesta. El tono se endurece respecto al inicio escolar por la presión de la campaña contra el Señor Oscuro del Hielo.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,26 +22,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El tercer año en el campamento endurece la formación y la acerca al frente. Mientras Uthar no renuncia a acabar con su enemigo, los alumnos pasan de competir entre ellos a arriesgarse fuera de las prácticas.",
+      "texto": "Combina la dureza del aprendizaje de guardabosques con el avance de una guerra en las tierras del norte. Su conflicto mide si el grupo sobrevive a los dobles juegos mientras el rey Uthar redobla la ofensiva.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Hijo del Traidor abre la saga con Lasgol buscando redimir el honor de su padre en un reino en peligro. El misterio de la tundra ya lo sitúa en tercer año, con la guerra del norte y misiones reales.",
+      "texto": "Continúa el pulso de El Secreto del Rey en la escalada bélica septentrional, pero cambia el peso del grupo frente a El Secreto del Dragón: aquí domina el tránsito del campamento a la batalla, no la travesía al sur.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491399704"
+        "isbn-9788491399711",
+        "isbn-9788410646360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ffc50180223ae412",
-  "origen": "meta-web"
+  "fuente_hash": "ae02aef58d3c236b",
+  "origen": "gemini-web"
 }

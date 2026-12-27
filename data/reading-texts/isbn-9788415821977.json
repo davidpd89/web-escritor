@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788415821977",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los 10 y los 14 años, puede interesar a lectores que disfrutan de las competiciones con elementos sobrenaturales. El séptimo volumen introduce una incertidumbre especial alrededor de Sasuke, cuyas nuevas capacidades alteran el equilibrio entre los participantes del examen ninja.",
+      "texto": "Niños y niñas de 10 a 14 años que siguen el examen de grado medio ven el efecto del sello sobre Sasuke. Orochimaru desaparece, los ninjas de la Villa del Sonido retroceden y queda la duda de qué busca.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura se sigue como tramo del examen para ascender a ninja de grado medio, no como caso cerrado. Conviene enlazar la desaparición de Orochimaru con el poder que el sello maléfico da a Sasuke.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La franja recomendada de 10 a 14 años acompaña una aventura con enfrentamientos físicos y poderes de naturaleza maléfica. La influencia que Orochimaru ejerce sobre Sasuke mediante un sello introduce cuestiones relacionadas con el control externo y las consecuencias de adquirir capacidades peligrosas.",
+      "modulo": "edad_y_formato",
+      "texto": "El margen de 10 a 14 años acompaña a un tomo en tapa blanda y Kindle de 192 páginas. La prueba de grado medio y la retirada de la Villa del Sonido piden venir del examen ya empezado.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El incremento inesperado del poder de Sasuke introduce una incógnita que supera las dificultades habituales de una competición. Las intenciones desconocidas de Orochimaru mantienen abierta una segunda línea de suspense mientras los aspirantes continúan afrontando las pruebas de ascenso.",
-      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 21/72 también sitúa a Sasuke en el centro de un conflicto que afecta a sus compañeros. Allí su marcha de la Villa Oculta de la Hoja constituye el acontecimiento decisivo, mientras este volumen explora la incertidumbre provocada por un poder recién adquirido.",
+      "texto": "Naruto Jump Remix nº 03/24 reúne tres tomos en una edición nueva del ninja rubio. Naruto nº 21/72 muestra a Sasuke huyendo de la Villa Oculta de la Hoja, frente a su sello recién activado aquí.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411613088",
         "isbn-9788415866213"
       ]
     }
@@ -41,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "94d25bb1f9eb7cc4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "57bad5b6dbe590b9",
+  "origen": "meta-web"
 }

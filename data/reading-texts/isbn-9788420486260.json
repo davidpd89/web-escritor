@@ -4,16 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El crimen de Bayview inicia una trilogía para lectores de 12 a 17 años que disfrutan de los enigmas escolares. Alguien está mintiendo presenta cuatro sospechosos relacionados con Simon Kelleher, un alumno que difundía secretos ajenos. La investigación combina rivalidades adolescentes y exposición digital.",
+      "texto": "Abre Alguien está mintiendo para lectores juveniles atraídos por el misterio de campus y el rumor tóxico. Mantiene las 352 páginas y la traducción de Sara Cano Fernández en el sello de Alfaguara.",
       "evidencias": [
-        "edad_recomendada",
         "saga_amazon",
+        "numero_paginas",
+        "traduccion",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Simon Kelleher muere después de haber divulgado información privada de sus compañeros, lo que introduce temas delicados para lectores de 12 a 17 años. Hay un asesinato, sospechas entre estudiantes y consecuencias de la exposición en redes sociales. El ambiente de desconfianza sostiene buena parte de la tensión.",
+      "texto": "Dirigida de 12 a 17 años por combinar homicidio juvenil con chantaje en una red social. No exige madurez adulta, aunque el clima de sospecha y difamación resulta asfixiante.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,26 +23,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una aplicación de filtraciones convierte los secretos de los alumnos de Bayview en posibles móviles de asesinato. La muerte de su creador deja a cuatro estudiantes directamente implicados en las sospechas. La novela combina la investigación criminal con las relaciones de poder y reputación dentro del instituto.",
+      "texto": "El creador de una app de filtraciones muere ante quienes tenían motivos para callarlo. La novela mide qué está dispuesto a ocultar cada sospechoso para conservar su estatus.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alguien está mintiendo comparte con Mentiras y secretos las relaciones juveniles marcadas por información oculta y desconfianza. Una herencia en juego también utiliza secretos y enigmas, pero los relaciona con un legado familiar. En Bayview, el conflicto nace de una aplicación que expone la intimidad de los estudiantes.",
+      "texto": "Con Mentiras y secretos coincide en el juego de desconfianza juvenil, pero aquí el motor es un asesinato de instituto. Frente a Cuenta atrás para salvarte, prescinde del enigma de pueblo para encerrarse en el aula.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418057618"
+        "isbn-9788418057618",
+        "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "183b993b00e3a52d",
-  "origen": "copilot-web"
+  "fuente_hash": "6005c0cd83b9e0d8",
+  "origen": "gemini-web"
 }

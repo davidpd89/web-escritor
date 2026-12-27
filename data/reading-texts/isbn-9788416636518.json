@@ -1,47 +1,44 @@
 {
   "id": "isbn-9788416636518",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 6 años, esta segunda guía resulta adecuada para aficionados que quieren conocer mejor a los personajes y sus capacidades especiales. Su recorrido por distintos ninjas y técnicas de combate permite descubrir habilidades que complementan las aventuras narradas en la colección principal.",
+      "texto": "Para los lectores desde los 6 años que ya coleccionan los databooks y quieren el segundo, el Libro de batalla. No trae un capítulo nuevo: describe más personajes del universo Naruto y recoge las nuevas técnicas de combate, para consultar datos mientras se sigue la serie principal.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada comienza en los 6 años y corresponde a un libro centrado en información sobre personajes ficticios. Las explicaciones de habilidades de lucha introducen referencias a la violencia fantástica propia del universo ninja, tratadas principalmente como contenidos de consulta.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La descripción de nuevos personajes y recursos de combate favorece una lectura organizada por intereses concretos. El segundo volumen de la colección de guías amplía el conocimiento de las capacidades individuales y permite consultar información complementaria mientras se avanza por el manga.",
-      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "saga_amazon"
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 6 años, sus 320 páginas en tapa blanda se leen por consultas, con traducción de Daruma Serveis Lingüistics S.L. Es el Libro de batalla dentro de las guías oficiales.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 19/72 desarrolla un enfrentamiento de especial importancia dentro de la narración principal. Libro de batalla permite acercarse al componente combativo desde otra perspectiva: mediante descripciones de personajes y explicaciones de sus técnicas, en lugar de seguir el desarrollo de una batalla.",
+      "texto": "Naruto Guía nº 03 Libro de personajes: Guía oficial de personajes: 3 (Manga Artbooks) amplía a 143 personajes y 115 técnicas. Naruto Guía nº 01 Formación de combate: Guía oficial de personajes: 1 (Manga Artbooks) abre la colección.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415866190"
+        "isbn-9788416889921",
+        "isbn-9788416636433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "99747d0c3e825c2a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "573a7f8b6bff33a0",
+  "origen": "meta-web"
 }

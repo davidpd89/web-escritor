@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectoras y lectores desde los 7 años que siguen a Bella tienen aquí la historia completa de la película. Bella deja su pequeño pueblo y convive con un monstruo huraño en un castillo encantado.",
+      "texto": "A partir de 7 años, interesa a lectores que quieran disfrutar de un cuento fantástico y practicar la lectura mediante actividades educativas. La historia combina el descubrimiento de un castillo encantado y la convivencia con un personaje aparentemente monstruoso con juegos de lenguaje y ejercicios relacionados con el relato.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,37 +12,28 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La historia ilustrada a toda página y a todo color se lee primero, con la duda de si Bella deshará a tiempo la maldición. Después se completan las actividades educativas sobre la lectura y los juegos de lenguaje del interior.",
+      "texto": "El libro propone leer primero la historia ilustrada y completar después los juegos y actividades educativas incluidos. Estos ejercicios trabajan aspectos relacionados con la comprensión de la lectura y el lenguaje. Las ilustraciones a toda página y a todo color acompañan el relato de principio a fin.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "72 páginas en tapa dura sostienen relato y juegos para la franja de 6 a 8 años, indicada desde los 7. Su extensión responde a contar la película entera y añadir actividades, no a un álbum breve.",
+      "texto": "Recomendado a partir de 7 años, contiene 72 páginas con la historia ilustrada de La Bella y la Bestia y actividades educativas. Incluye juegos de lenguaje y propuestas relacionadas con la lectura. Está disponible en tapa dura y tapa blanda.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "edad_recomendada",
-        "genero_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frozen II (Disney. La historia completa) también combina la historia de su película con juegos y aprendizaje. La Bella y la Bestia cambia el reino de Elsa por el castillo encantado y la maldición que pesa sobre la Bestia.",
-      "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788417630324"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: más de cuatro frases",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7cbdfa1fe7fb84f5",
-  "origen": "meta-web"
+  "fuente_hash": "650dc1d4791c4bbe",
+  "origen": "chatgpt-web"
 }

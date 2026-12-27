@@ -3,34 +3,31 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "El misterio eclesiástico y la ambientación sevillana atraerán a lectores que disfrutan de las intrigas con numerosos implicados. La presencia de un sacerdote especializado en asuntos delicados, personajes de distintas clases sociales y un legado marítimo amplía el interés más allá de la investigación criminal.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Una intrusión informática en el Vaticano conecta la tecnología contemporánea con los secretos de una iglesia barroca. La investigación entrelaza intereses económicos, relaciones sentimentales y episodios del pasado, dentro de una estructura que combina el suspense policial con elementos de aventura histórica.",
+      "texto": "Amor, codicia, fe, traición y asesinato se superponen entre una aristócrata andaluza, un banquero celoso y el legado del capitán Xaloc. La clave se esconde junto a los viejos muelles del Guadalquivir.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tabla de Flandes comparte la conexión entre acontecimientos antiguos y enigmas contemporáneos. Aquí el centro del misterio se desplaza hacia una iglesia sevillana, con una investigación donde confluyen intereses religiosos, financieros y personales, además de recuerdos vinculados al pasado marítimo.",
+      "texto": "La tabla de Flandes ordena su misterio con ajedrez y un cuadro del siglo XV, en clave más lógica y artística. El asedio sitúa los asesinatos en Cádiz en 1811, donde cada bomba francesa precede al hallazgo de una muchacha.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788420462479",
         "isbn-9788420472690"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cfb3ed35ce28d7a7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6f93c9cc93eb5a6b",
+  "origen": "meta-web"
 }

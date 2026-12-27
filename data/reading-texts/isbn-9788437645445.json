@@ -1,30 +1,31 @@
 {
   "id": "isbn-9788437645445",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de materia legendaria difundida por romances durante los siglos de oro. El volumen reúne dos comedias atribuidas a Lope sobre la juventud de Bernardo y sobre su casamiento en la muerte.",
+      "texto": "Para lectores interesados en el teatro histórico y en la transformación de las leyendas populares en materia dramática. El volumen reúne dos comedias vinculadas a Bernardo del Carpio y a la historia de su familia, personajes cuya tradición circuló mediante romances y relatos épicos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Bernardo del Carpio y su padre, el conde de Saldaña, llegan desde romances que glosaban sus peripecias. La materia circuló también por los géneros épico y dramático en los siglos de oro. Las dos comedias reunidas tienen distintos grados de fiabilidad en su atribución a Lope.",
+      "modulo": "encaje_documentado",
+      "texto": "El libro reúne dos piezas que recuperan episodios del imaginario legendario relacionado con Bernardo del Carpio y su padre, el conde de Saldaña. La acción se apoya en materiales narrativos que tuvieron una amplia circulación popular y que llegaron al teatro desde la tradición épica y romancística.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La bella malmaridada nace igualmente de la tradición, con la malcasada impulsada por los cancioneros musicales. El Caballero de Olmedo parte de la leyenda castellana de Alonso e Inés en la feria de Medina. Aquí son dos comedias sobre Bernardo y el conde de Saldaña.",
+      "texto": "La bella malmaridada también parte de una tradición popular reconocible, aunque transforma un motivo relacionado con el matrimonio en una comedia de carácter más doméstico. La mocedad de Bernardo del Carpio; El casamiento en la muerte comparte, por su parte, el interés por la materia legendaria y la recuperación teatral de relatos transmitidos durante siglos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788497407007",
         "isbn-9788437647395"
       ]
     }
@@ -32,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f9dbdfcafa260634",
-  "origen": "meta-web"
+  "fuente_hash": "07fc40c2feeade5e",
+  "origen": "chatgpt-web"
 }

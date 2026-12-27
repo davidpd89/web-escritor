@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien disfruta desentrañando pistas visuales tiene aquí nueve imágenes extrañas relacionadas con crímenes del pasado. Una mujer embarazada, un niño, una casa y un paisaje dibujado por una víctima en su agonía se conectan.",
+      "texto": "Es el estreno de Strange books para quienes disfrutan resolviendo enigmas visuales en sus 288 páginas. Uketsu articula el caso a partir de nueve ilustraciones ligadas a muertes previas, con la traducción de Sandra Ruiz Morilla.",
       "evidencias": [
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cada imagen aporta un hilo común que conduce a una única verdad escalofriante, página a página. La lectura coloca a quien lee como detective ante dibujos, no ante testimonios, entre terror y misterio.",
+      "texto": "Bocetos dejados antes de morir —una gestante, un niño, una casa, un paisaje— exigen enlazar piezas dispersas. El conflicto coloca a quien lee en el papel de detective ante un patrón oculto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Reservoir Books publica en tapa blanda la primera novela de Uketsu en español, traducida por Sandra Ruiz Morilla. Es el primer tomo de Strange Books, antes de Strange houses, con 288 páginas.",
+      "texto": "Rústica de Reservoir Books dentro de su colección de suspense, pensada para seguir el juego de deducción en papel. Resulta cómoda para hojear las imágenes y contrastar detalles durante el caso.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion",
         "edicion",
-        "saga_amazon",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Strange houses (Strange Books) parte de una habitación oculta y del plano de una vivienda siniestra. Strange pictures sustituye la arquitectura por nueve dibujos ligados a crímenes del pasado.",
+      "texto": "Respecto a Strange houses, desplaza la sospecha desde los planos de una vivienda hacia una serie de dibujos. Con Strange maps comparte el enigma cartográfico o gráfico, aunque aquí manda la reconstrucción forense de cada escena.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387740672",
         "isbn-9788410352247"
       ]
     }
@@ -42,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9519345a092d67e9",
-  "origen": "meta-web"
+  "fuente_hash": "dc2425ef9c3c9bd4",
+  "origen": "gemini-web"
 }

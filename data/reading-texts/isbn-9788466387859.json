@@ -4,49 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer volumen de la serie Antes de que se enfríe el café, pensado para lectores de relatos corales con regla fantástica. Toshikazu Kawaguchi arma cuatro visitas al pasado en 272 páginas traducidas por Marta Morros Serret.",
+      "texto": "Antes de que se enfríe el café abre una serie de cinco novelas para lectores de fantasía intimista sobre el tiempo y las decisiones personales. Una cafetería de Tokio permite regresar al pasado bajo reglas estrictas. Cuatro clientes utilizan esa posibilidad para afrontar relaciones, recuerdos y oportunidades que dejaron escapar.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial",
-        "autores",
-        "traduccion",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una cafetería oculta en Tokio permite regresar atrás si se ocupa la silla exacta y se vuelve antes de que el café pierda calor. El conflicto no es alterar el presente, sino asumir que nada cambia salvo la mirada de quien viaja.",
+      "texto": "Una cafetería escondida en Tokio ofrece la posibilidad de visitar el pasado sin modificar el presente. El visitante debe permanecer dentro del local y regresar antes de que su café pierda el calor. La novela presenta cuatro historias independientes relacionadas con el amor, el arrepentimiento y las decisiones que no pueden deshacerse.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La tirada limitada de Debolsillo en bolsillo, fechada en enero de 2026, conserva la traducción de Marta Morros Serret. Reúne la primera entrega de Tokio bajo una presentación económica distinta de la original.",
+      "texto": "La edición limitada de Antes de que se enfríe el café se publica en formato de bolsillo dentro de la campaña Ahora por menos. Incluye la traducción de Marta Morros Serret y conserva las cuatro historias de la cafetería de Tokio. Es el primer volumen de una serie de cinco novelas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion",
+        "titulo",
         "edicion",
-        "editorial",
-        "fecha_publicacion"
+        "traduccion",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La felicidad cabe en una taza de café prolonga la misma mecánica de barra y reloj, con nuevos visitantes de la serie. Estuche Antes de que se enfríe el café agrupa tres entregas para quienes no quieran detenerse en el arranque.",
+      "texto": "La felicidad cabe en una taza de café continúa la serie después de Antes de que se enfríe el café. El primer volumen establece las reglas de los viajes temporales dentro de la cafetería y presenta cuatro clientes con motivos diferentes. La segunda entrega permite continuar explorando ese mismo universo narrativo.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466373883",
-        "isbn-9788466392136"
+        "isbn-9788466373883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a8f8ff14e2bd3913",
-  "origen": "gemini-web"
+  "fuente_hash": "bbeef2179379146f",
+  "origen": "copilot-web"
 }

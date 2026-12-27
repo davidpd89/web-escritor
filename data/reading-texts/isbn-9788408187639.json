@@ -4,26 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 5 años encaja a quien disfruta contando chistes en voz alta y no busca una historia seguida. Reúne mil chistes de la Isla de los Ratones para abrir por cualquier página.",
+      "texto": "Sirve para lectores de 5 años en adelante que prefieren entradas breves y sin trama continua. El volumen reúne mil chistes ligados a la Isla de los Ratones para hojear sin orden.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Aunque suma 400 páginas, su tapa blanda y sus chistes sueltos permiten abrirlo por cualquier parte sin seguir un orden. La edición lo marca a partir de los 5 años y su propuesta llega hasta los 99 años.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 5 años, sus 400 páginas en tapa blanda y Kindle arman un compendio voluminoso pensado para consultar por tramos. La traducción de Manel Martí adapta el repertorio cómico al español.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los gigantes de las Colinas Chocolate plantea un misterio por resolver en el atolón de las Islas Felices. Este volumen abandona la trama única y ofrece piezas breves para compartir.",
+      "texto": "Comparte el humor de la marca con Los gigantes de las Colinas Chocolate, pero abandona la pesquisa insular por un catálogo de chistes. A diferencia de El gran secreto del Reino de la Fantasía, prescinde de arco narrativo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5fee715a6b6e7f2e",
-  "origen": "meta-web"
+  "fuente_hash": "68c21eacffe5d432",
+  "origen": "gemini-web"
 }

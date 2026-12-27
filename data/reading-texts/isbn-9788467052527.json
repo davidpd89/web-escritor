@@ -4,49 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para quien quiere una antología amplia de Edgar Allan Poe sin llegar a las integrales gigantes. Reúne catorce relatos en tapa dura con traducción de Gabriela Bustelo.",
+      "texto": "Adecuado para lectores que quieran recorrer una selección de catorce relatos de Poe y conocer su capacidad para construir tramas de misterio y terror. La recopilación permite apreciar distintas facetas de su narrativa breve en un único volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Construye tramas de misterio y terror apoyadas en la tensión psicológica del autor norteamericano. El tono mantiene el pulso decimonónico, aunque la selección busca cercanía con el lector actual.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "En Austral Editorial se presenta en cartoné con 384 páginas y el trabajo de Gabriela Bustelo al frente. Es una selección intermedia que amplía las antologías más breves sin exigir el tomo enciclopédico.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Los catorce relatos reúnen historias de misterio y terror en las que destacan la construcción de tramas, la tensión narrativa y la capacidad de Poe para mantener la incertidumbre. La selección permite recorrer distintos procedimientos de su narrativa breve sin limitarse a un único tipo de inquietud.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Gabriela Bustelo firma la traducción de esta edición especial de Austral, que reúne catorce relatos de Edgar Allan Poe. Su presentación en tapa dura distingue esta publicación dentro de las distintas recopilaciones disponibles.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Cuentos de misterio y terror, esta entrega suma un relato más y fija el sello de Austral en tapa dura. Frente a Los crímenes de la Rue Morgue, abre el abanico más allá del enigma deductivo hacia el terror atmosférico.",
+      "texto": "Cuentos de misterio y terror comparte la selección de relatos centrados en el suspense y lo sobrenatural, aunque reúne trece narraciones frente a las catorce de este volumen. Cuentos imprescindibles también ofrece una selección representativa de Poe, pero destaca especialmente sus historias más conocidas de terror, misterio y literatura fantástica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058458"
+        "isbn-9788491058458",
+        "isbn-9788413626222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "74255b14c7a169ac",
-  "origen": "gemini-web"
+  "fuente_hash": "2c2ee511242c845e",
+  "origen": "chatgpt-web"
 }

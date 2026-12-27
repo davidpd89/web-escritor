@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entrega noventa y ocho de Geronimo Stilton para lectores atraídos por búsquedas rápidas con destino internacional. La desaparición de Tea y un collar maya en Chichén Itzá dispara el viaje a México.",
+      "texto": "Noventa y ocho de la serie principal de Geronimo Stilton, pensada para lectores que siguen pistas geográficas sin perder el humor. La desaparición de Tea y un collar maya empujan la salida hacia Chichén Itzá.",
       "evidencias": [
+        "titulo",
         "saga_amazon",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Los juegos tipográficos y la presentación gráfica de la entrega noventa y ocho marcan cambios de voz en cada exclamación. La traducción de Miguel García conserva el ritmo de reportaje urgente mientras se sigue la pista del collar maya. Sirve tanto para leer en voz alta por turnos como para que el lector avance solo.",
+      "texto": "Los juegos tipográficos y el diseño escalonado marcan las exclamaciones y los giros del viaje. Presenta el texto con cambios de tamaño y disposición que acompañan cada tramo de la indagación.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Seis años es el punto de partida de este volumen de ciento veintiocho páginas en tapa blanda, dentro de la numeración clásica de Geronimo Stilton. Su peso ligero y la división en escenas cortas lo hacen manejable para llevar de viaje o leer en ratos sueltos. Queda lejos de los tomos de quinientas páginas de la serie.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Seis años marcan el inicio de estas 128 páginas traducidas por Miguel García en Destino Infantil & Juvenil. Tapa blanda y Kindle mantienen un volumen ligero para capítulos rápidos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "traduccion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "En El misterio de la góndola de cristal la pista llega desde Venecia, mientras aquí el rastro obliga a viajar a México tras Tea. Con Persecución en Nueva York comparte el desplazamiento coral de la familia.",
+      "texto": "Frente a El secreto de los tres samuráis, traslada el desplazamiento de Japón a México con un rescate familiar como motor. Con Persecución en Nueva York comparte el viaje del clan, pero cambia la celebración por una pesquisa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408280439",
+        "isbn-9788408273424",
         "isbn-9788408275916"
       ]
     }
@@ -46,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cb4e64e7d2ee0fe9",
+  "fuente_hash": "c63d0c2b05546eb6",
   "origen": "gemini-web"
 }
