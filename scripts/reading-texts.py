@@ -2809,7 +2809,8 @@ RELEVO_REINTENTO_S = 2 * 60   # tras un preparador fallido, antes de lanzar otro
 RELEVO_GUARDAR = 3            # relevos por código que se conservan: un carril puede estar leyendo el anterior
 # 26/12 08:23-08:35: tras un cambio de código, Copilot y Gemini pararon 12 min esperando su relevo con uno de hacía 7 min
 # al lado. Se usa el del código anterior mientras se prepara el propio; un texto que ya no valga vuelve a la cola por su hash.
-RELEVO_PRESTADO_S = 60 * 60
+# 27/12: con una hora no bastaba; el relevo nuevo tardó 61 min, el viejo caducó y las cuatro IA pararon a la vez.
+RELEVO_PRESTADO_S = 6 * 3600
 RELEVO_AJENO_S = 12 * 3600    # los de otro código (carriles ya relanzados) se borran pasado esto
 SALIDA_CODIGO_NUEVO = 3       # el código en disco ya no es el del carril: acaba su turno y vuelve con el nuevo
 
