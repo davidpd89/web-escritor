@@ -5966,7 +5966,18 @@ def _join_titles(titles, last=' y '):
     return titles[0] if len(titles) == 1 else ', '.join(titles[:-1]) + last + titles[-1]
 
 
-def author_seo(a, selected, own, genres, has_bio, person_like):
+def author_saga_names(data, a, selected):
+    """[(saga, entregas)] del autor para su título en Google, de más a menos libros. Solo sagas con página y de una o dos firmas:
+    Amazon llama saga también a colecciones de editorial («Andanzas», «Contraluz»), donde firman muchos."""
+    count = {}
+    for b in selected:
+        s = saga_page_of(data, b)
+        if s and len(s['autores']) <= 2 and a['nombre'] in s['autores'] and _saga_name_key(s['nombre']) != _saga_name_key(a['nombre']):
+            count[s['slug']] = (s['nombre'].strip(), len(s['entregas']))
+    return sorted(count.values(), key=lambda x: (-x[1], x[0]))
+
+
+def author_seo(a, selected, own, genres, has_bio, person_like, sagas=()):
     """(title, description) de la ficha de autor, con lo que se busca («libros de X», «X libros en orden», «por dónde
     empezar con X») y datos propios de la persona (oficio, títulos, sagas, editorial) en vez de una plantilla común."""
     name = a['nombre']
@@ -5983,6 +5994,12 @@ def author_seo(a, selected, own, genres, has_bio, person_like):
     def fit(options, limit):
         return next((o for o in options if o and len(o) <= limit), options[-1])
 
+    # «Orden» y nombre de saga es lo que se busca de un autor de series, y con la frase común el CTR era del 0,84 % en la
+    # posición 8 (Search Console, 24/12): el título dice qué sagas son.
+    names = [s for s, _ in sagas]
+    in_order = [o for o in ('Libros de ' + name + ' en orden: ' + tail for tail in
+                            ([names[0] + ', ' + names[1] + ' y más'] if len(names) > 2 else []) + ([_join_titles(names[:2])] if len(names) > 1 else [])
+                            + ([names[0] + ' y más'] if len(names) > 1 else []) + names[:1]) if len(o) <= 60]
     if own:
         starts = [_short_title(x['titulo']) for x in own.get('por_donde_empezar', [])]
         starts = [s for s in starts if s][:3]
@@ -5992,7 +6009,7 @@ def author_seo(a, selected, own, genres, has_bio, person_like):
                     for n in (3, 2, 1) if len(starts) >= n for r in (rest, ' Orden de lectura y biografía.')]
                    + [name + ': libros en orden de publicación, por dónde empezar' + (', sagas' if saga else '') + ' y biografía.'], 158)
         years = (' (' + a['nacimiento'][:4] + '–' + a['fallecimiento'][:4] + ')') if a.get('fallecimiento') and a.get('nacimiento') else ''
-        title = fit([name + years + ': libros en orden' + (', sagas' if saga else '') + ' y por dónde empezar',
+        title = fit(in_order[:1] + [name + years + ': libros en orden' + (', sagas' if saga else '') + ' y por dónde empezar',
                      name + years + ': libros en orden y por dónde empezar', name + ': libros en orden y biografía'], 60)
         return title, meta
     if not person_like:
@@ -6014,7 +6031,11 @@ def author_seo(a, selected, own, genres, has_bio, person_like):
     meta = fit([lead + _some(titles, n) + '. Sinopsis, novedades' + tail_bio + ' y dónde comprarlos.' for n in (3, 2, 1) if len(titles) >= n]
                + ['Libros de ' + name + ': ' + _join_titles(titles[:n]) + '. Sinopsis' + tail_bio + ' y dónde comprarlos.' for n in (2, 1) if len(titles) >= n]
                + ['Libros de ' + name + ': ' + str(len(selected)) + ' títulos con sinopsis, novedades' + tail_bio + ' y dónde comprarlos.'], 158)
-    title = fit(['Libros de ' + name + ': ' + _some(titles, n) for n in (2, 1) if len(titles) >= n]
+    if names:
+        listed = [s + ' (' + str(n) + ' libros)' for s, n in sagas]
+        meta = fit(['Libros de ' + w + ' en orden: ' + _some(listed, n) + '. Sinopsis, novedades' + tail_bio + ' y dónde comprarlos.'
+                    for n in (3, 2, 1) for w in (who, name) if len(listed) >= n] + [meta], 158)
+    title = fit(in_order[:1] + ['Libros de ' + name + ': ' + _some(titles, n) for n in (2, 1) if len(titles) >= n]
                 + ['Libros de ' + name + (' y biografía' if has_bio else ': títulos y novedades')], 60)
     return title, meta
 
@@ -6214,7 +6235,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         graph.append({'@type':'ItemList','@id':canonical+'#libros','name':'Libros de '+a['nombre'],'numberOfItems':len(selected),
                       'itemListElement':[{'@type':'ListItem','position':i,'url':SITE+url(b)} for i,b in enumerate(listed,1)]})
     schema={'@context':'https://schema.org','@graph':graph}
-    title,meta=author_seo(a,selected,own,genres,has_bio,person_like)
+    title,meta=author_seo(a,selected,own,genres,has_bio,person_like,author_saga_names(data,a,selected))
     if not first:
         title=a['nombre']+': página '+str(page_number)
         meta='Página '+str(page_number)+' de '+str(pages)+' de los libros de '+a['nombre']+' en el catálogo, de los más recientes a los más antiguos.'
