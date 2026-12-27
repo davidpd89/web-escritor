@@ -3,6 +3,7 @@ import importlib.util
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 _spec = importlib.util.spec_from_file_location('build_reading_catalogue_seo', ROOT / 'scripts' / 'build-reading-catalogue.py')
@@ -50,6 +51,23 @@ class AuthorSeoTest(unittest.TestCase):
         self.assertIn('por dónde empezar: Uno o Dos', meta)
         self.assertIn('La Saga', meta)
         self.assertLessEqual(len(title), 60)
+
+    def test_sagas_en_el_titulo(self):
+        a = {'nombre': 'Ana Huang', 'tipo': 'bibliografico'}
+        libros = [book(t) for t in ('Twisted 1', 'Twisted 2', 'Twisted 3', 'Rey de la ira')]
+        title, meta = b.author_seo(a, libros, None, [], True, True, [('Twisted', 4), ('Reyes del pecado', 3)])
+        self.assertEqual(title, 'Libros de Ana Huang en orden: Twisted y Reyes del pecado')
+        self.assertTrue(meta.startswith('Libros de Ana Huang en orden: Twisted (4 libros) y Reyes del pecado (3 libros).'), meta)
+        self.assertLessEqual(len(meta), 158)
+        larga = b.author_seo(a, libros, None, [], True, True, [('Una saga con un nombre larguísimo que no cabe en Google', 4)])[0]
+        self.assertEqual(larga, 'Libros de Ana Huang: Twisted 1, Twisted 2 y más')
+
+    def test_coleccion_de_editorial_no_es_saga_del_autor(self):
+        libro = {**book('Uno'), 'id': 'uno'}
+        for autores, esperado in ((['Ana Prueba'], [('Mareas', 3)]), (['Ana Prueba', 'B', 'C', 'D'], []), (['Otra'], [])):
+            datos = {'nombre': 'Mareas', 'slug': 'mareas', 'autores': autores, 'entregas': [1, 2, 3]}
+            with mock.patch.object(b, 'saga_page_of', lambda data, x, s=datos: s):
+                self.assertEqual(b.author_saga_names({}, {'nombre': 'Ana Prueba'}, [libro]), esperado)
 
 
 if __name__ == '__main__':

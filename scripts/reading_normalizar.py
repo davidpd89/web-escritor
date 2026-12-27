@@ -72,6 +72,42 @@ def recortar(value, limite):
 RESTOS_DE_AUTOR = frozenset(('mª', 'm.ª', 'etc', 'etc.', 'ai', 'ia', 'et al', 'et al.'))
 
 
+# Lo que Amazon pega a la firma (27/12, 50 fichas visibles): «Auto Laura Cosci», «Guión: Suzu Yuki», «Ingenieros José *»,
+# «Mar Benegas (1975-)», «Adrian (Coordinador) Villalba», «VVAA Varios Autores», «Anna MILBOURNE».
+FIRMA_AUTO = re.compile(r'^autor?a?\.?\s+(?=\S+\s+\S)', re.I)
+FIRMA_CREDITO = re.compile(r'^(?:gui[oó]n|historia original|texto|ilustraciones|dibujo|autora?)\s?:\s?(?=\S)', re.I)
+FIRMA_FUNCION = re.compile(r'\s?\((?:coordinador|coordinadora|editor|editora|director|directora|traductor|traductora|ilustrador|ilustradora)\)', re.I)
+FIRMA_NACIMIENTO = re.compile(r'\s\(?1\d{3}-\)?$')
+FIRMA_VARIOS = re.compile(r'^\W*(?:(?:vv\.?\s?aa\.?|aa\.?\s?vv\.?)\W+varios autores|varios autores\W+(?:vv\.?\s?aa|aa\.?\s?vv)\.?)\W*$', re.I)
+ROMANO = re.compile(r'^[IVXLCDM]+$')
+SIGLA = re.compile(r'^[^AEIOUÁÉÍÓÚÜY]+$|AAA')  # «Trisha Greenhalgh OBE FRCP», «Duane E. Haines PhD FAAAS»
+
+
+def _apellido_gritado(nombre):
+    """«Anna MILBOURNE» -> «Anna Milbourne»: nombre bien escrito y apellidos finales en mayúsculas. Una sigla (menos de
+    cinco letras), un número romano o un nombre que empieza en mayúsculas («RBA Coleccionables») se quedan como están."""
+    palabras = nombre.split(' ')
+    if len(palabras) < 2 or not palabras[0][:1].isupper() or palabras[0].isupper():
+        return nombre
+    i = len(palabras)
+    while i > 1 and re.fullmatch(r'[^\W\d_]{3,}(?:-[^\W\d_]{3,})?', palabras[i - 1]) and palabras[i - 1].isupper():
+        i -= 1
+    cola = palabras[i:]
+    if (not cola or not any(len(w) >= 5 for w in cola) or any(ROMANO.match(w) or SIGLA.search(w) for w in cola)
+            or palabras[i - 1].endswith(')')):
+        return nombre
+    return ' '.join(palabras[:i] + ['-'.join(t.capitalize() for t in w.split('-')) for w in cola])
+
+
+def _firma_limpia(nombre):
+    """Una firma sin lo que la fuente le pega y que no es parte del nombre."""
+    if FIRMA_VARIOS.match(nombre):
+        return 'Varios autores'
+    for patron in (FIRMA_AUTO, FIRMA_CREDITO, FIRMA_FUNCION, FIRMA_NACIMIENTO):
+        nombre = patron.sub('', nombre)
+    return _apellido_gritado(nombre.rstrip(' *')) or nombre
+
+
 def normalizar_autores(book):
     autores = book.get('autores')
     if isinstance(autores, str):
@@ -82,7 +118,7 @@ def normalizar_autores(book):
     for autor in autores:
         if not isinstance(autor, str):
             continue
-        nombre = clean_author(texto_plano(autor))
+        nombre = clean_author(_firma_limpia(clean_author(texto_plano(autor))))
         if nombre and nombre not in limpios:
             limpios.append(nombre)
     limpios = [nombre for nombre in limpios if nombre.casefold() not in RESTOS_DE_AUTOR] or limpios
