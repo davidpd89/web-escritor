@@ -52,6 +52,7 @@ import generos_jerarquia
 import idiomas_libro
 import extras_amazon
 import obras_pantalla
+import oficios_libro
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url  # noqa: F401
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -4762,7 +4763,8 @@ def technical_rows(data, b):
     rows = [('Autor' if len(b['autores']) == 1 else 'Autores', Marca(author_links(b))), ('Editorial', Marca(publisher_link(b))),
             ('Publicación', publication_date_label(b)), ('Formato', b['edicion'].split(' · ')[0]), ('Páginas', str(b.get('numero_paginas') or '')),
             ('Idioma', LANGUAGES.get(b.get('idioma'), b.get('idioma'))), ('ISBN', b.get('isbn13')), ('Edad recomendada', b.get('edad_recomendada')), ('Saga', en_saga),
-            *(r for r in edition_data_rows(b) if r[0] != 'Publicación'), *amazon_edition_rows(b),
+            *((k, oficio_enlazado(data, b, {'Traducción': 'traductores', 'Narración del audiolibro': 'narradores'}[k])) if k in ('Traducción', 'Narración del audiolibro') else (k, v)
+              for k, v in (*(r for r in edition_data_rows(b) if r[0] != 'Publicación'), *([('Ilustración', oficio_enlazado(data, b, 'ilustradores'))] if b.get('ilustradores') else []), *amazon_edition_rows(b))),
             ('País del autor' if len(b['autores']) == 1 else 'País de la autoría', ', '.join(countries))]
     return [(k, v) for k, v in rows if v]
 
@@ -7411,6 +7413,128 @@ def pantalla_registry_entries(paginas):
          'sourceFile': g['url'].lstrip('/') + 'index.html'} for g in sorted(paginas, key=lambda g: g['url'])]
 
 
+OFICIO_TARJETAS = 24  # tarjetas a la vista en la página de quien traduce, ilustra o narra; los demás libros, en lista
+
+
+def oficios(data):
+    """{oficio: [persona]} de oficios_libro con página propia."""
+    return cached(data, 'oficios', lambda: {o: oficios_libro.personas(published_books(data), o, lambda b: (edition_key(b['titulo']), (b['autores'] or [''])[0]))
+                                            for o in oficios_libro.OFICIOS})
+
+
+def oficio_enlazado(data, b, oficio):
+    """Los nombres de la ficha técnica, con enlace a su página si la tienen."""
+    con_pagina = cached(data, 'oficios_enlaces', lambda: {k: v for gente in oficios(data).values() for k, v in oficios_libro.enlaces(gente).items()})
+    nombres = oficios_libro.nombres_de(b, oficios_libro.OFICIOS[oficio]['campo'])
+    return Marca(', '.join(f'<a href="{con_pagina[oficio, n]}">{esc(n)}</a>' if (oficio, n) in con_pagina else esc(n) for n in nombres))
+
+
+def oficio_verbo(p):
+    """«ha traducido al español», «ha ilustrado», «pone voz a»; sin idioma si traduce a varios."""
+    if p['oficio'] == 'traductores':
+        return 'ha traducido' + (' al español' if {b.get('idioma') for b in p['libros']} == {'es'} else '')
+    return 'ha ilustrado' if p['oficio'] == 'ilustradores' else 'pone voz a'
+
+
+def render_oficio(p, data, template, autores):
+    """Página de quien traduce, ilustra o narra: a qué autores, qué géneros y todos sus libros. Solo cuenta lo que dicen las
+    fichas; el nombre puede ser de dos personas y por eso se habla de «los libros que llevan su nombre»."""
+    o, nombre, anchor = oficios_libro.OFICIOS[p['oficio']], esc(p['nombre']), data_anchor(published_books(data))
+    canonical, verbo = SITE + p['url'], oficio_verbo(p)
+    libros = p['libros']
+    obras = list({(edition_key(b['titulo']), (b['autores'] or [''])[0]): b for b in reversed(best_selling_works(libros, len(libros)))}.values())[::-1]
+    mejores = obras[:3]
+    por_autor = Counter(a for b in obras for a in b['autores'] if a not in COLLECTIVE_AUTHORS)
+    generos = author_genres(data, libros)[:3]
+    titulos = _spanish_list([f'«{display_title(b["titulo"])}»' for b in mejores])
+    con = [a for a, _ in por_autor.most_common(3)]
+    de = _spanish_list(con) if con else ''
+    intro = f'{p["nombre"]} {verbo} {miles(len(obras))} obras de este catálogo, entre ellas {titulos}.'
+    if con:
+        intro += f' {"El autor que más se repite es" if len(por_autor) > 1 and por_autor.most_common(2)[0][1] > por_autor.most_common(2)[1][1] else "Son libros de"} ' + (con[0] if len(por_autor) > 1 and por_autor.most_common(2)[0][1] > por_autor.most_common(2)[1][1] else de) + '.'
+    horas = sum(b.get('duracion_audiolibro_min') or 0 for b in obras) // 60 if p['oficio'] == 'narradores' else 0
+    if horas:
+        intro += f' Suman unas {miles(horas)} horas de audio.'
+    suyo = autores.get(p['nombre'])
+    aparte = f'<p>También escribe: <a href="{author_url(suyo)}">sus libros como autor o autora</a>.</p>' if suyo else ''
+    cover = ('<ul class="bk-abanico" aria-label="' + esc('Libros ' + o['que'] + ' ' + p['nombre']) + '">'
+             + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in mejores) + '</ul>')
+    chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in generos)
+    heading = ('<h1>' + nombre + '</h1><div class="bk-firma"><p class="bk-grupo">' + esc(o['uno']) + '</p><p class="catalogue-author-count"><a href="#oficio-libros">'
+               + miles(len(obras)) + ' obras en el catálogo</a></p></div>' + ('<ul class="catalogue-tags catalogue-tags--compact">' + chips + '</ul>' if chips else ''))
+    buy = '<div class="bk-compra" data-barra="' + esc('Libros ' + o['que'] + ' ' + p['nombre']) + '"><a class="catalogue-buy-link" href="' + url(mejores[0]) + '">Ver ' + esc('«' + card_title(mejores[0]) + '»') + '</a></div>'
+    lista_autores = ''.join('<li>' + ('<a href="' + author_url(autores[a]) + '">' + esc(a) + '</a>' if a in autores else esc(a)) + ' <small>' + str(n) + (' obra' if n == 1 else ' obras') + '</small></li>'
+                            for a, n in por_autor.most_common(40))
+    resto = obras[OFICIO_TARJETAS:]
+    mas = ('<details class="bk-caja bk-plegada"><summary><h3>Otras ' + miles(len(resto)) + ' obras</h3></summary><ul class="bk-ranking">' + ''.join(
+        '<li><a href="' + url(b) + '">' + esc(display_title(b['titulo'])) + '</a> <small>' + esc(', '.join(b['autores'][:2])) + '</small></li>' for b in resto) + '</ul></details>') if resto else ''
+    accion = {'traductores': ('traducido', 'traduce'), 'ilustradores': ('ilustrado', 'ilustra'), 'narradores': ('narrado', 'narra')}[p['oficio']]
+    faq = [(f'¿Qué libros ha {accion[0]} {p["nombre"]}?', f'{miles(len(obras))} obras del catálogo llevan su nombre. Entre las más vendidas: '
+            + '; '.join(f'«{display_title(b["titulo"])}»' + (f', de {_spanish_list(b["autores"][:2])}' if b['autores'] else '') for b in obras[:5]) + '.')]
+    if len(por_autor) > 1:
+        faq.append((f'¿A qué autores {accion[1]} {p["nombre"]}?', 'A ' + _spanish_list([f'{a} ({n})' if n > 1 else a for a, n in por_autor.most_common(8)]) + (', entre otros.' if len(por_autor) > 8 else '.')))
+    if generos:
+        faq.append((f'¿Qué tipo de libros {accion[1]}?', 'Sobre todo ' + _spanish_list([g['nombre'].lower() for g in generos]) + '.'))
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (o['muchos'], o['base']), (p['nombre'], p['url'])]
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + nombre + '</li>'
+    fuente = ('<p class="catalogue-source">Los nombres salen de la ficha de cada edición en Amazon. Se cuentan los libros que llevan este nombre: '
+              'si lo comparten dos personas, aparecen juntas.</p>')
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + ficha_cabecera(cover, heading, buy, '<p>' + esc(intro) + '</p>' + aparte)
+            + ficha_pestanas([(i, t) for i, t, on in (('oficio-libros', 'Libros', True), ('oficio-autores', 'Autores', len(por_autor) > 1), ('oficio-faq', 'Preguntas', True)) if on])
+            + ficha_seccion('oficio-libros', 'Libros ' + o['que'] + ' ' + nombre, card_grid(obras[:OFICIO_TARJETAS], data, anchor) + mas)
+            + (ficha_seccion('oficio-autores', 'Autores', '<ul class="bk-ranking">' + lista_autores + '</ul>', 'bk-caja') if len(por_autor) > 1 else '')
+            + ficha_preguntas('oficio-faq', 'Preguntas sobre ' + nombre, ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq)) + fuente
+            + '<div class="catalogue-end"><a class="text-action" href="' + o['base'] + '">' + esc(o['muchos']) + ' de la A a la Z</a></div></main>')
+    rol = {'traductores': 'traducción', 'ilustradores': 'ilustración', 'narradores': 'voz de audiolibros'}[p['oficio']]
+    title = title_that_fits([f'{p["nombre"]}, {rol}: {len(obras)} libros y autores', f'{p["nombre"]}: {rol} y libros', f'{p["nombre"]}: {rol}', p['nombre']])
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': canonical + '#persona'}},
+        {'@type': 'Person', '@id': canonical + '#persona', 'name': p['nombre'], 'url': canonical, 'jobTitle': o['uno']},
+        {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': len(obras), 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(obras[:OFICIO_TARJETAS])]}, _breadcrumb_schema(trail)]}
+    page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', first_sentence(intro) if len(intro) > META_LIMIT else intro, schema, mejores[0])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
+
+
+def render_oficio_indice(oficio, gente, data, template):
+    """Quienes traducen, ilustran o narran, por letra del nombre, con los más presentes delante."""
+    o, trail = oficios_libro.OFICIOS[oficio], None
+    canonical, trail = SITE + o['base'], [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (o['muchos'], o['base'])]
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + esc(o['muchos']) + '</li>'
+    fila = lambda p: '<li><a href="' + p['url'] + '">' + esc(p['nombre']) + '</a> <small>' + miles(p['obras']) + ' obras</small></li>'  # noqa: E731
+    letras = {}
+    for p in sorted(gente, key=lambda p: p['slug']):
+        letras.setdefault(p['slug'][0].upper(), []).append(p)
+    summary = f'{miles(len(gente))} personas: {o["del_libro"][:1].lower() + o["del_libro"][1:]} del catálogo, con todas sus obras y los autores con los que trabajan.'
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + '<header class="bk-continuacion"><h1>' + esc(o['muchos']) + '</h1><p>' + esc(summary) + '</p></header>'
+            + ficha_seccion('oficio-mas', 'Con más obras', '<ul class="bk-ranking">' + ''.join(fila(p) for p in gente[:20]) + '</ul>', 'bk-caja')
+            + ''.join(ficha_seccion('letra-' + l.lower(), l, '<ul class="bk-ranking">' + ''.join(fila(p) for p in ps) + '</ul>') for l, ps in sorted(letras.items()))
+            + '<div class="catalogue-end">' + ' · '.join('<a class="text-action" href="' + x['base'] + '">' + esc(x['muchos']) + '</a>' for k, x in oficios_libro.OFICIOS.items() if k != oficio and oficios(data)[k])
+            + ' · <a class="text-action" href="' + AUTHORS_BASE + '">Autores</a></div></main>')
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': o['muchos'], 'description': summary, 'inLanguage': 'es', 'mainEntity': {'@id': canonical + '#lista'}},
+        {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': len(gente), 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'url': SITE + p['url'], 'name': p['nombre']} for i, p in enumerate(gente[:50])]}, _breadcrumb_schema(trail)]}
+    nombre = {'traductores': 'Traductores de libros al español', 'ilustradores': 'Ilustradores de libros', 'narradores': 'Voces de audiolibros: narradores'}[oficio]
+    page = render_detail_page(template, main, canonical, nombre + ' | David Porto Díaz', summary, schema, best_selling_works(gente[0]['libros'], 1)[0])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
+
+
+def oficio_registry_entries(todos):
+    comun = {'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary',
+             'audience': ['reader'], 'jobs': ['buscar-lecturas']}
+    out = []
+    for oficio, gente in todos.items():
+        o = oficios_libro.OFICIOS[oficio]
+        if gente:
+            out.append({'id': 'reading-index-' + oficio, 'url': o['base'], 'label': o['muchos'], 'shortLabel': o['muchos'], **comun, 'sourceFile': o['base'].lstrip('/') + 'index.html'})
+        out += [{'id': f'reading-{o["id"]}-{p["slug"]}', 'url': p['url'], 'label': f'{p["nombre"]}: {o["uno"].lower()}', 'shortLabel': p['nombre'], **comun,
+                 'sourceFile': p['url'].lstrip('/') + 'index.html'} for p in sorted(gente, key=lambda p: p['slug'])]
+    return out
+
+
 def parecidos_registry_entries(pilot, by_id):
     """Entradas del registro de las páginas del piloto; las que no pasan el umbral, fuera del sitemap y del buscador."""
     return [{'id': 'reading-parecidos-' + by_id[i]['slug'], 'url': parecidos_url(by_id[i]), 'label': 'Libros parecidos a ' + display_title(by_id[i]['titulo']),
@@ -8689,6 +8813,17 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         if stale.relative_to(root).as_posix() not in outputs:
             outputs[stale.relative_to(root).as_posix()] = pagina_de_paso(PANTALLA_BASE if en_pantalla else '/recomendaciones/', 'Del libro a la pantalla', 'Ver las demás obras')
     fases.marca(f'del libro a la pantalla ({len(en_pantalla)})')
+    gente, autores_con_pagina = oficios(data), {a['nombre']: a for a in active_authors}
+    for oficio, personas in gente.items():
+        base = oficios_libro.OFICIOS[oficio]['base']
+        for p in personas:
+            outputs[p['url'].lstrip('/') + 'index.html'] = render_oficio(p, data, template, autores_con_pagina)
+        if personas:
+            outputs[base.lstrip('/') + 'index.html'] = render_oficio_indice(oficio, personas, data, template)
+        for stale in (root / base.strip('/')).glob('*/index.html'):
+            if stale.relative_to(root).as_posix() not in outputs:
+                outputs[stale.relative_to(root).as_posix()] = pagina_de_paso(base if personas else '/recomendaciones/', oficios_libro.OFICIOS[oficio]['muchos'], 'Ver la lista')
+    fases.marca(f'traductores, ilustradores y voces ({sum(map(len, gente.values()))})')
     categories_with_page = category_pages(data, books)
     for c in categories_with_page:
         outputs[c['link'].lstrip('/') + 'index.html'] = render_category(c, data, books, template, active_authors)
@@ -8735,6 +8870,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += saga_registry_entries(sagas)
     registry['entries'] += parecidos_registry_entries(pilot, by_id)
     registry['entries'] += pantalla_registry_entries(en_pantalla)
+    registry['entries'] += oficio_registry_entries(gente)
     registry['entries'] += category_registry_entries(categories_with_page)
     registry['entries'] += [{'id': 'reading-index-lanzamientos-' + slug, 'url': LAUNCHES_BASE + slug + '/', 'label': 'Próximos lanzamientos de ' + LAUNCH_GENRES[slug]['nombre'],
                              'shortLabel': 'Próximos: ' + LAUNCH_GENRES[slug]['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub',

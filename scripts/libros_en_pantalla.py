@@ -116,7 +116,6 @@ _TIPO = '?f wdt:P31 ?tipo . VALUES ?tipo { ' + ' '.join('wd:' + t for t in TIPOS
 _DE = _TIPO + '{ ?f wdt:P144 ?w } UNION { ?w wdt:P4969 ?f } '
 # «mul» es el nombre común a todos los idiomas: Wikidata borra el español cuando es igual («Harry Potter», y muchos actores).
 _IDIOMAS = 'FILTER(LANG(?l) IN ("es", "en", "mul"))'
-_EN_ES = 'FILTER(LANG(?l)="es" || (LANG(?l)="mul" && NOT EXISTS { ?p rdfs:label ?e . FILTER(LANG(?e)="es") }))'
 CONSULTA_VERSION = 2  # al cambiar una consulta: lo guardado con la anterior se vuelve a pedir
 CONSULTAS = {
     'relacion': 'SELECT DISTINCT ?f ?tipo ?w WHERE { ' + _DE + '}',
@@ -135,18 +134,15 @@ CONSULTAS = {
     'de_autor_estrenos': 'SELECT DISTINCT ?f ?l WHERE { ' + _TIPO + '?f wdt:P1877 ?a ; wdt:P577 ?l . }',
     'de_autor_fama': 'SELECT DISTINCT ?f ?l WHERE { ' + _TIPO + '?f wdt:P1877 ?a ; wikibase:sitelinks ?l . }',
 }
-DETALLES = {
-    # El título del artículo en español: «Luna nueva» cuando la ficha de Wikidata solo lo trae en inglés.
-    'titulo_es': '?p schema:about ?f ; schema:isPartOf <https://es.wikipedia.org/> ; schema:name ?l .',
-    'direccion': '?f wdt:P57 ?p . ?p rdfs:label ?l . ' + _EN_ES,
-    'creacion': '?f wdt:P170 ?p . ?p rdfs:label ?l . ' + _EN_ES,
-    'musica': '?f wdt:P86 ?p . ?p rdfs:label ?l . ' + _EN_ES,
-    # Con oficio de actor (cine, televisión, teatro o doblaje): hay personajes mal enlazados, como san Juan Diego en un reparto.
-    'reparto': '?f wdt:P161 ?p . VALUES ?oficio { wd:Q33999 wd:Q10800557 wd:Q10798782 wd:Q2259451 wd:Q2405480 } '
-               '?p wdt:P106 ?oficio ; rdfs:label ?l ; wikibase:sitelinks ?n . ' + _EN_ES,
-    'pais': '?f wdt:P495 ?p . ?p rdfs:label ?l . ' + _EN_ES,
-    'minutos': '?f wdt:P2047 ?l .',
-}
+# Los detalles, por la API de entidades de Wikidata: 50 por petición y sin el cupo de QLever, que el 27/12 los tuvo horas parados.
+API = 'https://www.wikidata.org/w/api.php'
+PERSONAS = {'direccion': 'P57', 'creacion': 'P170', 'musica': 'P86', 'reparto': 'P161', 'pais': 'P495'}
+PROPIEDADES = {*PERSONAS.values(), 'P2047'}
+DETALLE_VERSION = 3
+DETALLES = ('titulo_es', 'titulo_en', *PERSONAS, 'minutos')
+REPARTO = 12  # los primeros de Wikidata; la página enseña los más conocidos
+MINUTOS = {'Q7727': 1, 'Q25235': 60, 'Q11574': 1 / 60}
+OFICIO = re.compile(r'\b(?:act(?:or|ress|riz)|comedian|singer|performer|dancer|model|seiy|cantante|cómic|humorista)', re.I)
 _REFRESCO = threading.Lock()
 
 
@@ -163,6 +159,114 @@ def _filas(guardado, nombre, cuerpo, limite, clave=''):
     return guardado[nombre]['filas']
 
 
+def _recorta(e):
+    """De una entidad, lo que se usa: entera pesa unos 100 KB."""
+    claims = {p: v for p, v in (e.get('claims') or {}).items() if p in PROPIEDADES}
+    enlaces = {k: {'title': v.get('title')} for k, v in (e.get('sitelinks') or {}).items()}
+    return {k: v for k, v in (('labels', e.get('labels')), ('descriptions', e.get('descriptions')), ('claims', claims), ('sitelinks', enlaces)) if v}
+
+
+def _entidades_guardadas(ruta, props, dias):
+    """Lo ya traído, una entidad por línea. El 27/12 un corte a los 25 minutos perdió la descarga entera."""
+    limite, salida = (date.today() - timedelta(days=dias)).isoformat(), {}
+    try:
+        with open(ruta, encoding='utf-8') as fh:
+            for linea in fh:
+                try:
+                    x = json.loads(linea)
+                except ValueError:
+                    continue  # la última línea de una descarga cortada
+                if x['props'] == props and x['dia'] >= limite:
+                    salida[x['id']] = x['e']
+    except FileNotFoundError:
+        pass
+    return salida
+
+
+def entidades(ids, props, ruta=None, dias=WIKIDATA_DIAS):
+    """{id: entidad} de la API de Wikidata, de 50 en 50 y sin prisa; si pide esperar, se espera lo que diga. Cada tanda queda
+    en disco: si se corta, la siguiente vez sigue donde iba."""
+    ruta = ruta or LOCAL / 'pantalla-entidades.jsonl'
+    guardadas = _entidades_guardadas(ruta, props, dias)
+    salida = {i: guardadas[i] for i in set(ids) & set(guardadas)}
+    ids = sorted(set(ids) - set(salida))
+    print(f'Wikidata: {len(salida)} entidades en disco, {len(ids)} por traer', flush=True)
+    for n in range(0, len(ids), 50):
+        pide = {'action': 'wbgetentities', 'ids': '|'.join(ids[n:n + 50]), 'props': props, 'languages': 'es|mul|en', 'format': 'json', 'maxlag': '5'}
+        peticion = urllib.request.Request(API + '?' + urllib.parse.urlencode(pide), headers={'User-Agent': 'catalogo-libros/1.0'})
+        for intento in range(1, 9):
+            espera = ''
+            try:
+                with urllib.request.urlopen(peticion, timeout=90) as respuesta:
+                    datos = json.load(respuesta)
+                if 'error' not in datos:
+                    nuevas = {i: _recorta(e) for i, e in (datos.get('entities') or {}).items()}
+                    ruta.parent.mkdir(parents=True, exist_ok=True)
+                    with open(ruta, 'a', encoding='utf-8') as fh:
+                        fh.writelines(json.dumps({'id': i, 'props': props, 'dia': date.today().isoformat(), 'e': e}, ensure_ascii=False) + '\n'
+                                      for i, e in nuevas.items())
+                    salida.update(nuevas)
+                    if n % 1000 == 0:
+                        print(f'  {n + len(nuevas)} de {len(ids)}', flush=True)
+                    break
+                if datos['error'].get('code') != 'maxlag':
+                    raise ValueError(f"Wikidata: {datos['error']}")
+            except urllib.error.HTTPError as exc:
+                if exc.code not in (429, 503):
+                    raise
+                espera = exc.headers.get('Retry-After') or ''
+            if intento == 8:
+                raise ValueError('Wikidata pide esperar demasiadas veces seguidas')
+            time.sleep(max(10 * intento, int(espera) if espera.isdigit() else 0))
+        time.sleep(1)
+    return salida
+
+
+def _nombre(entidad):
+    return next((x['value'] for i in ('es', 'mul', 'en') if (x := (entidad.get('labels') or {}).get(i))), '')
+
+
+def _valores(entidad, propiedad):
+    """[(valor, calificadores)] de una propiedad; si alguno está marcado como preferente, solo esos, y nunca los retirados."""
+    filas = [x for x in (entidad.get('claims') or {}).get(propiedad, ()) if x.get('rank') != 'deprecated' and (x['mainsnak'].get('datavalue') or {}).get('value')]
+    filas = [x for x in filas if x.get('rank') == 'preferred'] or filas
+    return [(x['mainsnak']['datavalue']['value'], x.get('qualifiers') or {}) for x in filas]
+
+
+def detalles_api(piezas):
+    """{detalle: filas} de las piezas: títulos de Wikipedia, dirección, música, país, minutos y reparto con su personaje."""
+    obras = entidades(piezas, 'claims|sitelinks')
+    enlaces, quien = [], set()  # (detalle, pieza, persona, personaje)
+    filas = {k: [] for k in DETALLES}
+    for f, e in obras.items():
+        for idioma in ('es', 'en'):
+            if titulo := ((e.get('sitelinks') or {}).get(idioma + 'wiki') or {}).get('title'):
+                filas['titulo_' + idioma].append({'f': f, 'l': titulo})
+        for nombre, propiedad in PERSONAS.items():
+            for valor, notas in _valores(e, propiedad)[:REPARTO if nombre == 'reparto' else 4]:
+                papel = next((x['datavalue']['value']['id'] for x in notas.get('P453', ()) if x.get('datavalue')), '')
+                dicho = next((x['datavalue']['value'] for x in notas.get('P4633', ()) if x.get('datavalue')), '')
+                enlaces.append((nombre, f, valor['id'], papel, dicho))
+                quien |= {valor['id'], papel} - {''}
+        for valor, _notas in _valores(e, 'P2047'):
+            if factor := MINUTOS.get(valor.get('unit', '').rsplit('/', 1)[-1]):
+                filas['minutos'].append({'f': f, 'l': str(float(valor['amount']) * factor)})
+    gente = entidades(quien, 'labels|descriptions|sitelinks')
+    for nombre, f, persona, papel, dicho in enlaces:
+        e = gente.get(persona) or {}
+        fila = {'f': f, 'l': _nombre(e)}
+        if not fila['l']:
+            continue
+        if nombre == 'reparto':
+            # Hay personajes mal enlazados, como san Juan Diego en un reparto: vale quien tiene papel o es actor en su descripción.
+            personaje = _nombre(gente.get(papel) or {}) or dicho
+            if not personaje and not any(OFICIO.search(x['value']) for x in (e.get('descriptions') or {}).values()):
+                continue
+            fila.update(n=str(len(e.get('sitelinks') or ())), id=persona, **({'papel': personaje} if personaje else {}))
+        filas[nombre].append(fila)
+    return filas
+
+
 def refrescar_wikidata(libros, dias=WIKIDATA_DIAS):
     """Trae lo que falte o tenga más de `dias`. Los detalles, solo de las piezas que van a salir en alguna ficha."""
     with _REFRESCO:
@@ -175,9 +279,15 @@ def refrescar_wikidata(libros, dias=WIKIDATA_DIAS):
         # Los libros cambian cada día y las piezas con ellos: solo se vuelven a pedir si faltan detalles de alguna.
         pedidas = set((guardado.get('direccion') or {}).get('clave', '').split())
         clave = ' '.join(sorted(pedidas | set(piezas))) if set(piezas) - pedidas else (guardado.get('direccion') or {}).get('clave', '')
-        for nombre, cuerpo in DETALLES.items():
-            _filas(guardado, nombre, 'SELECT DISTINCT ?f ?l' + (' ?n' if nombre == 'reparto' else '') + ' WHERE { VALUES ?f { '
-                   + ' '.join('wd:' + p for p in clave.split()) + ' } ' + cuerpo + ' }', limite, clave)
+        previos = [guardado.get(nombre) or {} for nombre in DETALLES]
+        if any(x.get('fecha', '') <= limite or x.get('clave') != clave or x.get('version') != DETALLE_VERSION for x in previos):
+            nuevas = detalles_api(clave.split())
+            if len(nuevas['direccion']) < len((guardado.get('direccion') or {}).get('filas') or ()) / 2:
+                raise ValueError('Wikidata devolvió la mitad de detalles; se conservan los anteriores')
+            for nombre, filas in nuevas.items():
+                guardado[nombre] = {'fecha': date.today().isoformat(), 'clave': clave, 'version': DETALLE_VERSION, 'filas': filas}
+                print(f'Películas: Wikidata, {nombre}: {len(filas)}', flush=True)
+            _guardar(LOCAL / 'pantalla-wikidata.json', guardado)
 
 
 def adaptaciones(guardado):
@@ -471,15 +581,17 @@ def ficha_obra(obra, detalles, cache):
 
 
 def leer_detalles(guardado):
-    """{pieza: {'direccion': [...], 'reparto': [...], 'musica': [...], 'pais': [...], 'minutos': n}}"""
+    """{pieza: {'direccion': [...], 'reparto': [...], 'papeles': {actor: personaje}, 'musica': [...], 'pais': [...], 'minutos': n}}"""
     salida = defaultdict(dict)
     orden = {'reparto': lambda f: -int(f.get('n') or 0)}
-    for nombre, tope in (('direccion', 2), ('creacion', 2), ('musica', 1), ('reparto', 4), ('pais', 2)):
+    for nombre, tope in (('direccion', 2), ('creacion', 2), ('musica', 1), ('reparto', 8), ('pais', 2)):
         for f in sorted((guardado.get(nombre) or {}).get('filas') or (), key=orden.get(nombre, lambda f: f['l'])):
             lista = salida[f['f']].setdefault(nombre, [])
             # El director que asoma en su película (Lynch en «Dune») no es del reparto: ya está en su línea.
             if len(lista) < tope and f['l'] not in lista and not (nombre == 'reparto' and f['l'] in salida[f['f']].get('direccion', ())):
                 lista.append(f['l'])
+                if f.get('papel'):
+                    salida[f['f']].setdefault('papeles', {})[f['l']] = f['papel']
     for f in (guardado.get('minutos') or {}).get('filas') or ():
         try:
             minutos = round(float(f['l']))

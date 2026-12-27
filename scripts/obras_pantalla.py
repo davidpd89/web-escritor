@@ -78,9 +78,11 @@ def grupos(books, datos):
             grupo['libros'][i] = min(orden, grupo['libros'].get(i, orden))
     # Con los mismos libros es la misma página, y una «de-…» metida en otra obra de su autor también («Greg» en «Diario de Greg»).
     lista = [g for gs in juntos.values() for g in gs]
-    def peso(g):  # la principal: la que da título a más libros y, a igualdad, la que reúne tomos
-        return (not g['obras'][0].startswith('de-'), sum(orden == 0 for orden in g['libros'].values()),
-                bool(datos['obras'][g['obras'][0]].get('tomos')), len(g['libros']))
+    def peso(g):  # la principal: la que da título a más libros; la saga, si la nombran (sí «El Señor de los Anillos», no «Libros de Oz»)
+        tomos = bool(datos['obras'][g['obras'][0]].get('tomos'))
+        titula = sum(orden == 0 for orden in g['libros'].values())
+        nombran = sum(plano(por_id[i]['titulo']).startswith(plano(g['nombre'])) for i in g['libros']) if tomos else 0
+        return not g['obras'][0].startswith('de-'), max(titula, nombran), tomos, len(g['libros'])
 
     for g in sorted(lista, key=peso):
         suelta = g['obras'][0].startswith('de-')
