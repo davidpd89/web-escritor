@@ -797,20 +797,28 @@
       ]
     },
     "lisboa": {
-      "description": "Lisboa es la ciudad de Fernando Pessoa y de la Livraria Bertrand, reconocida como la librería en funcionamiento más antigua del mundo.",
+      "description": "La librería más antigua de Lisboa es la Bertrand, de 1732. Cómo se visita, la casa de Fernando Pessoa con su horario y qué hay de leyenda en sus cafés.",
       "lead": "Fernando Pessoa nació en Lisboa en 1888 y la ciudad es inseparable de su obra. Lisboa tiene además una librería que figura en los récords Guinness por su antigüedad.",
       "sections": [
         {
-          "h": "Qué ver",
+          "h": "La librería más antigua de Lisboa",
           "p": [
-            "La Casa Fernando Pessoa, en el barrio de Campo de Ourique, es la última vivienda del poeta, donde residió de 1920 a 1935. Hoy es un centro cultural con su biblioteca personal y actividades.",
-            "La Livraria Bertrand, en el Chiado, abrió en 1732 y está reconocida por Guinness como la librería en funcionamiento más antigua del mundo."
+            "Es la Livraria Bertrand, en la calle Garrett, en el Chiado. La fundó en 1732 el francés Pedro Faure, y desde 2010 Guinness la reconoce como la librería más antigua del mundo que sigue abierta.",
+            "No ha estado siempre en el mismo sitio. El terremoto de 1755 la obligó a mudarse y volvió al Chiado en 1773, cuando se reconstruyó el barrio. Por allí pasaban escritores como Eça de Queirós y Alexandre Herculano.",
+            "Hoy Bertrand es una cadena con unas cincuenta tiendas en Portugal. La antigua es la del Chiado."
+          ]
+        },
+        {
+          "h": "La casa de Fernando Pessoa",
+          "p": [
+            "Está en el número 18 de la calle Coelho da Rocha, en Campo de Ourique. Pessoa vivió allí desde 1920 hasta su muerte, en 1935. Se ven sus cosas y su biblioteca personal.",
+            "Abre de martes a domingo, de 10:00 a 18:00. Cierra los lunes, el 1 de enero, el 1 de mayo y el 25 de diciembre."
           ]
         },
         {
           "h": "Qué es leyenda",
           "p": [
-            "Los cafés del Chiado y la Baixa se anuncian como «el café de Pessoa». Pessoa frecuentaba cafés de la ciudad, pero cuál fue su mesa favorita es sobre todo tradición local."
+            "Los cafés del Chiado y la Baixa se anuncian como «el café de Pessoa». Iba a varios, pero cuál era su mesa favorita es sobre todo tradición local."
           ]
         }
       ],
@@ -833,12 +841,14 @@
         }
       ],
       "practical": [
-        "Muchos puntos del Chiado se recorren cuesta arriba: calcula tiempo.",
-        "Consulta los horarios de la Casa Fernando Pessoa en su web."
+        "Horario consultado el 27 de diciembre de 2026.",
+        "Las calles del Chiado tienen mucha cuesta: calcula tiempo."
       ],
       "title": "Lisboa: Pessoa y la librería más antigua del mundo",
       "country_label": "Portugal",
       "sources": [
+        "pessoa-visita",
+        "wikipedia-bertrand",
         "casafernandopessoa-pt",
         "bertrand-pt",
         "visitlisboa-com"
@@ -994,20 +1004,56 @@
       "verified": "2026-12-27"
     },
     "bronte-parsonage-haworth": {
-      "description": "La casa parroquial de Haworth, en Yorkshire, fue el hogar de la familia Brontë. Hoy es un museo. Qué se sabe y qué se imagina de sus novelas.",
-      "lead": "En una casa de piedra junto al páramo vivió la familia Brontë. Allí escribieron Charlotte, Emily y Anne las novelas que publicaron en 1847.",
+      "description": "La casa de Haworth donde se escribieron Jane Eyre y Cumbres borrascosas es un museo: precios, días que abre, qué se ve y el paseo por los páramos.",
+      "lead": "Charlotte, Emily y Anne Brontë escribieron en esta casa Jane Eyre, Cumbres borrascosas y La inquilina de Wildfell Hall. Hoy es un museo, en un pueblo de Yorkshire pegado a los páramos.",
       "sections": [
         {
-          "h": "Qué es",
+          "h": "Entradas y horario",
           "p": [
-            "Patrick Brontë fue nombrado párroco de Haworth en 1820 y la familia vivió en la casa parroquial. Hoy es un museo con objetos personales, manuscritos y mobiliario.",
-            "En 1847 se publicaron Jane Eyre, de Charlotte; Cumbres borrascosas, de Emily; y Agnes Grey, de Anne."
+            "Abre de miércoles a domingo, de 10:00 a 17:00; la última entrada es a las 16:00. Lunes y martes cierra, y en enero abre solo los fines de semana. No hay que reservar hora."
+          ],
+          "li": [
+            "General: 15 libras.",
+            "Mayores de 65 años: 13 libras.",
+            "Estudiantes y otras reducidas: 9 libras.",
+            "De 12 a 16 años: 7,50 libras.",
+            "Hasta 11 años, con su familia: gratis."
+          ],
+          "after": [
+            "Son los precios hasta marzo de 2027. Quien no pueda subir al primer piso tiene una entrada de planta baja por 7,50 libras."
           ]
         },
         {
-          "h": "Lo que no es",
+          "h": "Qué pasó en esta casa",
           "p": [
-            "Los páramos de las novelas son un paisaje real que las autoras conocían, pero los lugares de ficción, como Thornfield o Cumbres Borrascosas, no corresponden a un edificio único e identificado."
+            "Patrick Brontë llegó en 1820 como párroco, con su mujer y seis hijos. Ella murió al año siguiente. Las dos hijas mayores, Maria y Elizabeth, murieron en 1825, con 11 y 10 años, tras enfermar en un internado.",
+            "Los cuatro que quedaban, Charlotte, Branwell, Emily y Anne, inventaban mundos y los escribían en libros diminutos.",
+            "Para publicar usaron nombres que no delataban que eran mujeres: Currer, Ellis y Acton Bell. En 1847 salieron Jane Eyre, de Charlotte; Cumbres borrascosas, de Emily; y Agnes Grey, de Anne.",
+            "Duró poco. Branwell y Emily murieron en 1848 y Anne en 1849. Charlotte siguió en la casa con su padre, publicó dos novelas más y murió en 1855, con 38 años."
+          ]
+        },
+        {
+          "h": "El paseo a Top Withens",
+          "p": [
+            "Desde Haworth sale un camino por los páramos hasta Top Withens, una granja en ruinas a 420 metros de altura. Mucha gente va porque cree que es la casa de Cumbres borrascosas.",
+            "La placa de la pared lo aclara: el edificio no se parecía a la casa de la novela, aunque Emily pudo pensar en ese sitio al describir el paisaje."
+          ]
+        },
+        {
+          "h": "Preguntas habituales",
+          "qa": [
+            [
+              "¿Dónde está la casa de las hermanas Brontë?",
+              "En Church Street, en Haworth, West Yorkshire, en el norte de Inglaterra."
+            ],
+            [
+              "¿Nacieron allí?",
+              "No. Nacieron en Thornton, cerca de Bradford, y se mudaron a Haworth de niñas."
+            ],
+            [
+              "¿Qué libro leo antes de ir?",
+              "Cumbres borrascosas si vas por los páramos; Jane Eyre si te interesa más la vida de ellas, porque Charlotte también pasó por un internado y trabajó de institutriz."
+            ]
           ]
         }
       ],
@@ -1021,23 +1067,48 @@
           "text": "Jane Eyre, Cumbres borrascosas y Agnes Grey se publicaron en 1847."
         },
         {
+          "label": "tradicion",
+          "text": "Top Withens se enseña como la casa de Cumbres borrascosas, pero el edificio no se parecía al de la novela."
+        },
+        {
           "label": "ficcion",
-          "text": "Thornfield y Cumbres Borrascosas son lugares de ficción; las rutas turísticas señalan edificios que se relacionan con ellos, no que los hayan sido."
+          "text": "Thornfield y Cumbres Borrascosas son lugares inventados."
         }
       ],
       "practical": [
-        "Haworth está a pocos kilómetros de Keighley, accesible en tren y autobús.",
-        "Consulta fechas y horarios en la web del museo."
+        "Precios y horario consultados el 27 de diciembre de 2026.",
+        "Haworth está cerca de Keighley, con tren y autobús.",
+        "Lleva calzado de campo si vas a Top Withens."
       ],
-      "title": "La casa parroquial de las Brontë, en Haworth",
+      "title": "La casa de las hermanas Brontë, en Haworth",
       "country_label": "Reino Unido",
       "sources": [
-        "bronte-org-uk"
+        "bronte-visita",
+        "bronte-familia",
+        "bronte-org-uk",
+        "wikipedia-top-withens"
       ],
       "related": [
         "edimburgo",
         "oxford"
-      ]
+      ],
+      "seo_title": "Casa de las hermanas Brontë en Haworth: entradas y qué ver",
+      "books_title": "Los libros que se escribieron en la casa",
+      "books": [
+        {
+          "slug": "cumbres-borrascosas-edicion-especial-con-cantos-pintados-edicion-con-cantos-9788491057819",
+          "title": "Cumbres borrascosas"
+        },
+        {
+          "slug": "jane-eyre-edicion-especial-con-cantos-tintados-alianza-clasicos-9791370093051",
+          "title": "Jane Eyre"
+        },
+        {
+          "slug": "la-inquilina-de-wildfell-hall-1-narrativa-9788413377087",
+          "title": "La inquilina de Wildfell Hall"
+        }
+      ],
+      "verified": "2026-12-27"
     },
     "biblioteca-de-alejandria": {
       "description": "Dónde estaba la Biblioteca de Alejandría, quién trabajó en ella y cómo desapareció de verdad. Y la de hoy: entradas, horario y qué se visita.",
