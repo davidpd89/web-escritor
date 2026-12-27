@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta pertinente para profesionales y lectores de psicoanálisis ante pérdidas pandémicas. Eduardo Pérez Carrasco investiga en Chile cómo se elaboró el duelo traumático tras muertes por Covid-19.",
+      "texto": "Interesa a lectores de psicología clínica: analiza el duelo traumático tras pérdidas en Chile durante la pandemia. El volumen reúne una lectura psicoanalítica que vincula el luto con el tiempo y el amor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Covid-19 deja un duelo traumático que se investiga dando voz a experiencias no narradas. Elaborar la pérdida, revivir el tiempo y pensar la muerte junto al amor forman el eje psicoanalítico.",
-      "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El duelo en Chile durante la emergencia sanitaria sirve aquí de punto de partida para examinar cómo se elabora la ausencia. Su mirada se apoya en el psicoanálisis y en la relación entre muerte, memoria y afecto.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El duelo, de Gabriel Rolón, presenta el dolor desde un ensayo psicoanalítico amplio. Este trabajo acota el marco a Chile, a la pandemia y a participantes de una investigación concreta.",
+      "texto": "Frente a El duelo, este ensayo se ciñe al impacto colectivo y clínico de la pandemia en Chile en lugar de centrarse en la consulta cotidiana. Con A veces nadie comparte el pulso íntimo, aunque aquí pesa más el marco psicoanalítico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408331544"
+        "isbn-9788408331544",
+        "isbn-9788418967931"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "21054f866b6ac014",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

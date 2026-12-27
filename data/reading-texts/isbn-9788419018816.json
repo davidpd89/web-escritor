@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Profesionales que escriben mensajes, redes o medios pueden revisar mal uso del español en 368 páginas. Fernando Vilches ataca mensajes ambiguos, palabras de moda, tildes y asesinato de puntuación.",
+      "texto": "Orienta a los redactores, a los estudiantes de lengua y a los profesionales que revisan sus textos propios o ajenos. Fernando Vilches repasa la ortografía, las tildes, los neologismos femeninos y los vicios de prensa. Su volumen mezcla el criterio normativo y la sátira.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Ortografía, sintaxis, nuevos femeninos, tautologías y lenguaje político se analizan por efecto en comunicación. Enfoque práctico une relaciones personales y profesionales, erratas y estética de escritura.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Recorre desde la arquitectura de la frase hasta las tautologías y la escritura en redes en 368 páginas. El enfoque atiende tanto al uso cotidiano como al discurso político. Funciona como repaso de estilo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Morderse la lengua debate corrección política y posverdad desde Darío Villanueva. Palabros baja a puntuación, tildes, redes, femeninos nuevos y errores de bulto cotidianos.",
+      "texto": "Frente a Morderse la lengua, de Darío Villanueva, enfocada en la corrección política, aquí manda el inventario práctico de errores. Con Palabras con bata blanca, de Fernando A. Navarro, comparte el cuidado léxico, pero sin acotarse a la medicina.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467065190"
+        "isbn-9788467065190",
+        "isbn-9788419964519"
       ]
     }
   ],
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "1182fff9a4be5002",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

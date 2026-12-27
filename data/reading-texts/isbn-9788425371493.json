@@ -4,22 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de thriller tecnológico sobre intimidad cedida por seguridad. Fabián Plaza sigue a Rebeca, abogada defensora de IA predictiva hasta que sistema señala a su primo.",
+      "texto": "Esta intriga tecnopolicial convoca a los lectores que disfrutan del suspense sobre vigilancia algorítmica y presunción de inocencia. Fabián Plaza sigue en 448 páginas a la abogada Rebeca cuando un sistema predictivo señala a su primo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sociedad acepta análisis poblacional que predice delitos a cambio de menos crimen. Cuando primo de Rebeca es marcado, demostrar inocencia choca con sistema que no admite error ni sospecha.",
+      "texto": "La premisa parte de una sociedad que canjeó privacidad por seguridad hasta que una acusación golpea al círculo íntimo de la protagonista. El conflicto enfrenta el intento de probar la inocencia con la resistencia de un aparato que no admite fallos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La República, de Jorge Volpi, pregunta qué pasa al delegar democracia a algoritmo. Gijón 2085 une distopía, clima, IA y control social; aquí conflicto nace en familia de abogada creyente.",
+      "texto": "Gijón 2085 comparte el control social mediado por inteligencia artificial, pero este título se concentra en el caso judicial de un familiar antes que en el panorama climático. La República traslada el algoritmo al terreno electoral y democrático.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9559af7d6960e649",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

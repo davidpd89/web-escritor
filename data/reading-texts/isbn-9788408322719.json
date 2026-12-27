@@ -4,18 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, corresponde a lectores de fantasía romántica con intrigas de palacio y secretos. Sasha Sloan sitúa a Lyria en Verdinae en 408 páginas, con traducción de Cristina Carro.",
+      "texto": "Desde los 16 años, atrae a los lectores de fantasía juvenil con magia secreta y triángulo amoroso. Lyria, elfa con magia prohibida, salva a un príncipe humano y entra en su palacio como boticaria.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "numero_paginas",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Orientada desde 16 años, reúne persecución, nobleza despiadada y una amenaza oculta bajo el palacio de Verdinae. El triángulo amoroso, la clandestinidad mágica y el tono de fantasía oscura marcan la exigencia emocional del relato.",
+      "texto": "La edad indicada parte de los 16 años. Lyria vive huyendo porque un descuido con su magia puede costarle la vida, y en palacio afronta nobles despiadados, secretos y una oscuridad ancestral.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -23,14 +21,14 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tras salvar a un príncipe, una elfa oculta su magia haciéndose pasar por boticaria real. El conflicto enfrenta la lealtad a los suyos con el peligro de quedar expuesta en la corte.",
+      "texto": "Debe ocultar su magia mientras crece la atracción imposible por el príncipe al que salvó. Bajo el palacio se esconde una amenaza más letal que su secreto, que la obliga a liberarla.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El destino del reino comparte el tablero cortesano y las alianzas arriesgadas, pero aquí manda la clandestinidad mágica. Frente a Hoy no, Satán, sustituye el cruce infernal por tensión de fantasía juvenil.",
+      "texto": "El destino del reino también vuelve a un palacio y a un juramento roto. Hoy no, Satán cambia la corte humana y la magia élfica por gobernar a los condenados y enamorarse de uno.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -45,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5acbdfeb0be8bdd5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

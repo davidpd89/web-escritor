@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788497403771",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Edición de 136 páginas en Castalia Ediciones para lectores que buscan el último drama de Federico García Lorca con tratamiento literario cuidado. Su extensión contenida permite releer el encadenamiento de escenas.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra retrata el dolor cotidiano y familiar bajo la autoridad de Bernarda, donde el deseo no cumplido desemboca en muerte. El enfoque prescinde de héroes épicos para mostrar un claustro sin salida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La zapatera prodigiosa | Mariana Pineda inserta el drama en una compilación más amplia de teatro lorquiano. Contra el flamenco cambia la escena familiar por el ensayo cultural. Ambos figuran en su catálogo afín.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412387568",
+        "isbn-9788497932899"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "encargo": 2,
+  "fuente_hash": "ac321ed8683d5abf",
+  "origen": "gemini-web"
+}

@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras de arte y activismo feminista. Chiara Sgaramella, Mau Monleón Pradas, Regina José Galindo, Semíramis González y Art al Quadrat figuran entre autoras de 372 páginas compiladas e ilustradas por activistas.",
+      "texto": "Esta compilación coral de 372 páginas está orientada a los lectores de arte contemporáneo, estudios de género y teoría crítica. Reúne las piezas escritas, ilustradas y diseñadas por las creadoras implicadas en el activismo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Violencia de género se aborda desde autoras activistas que controlan texto, ilustración y diseño del libro. Es compilación colectiva, no monografía de una sola artista ni catálogo neutro.",
+      "texto": "El volumen aborda la violencia machista desde la intervención visual y el ensayo, sin ceñirse a un único medio. Su enfoque es militante y situado, articulado por múltiples firmas.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Art al Quadrat. Memorias colectivas/Represiones cotidianas investiga memoria y archivo en proceso sostenido. Arte, memoria y trauma. Aletheia, dar forma al dolor, vol. 1 esconde trauma en cuerpo y mente.",
+      "texto": "Con Art al Quadrat. Memorias colectivas/Represiones cotidianas comparte el trabajo de archivo y memoria crítica, pero aquí el eje es la respuesta frente a la violencia de género. Frente a Arte, memoria y trauma, reduce el peso clínico para priorizar la acción artística.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417434502",
-        "isbn-9788424513726"
+        "isbn-9788417434502"
       ]
     }
   ],
@@ -37,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "26e40c676310333b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

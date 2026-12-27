@@ -4,22 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como manual universitario de 680 páginas, sirve a estudiantes y docentes de economía interesados en enlazar teoría microeconómica con bienestar subjetivo y sostenibilidad. Leonardo Becchetti, Luigino Bruni, Massimo Cermelli y Stefano Zamagni contrastan el marco neoclásico con evidencia empírica.",
+      "texto": "Para estudiantes de economía que quieran una alternativa al modelo neoclásico. Sus 680 páginas exploran bienestar subjetivo y sostenibilidad ambiental. Incorpora economía comportamental y bienes relacionales.",
       "evidencias": [
         "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desafíos de la economía comparte el rigor académico sobre mercados, pero acota el análisis a sectores productivos concretos y al caso español. GESTIÓN ECONÓMICA Y FINANCIERA DE LA EMPRESA cambia el marco teórico por fundamentos operativos de empresa.",
+      "texto": "Desafíos de la economía: una perspectiva sectorial revisa sectores clave y retos estructurales españoles. Este manual defiende en cambio la tradición de la economía civil. Uno baja a sectores y el otro discute el paradigma.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491597223",
-        "isbn-9788411922869"
+        "isbn-9788491597223"
       ]
     }
   ],
@@ -27,5 +26,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6805667c5aca3e51",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

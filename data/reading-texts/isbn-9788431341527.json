@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Control automático se recomienda a estudiantes de ingeniería que necesitan aprender a modelizar y regular sistemas físicos. Jorge Juan Gil Nobajas explica señales, estabilidad y errores de funcionamiento antes de introducir controladores proporcionales y PID. El manual incorpora métodos como Ziegler-Nichols y diagramas de Bode.",
+      "texto": "Sirve a quien estudia ingeniería y empieza con la Automática que diseña los algoritmos de control. Jorge Juan Gil Nobajas parte del robot industrial que opera según reglas programadas. Sus 188 páginas presentan los conceptos básicos sin darlos por sabidos.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Los capítulos comienzan con modelos matemáticos de señales y sistemas y continúan con el estudio del régimen transitorio y permanente. Después presentan herramientas para diseñar controladores mediante lugar de las raíces y ajuste con diagramas de Bode. La secuencia permite relacionar el comportamiento de un sistema con la elección de su regulación automática.",
+      "texto": "Modeliza matemáticamente las señales y los sistemas antes de estudiar su comportamiento físico. Después trata el régimen transitorio, la estabilidad y el error en régimen permanente. Cierra con el lugar de las raíces, los diagramas de Bode y los controladores PID.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Álgebra Lineal y Sistemas Dinámicos también relaciona matemáticas y análisis de sistemas, pero está orientado a Administración y Dirección de Empresas. Control automático aplica la modelización a procesos físicos y al diseño de controladores. La diferencia está en utilizar herramientas matemáticas para estudiar sistemas económicos o para regular dispositivos y procesos industriales.",
+      "texto": "Álgebra Lineal y Sistemas Dinámicos aporta la base matemática que este manual aplica a los sistemas físicos. Control automático la convierte en diseño de controladores proporcionales y PID. Tecnologías emergentes en las finanzas lleva la automatización al sistema financiero, otro terreno.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786630391985",
         "isbn-9788410409750"
       ]
     }
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9398b4690905841a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

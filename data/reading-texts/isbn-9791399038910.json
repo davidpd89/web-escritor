@@ -4,37 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela breve de 160 páginas en tapa blanda, orientada a lectores de distopía sucia que toleren exceso químico y violencia callejera. David Castillo publica este título en Pez de Plata, traducido por Enrique Mercado.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "editorial",
-        "traduccion",
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El encargo a un periodista de setenta y ocho años para pacificar una Barcelona partida en facciones estalla tras un asesinato. En 160 páginas en tapa blanda, David Castillo combina pesquisa degradada con neón, decadencia y consumo de drogas. Propone una distopía urbana de calle sin épica institucional.",
+      "texto": "La Barcelona de 2050 aparece dividida entre facciones en esta distopía criminal de David Castillo. Un periodista anciano recibe el encargo de investigar una ciudad donde la democracia y la economía se han derrumbado. Interesa a lectores de ciencia ficción urbana que buscan una mezcla de violencia, decadencia social y crítica política.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Barcelona ha perdido sus instituciones democráticas y sus barrios están repartidos entre grupos rivales. El Ensanche funciona como territorio intermedio, mientras las Milicias de la Juventud controlan la periferia y el metro abandonado. Un encargo periodístico destinado a recuperar la paz deriva en una investigación criminal rodeada de drogas, sexo y violencia.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Divergente 3 - Leal, articulada como aventura juvenil de facciones, aquí la división urbana es abyecta y sin épica redentora. Cambia la fantasía de La última luna por un noir especulativo de calle.",
+      "texto": "La última luna comparte con Barcelona no existe la representación de un mundo fragmentado por luchas de poder y conflictos sobre la libertad. David Castillo sitúa esa división en una Barcelona futura marcada por el crimen y la decadencia. Leal también desarrolla una sociedad sometida a decisiones que alteran su organización, aunque dentro de una distopía juvenil.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055384",
-        "isbn-9791388147951"
+        "isbn-9788427055384"
       ]
     }
   ],
@@ -42,5 +33,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c5bdc18f5b4dbfce",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

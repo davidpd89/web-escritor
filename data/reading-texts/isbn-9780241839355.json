@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se lo recomendaría a niños desde 9 años curiosos por dioses, héroes y monstruos de todo el mundo. Rey Mono de China, araña Anansi de África occidental y Baba Yaga eslava muestran variedad visual.",
+      "texto": "A partir de 9 años, encaja con jóvenes lectores que prefieren entrar en los mitos mediante infografía y renders tridimensionales. DK despliega en 208 páginas figuras como el Rey Mono, Anansi o Baba Yaga, nº 28 en Enciclopedias para niños el 26 de diciembre de 2026.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "208 páginas en tapa dura o Kindle, 1350 g y formato grande desde 9 años piden consulta en mesa. Ilustraciones 3D, fotografías, cronologías y diagramas permiten entrar por personaje o reino mágico.",
+      "texto": "Sus 208 páginas en tapa dura, con 1350 g y 26 × 30,8 cm, piden consulta en mesa y respaldan la franja desde 9 años con diagramas y cronologías. También figura en Kindle para quienes prioricen la portabilidad.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
         "medidas_y_peso",
-        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los aztecas comparte enciclopedia visual juvenil, pero se centra en imperio, rituales y vida cotidiana. La Biblia ilustrada usa mapas y yacimientos para acontecimientos bíblicos, no mitos mundiales.",
+      "texto": "Frente a Los aztecas, centrada en la vida cotidiana y ritual de un imperio concreto, aquí se cruzan panteones de distintos continentes. Con LEGO® Minecraft - Diccionario visual comparte el atractivo del catálogo ilustrado, pero cambia el bloque de juego por el repertorio mítico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780241837702",
-        "isbn-9780241839379"
+        "isbn-9780241839379",
+        "isbn-9780241802717"
       ]
     }
   ],
@@ -38,5 +41,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "45f927a936372b6f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

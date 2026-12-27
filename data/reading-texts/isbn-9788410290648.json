@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para amantes de arquitectura y bibliotecas personales como retrato. La de Luis Barragán, en su casa-estudio de Ciudad de México, rastrea libros e ideas que formaron su visión.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Arte, espiritualidad, paisaje y modernidad se cruzan en silencio, soledad y serenidad. David Jiménez fotografía luz y sombra donde tradición mexicana y modernismo internacional se fusionaron, tras el Pritzker de 1980.",
+      "texto": "Convoca a los aficionados a la arquitectura y la fotografía atraídos por el universo de Luis Barragán. El volumen reúne 192 páginas en RM con las imágenes de David Jiménez y la colaboración de Casa Luis Barragan.",
       "evidencias": [
         "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
         "otros_papeles"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lee los libros, autores y silencios de su casa-estudio en Ciudad de México como clave de su obra moderna. El ensayo visual trabaja luz, sombra y recogimiento sin limitarse a un catálogo técnico.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Días salvajes noveliza a un millonario heredero de banqueros tras accidente kamikaze. El corresponsal parte de hechos reales en novela; Barragán su biblioteca mira estanterías y espacios quietos, no trama.",
+      "texto": "A diferencia de El corresponsal, planteada como novela basada en hechos reales, aquí el recorrido se apoya en un archivo doméstico y sus estanterías. Coincide en la firma fotográfica de David Jiménez, pero abandona la crónica periodística por la contemplación espacial.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9788408287322",
         "isbn-9788408250869"
       ]
     }
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ecd990e66a89eade",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

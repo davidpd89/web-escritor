@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores de divulgación matemática que parten de preguntas concretas. Ian Stewart va de panales hexagonales y esferas empaquetadas a rutas entre ciudades, mapas coloreados e infinito.",
+      "texto": "Orienta a lectores curiosos por los enigmas geométricos y combinatorios formulados sin tecnicismos áridos. Ian Stewart reúne 368 páginas en tapa blanda o Kindle con traducción de Miguel A. Pérez.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Los límites matemáticos se presentan como problemas de eficiencia y de concepto. Empaquetar, acortar rutas y colorear conviven con una pregunta menos práctica: qué significa realmente el infinito.",
+      "texto": "Recorre problemas como los panales hexagonales, el empaquetamiento de esferas, las rutas mínimas y la coloración de mapas hasta examinar el infinito. Adopta una divulgación interrogativa apoyada en ejemplos cotidianos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "50 cosas que hay que saber sobre IA ordena la inteligencia artificial en cincuenta piezas cerradas. Los límites del infinito abre preguntas matemáticas, de panales hexagonales a mapas coloreados, sin lista de datos.",
+      "texto": "A diferencia de Agujeros negros, centrada en la física relativista y el cosmos, aquí el foco recae en estructuras matemáticas y paradojas. Con 50 cosas que hay que saber sobre IA comparte la vocación aclaratoria, pero cambia la tecnología por demostraciones clásicas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788434441309"
+        "isbn-9788434441309",
+        "isbn-9788491998754"
       ]
     }
   ],
@@ -33,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f7aa1b1346d3159b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

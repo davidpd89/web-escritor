@@ -4,20 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inteligencia artificial generativa en Microsoft Azure enseña a desarrollar aplicaciones de IA preparadas para entornos empresariales. Está dirigido a desarrolladores, arquitectos cloud y equipos técnicos que necesitan pasar de los prototipos a producción. Incluye ingeniería de prompts, ajuste fino, RAG, agentes y criterios de seguridad y gobernanza.",
+      "texto": "Resulta idóneo para ingenieros, arquitectos cloud y equipos técnicos que ya conocen la nube y deben desplegar modelos generativos. Cubre ajuste fino, RAG, agentes, seguridad y servicios como Foundry o Copilot. En 316 páginas prioriza la operación empresarial sobre la teoría básica.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gestión de proyectos de inteligencia artificial y este manual comparten el objetivo de llevar soluciones de IA a resultados operativos. El primero se ocupa de la organización y gestión de proyectos; Inteligencia artificial generativa en Microsoft Azure desarrolla las herramientas técnicas para construirlos mediante Foundry, Copilot, RAG y sistemas multiagente. Ambos se orientan a aplicaciones empresariales.",
+      "texto": "Conecta con Gestión de proyectos de inteligencia artificial en la meta de entregar resultados, pero baja al detalle técnico de Azure y código. Frente a Liderando la era de la IA generativa, deja el tablero directivo para resolver arquitecturas y gobernanza.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426742827"
+        "isbn-9788426742827",
+        "isbn-9788426741059"
       ]
     }
   ],
@@ -25,5 +27,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "79cad9e1af29b051",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

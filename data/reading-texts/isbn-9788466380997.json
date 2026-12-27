@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela corta independiente interesa a lectores de Stephen King y encarcelamiento injusto en 136 páginas. Andy Dufresne, acusado de matar a esposa y amante, cumple dos cadenas perpetuas consecutivas buscando venganza.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Suspense y misterio rodean fuga peculiar de convicto injustamente encarcelado desde publicación original de 1982. Castle Rock y elenco de personajes sostienen historia adaptada al cine en 1994 con Morgan Freeman y Tim Robbins.",
+      "texto": "La condena de Andy Dufresne sostiene una novela corta para lectores de suspense penitenciario. Acusado de matar a su esposa y al amante de ella, debe afrontar dos cadenas perpetuas. Stephen King desarrolla una historia de encarcelamiento injusto y fuga que también fue adaptada al cine.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Andy Dufresne cumple condena por un doble asesinato que la narración presenta como una injusticia. Su vida en prisión se convierte en el centro de un conflicto relacionado con la supervivencia y la posibilidad de escapar. La extensión breve concentra la tensión en el encierro y sus consecuencias.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La Milla Verde ambienta el horror en una penitenciaría de presos condenados a muerte, antesala del infierno frente a Andy Dufresne condenado a dos cadenas perpetuas por matar a su esposa y al amante. No tengas miedo sigue a la detective Holly Gibney en varios hilos narrativos, sin fuga peculiar ni Castle Rock.",
+      "texto": "No tengas miedo también trabaja la venganza y la investigación criminal, pero desarrolla varios conflictos simultáneos. Cadena perpetua concentra el suspense en un preso y su intento de escapar. Casa Negra amplía la búsqueda de respuestas hacia una historia con elementos de fantasía y terror.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466389914",
-        "isbn-9788466391313"
+        "isbn-9788401040290"
       ]
     }
   ],
@@ -35,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "357905a658d8a8b4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

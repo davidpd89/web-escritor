@@ -4,47 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a especialistas en filología latina y humanismo renacentista que consulten fuentes previas a la imprenta moderna. Juan Torrella firma la sintaxis editada en 113 páginas en tapa blanda por Publicauex Editorial.",
+      "texto": "La sintaxis latina de Juan Torrella se recupera mediante una edición crítica destinada a estudiosos de la gramática humanística. El tratado, publicado en Valencia durante el siglo XVI, sustituyó al de Nebrija en parte de la enseñanza mediterránea. Interesa a filólogos e historiadores de la educación que investigan la transmisión de los métodos gramaticales renacentistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Incorpora estudio introductorio, edición crítica, comentario y traducción de María Luisa Harto Trujillo dentro de Grammatica humanistica. Reúne en 113 páginas un tratado que no contaba con versión completa anotada.",
-      "evidencias": [
-        "edicion",
-        "traduccion",
-        "otros_papeles",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra de Juan Torrella, editada en Valencia a mediados del siglo XVI, compitió con Nebrija en el área mediterránea y sirvió como tratado básico para los jesuitas de la Universidad de Cervera. El enfoque de 113 páginas cruza aparato crítico, comentario y traducción de María Luisa Harto Trujillo con la historia docente de la sintaxis latina. Conviene a quien lea un manual humanístico como documento de aula y transmisión textual.",
+      "texto": "El tratado de Juan Torrella incorpora una introducción, edición crítica, traducción y comentario de María Luisa Harto Trujillo. Forma parte de la colección Grammatica humanistica y recupera una obra utilizada durante siglos para enseñar sintaxis latina. La edición permite estudiar el texto original junto a su interpretación filológica y su contexto educativo.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
         "traduccion",
         "otros_papeles"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "La enseñanza de la sintaxis latina se examina mediante un tratado publicado en Valencia a mediados del siglo XVI y reeditado hasta el XVIII. La obra de Juan Torrella desplazó a la de Nebrija en determinados ámbitos y fue adoptada por los jesuitas de la Universidad de Cervera. El estudio relaciona su contenido con la evolución de los métodos de enseñanza gramatical y su difusión.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Conocer(se) con Paul Ricoeur, volcado en hermenéutica contemporánea, aquí pesa la transmisión escolar de un texto quinientista. Comparte con Antón Makárenko el interés por la historia pedagógica, con base textual latina.",
+      "texto": "Conocer(se) con Paul Ricoeur comparte con el estudio de Juan Torrella la recuperación de textos mediante traducción y análisis académico. El primero examina el pensamiento de Ricoeur, mientras que esta edición reconstruye un tratado renacentista de sintaxis latina. Ensayo sobre la historia de la sociedad civil también permite estudiar una obra histórica a través de su contexto intelectual.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9785010151799"
+        "isbn-9788446026938"
       ]
     }
   ],
@@ -52,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8893f7a1424270c0",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,22 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a profesionales de finanzas que necesiten revisión breve, 68 páginas, de tecnologías emergentes. Nelson William Luque Quispe examina inteligencia artificial, big data, blockchain, tokenización y pagos digitales.",
+      "texto": "Útil para estudiantes, analistas y gestores que necesitan un mapa breve de innovaciones en banca y pagos. Nelson William Luque Quispe sintetiza en 68 páginas una revisión publicada por Editorial Académica Española.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Finanzas internacionales aborda empresas en mercado global interconectado, marco amplio frente a esta revisión de riesgos y regulación tecnológica. IA práctica para crear ingresos se dirige a no programadores que buscan productividad e ingresos.",
+      "texto": "Con Finanzas internacionales comparte el horizonte de mercados interconectados, pero este texto se limita a condensar herramientas digitales y sus fricciones normativas. Frente a Dirección de proyectos, deja atrás la gestión operativa para revisar el ecosistema financiero.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399316704",
+        "isbn-9788411922364",
         "isbn-9789587711967"
       ]
     }
@@ -28,5 +29,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "250ed0c4510f564c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela romana extensa y de formación tienen 848 páginas con Sertorio joven. Javier Negrete lo sigue desde barrios altos y Subura hasta amistad, honor y enemigos políticos y callejeros.",
+      "texto": "Un fresco extenso de 848 páginas para los lectores de novela histórica dispuestos a seguir una formación larga entre intrigas y batallas. Javier Negrete publica en HarperCollins un volumen de 1230 g en tapa dura o Kindle.",
       "evidencias": [
-        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una profecía, un cometa y los cimbrios avanzando hacia el sur enmarcan el crecimiento de Quinto Sertorio. Roma violenta, Mirmidones, Sierpe y la adivina Marta convierten aprendizaje en red de amenazas.",
+      "texto": "Acompaña a Quinto Sertorio desde los barrios altos hasta la Subura y el Esquilino mientras la amenaza de los cimbrios sacude Roma. El conflicto cruza lealtades callejeras con conjuras de Servilio Cepión, Septimuleyo y Stígmata.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Salamina concentra el choque entre el Imperio persa y Atenas en una batalla naval del siglo V a. C. Sertorio, el elegido de la diosa blanca se detiene antes, en infancia y adolescencia dentro de una Roma convulsa.",
+      "texto": "Con Salamina comparte el pulso de guerra antigua, pero aquí el peso recae en la trama urbana y de facciones de la Roma tardorrepublicana. Frente a El corazón de Tramórea, sustituye la fantasía cósmica por una intriga histórica de largo aliento.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467032130"
+        "isbn-9788467032130",
+        "isbn-9788445000595"
       ]
     }
   ],
@@ -34,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4140aa2fcec333a4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viajeros de escapada a San Francisco hallarán guía De cerca de Alison Bing y Ashley Harrell en 192 páginas. Niebla, maravillas, chaqueta y purpurina abren ciudad de tecnología, poema e iniciativa ecológica.",
+      "texto": "Esta quinta guía de proximidad, de 192 páginas, está recomendada para los visitantes que buscan el pulso cultural, innovador y contracultural de San Francisco. Alison Bing y Ashley Harrell enfocan estancias breves.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Tecnología por inventar, poema por recitar e iniciativa ecológica por aplicar definen San Francisco sin inhibiciones. Formato De cerca concentra la ciudad en 192 páginas frente a guía amplia de California.",
+      "texto": "El texto retrata la ciudad como un cruce entre experimentación tecnológica, poesía y sensibilidad ecológica. Su enfoque es de inmersión barrial antes que de catálogo monumental.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo",
-        "numero_paginas"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Ángeles de cerca 5 va a paseo de la fama de Hollywood, Venice Boardwalk y Santa Mónica. California 4 recorre cimas nevadas, desiertos y secuoyas, frente a San Francisco en detalle breve.",
+      "texto": "Con Los Ángeles de cerca 5 comparte el formato de escapada urbana, pero cambia el ocio audiovisual y de bulevar por la niebla y la innovación local. Frente a California 4, renuncia a los parques y carreteras estatales para concentrarse en la ciudad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -37,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9a1a950fd2d85b0e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

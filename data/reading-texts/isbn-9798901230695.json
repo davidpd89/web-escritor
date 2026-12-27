@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de Harry Potter que llegan al sexto de siete volúmenes tienen aquí el curso en que Hogwarts deja de ser refugio. Dumbledore prepara a Harry frente a lord Voldemort mientras el libro anotado del Príncipe Mestizo lo convierte en el mejor alumno de Pociones.",
+      "texto": "El sexto Harry Potter interesa a lectores desde los 10 años que ya conocen los conflictos anteriores de Hogwarts. La amenaza de Voldemort crece mientras Dumbledore prepara a Harry para una confrontación decisiva. Un manual de Pociones lleno de anotaciones introduce otro misterio, vinculado a la identidad del Príncipe Mestizo.",
       "evidencias": [
-        "sinopsis_editorial",
         "saga_amazon",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Diez años marca la recomendación para un curso donde el miedo se extiende por el mundo mágico y se prepara una batalla inminente. El secreto oscuro del libro de Pociones añade inquietud a lectores sensibles.",
+      "texto": "Desde los 10 años, Harry Potter y el Misterio del Príncipe presenta una atmósfera más amenazadora que la de una aventura escolar convencional. Voldemort provoca miedo en el mundo mágico y Dumbledore prepara una batalla próxima. La tensión, los secretos y la incertidumbre sobre las intenciones de otros personajes pueden inquietar a lectores sensibles.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,14 +21,15 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Hogwarts ya no funciona como refugio escolar mientras Dumbledore entrena a Harry para enfrentarse a lord Voldemort. El misterio del Príncipe Mestizo corre en paralelo, dentro de las clases de Pociones.",
+      "texto": "El regreso de Harry a su sexto curso combina el aprendizaje mágico con una amenaza que afecta a todo su mundo. El antiguo libro de Pociones le proporciona ventajas académicas, pero también plantea dudas sobre su propietario. La narración desarrolla así dos tensiones paralelas: la preparación del enfrentamiento con Voldemort y la investigación de un secreto.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet ilustra por primera vez la saga como artista nacional, con cubiertas y guardas ilustradas en formato más grande. Hay dibujos al inicio de cada capítulo y varias escenas a doble página, con traducción de Gemma Rovira Ortega.",
+      "texto": "Xavier Bonet aporta nuevas cubiertas, guardas ilustradas y dibujos al comienzo de cada capítulo. También incorpora composiciones dobles dedicadas a escenas de la novela, dentro de un formato de mayor tamaño. La traducción corresponde a Gemma Rovira Ortega, de modo que esta versión combina el texto en español con una presentación gráfica renovada.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion"
@@ -36,14 +37,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la Orden del Fénix es el paso previo en la misma edición de Xavier Bonet, necesario antes de este sexto curso. Harry Potter y el prisionero de Azkaban queda más atrás en la saga, con Hogwarts aún menos amenazado.",
+      "texto": "Harry Potter y la Orden del Fénix es el volumen anterior de la saga y también cuenta con una edición ilustrada por Xavier Bonet. El Misterio del Príncipe continúa la historia en el sexto curso y centra parte de su intriga en un libro de Pociones de procedencia desconocida. Ambos comparten una presentación gráfica pensada para acompañar la lectura.",
       "evidencias": [
         "afines_catalogo",
         "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419275820",
         "isbn-9788419275844"
       ]
     }
@@ -51,6 +51,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2098f4c4483029a5",
-  "origen": "meta-web"
+  "fuente_hash": "3b91b67581fa4ae7",
+  "origen": "copilot-web"
 }

@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche de trilogía completa para lectores juveniles desde 14 años de romance adolescente. Paula, casi 17, conoce por internet a Ángel y en persona a Álex, aspirante a escritor.",
+      "texto": "Un estuche de trilogía con 2249 páginas para los lectores juveniles que buscan un seguimiento largo de noviazgos, pandillas y mudanzas. Blue Jeans reúne en Booket los tres títulos en tapa blanda o bolsillo con 1480 g.",
       "evidencias": [
-        "titulo",
-        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde 14 años, con relación tóxica de Miriam, traición de amiga y distancia Londres. Amores, desengaños, verdades y mentiras se extienden en 2249 páginas de estuche.",
+      "texto": "Desde los 14 años, el recorrido acumula desengaños sentimentales, traiciones entre amigas y un vínculo de pareja marcado por el desgaste. El volumen exige aguante ante el melodrama sostenido y los conflictos de relación.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las Sugus acompañan decisiones de Paula entre marzo, vacaciones en París y estudio en Londres. Álex abre biblio-café y admiradora clienta complica elegir chico de su vida.",
+      "texto": "Acompaña a Paula, Álex y las Sugus desde un encuentro casual hasta el viaje a París y los estudios en Londres. El conflicto oscila entre la fidelidad al grupo y las dudas de sostener un noviazgo a distancia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Algo tan sencillo reúne otra trilogía de Blue Jeans en formato estuche. Canciones para Paula se centra en Paula, Ángel, Álex y las Sugus desde amor por internet adolescente.",
+      "texto": "Con ¿Sabes que te quiero? comparte el núcleo de enredos sentimentales de Paula, pero aquí el estuche abarca el arco completo hasta el cierre londinense. Frente a Estuche Algo tan sencillo, desplaza la convivencia universitaria hacia una trilogía romántica de largo aliento.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408171737",
         "isbn-9788408241539"
       ]
     }
@@ -43,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "587ad32d6722c7b7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

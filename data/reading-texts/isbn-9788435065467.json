@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de historia nazi y vida posterior seguirán a guardia de campo convertida en ama de casa neoyorquina. Periodista llama a puerta y reabre apodo ganado por patear prisioneros.",
+      "texto": "Inquieta a quienes leen ficción basada en crímenes del nazismo y vidas camufladas: Angharad Hampshire reconstruye el caso de Hermine Braunsteiner. Suma 384 páginas en Editora y Distribuidora Hispano Americana y figuró como nº 339 en Biográfico y autoficción el 25 de diciembre de 2026.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Relato biográfico de normalidad, crimen y ocultación tras matrimonio con veterano estadounidense. Conflicto pregunta si cualquier persona puede volverse monstruo, con primera condenada como asesina nazi.",
+      "texto": "Alterna la brutalidad de una guardia apodada la Yegua con su posterior rutina doméstica en Nueva York hasta que llama un periodista. Plantea un retrato moral áspero, con traducción de Tomás Fernández Aúz.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ocho mujeres y una guerra reúne ocho mujeres de seis nacionalidades en conflicto mundial. La Yegua concentra mirada en Hermine Braunsteiner, guardia, esposa en Nueva York y condenada.",
+      "texto": "Ocho mujeres y una guerra reparte el foco entre seis nacionalidades en conflicto, mientras esta novela concentra el escándalo en un solo expediente judicial. La historia de Romana y Uliana aborda otro trauma de posguerra, con un arco menos centrado en el juicio de posguerra.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387640491",
         "isbn-9791387661106"
       ]
     }
@@ -33,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "758046a1c95efda3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

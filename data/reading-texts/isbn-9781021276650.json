@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Impresiones viajeras de Alexandre Dumas para lectores de literatura de viaje clásica. Va de calles de París a playas de Italia contando lugares visitados y personas conocidas en 448 páginas.",
+      "texto": "Crónica de desplazamientos de 448 páginas para lectores atraídos por la mirada decimonónica sobre rutas y encuentros. Alexandre Dumas anota sus impresiones entre calles parisinas y costas italianas.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Lugares y encuentros se filtran por la mirada personal de Dumas, no por guía práctica de rutas. París e Italia aparecen como escenarios vividos, con gentes conocidas en el camino.",
+      "texto": "El volumen reúne apuntes de paisajes, costumbres y figuras halladas en el trayecto. Su enfoque es testimonial y panorámico, lejos de la guía práctica moderna.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Conde de Montecristo es novela de aventuras con trama de ficción extensa. Impresiones de Viaje comparte autor, Alexandre Dumas, pero cambia invención por recorrido personal entre París e Italia.",
+      "texto": "Frente a Diccionario de cocina, cambia el apunte gastronómico y enciclopédico por el cuaderno de ruta y paisaje. Con El Horóscopo no comparte el arco novelesco, aunque mantiene la curiosidad por la sociabilidad europea.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417928926"
+        "isbn-9791399188585",
+        "isbn-9781021255839"
       ]
     }
   ],
@@ -38,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9cc09723cc127f7c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

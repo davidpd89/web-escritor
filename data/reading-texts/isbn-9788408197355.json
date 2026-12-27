@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 544 páginas enfocadas en actividades al aire libre, resulta útil para viajeros que combinan senderismo, surf y reservas naturales en estancias breves. Ashley Harrell, Jade Bremner y Brian Kluepfel cuentan con traducción de Alberto Delgado Castro.",
+      "texto": "Para los viajeros activos que duden entre la caminata por el bosque pluvial, los rápidos del río y el surf en Costa Rica. Sus 544 páginas organizan un viaje relativamente corto que abarque los volcanes, los bosques nubosos y las rompientes. Hay opciones para los surfistas novatos y para los expertos.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reúne bosques nubosos, tirolinas, ríos rápidos y litoral en itinerarios adaptables, con el nº 5022 en Guías turisticas el 26 de diciembre de 2026. Sus 422 gramos mantienen un peso contenido para su extensión.",
+      "texto": "Bosques pluviales, volcanes humeantes y bosques nubosos llenan los parques nacionales. La tirolina y la tarde de playa marcan los extremos de intensidad. El tamaño del país permite encadenarlo todo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "mas_vendidos_amazon",
-        "medidas_y_peso"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sudamérica para mochileros 3 amplía el radio hacia un continente entero con contrastes de altitud y presupuesto, frente al foco nacional de este tomo. Costa este de EE UU 3 desplaza la planificación hacia corredores culturales urbanos.",
+      "texto": "Sudamérica para mochileros 3 salta entre las ruinas incaicas, las ciudades coloniales y las playas de arena blanca. Costa Rica 8 se concentra en un solo país, con sus rápidos, su surf y sus parques nacionales. Una es la ruta continental y la otra la inmersión nacional.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408164395",
-        "isbn-9788408222569"
+        "isbn-9788408164395"
       ]
     }
   ],
@@ -37,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5a877bc8beb448e7",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

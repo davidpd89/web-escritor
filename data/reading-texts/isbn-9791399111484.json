@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de marketing que sospechan que nadie compra solo por decisión propia. Marc Perelló-Sobrepere sigue la validación de entorno, comunidades digitales, reseñas y algoritmos.",
+      "texto": "Los profesionales del marketing digital y los consumidores atentos a la persuasión encuentran aquí un mapa operativo. Marc Perelló-Sobrepere expone en 206 páginas su Estadio de la Validación para leer cómo pesan las comunidades y las reseñas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Libros de Cabecera lo publica en tapa blanda dentro de Temáticos, con el modelo Estadio de la Validación como eje. Ejemplos reales y casos actuales traducen ese modelo en estrategias para cada etapa comercial.",
-      "evidencias": [
-        "edicion",
-        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Este volumen en tapa blanda de Libros de Cabecera concentra 206 páginas en un formato manejable de 22 cm. Destaca por sistematizar el modelo propio del autor sobre los agentes de influencia en el embudo comercial.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "Compra social, emocional y algorítmica frente al comprador racional de los manuales clásicos. El enfoque identifica agentes de influencia, desde personas cercanas hasta microinfluencers y recomendación automática.",
+      "texto": "Cuestiona la idea del comprador autónomo y desmenuza el papel de microinfluencers, entornos cercanos y recomendaciones automáticas. Su enfoque combina marco teórico y casos aplicables a campañas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Redes sociales para los negocios enseña a emprendedores a planificar contenido y atraer clientes. ¿Me lo compro? pregunta antes quién valida la compra y cómo intervienen reseñas y algoritmos.",
+      "texto": "Comparte con Neurociencia e inteligencia emocional aplicada al marketing el interés por lo que ocurre antes de cerrar la compra, pero aquí pesa más la red social y algorítmica. Frente a Redes sociales para los negocios, ofrece un modelo de validación antes que un recetario de publicaciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788441552746"
+        "isbn-9788441552746",
+        "isbn-9789930015957"
       ]
     }
   ],
@@ -42,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "23ab1bad7e150639",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

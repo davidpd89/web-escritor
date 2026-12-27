@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien lee poesía de identidad fragmentada en libros breves. Aurora Báez Boza, de Huelva y nacida en 1996, junta Contra Aurora Revólver y Las espigas y la espigadora en 66 páginas.",
+      "texto": "Lectores de poesía contemporánea de pulso áspero hallan en 66 páginas dos entregas reunidas bajo un mismo impulso. Aurora Báez Boza edita este volumen en Editorial Ultramarina C&d en tapa blanda.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dos libros funcionan como ventanas a una sensibilidad rabiosa que se habla, se destruye y se salva. La máscara de ser persona y los fragmentos de espejo de la poesía abren las preguntas.",
+      "texto": "Contra Aurora Revólver y Las espigas y la espigadora operan como espejos enfrentados de una misma tensión vital. El conflicto oscila entre la demolición del yo y la supervivencia en el verso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Días en blanco recoge poesía completa de José Luis Sampedro, escritor reconocido. Contra Aurora Revólver concentra dos obras de Aurora Báez Boza, sobrina de Manoli e hija y nieta de Aurora.",
+      "texto": "Frente a Ahora que te has ido, corona elegíaca dedicada a otro autor, aquí domina la autoexposición y el choque de identidades propias. Con Días en blanco comparte la vocación lírica extensa, pero reduce la extensión a un díptico breve.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388381485",
         "isbn-9788401043116"
       ]
     }
@@ -33,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "1959f6c9ba93d069",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

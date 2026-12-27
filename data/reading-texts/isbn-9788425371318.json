@@ -4,21 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de memorias personales con una profesión muy visible seguirán a Savina Paül fuera de la cabina. Cuenta historias reales de uniforme, galones y maleta, y también de hija y amiga.",
+      "texto": "Cercano para quienes buscan memorias breves centradas en los giros vitales: Savina Paül desgrana en 192 páginas las dudas y afectos que quedan fuera de la cabina. Conviene a lectores que prefieren el diario personal antes que el manual de autoayuda.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No vueles sin saber esto también parte de Savina Paül, pero explica secretos de la aviación con un ingeniero. Con los pies en el cielo se centra en quién es ella cuando aterriza.",
+      "texto": "A diferencia de No vueles sin saber esto, donde la aviación se explica como oficio y técnica de vuelo, aquí el oficio sirve de contrapunto íntimo. Con Descubre tu mente cuántica cambia el marco conceptual por el relato situado en el aterrizaje.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387936143"
+        "isbn-9791387936143",
+        "isbn-9788425369032"
       ]
     }
   ],
@@ -26,5 +28,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4c232c2389612586",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

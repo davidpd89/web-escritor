@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario póstumo para lectores de Antonio Escohotado interesados en su botiquín y dieta farmacológica. Pensamientos de 1992 a 2020, publicados por indicación expresa del autor tras su muerte.",
+      "texto": "Cuaderno íntimo de 200 páginas dirigido a lectores familiarizados con la trayectoria heterodoxa del autor y dispuestos a un registro sin filtros. Antonio Escohotado anota casi treinta años de observaciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reflexiones diversas con más espacio para sustancias sagradas y prohibidas como investigación frente a medicina protocolaria. Entra en detalle de manejo preciso, con cita inicial de Ernst Jünger.",
+      "texto": "Dedica su mayor espacio a la experimentación farmacológica como alternativa a la medicina protocolaria, junto al manejo de sustancias. El enfoque es confesional y fragmentario, editado tras su muerte.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprendiendo de las drogas ofrece mirada sin prejuicios, más divulgativa y ordenada para quien empieza. Confesiones de un opiófilo es diario personal de 1992 a 2020, con botiquín, dieta farmacológica y sustancias prohibidas en detalle.",
+      "texto": "Con Sesenta semanas en el trópico comparte la intimidad diarística y el pulso de autor, pero aquí domina el registro clínico y farmacológico. Frente a Filosofía para no filósofos, abandona la síntesis doctrinal por la bitácora privada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467084221"
+        "isbn-9788467078954",
+        "isbn-9788467084245"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "813f46001fda0fe4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

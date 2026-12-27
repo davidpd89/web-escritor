@@ -385,19 +385,20 @@ def seconds_until_send(now: datetime, max_wait: int = 3 * 3600) -> float:
 
 
 def kindle_cycle(root: Path, seleccion: str, live=False, github_state=False):
-    """Publica la selección de Kindle de hoy (telegram_kindle.py) en los canales de Kindle. Va aparte del ciclo de
+    """Publica la selección de hoy (telegram_kindle.py) en los canales de Kindle y audiolibros. Va aparte del ciclo de
     las 11:30: ni lo espera ni puede estropearlo, y comparte su historial para no repetir un libro."""
     root = root.resolve()
     today = datetime.now(ZoneInfo("Europe/Madrid")).date()
     comunidades = main_json("communities.json")
     groups = {g["id"]: g for g in comunidades.get("groups", []) if isinstance(g, dict) and g.get("id")}
     config = json.loads((root / "channels.json").read_text(encoding="utf-8"))
-    channels = [c for c in resolve_groups(config["channels"], groups) if c.get("formato") == "kindle"]
+    channels = [c for c in resolve_groups(config["channels"], groups) if c.get("formato") in canales_comunidad.FORMATOS]
     if not channels:
-        raise ValueError("No Kindle channel configured")
+        raise ValueError("No Kindle or audiobook channel configured")
     tag = main_json("reading-intake-config.json")["amazon_partner_tag"]
     catalog = {"demo": config.get("demo", False), "channels": channels, "books": [],
-               "kindle": canales_comunidad.leer_kindle(seleccion, today, tag)}
+               "kindle": canales_comunidad.leer_kindle(seleccion, today, tag),
+               "audiolibros": canales_comunidad.leer_audiolibros(seleccion, today, tag)}
     catalog["digests"] = digest_candidate_keys(catalog, today)
     store = None
     if live:
@@ -474,7 +475,7 @@ def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False
     atomic_json(root / "covers" / "data" / "reading-covers-store.json", main_json("reading-covers-store.json"))
     catalog = from_reading_catalogue(
         root / "catalogue.json", root / "channels.json", groups, cover_root=root / "covers",
-        rutas=main_json("reading-amazon-rutas.json"), today=today, tag=intake["amazon_partner_tag"],
+        rutas=main_json("reading-amazon-rutas.json"), today=today,
         comunidades=comunidades, veredictos=main_json("reading-classification-verdicts.json"),
     )
     catalog["digests"] = digest_candidate_keys(catalog, today)
@@ -526,6 +527,7 @@ def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False
         "verification": verification,
         "deliveries": deliveries,
         "cover_fixes": cover_fixes,
+        "notas_canal": catalog.get("notas_canal") or [],
     }
     atomic_json(root / "last-run.json", report)
     return report

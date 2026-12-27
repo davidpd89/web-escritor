@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores de El Señor de los Anillos que quieren guía ilustrada de la película precuela. Personajes, criaturas y lugares se presentan 183 años antes de la trilogía original.",
+      "texto": "El álbum se dirige a quienes conocen la Tierra Media y quieren explorar su representación en la película sobre los Rohirrim. Sus 94 páginas presentan personajes, criaturas y escenarios vinculados a la historia de Helm y Héra. La lectura se apoya en imágenes y explicaciones sobre la producción cinematográfica, no en una narración novelada.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Álbum oficial ilustrado con imágenes de la película, en 94 páginas en tapa blanda, funciona como introducción visual. Escenarios conocidos y nuevos se revisitan junto a héroes, villanos y criaturas.",
+      "texto": "Minotauro publica este álbum oficial en tapa blanda, con traducción de Mónica Sanz Rodríguez. La edición reúne imágenes de la película y material introductorio sobre sus personajes, criaturas y localizaciones. Su formato de 21,5 por 27 centímetros permite consultar las ilustraciones como parte central del contenido.",
       "evidencias": [
-        "titulo",
+        "edicion",
+        "traduccion",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Casa de Helm, venganza de Wulf por su padre, resistencia en Cuernavilla y liderazgo de Héra ordenan el álbum. El enfoque es presentar destino de Rohan y enemigo dunlendino antes del abismo de Helm.",
+      "texto": "El volumen aborda la resistencia de Rohan frente a una ofensiva motivada por una venganza familiar. La situación de Helm y el liderazgo que debe asumir Héra articulan el conflicto. El tratamiento es visual y descriptivo: presenta los elementos de una historia situada casi dos siglos antes de la trilogía principal.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pinturas y dibujos de J. R .R. Tolkien compendia arte del profesor, no imágenes de película. La Guerra de los Rohirrim guía por Helm, Héra, Wulf y Cuernavilla con ilustración cinematográfica.",
+      "texto": "El Hobbit Cuaderno de bocetos comparte el interés por la representación visual de la Tierra Media, aunque se centra en el trabajo gráfico de Alan Lee. Pinturas y dibujos de J. R .R. Tolkien permite acercarse al arte del propio escritor. Este álbum, en cambio, organiza sus imágenes alrededor de los personajes y escenarios de una película concreta.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445016060"
+        "isbn-9788445016060",
+        "isbn-9788445008997"
       ]
     }
   ],
@@ -43,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b32f194594122634",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

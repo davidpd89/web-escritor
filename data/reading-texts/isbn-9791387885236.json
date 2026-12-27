@@ -4,18 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomo 1 de 4, lectores juveniles de manga romántico conocerán a Atami en 200 páginas de Asa Tanuma. A partir de 12 años, recibe declaraciones de compañeras prácticamente a diario, pero no le gustan las chicas.",
+      "texto": "Primer volumen de cuatro, desde los 12 años: pensado para quienes disfrutan de comedias de instituto basadas en malentendidos. Asa Tanuma presenta a Atami, un chico asediado por confesiones que no siente atracción por sus compañeras.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial",
-        "numero_paginas",
+        "edad_recomendada",
         "autores",
-        "edad_recomendada"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es a partir de 12 años para declaraciones casi diarias de compañeras y presión por ser tan mono. Que a Atami no le gusten las chicas plantea orientación, rechazo y expectativas con humor breve.",
+      "texto": "Recomendado a partir de los 12 años, el conflicto se mantiene en el terreno del chiste escolar sin escenas explícitas. La presión constante de las declaraciones funciona como resorte cómico antes que como drama.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -23,16 +22,15 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ser tan guapo convierte cada declaración en complicación repetida: Atami recibe amor de compañeras a diario y no corresponde como esperan. Asa Tanuma abre serie sobre enamorarse, expectativas escolares y decir que no sin dejar de ser mono.",
+      "texto": "El arranque invierte el tópico del galán deseado al convertir su atractivo en un estorbo cotidiano. Sus 200 páginas apuestan por el gag rápido sobre la vida en clase.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "saga_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los problemas de Atami núm. 03 pregunta qué significa enamorarse, avanzando conflicto inicial. Los problemas de Atami núm. 04 acerca elección de universidad y reaparece antiguo club de fans.",
+      "texto": "Los problemas de Atami núm. 03 conserva el mismo elenco y el humor de enredo, pero ya interroga qué significa enamorarse. Los problemas de Atami núm. 04 añade el regreso de un club de fans y la elección universitaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -47,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "606616ba89688791",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

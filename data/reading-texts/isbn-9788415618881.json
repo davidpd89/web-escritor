@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788415618881",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "En 648 páginas, convoca a lectores de realismo decimonónico que buscan una psicología densa y una crítica de costumbres sobre la Rusia zarista. El catálogo de Editorial Alma lo presenta como un clásico ilustrado.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El ostracismo que sufre Anna Karenina contrasta con la indulgencia que rodea a su amante. La novela expone las contradicciones de una élite que castiga a la mujer por la misma falta.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Ana Karenina, comparte el núcleo dramático pero aquí pesa el reclamo de edición ilustrada. Con Guerra y paz reduce el foco militar para concentrarse en salones y crisis íntimas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788490747988",
+        "isbn-9788467032802",
+        "isbn-9788497943536"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "encargo": 2,
+  "fuente_hash": "4f85b875989b2020",
+  "origen": "gemini-web"
+}

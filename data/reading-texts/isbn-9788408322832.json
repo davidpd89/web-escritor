@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segunda entrega de Fuego y metal, destinada principalmente a quienes ya han leído Metal Slinger. Encaja con aficionados al romantasy que buscan relaciones deterioradas por decisiones políticas, sentimientos enfrentados y vínculos mágicos difíciles de romper.",
+      "texto": "Es el segundo y último volumen para los lectores de romantasy juvenil que vienen de Metal Slinger. Cuatro años después de la traición, Jovie protege a la gente de Maile y Acker vive un matrimonio concertado.",
       "evidencias": [
         "saga_amazon",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cuatro años después de la traición de Jovie, la guerra amenaza a Maile y Acker permanece ligado a un matrimonio concertado. La posibilidad de encontrarse en sueños mantiene abierto un conflicto sentimental condicionado por sus respectivas obligaciones políticas.",
+      "texto": "La guerra enfrenta las alianzas de los kenta y los strou contra los roison y los alaha, con Maile al borde del conflicto. Acker entra en los sueños de Jovie y se debate entre su lealtad al rey y su deseo por ella.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La continuación de la historia de Jovie y Acker cuenta con una presentación especial de Crossbooks. El volumen de 560 páginas combina la encuadernación en tapa dura con los cantos tintados como elemento distintivo de esta edición.",
+      "texto": "Esta edición en tapa dura lleva los cantos tintados y suma 560 páginas, un acabado pensado para conservar el cierre de la bilogía. También existe en tapa blanda y en Kindle, para quien prefiere leerla sin ese detalle.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Light Wielder corresponde a otra edición de la segunda entrega de Fuego y metal, con el mismo conflicto amoroso y bélico entre Jovie y Acker. La particularidad de la publicación de Crossbooks reside en su presentación con cantos tintados.",
+      "texto": "Light Wielder es la misma continuación sin el acabado de cantos tintados. El linaje olvidado plantea a los últimos defensores de la magia, sin el vínculo onírico entre enemigos que se desean.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "edicion",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786073950305"
+        "isbn-9786073950305",
+        "isbn-9788427055995"
       ]
     }
   ],
@@ -46,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ad64f7579fdd6861",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

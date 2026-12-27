@@ -1,39 +1,38 @@
 {
   "id": "isbn-9789930013311",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La primera entrega de Saga Sommerfeld se recomienda a lectores de ficción histórica centrada en identidad y pertenencia. Jakob, un joven judío alemán, se alista durante la Primera Guerra Mundial y regresa marcado por su experiencia. La narración contrapone el servicio militar con las dudas sobre el lugar de su familia en la sociedad.",
+      "texto": "El inicio de la Saga Sommerfeld interesa a lectores de ficción histórica centrada en la identidad judía alemana. La experiencia militar de Jakob Sommerfeld y las preguntas de su hijo Isaac permiten examinar la pertenencia nacional desde una perspectiva familiar.",
       "evidencias": [
-        "titulo",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La historia examina la pertenencia nacional desde la experiencia de una familia judía alemana. Alterna escenas anteriores a la guerra, recuerdos del frente y conversaciones familiares posteriores. Los pequeños gestos de exclusión y las preguntas del hijo revelan la distancia entre haber servido a un país y sentirse plenamente aceptado en él.",
+      "modulo": "encaje_documentado",
+      "texto": "El deber militar entra en conflicto con la conciencia individual durante la Primera Guerra Mundial. Las cartas que Jakob escribe a Hildegard y sus conversaciones familiares permiten abordar las consecuencias íntimas de la violencia y la exclusión social.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al otro lado de la UCI comparte la atención a experiencias que transforman la relación familiar, pero parte de vivencias hospitalarias y una reflexión espiritual. Cuando el cañón despertó desarrolla ese conflicto mediante ficción histórica y memoria bélica. Las llavecitas de Abril también aborda una diferencia que afecta a la convivencia, aunque desde un cuento infantil sobre diabetes.",
+      "texto": "La incertidumbre ante una experiencia dolorosa permite relacionarlo con Al otro lado de la UCI. Allí, la preocupación nace del estado de salud de una persona cercana; en Cuando el cañón despertó, del conflicto bélico y sus consecuencias sobre una familia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789930016053",
-        "isbn-9789930015896"
+        "isbn-9789930016053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e23cb3e5415504c3",
-  "origen": "copilot-web"
+  "fuente_hash": "e104b660c7a37d13",
+  "origen": "chatgpt-web"
 }

@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, quien lee biografía gráfica conoce a Alexander von Humboldt, naturalista y botánico entre siglos XVIII y XIX. Marco Taddei guioniza y Eleonora Antonioni dibuja 102 páginas.",
+      "texto": "Novela gráfica divulgativa a partir de 12 años para lectores atraídos por la ciencia y la ilustración. Marco Taddei y Eleonora Antonioni combinan el recorrido por Alexander von Humboldt con una amenaza fantástica.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Expediciones y descubrimientos inspiran a Darwin, Thoreau, Poe y Muir, según la presentación. Sweg y Swog, insectos antropomórficos, intentan secuestrarlo y abren reflexión sobre ecosistema e investigación.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Sócrates se sitúa en Atenas en 399 a.C. como biografía gráfica filosófica. Alexander Von Humboldt salta a explorador alemán famoso como Napoleón y añade conflicto fantástico con insectos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Enlaza las expediciones decimonónicas del naturalista con el choque frente a Sweg y Swog, insectos del futuro que cuestionan la imprevisión humana. El enfoque convierte la historia de la ciencia en un aviso sobre el ecosistema.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Chaplin contra John Edgar Hoover la biografía dibujada de una figura célebre, pero aquí entra un desvío fantástico ausente en el acoso histórico. Con Marlene Dietrich mantiene el formato de cómic vital, aunque desplaza el foco del icono cultural a la investigación.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416763948"
+        "isbn-9788412663174",
+        "isbn-9788411612814"
       ]
     }
   ],
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d9842ac067d568da",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

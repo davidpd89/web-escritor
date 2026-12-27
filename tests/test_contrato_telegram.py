@@ -89,8 +89,7 @@ CONDUCTOR = textwrap.dedent('''
     w.atomic_json(raiz / 'completo.json', completo)
     catalogo = tg.from_reading_catalogue(raiz / 'completo.json', raiz / 'channels.json', grupos,
                                          cover_root=raiz / 'covers', rutas=w.main_json('reading-amazon-rutas.json'),
-                                         today=date.fromisoformat(lunes), tag='davidporto-21',
-                                         comunidades=w.main_json('communities.json'))
+                                         today=date.fromisoformat(lunes), comunidades=w.main_json('communities.json'))
     catalogo['digests'] = tg.digest_candidate_keys(catalogo, date.fromisoformat(lunes))
     envios = tg.run(catalogo, date.fromisoformat(lunes), raiz / 'render.db', False, now=Reloj.now())
     # Libros de todo el catálogo que el reparto real lleva a cada canal temático (su canal «de casa»): un canal con

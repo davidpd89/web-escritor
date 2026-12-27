@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores interesados en poesía fragmentada sobre imágenes, fuego y rebelión estética. En 128 páginas, estatuas decapitadas, templos quemados y fotografía de Comuna de París en 1871 abren archivo extraño.",
+      "texto": "Apela a lectores de poesía atraídos por el choque entre revuelta política y destrucción de imágenes. Gabriel Ventura parte de una foto de la Comuna de 1871 para interrogar el lenguaje.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Iconoclastia y adoración de imágenes se piensan desde miedo a que imágenes estén vivas. Lenguaje como cuerpo errático y poroso busca más ojo, más piel y límite donde despeñarse.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un archivo de poemas rotos articula la tensión entre venerar un icono y derribarlo. La obra examina si el verso aún conserva filo subversivo frente al poder.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Tapa blanda Editorial Anagrama de 128 páginas que traduce por primera vez al castellano poesía de Gabriel Ventura. También está en Kindle y se presenta como poemario sobre espíritu disruptivo del arte.",
+      "texto": "En 128 páginas con formato apaisado de 19.99 × 10.01 × 4.93 cm, este ejemplar de Editorial Anagrama reúne por primera vez en castellano la obra de Gabriel Ventura. Toma como umbral la toma de la Place Vendôme.",
       "evidencias": [
         "edicion",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poemas y canciones reúne poesía y canción en biblioteca de autor de Bertolt Brecht. Apuntes para un Incendio de los Ojos fragmenta poemas como piedras rebeldes ante estatua derrocada de Napoleón.",
+      "texto": "Con A la guerra jo no hi vaig! comparte el pulso de protesta frente a la violencia histórica, pero aquí la revuelta se concentra en el objeto artístico. Frente a Del amor y la amistad, abandona el afecto cercano por una poética incendiaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420669830"
+        "isbn-9791399105155",
+        "isbn-9791388206580"
       ]
     }
   ],
@@ -43,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e61a84ba534386e0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

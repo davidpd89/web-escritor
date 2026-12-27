@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fans de fantasía clásica desde 12 años entrarán en una saga que empieza en Vallumbría con Issa. Juanma Giménez Cabello lo lleva a Rocagrís, donde torneos prueban lucha y fortaleza del alma.",
+      "texto": "Los torneos de Rocagrís articulan una fantasía de formación heroica para lectores juveniles de aventuras épicas. Issa abandona su vida tranquila en Vallumbría después de sufrir una injusticia y descubrir una fuerza desconocida. Su aprendizaje combina enfrentamientos, amistades y decisiones relacionadas con la libertad y el deber.",
       "evidencias": [
-        "genero_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Issa pasa de trabajar la madera en Vallumbría a competir en unos torneos donde se ponen a prueba la destreza y el carácter. Un viajero misterioso y un joven aprendiz lo acompañan hasta Rocagrís. Juanma Giménez Cabello utiliza esa transformación para explorar la identidad, la resistencia a la opresión y el conflicto entre luchar y vivir en paz.",
+      "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Injusticia en un pueblo tranquilo despierta en Issa fuerza ancestral de guerrero que no pidió serlo. Viajero enigmático y joven aprendiz lo acompañan entre opresión, libertad, deber y paz.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "Ilustraciones de personajes en interior acompañan esta edición en tapa blanda de El ópalo de fuego. El volumen abre Los torneos del destino como inicio de saga, también disponible en Kindle.",
+      "texto": "Los torneos del destino incorpora ilustraciones interiores de sus personajes en esta edición de Editorial Letra Minúscula. La novela ocupa 416 páginas y está disponible en tapa blanda y Kindle. Las imágenes acompañan una historia de fantasía épica centrada en Issa y los combates de Rocagrís, facilitando la identificación visual de sus protagonistas.",
       "evidencias": [
         "sinopsis_editorial",
         "edicion",
-        "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Ciudad de las Bestias abre Memorias del Águila y el Jaguar con Alexander Cold ante una aventura que marcará su viaje. Los torneos del destino abre saga con Issa, torneos en Rocagrís y un reino en juego.",
+      "texto": "Los guardianes de zowl comparte con Los torneos del destino la fantasía épica basada en la aventura, la amistad y las pruebas personales. Juanma Giménez Cabello sitúa el conflicto en torneos de combate y en la resistencia a la opresión. Los misterios de Jembruk también presenta un mundo mágico por explorar, aunque concede mayor protagonismo al descubrimiento de sus secretos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466359603"
+        "isbn-9789403948669"
       ]
     }
   ],
@@ -44,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "11b7b9d713944eaa",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

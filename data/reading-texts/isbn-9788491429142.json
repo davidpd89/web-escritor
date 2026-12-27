@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 4 años, páginas para llenar con mamá: se recomienda a lectores pequeños que disfrutan dibujar y responder preguntas. Magela Ronda propone inventar historias y descubrir cosas del otro para guardar el álbum como tesoro familiar.",
+      "texto": "A partir de 4 años, encaja con madres y peques que quieren construir un diario ilustrado a dos manos. Magela Ronda propone preguntas, dibujos e historias compartidas para conservar en casa.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Cuarenta páginas en tapa dura casi cuadrada, 25 por 24 cm, dejan sitio a dibujos y respuestas desde 4 años con adulto. No es lectura seguida: se completa por momentos y se conserva siempre.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "medidas_y_peso",
-        "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Pensado desde 4 años, reúne 40 páginas en tapa dura con un formato cuadrado de 25 × 24 cm y 470 g. El ancho de mesa facilita dibujar y responder preguntas sin que se cierre el cuaderno.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Libro Secreto de las Sirenas informa sobre tipos, escamas y cuevas de coral para mirar. Tu y Yo, Mama pide producir recuerdos propios dibujando, inventando y contestando con mamá.",
+      "texto": "Frente a Cuentos de Grimm, que entrega relatos cerrados para escuchar, aquí el protagonismo recae en la creación conjunta de quien lee. Se aproxima a El Libro Secreto de las Sirenas por su carácter de regalo ilustrado, con uso participativo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370344245",
         "isbn-9788414359846"
       ]
     }
@@ -38,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "69d55bce6b57a195",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

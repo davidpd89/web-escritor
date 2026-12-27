@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes de arquitectura de grado y posgrado que quieren herramientas para entender un edificio desconocido. Paulette Singley parte de que ya leemos arquitectura y entrena la observación atenta.",
+      "texto": "Forma a estudiantes de arquitectura de grado y posgrado que analizan edificios en su contexto. Paulette Singley despliega 424 páginas en Editorial Reverté con más de trescientas imágenes.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición añade prólogo de Ana Esteban Maluenda y epílogo de Laura Sánchez Carrasco, profesoras en Madrid. Son 424 páginas en tapa blanda dentro de Estudios Universitarios de Arquitectura.",
+      "texto": "Incorpora un prólogo de Ana Esteban Maluenda y un epílogo de Laura Sánchez Carrasco, en tapa blanda de Editorial Reverté. Ese marco docente distingue el ejemplar frente a reimpresiones sin aparato introductorio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
         "edicion",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Analiza leer de fuera adentro, de dentro afuera y de fuera afuera, con conceptos como atmósfera, tectónica, habitabilidad y recinto. Más de 300 imágenes y casos históricos y globales sirven para aplicar el método.",
+      "texto": "La obra organiza sus tres modos de lectura espacial —de fuera adentro, de dentro afuera y de fuera afuera— junto a sus conceptos de terruño, atmósfera o tectónica. Sirve para ejercitar la observación crítica y desdibujar las fronteras entre el paisaje, el interior y el proyecto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Diez Libros de Arquitectura es tratado clásico de Leon Battista Alberti, referencia teórica antigua. Manual de Arqueología de la Arquitectura estudia cómo construían sociedades pasadas; este entrena interpretación presente.",
+      "texto": "Frente a Manual de Arqueología de la Arquitectura, centrado en cómo las sociedades pasadas levantaban espacios, aquí el análisis atiende al proyecto contemporáneo y su autonomía estética. Mantiene la vocación formativa, pero cambia el yacimiento por la interpretación crítica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021182104",
         "isbn-9788445142462"
       ]
     }
@@ -43,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f96392a3329d141d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

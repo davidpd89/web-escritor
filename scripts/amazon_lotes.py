@@ -25,6 +25,7 @@ from reading_amazon_market import asin_from_url, key
 
 LOTE = 16        # las tarjetas de una página: con más ISBN, Amazon devuelve 16 igual
 CADA_DIAS = 2    # la web enseña un precio tres días: con dos siempre queda uno de margen
+ESTRENO_DIAS = 7  # recién salido se pregunta a diario: el primer día Amazon enseña una sola tapa y las demás y el Kindle, después
 APARCADOS_DIAS = 30  # un aparcado visto o no encontrado no se vuelve a preguntar hasta entonces
 CERCA = 60       # días de alrededor de hoy que van primero
 PAGINAS_PESTANA = 100
@@ -128,7 +129,7 @@ class Lotes:
         self.vistos, self.conocidos, self.cola, self.paginas = {}, set(), [], 0
 
     def poner_cola(self, libros, hoy, aparcados=()):
-        """Los publicados sin tarjeta de los últimos CADA_DIAS, los de fecha más cercana a hoy delante, y detrás los
+        """Los publicados sin tarjeta de los últimos CADA_DIAS (un día si acaban de salir), los de fecha más cercana a hoy delante, y detrás los
         `aparcados` por la carga; devuelve cuántos."""
         publicados = {b['isbn13']: b for b in libros if b.get('estado') == 'publicado' and b.get('isbn13')}
         fuera = {b['isbn13']: b for b in aparcados if b['isbn13'] not in publicados}
@@ -136,7 +137,12 @@ class Lotes:
             self.vistos.update(vistos_en_fondo(nuevos))
             self.conocidos |= nuevos
         dia = date.fromisoformat(hoy)
-        corte = (dia - timedelta(days=CADA_DIAS)).isoformat()
+        corte, ayer = ((dia - timedelta(days=d)).isoformat() for d in (CADA_DIAS, 1))
+        estreno = (dia - timedelta(days=ESTRENO_DIAS)).isoformat()
+
+        def toca(isbn):
+            salio = publicados[isbn].get('fecha_publicacion') or ''
+            return self.ultimo(isbn) <= (ayer if estreno <= salio <= hoy else corte)
 
         def orden(isbn):
             try:
@@ -145,7 +151,7 @@ class Lotes:
                 lejos = 9999
             visto = self.ultimo(isbn)
             return (0, lejos) if lejos <= CERCA else (1, visto, lejos)
-        self.cola = [publicados[i] for i in sorted((i for i in publicados if self.ultimo(i) <= corte), key=orden)]
+        self.cola = [publicados[i] for i in sorted(filter(toca, publicados), key=orden)]
         hace = (dia - timedelta(days=APARCADOS_DIAS)).isoformat()
         por_ver = [b for i, b in fuera.items() if self.ultimo(i) <= hace]
         print(f'Precios y formatos: {len(self.cola)} libros publicados y {len(por_ver)} aparcados por la carga por preguntar, '

@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela chilena con humor negro seguirán a La Caldini, acusada por su marido de abandonar hogar común. Cynthia Rimsky la devuelve, vía abogada y ex preso político, a lucha antidictadura juvenil.",
+      "texto": "Con humor negro y aire farsesco, llama a quienes leen ficción política desde la ironía y el ajuste de cuentas generacional. Cynthia Rimsky sitúa a La Caldini entre un juicio doméstico y su pasado en El Salto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Juicio presente abre regreso carnavalesco a barrio El Salto y Chile ochentero sin olor a souvenir. Mujer congelada entre sueños políticos y presente sofocante ajusta cuentas con generación acomodada.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Una acusación de abandono conyugal reabre el contacto con una abogada y un ex preso político en 192 páginas. El conflicto enfrenta la distancia espectral de la militancia ochentera con el acomodo presente.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Yomurí viaja en tren al sur con padre e hija hacia tierras ancestrales e imaginación desbordante. El futuro es un lugar extraño vuelve a dictadura, juicio conyugal y juventud militante distante.",
+      "texto": "Frente a Los perplejos, cambia el viaje intelectual por una sátira coral anclada en la historia reciente chilena. Con Ramal comparte la casa cargada de memoria, aunque aquí domina el sarcasmo sobre el legado familiar.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788439745211"
+        "isbn-9788433951182"
       ]
     }
   ],
@@ -34,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "919c763e9c9ea4fd",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología para lectores clásicos que asocian Navidad victoriana a miedo y misterio junto al fuego. Charles Dickens convive con Anthony Trollope, Charlotte Riddell, Arthur Conan Doyle, Juliana Ewing y Wilkie Collins.",
+      "texto": "Atrae a lectores de antologías clásicas que prefieren el misterio invernal: 400 páginas en tapa dura reúnen a Charles Dickens, Arthur Conan Doyle y Wilkie Collins. Alianza Editorial edita el volumen con relatos de Anthony Trollope, Charlotte Riddell y Juliana Ewing.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Edad de oro del cuento navideño, cuando se consolidó buena parte del espíritu festivo actual. Predominan relatos de miedo y misterio, incluido uno protagonizado por Sherlock Holmes, en 400 páginas.",
+      "texto": "La época victoriana fijó el imaginario navideño combinando calor festivo con sombras góticas y enigmas. Su premisa reúne piezas de suspense y terror, incluido un caso con Sherlock Holmes, para mostrar el reverso menos amable de esas fechas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Sherlock Holmes reúne doce relatos fundamentales del detective célebre. Cuentos victorianos de Navidad lo incluye como una voz entre varias, con Dickens y Collins en clave festiva.",
+      "texto": "Frente a Cuentos de Navidad, centrada en una sola fábula de redención, esta recopilación amplía el abanico hacia el suspense y el enigma. Con Cuentos góticos coincide en el gusto por lo sombrío, pero acota la selección a las fiestas de diciembre.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387752231"
+        "isbn-9791370093457",
+        "isbn-9788414073575"
       ]
     }
   ],
@@ -34,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f6a95df36d999a97",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

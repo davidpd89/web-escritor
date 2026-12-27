@@ -4,16 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes desde 9 años seguidores de Planeta Manga llegan a número 4 con continuidades y desenlaces. Trescientas veinte páginas de manga europeo traen portada hecha por todos los autores de la revista.",
+      "texto": "Este cuarto número de Universo Planeta Manga, de 320 páginas, está dirigido a los lectores a partir de 9 años que siguen revistas seriadas de autores europeos. Combina estrenos, continuaciones y desenlaces.",
       "evidencias": [
-        "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde 9 años, series en curso y desenlaces piden conocer entregas anteriores de Gryphoon, Good Game! y Backhome. Historias nuevas de Alfonso Casas, Inma R y Xavi Juan permiten entrar sin seguir todo.",
+      "texto": "La recomendación desde los 9 años se ajusta a una mezcla de fantasía, humor y acción seriada sin estridencias extremas. La variedad de firmas exige saltar entre tonos y tramas a medio recorrido.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,20 +24,20 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Porque los dos queremos, Sr. Unicornio, Okasan y Rondallas con Lobero son cuatro historias nuevas. Meadow Queen y Aaron Fire van en penúltimos capítulos; Shion, Beastly Circus y Alter Ego concluyen aquí.",
+      "texto": "La premisa reúne cuatro relatos inéditos, capítulos intermedios y cierres de títulos como Shion o Alter Ego junto con una portada coral. El atractivo pasa por el pulso de revista y el seguimiento de sagas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manga issho n? 07 reúne antología europea internacional en más de 300 páginas para todos los gustos. Manga Issho nº 09 combina cuatro editoriales europeas, frente a revista Planeta Manga con series continuadas.",
+      "texto": "Con Manga Issho nº 08 comparte el formato antológico de manga europeo por encima de las 300 páginas, pero aquí se priorizan cierres y estrenos propios del sello. Frente a Manga Issho nº 09, acentúa el seguimiento de series ya iniciadas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388100796",
+        "isbn-9791388102486",
         "isbn-9791388545740"
       ]
     }
@@ -43,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8c5aa39368a32e23",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

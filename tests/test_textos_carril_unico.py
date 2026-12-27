@@ -265,7 +265,7 @@ def test_editorial_y_autor_aceptan_el_catalogo_cargado(monkeypatch, tmp_path):
     assert 'mercado_amazon' not in datos  # no ensucia el catálogo del carril de libros
 
 
-def test_el_edge_que_se_conserva_queda_en_blanco_y_nunca_sin_pestanas(monkeypatch):
+def test_el_edge_que_se_conserva_queda_en_su_pagina_y_nunca_sin_pestanas(monkeypatch):
     import io
     import json
     pasos = []
@@ -277,8 +277,8 @@ def test_el_edge_que_se_conserva_queda_en_blanco_y_nunca_sin_pestanas(monkeypatc
             return io.BytesIO(json.dumps([{'id': 'A', 'type': 'page'}, {'id': 'B', 'type': 'iframe'}]).encode())
         return io.BytesIO(b'{"id": "N"}')
     monkeypatch.setattr(cu.meta_web.urllib.request, 'urlopen', abrir)
-    assert cu.meta_web.vaciar_pestanas(9264)
-    assert pasos == ['list', 'new?about:blank', 'close/A']
+    assert cu.meta_web.vaciar_pestanas(9264, 'https://ejemplo.test/home')
+    assert pasos == ['list', 'new?https://ejemplo.test/home', 'close/A']
 
 
 def test_al_acabar_el_turno_copilot_conserva_su_edge_y_los_demas_no(monkeypatch, tmp_path):
@@ -286,11 +286,11 @@ def test_al_acabar_el_turno_copilot_conserva_su_edge_y_los_demas_no(monkeypatch,
     monkeypatch.setattr(cu, 'abrir', lambda ia: None)
     monkeypatch.setattr(cu.subprocess, 'Popen', lambda *a, **k: FalsoProceso(0))
     monkeypatch.setattr(cu, 'esperar_hijo', lambda hijo, plazo: 0)
-    monkeypatch.setattr(cu.meta_web, 'vaciar_pestanas', lambda puerto: hecho.append(('vacia', puerto)))
+    monkeypatch.setattr(cu.meta_web, 'vaciar_pestanas', lambda puerto, url: hecho.append((url, puerto)))
     monkeypatch.setattr(cu.meta_web, 'cerrar_guardando', lambda puerto: hecho.append(('cierra', puerto)))
     for ia in cu.IAS:
         assert cu.turno(ia, tmp_path, 1) == 0
-    assert hecho == [('cierra', 9239), ('cierra', 9267), ('vacia', 9264)]
+    assert hecho == [('cierra', 9239), ('cierra', 9267), ('https://copilot.cloud.microsoft/home', 9264)]
 
 
 def test_resenas_entre_turnos_una_vez_por_hora_y_publican_una_vez_al_dia(tmp_path):

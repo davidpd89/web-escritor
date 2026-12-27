@@ -1,0 +1,49 @@
+{
+  "id": "isbn-9788419366078",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Seguidores de la novela que prefieren objeto editorial tienen en A través de mi ventana su versión ilustrada. Mantiene el pulso entre Raquel y Ares en 432 páginas pensadas para releer.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientada desde 16 años, conserva el tira y afloja sentimental y los límites personales de la pareja. La encuadernación vistosa no suaviza el componente de provocación del relato.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El salto de miradas furtivas a trato directo articula una comedia romántica de campus y barrio. Su motor es la resistencia mutua antes de ceder al vínculo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A través de ti, se queda en el primer encuentro sin desplegar la continuación del ciclo. Con Mi amor cambia el registro de conquista vecinal por una propuesta más personal de la autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418483509"
+      ]
+    }
+  ],
+  "descartados": [
+    "esta_edicion: empieza con una fórmula gastada («Esta edición de»): abre con el dato propio de este libro",
+    "faltan módulos: esta_edicion"
+  ],
+  "version": 3,
+  "encargo": 2,
+  "fuente_hash": "bb237c0ad5861db3",
+  "origen": "gemini-web"
+}

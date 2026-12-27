@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de novela histórica de librerías y Guerra Civil española. Bárbara, joven alemana huida de Berlín tras victoria nazi, abre pequeña librería en Madrid en 1934, durante Segunda República.",
+      "texto": "Una librería abierta en el Madrid de 1934 sirve de refugio cultural ante el avance del fascismo y la guerra. Bárbara, una alemana que ha escapado del nazismo, intenta construir una nueva vida durante la Segunda República. Interesa a lectores de novela histórica que buscan una perspectiva personal sobre la Guerra Civil y la resistencia mediante los libros.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La librería como lugar para soñar un futuro libre choca con el estallido de la Guerra Civil y una espiral de odio que Bárbara ya conoce de Berlín. Su amor por las letras y por un joven republicano la mantiene aferrada a un país que la obligará a luchar por su vida otra vez.",
+      "texto": "Bárbara llega a Madrid después de huir de Berlín y abre una librería en un país marcado por las tensiones políticas. Su relación con un joven republicano y el estallido de la Guerra Civil amenazan la estabilidad que había conseguido. Mario Escobar relaciona el amor por la literatura con la necesidad de sobrevivir a dos experiencias de persecución ideológica.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo en libro de bolsillo reúne 384 páginas de novela con 400.000 ejemplares vendidos y traducción en quince países. Formatos en tapa blanda, bolsillo y Kindle facilitan llevar Madrid de 1934.",
+      "texto": "La librera de Madrid se presenta en una edición de bolsillo de Penguin Bolsillo, con 384 páginas. También puede leerse en Kindle o tapa blanda. Esta presentación reúne la novela de Mario Escobar ambientada en la Segunda República y la Guerra Civil, centrada en una librera alemana refugiada en Madrid.",
       "evidencias": [
         "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La guardiana de libros protege biblioteca en Berlín de 1933 frente a destrucción nazi. La librera de Madrid traslada defensa de libros a Bárbara exiliada que abre librería antes de Guerra Civil.",
+      "texto": "La guardiana de libros comparte con La librera de Madrid la importancia de la lectura como forma de resistencia durante periodos de persecución. Mario Escobar sitúa esta última en el Madrid republicano y la Guerra Civil. Canción de cuna de Auschwitz también aborda la protección de personas vulnerables frente al nazismo, aunque desde la experiencia de una madre en un campo de concentración.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387652975"
+        "isbn-9791387652975",
+        "isbn-9788413149721"
       ]
     }
   ],
@@ -42,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "318be9c5bcf618c4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

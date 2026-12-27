@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles desde 14 años interesados en editoriales e influencers literarios. Ángela Fletcher desaparece antes de Sant Jordi tras firmar primera novela y conocer a Arán.",
+      "texto": "Una intriga de 528 páginas para los lectores juveniles interesados en el ecosistema de editoriales, redes y debuts literarios. Blue Jeans publica en Editorial Planeta en tapa blanda, bolsillo o Kindle.",
       "evidencias": [
-        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde 14 años e incluye contenido sensible. Desaparición sin rastro de Ángela Fletcher, cadáver de escritora emergente, amor e investigación policial sostienen el riesgo emocional.",
+      "texto": "Desde los 14 años, la novela incluye una advertencia de contenido sensible y combina desaparición con un homicidio. Conviene tener en cuenta ese aviso antes de dársela a lectores jóvenes impresionables.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Jóvenes que desean ser escritores, editoriales e influencers forman escenario del misterio barcelonés. Encuentro de película con Arán precede desaparición y hallazgo que conmociona a la ciudad.",
+      "texto": "La desaparición de Ángela Fletcher tras conocer a Arán y el hallazgo de otra autora muerta sacuden la previa de Sant Jordi. El conflicto mezcla la investigación policial con el pulso romántico entre aspirantes a escritores.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los 15 de Fosbury mezcla amor, amistad y ambición entre deportistas de academia. La última vez que pienso en ti traslada ambición a escritoras jóvenes, Sant Jordi y desaparición investigada.",
+      "texto": "Con Una influencer muerta en París comparte el suspense alrededor de creadores jóvenes, pero aquí el escenario es el mercado del libro y no una gala cosmética. Frente a El campamento, traslada el enigma desde un retiro aislado hacia la ciudad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408318187"
+        "isbn-9788408254966",
+        "isbn-9788408286219"
       ]
     }
   ],
@@ -41,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "165100c7962c3d30",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

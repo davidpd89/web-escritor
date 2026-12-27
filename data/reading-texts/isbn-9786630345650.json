@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a estudiantes y profesionales de química analítica y salud que estudien bebidas cotidianas. Maria Carolina Talio examina yerba mate, té, café, energéticas, gaseosas y aguas en diez capítulos.",
+      "texto": "Indicado para los químicos, bromatólogos y técnicos de control que evalúan infusiones y refrescos. Maria Carolina Talio ordena en Editorial Académica Española sus 196 páginas a lo largo de diez capítulos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Incluye cafeína y azúcares, minerales y edulcorantes, además de aditivos, contaminantes y sustancias formadas al degradarse. Sirve para interpretar resultados según concentración, exposición, preparación y calidad de evidencia, con criterios de rotulado y control.",
+      "texto": "El volumen examina la yerba mate, el café, las aguas y las energéticas junto con su cafeína, sus residuos, sus envases y sus criterios de rotulado. Sirve para ponderar su exposición real, validar sus métodos y comunicar los riesgos con mesura.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mercurio se concentra en un contaminante persistente y tóxico, foco único frente a muchas bebidas y sus contaminantes. Química Analítica Verde añade métricas y metodologías sostenibles al análisis químico.",
+      "texto": "Química Analítica Verde comparte la autora y la base instrumental, pero aquí la aplicación se centra en matrices de consumo diario y etiquetado. Frente a Mercurio, desplaza la toxicología ambiental hacia la formulación y el control de bebidas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9786630232813",
@@ -34,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "aed67dc1cf0272ec",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

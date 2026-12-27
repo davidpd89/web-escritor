@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien sigue la narrativa y la poesía aragonesas recientes y quiere conocer varias firmas de una vez. Ada Menéndez coordina relatos y poemas sobre memoria, identidad, amor, pérdida e introspección.",
+      "texto": "Lugares comunes interesa a lectores que quieren conocer nuevas voces literarias de Aragón mediante relatos y poemas breves. Ada Menéndez coordina una antología de autores emergentes con estilos diferentes. Los textos exploran la memoria, las relaciones afectivas y la identidad desde perspectivas personales que permiten alternar narrativa y poesía.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura salta entre relato y poema, con sensibilidades y estilos distintos en cada pieza. Ese mosaico permite entrar por un texto breve y comparar cómo tratan la memoria o la pérdida autores emergentes.",
+      "texto": "La diversidad de voces aragonesas constituye el eje de Lugares comunes, una colección que combina poesía y narraciones independientes. Los textos examinan el amor, la pérdida y la construcción de la identidad mediante diferentes sensibilidades literarias. La estructura de antología permite reconocer distintas formas de abordar experiencias íntimas sin una trama compartida.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Apache Libros publica la antología en tapa blanda, coordinada por Ada Menéndez y con prólogo de Fran Picón. El volumen se presenta como Nuevas Voces Aragonesas y reúne narrativa y poesía contemporáneas.",
+      "texto": "Lugares comunes reúne una selección de escritores aragoneses emergentes coordinada por Ada Menéndez. El volumen incorpora un prólogo de Fran Picón y combina composiciones poéticas con relatos. La edición de Apache Libros ofrece 258 páginas dedicadas a distintas voces contemporáneas y a sus aproximaciones a la memoria, el amor y la identidad.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion",
-        "editorial"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Edificio umbral también reúne autoras y autores de Aragón, con lugares que no figuran en los mapas. Lugares comunes cambia el eje hacia temas compartidos como identidad y amor, alternando relatos y poemas.",
+      "texto": "Edificio umbral comparte con Lugares comunes el carácter coral y la participación de autores aragoneses, pero conecta sus relatos mediante un edificio sobrenatural. La gata no acude a funerales también trabaja una expresión poética intensa, aunque corresponde a la voz de Ada Menéndez. Lugares comunes reúne estilos diversos y alterna poemas con narraciones sobre experiencias personales.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399195651"
+        "isbn-9791399195651",
+        "isbn-9791387620868"
       ]
     }
   ],
@@ -42,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cea584d3a25c996e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

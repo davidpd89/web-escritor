@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños de 0 a 3 años curiosos por lo que hacen los adultos tienen 20 páginas mudas de cartón. Las profesiones se descubren mediante juego e imaginación, reconociendo acciones familiares en imágenes.",
+      "texto": "De 0 a 3 años, convendrá a quienes buscan un acercamiento visual a los oficios sin depender de frases escritas. Rocio Bonilla plantea escenas breves para reconocer tareas cercanas.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cada secuencia se recorre señalando herramientas, gestos y cambios de escena, inventando en voz alta qué trabajo aparece. Sirve para imitar oficios y ampliar vocabulario cotidiano sin depender de frases escritas.",
+      "texto": "Se presta a nombrar herramientas, inventar diálogos y enlazar acciones en voz alta junto a la criatura. Ayuda a pasar de la viñeta aislada a un orden narrativo simple.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Cartón grueso, tapa dura y solo 20 páginas responden a atención breve entre 0 y 3 años. Su tamaño de 16 cm y peso pensado para manipularlo permiten abrirlo en el suelo o en el regazo.",
+      "texto": "De 0 a 3 años, este ejemplar de 20 páginas en cartón rígido y 16 por 16 centímetros resiste el uso repetido. Editorial Flamboyant fija un peso de 505 gramos en tapa dura.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
         "medidas_y_peso",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un amigo peludo usa mismo recurso mudo para contar llegada de un animal al hogar con humor. De mayor quiero ser... desplaza la mirada a profesiones y a imaginarse adulto mediante el juego.",
+      "texto": "Con Un amigo peludo comparte la estructura muda en cartón y el trazo de Rocio Bonilla, pero cambia la mascota doméstica por el repertorio de profesiones. Frente a Babymoni: ¡Tengo Miedo!, deja el personaje fijo para centrarse en el juego de roles.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387614546"
+        "isbn-9791387614546",
+        "isbn-9788000079806",
+        "isbn-9788000079851"
       ]
     }
   ],
@@ -45,5 +49,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c574033f921d10fa",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

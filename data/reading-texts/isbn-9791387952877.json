@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomiendo esta fábula a quien busca una novela política breve de George Orwell, publicada en 1945. Animales que se rebelan contra dueños humanos ven cómo el nuevo orden repite abusos.",
+      "texto": "Interesa a lectores que buscan una sátira política breve presentada en edición ilustrada de tapa dura. Con sus 160 páginas, ofrece una lectura directa sobre la degeneración de los ideales revolucionarios.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Relato sencillo en apariencia, sátira de ideales revolucionarios traicionados por dentro. Propaganda y corrupción del poder se muestran mediante símbolos de granja y sociedad supuestamente justa.",
+      "texto": "La fábula de 1945 arranca cuando los animales de una granja expulsan a sus dueños para fundar un orden igualitario. El conflicto crece conforme el nuevo poder reproduce los mismos abusos y recurre a la propaganda.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Texto íntegro con ilustraciones de Alexis Chan y traducción de Isobel Richardson en tapa dura. Formato de 13,5 x 18,5 cms, marca páginas de hilo y cantos tintados distinguen este Platino.",
+      "texto": "Incluye la traducción de Isobel Richardson y las ilustraciones de Alexis Chan sobre el texto completo. Mide 13,5 × 18,5 cm y suma encuadernación en tapa dura, cantos tintados y marcapáginas de hilo.",
       "evidencias": [
-        "sinopsis_editorial",
         "traduccion",
         "otros_papeles",
-        "afines_catalogo"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rebelión en la granja - Animal Farm ofrece texto paralelo bilingüe inglés y español. Rebelión en la granja: Novela gráfica pasa la igualdad animal a viñetas, con algunos más iguales que otros.",
+      "texto": "Frente a Rebelión en la granja - Animal Farm, pensada para leer en texto paralelo bilingüe inglés-español, esta edición prioriza el objeto ilustrado en castellano. Con Subir a respirar comparte la inquietud histórica de George Orwell, pero en clave alegórica y mucho más corta.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781836471745",
+        "isbn-9788499890920",
         "isbn-9791388454004"
       ]
     }
@@ -43,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a99eda155a1fa555",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

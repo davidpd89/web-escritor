@@ -4,21 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a estudiantes de Peluquería y Cosmética Capilar que cursan peinados y recogidos. El temario va de higienización capilar y propuesta personalizada a pelucas y extensiones.",
+      "texto": "Interesa a alumnos del grado medio de Peluquería y Cosmética Capilar que trabajan protocolos de salón. Cubre desde la higiene y el diagnóstico visual hasta recogidos, pelucas y extensiones. Sus 184 páginas ordenan la secuencia técnica de cada servicio.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coloración capilar parte del color natural del cabello y la teoría del color. Peinados y recogidos trabaja organización previa, cambio de forma temporal y realización de recogidos.",
+      "texto": "Dialoga con Coloración capilar en el mismo nivel de formación profesional, pero cambia el tinte por el modelado temporal, los recogidos y los postizos. A diferencia de Análisis capilar, se centra en el diseño y ejecución del peinado más que en la piel.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415309567"
+        "isbn-9788415309567",
+        "isbn-9788415309130"
       ]
     }
   ],
@@ -26,5 +29,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d0557fec12195422",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

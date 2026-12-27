@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de metaficción seguirán personaje abandonado por autor ante espacio en blanco y rascacielos que él mismo construye. Daniel Higiénico puebla puerta a puerta universo de extravagantes personajes en 542 páginas.",
+      "texto": "Recomendable para aficionados a la metaficción juguetona y sin prisa: Daniel Higiénico despliega en 542 páginas un edificio donde cada puerta esconde una fábula. Conviene a lectores dispuestos a aceptar el artificio literario como motor.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Arquitecto no es único creador: tras cada telón, Escritor inventa obra y afronta angustia de creación. Protagonistas y secundarios disputan ser auténtico autor y rechazan surgir de mente externa, bajo ojo omnisciente.",
-      "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un personaje abandonado levanta un rascacielos habitado por figuras que disputan su propia autoría frente a un ojo superior. El conflicto nace de la rebelión de las criaturas contra la idea de ser inventadas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El juego favorito, de Leonard Cohen, obra lírica de amores trágicos sin edificio metaficcional. Canción de Navidad, de Charles Dickens, clásico navideño en edición especial con cantos tintados.",
+      "texto": "A diferencia de Canción de Navidad, no busca una redención moral lineal sino un laberinto de voces sobre el oficio de escribir. Frente a El juego favorito, cambia el lirismo amoroso por una arquitectura coral y satírica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c2579d19a3cbbc04",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

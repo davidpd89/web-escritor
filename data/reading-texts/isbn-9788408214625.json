@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de campo firmado por Rebecca Milner y coautores para viajeros que planean estancias largas o transversales por Japón. Sus 944 páginas cubren desde metrópolis hasta ryokan y montaña. Encaja mejor como obra de consulta en ruta que como lectura previa.",
+      "texto": "Para viajeros que preparan una ruta amplia por Japón y necesitan una guía completa. Sus 944 páginas cubren ciudades modernas y experiencias tradicionales. Tokio convive con ryokan, balnearios y monjes budistas.",
       "evidencias": [
-        "autores",
         "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Organiza contrastes entre vida urbana, balnearios, gastronomía y espacios naturales sin aislar el patrimonio. El enfoque es exhaustivo y operativo, pensado para resolver desplazamientos variados.",
+      "texto": "Pone el acento en el contraste entre la tradición antigua y la vida moderna. Añade la naturaleza de las montañas y las playas, más la gastronomía delicada. Es una guía de país, no una selección breve de lugares.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Japón 6 comparte la arquitectura de guía integral del país, pero esta entrega amplía el repertorio de rutas y referencias. Frente a Lo mejor de Japón 5, prioriza la cobertura total frente a la criba selectiva.",
+      "texto": "Lo mejor de Japón 5 selecciona experiencias y lugares auténticos en formato más manejable. Japón 7, con 944 páginas, sirve para planificar el país entero. Una resume y la otra detalla.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408214496"
@@ -35,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "08a8cc07a8f78bfa",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

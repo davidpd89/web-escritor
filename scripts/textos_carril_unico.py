@@ -81,7 +81,9 @@ class IA:
     puerto: int
     lote: int
     perfil: Path | None = None  # None: el Edge lo abre y lo cierra el propio driver (ChatGPT, chatgpt_edge)
-    conservar: bool = False     # Copilot pide el PingID con cada Edge nuevo: el suyo no se cierra
+    # Copilot pide el PingID con cada Edge nuevo: el suyo no se cierra y se queda en esta página. En blanco (24/12, por
+    # ahorrar sus 600 MB) no mantenía la sesión, que es para lo que está abierto (David, 27/12).
+    conservar: str = ''
 
 
 # 26/12/2026: con lotes de 10, Copilot tardaba por lote lo mismo que Meta con 20 (65 y 69 s) y hacía la mitad de fichas.
@@ -90,7 +92,7 @@ IAS = (
     IA('meta', 'meta', 9239, 20, SERVICIO / 'perfil-meta'),
     IA('gemini', 'gemini-web', 9267, 10, SERVICIO / 'perfil-gemini'),
     IA('chatgpt', 'chatgpt', 9240, 20),
-    IA('copilot', 'copilot-web', 9264, 20, Path.home() / '.edge-copilot-9264', True),
+    IA('copilot', 'copilot-web', 9264, 20, Path.home() / '.edge-copilot-9264', 'https://copilot.cloud.microsoft/home'),
 )
 
 
@@ -177,7 +179,7 @@ def turno(ia, out, horas):
         if hijo is not None and hijo.poll() is None:
             subprocess.run(['taskkill', '/PID', str(hijo.pid), '/T', '/F'], capture_output=True, timeout=30)
         if ia.conservar:
-            meta_web.vaciar_pestanas(ia.puerto)
+            meta_web.vaciar_pestanas(ia.puerto, ia.conservar)
         elif ia.perfil is not None:
             meta_web.cerrar_guardando(ia.puerto)
         if previo is None:
@@ -214,7 +216,8 @@ class Publicador:
         self.rt, self.ruta, self.reloj, self.al_dia = rt, Path(ruta), reloj, al_dia
         self.horas = horas or HORAS_PUBLICAR
         base = Path(out).resolve().parent.parent
-        self.carpetas = [Path(out), base / 'reading-author-texts/out', base / 'reading-publisher-texts/out']
+        self.carpetas = [Path(out), base / 'reading-author-texts/out', base / 'reading-publisher-texts/out',
+                         base / 'reading-screen-texts/out']
         try:
             self.estado = json.loads(self.ruta.read_text(encoding='utf-8'))
         except (OSError, ValueError):

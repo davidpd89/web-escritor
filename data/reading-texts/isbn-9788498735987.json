@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cincuenta recetas tradicionales y cincuenta curiosidades madrileñas reúne Elena Segura Jiménez para lectores de cocina casera con presupuesto ajustado. Cocido, patatas a la importancia, lentejas estofadas y gallina en pepitoria vienen paso a paso.",
+      "texto": "Recomendado desde los 14 años para quien quiera cocinar platos castizos de casa y de barra. Elena Segura Jiménez reúne recetas como el cocido madrileño, las patatas a la importancia, los callos o las torrijas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Barras castizas con bravas, callos, ensaladilla y calamares para bocadillo como los de la Plaza Mayor conviven con torrijas y buñuelos de viento. Cada receta añade apuntes y test nostálgicos sobre su significado.",
+      "texto": "Reúne 50 elaboraciones paso a paso y 50 notas históricas o de memoria ligadas a cada plato. Sirve tanto para resolver guisos de cuchara como bocadillos de Plaza Mayor y dulces de sartén.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Recetas de la abuela también guarda cocina de casa, la de Máxima Cuesta durante más de setenta y cinco años. Las recetas coreanas de Tebi Kim mezclan picante, dulce, fermentado y umami, lejos de callos y cocido.",
+      "texto": "Recetas de la abuela comparte el apego por la cocina doméstica heredada, pero este ejemplar acota el repertorio a Madrid. Frente a Las recetas coreanas de Tebi Kim, cambia por completo la despensa y la memoria del lugar.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399195866",
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cafb7011d5dfab7f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

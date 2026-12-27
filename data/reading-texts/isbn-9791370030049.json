@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para radiólogos en formación o en ejercicio que necesitan consulta rápida diaria. Organiza modalidades de imagen por sistemas y órganos, con definiciones y puntos clave. Volumen único de 1025 páginas exige uso como referencia, no lectura lineal.",
+      "texto": "Dirigido a radiólogos residentes y especialistas que necesitan cotejar hallazgos por órganos y sistemas en guardia. Lee A. Grant y Nyree Griffin adaptan la tercera edición con más de dos mil imágenes. El texto prioriza el esquema.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tercera edición incorpora entidades patológicas nuevas e imágenes de técnicas funcionales y moleculares. Actualiza clasificación TNM y criterios RECIST para tumores sólidos. Base reconocida es Grainger & Allison's Diagnostic Radiology en su séptima edición.",
+      "texto": "Tercera edición en tapa dura de Elsevier con 1025 páginas, 2560 gramos y acceso al ebook en inglés. Incorpora criterios RECIST, clasificación TNM y páginas encaradas para revisión.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Más de 2.000 imágenes incluyen radiografías, tomografías, resonancias y ecografías frente a explicaciones encaradas. Apéndice de consulta rápida reúne cuestiones difíciles de recordar y esenciales en práctica. Ebook en inglés permite buscar, anotar, destacar y escuchar texto.",
+      "texto": "Organiza las definiciones, los apéndices y los listados de puntos clave sobre radiografías, tomografías computarizadas, resonancias magnéticas y ecografías. Sirve como consulta rápida para resolver las dudas de la práctica clínica diaria. Su acceso electrónico permite crear notas, destacar pasajes y escuchar el audio en distintos dispositivos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual práctico de inteligencia artificial en entornos sanitarios mira aplicación clínica, investigación y gestión de avances recientes. Tratado de Urología ordena una especialidad desde anatomía hasta técnicas terapéuticas. Aquí eje es diagnóstico por imagen en todas sus modalidades.",
+      "texto": "Frente a Manual práctico de inteligencia artificial en entornos sanitarios, centrado en algoritmos clínicos, aquí manda la semiología de imagen. Con Tratado de Urología, comparte el rigor de consulta, pero acotado a la radiología.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -41,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "129c4e5f494aa56d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

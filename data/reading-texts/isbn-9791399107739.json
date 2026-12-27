@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a madrileños y lectores de crónicas urbanas en 122 páginas. Miguel Aizpuru entra en garitos y calles con bohemios, excéntricos, políticos y músicos olvidados de ayer y hoy.",
+      "texto": "Crónica breve de 122 páginas pensada para lectores que disfrutan de Madrid a través de sus calles, garitos y personajes excéntricos. Miguel Aizpuru mezcla anécdotas de artistas, músicos y bohemios con su propio árbol genealógico hasta Rita de Barrenechea. Conviene a quien prefiere una memoria urbana y afectiva antes que una guía convencional.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cada barrio guarda historia y sentimiento en un Madrid enigmático de ayer y hoy. El árbol genealógico hasta Rita de Barrenechea mezcla anecdotario insólito con vínculo personal del periodista.",
+      "texto": "El periodista mezcla las anécdotas de los artistas, los músicos y los bohemios con el rastreo de su familia hasta Rita de Barrenechea, con la colaboración de Eduardo Laporte. Su enfoque es afectivo y digresivo antes que cartográfico.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Volver a Roma, de Marina García Diéguez, recorre la Ciudad Eterna con mirada periodística íntima. Mapa sentimental de Madrid hace vagabundeo ilustrado por garitos, barrios y antepasados como Rita de Barrenechea.",
+      "texto": "Con Volver a Roma comparte la crónica periodística de una urbe, pero cambia la mirada exterior por el arraigo y el árbol genealógico del autor. Frente a Geografía escrita, privilegia el anecdotario callejero sobre la viñeta abstracta.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408321477"
+        "isbn-9788408321477",
+        "isbn-9788418504839"
       ]
     }
   ],
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "744a69547074dd03",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

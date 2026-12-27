@@ -193,14 +193,14 @@ def edge_responde(puerto, timeout=5):
         return False
 
 
-def vaciar_pestanas(puerto, timeout=5):
-    """Deja el Edge abierto con una sola pestaña en blanco: la sesión sigue en su proceso y la página no ocupa memoria
-    entre turnos (24/12/2026: la de Copilot, 600 MB todo el día para una hora de uso). True si quedó así."""
+def vaciar_pestanas(puerto, url='about:blank', timeout=5):
+    """Deja el Edge abierto con una sola pestaña, en `url`: la sesión sigue en su proceso y lo demás no ocupa memoria
+    entre turnos. True si quedó así."""
     base = f'http://127.0.0.1:{puerto}/json'
     try:
         with urllib.request.urlopen(f'{base}/list', timeout=timeout) as r:  # skipcq: BAN-B310
             viejas = [t['id'] for t in json.loads(r.read()) if t.get('type') == 'page']
-        nueva = urllib.request.Request(f'{base}/new?about:blank', method='PUT')
+        nueva = urllib.request.Request(f'{base}/new?{url}', method='PUT')
         with urllib.request.urlopen(nueva, timeout=timeout) as r:  # skipcq: BAN-B310 - antes que cerrar: sin pestañas Edge se cierra
             json.loads(r.read())['id']
         for pestana in viejas:

@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de novela bélica naval con nombres conocidos y batalla central. Federico Supervielle junta a Juan de Austria, Álvaro de Bazán y Miguel de Cervantes camino de Lepanto en 1571.",
+      "texto": "Una crónica bélica de 304 páginas para los aficionados a la historia naval y los choques en el Mediterráneo del siglo XVI. Federico Supervielle reúne en La Esfera de los Libros una narración en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Antes del choque hay corsarios, aldeas costeras con miedo y una alianza entre España y Venecia. La lectura avanza hacia la mayor confrontación naval de su tiempo, con mando joven y marino veterano.",
+      "texto": "Sigue los preparativos y el choque de octubre de 1571 entre la Liga Santa, con Juan de Austria y Álvaro de Bazán, y las fuerzas otomanas. El conflicto combina el temor costero por los corsarios con la supervivencia en cubierta.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tierra de Álvar Fáñez se mueve en la frontera castellana del siglo XI, en tiempo de héroes. El fiero turco en Lepanto cambia tierra por flotas, Liga Santa y una fecha concreta de octubre de 1571.",
+      "texto": "Con La tierra de Álvar Fáñez comparte el pulso de frontera militar, pero aquí el escenario es una escuadra en alta mar y no la Castilla medieval. Frente a El botín, acota el arco a una campaña decisiva del siglo XVI en lugar de un periplo imperial.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788410340268",
         "isbn-9788416392056"
       ]
     }
@@ -33,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f38d5dda4dd77d32",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

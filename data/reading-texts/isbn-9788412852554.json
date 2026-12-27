@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela de piso compartido y secta para lectores de thriller con humor áspero. Jordi Dausà junta a Matt, farmacéutico precario, con Xavi y Borja, opositor eterno. Lara propone esconder a Bea, fugada de una secta, por mucha pasta.",
+      "texto": "Los seguidores del thriller gamberro y las tramas de barrio encuentran en Jordi Dausà un encargo arriesgado para tres compañeros de piso. Sus 242 páginas en Papelillo Editorial mezclan apuros y crimen.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Copas, ensayos clínicos y donación de semen sostienen la supervivencia de Matt antes del encargo. Esconder a Bea pone patas arriba vidas aburridas y amistades de piso. El dinero fácil choca con riesgo de secta y vecina insistente.",
+      "texto": "Esconder a una fugitiva de una secta a cambio de dinero rompe la rutina precaria de Matt, Xavi y Borja. El conflicto enfrenta la chapuza doméstica con el peligro de quienes la persiguen.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Círculo sitúa el misterio en el instituto Ernest Hemingway, donde nada es lo que parece. El misterio de la lavandería de Yeonnam-dong alivia soledades vecinales en Seúl. Manual de supervivencia mezcla precariedad, piso y fugada escondida.",
+      "texto": "Frente a El misterio de la lavandería de Yeonnam-dong, cambia el remanso contemplativo por un enredo policial de urgencia. Con El Círculo comparte la sospecha colectiva, aunque traslada el tablero del instituto a un piso en apuros.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408307518",
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0100ee7e9dcf5531",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

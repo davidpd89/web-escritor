@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de Corto Maltés en orden cronológico llegan a Siberia, pieza clave de su biografía. Hugo Pratt lo lleva con Rasputín a frontera entre China y Rusia tras tren cargado de oro.",
+      "texto": "Esta sexta entrega en blanco y negro de 116 páginas está indicada para seguidores de la historieta europea que buscan aventuras históricas con ambigüedad moral. Hugo Pratt sitúa el periplo en la caída del orden zarista.",
+      "evidencias": [
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa arrastra a Corto Maltés y Rasputín hacia un convoy cargado de oro en medio del colapso imperial. El conflicto se tensa entre la lealtad forzada de ambos y un entorno fronterizo en descomposición.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Rusia sacudida por proceso revolucionario que acaba con imperio de los zares enmarca búsqueda desesperada de tren de oro. Corto y Rasputín se envuelven en frontera china en edición en blanco y negro.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Corto Maltes. La Casa dorada De Samarcanda es título emblemático posterior con Rasputín en Samarcanda. Corto Maltés. Las Etiópicas lleva Primera Guerra Mundial a África por colonias, frente a Siberia revolucionaria.",
+      "texto": "Con Corto Maltes. La Casa dorada De Samarcanda comparte la dupla con Rasputín y el pulso geográfico, pero aquí manda el frío revolucionario frente al enigma asiático. Frente a Corto Maltés. Las Etiópicas, traslada el conflicto colonial a la estepa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "73acb1a829ceaa0e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

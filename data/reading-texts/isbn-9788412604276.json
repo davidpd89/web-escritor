@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores a los que les gusta ser protagonistas tienen thriller sobrenatural en segunda persona. Laura Lee Bahr abre con cadáver de Sarah y te convierte en aspirante a estrella del rock.",
+      "texto": "Novela de 300 páginas, con traducción de Hugo Camacho Cabeza, para lectores dispuestos a asumir el papel de un aspirante a estrella del rock. Laura Lee Bahr entrelaza su voz con la pesquisa de Simon tras la muerte de Sarah.",
       "evidencias": [
-        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tus decisiones llevan a final de película o a arrodillarte por respuestas, junto a Simon, periodista enamorado de la víctima. Si Sarah murió o no queda dudoso y la muerte es menor problema.",
+      "texto": "La aparición del cadáver de Sarah interpela directamente a quien lee y condiciona el desenlace mediante sus elecciones. El conflicto gira en torno a una pesquisa brumosa donde la propia condición de difunta queda en entredicho.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carne de ángel sirve nueve piezas de noir, gótico y amor oscuro en menú bizarro. Strange pictures pregunta si un dibujo basta para hallar asesino, frente a este tú aspirante a rockero.",
+      "texto": "Con Carne de ángel comparte el imaginario extraño y punzante de Laura Lee Bahr, pero aquí se sostiene una intriga en segunda persona. Frente a Strange pictures, cambia el enigma gráfico por un viaje onírico y musical.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -35,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8823b5f249f17bd4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

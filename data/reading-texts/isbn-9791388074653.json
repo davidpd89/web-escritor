@@ -4,27 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coleccionistas de tiras clásicas tienen casos de 1951-1952 en 176 páginas de Chester Gould. Radio de pulsera, tiroteos, persecuciones, pistas falsas y un bebé ponen a Dick Tracy al límite.",
+      "texto": "Las historietas de Dick Tracy de 1951 y 1952 interesan a lectores del cómic policiaco clásico estadounidense. Chester Gould combina persecuciones, tiroteos y falsas pistas con un dibujo de contrastes marcados. La radio de pulsera del detective forma parte de sus recursos para afrontar investigaciones peligrosas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Policiaco de años cincuenta con calles peligrosas y batallas a vida o muerte sin tregua. Dibujo expresivo de fuertes contrastes acerca narrativa visual a film noir descarnado.",
+      "texto": "La sucesión de casos violentos obliga a Dick Tracy a utilizar tanto sus habilidades deductivas como sus dispositivos tecnológicos. Las persecuciones y los enfrentamientos armados mantienen la tensión, mientras las pistas falsas complican las investigaciones. El estilo gráfico de Chester Gould aproxima las escenas al cine negro.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack 02 - Dick Tracy reúne primeras aventuras y presenta abrigo amarillo, sombrero y reloj radiotransmisor. Dick Tracy 1951-1952 avanza a etapa de violencia extrema, ingenio y justicia inquebrantable.",
+      "texto": "Pack 02 - Dick Tracy también recupera aventuras del detective creado por Chester Gould, pero se centra en algunas de sus primeras historias. Dick Tracy 1951-1952 corresponde a una etapa posterior, con investigaciones más violentas y una estética cercana al cine negro. Ambos permiten seguir la evolución del personaje y su lenguaje gráfico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388441110"
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "142d2462d32e1222",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

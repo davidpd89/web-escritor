@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de poesía polaca siguen a Józef Baran, niño campesino que escondía libros entre sacos de trigo. Veinte años desde Danza con la tierra hasta Luzdelser unen vanguardia y lector común.",
+      "texto": "Acompaña a lectores de poesía de raíz cotidiana: Józef Baran recoge veinte años de versos desde Danza con la tierra hasta Luzdelser. El volumen de Editorial Cántico suma 234 páginas en edición bilingüe polaco-español.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Antología de gente corriente convierte hormiga con grano y árbol hacia cielo en fe y Big Bang del Verde. Arraigo a tierra y soledad de maestro de pueblo sostienen voz propia.",
+      "texto": "El recorrido nace de la biografía de un pastor de Borzęcin que leyó a escondidas y mantuvo una voz ajena a consignas. Su pulso une imágenes sencillas del campo con la serenidad tras la enfermedad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición bilingüe polaco-español de 234 páginas, dieciocho años después de Casa de paredes abiertas. Introducción crítica y entrevista inédita acompañan poemas hasta inéditos de Luzdelser.",
+      "texto": "La edición bilingüe de Editorial Cántico llega dieciocho años después de Casa de paredes abiertas e incorpora introducción crítica y entrevista inédita. Publicada el 20 de octubre de 2026, reúne 234 páginas y pesa 320 g.",
       "evidencias": [
+        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología poética de José Emilio Pacheco mira tiempo, memoria y fugacidad mexicana. El gran legado reúne veinte años bilingües de Baran entre campo, hormiga y herencia de luz.",
+      "texto": "Antología poética comparte el peso de la memoria y el paso del tiempo, pero este libro ancla su tono en el paisaje campesino y la entrevista final. Esperanza de vida ronda las dos décadas de obra, con un registro más urbano que el de Baran.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370092528"
+        "isbn-9791370092528",
+        "isbn-9788418504976"
       ]
     }
   ],
@@ -42,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ab1229f9ac5da145",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -126,12 +126,12 @@ def resolve_groups(channels: list[dict], groups: dict | None) -> list[dict]:
 
 def from_reading_catalogue(
     path: Path, channels_path: Path, groups: dict | None = None, cover_root: Path | None = None, links: dict | None = None,
-    rutas: dict | None = None, today: date | None = None, tag: str = "", comunidades: dict | None = None,
+    rutas: dict | None = None, today: date | None = None, comunidades: dict | None = None,
     veredictos: dict | None = None,
 ) -> dict:
     """Adapt the existing catalogue, preserving reviewed Amazon destinations. `links`: {book id: Amazon URL} for
     editions without one (only the labelled preview uses it). `rutas`: data/reading-amazon-rutas.json; con él, cada
-    libro lleva las categorías que enseña la web y su canal sale de ellas. `today` y `tag` activan los audiolibros.
+    libro lleva las categorías que enseña la web y su canal sale de ellas. `today` activa los avisos.
     `veredictos`: data/reading-classification-verdicts.json (por defecto, el del propio árbol si está)."""
     veredictos = load_verdicts() if veredictos is None else veredictos
     source = catalogue_store.load(path)
@@ -234,12 +234,10 @@ def from_reading_catalogue(
         "channels": channels,
         "books": [canales_comunidad.con_genero_web(b, rutas, tematicos, genre_names) for b in books] if rutas else books,
         "pending": pending,
-        "audiolibros": canales_comunidad.audiolibros(
-            [b for b in source["libros"] if en_la_web(b)], today, tag,
-            lambda b: cover_url(b, cover_root),
-            lambda b: canales_comunidad.nombre_genero((web.get(b["id"]) or [None])[0], rutas), asin_from_url, web,
-        ) if today and rutas else [],
         "anuncios": canales_comunidad.anuncios(comunidades or {}, today) if today else [],
+        # Lo que hoy sale en un canal distinto del que le toca por Amazon: se anota en el resumen del envío.
+        "notas_canal": [n for b in books if today and rutas and b["release_date"] == today.isoformat()
+                        and (n := canales_comunidad.nota_de(b, tematicos))],
     }
 
 
@@ -889,13 +887,14 @@ def channel_jobs(
     done: frozenset | set = frozenset(),
     channels: list[dict] | None = None,
     extras: dict | None = None,
+    elsewhere: frozenset | set = frozenset(),
 ) -> list[dict]:
     """What a channel publishes today, with the one-off notices (`extras["anuncios"]`) first."""
     extras = extras or {}
     if channel.get("formato"):
         jobs = format_jobs(channel, extras, known, done)
     else:
-        jobs = book_jobs(channel, books, today, tag, known, done, channels)
+        jobs = book_jobs(channel, books, today, tag, known, done, channels, elsewhere)
     return notice_jobs(channel, extras) + jobs
 
 
@@ -907,11 +906,13 @@ def book_jobs(
     known: frozenset | set = frozenset(),
     done: frozenset | set = frozenset(),
     channels: list[dict] | None = None,
+    elsewhere: frozenset | set = frozenset(),
 ) -> list[dict]:
     """One digest, or one message per book; weekly only on its day.
 
     With ``channels`` (the whole configuration) a themed channel only takes the books whose first
-    label is its own (``home_chat``): no book is repeated across two themed groups.
+    label is its own (``home_chat``): no book is repeated across two themed groups. ``elsewhere``: lo que ya salió en
+    otro canal temático; si una mejora del reparto cambia un libro de canal, no se publica otra vez (David, 27/12/2026).
     """
     day = today.isoformat()
     platform = channel.get("platform", "telegram")
@@ -921,7 +922,7 @@ def book_jobs(
     mine = [
         b
         for b in books
-        if first_day <= b["release_date"] <= last_day
+        if first_day <= b["release_date"] <= last_day and b["asin"] not in elsewhere
     ]
     mine = [
         b
@@ -1004,6 +1005,20 @@ def run(
 ) -> list[dict]:
     if now is not None and now.time() < SEND_AT:
         return []  # Nothing goes out before 11:30 (Madrid); the 11:30 run sends the day.
+    def elsewhere(channel, known_by_chat, done_by_chat):
+        if not channel.get("categories"):
+            return set()
+        return {
+            asin
+            for c in catalog["channels"]
+            if c.get("categories")
+            and c["chat_id"] != channel["chat_id"]
+            and c.get("platform", "telegram") == channel.get("platform", "telegram")
+            and not (c.get("group") and c.get("group") == channel.get("group"))
+            for sent in (known_by_chat, done_by_chat)
+            for asin in sent.get(c["chat_id"], ())
+        }
+
     def build(known_by_chat, done_by_chat=None):
         done_by_chat = done_by_chat or {}
         return interleave(
@@ -1011,7 +1026,7 @@ def run(
                 (c, channel_jobs(
                         c, catalog["books"], today, tag,
                         known_by_chat.get(c["chat_id"], set()), done_by_chat.get(c["chat_id"], set()),
-                        catalog["channels"], catalog,
+                        catalog["channels"], catalog, elsewhere(c, known_by_chat, done_by_chat),
                     ))
                 for c in catalog["channels"]
             ]

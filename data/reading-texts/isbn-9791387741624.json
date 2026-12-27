@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tercer volumen de Emmie & Amigos, recomendado desde 9 años para lectoras de novela gráfica escolar. Janie nota burlas por su ropa y gustos mientras Maya duda si siguen teniendo algo en común.",
+      "texto": "A partir de 9 años y en el tercer puesto de Emmie & Amigos, resulta cercano para quienes viven el distanciamiento con una amiga de toda la vida. Terri Libenson, traducida por Mariola Cortés-Cros, muestra la grieta entre Janie y Maya.",
       "evidencias": [
-        "saga_amazon",
         "edad_recomendada",
+        "saga_amazon",
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad indicada empieza en 9 años, aunque Janie y Maya viven conflictos de doce: burlas por la ropa, gustos ridiculizados y miedo a perder a la mejor amiga. Son 256 páginas en tapa dura o Kindle, tercer volumen de una saga de cuatro, traducido por Mariola Cortés-Cros.",
+      "texto": "A partir de 9 años, reúne 256 páginas en tapa dura y Kindle, con 472 gramos en edición impresa de Alfaguara. Su extensión intermedia permite seguir sin fatiga los malentendidos de patio.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "saga_amazon",
-        "traduccion"
+        "medidas_y_peso",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Izzy está en las nubes trata el valor de ser diferente en el segundo volumen. Janie es diferente desplaza el foco a aceptación propia cuando el grupo popular aparta y la mejor amiga se aleja.",
+      "texto": "Con Izzy está en las nubes comparte la comedia sobre encajar a los doce años, pero aquí el centro es el desgaste de una amistad íntima frente a las chicas populares. Frente a Emmie es invisible, agudiza la distancia generacional entre compañeras.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387741518"
+        "isbn-9791387741518",
+        "isbn-9791387741501"
       ]
     }
   ],
@@ -39,5 +42,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "250178d8a0f97f43",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores desde 16 años de historia cubana recorrerán 512 páginas de Rémy Herrera. Colonización, independencia, intervención estadounidense, revolución socialista y desafíos del siglo XXI se encadenan.",
+      "texto": "A partir de 16 años, resulta útil para quienes buscan una lectura panorámica de la resistencia cubana desde la colonia. Rémy Herrera traza el recorrido hasta los debates del siglo XXI, con ilustraciones de Dani Rabaza. El volumen se apoya en la colaboración de Arantxa Tirado.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "autores",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Colonialismo español, esclavitud, control estadounidense y embargo actual enmarcan resistencia popular. Investigación rigurosa reivindica soberanía y reverberaciones en luchas de liberación nacional.",
+      "texto": "Articula la esclavitud, el embargo y la Revolución como capítulos de una misma pugna por la soberanía. El enfoque prioriza la memoria popular frente a las versiones oficiales. Sus 512 páginas ofrecen una síntesis extensa.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuba no existe critica revolución convertida en tiranía según su presentación. Una historia popular de Cuba la defiende como esperanza, frente a discursos originales en Trinchera de ideas.",
+      "texto": "A diferencia de Cuba no existe, de José Antonio García Simón, que cuestiona el desenlace del régimen, este libro defiende su continuidad histórica. Con Trinchera de ideas, de Fidel Castro, cambia el formato hacia el discurso directo en lugar del ensayo panorámico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "eb839e9fa96aba8f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

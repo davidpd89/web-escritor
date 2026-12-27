@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La combinación de poesía e ilustración alternativa interesa a lectores que disfrutan de la expresión artística experimental. Andres Ramirez Pinilla reúne versos, letras de canciones y prosa acompañados de imágenes originales. El conjunto explora emociones personales mediante una relación directa entre lenguaje escrito y representación gráfica.",
+      "texto": "Atraerá a los lectores que mezclan su cuaderno gráfico, la canción y el verso áspero sin separar las disciplinas. Andres Ramirez Pinilla reúne sus piezas en 180 páginas de Andy Bohemian, en un formato amplio de 21.01 × 1.09 × 29.69 cm pensado para mirar el trazo. Conviene a quien tolera el registro sin filtros y la mezcla de lírica con ilustración alternativa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Underground poetry mezcla poemas, fragmentos de prosa y composiciones líricas con ilustraciones de estética alternativa. Las emociones difíciles de expresar y los pensamientos íntimos constituyen su materia principal. La lectura alterna recursos verbales y visuales, de modo que las imágenes participan en la construcción del significado y no funcionan únicamente como acompañamiento.",
-      "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El roce entre dibujo frontal y confesión cotidiana sostiene una lectura fragmentaria en tapa blanda y Kindle. Su premisa busca dar voz a pensamientos marginales en 180 páginas, alternando poemas, letras y prosa visual. El conflicto no es narrativo, sino de exposición íntima en las trincheras de lo diario.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Poeta en Nueva York también relaciona poesía e ilustración contemporánea, aunque parte de una obra de Federico García Lorca reinterpretada visualmente. Tiros al aire comparte el vínculo entre verso y música, pero se concentra en letras flamencas. Underground poetry combina composiciones propias, prosa e imágenes alternativas para expresar experiencias emocionales cotidianas.",
+      "texto": "Con Tiros al aire comparte el cruce entre lírica y cancionero, aunque aquí se apoya en un trazo gráfico más crudo. Frente a Mis (no pretendidas) reflexiones de domingo, cambia la viñeta dominical por un tono nocturno.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419466242",
         "isbn-9788419919168"
       ]
     }
@@ -34,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "63f14f0a23666945",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 16 años, conviene a lectores de thriller policíaco con Valencia alterada por clima. Javier Lacomba enfrenta a Elisa Maldonado y Daniel Torres con Alter Ego y luchas internas de UCAS.",
+      "texto": "A partir de los 16 años, este thriller policial encaja con quienes buscan casos oscuros en un escenario alterado por el clima. Javier Lacomba sigue a Elisa Maldonado y Daniel Torres tras la pista de Alter Ego en Valencia.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Edad recomendada parte de 16 años, pese a aparecer también entre libros juveniles. Asesinos en serie por todo país, psicópata Alter Ego y obituarios de víctimas como relatos pueden resultar duros; se suma relación tormentosa y luchas de poder en UCAS.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "División UCAS nace ante explosión de asesinos en serie en país. Firma de Alter Ego convierte obituario en relato, y caza exige a inspectores liberar monstruos propios.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja desde 16 años responde a una trama de homicidios en serie con obituarios literarios y tensión psicológica. A ello se suman el desgaste afectivo de los inspectores y las disputas de poder internas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto cruza una ola criminal de alcance nacional con el deterioro ambiental de la ciudad antes de una gran tormenta. Sus 448 páginas obligan a los investigadores a confrontar sus propios límites.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Punto de partida vuelve a orígenes de doctora Scarpetta y lado oscuro humano, con forense al centro. Der Sandmann, 1936 sitúa misterio en Valencia republicana; aquí Valencia es futura y climática.",
+      "texto": "Punto de partida comparte la indagación forense y el sondeo de conductas extremas, pero este título añade el marco climático y el pulso coral de división. DER SANDMANN, 1936 recupera la Valencia convulsa desde la Guerra Civil.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "fd0db55b7f72bf49",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

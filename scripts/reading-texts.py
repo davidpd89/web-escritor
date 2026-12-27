@@ -46,6 +46,7 @@ OUT = ROOT / '.local/reading-texts/out'
 STATE = ROOT / '.local/reading-texts/state.json'
 AUTHOR_OUT = ROOT / '.local/reading-author-texts/out'  # fichas de autor: scripts/reading-author-texts.py
 PUBLISHER_OUT = ROOT / '.local/reading-publisher-texts/out'  # fichas de sello: scripts/reading-publisher-texts.py
+SCREEN_OUT = ROOT / '.local/reading-screen-texts/out'  # películas y series: scripts/reading-screen-texts.py
 CLASIFICACION = ROOT / '.local/reading-texts/clasificacion.json'  # segunda opinión de ChatGPT sobre género y público
 VEREDICTOS = ROOT / '.local/clasificacion-veredictos/estado.json'  # scripts/reading-classification-verdicts.py
 PROMPT = ROOT / 'scripts/templates/reading-texts-prompt.md'
@@ -2031,8 +2032,18 @@ _INTERCALADAS = {'n': 0}
 _PREPARADAS = {}
 
 
-def modulo_intercalado(out, turno):
-    script = 'reading-author-texts' if turno % 2 else 'reading-publisher-texts'
+# Lo que se escribe entre lotes de libros. Los autores van un turno sí y otro no: el 27/12 quedaban 23.000 por escribir,
+# frente a unos 260 sellos y 1.000 obras llevadas a la pantalla.
+FICHAS = {'autor': 'reading-author-texts', 'editorial': 'reading-publisher-texts', 'pantalla': 'reading-screen-texts'}
+CICLO = ('autor', 'editorial', 'autor', 'pantalla')
+
+
+def tipo_de_turno(turno):
+    return CICLO[(turno - 1) % len(CICLO)]
+
+
+def modulo_intercalado(out, tipo):
+    script = FICHAS[tipo]
     if script not in _AUTORES:
         _AUTORES[script] = load_module(script.replace('-', '_') + '_carril', f'scripts/{script}.py')
     return _AUTORES[script], Path(out).resolve().parent.parent / script
@@ -2045,9 +2056,9 @@ def preparar_intercalada(out, datos):
     if turno in _PREPARADAS:
         return
     try:
-        modulo, base = modulo_intercalado(out, turno)
+        modulo, base = modulo_intercalado(out, tipo_de_turno(turno))
         if isinstance(datos, Relevo):  # sin catálogo: la reserva la siguiente candidata del relevo
-            _PREPARADAS[turno] = datos.ficha('autor' if turno % 2 else 'editorial', modulo, base / 'out')
+            _PREPARADAS[turno] = datos.ficha(tipo_de_turno(turno), modulo, base / 'out')
             return
         _PREPARADAS[turno] = modulo.una_ficha(None, None, None, base / 'out', base / 'state.json', datos=datos, solo_preparar=True)
     except Exception as exc:  # noqa: BLE001 - es un extra: los libros siguen
@@ -2056,12 +2067,12 @@ def preparar_intercalada(out, datos):
 
 
 def ficha_intercalada(args, out, datos=None):
-    """Una ficha de autor o de editorial (por turnos) entre lotes de libros, con el mismo chat. True/False según se
+    """Una ficha de autor, de editorial o de película (por turnos) entre lotes de libros, con el mismo chat. True/False según se
     guardó; None si no había ninguna pendiente o falló: los libros siguen. `datos` es el catálogo ya cargado: así no
     se abre una segunda copia (~500 MB) por cada ficha."""
     _INTERCALADAS['n'] += 1
-    nombre, script = (('autor', 'reading-author-texts') if _INTERCALADAS['n'] % 2 else
-                      ('editorial', 'reading-publisher-texts'))
+    nombre = tipo_de_turno(_INTERCALADAS['n'])
+    script = FICHAS[nombre]
     try:
         if script not in _AUTORES:
             _AUTORES[script] = load_module(script.replace('-', '_') + '_carril', f'scripts/{script}.py')
@@ -2327,15 +2338,37 @@ def git(*args, cwd=ROOT, capture=False, timeout=None):
 FETCH_TIMEOUT = 300
 
 
+RAMAS_ALTAS = 'automation/reading-datos-*'
+
+
+def altas_en_camino(clave):
+    """(commit, id del catálogo) de la carga más reciente que aún no está en main, o None. `clave`: el catálogo de main.
+
+    27/12 (David): las altas pasan horas en su rama mientras la carga las comprueba, y las IA esperaban a que entrasen.
+    El catálogo de esa rama es el de main más las altas. Solo vale si main no ha cambiado el suyo desde que salió: si ya
+    entró, o entró otra carga, manda main. Los textos se publican con el catálogo de main: el de un alta espera."""
+    try:
+        refs = git('for-each-ref', '--sort=-committerdate', '--count=1', '--format=%(objectname)', f'refs/remotes/origin/{RAMAS_ALTAS}', capture=True)
+        if not (commit := (refs or '').strip()):
+            return None
+        base = git('merge-base', 'origin/main', commit, capture=True).strip()
+        if git('rev-parse', f'{base}:{catalogue_store.SHARDS}', capture=True).strip() != clave:
+            return None
+        nueva = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
+    except subprocess.SubprocessError:
+        return None
+    return (commit, nueva) if nueva != clave else None
+
+
 def catalogo_en_main():
-    """(commit de origin/main, id del catálogo en él) tras un fetch: dice si main trae otro catálogo sin leerlo."""
-    git('fetch', '-q', 'origin', 'main', timeout=FETCH_TIMEOUT)
+    """(commit, id del catálogo en él) tras un fetch: el de origin/main o el de la carga en camino, sin leerlo."""
+    git('fetch', '-q', 'origin', 'main', f'+refs/heads/{RAMAS_ALTAS}:refs/remotes/origin/{RAMAS_ALTAS}', timeout=FETCH_TIMEOUT)
     commit = git('rev-parse', 'origin/main', capture=True).strip()
     try:
         key = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
     except subprocess.CalledProcessError:
         key = git('rev-parse', f'{commit}:{catalogue_store.LEGACY}', capture=True).strip()
-    return commit, key
+    return altas_en_camino(key) or (commit, key)
 
 
 def refreshed_catalogue(data, seen):
@@ -2465,9 +2498,10 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     texts = sorted(out.glob('*.json'))
     authors_out = AUTHOR_OUT if out == OUT else out.parent / 'author-texts-none'
     publishers_out = PUBLISHER_OUT if out == OUT else out.parent / 'publisher-texts-none'
+    screen_out = SCREEN_OUT if out == OUT else out.parent / 'screen-texts-none'
     verdicts_state = VEREDICTOS if out == OUT else out.parent / 'veredictos-none.json'
     pending_verdicts = any(isinstance(e, dict) and e.get('aceptado') for e in (read_json(verdicts_state, {}) or {}).values())
-    nada_nuevo = not texts and not any(authors_out.glob('*.json')) and not any(publishers_out.glob('*.json'))         and not pending_verdicts
+    nada_nuevo = not texts and not any(any(d.glob('*.json')) for d in (authors_out, publishers_out, screen_out))         and not pending_verdicts
     interrumpida = recuperar_interrumpida(publisher)
     if nada_nuevo and interrumpida:
         # Sin textos nuevos la PR anterior no se sustituye: se retoma por el camino de siempre (regenerar y publicar).
@@ -2516,13 +2550,16 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     # Fichas de sello (scripts/reading-publisher-texts.py): mismo criterio, revalidadas con los datos de main.
     if any(publishers_out.glob('*.json')):
         load_module('reading_publisher_texts', 'scripts/reading-publisher-texts.py').copy_valid(tree, publishers_out)
+    # Películas y series de los libros (scripts/reading-screen-texts.py).
+    if any(screen_out.glob('*.json')):
+        load_module('reading_screen_texts', 'scripts/reading-screen-texts.py').copy_valid(tree, screen_out)
     # Restos de ChatGPT (marcas entity, citas, campos internos) de todo lo copiado: así no vuelven en cada tanda.
     limpieza, _ = load_module('limpiar_textos_marcado', 'scripts/limpiar_textos_marcado.py').limpiar_arbol(tree, aplicar=True)
     if limpieza:
         print(f'Limpieza de marcas antes de publicar: {limpieza}', flush=True)
     # Webs y fuentes nuevas de autores Y sellos: se comprueban tras copiar ambas y antes de construir (sin comprobar
     # no se enlazan; antes las de sello se copiaban después de la comprobación y salían siempre como texto).
-    if any(authors_out.glob('*.json')) or any(publishers_out.glob('*.json')):
+    if any(any(d.glob('*.json')) for d in (authors_out, publishers_out, screen_out)):
         run_check = subprocess.run([sys.executable, 'scripts/reading_author_links.py', 'check'], cwd=tree, check=False)
         if run_check.returncode:
             print('Aviso: sin comprobar enlaces de autor y sello; las fuentes nuevas salen como texto', flush=True)
@@ -2566,10 +2603,11 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     count = len([p for p in paths if p.startswith('data/reading-texts/')])
     authors_count = len([p for p in paths if p.startswith('data/reading-author-texts/')])
     publishers_count = len([p for p in paths if p.startswith('data/reading-publisher-texts/')])
+    screen_count = len([p for p in paths if p.startswith('data/reading-screen-texts/')])
     title = f'Orientación propia en {count} fichas de lectura' + (f', {authors_count} de autor' if authors_count else '') \
-        + (f' y {publishers_count} de editorial' if publishers_count else '')
+        + (f', {publishers_count} de editorial' if publishers_count else '') + (f', {screen_count} de películas y series' if screen_count else '')
     if verdicts_count:
-        title = (title + f' y {verdicts_count} veredictos de clasificación') if count or authors_count or publishers_count else \
+        title = (title + f' y {verdicts_count} veredictos de clasificación') if count or authors_count or publishers_count or screen_count else \
             f'Veredictos de clasificación de {verdicts_count} libros'
     git('switch', '-q', '-c', branch, cwd=tree)
     git_add(paths, cwd=tree)
@@ -2805,11 +2843,14 @@ RELEVO_FICHAS = 300
 RELEVO_MAX_S = 60 * 60   # el árbol de Amazon y lo demás que no entra en la clave de la cola se releen cada hora
 RELEVO_LOCK_STALE_S = 5 * 60  # el preparador renueva el cerrojo cada RELEVO_LATIDO_S: uno parado más que esto murió
 RELEVO_LATIDO_S = 30
+# Quien espera la lista de otro carril lo dice: en silencio, el vigilante cerró por colgadas a Copilot, ChatGPT y Meta (27/12).
+RELEVO_AVISO_S = 5 * 60
 RELEVO_REINTENTO_S = 2 * 60   # tras un preparador fallido, antes de lanzar otro (el carril sigue con el relevo que tenga)
 RELEVO_GUARDAR = 3            # relevos por código que se conservan: un carril puede estar leyendo el anterior
 # 26/12 08:23-08:35: tras un cambio de código, Copilot y Gemini pararon 12 min esperando su relevo con uno de hacía 7 min
 # al lado. Se usa el del código anterior mientras se prepara el propio; un texto que ya no valga vuelve a la cola por su hash.
-RELEVO_PRESTADO_S = 60 * 60
+# 27/12: con una hora no bastaba; el relevo nuevo tardó 61 min, el viejo caducó y las cuatro IA pararon a la vez.
+RELEVO_PRESTADO_S = 6 * 3600
 RELEVO_AJENO_S = 12 * 3600    # los de otro código (carriles ya relanzados) se borran pasado esto
 SALIDA_CODIGO_NUEVO = 3       # el código en disco ya no es el del carril: acaba su turno y vuelve con el nuevo
 
@@ -2937,7 +2978,7 @@ def _escribir_relevo(out, carpeta, codigo, de_main, horizonte, fichas):
     gen = time.time_ns()
     base = carpeta / f'{codigo}-{gen}'
     tmp = carpeta / f'{base.name}.jsonl.tmp'
-    entradas, offsets, listas, momentos = [], {}, {'autor': [], 'editorial': []}, {}
+    entradas, offsets, listas, momentos = [], {}, {tipo: [] for tipo in FICHAS}, {}
     with open(tmp, 'wb') as f:
         def escribir(clave, p):
             linea = json.dumps(p, ensure_ascii=False).encode('utf-8')
@@ -2963,16 +3004,17 @@ def _escribir_relevo(out, carpeta, codigo, de_main, horizonte, fichas):
         anterior = Relevo(out, codigo)
         if not anterior.mirar() or anterior.seen != seen:
             anterior = None
-        for tipo, turno in (('autor', 1), ('editorial', 2)):
+        for tipo in FICHAS:
             if not fichas:
                 break
+            cuantas = fichas * CICLO.count(tipo)
             try:
-                modulo, base_fichas = modulo_intercalado(out, turno)
+                modulo, base_fichas = modulo_intercalado(out, tipo)
                 # Calcularlas son ~5 min de los ~6 del relevo (26/12): con el mismo catálogo valen las que sigan libres.
-                momentos[tipo], elegidas = _fichas_que_siguen(anterior, tipo, modulo, base_fichas / 'out', fichas)
+                momentos[tipo], elegidas = _fichas_que_siguen(anterior, tipo, modulo, base_fichas / 'out')
                 if elegidas is None:
                     momentos[tipo] = time.time()  # lo escrito después por otra IA no se repite (escrita_desde)
-                    elegidas = modulo.candidatas(fichas, base_fichas / 'out', base_fichas / 'state.json', datos=data)
+                    elegidas = modulo.candidatas(cuantas, base_fichas / 'out', base_fichas / 'state.json', datos=data)
                 for p in elegidas:
                     listas[tipo].append(f'{tipo}:{len(listas[tipo])}')
                     escribir(listas[tipo][-1], p)
@@ -2987,15 +3029,16 @@ def _escribir_relevo(out, carpeta, codigo, de_main, horizonte, fichas):
     return len(cola), len(entradas), sum(map(len, listas.values())), fases
 
 
-def _fichas_que_siguen(anterior, tipo, modulo, carpeta, fichas):
-    """(momento, payloads) de las candidatas del relevo anterior que siguen libres si son al menos la mitad; si no,
+def _fichas_que_siguen(anterior, tipo, modulo, carpeta):
+    """(momento, payloads) de las candidatas del relevo anterior que siguen libres si son al menos la mitad de ellas; si no,
     (None, None) y se calculan de nuevo."""
     if anterior is None:
         return None, None
     momento = (anterior.actual.get('fichas_at') or {}).get(tipo, 0.0)
-    libres = [p for clave in anterior.actual.get('fichas', {}).get(tipo, [])
+    antes = anterior.actual.get('fichas', {}).get(tipo, [])
+    libres = [p for clave in antes
               if (p := anterior.payload(clave)) is not None and modulo.libre(p, carpeta, momento)]
-    return (momento, libres) if len(libres) * 2 >= fichas else (None, None)
+    return (momento, libres) if libres and len(libres) * 2 >= len(antes) else (None, None)
 
 
 def _podar_relevos(carpeta, ahora=None):
@@ -3339,7 +3382,12 @@ class Lotes:
         urgencia cuenta los días), tiene más de RELEVO_MAX_S o se acabaron sus fichas de autor o de editorial."""
         r = self.relevo
         fichas = getattr(self.args, 'intercalar', 0) or getattr(self.args, 'autores_si_vacio', False)
-        agotadas = fichas and any(r.actual.get('fichas', {}).get(t) and r.sin_fichas(t) for t in ('autor', 'editorial'))
+        # Una lista que salió corta ya llevaba todas las que hay: gastarla no pide otro relevo (una hora de trabajo) mientras
+        # quede de otro tipo.
+        listas = {t: v for t, v in r.actual.get('fichas', {}).items() if v}
+        gastadas = [t for t in listas if r.sin_fichas(t)]
+        agotadas = fichas and (any(len(listas[t]) >= RELEVO_FICHAS * CICLO.count(t) for t in gastadas)
+                               or bool(gastadas) and len(gastadas) == len(listas))
         return bool((con_payload < RELEVO_MINIMO and len(r.cola) < (r.total or 0)) or agotadas or r.prestado()
                     or time.time() - (r.creado or 0) > RELEVO_MAX_S or r.dia != str(datetime.now(ZoneInfo('Europe/Madrid')).date()))
 
@@ -3355,11 +3403,14 @@ class Lotes:
         if self._preparador is None and time.time() >= self._reintento_en and not relevo_ocupado(self.relevo.carpeta):
             print('Relevo pedido: otro proceso carga el catálogo y prepara los próximos lotes', flush=True)
             self._preparador = lanzar_preparador(self.out, self.relevo.codigo, self.args.refresh_data)
+        aviso = time.time() + RELEVO_AVISO_S
         while esperar and (self._preparador is not None or relevo_ocupado(self.relevo.carpeta)):
-            if self._preparador is not None:
-                self._preparador.wait()
-            else:
-                time.sleep(5)  # el de otro carril: su relevo vale también para este
+            if self._preparador is not None and self._preparador.poll() is not None:
+                break
+            time.sleep(5)
+            if time.time() >= aviso:
+                print('Esperando la lista de otro proceso (en marcha)', flush=True)
+                aviso = time.time() + RELEVO_AVISO_S
             self.vigilar_relevo()
         if esperar:
             self.relevo.mirar()

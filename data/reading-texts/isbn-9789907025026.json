@@ -1,39 +1,37 @@
 {
   "id": "isbn-9789907025026",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a estudiantes de ingeniería, posgrado y técnicos de logística con base en optimización lineal que necesiten resolver rutas o horarios. Fernando Sandoya despliega 354 páginas entre teoría, pruebas y código en Python.",
+      "texto": "Los estudiantes de ingeniería y ciencias aplicadas, los alumnos de posgrado y los profesionales de la logística, el transporte y la producción encontrarán una formación práctica en optimización combinatoria. Fernando Sandoya explica cómo diseñar, programar y evaluar metaheurísticas mediante Python, con ejemplos de problemas reales y procedimientos para comprobar experimentalmente la calidad de las soluciones.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda búsqueda tabú, recocido simulado, colonias de hormigas e hiperheurísticas mediante intuición, seudocódigo, resolución manual y scripts. Incorpora validación estadística con instancias como TSPLIB y CVRPLIB.",
+      "modulo": "contenido_y_uso",
+      "texto": "El manual presenta 48 algoritmos, 175 ejercicios y un paquete de Python con más de 1800 pruebas automáticas. Cada método se explica mediante una idea intuitiva, seudocódigo, un ejemplo resuelto y una implementación reproducible, con experimentos sobre problemas de rutas, producción, localización y planificación.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Fundamentos del aprendizaje automático, más volcado en inferencia estadística, este libro se centra en búsqueda combinatoria y reparto. Con IA en sanidad comparte aplicación computacional, pero su núcleo es la ingeniería operativa.",
+      "texto": "Expresiones de After Effects para animadores, de Jorge Mochón Urango, comparte la enseñanza de procedimientos técnicos mediante explicaciones progresivas y ejemplos prácticos. Metaheurísticas se dirige a la optimización matemática y la programación, con algoritmos reproducibles en Python y experimentación computacional para evaluar sus resultados.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783565944484",
-        "isbn-9791388573286"
+        "isbn-9791399319200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1c5f097884441256",
-  "origen": "gemini-web"
+  "fuente_hash": "5d789957af993a61",
+  "origen": "chatgpt-web"
 }

@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se lo recomendaría a niños desde 8 años que visitan museos y leen cuentos de Andersen. Prisca conoce normas del Prado, pero su madre guía le revela tres reglas especiales para salas antiguas.",
+      "texto": "A partir de 8 años, resulta cercano para quienes disfrutan de enigmas en salas de arte. Diego Arboleda sigue a Prisca cuando su madre, guía en el Museo del Prado, le revela tres reglas nocturnas.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Desde 8 años, tapa dura ilustrada por Paco Roca Martínez de 88 páginas, también en Kindle. Extensión de novela infantil breve para leer por capítulos, no álbum de una sentada.",
+      "texto": "De 8 años en adelante, sus 88 páginas en tapa dura y formato manejable de 22 por 15 centímetros encajan bien en lectura autónoma. Con ilustraciones de Paco Roca Martínez y edición de Nórdica Libros, también existe en Kindle.",
       "evidencias": [
         "edad_recomendada",
+        "numero_paginas",
         "formatos_disponibles",
         "otros_papeles",
-        "numero_paginas"
+        "editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El museo del crimen recorre museo donde belleza convive con violencia y muerte; aquí museo esconde magia y cuentos de hadas. Gran zootel reúne hotel disparatado de varios autores, frente a secreto único del Prado.",
+      "texto": "Con El museo del crimen comparte el escenario de galerías con secretos, pero cambia el tono sombrío por el guiño a Andersen. Frente a Gran zootel, concentra el disparatado enredo en un recinto real con normas muy precisas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -37,5 +40,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "11af7b2bd7db50bb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

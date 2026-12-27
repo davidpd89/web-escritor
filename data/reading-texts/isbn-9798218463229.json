@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía premiada que buscan edición ampliada con libro completo incluido. Cine Fractal suma Lazarus, Premio Internacional Manuel Acuña, en 180 páginas de David Cruz.",
+      "texto": "Edición ampliada de 180 páginas para lectores de poesía contemporánea interesados en la reiteración y el eco interior. David Cruz incorpora completo el poemario Lazarus.",
       "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Segunda edición ampliada reúne poemario principal y Lazarus completo, Premio Internacional Manuel Acuña. Versos de pasos repetidos y mantra marcan retorno obsesivo sobre una figura en 180 páginas.",
+      "texto": "Avanza mediante un retorno obsesivo sobre la propia voz y el rastro del otro, con cadencia de mantra. Su conflicto es de reconocimiento: medir cuánto queda de uno al seguir pasos ajenos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Credo del ardor trae 78 páginas y Premio Nacional de Poesía José Hierro de 2019. Cine Fractal llega a 180 páginas en segunda edición ampliada de David Cruz. Incluye Lazarus completo, Premio Internacional Manuel Acuña, dentro del volumen.",
+      "texto": "Con Credo del ardor comparte la densidad lírica de certamen, pero este volumen reúne dos cuerpos en una entrega extendida. Frente a Fábulas de un tiempo nuevo, privilegia el desdoblamiento íntimo sobre la alegoría.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416731091"
+        "isbn-9788416731091",
+        "isbn-9788495710161"
       ]
     }
   ],
@@ -38,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "bfa68b85b41fa1e5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

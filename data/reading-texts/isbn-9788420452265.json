@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños desde 9 años que observan secretos seguirán a Cereza, de diez años y medio, con hermano Valentín. Joris Chamblain y Aurélie Neyret mezclan cómic a color y páginas de diario investigativo.",
+      "texto": "Desde los 9 años, resulta un primer paso accesible en la serie para quienes disfrutan de enigmas cotidianos: Joris Chamblain y Aurélie Neyret abren en 64 páginas el vínculo entre Cereza y su hermano Valentín. Encaja con lecturas compartidas donde el cuaderno funciona como pista.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Sesenta y cuatro páginas en tapa dura desde 9 años dan aventura breve con ilustraciones a todo color. Premio al Mejor Cómic Infantil del Festival de Angoulême y más de 100.000 lectores respaldan serie.",
-      "evidencias": [
-        "edad_recomendada",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Con 64 páginas en tapa dura y traducción de Mariola Cortés-Cros, el tramo de 9 años acompaña bien la alternancia entre viñetas y páginas de diario. El ritmo visual sostiene el interés sin exigir tramos largos de texto corrido.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de Cereza 1 - El zoo petrificado sigue la primera investigación de Cereza hacia el corazón del bosque. Los diarios de Cereza 6 - El viaje y el olvido continúa la serie, frente al secreto compartido aquí con Valentín.",
+      "texto": "Respecto a Los diarios de Cereza 1, conserva el universo de observación y secretos, pero reordena el arranque junto a Valentín. Con Lulú y Nelson 1 comparte el trazo de Aurélie Neyret, aunque cambia el cuaderno doméstico por una travesía hacia África.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410489226",
         "isbn-9788420486291",
+        "isbn-9788420441078",
         "isbn-9788419982445"
       ]
     }
@@ -37,5 +42,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cff7f8e9d1612941",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

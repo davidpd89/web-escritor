@@ -4,23 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 3 a 10 años, se recomienda a niños que se acuestan tarde por pantallas. Mati vuela en su almohada al reino del Abuelo Sueño, donde ayudantes preparan sueños entre nubes.",
+      "texto": "Familias con niños de 3 a 10 años hallan un cuento breve para leer antes de apagar la luz. El viaje de Mati junto al Abuelo Sueño enlaza fantasía con el hábito de soltar pantallas.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ilustraciones delicadas de estilo acuarela acompañan almohadas que surcan el cielo y máquina que transforma imaginación. La edición en tapa blanda o Kindle está pensada para compartir en familia antes de acostarse.",
+      "texto": "Snezhana Karmanova firma un volumen en tapa blanda de 32 páginas con acuarelas pensadas para la lectura compartida. La edición de Snejana Bogaerts prioriza el formato cuadrado ligero de 109 gramos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "De 3 a 10 años encajan 32 páginas ilustradas sobre curiosidad, valentía y desconexión nocturna. El tramo amplio permite escucha familiar en pequeños y lectura autónoma en mayores.",
+      "texto": "De 3 a 10 años resulta manejable por sus 32 páginas y su trama directa sobre almohadas que pierden sueños. En voz alta funciona bien con los más pequeños, mientras los mayores leen el mensaje sobre el descanso.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
@@ -29,13 +33,15 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres huellas de lobo lleva a bosque nevado y aventura. Animal Jack 1 da a Jack poder de transformarse en animal, frente a Mati ayudando a devolver sueños a almohadas vacías.",
+      "texto": "Con La primavera de Varia comparte la sensibilidad de Snezhana Karmanova hacia el entorno cercano, pero aquí el conflicto gira en torno a la noche y el sueño. Frente a Tres huellas de lobo, cambia el bosque nevado por un taller aéreo de fantasía.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789908998855"
+        "isbn-9789908998855",
+        "isbn-9789908977188"
       ]
     }
   ],
@@ -43,5 +49,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4cad76581375f28c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

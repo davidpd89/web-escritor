@@ -4,54 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 6 años, en Primeras lecturas: se recomienda a lectores infantiles de rescates de animales con actividades. Mathilde Paris reúne a Félix y su prima Thelma viajando por el mundo tras bebés lince, un oso perdido y un bebé delfín en tres historias.",
+      "texto": "A partir de 6 años, resulta accesible para quienes dan el salto a capítulos cortos con rescates de fauna. Mathilde Paris reúne tres entregas protagonizadas por Félix y su prima Thelma. Los relatos giran en torno a linces, osos y delfines.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
-        "sinopsis_editorial",
         "autores",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Edición especial Auzou en tapa blanda, 208 páginas y 456 g, que recopila tres libros de Misión Animal en un solo viaje mundial. Incluye Salvemos a los bebés lince, SOS bebé oso perdido y Salvemos al bebé delfín, con actividades entre historias.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "edicion",
-        "numero_paginas",
-        "medidas_y_peso",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se lee historia a historia y se intercalan las actividades anunciadas en el título entre rescates. El viaje mundial permite elegir lince, oso o delfín según el animal que apetezca.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de 6 años, 208 páginas recopiladas piden lectura por entregas si aún se afianza autonomía. Tapa blanda de 20,6 por 15,5 cm resulta manejable para primeras lecturas compartidas.",
+      "modulo": "esta_edicion",
+      "texto": "Compilación en tapa blanda del sello Auzou que junta tres títulos de Misión Animal en un solo volumen. Reúne 208 páginas y pesa 456 gramos con formato apaisado de 20,6 × 15,5 cm.",
       "evidencias": [
-        "edad_recomendada",
+        "edicion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Agrupa tres historias breves sobre rescates animales que permiten avanzar por episodios independientes. Cada tramo plantea un destino distinto alrededor del mundo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Volumen de 208 páginas en tapa blanda, con medidas de 20,6 × 2 × 15,5 cm y 456 gramos. La recomendación desde 6 años responde a su carácter de recopilación de primeras lecturas.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "medidas_y_peso"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Baby Unicorns 3, de Vanesa Pérez-Sauquillo Muñoz, sitúa a Nora cuidando unicornios mágicos en la Academia de Lilibel junto al hada de la nieve. Misión animal cambia academia y magia por Félix y Thelma rescatando lince, oso y delfín reales en peligro, con actividades.",
+      "texto": "A diferencia de Stop invasión. Misión galáctica, de Teresa Blanch, aquí el peligro no es extraterrestre sino el rescate de especies. Con Dora. Los colores perdidos, comparte el recorrido guiado, aunque con un formato de tres relatos reunidos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387906115"
+        "isbn-9788468377766",
+        "isbn-9788408307242"
       ]
     }
   ],
@@ -59,5 +57,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "fbf58963ff794afd",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

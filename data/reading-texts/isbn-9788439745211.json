@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de aventura familiar imaginativa acompañarán a Eliza y su padre enamoradizo, que rechaza hogar de ancianos. Cynthia Rimsky los sube a tren al sur tras media hermana escurridiza y familia desunida.",
+      "texto": "De prosa imaginativa y desvíos insólitos, seduce a lectores de narrativa hispanoamericana que disfrutan de fábulas familiares excéntricas. Cynthia Rimsky acompaña a Eliza y a su padre en un trayecto hacia el sur.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Grupo que recupera tierras ancestrales se cruza con padre e hija y pasado común los une a misión alucinante. Imágenes y objetos protagonizan desconcierto, risa y curiosidad en movimiento.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El intento de llevar al padre a una residencia deriva en la búsqueda de una media hermana y en un encuentro con viajeros de tierras ancestrales. El conflicto oscila entre el desconcierto y la reconciliación en 264 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El futuro es un lugar extraño regresa carnavalescamente a exmilitante chilena y dictadura. Yomurí avanza hacia orígenes y nuevos caminos en tren, con padre, hija y tierras ancestrales.",
+      "texto": "A diferencia de El futuro es un lugar extraño, desplaza el filo político hacia una aventura de carretera y desmesura. Con Los perplejos conserva la mirada curiosa sobre objetos y desvíos, pero con mayor impulso narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788439745228"
+        "isbn-9788439745228",
+        "isbn-9788433951182"
       ]
     }
   ],
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c80379c6739c982e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

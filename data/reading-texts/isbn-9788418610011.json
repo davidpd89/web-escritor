@@ -1,0 +1,34 @@
+{
+  "id": "isbn-9788418610011",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Pequeños desde los 3 años que no se deciden por un héroe tienen historias ilustradas de todo Marvel. Cada una se lee en cinco minutos, pensada para soñar con personajes favoritos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marvel. Cuentos de 5 minutos acompaña al equipo de héroes más poderosos contra villanos peligrosos. Marvel. Quién es quién cambia el cuento por una guía de 40 personajes para fans.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416914753",
+        "isbn-9788416914920"
+      ]
+    }
+  ],
+  "descartados": [
+    "edad_y_formato: formato: «tapa blanda permite» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: edad_y_formato"
+  ],
+  "version": 3,
+  "encargo": 2,
+  "fuente_hash": "a59d8e57c9d610a6",
+  "origen": "meta-web"
+}

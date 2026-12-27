@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Clarice Lispector cronista en Jornal do Brasil entre 1967 y 1973. Selección cronológica de 222 páginas, traducida por Elena Losada, donde presupuesto, sopera, teléfono mudo e hijos forman autobiografía.",
+      "texto": "Atrae a los aficionados a la prensa literaria que buscan una voz sin corsés formales. Clarice Lispector reúne en Ediciones Siruela sus 222 páginas de columnas escritas entre 1967 y 1973, traducidas por Elena Losada.",
       "evidencias": [
-        "sinopsis_editorial",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Voz de ama de casa frente a problemas domésticos convive con nombre ya en enciclopedias de literatura universal. Textos a vuela máquina, libres y osados, evitan intentar ser literarios cada semana en periódico.",
+      "texto": "Presupuestos familiares, encargos caseros y silencios telefónicos sostienen este tomo de Biblioteca Clarice Lispector. La autora aborda la entrega semanal como un diario de urgencia, sin buscar solemnidad.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Solo para mujeres recoge 290 crónicas de 1959 a 1961, al regresar a Río de Janeiro recién divorciada. Todas las cartas reúne correspondencia completa en bolsillo, no crónicas semanales del Jornal do Brasil.",
+      "texto": "Solo para mujeres comparte el oficio de columna y el pulso íntimo, pero Aprendiendo a vivir recoge una etapa posterior con mayor desparpajo doméstico. Frente a Todas las cartas, prescinde del intercambio epistolar para mantener la inmediatez del periódico.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466381772",
@@ -35,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9df35a6482a0d0bc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

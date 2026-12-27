@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a quien sigue los Archivos de Eerie por autores y portadas, no solo por sustos. El volumen 9 reúne los números 42 a 46 de la revista original. Richard Corben, Doug Moench, Reed Crandall y Paul Neary firman historias clásicas.",
+      "texto": "Seguidores de la revista clásica Eerie encontrarán en este noveno tomo de 264 páginas los números 42 a 46. La traducción de Ignacio Bentz acompaña historias firmadas por Richard Corben, Doug Moench, Reed Crandall y Paul Neary.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada entrega encadena relatos breves de terror y fantasía con cubiertas a color de Luis Domínguez y Sanjulián. El atractivo nace del pulso artesanal de autores como Tom Sutton, Esteban Maroto y Jerry Grandenetti.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Recopilación de revista con relatos de terror y color concentrado en las cubiertas de Luis Domínguez y Sanjulián. Colaboradores habituales como Tom Sutton, Steve Skeates, Esteban Maroto y Jerry Grandenetti dan variedad gráfica. El placer está en comparar manos dentro de un mismo formato.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Eerie 19/27 se presenta desde Primo Eerie, entre monstruos, necrófagos y terrores que erizan la piel. Este volumen 9 ordena la lectura por números originales, autores reconocibles y portadas a color. Uno pone el acento en el anfitrión macabro; el otro, en la nómina y la procedencia editorial.",
+      "texto": "Continúa el archivo de Eerie 19/27 con el mismo tono de revista de terror, aunque ordena una etapa distinta de su hemeroteca. Respecto a Creepy nº 12/29, cambia la cabecera hermana por un cruce más marcado de sátira, ciencia ficción y suspense.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411406505"
+        "isbn-9788411406505",
+        "isbn-9788411406147"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "56775e1089043713",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de novela histórica coral, Jorge Díaz embarca a varios destinos en 1916 rumbo a Buenos Aires. Gabriela, Giulio, Raquel, Gaspar y Sara viajan en el Príncipe de Asturias.",
+      "texto": "Interesa a los lectores de los folletines históricos de gran metraje: Jorge Díaz entrecruza en 528 páginas los destinos dispares a bordo del Príncipe de Asturias. Conviene a quien busca los dramas corales de época con su tensión social y marítima.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Matrimonio concertado, desertores de la Primera Guerra Mundial, artista de variedades y viuda ucraniana se cruzan a bordo. Hecho real, persecución judía y tráfico de mujeres tensan la esperanza emigrante.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La travesía de febrero de 1916 hacia Buenos Aires reúne a desertores, matrimonios concertados, perseguidos y redes de explotación bajo el mando del capitán José Lotina. El conflicto surge del choque entre promesas de huida y abusos reales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El espía cambia el barco por Almería en 1952 y un cadáver mutilado en Mojácar por resolver. La reina de Tánger se centra en aprender a mentir para sobrevivir; esta novela reparte el foco entre Gabriela, Giulio, Raquel, Gaspar y Sara en 1916.",
+      "texto": "Frente a El espía, abandona el suspense de intriga puntual para desplegar un fresco coral en alta mar. Con La reina de Tánger coincide en los personajes obligados a ocultar su pasado, pero amplía el escenario a múltiples biografías en tránsito.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "fe305e6f3567bf67",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

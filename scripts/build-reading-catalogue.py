@@ -7020,11 +7020,18 @@ def saga_registry_entries(sagas):
             for s in sagas if len(s['entregas']) >= SAGA_MIN_ENTRIES]
 
 
+def pagina_de_paso(destino, titulo, enlace):
+    """Página mínima que lleva a otra: noindex y con la política de seguridad de todas. Sin ella, cuatro páginas que dejaron de
+    existir a mitad de la carga la tumbaron entera (27/12, test-security-published-csp)."""
+    return ('<!doctype html><html lang="es"><head><meta charset="utf-8">'
+            "<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'none'; object-src 'none'; base-uri 'none'\">"
+            '<meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=' + destino + '">'
+            '<title>' + titulo + '</title></head><body><p><a href="' + destino + '">' + enlace + '</a></p></body></html>\n')
+
+
 def saga_redirect():
     """Página mínima para una saga que ya no llega al mínimo de entregas: noindex y vuelta al catálogo."""
-    return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow">'
-            '<meta http-equiv="refresh" content="0; url=/recomendaciones/">'
-            '<title>Saga sin página propia</title></head><body><p><a href="/recomendaciones/">Ver el catálogo</a></p></body></html>\n')
+    return pagina_de_paso('/recomendaciones/', 'Saga sin página propia', 'Ver el catálogo')
 
 
 # Páginas «Si te gustó X» (fila «Ideas SEO de GPT» de .ci/PENDIENTES.md; tests/test_paginas_parecidos.py). Una URL fija
@@ -7281,9 +7288,7 @@ def parecidos_registry_entries(pilot, by_id):
 
 def parecidos_redirect(target):
     """Página mínima para una ficha que sale del piloto: noindex y vuelta a su ficha (o al catálogo)."""
-    return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow">'
-            '<meta http-equiv="refresh" content="0; url=' + target + '">'
-            '<title>Libros parecidos</title></head><body><p><a href="' + target + '">Ver la ficha</a></p></body></html>\n')
+    return pagina_de_paso(target, 'Libros parecidos', 'Ver la ficha')
 
 
 # Páginas por categoría de Amazon (David, 23/12; .ci/seo-categorias-amazon-2026-12-23.md): /recomendaciones/categorias/
@@ -7536,9 +7541,7 @@ def category_registry_entries(pages):
 
 def category_redirect():
     """Página mínima para una categoría que ya no llega a los mínimos: noindex y vuelta al catálogo."""
-    return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow">'
-            '<meta http-equiv="refresh" content="0; url=/recomendaciones/">'
-            '<title>Categoría sin página propia</title></head><body><p><a href="/recomendaciones/">Ver el catálogo</a></p></body></html>\n')
+    return pagina_de_paso('/recomendaciones/', 'Categoría sin página propia', 'Ver el catálogo')
 
 
 WEEK_URL = '/recomendaciones/novedades-de-la-semana/'
@@ -8485,7 +8488,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     orphans += [p for p in (root / 'recomendaciones/editoriales/pagina').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/editoriales').glob('*/pagina/*/index.html') if p.relative_to(root).as_posix() not in outputs]
     fases.marca('huérfanas')
-    require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')
+    require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas. '
+            f'Son {len(orphans)}: ' + ', '.join(p.relative_to(root).parent.as_posix() for p in orphans[:10]))
     # El registro versionado no entra en la huella de materializar: si solo cambia él, la caché de generados
     # devuelve el registro anterior. Un cambio a mano en el registro necesita tocar también una fuente.
     registry = json.loads((root / 'data/content-registry.json').read_text(encoding='utf-8'))

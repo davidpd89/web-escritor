@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de David Foster Wallace: novela póstuma en la que trabajaba cuando murió sigue a David F. Wallace en Agencia Tributaria de Peoria, Illinois. Rutina tediosa y repetitiva revela personalidades llamadas por hacienda.",
+      "texto": "Pensada para lectores pacientes que aceptan la digresión como forma: David Foster Wallace deja en 624 páginas una novela póstuma ambientada en oficinas fiscales. Sirve a quien disfruta de retratos corales sobre el hastío institucional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Fuerzas conspiratorias pugnan por despojar trabajo de humanidad y dignidad mientras recién llegado observa agentes normales. Burocracia fiscal se vuelve escenario de atención, aburrimiento y variedad humana en 624 páginas.",
+      "texto": "Un centro de inspección tributaria en Peoria reúne personajes excéntricos mientras asoman presiones que amenazan la dignidad del oficio. El conflicto nace del choque entre rutina agotadora y conciencia moral.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La broma infinita trata adicción, consumismo y soledad norteamericana con humor, escala mayor que oficina de Peoria. Extinción reúne relatos surrealistas de conciencia, forma breve frente a novela póstuma extensa.",
+      "texto": "Con La broma infinita comparte la disección satírica de instituciones norteamericanas, pero cambia la academia deportiva y el sabotaje por la aridez administrativa. Frente a Extinción, sostiene un proyecto novelesco inacabado sobre el relato breve.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2c054f007d499e3b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

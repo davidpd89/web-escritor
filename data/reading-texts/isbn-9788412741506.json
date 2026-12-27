@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mundo artificial y máquinas interesan a lectores de divulgación tecnológica con fondo histórico. Blas Manuel Vinagre Jara reúne cursos y charlas de siete años sobre Turing, Shannon y sistemas ciberfísicos.",
+      "texto": "Interesa a lectores de tecnología que siguen la historia de las máquinas. Blas Manuel Vinagre Jara reúne siete años de cursos y charlas sobre Turing, Shannon y sistemas ciberfísicos, además de apuntes que amplían el debate sobre la reproductibilidad técnica.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Amarante publica en tapa blanda 226 páginas divididas en dos partes, la segunda como obiter dicta. Variaciones y un epílogo sobre reproductibilidad técnica dialogan con Walter Benjamin.",
+      "texto": "Esta entrega de Editorial Amarante reúne en un volumen de 226 páginas las conferencias de Blas Manuel Vinagre Jara y un segundo tramo de notas marginales. Incluye el epílogo que dialoga con la reproductibilidad técnica.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Universal Robots, En torno a Turing y ¿Cómo es ser una máquina? preguntan cómo se construyó el mundo artificial. El enfoque combina historia técnica, obsesiones personales y semillas de textos por venir.",
+      "texto": "La primera mitad ordena charlas sobre autómatas, Shannon, Turing y sistemas ciberfísicos para preguntar qué significa ser una máquina. La segunda reúne notas marginales y un epílogo ligado a Walter Benjamin, con un tono más ensayístico que de manual.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vita redefine la vida con inteligencia artificial y ciencia en clave actual. El hombre entre las maquinas retrocede a Turing y Shannon para entender el estado presente de las máquinas.",
+      "texto": "Frente a Vita, este volumen privilegia la genealogía de las máquinas y el archivo de charlas antes que el panorama inmediato de la inteligencia artificial. Con Nuestro reto climático comparte la vocación divulgativa sin perder el tono de cátedra.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388092084"
+        "isbn-9788417951306"
       ]
     }
   ],
@@ -44,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c61404c9e571e247",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

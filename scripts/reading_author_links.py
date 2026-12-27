@@ -117,7 +117,8 @@ def urls(root: Path = ROOT) -> list[str]:
     sellos = root / 'data/editoriales-wikidata.json'  # web oficial (P856) de las editoriales emparejadas
     if sellos.is_file():
         found += [e['web'] for e in json.loads(sellos.read_text(encoding='utf-8')).get('editoriales', {}).values() if e.get('web')]
-    textos = glob.glob(str(root / 'data/reading-author-texts/*.json')) + glob.glob(str(root / 'data/reading-publisher-texts/*.json'))
+    textos = glob.glob(str(root / 'data/reading-author-texts/*.json')) + glob.glob(str(root / 'data/reading-publisher-texts/*.json')) \
+        + glob.glob(str(root / 'data/reading-screen-texts/*.json'))
     for path in sorted(textos):
         found += [s['url'] for s in json.loads(Path(path).read_text(encoding='utf-8')).get('fuentes', []) if s.get('url')]
     return sorted({url for url in found if not url.startswith(OWN_SITE)})

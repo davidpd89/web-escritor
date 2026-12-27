@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual para analistas con varias variables por individuo u objeto y aplicaciones con Python. César Pérez López trata en 470 páginas métodos estadísticos simultáneos y extracción de conocimiento en grandes volúmenes.",
+      "texto": "Análisis multivariante de datos interesa a estudiantes y profesionales que necesitan estudiar conjuntos de información con numerosas variables. César Pérez López explica cómo utilizar el análisis de componentes principales, el análisis factorial y las correspondencias estadísticas. El libro relaciona estos métodos con la reducción de dimensiones y la extracción de conocimiento a partir de los datos.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reducción de dimensión abre con Componentes Principales y Análisis Factorial para variables cuantitativas. Correspondencias Simples y Múltiples sirven a cualitativas, y Escalamiento Multidimensional admite ambas como aprendizaje no supervisado.",
+      "texto": "Las técnicas de reducción dimensional permiten simplificar conjuntos de datos conservando la mayor cantidad posible de información. El manual diferencia métodos para variables cuantitativas y cualitativas e incorpora el escalamiento multidimensional. Su orientación hacia Python vincula estos procedimientos estadísticos con el análisis informático de datos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Data mining trata bases de soporte a decisión y extracción de conocimiento en curso IFCD012PO. Cómo leer una obra de teatro da métodos a directores para preparar montaje, campo ajeno a estadística.",
+      "texto": "Data mining comparte con Análisis multivariante de datos el objetivo de extraer información útil de grandes conjuntos de datos. El manual de José Antonio Castillo Romero y Elsa Rubio Duce explica los fundamentos de las bases de datos y los procesos de extracción de conocimiento. César Pérez López profundiza en los métodos estadísticos que permiten reducir variables y estudiar sus relaciones.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370274412",
-        "isbn-9788411782906"
+        "isbn-9791370274412"
       ]
     }
   ],
@@ -35,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ad1ac1abc615e3b8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

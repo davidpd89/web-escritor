@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para bebés y niños de 0 a 3 años en primera Navidad con Papá Noel. Dania Florino rimariza la entrega de regalos en solo 8 páginas con despliegue tridimensional en cada una.",
+      "texto": "Cuento tridimensional de 0 a 3 años, indicado para bebés y familias que buscan un primer contacto táctil con la Navidad. Dania Florino acompaña el reparto de regalos con versos breves y relieves.",
       "evidencias": [
         "edad_recomendada",
         "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se abre página a página para que el pop-up se levante mientras un adulto lee la rima. Las manos pequeñas tocan elementos sensoriales y siguen si Papá Noel llegará a tiempo con los regalos.",
+      "texto": "Se manipula desplegando los elementos pop-up de cada página mientras se lee la rima en voz alta. Su tapa dura de 8 páginas facilita que los más pequeños exploren los volúmenes sin perder el hilo.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Cero a tres años encajan con tapa dura cuadrada de 24,8 cm y 8 páginas gruesas de mirar. Es álbum de regalo breve, pensado para repetir apertura más que para seguir trama larga.",
-      "evidencias": [
-        "edad_recomendada",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "medidas_y_peso",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Ocho páginas en cartón rígido encajan con la franja inicial indicada, aunque la manipulación repetida exige supervisión adulta. El formato corto sostiene la atención antes de pasar a historias más largas.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los tres cerditos usa mismo pop-up rimado para lobo que sopla casas, sin regalos navideños. Ban Ban Bani cambia despliegues por ruedas en cartón y fútbol para manos pequeñas.",
+      "texto": "Con Los tres cerditos comparte el mecanismo tridimensional y la cadencia rimada, pero cambia el cuento clásico por la cuenta atrás navideña. Frente a Ban Ban Bani - ¡Juego al fútbol!, prioriza el despliegue escénico sobre las ruedas y solapas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -46,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a3bbb7eee6dc4b7e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía cotidiana, Elena Azcondo ordena, suelta y entiende desde principio descolocado. Silencio se hace voz en verso entre conversaciones diarias, gestos y sueños.",
+      "texto": "Indicada para quienes leen verso breve buscando ecos de su propia memoria. Elena Azcondo enlaza música, infancia y tránsito vital en un libro de 70 páginas de Grupo Editorial Trav.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Ordenar, soltar, entender y quedarse con lo esencial convierte el silencio en voz y verso, entre conversaciones diarias, gestos y sueños. Es protesta y agradecimiento a la vez, con banda sonora de infancia y juventud marcando música y ritmo de los poemas.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El tránsito entre lo que se suelta y lo que permanece arma un poemario de pulso íntimo. Cada pieza funciona como un balance sereno entre el desconcierto inicial y el amparo afectivo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Tapa blanda de 70 páginas en Grupo Editorial Trav, un poemario breve para leer de una sentada y volver a los detalles. Lo terrenal y lo etéreo, lo sublime y lo cotidiano, familia y ensueño se conjugan en fondo y forma.",
+      "texto": "Editada en tapa blanda con medidas compactas de 20 por 13 centímetros, esta entrega reúne el conjunto en un volumen ligero. Su disposición favorece una lectura pausada, atenta al ritmo y al detalle.",
       "evidencias": [
         "edicion",
-        "numero_paginas",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Despedidas, de Ulyses Villanueva, entiende poesía como territorio de soledad y afectos. De hortensias y humo busca en cambio amabilidad cotidiana, frente a meditación sobre estar vivos en Algo referente al alma.",
+      "texto": "Con Despedidas coincide en tratar el afecto y la soledad desde el poema breve, aunque aquí pesa más la banda sonora de la juventud. Frente a Algo referente al alma, rebaja el tono especulativo para anclarse en gestos de casa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "09b393b06bbebfe4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

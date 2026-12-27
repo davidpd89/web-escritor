@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles desde 14 años de deporte, romance y misterio cerrado. Quince deportistas conviven en Academia Dick Fosbury buscando élite bajo presión constante y rivalidades silenciosas.",
+      "texto": "Una novela coral de 528 páginas para los lectores juveniles que buscan un caso policial mezclado con convivencia deportiva. Blue Jeans publica en Editorial Planeta un tomo de 582 g en tapa blanda o Kindle.",
       "evidencias": [
-        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde 14 años, con muerte en academia, miedo, sospechas y policía investigando. Amores, pasiones ocultas y lealtades a prueba conviven con entrenamientos de alto rendimiento.",
+      "texto": "Desde los 14 años, la historia plantea una muerte dentro de un internado de alto rendimiento y un clima de sospecha constante. El acoso competitivo y la investigación criminal piden cierta madurez lectora.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Solo hay sitio para mejores y quince corazones persiguen mismo sueño de excelencia. Cuando muerte sacude el centro, convivencia se llena de secretos mientras competición y sentimientos se intensifican.",
+      "texto": "Quince atletas comparten entrenamientos y afectos en la Academia Deportiva Dick Fosbury hasta que un fallecimiento quiebra la rutina. El conflicto enfrenta los lazos del grupo con las pesquisas y las lealtades ocultas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No sonrías que me enamoro trae amores secretos y preguntas sin respuesta en El Club de los Incomprendidos. Los 15 de Fosbury encierra a deportistas de élite con muerte, sospechas y presión por ganar.",
+      "texto": "Con La última vez que pienso en ti comparte el cruce entre intriga juvenil y vínculos intensos, pero aquí el escenario es un centro deportivo y no el circuito editorial. Frente a No sonrías que me enamoro, introduce una investigación criminal que altera el tono costumbrista.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408300915",
         "isbn-9788408151203"
       ]
     }
@@ -41,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "46c097c964620654",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

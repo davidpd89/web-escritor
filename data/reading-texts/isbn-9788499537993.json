@@ -1,24 +1,30 @@
 {
   "id": "isbn-9788499537993",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de drama bíblico, Tirso de Molina entreteje histórico y novelesco, trágico y cómico en Herodes. Ambiente cortesano, conspiraciones palaciegas y escenas de crueldad llevan variedad lopesca al extremo.",
+      "texto": "El drama bíblico de Herodes interesará a estudiosos del teatro clásico y de la representación literaria del poder. Tirso de Molina combina materiales históricos y religiosos con recursos de la ficción dramática, incorporando intrigas cortesanas y episodios de gran dureza.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las conspiraciones palaciegas conviven con episodios cómicos y situaciones de marcada violencia dramática. La libertad con la que Tirso de Molina reelabora sus materiales bíblicos permite examinar la convivencia de diferentes registros teatrales dentro de una misma pieza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El melancólico estudia a Rogerio, Leonisa y Clemencia en comedia psicológica rural y cortesana. Habladme en entrando, comedia cortesana de 1625, no carga fuentes histórico-bíblicas ni crueldad de Herodes.",
+      "texto": "Habladme en entrando comparte con La vida de Herodes la presencia del ambiente cortesano como espacio dramático. La primera pertenece a la comedia de corte, mientras el drama sobre Herodes incorpora fuentes bíblicas, conspiraciones y situaciones propias de la tragedia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788498970036",
         "isbn-9788498165050"
       ]
     }
@@ -26,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "12913a5b0b878141",
-  "origen": "meta-web"
+  "fuente_hash": "f9ec45e7b631efd6",
+  "origen": "chatgpt-web"
 }

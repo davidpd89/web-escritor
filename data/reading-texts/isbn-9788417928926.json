@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de clásicos de aventuras que quieren prisión injusta y regreso vengador en 1188 páginas. Edmundo Dantés pasa del castillo de If a conde que ajusta cuentas con quienes destruyeron su vida.",
+      "texto": "Este clásico de 1188 páginas, en la traducción de Celia Akram, está dirigido a quienes buscan una intriga extensa de traición y ajuste de cuentas. Alexandre Dumas traza el regreso de Edmundo Dantés desde el castillo de If.",
       "evidencias": [
-        "genero_amazon",
         "numero_paginas",
-        "sinopsis_editorial"
+        "traduccion",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Justicia, ambición, honor y ceguera aristocrática se cruzan con manipulaciones sociales y políticas de Francia. Odio y peso de la maldad convierten rehacer una vida en plan de venganza prolongado.",
+      "texto": "El encierro por una acusación falsa da paso a una infiltración metódica entre quienes arruinaron el porvenir del protagonista. El conflicto expone la ceguera de las élites y el peso moral del rencor.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Tres Mosqueteros comparte éxito de 1844 y autor, pero sigue compañía leal frente a conde solitario. El conde de Montecristo en estuche repite a Edmond Dantès acusado de agente bonapartista.",
+      "texto": "Frente a Los Tres Mosqueteros, cambia la acción compartida en la corte por una estrategia solitaria de represalia. Con El conde de Montecristo - Estuche comparte el mismo ciclo narrativo, aunque aquí se lee en un único tomo con sobrecubierta.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "1465663358069270",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

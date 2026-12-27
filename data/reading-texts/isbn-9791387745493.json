@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Jaime Siles, catedrático de Filología Latina y traductor de Paul Celan. Colvmnae se publica en Visor Libros con 92 páginas, tras sus premios García Lorca y Reina Sofía.",
+      "texto": "Atrae a lectores de poesía española atentos al diálogo con la filología y la tradición. Jaime Siles entrega 92 páginas en Visor Libros tras recibir el Premio Reina Sofía de Poesía Iberoamérica en 2026.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Poemario breve de un autor con monografías lingüísticas y literarias y traducción de Wordsworth o Martin Walser. Esa trayectoria filológica acompaña la lectura de Colvmnae en 92 páginas.",
+      "texto": "El poemario se inscribe en la trayectoria de un autor formado en la filología latina y la traducción. Propone una lectura pausada, sostenida en el rigor verbal y el eco de sus entregas anteriores.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición en tapa blanda de Visor Libros, numerada 1319 en la colección. La solapa repasa premios desde Música de agua en 1983 hasta el Reina Sofía de Poesía Iberoamérica en 2026.",
+      "texto": "Publicada en tapa blanda por Visor Libros en 2026, reúne 92 páginas bajo el número 1319. Llega respaldada por el recorrido de su autor, distinguido en 2025 con el Premio Internacional García Lorca.",
       "evidencias": [
         "edicion",
-        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo la piel, la sombra: 1328 es de María Martín Hernández, nacida en 1996 y graduada en Filología Hispánica. Colvmnae pertenece a Jaime Siles, nacido en Valencia en 1951, con larga trayectoria premiada.",
+      "texto": "Frente a Himnos tardíos, también firmada por Jaime Siles, este título ocupa un peldaño distinto en el catálogo de Visor. Comparte el oficio lírico del autor, aunque cambia el pulso del poemario.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388563287"
+        "isbn-9791387745660"
       ]
     }
   ],
@@ -46,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b5206cf35b79c11c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

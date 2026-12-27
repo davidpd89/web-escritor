@@ -4,25 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viajeros a Perú que quieran lo esencial hallarán yacimientos arqueológicos, bosques tropicales y costa del Pacífico para surf. Brendan Sainsbury y equipo resumen gentes, culturas, geografías, idiomas y comida en 328 páginas.",
+      "texto": "Esta cuarta guía selectiva de 328 páginas está indicada para los viajeros que prefieren un filtro resumido antes de armar un recorrido por Perú. Reúne propuestas entre costa, selva y yacimientos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Festivales de antiguos ritos, vanguardia urbana y naturaleza diversa ordenan mezcla surrealista de Perú. Guía Lo mejor de prioriza aventura y selección frente a detalle exhaustivo de país completo.",
-      "evidencias": [
-        "sinopsis_editorial",
         "saga_amazon",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon",
         "afines_catalogo"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen cruza ruinas antiguas, fiestas locales, cocina y naturaleza con un criterio de síntesis práctica. Prioriza la selección de experiencias frente al inventario exhaustivo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Perú 7 amplía diversidad cultural y biológica en guía de país más completa. Colombia 5 se presenta como guía más completa de Colombia, frente a selección Lo mejor de Perú para un viaje concreto.",
+      "texto": "Con Perú 7 comparte el territorio y la variedad biocultural, pero recorta la densidad enciclopédica en favor de lo destacado. Frente a Colombia 5, mantiene el enfoque regional andino y amazónico con otro destino nacional.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e35c5b129f200648",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para curiosos de la historia religiosa que quieren cotejar escritos fuera del canon habitual. Ofrece 222 páginas con evangelios atribuidos a Tomás y Felipe junto a un acceso digital ampliado.",
+      "texto": "Curiosos por el cristianismo primitivo leerán los evangelios gnósticos de Tomás y Felipe y el Libro Secreto de Juan. La edición en tapa dura suma un código QR con cinco volúmenes y 242 obras más.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El corpus reúne tratados atribuidos a los primeros siglos cristianos, incluido el Libro Secreto de Juan. Su planteamiento es documental y de archivo, apoyado en enlaces y código QR hacia cinco volúmenes y 242 obras adicionales.",
+      "texto": "Los escritos perdidos de la Iglesia primitiva se presentan como biblioteca ampliable en ebooks y audiolibros. El volumen impreso tiene 222 páginas en formato grande.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aparta de Evangelio según san Mateo por reunir tradiciones heterodoxas en lugar de un texto canónico único. Frente a Vida y obras de Tomas morales, prescinde del relato biográfico para centrarse en fuentes antiguas.",
+      "texto": "La biblia reúne el trabajo de más de 50 especialistas para grupos bíblicos. Las Escrituras Perdidas de Nag Hammadi se aparta hacia textos gnósticos y un enlace a cientos de obras adicionales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788422024361"
+        "isbn-9788422023951"
       ]
     }
   ],
@@ -34,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "92e97701e2c665ad",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

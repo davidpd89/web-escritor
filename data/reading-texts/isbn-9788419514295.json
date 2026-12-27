@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores desde los 12 años que siguen a John Green por historias de amor centradas en personajes. Juniper quiere dejar de ser niña estrella y Kai se adentra en recuerdos oscuros para actuar.",
+      "texto": "Pensada para los seguidores de las novelas centradas en sus personajes que buscan el regreso de John Green en clave de rodaje. Incluye 384 páginas traducidas por Noemí Sobregués Arias en torno a Juniper y Kai.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recuerdos oscuros, fama que estalla en lo bueno y en lo malo y una línea fina entre vida pública y privada marcan la lectura desde los 12 años. Confiar en alguien se vuelve el centro emocional.",
+      "texto": "La recomendación de 12 años encaja con un romance contenido sobre exposición mediática, presión laboral y recuerdos dolorosos. No se apoya en escenas explícitas, sino en el desgaste emocional de crecer ante las cámaras.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Protagonizar la película biográfica de Andy Warhol pone a Juniper y Kai ante el salto a la fama y al enamoramiento. Tras los focos, descubrir quiénes son pesa tanto como la carrera.",
+      "texto": "Dos intérpretes elegidos para una biografía cinematográfica de Andy Warhol ven cómo el éxito súbito tensa su confianza. El conflicto nace de separar el oficio actoral de la intimidad real.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo la misma estrella es la novela que catapultó a John Green, sin rodaje ni niña estrella. Mil veces hasta siempre sigue a Aza con claridad desgarradora, frente a este amor entre actores de Hollywood.",
+      "texto": "A diferencia de Bajo la misma estrella, marcada por el horizonte de la enfermedad terminal, aquí el vértigo viene del escaparate audiovisual. Con El teorema Katherine comparte la mirada sobre jóvenes que buscan su lugar, pero sustituye la carretera por el plató.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466335362",
-        "isbn-9788415594918"
+        "isbn-9788415594314"
       ]
     }
   ],
@@ -44,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c8124e205dc20b12",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }
