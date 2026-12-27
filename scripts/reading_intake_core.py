@@ -181,6 +181,11 @@ def _collective(name: str) -> str:
 AUTORES_UNIFICADOS = {
     # 27/12: dos fichas con el mismo identificador de Amazon, o la firma partida por la fuente.
     'Cyndarion': ('. Cyndarion',),
+    'ThreeFeelings': ('Threefeelings Threefeelings',),
+    'Ramón Somoza': ('Mr. Ramon Somoza', 'Ramón Somoza García'),
+    'Itarte': ('Las Itarte',),
+    # «Hoy no juegas» es de Pilar Serrano con dibujos de Canizales: la fuente juntó las dos firmas.
+    'Pilar Serrano': ('Pilar Serrano Canizales',),
     'Dante Alighieri': ('Dante',),
     'Diego de Hojeda': ('Hojeda',),
     'Elena Crespi i Asensio': ('Elena Crespi',),
