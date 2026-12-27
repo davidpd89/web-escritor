@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de ficción sobre Ceuta leen novela escrita en 2021 por Rufino Sanz Peinado, conocedor de la ciudad. Adelanta hechos que, según su presentación, cuajaron en verano de 2026.",
+      "texto": "Interesa a quienes leen narrativa de anticipación pegada a la actualidad fronteriza de Ceuta. Rufino Sanz Peinado reúne 282 páginas en Aache,editorial a partir de un texto redactado en 2021.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Lo que va a pasar en Ceuta se cuenta como ficción cumplida posteriormente en invasión de verano de 2026. Esa anticipación entre escritura y hecho marca lectura de 282 páginas.",
+      "texto": "Plantea como ficción lo que su autor vincula con los episodios de invasión ocurridos en el verano de 2026. La tensión nace del contraste entre la advertencia escrita años antes y su eco posterior.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El imposible retorno mezcla humor, nostalgia y fantasmas en Japón de infancia de Amélie Nothomb. El viaje oculta descripción por silencio; Viento Tingitano anuncia Ceuta y cumplimiento posterior.",
+      "texto": "A diferencia de El imposible retorno, sostenida en la memoria infantil en Japón, aquí el relato se proyecta sobre una crisis geopolítica concreta. Mantiene el interés por el desplazamiento, pero cambia la nostalgia por el aviso.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466685382",
         "isbn-9788433952271"
       ]
     }
@@ -35,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0631b1fec044ed9f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a grupos y lectores que preparan domingos del ciclo B durante todo un año litúrgico. José Moreno Losada, Pepe el cura, ofrece 544 páginas con estructura repetida para formación y contemplación personal o grupal.",
+      "texto": "Acompaña a grupos parroquiales o lectores que preparan la liturgia dominical del ciclo B con una mirada pegada a lo cotidiano. José Moreno Losada articula cada domingo en tres pasos: lectura bíblica, marco teológico y contemplación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lee el calendario festivo y dominical desde la revisión de vida y el diálogo con la experiencia diaria. El recorrido de 544 páginas prioriza el discernimiento compartido antes que el comentario académico aislado.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cada domingo combina aproximación al texto, enmarque teológico-bíblico y reflexión desde revisión de vida. Jirones de vida y lectura creyente de la realidad evitan que el comentario quede solo en exégesis.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Las razones de la esperanza comenta evangelios dominicales del ciclo C, otro año litúrgico. Trazos de evangelio, trozos de vida se queda en ciclo B y solemnidades, con método de revisión de vida.",
+      "texto": "Con Ejercicio de lectura orante de los evangelios dominicales comparte el marco del ciclo B, pero amplía el trabajo hacia la revisión de vida grupal y el encuadre teológico. Frente a Las razones de la esperanza, cambia el año litúrgico por una cadencia más pegada al testimonio del autor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419408822"
+        "isbn-9788419408822",
+        "isbn-9788428844352"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c1fca0a1bf87af16",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

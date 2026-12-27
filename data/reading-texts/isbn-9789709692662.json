@@ -4,34 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores juveniles desde 12 años que rechazan dietas incómodas y buscan salud integral. Betty Sáinz y Juan Linares firman propuesta fresca de 196 páginas en tapa blanda.",
+      "texto": "Los jóvenes interesados en cuidar su salud sin someterse a dietas incómodas constituyen su público de referencia. Betty Sáinz y Juan Linares presentan una alternativa basada en una concepción más amplia del bienestar, sin centrarla exclusivamente en las restricciones alimentarias.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Título Al carajo con la dieta anuncia rechazo directo a dieta incómoda. Salud integral es eje único declarado para juvenil desde 12 años, sin método detallado en sinopsis.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La incomodidad asociada a las dietas constituye el punto de partida de una reflexión sobre el cuidado personal. Su planteamiento sitúa la alimentación dentro de una visión integral de la salud y cuestiona la necesidad de recurrir a regímenes que generen malestar.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Conocimientos insólitos para gente inteligente acumula curiosidades generales para lectores curiosos. Al carajo con la dieta propone salud integral juvenil sin dietas incómodas en propuesta fresca.",
+      "texto": "Cuando el tiempo robó el sol presenta a jóvenes enfrentados a una situación que transforma su mundo mediante una profecía fantástica. Al carajo con la dieta ofrece, dentro del ámbito de lectura juvenil, una propuesta de bienestar centrada en la relación cotidiana con la alimentación.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9780557434329"
+        "isbn-9791399224832"
       ]
     }
   ],
@@ -39,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9f1ca609e01d79ac",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

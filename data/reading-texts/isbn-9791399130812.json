@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 15 años, para lectores de narrativa social sobre migración femenina, fábricas y trabajo precario en China. Keyi Sheng sigue a Qian Xiaohong, de aldea norteña pobre a Shenzhen tras escándalo familiar a los dieciséis.",
+      "texto": "Conviene a quienes buscan relatos de desarraigo urbano con un pulso social duro. Keyi Sheng sigue a Qian Xiaohong desde su aldea norteña hasta las fábricas de Shenzhen. La traducción de Miguel Sala Montoro mantiene el tono seco de una historia de supervivencia.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendada desde 15 años, incluye pobreza, escándalo familiar, jefes abusivos, deseo y violencia. La soledad y la competencia en fábricas y habitaciones compartidas pesan durante 384 páginas.",
+      "texto": "15 años marcan el corte de partida para esta novela sobre la migración hacia el sur de China. Expone abusos laborales, violencia y precariedad sin suavizar el entorno de las trabajadoras. Su crudeza puede pesar en lectores jóvenes poco habituados al drama social.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea el choque entre las expectativas de prosperidad y la dureza de los dormitorios compartidos en Shenzhen. El conflicto nace de la falta de papeles y de la desigualdad estructural. Sus 384 páginas sostienen un retrato coral de las obreras.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Las promesas de rascacielos se deshacen entre empleos precarios y amistades improvisadas de migrantes rurales. La dignidad y el cuerpo como frontera sostienen la otra cara del milagro chino.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Historias del extrarradio lleva a un joven de pueblo a Pekín buscando prosperidad. Las chicas del Norte pone el foco en mujeres, Shenzhen, fábricas y familia elegida entre migrantes.",
+      "texto": "Frente a Historias del extrarradio, de Zechen Xu, aquí el desplazamiento se concentra en la experiencia femenina dentro del cinturón fabril. Con Fiesta, de Ernest Hemingway, no comparte el ocio cosmopolita, sino el peso de las fronteras íntimas tras un cambio de escenario.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "11ff03842e247758",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

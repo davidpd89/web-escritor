@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónica genealógica de 136 páginas para quienes rastrean vínculos entre España y Guatemala a través de figuras históricas. Alejandro Archila Dehesa enlaza apellido y expansión americana con prólogo de Enriqueta Vila Vilar.",
+      "texto": "Para lectores de memoria familiar que siguen un apellido de España a Guatemala durante 500 años. Alejandro Archila Dehesa lo cuenta en 136 páginas, con prólogo de Enriqueta Vila Vilar. Su mirada curiosa revisa la colonización americana como epopeya nunca bien contada.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "otros_papeles"
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Observa la etapa colonial mediante perfiles de navegantes, misioneros y aventureros ligados al tronco familiar. Prioriza el relato épico de linaje sobre el análisis archivístico exhaustivo.",
+      "texto": "Sus grandes figuras casi legendarias fueron marinos, conquistadores, santos, misioneros o aventureros. La historia familiar se cruza con esa colonización mirada de nuevo. Lorena Castellanos Rodríguez figura como redactora del volumen.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Stalin: Una biografía, centrada en un archivo político exhaustivo, aquí manda la memoria de estirpe en clave panorámica. Con Memoria de guinea ecuatorial comparte el puente transatlántico, pero prescinde del testimonio de travesía personal.",
+      "texto": "Memoria-biografía del General José Manso y Solá, Conde de Llobregat, se centra en una sola vida militar. Memorias de José García de León y Pizarro también sigue a una figura concreta en primera persona. Aquí el hilo es una familia, Archila, a lo largo de cinco siglos.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432322143"
+        "isbn-9781021252210"
       ]
     }
   ],
@@ -35,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "174d1a1226d520bf",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

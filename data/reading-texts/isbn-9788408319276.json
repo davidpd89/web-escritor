@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, Bookish Activity Book interesa a lectoras que disfrutan comentando romances y personajes de ficción. Judit Mallol reúne crucigramas sobre tropos, pruebas de personalidad y actividades para imaginar finales alternativos. El cuaderno permite registrar preferencias lectoras y crear elementos relacionados con los libros favoritos.",
+      "texto": "Interesa a las lectoras compulsivas a partir de 14 años con la lista de pendientes desbordada. Judit Mallol les da un cuaderno para hablar sin filtros de sus novelas favoritas y de sus personajes. Los tropos, los finales que no se superan y la próxima lectura según el ánimo ordenan el juego.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años, el cuaderno utiliza referencias a romances literarios, relaciones entre enemigos y personajes que despiertan atracción. Las actividades incluyen preguntas sobre preferencias sentimentales ficticias y reacciones emocionales ante las novelas. No se describen escenas explícitas; el contenido se centra en la afición lectora.",
+      "texto": "A partir de los 14 años, el contenido gira en torno a romances ficticios, tropos y personajes que enamoran. Los tests sobre el novio literario ideal y los desahogos por un final pueden tocar temas amorosos. No es una novela con escenas, sino un cuaderno de actividades sobre lo ya leído.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -22,31 +21,31 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Bookish Activity Book convierte las preferencias lectoras en actividades creativas y de reflexión. Los crucigramas trabajan tropos románticos, mientras los tests exploran gustos sobre personajes y relaciones ficticias. También permite diseñar marcapáginas, imaginar ediciones especiales y modificar desenlaces de novelas conocidas por la lectora.",
+      "texto": "La propuesta es un rincón personal para reaccionar a las lecturas, no para seguir una historia nueva. Crucigramas de tropos, escenas para colorear y finales alternativos conviven en el mismo cuaderno. Los retos y los rankings convierten el gusto lector en un juego que se rellena a mano.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Bookish Activity Book se presenta como un cuaderno de actividades de 112 páginas publicado por Crossbooks, con ilustraciones de Judit Mallol. Su formato reúne espacios para colorear, escribir, resolver acertijos y registrar lecturas. La combinación de ejercicios creativos y pruebas sobre preferencias literarias distingue este volumen de un diario lector convencional.",
+      "texto": "Los tests de personalidad, los pasaportes de mundos y el diseño del marcapáginas ideal distinguen este cuaderno en tapa blanda. Judit Mallol lo plantea para escribir, colorear y reflexionar dentro del propio libro. Sus 112 páginas se usan como un diario de lecturas, no como un texto que se lee de corrido.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
         "autores",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bookish Activity Book comparte con Mi diario de lecturas la posibilidad de conservar impresiones sobre los libros favoritos. Mi diario de lecturas se centra en recordar historias leídas; Bookish Activity Book añade crucigramas de tropos, tests sobre personajes románticos y propuestas para diseñar marcapáginas o imaginar finales diferentes.",
+      "texto": "Mi diario de lecturas también guarda un rincón para rememorar las historias favoritas, con un tono más de registro. Cuaderno del jardinero cambia las novelas por las plantas y por mirar lo que crece alrededor. Aquí el centro son los tropos, los personajes y la elección de la siguiente lectura.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402431530"
+        "isbn-9788402431530",
+        "isbn-9788467084962"
       ]
     }
   ],
@@ -54,5 +53,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "44dde93a37d72295",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

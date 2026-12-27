@@ -4,14 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de crónica criminal e investigación periodística siguen el caso de Andrés Mendoza Celis en Atizapán de Zaragoza. El relato cruza testimonios, líneas de investigación, proceso judicial y una entrevista al propio feminicida para construir su perfil psicológico.",
+      "texto": "Una crónica de 224 páginas sobre el caso de Andrés Mendoza Celis interesa a lectores de no ficción jurídica y social que examinan fallos de investigación. Javier Tejado Dondé cruza expedientes, entrevistas y el impacto de la Ley Reyna.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición en tapa blanda incorpora un prólogo de Itzel Cruz que subraya omisiones y negligencias de las autoridades. Ese marco sitúa el caso junto a la exigencia de atender antes denuncias por violencia de género y desapariciones.",
+      "texto": "El prólogo de Itzel Cruz acompaña a este tomo en tapa blanda de Penguin Random House Grupo Editorial. Reúne el seguimiento del proceso judicial en torno a la desaparición de Reyna González Amador.",
       "evidencias": [
         "edicion",
         "sinopsis_editorial"
@@ -19,19 +21,20 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El centro no es solo el asesino: también están las familias que buscan justicia y unas autoridades que abandonaron y revictimizaron. El impacto social y político incluye la Ley Reyna, pensada para castigar con mayor severidad los feminicidios.",
+      "texto": "Aborda la impunidad prolongada en Atizapán de Zaragoza, la revictimización familiar y el perfil del agresor desde el periodismo y el derecho. El enfoque denuncia omisiones estatales sin perder el hilo del expediente.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cara a cara con el demonio también parte de una historia real extrema, aunque su eje es posesión y liberación tras pobreza, violencia y adicciones. Frente a ese testimonio personal, este libro reconstruye un caso judicial y la respuesta institucional en México.",
+      "texto": "Frente a Cara a cara con el demonio, sustituye el testimonio íntimo de supervivencia por una reconstrucción forense e institucional. Con Franco confidencial comparte el peso del archivo político, pero aquí el foco recae en la violencia de género.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788423368051",
         "isbn-9791388406331"
       ]
     }
@@ -39,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "53502f980f21fa13",
-  "origen": "meta-web"
+  "fuente_hash": "8890509d4b7256b4",
+  "origen": "gemini-web"
 }

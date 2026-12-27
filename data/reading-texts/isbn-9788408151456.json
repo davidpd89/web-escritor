@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeñas lectoras que descubren vocabulario nuevo reciben libro de 20 páginas titulado Palabras: levanta la solapa. Sinopsis lo presenta como divertido descubrimiento de montón de palabras, sin edad recomendada indicada.",
+      "texto": "Primeros lectores y familias que trabajen léxico básico tienen en estas 20 páginas en tapa dura un volumen de Yoyo pensado para incorporar vocabulario nuevo. Su formato compacto de 14 × 15 cm resulta manejable para manos pequeñas. Cada lámina propone un descubrimiento guiado sin exigir lectura autónoma.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Solapas del título se levantan mientras se descubre vocabulario nuevo página a página. Evidencias solo documentan ese gesto y contenido de palabras, sin actividades, sonidos ni guía para adultos.",
+      "texto": "Se explora levantando las solapas de cada doble página para asociar la ilustración con la palabra correspondiente. Funciona como juego corto de denominación en casa o en el aula infantil. Permite repetir turnos de pregunta y respuesta en sesiones breves.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
+        "numero_paginas",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Formas y colores: levanta la solapa cambia vocabulario por formas y colores con mismo gesto de levantar. Mi gran libro de respuestas levanta solapas para responder preguntas sobre cómo funciona, contenido explicativo frente a palabras sueltas.",
+      "texto": "Comparte el mecanismo de solapas con Formas y colores, pero orienta el descubrimiento hacia palabras antes que a nociones cromáticas o geométricas. Frente a El mar, prescinde del sonido para centrarse en el gesto manual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a131019210fa58b4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

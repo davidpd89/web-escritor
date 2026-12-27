@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primera obra de medicina y cirugía impresa en México en 1713 para lectores de historia sanitaria. Juan De Esteyneffer recopila textos antiguos y modernos, curas concretas y técnicas quirúrgicas de época.",
+      "texto": "Compendio de 1713 destinado a historiadores de la medicina y estudiosos de la ciencia novohispana. Juan De Esteyneffer reúne saberes terapéuticos y quirúrgicos de su época.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Historia médica desde época grecorromana hasta siglo XVIII, prácticas y cirugía, curas para enfermedades específicas e intervención quirúrgica. Útil como fuente histórica en 346 páginas, no como guía clínica actual.",
+      "texto": "Incluye un recorrido desde la tradición grecorromana hasta el siglo XVIII, junto con remedios y pautas de intervención. Sirve como archivo de práctica clínica antigua más que como protocolo vigente.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gaceta Médica de México reúne artículos médicos en volumen de revista especializada. Florilegio Medicinal es epitome de 1713, primera impresión mexicana sobre medicina y cirugía con curas de época.",
+      "texto": "A diferencia de El Control de Las Enfermedades Transmisibles, esta obra no opera como un manual sanitario actual sino como un testimonio histórico. Con Gaceta Médica de México comparte el interés documental y el público médico, aunque aquí domina un único tratado fundacional.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021251626"
+        "isbn-9789275125458"
       ]
     }
   ],
@@ -36,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "476760829a2a7ad7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños lectores de 7 a 10 años, Mario Iván Martínez presenta al pequeño Leo antes de la Mona Lisa. En campo italiano explora, pregunta y vive aventuras junto a su tío Checco.",
+      "texto": "De 7 a 10 años, funciona bien para primeros acercamientos a la biografía artística. Mario Iván Martínez acompaña al pequeño Leo entre el campo italiano, su tío Checco y el taller de Verrocchio en Florencia.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Con 72 páginas en tapa blanda, Kindle y audiolibro encaja como biografía breve para jóvenes lectores. Aceptado en taller de Verrocchio en Florencia, Leo inicia formación que lo llevará a corte del rey de Francia.",
+      "texto": "Entre 7 y 10 años, sus 72 páginas cuadradas de 22 por 22 centímetros permiten leerlo de una sentada. Publicado por Penguin Random House Grupo Editorial en tapa blanda, suma ediciones en Kindle y audiolibro.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "medidas_y_peso",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Leonardo da Vinci, de Álvaro Ortiz, conmemora vida de genio muy divertido para pequeños curiosos. De niños, inventos y pinceles se centra en infancia con Checco y Verrocchio, frente a Severo Ochoa descifrando secretos de la vida.",
+      "texto": "Con De viajes, pastores y prodigios comparte la vocación de acercar infancias geniales con el mismo autor, pero pasa de la música al dibujo. Frente a Severo Ochoa, deja la divulgación científica de laboratorio por el aprendizaje renacentista.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448852474",
         "isbn-9788400116545"
       ]
     }
@@ -37,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5e68aa73bf83656b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

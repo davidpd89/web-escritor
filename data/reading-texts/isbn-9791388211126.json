@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectoras y lectores de novela sobre duelo, librería y vida sin esconderse. May Sarton sigue a Harriet tras morir Vicky, compañera de treinta años. Son 368 páginas en tapa blanda o Kindle.",
+      "texto": "Con traducción de Blanca Gago Dominguez, interpela a quienes buscan dramas íntimos sobre el duelo y la exposición pública. May Sarton retrata a Harriet Hatfield al frente de una librería en un barrio obrero de Boston.",
       "evidencias": [
-        "sinopsis_editorial",
+        "traduccion",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Con herencia de Vicky, Harriet abre librería para mujeres en barrio obrero cerca de Boston. Refugio íntimo se vuelve encuentro y resistencia en sociedad conservadora. Prejuicios, amenazas y violencia prueban el lugar construido.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Abrir un espacio para mujeres tras treinta años junto a Vicky convierte el local en refugio y blanco de acoso en 368 páginas. El conflicto mide el precio de vivir a la vista frente a amenazas y prejuicios.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Final de partida: Diario a los setenta y nueve recoge diario tardío de May Sarton. La educación de Harriet Hatfield noveliza duelo y apertura de librería para mujeres. Diario personal frente a ficción de recomienzo.",
+      "texto": "Con Final de partida comparte el pulso reflexivo de su autora, pero aquí la soledad se mide en el choque con un entorno hostil. Frente a Autorretrato, desplaza el testimonio directo hacia una ficción coral de oficio.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419168993",
         "isbn-9788419168863"
       ]
     }
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e23738ba7981c40e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

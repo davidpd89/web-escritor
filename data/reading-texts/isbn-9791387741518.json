@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo volumen de Emmie & Amigos, recomendado desde 9 años a lectoras de vida escolar. Izzy actúa y cuenta historias sin entregar tareas; Bri saca sobresalientes y quiere ser vista más allá.",
+      "texto": "A partir de 9 años y como segunda entrega de Emmie & Amigos, conviene a los lectores que alternan el impulso escénico con el temor a decepcionar en casa. Terri Libenson, en traducción de Mariola Cortés-Cros, cruza los caminos de Izzy y Bri.",
       "evidencias": [
-        "saga_amazon",
         "edad_recomendada",
+        "saga_amazon",
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La indicación es desde 9 años, en 224 páginas de tapa dura o Kindle. El espectáculo de talentos concentra el choque entre extroversión soñadora, timidez y presión materna por teatro.",
+      "texto": "A partir de 9 años, sus 224 páginas en tapa dura y Kindle, con 440 gramos en papel de Alfaguara, reparten la historia en capítulos breves de viñetas. El formato presenta escenas cortas alrededor de la vida en el aula.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
+        "medidas_y_peso",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emmie es invisible pone el poder de la amistad entre una tímida creativa y una popular atolondrada unidas por una notita secreta en un solo día. Izzy está en las nubes, segundo volumen, cruza a la extrovertida Izzy con la aplicada Bri el día del espectáculo de talentos, entre tareas atrasadas, timidez y presión materna por el teatro.",
+      "texto": "Con Emmie es invisible comparte el universo de viñetas sobre la necesidad de pertenecer, pero entrelaza aquí dos temperamentos opuestos ante un festival. Frente a Janie es diferente, cambia el aislamiento por la fricción de expectativas en escena.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387741624",
         "isbn-9791387741501"
       ]
     }
@@ -38,5 +42,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b5041f6479652e59",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

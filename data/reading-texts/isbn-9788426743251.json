@@ -4,22 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desarrolladores que delegan tareas en agentes de IA aprenderán a poner límites antes de actuar. Trabaja con OpenClaw y laboratorio en Python con datos ficticios. Cubre gasto, reintentos, duplicados y verificación.",
+      "texto": "Agentes de IA bajo control resulta útil para los desarrolladores que necesitan supervisar las operaciones de sus agentes. Andrés Tomás utiliza OpenClaw y un laboratorio en Python para enseñar a configurar permisos, limitar gastos y comprobar resultados. El manual también explica cómo evitar ejecuciones duplicadas y controlar los reintentos antes de autorizar cambios.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desarrollo de agentes de IA con Claude Code se centra en programar con esa herramienta. Agentes IA. Despierte, comprenda, cree y visione el futuro abre panorama general. Agentes de IA bajo control insiste en autorización, registros y pruebas.",
+      "texto": "Desarrollo de agentes de IA con Claude Code y Agentes de IA bajo control se ocupan de construir sistemas que utilizan inteligencia artificial. El primero está vinculado a la programación con Claude Code; el segundo se concentra en controlar las acciones de los agentes. Su laboratorio con OpenClaw permite practicar autorizaciones, límites de gasto y comprobación de resultados.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426742698",
-        "isbn-9788426742063"
+        "isbn-9788426742698"
       ]
     }
   ],
@@ -27,5 +26,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e4973d4952d59921",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

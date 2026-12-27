@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores adultos interesados en quién controla la inteligencia artificial y sus servidores. Gustavo Entrala retrata a Elon Musk, Sam Altman, Satya Nadella, Jensen Huang y Dario Amodei en disputa.",
+      "texto": "Interesa a lectores de crónica económica y geopolítica que prefieren el pulso de los egos antes que el manual técnico. Gustavo Entrala despliega 256 páginas en tapa blanda o Kindle con 289 g.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Algoritmos como decorado y pasiones humanas como motor: envidia, dudas y vulnerabilidad ante lo desconocido. Grok, OpenAI, Microsoft, NVIDIA y Anthropic aparecen como piezas de una lucha por dominar el mundo.",
+      "texto": "Observa los códigos y los servidores como escenario de una pugna protagonizada por Elon Musk, Sam Altman, Satya Nadella, Jensen Huang y Dario Amodei. El enfoque retrata envidias, alianzas y vértigo ante una tecnología de alcance global.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las crónicas de IAG cuentan la carrera por la inteligencia artificial general como Proyecto Manhattan del siglo XXI. El juego de tronos de la IA pone el foco en Musk, Altman, Nadella, Huang y Amodei.",
+      "texto": "A diferencia de Las crónicas de IAG, centrada en la carrera por la inteligencia artificial general como proyecto histórico, este libro subraya el choque de personalidades y servidores. Con El regreso de China comparte la lectura de bloques de poder, pero estrecha el tablero a los directivos del sector.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388092787"
+        "isbn-9791388092787",
+        "isbn-9788411005241"
       ]
     }
   ],
@@ -33,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cb0a43d821692d0e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

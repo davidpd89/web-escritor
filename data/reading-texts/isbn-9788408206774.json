@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En 352 páginas corales, conecta con lectores de ficción familiar atraídos por silencios generacionales y herencias de exilio. Amy Tan cuenta con traducción de Jordi Fibla.",
+      "texto": "Cuatro ancianas chinas y sus hijas estadounidenses interesan a quien lea sobre madres e hijas. La relación de amorodio se tensa entre San Francisco y el pasado. Una hija ocupa el lugar de su madre muerta en el club.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ocupar el asiento materno tras un fallecimiento abre relatos ocultos que tensan el reproche y la comprensión. La distancia entre San Francisco y el origen marca el conflicto.",
+      "texto": "Escuchar las historias del club revela el doloroso pasado materno. El vacío entre las dos generaciones es el conflicto que se abre. La inmigración marca esa distancia familiar.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Conmemorativa de las tres décadas de la novela, esta edición en tapa dura de Planeta figura con el nº 9467 en Ficción contemporánea el 26 de diciembre de 2026.",
+      "texto": "El 30 aniversario de la publicación motiva esta edición especial en tapa dura. Jordi Fibla firma la traducción de las 352 páginas. Planeta también lo ofrece en Kindle.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "edicion",
-        "mas_vendidos_amazon"
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tercera vida de Grange Copeland comparte el peso multigeneracional y las fracturas domésticas, pero se sitúa en la Georgia rural. El paisaje es un grito aborda la migración desde la deportación y el territorio.",
+      "texto": "La tercera vida de Grange Copeland sigue a las tres generaciones que crecieron en Georgia. El Club de la Buena Estrella cruza en cambio el origen de las madres con la vida de sus hijas en San Francisco. Una arraiga en un lugar y la otra en el desplazamiento.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418504907",
         "isbn-9791388306273"
       ]
     }
@@ -44,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "88d81c21d3a6913b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

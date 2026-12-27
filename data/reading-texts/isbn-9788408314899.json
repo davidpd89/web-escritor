@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volumen breve de la subserie para lectores que prefieren conflictos cotidianos de equipo sin viajes lejanos. Un campeonato acuático en Ratford sirve para medir nervios y apoyo mutuo.",
+      "texto": "Interesa a los lectores a partir de 6 años que siguen al Club de Tea en Ratford. Este número 53 de Tea Stilton prepara un torneo de natación por equipos. Vencer los miedos y divertirse juntas marca el tono de la aventura.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Alterna juegos tipográficos y escenas breves pensadas para lectura por tramos o en voz alta. Ayuda a poner en palabras los nervios antes de una competición de natación por equipos en Ratford.",
-      "evidencias": [
         "sinopsis_editorial",
+        "autores",
+        "titulo",
         "afines_catalogo"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Los juegos tipográficos rompen la página y ayudan a seguir el ritmo de la lectura en voz alta o en solitario. La presentación gráfica ágil permite detenerse en las palabras destacadas y comentarlas. Así el libro se usa también para ganar soltura con textos de 128 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "edad_y_formato",
-      "texto": "A partir de 6 años resulta ligero en tapa blanda de 128 páginas, 150 gramos y 26 × 1 × 16 cm, con opción Kindle. Traducido por Helena Aguilà, ocupa bastante menos que otros títulos de la casa.",
+      "texto": "Desde los 6 años, sus 128 páginas en tapa blanda suponen un paso más allá del álbum ilustrado. El tamaño amplio deja aire para la tipografía juguetona y para las ilustraciones. La traducción de Helena Aguilà mantiene el tono de la colección Stilton.",
       "evidencias": [
         "edad_recomendada",
-        "formatos_disponibles",
         "numero_paginas",
-        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ladrón de la isla azul plantea una pesquisa criminal en grutas y acantilados, sin el eje deportivo de esta entrega. El verano de los sueños amplía la extensión y el abanico de destinos.",
+      "texto": "El ladrón de la isla azul propone investigar con las chicas del Club de Tea en su número 50. El secreto de los unicornios las lleva a un reino fantástico cubierto de hielo invernal. Aquí la aventura se queda en Ratford, con un torneo de natación y los miedos por vencer.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408275930",
-        "isbn-9788408317913"
+        "isbn-9788408323969"
       ]
     }
   ],
@@ -46,5 +49,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "13e596d45361c0cb",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

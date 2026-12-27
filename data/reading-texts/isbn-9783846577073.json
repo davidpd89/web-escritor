@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de filosofía política breve: Romel Hernandez y Álvaro Chamorro reflexionan en 68 páginas sobre solidaridad para fortalecer democracia. Miembros de comunidad se reconocen iguales pese a diferencia y ayuda desinteresada.",
+      "texto": "Dirigido a estudiantes de teoría política que buscan una síntesis breve: Romel Hernandez y Álvaro Chamorro delimitan en 68 páginas el papel cívico de la solidaridad. Encaja con seminarios introductorios sobre cohesión social.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Sociedad menciona solidaridad sin conceptualizar qué acciones son realmente solidarias, problema de partida. Análisis la sitúa en moral como valor cuya máxima exigencia es igualdad para horizontes personales.",
-      "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo discute si la ayuda desinteresada opera como discurso retórico o como exigencia moral vinculada a la igualdad democrática. Su enfoque es conceptual y normativo, más cercano a la definición que al estudio empírico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La democracia en América, de Alexis de Tocqueville, analiza nacimiento de democracia moderna y tensión libertad e igualdad. Tecnofascismo, de Donatella Di Cesare, diagnostica totalitarismo de control y miedo que amenaza democracias.",
+      "texto": "Frente a La democracia en América, prescinde del fresco sociológico de largo alcance para centrarse en un concepto puntual. Con Tecnofascismo comparte la inquietud por el porvenir democrático, pero cambia el diagnóstico de control por la ética del vínculo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "15c731c30725ef37",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lector recomendado: niños desde 8 años que miran fútbol por continentes, ligas y selecciones legendarias. Canchas improvisadas, estrellas, héroes anónimos, derbis e hinchadas llenan el atlas ilustrado. Fútbol femenino y rivalidades también ganan espacio.",
+      "texto": "A partir de 8 años, resulta adecuado para los aficionados jóvenes que disfrutan de mapas, camisetas, récords y rivalidades futbolísticas. Manuela Román, con las ilustraciones de Livia Tarquín, recorre ligas, barrios y selecciones de distintos continentes.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Mapas, datos, historias y curiosidades en tapa dura de Susaeta Ediciones, ilustrado por Livia Tarquín. Camisetas, récords y goles se ordenan como viaje ilustrado por continentes, ligas y selecciones. Ciudades y barrios explican cómo un partido une o divide a un país.",
+      "texto": "Susaeta Ediciones publica este tomo en tapa dura de 96 páginas con un gran formato de 26,4 × 34 cm y un peso de 1190 g. El diseño visual de Livia Tarquín organiza datos, mapas y curiosidades en láminas amplias.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edicion",
         "editorial",
-        "otros_papeles"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "96 páginas en tapa dura grande, 1190 gramos, encajan desde 8 años para hojear atlas en mesa. Mapas y datos de ligas, derbis e hinchadas se consultan por saltos. El peso pide apoyo, no lectura en movimiento.",
-      "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "medidas_y_peso",
-        "edad_recomendada",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado desde 8 años, sus 96 páginas y 1190 g corresponden a un atlas de mesa voluminoso más que a una guía de bolsillo. La cubierta rígida sostiene el despliegue de mapas y tablas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Los 50 mejores jugadores de fútbol se centra en regateadores, porteros y goleadores históricos. El magnífico libro de los lobos cambia estadios por taigas y desiertos. Aquí continentes, barrios y camisetas explican cultura futbolera.",
+      "texto": "Comparte con Susaeta - Los 50 mejores jugadores de fútbol la divulgación deportiva ilustrada, pero aquí el eje es geográfico y colectivo antes que biográfico. Frente a El magnífico libro de las hormigas, cambia la historia natural por la cultura de estadios.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410849624"
+        "isbn-9788410849297"
       ]
     }
   ],
@@ -47,5 +50,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0c1c66f53f210829",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes lectores de Emilio Salgari en formato breve tienen aquí Korsario Beltza en 112 páginas. Es una edición en tapa blanda de Desclée de Brouwer, manejable para una primera aproximación.",
+      "texto": "Korsario Beltza interesa a lectores de Emilio Salgari que buscan una obra breve del autor de Sandokán. Sus 112 páginas ofrecen una extensión menor que la habitual en las grandes novelas de aventuras. La publicación de Desclée de Brouwer permite acercarse a otro título de Salgari, vinculado por su nombre al mundo de los corsarios.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Aventura clásica de Emilio Salgari en volumen corto es el encaje que sostiene esta edición de 19x12 cm. Sus 112 páginas en tapa blanda lo acercan a una lectura juvenil breve y guiada.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "medidas_y_peso",
+        "editorial",
         "afines_catalogo"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Korsario Beltza pertenece al universo de aventuras asociado a Emilio Salgari y aparece catalogado como cómic. La información sobre esta publicación se concentra en sus características bibliográficas y no desarrolla el argumento. Su lectura se relaciona con la tradición de relatos de acción y navegación del autor, sin detalles suficientes para describir un conflicto concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Sandokán. Los tigres de Mompracem es otro Salgari de piratas y selva, con héroe muy conocido. Korsario Beltza ofrece al mismo autor en una edición breve de 112 páginas.",
+      "texto": "Sandokán. Los tigres de Mompracem comparte con Korsario Beltza la autoría de Emilio Salgari y su vinculación con las aventuras clásicas. Moby dick también pertenece a la narrativa marítima, pero desarrolla una persecución obsesiva a bordo del Pequod. Korsario Beltza ofrece una extensión más breve, de 112 páginas, sin una descripción argumental que permita establecer diferencias más precisas.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370197803"
+        "isbn-9791370197803",
+        "isbn-9788416574995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "20eb07834ca9f9a8",
-  "origen": "meta-web"
+  "fuente_hash": "4f278e7fe9f92cc9",
+  "origen": "copilot-web"
 }

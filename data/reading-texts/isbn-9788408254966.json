@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles desde 14 años de thriller cerrado sin móviles. Diez jóvenes prometedores compiten en Pirineos por ser mano derecha de Fernando Godoy, millonario organizador.",
+      "texto": "Un thriller de encierro con 480 páginas para los lectores juveniles que disfrutan con pruebas de selección, incomunicación y sospechas. Blue Jeans publica en Booket en tapa blanda, Kindle o audiolibro con 304 g.",
       "evidencias": [
-        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde 14 años, con coordinadores desaparecidos y un chico muerto en circunstancias extrañas. Aislamiento sin comunicación exterior y competencia por único puesto elevan tensión.",
+      "texto": "Desde los 14 años, la trama introduce una muerte repentina en un retiro sin cobertura y la desaparición de los monitores. La presión competitiva y el clima paranoico piden cierta experiencia en suspense.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Autora bestseller, instagrammer, cantante, atleta, criminólogo, influencer, creadora de app, gamer, predicador y actriz conviven. Formación idílica se rompe cuando desaparecen coordinadores y muere un candidato.",
+      "texto": "Diez aspirantes menores de veintitrés años compiten en los Pirineos por suceder a Fernando Godoy hasta que un fallecimiento rompe el programa. El conflicto enfrenta la ambición individual a la desconfianza colectiva.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mentira sigue a Xenia, presionada por notas para entrar en Medicina con rendimiento en bajada. El campamento cambia presión escolar por selección millonaria en Pirineos, aislamiento y muerte.",
+      "texto": "Con El puzle de cristal coincide en el suspense juvenil de alto ritmo, pero aquí el motor es un retiro selectivo incomunicado y no una pesquisa urbana. Frente a Mentira, cambia el acoso escolar por un juego de supervivencia con víctimas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468315775"
+        "isbn-9788408205692"
       ]
     }
   ],
@@ -41,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "46ed4322f205aa5d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

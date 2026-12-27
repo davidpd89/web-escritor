@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de poesía cubana en verso breve tienen diario poético de 98 páginas. Nelson Simon cuestiona identidad, insularidad y lo trascendente desde instantes y sucesos registrados.",
+      "texto": "Estructurado como diario breve y contenido, convoca a lectores de poesía caribeña atentos a la síntesis y el matiz. Nelson Simon interroga identidad e insularidad sin estridencias.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Síntesis, verso conciso y sugerente huyen de estridente, superfluo y grandilocuente. Exotismo fino y sensualidad recorren poemario donde trascendente supera anécdota en diálogo con lectores.",
+      "texto": "Propone un diario poético donde cada suceso estival sirve para interrogar la identidad y la insularidad. El conflicto reside en depurar lo anecdótico y lo grandilocuente hasta dejar una huella sostenida. Nelson Simon trabaja el verso breve y sugerente cerca de la síntesis oriental.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Edición de Editorial Dos Orillas en tapa blanda y Kindle presenta poemario breve de 98 páginas, estructurado como diario poético. Nelson Simon consta con obra traducida a inglés, portugués e italiano y libros con varias ediciones dentro y fuera de Cuba.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Dos Orillas edita este poemario en tapa blanda con 98 páginas, medidas de 12.9 × 0.58 × 19.81 cm y un peso ligero de 104 gramos. También figura en Kindle dentro del catálogo. Su extensión breve favorece releer estampas sueltas sin fatiga.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A la sombra de los muchachos en flor pregunta qué se deja atrás al abandonar isla. Amarus - Quimeras viaja entre memoria, desarraigo e identidad desde poeta peruano Lawrence Carrasco.",
+      "texto": "Con A la sombra de los muchachos en flor comparte la pregunta por lo que queda al dejar una isla, pero aquí el registro se concentra en estampas breves de verano. Frente a la amplitud de otras ediciones de Nelson Simon, este volumen prioriza el diario conciso.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9780998843704"
@@ -45,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "81138337c6b20c99",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,31 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores juveniles de terror sobrenatural, Andres Carrasco Romero convierte broma con lápices cruzados en casa de Andrés. Algo esperaba desde 1932, cuando Charlie desapareció en Sanatorio de la Marina junto a Verónica.",
+      "texto": "Atraerá a lectores juveniles que prefieren el terror de tablero y mensajes anónimos antes que el crimen policial. Andres Carrasco Romero parte de lápices cruzados en casa de Andrés para reabrir un caso de 1932.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
         "autores",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Voces, sombras y mensajes de número sin remitente acercan a Andrés y amigos a verdad del juego. Libro prohibido advierte que lo revelado exige algo a cambio; espíritus buscan ser recordados, no liberados.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un juego casero despierta el rastro de Charlie y Verónica en el Sanatorio de la Marina y encadena llamadas sin remitente. La premisa gira en torno al coste de responder preguntas que exigen memoria.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los mensajeros de la oscuridad pone a Charlie Parker a investigar desaparición de hijo tras crimen atroz. Charlie, Charlie juega en cambio con lápices y sanatorio de 1932, frente a thriller de adviento en 25 días hasta Navidad.",
+      "texto": "Con La posada nocturna comparte el detonante de una práctica que desata sucesos incontrolables, aunque aquí manda el grupo juvenil frente al descenso personal. Frente a Los mensajeros de la oscuridad, sustituye la pesquisa adulta por el pacto sobrenatural.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411078030",
-        "isbn-9788427055063"
+        "isbn-9791399114164",
+        "isbn-9788411078030"
       ]
     }
   ],
@@ -36,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cc99f8691ad91356",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

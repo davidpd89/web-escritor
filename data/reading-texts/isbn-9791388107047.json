@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lector recomendado: jóvenes de 14 a 18 años que quieren desaparición escolar e investigación con detectives adolescentes. Ángela Vidal, influencer popular, desaparece y sus amigos quedan sospechosos. Juan Verdet y Valentina ayudan a inspectora Ballester.",
+      "texto": "De 14 a 18 años, encaja con quien busca un misterio breve ambientado en el instituto. Juan Verdet y Valentina colaboran con la policía tras la desaparición de Ángela Vidal, en una novela de 110 páginas de Editorial Sargantana.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La franja indicada es de 14 a 18 años, con envidias, malentendidos y mensajes hirientes en redes sociales. Desaparición sin rastro y sospecha sobre amigos elevan presión. Peligros durante investigación mantienen tensión juvenil.",
+      "texto": "14 a 18 años delimita el público previsto para este caso de Editorial Sargantana. El acoso y los mensajes hirientes en redes sociales, junto a la incertidumbre por una desaparición, marcan su zona más delicada.",
       "evidencias": [
         "edad_recomendada",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Misterio de instituto al empezar curso: popularidad, redes y amistades bajo sospecha. John Fletcher sueña ser detective y trabaja con Valentina para policía. Tiempo corre para descubrir dónde está Ángela sin fallos.",
+      "texto": "El regreso a 1.º de Bachiller se quiebra cuando desaparece una alumna influyente y las sospechas recaen en su círculo. La trama avanza como pesquisa amateur contrarreloj, apoyada en rencores previos del grupo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La conspiración contra reloj desaparece al padre de Isaac y suma complot en Londres. Este libro mata convierte relato escolar de Jess en crimen real en escuela. Aquí influencer desaparecida y mensajes hirientes centran sospecha.",
+      "texto": "Con La conspiración contra reloj comparte el impulso detectivesco juvenil, pero reduce el escenario a un instituto y a sus tensiones sociales. Frente a Este libro mata, baja el tono de crimen literario para centrarse en rumores y pistas cotidianas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410860056",
@@ -42,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3c4c929e24adfe1f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

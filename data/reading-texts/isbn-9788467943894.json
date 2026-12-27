@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños desde 10 años en volumen 4 de La Caja de Música seguirán a Nola hacia Pandoriente. Gijé y Carbone añaden llave vista en libro de Annah y desaparición que investigan Igor y Andrea.",
+      "texto": "A partir de 10 años, para lectores que ya conocen las aventuras anteriores de Nola en Pandoriente. Este cuarto episodio continúa las incógnitas relacionadas con su madre e incorpora una llave misteriosa y una desaparición que desencadenan nuevas pesquisas.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
         "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Cincuenta y seis páginas en tapa dura desde 10 años continúan misterio de Pandoriente y madre de Nola. Visita de Siloé y hermanos al Hexomundo ya ocurrió, conviene venir de volúmenes previos.",
+      "texto": "El cuarto tomo de esta colección de cinco entregas contiene 56 páginas en tapa dura y está recomendado desde los 10 años. La continuidad de los enigmas familiares y los acontecimientos anteriores aconseja respetar el orden de lectura de la serie.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Caja de Música 2. El Secreto de Cyprien continúa aventuras anteriores de Nola en Pandoriente. Los embrujos de Zora nº 04 también es volumen 4 de aventura y misterios, sin llave de Annah.",
+      "texto": "La Caja de Música 2. El Secreto de Cyprien permite recuperar una etapa anterior de las aventuras de Nola en Pandoriente. Los embrujos de Zora nº 04 propone otra continuación de aventuras fantásticas con interrogantes pendientes, pero pertenece a una colección independiente.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788467939149",
@@ -38,5 +41,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "fec2d5a30917d769",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

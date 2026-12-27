@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El número 33 de la revista Cthulhu reúne historias de terror con portada de Sanjulian. Seguidores del cómic oscuro encuentran además una extensa entrevista sobre su proceso creativo dentro del mismo volumen.",
+      "texto": "Una entrega antológica de 120 páginas para los seguidores del terror ilustrado y la revista de autor. Marc Gras, Manuel Sanjulian, Juan Serrano y SANTIPEREZ componen en Diabolo Ediciones un número en tapa blanda.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Varias historias exploran rincones perturbadores de la imaginación sin un único protagonista. La entrevista a Sanjulian complementa la ficción con el taller del portadista, entre descenso a lo oscuro y lo extraño.",
+      "texto": "Encadena relatos breves de horror extraño con la portada y una entrevista dedicada al proceso de Manuel Sanjulian. El interés descansa en la variedad de atmósferas malsanas más que en un arco argumental único.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eerie 09/27 recupera historias clásicas de leyendas del cómic como Richard Corben. Cthulhu 33 combina historias actuales de terror con portada y entrevista a Sanjulian, en formato de revista numerada.",
+      "texto": "Con Cthulhu 34 comparte el formato de revista de terror contemporáneo, pero aquí el reclamo documental recae en la entrevista a Sanjulian. Frente a Eerie, cambia el archivo clásico estadounidense por una selección actual de relatos breves.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411406406"
+        "isbn-9791387995454"
       ]
     }
   ],
@@ -32,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "fb75a531335ce537",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

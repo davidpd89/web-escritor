@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de cómic argentino e historia latinoamericana hallarán dos biografías en viñetas en un solo volumen. Héctor Germán Oesterheld y Alberto Breccia retratan a Ernesto «Che» Guevara y a Eva Perón.",
+      "texto": "Doble biografía en historieta para aficionados al cómic político y a la historia latinoamericana del siglo XX. Héctor Germán Oesterheld y Alberto Breccia trazan en 160 páginas los recorridos de Ernesto Guevara y Eva Perón.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Bolivia en 1967 abre la vida del Che y retrocede a infancia, América Latina, Guatemala, Fidel Castro y Cuba. Eva Perón se recorre desde la radio hasta el sufragio femenino, los servicios sociales y viajes oficiales.",
+      "texto": "Reconstruye la militancia, el exilio y la acción pública mediante un montaje fragmentario que arranca en los últimos días de Bolivia. El enfoque privilegia el retrato simbólico sobre la cronología lineal.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mort Cinder también es Alberto Breccia, pero con Ezra Winston, anticuario londinense, en clave de ficción. Che / Evita usa la viñeta para biografiar a dos figuras políticas argentinas del siglo XX.",
+      "texto": "Con Informe sobre Ciegos comparte el trazo expresivo de Alberto Breccia, pero este volumen aborda figuras históricas reales y no ficción literaria. Frente a Mort Cinder, cambia el misterio anticuario por la crónica militante.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416251469"
+        "isbn-9788416251469",
+        "isbn-9788415163206"
       ]
     }
   ],
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5eaf8991c8a49c0d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

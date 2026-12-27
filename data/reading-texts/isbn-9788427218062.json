@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años, este recorrido de Mercè Fabregat sirve a niños curiosos que disfrutan saltando entre épocas. Con ilustraciones de Miguel Delicado, repasa desde el origen cósmico hasta el rock y la COVID-19. Es útil como consulta rápida más que como narración lineal.",
+      "texto": "Desde los 7 años, para pequeños lectores que preguntan por el origen de los inventos y las costumbres actuales. La selección de acontecimientos combina curiosidades científicas, episodios históricos y transformaciones culturales que ayudan a comprender cómo se ha configurado el mundo contemporáneo.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El volumen de 256 páginas, ilustrado por Miguel Delicado, está recomendado a partir de los 7 años. Su amplitud temática permite seleccionar acontecimientos concretos para sesiones de consulta, desde cuestiones relacionadas con el universo hasta episodios recientes como la pandemia de COVID-19.",
+      "evidencias": [
+        "numero_paginas",
         "otros_papeles",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "En 256 páginas con opciones de tapa dura, tapa blanda y Kindle, la estructura por hitos facilita entradas breves a partir de 7 años. El volumen pesa como referencia de estantería sin exigir lectura secuencial.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Con 100 mujeres que cambiaron el mundo comparte el formato de cápsulas biográficas o efemérides para primer tramo, pero amplía el radar a ciencia y cultura. Frente a El extraordinario libro de la antigua Roma, sacrifica profundidad monográfica por amplitud cronológica.",
+      "texto": "100 mujeres que cambiaron el mundo comparte la divulgación histórica infantil, pero organiza el conocimiento alrededor de figuras femeninas. El extraordinario libro de la antigua Roma concentra su atención en una civilización concreta, frente al recorrido por acontecimientos de épocas muy diferentes que propone 100 momentos que cambiaron la historia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788427215023",
@@ -38,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a132163e281e957b",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

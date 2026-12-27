@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de romantasy juvenil que empiezan Saga Powerless tienen aquí a Paedyn Gray en Ilya. Sin poderes entre élites, se hace pasar por mental hasta salvar a un príncipe y entrar en la Purga.",
+      "texto": "Primer título de la Saga Powerless y orientado desde 15 años, atrae a seguidores de fantasía romántica que buscan ediciones de colección. Sus 600 páginas siguen a Paedyn Gray en un reino donde carecer de don es delito.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada parte de los 15 años, con vulgares condenados a eliminación por decreto del rey. La Pruebas de la Purga es brutal y el príncipe puede matar a Paedyn si descubre su secreto.",
+      "texto": "Recomendado a partir de 15 años, incluye persecución estatal, ejecuciones decretadas contra los vulgares y duelos mortales en arena. La amenaza constante del príncipe y los rivales marca un tono de supervivencia severa.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,25 +22,26 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ilya reserva el lugar a excepcionales y convierte carecer de poder en crimen. Paedyn, ladrona por necesidad, debe exhibirse en una competición pensada para poderes que no tiene.",
+      "texto": "Una ladrona sin poderes se infiltra como mental en Ilya y acaba arrastrada a las Pruebas de la Purga tras socorrer a un príncipe. El conflicto enfrenta el instinto de ocultación con la atracción y el peligro hacia quien la caza.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Pae & Kai trae cubierta ilustrada nueva, guardas a color, firmas de Paedyn y Kai y carta de Lauren Roberts. Suma cuadernillo con cinco ilustraciones y cantos tintados puzle para completar la trilogía.",
+      "texto": "Su tirada Pae & Kai en tapa dura para Alfaguara, traducida por Cristina Macía Orio, reúne una cubierta nueva, las guardas a color, sus firmas impresas y los cantos puzle. Suma la carta de la autora y su cuadernillo de cinco escenas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edicion",
+        "traduccion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Reckless continúa la misma edición Pae & Kai como segundo volumen de Saga Powerless. Este Powerless abre la trilogía con Paedyn entrando en la Purga tras salvar al príncipe de Ilya.",
+      "texto": "Con Reckless comparte la estética de colección y la pareja protagonista, pero este primer volumen abre el engaño y la entrada a la Purga. Frente a Alas de ónix, cambia el momento de la serie: aquí se presenta el tablero inicial en vez de un desenlace de tercer tomo.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -50,5 +53,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "1cac814a15a2345b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

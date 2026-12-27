@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Dickens navideño completo en volumen especial de 540 páginas. Cuentos invitan a compasión victoriana, con viejo avaro, tres fantasmas y noche transformadora. Cantos tintados y traducción de Miguel Ángel Pérez Pérez dan objeto de regalo.",
+      "texto": "Los aficionados a los clásicos navideños encontrarán relatos donde lo sobrenatural impulsa la reflexión moral. Charles Dickens utiliza la transformación de un anciano avaro y la intervención de los fantasmas para examinar la capacidad humana de recuperar la compasión.",
       "evidencias": [
-        "numero_paginas",
         "sinopsis_editorial",
-        "titulo",
-        "traduccion"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Indignación por niños en minas y ternura navideña nacen de experiencia fabril infantil de Dickens. Esperanza y humanidad renacen en inviernos duros de Inglaterra victoriana. Padre en prisión por deudas y betún a los doce años marcan fondo social.",
+      "texto": "La pobreza infantil y las desigualdades de la Inglaterra victoriana explican parte de la intención social de estos cuentos. Bajo la ambientación festiva, Dickens plantea cuestiones relacionadas con la responsabilidad hacia los demás y la posibilidad de cambiar la propia conducta.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial ofrece tapa dura especial con cantos tintados y traducción de Miguel Ángel Pérez Pérez. Edición celebra vigencia luminosa de cuentos escritos desde otoño de 1843.",
+      "texto": "Los cantos tintados distinguen físicamente esta presentación especial de los cuentos navideños. El volumen reúne 540 páginas en una encuadernación de tapa dura y cuenta con la traducción al español de Miguel Ángel Pérez Pérez.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edicion",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuento de Navidad sitúa víspera en Londres victoriano en volumen Pequeños Placeres. Cuentos de Navidad reúne conjunto navideño en 540 páginas con cantos tintados. Relato suelto breve frente a colección completa leída en público por Dickens.",
+      "texto": "Cuentos victorianos de Navidad comparte el contexto histórico y la tradición literaria navideña que Dickens contribuyó a consolidar. Aquella antología incorpora las perspectivas de varios escritores, mientras Cuentos de Navidad reúne textos del propio Dickens.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399221107",
-        "isbn-9789361909955"
+        "isbn-9791370090821"
       ]
     }
   ],
@@ -48,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a382b3404474cad9",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

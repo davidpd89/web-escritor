@@ -4,23 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de historia dispuestos a discutir relatos asentados durante 848 páginas son su público natural. David Graeber y David Wengrow, antropólogos, niegan aval arqueológico a la idea de que civilizarse exigiera sacrificar libertades o domesticar instintos.",
+      "texto": "Es un ensayo de largo aliento para los lectores de antropología e historia que están dispuestos a revisar las teorías evolutivas clásicas. David Graeber y David Wengrow discuten las lecturas habituales sobre sus ciudades, sus jerarquías y su democracia.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Ciudades, Estado, desigualdad y democracia se revisan desde comunidades prehistóricas cambiantes. El ensayo rastrea ideas del siglo XVIII y discute a Jared Diamond, Francis Fukuyama y Yuval Noah Harari.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sostiene que las sociedades antiguas fueron más versátiles de lo que sugiere el canon del siglo XVIII, en traducción de Joan Andreano Weyland. Discute tesis asociadas a Jared Diamond, Francis Fukuyama y Yuval Noah Harari.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comentarios a La rama dorada de Frazer discute un catálogo de mitos y ritos de 1890. El universalismo pregunta por una moral común a la humanidad; este libro ataca el mito de perder igualdad al complejizarse.",
+      "texto": "Frente a Comentarios a La rama dorada de Frazer, despliega una revisión arqueológica y política a gran escala en lugar de glosas puntuales. Con El universalismo comparte el debate sobre moralidad colectiva, pero ancla el caso en la prehistoria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5cf825d7abaac310",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

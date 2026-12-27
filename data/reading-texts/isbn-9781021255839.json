@@ -4,31 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francia del siglo XVIII y corte intrigante convocan a lectores de novela histórica de Alexandre Dumas. Aristocracia, peligros e intrigas palaciegas se mueven con giros inesperados en 404 páginas.",
+      "texto": "Folletín de 404 páginas para aficionados a la ficción histórica centrada en los juegos de poder de la nobleza. Alexandre Dumas despliega sus enredos en la Francia del siglo XVIII.",
       "evidencias": [
-        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Vida aristocrática y desafíos de época se cruzan en peligros de la corte francesa. El horóscopo del título anuncia destino en juego dentro de una trama de intrigas y giros.",
+      "texto": "La trama se apoya en rivalidades cortesanas, giros de reparto y riesgos políticos alrededor del palacio. El conflicto surge de sostener posiciones y afectos en un entorno de desconfianza.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El tulipán negro se sitúa en Holanda de 1672, tulipanomanía y crisis política en Haarlem. El Horóscopo traslada a Alexandre Dumas a Francia del siglo XVIII, entre aristocracia e intrigas cortesanas.",
+      "texto": "Con El tulipán negro comparte la tensión política en escenarios europeos de época, pero aquí el centro es la corte francesa y no una contienda cívica. Frente a Los tres mosqueteros, prescinde del formato de cómic para extenderse en novela.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408286172",
         "isbn-9788417951689"
       ]
     }
@@ -37,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cb9ba1dc7d5665ab",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

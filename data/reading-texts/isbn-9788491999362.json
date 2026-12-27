@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a estudiantes de historia antigua y Oriente Próximo en 800 páginas. Mario Liverani explica revolución agrícola, urbana, origen del estado, primeros imperios e invención de la escritura.",
+      "texto": "Manual de 800 páginas destinado a estudiantes, docentes y lectores de Antigüedad que buscan rigor estructural. Mario Liverani sintetiza las primeras sociedades urbanas e imperiales del Próximo Oriente.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Ideología, sociedad y economía interactúan para describir formaciones del antiguo Oriente. La metodología se aleja de filología y erudición simple hacia una historia social y económica de conjunto.",
+      "texto": "Analiza la interacción entre ideología, economía y sociedad, en traducción de Juan Vivanco Gefaell. El enfoque supera la mera filología o erudición para explicar cómo se consolidaron la escritura y el poder.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Espiritualidad hermética e imaginación histórica, de Wouter J. Hanegraaff, estudia liberación espiritual en la antigüedad tardía. El antiguo Oriente reconstruye agricultura, ciudades, estado e imperios desde sociedad y economía.",
+      "texto": "Con Espiritualidad hermética e imaginación histórica comparte el interés por el mundo antiguo, pero abarca un arco macroeconómico y estatal en vez de prácticas esotéricas tardías. Frente a La conciencia de los antepasados, cambia la nobleza medieval por los imperios orientales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399218015"
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8aa6903cecdf0b39",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

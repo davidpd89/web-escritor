@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños de 0 a 3 años que empiezan con secuencias visuales tienen libro mudo de cartón, de 20 páginas. La llegada de un animal de compañía al hogar se cuenta con ternura y humor, sin texto que seguir.",
+      "texto": "De 0 a 3 años, es una opción directa para bebés y familias que empiezan con secuencias sin palabras. Rocio Bonilla muestra la llegada de una mascota doméstica con humor suave.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se mira página a página identificando acciones familiares y ordenando qué ocurre antes y después. Al ser mudo, el adulto puede nombrar gestos, imitar sonidos y dejar que el pequeño señale al animal en cada escena.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Se recorre señalando escenas y nombrando gestos cotidianos junto al niño, sin depender de un texto corrido. Facilita el paso de mirar una viñeta a enlazar causas sencillas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "edad_y_formato",
-      "texto": "Veinte páginas de cartón en tapa dura encajan con manos de 0 a 3 años y lecturas cortas repetidas. El formato cuadrado de 16 cm facilita sujetarlo y pasar hojas gruesas sin ayuda constante.",
+      "texto": "De 0 a 3 años, sus 20 páginas de cartón en tapa dura y 16 por 16 centímetros aguantan el manoseo diario. Editorial Flamboyant fija un peso de 505 gramos propio del soporte rígido.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
         "medidas_y_peso",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De mayor quiero ser... comparte cartón mudo y secuencias sencillas para descubrir profesiones jugando. Un amigo peludo cambia oficios imaginados por convivencia doméstica con una mascota recién llegada.",
+      "texto": "Con De mayor quiero ser... comparte el formato mudo de cartón y el trazo de Rocio Bonilla, aunque centra el juego en la convivencia animal y no en los oficios. Frente a Babymoni: ¡Soy Feliz!, prescinde del personaje fijo para narrar una escena de hogar.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387614560"
+        "isbn-9791387614560",
+        "isbn-9788000079806",
+        "isbn-9788000079851"
       ]
     }
   ],
@@ -45,5 +49,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2b4812bef5bdbfd8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

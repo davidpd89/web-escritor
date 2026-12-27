@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, interesa a lectores de cartas íntimas sobre amor en 86 páginas. Ana Fernández Marín reúne veintisiete textos de emociones, recuerdos y revelaciones visibles e invisibles.",
+      "texto": "Desde los 16 años, estas veintisiete cartas ofrecen una reflexión íntima sobre las distintas formas del amor. Ana Fernández Marín reúne recuerdos, emociones y pequeñas revelaciones vinculadas a la vida cotidiana. Su escritura epistolar interesa a lectores de textos líricos que buscan una expresión cercana de la ternura y el cambio personal.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las veintisiete cartas están recomendadas a partir de 16 años y ocupan un volumen de 86 páginas. Su contenido gira alrededor de sentimientos amorosos, recuerdos personales y procesos de transformación interior. La sensibilidad del texto procede de su intimidad emocional y de la atención a experiencias afectivas que pueden despertar recuerdos propios.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -12,26 +21,20 @@
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es a partir de 16 años para ternura, transformación interior y belleza cotidiana. No se anuncian escenas duras: sensibilidad viene de deseo de compartir mirada y de lo verdadero que nace del corazón.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Veintisiete cartas forman recorrido breve y confesional, más oda amorosa que relato con conflicto externo. Cada texto suma una forma del amor, entre memoria, revelación y cambio interior.",
+      "texto": "El amor aparece en estas cartas como una experiencia que modifica la percepción de los recuerdos y de los gestos cotidianos. Ana Fernández Marín construye un recorrido emocional mediante veintisiete textos independientes. La forma epistolar permite abordar la ternura y los cambios interiores desde una voz cercana, sin desarrollar una trama narrativa convencional.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agonía Desmedida también entra en amor, ausencia, deseo y pérdida, pero añade maternidad, soledad y heridas. De puño, letra y corazón recorre amor de hogar compartido, deseo y pérdida que obliga a volver a empezar.",
+      "texto": "De puño, letra y corazón comparte con Con todo tu corazón la expresión lírica de las relaciones afectivas. Ana Montes recorre el deseo, la convivencia y la pérdida, mientras que Ana Fernández Marín organiza su mirada mediante cartas. Agonía Desmedida también aborda emociones íntimas y recuerdos, aunque incorpora la ausencia, la soledad y las heridas personales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9789945964004",
@@ -43,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "aa3a2d4cc3a4c454",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

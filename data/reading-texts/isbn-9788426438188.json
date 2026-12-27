@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Quino que quieren Mafalda completa para releer o regalar. Felipe, Susanita, Manolito, Miguelito y Libertad acompañan a la niña nacida en 1964.",
+      "texto": "Quienes quieren la serie completa de Quino en un solo objeto de estantería hallan aquí 1056 páginas repartidas en once tomos. La caja reúne las tiras de Mafalda y su pandilla desde 1964.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Viñetas breves enfrentan la lógica adulta y el prejuicio con las preguntas incómodas de una niña y sus amigos. El conflicto no es lineal sino acumulativo: medir la distancia entre ideales cívicos y costumbres cotidianas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Tiras cómicas de espíritu crítico: Mafalda psicoanaliza a su muñeca en un diván y pregunta quiénes son buenos y malos. Humor breve para pensar prejuicio, amor y mundo mejor.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "Edición limitada con los 11 tomos en caja de lata, 1056 páginas en total. No es selección: es la colección de tiras reunida como caja de regalo en tapa blanda.",
+      "texto": "Edición limitada de Lumen en tapa blanda guardada dentro de una lata de regalo, distinta de los volúmenes sueltos. Agrupa los once cuadernos de tiras en un estuche metálico de lectura continua.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo mejor de Mafalda selecciona a la heroína polémica y concienciada en un solo volumen. Colección Mafalda entrega los once tomos enteros en lata, para seguir también a Felipe o Libertad.",
+      "texto": "Con Colección Mafalda: 11 tomos en una caja de lata blanca y dorada coincide en el corpus íntegro de once libros, pero cambia el acabado de la lata conmemorativa. Frente a Lo mejor de Felipe, amplía el coro más allá de un personaje para abarcar toda la serie.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426420008",
-        "isbn-9788426431394"
+        "isbn-9788426433824"
       ]
     }
   ],
@@ -43,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "950a97a63426c151",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

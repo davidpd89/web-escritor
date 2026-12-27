@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A lectores de ciberpunk breve se lo recomendaría por Gel Neural Protésico que restaura cognición y reconfigura cerebros dañados. Eduardo Vaquerizo Rodríguez pasa de esperanza médica a élites cognitivas en 176 páginas.",
+      "texto": "Lectores de ciencia ficción breve hallan en GNP, el Gel Neural Protésico, el detonante de un conflicto social. Eduardo Vaquerizo Rodríguez condensa el planteamiento en 176 páginas editadas por Apache Libros. Interesa a quien siga el choque entre mejora cognitiva y resistencia orgánica.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Neuroingenieros curan traumas, pero tecnología mejora, potencia y conecta a millones. Sociedad se divide entre optimizados y orgánicos, con resistencia biológica ante fractura quizá irreversible de lo humano.",
+      "texto": "Lo que nace como terapia para traumas cerebrales deriva en una fractura entre optimizados y no intervenidos. La premisa desplaza el foco desde la reparación médica hacia las élites que controlan el acceso. El conflicto se mide en lealtades y fronteras corporales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coramante sitúa ganado, prohibición de libros y desmemoria en alturas tras guerra antigua. GNP sitúa prótesis neural en futuro cercano y pregunta si optimizar cerebros es evolución o fractura.",
+      "texto": "Frente a Coramante, ambientada en un mundo rural con restos tecnológicos, esta novela sitúa el dilema en un futuro cercano y urbano. Con La última noche de Hipatia comparte el interés por el saber en crisis, aunque cambia un pasado remoto por la neuroingeniería.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498891614"
+        "isbn-9788498891614",
+        "isbn-9788498890303"
       ]
     }
   ],
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9a3af22cb9a65c34",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

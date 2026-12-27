@@ -4,22 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 9 a 12 años encaja quien sigue jugadores y equipos favoritos y busca goles y momentos de gloria. Selección nueva cubre fútbol masculino y femenino, incluida Copa Mundial de la FIFA 2026.",
+      "texto": "De 9 a 12 años, atrae a jóvenes aficionados que consultan datos y marcas de fútbol. Planeta Junior edita 192 páginas dedicadas a selecciones, goles y torneos masculinos y femeninos.",
       "evidencias": [
         "edad_recomendada",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Consulta por competiciones, jugadores o equipos permite comparar récords de goles y partidos. Momentos de gloria de toros importantes sirven para discutir favoritos y comprobar datos tras partido.",
+      "texto": "Funciona como repertorio de consulta rápida para comparar cifras, partidos y marcas recientes. Incorpora registros vinculados a la Copa Mundial de la FIFA 2026 sin exigir lectura lineal.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Nueve a doce años, 192 páginas y tapa blanda hacen volumen manejable para llevar y hojear. Contenido completamente nuevo de fútbol masculino y femenino evita depender de edición general.",
+      "texto": "Su franja de 9 a 12 años casa con el volumen de 192 páginas en tapa blanda. El formato manejable facilita hojear fichas breves y tablas de marcas en casa.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
@@ -29,11 +32,10 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guinness World Records 2027 recorre récords de todo el mundo en edición especial. Guinness World Records 2027. Fútbol estrecha foco a competiciones, goles, jugadores y equipos favoritos.",
+      "texto": "A diferencia de Guinness World Records 2027, abierto a todo tipo de plusmarcas, aquí el catálogo se ciñe al fútbol. Mantiene la estructura de consulta rápida, pero cambia el abanico general por el deporte rey.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408324362",
@@ -45,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e2f1337412ec0d69",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

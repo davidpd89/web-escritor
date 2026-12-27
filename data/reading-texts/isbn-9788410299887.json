@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un solo día, víspera de los sesenta y cinco de Amalia: se recomienda a lectores de novela familiar perturbadora. Manuel Jabois encierra a Amalia Constenla a cocinar y limpiar mientras policías y periodistas ocupan el pueblo.",
+      "texto": "Conviene a quienes prefieren novelas concentradas en una sola jornada donde el conflicto doméstico se vuelve asfixiante. Manuel Jabois sigue en 208 páginas a Amalia Constenla mientras el pueblo queda cercado por la prensa y la policía.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Suceso que paraliza el país veinticuatro horas fuera, casa preparada dentro y límites morales moviéndose. Sacrificio, culpa y redención se indagan en relación de madre e hijo, institución familiar en el centro.",
+      "texto": "Contrasta la rutina de limpieza y cocina previa a un cumpleaños con un suceso externo que paraliza el país. El conflicto tensa la lealtad familiar frente a los límites éticos de quien espera en casa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los besos en el pan, de Almudena Grandes, gira sobre valentía de pedir y aceptar ayuda. La víspera estrecha ayuda y culpa a Amalia, su hijo y una jornada con pueblo tomado.",
+      "texto": "Comparte con Los besos en el pan la observación descarnada de las grietas cotidianas, pero comprime el arco en veinticuatro horas de encierro. Frente a Nos vemos en Italia, rehúye el consuelo luminoso para indagar en la culpa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490661918"
+        "isbn-9788490661918",
+        "isbn-9791370174705"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2c93f05b529460cc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

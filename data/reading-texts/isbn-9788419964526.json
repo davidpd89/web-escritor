@@ -4,24 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores a partir de 14 años de misterio clásico tienen aquí a Carolyn Wells, precursora de Agatha Christie. Madeleine Van Norman aparece apuñalada en la biblioteca la noche anterior a su boda, con nota de suicidio.",
+      "texto": "Conviene a aficionados al enigma de salón que disfrutan sospechosos reunidos tras una muerte dudosa. Carolyn Wells sitúa el apuñalamiento de Madeleine Van Norman la víspera de su boda con nota ambigua. En el registro de Misterios de investigadores privados del 25 de diciembre de 2026 ocupa el nº 1912.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde 14 años, con cadáver, apuñalamiento y posible asesinato como centro en 288 páginas. Ironía y galería de personajes del entorno suavizan el crimen sin quitar resolución compleja.",
+      "texto": "A partir de 14 años, el caso gira en torno a un apuñalamiento y una posible nota de suicidio, resueltos con ironía de época. No hay gore explícito, pero sí tensión de cuarto cerrado. Menoscuarto Ediciones lo publica en 288 páginas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Indicios contra suicidio obligan a revisar heredera, fortuna, mansión y entorno conmocionado por el crimen. Mecanismos clásicos del género y traducción de Marco Porras sostienen el enigma de biblioteca.",
+      "texto": "Construye un rompecabezas detectivesco clásico alrededor de una herencia y una coartada frágil. La tensión nace de contrastar el círculo de allegados con los indicios del crimen. Traducción de Marco Porras.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion"
@@ -29,7 +31,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asesinato en el monte Fuji es novela negra clásica japonesa inédita en español, con Ichijo Harumi de veinticinco años. Noche eterna de Agatha Christie parte de sueño hecho realidad peligroso, sin heredera apuñalada.",
+      "texto": "Frente a Noche eterna, más inclinada al cerco psicológico, aquí pesa el juego de indicios en torno a una boda frustrada. Con Asesinato en el monte Fuji comparte el gusto por el enigma cerrado, pero cambia el escenario japonés por una mansión.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c4e3ab7f4ec7ee15",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

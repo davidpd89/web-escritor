@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Técnicos que calculan huella de producto y de organización para planes de minimización tienen aquí el curso SEAG01. Begoña Martínez Escudier une cambio climático, derechos de emisión y verificación.",
+      "texto": "Está pensado para los técnicos, los consultores y el alumnado que necesitan calcular y verificar sus emisiones en empresas o productos. Begoña Martínez Escudier desarrolla en IC Editorial sus 298 páginas centradas en el perfil SEAG01.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "SEAG01 identifica este manual de IC Editorial en tapa blanda, con 298 páginas de objetivos y contenidos por bloques. Su recorrido va del marco internacional, europeo y nacional a casos de éxito en gestión.",
-      "evidencias": [
-        "titulo",
-        "edicion",
+        "autores",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "IC Editorial publica este manual en tapa blanda con un temario estructurado por bloques normativos. Recoge marcos de referencia como ISO 14067, PAS 2050, ISO 14064 y GHG Protocol.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "contenido_y_uso",
-      "texto": "ISO 14067, PAS 2050 y GHG protocol sirven para producto; ISO 14064, ISO 14069 y PAS 2060, para organización. También trata cap and trade, presupuestos de carbono, compensación y comunicación de resultados.",
+      "texto": "El libro reúne los conceptos del cambio climático, los regímenes de comercio de emisiones, sus inventarios, la compensación y sus casos prácticos. Sirve para planificar sus planes de minimización, auditar los cálculos y comunicar los resultados.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "SEA_A_1697_02 enseña a seleccionar el biocida adecuado para una intervención de plagas. Huella de carbono de producto y organización cambia de escala: emisiones, ciclo de vida, CO2 equivalente y mercados voluntarios.",
+      "texto": "Con SEA_A_1697_01 comparte la estructura por objetivos y el enfoque de capacitación técnica, aunque aquí el eje es la contabilidad de carbono. Frente a SEA_A_1697_04, desplaza la gestión de residuos hacia la estrategia climática y de mercado.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370274092"
+        "isbn-9791370274290",
+        "isbn-9791370275655"
       ]
     }
   ],
@@ -44,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "af0ff68cc4cea50c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

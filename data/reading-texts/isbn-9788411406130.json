@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien colecciona Creepy tiene aquí el volumen 11 de la serie de la Editorial Warren. Reúne páginas de Richard Corben, Esteban Maroto, Doug Moench, Steve Skeates y Ramón Torrents en otra recopilación macabra.",
+      "texto": "A partir de 14 años, quienes buscan el terror clásico de la casa Warren hallan en 256 páginas historias con traducción de Ignacio Bentz. Reúne firmas como Richard Corben, Esteban Maroto y Doug Moench.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Con recomendación de 14 años, el tomo se mueve en lo macabro. Sus talentos habituales hurgan en el terror de antología, un contenido pensado para inquietar más que para lectores infantiles.",
+      "texto": "Recomendado desde 14 años, el tomo insiste en lo macabro, la culpa y el castigo sobrenatural. Su imaginería gráfica resulta más densa que la de un relato juvenil ligero.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,17 +22,22 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un tren hacia la montaña del terror sirve de imagen para otra recopilación de relatos. La lectura es por piezas independientes, sostenida por autores clásicos de la cabecera y por su tono macabro.",
+      "texto": "Funciona como estación de paso dentro de la serie Creepy, encadenando 256 páginas de fábulas breves de fatalidad. El volumen pesa 1040 g en tapa dura y prioriza el oficio de sus dibujantes sobre un arco narrativo continuo. Sirve para picar historias de terror clásico sin ataduras de trama.",
       "evidencias": [
+        "saga_amazon",
+        "numero_paginas",
+        "medidas_y_peso",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 25/29 mantiene al Tío Creepy como guía entre bestias y plagas alienígenas. Eerie 09/27 ofrece historias clásicas con Richard Corben, pero bajo la cabecera Eerie y no dentro de Creepy.",
+      "texto": "Mantiene el tono y la casa de origen con Creepy nº 25/29, aunque cambia el orden de sumario de la serie. Frente a Eerie 09/27, conserva la misma época de historieta con otra selección de piezas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788411406277",
@@ -42,5 +49,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "66e996c97d406b1d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

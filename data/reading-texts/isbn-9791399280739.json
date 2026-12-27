@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de opinión política crítica con Sánchez. Francisco Rosell reúne artículos con referencias históricas y literarias, con postfacio de César Antonio Molina, en 320 páginas.",
+      "texto": "Recopilación de 320 páginas dirigida a lectores de columnismo político que buscan argumentos críticos sobre el relato partidista en España. Francisco Rosell enlaza la actualidad con referencias literarias e históricas.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "otros_papeles",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Relato partidista, verdad y deterioro democrático se argumentan desde episodios históricos conectados con la actualidad. El ensayo acusa a quien debería defender la democracia de destruirla desde su responsabilidad.",
+      "texto": "Francisco Rosell analiza cómo el relato partidista desplaza los hechos en la política española y conecta episodios históricos con la opinión diaria. El volumen, editado por Editorial Funambulista en tapa blanda, reúne piezas que cruzan prensa, teoría y advertencia cívica. Cierra con un epílogo de César Antonio Molina que refuerza la lectura crítica.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "titulo"
+        "editorial",
+        "formatos_disponibles",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pedro Sánchez: la destrucción del estado, de Antonio Elorza, sitúa la encrucijada medio siglo tras la Transición. Noverdad Sánchez trabaja artículos de opinión y referencias culturales contra el relato partidista.",
+      "texto": "Con Pedro Sánchez: la destrucción del estado comparte el diagnóstico crítico sobre la política española, pero adopta la cadencia del artículo de opinión frente al ensayo monográfico. Frente a Todos los hombres de Sánchez, prioriza el marco discursivo sobre la crónica judicial.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399190571"
+        "isbn-9791399190571",
+        "isbn-9788423441143"
       ]
     }
   ],
@@ -36,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8ae9185f2caf7284",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

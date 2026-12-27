@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores de Dante que quieran un discurso crítico breve. Cayetano Vidal y Valenciano analiza temáticas e importancia de la Divina Comedia en 30 páginas leídas en la Universidad Central.",
+      "texto": "Pieza breve destinada a lectores de crítica literaria que buscan una lectura panorámica de Dante. Cayetano Vidal y Valenciano despliega en su discurso universitario los ejes del poema.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Principales temáticas de Dante Alighieri se exploran con detalle para ofrecer otra perspectiva del clásico. Importancia en literatura universal y forma de discurso universitario definen el enfoque.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El texto revisa motivos centrales de La Divina Comedia con vocación de cátedra y síntesis, a partir de un discurso leído en la Universidad Central. En 30 páginas, funciona como puerta de entrada interpretativa más que como comentario canto a canto.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La vida de los animales reúne conferencias Tanner de J.M. Coetzee en la Universidad de Princeton. Dante y la Divina Comedia es discurso en Universidad Central sobre temáticas de Dante Alighieri.",
+      "texto": "A diferencia de Matar al hombre, no aborda la paternidad contemporánea sino la arquitectura simbólica de un clásico medieval. Con Monstruos en el archivo comparte el acercamiento ensayístico a una obra, en un registro académico decimonónico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399281019"
+        "isbn-9791387761929",
+        "isbn-9788415436799"
       ]
     }
   ],
@@ -36,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c0aaf46da8a71fdb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

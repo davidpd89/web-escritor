@@ -4,22 +4,14 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para quien quiere abordar El ingenioso hidalgo don Quijote de la Mancha con aparato de referencia. Recupera el texto fijado por Francisco Rodríguez Marín en tapa dura con cantos tintados.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La salida a los caminos de un hidalgo movido por los libros de caballerías sostiene una sátira de doble fondo. El humor convive con el choque constante entre idealismo y realidad.",
+      "texto": "Tanto quienes se acercan por primera vez al Quijote como los lectores familiarizados con la novela pueden abordar aquí el texto íntegro acompañado de una interpretación contemporánea. El prólogo relaciona la creación cervantina con cuestiones literarias y culturales del siglo XXI.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se apoya en la fijación de Francisco Rodríguez Marín y añade un prólogo de Jesús G. Maestro. Su lectura del Quijote como núcleo de la literatura moderna orienta la entrada al volumen.",
+      "texto": "El volumen recupera la edición preparada por Francisco Rodríguez Marín e incorpora un prólogo inédito del especialista en teoría literaria Jesús G. Maestro. La presentación en tapa dura con cantos tintados acompaña una reproducción completa del texto cervantino.",
       "evidencias": [
         "sinopsis_editorial",
         "edicion"
@@ -27,15 +19,23 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Don Quijote de la Mancha, aquí no manda la viñeta sino el texto íntegro anotado. Con QUIJOTE Liberado comparte la relectura contemporánea, pero conserva la novela completa como eje.",
+      "texto": "Don Quijote de la Mancha: Edición de la RAE, adaptada por Arturo Pérez-Reverte presenta la novela con una finalidad escolar. Ambos volúmenes permiten acercarse al mismo clásico, pero la edición de HarperCollins conserva el texto íntegro e incorpora un prólogo sobre su significado literario en el presente.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791387752385",
+        "isbn-9788468025384",
         "isbn-9788466242851",
-        "isbn-9788419654328"
+        "isbn-9788423355235"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura completa de la novela cervantina se acompaña de una reflexión introductoria sobre su modernidad. El planteamiento combina el acceso al texto original con una perspectiva crítica que relaciona sus personajes, cuestiones literarias y temas con la realidad contemporánea.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     }
   ],
@@ -43,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c8df4f47cf2ece17",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

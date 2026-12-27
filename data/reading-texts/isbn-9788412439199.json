@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de 10 a 18 años que siguen ajedrez histórico en cómic de 64 páginas. Felipe Bueno Palomino convoca en El Escorial a Leonardo da Bona, Paolo Boi y Ruy López de Segura.",
+      "texto": "De 10 a 18 años, los lectores interesados en el ajedrez y las aventuras históricas pueden seguir una rivalidad ambientada en el siglo XVI. La Gran Partida recrea un encuentro convocado por Felipe II en El Escorial y combina las competiciones entre maestros con piratas y conspiraciones.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Diez a dieciocho años afrontan piratas, jugadoras diabólicas y conspiraciones palatinas entre Roma y El Escorial. Rivalidad ajedrecística desde 1575 aporta aventura sin contenido adulto señalado.",
+      "texto": "La rivalidad entre Leonardo da Bona, Paolo Boi y Ruy López de Segura se desarrolla entre partidas de ajedrez y situaciones de peligro. La lectura está recomendada de 10 a 18 años y ocupa 64 páginas; las aventuras con piratas y las intrigas palaciegas introducen tensión sin que se describa violencia explícita.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "En 1575 Felipe II convoca en El Escorial a Leonardo da Bona, Paolo Boi y Ruy López de Segura, culminación de una rivalidad nacida en Roma. Entre ambos encuentros hay piratas, jugadoras diabólicas y conspiraciones palatinas en 64 páginas.",
-      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El encuentro de ajedrecistas organizado por Felipe II en El Escorial sirve como culminación de una rivalidad iniciada en Roma. La narración incorpora episodios de piratería, adversarias peligrosas y conspiraciones cortesanas para transformar una competición intelectual en una aventura histórica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El paso del tiempo crea mundos fantásticos con historias e imágenes seriadas de Altarriba y Royo. Los invisibles de grant morrison 04 continúa serie de Grant Morrison, sin ajedrez renacentista.",
+      "texto": "El paso del tiempo también combina narraciones ilustradas con mundos extraordinarios y aventuras, pero no se centra en una competición histórica. La Gran Partida utiliza el ajedrez del siglo XVI como eje de sus conflictos, con personajes identificados y una rivalidad desarrollada entre Roma y El Escorial.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467904765",
-        "isbn-9791370582517"
+        "isbn-9788467904765"
       ]
     }
   ],
@@ -45,5 +42,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e8273ff44f2fa36b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer tomo de seis de Nunca Jamás para quien lee romance oscuro con villanos de cuento. James quiere acabar con Peter Michaels y seducir a su hija Wendy, de veinte años, para vengarse.",
+      "texto": "La primera entrega de Nunca Jamás se dirige a lectores adultos de romance oscuro y reinterpretaciones de cuentos clásicos. Emily McIntire transforma los personajes asociados a Peter Pan en protagonistas de una relación contemporánea condicionada por la venganza y la atracción hacia un hombre peligroso.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Es para mayores de 18 años, pese a otra indicación más baja. Incluye contenido sexual explícito, consumo de drogas y escenas violentas en la relación intensa entre Wendy y James, llamado Garfio.",
+      "texto": "Aunque la edad orientativa comienza en los 14 años, la advertencia específica de la obra desaconseja su lectura antes de los 18. Contiene escenas sexuales explícitas, violencia y consumo de drogas, además de una relación sentimental inicialmente motivada por la manipulación y el deseo de venganza.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,21 +21,22 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Wendy, de veinte años y protegida por un padre frío y adinerado, entra una noche con amigas en el bar de James. Él planea seducirla para vengarse de Peter Michaels, pero ella deja de ser un peón mientras él busca al traidor escondido entre los suyos y ella descubre ese mundo turbio.",
+      "texto": "James pretende utilizar a Wendy para ajustar cuentas con Peter Michaels, pero sus sentimientos empiezan a interferir con el plan. La aparición de una traición dentro de su propio entorno añade suspense a una relación en la que el deseo y la percepción del peligro resultan inseparables.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Scarred es el segundo tomo de Nunca Jamás y sigue con villanos de cuento en busca de final feliz. Hooked abre los seis con otro villano, Garfio: James usa a Wendy contra Peter Michaels y la venganza se complica con deseo, drogas, violencia y un traidor interno.",
+      "texto": "Scarred (Nunca Jamás 2) continúa la colección de reinterpretaciones que conceden protagonismo sentimental a los villanos de cuento. Wretched (Nunca Jamás 3) traslada esa fórmula al universo de El Mago de Oz, frente a la reinterpretación contemporánea de Peter Pan que desarrolla Hooked.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "saga_amazon"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419650351"
+        "isbn-9788410050921"
       ]
     }
   ],
@@ -42,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "44ffe3bd34d8d0be",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

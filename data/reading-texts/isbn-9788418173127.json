@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo volumen desde 9 años: para quien terminó el primero y quiere misterio dentro de Hogwarts. Dobby advierte, Ron rescata en coche volador y unos susurros preceden alumnos petrificados en pasillos vacíos.",
+      "texto": "El segundo curso de Harry Potter interesa a lectores desde los 9 años que disfrutan de misterios ambientados en colegios mágicos. Las advertencias de Dobby y los ataques contra estudiantes convierten Hogwarts en un escenario de investigación. La relación con Ron y el conocimiento previo del colegio ayudan a seguir esta continuación.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Portada ilustrada por Jonny Duddle en bolsillo de Penguin Bolsillo, con traducción de Adolfo Muñoz García y Nieves Martín Azofra. Tapa blanda de serie, sin aparato ilustrado interior destacado.",
+      "texto": "Harry Potter y la cámara secreta pertenece a la colección de bolsillo con cubierta ilustrada por Jonny Duddle. Incluye la traducción de Adolfo Muñoz García y Nieves Martín Azofra. El volumen mantiene la segunda posición dentro de la saga y presenta sus 320 páginas en el formato compacto de Penguin Bolsillo.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "edicion",
         "traduccion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "320 páginas y 318 g a partir de 9 años dan lectura escolar llevadera, pese a predicciones de Dobby cumplidas. Segundo curso breve frente a entregas que luego se disparan en extensión y peligro.",
+      "texto": "A partir de 9 años, las 320 páginas de Harry Potter y la cámara secreta desarrollan una investigación que continúa la historia iniciada en el primer libro. Los susurros de los pasillos y los alumnos petrificados introducen elementos inquietantes. La extensión permite seguir un misterio sostenido con personajes y lugares ya conocidos.",
       "evidencias": [
-        "numero_paginas",
-        "medidas_y_peso",
         "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el prisionero de Azkaban con portada de Jonny Duddle continúa con Sirius Black y dementores. Harry Potter y la cámara secreta con ilustraciones de Xavier Bonet apunta a lectores más jóvenes.",
+      "texto": "Harry Potter y el prisionero de Azkaban continúa la saga después de La cámara secreta y mantiene la cubierta de Jonny Duddle en esta colección. Harry Potter y la cámara secreta, ilustrado por Xavier Bonet, cuenta el mismo misterio con imágenes interiores. La edición de bolsillo conserva la segunda aventura sin incorporar ese acompañamiento gráfico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
         "isbn-9788418173028",
@@ -48,5 +50,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9364c67461110114",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

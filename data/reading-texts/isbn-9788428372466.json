@@ -4,34 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Destinado a estudiantes y técnicos de electricidad que preparen la unidad UF0897 dentro del certificado ELEE0109. José Roldán Viloria reúne 404 páginas en tapa blanda centradas en motores y generadores.",
+      "texto": "Quien cursa el Certificado Profesional ELEE0109 prepara con este manual la Unidad Formativa UF0897. Su materia son las máquinas eléctricas rotativas, dentro del montaje y el mantenimiento previstos por el Real Decreto 683/2011.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición en tapa blanda de Ediciones Paraninfo figura fechada el 21 de agosto de 2026 y ajusta su temario al Real Decreto 683/2011. Mantiene la estructura en tres capítulos con esquemas, tablas y actividades finales.",
-      "evidencias": [
-        "edicion",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "contenido_y_uso",
-      "texto": "Desarrolla motores y generadores de corriente continua y alterna, conexiones, acoplamientos, averías e instrumentos de medida en tres capítulos con esquemas y actividades de repaso. Cubre mantenimiento correctivo, preventivo y predictivo, además de prevención de riesgos y primeros auxilios. Sirve tanto para preparar la unidad UF0897 como para consulta en taller.",
+      "modulo": "esta_edicion",
+      "texto": "José Roldán Viloria organiza el contenido en tres capítulos, desde generadores y motores hasta averías y mantenimiento. Imágenes, símbolos, esquemas y tablas acompañan actividades finales de repaso en cada capítulo.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Los motores de corriente continua y de corriente alterna se estudian junto a las dinamos y los alternadores, con sus conexiones, sus acoplamientos y sus fórmulas de cálculo. El mantenimiento correctivo, el preventivo y el predictivo se completan con las herramientas, los instrumentos de medida y las normas de seguridad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puesta en marcha del Sistema de Gestión Ambiental comparte la estructura por unidad formativa y certificado profesional, pero cambia la electrotecnia por la gestión ambiental. Prevención de riesgos laborales en construcción acota el estudio a la obra.",
+      "texto": "Puesta en marcha del Sistema de Gestión Ambiental también desarrolla una unidad formativa, pero sobre gestión ambiental. Prevención de riesgos laborales en construcción cambia los motores por la seguridad en edificación y obra civil.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -46,5 +41,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2fb0a5317918f610",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

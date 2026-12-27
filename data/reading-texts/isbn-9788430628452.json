@@ -4,22 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores de divulgación que prefieren cultura e historia a fórmulas. Joanne Baker, exastrofísica, mezcla un eclipse en Idaho y un observatorio en Samarcanda con descubrimientos y relatos.",
+      "texto": "Historia cultural del cielo nocturno para quienes buscan astronomía ligada a mitos, viajes y literatura. Joanne Baker enlaza descubrimientos astrofísicos con vivencias como un eclipse en Idaho o un observatorio en Samarcanda.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El cielo se mira como espejo de creencias, imaginación y vida cotidiana. El recorrido va del culto mesopotámico a la Luna a la ciencia ficción de H. G. Wells y los agujeros negros.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Recorre desde cultos mesopotámicos a la Luna hasta agujeros negros y ficción de H. G. Wells en traducción de Pilar Alba Navarro. El enfoque integra ciencia y memoria humana sin aislar las ecuaciones de su contexto.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Diario espacial pregunta cómo saltamos a nuestro vecindario cósmico, con foco en la exploración. In Nomine cruza biología, historia y cultura popular desde los nombres científicos; aquí el hilo es mirar el firmamento.",
+      "texto": "Frente a Diario espacial, amplía el horizonte más allá de la exploración orbital reciente hacia siglos de mirada simbólica. Con In Nomine comparte el cruce entre ciencia y relato, aunque aquí manda la bóveda celeste.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cc5d99d22b748a0c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

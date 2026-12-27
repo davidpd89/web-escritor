@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores desde 16 años de duelo íntimo, Celia Fernández pone a Helio ante apartamento de Gala. Encuentra diecisiete cuadernos escritos durante más de veinte años sin decirlo en voz alta.",
+      "texto": "Atraerá a lectores dispuestos a sostener un duelo íntimo y sin consuelo fácil. Celia Fernández sigue a Helio mientras reconstruye veinte años de silencios en diecisiete cuadernos tras la muerte de Gala.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 16 años, el suicidio de Gala abre una lectura de duelo, culpa y heridas ocultas en 146 páginas. Helio lee diecisiete cuadernos de más de veinte años, con pérdida temprana de padres y una relación ambigua con Clemente que desgasta poco a poco.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Helio reconstruye exigencia emocional y necesidad de sostener a otros ocultando heridas propias. Fragilidad y dificultad de conocer a quien creemos conocer guían lectura de cuadernos.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años resulta viable por madurez lectora, aunque el suicidio, el desgaste afectivo y el vínculo ambiguo con el médico Clemente exigen cautela. La brevedad de 146 páginas en tapa blanda concentra esa carga de golpe.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El rastreo de un apartamento vacío y las heridas ocultas tras la orfandad sostienen una intriga emocional. La distancia entre la imagen pública de Gala y lo que anotó a solas tensa cada página.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cosas que no quise contarme enfrenta a Carlota a muerte de exmarido y piso inasumible. Los cuadernos de Gala reconstruyen en cambio a amiga muerta, frente a realismo y magia en La idea de volver.",
+      "texto": "Como El despertar de Nerea, examina el coste de vivir pendiente de los demás, pero sustituye la madurez tardía por el archivo póstumo de una amiga. Frente a Cosas que no quise contarme, traslada la ruptura del duelo a la lectura de diarios.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399124774",
-        "isbn-9791388032639"
+        "isbn-9786072682573",
+        "isbn-9791399124774"
       ]
     }
   ],
@@ -44,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4970349edbfdd8f8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

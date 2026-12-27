@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de novela extensa que mezclan distopía y revisión bíblica. Luis Agoni Molina sitúa a un joven librero entre castigo, sufrimiento, humor cotidiano y temor a lo desconocido.",
+      "texto": "Novela extensa de 470 páginas para lectores atraídos por las distopías severas y la discusión teológica encarnada en lo cotidiano. Luis Agoni Molina centra el recorrido en un librero joven.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un librero joven sostiene una historia de 470 páginas donde afecto e ira conviven con impotencia ante la finitud. El conflicto no es solo externo: creencias y valores chocan con lo que nadie controla.",
+      "texto": "La novela cruza figuras reconocibles y una lectura crítica del discurso bíblico dentro de un escenario punitivo. Su conflicto opone el afecto y la ironía diaria al miedo ante lo incontrolable.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amok es un relato corto sobre un médico en una colonia alemana en Asia obsesionado con una mujer. El divino infierno se extiende mucho más y desplaza la obsesión hacia castigo, creencias y vida cotidiana.",
+      "texto": "Con Amok comparte la deriva obsesiva y el peso de lo irreparable, pero aquí se despliega una distopía coral de largo aliento. Frente a Femenino singular, abandona el retrato costumbrista por una pugna doctrinal.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788412900873",
         "isbn-9781021186362"
       ]
     }
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6707fdef90163e68",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Amos Oz en sus primeras novelas, Elisha Pomeranz huye a bosques gélidos en 1939. Deja a Stefa, su esposa, mientras nazis entran en Polonia y luego buscan reencontrarse.",
+      "texto": "Atrae a quienes buscan dramas históricos de posguerra centrados en la distancia: Amos Oz traza en 216 páginas el destino separado de Elisha Pomeranz y Stefa. Conviene a lectores de narrativa literaria que prefieren el desgarro íntimo al pulso bélico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Stefa rehace su vida en la Rusia de Stalin y Elisha en Israel, con otro conflicto fraguándose. Cuerpo y alma, Naturaleza, muerte e infinitud atraviesan esa separación tras campos de concentración eludidos.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La huida de este matemático y relojero judío en 1939 abre una fractura geográfica entre la Rusia de Stalin e Israel. Su conflicto sostiene la espera y el desgaste del vínculo frente a fronteras hostiles y preguntas metafísicas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La ladrona de libros es fenómeno juvenil e histórico muy difundido, tono distinto al matemático relojero judío. La dama de la niebla, de Carla Montero, centra fuerza femenina y amor inesperado.",
+      "texto": "Frente a La ladrona de libros, el enfoque se desplaza desde un relato juvenil en tiempos de guerra hacia la odisea adulta de un matrimonio disperso. Con La dama de la niebla coincide en el peso de los conflictos históricos, pero adopta una contención más lírica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "187049fc9c845104",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

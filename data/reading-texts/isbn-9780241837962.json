@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores desde siete años de aventura con humor, amistad y piezas perdidas. Jeffrey Brown presenta a Nikolas Nurdblok, joven de familia aventurera que decide convertirse en villano por no sentirse a altura.",
+      "texto": "Desde los 7 años, se recomienda a niños aficionados a las aventuras disparatadas y los mundos de construcción. El protagonista pertenece a una familia de exploradores que recupera piezas e instrucciones en una sociedad que ha perdido sus conocimientos tecnológicos.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Siete años, 176 páginas y tapa dura encajan con historia por planes disparatados y peligros inesperados. Mundo sin tecnología ni memoria de construir da reto claro sin extensión excesiva.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "LEGO® City - Sin límites. ¡Carrera de rosquillas! 1 sigue a Jason buscando última caja en Galaxy Donuts, según Tom Smiley. LEGO® Nikolas Nurdblock - Nikolas Nurdblock y el ladrillo perdido amplía a familia aventurera y villano en formación.",
+      "modulo": "edad_y_formato",
+      "texto": "La decisión del protagonista de convertirse en villano introduce un conflicto humorístico accesible desde los 7 años. Sus 176 páginas en tapa dura ofrecen una aventura de cierta extensión para pequeños lectores que ya disfrutan de historias desarrolladas.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LEGO® City - Sin límites. ¡Carrera de rosquillas! comparte el uso de situaciones insólitas dentro de un universo LEGO®. Nikolas Nurdblock y el ladrillo perdido incorpora una dimensión fantástica más marcada, con la recuperación de conocimientos olvidados y el conflicto de las expectativas familiares.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9780241838006"
@@ -37,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "7b2e15ad8c391ef3",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

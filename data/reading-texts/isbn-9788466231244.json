@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien lleva un diccionario bilingüe para viajes, trabajos y relaciones sociales en inglés. Son 448 páginas para consultas, dudas, vocabulario y término exacto en una traducción.",
+      "texto": "Práctico para quienes necesitan equivalencias inmediatas entre inglés y español sin cargar con un tomo enciclopédico: este volumen de 448 páginas sirve para verificaciones puntuales. Conviene a estudiantes, viajeros o redacciones de apoyo.",
       "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Libsa lo editó en tapa blanda en 2015 como número 11 de la serie básica. Mide 13 por 19 cm, formato de mano para consultas rápidas en ambas direcciones.",
+      "texto": "Libsa publica este número 11 en tapa blanda como herramienta de bolsillo para escritorio o desplazamiento. Su valor diferencial reside en la numeración de serie frente a otras entregas bilingües del catálogo.",
       "evidencias": [
         "edicion",
-        "fecha_publicacion",
+        "editorial",
         "titulo",
-        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Español-inglés e inglés-español se consultan para mantener una comunicación eficaz. Ampliar vocabulario y aclarar dudas pesan más que estudiar reglas gramaticales.",
+      "texto": "El repertorio ordena las correspondencias léxicas en ambos sentidos para resolver sus dudas de uso y la precisión cotidiana. Su enfoque es utilitario y directo, pensado para la consulta breve más que para la gramática razonada.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diccionario Básico de Español-Francés e Francés-Español cambia de lengua y suma etimología y ortografía. Diccionario Básico de Sinónimos, Antónimos y Parónimos resuelve equivalencias y oposiciones dentro del español.",
+      "texto": "Con Diccionario Básico de Español-Inglés e Inglés-Español comparte la bidireccionalidad idiomática, pero responde a otra entrega numerada de la misma línea. Frente a Diccionario Básico de Sinónimos, Antónimos y Parónimos, cambia el contraste entre idiomas por la variación dentro del español.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466242899",
+        "isbn-9788466242905",
         "isbn-9788466242875"
       ]
     }
@@ -47,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a2bf41a4df983d52",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

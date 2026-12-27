@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles desde 14 años de fama en redes y crimen en gala. Cinco influencers optan a premio en París y Henar Berasategui aparece muerta en baño del teatro.",
+      "texto": "Un suspense de 528 páginas para los lectores juveniles atraídos por las rivalidades de redes sociales y los crímenes de escaparate. Blue Jeans edita en Editorial Planeta en tapa blanda, bolsillo, Kindle o audiolibro.",
       "evidencias": [
-        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde 14 años, con cadáver, manos con sangre, haters y salud mental. Rivalidad, fans obsesionados, dinero de marcas y presión por likes forman contenido delicado.",
+      "texto": "Desde los 14 años, el arranque muestra un cadáver en un baño de teatro y a una joven hallada con sangre en las manos. El acoso digital y el desgaste mental añaden tensión más allá del enigma.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ana Leyton, tiktoker de diecinueve años y rival de Henar, es hallada junto al cuerpo. Representantes, marcas e intereses convierten premio de cosmética en sospecha entre candidatos.",
+      "texto": "La entrega de un premio a creadores en París se quiebra con la muerte de Henar Berasategui y las sospechas sobre Ana Leyton. El conflicto gira entre cinco finalistas, marcas, obsesiones de seguidores y celos profesionales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La última vez que pienso en ti lleva influencers literarios y editoriales a desaparición en Barcelona. Una influencer muerta en París concentra rivalidad en gala de premio, teatro y cadáver inmediato.",
+      "texto": "Con La última vez que pienso en ti coincide en el thriller juvenil sobre reputación mediática, aunque aquí el foco cae en creadores digitales y no en ferias de libros. Frente a La chica invisible, cambia el secreto de pueblo por un escándalo de alcance internacional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408300915"
+        "isbn-9788408300915",
+        "isbn-9788413410869",
+        "isbn-9788408184782"
       ]
     }
   ],
@@ -41,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3a4a8f43efae726e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,17 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Misterio juvenil desde 14 años para lectoras de editoriales, pseudónimos y pueblo irlandés. Estela Bescós manda a Aster de Londres a Fáinne tras A. R. Chester, autora de cozy mysteries. Mona Foley, bibliotecaria, investiga asesinato en 358 páginas.",
+      "texto": "Atrae a lectores desde 14 años de intrigas editoriales: Estela Bescós sigue a Aster tras el freno de la saga de A. R. Chester. Sumó 358 páginas en Shh! y figuró como nº 132 en Novelas juveniles sobre la ley y el crimen el 26 de diciembre de 2026.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Asesinato de una extraña tras visitar biblioteca introduce muerte en clave juvenil. La edad indicada es a partir de 14 años, con aspiraciones laborales frustradas. El tono de cozy mysteries convive con misterio de identidad oculta.",
+      "texto": "Recomendada a partir de 14 años, la trama incluye el asesinato de una desconocida en la biblioteca de Mona Foley. El tono de misterio juvenil mantiene la tensión sin recrearse en la violencia explícita.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -22,21 +24,22 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ascender a editora sénior en Teaclue Press se esfuma cuando la autora anuncia fin de saga. Pistas en libros guían a Aster hasta Fáinne para convencerla. En paralelo, Mona desentraña asesinato ligado a su biblioteca.",
+      "texto": "Dos hilos se entrelazan cuando Aster viaja a Fáinne tras las pistas de Teaclue Press y Mona investiga el crimen local. Consta como nº 195 en Novelas juveniles de acción y aventura: misterio y suspense el 26 de diciembre de 2026.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las termas mezcla romance, amistad y folclore en pueblo misterioso, en coming of age. Heist. Cazar o ser cazado anuncia caza y giros en serie DARKS de Ariana Godoy. Un enigma anónimo se queda en edición, pseudónimo y bibliotecaria.",
+      "texto": "Las termas comparte el escenario de pueblo con secretos juveniles, pero aquí el motor es la pesquisa en torno a una autora desaparecida. Fleur. Mi desesperada decisión apuesta por el giro de thriller romántico, frente al cruce de editora y bibliotecaria de este libro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387906177",
-        "isbn-9791387871734"
+        "isbn-9788418798719"
       ]
     }
   ],
@@ -44,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4b52eccac3adf27c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

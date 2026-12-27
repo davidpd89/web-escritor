@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de 10 a 15 años de mitología y clásicos encontrarán una recreación moderna de la Odisea. José Luis Calvo Martínez presenta a Odiseo como padre que añora, estratega que duda y viajero que aprende.",
+      "texto": "Lectores jóvenes que se acercan a los clásicos encuentran en 186 páginas una recreación de los episodios centrales de Odiseo y Telémaco. José Luis Calvo Martínez firma esta versión en Editorial Universidad de Granada.",
       "evidencias": [
-        "edad_recomendada",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Islas misteriosas, dioses caprichosos y criaturas prodigiosas marcan una aventura señalada de 10 a 15 años. La emoción entre Odiseo y Telémaco suaviza tempestades y grandeza épica para uso escolar.",
+      "texto": "Recomendada de 10 a 15 años, suaviza el acceso a tempestades, criaturas prodigiosas y tensiones familiares sin perder el peso trágico del viaje. Funciona como apoyo escolar accesible para iniciarse en la épica.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,26 +22,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Episodios emblemáticos del poema homérico se cuentan con prosa clara y envolvente en 186 páginas. Odiseo deja de ser solo héroe de mares para mostrarse hombre de carne y hueso.",
+      "texto": "El retorno del héroe combina travesías insulares con la añoranza doméstica y las dudas del estratega. La premisa equilibra aventura marítima y vínculo humano.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Catedrático de griego y traductor reconocido de la Odisea, José Luis Calvo Martínez firma esta recreación para jóvenes. La edición en tapa blanda busca herramienta educativa sin perder aura legendaria.",
+      "texto": "Es una recreación en tapa blanda · Editorial Universidad de Granada firmada por José Luis Calvo Martínez para el aula y la lectura juvenil. Condensa el poema homérico en 186 páginas con una prosa directa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edicion"
+        "autores",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack Homero reúne La odisea y La Ilíada en bolsillo conmemorativo, dos poemas épicos en un pack. Ulises arrastra al rey de Ítaca a la guerra de Troya, frente a este regreso de Odiseo recreado para lectores de 10 a 15 años.",
+      "texto": "Frente a Pack Homero, concebido como estuche conmemorativo en bolsillo, aquí se ofrece una reelaboración juvenil unitaria. Con Odisea comparte el viaje de regreso, pero prioriza la cercanía didáctica sobre el texto íntegro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491058144",
@@ -51,5 +55,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4951b618a1f0ca60",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

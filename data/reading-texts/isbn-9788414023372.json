@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños desde 8 años que acepten cuento oscuro hallarán Barba Azul de Charles Perrault en álbum ilustrado. Gabriel Pacheco aporta imágenes refinadas y oníricas a nueva versión traducida por María Alonso Seisdedos.",
+      "texto": "Desde los 8 años, para niños familiarizados con los cuentos de hadas que disfrutan de las historias inquietantes. Esta versión de Barba Azul conserva el carácter oscuro del relato tradicional y lo acompaña con imágenes de estética onírica realizadas por Gabriel Pacheco.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "traduccion",
-        "mas_vendidos_amazon"
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Cuarenta páginas en tapa dura grande desde 8 años sirven para mirar ilustraciones de Gabriel Pacheco con calma. Un solo cuento oscuro ocupa álbum, sin colección de relatos de Perrault.",
+      "texto": "El álbum tiene 40 páginas en tapa dura, con traducción de María Alonso Seisdedos, y se recomienda a partir de los 8 años. Su atmósfera oscura merece tenerse en cuenta al elegirlo para pequeños lectores acostumbrados a versiones más amables de los cuentos tradicionales.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La magia de la música - Cenicienta pone a Cenicienta a trabajar sin descanso para duquesa malvada y dos hijas. Cuentos de hadas reúne universo de Perrault junto a hermanos Grimm y Hans Christian Andersen.",
+      "texto": "La magia de la música - Cenicienta recupera otro cuento tradicional protagonizado por una figura sometida a circunstancias adversas. Barba Azul ofrece una experiencia más inquietante, reforzada por sus ilustraciones oníricas, mientras que Cenicienta parte de la convivencia con una familia que explota a su protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9780241834923",
-        "isbn-9788417430597"
+        "isbn-9780241834923"
       ]
     }
   ],
@@ -38,5 +40,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "50c77bbf39916a3e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

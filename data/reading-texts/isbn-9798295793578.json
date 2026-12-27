@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de entrenamiento para niños de 7 años que se desmoronan por crayón roto o tarea. Bennett Munoz les propone ser detective de sentimientos y arrestar emociones grandes antes de la escena.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Se recomienda de 6 a 7 años, con 114 páginas en tapa dura o blanda y 45 trucos y habilidades anunciados. El texto se dirige directamente al niño de 7 años, convertido en detective de sentimientos ante crayón roto, tarea perdida y frustración que estalla.",
+      "texto": "A los 6 y 7 años, puede servir como lectura sobre las primeras dificultades para gestionar la frustración. El manual se dirige al propio niño y utiliza contratiempos cotidianos, como perder una tarea o romper un material escolar, para abordar sus reacciones emocionales.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Habilidades Esenciales para la Vida para cada Niño de 8 Años trata presión, amigo que ignora, acosador y mecanismo para detener una crisis. La entrega de 7 años se queda en frustración cotidiana por crayón roto o tarea perdida, con detective de sentimientos para arrestar emociones antes de la escena.",
+      "modulo": "edad_y_formato",
+      "texto": "La figura del detective de sentimientos introduce el reconocimiento emocional mediante una imagen comprensible para niños pequeños. El volumen tiene 114 páginas, está recomendado entre los 6 y los 7 años y dispone de versiones en tapa dura y blanda.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Habilidades Esenciales para la Vida para cada Niño de 8 Años aborda también las dificultades infantiles para responder ante la presión. El manual destinado a los siete años parte de un problema más concreto: reconocer las emociones que surgen cuando una actividad cotidiana sale mal.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9798295793790"
@@ -38,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b6822b3334b1c541",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 14 años, Erya ha muerto cuatro veces: se recomienda a lectoras juveniles de fantasía oscura romántica. En Teryon las fénix resucitan para servir y pierden un trozo de sí mismas.",
+      "texto": "A partir de 14 años, encaja con aficionados a la fantasía oscura que buscan dilemas entre deber y afecto. Alba Zamora sitúa a Erya, una fénix marcada por muertes repetidas, frente al guardián Nathaniel en el reino de Teryon.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años encaja por muertes repetidas, dolor creciente y dilema de amar a quien juró destruir. Nathaniel podría comprar libertad con su muerte, núcleo delicado para lectores sensibles.",
+      "texto": "Recomendada desde 14 años, gira en torno a muertes dolorosas, desgaste identitario y violencia dentro de un sistema opresivo. Quienes prefieran fantasía luminosa sin tensión moral sostenida pueden encontrar áspero su planteamiento.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,34 +21,32 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Erya ha muerto cuatro veces, cada una más dolorosa, porque en Teryon las fénix resucitan para servir, luchar y arder alimentando el corazón mágico. Romper el ciclo pasa por Nathaniel, guardián cuya muerte compraría libertad, mientras amar lo jurado destruir aviva dudas sobre lo que queda de ella.",
+      "texto": "Articula una trama de rebelión donde la protagonista debe decidir si elimina a quien puede quebrar el orden establecido. Sus 432 páginas sostienen el pulso entre la venganza planificada y el vínculo inesperado.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial Molino en tapa dura con cantos pintados, 432 páginas y 582 g, pensada como objeto juvenil coleccionable desde 14 años. Kindle y audiolibro ofrecen la misma historia de Erya y Nathaniel sin ese acabado físico.",
+      "texto": "Esta tirada en tapa dura de Molino destaca por sus cantos pintados y su volumen de 432 páginas. El acabado subraya el carácter coleccionable de la propuesta frente a una lectura puramente funcional.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "medidas_y_peso",
-        "edad_recomendada",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un edén de huesos en flor, de Libertad Delgado, se anuncia dark romantasy lírico y visceral donde amor condena y sangre inicia poder. Oscura es la llama, de Alba Zamora, concreta la condena en fénix de Teryon que pierden identidad al resucitar y en un guardián por matar o amar.",
+      "texto": "Comparte con Un edén de huesos en flor el cruce visceral entre fantasía oscura y romance condicionado, aunque aquí el motor es el ciclo de resurrección de las fénix. Frente a Vine of Hearts, prescinde del marco de trilogía numerada en su presentación.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410140462"
+        "isbn-9788410140462",
+        "isbn-9788408331049"
       ]
     }
   ],
@@ -55,5 +54,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e7e0616d0c99a760",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

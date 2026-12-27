@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela negra insular y silencios comunitarios van a Whalsay con Jimmy Perez. Una arqueóloga halla huesos humanos y luego una anciana muere de un disparo de escopeta.",
+      "texto": "Resulta apta para lectores de investigación cerrada: el inspector Jimmy Perez indaga en Whalsay tras hallarse restos humanos. Ann Cleeves entrega 336 páginas en Principal de los Libros, con traducción de Claudia Casanova.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "traduccion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Lo que parece accidente de caza destapa rencores familiares, recuerdos de guerra y heridas abiertas. Niebla y brisa marina envuelven rumores viejos en una comunidad que se defiende callando.",
+      "texto": "Una muerte por escopeta que parece accidente de caza abre grietas entre vecinos marcados por el silencio. El conflicto se apoya en rencores heredados y sospechas contenidas más que en persecuciones.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Destello azul incomunica Fair Isle por temporales y deja a Perez investigando solo. Huesos rojos parte de excavaciones y sospechas antiguas, con pasado bélico pesando sobre Whalsay.",
+      "texto": "Con Destello azul comparte el método pausado de Jimmy Perez en el archipiélago, aunque aquí el detonante nace de una excavación arqueológica. Frente a Aguas muertas, desplaza el escenario desde una embarcación hacia las tierras altas de Whalsay.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410424548"
+        "isbn-9788410424548",
+        "isbn-9788410424524"
       ]
     }
   ],
@@ -32,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e64f3307da5c58a3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

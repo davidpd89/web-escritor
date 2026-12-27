@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Lispector atentos a ciudad, deseo y norma social en los años veinte. Lucrécia Neves vive crecimiento de São Geraldo mientras su identidad sigue por definir entre incomodidad y resistencia.",
+      "texto": "Conviene a los lectores de ficción introspectiva que siguen la conciencia de un personaje antes que la peripecia. Clarice Lispector entrega en Penguin Bolsillo sus 216 páginas con traducción de Elena Losada.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores"
+        "traduccion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela avanza en paralelo entre expansión urbana y tensión íntima de la protagonista. Prosa introspectiva y precisa opone movimiento e inmovilidad, deseo y exigencia social, sin resolver desajuste.",
+      "texto": "La expansión de São Geraldo en los años veinte corre paralela al cerco interior de Lucrécia Neves. El conflicto nace de su resistencia callada frente a las expectativas de su entorno.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hora de la estrella cierra la carrera de Lispector en literatura brasileña moderna. La ciudad sitiada mira una modernidad anterior, con São Geraldo creciendo y Lucrécia atrapada en su mirada.",
+      "texto": "Con Aprendizaje o El libro de los placeres comparte la indagación radical en la subjetividad, aunque La ciudad sitiada ancla el examen en un proceso de maduración urbana. Frente a La hora de la estrella, desplaza la parábola marginal hacia una protagonista burguesa en tensión.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410415881",
         "isbn-9788466381697",
         "isbn-9788410415829"
       ]
@@ -34,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "209e98406e6879ea",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

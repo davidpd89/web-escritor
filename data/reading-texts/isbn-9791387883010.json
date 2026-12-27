@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños de 3 a 8 años y adultos que viven con listas interminables. Oliver Jeffers pone cumpleaños de Bridget frente a Royal, Rodney y Regis, todos muy liados.",
+      "texto": "De 3 a 8 años, los lectores pueden reconocer en el cumpleaños de Bridget un conflicto sobre la amistad y la falta de tiempo. Sus amigos encuentran excusas para no acudir a la celebración. El humor de las situaciones permite conversar sobre las prioridades y la importancia de prestar atención a los demás.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "32 páginas en tapa dura grande, 25 por 29 centímetros, sirven para lectura compartida de 3 a 8 años. Humor visual sobre prisas permite diálogo familiar sobre prioridades y presencia.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "medidas_y_peso",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 3 y los 8 años, las 32 páginas de Voy muy liado permiten compartir una historia ilustrada sobre las prisas. El cumpleaños de Bridget proporciona una situación reconocible para hablar de las relaciones entre amigos. Las ilustraciones de Oliver Jeffers acompañan un relato breve que puede comentarse durante la lectura.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El niño y el pingüino empieza con pingüino aparecido en puerta de casa, visita inesperada que exige atención. Voy muy liado invierte situación: Bridget espera amigos y Royal, Rodney y Regis no tienen tiempo. Humor mordaz sobre estrés familiar conecta con adultos que siempre van corriendo.",
+      "texto": "El niño y el pingüino también presenta la amistad mediante escenas cotidianas, pero está organizado en cuatro libros de cartón destinados a los más pequeños. Voy muy liado desarrolla un conflicto concreto alrededor de un cumpleaños y de las obligaciones de los amigos. Un día sin cole comparte el uso de una situación habitual como punto de partida de una historia infantil.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387883362"
+        "isbn-9791387883362",
+        "isbn-9791387883348"
       ]
     }
   ],
@@ -38,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "bc7915c711ea8673",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

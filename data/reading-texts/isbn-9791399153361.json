@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curiosos de enigmas históricos miran manuscrito del siglo XV en idioma que nadie descifra. Toni Martínez presenta plantas sin especie conocida, diagramas astronómicos y baños colectivos femeninos.",
+      "texto": "Resulta sugestivo para los lectores atraídos por los enigmas documentales, los códices sin descifrar y las rarezas de biblioteca. Toni Martínez repasa seis siglos de hipótesis en torno al hallazgo de Wilfrid Voynich.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Tapa dura de Libros del Zorro Rojo con 240 páginas sobre original conservado en Biblioteca Beinecke de Yale. Redescubierto en 1912 por Wilfrid Voynich, lleva seiscientos años sin respuesta.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Publicada en cartoné por Libros del Zorro Rojo, esta entrega de 240 páginas privilegia el objeto impreso. Su peso de 780 gramos acompaña una presentación cuidada acorde con el catálogo de la casa.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "Origen, propósito y significado buscados por lingüistas, criptógrafos, botánicos e historiadores durante un siglo. Recetarios o tratados alquímicos posibles conviven con ilustraciones que no encajan en especies conocidas.",
+      "texto": "Plantas imposibles, esquemas astronómicos y baños colectivos articulan el recorrido por el códice de Yale. El enfoque es divulgativo e histórico, centrado en el fracaso colectivo de descifrarlo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hondarribia desaparecida reconstruye con fotografías transformación de plaza fuerte a apertura al mar. Manuscrito Voynich reconstruye intentos de descifrar plantas, diagramas y textos sin idioma conocido.",
+      "texto": "Como Hondarribia desaparecida, apela a la memoria visual y al archivo, pero sustituye la fotografía local por un misterio filológico. Frente a El camino de Santiago por amor al arte, renuncia al itinerario monumental por la rareza textual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788428843652",
         "isbn-9791387658984"
       ]
     }
@@ -42,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "27923605dabdb162",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desarrolladores que ya usan IA para generar código y quieren agentes que comprendan el proyecto tienen 376 páginas de Eden Marco. El salto va de prompts aislados a flujos profesionales reutilizables en terminal e IDE.",
+      "texto": "Orienta a los programadores que quieren pasar de los prompts sueltos a sistemas de trabajo automatizados. Eden Marco detalla su método en 376 páginas editadas por Marcombo para entornos de terminal e IDE.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Comandos slash, hooks, memoria persistente, MCP, skills y subagentes se aplican en un proyecto real con Next.js. Sirve para diseñar sistemas multiagente con delegación jerárquica y ejecución paralela sin perder control.",
+      "texto": "Incluye pautas sobre comandos slash, memoria persistente, hooks, servidores MCP y subagentes aplicados a un proyecto con Next.js. Sirve para coordinar herramientas y mantener la calidad del código durante todo el ciclo del software.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agentes de IA en acción. Segunda Edición enseña a diseñar, implementar y evaluar agentes con LLM, MCP y A2A en general. Desarrollo de agentes de IA con Claude Code se ata en cambio a esa plataforma y a Next.js.",
+      "texto": "A diferencia de Inteligencia artificial con Python, centrada en fundamentos de aprendizaje automático, aquí el foco recae en la orquestación de agentes. Comparte la vocación aplicada, pero prioriza los flujos con Claude Code y MCP.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788441553132"
+        "isbn-9788426742803"
       ]
     }
   ],
@@ -35,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "fb882c28167fac4c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

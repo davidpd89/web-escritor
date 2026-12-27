@@ -1,41 +1,47 @@
 {
   "id": "isbn-9788497946148",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de Verne que disfrutan ciencia anticipada con sátira y humor. Artilleros mutilados tras la guerra de Secesión fabrican un cañón gigante para enviar un proyectil a la Luna.",
+      "texto": "Los jóvenes interesados en la exploración espacial encontrarán una aventura construida alrededor de un desafío tecnológico. Julio Verne imagina los problemas científicos de alcanzar la Luna desde los conocimientos disponibles cuando apareció la novela, en 1865.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja recomendada abarca de los 4 a los 17 años, aunque el contenido incluye referencias a mutilaciones sufridas durante la guerra de Secesión. Las explicaciones científicas y la intención satírica también ofrecen distintos niveles de comprensión según la madurez lectora.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "192 páginas en tapa dura, tapa blanda o audiolibro permiten elegir cómo leer este clásico de 1865. La franja indicada va de 4 a 17 años, aunque la sátira antibelicista pide lector mayor.",
+      "modulo": "encaje_documentado",
+      "texto": "La construcción de un cañón gigantesco permite transformar los conocimientos de antiguos artilleros en un proyecto de exploración. El planteamiento combina la resolución imaginativa de problemas técnicos con una crítica humorística del militarismo y de determinados estereotipos nacionales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viaje al centro de la tierra desciende con científico, sobrino y guía siguiendo un libro antiguo. Cinco semanas en globo inaugura la aventura vernesca con datos científicos, sin artilleros ni Luna.",
+      "texto": "Viaje alrededor de la luna comparte el proyecto de enviar un proyectil hacia el satélite terrestre. Ambos títulos permiten explorar la imaginación tecnológica de Verne alrededor de una misma empresa, cuyo planteamiento científico y preparación ocupan un lugar central en De la tierra a la luna.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788497946124",
-        "isbn-9788467722192"
+        "isbn-9788410983038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "32238b1288da212e",
-  "origen": "meta-web"
+  "fuente_hash": "d7a27f4de5b76018",
+  "origen": "chatgpt-web"
 }

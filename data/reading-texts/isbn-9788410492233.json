@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca terror gótico en novela gráfica sigue a Hutter hasta Transilvania. El empleado inmobiliario de Wisborg negocia propiedades del conde Orlok y descubre a un vampiro sediento de sangre.",
+      "texto": "A quien lee terror gótico en novela gráfica le encaja el Nosferatu de Diego Olmos. Hutter viaja de Wisborg a Transilvania por la venta de unas propiedades. El conde Orlok resulta ser un vampiro sediento de sangre.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La negociación inmobiliaria abre una pesadilla de muerte y peste negra por Europa. La amenaza destruye la vida de Hutter, la de su esposa y la de Wisborg. El viaje de trabajo se convierte en contagio y ruina.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La pesadilla se extiende con muerte y peste negra por Europa y golpea a la esposa de Hutter y a Wisborg. Diego Olmos traslada al cómic al icónico personaje en 120 páginas.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Drácula ofrece el clásico de Bram Stoker en edición ilustrada de Tomás Hijo. Nosferatu cambia de conde y de medio: Orlok, Hutter y Wisborg se cuentan como novela gráfica de Diego Olmos.",
+      "texto": "Drácula ofrece el clásico de Bram Stoker en edición ilustrada de lujo de Tomás Hijo. Devorar al casuario parte del cuaderno de un difunto en Shinshû, con otro tipo de inquietud.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388495250",
         "isbn-9791399090185"
       ]
     }

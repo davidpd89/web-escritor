@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes busquen relatos breves con perspectiva feminista y representación LGBTQ+ encontrarán trece historias de registros muy distintos. La antología alterna fantasía, humor y experiencias dolorosas para dar espacio a realidades poco visibles. Su diversidad de voces resulta especialmente atractiva para lectores interesados en narrativas sociales y literatura especulativa.",
+      "texto": "Interesa a los lectores de las antologías corales con su pulso reivindicativo: las trece firmas que reúne Amor de Madre Editoras recorren en 226 páginas sus registros dispares. Resulta adecuada para quien busca las voces feministas y LGBTQ+ en las piezas cortas sin un hilo argumental único.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen alterna piezas de fantasía luminosa con estampas crudas de exclusión y dolor. Su motor no es una intriga compartida, sino el contraste entre registros para visibilizar experiencias marginales.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Trece relatos articulan una antología cuyo vínculo principal es la visibilidad de experiencias y colectivos marginados. Algunas historias recurren a lo fantástico y otras se acercan a conflictos dolorosos de la realidad. El contraste de tonos y enfoques convierte la diversidad en el eje de la lectura, sin exigir una continuidad argumental entre los textos.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cudernos de medusa volumen III prolonga la apuesta por recuperar narraciones relegadas, aunque reúne doce relatos frente a los trece de esta entrega. Bosa, 3036 también trabaja con voces diversas, pero concentra su imaginación en futuros vinculados a una comunidad concreta. Cuadernos de medusa, vol II ofrece un contraste más amplio entre fantasía y realidad social.",
+      "texto": "Con Cudernos de medusa volumen III mantiene el formato de antología comprometida, pero reúne trece textos frente a los doce de esa entrega posterior. Respecto a Bosa, 3036, abandona el marco de ciencia ficción comunitaria para dispersarse entre realismo y magia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "626fe09428431498",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

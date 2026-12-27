@@ -4,16 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 14 años, para lectoras de amor de verano que desaparece de la memoria de todos menos una. Hana, medio coreana y repartidora del wok familiar, conoce a Ro entre pelea y piano electrónico.",
+      "texto": "Juveniles que buscan romances con giro sobrenatural siguen en 360 páginas a Hana, repartidora de un wok en Madrid, tras conocer a Ro. Clara Duarte publica esta novela en Elastic Books en tapa blanda.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desaparición inexplicable de Ro, a quien nadie recuerda salvo Hana, se trata con delicadeza desde 14 años. No hay terror gráfico: duele despertar tras 31 de agosto y comprobar que todo rastro de ella se borró.",
+      "texto": "Orientada a partir de 14 años, expone la angustia del borrado afectivo cuando nadie recuerda a la persona amada. La sensación de desamparo tras el verano puede pesar más que el componente fantástico.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,19 +23,21 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Existir solo seis meses al año convierte romance normal y torpe en pregunta por permanencia. Supermercado, baño sucio y ocho plantas con nombre anclan lo fantástico en lo cutre cotidiano.",
+      "texto": "Un verano compartido entre peleas, un piano electrónico y plantas con nombre se disuelve al despertar el 31 de agosto. El conflicto enfrenta la memoria solitaria de Hana con un mundo que niega la existencia de Ro.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de ghosting para principiantes deja a Angie como fantasma tras caer por escaleras. Cada seis meses borra a Ro del mundo y deja a Hana sola recordándola.",
+      "texto": "Frente a Luna 174, apoyada en dones psíquicos y amenazas globales, aquí el prodigio se reduce a un ciclo estacional íntimo. Con Manual de ghosting para principiantes comparte la firma de Clara Duarte, pero cambia el enredo espectral por una ausencia silenciosa.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788424665265",
         "isbn-9788427255692"
       ]
     }
@@ -42,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "13d355e58d2c61b5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores de cocina con historia que quieren más de 800 recetas asquenazíes y sefardíes. Claudia Roden entreteje platos con familias, festividades, kashrut, Biblia y Talmud.",
+      "texto": "Conviene a cocineros e historiadores de mesa: Claudia Roden enlaza más de 800 recetas con migraciones, ritos y memoria familiar. Su recorrido abraza desde la kashrut y el shabat hasta los fogones sefardíes y asquenazíes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "XXV aniversario trae nuevas historias y recetas veinticinco años después de publicarse. Se añaden comunidades neerlandesa, checa y argelina establecida en Francia al mosaico anterior.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Col&col Ediciones publica la edición del XXV aniversario con traducción de Joaquín López Toscano y 632 páginas en tapa dura. Incorpora las cocinas neerlandesa, checa y argelina en un tomo de 19 × 4 × 24.5 cm.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "contenido_y_uso",
-      "texto": "Shtetls de Europa Oriental, América asquenazí, Magreb, Imperio Otomano, Oriente Próximo y Asia ordenan el recorrido. Sirve para cocinar y para entender migraciones, shabat y celebraciones religiosas desde la mesa.",
+      "texto": "El volumen reúne sus fórmulas culinarias junto a las historias de festividades y los contextos domésticos entre Europa Oriental, el Magreb y Sefarad. Funciona tanto como un recetario de fondo como un atlas cultural de la mesa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cocina hebrea se centra en alimentación del pueblo judío en la Biblia, según Almudena Villegas Becerril. El libro de la cocina judía amplía a diásporas asquenazí y sefardí con más de 800 recetas e historias familiares.",
+      "texto": "Coincide con La cocina hebrea en leer los alimentos como identidad y norma, pero amplía el arco a siglos de diáspora y mestizaje. Recetas de la Transición acota la mirada gastronómica a un periodo político español.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411310352"
+        "isbn-9788411310352",
+        "isbn-9791387534264"
       ]
     }
   ],
@@ -40,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2fe44277cb2b5ab4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

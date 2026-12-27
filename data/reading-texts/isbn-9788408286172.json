@@ -4,16 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se lo recomendaría a lectores desde 12 años que quieren capa y espada en cómic antes que en novela larga. D'Artagnan llega a París, traba amistad con Athos, Portos y Aramis y choca con Richelieu y Milady.",
+      "texto": "Esta adaptación gráfica de 64 páginas está indicada para los lectores a partir de 12 años que prefieren la aventura histórica condensada en viñetas. Alexandre Dumas traslada a la página ilustrada el choque entre mosqueteros y conspiradores.",
       "evidencias": [
+        "numero_paginas",
         "edad_recomendada",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 12 años, con conspiración contra el soberano, espías como Rochefort y romances e intrigas políticas. Peripecias para proteger trono y honor mantienen violencia de espada en clave de aventura gráfica.",
+      "texto": "La franja desde los 12 años encaja con duelos, espionaje y traiciones palaciegas propias del folletín clásico. La síntesis gráfica agiliza las intrigas sin exigir la extensión de la novela original.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,21 +23,22 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Adaptación gráfica concentra amistad de mosqueteros y plan de Richelieu en 64 páginas ilustradas. Sirve como puerta visual: peripecias, romance e intriga se entienden sin cargar con la novela completa.",
+      "texto": "La premisa sigue la llegada de D'Artagnan a París y su alianza con Athos, Portos y Aramis frente a los planes del cardenal Richelieu. El conflicto se sostiene en persecuciones, pactos y defensa de la corona.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Isla del Tesoro en cómic comparte adaptación gráfica clásica, pero cambia París y mosqueteros por piratas. Odisea en cómic sigue a Ulises hacia Ítaca, viaje mítico frente a intriga cortesana.",
+      "texto": "Con La Isla del Tesoro comparte la traducción de aventuras clásicas al cómic, pero aquí el peso recae en la intriga cortesana más que en la expedición marítima. Frente a El conde de Montecristo, cambia la venganza prolongada por la camaradería inmediata.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408270898"
+        "isbn-9788408270898",
+        "isbn-9788418395574"
       ]
     }
   ],
@@ -43,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "32a29ad286c96010",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

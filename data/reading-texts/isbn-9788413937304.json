@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición de lujo en tapa dura de Maestros del fantástico: se recomienda a coleccionistas de clásicos fantásticos ilustrados. Edward Prendick, rescatado tras naufragar en el Pacífico, llega a una isla remota con el doctor Moreau.",
+      "texto": "El Golem interesa a lectores de los clásicos del fantástico que buscan recuperar obras de sus primeros grandes autores. El volumen atribuye la novela a Gustav Meyrink y pertenece a la colección Maestros del Fantástico. Su presentación en tapa dura incorpora ilustraciones, tipografías ornamentales y detalles dorados inspirados en diseños antiguos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Doctor Moreau impone leyes a criaturas entre bestia y humano mediante vivisección y doctrina. Civilización frágil de la isla se resquebraja en miedo, culpa y rebelión frente a instinto.",
+      "texto": "El Golem aparece identificado como una obra de Gustav Meyrink, aunque el argumento incluido corresponde a una historia de H. G. Wells sobre experimentación con animales. Ese relato plantea un conflicto entre la intervención científica, el sufrimiento y los límites de la humanidad. La discrepancia impide atribuir esa trama a la novela anunciada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sombra sobre Innsmouth esconde pactos con seres del mar en pueblo decadente. Aquí el horror descrito es laboratorio isleño, dolor como método y límites de lo humano.",
+      "texto": "La llamada de Cthulhu y La sombra sobre Innsmouth pertenecen también a Maestros del Fantástico y comparten su recuperación editorial de autores clásicos. El Golem se presenta como una novela de Gustav Meyrink dentro de esa tradición. Los tres títulos permiten explorar distintas obras de la literatura fantástica histórica mediante una colección de diseño uniforme.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788413937298",
         "isbn-9788413938561"
       ]
     }
@@ -32,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f997f9f60f84f2b9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

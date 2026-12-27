@@ -4,26 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estrenos madrileños de 1979 a 1983 ficha Juan José Daza del Castillo para lectores aficionados a consultar cine por salas y fechas. Es el tomo VII de 75 años de estrenos, con 556 páginas de recorrido casi exhaustivo.",
+      "texto": "A partir de 12 años, sirve a cinéfilos y documentalistas que cotejan fichas de estrenos entre 1979 y 1983. Juan José Daza del Castillo entrega el séptimo tomo de la serie. Su función es de consulta.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Registra salas, títulos originales, equipos, duración y permanencia en 556 páginas. El enfoque prioriza el inventario exhaustivo sobre el ensayo crítico. Funciona como repertorio de hemeroteca.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Local de estreno, título original, productora, distribuidora, director, intérpretes, duración, calificación y días de permanencia ordenan cada película. Madrid sirve como muestra de casi todo lo estrenado en España.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El cine sin palabras también selecciona películas, 118 mudas comentadas por Stuart Herrera Rioz. Ghiblipedia reúne más de 200 secretos de Studio Ghibli, lejos de fichas madrileñas de 1979 a 1983.",
+      "texto": "Frente a El cine sin palabras, selección de clásicos mudos, aquí el criterio es el vaciado de cartelera de un quinquenio. Con Ghiblipedia, cambia el foco hacia una productora de animación concreta.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412835687",
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "08caa92e728599f8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

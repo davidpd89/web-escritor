@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de relatos clásicos hallarán cuatro piezas de Camillo Boito escritas entre 1876 y 1891, tres como homenaje a Venecia. Apuntes pictóricos y ambientales glosan arte de pintar ciudad y sus vicisitudes en 148 páginas.",
+      "texto": "Conviene a quienes leen estampas decimonónicas como ejercicios de atmósfera: Camillo Boito reúne en 148 páginas cuatro piezas escritas entre 1876 y 1891. Sirve para paladear la luz lagunar y las artes sin exigir trama densa.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Dante, Petrarca, Boccaccio y Shakespeare aparecen evocados junto a pintores desafiados por Venecia. El maestro de setticlavio une ciudad y música, y Cuatro horas en el Lido cierra con atardecer, cielo, mar y horizonte.",
-      "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Tres de los textos giran en torno a la mirada pictórica y musical sobre Venecia, con evocaciones de Dante, Petrarca o Shakespeare. La tensión reside en el deseo de fijar sensaciones efímeras antes de que caiga la tarde.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Máscara, de Stanisław Lem, reúne relatos refinados y profundos sin ciudad como centro pictórico. A la hora de la rata, de Nelson Loranca, recorre quince relatos de épocas y mitologías buscando amor, identidad y hogar.",
+      "texto": "Frente a A la hora de la rata, reduce el abanico temporal y geográfico a un solo enclave urbano y un repertorio estético homogéneo. Con Máscara comparte la brevedad literaria, pero sustituye la especulación fantástica por el cuadro histórico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d1bc8f80f45bf5c1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

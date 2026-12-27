@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores de biografía napoleónica escrita por un novelista histórico. Walter Scott precede la vida del emperador con bosquejo de la Revolución Francesa en 568 páginas.",
+      "texto": "Biografía extensa pensada para lectores que buscan el trayecto imperial ligado al ciclo revolucionario. Walter Scott traza el ascenso y la huella continental de Napoleón Bonaparte.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Vida de Napoleón Bonaparte e impacto en política y cultura francesas y europeas se contextualizan desde la Revolución. Introducción histórica y seguimiento biográfico detallado forman el enfoque.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El bosquejo previo sobre la Revolución Francesa sitúa cada giro político y cultural en su tablero europeo. A lo largo de 568 páginas, Walter Scott combina retrato personal y biografía de Napoleón Bonaparte con narrativa histórica de gran escala.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Novelas Completas de Sir Walter Scott recopila ficción romántica histórica como Ivanhoe y Rob Roy. Vida de Napoleon Buonaparte cambia invención por biografía del emperador tras bosquejo revolucionario.",
+      "texto": "Frente a El Anticuario, abandona la ficción arqueológica escocesa para abordar un personaje histórico real y su poder. Con Quentin Durward comparte la mirada romántica sobre intrigas de corte, aunque sin el marco novelesco.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021236098"
+        "isbn-9781021176004"
       ]
     }
   ],
@@ -36,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "24052a05be826939",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

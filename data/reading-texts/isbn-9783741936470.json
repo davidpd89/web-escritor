@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viajeros de montaña que miran Alpes en conjunto tienen libro ilustrado de 612 páginas y siete países. Udo Bernhart muestra roca, nieve, hielo, flora, fauna y costumbres conservadas.",
+      "texto": "Atrae a quienes buscan un álbum geográfico sobre cumbres, glaciares y costumbres de los Alpes en siete países. Udo Bernhart reúne paisajes, flora y fauna de alta montaña. Su función es más contemplativa que práctica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cadena de oeste a este forma barrera en medio de Europa con más de 100 picos citados. Diversidad paisajística y lugares dignos de ver mandan sobre rutas prácticas paso a paso.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Describe más de cien cumbres de trece mil metros y enclaves alpinos en 612 páginas y 1940 gramos. El enfoque combina topografía y memoria cultural. No organiza rutas paso a paso.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Dolomitas 3 ofrece rutas detalladas, experiencias, mapas y consejos para descubrir sin prisas. The alps amplía mirada a siete países y 612 páginas ilustradas, menos guía operativa.",
+      "texto": "Frente a Dolomitas 3, concebida como guía operativa con mapas y consejos, aquí manda el gran formato fotográfico. Con Colombia 6, cambia por completo el propósito hacia la planificación de viajes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408311751",
         "isbn-9788408316428"
       ]
     }
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e7c43d4713e98e54",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

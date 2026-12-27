@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a estudiantes, docentes e investigadores de ciencias químicas interesados en sostenibilidad de laboratorio. Maria Carolina Talio resume en 112 páginas fundamentos, principios y estrategias de Química Analítica Verde.",
+      "texto": "Pensado para los analistas y estudiantes de laboratorio que buscan reducir impacto ambiental sin perder precisión. Maria Carolina Talio sintetiza en Editorial Académica Española sus 112 páginas de criterios operativos.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mercurio se concentra en persistencia, movilidad y toxicidad de un contaminante, objeto único frente a métricas para métodos analíticos. Selenio trata un oligoelemento esencial entre nutrición, toxicología y química analítica.",
+      "texto": "Con Ecotoxicología acuática comparte la sensibilidad ambiental de su autora, pero esta obra prioriza la ingeniería interna del ensayo frente al bioindicador. Frente a Selenio, prescinde del monográfico sobre un elemento para sistematizar métricas transversales.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786630232813"
+        "isbn-9786630375152"
       ]
     }
   ],
@@ -27,5 +29,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "af03c3c9acd5b507",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

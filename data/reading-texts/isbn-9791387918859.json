@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, 224 páginas de Fumi Yoshinaga se recomiendan a lectoras de manga josei por historias. Época actual, periodo Meiji, años 70 y posguerra exploran familia, amantes y amigos.",
+      "texto": "Desde los 14 años, Tamaki y Amane interesa a lectores de manga sobre relaciones afectivas y conflictos familiares. Fumi Yoshinaga reúne historias situadas en distintas épocas de Japón, desde el periodo Meiji hasta la actualidad. Los vínculos entre personas del mismo sexo, las separaciones y los secretos personales permiten examinar distintas formas de amor.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es a partir de 14 años para beso entre compañeras, matrimonio concertado, enfermedad terminal y secreto de soldado desmovilizado. Amor en relaciones distintas exige leer matices por época.",
+      "texto": "El manga está recomendado a partir de 14 años y reúne 224 páginas de historias sobre relaciones personales complejas. Incluye una enfermedad terminal, separaciones impuestas por un matrimonio concertado y conflictos relacionados con la orientación afectiva. También aparecen las dificultades de la posguerra y la actividad de un mercado negro.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Colección de historias reutiliza nombres Tamaki y Amane en tiempos separados: secundaria actual, estudiantes Meiji, niño en bloque años 70, puesto en mercado negro posguerra. Cada vínculo redefine qué es amor.",
+      "texto": "Las distintas historias de Tamaki y Amane examinan cómo las circunstancias sociales condicionan los vínculos afectivos. Una relación escolar contemporánea convive con una amistad interrumpida durante el periodo Meiji y con encuentros marcados por la enfermedad o la posguerra. Fumi Yoshinaga utiliza esos escenarios para explorar sentimientos que no siempre encuentran reconocimiento público.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ooku: Los Aposentos Privados, vol. 10 también cuestiona roles de género en Japón, pero como drama épico con ciencia ficción y más de 200 años de historia. Volumen 9 mantiene esa escala larga frente a relatos breves.",
+      "texto": "Ooku comparte con Tamaki y Amane el interés por las relaciones humanas condicionadas por las normas sociales y los roles de género en Japón. La serie Ooku desarrolla una historia alternativa de gran amplitud temporal con elementos de ciencia ficción. Tamaki y Amane reúne relatos independientes de distintas épocas y concentra la atención en los vínculos íntimos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399277777"
+        "isbn-9791399277777",
+        "isbn-9788418739989"
       ]
     }
   ],
@@ -43,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "31cb877d9310e3ac",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de consulta mitológica abren clásico de Pierre Commelin publicado a finales del siglo XIX, profusamente ilustrado. Origen de tiempos, dioses del Olimpo, mundo infernal y héroes llegan en español claro.",
+      "texto": "Conviene a quienes consultan dioses y héroes grecolatinos sin tecnicismos: Pierre Commelin ordena cosmogonías, olimpo y ultratumba. Sus 384 páginas en tapa blanda figuran en el nº 1248 en Consulta.",
       "evidencias": [
-        "genero_amazon",
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Mitología griega y romana se recorre como imaginario presente en arte, literatura y música. Grandes historias y personajes antiguos se explican con estilo claro y sencillo para profundizar.",
+      "texto": "Recupera un repertorio clásico de finales del siglo XIX con vocación expositiva y profusión de láminas. Prioriza la claridad del relato frente a la discusión filológica especializada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enciclopedia de Mitología imagina comienzo del mundo con dioses, héroes, mitos y leyendas. Bon voyage!, de Berta Páramo, viaja al más allá; Commelin recupera clásico ilustrado del siglo XIX.",
+      "texto": "Comparte función de repertorio con Enciclopedia de Mitología, aunque conserva la pátina de obra decimonónica recuperada. La Biblia: Una enciclopedia ilustrada amplía el apoyo arqueológico y cartográfico sobre otro corpus.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466242158",
-        "isbn-9788419889980"
+        "isbn-9780241837702"
       ]
     }
   ],
@@ -36,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2f67aa30306df0b7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

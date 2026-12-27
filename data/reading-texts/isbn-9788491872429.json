@@ -4,31 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 688 páginas de misterio coral, atrae a lectores de suspense dispuestos a seguir pistas lentas en torno a un colegio femenino. Tana French cuenta con traducción de Gemma Deza Guil.",
+      "texto": "El lugar de los secretos interesa a lectores de intriga criminal ambientada en un entorno escolar cerrado. Tana French parte del asesinato de Chris Harper, un adolescente encontrado cerca del colegio femenino de San Kilda, y de una nota anónima que puede reactivar la investigación un año después.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una nota anónima reabre un año después la muerte de Chris Harper junto a San Kilda, tensionando lealtades entre alumnas. Marca el nº 6884 en Misterios el 26 de diciembre de 2026.",
+      "texto": "El asesinato de Chris Harper permanece sin resolver cuando una estudiante encuentra una nota que puede aportar información al caso. El colegio femenino de San Kilda concentra el misterio, mientras el tiempo transcurrido desde la muerte convierte cualquier nuevo indicio en una posible ruptura del silencio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El guardián conserva la atmósfera rural y el suspense de Tana French, pero gira hacia una desaparición en un pueblo aislado. El misterio Velázquez traslada el enigma de entorno cerrado a la corte histórica.",
+      "texto": "El guardián también presenta la desaparición de una joven en un entorno irlandés, pero sitúa el conflicto en el pueblo de Ardnakelty. El lugar de los secretos parte de un asesinato ocurrido junto a un colegio y de una nota que permite retomar una investigación anterior.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387596774",
-        "isbn-9788414364246"
+        "isbn-9791387596774"
       ]
     }
   ],
@@ -36,5 +33,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "74d64cf9e9da437d",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }
