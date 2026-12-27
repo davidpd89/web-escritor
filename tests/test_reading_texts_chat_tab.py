@@ -169,6 +169,24 @@ class CatalogueRefreshTest(unittest.TestCase):
             self.assertEqual(seen, 'b2')
         self.assertEqual(calls.count('show'), 2)
 
+    def test_las_altas_de_la_carga_en_camino_entran_si_main_no_ha_cambiado_de_catalogo(self):
+        arbol = {'MAIN': 'viejo', 'BASE': 'viejo', 'RAMA': 'altas'}
+
+        def git(*args, capture=False, timeout=None):
+            if args[0] == 'for-each-ref':
+                return 'RAMA' + chr(10)
+            if args[0] == 'merge-base':
+                return 'BASE' + chr(10)
+            if args[0] == 'rev-parse':
+                return arbol.get(args[1].split(':')[0], 'MAIN') + chr(10)
+            return None
+        with mock.patch.object(texts, 'git', side_effect=git):
+            self.assertEqual(texts.catalogo_en_main(), ('RAMA', 'altas'))
+            arbol['MAIN'] = 'otra carga'  # main cambió desde que salió la rama: manda main
+            self.assertEqual(texts.catalogo_en_main(), ('MAIN', 'otra carga'))
+            arbol['MAIN'] = 'altas'  # la carga ya entró
+            self.assertEqual(texts.catalogo_en_main(), ('MAIN', 'altas'))
+
     def test_git_passes_timeout_to_subprocess(self):
         # Con tope pasa por proceso.run: al vencer cae el árbol entero, no queda el git.exe real huérfano.
         with mock.patch.object(texts.proceso, 'run') as run:

@@ -2327,15 +2327,37 @@ def git(*args, cwd=ROOT, capture=False, timeout=None):
 FETCH_TIMEOUT = 300
 
 
+RAMAS_ALTAS = 'automation/reading-datos-*'
+
+
+def altas_en_camino(clave):
+    """(commit, id del catálogo) de la carga más reciente que aún no está en main, o None. `clave`: el catálogo de main.
+
+    27/12 (David): las altas pasan horas en su rama mientras la carga las comprueba, y las IA esperaban a que entrasen.
+    El catálogo de esa rama es el de main más las altas. Solo vale si main no ha cambiado el suyo desde que salió: si ya
+    entró, o entró otra carga, manda main. Los textos se publican con el catálogo de main: el de un alta espera."""
+    try:
+        refs = git('for-each-ref', '--sort=-committerdate', '--count=1', '--format=%(objectname)', f'refs/remotes/origin/{RAMAS_ALTAS}', capture=True)
+        if not (commit := (refs or '').strip()):
+            return None
+        base = git('merge-base', 'origin/main', commit, capture=True).strip()
+        if git('rev-parse', f'{base}:{catalogue_store.SHARDS}', capture=True).strip() != clave:
+            return None
+        nueva = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
+    except subprocess.SubprocessError:
+        return None
+    return (commit, nueva) if nueva != clave else None
+
+
 def catalogo_en_main():
-    """(commit de origin/main, id del catálogo en él) tras un fetch: dice si main trae otro catálogo sin leerlo."""
-    git('fetch', '-q', 'origin', 'main', timeout=FETCH_TIMEOUT)
+    """(commit, id del catálogo en él) tras un fetch: el de origin/main o el de la carga en camino, sin leerlo."""
+    git('fetch', '-q', 'origin', 'main', f'+refs/heads/{RAMAS_ALTAS}:refs/remotes/origin/{RAMAS_ALTAS}', timeout=FETCH_TIMEOUT)
     commit = git('rev-parse', 'origin/main', capture=True).strip()
     try:
         key = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
     except subprocess.CalledProcessError:
         key = git('rev-parse', f'{commit}:{catalogue_store.LEGACY}', capture=True).strip()
-    return commit, key
+    return altas_en_camino(key) or (commit, key)
 
 
 def refreshed_catalogue(data, seen):
