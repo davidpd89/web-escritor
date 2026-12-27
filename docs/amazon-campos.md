@@ -177,7 +177,7 @@ de detalles que no conocemos) se guarda en `campos_nuevos` del registro para ver
 | dimensiones, peso | `dimensiones_cm` / `peso_g`, solo si el ISBN de la ficha es el del libro → filas «Medidas» y «Peso» |
 | «también compraron» / «también vieron» (+ relacionados) | ASIN → id del catálogo (`indice_asin`), máx. 12 → «Libros relacionados» los pone delante (3 como mucho, sin otras ediciones de la misma obra) |
 | serie sin número | `saga_amazon {nombre}` si no hay saga → «forma parte de la serie…» (JSON-LD sin `position`) |
-| fecha (fila propia o paréntesis tras la editorial) | `fecha_publicacion` si falta |
+| fecha (fila propia o paréntesis tras la editorial) | `fecha_publicacion` si falta, o si Amazon mueve el lanzamiento de la misma edición (mismo ISBN, reciente o por salir, hasta 6 meses de cambio) |
 | autores con ID `/e/`, bio de la tarjeta y de la editorial | `amazon_autor_id` en `reading-authors.json` (solo nombre exacto del libro) y almacén de autores (`ficha`), que pone el ID en la cola del lector de páginas de autor. Las bios no se copian (ADR 0011): son material para que la IA escriba la ficha |
 | más vendidos de la categoría, preventa, idioma | registro (no se publican): la preventa marca la ficha para releerla al salir |
 

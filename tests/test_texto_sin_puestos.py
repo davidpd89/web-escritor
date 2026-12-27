@@ -33,6 +33,25 @@ class SinPuestosTest(unittest.TestCase):
                       'Pesa 90 kilos y nadie le cree: así empieza la denuncia de Marta.', DICE):
             self.assertEqual(sin_puestos(texto), texto)
 
+    def test_las_fechas_del_catalogo_se_leen_en_espanol(self):
+        for crudo, legible in (
+                ('Sale en tapa blanda el 2026-10-15.', 'Sale en tapa blanda el 15 de octubre de 2026.'),
+                ('La edición de Desclée de 2008-04-02 tiene notas.', 'La edición de Desclée del 2 de abril de 2008 tiene notas.'),
+                ('En castellano, con fecha 2026-10-28.', 'En castellano, con fecha del 28 de octubre de 2026.'),
+                ('La edición tiene fecha editorial 2026-11-03.', 'La edición tiene fecha editorial del 3 de noviembre de 2026.'),
+                ('Está en castellano, fechada 2026-11-23.', 'Está en castellano, fechada el 23 de noviembre de 2026.'),
+                ('La fecha indicada es 2026-10-05.', 'La fecha indicada es el 5 de octubre de 2026.'),
+                ('Tiene 89 páginas en idioma es.', 'Tiene 89 páginas en español.')):
+            self.assertEqual(sin_puestos(crudo), legible)
+        for igual in ('El certificado SSC-2026-10-15 lo pide.', 'Va del curso 2025-26 al 2027.'):
+            self.assertEqual(sin_puestos(igual), igual)
+
+    def test_el_control_devuelve_la_jerga_del_encargo(self):
+        for malo in ('La edad indicada en evidencias es de 5 a 9 años.', 'Los datos disponibles no permiten precisar su premisa.'):
+            self.assertTrue(texts.META.search(malo), malo)
+        for bueno in ('Medicina basada en evidencias.', 'Inés es especialista en evidencias sonoras.'):
+            self.assertIsNone(texts.META.search(bueno), bueno)
+
     def test_un_bloque_que_solo_decia_eso_queda_vacio(self):
         self.assertEqual(sin_puestos('Alcanza el puesto nº 183 en Lectura el 26 de diciembre de 2026.'), '')
 

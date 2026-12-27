@@ -1,8 +1,12 @@
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
+import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
+
+SECCION = re.compile(r'<[a-z]+\b[^>]*\bclass="[^"]*\b(?:catalogue-related|related-books|catalogue-related-books)\b')
+
 
 class ImageParser(HTMLParser):
     def __init__(self):
@@ -40,7 +44,11 @@ class RelatedCoverLoading(unittest.TestCase):
         checked = 0
         for page in pages:
             parser = ImageParser()
-            parser.feed(page.read_text(encoding='utf-8'))
+            html = page.read_text(encoding='utf-8')
+            inicio = min((m.start() for m in SECCION.finditer(html)), default=None)
+            if inicio is None:
+                continue
+            parser.feed(html[inicio:])  # lo anterior a la primera sección no puede cambiar el resultado
             for img in parser.images:
                 checked += 1
                 self.assertEqual(img.get('loading'), 'lazy', f'{page}: portada secundaria {img.get("src")} sin carga diferida')

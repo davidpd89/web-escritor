@@ -72,6 +72,17 @@ class AltaAutores(unittest.TestCase):
         # 14/12: «Federico Garcia Lorca» (sin tilde) es la misma persona: sus libros suman en la única ficha.
         self.assertEqual([f['url'] for f in lorca['fuentes']], [f'https://www.amazon.es/dp/84{n:08d}' for n in (1, 2, 9, 10)])
 
+    def test_una_firma_con_seudonimo_o_numero_tiene_ficha_con_dos_titulos(self):
+        """27/12: el contrato pide ficha a todo autor con dos libros; la espera a que se limpie la firma lo incumplía."""
+        autores = {'autores': []}
+        dos = [libro(30, ['72 Kilos']), libro(31, ['72 Kilos']), libro(32, ['Paola Calasanz (Dulcinea)']), libro(33, ['Paola Calasanz (Dulcinea)']),
+               libro(34, ['Josep Panes (Compilador)']), libro(35, ['Varios autores']), libro(36, ['Varios autores'])]
+        for n, b in enumerate(dos):
+            b['titulo'] = f'Título {n}'
+        alta_autores(autores, {'libros': dos}, HOY)
+        self.assertEqual([(a['nombre'], a['slug']) for a in autores['autores']],
+                         [('72 Kilos', '72-kilos'), ('Paola Calasanz (Dulcinea)', 'paola-calasanz-dulcinea')])
+
     def test_nace_con_su_identificador_de_amazon(self):
         autores = {'schema_version': 1, 'autores': []}
         con_amazon = {author_key('Autor de un libro'): 'B000000009', author_key('Varios autores'): 'B000000008',
