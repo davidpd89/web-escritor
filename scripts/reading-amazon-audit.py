@@ -1327,7 +1327,8 @@ def publish():
                           almacen_autores=almacen)
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
     import libros_en_pantalla
-    libros_en_pantalla.escribir(tree, catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'])
+    if catalogo_main is not None:
+        libros_en_pantalla.escribir(tree, catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'])
     # Una persona con una grafía, el mismo paso que da la carga (assemble): con una ficha por autor, un libro que lo escribe
     # de otra forma no la enlazaba y tumbaba el contrato (25/12: «José María» y «José Maria Beneyto»).
     subprocess.run([sys.executable, str(tree / 'scripts/normalize-reading-authors.py')], cwd=tree, check=True)
