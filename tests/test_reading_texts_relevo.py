@@ -276,6 +276,50 @@ class Relevo(unittest.TestCase):
         self.assertTrue(lotes.relevo.mirar())
         self.assertFalse(lotes.relevo.prestado())
 
+    def test_un_relevo_prestado_deja_paso_a_otro_prestado_mas_nuevo(self):
+        out = self.dir / 'prestado-nuevo'
+        self.preparar(out)
+        relevo = rt.Relevo(out, 'codigo-nuevo')
+        self.assertTrue(relevo.mirar())
+        viejo = relevo.gen
+        self.preparar(out)
+        self.assertTrue(relevo.mirar())
+        self.assertGreater(relevo.gen, viejo)
+        self.assertTrue(relevo.prestado())
+
+    def test_nadie_borra_ni_quita_el_cerrojo_de_otro_preparador_vivo(self):
+        lock = self.dir / rt.RELEVO_LOCK
+        lock.write_text('123')
+        rt._soltar_cerrojo_relevo(lock)
+        self.assertTrue(lock.exists())
+        os.utime(lock, (1, 1))
+        with mock.patch.object(rt, '_es_preparador', return_value=True):
+            self.assertTrue(rt.relevo_ocupado(self.dir))
+        with mock.patch.object(rt, '_es_preparador', return_value=False):
+            self.assertFalse(rt.relevo_ocupado(self.dir))
+        lock.write_text(str(os.getpid()))
+        rt._soltar_cerrojo_relevo(lock)
+        self.assertFalse(lock.exists())
+
+    def test_retocar_el_carril_no_rehace_los_payloads(self):
+        codigo = (ROOT / 'scripts/reading-texts.py').read_bytes()
+        huella = rt.codigo_de_payload(codigo)
+        for propio in (b'def payload(', b'def _pending_rows(', b'def saved_summary('):
+            self.assertIn(propio, huella)
+        for ajeno in (b'def esperar(', b'class Relevo', b'class Lotes', b'def loop('):
+            self.assertIn(ajeno, codigo)
+            self.assertNotIn(ajeno, huella)
+
+    def test_sin_libros_prueba_todas_las_clases_de_ficha_antes_de_esperar(self):
+        vistas = []
+
+        def intercalada(args, out, datos=None):
+            rt._INTERCALADAS['n'] += 1
+            vistas.append(rt.tipo_de_turno(rt._INTERCALADAS['n']))
+        with mock.patch.dict(rt._INTERCALADAS, n=1), mock.patch.object(rt, 'ficha_intercalada', intercalada):
+            self.assertIsNone(rt.autor_si_vacio(SimpleNamespace(autores_si_vacio=True), self.dir))
+        self.assertEqual(set(vistas), set(rt.FICHAS))
+
     def test_un_relevo_de_otro_codigo_y_viejo_no_se_presta(self):
         out = self.dir / 'viejo'
         self.preparar(out)

@@ -751,7 +751,16 @@ PENDING_CODE = ('scripts/reading-texts.py', 'scripts/build-reading-catalogue.py'
                 'scripts/reading_taxonomy.py', 'scripts/portada_provisional.py')
 # El código que corre es el que se leyó al arrancar: mirando el disco en cada llamada, un proceso de antes de un
 # despliegue guardaba sus cuentas con la clave del código nuevo y los turnos siguientes las daban por buenas (25/12).
-CODIGO_AL_ARRANCAR = [(ROOT / rel).read_bytes() if (ROOT / rel).exists() else rel.encode() for rel in PENDING_CODE]
+# Los tramos «<carril>» (consultar, esperar, publicar, relevos) no cambian ningún payload: fuera de la huella. El 27/12 tres
+# retoques de los carriles obligaron a rehacer 35.000 payloads cada vez, dos horas y media con las IA casi paradas.
+TRAMO_CARRIL = re.compile(rb'^# <carril>.*?^# </carril>', re.S | re.M)
+
+
+def codigo_de_payload(codigo):
+    return TRAMO_CARRIL.sub(b'', codigo)
+
+
+CODIGO_AL_ARRANCAR = [codigo_de_payload((ROOT / rel).read_bytes()) if (ROOT / rel).exists() else rel.encode() for rel in PENDING_CODE]
 
 
 _HUELLA = {}
@@ -1950,6 +1959,7 @@ def avisar_sin_sesion(args):
         return False
 
 
+# <carril>
 def consult_batch(payloads, state, args):
     """Respuesta del lote, None si falló la consulta (un fallo de infraestructura no gasta intentos de los libros) o
     SIN_SESION si el chat pide iniciar sesión o se agotó el cupo: entonces el lote tampoco cuenta como atascado."""
@@ -2012,11 +2022,11 @@ _AUTORES = {}
 
 def autor_si_vacio(args, out, datos=None):
     """Sin libros para este carril, escribe una ficha de autor o de editorial con su mismo chat en vez de esperar: los
-    libros se agotan y quedan miles de autores y sellos sin texto. Si no queda ninguna de una clase prueba la otra (25/12:
-    los cuatro carriles parados casi una hora sin mirar las editoriales). None = nada que hacer."""
+    libros se agotan y quedan miles de autores y sellos sin texto. Si no queda ninguna de una clase prueba todas las demás
+    (27/12: con solo dos intentos esperaban un minuto entre ficha y ficha). None = nada que hacer."""
     if not getattr(args, 'autores_si_vacio', False):  # sin `send` es ChatGPT, el de serie: esperaba parado con 38 fichas libres (27/12)
         return None
-    for _ in range(2):
+    for _ in CICLO:
         done = ficha_intercalada(args, out, datos)
         if done is not None:
             args.ocioso = 0
@@ -2116,6 +2126,7 @@ def espera_vacia(args):
     return 60 if getattr(args, 'autores_si_vacio', False) else 600
 
 
+# </carril>
 STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión
 
 
@@ -2326,6 +2337,7 @@ def note_failure(ids, streak, parked):
     return {key: n}
 
 
+# <carril>
 def git(*args, cwd=ROOT, capture=False, timeout=None):
     # Con tope, el árbol entero: si no, al vencer quedaba vivo el git.exe real bajo el lanzador (proceso.run).
     kw = {'stdout': subprocess.PIPE, 'text': True, 'encoding': 'utf-8'} if capture else {}
@@ -2859,9 +2871,12 @@ RELEVO_AJENO_S = 12 * 3600    # los de otro código (carriles ya relanzados) se 
 SALIDA_CODIGO_NUEVO = 3       # el código en disco ya no es el del carril: acaba su turno y vuelve con el nuevo
 
 
+RELEVO_FORMATO = b'1'  # súbelo si cambian los campos del manifiesto: su código no entra en la huella
+
+
 def codigo_relevo():
     """Huella del código que convierte el catálogo en payloads: un relevo solo vale para carriles con ese mismo código."""
-    sha = hashlib.sha256()
+    sha = hashlib.sha256(RELEVO_FORMATO)
     for codigo in CODIGO_AL_ARRANCAR:
         sha.update(codigo)
     return sha.hexdigest()[:16]
@@ -2875,11 +2890,30 @@ def _relevo_gen(path):
 
 
 def relevo_ocupado(carpeta):
-    """¿Hay un preparador vivo (cerrojo renovado hace menos de RELEVO_LOCK_STALE_S)?"""
+    """¿Hay un preparador vivo: cerrojo renovado hace menos de RELEVO_LOCK_STALE_S, o su proceso sigue en marcha? Con el
+    equipo sin memoria el latido se retrasó más que eso y dos preparadores hicieron a la vez el mismo cálculo (27/12)."""
+    lock = Path(carpeta) / RELEVO_LOCK
     try:
-        return time.time() - (Path(carpeta) / RELEVO_LOCK).stat().st_mtime < RELEVO_LOCK_STALE_S
+        return time.time() - lock.stat().st_mtime < RELEVO_LOCK_STALE_S or _es_preparador(lock.read_text())
     except OSError:
         return False
+
+
+def _es_preparador(pid):
+    try:
+        import psutil
+        return 'preparar' in psutil.Process(int(pid)).cmdline()
+    except Exception:  # noqa: BLE001 - sin psutil, sin proceso o sin permiso: decide el latido
+        return False
+
+
+def _soltar_cerrojo_relevo(lock):
+    """Solo el propio: el primero en acabar borraba el del segundo y daba paso a un tercero (27/12)."""
+    try:
+        if lock.read_text() == str(os.getpid()):
+            lock.unlink()
+    except OSError:
+        pass
 
 
 def _tomar_cerrojo_relevo(carpeta):
@@ -2958,10 +2992,7 @@ def preparar_relevo(out=OUT, codigo=None, de_main=True, horizonte=RELEVO_HORIZON
         with _latido(lock):
             total, con_payload, n_fichas, fases = _escribir_relevo(out, carpeta, propio, de_main, horizonte, fichas)
     finally:
-        try:
-            lock.unlink()
-        except OSError:
-            pass
+        _soltar_cerrojo_relevo(lock)
     print(f'Relevo listo: {total} libros pendientes, {con_payload} con payload y {n_fichas} fichas en '
           f'{time.time() - inicio:.0f} s ({", ".join(f"{k} {v:.0f} s" for k, v in fases.items())}; pico {_pico_mb()} MB)', flush=True)
     return 0
@@ -3087,10 +3118,11 @@ class Relevo:
         self.usadas = set()
 
     def mirar(self):
-        """Pasa al relevo más nuevo; True si cambió. Sin ninguno de este código, presta el último de otro, si es reciente."""
+        """Pasa al relevo más nuevo; True si cambió. Sin ninguno de este código, presta el último de otro, si es reciente,
+        y pasa a otro prestado más nuevo: el 27/12 las cuatro IA siguieron una hora con uno agotado y 2.300 libros en el nuevo."""
         try:
             nuevos = sorted(self.carpeta.glob(f'{self.codigo}-*.json'), key=_relevo_gen, reverse=True)
-            if not nuevos and self.actual is None:
+            if not nuevos and (self.actual is None or self.prestado()):
                 desde = (time.time() - RELEVO_PRESTADO_S) * 1e9
                 nuevos = sorted((m for m in self.carpeta.glob('*-*.json') if _relevo_gen(m) > desde), key=_relevo_gen, reverse=True)
         except OSError:
@@ -3747,5 +3779,6 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     return 0
 
 
+# </carril>
 if __name__ == '__main__':
     raise SystemExit(main())
