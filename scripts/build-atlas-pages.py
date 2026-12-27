@@ -613,7 +613,26 @@ def load_cities(data_path: Path) -> list[dict]:
     path = data_path.parent / "ciudades.json"
     if not path.is_file():
         return []
-    return json.loads(path.read_text(encoding="utf-8"))["ciudades"]
+    cities = json.loads(path.read_text(encoding="utf-8"))["ciudades"]
+    # ciudades.json se genera con el catálogo de ese momento; si después un libro deja de estar en la web, la página no
+    # lo enlaza (27/12: Madrid enlazaba un sudoku retirado y el contrato de publicación daba «libro sin HTML»).
+    published = published_book_slugs(data_path.parent.parent / "reading-catalogue" / "libros")
+    if published:
+        for city in cities:
+            city["libros"] = [b for b in city["libros"] if b.get("slug") in published]
+            for place in city.get("lugares", []):
+                place["libros"] = [b for b in place.get("libros", []) if b.get("slug") in published]
+    return cities
+
+
+def published_book_slugs(books_dir: Path) -> frozenset:
+    """Slugs de los libros en la web (misma regla que la ficha: portada_provisional.en_la_web). Vacío sin catálogo."""
+    files = sorted(books_dir.glob("*.json")) if books_dir.is_dir() else []
+    if not files:
+        return frozenset()
+    import portada_provisional
+    return frozenset(b["slug"] for path in files for b in json.loads(path.read_text(encoding="utf-8"))
+                     if b.get("slug") and portada_provisional.en_la_web(b))
 
 
 def city_url(city: dict) -> str:
