@@ -263,27 +263,60 @@
       ]
     },
     "biblioteca-strahov-praga": {
-      "description": "La biblioteca del monasterio de Strahov, en Praga, tiene dos salas históricas barrocas y neoclásicas. Qué se puede ver y cómo se visita.",
-      "lead": "La biblioteca del Monasterio de Strahov, en una colina sobre Praga, conserva dos salas históricas que se cuentan entre las más fotogénicas de Europa: la Sala Teológica y la Sala Filosófica.",
+      "description": "Cuánto cuesta la entrada a la Biblioteca de Strahov, en Praga, cuándo abre, qué se ve desde la puerta de las dos salas y cómo llegar en tranvía.",
+      "lead": "Dos salas barrocas llenas de libros en un monasterio fundado en 1143, a un paseo del Castillo de Praga. Antes de ir conviene saber una cosa: con la entrada normal, las salas se ven desde la puerta.",
       "sections": [
         {
-          "h": "Qué es",
+          "h": "Entradas y horario",
           "p": [
-            "Strahov es un monasterio premonstratense fundado en 1143. Su biblioteca reúne más de doscientos mil volúmenes, entre ellos manuscritos e impresos antiguos.",
-            "La Sala Teológica es la más antigua, construida en el siglo XVII, con frescos de Siard Nosecký del siglo XVIII. La Sala Filosófica es de finales del siglo XVIII y su techo está pintado por Franz Anton Maulbertsch, con una escena sobre el progreso del conocimiento humano."
+            "La taquilla está en la iglesia de San Roque, junto a la puerta principal, y vende entradas todos los días de 9:00 a 16:15. La última hora depende del recorrido que elijas. En taquilla se paga en coronas checas, con tarjeta o en efectivo; por internet también en euros."
+          ],
+          "li": [
+            "Biblioteca, por libre: 220 coronas; reducida, 110; familiar, 460. Unos 40 minutos.",
+            "Biblioteca, galería y monasterio, por libre: 390 coronas; reducida, 220; familiar, 790. Unos 90 minutos.",
+            "Visita guiada al monasterio, con entrada a las dos salas: 890 coronas, 950 desde el 1 de enero de 2027. Dura 80 minutos y se reserva antes."
+          ],
+          "after": [
+            "La tarifa reducida es para menores de 18 años, estudiantes menores de 27 con carné ISIC, profesores con carné ITIC y mayores de 65. Los menores de 6 años no pagan."
           ]
         },
         {
-          "h": "Cómo se visita",
+          "h": "Qué se ve",
           "p": [
-            "Por conservación, las salas históricas se ven normalmente desde la entrada y no se puede pasear entre las estanterías. Es una visita corta; conviene verificar condiciones y horarios en la web oficial."
+            "La Sala Teológica es la más antigua: se construyó en tiempos del abad Jerónimo Hirnhaim (1671-1679) y guarda más de 21.000 volúmenes. Una pared entera son Biblias en muchos idiomas. Los frescos los pintó Siard Nosecký, un monje de la casa, y hablan de la sabiduría.",
+            "La Sala Filosófica es de finales del siglo XVIII y tiene más de 60.000 volúmenes. Mide 32 metros de largo y 14 de alto porque se adaptó a unas estanterías de nogal traídas de otro monasterio cerrado. El techo lo pintó Franz Anton Maulbertsch con un solo ayudante, en unos seis meses. A las filas altas se sube por escaleras de caracol escondidas detrás de lomos de libros falsos.",
+            "En el pasillo que las une está el gabinete de curiosidades: un colmillo de narval que se tomó por cuerno de unicornio, un «dragón» hecho con una raya y una colección de 68 libros de madera, cada uno dedicado a un árbol y encuadernado con su propia corteza. También hay una reproducción del Evangeliario de Strahov, del siglo IX, el libro más antiguo de la casa."
+          ]
+        },
+        {
+          "h": "Cómo llegar",
+          "p": [
+            "En tranvía, líneas 22 y 23 hasta la parada Pohořelec; desde allí son cinco minutos a pie. También sirve la línea 25 hasta Malovanka.",
+            "Andando, está a un kilómetro y medio del puente de Carlos, subiendo por la calle Nerudova, y a 600 metros de la torre de Petřín, cuesta abajo por los jardines."
+          ]
+        },
+        {
+          "h": "Preguntas habituales",
+          "qa": [
+            [
+              "¿Se puede entrar en las salas?",
+              "Con la entrada normal, no: se ven desde la puerta para proteger los frescos y las encuadernaciones de la humedad. Para entrar hay que reservar una visita guiada, y las plazas son limitadas."
+            ],
+            [
+              "¿Es accesible en silla de ruedas?",
+              "La biblioteca, no del todo: se sube por una escalera estrecha y sin ascensor. La planta baja del monasterio sí es accesible."
+            ],
+            [
+              "¿Se puede aparcar?",
+              "Dentro del recinto no. Hay aparcamiento en la plaza Pohořelec y en las calles cercanas."
+            ]
           ]
         }
       ],
       "facts": [
         {
           "label": "hecho",
-          "text": "El Monasterio de Strahov es premonstratense y se fundó en 1143."
+          "text": "El monasterio de Strahov es premonstratense y se fundó en 1143."
         },
         {
           "label": "hecho",
@@ -291,19 +324,46 @@
         },
         {
           "label": "hecho",
-          "text": "La Sala Filosófica conserva un techo pintado por Franz Anton Maulbertsch."
+          "text": "El Evangeliario de Strahov se escribió hacia el año 860, según el propio monasterio."
+        },
+        {
+          "label": "tradicion",
+          "text": "El colmillo de narval del gabinete se tuvo por cuerno de unicornio."
         }
       ],
       "practical": [
-        "Las salas se contemplan desde la entrada: es una visita corta.",
-        "Strahov queda a poca distancia a pie del Castillo de Praga."
+        "Precios y horario consultados el 27 de diciembre de 2026.",
+        "Si te basta con ver las salas, la entrada de 220 coronas es suficiente.",
+        "Si quieres pisarlas, escribe antes al monasterio: no se compra en taquilla."
       ],
-      "title": "La Biblioteca de Strahov, en Praga",
+      "title": "Biblioteca de Strahov, en Praga",
       "country_label": "República Checa",
       "sources": [
+        "strahov-visitas",
+        "strahov-salas",
         "strahovskyklaster-cz-en"
       ],
-      "related": []
+      "related": [
+        "biblioteca-joanina-coimbra",
+        "biblioteca-trinity-college-dublin"
+      ],
+      "seo_title": "Biblioteca de Strahov (Praga): entradas, horario y qué ver",
+      "books_title": "Para leer antes o después",
+      "books": [
+        {
+          "slug": "tierno-barbaro-rustica-narrativa-9791388236792",
+          "title": "Tierno bárbaro"
+        },
+        {
+          "slug": "el-proceso-edicion-con-prologo-y-notas-9788410908208",
+          "title": "El proceso"
+        },
+        {
+          "slug": "el-infinito-en-un-junco-la-invencion-de-los-libros-en-el-mundo-antiguo-105-9788417860790",
+          "title": "El infinito en un junco"
+        }
+      ],
+      "verified": "2026-12-27"
     },
     "shakespeare-and-company-paris": {
       "description": "La librería Shakespeare and Company de París no es la original de Sylvia Beach. La historia real de dos librerías con el mismo nombre.",
@@ -354,42 +414,101 @@
       ]
     },
     "biblioteca-joanina-coimbra": {
-      "description": "La Biblioteca Joanina de la Universidad de Coímbra es una biblioteca barroca del siglo XVIII. Qué se sabe y cómo se visita.",
-      "lead": "La Biblioteca Joanina es la sala barroca de la Universidad de Coímbra, construida por orden del rey Juan V, con estanterías doradas y techos pintados. Forma parte de un conjunto declarado Patrimonio Mundial por la UNESCO.",
+      "description": "Precio de la entrada a la Biblioteca Joanina de Coímbra, horario, días que cierra, qué se ve en sus tres plantas y la historia de sus murciélagos.",
+      "lead": "La biblioteca barroca de la Universidad de Coímbra se terminó en 1728 y conserva unos 60.000 libros antiguos. Se entra a una hora fija, así que conviene llevar la entrada comprada.",
       "sections": [
         {
-          "h": "Qué es",
+          "h": "Entradas y horario",
           "p": [
-            "La biblioteca se construyó entre 1717 y 1728 bajo el reinado de Juan V, de donde viene su nombre. Está dentro del recinto histórico de la Universidad de Coímbra, que la UNESCO inscribió en la lista de Patrimonio Mundial en 2013.",
-            "La universidad cuenta que una colonia de murciélagos ayuda a proteger los libros de los insectos, y que por la noche se cubren las mesas para protegerlas. Es una práctica que la propia institución explica en sus visitas."
+            "Abre todos los días de 9:00 a 13:00 y de 14:00 a 17:00. La última entrada es a las 12:40 por la mañana y a las 16:40 por la tarde. La taquilla está en Rua Larga y atiende de 9:00 a 17:00."
+          ],
+          "li": [
+            "Joanina, palacio, capilla y Museo de la Ciencia, por libre: 16,50 €.",
+            "Visita guiada al Palacio de las Escuelas, con la biblioteca: 25 €; de 6 a 25 años, 17,50 €; menores de 6, gratis. Dura hora y media.",
+            "Palacio, capilla y museo sin la Joanina: 12,50 €. No la confundas con la anterior."
+          ],
+          "after": [
+            "Cierra el 24, el 25 y el 31 de diciembre de 2026 y el 1 de enero de 2027. Los actos de la universidad también pueden cerrar alguna sala. Las entradas no se cambian ni se devuelven."
+          ]
+        },
+        {
+          "h": "Qué se ve",
+          "p": [
+            "La planta noble son tres salas seguidas, con estanterías de roble dorado sobre fondo negro, rojo y verde. Al fondo está el retrato de Juan V, el rey que autorizó la obra y que da nombre a la biblioteca, pintado por Domenico Duprà.",
+            "Debajo hay una planta intermedia donde estaban los guardias, y más abajo la cárcel de la universidad. Hasta 1834 los estudiantes y profesores tenían sus propias leyes y no iban a prisión con los demás presos. Se conservan dos celdas estrechas y una escalera de caracol.",
+            "El edificio se pensó como una caja fuerte para libros: los muros exteriores pasan de dos metros de grosor."
+          ]
+        },
+        {
+          "h": "Los murciélagos de la biblioteca",
+          "p": [
+            "No es una leyenda para turistas: lo explica la propia universidad. Dos colonias de murciélagos viven en la biblioteca desde hace unos dos siglos y medio y se comen los insectos que atacan el papel.",
+            "A cambio, al terminar el día se cubren las mesas con paños de cuero para protegerlas de los excrementos. El roble de las estanterías también ayuda: es duro y su olor ahuyenta a los insectos."
+          ]
+        },
+        {
+          "h": "Preguntas habituales",
+          "qa": [
+            [
+              "¿Hay que reservar?",
+              "La entrada lleva fecha y hora para la biblioteca. El resto de espacios se pueden ver ese día o en los dos siguientes."
+            ],
+            [
+              "¿Qué días hay visita guiada?",
+              "La universidad anuncia dos turnos, a las 11:00 y a las 15:00, en portugués o en inglés según los guías disponibles."
+            ],
+            [
+              "¿Se pueden consultar los libros?",
+              "Sí, siguen en uso: se piden unas 750 obras al año."
+            ]
           ]
         }
       ],
       "facts": [
         {
           "label": "hecho",
-          "text": "La Biblioteca Joanina se construyó entre 1717 y 1728 por orden de Juan V."
+          "text": "La biblioteca se terminó en 1728 y fue la de la universidad desde 1777 hasta la primera mitad del siglo XX."
         },
         {
           "label": "hecho",
-          "text": "La Universidad de Coímbra fue inscrita como Patrimonio Mundial de la UNESCO en 2013."
+          "text": "Guarda unos 60.000 volúmenes, la mayoría de los siglos XVI al XVIII."
         },
         {
-          "label": "tradicion",
-          "text": "La colonia de murciélagos que protege los libros la cuenta la propia universidad en sus visitas guiadas."
+          "label": "hecho",
+          "text": "La Universidad de Coímbra es Patrimonio Mundial de la UNESCO desde 2013."
         }
       ],
       "practical": [
-        "El acceso es con entrada con horario, y se limita el aforo para conservar las salas.",
-        "Consulta condiciones y horarios en la web oficial de la universidad."
+        "Precios y horario consultados el 27 de diciembre de 2026.",
+        "Llega con tiempo: la hora de la biblioteca es fija y la entrada no se cambia.",
+        "Comprueba que tu entrada incluye la Biblioteca Joanina: hay una más barata que no."
       ],
-      "title": "La Biblioteca Joanina, en Coímbra",
+      "title": "Biblioteca Joanina, en Coímbra",
       "country_label": "Portugal",
       "sources": [
-        "whc-unesco-org-en-list-1387",
-        "uc-pt"
+        "uc-visita-info",
+        "uc-visita-programas",
+        "uc-visita-joanina",
+        "whc-unesco-org-en-list-1387"
       ],
-      "related": []
+      "related": [
+        "livraria-lello-porto",
+        "lisboa",
+        "biblioteca-strahov-praga"
+      ],
+      "seo_title": "Biblioteca Joanina de Coímbra: entradas, horario y murciélagos",
+      "books_title": "Para leer antes o después",
+      "books": [
+        {
+          "slug": "viaje-a-portugal-edicion-ilustrada-con-fotografias-edicion-ilustrada-con-fo-9788420462721",
+          "title": "Viaje a Portugal"
+        },
+        {
+          "slug": "el-infinito-en-un-junco-la-invencion-de-los-libros-en-el-mundo-antiguo-105-9788417860790",
+          "title": "El infinito en un junco"
+        }
+      ],
+      "verified": "2026-12-27"
     },
     "ruta-barrio-de-las-letras": {
       "description": "Ruta a pie de una hora por el Barrio de las Letras de Madrid: casa de Lope de Vega, convento de las Trinitarias y el lugar donde murió Cervantes.",
@@ -710,19 +829,52 @@
       ]
     },
     "el-ateneo-grand-splendid-buenos-aires": {
-      "description": "El Ateneo Grand Splendid es una librería de Buenos Aires instalada en un antiguo teatro de 1919. Su historia y qué se puede visitar.",
-      "lead": "Una de las librerías más conocidas del mundo ocupa un teatro: el Grand Splendid, inaugurado en 1919. Su sala conserva palcos, techo pintado y escenario.",
+      "description": "El Ateneo Grand Splendid, la librería de Buenos Aires dentro de un teatro de 1919: horario, si se paga entrada, qué ver y la historia del edificio.",
+      "lead": "Una librería dentro de un teatro de 1919, con sus palcos, su cúpula pintada y un café en el escenario. Entrar es gratis y abre todos los días.",
       "sections": [
         {
-          "h": "Qué es",
+          "h": "Horario, entrada y dirección",
           "p": [
-            "El edificio se abrió en 1919 como teatro y más tarde fue cine. En 2000 se convirtió en librería y conservó la sala: los palcos funcionan como zonas de lectura y el escenario aloja una cafetería."
+            "Está en la avenida Santa Fe 1860, en el barrio de Recoleta."
+          ],
+          "li": [
+            "De lunes a sábado, de 9:00 a 21:00.",
+            "Domingos, de 11:00 a 21:00.",
+            "Entrada gratuita: es una librería abierta al público."
+          ],
+          "after": [
+            "Desde marzo de 2026 hay además una visita de pago, la Experiencia Grand Splendid, en el tercer piso, con un holograma de Carlos Gardel. No hace falta para ver la librería."
           ]
         },
         {
-          "h": "Cómo visitarla",
+          "h": "Qué ver dentro",
           "p": [
-            "Es una librería en funcionamiento y la entrada es libre. Conviene ir a primera hora o entre semana, porque el turismo la llena con facilidad."
+            "Lo primero, la cúpula: 20 metros de diámetro con frescos que Nazareno Orlandi pintó en 1919. Se ve mejor desde los pisos altos.",
+            "Los palcos son ahora rincones de lectura y en el escenario hay un bar. Los libros infantiles están en el subsuelo."
+          ]
+        },
+        {
+          "h": "De teatro a librería",
+          "p": [
+            "En este solar estuvo el Teatro Nacional Norte hasta 1917. Se derribó, y en 1919 abrió el Grand Splendid, obra de los arquitectos Peró y Torres Armengol. Tuvo ballet, ópera y teatro, y en 1929 proyectó la primera película sonora que se vio en Argentina, «The Divine Lady».",
+            "En el edificio tuvo su estudio el sello Nacional Odeón, con el que grabó Carlos Gardel, y desde 1923 emitió Radio Splendid. El cine duró hasta 1999. La librería se inauguró el 4 de diciembre de 2000."
+          ]
+        },
+        {
+          "h": "Preguntas habituales",
+          "qa": [
+            [
+              "¿Es la librería más bonita del mundo?",
+              "Es lo que han escrito algunos medios internacionales. Es una opinión, no un dato."
+            ],
+            [
+              "¿Hay que comprar algo?",
+              "No. Se puede entrar, mirar y sentarse a leer en los palcos."
+            ],
+            [
+              "¿Cuándo hay menos gente?",
+              "Es un sitio muy visitado. A primera hora de un día entre semana suele ser más fácil verlo con calma."
+            ]
           ]
         }
       ],
@@ -733,7 +885,7 @@
         },
         {
           "label": "hecho",
-          "text": "En 2000 se convirtió en librería manteniendo la sala original."
+          "text": "La librería abrió el 4 de diciembre de 2000 y mantuvo la sala."
         },
         {
           "label": "tradicion",
@@ -741,18 +893,40 @@
         }
       ],
       "practical": [
-        "Está en la avenida Santa Fe, en el barrio de Recoleta.",
-        "Consulta horarios en la web oficial de la cadena."
+        "Horario consultado el 27 de diciembre de 2026.",
+        "Sube a los pisos altos: desde allí se ven de una vez la cúpula, los palcos y el escenario."
       ],
       "title": "El Ateneo Grand Splendid, en Buenos Aires",
       "country_label": "Argentina",
       "sources": [
+        "ba-ateneo",
         "turismo-buenosaires-gob-ar"
       ],
       "related": [
         "shakespeare-and-company-paris",
         "livraria-lello-porto"
-      ]
+      ],
+      "seo_title": "El Ateneo Grand Splendid: horario, historia y qué ver",
+      "books_title": "Libros de Buenos Aires y de librerías",
+      "books": [
+        {
+          "slug": "el-aleph-hispanica-9791387846114",
+          "title": "El Aleph"
+        },
+        {
+          "slug": "el-sueno-de-los-heroes-contemporanea-narrativa-9788466360241",
+          "title": "El sueño de los héroes"
+        },
+        {
+          "slug": "operacion-masacre-biblioteca-breve-9788432249860",
+          "title": "Operación Masacre"
+        },
+        {
+          "slug": "la-libreria-un-apasionante-recorrido-por-la-historia-de-las-librerias-exito-9791388136405",
+          "title": "La librería"
+        }
+      ],
+      "verified": "2026-12-27"
     },
     "bronte-parsonage-haworth": {
       "description": "La casa parroquial de Haworth, en Yorkshire, fue el hogar de la familia Brontë. Hoy es un museo. Qué se sabe y qué se imagina de sus novelas.",
@@ -856,20 +1030,62 @@
       ]
     },
     "ruta-don-quijote": {
-      "description": "La Ruta de Don Quijote recorre pueblos de La Mancha ligados a la novela de Cervantes. Qué está documentado, qué es tradición y por qué el pueblo del Quijote no se nombra.",
-      "lead": "La Ruta de Don Quijote atraviesa Castilla-La Mancha y fue reconocida como Itinerario Cultural del Consejo de Europa en 2007. Funciona bien como viaje, con una advertencia: el libro no dice de qué pueblo era Don Quijote.",
+      "description": "La ruta de Don Quijote en coche, etapa a etapa: molinos de Consuegra y Campo de Criptana, El Toboso, Argamasilla y Almagro, con distancias y días.",
+      "lead": "Molinos y pueblos de La Mancha que se reconocen en la novela de Cervantes. La ruta que propone Turismo de España tiene 528 kilómetros y siete días; en un fin de semana cabe lo principal.",
       "sections": [
         {
-          "h": "Qué dice el libro",
+          "h": "La ruta en siete días",
           "p": [
-            "La primera parte del Quijote se publicó en 1605 y la segunda en 1615. El libro empieza con «En un lugar de la Mancha, de cuyo nombre no quiero acordarme»: Cervantes no nombró el pueblo.",
-            "Por eso los pueblos de la ruta son lugares que se relacionan con el libro, no escenarios identificados por el autor."
+            "Es el recorrido que publica Turismo de España. Se hace en coche, con tramos cortos, y empieza en Alcalá de Henares, donde nació Cervantes."
+          ],
+          "li": [
+            "Días 1 y 2: Alcalá de Henares y Madrid.",
+            "Día 3: Esquivias, donde Cervantes se casó en 1584, y Toledo.",
+            "Día 4: Consuegra, con sus doce molinos, y Alcázar de San Juan.",
+            "Día 5: Campo de Criptana y El Toboso, el pueblo de Dulcinea.",
+            "Día 6: Argamasilla de Alba, Ossa de Montiel y Villanueva de los Infantes. Las lagunas de Ruidera quedan cerca.",
+            "Día 7: Ciudad Real y Almagro, con su corral de comedias del siglo XVII."
           ]
         },
         {
-          "h": "Cómo hacerla",
+          "h": "Si solo tienes un fin de semana",
           "p": [
-            "La ruta se hace en coche en dos o tres días. Es mejor tratarla como un viaje por el paisaje que inspira la novela que como un recorrido literal."
+            "Quédate con el centro de la ruta: Consuegra, Alcázar de San Juan, Campo de Criptana y El Toboso. De Consuegra a Alcázar hay unos 40 kilómetros; Campo de Criptana está a menos de 10 de Alcázar, y El Toboso, a unos 20 minutos más en coche.",
+            "Con eso ves los dos grupos de molinos más conocidos y la casa de Dulcinea."
+          ]
+        },
+        {
+          "h": "Qué ver en cada parada",
+          "p": [
+            "Consuegra: doce molinos en fila sobre un cerro, cada uno con su nombre. El Sancho conserva la maquinaria antigua y el Bolero se puede visitar por dentro.",
+            "Campo de Criptana: los molinos que más se relacionan con el capítulo de los gigantes. Hay visitas guiadas todo el año.",
+            "El Toboso: la Casa-Museo de Dulcinea recrea un caserón manchego del siglo XVI. El Museo Cervantino reúne ediciones del Quijote en decenas de idiomas.",
+            "Argamasilla de Alba: la cueva de Medrano, donde la tradición dice que Cervantes estuvo preso y empezó la novela.",
+            "Ossa de Montiel: la cueva de Montesinos, a la que baja don Quijote en la segunda parte. Se visita con cita previa."
+          ]
+        },
+        {
+          "h": "Qué dice de verdad el libro",
+          "p": [
+            "La primera parte se publicó en 1605 y la segunda en 1615. Empieza con «En un lugar de la Mancha, de cuyo nombre no quiero acordarme»: Cervantes no nombró el pueblo de don Quijote.",
+            "Por eso varios pueblos se lo disputan. Argamasilla de Alba y Villanueva de los Infantes son los más citados, pero ninguno se puede probar con el texto. El Toboso sí aparece con su nombre."
+          ]
+        },
+        {
+          "h": "Preguntas habituales",
+          "qa": [
+            [
+              "¿Se puede hacer sin coche?",
+              "Las ciudades de la ruta tienen autobús o tren, pero entre los pueblos pequeños el coche es lo práctico."
+            ],
+            [
+              "¿Cuáles son los molinos del Quijote?",
+              "Los de Campo de Criptana son los que la tradición señala. El libro habla de treinta o cuarenta molinos y no dice dónde estaban."
+            ],
+            [
+              "¿Qué edición leo antes de ir?",
+              "Si el castellano del siglo XVII se te hace cuesta arriba, la de Andrés Trapiello está completa y en español actual. Para clase o para un primer contacto existe la adaptación de Arturo Pérez-Reverte para la RAE."
+            ]
           ]
         }
       ],
@@ -892,12 +1108,14 @@
         }
       ],
       "practical": [
-        "Comprueba los horarios de las casas-museo, que varían por temporada.",
-        "Los pueblos están a una o dos horas en coche entre sí."
+        "Etapas y distancias consultadas el 27 de diciembre de 2026.",
+        "Comprueba los horarios de los molinos y las casas-museo antes de salir: cambian por temporada.",
+        "Para la cueva de Montesinos hay que pedir cita."
       ],
-      "title": "La Ruta de Don Quijote en La Mancha",
+      "title": "La ruta de Don Quijote en La Mancha",
       "country_label": "España",
       "sources": [
+        "spain-info-quijote",
         "coe-int-en-web-cultural-routes",
         "turismocastillalamancha-es"
       ],
@@ -926,7 +1144,32 @@
           "address": "Ciudad Real",
           "note": "Una tradición, sin prueba documental, sostiene que Cervantes pudo estar preso aquí, y de ahí tomar el «lugar de La Mancha». Es una hipótesis, no un dato."
         }
-      ]
+      ],
+      "seo_title": "Ruta de Don Quijote: pueblos, etapas en coche y qué ver",
+      "books_title": "Qué Quijote leer",
+      "books": [
+        {
+          "slug": "don-quijote-de-la-mancha-puesto-en-castellano-actual-integra-y-fielmente-po-9788423355235",
+          "title": "Don Quijote, en castellano actual"
+        },
+        {
+          "slug": "don-quijote-de-la-mancha-edicion-de-la-rae-adaptada-por-arturo-perez-revert-9788468025384",
+          "title": "Don Quijote, adaptado para la RAE"
+        },
+        {
+          "slug": "don-quijote-de-la-mancha-clasicos-ilustrados-9791387752385",
+          "title": "Don Quijote, ilustrado"
+        },
+        {
+          "slug": "don-quijote-de-la-mancha-geronimo-stilton-9788408250975",
+          "title": "Don Quijote, con Geronimo Stilton"
+        },
+        {
+          "slug": "como-leer-el-quijote-una-lectura-filosofica-9791388670091",
+          "title": "Cómo leer El Quijote"
+        }
+      ],
+      "verified": "2026-12-27"
     }
   },
   "directory_pages": [

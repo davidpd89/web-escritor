@@ -96,6 +96,23 @@ class AtlasPagesTest(unittest.TestCase):
         self.assertIn("tag=davidporto-21", html)
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', html)
 
+    def test_entries_show_prices_questions_city_link_and_tagged_books(self) -> None:
+        # 27/12/2026: las fichas ampliadas enseñan listas y preguntas, su propia fecha, su ciudad y sus libros.
+        pages = json.loads(DATA.read_text(encoding="utf-8"))["pages"]
+        amplias = {slug: page for slug, page in pages.items() if page.get("books")}
+        self.assertTrue(amplias)
+        for slug, page in amplias.items():
+            html = (ROOT / "atlas-literario" / slug / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f'datetime="{page["verified"]}"', html, slug)
+            self.assertLessEqual(len(page["seo_title"]), 75, slug)
+            self.assertIn(page["books_title"], html, slug)
+            self.assertIn("tag=davidporto-21", html, slug)
+            for section in page["sections"]:
+                self.assertTrue(section.get("p") or section.get("li") or section.get("qa"), (slug, section["h"]))
+                self.assertEqual({"h", "p", "li", "after", "qa"} | set(section), {"h", "p", "li", "after", "qa"}, slug)
+        self.assertIn('href="/atlas-literario/praga/"',
+                      (ROOT / "atlas-literario" / "biblioteca-strahov-praga" / "index.html").read_text(encoding="utf-8"))
+
     def test_every_page_in_manifest_is_in_the_catalogue_data(self) -> None:
         editorial = json.loads(DATA.read_text(encoding="utf-8"))
         cities = json.loads((ROOT / "data" / "atlas" / "ciudades.json").read_text(encoding="utf-8"))["ciudades"]

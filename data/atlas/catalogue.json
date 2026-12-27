@@ -149,16 +149,18 @@
     {
       "id": "biblioteca-strahov-praga",
       "status": "approved",
-      "verified_at": "2026-10-28",
+      "verified_at": "2026-12-27",
       "slug": "biblioteca-strahov-praga",
       "name": "Biblioteca de Strahov",
       "destination_id": "praga",
       "place_type": "library",
       "geo_precision": "city",
-      "summary_original": "La biblioteca del monasterio de Strahov, en Praga, tiene dos salas históricas barrocas y neoclásicas. Qué se puede ver y cómo se visita.",
+      "summary_original": "Cuánto cuesta la entrada a la Biblioteca de Strahov, en Praga, cuándo abre, qué se ve desde la puerta de las dos salas y cómo llegar en tranvía.",
       "official_url": "https://www.strahovskyklaster.cz/en",
       "visit_status": "outside",
       "source_ids": [
+        "strahov-visitas",
+        "strahov-salas",
         "strahovskyklaster-cz-en"
       ]
     },
@@ -181,18 +183,20 @@
     {
       "id": "biblioteca-joanina-coimbra",
       "status": "approved",
-      "verified_at": "2026-10-28",
+      "verified_at": "2026-12-27",
       "slug": "biblioteca-joanina-coimbra",
       "name": "Biblioteca Joanina",
       "destination_id": "coimbra",
       "place_type": "library",
       "geo_precision": "city",
-      "summary_original": "La Biblioteca Joanina de la Universidad de Coímbra es una biblioteca barroca del siglo XVIII. Qué se sabe y cómo se visita.",
+      "summary_original": "Precio de la entrada a la Biblioteca Joanina de Coímbra, horario, días que cierra, qué se ve en sus tres plantas y la historia de sus murciélagos.",
       "official_url": "https://www.uc.pt/",
       "visit_status": "reservation",
       "source_ids": [
-        "whc-unesco-org-en-list-1387",
-        "uc-pt"
+        "uc-visita-info",
+        "uc-visita-programas",
+        "uc-visita-joanina",
+        "whc-unesco-org-en-list-1387"
       ]
     },
     {
@@ -214,15 +218,16 @@
     {
       "id": "el-ateneo-grand-splendid-buenos-aires",
       "status": "approved",
-      "verified_at": "2026-10-28",
+      "verified_at": "2026-12-27",
       "slug": "el-ateneo-grand-splendid-buenos-aires",
       "name": "El Ateneo Grand Splendid",
       "destination_id": "buenos-aires",
       "place_type": "bookshop",
       "geo_precision": "city",
-      "summary_original": "El Ateneo Grand Splendid es una librería de Buenos Aires instalada en un antiguo teatro de 1919. Su historia y qué se puede visitar.",
+      "summary_original": "El Ateneo Grand Splendid, la librería de Buenos Aires dentro de un teatro de 1919: horario, si se paga entrada, qué ver y la historia del edificio.",
       "visit_status": "visit_inside",
       "source_ids": [
+        "ba-ateneo",
         "turismo-buenosaires-gob-ar"
       ]
     },
@@ -1052,6 +1057,76 @@
       "source_kind": "cultural_institution",
       "evidence_summary": "Sitio oficial de UNESCO: Universidad de Coímbra; se enlaza como referencia, no se copia su contenido.",
       "license_review": "not_required_for_link"
+    },
+    {
+      "id": "strahov-visitas",
+      "url": "https://www.strahovskyklaster.cz/en/for-visitors/tours",
+      "title": "Monasterio de Strahov: visitas y precios",
+      "publisher": "Monasterio de Strahov: visitas y precios",
+      "retrieved_at": "2026-12-27",
+      "source_kind": "cultural_institution",
+      "evidence_summary": "Recorridos, precios, duración y condiciones de entrada a las salas.",
+      "license_review": "not_required_for_link"
+    },
+    {
+      "id": "strahov-salas",
+      "url": "https://www.strahovskyklaster.cz/en/architecture/library-halls",
+      "title": "Monasterio de Strahov: las salas de la biblioteca",
+      "publisher": "Monasterio de Strahov: las salas de la biblioteca",
+      "retrieved_at": "2026-12-27",
+      "source_kind": "cultural_institution",
+      "evidence_summary": "Historia, medidas, frescos y colecciones de las dos salas.",
+      "license_review": "not_required_for_link"
+    },
+    {
+      "id": "uc-visita-info",
+      "url": "https://visit.uc.pt/en/info",
+      "title": "Universidad de Coímbra: horarios y normas de visita",
+      "publisher": "Universidad de Coímbra: horarios y normas de visita",
+      "retrieved_at": "2026-12-27",
+      "source_kind": "cultural_institution",
+      "evidence_summary": "Horario, días de cierre, normas de la entrada y contacto.",
+      "license_review": "not_required_for_link"
+    },
+    {
+      "id": "uc-visita-programas",
+      "url": "https://visit.uc.pt/en/program-list",
+      "title": "Universidad de Coímbra: entradas y precios",
+      "publisher": "Universidad de Coímbra: entradas y precios",
+      "retrieved_at": "2026-12-27",
+      "source_kind": "cultural_institution",
+      "evidence_summary": "Precios de las entradas y de las visitas guiadas.",
+      "license_review": "not_required_for_link"
+    },
+    {
+      "id": "uc-visita-joanina",
+      "url": "https://visit.uc.pt/en/space-list/joanina",
+      "title": "Universidad de Coímbra: la Biblioteca Joanina",
+      "publisher": "Universidad de Coímbra: la Biblioteca Joanina",
+      "retrieved_at": "2026-12-27",
+      "source_kind": "cultural_institution",
+      "evidence_summary": "Historia del edificio, sus tres plantas, la colección y los murciélagos.",
+      "license_review": "not_required_for_link"
+    },
+    {
+      "id": "ba-ateneo",
+      "url": "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/el-ateneo-grand-splendid",
+      "title": "Turismo de Buenos Aires: El Ateneo Grand Splendid",
+      "publisher": "Turismo de Buenos Aires: El Ateneo Grand Splendid",
+      "retrieved_at": "2026-12-27",
+      "source_kind": "tourism_official",
+      "evidence_summary": "Historia del edificio, horario, dirección y visita.",
+      "license_review": "not_required_for_link"
+    },
+    {
+      "id": "spain-info-quijote",
+      "url": "https://www.spain.info/es/ruta/don-quijote/",
+      "title": "Turismo de España: ruta de Don Quijote",
+      "publisher": "Turismo de España: ruta de Don Quijote",
+      "retrieved_at": "2026-12-27",
+      "source_kind": "tourism_official",
+      "evidence_summary": "Ruta en coche de siete días y 528 km, con sus etapas y distancias.",
+      "license_review": "not_required_for_link"
     }
   ],
   "relationships": [
@@ -1426,7 +1501,7 @@
     {
       "id": "ruta-don-quijote",
       "status": "approved",
-      "verified_at": "2026-10-28",
+      "verified_at": "2026-12-27",
       "slug": "ruta-don-quijote",
       "title": "La Ruta de Don Quijote en La Mancha",
       "destination_id": "la-mancha",
@@ -1436,7 +1511,7 @@
         "casa-de-dulcinea-el-toboso",
         "argamasilla-de-alba"
       ],
-      "summary_original": "La Ruta de Don Quijote recorre pueblos de La Mancha ligados a la novela de Cervantes. Qué está documentado, qué es tradición y por qué el pueblo del Quijote no se nombra."
+      "summary_original": "La ruta de Don Quijote en coche, etapa a etapa: molinos de Consuegra y Campo de Criptana, El Toboso, Argamasilla y Almagro, con distancias y días."
     }
   ]
 }
