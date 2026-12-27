@@ -58,3 +58,50 @@ PR 2 del trabajo homogéneo (la 1 es #3257, filtros). Rama `porto-homogeneo-fich
   los salta); al tocar la guía, apuntarlos a `header.catalogue-book-heading` y `nav.bk-pestanas`.
 - Premios: no hay ese dato en los textos de autor; no se pinta caja.
 - David: ver las capturas y decidir (portada del más vendido como imagen del sello, fila deslizable en el móvil).
+
+## Remate p19 (27/12/2026)
+
+Mismo árbol y PR (#3268, sigue **NO FUSIONAR**). Commit `a82d400d6eb`, más la unión de main (#3266, #3267) y de la rama de
+#3269 (`cuantos-libros-son`, aún abierta) para conservar sus preguntas.
+
+Hecho:
+1. Próximas ediciones / novedades: fila deslizante también en escritorio (`.bk-fila`, columnas de 200 px; 44 % en el
+   móvil), con la tarjeta del catálogo, su fecha y sus enlaces. «Libros de X» sigue en rejilla.
+2. «Empieza aquí»: solo en la caja de la derecha; en «Por dónde empezar» la primera es una más de la lista (1, 2, 3).
+3. Géneros y temas del sello: «Cómic y manga (52)».
+4. Cabecera del sello: **la inicial** en el mismo recuadro que los autores sin foto (`publisher_initial`: «Editorial
+   Ivrea» → I, «3 Capibaras» → 3). Elegida frente al abanico de tres portadas porque no parece ni un logo ni un libro
+   concreto, es igual que la ficha de autor sin foto, se lee a 84 px en el móvil (tres portadas ahí son sellos de
+   correos) y no carga imágenes en la cabecera. Las portadas ya salen justo debajo, en novedades. No hay logos con
+   permiso en los datos.
+5. Tarjeta (común a todo el catálogo): `card_author_links` mete del segundo autor en adelante, con su coma, en un bloque
+   que salta entero a la línea oculta si no cabe. Antes salía «Hyuganatsu Minoji, Kur…» cortado a medias. El texto y los
+   enlaces no cambian.
+6. Móvil: recorrido de arriba abajo cada 250 px. Ningún botón de Amazon de la caja ni de la barra queda tapado por un
+   flotante (0 casos en las 5 fichas). Los flotantes (?, chat, Telegram) sí tapan por un momento botones de
+   **tarjetas** al pasar por la esquina, como en el resto del catálogo. Con la barra a la vista, ya suben por encima
+   de ella (`ficha-libro.css`, `data-compra-fija`).
+7. Sello con presentación propia: fuera la frase «X (sello independiente): N libros en este catálogo, según las
+   fichas oficiales…». Sin texto propio, se queda. Sigue en la meta description.
+8. `guia-web.js`: autor → `header.catalogue-book-heading` + `nav.bk-pestanas`; sello → `header.catalogue-book-heading`.
+   Barra inferior: nombre accesible desde `data-barra` de `.bk-compra` (libro «Comprar este libro», autor/sello
+   «Libros de X en Amazon»). Sin `data-barra`, se usa el texto del botón. Ya no hay nada fijo en el JS.
+9. `author_saga_faq` (#3269) dentro de `ficha_preguntas`: Rowling da 1 «¿Cuántos libros son…?».
+
+Comprobado:
+- Muestra real pintada con el builder nuevo (`C:/GIT/web-escritor/.ci/capturas-fichas/html-final`). Edge sin
+  ventana, perfil temporal, cerrado (PID comprobado muerto), 390 y 1366 px, Rowling, Anne Berest, Ivrea,
+  3 Capibaras, A Fin de Cuentos: 0 errores de consola, 0 imágenes rotas, sin desborde, Amazon 0 sin tag. Filas: 1
+  fila en todas (Rowling 7 libros, Ivrea 6, deslizan), con fecha y «Ver ficha». Autoría: 0 «· —» y nada cortado a
+  medias a la vista (recorte revisado a ojo). Desplegables abiertos. Resultados en `pruebas-final.json`; capturas
+  `final-*` en `C:/GIT/web-escritor/.ci/capturas-fichas/`.
+- `test_guia_selectores_vivos` + `test_guia_indices_componente_comun`: 6 ok.
+- Lote de 29 ficheros (fichas, tarjeta, accesibilidad, sagas y puerta rápida de la norma): 279 ok.
+  `test_reading_publisher_pages` y `_texts`: 22 ok, con la plantilla prestada del checkout principal.
+- `puerta_previa`: en verde (`check-runtime-scoping` pasó de 300 s: la cubre la CI). `import-reading-sheet --check` OK.
+- Main rojo (run 52034729434, `test_reading_builder_robustez`): pasa en este árbol, empujado según la norma.
+
+Pendiente:
+- `test_reading_card_contract` (2) necesita la web construida: la cubre Actions. CI de la PR sin seguir.
+- Cuando #3269 entre en main, la unión será trivial. Si cambia antes, se resuelve la línea de `faq` en `render_author`.
+- David: ver capturas `final-*` y decidir si fusiona.
