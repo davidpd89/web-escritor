@@ -52,13 +52,22 @@ class CardContractTest(unittest.TestCase):
         self.assertEqual(m.card_title({'titulo': 'Coraline'}), 'Coraline')
         self.assertEqual(m.card_title({'titulo': 'Alas de sangre: edición coleccionista con cantos tintados y más'}), 'Alas de sangre')
 
-    def test_synopsis_same_length_with_or_without_badge(self):
-        # Tarjetas iguales (23/12): la cabecera mide lo mismo con distintivo; la sinopsis sobra y la corta el CSS.
-        book = {'descripcion_breve': 'palabra ' * 80, 'fecha_publicacion': '2026-11-20'}
-        with_badge = m.card_synopsis(book, anchor='2026-11-03')
-        self.assertLessEqual(len(with_badge), m.CARD_SYNOPSIS + 1)
-        self.assertEqual(with_badge, m.card_synopsis(dict(book, fecha_publicacion='2020-01-01'), anchor='2026-11-03'))
+    def test_synopsis_has_more_text_with_fewer_format_rows(self):
+        # David, 27/12: con una sola fila de formatos el hueco es mayor y la sinopsis tiene que llenarlo.
+        book = {'descripcion_breve': 'palabra ' * 120, 'fecha_publicacion': '2026-11-20'}
+        self.assertLessEqual(len(m.card_synopsis(book)), m.CARD_SYNOPSIS + 1)
         self.assertGreaterEqual(m.CARD_SYNOPSIS, 300)
+        largos = [m.CARD_SYNOPSIS_FILAS[n] for n in (0, 1, 2, 3)] + [m.CARD_SYNOPSIS]
+        self.assertEqual(largos, sorted(largos, reverse=True))
+
+    def test_small_kindle_discount_is_shown_next_to_a_cheap_paperback(self):
+        # «El palacio del agua» (27/12): Kindle a 9,49 € sobre 9,99 € con el bolsillo a 11,95 €.
+        def oferta(formato, precio, antes):
+            return {'formato': formato, 'precio_centimos': precio, 'precio_referencia_centimos': antes, 'url': 'https://www.amazon.es/dp/B000000001', 'fecha_verificacion': '2026-12-27'}
+        kindle = oferta('ebook', 949, 999)
+        book = {'formato_edicion': 'bolsillo', 'formatos_compra': [oferta('bolsillo', 1135, 1195), kindle]}
+        self.assertEqual(m.price_discount(book, kindle, None), (999, 5))
+        self.assertIsNone(m.price_discount(book, oferta('ebook', 299, 1040), None))  # el precio del papel, no una rebaja
 
     def test_js_and_python_share_the_novelty_window(self):
         js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
