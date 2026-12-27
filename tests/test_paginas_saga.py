@@ -16,6 +16,7 @@ import re
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -114,7 +115,6 @@ class PaginasSagaTest(unittest.TestCase):
         saga = next(s for s in builder.amazon_sagas(data) if s['slug'] == 'el-faro')
         abbreviated = {**saga, 'autores': ['Mar M. G.']}
         html = builder.render_saga(abbreviated, data, self.template)
-        self.assertIn('Saga de Mar M. G. La numeración', re.sub(r'<[^>]+>', '', html))
         self.assertNotIn('..', re.sub(r'<[^>]+>', '', html).replace('...', ''))
 
     def item_list(self, html):
@@ -125,7 +125,7 @@ class PaginasSagaTest(unittest.TestCase):
         books, data = self.catalogue()
         for saga in builder.amazon_sagas(data):
             html = builder.render_saga(saga, data, self.template)
-            listed = html.split('<ol class="catalogue-author-books">', 1)[1].split('</ol>', 1)[0]
+            listed = html.split('<ol class="bk-ranking">', 1)[1].split('</ol>', 1)[0]
             cards = re.findall(r'<a [^>]*href="(/recomendaciones/libros/[^"#]+/)"', listed)
             in_html = list(dict.fromkeys(cards))
             in_schema = [i['url'].removeprefix(builder.SITE) for i in self.item_list(html)['itemListElement']]
@@ -192,11 +192,19 @@ class PaginasSagaTest(unittest.TestCase):
             b = self.book(titulo, serie or 'x', 1)
             b['saga_amazon'] = {'nombre': serie} if serie else None
             return b if serie else {k: v for k, v in b.items() if k != 'saga_amazon'}
-        books = [libro('La criada (La criada 1)', 'La criada'), libro('Vuelve (La criada 2)', 'La criada'), libro('Vigila (La criada 3)', 'La criada'),
+        vendida = libro('La criada: el thriller viral', 'La criada')  # la edición que ya se vende no lleva número
+        books = [vendida, libro('La criada (La criada 1)', 'La criada'), libro('Vuelve (La criada 2)', 'La criada'), libro('Vigila (La criada 3)', 'La criada'),
                  libro('Cumbres (Clásicos 1)', None), libro('Cumbres (Clásicos 9)', None), libro('Cumbres (Clásicos 40)', None)]
-        sagas = {s['slug']: s for s in builder.amazon_sagas({'libros': books})}
-        self.assertEqual(list(sagas), ['la-criada'])
-        self.assertEqual([x['numero'] for x in sagas['la-criada']['entregas']], [1, 2, 3])
+        sagas = builder.amazon_sagas(self.data(books))
+        self.assertEqual([s['slug'] for s in sagas], ['la-criada'])
+        self.assertEqual([x['numero'] for x in sagas[0]['entregas']], [1, 2, 3])
+        self.assertIn(vendida['id'], [b['id'] for b in sagas[0]['entregas'][0]['ediciones']])
+
+    def test_precio_de_toda_la_saga_solo_si_todas_lo_tienen(self):
+        entrega = lambda *precios: {'ediciones': [{'formatos_compra': [{'formato': f, 'precio_centimos': c} for f, c in precios]}]}  # noqa: E731
+        with mock.patch.object(builder, 'amazon_prices', lambda b: b['formatos_compra']):
+            saga = {'entregas': [entrega(('tapa-dura', 2000), ('bolsillo', 1000), ('ebook', 500)), entrega(('tapa-blanda', 1500))]}
+            self.assertEqual(builder.saga_precios(saga), [('en papel', 2500)])
 
     def test_indice_de_sagas_enlaza_todas(self):
         books, data = self.catalogue()

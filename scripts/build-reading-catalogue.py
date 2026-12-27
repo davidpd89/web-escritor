@@ -6975,6 +6975,12 @@ def sagas_de_ficha(data, con_pagina, anchor):
     con «La asistenta», «Cincuenta sombras» y «Taberna Kamogawa»). Vale si Amazon nombra así dos entregas o si los tres primeros
     números van seguidos: «Cumbres borrascosas» 1, 2 y 5 son números de colección, no una saga."""
     ya, vistas, extra = {e['id'] for s in con_pagina for x in s['entregas'] for e in x['ediciones']}, set(), []
+    corto = lambda titulo: _saga_name_key(re.split(r'[:(]', titulo)[0])  # noqa: E731
+    por_titulo = {}
+    for b in published_books(data):
+        if b.get('idioma') == 'es' and not orden_sagas.es_pack(b['titulo']):
+            for a in b['autores']:
+                por_titulo.setdefault((a, corto(b['titulo'])), []).append(b)
     for nombre, entregas, _ in saga_index(data).values():
         if id(entregas) in vistas:
             continue
@@ -6988,7 +6994,14 @@ def sagas_de_ficha(data, con_pagina, anchor):
         if len(set(numeros)) < len(numeros) or numeros[-1] > 4 * len(numeros) or not (nombradas >= 2 or numeros[2] - numeros[0] == 2):
             continue
         filas = []
+        claves = Counter(corto(ediciones[0]['titulo']) for _, ediciones in numeradas)
+        firman = {a for b in libros for a in b['autores'] if a not in COLLECTIVE_AUTHORS}
         for n, ediciones in sorted(numeradas, key=lambda x: x[0]):
+            # La edición que ya se vende no siempre dice el número: «La asistenta» de 2023 frente al bolsillo de 2027, que sí.
+            if claves[clave_libro := corto(ediciones[0]['titulo'])] == 1:
+                suyas = {b['id'] for b in ediciones}
+                ediciones = [*ediciones, *(b for a in sorted(firman) for b in por_titulo.get((a, clave_libro), ()) if b['id'] not in suyas and b['id'] not in ya)]
+                ediciones = list({b['id']: b for b in ediciones}.values())
             fuera = sorted((b for b in ediciones if is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '', b['id']), reverse=True)
             espera = sorted((b for b in ediciones if not is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '9999', b['id']))
             filas.append({'numero': n, 'libro': (fuera + espera)[0], 'ediciones': fuera + espera})
@@ -7057,6 +7070,16 @@ def saga_meta_description(name, authors, count):
     return clip_words('Saga «' + name + '»:' + tail, 160).rstrip('…') + '.'
 
 
+def saga_precios(saga):
+    """[(«en Kindle», céntimos)] de comprar todas las entregas: en papel, la edición más barata de cada una. Solo si todas tienen precio."""
+    out = []
+    for como, formatos in (('en papel', PAPER_PAIR), ('en Kindle', ('ebook',))):
+        precios = [min((o['precio_centimos'] for b in x['ediciones'] for o in amazon_prices(b) if o['formato'] in formatos), default=None) for x in saga['entregas']]
+        if None not in precios:
+            out.append((como, sum(precios)))
+    return out
+
+
 def render_saga(saga, data, template):
     """Página de una saga: orden de lectura con la tarjeta de las listas del catálogo (list_book) y una nota «Libro N»
     por entrega; el ItemList repite la lista del HTML en el mismo orden, con posiciones 1..N sin huecos."""
@@ -7076,22 +7099,44 @@ def render_saga(saga, data, template):
                'por su número de tomo, con edición, fecha y precio de cada uno.')
     meta_summary = saga_meta_description(name, authors, count)
     missing = saga_missing_numbers(saga)
-    notes = {x['libro']['id']: 'Libro ' + str(x['numero']) + ' de la saga'
-             + (' · ' + str(len(x['ediciones'])) + ' ediciones en el catálogo' if len(x['ediciones']) > 1 else '') for x in saga['entregas']}
     author_html = _spanish_list(['<a href="' + author_url(profiles[a]) + '">' + esc(a) + '</a>' if a in profiles else esc(a) for a in authors]) if authors else ''
-    # Un autor abreviado («Mar M. G.») ya acaba en punto: no se duplica (QA de muestra 25/12).
-    facts = '<p>Saga' + ((' de ' + author_html) if author_html else '') + ('' if authors and authors[-1].endswith('.') else '.') + ' La numeración es la que lleva el título y, si no la dice, la de Amazon.'
+    facts = '<p>La numeración es la que lleva el título y, si no la dice, la de Amazon.'
     if missing:
         facts += ' No están en el catálogo los libros ' + esc(_spanish_list(missing)) + ' de esa numeración.'
     facts += '</p>'
+    # «La asistenta», sin la frase de la portada; en un manga todos quedarían en «Boruto» y se deja el título entero.
+    repes = Counter(map(faq_title, shown))
+    corto = lambda b: faq_title(b) if repes[faq_title(b)] == 1 else display_title(b['titulo'])  # noqa: E731
     first = saga['entregas'][0]
-    facts += ('<p>Para empezar por el principio: «' + esc(display_title(first['libro']['titulo'])) + '» (libro 1).</p>' if first['numero'] == 1
-              else '<p>La primera entrega de la saga que está en el catálogo es «' + esc(display_title(first['libro']['titulo'])) + '» (libro ' + str(first['numero']) + ').</p>')
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="/recomendaciones/sagas/">Sagas</a></li><li aria-current="page">' + esc(name) + '</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Sagas · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p></header>'
-            '<section aria-labelledby="saga-orden"><h2 id="saga-orden">Orden de lectura de ' + esc(name) + '</h2>' + facts
-            + '<ol class="catalogue-author-books">' + _book_items(shown, notes, anchor) + '</ol></section>'
-            '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    facts += ('<p>Para empezar por el principio: «' + esc(corto(first['libro'])) + '» (libro 1).</p>' if first['numero'] == 1
+              else '<p>La primera entrega de la saga que está en el catálogo es «' + esc(corto(first['libro'])) + '» (libro ' + str(first['numero']) + ').</p>')
+    orden = ''.join('<li><a href="' + url(x['libro']) + '">' + esc(corto(x['libro'])) + '</a> <small>' + esc(' · '.join(v for v in (
+        f'Libro {x["numero"]} de la saga', publication_date_label(x['libro']),
+        f'{len(x["ediciones"])} ediciones en el catálogo' if len(x['ediciones']) > 1 else '') if v)) + '</small></li>' for x in saga['entregas'])
+    faq = [(f'¿Por qué libro se empieza {name}?', f'Por «{corto(first["libro"])}», que es el número {first["numero"]}.')] if first['numero'] == 1 else []
+    faq.append((f'¿Cuántos libros tiene {name}?', f'En este catálogo hay {count} en castellano' + (f', numerados hasta el {max(x["numero"] for x in saga["entregas"])}.' if missing else '.')))
+    precios = saga_precios(saga)
+    if precios:
+        faq.append((f'¿Cuánto cuesta leer los {count} libros?', 'Sumando el precio de Amazon de cada uno, ' + _spanish_list([f'{money(c)} {como}' for como, c in precios]) + '.'))
+    pendientes = [x for x in saga['entregas'] if not is_released(x['libro'], anchor) and len(x['ediciones']) == 1
+                  and (audit_ratings().get(x['libro']['id']) or (0, 0))[1] < 10]  # con opiniones es una reedición, no «el siguiente»
+    if pendientes:
+        faq.append((f'¿Cuándo sale el siguiente de {name}?', '; '.join(f'«{corto(x["libro"])}» (libro {x["numero"]}): {publication_date_label(x["libro"])}' for x in pendientes[:3]) + '.'))
+    chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in author_genres(data, shown)[:3])
+    cover = ('<ul class="bk-abanico" aria-label="' + esc('Primeros libros de ' + name) + '">'
+             + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in shown[:3]) + '</ul>')
+    cabecera = ('<h1>' + esc(heading) + '</h1><div class="bk-firma">' + ('<p class="bk-grupo">' + author_html + '</p>' if author_html else '')
+                + '<p class="catalogue-author-count"><a href="#saga-libros">' + str(count) + ' libros en el catálogo</a></p></div>'
+                + ('<ul class="catalogue-tags catalogue-tags--compact">' + chips + '</ul>' if chips else ''))
+    buy = '<div class="bk-compra" data-barra="' + esc('Saga ' + name) + '"><a class="catalogue-buy-link" href="' + url(shown[0]) + '">Empezar por ' + esc('«' + corto(shown[0]) + '»') + '</a></div>'
+    crumbs = '<li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="/recomendaciones/sagas/">Sagas</a></li><li aria-current="page">' + esc(name) + '</li>'
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + ficha_cabecera(cover, cabecera, buy, '<p>' + esc(summary) + '</p>' + facts)
+            + ficha_pestanas([('saga-orden', 'Orden de lectura'), ('saga-libros', 'Libros'), ('saga-faq', 'Preguntas')])
+            + ficha_seccion('saga-orden', 'Orden de lectura de ' + esc(name), '<ol class="bk-ranking bk-ranking--papel">' + orden + '</ol>', 'bk-caja')
+            + ficha_seccion('saga-libros', 'Los libros de ' + esc(name), card_grid(shown, data, anchor))
+            + ficha_preguntas('saga-faq', 'Preguntas sobre ' + esc(name), ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
+            + '<div class="catalogue-end"><a class="text-action" href="' + SAGAS_BASE + '">Todas las sagas, de la A a la Z</a></div></main>')
     item_list = {'@type': 'ItemList', '@id': canonical + '#orden', 'name': 'Orden de lectura de ' + name, 'itemListOrder': 'https://schema.org/ItemListOrderAscending',
                  'numberOfItems': count,
                  'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(shown)]}
@@ -7102,7 +7147,8 @@ def render_saga(saga, data, template):
          'dateModified': max(b['fecha_actualizacion'] for b in shown), 'mainEntity': {'@id': canonical + '#orden'}},
         item_list,
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Sagas', SAGAS_BASE), (name, saga_url(saga))])]}
-    return render_detail_page(template, main, canonical, title, meta_summary, schema, shown[0])
+    page = render_detail_page(template, main, canonical, title, meta_summary, schema, shown[0])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
 
 
 SAGAS_FILA, SAGAS_NOMBRE = 16, 'Sagas de libros en orden'
@@ -7132,7 +7178,7 @@ def render_sagas_index(sagas, data, template):
     for s in sorted(sagas, key=lambda s: s['slug']):
         letras.setdefault(s['slug'][0].upper() if s['slug'][0].isalpha() else '0-9', []).append(s)
     item = lambda s: ('<li><a href="' + saga_url(s) + '">' + esc(s['nombre']) + '</a> <small>' + esc(', '.join([a for a in s['autores'] if a not in COLLECTIVE_AUTHORS][:2] + [cuantos(s)])) + '</small></li>')  # noqa: E731
-    lista = ''.join('<details class="bk-caja bk-plegada"><summary><h3>' + l + ' <small>(' + miles(len(ss)) + ')</small></h3></summary><ul class="bk-ranking">' + ''.join(map(item, ss)) + '</ul></details>' for l, ss in sorted(letras.items()))
+    lista = ''.join('<details class="bk-caja bk-plegada"><summary><h3>' + l + ' <small>(' + miles(len(ss)) + ')</small></h3></summary><ul class="bk-ranking bk-ranking--papel">' + ''.join(map(item, ss)) + '</ul></details>' for l, ss in sorted(letras.items()))
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Sagas', SAGAS_BASE)]
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Sagas</li>'
     summary = f'{miles(len(sagas))} sagas con su orden de lectura: qué libro va primero, cuántos son y dónde seguir.'
@@ -8441,7 +8487,7 @@ def render_accent(acento, books, data, template):
             filas += fila(genero, g['nombre'][:1].upper() + g['nombre'][1:], suyos)
             puestos |= {b['id'] for b in suyos[:ACCENT_ROW]}
     resto = sorted((b for b in libros if b['id'] not in puestos), key=lambda b: display_title(b['titulo']).casefold())
-    lista = ('<details class="bk-caja bk-plegada"><summary><h2>Otros ' + miles(len(resto)) + ' ' + esc(nombre[:1].lower() + nombre[1:]) + '</h2></summary><ul class="bk-ranking">' + ''.join(
+    lista = ('<details class="bk-caja bk-plegada"><summary><h2>Otros ' + miles(len(resto)) + ' ' + esc(nombre[:1].lower() + nombre[1:]) + '</h2></summary><ul class="bk-ranking bk-ranking--papel">' + ''.join(
         '<li><a href="' + url(b) + '">' + esc(display_title(b['titulo'])) + '</a> <small>' + esc(', '.join(x for x in (', '.join(b['autores'][:2]), porque(b)) if x)) + '</small></li>' for b in resto) + '</ul></details>') if resto else ''
     voz = Counter(n for b in libros for n in b.get('narradores') or []).most_common(5)
     faq = [('¿Cómo sé si un audiolibro está en castellano o en español latino?', 'En la ficha de cada libro está el dato «Voz del audiolibro», tomado de Audible. Muchos superventas tienen dos grabaciones, una para cada público, y en Amazon se venden por separado: conviene escuchar la muestra antes de elegir.'),
