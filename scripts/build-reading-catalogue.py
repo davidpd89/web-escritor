@@ -2348,15 +2348,22 @@ def author_index(authors):
     return hit[2]
 
 
-def author_links(b, authors=None):
-    authors = author_records() if authors is None else authors
-    by_name = author_index(authors)
-    links = []
+def author_link_items(b, authors=None):
+    by_name = author_index(author_records() if authors is None else authors)
     # Enlace interno: misma pestaña (03/12). En otra pestaña el lector perdía la ficha y el móvil acumulaba pestañas.
-    for name in b['autores']:
-        a = by_name.get(name)
-        links.append(f'<a href="{author_url(a)}">{esc(name)}</a>' if a else esc(name))
-    return ', '.join(links)
+    return [f'<a href="{author_url(a)}">{esc(name)}</a>' if (a := by_name.get(name)) else esc(name) for name in b['autores']]
+
+
+def author_links(b, authors=None):
+    return ', '.join(author_link_items(b, authors))
+
+
+def card_author_links(b):
+    """Autoría de la tarjeta, en una línea: del segundo autor en adelante, cada uno va con su coma en un bloque que, si
+    no cabe, salta entero a la línea que la tarjeta oculta (27/12, p19: salía «Hyuganatsu Minoji, Kur» cortado a medias).
+    El texto y los enlaces son los mismos que con author_links."""
+    first, *rest = author_link_items(b) or ['']
+    return first + ''.join('<span class="catalogue-author__mas">, ' + x + '</span>' for x in rest)
 
 
 def author_countries(b, authors=None):
@@ -4434,7 +4441,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}{idiomas_libro.en_portada(b)}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}{idiomas_libro.en_portada(b)}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{card_author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 
@@ -4832,7 +4839,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     buy_label=buy_text+(' · '+FORMATS[fmt] if (fmt:=primary_format(b)) else '')
     button=boton_amazon(destination,buy_text,buy_label) if destination else ''
     formats,trials,rest=format_box(b, anchor=anchor).partition('<div class="bk-pruebas">')
-    buy='<div class="bk-compra">'+formats+button+trials+rest+languages_box(b)+'</div>'
+    # data-barra: nombre accesible de la barra de compra del móvil (reading-catalogue.js la crea desde esta caja).
+    buy='<div class="bk-compra" data-barra="Comprar este libro">'+formats+button+trials+rest+languages_box(b)+'</div>'
     cover=image(b, sizes='(max-width: 700px) 32vw, 250px')
     amazon_href = amazon_destination(b)
     if amazon_href:
@@ -5923,8 +5931,8 @@ def author_text_parts(a, t, selected, related_by_name, shelves=''):
         by_key.setdefault(edition_key(b['titulo']), b)
     link = lambda title: author_title_link(title, a, by_key)
     parts = {'empezar': ('empezar', 'Por dónde empezar a leer a ' + name, '<ol class="catalogue-author-start">'
-                         + ''.join('<li>' + ('<span class="catalogue-start-badge">Empieza aquí</span>' if i == 0 else '') + '<strong>' + link(x['titulo']) + '</strong><p>' + esc(x['motivo']) + '</p></li>'
-                                   for i, x in enumerate(t['por_donde_empezar'])) + '</ol>'),
+                         + ''.join('<li><strong>' + link(x['titulo']) + '</strong><p>' + esc(x['motivo']) + '</p></li>'
+                                   for x in t['por_donde_empezar']) + '</ol>'),
              'obras': ('obras', 'Libros de ' + name + ' en orden de publicación', '<p>Año de la primera edición original.</p><ol class="catalogue-author-works">'
                        + ''.join('<li><span class="catalogue-author-works__year">' + work_year_label(w['anio']) + '</span> ' + link(w['titulo'])
                                  + (' <span class="catalogue-author-works__original">(' + esc(w['titulo_original']) + ')</span>' if w.get('titulo_original') else '')
@@ -6268,7 +6276,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         heading='<h1>'+esc(a['nombre'])+'</h1><div class="bk-firma">'+firma+'</div>'+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
         label=amazon_author_label(a,selected)
         buy=release_milestones(selected,anchor,own)+(boton_amazon(amazon_author_destination(a,selected),label,label+': '+a['nombre']) if person_like else '')+author_start_card(own,selected,anchor)
-        hero=ficha_cabecera(photo,heading,'<div class="bk-compra">'+buy+'</div>' if buy else '',clamped('bio-entera',5,[bio],'<p>'+esc(bio)+'</p>')+biography_source+links)
+        hero=ficha_cabecera(photo,heading,'<div class="bk-compra" data-barra="'+esc('Libros de '+a['nombre']+' en Amazon')+'">'+buy+'</div>' if buy else '',clamped('bio-entera',5,[bio],'<p>'+esc(bio)+'</p>')+biography_source+links)
         sagas=shelves+(ficha_seccion(*parts['sagas']) if parts.get('sagas') else '')
         visible=[(i,t,on) for i,t,on in (('empezar','Por dónde empezar',parts.get('empezar')),('author-upcoming','Próximas',upcoming_html),('author-books','Libros',items),
                                           ('sagas' if parts.get('sagas') else 'saga-1','Sagas',sagas),('biografia','Biografía',parts.get('biografia')),('author-faq','Preguntas',faq_html)) if on]
@@ -6517,7 +6525,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
         topic_count = Counter(c['id'] for b in every for c in {x['id']: x for x in amazon_genres(b) or categories(data, b) if x['tipo'] in {'genero', 'tematica'}}.values())
         ranked = sorted(public(list(topics.values())), key=lambda c: (c['tipo'] != 'genero', -topic_count[c['id']], c['nombre']))
         context += ('<h3>Géneros y temas de sus libros</h3><ul class="catalogue-tags">'
-                    + ''.join('<li><a href="' + tag_href(c) + '"' + (genre_attr([c]) if c['tipo'] == 'genero' else '') + '>' + esc(c['nombre']) + ' <small>' + str(topic_count[c['id']]) + '</small></a></li>' for c in ranked) + '</ul>')
+                    + ''.join('<li><a href="' + tag_href(c) + '"' + (genre_attr([c]) if c['tipo'] == 'genero' else '') + '>' + esc(c['nombre']) + ' <small>(' + str(topic_count[c['id']]) + ')</small></a></li>' for c in ranked) + '</ul>')
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Editoriales del catálogo', '/recomendaciones/editoriales/'), (p['nombre'], publisher_url(p))]
     # 27/12: novedades y próximos con la tarjeta del catálogo, en una fila que se desliza en el móvil (ficha-perfil.css).
     releases = ''
@@ -6538,14 +6546,16 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                          + catalogue_pager(page_number, pages, publisher_url(p)))
     if first:
         # Cabecera de la ficha de libro (bk-firma): portada de su libro más vendido, nombre, grupo, qué publica, recuento y Amazon.
-        best = best_selling(every)
-        cover = ('<a href="' + url(best) + '">' + image(best, sizes='(max-width: 700px) 32vw, 200px') + '</a>') if best else ''
+        # 27/12 (p19): la portada de su libro más vendido parecía su logo. Sin logos con permiso en los datos, la inicial del
+        # sello en el mismo recuadro que los autores sin foto; sus portadas ya salen justo debajo, en novedades y libros.
+        cover = '<span class="catalogue-author-photo catalogue-author-photo--initials" aria-hidden="true">' + esc(publisher_initial(p['nombre'])) + '</span>'
         genre_chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in author_genres(data, every)[:3])
         heading = ('<h1>' + esc(p['nombre']) + '</h1><div class="bk-firma"><p class="bk-grupo">' + ('Sello independiente' if publisher_is_independent(p) else esc(p['grupo'])) + '</p>'
                    '<p class="catalogue-author-count"><a href="#publisher-books">' + str(count) + (' libro' if count == 1 else ' libros') + ' en el catálogo</a></p></div>'
                    + ('<ul class="catalogue-tags catalogue-tags--compact">' + genre_chips + '</ul>' if genre_chips else ''))
-        buy = '<div class="bk-compra">' + release_milestones(every, anchor) + boton_amazon(publisher_amazon_destination(p), 'Sus libros en Amazon', 'Sus libros en Amazon: buscar libros de ' + p['nombre']) + '</div>'
-        hero = ficha_cabecera(cover, heading, buy, ('<p>' + esc(own['intro']) + '</p>' if own else '') + '<p>' + esc(summary) + '</p>')
+        buy = '<div class="bk-compra" data-barra="' + esc('Libros de ' + p['nombre'] + ' en Amazon') + '">' + release_milestones(every, anchor) + boton_amazon(publisher_amazon_destination(p), 'Sus libros en Amazon', 'Sus libros en Amazon: buscar libros de ' + p['nombre']) + '</div>'
+        # Con presentación propia, la frase del recuento sobra: repite lo que ya dicen el grupo y el recuento de arriba.
+        hero = ficha_cabecera(cover, heading, buy, '<p>' + esc(own['intro'] if own else summary) + '</p>')
         sagas = saga_shelves(data, every, PUBLISHER_SAGAS, full=True)
         context = ficha_seccion('publisher-context', 'Este sello en el catálogo', context)
         visible = [(i, t) for i, t, on in (('publisher-upcoming' if coming else 'publisher-recent', 'Novedades', releases), ('publisher-context', 'El sello', True), ('publisher-books', 'Libros', True),
@@ -7634,6 +7644,15 @@ def amazon_author_label(a, books=()):
     if any(amazon_asin(amazon_destination(b)) for b in books):
         return 'Un libro en Amazon'
     return 'Buscar en Amazon'
+
+
+PUBLISHER_GENERIC_WORDS = re.compile(r'^(?:(?:editorial|editora|ediciones|edicions|edicoes|edições|editions|edizioni|grupo|sello|la|el|los|las|ed\.)\s+)+', re.I)
+
+
+def publisher_initial(name):
+    """La inicial de un sello para su recuadro: «Editorial Ivrea» → «I», «3 Capibaras» → «3»."""
+    rest = PUBLISHER_GENERIC_WORDS.sub('', name.strip()) or name
+    return next((ch.upper() for ch in rest if ch.isalnum()), '·')
 
 
 def author_photo(a, lazy=True):

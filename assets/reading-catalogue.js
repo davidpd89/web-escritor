@@ -34,7 +34,7 @@
   }
 })();
 
-// Ficha de libro en el móvil: al pasar de largo el botón de compra, una barra abajo lo deja a mano (26/12). La oculta el
+// Ficha de libro, autor o sello en el móvil: al pasar de largo el botón de compra, una barra abajo lo deja a mano (26/12). La oculta el
 // CSS en escritorio, donde la compra está siempre arriba a la derecha.
 (() => {
   const compra = document.querySelector('.bk-compra > a.catalogue-buy-link'), titulo = document.querySelector('.bk h1');
@@ -42,7 +42,8 @@
   const barra = document.createElement('aside'), nombre = document.createElement('span');
   barra.className = 'bk-fija';
   barra.hidden = true;
-  barra.setAttribute('aria-label', 'Comprar este libro');
+  // El nombre lo pone la página (data-barra: libro, autor o sello); sin él, el texto del propio botón.
+  barra.setAttribute('aria-label', compra.parentElement.dataset.barra || compra.textContent.trim());
   nombre.textContent = titulo.textContent;
   barra.append(nombre, compra.cloneNode(true));
   document.querySelector('main').after(barra);

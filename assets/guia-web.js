@@ -76,8 +76,8 @@
       id: 'autor',
       ruta: /^\/recomendaciones\/autores\/[^/]+\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'El autor', 'Quién es, de dónde es y cuántos libros suyos tenemos.'],
-        ['nav.catalogue-author-toc', 'En esta página', 'Toca una sección para ir directo a ella.'],
+        ['header.catalogue-book-heading', 'El autor', 'Quién es, de dónde es y cuántos libros suyos tenemos.'],
+        ['nav.bk-pestanas', 'En esta página', 'Toca una sección para ir directo a ella.'],
         ['#empezar', 'Por dónde empezar', 'Si nunca le has leído, empieza por uno de estos.'],
         ['#sagas', 'Sagas', 'En qué orden leer cada serie, para no perderte nada.'],
         ['#author-books', 'Todos sus libros', 'Todo lo suyo que tenemos, de lo más nuevo a lo más antiguo.'],
@@ -109,7 +109,7 @@
       id: 'sello',
       ruta: /^\/recomendaciones\/editoriales\/[^/]+\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Esta editorial', 'Qué tipo de libros publica y cuántos suyos tenemos.'],
+        ['header.catalogue-book-heading', 'Esta editorial', 'Qué tipo de libros publica y cuántos suyos tenemos.'],
         ['section[aria-labelledby="publisher-context"]', 'Sobre el sello', 'A qué grupo pertenece, qué línea sigue y dónde saber más.'],
         ['section[aria-labelledby="publisher-books"]', 'Sus libros', 'Sus libros, de lo más nuevo a lo más antiguo.'],
       ],
