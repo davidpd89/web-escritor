@@ -3,22 +3,15 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Parker recorre Inglaterra, Maine, Arizona, Ámsterdam y Londres con Louis, Angel y el librero Johnstone. Quien busca el caso más viajero de la serie sigue tres muertes rituales y la búsqueda de un libro muy especial.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Una joven muerta en un páramo inglés, una niña en un montículo sajón y una calavera en un priorato forman invocaciones. Algo en la oscuridad las ha oído, y Parker caza a quienes quieren empujar el mundo a las tinieblas.",
+      "texto": "Un cadáver en un páramo del noreste de Inglaterra, una niña en un montículo sajón y una calavera en un priorato forman sacrificios e invocaciones. Algo en la oscuridad ha oído esa llamada y Parker busca un libro muy especial.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En lo más profundo del sur concentra a Parker en Burdon County y en su pasado de 1997. Antigua sangre abre el mapa a varios países, mientras Los mensajeros de la oscuridad se ciñe a Colleen Clark y su hijo desaparecido.",
+      "texto": "Los mensajeros de la oscuridad acotan el caso a Colleen Clark y a su hijo desaparecido en Portland. En lo más profundo del sur vuelve a Arkansas en 1997, frente a la escala internacional de estos sacrificios.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -29,9 +22,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7df20d601055df66",
+  "fuente_hash": "b56d46328c628119",
   "origen": "meta-web"
 }

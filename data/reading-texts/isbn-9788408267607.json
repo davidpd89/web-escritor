@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de 6 años que prefieren un misterio cotidiano en Ratonia con Geronimo Stilton. El centro comercial se inaugura y nada funciona: ni las luces, ni el hilo musical, ni las puertas.",
+      "texto": "Para lectores iniciales desde los 6 años que buscan un caso corto centrado en la avería de una inauguración. Corresponde a la entrega 92 de Geronimo Stilton en 128 páginas, traducidas por Miguel García.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Las 128 páginas en tapa blanda se concentran en descubrir qué ocurre el día de la inauguración. La extensión corta encaja con lectores desde los 6 años que buscan humor y un solo misterio por resolver.",
+      "texto": "Pensada a partir de 6 años por el planteamiento directo de su avería en el centro comercial de Ratonia, con luces apagadas y puertas bloqueadas. Sus 128 páginas en tapa blanda de Destino Infantil & Juvenil y en Kindle encajan en lecturas cortas. Incluye traducción de Miguel García para la entrega 92.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
         "edad_recomendada",
-        "genero_amazon"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumpleaños... ¡con misterio! celebra el cumpleaños de Geronimo con toda su familia. Gran misterio en el centro comercial cambia la fiesta por las averías de la inauguración, frente al papelito de ayuda de El misterio de la góndola de cristal.",
+      "texto": "Frente a Cumpleaños... ¡con misterio!, cambia el festejo familiar por una avería en la inauguración. Con El misterio de la góndola de cristal comparte el enigma ligero, pero aquí el escenario es local.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -37,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2a476d44f3490f7d",
-  "origen": "meta-web"
+  "fuente_hash": "466d11b57a1297d3",
+  "origen": "gemini-web"
 }

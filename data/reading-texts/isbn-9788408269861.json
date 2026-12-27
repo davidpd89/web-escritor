@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de 6 años que viajan en el tiempo con Geronimo Stilton hasta el antiguo Egipto. Una misteriosa brújula los deja en la corte de Keops, donde ha desaparecido el tesoro del faraón.",
+      "texto": "Funciona para lectores infantiles que disfrutan de enigmas históricos en clave cómica. Una brújula lleva a Geronimo Stilton a la corte de Keops para resolver la desaparición del tesoro del faraón junto al arquitecto Hemiunu.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Las 320 páginas en tapa dura dan espacio a concursos de escribas, travesías por el Nilo y encontronazos con la gata del faraón. Es un volumen largo para lectores desde los 6 años que ya aguantan una misión completa.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial",
         "edad_recomendada"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Con 320 páginas y tapa dura, exige más constancia que otras lecturas pensadas desde los 6 años. La traducción de Miguel García sostiene el humor de los concursos de escribas y travesías por el Nilo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Misión Piratas arranca con una monita del pasado atacando el laboratorio de Fisgogenio. Misión Pirámides cambia los piratas por la corte de Keops y el tesoro desaparecido, frente al vuelo sobre el Dragón de la Fantasía de Tercer viaje al Reino de la Fantasía.",
+      "texto": "Mantiene el salto temporal de Misión Piratas, pero sustituye el abordaje marítimo por intrigas palaciegas en Egipto. A diferencia de Tercer viaje al Reino de la Fantasía, ancla el recorrido en monumentos y personajes históricos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bc0b63ad1bec835a",
-  "origen": "meta-web"
+  "fuente_hash": "9f8f985159ccf839",
+  "origen": "gemini-web"
 }

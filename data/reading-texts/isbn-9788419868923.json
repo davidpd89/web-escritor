@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cuarta entrega de Percy Jackson interesa a lectores desde los 9 años que disfrutan de peligros mitológicos y escenarios laberínticos. Cronos amenaza el Campamento Mestizo y Percy debe adentrarse con sus amigos en un mundo subterráneo. El recorrido está concebido para ocultar secretos y acabar con quienes lo atraviesan.",
+      "texto": "Prepara el tramo final de la serie para quienes siguen el pulso de Percy Jackson. La traducción de Santiago del Rey Farrés acompaña el descenso al laberinto para frenar al señor de los titanes.",
       "evidencias": [
         "titulo",
-        "edad_recomendada",
+        "saga_amazon",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "El laberinto que deben recorrer Percy y sus amigos sostiene una aventura de 320 páginas recomendada a partir de los 9 años. La historia combina exploración, pasadizos peligrosos y la amenaza del señor de los titanes contra el Campamento Mestizo. Es la cuarta entrega de la serie y continúa los conflictos mitológicos del protagonista.",
+      "texto": "Nueve años figura como referencia inicial para esta entrega de 320 páginas publicada por Salamandra. En tapa blanda o Kindle, con traducción de Santiago del Rey Farrés, suma más páginas que los tomos anteriores para sostener el descenso al laberinto.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "traduccion",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La maldición del Titán comparte el peligro de una misión mitológica, pero introduce una profecía sobre la supervivencia de los semidioses. El mar de los monstruos también busca proteger el Campamento Mestizo mediante un viaje arriesgado. La batalla del laberinto cambia el escenario marítimo por una red subterránea de trampas y secretos.",
+      "texto": "A diferencia de La maldición del Titán, el conflicto se encierra en un espacio subterráneo cambiante y no en un rescate exterior. Con El mar de los monstruos comparte la defensa del hogar, pero con mayor presión.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -37,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c4239f12c8ee7742",
-  "origen": "copilot-web"
+  "fuente_hash": "eba656cf2ac4b01b",
+  "origen": "gemini-web"
 }

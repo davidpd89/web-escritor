@@ -4,32 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quienes buscan enredos universitarios con química entre rivales. Elsie Hannaway alterna la docencia de termodinámica con encargos de pareja fingida, y su estabilidad tambalea cuando Jack Smith, al frente de Física en el MIT, amenaza su futuro laboral.",
+      "texto": "Convoca a los lectores de comedia romántica universitaria que disfrutan del choque entre sus departamentos y las dobles identidades. Elsie Hannaway y Jack Smith sostienen sus 480 páginas en la traducción de Nerea Gilabert Giménez.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La premisa enfrenta a una física teórica que protege la memoria de su mentor con el experimentalista que dirige su departamento. Ese choque de intereses sostiene el conflicto central antes de que las apariencias cedan ante una atracción incómoda.",
-      "evidencias": [
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Este volumen en tapa dura reúne el trabajo de Nerea Gilabert Giménez en la traducción y suma notas donde Ali Hazelwood asocia canciones de Taylor Swift a cada capítulo. Es un añadido pensado para quien ya conoce el tono de la autora y quiere relectura con extras.",
+      "modulo": "encaje_documentado",
+      "texto": "Elsie Hannaway, física teórica que cobra como novia falsa por las noches, topa con Jack Smith, el director experimentalista que hundió la fama de su mentor y controla la titularidad en el MIT. El sabotaje académico choca con la atracción en estas 480 páginas de Ali Hazelwood. Combina comedia de enredo laboral con tensión romántica.",
       "evidencias": [
-        "traduccion",
-        "sinopsis_editorial",
-        "edicion",
-        "afines_catalogo"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Del odio al amor, aquí el conflicto se concentra en una sola historia larga con rivalidad de laboratorio en lugar de tres relatos breves. Con La química del amor comparte el choque científico y el humor, aunque allí el encargo ocurre en la NASA y no en el MIT.",
+      "texto": "Respecto a La química del amor, traslada el pique científico desde la NASA hacia el departamento de Física del MIT. Frente a Del odio al amor, ofrece una novela extensa en lugar de relatos breves.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -41,9 +34,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: empieza con una fórmula gastada («En tapa dura»): abre con el dato propio de este libro",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2f437dc6993155f7",
+  "fuente_hash": "559f92888117bd4f",
   "origen": "gemini-web"
 }

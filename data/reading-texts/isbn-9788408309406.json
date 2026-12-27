@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de romantasy que empiezan Reinos de Nyaxia por su tomo 1 y por el torneo Kejari. Oraya, la hija adoptiva humana del rey de los Nacidos de la Noche, se entrena para no ser una presa.",
+      "texto": "El primer Reinos de Nyaxia, de tres, entrena a Oraya, humana e hija adoptiva del rey, para lectores desde los 16 años. Quien empieza la serie la sigue en el torneo Kejari de los vampiros.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 16 años que marca la edición encajan con un torneo de vampiros donde la derrota se paga con la muerte. Lo delicado está en la alianza de Oraya con Raihn y en un amor presentado como lo más letal.",
+      "texto": "Los 16 años marcan un torneo donde la derrota cuesta la muerte y cualquier deseo espera al vencedor. Oraya es presa en un mundo diseñado para matarla y debe aliarse con el despiadado Raihn.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,30 +21,32 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cada cien años los vampiros de Obitraes celebran el Kejari en honor a la diosa de la muerte y el vencedor puede pedir cualquier deseo. Oraya debe aliarse con su mayor adversario, el despiadado Raihn, para sobrevivir.",
+      "texto": "Cada cien años los vampiros de Obitraes celebran el Kejari en honor a la diosa de la muerte. Oraya se alía con su mayor adversario, Raihn, aunque la proximidad con él podría ser su perdición.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de la Colección Especial se presenta en tapa dura con la traducción de Pilar de la Peña Minguell. Recoge el primer tomo de Reinos de Nyaxia para quien quiere empezar la serie en un formato de colección.",
+      "texto": "La edición limitada de Colección Especial se presenta en tapa dura de Booket, con traducción de Pilar de la Peña Minguell. Suma 576 páginas y también está disponible en tapa blanda y Kindle.",
       "evidencias": [
         "titulo",
         "edicion",
         "traduccion",
-        "saga_amazon"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las cenizas y el rey maldito continúa el fenómeno vampírico tras el torneo de Oraya. Esta edición limitada ofrece el mismo arranque del Kejari en tapa dura, antes de que la historia siga con su rey maldito.",
+      "texto": "Las cenizas y el rey maldito continúa la serie tras este torneo Kejari como segunda entrega. La serpiente y las alas de la noche en su edición corriente cuenta la misma alianza de Oraya y Raihn.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408323587",
         "isbn-9788408303633",
         "isbn-9788408323594"
       ]
@@ -52,6 +55,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b8967744ea15e2fd",
+  "fuente_hash": "e905a99cb5aef7c3",
   "origen": "meta-web"
 }

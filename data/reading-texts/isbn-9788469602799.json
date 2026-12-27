@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para fans que ya conocen los álbumes clásicos y quieren material inédito suelto de Goscinny y Uderzo. Recopila historietas como La vuelta al cole gala, Lutecia Olímpica y El nacimiento de Astérix, junto a documentos y viñetas.",
+      "texto": "Astérix y lo nunca visto interesa a lectores que quieren conocer historietas breves y materiales menos habituales de la colección. Reúne relatos como La vuelta al cole gala, Lutecia Olímpica y El nacimiento de Astérix. También incorpora documentos y viñetas vinculados al trabajo de Goscinny y Uderzo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El nacimiento de Astérix y Lutecia Olímpica forman parte de una recopilación de relatos cortos y materiales de archivo. El volumen reúne historietas independientes, documentos y dibujos que amplían el conocimiento de los personajes. Su estructura permite leer cada pieza por separado, sin seguir una única aventura larga.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "No es una aventura larga y seguida, sino una recopilación de historietas, documentos y viñetas inéditas en 56 páginas. Se lee a saltos eligiendo pieza, con traducción de Carles Santamaría e ilustración de Albert Uderzo.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "traduccion",
-        "otros_papeles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Astérix el galo es el primer álbum de la serie, una aventura seguida para empezar desde el origen. Astérix y lo nunca visto reparte sus 56 páginas en historietas inéditas y documentos para quien ya es fan.",
+      "texto": "Astérix el galo presenta el comienzo de la colección mediante una aventura completa, mientras que Astérix y lo nunca visto reúne historietas breves y materiales de archivo. Astérix y Cleopatra desarrolla una misión centrada en construir un palacio. La recopilación cambia esa estructura continua por relatos independientes, viñetas y documentos de los creadores.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788469602539",
         "isbn-9788469602485"
       ]
     }
@@ -35,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7adb4b0e463981fc",
-  "origen": "meta-web"
+  "fuente_hash": "12274df2a40f2c88",
+  "origen": "copilot-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411614634",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, este decimoctavo volumen de Naruto Jump Remix continúa la historia del joven ninja en plena escalada de la guerra. La atención se desplaza hacia su entrenamiento junto a Bee y el aprendizaje necesario para controlar el poder del Kyûbi. Interesa a quienes siguen la evolución del protagonista y quieren avanzar en una etapa decisiva de su recorrido.",
+      "texto": "Interesa a los lectores de Naruto a partir de 9 años que llegan al volumen 18 de 24 de Jump Remix. Naruto entrena junto a Bee para dominar el poder del Kyûbi mientras crece la amenaza de Madara y Kabuto.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -12,29 +12,37 @@
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La recomendación comienza a partir de los 9 años. Sus 496 páginas en tapa blanda ofrecen una entrega extensa de manga shōnen, adecuada para lectores que ya siguen la serie y conocen a sus personajes y conflictos. Las batallas y el contexto de guerra ninja forman parte de la aventura.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 9 años, en un tomo de 496 páginas de batallas y guerra ninja. La amenaza de Madara y Kabuto y el control de un poder inmenso aportan la tensión principal para los más sensibles.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto es de entrenamiento antes de la gran guerra ninja: proteger a los suyos exige controlar al Kyûbi. Ese paso se presenta como decisivo en el desarrollo del futuro Hokage dentro de la serie.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto Jump Remix nº 16 comparte el conflicto relacionado con la amenaza que pesa sobre Konoha, aunque aquel volumen sitúa el foco en las consecuencias de la devastación y la reacción de Naruto. Naruto Jump Remix nº 14 también desarrolla la búsqueda de adversarios y los enfrentamientos entre grupos, mientras que esta entrega concede mayor espacio al entrenamiento del protagonista y al control del Kyûbi.",
+      "texto": "Naruto Jump Remix nº 16/24 (Manga Shonen) deja Konoha en ruinas y a Naruto consumido por la rabia, mientras el 18 lo pone a entrenar con Bee. Naruto Jump Remix nº 14/24 (Manga Shonen) sigue a Jiraiya tras Akatsuki y la persecución de Sasuke e Itachi.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788411614610",
+        "isbn-9788411614566"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4d648125d77b32e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "902976a6760f1bc8",
+  "origen": "meta-web"
 }

@@ -3,16 +3,8 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Quien leyó el primer tomo de El verano continúa aquí la historia de Belly, Conrad y Jeremiah. Este segundo volumen pone en riesgo el regreso a Cousins Beach tras la enfermedad de la madre de los chicos.",
-      "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años, Belly afronta un verano distinto por la recaída de la madre de Conrad y Jeremiah. La parte sensible es el duelo anticipado y el cambio de Conrad.",
+      "texto": "Los 14 años acompañan una enfermedad familiar que deshace lo que el verano significaba. El duelo anticipado y el cambio de Conrad pesan más que el romance de la casa de la playa.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,14 +12,14 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Belly espera cada año reencontrarse en la casa de la playa, pero esta vez cree que no podrá ir. Una llamada inesperada la convence de que aún puede recuperar lo que el verano significaba.",
+      "texto": "La ausencia de Cousins Beach convierte el deseo de volver en motor de la historia. Una llamada inesperada convence a Belly de que aún podría ser como antes, y solo en ese lugar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El verano en que me enamoré presenta las vacaciones repetidas y el deseo de Belly de ser vista. No hay verano sin ti pone en riesgo Cousins Beach, mientras Siempre nos quedará el verano la coloca entre Jeremiah y Conrad.",
+      "texto": "El verano en que me enamoré presenta la casa de la playa y el deseo de Belly de ser mirada por Conrad y Jeremiah. Siempre nos quedará el verano la coloca ya con Jeremiah y obliga a Conrad a hablar o callar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -38,9 +30,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7824a5af9789533d",
+  "fuente_hash": "444df2474df6b18a",
   "origen": "meta-web"
 }

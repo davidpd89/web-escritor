@@ -1,34 +1,29 @@
 {
   "id": "isbn-9788419393890",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 8 años, la combinación de poesía y viñetas puede atraer a lectores que prefieren explorar las emociones mediante imágenes. La recopilación convierte pensamientos difíciles de expresar en pequeñas composiciones visuales. Su estructura permite detenerse en cada pieza sin depender de una narración continua.",
+      "texto": "A partir de 8 años, atrae a quienes buscan estampas breves que traducen emociones difíciles sin moralina. Grant Snider reúne viñetas que exploran rincones íntimos del día a día.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación editorial comienza a los 8 años. Sus 96 páginas abordan sentimientos, pensamientos y experiencias cotidianas mediante poesía gráfica. La exploración de emociones difíciles de nombrar puede requerir conversación con los lectores más pequeños, aunque la descripción no plantea situaciones explícitas de violencia.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 96 páginas en tapa dura, este volumen reúne composiciones breves en formato de historieta. La traducción de Laia García presenta el texto en español para mayores de 8 años.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La obra reúne composiciones independientes que utilizan recursos del cómic para expresar ideas poéticas. Su conflicto no depende de personajes enfrentados, sino de la dificultad de comprender y comunicar la experiencia interior. La imaginación y los pequeños acontecimientos diarios proporcionan el material de estas reflexiones visuales.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pensamientos reflexivos comparte con Poesía en cómic el interés por representar la vida interior mediante historietas. La segunda propuesta pone mayor énfasis en la expresión poética y la imaginación. Como si nunca hubieran sido también emplea un lenguaje gráfico lírico, pero aborda la muerte de refugiados en el Mediterráneo desde una perspectiva de denuncia.",
+      "texto": "Pensamientos reflexivos comparte el humor sutil de las historietas interiores, pero aquí la poesía visual pesa más que la anécdota. Como si nunca hubieran sido adopta la viñeta para la denuncia social, lejos de este calidoscopio íntimo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fb145db071087c63",
-  "origen": "copilot-web"
+  "fuente_hash": "445826f0d181822d",
+  "origen": "gemini-web"
 }

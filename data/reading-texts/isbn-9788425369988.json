@@ -3,22 +3,15 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Jaime deja Menorca a los dieciocho años para estudiar Navegación en Barcelona y combatir a los británicos. Quien busca aventura marítima y amor prohibido lo acompaña con Almudena, casada, de Cádiz a La Habana.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "En 1771, el imperio de Carlos III se sostiene mientras Jaime quiere vengar a su familia en el Caribe. Almudena, marcada por la represión tras el motín de Esquilache en Madrid, le pide ayuda para escapar y pone en riesgo a ambos.",
+      "texto": "La ocupación británica de Menorca y las consecuencias del motín de Esquilache condicionan las vidas de Jaime y Almudena. Su relación, complicada por el matrimonio de ella, los lleva desde Madrid hasta La Habana y la guerra de independencia norteamericana. El relato vincula sus decisiones personales con las tensiones del imperio español.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La reina oculta se sitúa en 1208, con un legado papal asesinado en Roma y la cruzada contra los cátaros que arrasa Occitania. El español cambia ese Medievo por el año 1771: Jaime sale de Menorca, estudia Navegación en Barcelona y viaja con Almudena de Cádiz a La Habana, mientras El latido del mar se queda en las galeras del siglo XIII.",
+      "texto": "La reina oculta también combina una relación amorosa amenazada con grandes conflictos políticos, aunque transcurre durante las persecuciones medievales de Occitania. El latido del mar comparte el protagonismo de los viajes y la guerra, pero se desarrolla en el Mediterráneo del siglo XIII. El español desplaza la aventura al mundo atlántico del siglo XVIII.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -29,9 +22,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: nombres sin respaldo: América",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7c5365f31612daf6",
-  "origen": "meta-web"
+  "fuente_hash": "2679f0766552cd5f",
+  "origen": "copilot-web"
 }

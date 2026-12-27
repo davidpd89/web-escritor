@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los jóvenes interesados en la exploración espacial encontrarán una aventura construida alrededor de un desafío tecnológico. Julio Verne imagina los problemas científicos de alcanzar la Luna desde los conocimientos disponibles cuando apareció la novela, en 1865.",
+      "texto": "La expedición lunar concebida en 1865 interesa a jóvenes lectores de aventuras científicas y sátira. Julio Verne imagina a antiguos artilleros que, terminada la guerra de Secesión, pretenden alcanzar la Luna mediante un cañón gigantesco. La novela combina problemas técnicos, humor y una crítica a la mentalidad militar.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La franja recomendada abarca de los 4 a los 17 años, aunque el contenido incluye referencias a mutilaciones sufridas durante la guerra de Secesión. Las explicaciones científicas y la intención satírica también ofrecen distintos niveles de comprensión según la madurez lectora.",
+      "texto": "La recomendación editorial abarca de los 4 a los 17 años, aunque las explicaciones científicas y la sátira política requieren cierta madurez lectora. Aparecen mutilaciones relacionadas con la guerra de Secesión y referencias al uso militar de la tecnología. El humor suaviza el tratamiento, pero no elimina su trasfondo antibelicista.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,20 +21,22 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La construcción de un cañón gigantesco permite transformar los conocimientos de antiguos artilleros en un proyecto de exploración. El planteamiento combina la resolución imaginativa de problemas técnicos con una crítica humorística del militarismo y de determinados estereotipos nacionales.",
+      "texto": "Un grupo de antiguos militares intenta resolver los obstáculos físicos y técnicos de enviar un proyectil hasta la Luna. La propuesta permite a Julio Verne especular sobre los límites de la tecnología de su época. Al mismo tiempo, la iniciativa sirve para ridiculizar el militarismo y determinados comportamientos de la sociedad estadounidense.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viaje alrededor de la luna comparte el proyecto de enviar un proyectil hacia el satélite terrestre. Ambos títulos permiten explorar la imaginación tecnológica de Verne alrededor de una misma empresa, cuyo planteamiento científico y preparación ocupan un lugar central en De la tierra a la luna.",
+      "texto": "Viaje alrededor de la luna comparte el proyecto del Gun-Club y prolonga el interés por alcanzar el satélite mediante un proyectil. Viaje al centro de la Tierra también pertenece a la narrativa científica de Julio Verne, pero desplaza la exploración hacia el interior del planeta. De la tierra a la luna destaca por combinar ingeniería especulativa y sátira militar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788420609041",
         "isbn-9788410983038"
       ]
     }
@@ -42,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d7a27f4de5b76018",
-  "origen": "chatgpt-web"
+  "fuente_hash": "33d9a52ad6401bb4",
+  "origen": "copilot-web"
 }

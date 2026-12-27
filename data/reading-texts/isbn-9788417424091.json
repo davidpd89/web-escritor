@@ -3,40 +3,35 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Interesa a los lectores de 7 años que siguen Rexcatadores en su tomo 3 y viajan a Ur con Pía. Su padre, Poseidón, pide ayuda para recuperar un arma mortal y la Bruja del Mar, tía de Pía, se interpone.",
-      "evidencias": [
-        "edad_recomendada",
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "edad_y_formato",
-      "texto": "Las 160 páginas en tapa blanda se dirigen a lectores desde los 7 años con humor, amistad y compañerismo. Agatha, Godofredo, Pía, Max y Rex comparten la misión de impedir un reinado tiránico en Ur.",
+      "texto": "A partir de 7 años, esta aventura ocupa 160 páginas y combina humor, amistad y una misión fantástica en el mundo de Ur. Es el tercer libro de Rexcatadores y está disponible en tapa blanda y Kindle, con una narración pensada para lectores infantiles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "edad_recomendada",
+        "numero_paginas",
+        "saga_amazon",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de Punta Escondida abría Rexcatadores con acción, humor y aventuras. El palacio submarino cambia Punta Escondida por Ur y un arma mortal, frente al sexto libro de Amanda Black 6 - La Maldición del Nilo.",
+      "texto": "El misterio de Punta Escondida inicia Rexcatadores y presenta el encuentro de Max con sus abuelos, Pía y Rex durante unas vacaciones inesperadas. El palacio submarino continúa aquella serie con los personajes ya reunidos y sustituye el descubrimiento de un entorno insólito por una misión para recuperar un arma peligrosa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788416712649",
-        "isbn-9788418688355"
+        "isbn-9788416712649"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2c3ea7cf929bb137",
-  "origen": "meta-web"
+  "fuente_hash": "8ad80d7c9a67f9c0",
+  "origen": "chatgpt-web"
 }

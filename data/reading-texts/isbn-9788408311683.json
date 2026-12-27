@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 6 años, quienes disfruten de malentendidos con famosos tienen aquí el número 104 de Geronimo Stilton. Unas fotos junto a Lilí La Blonde desatan celos y rumores en la Isla de los Ratones.",
+      "texto": "Conviene a los chavales que disfrutan de los líos de fama y de los rumores en su clave de comedia ligera. Geronimo Stilton queda envuelto en las fotos y los celos tras cruzarse con Lilí La Blonde.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Con 128 páginas en tapa blanda y traducción de Miguel García, resulta manejable desde los 6 años para quienes ganan autonomía lectora. Destino Infantil & Juvenil mantiene la maquetación fragmentada de la serie, útil para seguir los enredos en la Isla de los Ratones sin bloques densos.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "traduccion",
-        "edad_recomendada",
-        "editorial",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Seis años señalan el inicio orientativo de este tomo de 128 páginas traducido por Miguel García. Publicado por Destino Infantil & Juvenil en tapa blanda y Kindle, su extensión breve encaja con lectores que avanzan sin bloques densos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "traduccion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La isla de los dinosaurios 4. Titanosaurio en acción, aquí no hay expedición naturalista sino un culebrón de prensa rosa. Con Cazadores de misterios 1. Las esferas del tiempo comparte el filtro de Geronimo Stilton, pero cambia el viaje global por el enredo local.",
+      "texto": "Frente a La isla de los dinosaurios 4. Titanosaurio en acción, cambia la selva secreta por el chismorreo urbano de la isla. Con Cazadores de misterios 1. Las esferas del tiempo comparte el pulso aventurero, pero sustituye las rutas por un culebrón de paparazis.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -40,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "22436ddeea22c870",
+  "fuente_hash": "2548a8f674929fc5",
   "origen": "gemini-web"
 }
