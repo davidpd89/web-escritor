@@ -99,13 +99,14 @@ def _apellido_gritado(nombre):
     return ' '.join(palabras[:i] + ['-'.join(t.capitalize() for t in w.split('-')) for w in cola])
 
 
-def _firma_limpia(nombre):
-    """Una firma sin lo que la fuente le pega y que no es parte del nombre."""
+def firma_limpia(nombre):
+    """Una firma sin lo que la fuente le pega y que no es parte del nombre. La usan el libro y su ficha de autor."""
+    nombre = clean_author(texto_plano(nombre))
     if FIRMA_VARIOS.match(nombre):
         return 'Varios autores'
     for patron in (FIRMA_AUTO, FIRMA_CREDITO, FIRMA_FUNCION, FIRMA_NACIMIENTO):
         nombre = patron.sub('', nombre)
-    return _apellido_gritado(nombre.rstrip(' *')) or nombre
+    return clean_author(_apellido_gritado(nombre.rstrip(' *')) or nombre)
 
 
 def normalizar_autores(book):
@@ -118,7 +119,7 @@ def normalizar_autores(book):
     for autor in autores:
         if not isinstance(autor, str):
             continue
-        nombre = clean_author(_firma_limpia(clean_author(texto_plano(autor))))
+        nombre = firma_limpia(autor)
         if nombre and nombre not in limpios:
             limpios.append(nombre)
     limpios = [nombre for nombre in limpios if nombre.casefold() not in RESTOS_DE_AUTOR] or limpios

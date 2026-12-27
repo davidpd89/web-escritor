@@ -29,6 +29,7 @@ from amazon_autores import quitar_id_compartido  # noqa: E402
 from reading_intake_core import _name_words, author_index, canonical_authors, display_author, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
+from reading_normalizar import firma_limpia  # noqa: E402
 from reading_ratings_refresh import write_changed  # noqa: E402
 
 
@@ -255,11 +256,13 @@ def rename_in_descriptions(catalogue, changed):
 def corregir_grafia_de_fichas(catalogue, authors):
     """Renombra la ficha mal escrita («Lope De Vega») y la firma de sus libros, sin cambiar su dirección. La firma del
     libro sigue siempre a la ficha (`canonical_authors`), así que corregir solo el libro no servía: 24 obras de Lope
-    salían con la grafía mala aunque la tabla tuviera la buena (26/12). Devuelve (id, antes, después) por libro."""
+    salían con la grafía mala aunque la tabla tuviera la buena (26/12). La ficha pasa por la misma limpieza que la firma
+    del libro: si no, le devolvía lo que `normalizar_autores` acababa de quitar («Anna MILBOURNE», «Auto Laura Cosci»;
+    27/12, 33 fichas). Devuelve (id, antes, después) por libro."""
     ocupados = {a['nombre'] for a in authors['autores']}
     nuevo = {}
     for a in authors['autores']:
-        bueno = grafia_de_ficha(a['nombre'])
+        bueno = grafia_de_ficha(firma_limpia(a['nombre']))
         if bueno != a['nombre'] and bueno not in ocupados:
             nuevo[a['nombre']] = bueno
             ocupados.add(bueno)
