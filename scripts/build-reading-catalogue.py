@@ -1486,7 +1486,7 @@ def format_examples(b, anchor):
     return {'workExample': nodes} if len(nodes) >= 2 else {}
 
 
-def saga_schema(b, saga, canonical):
+def saga_schema(b, saga, canonical, coleccion=False):
     """isPartOf (BookSeries) y position del Book (H-120): la saga del texto propio del autor y, si no, la de Amazon.
 
     La posición sale del orden de lectura de la saga propia (la misma que el ItemList #orden-saga) o del número de la
@@ -1495,7 +1495,7 @@ def saga_schema(b, saga, canonical):
         i = saga_position(saga, b['titulo'])
         return {'isPartOf': {'@type': 'BookSeries', '@id': canonical + '#saga', 'name': saga['nombre']},
                 **({'position': i + 1} if i is not None else {})}
-    if b.get('saga_amazon'):
+    if b.get('saga_amazon') and not coleccion:  # «Andanzas» no es una BookSeries
         return {'isPartOf': {'@type': 'BookSeries', '@id': canonical + '#saga', 'name': amazon_saga_name(b)},
                 **({'position': b['saga_amazon']['numero']} if b['saga_amazon'].get('numero') else {})}
     return {}
@@ -2821,6 +2821,35 @@ def faq_title(b):
 SAGA_FAQ_MAX = 12  # con más entregas la respuesta sería una lista interminable: el orden está en la página de la saga
 
 
+def saga_completa(entregas):
+    """Solo se llama orden de lectura a una lista sin huecos: con el 3 y el 4 a secas parecería que se empieza por el 3."""
+    return 1 < len(entregas) <= SAGA_FAQ_MAX and [str(n) for n, _ in entregas] == [str(i) for i in range(1, len(entregas) + 1)]
+
+
+def orden_de_lectura(entregas, hoy, mio=None, libro=None):
+    """« 1. Uno; 2. Dos (sale el 3 de marzo de 2027).»: las entregas por su nombre; la de esta ficha, con su edición."""
+    trozos = []
+    for i, e in enumerate(entregas):
+        x = libro if i == mio else _entrega(e, hoy)
+        sale = '' if is_released(x, hoy) or not x.get('fecha_publicacion') else f' (sale {_on_date(life_date_label(x["fecha_publicacion"]))})'
+        trozos.append(f'{e[0]}. {faq_title(x)}{sale}')
+    return 'Orden de lectura: ' + '; '.join(trozos) + '.'
+
+
+def author_saga_faq(data, selected, own=None):
+    """«¿Cuántos libros son…?» y «… en orden» por cada saga completa del autor: es lo que más se pregunta en Google con
+    su nombre (18.000 veces en un mes, 26/12/2026) y la respuesta estaba solo en las portadas. Las tres más largas; la que
+    ya responde el texto propio no se repite."""
+    hoy, sagas = data_anchor(published_books(data)), {}
+    for b in selected:
+        if saga := saga_of(data, b):
+            sagas[id(saga[1])] = saga
+    dichas = [orden_sagas._plain(x['pregunta']) for x in (own or {}).get('faq') or [] if re.search('orden|cuantos', orden_sagas._plain(x['pregunta']))]
+    return [(f'¿Cuántos libros son y en qué orden se lee «{nombre}»?', f'En este catálogo son {len(entregas)} libros. ' + orden_de_lectura(entregas, hoy))
+            for nombre, entregas, _ in sorted(sagas.values(), key=lambda s: (-len(s[1]), s[0]))
+            if saga_completa(entregas) and not any(orden_sagas.nombre_serie(nombre) in d for d in dichas)][:3]
+
+
 def saga_faq(b, data):
     """(pregunta, respuesta) con el orden de lectura de la saga; None sin saga o sin números."""
     if data is None or not (saga := saga_of(data, b)):
@@ -2831,10 +2860,9 @@ def saga_faq(b, data):
     hoy = ancla_publicados(data)
     answer = f'{faq_title(b)} es el libro {entregas[mio][0]} de la saga «{nombre}».'
     titulo = lambda i: faq_title(b if i == mio else _entrega(entregas[i], hoy))
-    # Solo se llama orden de lectura a una lista sin huecos: con el 3 y el 4 a secas parecería que se empieza por el 3.
-    if len(entregas) <= SAGA_FAQ_MAX and [str(n) for n, _ in entregas] == [str(i) for i in range(1, len(entregas) + 1)]:
-        return (f'¿En qué orden se lee la saga «{nombre}»?',
-                answer + ' Orden de lectura: ' + '; '.join(f'{e[0]}. {titulo(i)}' for i, e in enumerate(entregas)) + '.')
+    if saga_completa(entregas):
+        return (f'¿Cuántos libros son y en qué orden se lee la saga «{nombre}»?',
+                answer[:-1] + f', que en este catálogo tiene {len(entregas)}. ' + orden_de_lectura(entregas, hoy, mio, b))
     if mio and entregas[mio - 1][0]:
         answer += f' Antes va {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
     if mio + 1 < len(entregas) and entregas[mio + 1][0]:
@@ -4622,7 +4650,9 @@ def isbn_facts_block(data, b, _pilot=False):
         place = saga_position(saga, b['titulo'])
         if place is not None:
             facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {place + 1} de {len(saga['libros'])} de la saga «{esc(saga['nombre'])}».</p>")
-    elif (amz := b.get('saga_amazon')) and amz.get('numero'):
+    elif (amz := b.get('saga_amazon')) and amazon_coleccion(data, b):
+        facts.append(f"<p>{esc(display_title(b['titulo']))} forma parte de la colección «{esc(amazon_saga_name(b))}».</p>")
+    elif amz and amz.get('numero'):
         de = f" de {amz['total']}" if amz.get('total') else ''
         facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {amz['numero']}{de} de la saga «{esc(amazon_saga_name(b))}».</p>")
     elif amz:
@@ -4821,7 +4851,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b)),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
     if (series_page := saga_page_of(data, b)) and not saga and b.get('saga_amazon') and schema['@graph'][0].get('isPartOf', {}).get('name') == amazon_saga_name(b):
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
@@ -6277,6 +6307,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     faq=author_faq(a,selected,genres,anchor,own) if person_like else []
     toc=before=after=''
     shelves=saga_shelves(data,selected) if first else ''
+    faq=(author_saga_faq(data,selected,own) if person_like and first else [])+faq
     if own:
         editions=('author-books','Ediciones en España') if items else (('author-upcoming','Próximas ediciones') if coming else None)
         toc,before,after=author_text_sections(a,own,selected,related_pool,editions,shelves)
@@ -6777,7 +6808,7 @@ def build_amazon_sagas(books, anchor):
                 for a in b['autores']:
                     authors[a] = authors.get(a, 0) + 1
             name = sorted(names.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
-            shown = orden_sagas.nombre_saga(name, [x for b in comp for x in (b['titulo'], b.get('sinopsis'), *b['autores'])]) or name
+            shown = orden_sagas.nombre_saga(name, [x for b in comp for x in orden_sagas.textos_de(b)]) or name
             sagas.append({'nombre': shown, 'slug': slugify(name), 'entregas': entries,  # la dirección no cambia
                           'autores': [a for a, _ in sorted(authors.items(), key=lambda kv: (-kv[1], kv[0]))]})
     used = set()
@@ -6796,9 +6827,15 @@ def build_amazon_sagas(books, anchor):
     return sorted(sagas, key=lambda s: s['slug'])
 
 
+def amazon_coleccion(data, b):
+    """¿La «serie» de Amazon de este libro es una colección de editorial («Planeta Internacional»)?"""
+    claves = cached(data, 'colecciones', lambda: orden_sagas.colecciones(published_books(data)))
+    return orden_sagas.nombre_serie((b.get('saga_amazon') or {}).get('nombre') or '') in claves
+
+
 def amazon_saga_name(b):
     """La serie de Amazon de este libro como se enseña: «Los chicos de Tommen», no «CHICOS DE TOMMEN, LOS»."""
-    return orden_sagas.nombre_saga(b['saga_amazon']['nombre'], (b['titulo'], b.get('sinopsis'), *b['autores'])) or b['saga_amazon']['nombre']
+    return orden_sagas.nombre_saga(b['saga_amazon']['nombre'], orden_sagas.textos_de(b)) or b['saga_amazon']['nombre']
 
 
 def amazon_sagas(data):
