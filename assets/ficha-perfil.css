@@ -90,3 +90,5 @@ html.v1 .bk-perfil .bk-continuacion h1{margin:0 0 .4rem;color:var(--catalogue-bl
   /* La barra de abajo (bk-fija) no tapa el final de la página. */
   html.v1 body:has(main.bk-perfil){padding-bottom:calc(72px + env(safe-area-inset-bottom));}
 }
+html.v1 .bk-perfil .bk-bloque.bk-caja>p+p{margin-top:.85rem;}
+html.v1 .bk-perfil .bk-bloque.bk-caja>p{max-width:75ch;}

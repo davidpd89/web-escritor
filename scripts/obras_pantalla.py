@@ -19,7 +19,8 @@ def plano(texto):
 
 def corto(titulo):
     """El título sin edición ni subtítulo: «El principito: Incluye las acuarelas del autor» → «El principito»."""
-    return re.split(r'\s*[(\[:]|\s+-\s+|\s+n[º.]', titulo)[0].strip(' .,') or titulo
+    titulo = ' '.join(titulo.split())
+    return re.sub(r'(?:[(\[:]| - | n[º.]).*', '', titulo).strip(' .,') or titulo
 
 
 def leer(root):

@@ -223,7 +223,7 @@ def genre_channel_cta(group, source="book", config=None):
 FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=2">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
-PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=1">'
+PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=2">'
 
 
 def with_community_css(page):
@@ -7285,6 +7285,7 @@ def render_parecidos(b, picks, data, template):
 # película). Una por obra con texto propio (scripts/reading-screen-texts.py): sin él no hay página, solo la caja de la ficha.
 PANTALLA_BASE = '/recomendaciones/en-pantalla/'
 PANTALLA_LIBROS = 24  # libros de la obra o de su saga que enseña la página
+PANTALLA_VISTA = 9  # adaptaciones antes del desplegable
 
 
 def paginas_pantalla(data, root=ROOT):
@@ -7330,7 +7331,9 @@ def render_pantalla(g, data, template):
                '<p class="catalogue-author-count"><a href="#pantalla-libros">' + str(len(shown)) + (' libro' if len(shown) == 1 else ' libros') + ' en el catálogo</a></p></div>')
     buy = '<div class="bk-compra" data-barra="' + esc('El libro de ' + g['nombre']) + '"><a class="catalogue-buy-link" href="' + url(mejores[0]) + '">Ver el libro</a></div>'
     textos = {p['id']: p['texto'] for p in t['piezas']}
-    adaptaciones = extras_amazon.lista_piezas(g['piezas'], tag, today, textos, 'prime-video-obra')
+    # Delante, las que tienen texto; dentro de cada grupo, la que se puede ver y la más nueva.
+    piezas = sorted(g['piezas'], key=lambda p: (p['id'] not in textos, not p.get('asin'), -p['anio']))
+    adaptaciones = extras_amazon.lista_piezas(piezas, tag, today, textos, 'prime-video-obra', PANTALLA_VISTA)
 
     def parrafos(texto):
         return ''.join('<p>' + esc(x.strip()) + '</p>' for x in texto.split('\n\n') if x.strip())

@@ -18,6 +18,7 @@ import re
 import sys
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -112,7 +113,7 @@ def _fuentes(filas, nombres):
     for x in filas or []:
         u = clean_text(x.get('url')) if isinstance(x, dict) else ''
         if re.fullmatch(r'https://[^\s<>"]+', u) and not au.BAD_SOURCE.search(u) and any(au.texto_fuentes.fuente_util(u, n) for n in nombres):
-            fuentes.setdefault(u, clean_text(x.get('titulo')) or re.sub(r'^https://(www\.)?', '', u).split('/')[0])
+            fuentes.setdefault(u, clean_text(x.get('titulo')) or (urlsplit(u).hostname or u).removeprefix('www.'))
     return [{'titulo': n, 'url': u} for u, n in list(fuentes.items())[:6]]
 
 
@@ -259,13 +260,12 @@ def main(argv=None):
     obras = _obras(None)
     if args.cmd == 'prompt':
         print(build_prompt(next(p for p in obras if p['slug'] == args.slug)))
-        return 0
+        return
     filas = pendientes(obras, read_json(STATE, {}))
     print(f'{len(filas)} pendientes de {len(obras)}')
     for p in filas[:20]:
         print(p['slug'], p['nombre'], len(p['adaptaciones']))
-    return 0
 
 
 if __name__ == '__main__':
-    raise SystemExit(main())
+    main()
