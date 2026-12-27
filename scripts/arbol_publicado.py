@@ -73,6 +73,10 @@ def _materializar_si_falta(root: Path) -> None:
     versionado = subprocess.run(['git', 'ls-files', '--', TESTIGO], cwd=root, capture_output=True)
     if versionado.returncode != 0 or versionado.stdout.strip():
         return
+    # La puerta de la PR corre varios contratos a la vez: si cada uno construye la web, agotan la máquina (#3262, 27/12). El
+    # job «Construir generados» la construye una vez y ahí se comprueban; la puerta los da por delegados.
+    if os.environ.get('GITHUB_ACTIONS') and os.environ.get('WEB_ESCRITOR_LLAMANTE') == 'puerta_previa':
+        raise RuntimeError('la puerta de la PR no construye recomendaciones/: este contrato necesita lo generado')
     resumen = os.environ.get('GITHUB_STEP_SUMMARY')
     if resumen:   # en CI es correcto pero lento: el job debería usar .github/actions/materializar (con caché)
         with open(resumen, 'a', encoding='utf-8', newline='\n') as f:
