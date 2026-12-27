@@ -1,0 +1,73 @@
+/* Ficha de autor y de sello (27/12/2026, «que se parezca al catálogo, y luego dentro también»): la ficha de libro
+   (ficha-libro.css, main.bk) con foto redonda o portada, bloques a la vista y cajas plegadas. Solo la cargan esas fichas,
+   detrás de ficha-libro.css; todo cuelga de main.bk-perfil para no tocar la ficha de libro. */
+/* En la ficha de libro el último paso de la ruta solo lo oye el lector de pantalla; aquí se ve y lleva su barra. */
+html.v1 .bk-perfil .book-breadcrumb li:nth-last-child(2)::after{content:"/";}
+html.v1 main.bk-perfil .catalogue-book-layout{grid-template-columns:200px minmax(0,1fr) 300px;}
+html.v1 .bk-perfil .catalogue-cover-panel .catalogue-author-photo{width:200px;max-width:100%;box-shadow:0 10px 28px rgba(21,28,41,.18);}
+html.v1 .bk-perfil .catalogue-cover-panel .catalogue-author-photo--initials{font-size:3.4rem;}
+html.v1 .bk-perfil .catalogue-cover-panel .catalogue-book-cover{display:block;width:100%;height:auto;}
+html.v1 .bk-perfil .bk-firma{gap:.1rem .9rem;color:var(--bk-gris);font:400 .92rem/1.5 var(--font-ui);}
+html.v1 .bk-perfil .bk-firma :is(.catalogue-author-life,.catalogue-author-count){margin:0;color:var(--bk-gris);font:400 .92rem/1.5 var(--font-ui);}
+html.v1 .bk-perfil .bk-firma .catalogue-author-count a{color:var(--catalogue-blue);font-weight:700;}
+html.v1 .bk-perfil .bk-texto>div>p+p{margin-top:.6rem;}
+html.v1 .bk-perfil .bk-texto p{font-size:.97rem;line-height:1.6;}
+html.v1 .bk-perfil .bk-texto .catalogue-source{margin-top:.5rem;color:var(--bk-gris);font-size:.82rem;}
+
+/* Caja de la derecha: último y próximo libro, Amazon y «Empieza aquí». */
+html.v1 .bk-perfil .bk-compra .catalogue-milestones{margin:0;font-size:.88rem;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card{flex-wrap:nowrap;gap:.8rem;max-width:none;margin:1rem 0 0;padding:1rem 0 0;border:0;border-top:1px solid var(--bk-linea);border-radius:0;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card__cover,html.v1 .bk-perfil .bk-compra .catalogue-start-card__img{width:64px;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card p{margin:0 0 .4rem;font-size:.84rem;line-height:1.45;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card .catalogue-start-card__title{margin:.2rem 0;font-size:.95rem;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card a.catalogue-buy-link{width:fit-content;min-height:40px;margin:.3rem 0 0;padding:.4rem .9rem;border:1px solid var(--catalogue-blue);background:#fff;color:var(--catalogue-blue);font-size:.86rem;}
+
+/* Bloques a la vista y cajas plegadas. */
+html.v1 .bk-perfil .bk-bloque{margin:0 0 2.2rem;}
+html.v1 .bk-perfil .bk-bloque>h2{margin-bottom:.8rem;}
+html.v1 .bk-perfil :is(.bk-bloque,.bk-plegada) h3{margin:1.1rem 0 .5rem;font:700 1rem/1.35 var(--font-ui);}
+html.v1 .bk-perfil .bk-bloque .catalogue-grid{margin-top:.4rem;}
+html.v1 .bk-perfil .catalogue-author-start{padding-left:1.25rem;}
+html.v1 .bk-perfil .catalogue-author-start li{margin:0 0 .8rem;}
+html.v1 .bk-perfil .catalogue-author-start p{margin-top:.2rem;font-size:.93rem;line-height:1.55;}
+html.v1 .bk-perfil .bk-plegada{margin:0 0 .8rem;padding:0;}
+html.v1 .bk-perfil .bk-plegada>summary{position:relative;display:flex;align-items:center;min-height:56px;padding:.8rem 3rem .8rem 1.5rem;list-style:none;cursor:pointer;}
+html.v1 .bk-perfil .bk-plegada>summary::-webkit-details-marker{display:none;}
+html.v1 .bk-perfil .bk-plegada>summary::after{content:"+" / "";position:absolute;right:1.5rem;color:var(--catalogue-blue);font:700 1.3rem/1 var(--font-ui);}
+html.v1 .bk-perfil .bk-plegada[open]>summary::after{content:"–" / "";}
+html.v1 .bk-perfil .bk-plegada>summary:focus-visible{outline:2px solid var(--catalogue-blue);outline-offset:-2px;border-radius:12px;}
+html.v1 .bk-perfil .bk-plegada>summary h2{font-size:1.05rem;}
+html.v1 .bk-perfil .bk-plegada__cuerpo{padding:0 1.5rem 1.3rem;font:400 .93rem/1.6 var(--font-ui);}
+html.v1 .bk-perfil .bk-plegada__cuerpo>*+*{margin-top:.6rem;}
+html.v1 .bk-perfil .bk-plegada__cuerpo ul:not([class]){padding-left:1.2rem;list-style:disc;}
+html.v1 .bk-perfil .bk-plegada .catalogue-details{margin-top:.8rem;}
+
+/* Sello: autores con más libros y géneros que publica, con su recuento. */
+html.v1 .bk-perfil .bk-ranking{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(15rem,100%),1fr));gap:.25rem 1.5rem;font:400 .92rem/1.5 var(--font-ui);}
+html.v1 .bk-perfil .bk-ranking li{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;min-height:32px;border-bottom:1px solid var(--bk-linea);}
+html.v1 .bk-perfil :is(.bk-ranking,.catalogue-tags) small{flex:none;margin-left:.35rem;color:var(--bk-gris);font-size:.78rem;font-weight:400;}
+html.v1 .bk-perfil .bk-bloque>p+h3{margin-top:1.2rem;}
+
+/* Páginas 2 y siguientes: solo el título y la vuelta a la ficha. */
+html.v1 .bk-perfil .bk-continuacion{margin:0 0 1.5rem;}
+html.v1 .bk-perfil .bk-continuacion h1{margin:0 0 .4rem;color:var(--catalogue-blue);font:700 clamp(1.4rem,2.4vw,2rem)/1.2 var(--font-ui);}
+
+@media(max-width:1080px){
+  html.v1 main.bk-perfil .catalogue-book-layout{grid-template-columns:160px minmax(0,1fr);}
+  html.v1 .bk-perfil .catalogue-cover-panel .catalogue-author-photo{width:160px;}
+}
+@media(max-width:700px){
+  html.v1 main.bk-perfil .catalogue-book-layout{grid-template-columns:minmax(84px,26%) minmax(0,1fr);}
+  html.v1 .bk-perfil .catalogue-cover-panel .catalogue-author-photo{width:100%;}
+  html.v1 .bk-perfil .catalogue-cover-panel .catalogue-author-photo--initials{font-size:2rem;}
+  /* En la ficha de libro las etiquetas se esconden en el móvil; aquí son lo que escribe o publica y se quedan. */
+  html.v1 .bk-perfil .catalogue-book-heading .catalogue-tags{display:flex;margin-top:.5rem;}
+  html.v1 .bk-perfil .bk-plegada>summary{padding:.7rem 2.6rem .7rem 1rem;}
+  html.v1 .bk-perfil .bk-plegada>summary::after{right:1rem;}
+  html.v1 .bk-perfil .bk-plegada__cuerpo{padding:0 1rem 1.1rem;}
+  /* Próximos y novedades: una fila que se desliza, como los carruseles, con la tarjeta del catálogo. */
+  html.v1 .bk-perfil .bk-fila .catalogue-grid:has(>.catalogue-card[data-card="libro"]){grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:44%;gap:1rem;overflow-x:auto;padding-bottom:.5rem;scroll-snap-type:x proximity;scrollbar-width:thin;}
+  html.v1 .bk-perfil .bk-fila .catalogue-grid>li{scroll-snap-align:start;}
+  /* La barra de abajo (bk-fija) no tapa el final de la página. */
+  html.v1 body:has(main.bk-perfil){padding-bottom:calc(72px + env(safe-area-inset-bottom));}
+}
