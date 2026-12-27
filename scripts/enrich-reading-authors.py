@@ -142,6 +142,7 @@ def search(name: str) -> list[str]:
 # etiqueta o alias en es, en, ca o mul es exactamente el nombre; choose() elige entre ellos con las mismas reglas.
 SPARQL = 'https://query.wikidata.org/sparql'
 LOTE = 100  # nombres por consulta: 50 tardaban 1,6 s y 200, 20 s (medido el 26/12)
+LOTES_FALLIDOS = 3
 LOTE_IDIOMAS = ('es', 'en', 'ca', 'mul')
 
 
@@ -663,9 +664,10 @@ def entidad_para_foto(entity: dict) -> dict:
 
 
 def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = frozenset(), photos: bool | None = None,
-        stop=lambda: False, today: dt.date | None = None, log=print, new_authors: bool = True) -> dict:
+        stop=lambda: False, stop_lotes=None, today: dt.date | None = None, log=print, new_authors: bool = True) -> dict:
     """Una pasada de enriquecimiento. `stop()` se consulta antes de cada lote y de cada autor (plazo de la carga): lo
-    hecho queda guardado y lo que falta se retoma la noche siguiente. Devuelve las cifras de la pasada.
+    hecho queda guardado y lo que falta se retoma la noche siguiente. `stop_lotes()`, si se da, es el plazo propio de la
+    fase 1. Devuelve las cifras de la pasada.
 
     Fase 1, por lotes de LOTE: candidatos_lote() (una consulta SPARQL) y entities() de 50 en 50 deciden la identidad
     de todos los pendientes con choose(). Fase 2, en orden de prioridad y con el plazo que quede: la búsqueda de uno en
@@ -795,8 +797,9 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     para_foto: dict[str, dict] = {}  # casados por el lote que esperan su foto (fase 2)
     por_lote = [a for a in pending if (report.get(a['slug']) or {}).get('busqueda') != 'lote']
     plazo = False
+    fallidos = 0  # lotes seguidos sin respuesta
     for inicio in range(0, len(por_lote), LOTE):
-        if stop():
+        if (stop_lotes or stop)():
             plazo = True
             log(f'Autores: plazo agotado en los lotes tras {inicio}/{len(por_lote)}; el resto, en la próxima pasada')
             break
@@ -814,7 +817,12 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             found = entities(sorted(pedir)) if pedir else {}
         except Exception as exc:  # el lote no decide: sus autores pasan a la búsqueda de uno en uno
             log(f'Autores: lote {inicio // LOTE + 1} sin respuesta ({type(exc).__name__}: {exc}); esos autores, de uno en uno')
+            fallidos += 1
+            if fallidos == LOTES_FALLIDOS:  # Wikidata caída o pidiendo parar: no se insiste con los 200 que quedan
+                log(f'Autores: {fallidos} lotes seguidos sin respuesta; los demás, en la próxima pasada')
+                break
             continue
+        fallidos = 0
         for author in lote:
             if author['nombre'] not in cands:
                 continue

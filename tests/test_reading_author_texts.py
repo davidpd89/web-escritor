@@ -77,6 +77,21 @@ class KnownFactsTest(unittest.TestCase):
         self.assertEqual(rat.known_facts(a), {'biografia': 'Ana Pérez es novelista.', 'biografia_fuente': 'https://editorial.es/ana',
                                               'biografia_amazon': 'Ana Pérez nació en Valladolid.', 'descripcion_wikidata': 'escritora española'})
 
+    def test_biografia_que_da_la_editorial_en_la_ficha_del_libro(self):
+        """27/12: el autor sin página en Amazon llegaba al modelo sin nada, con su biografía ya guardada en el PC."""
+        def libro(asin, *autores):
+            return {'autores': list(autores), 'formatos_compra': [{'fuente_url': f'https://www.amazon.es/dp/{asin}'}, {}]}
+        relleno = ' ha publicado varios libros de cuentos y trabaja como profesora de instituto en Cádiz desde 2004.'
+        bios = {'8400000001': 'Marcos Villar (Baiona, 1972).' + relleno, '8400000002': 'Ana Gil Ros es escritora,' + relleno,
+                '8400000003': 'Estudió ilustración en la escuela Llotja y' + relleno, '8400000004': '-'}
+        leer = lambda asin: {'bloque': {'bio_editorial': bios.get(asin)}}  # noqa: E731
+        ana = {'nombre': 'Ana Gil'}
+        self.assertEqual(rat.biografia_editorial(ana, [libro('8400000001', 'Ana Gil')], leer), '', 'habla de otra persona')
+        self.assertTrue(rat.biografia_editorial(ana, [libro('8400000004', 'Ana Gil'), libro('8400000002', 'Ana Gil')], leer).startswith('Ana Gil Ros'))
+        self.assertTrue(rat.biografia_editorial(ana, [libro('8400000003', 'Ana Gil')], leer).startswith('Estudió'))
+        self.assertEqual(rat.biografia_editorial(ana, [libro('8400000002', 'Ana Gil', 'Luis Sol')], leer), '', 'dos autores')
+        self.assertEqual(rat.biografia_editorial(ana, [libro('8499999999', 'Ana Gil')], lambda asin: None), '')
+
     def test_bio_descartada_no_se_pasa(self):
         self.assertEqual(rat.known_facts({'biografia_breve': 'Otra persona.', 'biografia_descartada': True}), {})
 
@@ -190,9 +205,9 @@ class ImprovePassTest(unittest.TestCase):
         self.assertNotIn('faq: ', sent[0].split('parecidos')[0])
         self.assertEqual(len(text['parecidos']), 2)
 
-    def test_como_mucho_dos_pasadas_extra(self):
+    def test_sin_mejorar_nada_no_se_pide_otra(self):
         text, errors, sent = self.run_turns([json.dumps(answer())] * 6)
-        self.assertEqual((errors, len(sent)), ([], rat.IMPROVE_PASSES))
+        self.assertEqual((errors, len(sent)), ([], 1), 'si la primera no quita ninguna parte floja no se pide otra')
 
     def test_una_mejora_rota_o_peor_no_pisa_la_ficha_valida(self):
         peor = answer(parecidos=[])  # mismas partes flojas y menos completa

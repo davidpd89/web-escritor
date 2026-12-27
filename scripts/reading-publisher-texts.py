@@ -60,6 +60,10 @@ def context(root=ROOT, data=None):
         data = dict(data)  # el catálogo es del carril de libros: el mercado se añade a una copia superficial
     books = [b for b in data['libros'] if b['estado'] == 'publicado']
     publishers = read_json(root / 'data/reading-publishers.json')['editoriales']
+    # Los sellos del directorio de manuscritos (Alfaguara, Planeta, Grijalbo…) tienen la misma ficha desde el 09/12 y se
+    # quedaban sin texto porque aquí solo se leían los del catálogo (27/12: 128 sellos y 9.300 libros).
+    taken = {p['slug'] for p in publishers}
+    publishers = publishers + [p for p in catalogue.directory_publisher_records(root) if p['slug'] not in taken]
     data['mercado_amazon'] = amazon_market(root)
     return data, books, publishers
 
@@ -109,7 +113,7 @@ def amazon_evidence(mine, market):
 
 
 def publisher_books(p, books):
-    return catalogue._newest_first([b for b in books if b.get('editorial_catalogo_slug') == p['slug']])
+    return catalogue.publisher_books(p, books)  # con su índice: mirar los 35.000 libros por cada sello eran minutos
 
 
 def payload(p, data, books):
@@ -179,7 +183,7 @@ def validate(p, t, year=None):
     year = year or datetime.now(ZoneInfo('Europe/Madrid')).year
     errors, out = [], {'slug': p['slug'], 'identificado': True}
     for field, lo, hi in (('intro', 40, 110), ('historia', 100, 320)):
-        text = clean_text(t.get(field))
+        text = au.texto_fuentes.sin_ausencias(clean_text(t.get(field)))
         errors += au._text_errors(field, text, lo, hi)
         out[field] = text
     name = fold(p['nombre'])
@@ -207,7 +211,7 @@ def validate(p, t, year=None):
     sources, urls = [], set()
     for x in t.get('fuentes') or []:
         u = clean_text(x.get('url')) if isinstance(x, dict) else ''
-        if re.fullmatch(r'https://[^\s<>"]+', u) and not au.BAD_SOURCE.search(u) and u not in urls:
+        if re.fullmatch(r'https://[^\s<>"]+', u) and not au.BAD_SOURCE.search(u) and u not in urls and au.texto_fuentes.fuente_util(u, p['nombre']):
             urls.add(u)
             sources.append({'titulo': clean_text(x.get('titulo')) or re.sub(r'^https://(www\.)?', '', u).split('/')[0], 'url': u})
     out['fuentes'] = sources[:6]

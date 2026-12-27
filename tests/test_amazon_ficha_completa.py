@@ -251,7 +251,7 @@ class BuilderFicha(unittest.TestCase):
 
     def test_book_jsonld_lleva_las_personas_con_fuente(self):
         src = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
-        self.assertIn("'author':[{'@type':'Person','name':name", src)
+        self.assertIn("else 'Person','name':name", src)  # un sello que firma va como Organization (es_organizacion)
         self.assertIn("for name in b['autores']],**personas_jsonld(b),", src)
 
     def test_filas_de_la_edicion(self):

@@ -10,6 +10,10 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import portada_provisional as portada  # noqa: E402
 from reading_ttl_source import typographic_cover  # noqa: E402
 
+spec = importlib.util.spec_from_file_location('amazon_audit', ROOT / 'scripts' / 'reading-amazon-audit.py')
+AUDIT = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(AUDIT)
+
 LIBRO = {'id': 'isbn-9788466396080', 'isbn13': '9788466396080',
          'titulo': 'IV Congreso de la Bajada (Santa Cruz): Libro de actas, volumen III (Actas)',
          'autores': ['Manuel Poggio Capote', 'Antonio Lorenzo Tena', 'Luis Regueira Benítez'],
@@ -85,6 +89,24 @@ class PortadaProvisionalTest(unittest.TestCase):
         self.assertNotIn('pcover', m.image(editorial))
         sustituida = dict(propia, portada_sustituida=True)
         self.assertIn('<img', m.image(sustituida))
+
+
+class TituloProvisionalTest(unittest.TestCase):
+    LIBRO = {'estado': 'publicado', 'titulo': 'Untitled Zz1234', 'portada_fuente_url': 'https://m.media-amazon.com/images/I/x.jpg'}
+
+    def test_a_working_title_is_not_on_the_web(self):
+        self.assertFalse(portada.en_la_web(self.LIBRO))
+        for titulo in ('El faro', 'Untitled', '1984'):
+            self.assertTrue(portada.en_la_web({**self.LIBRO, 'titulo': titulo}), titulo)
+
+    def test_the_final_title_from_amazon_replaces_it(self):
+        registro = {'estado': 'ok', 'asin': '8400000000', 'titulo_amazon': 'El faro', 'ficha': {}}
+        libro = dict(self.LIBRO)
+        self.assertIn('titulo', AUDIT.apply_ficha(libro, registro))
+        self.assertTrue(portada.en_la_web(libro))
+        otro = {**self.LIBRO, 'titulo': 'La torre'}
+        AUDIT.apply_ficha(otro, registro)
+        self.assertEqual(otro['titulo'], 'La torre')
 
 
 if __name__ == '__main__':

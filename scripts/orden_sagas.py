@@ -13,6 +13,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
+from reading_titles import enlaces_en_minuscula
+
 AQUI = Path(__file__).resolve().parent
 # «(Serie Pecados, 3)», «(La asistenta 2)», «(Crimson Moth. Libro 2)», «(Juego de canastas #1)»: nombre sin cifras y número.
 PARENTESIS = re.compile(r'\(([^()\d]*[^\W\d_][^()\d]*?)[\s,.:;#-]*(\d{1,3})\)')
@@ -26,8 +28,8 @@ ROTULO = re.compile(r'\b(?:libro|tomo|vol|volumen|volume|num|numero|n|no|parte|b
 # «(Cuatrovientos +12)»), una fecha («(Centenario Generación del 27)») o una cifra pegada al nombre («(Español Somos8)»).
 NO_ENTREGA = re.compile(r'(?:\+[\s,.:;#-]*|(?:^|\s)(?:de|del)[\s,.:;#-]*|[^\W\d_º°])$')
 # Estuches y packs: reúnen varias entregas y no son ninguna («Divergente (estuche con: …)», «Pack Wistoria: volumen 1
-# y 2», «(edición pack con: …)»).
-PACK = re.compile(r'\b(?:pack|estuche|box ?set)\b')
+# y 2», «(edición pack con: …)», «Saga La Catedral del Mar»; el cómic «Saga nº 01» sí es un tomo.
+PACK = re.compile(r'\b(?:pack|estuche|box ?set)\b|^saga (?!.*\d)\w')
 GENERICO = re.compile(r'^(?:(?:la|el)\s+)?(?:serie|saga|trilogia|bilogia|tetralogia|coleccion)\s+(?:(?:de|del)\s+)?')
 ARTICULO = re.compile(r'^(?:la|el|los|las|the)\s+')
 _CATALOGO = None
@@ -58,6 +60,8 @@ def nombre_serie(texto):
 
 
 BORDE = ' ,.:;#-–—(["«'
+# «CHICOS DE TOMMEN, LOS», «Chica Lobo, La/Wolf Girl»; «Perla, la súper perrita» no lleva el artículo pospuesto.
+POSPUESTO = re.compile(r'^([^,]+), (el|la|los|las)(?=$|/)', re.I)
 DELANTE = frozenset(('serie', 'saga', 'colección', 'coleccion'))
 DETRAS = frozenset(('libro', 'tomo', 'vol', 'volumen', 'volume', 'num', 'núm', 'numero', 'número', 'n', 'nº', 'n°', 'no', 'parte'))
 
@@ -65,13 +69,54 @@ DETRAS = frozenset(('libro', 'tomo', 'vol', 'volumen', 'volume', 'num', 'núm', 
 def nombre_visible(texto):
     """El nombre de la serie como se enseña: sin «Serie», «Libro», «vol.» ni la puntuación de alrededor."""
     palabras = texto.strip(BORDE).split()
-    if len(palabras) > 1 and palabras[0].lower() in DELANTE:
+    if len(''.join(palabras[1:])) > 2 and palabras[0].lower() in DELANTE:  # «Saga Y» no se queda en «Y»
         palabras = palabras[1:]
     if len(palabras) > 1 and palabras[-1].lower().replace('.', '').replace('?', '') in DETRAS:
         palabras = palabras[:-1]
     t = ' '.join(palabras).strip(BORDE)
     if t.isupper() and len(t) > 6:  # «HERO ORGANIZATION»; «MAD» o «GOAT» se quedan
         t = t.lower()
+    return t[:1].upper() + t[1:]
+
+
+def _mismo_largo(texto):
+    """Sin tildes y en minúsculas, letra por letra: lo que se encuentre aquí está en la misma posición del original."""
+    return ''.join((unicodedata.normalize('NFD', c)[0].lower() or c)[:1] for c in texto)
+
+
+def textos_de(libro):
+    """Dónde se lee cómo se escribe la serie de este libro: su título, su sinopsis y quien lo firma."""
+    return libro['titulo'], libro.get('sinopsis_completa') or libro.get('descripcion_breve'), *libro['autores']
+
+
+def nombre_saga(amazon, textos=()):
+    """El nombre de la serie de Amazon como se enseña: el artículo delante («CHICOS DE TOMMEN, LOS») y sin gritar.
+    Las mayúsculas y las tildes salen de cómo lo escriben el título y la sinopsis de sus propios libros («HARRY POTTER» →
+    «Harry Potter», «LA BENDICION…» → «La bendición…»); si no lo nombran, mayúscula inicial y los nombres propios que usen."""
+    t = POSPUESTO.sub(lambda m: f'{m.group(2)} {m.group(1)}', amazon.strip())
+    if not t.isupper():
+        return enlaces_en_minuscula(nombre_visible(t))  # «Vuelo Y Gloria» → «Vuelo y Gloria»
+    corto, textos = len(t) <= 6, [unicodedata.normalize('NFC', x) for x in textos if x]
+    t = t if corto else nombre_visible(t)
+    votos, planos = {}, [(x, _mismo_largo(x)) for x in textos]
+
+    def escrito(trozo, dentro):
+        """Cómo escriben los textos este trozo; con `dentro`, solo a mitad de frase: la inicial no la obliga el punto."""
+        antes = r'(?<=[a-z,] )' if dentro else r'\b'
+        patron = re.compile(antes + re.escape(_mismo_largo(trozo)) + r'\b')
+        votos.clear()
+        for original, plano in planos:
+            for m in patron.finditer(plano):
+                v = original[m.start():m.end()]
+                if not v.isupper():
+                    votos[v] = votos.get(v, 0) + 1
+        return max(sorted(votos), key=votos.get) if votos else ''
+    if entero := escrito(t, dentro=False):
+        return entero[:1].upper() + entero[1:]
+    if corto:
+        return t
+    palabras = [escrito(p, dentro=True) or p if len(p) > 3 else p for p in t.split()]
+    t = ' '.join(palabras)
     return t[:1].upper() + t[1:]
 
 
@@ -150,18 +195,48 @@ def _subserie(libro, nombre):
     return t if re.search(r'\b' + serie + r'\s*[.:]\s*\w', _plain(libro['titulo'])) else None
 
 
+COLECCION_FIRMAS = 4  # con 4 autores o más sin relación, los 15 nombres del 27/12/2026 eran colecciones; con 3 ya hay sagas
+SELLO_COMUN = frozenset('editorial ediciones edicion editores libros books press grupo publishing publicaciones comics comic '
+                        'infantil juvenil espana independently published'.split())
+SERIE_DICHA = re.compile(r'^(?:trilogia|bilogia|tetralogia|saga)\b')
+
+
+def colecciones(libros):
+    """Claves de «serie» de Amazon que son una colección de editorial y no una saga: la firman autores sin relación
+    («Andanzas», «Guías De cerca Lonely Planet») o lleva el nombre del sello («Planeta Internacional», «Espasa Narrativa»).
+    Ahí el número no es un orden de lectura."""
+    firmas, claves = {}, set()
+    for libro in libros:
+        amazon = libro.get('saga_amazon')
+        clave = nombre_serie(amazon.get('nombre') or '') if isinstance(amazon, dict) else ''
+        if not clave or libro.get('estado') != 'publicado':
+            continue
+        autores, grupos = set(libro.get('autores') or ()), firmas.setdefault(clave, [])
+        firmas[clave] = [g for g in grupos if not g & autores] + [autores.union(*(g for g in grupos if g & autores))]
+        nombre = _plain(amazon['nombre'])
+        sello = {w for w in re.findall(r'[a-z0-9]{4,}', _plain(libro.get('editorial') or '')) if w not in SELLO_COMUN}
+        if sello and sello <= set(re.findall(r'[a-z0-9]+', nombre)) and not SERIE_DICHA.match(nombre):
+            claves.add(clave)
+    return claves | {k for k, grupos in firmas.items() if len(grupos) >= COLECCION_FIRMAS}
+
+
 def subseries(libros):
     """{id(libro): (clave, número) de su subserie} de los libros a los que Amazon da el número de otro tomo de la serie.
 
     Amazon numera «Magic Animals. Misiones especiales 2» como «Magic Animals» 2, el mismo número que «Magic Animals 2.
     La invasión de las ranas gigantes». Solo cuenta si choca con un tomo de la serie: «Criaturas imposibles: Gran
-    fenómeno internacional: 1» es el 1 de la serie aunque el título añada un lema."""
-    por_numero = {}
+    fenómeno internacional: 1» es el 1 de la serie aunque el título añada un lema.
+
+    El número dentro de una colección de editorial tampoco vale: ahí solo cuenta el título, o None."""
+    por_numero, de_sello = {}, colecciones(libros)
     for libro in libros:
         if dicho := _amazon(libro):
             por_numero.setdefault(dicho, []).append(libro)
     salida = {}
     for (nombre, _), mismos in por_numero.items():
+        if nombre in de_sello:
+            salida.update((id(x), t if (t := del_titulo(x['titulo'])) and t[0] not in de_sello else None) for x in mismos)
+            continue
         sub = {id(x): t for x in mismos if (t := _subserie(x, nombre))}
         if sub and len(sub) < len(mismos):
             salida.update(sub)
@@ -235,7 +310,7 @@ def con_nombre(libros, autores, textos, b=None):
             grupos.setdefault((autor, dicho[0]), {}).setdefault(dicho[1], []).append(libro)
             votos = nombres.setdefault((autor, dicho[0]), {})
             amazon, titulo = (libro.get('saga_amazon') or {}).get('nombre') or '', _dice(libro['titulo'])
-            for nombre, peso in ((nombre_visible(del_texto), 100), (nombre_visible(amazon), 10),
+            for nombre, peso in ((nombre_visible(del_texto), 100), (nombre_saga(amazon, textos_de(libro)), 10),
                                  (nombre_visible(titulo[2]) if titulo else '', 1)):
                 if nombre and nombre_serie(nombre) == dicho[0]:
                     votos[nombre] = votos.get(nombre, 0) + peso

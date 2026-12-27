@@ -32,6 +32,8 @@ import amazon_fichas_completas  # noqa: E402
 import amazon_fichas_planas  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 import orden_sagas  # noqa: E402
+import portada_provisional  # noqa: E402
+from reading_titles import tidy_title  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, contradice_castellano, idioma_de  # noqa: E402
@@ -700,6 +702,9 @@ def apply_ficha(book, record, asins=None):
     if record.get('estado') != 'ok' or not record.get('asin'):
         return []
     ficha, puestos = record.get('ficha') or {}, []
+    if portada_provisional.con_titulo_provisional(book) and record.get('titulo_amazon'):
+        book['titulo'] = tidy_title(record['titulo_amazon'])  # «Untitled Sl6101» → el título que la editorial ya anunció
+        puestos.append('titulo')
     if not book.get('edad_recomendada') and (texto := age_text(ficha.get('edad'))):
         book['edad_recomendada'] = texto
         book['fuente_edad_url'] = f"https://www.amazon.es/dp/{record['asin']}"
@@ -709,7 +714,9 @@ def apply_ficha(book, record, asins=None):
         book.update(pvp_centimos=pvp, pvp_fecha_verificacion=record['fecha'])
         puestos.append('pvp')
     paginas = ficha.get('paginas')
-    if not book.get('numero_paginas') and type(paginas) is int and 8 <= paginas <= 5000:
+    # 27/12: las páginas anunciadas antes de salir cambian (340 libros recientes): las de la misma edición se ponen al día.
+    if (type(paginas) is int and 8 <= paginas <= 5000 and paginas != book.get('numero_paginas')
+            and (not book.get('numero_paginas') or misma_edicion_reciente(book, record))):
         book['numero_paginas'] = paginas
         puestos.append('paginas')
     saga = orden_sagas.saga_corregida(book.get('titulo') or '', saga_ficha(ficha.get('saga')))
@@ -859,7 +866,37 @@ def apply_ficha_completa(book, record, ficha, asins):
         book.setdefault('anio_publicacion', int(fecha[:4]))
         book.pop('fecha_publicacion_parcial', None)
         puestos.append('fecha')
+    elif fecha_movida(book, record, fecha):
+        book.update(fecha_publicacion=fecha, anio_publicacion=int(fecha[:4]))
+        puestos.append('fecha_movida')
     return puestos
+
+
+FECHA_MOVIDA_MAX = 183      # días: un salto mayor es otra edición u otro dato, no un lanzamiento que se mueve
+FECHA_MOVIDA_RECIENTE = 120  # días: los libros que salieron antes de esto ya no cambian de fecha
+
+
+def fecha_movida(book, record, fecha):
+    '''¿Amazon ha cambiado el día de lanzamiento de ESTA edición? 27/12: solo se rellenaban las fechas vacías, así que un
+    libro que se retrasaba seguía «a la venta» en la web («El palacio del agua» de bolsillo: 27/12/2026 aquí, 14/01/2027 en
+    Amazon). Solo con el mismo ISBN en la ficha leída: el ASIN de otro formato trae la fecha de otra edición.'''
+    if not misma_edicion_reciente(book, record) or not isinstance(fecha, str):
+        return False
+    try:
+        antes, ahora = date.fromisoformat(book['fecha_publicacion']), date.fromisoformat(fecha)
+    except ValueError:
+        return False
+    return antes != ahora and abs((ahora - antes).days) <= FECHA_MOVIDA_MAX and not fecha_publicacion_imposible({'fecha_publicacion': fecha})
+
+
+def misma_edicion_reciente(book, record):
+    '''La ficha leída es la de este mismo ISBN y el libro está por salir o salió hace menos de FECHA_MOVIDA_RECIENTE días.'''
+    if not book.get('isbn13') or (record.get('ficha') or {}).get('isbn13') != book['isbn13']:
+        return False
+    try:
+        return (date.fromisoformat(str(record.get('fecha') or '')[:10]) - date.fromisoformat(book.get('fecha_publicacion') or '')).days <= FECHA_MOVIDA_RECIENTE
+    except ValueError:
+        return False
 
 
 RELACIONADOS_MAX = 12

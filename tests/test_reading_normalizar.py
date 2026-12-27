@@ -188,5 +188,29 @@ class ConjuncionEnElNombre(unittest.TestCase):
         self.assertEqual(libro['autores'], ['Víctor López Seoane Y Pardo Montenegro'])
 
 
+class FirmasPegadas(unittest.TestCase):
+    """27/12: lo que Amazon pega a la firma («Auto Laura Cosci») creaba una ficha de autor aparte."""
+
+    def test_se_limpian(self):
+        for sucia, bien in {
+            'Auto Laura Cosci': 'Laura Cosci', 'auto MIREYA GUERRERO PEÑA': 'Mireya Guerrero Peña', 'Guión: Suzu Yuki': 'Suzu Yuki',
+            'Historia original: Saekisan': 'Saekisan', 'Ingenieros José *': 'Ingenieros José', 'Mar Benegas (1975-)': 'Mar Benegas',
+            'Mariana Colomer 1962-': 'Mariana Colomer', 'Adrian (Coordinador) Villalba': 'Adrian Villalba', 'VVAA Varios Autores': 'Varios autores',
+            '(Varios Autores) Vv.Aa.': 'Varios autores', 'Varios Autores, AA.VV': 'Varios autores', 'Anna MILBOURNE': 'Anna Milbourne',
+            'José ANDRÉS-GALLEGO': 'José Andrés-Gallego', 'Santiago SASTRE ARIZA': 'Santiago Sastre Ariza',
+        }.items():
+            libro = {'autores': [sucia]}
+            self.assertEqual(n.normalizar_autores(libro), 1, sucia)
+            self.assertEqual(libro['autores'], [bien])
+            self.assertEqual(n.normalizar_autores(libro), 0, f'{bien}: no es idempotente')
+
+    def test_se_quedan(self):
+        for nombre in ('Papa León XIV', 'RBA Coleccionables España', 'Aranzadi LA LEY', 'Luis NCT', 'Autora Anonima', 'Carlton Mellick III', 'SHYATAN',
+                       'Asociación Española de Catequetas AECA', 'Edith Wharton', 'Editorial Colex S.L.', 'Autores del siglo XXI', '3_jokseom', 'Anónimo García',
+                       'Trisha Greenhalgh OBE FRCP FRCGP', 'Duane E. Haines PhD FAAAS FAAA', 'Grupo ECoST (European Standards) ECOST'):
+            libro = {'autores': [nombre]}
+            self.assertEqual(n.normalizar_autores(libro), 0, f'{nombre} -> {libro}')
+
+
 if __name__ == '__main__':
     unittest.main()
