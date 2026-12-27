@@ -22,6 +22,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import documentar_obras  # noqa: E402
 import obras_pantalla  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,7 +92,8 @@ def pendientes(obras, state=None, out=OUT, today=None):
 
 
 def build_prompt(p):
-    return PROMPT.read_text(encoding='utf-8').replace('{{OBRA}}', json.dumps({k: v for k, v in p.items() if k != 'obras'}, ensure_ascii=False, indent=1))
+    return PROMPT.read_text(encoding='utf-8').replace('{{OBRA}}', json.dumps({k: v for k, v in p.items() if k != 'obras'}, ensure_ascii=False, indent=1)) \
+        + documentar_obras.apartado('pantalla', {p['slug']: p['nombre']})
 
 
 def _limpio(valor, minimo):
