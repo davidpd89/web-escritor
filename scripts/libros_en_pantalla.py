@@ -138,9 +138,9 @@ CONSULTAS = {
 API = 'https://www.wikidata.org/w/api.php'
 PERSONAS = {'direccion': 'P57', 'creacion': 'P170', 'musica': 'P86', 'reparto': 'P161', 'pais': 'P495'}
 PROPIEDADES = {*PERSONAS.values(), 'P2047'}
-DETALLE_VERSION = 3
+DETALLE_VERSION = 4
 DETALLES = ('titulo_es', 'titulo_en', *PERSONAS, 'minutos')
-REPARTO = 12  # los primeros de Wikidata; la página enseña los más conocidos
+REPARTO = 30  # Wikidata no los da por importancia: con 12 faltaba Jennifer Lawrence en «Los juegos del hambre»
 MINUTOS = {'Q7727': 1, 'Q25235': 60, 'Q11574': 1 / 60}
 OFICIO = re.compile(r'\b(?:act(?:or|ress|riz)|comedian|singer|performer|dancer|model|seiy|cantante|cómic|humorista)', re.I)
 _REFRESCO = threading.Lock()
@@ -259,7 +259,7 @@ def detalles_api(piezas):
             continue
         if nombre == 'reparto':
             # Hay personajes mal enlazados, como san Juan Diego en un reparto: vale quien tiene papel o es actor en su descripción.
-            personaje = _nombre(gente.get(papel) or {}) or dicho
+            personaje = (_nombre(gente.get(papel) or {}) or dicho).split(':')[0].strip()  # «Clove: Los juegos del hambre»
             if not personaje and not any(OFICIO.search(x['value']) for x in (e.get('descriptions') or {}).values()):
                 continue
             fila.update(n=str(len(e.get('sitelinks') or ())), id=persona, **({'papel': personaje} if personaje else {}))
@@ -583,7 +583,7 @@ def ficha_obra(obra, detalles, cache):
 def leer_detalles(guardado):
     """{pieza: {'direccion': [...], 'reparto': [...], 'papeles': {actor: personaje}, 'musica': [...], 'pais': [...], 'minutos': n}}"""
     salida = defaultdict(dict)
-    orden = {'reparto': lambda f: -int(f.get('n') or 0)}
+    orden = {'reparto': lambda f: (not f.get('papel'), -int(f.get('n') or 0))}  # quien tiene personaje, y los más conocidos
     for nombre, tope in (('direccion', 2), ('creacion', 2), ('musica', 1), ('reparto', 8), ('pais', 2)):
         for f in sorted((guardado.get(nombre) or {}).get('filas') or (), key=orden.get(nombre, lambda f: f['l'])):
             lista = salida[f['f']].setdefault(nombre, [])

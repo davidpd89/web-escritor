@@ -7452,7 +7452,7 @@ def render_oficio(p, data, template, autores):
     mejores = obras[:3]
     por_autor = Counter(a for b in obras for a in b['autores'] if a not in COLLECTIVE_AUTHORS)
     generos = author_genres(data, libros)[:3]
-    titulos = _spanish_list([f'«{display_title(b["titulo"])}»' for b in mejores])
+    titulos = _spanish_list(list(dict.fromkeys(f'«{short_titles(display_title(b["titulo"]))[-1]}»' for b in mejores)))  # sin serie ni subtítulo
     con = [a for a, _ in por_autor.most_common(3)]
     de = _spanish_list(con) if con else ''
     intro = f'{p["nombre"]} {verbo} {miles(len(obras))} obras de este catálogo, entre ellas {titulos}.'

@@ -28,7 +28,9 @@ PARTICULAS = {'de', 'del', 'la', 'las', 'los', 'y', 'i', 'da', 'dos'}
 
 
 def llave(nombre):
-    return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', nombre).encode('ascii', 'ignore').decode().lower()).strip('-')
+    """El nombre sin tildes ni la «i» o la «y» entre apellidos: «Albert Vitó i Godina» es «Albert Vitó Godina»."""
+    llano = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', nombre).encode('ascii', 'ignore').decode().lower()).strip('-')
+    return re.sub(r'-[iy]-', '-', llano)
 
 
 def nombres_de(b, campo):
