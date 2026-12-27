@@ -60,6 +60,28 @@ class PublisherPagesTest(unittest.TestCase):
         self.assertEqual(builder.publisher_page_url(PUB, 1), '/recomendaciones/editoriales/sello-sur/')
         self.assertEqual(builder.publisher_page_url(PUB, 3), '/recomendaciones/editoriales/sello-sur/pagina/3/')
 
+    def test_titulo_con_las_palabras_que_se_buscan(self):
+        titulo = builder.publisher_title
+        self.assertEqual(titulo({'nombre': 'Crossbooks'}, True), 'Crossbooks, editorial: catálogo de libros y novedades')
+        for nombre in ('Editorial Reverté', 'Ediciones Nobel', 'Lunwerg Editores'):
+            self.assertEqual(titulo({'nombre': nombre}, False), nombre + ': catálogo de libros y autores')
+        self.assertIn('<title>Sello Sur, editorial: catálogo de libros', self.page(1))
+
+    def test_un_nombre_largo_no_acaba_con_un_codigo(self):
+        largo = 'Servicio de Publicaciones y Divulgación Científica de la Universidad de Málaga'
+        for nombre in ('Planeta Gastro', 'Centro de Investigaciones Sociológicas', largo[:62]):
+            with self.subTest(nombre=nombre), mock.patch.dict(PUB, nombre=nombre):
+                for n in (1, 2):
+                    titulo = re.search('<title>(.*?)</title>', self.page(n)).group(1)
+                    self.assertTrue(titulo.startswith(nombre) and len(titulo) <= 75, titulo)
+                    self.assertNotRegex(titulo, r'· [0-9a-f]{8}$')
+
+    def test_la_descripcion_nombra_a_los_autores_mas_valorados(self):
+        books = libros(6, autores=6)
+        with mock.patch.object(builder, 'amazon_ratings', return_value={'5': (4.5, 900), '3': (4.0, 50)}):
+            meta = re.search(r'<meta name="description" content="([^"]*)"', self.page(1, books)).group(1)
+        self.assertIn('Autores: Autor 5, Autor 3 y Autor 0.', meta)
+
     def test_cada_pagina_lista_solo_su_trozo(self):
         vistos = []
         for n in (1, 2, 3):

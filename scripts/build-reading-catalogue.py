@@ -51,7 +51,7 @@ import idiomas_libro
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url  # noqa: F401
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
-from editoriales_wikidata import web_oficial, wikidata_url  # noqa: E402
+from editoriales_wikidata import datos_publicos, web_oficial, wikidata_url  # noqa: E402
 
 _tildes_spec = importlib.util.spec_from_file_location('check_copy_tildes', Path(__file__).resolve().parent / 'check-copy-tildes.py')
 copy_tildes = importlib.util.module_from_spec(_tildes_spec)
@@ -5532,6 +5532,8 @@ def start_reading(data, b, authors=None):
 
 def render_detail_page(template,main,canonical,title,description,schema,b=None):
     template = template.replace('{{reading_channels}}', esc(json.dumps(catalogue_channels(), ensure_ascii=False)))
+    # 27/12: la marca es lo primero que sobra. Antes se cortaba el título y se le pegaba un código («Planeta Gastro… · b3214d75»).
+    title = title if len(title) <= 75 else title.removesuffix(' | David Porto Díaz')
     if len(title) > 75:
         title = title[:63].rsplit(' ', 1)[0] + ' · ' + hashlib.sha256(canonical.encode()).hexdigest()[:8]
     page=template.replace('{{catalogue_shortcuts}}','').replace('{{catalogue}}','')
@@ -6456,6 +6458,33 @@ def publisher_is_thin(p, books, anchor):
             and not publisher_release_blocks(every, anchor)[0])
 
 
+FOUNDED = re.compile(r'(?:fund|naci|cre[aó]|surg|arranc|abri)[^.]{0,60}?\b(1[5-9]\d\d|20[0-3]\d)\b', re.I)
+
+
+def publisher_origin(facts, own):
+    '''«Fundada en 1949, con sede en Barcelona. » (Wikidata, 27/12/2026). Si el texto propio ya cuenta la fundación no se
+    repite, y si da otro año tampoco: la ficha no se contradice.'''
+    year, city = facts.get('fundacion'), facts.get('sede')
+    said = FOUNDED.search(' '.join(str(v) for v in own.values() if isinstance(v, (str, list, dict)))) if own else None
+    if year and not said:
+        return f'Fundada en {year}' + (f', con sede en {esc(city)}' if city else '') + '. '
+    return f'Tiene su sede en {esc(city)}. ' if city and not (own and city in str(own)) else ''
+
+
+PUBLISHER_SAYS_SO = re.compile(r'(?i)\b(?:edi(?:tor|ci|torial)|publica|universi|prensas|fundaci|institu|ministerio|ayuntamiento|diputaci'
+                               r'|consej|colegio|asociaci|academia|sociedad|museo|servi|gobierno|agencia|centr[eo]|books|press)')
+
+
+def publisher_title(p, news):
+    """Título de la página: las búsquedas que llegan son «editorial X», «X editorial» y «X catálogo» (Search Console,
+    27/12/2026: 4.222 impresiones y 7 clics), y el anterior («X · Libros del catálogo») no llevaba «editorial»."""
+    name = p['nombre'].rstrip('. ')
+    also = ' y novedades' if news else ' y autores'
+    long = name + ('' if PUBLISHER_SAYS_SO.search(name) else ', editorial') + ': catálogo de libros' + also
+    # 62: con «: página 12» sigue sin pasar de 75, que es donde render_detail_page corta y pega un código.
+    return next((t for t in (long, name + ': catálogo de libros', name + ': libros') if len(t) <= 62), name)
+
+
 def render_publisher(p, data, books, template, author_names=(), authors=(), page_number=1):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Ficha de un sello que aparece en el catálogo (distinta del directorio de manuscritos).
     Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/: cada página lista solo sus libros (issue #1828)."""
@@ -6479,7 +6508,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     # Desempate por el nombre exacto: «Varios Autores»/«VARIOS AUTORES» empataban y el orden del set cambiaba la
     # página en cada ejecución (2026-11-06, --check fallaba en un sello distinto cada vez).
     authors = sorted({name for b in every for name in b['autores']}, key=lambda n: (n.casefold(), n))
-    summary = p['nombre'] + (' (sello independiente)' if publisher_is_independent(p) else ' (' + p['grupo'] + ')') + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo, según las fichas oficiales de la editorial.'
+    summary = p['nombre'] + (' (sello independiente)' if publisher_is_independent(p) else ' (' + p['grupo'] + ')') + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo.'
     own = PUBLISHER_TEXTS.get(p['slug'])
     own_before, own_after = publisher_text_sections(p, own) if own else ('', '')
     # La web oficial de Wikidata (P856, de un emparejado confirmado) solo si el control de enlaces la dio por viva.
@@ -6487,7 +6516,8 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     own_sources = [f for f in ([{'titulo': 'Web oficial de ' + p['nombre'], 'url': web}] if web and third_party_links.alive(web) else [])
                    + (own or {}).get('fuentes', []) if f['url'] not in {s['url'] for s in p['fuentes']}]
     belongs = 'Es un sello independiente' if publisher_is_independent(p) else 'Pertenece a ' + esc(p['grupo'])
-    context = '<section aria-labelledby="publisher-context"><h2 id="publisher-context">Este sello en el catálogo</h2><p>' + belongs + ' y reúne ' + str(count) + (' libro' if count == 1 else ' libros') + ' de este catálogo (no toda su producción).</p>'
+    facts = datos_publicos(p['slug'])
+    context = '<section aria-labelledby="publisher-context"><h2 id="publisher-context">Este sello en el catálogo</h2><p>' + publisher_origin(facts, own) + belongs + ' y reúne ' + str(count) + (' libro' if count == 1 else ' libros') + ' de este catálogo (no toda su producción).</p>'
     if topics:
         context += '<p>Géneros y temas de sus libros:</p>' + tags(list(topics.values()))
     if authors:
@@ -6527,20 +6557,33 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     org_name = p['nombre'] + ' (editorial)' if p['nombre'] in author_names else p['nombre']
     org = {'@type': 'Organization', '@id': base + '#org', 'name': org_name, 'url': base}
     if wikidata_url(p['slug']):
-        org['sameAs'] = [wikidata_url(p['slug'])]
+        org['sameAs'] = [wikidata_url(p['slug']), *([facts['articulo']] if facts.get('articulo') else [])]
+    if publisher_origin(facts, own).startswith('Fundada en'):
+        org['foundingDate'] = str(facts['fundacion'])
+    if facts.get('sede'):
+        org['location'] = {'@type': 'Place', 'name': facts['sede']}
     if not publisher_is_independent(p):
         org['parentOrganization'] = {'@type': 'Organization', 'name': p['grupo']}
     if own:
         org['description'] = own['intro']
         if own.get('fundacion'):
             org['foundingDate'] = str(own['fundacion'])
-    name = p['nombre'] + ' · Libros del catálogo' + ('' if first else ': página ' + str(page_number))
+    name = publisher_title(p, bool(coming or recent)) + ('' if first else ': página ' + str(page_number))
     schema = {'@context': 'https://schema.org', '@graph': [org, {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': name, 'dateModified': max(collection_modified(p, every), (own or {}).get('fecha_revision', '')), 'mainEntity': {'@id': base + '#org'}, 'hasPart': [{'@id': SITE + url(b) + '#book'} for b in selected]},
                                                   _breadcrumb_schema(trail)]}
     topic_names = [c['nombre'].lower() for c in topics.values() if c['tipo'] == 'genero'][:3]
     if first:
         meta = summary if len(summary) <= META_LIMIT else first_sentence(summary)
-        meta = fill_meta(meta, [('Autores: ' + _join_es(authors[:3]) + '.') if authors else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(every)])
+        news = len(coming) + len(recent)
+        ratings = amazon_ratings()
+        weight = Counter()
+        for b in every:
+            for n in b['autores']:
+                weight[n] += ratings.get(b['id'], (0, 0))[1]
+        known = {a['nombre'] for a in profiles_list}
+        leading = sorted(authors, key=lambda n: (n not in known, -weight[n]))[:3]
+        meta = fill_meta(meta, [(str(news) + ' novedades y próximos lanzamientos.') if news > 1 else '',
+                                ('Autores: ' + _join_es(leading) + '.') if leading else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(every)])
     else:
         meta = 'Página ' + str(page_number) + ' de ' + str(pages) + ' de los libros de ' + p['nombre'] + ' en el catálogo, de los más recientes a los más antiguos.'
     page = render_detail_page(template, cuerpo, canonical, name + ' | David Porto Díaz', meta, schema, best_selling(every))
