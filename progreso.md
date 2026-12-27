@@ -9,3 +9,4 @@
 - 14:28 · min 61 · Vuelta de montaje en 13 min: 1 fallos de datos: tests/test-security-published-csp.py
 - 14:32 · min 65 · Páginas y buscador
 - 14:44 · min 77 · Contratos
+- 14:45 · min 77 · Vuelta de montaje en 13 min: 1 fallos de datos: tests/test-security-published-csp.py
