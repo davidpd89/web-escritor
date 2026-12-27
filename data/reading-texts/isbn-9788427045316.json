@@ -4,34 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un recetario para los principiantes en la cocina y para los aficionados que ya tienen sus nociones. En sus páginas, la autora traslada la claridad de sus explicaciones en las redes a sus platos rápidos y a sus recetas más exitosas.",
+      "texto": "Conviene a principiantes y cocineros caseros que busquen preparaciones directas: Anna Recetas Fáciles reúne en 192 páginas los platos que popularizó en sus redes. Editorial Planeta presenta un repertorio de ejecución sencilla.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "El libro recopila las recetas más exitosas de la autora y reúne las claves para sus platos apetitosos y rápidos. Su uso sirve tanto para la iniciación en la cocina como para la ampliación de un repertorio que ya es básico.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne las recetas más exitosas de Anna Recetas Fáciles con explicaciones claras, pensadas para resolver comidas diarias sin técnicas complejas. En sus 192 páginas publicadas por Editorial Planeta sirve tanto para iniciarse en la cocina como para consultar elaboraciones rápidas entre semana.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comer bien con Anna Recetas Fáciles reúne platos para disfrutar en casa cualquier día del año. Cocina para triunfar recopila en cambio sus recetas más exitosas y las claves de su sencillez.",
+      "texto": "Comparte la vocación de despensa cotidiana con Comer bien con Anna Recetas Fáciles y Lo que nos gusta comer. Frente a Air Fryer. Las recetas japonesas, no exige freidora de aire ni especialidad regional.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083071"
+        "isbn-9788467083071",
+        "isbn-9780241859834",
+        "isbn-9788419043832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "580377ddc2e2e897",
-  "origen": "meta-web"
+  "fuente_hash": "3c361373387485ef",
+  "origen": "gemini-web"
 }

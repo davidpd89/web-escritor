@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peggy Avez examina la libertad desde su reverso, con un enfoque histótico dialéctico declarado en el subtítulo. Quien lee filosofía y ensayo sobre conceptos políticos encuentra aquí esa pregunta formulada sin rodeos.",
+      "texto": "Adecuado para lectores acostumbrados a la historia de la filosofía y la teoría social. Peggy Avez rastrea las tensiones del concepto de libertad en 347 páginas traducidas por Sara María Recalde.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mármol-izquierdo edita El reverso de la libertad: Un enfoque histótico dialéctico en tapa blanda. Tiene 347 páginas y no se ofrece en otro formato.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Analiza cómo distintos periodos han levantado ideales de libertad a partir de experiencias de alienación. Peggy Avez enlaza historia de la filosofía y filosofía social para revisar el miedo al exilio antiguo, la deuda cristiana, la servidumbre moderna y la objetivación actual. Cada etapa muestra cómo el concepto cambia según las condiciones que lo niegan.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Autonomía y libertad: La persona más allá de la autonomía radical (Astrolabio Filosofía) comparte la libertad como problema, pero la cruza con la autonomía de la persona. El reverso de la libertad: Un enfoque histótico dialéctico se distingue por ese método dialéctico anunciado por Peggy Avez.",
+      "texto": "A diferencia de El pueblo soy yo, no construye un manifiesto político sino una genealogía conceptual. Frente a Inmortalidad digital, ancla el problema en la tradición filosófica y no en la red.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788431341596"
+        "isbn-9788499929248",
+        "isbn-9788425452277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c844fc2b72a42505",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "dd7d6ce535c78fbd",
+  "origen": "gemini-web"
 }

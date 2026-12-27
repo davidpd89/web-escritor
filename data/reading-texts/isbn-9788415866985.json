@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788415866985",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 6 años, One Piece Guía nº 03 interesa a lectores que quieren consultar información sobre personajes y escenarios. Es la tercera entrega de una colección de cinco libros. Incluye una guía de lectura y datos sobre aventuras, frutas, plantas, climas, transportes y animales del universo pirata.",
+      "texto": "Un cuaderno de bitácora con personajes y guía de lectura conviene a quien ordena su One Piece desde los 6 años. La guía Yellow detalla frutas, plantas, climas, transportes y animales, con páginas a color.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Climas, transportes y animales se consultan en 306 páginas desde los 6 años. Su sobrecubierta metalizada con resaltes en plata y sus páginas a color acompañan una guía pensada para volver a ella por apartados.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece Guía nº 03 comparte con One Piece Guía nº 02 el formato de consulta sobre personajes y elementos de la serie. Yellow amplía la información hacia aventuras, climas, plantas y transportes; Blue incluye un directorio de personajes y materiales sobre el proceso creativo de Eiichiro Oda. Ambas permiten explorar aspectos del manga fuera de su narración principal.",
+      "texto": "One Piece Guía nº 04 Green compila los episodios secretos, las revelaciones y los bocetos de la serie en sus páginas. La guía Yellow, la tercera de la colección, se orienta más a un cuaderno de bitácora, con su guía de lectura y sus detalles sobre las frutas, las plantas y los climas.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788416051328"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "08e538a7d8522799",
-  "origen": "copilot-web"
+  "fuente_hash": "d6ad2a37b8c601ce",
+  "origen": "meta-web"
 }

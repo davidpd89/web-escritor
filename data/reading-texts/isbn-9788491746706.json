@@ -4,35 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 9 años, el séptimo tomo en catalán pone a los compañeros de Goku rumbo a Nàmec tras las boles de drac. Lectores infantiles de manga shonen siguen esa búsqueda en su edición de Planeta Cómic.",
+      "texto": "Pensado a partir de 9 años para seguidores de la parodia gráfica en torno a Goku y sus compañeros. Reúne 192 páginas en tapa blanda con traducción de Agnès Pérez Massegú, firmado por Akira Toriyama y Naho Ohishi en Planeta Cómic.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
         "sinopsis_editorial",
-        "editorial",
-        "genero_amazon"
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Adecuado desde los 9 años, el conflicto de aventura y persecución se canaliza mediante sátira y viñetas breves. La edición catalana mantiene el código de comedia de la serie, con disponibilidad también en Kindle.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bola de Drac SD n. 01 abre la serie en catalán con el primer tomo de la parodia, útil para empezar desde el encuentro inicial de la búsqueda. Bola de Drac SD n. 04 continúa esa misma línea en un punto anterior, frente a este séptimo ya rumbo a Nàmec con los compañeros de Goku tras las boles de drac.",
+      "texto": "A diferencia de Bola de Drac Color Cor Petit nº 03/04, orientado a la edición a color del canon, este volumen apuesta por el gag derivado. Con Bola de Drac SD n. 01 comparte formato de tira breve, pero en otro tramo del recorrido.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416051809",
-        "isbn-9788491739715"
+        "isbn-9788491731450",
+        "isbn-9788416051809"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_sensibilidad: repite otro bloque",
-    "faltan módulos: edad_y_sensibilidad"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "84b49d6cbfe2a8c3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

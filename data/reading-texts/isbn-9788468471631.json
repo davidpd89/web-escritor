@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788468471631",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La primera recompensa por Luffy coincide con un encuentro inesperado con una ballena gigante en el tomo 12. Interesa a quienes siguen sus primeras aventuras como pirata reconocido. La entrada a la Gran Ruta Marina se complica cuando el animal se traga al protagonista.",
+      "texto": "Un cartel poniendo precio a su cabeza conviene a lectores desde los 9 años que ven a Luffy como pirata oficial. La fortuna cambia cuando una ballena gigante se lo traga antes de la Gran Ruta Marina.",
       "evidencias": [
         "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "En 192 páginas desde los 9 años, en tapa blanda o Kindle, los cazarrecompensas quedan en segundo plano. La ballena gigante plantea si logrará alcanzar la entrada a la Gran Ruta Marina.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 057 también presenta peligros que amenazan a Luffy, pero desarrolla una guerra entre grandes fuerzas piratas y la Marina. Comienza la leyenda sitúa el riesgo en una ballena que interrumpe su navegación. One Piece Academia nº 02 cambia la aventura marítima por una comedia escolar basada en la serie.",
+      "texto": "One Piece nº 010 descubre a Nojiko, la hermana de Nami, explica por qué se hizo ladrona y enfrenta a Luffy con Arlong en combate desigual. Este tomo 12 se detiene antes, en el cartel que pone precio a la cabeza de Luffy y en la ballena gigante que se lo traga camino de la Gran Ruta Marina.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788468472713",
-        "isbn-9788411618120"
+        "isbn-9788468471617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bfd2c953797119af",
-  "origen": "copilot-web"
+  "fuente_hash": "7cda7c71f1ab482a",
+  "origen": "meta-web"
 }

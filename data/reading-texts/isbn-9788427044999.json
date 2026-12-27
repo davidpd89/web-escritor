@@ -4,20 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro para las personas diagnosticadas y para las que se preocupan por la prevención del cáncer. Sus autores explican lo que la alimentación puede hacer y los remedios milagrosos que no garantizan la curación de la enfermedad.",
+      "texto": "Sirve a los pacientes, las familias y los profesionales que necesiten deslindar la ciencia y las pseudoterapias en la obra de Julio Basulto y Juanjo Cáceres. Editorial Planeta reúne en sus 304 páginas los criterios sobre la prevención y el diagnóstico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Secretos de la gente sana propone cinco pasos prácticos para conservar y mejorar la salud. Dieta y cáncer se concentra en cambio en mitos perjudiciales y en cómo actuar al ser diagnosticados.",
+      "texto": "Comparte el rigor divulgativo de Secretos de la gente sana y Todos gordos (con perdón), pero acota el debate al cáncer y sus mitos. Frente a Se me hace bola, deja la crianza alimentaria para abordar el riesgo clínico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788490320617",
+        "isbn-9788466393584",
         "isbn-9788499893891"
       ]
     }
@@ -25,6 +29,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3fdf8824e0bef18c",
-  "origen": "meta-web"
+  "fuente_hash": "ebe4d141829c90e6",
+  "origen": "gemini-web"
 }

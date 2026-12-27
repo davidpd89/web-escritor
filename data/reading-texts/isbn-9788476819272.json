@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788476819272",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una investigación documental de cuatrocientas dieciséis páginas para los historiadores del arte, los archiveros y los estudiosos de la economía gremial. José María Jimeno Jurío reúne aquí sus estudios sobre los talleres de retablos en Navarra.",
+      "texto": "El segundo volumen sobre los retablos navarros interesa a historiadores del arte y estudiosos de los oficios tradicionales. José María Jimeno Jurío investiga los talleres de Asiáin y otros maestros mediante contratos, testamentos y archivos eclesiásticos. El análisis combina las obras artísticas con las condiciones sociales y económicas de sus creadores.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los talleres de Asiáin permiten reconstruir cómo trabajaban los artistas navarros y cómo se organizaban sus familias y relaciones profesionales. Jimeno Jurío utiliza documentación notarial y parroquial para estudiar encargos, formación gremial y vínculos económicos. La iconografía religiosa se interpreta junto con la historia social de quienes elaboraban los retablos.",
+      "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Talleres artísticos de los retablos navarros Vol. I comparte el método prosopográfico y el fondo documental de José María Jimeno Jurío. Este segundo volumen prolonga el examen de los maestros y su entorno laboral.",
+      "texto": "Talleres artísticos de los retablos navarros Vol. I forma la primera parte de la misma investigación sobre artistas y obras de Navarra. El Mundo Gremial amplía la perspectiva hacia la organización de los oficios en la Europa medieval y moderna. Este segundo volumen mantiene el foco documental en los talleres navarros y sus protagonistas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788476819265"
+        "isbn-9788476819265",
+        "isbn-9798995434030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8323e4b9eeb78d52",
-  "origen": "gemini-web"
+  "fuente_hash": "a2e18981c31f0928",
+  "origen": "copilot-web"
 }

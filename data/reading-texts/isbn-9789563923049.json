@@ -1,32 +1,41 @@
 {
   "id": "isbn-9789563923049",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gustav Radbruch y su relativismo interesan a quien estudia filosofía del derecho en un texto breve de 69 páginas. La teología natural sirve de ángulo para mirar el carácter provisional de las leyes humanas.",
+      "texto": "Interesa a juristas y lectores de teoría política que examinen el respaldo moral de las normas: Gustav Radbruch condensa en 69 páginas una reflexión breve. Ediciones Olejnik ofrece el texto en formato compacto.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Discute la provisionalidad de las leyes positivas y el riesgo de que el derecho justifique sistemas autoritarios. Opera como pieza de seminario y debate conceptual más que como tratado extenso.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Senda del derecho, de Oliver W. Holmes, presenta estudiar leyes como profesión conocida, no misterio. El pensamiento Juridico, de Otto Brusiin, defiende la teoría general del derecho como ciencia internacional.",
+      "texto": "Dialoga con Legalidad y legitimidad y Nomos de la tierra en la tensión entre norma, Estado y soberanía. A diferencia de Filosofia del Derecho, se centra en el umbral de injusticia legal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789563921823",
-        "isbn-9789563924268"
+        "isbn-9789564077758",
+        "isbn-9788498361216",
+        "isbn-9788484446033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "aa161c48a3e7bfaf",
-  "origen": "meta-web"
+  "fuente_hash": "a59729d4524102ee",
+  "origen": "gemini-web"
 }

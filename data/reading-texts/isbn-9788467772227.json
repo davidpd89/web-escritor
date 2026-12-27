@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788467772227",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 10 años, El príncipe feliz interesa a lectores de cuentos clásicos con crítica social y contenido moral. Oscar Wilde contrapone la riqueza aparente con la pobreza y la falta de solidaridad. El relato permite reflexionar sobre la generosidad y las diferencias sociales mediante una historia literaria publicada originalmente en 1888.",
+      "texto": "Oscar Wilde criticando con ironía a la sociedad inglesa conviene a lectores desde los 10 años. Su príncipe feliz, publicado en 1888, contrasta el lujo y el poder con el amor y la generosidad entre ricos y pobres.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -12,21 +12,33 @@
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La belleza de la naturaleza y del interior de ciertos personajes se cuenta en 72 páginas desde los 10 años. Consuelo Delgado figura en la autoría junto a Oscar Wilde y Carmen Sáez firma las ilustraciones, en tapa dura o en tapa blanda.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El príncipe feliz y otros cuentos amplía la lectura a otros relatos de Oscar Wilde, mientras que esta edición se concentra en El príncipe feliz. El fantasma de canterville y otros cuentos comparte el uso de elementos imaginativos, pero desarrolla historias diferentes. La crítica a las apariencias sociales constituye un rasgo central de este relato.",
+      "texto": "El fantasma de canterville y otros cuentos ofrece otra cara de Oscar Wilde en sus relatos. El príncipe feliz se centra en las enormes diferencias entre ricos y pobres y en mostrar amor y generosidad.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410177840",
-        "isbn-9788466753784"
+        "isbn-9788410177840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "94292ba4087ecf48",
-  "origen": "copilot-web"
+  "fuente_hash": "91fef5a7df0bf7b9",
+  "origen": "meta-web"
 }

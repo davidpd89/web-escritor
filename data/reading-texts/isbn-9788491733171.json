@@ -1,32 +1,48 @@
 {
   "id": "isbn-9788491733171",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes sigan el universo de Dragon Quest tienen aquí un compendio de 448 páginas. Reúne más de tres décadas de historia y personajes asociados al diseño de Akira Toriyama. Sirve como consulta de fondo más que como relato lineal.",
+      "texto": "Esta guía interesa a aficionados a Dragon Quest desde los 6 años que desean conocer la trayectoria de los videojuegos. La recopilación de personajes, información histórica e ilustraciones permite explorar el desarrollo del universo diseñado por Akira Toriyama durante varias décadas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Su contenido enciclopédico permite realizar consultas sobre personajes y acontecimientos relacionados con la trayectoria de Dragon Quest. También admite una exploración visual de sus ilustraciones en color, alternando la lectura de información histórica con la observación de los diseños.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 448 páginas en tapa dura conforman un volumen de consulta extenso, recomendado desde los 6 años. Las ilustraciones en color ofrecen un acceso visual a los contenidos para los lectores pequeños, mientras la información enciclopédica permite realizar consultas de mayor profundidad.",
       "evidencias": [
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Dragon Ball Super nº 01 comparte el atractivo del trazo de Akira Toriyama, pero aquí manda la guía enciclopédica y no la viñeta secuencial. Frente a Dragon Ball Super nº 03, prescinde del arco argumental para abarcar toda una historia de juegos.",
+      "texto": "Dragon Ball Compendio nº 02/04: Guía de la animación I comparte la documentación de un universo conocido por sus producciones audiovisuales. La diferencia reside en el medio estudiado: esta enciclopedia aborda la historia de Dragon Quest desde su trayectoria en los videojuegos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491460008",
-        "isbn-9788416636495"
+        "isbn-9788416636075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9798ecc607d400e0",
-  "origen": "gemini-web"
+  "fuente_hash": "b05b264f18879293",
+  "origen": "chatgpt-web"
 }

@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788469626214",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños desde 8 años que leen Astérix pueden recibir a Adrenalina, hija de Vercingétorix, en la aldea gala. Sus 48 páginas en tapa dura arrastran a Astérix y a Obélix a nuevas aventuras.",
+      "texto": "Seguidores de Astérix a partir de 8 años tienen aquí un álbum centrado en la llegada de Adrenalina. La hija del jefe galo altera la rutina del poblado y arrastra a Obélix y su compañero.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado desde 8 años, su extensión de 48 páginas encaja con una lectura de una sola sesión. Se edita en tapa dura y Kindle bajo el sello de Editorial Bruño.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los normandos pertenece a la etapa clásica de Albert Uderzo y René Goscinny. La hija de Vercingétorix trae en cambio a Adrenalina a la aldea y pone a la nueva generación en el centro.",
+      "texto": "Mantiene el humor de cuartel y aldea de Astérix en Bretaña y El regalo del César. Aquí el detonante no es un viaje exterior, sino el choque generacional dentro del propio campamento.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469602560"
+        "isbn-9788469602553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "73f60536ac3d1817",
-  "origen": "meta-web"
+  "fuente_hash": "0564ef27f20df3dd",
+  "origen": "gemini-web"
 }

@@ -3,15 +3,25 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Quienes disfrutan de la sátira bélica concentrada hallan en este relato de Arturo Pérez-Reverte un enredo de 1812. Alfaguara reúne en 152 páginas una historia nacida en la prensa de 1993.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Un batallón de prisioneros españoles enrolados a la fuerza intenta pasarse a los rusos. El Emperador lee heroísmo donde hay huida y ordena una carga de caballería con consecuencias imprevisibles.",
+      "texto": "Construye el conflicto sobre un batallón de prisioneros españoles que intenta desertar y es tomado por héroe. La ironía nace del choque entre el cálculo imperial y el desconcierto de tropa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cabo Trafalgar también mira una jornada militar decisiva, la naval de 1805, con rigor y acción. Los barcos se pierden en tierra cambia la guerra por artículos marinos de lirismo y burla, lejos de esta campaña rusa.",
+      "texto": "Coincide con Cabo Trafalgar en el interés por la mecánica de la guerra, pero adopta el sarcasmo de un episodio breve. Frente a Los barcos se pierden en tierra, cambia el artículo marítimo por la ficción satírica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -22,12 +32,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "eb04a8d7661f81a7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788416090471",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 6 años, One Piece Guía nº 05 interesa a lectores que quieren consultar datos del universo pirata. Es el quinto volumen de una colección de cinco libros de referencia. Incluye información sobre más de 300 personajes, las frutas del Diablo, los barcos y el Nuevo Mundo.",
+      "texto": "Desde los 6 años, quien ya sigue One Piece puede consultar aquí su mundo sin leer una aventura nueva. La guía Deep Blue reúne más de 300 personajes y datos sobre barcos piratas y el Nuevo Mundo.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 6 años como punto de partida, funciona como enciclopedia de consulta más que como lectura seguida. Sus 298 páginas en tapa blanda dan espacio a la relación de personajes y a las frutas del Diablo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece Guía nº 05 comparte con One Piece Academia nº 02 el universo de personajes de la serie original. Deep Blue organiza información sobre sus habitantes, barcos y poderes; Academia utiliza esos personajes en una comedia escolar. La primera sirve como referencia y la segunda desarrolla situaciones narrativas en un instituto.",
+      "texto": "One Piece Guía nº 01 Red se centra en presentar personajes, mientras Deep Blue amplía el foco al Nuevo Mundo y los barcos. One Piece Guía nº 03 Yellow, en cambio, se plantea como cuaderno de bitácora de los entresijos de la serie.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411618120"
+        "isbn-9788415480709",
+        "isbn-9788415866985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8147201e54195ac2",
-  "origen": "copilot-web"
+  "fuente_hash": "5a34f083ab5b00af",
+  "origen": "meta-web"
 }

@@ -1,24 +1,28 @@
 {
   "id": "isbn-9788411000512",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Método de cuatro reglas sobre concentración sostenida, orienta a profesionales y estudiantes saturados por la multitarea y las redes. Cal Newport articula la guía con traducción de María Mercedes Correa.",
+      "texto": "Enseña a trabajar sin distracciones a lectores con tareas cognitivamente exigentes. Cal Newport plantea cuatro reglas frente a hiperconexión y multitarea. La falta de concentración se liga a frustración, ansiedad y procrastinación.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye trabajar con profundidad, abrir puertas al aburrimiento y alejarse de redes sociales. La cuarta regla es eliminar lo superficial en 320 páginas. Sirve para reforzar la atención y apartar distracciones tecnológicas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "traduccion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Céntrate (Deep Work): Edición especial comparte el mismo sistema de Cal Newport, pero esta edición en tapa blanda de Ediciones Península prioriza el uso corriente sobre el formato de lujo. Frente a Grit, cambia el foco en la perseverancia vital por rutinas de bloqueo atencional.",
+      "texto": "Grit también busca la cualidad de quienes alcanzan el éxito, allí pasión y perseverancia. Céntrate pone el acento en atención profunda y en eliminar lo superficial. Cambia el rasgo perseverante por reglas contra redes y multitarea.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411004909"
@@ -28,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "caec4dccad03365a",
-  "origen": "gemini-web"
+  "fuente_hash": "6450e4a8d9628501",
+  "origen": "meta-web"
 }

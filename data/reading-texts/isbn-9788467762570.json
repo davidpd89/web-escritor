@@ -4,18 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 3 a 5 años, Un dinosaurio despistado se recomienda a niños que empiezan a comprender las consecuencias de sus olvidos. Totó suele perder de vista pequeñas obligaciones, pero uno de sus descuidos amenaza con decepcionar a un amigo. El cuento relaciona la amistad con la responsabilidad personal.",
+      "texto": "Para niños de 3 a 5 años que empiezan a familiarizarse con la lectura y disfrutan de los cuentos de dinosaurios. Las peripecias de Totó permiten acercarse a situaciones reconocibles durante la infancia, especialmente las relacionadas con los despistes y la responsabilidad hacia los amigos.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Totó protagoniza un cuento de 32 páginas recomendado para niños de 3 a 5 años. Pertenece al nivel 0 de Aprendo a LEER con Susaeta y presenta un conflicto sencillo relacionado con los olvidos. Las ilustraciones acompañan esta lectura de iniciación, centrada en las consecuencias de un descuido que afecta a un amigo.",
+      "texto": "Las 32 páginas de este cuento ilustrado están pensadas para niños de 3 a 5 años que comienzan a reconocer palabras y seguir historias. Su pertenencia al nivel 0 de Leer con Susaeta permite utilizarlo tanto en sesiones de lectura acompañada como en los primeros intentos de lectura autónoma.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial",
         "otros_papeles"
@@ -23,7 +25,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ratoncito Pérez también pertenece al nivel 0 de Leer con Susaeta y utiliza un personaje reconocible para acercar la ficción a los primeros lectores. Un dinosaurio despistado centra su historia en Totó y las consecuencias de olvidar algo importante para un amigo. 100 cuentos cortos ofrece relatos independientes en formato de cartas.",
+      "texto": "El ratoncito Pérez pertenece al mismo nivel de iniciación lectora, aunque recupera un personaje tradicional en lugar de presentar un dinosaurio olvidadizo. Por su parte, 100 cuentos cortos ofrece una historia diferente en cada carta, frente al relato único centrado en Totó.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
@@ -37,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "50747c635871ebb9",
-  "origen": "copilot-web"
+  "fuente_hash": "f64a9215bdad6f22",
+  "origen": "chatgpt-web"
 }

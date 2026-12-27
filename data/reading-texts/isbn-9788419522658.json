@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de Amanda Black que disfrutan resolviendo acertijos encontrarán una propuesta interactiva ambientada en los archivos de la familia. La heredera del culto de Maat acompaña una colección de enigmas y misiones relacionados con los secretos de sus antepasados y el universo de la serie.",
+      "texto": "Desde los 9 años, 51 enigmas por resolver ofrece actividades para investigar los secretos de la familia Black. Interesa a niños que disfrutan resolviendo acertijos y conocen el universo de Amanda Black. Los casos proceden de los archivos familiares y permiten participar en las investigaciones de sus antepasados.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El lector acompaña a Amanda en una incursión por los archivos Black y participa en la resolución de acertijos, enigmas y misterios. Las actividades permiten explorar el universo de la serie mediante pequeños retos que requieren observar pistas, relacionar información y encontrar soluciones.",
-      "evidencias": [
+        "edad_recomendada",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Los 51 enigmas se resuelven siguiendo las pistas de los archivos Black y participando en las misiones de Amanda. Cada actividad plantea un misterio o acertijo relacionado con la historia de su familia. El lector adopta un papel activo al buscar soluciones, en lugar de limitarse a seguir una aventura narrada.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Para niños a partir de 9 años, el volumen reúne 128 páginas de juegos y misterios ilustrados por David G. Forés. Su estructura de actividades permite resolver casos de manera independiente y regresar a los archivos familiares en distintas sesiones. La edición se presenta en tapa dura.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Misterio S.A. 2 - No entres al parque comparte el planteamiento interactivo de aventura y misterio dentro de una serie infantil de los mismos autores. Amanda Black - 51 enigmas por resolver se centra específicamente en acertijos y actividades vinculados a los archivos familiares, sin desarrollar una aventura narrativa convencional.",
+      "texto": "Misterio S.A. 2 - No entres al parque también incorpora misterio y participación del lector, pero desarrolla una aventura interactiva con fantasmas. 51 enigmas por resolver reúne acertijos independientes vinculados a Amanda Black. Misterio S.A. 1 - Los fantasmas no existen comparte el componente detectivesco, aunque pertenece a otra serie.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387994457"
+        "isbn-9791387994457",
+        "isbn-9791387695552"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: formato: «versión Kindle permiten» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "10d61f710361acd4",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

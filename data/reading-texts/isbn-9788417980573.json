@@ -1,35 +1,40 @@
 {
   "id": "isbn-9788417980573",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años en 158 páginas, esta edición de Esstudio Ediciones sirve a los lectores que quieren el clásico de Lewis Carroll en un volumen contenido en tapa blanda. Funciona como entrada a la ficción de lógica invertida.",
+      "texto": "Desde los 7 años, Alicia en el país de las maravillas presenta una aventura fantástica que comienza con la caída de una niña por un agujero. Interesa a lectores infantiles que disfrutan de mundos con reglas inesperadas y personajes extraordinarios. Alicia encuentra criaturas con rasgos humanos en un entorno que cuestiona la lógica cotidiana.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 7 años, esta versión de Alicia en el país de las maravillas reúne la narración en 158 páginas. Su extensión permite seguir una aventura completa con distintos encuentros y situaciones fantásticas. La lectura exige aceptar cambios de lógica y personajes que combinan características humanas y animales.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "autores",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En su catálogo afín figura El arte de Heikala: reinos de la imaginación, con la que comparte el atractivo por lo imaginario, aunque aquí se lee una novela fundacional y no un compendio gráfico. Frente a El paisajismo en el barroco sevillano, sustituye el estudio pictórico por la fantasía narrativa.",
+      "texto": "A Mateo le gusta el Bolero de Ravel también presenta el acceso a un mundo fantástico, pero lo relaciona con la experiencia de escuchar música. Cómo dibujar cualquier cosa para niños propone actividades gráficas paso a paso. Alicia en el país de las maravillas desarrolla una narración literaria basada en encuentros con criaturas extraordinarias.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426742582",
-        "isbn-9791370205355"
+        "isbn-9788498748239",
+        "isbn-9791388310805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a0cf85d255502f29",
-  "origen": "gemini-web"
+  "fuente_hash": "e3570780343beaec",
+  "origen": "copilot-web"
 }

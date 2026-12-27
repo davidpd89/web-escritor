@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de teatro clásico y estudiosos de la producción dramática de Pedro Calderón de la Barca. El pleito matrimonial del cuerpo y el alma pertenece a su repertorio teatral y se integra en una colección de estudios dedicada a la literatura románica.",
+      "texto": "Pensado para especialistas en estudios románicos: pertenece a la serie Hamburger Romanistische Studien bajo la firma de Pedro Ma Calderon de la Barca Engelbert. Su registro académico orienta a bibliotecas universitarias y seminarios de texto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El cuerpo y el alma aparecen como los dos conceptos centrales que articula el título de esta pieza teatral. Sin una descripción argumental disponible, no es posible concretar el tratamiento dramático de esa relación ni atribuirle otros temas específicos.",
+      "texto": "El enfoque es estrictamente documental y de investigación, con De Gruyter Mouton en 328 páginas sin despliegue argumental en la nota. El interés descansa en el aparato crítico del corpus calderoniano.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "212. Comedias, 2 vols. reúne obras teatrales de Lope de Vega y comparte con este volumen el ámbito del teatro clásico. Las dos publicaciones se relacionan con la tradición dramática española, aunque corresponden a autores distintos.",
+      "texto": "A diferencia de La devoción de la cruz, presentada como comedia religiosa con veta trágica, este tomo se sitúa en el circuito de estudio filológico. Con El Tejedor de Segovia comparte la órbita del teatro clásico, pero aquí la entrada prioriza la catalogación académica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788470820236"
+        "isbn-9788484898078",
+        "isbn-9788498162967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a831782f17be6ec8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1c007f1d0bc8810b",
+  "origen": "gemini-web"
 }

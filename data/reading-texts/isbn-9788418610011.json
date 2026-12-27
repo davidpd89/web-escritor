@@ -4,15 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños desde los 3 años que no se deciden por un héroe tienen historias ilustradas de todo Marvel. Cada una se lee en cinco minutos, pensada para soñar con personajes favoritos.",
+      "texto": "Desde los 3 años, Marvel. 5 minutos para soñar reúne aventuras ilustradas de superhéroes pensadas para lecturas breves. Interesa a familias que buscan compartir historias de personajes Marvel antes de dormir. La duración aproximada de cinco minutos por cuento permite incorporar sus aventuras a una rutina de lectura acompañada.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 3 años, los cuentos ilustrados están concebidos para leerse en unos cinco minutos cada uno. El volumen reúne distintas historias de héroes y heroínas Marvel en 216 páginas. La combinación de ilustraciones y episodios breves favorece la lectura compartida con niños que todavía están desarrollando sus habilidades lectoras.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Marvel. Cuentos de 5 minutos acompaña al equipo de héroes más poderosos contra villanos peligrosos. Marvel. Quién es quién cambia el cuento por una guía de 40 personajes para fans.",
+      "texto": "En Marvel. Cuentos de 5 minutos, los superhéroes se enfrentan a villanos que amenazan el mundo, mediante aventuras breves. La guía Marvel. Quién es quién presenta información sobre cuarenta personajes en lugar de contar sus historias. Marvel. 5 minutos para soñar reúne relatos ilustrados de unos cinco minutos, pensados para compartir con los niños antes de dormir.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -23,12 +32,9 @@
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: formato: «tapa blanda permite» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a59d8e57c9d610a6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

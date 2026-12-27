@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de biografía novelada de bailaoras, con la Argentinita desde los cuatro años en un escenario. Alejandra Beigbedere la cruza con García Lorca e Ignacio Sánchez-Mejías.",
+      "texto": "Conecta con quienes siguen vidas de artistas marcadas por la escena: Alejandra Beigbedere traza el recorrido de la Argentinita desde los cuatro años. El retrato enlaza sus giras entre París, Buenos Aires y Nueva York con los cafés de Málaga.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La Argentinita descubre a los cuatro años que bailar es su destino y cautiva con pasos y voz a mentes brillantes de su época. García Lorca, fiestas flamencas e Ignacio Sánchez-Mejías acompañan triunfos de París a Buenos Aires, Málaga y Nueva York. Guerra civil, miedo y pérdidas ponen a prueba a una mujer sostenida por el baile.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La entrega a la danza choca con el estallido de una guerra civil, los duelos personales y el romance con Ignacio Sánchez-Mejías. Grijalbo sostiene esa tensión en 480 páginas donde la amistad con García Lorca acompaña el pulso biográfico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Marilyn Monroe y las estrellas de Hollywood también noveliza vidas culturales, con Audrey Hepburn y Marlene Dietrich. Una pluma en el aire se queda en flamenco, Lorca y guerra civil española.",
+      "texto": "Respecto a A prueba de fuego, centrada en el periplo arquitectónico de Rafael Guastavino en Nueva York, aquí el eje pasa por el flamenco y la escena. Con Assassin's Creed. Renaissance difiere por completo en estructura y registro, ya que este título privilegia el retrato vital sobre la ficción de franquicia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466370127"
+        "isbn-9788445008560",
+        "isbn-9788467063912"
       ]
     }
   ],
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "77964a0758eb95d8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

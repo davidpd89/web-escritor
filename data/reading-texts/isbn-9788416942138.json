@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectoras de romance juvenil con hombre misterioso y secreto por desvelar. Álex paga una imprudencia, sostiene una promesa cada vez más difícil y revive un sentimiento olvidado.",
+      "texto": "Orientado desde los 12 años a quienes buscan un drama sentimental con culpa heredada y misterios personales. Elena García sitúa el conflicto en un protagonista marcado por una mala decisión y un retorno afectivo.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Se recomienda desde los 12 años y lo delicado es el tormento de Álex por una mala decisión y una promesa cada vez más difícil. Una mujer lo está volviendo loco mientras un sentimiento olvidado amenaza con florecer de nuevo.",
+      "texto": "Marcado a partir de 12 años, gira en torno al remordimiento, los secretos ocultos y la presión de un compromiso difícil de sostener. El enfoque prioriza el desgaste emocional sobre el conflicto explícito.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,15 +21,17 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura gira sobre los secretos de Álex y sobre si el sentimiento que renace puede con la promesa que sostiene. Es romance de pasado oculto y tormento, no de aventura ni de entorno laboral, en 424 páginas.",
+      "texto": "Plantea un romance de tensión contenida donde el pasado de Alex reaparece ante una mujer que desestabiliza su cautela. Sus 424 páginas, en Nova Casa Editorial y disponibles en Kindle, extienden el dilema íntimo.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Marca de Sara pone el peligro en deudas, una orden judicial sobre la casa y una trampa al buscar empleo. After sitúa a Tessa en su primer año de universidad, frente al pasado tormentoso y la promesa de Álex.",
+      "texto": "A diferencia de La Marca de Sara, centrada en el duelo y la urgencia económica de un desahucio, aquí domina el enigma de un secreto. Con After comparte el melodrama juvenil, pero con menor foco universitario.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ae5f673a1f15792b",
-  "origen": "meta-web"
+  "fuente_hash": "5889358bacc12302",
+  "origen": "gemini-web"
 }
