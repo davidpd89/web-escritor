@@ -653,7 +653,7 @@ def plural(n: int, one: str, many: str) -> str:
     return f"{n} {one if n == 1 else many}"
 
 
-def render_city_card(city: dict) -> str:
+def render_city_card(atlas: Atlas, city: dict) -> str:
     """Tarjeta con el estilo del catálogo. Tres portadas distintas (una por obra y por imagen: Nueva York enseñaba dos veces
     «Un hombre de honor»); los autores que se nombran son los más buscados (ciudades.json ya los trae en ese orden)."""
     seen, picks = set(), []
@@ -670,11 +670,14 @@ def render_city_card(city: dict) -> str:
     has = [k for k in ("autores", "libros", "lugares") if city[k]]
     name = city_name(city)
     names = ", ".join(a["nombre"] for a in city["autores"][:3])
+    # Los lugares y rutas de las fichas propias también se buscan: «pessoa» no encontraba Lisboa (27/12).
+    propios = [p["name"] for p in atlas.places.values() if p["destination_id"] == city["slug"]]
+    propios += [r["title"] for r in atlas.routes.values() if r["destination_id"] == city["slug"] and r["slug"] in atlas.pages]
     attrs = card_attrs(
         pais=slug_id(city.get("pais") or "otros"), tiene=" ".join(has), title=name,
         autores=str(len(city["autores"])), libros=str(len(city["libros"])), lugares=str(len(city["lugares"])),
         search=" ".join([name, city.get("pais") or ""] + [a["nombre"] for a in city["autores"]]
-                        + [b["titulo"] for b in city["libros"]] + [p["nombre"] for p in city["lugares"]]),
+                        + [b["titulo"] for b in city["libros"]] + [p["nombre"] for p in city["lugares"]] + propios),
     )
     return (
         f'<li class="atlas-card atlas-city-card" data-atlas-card {attrs}>'
@@ -719,7 +722,7 @@ def render_city_hub(atlas: Atlas, cities: list[dict]) -> str:
     order = ('<label><span class="sr-only">Ordenar</span><select name="orden" data-filter="orden" data-atlas-sort>'
              + "".join(f'<option value="{v}">{esc(t)}</option>' for v, t in CITY_ORDER) + "</select></label>")
     panel = brc.filter_panel(search, facets, "")
-    grid = "".join(render_city_card(c) for c in cities)
+    grid = "".join(render_city_card(atlas, c) for c in cities)
     others = other_pages(atlas, cities)
     other_html = ""
     if others:
