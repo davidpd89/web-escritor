@@ -125,7 +125,7 @@ def adaptaciones(filas):
 
 
 def cruce(obras):
-    """{id de libro: [obras]} de los libros que están en la web."""
+    """{id de libro: [obras]} de los libros que están en la web. Deja en obra['libro'] los títulos con los que casó."""
     import portada_provisional
     indice = defaultdict(set)
     for clave, obra in obras.items():
@@ -136,8 +136,12 @@ def cruce(obras):
         for libro in json.loads(Path(fichero).read_text(encoding='utf-8')):
             if not portada_provisional.en_la_web(libro):
                 continue
-            halladas = {o for t in claves(libro['titulo']) for o in indice.get(t, ())
-                        if any(mismo_autor(a, b) for a in libro.get('autores') or [] for b in obras[o]['autores'])}
+            halladas = set()
+            for titulo in claves(libro['titulo']):
+                for o in indice.get(titulo, ()):
+                    if any(mismo_autor(a, b) for a in libro.get('autores') or [] for b in obras[o]['autores']):
+                        halladas.add(o)
+                        obras[o].setdefault('libro', set()).add(titulo)
             if halladas:
                 salida[libro['id']] = sorted(halladas)
     return salida
@@ -193,8 +197,9 @@ def leer_musica(cuerpo):
 TEMPORADA = re.compile(r'\s*[-–:,(]*\s*(?:temporada|season|miniserie|la serie|serie completa)\b.*$', re.I)
 
 
-def casa_video(hallado, pieza):
-    titulos = {norm(t) for t in pieza['titulos'].values()} - {''}
+def casa_video(hallado, pieza, titulos_obra=()):
+    """Mismo título que la adaptación, o que la propia obra («Un cuento de Navidad», 1984), y su año."""
+    titulos = ({norm(t) for t in pieza['titulos'].values()} | set(titulos_obra)) - {''}
     if norm(TEMPORADA.sub('', hallado['titulo'])) not in titulos or not hallado['anio'] or not pieza['anios']:
         return False
     if pieza['serie']:
@@ -208,7 +213,7 @@ def casa_musica(hallado, pieza):
 
 
 def titulos_a_buscar(obra):
-    """Los títulos distintos de sus adaptaciones, los más repetidos y recientes primero."""
+    """El título del libro y los de sus adaptaciones, los más repetidos y recientes primero."""
     peso, forma = defaultdict(lambda: [0, 0]), {}
     for pieza in obra['piezas'].values():
         titulo = pieza['titulos'].get('es') or pieza['titulos'].get('en')
@@ -217,7 +222,9 @@ def titulos_a_buscar(obra):
             forma.setdefault(clave, titulo)
             peso[clave][0] += 1
             peso[clave][1] = max(peso[clave][1], *pieza['anios'])
-    return [forma[c] for c in sorted(peso, key=lambda c: peso[c], reverse=True)[:TITULOS_POR_OBRA]]
+    propios = sorted(obra.get('libro', ()), key=len)[:2]
+    otros = sorted((c for c in peso if c not in propios), key=lambda c: peso[c], reverse=True)
+    return propios + [forma[c] for c in otros[:TITULOS_POR_OBRA - 1]]
 
 
 def buscar(obras, usadas, maximo, dias):
@@ -255,16 +262,19 @@ def buscar(obras, usadas, maximo, dias):
 
 def por_obra(obra, cache):
     video, musica = {}, {}
-    todos = {norm(t) for p in obra['piezas'].values() for t in p['titulos'].values()}
+    todos = sorted({norm(t) for p in obra['piezas'].values() for t in p['titulos'].values()} | obra.get('libro', set()))
+    palabras = {p for t in obra['titulos'] for p in t.split() if len(p) > 3}
     for clave in todos:
         for hallado in cache.get('v:' + clave, {}).get('r', ()):
-            pieza = next((p for p in obra['piezas'].values() if casa_video(hallado, p)), None)
+            pieza = next((p for p in obra['piezas'].values() if casa_video(hallado, p, obra['titulos'])), None)
             if pieza:
                 video[hallado['asin']] = {**hallado, 'serie': pieza['serie'], 'visto': cache['v:' + clave]['fecha']}
         for hallado in cache.get('m:' + clave, {}).get('r', ()):
             if any(casa_musica(hallado, p) for p in obra['piezas'].values()):
                 musica[hallado['asin']] = {**hallado, 'visto': cache['m:' + clave]['fecha']}
-    orden = sorted(video.values(), key=lambda v: (v['prime'], v['anio']), reverse=True)
+    # Primero las incluidas con Prime; entre ellas, la que se llama como el libro («Donkey Xote» no abre la del Quijote).
+    orden = sorted(video.values(), key=lambda v: (v['prime'], norm(v['titulo']) in obra['titulos'],
+                                                  bool(palabras & set(norm(v['titulo']).split())), v['anio']), reverse=True)
     return {k: v for k, v in (('video', orden[:4]), ('musica', list(musica.values())[:2])) if v}
 
 

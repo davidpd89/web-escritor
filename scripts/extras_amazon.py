@@ -54,7 +54,7 @@ def en_pantalla(libro, raiz=RAIZ):
             for pieza in datos['obras'][obra].get(clase, ()):
                 if all(pieza['asin'] != v['asin'] for v in vistos):
                     vistos.append(pieza)
-    salida['video'].sort(key=lambda v: (v['prime'], v['anio'] or 0), reverse=True)
+    salida['video'].sort(key=lambda v: not v['prime'])  # estable: conserva el orden de libros_en_pantalla.py
     return salida
 
 

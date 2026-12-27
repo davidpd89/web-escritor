@@ -78,6 +78,20 @@ class Pantalla(unittest.TestCase):
         for titulo, anio in (('Mujercitas', 1994), ('La Navidad de una mujercita', 2019), ('Mujercitas', None)):
             self.assertFalse(pantalla.casa_video({'titulo': titulo, 'anio': anio}, p), titulo)
 
+    def test_la_pelicula_que_se_llama_como_el_libro(self):
+        p = pieza(('Canción de Navidad', 'A Christmas Carol'), [1984])
+        hallado = {'asin': 'B0', 'titulo': 'Un cuento de Navidad', 'anio': 1984, 'prime': True}
+        self.assertTrue(pantalla.casa_video(hallado, p, {'cuento de navidad'}))
+        self.assertFalse(pantalla.casa_video({**hallado, 'anio': 2009}, p, {'cuento de navidad'}))
+
+    def test_primero_la_que_se_llama_como_el_libro(self):
+        burro = {'asin': 'B1', 'titulo': 'Donkey Xote', 'anio': 2007, 'prime': True}
+        hidalgo = {'asin': 'B2', 'titulo': 'El caballero Don Quijote', 'anio': 2002, 'prime': True}
+        obra = {'titulos': {'don quijote de la mancha'}, 'piezas': {'A': pieza(('Donkey Xote', 'Donkey Xote'), [2007]),
+                                                                  'B': pieza(('El caballero Don Quijote', ''), [2002])}}
+        cache = {'v:donkey xote': {'fecha': HOY, 'r': [burro, hidalgo]}}
+        self.assertEqual([v['asin'] for v in pantalla.por_obra(obra, cache)['video']], ['B2', 'B1'])
+
     def test_temporada_de_una_serie(self):
         p = pieza(('Los Buddenbrook', 'Buddenbrooks'), [2008], serie=True)
         self.assertTrue(pantalla.casa_video({'titulo': 'Los Buddenbrook - Temporada 1', 'anio': 2008}, p))
