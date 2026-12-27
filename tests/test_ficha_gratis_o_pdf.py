@@ -24,7 +24,7 @@ class GratisOPdf(unittest.TestCase):
 
     def test_kindle_unlimited_solo_si_amazon_lo_ofrecia_hace_poco(self):
         texto = respuestas([formato('ebook', 1, 799)], formatos_en_suscripcion={'ebook': HOY})[PREGUNTA]
-        self.assertIn('Con Kindle Unlimited se lee sin pagarlo aparte', texto)
+        self.assertIn('Con Kindle+ (antes Kindle Unlimited) se lee sin pagarlo aparte', texto)
         self.assertNotIn('Unlimited', respuestas([formato('ebook', 1, 799)], formatos_en_suscripcion={'ebook': '2026-01-01'})[PREGUNTA])
 
     def test_sin_kindle_o_sin_publicar_no_sale(self):

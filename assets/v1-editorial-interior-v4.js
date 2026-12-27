@@ -168,7 +168,10 @@
     // Mirrors FAMILY_ALIASES in scripts/build-section-context-nav.py: desde
     // el 09/12 «Editoriales» lleva a las fichas de sellos del catálogo y el
     // directorio antiguo (/editoriales/) sigue marcándolo.
-    const familyAliases = { '/recomendaciones/editoriales/': ['/editoriales/'] };
+    const familyAliases = {
+      '/recomendaciones/editoriales/': ['/editoriales/'],
+      '/recomendaciones/autores/': ['traductores', 'ilustradores', 'narradores', 'actores', 'directores', 'musicos'].map((x) => `/recomendaciones/${x}/`)
+    };
     const scored = context.links.map(([href, label]) => {
       const linkPath = normalise(href);
       const exact = currentPath === linkPath;
@@ -196,6 +199,109 @@
     header.insertAdjacentElement('afterend', nav);
 
     revealActiveContextLink(links);
+  }
+
+  /* Desplegables de «Catálogo» y «Autores» (David, 27/12). Los enlaces salen de recomendaciones/menu.json, que se genera
+     con la web y solo trae páginas que existen: en el HTML serían 3 KB en cada una de las 70.000 páginas. El hueco de la
+     flecha lo reserva la hoja de estilos, así que la barra no se mueve. Con ratón se abre al pasar; con el dedo o el
+     teclado, con la flecha. El panel cuelga de la barra y no de la fila, que se desplaza y lo cortaría. */
+  function buildLibraryMenus() {
+    const nav = document.querySelector('.section-context');
+    const links = nav?.querySelector('.section-context__links');
+    if (!links?.querySelector('a[href="/recomendaciones/"]')) return;
+    fetch('/recomendaciones/menu.json').then((r) => (r.ok ? r.json() : null)).then((menus) => {
+      if (!menus) return;
+      const canHover = matchMedia('(hover:hover) and (pointer:fine)');
+      let open = null;
+      let timer = 0;
+      const close = (focus) => {
+        clearTimeout(timer);
+        if (!open) return;
+        open.panel.hidden = true;
+        open.button.setAttribute('aria-expanded', 'false');
+        if (focus) open.button.focus();
+        open = null;
+      };
+      const show = (item) => {
+        clearTimeout(timer);
+        if (open === item) return;
+        close();
+        item.panel.hidden = false;
+        item.button.setAttribute('aria-expanded', 'true');
+        const bar = nav.getBoundingClientRect();
+        const left = item.link.getBoundingClientRect().left - bar.left;
+        item.panel.style.left = `${Math.max(0, Math.min(left, bar.width - item.panel.offsetWidth))}px`;
+        open = item;
+      };
+      Object.entries(menus).forEach(([href, groups], index) => {
+        const link = links.querySelector(`a[href="${href}"]`);
+        if (!link || !groups.length) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'section-context__toggle';
+        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-controls', `section-menu-${index}`);
+        button.setAttribute('aria-label', `Ver opciones de ${link.textContent}`);
+        const panel = document.createElement('div');
+        panel.className = 'section-context__panel';
+        panel.id = `section-menu-${index}`;
+        panel.hidden = true;
+        groups.forEach((group) => {
+          const box = document.createElement('div');
+          const title = document.createElement('p');
+          title.textContent = group.titulo;
+          const list = document.createElement('ul');
+          group.enlaces.forEach(([label, url]) => {
+            const item = document.createElement('li');
+            const a = document.createElement('a');
+            a.href = url;
+            a.textContent = label;
+            if (url === currentPath) a.setAttribute('aria-current', 'page');
+            item.append(a);
+            list.append(item);
+          });
+          if (group.enlaces.length > 7) list.className = 'is-wide';
+          box.append(title, list);
+          panel.append(box);
+        });
+        const item = { link, button, panel };
+        link.after(button);
+        nav.append(panel);
+        button.addEventListener('click', () => (open === item && !item.hovered ? close() : (item.hovered = false, show(item))));
+        // El panel va detrás de toda la fila: con el tabulador se entra en él desde su flecha y se vuelve a ella.
+        button.addEventListener('keydown', (event) => {
+          if (event.key !== 'Tab' || event.shiftKey || open !== item) return;
+          event.preventDefault();
+          panel.querySelector('a').focus();
+        });
+        panel.addEventListener('keydown', (event) => {
+          if (event.key !== 'Tab') return;
+          const all = panel.querySelectorAll('a');
+          if (document.activeElement !== all[event.shiftKey ? 0 : all.length - 1]) return;
+          event.preventDefault();
+          const next = event.shiftKey ? button : button.nextElementSibling;
+          close();
+          (next || button).focus();
+        });
+        [link, button, panel].forEach((node) => {
+          node.addEventListener('pointerenter', (event) => {
+            if (event.pointerType !== 'mouse' || !canHover.matches) return;
+            clearTimeout(timer);
+            timer = setTimeout(() => { item.hovered = open !== item || item.hovered; show(item); }, open ? 0 : 120);
+          });
+          node.addEventListener('pointerleave', (event) => {
+            if (event.pointerType !== 'mouse' || !canHover.matches) return;
+            clearTimeout(timer);
+            timer = setTimeout(() => close(), 220);
+          });
+        });
+      });
+      document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && open) close(nav.contains(document.activeElement)); });
+      nav.addEventListener('focusout', (event) => { if (open && event.relatedTarget && !nav.contains(event.relatedTarget)) close(); });
+      document.addEventListener('pointerdown', (event) => { if (open && !nav.contains(event.target)) close(); });
+      nav.addEventListener('click', (event) => { if (event.target.closest('.section-context__panel a')) close(); });
+      links.addEventListener('scroll', () => close(), { passive: true });
+    }).catch(() => {});
   }
 
   // Deja a la vista el enlace actual dentro de la fila desplazable de la barra
@@ -318,6 +424,7 @@
   function init() {
     normalizeMemoriaLinks();
     buildContextNav();
+  buildLibraryMenus();
     buildSiblingPager();
     prepareMediaSlots();
   }
