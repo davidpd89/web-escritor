@@ -105,7 +105,8 @@ html.v1 .bk .bk-autor{display:flex;flex-wrap:wrap;align-items:center;gap:1.3rem;
 html.v1 .bk .bk-autor .catalogue-author-photo{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;}
 html.v1 .bk .bk-autor>:last-child{flex:1 1 9rem;min-width:0;}
 html.v1 .bk .bk-autor p{margin-top:.35rem;font-size:.93rem;line-height:1.55;}
-html.v1 .bk .bk-autor p+p{font-weight:700;}
+html.v1 .bk .bk-autor p+p:last-child{font-weight:700;}
+html.v1 .bk .bk-autor .catalogue-source{margin:0;font-size:.78rem;}
 
 /* Carruseles. */
 html.v1 .bk .catalogue-related{margin:0 0 2.2rem;padding:0;border:0;}

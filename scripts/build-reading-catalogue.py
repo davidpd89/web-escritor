@@ -5368,18 +5368,31 @@ def author_carousel(data, book):
     return carousel('author-books', 'Otros libros de ' + book['autores'][0], 'Otros libros del autor', 'del autor', [(x, None) for x in books], authors=False, full=True) if books else ''
 
 
+def biography_source_line(a):
+    """La línea «Nota biográfica: …» con su enlace y su licencia; vacía si el autor no tiene nota con fuente."""
+    if not a.get('biografia_breve') or not a.get('biografia_fuente_url'):
+        return ''
+    label = 'Nota biográfica: ' + esc(a.get('biografia_fuente_nombre') or 'editorial')
+    if not third_party_links.dead(a['biografia_fuente_url']):
+        label = '<a href="' + esc(a['biografia_fuente_url']) + '" target="_blank" rel="noopener noreferrer">' + label + ' ↗' + NEW_TAB + '</a>'
+    return '<p class="catalogue-source">' + label + (' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '') + '</p>'
+
+
 def author_about(b):
-    """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Solo con
-    texto propio del autor."""
+    """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Sin texto
+    propio, las de su nota biográfica, con la fuente a la vista; sin ninguna de las dos no sale."""
     a = _author_by_name(author_records()).get(b['autores'][0]) if b.get('autores') else None
     if a is None or a['nombre'] in COLLECTIVE_AUTHORS:
         return ''
     intro = ((AUTHOR_TEXTS.get(a['slug']) or {}).get('intro') or '').strip()
+    source = '' if intro else biography_source_line(a)
+    if not intro and source:
+        intro = a['biografia_breve'].strip()
     if not intro:
         return ''
-    text = ' '.join(re.split(r'(?<=[.!?])\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
+    text = ' '.join(re.split(r'(?<=[.!?])(?<!\b[A-ZÁÉÍÓÚÑ]\.)\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
     return ('<section class="bk-caja bk-autor" aria-labelledby="sobre-autor">' + author_photo(a) + '<div><h2 id="sobre-autor">Sobre ' + esc(a['nombre']) + '</h2><p>' + esc(text)
-            + '</p><p><a href="' + author_url(a) + '">Todos sus libros y por dónde empezar</a></p></div></section>')
+            + '</p>' + source + '<p><a href="' + author_url(a) + '">Todos sus libros y por dónde empezar</a></p></div></section>')
 
 
 # «Por dónde empezar» en la ficha (David, 23/12): qué leer primero de la saga o del autor de este libro. Solo con
@@ -6140,8 +6153,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     if own:
         bio=own['intro']
         has_bio=True
-    bio_label='Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'editorial')
-    biography_source='' if own else ('<p class="catalogue-source">'+(bio_label if third_party_links.dead(a['biografia_fuente_url']) else '<a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">'+bio_label+' ↗'+NEW_TAB+'</a>')+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
+    biography_source='' if own else biography_source_line(a)
     context='<section aria-labelledby="author-context"><h2 id="author-context">Su obra en este catálogo</h2><p>'+esc(summary)+'</p>'
     if topics:
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()))
@@ -6177,7 +6189,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     count_anchor='#author-books' if items else ('#author-upcoming' if coming else '')
     count_html=('<a href="'+count_anchor+'">'+count_text+'</a>') if count_anchor else count_text
     breakdown_html=('<span class="catalogue-author-breakdown"> · '+str(len(upcoming))+(' próxima edición' if len(upcoming)==1 else ' próximas ediciones')+'</span>') if upcoming else ''
-    life=life_line(a) if person_like else ''
+    life=life_line(a,birthplace=True) if person_like else ''
     chips=''.join('<li><a href="'+tag_href(g)+'"'+genre_attr([g])+'>'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
     cta=('<p class="catalogue-author-cta"><a class="catalogue-buy-link" href="'+esc(amazon_author_destination(a,selected))+'"'+sponsored+'>'+amazon_author_label(a,selected)+' <span aria-hidden="true">↗</span>'+NEW_TAB+'</a></p>') if person_like else ''
     photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+'</figure>') if person_like else ''
@@ -6217,6 +6229,10 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         person['birthDate']=a['nacimiento']
     if a.get('fallecimiento'):
         person['deathDate']=a['fallecimiento']
+    if person_like and a.get('lugar_nacimiento'):
+        person['birthPlace']={'@type':'Place','name':a['lugar_nacimiento']}
+    if person_like and (country:=nombre_de_lugar(a.get('pais') or '')):
+        person['nationality']={'@type':'Country','name':country}
     if a.get('foto'):
         person['image']=photo_object(a)
     if genres and person_like:
@@ -7476,13 +7492,14 @@ def life_date_label(value):
     return f'{d.day} de {MONTHS_ES[d.month]} de {d.year}'
 
 
-def life_line(a):
+def life_line(a, birthplace=False):
     born, died = life_date_label(a.get('nacimiento')), life_date_label(a.get('fallecimiento'))
+    place = birthplace and a.get('lugar_nacimiento') or ''
     if born and died:
-        return born + ' – ' + died
+        return (place + ', ' if place else '') + born + ' – ' + died
     if died:
         return 'Falleció: ' + died
-    return ('Nació: ' + born) if born else ''
+    return 'Nació: ' + ', '.join(x for x in (place, born) if x) if born or place else ''
 
 
 def author_century(a):
