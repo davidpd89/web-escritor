@@ -184,6 +184,8 @@ AUTORES_UNIFICADOS = {
     'Dante Alighieri': ('Dante',),
     'Diego de Hojeda': ('Hojeda',),
     'Elena Crespi i Asensio': ('Elena Crespi',),
+    'Charlotte Brontë': ('Charlotte Brontó',),
+    'Anne Brontë': ('Anne Brontó',),
     'Emily Brontë': ('Emily Bront',),
     'Iñigo Saldise Alda': ('I-igo Saldise Alda',),
     'Liudmyla Pytel': ('Pytel',),
