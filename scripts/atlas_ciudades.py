@@ -366,7 +366,35 @@ RULES = {
                  r"|alta sociedad|aristocracia|burguesía|élites|periferia|afueras|hampa|noches)\s+(?:de|del)\s+(?:la\s+)?{C}\b",
     "viaje": r"\b(?:llega|llegan|regresa|regresan|vuelve|vuelven|se muda|se mudan|se traslada|se trasladan|huye|huyen"
              r"|se instala|se instalan|aterriza|desembarca|emigra|emigran)\s+a\s+(?:la\s+)?{C}\b",
+    # n23 (27/12): más formas de contexto. Se miden igual (40 al azar; se quedan solo con 38 aciertos o más).
+    "recorre": r"\b(?:recorre|recorren|recorrido por|deambula por|deambulan por|pasea por|pasean por|vaga por|vagan por"
+               r"|callejea por)\s+(?:las\s+calles\s+de\s+|los\s+barrios\s+de\s+)?(?:la\s+)?{C}\b",
+    "corazon_de": r"\b(?:en|desde)\s+(?:el\s+corazón|pleno\s+centro|el\s+centro\s+histórico|el\s+casco\s+antiguo|las\s+afueras"
+                  r"|los\s+alrededores|un\s+barrio|un\s+suburbio|un\s+piso|un\s+ático|una\s+pensión|un\s+café|una\s+librería"
+                  r"|un\s+hotel|una\s+comisaría|un\s+colegio|el\s+puerto)\s+(?:de|del)\s+(?:la\s+)?{C}\b",
+    "en_la_adj": r"\ben\s+(?:la|el|aquella|aquel)\s+{C}\s+(?:nazarí|musulmana|árabe|andalusí|romana|medieval|barroca|renacentista"
+                 r"|imperial|colonial|virreinal|franquista|republicana|ocupada|sitiada|bombardeada|modernista|bohemia|contemporánea"
+                 r"|actual|de\s+hoy|moderna|decimonónica|victoriana|isabelina|ilustrada|de\s+posguerra|de\s+entreguerras)\b",
+    "escenario": r"\b(?:con|teniendo)\s+(?:la\s+|el\s+)?{C}\s+(?:[\wáéíóúñü]+\s+){0,3}?(?:como|de)\s+(?:escenario|telón de fondo)\b",
 }
+# n23: nombres que también son de otra ciudad (por eso siguen en AMBIGUOUS) y que en este catálogo, de editoriales
+# españolas, casi siempre son la española. Solo entran con una regla de contexto (nunca sueltos) y si la sinopsis no
+# nombra el otro país. Se miden juntos como la regla «ambiguas».
+AMBIGUOUS_ES = {
+    "Valencia": ("Q8818", r"Venezuela|venezolan|Carabobo|Valencia\s+(?:C\.?\s?F|Basket)"),
+    "Granada": ("Q8810", r"Nicaragua|nicaragüense"),
+    "Córdoba": ("Q5818", r"Argentina|argentin"),
+    "Toledo": ("Q5836", r"Ohio|Estados Unidos|EE\.?\s?UU"),
+}
+# Otras formas de nombrar Ciudad de México en las sinopsis.
+EXTRA_NAMES = {"México D. F.": "Q1489", "México D.F.": "Q1489", "México DF": "Q1489", "CDMX": "Q1489",
+               "Ciudad de Méjico": "Q1489"}
+# Regla «titulo» (n23): la ciudad en el título («Granada, 1492», «La Valencia de…»). Fuera guías, planos y mapas.
+GUIDE = re.compile(r"\b(?:Gu[ií]a|Guide|Plano|Mapa|Callejero|Lonely Planet|Top 10|Trotamundos|Michelin|Marco Polo)\b", re.I)
+GUIDE_CATEGORY = re.compile(r"Viajes|Mapas|Guías")
+FICTION = re.compile(r"Ficción por género|Ficción contemporánea|Ficción histórica|Ficción clásica|> Literaria|Acción y aventura"
+                     r"|Literatura mundial|Policíaca|Fantasía|Novelas|Cómics|Manga|Historias cortas|Romántica|Teatro")
+NOT_FICTION = re.compile(r"Ensayos|teoría literaria|universitarios|Poesía|Biografías|Viajes|^Historia >|Arqueología")
 # Precisión medida a mano leyendo casos al azar (26/12/2026, .ci/samuel-atlas-2026-12-26.md): solo se publican
 # las reglas con 95 aciertos de cada 100 o más. Semilla 11, 50 por regla (o todas si hay menos).
 PRECISION = {
@@ -375,6 +403,13 @@ PRECISION = {
     "calles_de": {"aciertos": 48, "leidos": 50},
     "viaje": {"aciertos": 44, "leidos": 46},
     "en_la_de": {"aciertos": 44, "leidos": 46},
+    # n23 (27/12/2026): 40 al azar por regla (semilla 77) o todas si hay menos; se aprueba con 38 de 40 (95 %) o más.
+    "titulo_en": {"aciertos": 26, "leidos": 27},
+    "ambiguas": {"aciertos": 36, "leidos": 36},
+    "corazon_de": {"aciertos": 19, "leidos": 20},
+    "titulo_de": {"aciertos": 26, "leidos": 31},
+    "en_la_adj": {"aciertos": 18, "leidos": 20},
+    "recorre": {"aciertos": 8, "leidos": 9},
 }
 APPROVED = sorted(r for r, p in PRECISION.items() if p["aciertos"] * 100 >= 95 * p["leidos"])
 # Ruido antes del nombre: editoriales, universidades, clubes, premios, biografía del autor.
@@ -427,7 +462,11 @@ SELECT ?c ?es ?pop ?country ?countryLabel ?co WHERE {
     by_name: dict[str, set] = defaultdict(set)
     pops: dict[str, int] = {}
     for q, entry in big.items():
+        # n23 (27/12): Zaragoza tiene dos entidades (Q10305 y el municipio Q31926034, con otro país en la caché): se
+        # resuelve a la ciudad que contiene la entidad antes de buscar homónimos; si no, Zaragoza salía «homónima» de sí misma.
         q = ALIAS.get(q, q)
+        if q in cache["lugares"]:
+            q = city_of(q, cache["lugares"]) or q
         by_name[entry["label"]].add(q)
         pops[q] = max(pops.get(q, 0), entry["pop"])
     common_words = common_words or set()
@@ -463,7 +502,81 @@ def lowercase_words(books: list[dict]) -> set:
     return {w for w, n in single.items() if n >= 3}
 
 
+TITLE_MIN_AUTHORS = 5
+
+
+def cities_with_authors(cache: dict, books: list[dict], minimum: int = TITLE_MIN_AUTHORS) -> set:
+    """Ciudades con al menos `minimum` autores del catálogo (nacidos, residentes o muertos allí): las que pueden tener
+    página. La regla «titulo» solo mira estas: fuera, el nombre suele ser una persona (Batman, Sofía, Lorca, Nara)."""
+    names = {n for b in books for n in b.get("autores") or []}
+    qids = {a["wikidata"] for a in catalogue_authors() if a["nombre"] in names and a.get("wikidata")}
+    count: Counter = Counter()
+    for q, rels in cache.get("autores", {}).items():
+        if q in qids:
+            count.update({city_of(p, cache["lugares"]) for ps in rels.values() for p in ps} - {None})
+    return {c for c, n in count.items() if n >= minimum}
+
+
+def is_fiction(book: dict) -> bool:
+    cats = book.get("categorias_amazon") or []
+    return any(FICTION.search(c) for c in cats) and not any(NOT_FICTION.search(c) for c in cats)
+
+
+def scan_titles(books: list[dict], names: dict, allowed: set) -> list[dict]:
+    """Regla «titulo»: la ciudad en el título de una obra de ficción, en una de estas formas: tras preposición
+    («Aristócratas de Londres»), con año («Granada, 1492»), «La Valencia de…» o el título es la ciudad («Londres»).
+    El nombre suelto en cualquier título acertaba 22 de 40 (Lorca, Darwin, Batman, ensayos sobre Roma)."""
+    every = re.compile("(?<![\\wáéíóúñü])(?:" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True))
+                       + ")(?![\\wáéíóúñü])")
+    names = {n: q for n, q in {**names, **{n: q for n, (q, _) in AMBIGUOUS_ES.items()}}.items() if q in allowed}
+    alternation = "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True))
+    city = rf"(?P<city>{alternation})(?![\wáéíóúñü])"
+    # «de {C}» va aparte (titulo_de): tras un personaje es su origen, no el escenario («doña Catalina de Oviedo»).
+    forms = [("titulo_en", re.compile(rf"(?<![\wáéíóúñü])(?:en|desde|hacia|sobre|a)\s+(?:la\s+|el\s+)?{city}")),
+             ("titulo_en", re.compile(rf"^(?:La|El)\s+{city}\s+(?:de|del)\b")),
+             ("titulo_en", re.compile(rf"(?<![\wáéíóúñü]){city},?\s+(?:1\d{{3}}|20\d\d)\b")),
+             ("titulo_en", re.compile(rf"^{city}\s*(?:$|[:.(,])")),
+             ("titulo_de", re.compile(rf"(?<![\wáéíóúñü])(?:de|del)\s+(?:la\s+|el\s+)?{city}"))]
+    cues = {n: re.compile(c) for n, (_, c) in AMBIGUOUS_ES.items()}
+    hits = []
+    for book in books:
+        title = book.get("titulo") or ""
+        if GUIDE.search(title) or any(GUIDE_CATEGORY.search(c) for c in book.get("categorias_amazon") or []):
+            continue
+        if not is_fiction(book):
+            continue
+        seen = set()
+        for rule, m in ((rule, m) for rule, rx in forms for m in rx.finditer(title)):
+            city = m.group("city")
+            before, after = title[max(0, m.start() - 60):m.start()], title[m.end():m.end() + 12]
+            if NOISE_BEFORE.search(before) or NOISE_AFTER.search(after):
+                continue
+            text = synopsis_text(book)
+            if city in cues and cues[city].search(title + " " + text):
+                continue
+            # La sinopsis sitúa la historia en otra ciudad y nunca nombra esta: «Valencia» (Michelle Tea) pasa en San
+            # Francisco; «Granada» (novela), en París y Los Ángeles.
+            if text and city not in text and every.search(text):
+                continue
+            # Y la sinopsis tiene que nombrarla: solo con el título acertaba 36 de 40 («Sopicidios: … sorteo de un viaje
+            # a Roma», «Eva, no vayas a Berlín en limousine»).
+            if city not in re.sub(r"\s+", " ", text):
+                continue
+            # Y es la primera ciudad que nombra: la sinopsis presenta antes el escenario («Valencia», de Michelle Tea,
+            # empieza «San Francisco, años noventa»).
+            first = every.search(text)
+            if first and first.group(0) != city:
+                continue
+            if names[city] in seen:
+                continue
+            seen.add(names[city])
+            hits.append({"libro": book["id"], "ciudad": names[city], "nombre": city, "regla": rule, "frase": title})
+    return hits
+
+
 def scan(books: list[dict], names: dict) -> list[dict]:
+    names = {**names, **EXTRA_NAMES, **{n: q for n, (q, _) in AMBIGUOUS_ES.items()}}
+    cues = {n: re.compile(c) for n, (_, c) in AMBIGUOUS_ES.items()}
     alternation = "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True))
     compiled = {rule: re.compile(rx.replace("{C}", f"(?P<city>{alternation})")) for rule, rx in RULES.items()}
     hits = []
@@ -476,6 +589,8 @@ def scan(books: list[dict], names: dict) -> list[dict]:
         for rule, rx in compiled.items():
             for m in rx.finditer(text):
                 city = m.group("city")
+                if city in cues and cues[city].search(text):
+                    continue
                 start = text.rfind("\n", 0, m.start()) + 1
                 end = text.find("\n", m.end())
                 paragraph = text[start:end if end != -1 else len(text)]
@@ -489,9 +604,17 @@ def scan(books: list[dict], names: dict) -> list[dict]:
                 if key in seen:
                     continue
                 seen.add(key)
-                hits.append({"libro": book["id"], "ciudad": names[city], "nombre": city, "regla": rule,
-                             "frase": text[max(0, m.start() - 80):m.end() + 80].replace("\n", " ")})
+                hit = {"libro": book["id"], "ciudad": names[city], "nombre": city, "regla": rule,
+                       "frase": text[max(0, m.start() - 80):m.end() + 80].replace("\n", " ")}
+                if city in cues:
+                    hit["ambigua"] = True
+                hits.append(hit)
     return hits
+
+
+def approved_hit(hit: dict, approved: set) -> bool:
+    """Un nombre ambiguo necesita además que la regla «ambiguas» esté aprobada."""
+    return hit["regla"] in approved and (not hit.get("ambigua") or "ambiguas" in approved)
 
 
 def cmd_libros(args) -> int:
@@ -501,24 +624,28 @@ def cmd_libros(args) -> int:
         return 1
     books = published_books()
     names = gazetteer(cache, lowercase_words(books))
-    hits = scan(books, names)
-    by_rule = Counter(h["regla"] for h in hits)
+    hits = scan(books, names) + scan_titles(books, names, cities_with_authors(cache, books))
+    by_rule = Counter("ambiguas" if h.get("ambigua") else h["regla"] for h in hits)
     print(f"libros publicados: {len(books)}; con sinopsis editorial: {sum(1 for b in books if synopsis_text(b))}; "
           f"nombres de ciudad: {len(names)}; coincidencias: {len(hits)} {dict(by_rule)}")
     if args.muestra:
         rng = random.Random(args.semilla)
-        for rule in RULES:
-            pool = [h for h in hits if h["regla"] == rule]
+        wanted = args.reglas.split(",") if args.reglas else list(RULES) + ["titulo_en", "titulo_de", "ambiguas"]
+        for rule in wanted:
+            pool = [h for h in hits if ("ambiguas" if h.get("ambigua") else h["regla"]) == rule]
+            # Los libros ya encontrados por otra regla no cuentan: se mide lo que la regla añade.
             sample = rng.sample(pool, min(args.muestra, len(pool)))
             print(f"\n=== {rule} ({len(pool)}) ===")
             for i, h in enumerate(sample, 1):
-                print(f"{i:02d} [{h['nombre']}] …{h['frase']}…")
+                book = next(b for b in books if b["id"] == h["libro"])
+                print(f"{i:02d} [{h['nombre']}] «{book.get('titulo', '')[:70]}» …{h['frase']}…")
         return 0
     approved = set(APPROVED)
+    kept = [h for h in hits if approved_hit(h, approved)]
     save_json(OUT_BOOKS, {"fecha": date.today().isoformat(), "reglas_aprobadas": sorted(approved),
                           "precision": PRECISION,
-                          "coincidencias": [{k: v for k, v in h.items() if k != "frase"} for h in hits if h["regla"] in approved]})
-    print(f"guardadas {sum(1 for h in hits if h['regla'] in approved)} coincidencias de reglas aprobadas: {sorted(approved)}")
+                          "coincidencias": [{k: v for k, v in h.items() if k != "frase"} for h in kept]})
+    print(f"guardadas {len(kept)} coincidencias de reglas aprobadas: {sorted(approved)}")
     return 0
 
 
@@ -1150,6 +1277,7 @@ def main() -> int:
     books = sub.add_parser("libros")
     books.add_argument("--muestra", type=int, default=0, help="casos al azar por regla para medir la precisión")
     books.add_argument("--semilla", type=int, default=7)
+    books.add_argument("--reglas", default="", help="reglas que muestrear, separadas por comas (por defecto, todas)")
     args = parser.parse_args()
     return {"wikidata": cmd_wikidata, "libros": cmd_libros, "lugares": cmd_lugares, "construir": cmd_construir,
             "clases": lambda a: refresh_classes(load_json(OUT_WD, None)) or 0}[args.cmd](args)

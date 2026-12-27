@@ -1,4 +1,4 @@
-# Atlas literario por ciudades (n20 → n22) — 26-27/12/2026
+# Atlas literario por ciudades (n20 → n23) — 26-27/12/2026
 
 PR: https://github.com/davidpd89/web-escritor/pull/3270 (rama `samuel/atlas-ciudades`, **NO FUSIONAR**: en revisión de David).
 Worktree: `C:/GIT/web-escritor/.worktrees/samuel-atlas`.
@@ -41,6 +41,42 @@ Arreglo extra (27/12, esta sesión): `build-atlas-pages.py` ya no enlaza libros 
 - `puerta_previa.py` en Git Bash mata el shell sin salida: es lo que dejó parada la sesión anterior. Causa: `test-publish-qa-refresh.py` lanza `materializar_generados.py --asegurar` (el catálogo entero; prohibido en local). `test_carga_escribe_solo_lo_publicable.py` y `test_titulos_un_solo_h1.py` (recorre todo el árbol publicado) se colgaron en local: delegados a Actions. Merece fila en `.ci/pendientes/actions/`: la puerta debería excluir los contratos que materializan el catálogo.
 - En local las portadas no se ven (`/assets/reading-covers/…` se reescribe al almacén en `build-public-dist.py`); en producción sí.
 
-## Pendiente
+## Pendiente (n22)
 - Revisión de David de la PR #3270 (sigue sin fusionar).
 - Que Actions confirme los contratos delegados.
+
+## Remate n23 (27/12, 04:45-06:30)
+Unida `origin/main` (#3282, guarda de construcción entera). La forma de las páginas no cambia.
+
+| # | Antes (capturas 03:22) | Después (n23) |
+|---|---|---|
+| 1 Autores sin foto | Círculo gris vacío (`atlas-face--empty`): 10 de 20 en Sevilla, 52 de 96 en Barcelona. | Sus iniciales en el círculo (azul, borde dorado), igual que la ficha de autor de la web (`author_photo` → `catalogue-author-photo--initials`, también en #3268). 0 círculos vacíos en las 4 páginas capturadas. |
+| 2 Hueco blanco en Lugares | Camp Nou y Park Güell (y 16 libros más) con hueco: `ciudades.json` guardaba la ruta antigua de la portada y la carga la versiona al cambiarla (`isbn-…-v87d14a95.webp`): 18 de 533 rutas viejas. | `build-atlas-pages.py` toma portada, ancho y alto del catálogo actual en cada construcción (y quita los libros que ya no están en la web). 0 imágenes rotas en las capturas. Sin portada no se pinta nada. |
+| 3 Salto en móvil | Todas las tarjetas medían lo que la del título más largo (356 px frente a 304) + 12 px: ~64 px en blanco antes de «Los enlaces de Amazon son de afiliado». | Título en 2 líneas como mucho, autor en 1 y nota a .4rem: ~23 px (medido a 390 px en Sevilla, Barcelona y Granada). |
+| 4-5 Pocas ciudades | 22 páginas. Valencia 20 autores/0 libros, Zaragoza 19/0, Granada 10/1, Bilbao 8/1, Buenos Aires 37/6, Ciudad de México 41/5. 423 coincidencias de libros. | **26 páginas** (entran Granada 9 libros, Córdoba 6, Toledo 5, Chicago 6; no sale ninguna). Valencia 3, Zaragoza 2, Bilbao 2 (siguen sin página: mínimo de 5 libros intacto), Buenos Aires 9, Ciudad de México 6, Sevilla 22, Barcelona 53. 612 coincidencias. |
+| 6 Contratos de lo tocado | Rojo por `test_guia_selectores_vivos`: la guía buscaba `#atlas-search-form`, que el índice nuevo ya no tiene. | El paso apunta a `.catalogue-search-area` («Busca una ciudad») y el siguiente habla de ciudades: formato cambiado a propósito, paso actualizado, no borrado. 0 selectores muertos en la zona atlas. Los demás rojos del log los marca la propia puerta como «ya fallan en origin/main» o «leen lo generado». |
+
+### Reglas de ambientación (punto 4): medición a mano
+Se aprueba una regla con 38 de 40 (95 %) o más; con menos de 40 casos se leen todos. Semilla 77 salvo donde se dice.
+- (a) Géneros y materias de Amazon que nombren la ciudad: **0 candidatos**; `categorias_amazon` solo llega a país (México, 62 libros de historia). No hay regla que medir.
+- (b) `titulo_en` (ciudad en el título de una obra de ficción: «en/a/sobre {C}», «{C}, 1714», «La {C} de…», título = ciudad; la sinopsis tiene que nombrarla y ser la primera ciudad que nombra; fuera guías, planos, ensayo, historia, poesía; solo ciudades con 5 autores o más): **26/27 → aprobada** (falla «Manuscrito encontrado en Zaragoza»). Versiones previas descartadas: nombre suelto en cualquier título 22/40 (Lorca, Darwin, Batman); solo ficción 36/40 y 37/40 (semillas 23 y 2312); sin pedir la sinopsis 36/40.
+- (b) `titulo_de` («Los ladrones de Londres»): **26/31 → rechazada** (origen del personaje: «doña Catalina de Oviedo», «El hombre de Londres», «Viaje de Londres a Génova»).
+- (c) `ambiguas`: Valencia, Granada, Córdoba y Toledo (antes nunca se buscaban) solo con una regla de contexto ya aprobada y sin Venezuela/Nicaragua/Argentina/Ohio en la sinopsis: **36/36 → aprobada**.
+- (c) `corazon_de` («en el corazón / las afueras / un barrio / un piso / un hotel / el puerto de {C}»): **19/20 → aprobada** (falla «desde las afueras de Moscú hasta Berlín»).
+- (c) `en_la_adj` («en la Granada nazarí», «la Barcelona modernista»): **18/20 → rechazada** (Virgilio «en la Roma imperial»).
+- (c) `recorre` («deambula por las calles de»): **8/9 → rechazada** («la guía recorre Londres»).
+- (c) `escenario` («con {C} como escenario»): 0 casos.
+- Fallo de clase, no regla: Zaragoza salía «homónima de sí misma» (dos entidades de Wikidata con otro país en la caché); ahora se resuelve cada entidad a su ciudad antes de comparar. Alias de Ciudad de México (CDMX, México D. F.): 0 apariciones.
+
+### Verificaciones n23
+- `build-atlas-pages.py --check`: PASS (26 ciudades, 18 fichas y hub). `check_atlas_release_contract.py`: 0 errores.
+- pytest local: `tests/test_atlas_*.py` (menos `integration_real_catalogue`, que lee fichas generadas), atlas-wikidata-feed, author_atlas_places, zone_atlas_published_link_closure, css_has_raiz, un_solo_azul, check_js_lint_qa, salida_qa_js y los cinco de ANTES DE CADA PUSH: 290 verdes. `test_atlas_retira_fichas_obsoletas` dio PermissionError del `tmp_path` de este PC; con `--basetemp` propio, verde.
+- Nuevo `tests/test_atlas_remate_n23.py` (8): iniciales, portada del catálogo actual, reglas de título y ambiguas, aprobación al 95 %.
+- Guía: zona atlas sin selectores muertos contra la página estática (la prueba completa construye una muestra del catálogo: la cubre Actions).
+- Capturas (Playwright, servidor `qa_static_server.py` con portadas del almacén): `C:/GIT/web-escritor/.ci/capturas-atlas/{barcelona,sevilla,granada,indice}-{movil,escritorio}-n23[-completa].png` y `barcelona-*-n23-lugares.png`. `scrollWidth` = ancho de la ventana en las 8.
+- `puerta_previa.py`: más de 50 contratos → no se ejecuta en local; la cubre Actions.
+
+### Pendiente
+- Que Actions confirme los contratos delegados en la PR #3270. **NO FUSIONAR**: decide David.
+- Valencia, Zaragoza y Bilbao siguen sin página: faltan libros con la ciudad nombrada con precisión en sinopsis o título.
+- Fila nueva de CI: `.ci/pendientes/actions/2026-12-27-guia-de-la-web-un-cambio-de-marcado-del.md`.

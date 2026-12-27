@@ -43,10 +43,10 @@ SITE = _topics.SITE
 
 ATLAS_URL = f"{SITE}/atlas-literario/"
 CSS_OLD = '<link rel="stylesheet" href="/assets/v1-cuaderno-topics.css?v=1"><link rel="stylesheet" href="/assets/cuaderno-index.css?v=1">'
-CSS_PAGE = '<link rel="stylesheet" href="/assets/v1-atlas.css?v=5">'
+CSS_PAGE = '<link rel="stylesheet" href="/assets/v1-atlas.css?v=6">'
 # 25/12/2026 (David): el Atlas no depende del catálogo. Cargaba reading-catalogue.css y cada cambio de versión de esa hoja
 # obligaba a regenerar esta página; ahora tiene su propia copia de las reglas que usa.
-CSS_HUB = '<link rel="stylesheet" href="/assets/atlas-base.css?v=2"><link rel="stylesheet" href="/assets/v1-atlas.css?v=5">'
+CSS_HUB = '<link rel="stylesheet" href="/assets/atlas-base.css?v=2"><link rel="stylesheet" href="/assets/v1-atlas.css?v=6">'
 # Página de ciudad (27/12): misma base que el índice (atlas-base.css) y las reglas de ficha copiadas en v1-atlas.css.
 CSS_CITY = CSS_HUB
 HUB_SCRIPT = '<script defer src="/assets/atlas-catalogue.js?v=3"></script>'
@@ -616,23 +616,33 @@ def load_cities(data_path: Path) -> list[dict]:
     cities = json.loads(path.read_text(encoding="utf-8"))["ciudades"]
     # ciudades.json se genera con el catálogo de ese momento; si después un libro deja de estar en la web, la página no
     # lo enlaza (27/12: Madrid enlazaba un sudoku retirado y el contrato de publicación daba «libro sin HTML»).
-    published = published_book_slugs(data_path.parent.parent / "reading-catalogue" / "libros")
+    # La portada también se toma del catálogo de ahora (n23): la carga versiona la imagen al cambiarla
+    # (isbn-…-v87d14a95.webp) y la ruta guardada en ciudades.json dejaba un hueco blanco (Camp Nou, Park Güell).
+    published = published_books(data_path.parent.parent / "reading-catalogue" / "libros")
     if published:
+        def fresh(books: list[dict]) -> list[dict]:
+            out = []
+            for b in books:
+                now = published.get(b.get("slug"))
+                if now:
+                    out.append({**b, "portada": now.get("portada_local"), "portada_ancho": now.get("portada_ancho"),
+                                "portada_alto": now.get("portada_alto")})
+            return out
         for city in cities:
-            city["libros"] = [b for b in city["libros"] if b.get("slug") in published]
+            city["libros"] = fresh(city["libros"])
             for place in city.get("lugares", []):
-                place["libros"] = [b for b in place.get("libros", []) if b.get("slug") in published]
+                place["libros"] = fresh(place.get("libros", []))
     return cities
 
 
-def published_book_slugs(books_dir: Path) -> frozenset:
-    """Slugs de los libros en la web (misma regla que la ficha: portada_provisional.en_la_web). Vacío sin catálogo."""
+def published_books(books_dir: Path) -> dict:
+    """{slug: libro} de los libros en la web (misma regla que la ficha: portada_provisional.en_la_web). Vacío sin catálogo."""
     files = sorted(books_dir.glob("*.json")) if books_dir.is_dir() else []
     if not files:
-        return frozenset()
+        return {}
     import portada_provisional
-    return frozenset(b["slug"] for path in files for b in json.loads(path.read_text(encoding="utf-8"))
-                     if b.get("slug") and portada_provisional.en_la_web(b))
+    return {b["slug"]: b for path in files for b in json.loads(path.read_text(encoding="utf-8"))
+            if b.get("slug") and portada_provisional.en_la_web(b)}
 
 
 def city_url(city: dict) -> str:
@@ -915,6 +925,12 @@ def books_block(city: dict) -> str:
 REL_TEXT = {"nació allí": "Nació aquí", "vivió allí": "Vivió aquí", "murió allí": "Murió aquí"}
 
 
+def initials(name: str) -> str:
+    """Autor sin foto: sus iniciales, como la ficha de autor de la web (author_photo en build-reading-catalogue.py y
+    #3268); antes, un círculo gris vacío (la mitad de los autores de Sevilla)."""
+    return "".join(w[0] for w in re.findall(r"[^\W\d_][\w'’-]*", name)[:2]).upper() or "·"
+
+
 def authors_block(city: dict) -> str:
     if not city["autores"]:
         return ""
@@ -923,7 +939,7 @@ def authors_block(city: dict) -> str:
         rel = " · ".join(REL_TEXT.get(r, r) for r in a["relaciones"])
         return ('<li class="atlas-person">'
                 + (f'<img class="atlas-face" src="{esc(a["foto"])}" alt="" width="64" height="64" loading="lazy" decoding="async">' if a.get("foto")
-                   else '<span class="atlas-face atlas-face--empty" aria-hidden="true"></span>')
+                   else f'<span class="atlas-face atlas-face--iniciales" aria-hidden="true">{esc(initials(a["nombre"]))}</span>')
                 + f'<span><a href="{author_url(a["slug"])}">{esc(a["nombre"])}</a>'
                 f'<small>{esc(rel)}{" · " + plural(a["libros"], "libro", "libros") + " en el catálogo" if a.get("libros") else ""}</small></span></li>')
     shown, rest = city["autores"][:AUTHORS_SHOWN], city["autores"][AUTHORS_SHOWN:]

@@ -18898,11 +18898,13 @@
   "Q18142": "torre",
   "Q18225059": "teatro a la italiana",
   "Q182683": "bienal",
+  "Q1935049": "escuela militar",
   "Q1966910": "academia nacional",
   "Q19860854": "estructura arquitectónica desaparecida",
   "Q2065736": "bien cultural",
   "Q207694": "museo de arte",
   "Q2085381": "editorial",
+  "Q21000333": "calle comercial",
   "Q210272": "patrimonio cultural",
   "Q2120466": "universidad pontificia",
   "Q21850178": "santuario católico",
@@ -18921,6 +18923,7 @@
   "Q24699794": "edificio de museo",
   "Q2495568": "biblioteca universal",
   "Q25393896": "municipal police in the United States",
+  "Q25550691": "casa consistorial",
   "Q2577114": "concatedral",
   "Q2581649": "college de la Universidad de Oxford",
   "Q26271642": "sistema de bibliotecas",
@@ -18987,7 +18990,10 @@
   "Q7075": "biblioteca",
   "Q708676": "asociación caritativa",
   "Q7138926": "edificio parlamentario",
+  "Q732717": "fuerza del orden",
+  "Q7328910": "colección de arte",
   "Q75135432": "barrio administrativo de Barcelona",
+  "Q7543083": "avenida",
   "Q7900184": "urban university",
   "Q79007": "calle",
   "Q790344": "distrito de Barcelona",
@@ -65269,6 +65275,15 @@
     "label": "Q85764357"
    }
   },
+  "Q1721": {
+   "Q310621": {
+    "alias": [
+     "SV Wehen Wiesbaden"
+    ],
+    "coord": null,
+    "label": "SV Wehen"
+   }
+  },
   "Q1726": {
    "Q102400": {
     "alias": [
@@ -73869,6 +73884,66 @@
      7.65
     ],
     "label": "Juegos Olímpicos de Turín 2006"
+   }
+  },
+  "Q5092": {
+   "Q1141336": {
+    "alias": [
+     "PSINet Stadium",
+     "Ravens Stadium",
+     "Ravens Stadium at Camden Yards"
+    ],
+    "coord": [
+     39.27806,
+     -76.62278
+    ],
+    "label": "M&T Bank Stadium"
+   },
+   "Q1472068": {
+    "alias": [
+     "Johns Hopkins Hospital"
+    ],
+    "coord": [
+     39.2974,
+     -76.5924
+    ],
+    "label": "Hospital Johns Hopkins"
+   },
+   "Q193727": {
+    "alias": [
+     "JHU",
+     "John Hopkins University",
+     "Johns Hopkins University",
+     "The Johns Hopkins University",
+     "Universidad de Johns Hopkins",
+     "Universidad John Hopkins"
+    ],
+    "coord": [
+     39.32889,
+     -76.62056
+    ],
+    "label": "Universidad Johns Hopkins"
+   },
+   "Q5482413": {
+    "alias": [
+     "FSK",
+     "Beltway Bridge",
+     "Key Bridge",
+     "Outer Harbor Crossing"
+    ],
+    "coord": [
+     39.21694,
+     -76.52833
+    ],
+    "label": "puente Francis Scott Key"
+   },
+   "Q7895109": {
+    "alias": [],
+    "coord": [
+     39.30556,
+     -76.61694
+    ],
+    "label": "Universidad de Baltimore"
    }
   },
   "Q51103": {},
@@ -83344,6 +83419,36 @@
     "label": "Real Club Deportivo Mallorca"
    }
   },
+  "Q8851": {
+   "Q1582758": {
+    "alias": [
+     "Catedral de la Encarnacion de Malaga",
+     "Catedral de la Encarnacion de Málaga",
+     "Catedral de la Encarnación de Malaga",
+     "Catedral de la Encarnación de Málaga",
+     "Catedral de Malaga",
+     "Santa Iglesia Catedral Basílica de la Encarnación",
+     "Catedral",
+     "Catedral Basílica de la Virgen de la Encarnación"
+    ],
+    "coord": [
+     36.72004,
+     -4.42012
+    ],
+    "label": "Iglesia Catedral de la Encarnación"
+   },
+   "Q690894": {
+    "alias": [
+     "Aeropuerto de Malaga-Costa del Sol",
+     "MALAGA-COSTA DEL SOL"
+    ],
+    "coord": [
+     36.675,
+     -4.49917
+    ],
+    "label": "Aeropuerto de Málaga-Costa del Sol"
+   }
+  },
   "Q90": {
    "Q1025686": {
     "alias": [
@@ -87612,6 +87717,7 @@
   "Q170478": {},
   "Q1715": {},
   "Q172": {},
+  "Q1721": {},
   "Q1726": {},
   "Q1741": {
    "Q17310225": {
@@ -87870,6 +87976,7 @@
   "Q49218": {},
   "Q494693": {},
   "Q495": {},
+  "Q5092": {},
   "Q51103": {},
   "Q523240": {},
   "Q52535": {},
@@ -89078,6 +89185,18 @@
    }
   },
   "Q8826": {},
+  "Q8851": {
+   "Q695879": {
+    "alias": [
+     "La Rosaleda"
+    ],
+    "coord": [
+     36.73409,
+     -4.42642
+    ],
+    "label": "Estadio La Rosaleda"
+   }
+  },
   "Q90": {
    "Q1025693": {
     "alias": [
@@ -207921,8 +208040,10 @@
   "Bosque de Chapultepec": false,
   "Boston Tea Party": false,
   "Boston University": false,
+  "Buen Retiro": false,
   "Catedral de Nuestra Señora del Pilar": false,
   "Catedral de Santiago de Compostela": false,
+  "Catedral de Sevilla": false,
   "Catedral de Toledo": false,
   "Ciudad Vieja": false,
   "Cuatro Torres": false,
@@ -207930,7 +208051,9 @@
   "East River": false,
   "Eixample de Barcelona": false,
   "Fiestas de San Fermín": false,
+  "Gran Vía de Madrid": false,
   "Jerez de la Frontera": false,
+  "La Alhambra": false,
   "La Pedrera": false,
   "La Sapienza": false,
   "Las Ramblas": false,
@@ -208110,6 +208233,7 @@
   "Q1066676": true,
   "Q1072510": true,
   "Q109711": true,
+  "Q109858": true,
   "Q1123180": true,
   "Q1123493": true,
   "Q1123879": false,
@@ -208124,6 +208248,7 @@
   "Q1229996": false,
   "Q1232180": false,
   "Q128910": false,
+  "Q1292306": false,
   "Q131252": false,
   "Q1322403": true,
   "Q1324163": true,
@@ -208170,6 +208295,7 @@
   "Q212862": false,
   "Q212867": true,
   "Q213274": false,
+  "Q214126": false,
   "Q215003": true,
   "Q21578": false,
   "Q217527": true,
@@ -208178,6 +208304,7 @@
   "Q219694": false,
   "Q220032": false,
   "Q223429": false,
+  "Q231606": true,
   "Q2419290": true,
   "Q24543": false,
   "Q256507": true,
@@ -208185,6 +208312,7 @@
   "Q25864": false,
   "Q270145": false,
   "Q270983": true,
+  "Q271928": true,
   "Q290356": false,
   "Q308963": false,
   "Q311": true,
@@ -208196,6 +208324,7 @@
   "Q383568": false,
   "Q392904": false,
   "Q427163": true,
+  "Q4614": false,
   "Q467025": false,
   "Q47476": true,
   "Q477051": false,
@@ -208231,6 +208360,7 @@
   "Q820887": false,
   "Q824165": false,
   "Q824451": false,
+  "Q827401": true,
   "Q829919": false,
   "Q840133": false,
   "Q84090": true,
@@ -208238,6 +208368,7 @@
   "Q850593": true,
   "Q894583": true,
   "Q926068": false,
+  "Q947907": true,
   "Q9684": false
  }
 }
