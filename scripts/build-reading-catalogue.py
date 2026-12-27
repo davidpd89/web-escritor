@@ -7813,6 +7813,95 @@ def render_week_page(books, data, template):
     return page.replace('</head>', feed + '\n</head>', 1)
 
 
+# Próximos lanzamientos de un género, por semanas (David, 27/12: una de prueba). Una página fija que se renueva sola, no una por
+# mes que caduca: en Google se busca «próximos lanzamientos novela histórica» (posición 7 sin página propia).
+LAUNCHES_BASE = '/recomendaciones/proximos-lanzamientos/'
+LAUNCH_GENRES = {'misterio-y-thriller': {'ruta': ('novela', 'misterio-y-thriller'), 'nombre': 'misterio y thriller', 'de': 'misterio y thriller'}}
+LAUNCH_WEEKS = 10
+LAUNCH_ROW = 12  # portadas por semana; las demás, con el enlace al catálogo filtrado
+LAUNCH_REISSUE = re.compile(r'edici[oó]n (?:limitada|especial|coleccionista|conmemorativa|aniversario)|colecci[oó]n especial|campaña|bolsillo|estuche', re.I)
+LAUNCH_MIN = 12  # con menos libros con día de salida no es una página, es un hueco
+
+
+def launch_books(data, books, genre, anchor):
+    """(nuevos, sagas que siguen, reediciones) del género con día de salida por delante. Reedición: la misma obra o entrega ya
+    estaba en la calle, lo dice el título, ya tiene opiniones o su autor murió; un título repetido entre los que vienen (tapa dura y bolsillo) sale una vez."""
+    limite = (date.fromisoformat(anchor) + timedelta(days=7 * LAUNCH_WEEKS)).isoformat()
+    obra = lambda b: (edition_key(b['titulo']), tuple(sorted(b['autores'])[:1]))  # noqa: E731
+    fuera = {obra(b) for b in books if (b.get('fecha_publicacion') or '9') <= anchor}
+    muertos = {a['nombre'] for a in author_records() if a.get('fallecimiento')}
+    nuevos, sagas, reediciones, vistos, opiniones = [], [], [], set(), audit_ratings()
+    for b in sorted(books, key=lambda b: (b.get('fecha_publicacion') or '', b['titulo'].casefold(), b['id'])):
+        fecha = b.get('fecha_publicacion') or ''
+        if not (len(fecha) == 10 and anchor < fecha <= limite) or genre['ruta'] not in {c['ruta'] for c in amazon_genres(b)} or obra(b) in vistos:
+            continue
+        vistos.add(obra(b))
+        saga = saga_of(data, b)
+        votos = (opiniones.get(b['id']) or (0, 0))[1]  # con opiniones antes de salir, la obra ya estaba en la calle
+        if (obra(b) in fuera or votos >= 10 or LAUNCH_REISSUE.search(b['titulo']) or muertos.intersection(b['autores'][:1])
+                or saga and any(x['fecha_publicacion'] <= anchor for x in saga[1][saga[2]][1] if x.get('fecha_publicacion'))):
+            reediciones.append(b)
+        elif saga and saga[1][saga[2]][0] and saga[2]:
+            sagas.append((b, f'Libro {saga[1][saga[2]][0]} de «{saga[0]}»'))
+        else:
+            nuevos.append(b)
+    return nuevos, sagas, reediciones
+
+
+def render_launches(slug, books, data, template):
+    """Calendario de lo que viene de un género: sagas que siguen, novedades por semana y reediciones aparte. None si hay poco."""
+    genre, anchor = LAUNCH_GENRES[slug], data_anchor(books)
+    if not anchor:
+        return None
+    nuevos, sagas, reediciones = launch_books(data, books, genre, anchor)
+    todos = sorted([*nuevos, *(b for b, _ in sagas)], key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold()))
+    if len(todos) < LAUNCH_MIN:
+        return None
+    canonical, nombre, today = SITE + LAUNCHES_BASE + slug + '/', genre['nombre'], date.fromisoformat(anchor)
+    dia = lambda b: _on_date(life_date_label(b['fecha_publicacion'])).removeprefix('el ')  # noqa: E731
+    conocidos = Counter(a for b in books for a in b['autores'] if a not in COLLECTIVE_AUTHORS)
+    peso = lambda b: (-min(max((conocidos[a] for a in b['autores']), default=0), 20), not has_real_synopsis(b), b['titulo'].casefold())  # noqa: E731
+    semanas, grupos, lunes = '', [], today - timedelta(days=today.weekday())
+    for k in range(LAUNCH_WEEKS + 1):
+        first = lunes + timedelta(days=7 * k)
+        suyos = [b for b in nuevos if first.isoformat() <= b['fecha_publicacion'] <= (first + timedelta(days=6)).isoformat()]
+        if suyos:
+            visibles = sorted(con_variedad(sorted(suyos, key=peso))[:LAUNCH_ROW], key=lambda b: (b['fecha_publicacion'], peso(b)))
+            resto = len(suyos) - len(visibles)
+            semanas += carousel('semana-' + first.isoformat(), 'Semana del ' + week_range_label(first), 'Libros de la semana', 'de la semana', [(b, 'Sale el ' + dia(b)) for b in visibles], full=True,
+                                more=f'<p class="bk-ver-todo"><a href="{esc(catalogue_range_url(first, first + timedelta(days=6)))}">Ver todos los libros de esa semana</a></p>' if resto else '')
+            grupos.append(first)
+    filas_saga = carousel('lanzamientos-sagas', 'Sagas que continúan', 'Libros de sagas que continúan', 'de sagas', [(b, f'{why}, {dia(b)}') for b, why in sagas], full=True) if sagas else ''
+    filas_re = carousel('lanzamientos-reediciones', 'Vuelven a las librerías', 'Reediciones', 'reeditados', [(b, 'Nueva edición, ' + dia(b)) for b in sorted(reediciones, key=peso)[:LAUNCH_ROW]], full=True) if reediciones else ''
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (f'Próximos lanzamientos de {nombre}', LAUNCHES_BASE + slug + '/')]
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + esc(trail[-1][0]) + '</li>'
+    hasta = date.fromisoformat(todos[-1]['fecha_publicacion'])
+    destacados = ([b for b, _ in sagas] + sorted(nuevos, key=peso))[:3]
+    summary = (f'{len(todos)} libros de {nombre} que salen en España hasta {MONTHS_ES[hasta.month]} de {hasta.year}, por semanas: '
+               + _spanish_list([f'«{display_title(b["titulo"])}»' for b in destacados[:2]]) + ' y más.')
+    faq = [(f'¿Qué libros de {nombre} salen próximamente?', '; '.join(f'«{display_title(b["titulo"])}», de {_spanish_list(b["autores"][:2])} ({dia(b)})' for b in sorted(destacados, key=lambda b: b['fecha_publicacion'])) + '.')]
+    if sagas:
+        faq.append((f'¿Qué sagas de {nombre} continúan?', '; '.join(f'«{display_title(b["titulo"])}» ({why[:1].lower() + why[1:]}, {dia(b)})' for b, why in sagas[:4]) + '.'))
+    meses = sorted({b['fecha_publicacion'][:7] for b in todos})
+    cuenta = Counter(b['fecha_publicacion'][:7] for b in todos)
+    por_mes = _spanish_list([f'{cuenta[m]} en {MONTHS_ES[int(m[5:])]} de {m[:4]}' for m in meses])
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + f'<header class="bk-continuacion"><h1>Próximos lanzamientos de {esc(nombre)}</h1><p>{len(todos)} libros con fecha de salida en España: {esc(por_mes)}. Se actualiza cada día.</p></header>'
+            + ficha_pestanas([(i, x) for i, x, on in (('lanzamientos-sagas', 'Sagas que siguen', sagas), ('semana-' + grupos[0].isoformat() if grupos else '', 'Por semanas', grupos),
+                                                      ('lanzamientos-reediciones', 'Reediciones', reediciones), ('lanzamientos-faq', 'Preguntas', True)) if on])
+            + filas_saga + semanas + filas_re
+            + ficha_preguntas('lanzamientos-faq', 'Preguntas', ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
+            + f'<div class="catalogue-end"><a class="text-action" href="{WEEK_URL}">Libros que salen esta semana</a> · <a class="text-action" href="/{ICS_PATH}">Añadir los lanzamientos a tu calendario</a></div></main>')
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': trail[-1][0], 'description': summary, 'inLanguage': 'es', 'dateModified': anchor,
+         'temporalCoverage': anchor + '/' + todos[-1]['fecha_publicacion'], 'mainEntity': {'@id': canonical + '#lista'}},
+        {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': len(todos), 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(todos[:50])]}, _breadcrumb_schema(trail)]}
+    title = title_that_fits([f'Próximos lanzamientos de {nombre} ({today.year}-{hasta.year})' if hasta.year != today.year else f'Próximos lanzamientos de {nombre} {hasta.year}', trail[-1][0]])
+    page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', summary, schema, destacados[0])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
+
+
 # Vistas por formato (20/12, David): el catálogo con el filtro «Formato: Kindle» o «Audiolibro» y URL propia indexable.
 # Mismas tarjetas, filtros y orden que el catálogo; en la vista, cada tarjeta enlaza la compra de ese formato y la
 # cabecera ofrece la prueba gratis del servicio (Kindle Unlimited 3 €, Audible 10 € por alta).
@@ -8609,6 +8698,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     fases.marca(f'categorías de Amazon ({len(categories_with_page)})')
     if week_page := render_week_page(books, data, template):
         outputs[WEEK_URL.lstrip('/') + 'index.html'] = week_page
+    launches = [slug for slug in LAUNCH_GENRES if (page := render_launches(slug, books, data, template)) and outputs.update({f'{LAUNCHES_BASE.strip("/")}/{slug}/index.html': page}) is None]
     format_pages = {}
     for f in FORMAT_PAGES:
         if format_page_books(books, f):
@@ -8642,6 +8732,9 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += parecidos_registry_entries(pilot, by_id)
     registry['entries'] += pantalla_registry_entries(en_pantalla)
     registry['entries'] += category_registry_entries(categories_with_page)
+    registry['entries'] += [{'id': 'reading-index-lanzamientos-' + slug, 'url': LAUNCHES_BASE + slug + '/', 'label': 'Próximos lanzamientos de ' + LAUNCH_GENRES[slug]['nombre'],
+                             'shortLabel': 'Próximos: ' + LAUNCH_GENRES[slug]['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub',
+                             'discoverability': 'secondary', 'audience': ['reader']} for slug in launches]
     if week_page:
         registry['entries'] += [{'id': 'reading-index-novedades-semana', 'url': WEEK_URL, 'label': 'Libros que salen esta semana', 'shortLabel': 'Novedades de la semana', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': WEEK_URL.lstrip('/') + 'index.html'}]
     registry['entries'] += [{'id': 'reading-index-formato-' + FORMAT_PAGES[f]['slug'], 'url': FORMAT_PAGES[f]['url'], 'label': FORMAT_PAGES[f]['h1'], 'shortLabel': FORMAT_PAGES[f]['name'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': FORMAT_PAGES[f]['url'].lstrip('/') + 'index.html'} for f in format_pages]
