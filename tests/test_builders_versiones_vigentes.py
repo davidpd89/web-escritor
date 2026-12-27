@@ -40,7 +40,9 @@ def desfases(textos: dict[str, str], tracked: dict[str, str]) -> list[str]:
 
 class BuildersVersionesVigentesTest(unittest.TestCase):
     def test_scripts_citan_la_version_vigente(self):
-        ficheros = arbol_publicado.listar(ROOT, 'scripts/*.py')
+        # Solo código versionado: con listar() exigía materializar lo generado y la puerta de la PR lo daba por
+        # delegado, así que #3270 subió el atlas a ?v=6 sin tocar TRACKED_ASSETS y main quedó rojo (27/12).
+        ficheros = arbol_publicado.versionados(ROOT, 'scripts/*.py')
         textos = {f: (ROOT / f).read_text(encoding='utf-8') for f in ficheros if f and f not in EXENTOS and (ROOT / f).is_file()}
         self.assertTrue(textos)
         errores = desfases(textos, _tracked_assets())
