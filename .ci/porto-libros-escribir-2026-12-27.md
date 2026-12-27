@@ -41,3 +41,50 @@ puesto), Lamott y Fundéu (solo encontré ASIN B0 sin disponibilidad de papel), 
 - Main está rojo por un contrato que no tiene que ver con esto (`test_reading_builder_robustez`; también falla en local sobre
   c1e750791a3). Está apuntado en `.ci/pendientes/actions/2026-12-27-main-rojo-...`. Los contratos que miran el árbol publicado
   entero (support-nav, aria-live y backslash) quedan para Actions: en local construyen el catálogo.
+
+## Remate (27/12/2026, encargo portodiaz__p20; retomado tras un atasco de la primera ejecución, que no había dejado cambios)
+Mismo árbol, rama y PR (#3276). Sigue con «NO FUSIONAR» hasta que David vea las capturas `final-`.
+
+### Cambios
+- **Portadas**: solo van libros con portada propia en el almacén del catálogo (rutas `/assets/reading-covers/isbn-…`, que
+  `reading_cover_store.apply_to_dist` cambia por la URL del almacén al publicar). Ninguna se enlaza a Amazon ni se recorta.
+  De los 23 libros, 8 tienen portada: Segovia, *El arte de escribir ficción*, Colomer, *Palabros*, Cassany (*Describir el escribir*),
+  Rosal, Cameron y Dillard. Los otros 15 no están en el catálogo ni con otro ISBN de la misma obra (buscado por autor y título en
+  `data/reading-catalogue/libros`): pasan a `sin_portada` en el JSON, con su comprobación guardada. Cada herramienta lleva 3 o 4 de
+  los 8, con orden propio (`herramientas` es ahora `{herramienta: [ids]}`).
+- **Tarjeta como la fila de la ficha**: portada, título (sans, negrita), autor, frase corta (55-68 caracteres, reescritas a partir de
+  las de p18), estrellas y nota, precio, y botón azul «Comprar en Amazon ↗» como el de las tarjetas del catálogo. Portada, título y
+  botón enlazan a Amazon con el tag, `rel` sponsored y `data-gc`.
+- **Nota y precio**: foto fechada guardada en el JSON (`amazon`: precio, fecha, nota, valoraciones); `--actualizar` la refresca
+  desde el catálogo y `assets/reading-market.json`. No se leen en cada construcción porque cambian cada noche y el `--check` del
+  generador pondría main en rojo. El aviso de afiliados dice «Precios y valoraciones de Amazon.es consultados el 26/12/2026».
+  Cameron no tiene nota en el mercado: sale sin estrellas.
+- **Móvil**: fila deslizable en horizontal (scroll-snap, sin JS). El bloque mide unos 720-735 px de alto a 390 px (antes, dos pantallas).
+- **CSS**: hoja propia `assets/libros-escribir.css`, **3.676 bytes (1.312 en gzip)**, solo en las 14 herramientas. No cargan
+  `reading-catalogue.css` (108 KB) ni `ficha-libro.css` (21 KB). HTML añadido por página respecto a p18: personajes +2.758 B (+300 B gzip),
+  manuscrito (4 libros) +4.184 B (+406 B gzip), repeticiones +2.661 B (+265 B gzip). Portadas con `loading="lazy"` y `srcset` 320w.
+- **CSP**: el generador añade `img-src 'self'` a las herramientas que no lo tenían (8 de 14). Sin esa directiva, `apply_to_dist` no
+  tendría dónde añadir el host del almacén y el navegador bloquearía las portadas.
+- Tests (`tests/test_libros_escribir.py`): portada del almacén con su versión 320, img sin Amazon, botón «Comprar en Amazon», hoja
+  propia sin el CSS del catálogo, `img-src 'self'` en la CSP, 3-4 libros por herramienta y frase de 75 caracteres como mucho.
+
+### Verificaciones
+- `pytest tests/test_libros_escribir.py`: 25 aprobados. Tests rápidos de la norma más `test_reading_cover_store`: 109 aprobados.
+  `test_un_solo_azul`, `test_html_eventos`, `test_builders_lf`, `test_scripts_sin_salida_al_importar` y `test_check_js_lint_qa`: aprobados.
+- Navegador (Playwright Chromium headless, servidor propio en hilo, cerrado; portadas servidas desde el almacén público):
+  **14 herramientas × 390 y 1366 px: 28/28 OK**. Comprobado en cada una: 3-4 libros en una sola fila, portadas cargadas y sin recortar
+  (proporción natural), sin desborde de página, botón azul de 44-46 px y sin mayúsculas, ninguna hoja del catálogo cargada y sin errores
+  ni 404 propios. A 390 px la fila se desliza (421-559 px de contenido en 370 px).
+  Fallo encontrado y arreglado: los `.sr-only` del título y la nota escapaban del recorte de la fila y daban 413 px de ancho a 390;
+  se arregla con `position:relative` en cada libro.
+- Capturas `C:/GIT/web-escritor/.ci/capturas-herramientas/final-{personajes,repeticiones,manuscrito}-{390,1366}.png`: con el foco
+  quitado (sin «Saltar al contenido») y desplazadas por debajo de la cabecera fija.
+
+### Fallos y pendientes
+- `puerta_previa.py` (31 contratos) superó los 600 s y se cortó sin dar resultado. Pasé a mano los contratos que puede tocar el diff
+  (arriba). `test_titulos_un_solo_h1` y los que recorren el árbol publicado necesitan construir el catálogo: quedan para Actions.
+- En local, `/recomendaciones/page-order/143.js` da 404 (generado que no está en el checkout parcial): no tiene que ver con esto.
+- La foto de nota y precio hay que refrescarla con `--actualizar` (la regla D4 enseña notas de 30 días o menos). Pendiente decidir
+  si lo hace la carga nocturna.
+- Siguen los de p18: GoatCounter no cuenta estos clics (CSP `connect-src 'none'`) y falta un tag propio de herramientas.
+- Si David quiere más de 8 libros, hay que traer al catálogo (con portada) algunos de `sin_portada`.

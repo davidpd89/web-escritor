@@ -25,7 +25,7 @@ SIN_BLOQUE = {
     "auditor-web", "auditor-pagina-libro", "json-ld-escritores", "eventos-ics", "que-tipo-de-lector-eres",
     "tarjeta-estoy-leyendo", "entrevista-familiar",
 }
-BLOQUE_RE = re.compile(r'<section class="tool-next" [^>]*data-libros-escribir="([^"]+)"[\s\S]*?</section>')
+BLOQUE_RE = re.compile(r'<section class="tool-next libros-escribir" [^>]*data-libros-escribir="([^"]+)"[\s\S]*?</section>')
 
 
 def _pagina(slug: str) -> str:
@@ -35,17 +35,34 @@ def _pagina(slug: str) -> str:
 def test_lista_de_herramientas_del_json():
     assert set(DATA["herramientas"]) == ESCRITURA
     assert DATA["tag"] == TAG
+    ids = {libro["id"] for libro in DATA["libros"]}
+    for slug, libros in DATA["herramientas"].items():
+        assert 3 <= len(libros) <= 4 and len(set(libros)) == len(libros), slug
+        assert set(libros) <= ids, slug
 
 
 def test_libros_completos_y_sin_repetir():
     libros = DATA["libros"]
-    assert 15 <= len(libros) <= 25
+    assert 6 <= len(libros) <= 25
     asins = [libro["asin"] for libro in libros]
     assert len(asins) == len(set(asins))
     for libro in libros:
         assert re.fullmatch(r"[0-9A-Z]{10}", libro["asin"]), libro
-        assert libro["titulo"].strip() and libro["autor"].strip() and len(libro["frase"]) > 20, libro
-        assert libro["herramientas"] and set(libro["herramientas"]) <= ESCRITURA, libro
+        assert libro["titulo"].strip() and libro["autor"].strip() and 20 < len(libro["frase"]) <= 75, libro
+
+
+def test_portadas_propias_del_almacen():
+    """Remate 27/12: cada libro con la portada del catálogo (almacén), nunca enlazada desde Amazon."""
+    import sys
+
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import reading_cover_store as store
+
+    for libro in DATA["libros"]:
+        src = libro["portada"]["src"]
+        assert src.startswith("/assets/reading-covers/isbn-"), libro["id"]
+        assert store.is_stored(src) or (ROOT / src.lstrip("/")).is_file(), libro["id"]
+        assert store.is_stored(src.replace(".webp", "-320.webp")) or (ROOT / src.lstrip("/").replace(".webp", "-320.webp")).is_file()
 
 
 @pytest.mark.parametrize("slug", sorted(ESCRITURA))
@@ -55,8 +72,18 @@ def test_cada_herramienta_lleva_su_bloque(slug):
     assert bloques == [slug], f"{slug}: {bloques}"
     bloque = BLOQUE_RE.search(texto).group(0)
     enlaces = re.findall(r"<a [^>]*href=\"https://www\.amazon\.es[^>]*>", bloque)
-    assert 3 <= len(enlaces) <= 4
-    asins = {libro["asin"] for libro in DATA["libros"] if slug in libro["herramientas"]}
+    assert 3 <= len({re.search(r'href="([^"]+)"', e).group(1) for e in enlaces}) <= 4
+    assert len(re.findall(r'<li>', bloque)) == len(DATA["herramientas"][slug])
+    assert len(re.findall(r'<img class="libros-escribir__img" src="/assets/reading-covers/isbn-', bloque)) == len(DATA["herramientas"][slug])
+    assert "amazon" not in " ".join(re.findall(r'<img [^>]*>', bloque)).lower()
+    assert bloque.count(">Comprar en Amazon <") == len(DATA["herramientas"][slug])
+    # Solo la hoja del bloque, no el CSS del catálogo; y img-src para que el almacén de portadas pueda servirlas.
+    assert '<link rel="stylesheet" href="/assets/libros-escribir.css' in texto
+    assert "reading-catalogue.css" not in texto and "ficha-libro.css" not in texto
+    csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]*)"', texto).group(1)
+    assert re.search(r"(^|;)\s*img-src 'self'", csp), csp
+    por_id = {libro["id"]: libro for libro in DATA["libros"]}
+    asins = {por_id[i]["asin"] for i in DATA["herramientas"][slug]}
     for enlace in enlaces:
         href = re.search(r'href="([^"]+)"', enlace).group(1)
         assert re.fullmatch(r"https://www\.amazon\.es/dp/([0-9A-Z]{10})\?tag=" + TAG, href), href
