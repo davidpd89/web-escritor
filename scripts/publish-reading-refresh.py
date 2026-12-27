@@ -52,7 +52,7 @@ def allowed_path(path):
         r'sitemap-[a-z0-9]+(?:-[a-z0-9]+)*\.xml|'  # hijos del índice sitemap.xml (sitemap_urls.CHILD_NAME)
         r'data/reading-publisher-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
         r'data/reading-screen-texts/(?:de-)?q[0-9]+\.json|'
-        r'data/atlas/libros-lugares\.json|'
+        r'data/atlas/(?:libros-lugares|ciudades|ciudades-libros|ciudades-wikidata)\.json|'
         r'pagefind/[A-Za-z0-9_./-]+)', path)) and '..' not in path.split('/')
 
 
