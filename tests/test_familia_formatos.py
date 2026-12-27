@@ -1,0 +1,66 @@
+"""Dos ediciones que Amazon reúne en una ficha enseñan los mismos formatos con precio."""
+import copy
+import importlib.util
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from reading_amazon_market import completar_familia  # noqa: E402
+
+
+def oferta(formato, asin, precio=None, dia='2026-12-27'):
+    return {'formato': formato, 'url': f'https://www.amazon.es/dp/{asin}?tag=x-21', 'fuente_url': f'https://www.amazon.es/dp/{asin}',
+            'fecha_verificacion': dia, **({'precio_centimos': precio} if precio else {})}
+
+
+def libro(isbn, *ofertas, **k):
+    return {'id': 'isbn-' + isbn, 'isbn13': isbn, 'estado': 'publicado', 'idioma': 'es', 'formatos_compra': list(ofertas), **k}
+
+
+BOLSILLO = libro('9788466391177', oferta('tapa-dura', '8401036623', 2175), oferta('bolsillo', '8466391177', 1135),
+                 oferta('ebook', 'B0G2T3FCD8', 949), oferta('audiolibro', 'B0GCP44VNN'))
+DURA = libro('9788401036620', oferta('tapa-dura', '8401036623', 2175))
+
+
+def formatos(b):
+    return [o['formato'] for o in b['formatos_compra']]
+
+
+def test_la_otra_edicion_recibe_los_formatos_con_precio():
+    b, d = copy.deepcopy([BOLSILLO, DURA])
+    assert completar_familia([b, d]) == 2
+    assert set(formatos(d)) == {'tapa-dura', 'bolsillo', 'ebook'}  # el audiolibro sin precio no se copia
+    assert completar_familia([b, d]) == 0
+
+
+def test_no_se_mezclan_idiomas_ni_ajenos_ni_borradores():
+    for cambio in ({'idioma': 'ca'}, {'estado': 'borrador'}, {'asin_ajenos': ['B0G2T3FCD8', '8466391177']},
+                   {'formatos_solo_terceros': {'formatos': ['ebook', 'bolsillo']}}):
+        b, d = copy.deepcopy([BOLSILLO, DURA])
+        d.update(cambio)
+        assert completar_familia([b, d]) == 0, cambio
+
+
+def test_ni_precios_disparatados_ni_la_misma_edicion_con_otro_nombre():
+    b, d = copy.deepcopy([BOLSILLO, DURA])
+    b['formatos_compra'] = [oferta('tapa-dura', '8401036623', 2175), oferta('tapa-blanda', '8437010000', 31800), oferta('bolsillo', '8401036623', 2175)]
+    assert completar_familia([b, d]) == 0
+
+
+def test_mismo_titulo_sin_ficha_comun_no_es_familia():
+    otra = libro('9788408253006', oferta('tapa-dura', '8408253000', 1900))
+    b = copy.deepcopy(BOLSILLO)
+    assert completar_familia([b, otra]) == 0
+
+
+def test_la_ficha_no_repite_la_tapa_sin_precio():
+    raiz = Path(__file__).resolve().parents[1]
+    spec = importlib.util.spec_from_file_location('builder_familia', raiz / 'scripts/build-reading-catalogue.py')
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    b = {**copy.deepcopy(BOLSILLO), 'titulo': 'El palacio del agua', 'autores': ['Laura Portas'], 'formato_edicion': 'tapa-blanda',
+         'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=9788466391177&tag=x-21'}
+    caja = m.format_box(b, trial=False)
+    assert 'Ver precio' not in caja.replace('Audiolibro</span> <strong>Ver precio', '') and '11,35' in caja
+    solo = {**b, 'formatos_compra': []}
+    assert 'Tapa blanda' in m.format_box(solo, trial=False)

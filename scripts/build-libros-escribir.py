@@ -104,7 +104,7 @@ def render(datos: dict, herramienta: str) -> str:
     tag = datos["tag"]
     gc = f"escribir-{herramienta}"
     fechas = sorted((libro.get("amazon") or {}).get("fecha", "") for libro in libros if (libro.get("amazon") or {}).get("fecha"))
-    consulta = (f' Precios y valoraciones de Amazon.es consultados el {fecha_es(fechas[0])}; pueden haber cambiado.'
+    consulta = (f'Precios y valoraciones de Amazon.es consultados el {fecha_es(fechas[0])}; pueden haber cambiado.'
                 if fechas else '')
     return (
         f'    {START}\n'
@@ -115,10 +115,7 @@ def render(datos: dict, herramienta: str) -> str:
         '<ul class="libros-escribir__fila" tabindex="0" aria-label="Libros para escribir mejor">'
         + "".join(tarjeta(libro, tag, gc) for libro in libros) +
         '</ul>'
-        '<p class="affiliate-disclosure"><strong>Enlaces afiliados:</strong> los enlaces a Amazon España de este bloque '
-        f'utilizan el tag <code>{esc(tag)}</code>. Una compra puede generar una pequeña comisión para la web sin coste '
-        f'adicional para ti. Ningún autor o editorial ha pagado por aparecer.{consulta} '
-        '<a href="/aviso-legal#afiliado">Más detalles en el aviso legal</a>.</p>'
+        + (f'<p class="affiliate-disclosure">{consulta}</p>' if consulta else '') +
         '</section>\n'
         f'    {END}'
     )

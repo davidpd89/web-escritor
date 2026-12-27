@@ -3149,6 +3149,7 @@ def format_box(b, compact=False, anchor=None, trial=True):
     main = None if compact else primary_format(b)
     own = b.get('formato_edicion')
     trials = trial_offers(b) if compact else {}
+    papel_con_precio = any(by_format[f].get('precio_centimos') for f in PAPER_PAIR if f in by_format)
     cells = []
     for f in BOX_ORDER:
         if compact and f in PAPER_PAIR:
@@ -3158,8 +3159,10 @@ def format_box(b, compact=False, anchor=None, trial=True):
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
-        if o and f == 'bolsillo' and not o.get('precio_centimos'):
-            o = None  # El bolsillo solo se enseña con precio: sin él no hay fila.
+        # Como en la tarjeta: una tapa sin precio solo sale si ninguna lo tiene, y el bolsillo nunca. El bolsillo de «El
+        # palacio del agua» repetía «Tapa blanda: Ver precio» junto a sus 11,35 € (27/12).
+        if o and f in PAPER_PAIR and not o.get('precio_centimos') and (f == 'bolsillo' or papel_con_precio):
+            o = None
         # Con un descuento vigente se enseña el precio rebajado: el filtro de ofertas promete esa insignia.
         rebaja = o and anchor and o.get('fecha_verificacion') and price_discount(b, o, anchor)
         if compact and f in trials and not rebaja:
@@ -4172,11 +4175,8 @@ NOSCRIPT_CATALOGO = ('<noscript><p>Puedes consultar todas las fichas recorriendo
                      '<a href="/recomendaciones/novedades-de-la-semana/" target="_self">novedades de la semana</a>.</p></noscript>')
 
 
-# Los avisos de los filtros ya no llevan la línea «Publicidad · Enlace de afiliado…» (David, 27/12) y era lo único que lo decía en
-# el catálogo, cuyas tarjetas enlazan directas a Amazon: se dice una vez, al pie del listado, con la renovación de las pruebas.
+# La afiliación se explica en el aviso legal y en la política (los dos, en el pie de cada página), no junto a los enlaces (David, 27/12).
 POLICY_URL = '/recomendaciones/politica-de-recomendaciones/'
-CATALOGO_AFILIACION = (f'<p class="catalogue-afiliacion">Los enlaces a Amazon son de afiliado: si compras, nos paga una comisión sin coste extra para ti. '
-                       f'Las pruebas gratis se renuevan de pago si no las cancelas. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>')
 
 
 def catalogue_pager(number, pages, base='/recomendaciones/'):
@@ -4522,7 +4522,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
         show = sort = upcoming = views = ''
     # Página 1: el recuento de la vista por defecto, el mismo que da el JS al cargar; las demás son el listado completo.
     static_count = f'{(sum(in_default_view(b, anchor, ctx["group_of"][b["id"]]) for b in pool) if page_number == 1 else len(pool)):,} libros'.replace(',', '.')
-    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear-all>Quitar filtros</button>' if books and filters else '') + '</div>' + CATALOGO_AFILIACION + NOSCRIPT_CATALOGO + '</div></div></section>'
+    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear-all>Quitar filtros</button>' if books and filters else '') + '</div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     # Las vistas pertenecen a la barra de resultados, junto al contador y al orden.
@@ -4601,7 +4601,6 @@ def editorial_signals(b=None, selected=None):
     return ('<details class="catalogue-details catalogue-signals"><summary>Cómo recomendamos y de dónde salen los datos</summary>'
             f'<p>Los libros relacionados se ordenan por categorías compartidas, autor y edad lectora; la afiliación no decide qué obras se incluyen ni en qué orden. <a href="{POLICY_URL}#como-se-verifica">Metodología</a>.</p>'
             f'<p>{esc(origin)}{esc(price)}</p>'
-            f'<p>Los enlaces de compra son de afiliado: si compras, Amazon nos paga una comisión sin coste extra para ti. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>'
             '</details>')
 
 PILOT_LIMIT = 25127  # piloto SEO P0 (13/12: 1.500 -> 4.500 -> 9.000 -> sin tope práctico; 15.000 y 25.127 dan lo mismo: 12.815 fichas elegibles): las fichas con menos texto propio; el resto queda igual
