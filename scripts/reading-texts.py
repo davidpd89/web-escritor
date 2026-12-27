@@ -2375,7 +2375,12 @@ def altas_en_camino(clave):
 
 def catalogo_en_main():
     """(commit, id del catálogo en él) tras un fetch: el de origin/main o el de la carga en camino, sin leerlo."""
-    git('fetch', '-q', 'origin', 'main', f'+refs/heads/{RAMAS_ALTAS}:refs/remotes/origin/{RAMAS_ALTAS}', timeout=FETCH_TIMEOUT)
+    try:
+        git('fetch', '-q', 'origin', 'main', f'+refs/heads/{RAMAS_ALTAS}:refs/remotes/origin/{RAMAS_ALTAS}', timeout=FETCH_TIMEOUT)
+    except subprocess.SubprocessError as exc:
+        # Vale lo último que se trajo. El 27/12 una descarga lenta dejó al preparador con el catálogo del árbol: dos horas de
+        # cálculo para «0 libros pendientes» con 5.900 altas esperando.
+        print(f'Sin traer main ({type(exc).__name__}): sigo con la última copia', flush=True)
     commit = git('rev-parse', 'origin/main', capture=True).strip()
     try:
         key = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()

@@ -276,6 +276,14 @@ class Relevo(unittest.TestCase):
         self.assertTrue(lotes.relevo.mirar())
         self.assertFalse(lotes.relevo.prestado())
 
+    def test_una_descarga_lenta_no_devuelve_un_catalogo_antiguo(self):
+        def git(*args, **k):
+            if args[0] == 'fetch':
+                raise rt.subprocess.TimeoutExpired('git', 300)
+            return 'commit-x\n' if args[1] == 'origin/main' else 'arbol-x\n'
+        with mock.patch.object(rt, 'git', git), mock.patch.object(rt, 'altas_en_camino', return_value=None):
+            self.assertEqual(rt.catalogo_en_main(), ('commit-x', 'arbol-x'))
+
     def test_un_relevo_prestado_deja_paso_a_otro_prestado_mas_nuevo(self):
         out = self.dir / 'prestado-nuevo'
         self.preparar(out)
