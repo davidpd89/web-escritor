@@ -1,9 +1,12 @@
-"""Selección diaria del canal «Ebooks gratis y ofertas»: corre en el PC y lanza el publicador de GitHub.
+"""Selección diaria de los canales «Ebooks gratis y ofertas» y «Audiolibros»: corre en el PC y lanza el publicador de GitHub.
 
 Los canales de libros con más público en español viven de esto: 159.435 suscriptores el que solo da Kindle gratis, frente
 a 3-15 en nuestros canales de novedades (t.me, 25/12/2026). Amazon da la lista de los más descargados gratis en una
 petición normal; aquí se abre la ficha de cada candidato, se comprueba que sigue a 0,00 €, que está en español y que
 tiene buena nota, y se añaden rebajas de Kindle del catálogo (/recomendaciones/ofertas.json) comprobadas igual.
+
+Los audiolibros salen del catálogo, pero solo se publican si su ficha existe hoy, es de audio, está en español y ya se
+puede escuchar (27/12/2026: salieron uno retirado y otro en francés). GitHub no puede mirarlo: Amazon no le responde.
 
 La selección viaja como parámetro `kindle` del workflow del publicador: sin commits, y los precios se comprueban minutos
 antes de publicar. No necesita el token del bot. Si Amazon frena o cambia la página, no se publica nada y sale con 1.
@@ -20,16 +23,20 @@ import os
 import re
 import subprocess
 import sys
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import amazon_plano  # noqa: E402
+import canales_comunidad  # noqa: E402
 from miles_es import miles  # noqa: E402
 from pruebas_amazon import KINDLE_UNLIMITED_TRIAL  # noqa: E402
-from reading_amazon_market import asin_from_url, edge_extract, euros_cents, fetch_amazon_page  # noqa: E402
+from portada_provisional import en_la_web  # noqa: E402
+from reading_amazon_market import asin_from_url, digital_title_matches, edge_extract, euros_cents, fetch_amazon_page  # noqa: E402
+from reading_telegram import MONTHS  # noqa: E402
 
 REPO = 'davidpd89/web-escritor'
 WORKFLOW = 'reading-telegram-publish.yml'
@@ -39,6 +46,7 @@ HISTORIAL = Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor'
 
 NUM_GRATIS, NUM_OFERTAS = 3, 2
 MAX_FICHAS = 14  # fichas abiertas al día: Amazon admite pocas lecturas seguidas (25/12, #3012)
+MAX_FICHAS_AUDIO = 12
 NOTA_MINIMA, VOTOS_MINIMOS = 3.8, 20
 DESCUENTO_MINIMO = 40
 # Lo que no va en un canal abierto a cualquiera, por la categoría de Amazon, el título o la sinopsis.
@@ -133,6 +141,69 @@ def seleccionar(enviados, leer_pagina=fetch_amazon_page, leer_ficha=ficha, leer_
     return libros, descartes
 
 
+def ficha_audio(libro, hoy, leer=amazon_plano.fetch):
+    """El candidato con los datos de su ficha de audio de hoy, o el motivo (texto) por el que no se publica."""
+    try:
+        x = edge_extract(leer(f'https://www.amazon.es/dp/{libro["asin"]}'))
+    except HTTPError as exc:
+        if exc.code in (404, 410):
+            return 'ya no está en Amazon'
+        raise
+    if x.get('captcha') or not x.get('titulo'):
+        raise OSError('Amazon no ha dado la ficha')
+    detalles = x.get('detalles') or {}
+    if not (detalles.get('Narrador') or detalles.get('Duración del título')):
+        return 'no es un audiolibro'
+    if detalles.get('Idioma') != 'Español':
+        return 'no está en español'
+    m = re.fullmatch(r'(\d{1,2}) (?:de )?([a-z]+)\.? (?:de )?(\d{4})', str(detalles.get('Fecha de publicación') or '').strip().lower())
+    if m and m.group(2) in MONTHS and date(int(m.group(3)), MONTHS.index(m.group(2)) + 1, int(m.group(1))) > hoy:
+        return 'aún no se puede escuchar'
+    if not digital_title_matches(x['titulo'], libro['titulo']):
+        return f'es otro título: {x["titulo"][:60]}'
+    narradores = ', '.join(f['nombre'] for f in x.get('firma') or [] if 'Narrador' in str(f.get('rol')) and f.get('nombre'))
+    return {**libro, 'titulo': x['titulo'].strip(), 'sinopsis': libro['sinopsis'][:400], 'narradores': (narradores or libro['narradores'])[:150],
+            'portada': f'https://m.media-amazon.com/images/I/{x["portada"]}._SL800_.jpg' if x.get('portada') else ''}
+
+
+def candidatos_audio(hoy):
+    """Audiolibros recientes del catálogo de main, con las mismas reglas de la web."""
+    from reading_telegram_worker import main_catalogue, main_json
+    datos, rutas = main_catalogue(), main_json('reading-amazon-rutas.json')
+    desde = (hoy - timedelta(days=canales_comunidad.AUDIO_DIAS)).isoformat()  # clasificar los 30.000 tardaba minutos
+    libros = [b for b in datos['libros'] if str(b.get('fecha_publicacion') or '') >= desde and en_la_web(b)]
+    web = canales_comunidad.rutas_por_libro(rutas, libros, datos['libro_categorias'])
+    canales = [g for g in main_json('communities.json')['groups'] if g.get('rutas') and g.get('platform') == 'telegram']
+    veredictos = main_json('reading-classification-verdicts.json')
+    nombres = {c['id']: c['nombre'] for c in datos['categorias'] if c.get('tipo') == 'genero'}
+    propias = {}
+    for r in datos['libro_categorias']:
+        propias.setdefault(r['libro_id'], []).append(r['categoria_id'])
+
+    def genero(b):  # el mismo rótulo que llevaría en su canal temático, no la primera ruta de Amazon a secas
+        ficha = {'title': b['titulo'], 'rutas': web.get(b['id']) or [], 'categories': propias.get(b['id'], []), 'veredicto': veredictos.get(b['id'])}
+        return next(iter(canales_comunidad.con_genero_web(ficha, rutas, canales, nombres).get('genres') or ()), '')
+
+    return canales_comunidad.audiolibros(libros, hoy, genero, asin_from_url, web)
+
+
+def seleccionar_audio(enviados, candidatos, hoy, leer_ficha=ficha_audio):
+    """(audiolibros, descartes): los más recientes que hoy se pueden escuchar en español."""
+    libros, descartes, abiertas = [], [], 0
+    for candidato in candidatos:
+        if len(libros) >= canales_comunidad.AUDIO_AL_DIA or abiertas >= MAX_FICHAS_AUDIO:
+            break
+        if f'audio-{candidato["asin"]}' in enviados:
+            continue
+        abiertas += 1
+        libro = leer_ficha(candidato, hoy)
+        if isinstance(libro, str):
+            descartes.append((candidato['asin'], libro))
+        else:
+            libros.append(libro)
+    return libros, descartes
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--ver', action='store_true', help='enseña la selección sin lanzar el envío')
@@ -148,24 +219,32 @@ def main(argv=None):
     except OSError as exc:
         print(f'ERROR: {exc}')
         return 1
+    audios = []
+    try:  # un fallo aquí no puede dejar sin ebooks el día
+        audios, fuera = seleccionar_audio(enviados, candidatos_audio(ahora.date()), ahora.date())
+        descartes += fuera
+    except Exception as exc:  # red, Amazon o catálogo: hoy no hay audiolibros y se dice
+        print(f'ERROR en audiolibros: {type(exc).__name__}: {exc}')
     for asin, motivo in descartes:
         print(f'  fuera {asin}: {motivo}')
     for b in libros:
         print(f'  {b["asin"]} {b["precio_centimos"]} cts (antes {b["antes_centimos"]}) {b["titulo"][:70]} · {b["genero"]} · {b["nota"]}')
+    for b in audios:
+        print(f'  {b["asin"]} audiolibro: {b["titulo"][:70]} · {b["genero"]} · narra {b["narradores"]}')
     if args.ver:
         print('  prueba de Kindle+ hoy:', prueba_kindle() or 'sin duración')
         return 0
-    if not libros:
+    if not libros and not audios:
         print('nada que publicar hoy')
         return 0
-    seleccion = json.dumps({'fecha': ahora.date().isoformat(), 'hora': f'{datetime.now(ZoneInfo("Europe/Madrid")):%H:%M}',
-                            'prueba': prueba_kindle(), 'libros': libros}, ensure_ascii=False)
+    seleccion = json.dumps({'fecha': ahora.date().isoformat(), 'prueba': prueba_kindle(), 'libros': libros, 'audiolibros': audios}, ensure_ascii=False)
     # El JSON va por la entrada estándar: en la línea de órdenes de Windows, comillas y longitud lo rompían.
     subprocess.run(['gh', 'workflow', 'run', WORKFLOW, '-R', REPO, '--ref', 'main', '--json'], input=json.dumps({'kindle': seleccion}),
                    text=True, encoding='utf-8', check=True, timeout=120, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
     HISTORIAL.parent.mkdir(parents=True, exist_ok=True)
-    HISTORIAL.write_text(json.dumps({**enviados, **{b['asin']: ahora.date().isoformat() for b in libros}}, indent=1), encoding='utf-8')
-    print(f'lanzado con {len(libros)} libros')
+    HISTORIAL.write_text(json.dumps({**enviados, **{b['asin']: ahora.date().isoformat() for b in libros},
+                                     **{f'audio-{b["asin"]}': ahora.date().isoformat() for b in audios}}, indent=1), encoding='utf-8')
+    print(f'lanzado con {len(libros)} ebooks y {len(audios)} audiolibros')
     return 0
 
 
