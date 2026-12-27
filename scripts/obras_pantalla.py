@@ -44,10 +44,11 @@ def grupos(books, datos):
         sagas = Counter(n for b in propios if (n := (b.get('saga_amazon') or {}).get('nombre'))) if min(suyos.values()) else None
         nombre = corto(datos['obras'][obra].get('nombre') or (sagas and sagas.most_common(1)[0][0]) or propios[0]['titulo'])
         autores = {plano(a) for i in suyos for a in por_id[i]['autores']}
-        grupo = next((g for g in juntos.get(plano(nombre), ()) if g['autores'] & autores), None)
+        clave = re.sub(r' [0-9]{1,2}$', '', plano(nombre))  # «Los Juegos del Hambre 1» es la misma obra
+        grupo = next((g for g in juntos.get(clave, ()) if g['autores'] & autores), None)
         if grupo is None:
             grupo = {'nombre': nombre[:1].upper() + nombre[1:], 'autores': set(), 'obras': [], 'libros': {}}
-            juntos.setdefault(plano(nombre), []).append(grupo)
+            juntos.setdefault(clave, []).append(grupo)
         grupo['obras'].append(obra)
         grupo['autores'] |= autores
         for i, orden in suyos.items():

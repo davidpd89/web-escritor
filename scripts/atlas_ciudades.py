@@ -45,6 +45,7 @@ DATA = ROOT / "data"
 OUT_WD = DATA / "atlas" / "ciudades-wikidata.json"
 OUT_PLACES = DATA / "atlas" / "ciudades-lugares.json"
 OUT_BOOKS = DATA / "atlas" / "ciudades-libros.json"
+IN_DOCUMENTED = DATA / "atlas" / "libros-lugares.json"
 OUT = DATA / "atlas" / "ciudades.json"
 ENDPOINT = "https://query.wikidata.org/sparql"
 # Cliente genérico (norma): sin correo ni nombre de persona.
@@ -612,6 +613,44 @@ def scan(books: list[dict], names: dict) -> list[dict]:
     return hits
 
 
+def _same_place(name: str, country: str) -> tuple[str, str]:
+    return norm(re.sub(r"^Municipio de ", "", name or "")), norm(country or "")
+
+
+def city_index(cache: dict) -> dict:
+    """(nombre, país) -> ciudad más poblada. Con el país dicho no hace falta descartar homónimos ni palabras corrientes."""
+    index: dict[tuple, tuple] = {}
+    places = cache["lugares"]
+    for source in (cache.get("grandes") or {}, places):
+        for q, entry in source.items():
+            q = ALIAS.get(q, q)
+            if q in places:
+                q = city_of(q, places) or q
+            elif source is places:
+                continue
+            key, pop = _same_place(entry.get("label"), entry.get("country_label")), entry.get("pop") or 0
+            if all(key) and pop >= index.get(key, (None, -1))[1]:
+                index[key] = (q, pop)
+    return {key: q for key, (q, _) in index.items()}
+
+
+def documented(books: list[dict], cache: dict, places: dict) -> tuple[list[dict], Counter]:
+    """Lugares comprobados libro a libro, con su fuente (reading-places.py): (coincidencias, ciudades sin identificar)."""
+    index, hits, unknown = city_index(cache), [], Counter()
+    for book in books:
+        seen = set()
+        for place in (places.get(book["id"]) or {}).get("lugares") or []:
+            name = place["ciudad"]
+            q = EXTRA_NAMES.get(name) or index.get(_same_place(name, place["pais"]))
+            if not q:
+                unknown[f"{name} ({place['pais']})"] += 1
+            elif q not in seen:
+                seen.add(q)
+                hits.append({"libro": book["id"], "ciudad": q, "nombre": name, "regla": "documentada",
+                             "que": place["que"], "fuente": place["fuente"]})
+    return hits, unknown
+
+
 def approved_hit(hit: dict, approved: set) -> bool:
     """Un nombre ambiguo necesita además que la regla «ambiguas» esté aprobada."""
     return hit["regla"] in approved and (not hit.get("ambigua") or "ambiguas" in approved)
@@ -642,6 +681,10 @@ def cmd_libros(args) -> int:
         return 0
     approved = set(APPROVED)
     kept = [h for h in hits if approved_hit(h, approved)]
+    proven, unknown = documented(books, cache, (load_json(IN_DOCUMENTED, {}) or {}).get("libros", {}))
+    known = {(h["libro"], h["ciudad"]) for h in kept}
+    kept += [h for h in proven if (h["libro"], h["ciudad"]) not in known]
+    print(f"documentadas libro a libro: {len(proven)}; ciudades sin identificar: {sum(unknown.values())} {unknown.most_common(8)}")
     save_json(OUT_BOOKS, {"fecha": date.today().isoformat(), "reglas_aprobadas": sorted(approved),
                           "precision": PRECISION,
                           "coincidencias": [{k: v for k, v in h.items() if k != "frase"} for h in kept]})
