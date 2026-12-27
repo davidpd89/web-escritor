@@ -613,8 +613,17 @@ def repair_reunir_ediciones(books, root, today):
     return retired
 
 
+def repair_familia_formatos(books, root, today):
+    """Las ediciones que Amazon reúne en una ficha enseñan los mismos formatos con precio."""
+    from reading_amazon_market import completar_familia
+    n = completar_familia([b for b in books if isinstance(b, dict) and b.get('id')])
+    if n:
+        print(f'Familia de Amazon: {n} formatos completados entre ediciones del mismo libro', flush=True)
+    return n
+
+
 REPAIRS = (repair_catalogue_publishers, repair_retire_otra_lengua, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
-           repair_retire_vetados, repair_autopublicado, repair_reunir_ediciones)
+           repair_retire_vetados, repair_autopublicado, repair_reunir_ediciones, repair_familia_formatos)
 
 
 def retired_pages(data, root):

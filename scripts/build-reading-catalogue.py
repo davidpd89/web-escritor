@@ -3147,6 +3147,7 @@ def format_box(b, compact=False, anchor=None, trial=True):
     main = None if compact else primary_format(b)
     own = b.get('formato_edicion')
     trials = trial_offers(b) if compact else {}
+    papel_con_precio = any(by_format[f].get('precio_centimos') for f in PAPER_PAIR if f in by_format)
     cells = []
     for f in BOX_ORDER:
         if compact and f in PAPER_PAIR:
@@ -3156,8 +3157,10 @@ def format_box(b, compact=False, anchor=None, trial=True):
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
-        if o and f == 'bolsillo' and not o.get('precio_centimos'):
-            o = None  # El bolsillo solo se enseña con precio: sin él no hay fila.
+        # Como en la tarjeta: una tapa sin precio solo sale si ninguna lo tiene, y el bolsillo nunca. El bolsillo de «El
+        # palacio del agua» repetía «Tapa blanda: Ver precio» junto a sus 11,35 € (27/12).
+        if o and f in PAPER_PAIR and not o.get('precio_centimos') and (f == 'bolsillo' or papel_con_precio):
+            o = None
         # Con un descuento vigente se enseña el precio rebajado: el filtro de ofertas promete esa insignia.
         rebaja = o and anchor and o.get('fecha_verificacion') and price_discount(b, o, anchor)
         if compact and f in trials and not rebaja:
