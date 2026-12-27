@@ -39,6 +39,7 @@ from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar,
 import reading_cover_store as cover_store
 import reading_evidence
 from texto_sin_puestos import sin_puestos
+import texto_fuentes  # fuentes que no lo son y frases sobre lo que no se encontró
 import edicion_especial
 import seo_grupos
 import portada_provisional
@@ -1558,13 +1559,16 @@ AUTHOR_TEXTS = {}
 AUTHOR_TEXT_KEYS = ('intro', 'biografia', 'por_donde_empezar', 'obras', 'faq', 'fuentes')
 
 
+def autores_guardados(root):
+    try:
+        return json.loads((root / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']
+    except (OSError, ValueError, KeyError):
+        return []
+
+
 def author_qids(root):
     """{slug: QID} de los autores casados con Wikidata y comprobados (data/reading-authors.json)."""
-    try:
-        records = json.loads((root / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']
-    except (OSError, ValueError, KeyError):
-        return {}
-    return {a['slug']: a['wikidata'] for a in records if a.get('wikidata')}
+    return {a['slug']: a['wikidata'] for a in autores_guardados(root) if a.get('wikidata')}
 
 
 def sin_wikidata_ajena(fuentes, qid):
@@ -1577,7 +1581,7 @@ def sin_wikidata_ajena(fuentes, qid):
 def load_author_texts(root):
     """Fichas de autor validadas por scripts/reading-author-texts.py, una por slug. Un fichero roto se ignora con aviso
     y la ficha sigue con los datos de Wikidata y del catálogo."""
-    texts, qids = {}, author_qids(root)
+    texts, qids, nombres = {}, author_qids(root), {a['slug']: a.get('nombre') for a in autores_guardados(root)}
     for path in sorted((root / AUTHOR_TEXTS_DIR).glob('*.json')):
         try:
             t = json.loads(path.read_text(encoding='utf-8'))
@@ -1589,7 +1593,11 @@ def load_author_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de autor ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
-        t['fuentes'] = sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])) or t['fuentes']
+        t['fuentes'] = texto_fuentes.fuentes_utiles(sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])) or t['fuentes'], nombres.get(t['slug']))
+        if not t['fuentes']:
+            print(f'::warning::{path.name}: texto de autor ignorado (ninguna fuente habla de él)', flush=True)
+            continue
+        t.update({k: texto_fuentes.sin_ausencias(t[k]) for k in ('intro', 'biografia')})
         t = None if copy_tildes.unaccented_prose(t['intro'] + ' ' + t['biografia']) else repair_text_record(t, titles=tuple(record_titles(t)))
         if t is None:
             print(f'::warning::{path.name}: texto de autor ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
@@ -1662,6 +1670,11 @@ def load_publisher_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
+        t['fuentes'] = texto_fuentes.fuentes_utiles(t['fuentes'], t['slug'].replace('-', ' '))
+        if not t['fuentes']:
+            print(f'::warning::{path.name}: texto de editorial ignorado (ninguna fuente habla de ella)', flush=True)
+            continue
+        t.update({k: texto_fuentes.sin_ausencias(t[k]) for k in ('intro', 'historia')})
         t = None if copy_tildes.unaccented_prose(t['intro'] + ' ' + t['historia']) else repair_text_record(t)
         if t is None:
             print(f'::warning::{path.name}: texto de editorial ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)

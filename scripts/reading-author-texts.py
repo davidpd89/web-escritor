@@ -33,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from gpt_modo import modo as gpt_modo  # noqa: E402
 from reading_titles import display_title  # noqa: E402
+import texto_fuentes  # noqa: E402  (fuentes que no lo son y frases de lo que no se encontró)
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-author-texts/out'
@@ -327,7 +328,7 @@ def validate(p, t, year=None):
         return {'slug': p['slug'], 'identificado': False}, []
     errors, out = [], {'slug': p['slug'], 'identificado': True}
     for field, lo, hi in (('intro', 40, 110), ('biografia', 100, 320)):
-        text = sin_numero_de_coleccion(clean_text(t.get(field)))
+        text = texto_fuentes.sin_ausencias(sin_numero_de_coleccion(clean_text(t.get(field))))
         errors += _text_errors(field, text, lo, hi)
         out[field] = text
     surname = fold(p['nombre']).split()[-1] if fold(p['nombre']) else ''
@@ -383,12 +384,12 @@ def validate(p, t, year=None):
     sources, urls = [], set()
     for x in t.get('fuentes') or []:
         u = clean_text(x.get('url')) if isinstance(x, dict) else ''
-        if re.fullmatch(r'https://[^\s<>"]+', u) and not BAD_SOURCE.search(u) and u not in urls:
+        if re.fullmatch(r'https://[^\s<>"]+', u) and not BAD_SOURCE.search(u) and u not in urls and texto_fuentes.fuente_util(u, p['nombre']):
             urls.add(u)
             sources.append({'titulo': clean_text(x.get('titulo')) or re.sub(r'^https://(www\.)?', '', u).split('/')[0], 'url': u})
     out['fuentes'] = sources[:6]
     if len(out['fuentes']) < 2:
-        errors.append('fuentes: al menos dos páginas consultadas con URL https completa')
+        errors.append('fuentes: al menos dos páginas consultadas que hablen de este autor, con URL https completa (ni davidportodiaz.com ni la portada de un sitio)')
     return out, errors
 
 
