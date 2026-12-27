@@ -75,6 +75,7 @@ CONTENT_GLOBS = (
     'data/reading-texts/*.json',
     'data/reading-author-texts/*.json',
     'data/reading-publisher-texts/*.json',
+    'data/reading-screen-texts/*.json',
     'data/content-registry.json',
     'data/site-human-stats.generated.html',
     'data/site-human-stats.generated.json',
