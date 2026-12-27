@@ -43,6 +43,7 @@ import sys
 import time
 import unicodedata
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -2040,6 +2041,9 @@ def price_book(book, offers, day):
     book['precios_amazon_revision'] = day
 
 
+PORTADAS_A_LA_VEZ = 4
+
+
 def cover_for(record, fetch_image, convert, typographic):
     """Cubierta de la edición que trae la API (images.primary.large, a tamaño completo); la tipográfica solo
     si Amazon no da imagen o la que da no vale. Devuelve (imagen, miniatura, medidas, real)."""
@@ -2052,6 +2056,17 @@ def cover_for(record, fetch_image, convert, typographic):
         except Exception:  # noqa: BLE001 - imagen marcador, pequeña o caída del CDN: tipográfica
             pass
     return (*typographic(record), False)
+
+
+def portadas(records, fetch_image, convert, typographic):
+    """{id(record): futuro de su `cover_for`}, varias a la vez.
+
+    27/12: en serie, 1.870 portadas (0,2 s de descarga y 0,7 de conversión) eran 30 min de cada carga. Pillow suelta el
+    intérprete al convertir. El error de una sale al pedir su resultado: sigue siendo de su libro y no del lote."""
+    pool = ThreadPoolExecutor(PORTADAS_A_LA_VEZ)
+    futures = {id(r): pool.submit(cover_for, r, fetch_image, convert, typographic) for r in records}
+    pool.shutdown(wait=False)
+    return futures
 
 
 def relink_published(books, resolve, skip=frozenset()):
@@ -2153,6 +2168,8 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
             entry['ejemplos'].append(isbn)
 
     published = {b['id'] for b in catalogue['libros']}
+    covers = portadas([r for r in candidates if 'isbn-' + str(r.get('isbn13')) not in published],
+                      fetch_image, amazon_cover_bytes, typographic_cover)
     for record in candidates:
         if 'isbn-' + str(record.get('isbn13')) in published | added.keys():
             # Una id repetida rompería la cuarentena: al apartar una copia se borra la portada de la otra.
@@ -2162,7 +2179,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
         try:
             publisher = publisher_for(record['editorial'])
             record['editorial'] = publisher['name']
-            image, small, dimensions, real = cover_for(record, fetch_image, amazon_cover_bytes, typographic_cover)
+            image, small, dimensions, real = covers[id(record)].result()
             if not real:
                 # Solo entran libros con cubierta (David, 20/12): sin ella el alta no se publica y `reencolar` la
                 # vuelve a pedir con el calendario de reintentos hasta que Amazon publique la imagen.
