@@ -323,6 +323,38 @@ def promover(data: dict, candidatas: list[dict], hoy: date, fetch=rv.descargar, 
     return {'altas': altas, 'descartes': descartes}
 
 
+CONVOCA_HOST = 'convocaliteraria.com'
+
+
+def sin_confirmar(data: dict, payload: dict, hoy: date) -> list[dict]:
+    """Convocatorias abiertas que solo conocemos por Convoca: su ficha no enlaza ninguna página oficial (David, 27/12/2026:
+    se enseñan como «sin confirmar»).
+
+    La lista se rehace entera en cada ejecución, así que una convocatoria sale de ella sola cuando cierra, cuando Convoca la
+    retira o cuando promover() encuentra sus bases y la da de alta. Las que sí tienen página oficial y no la superan
+    (plazo distinto, cuota, anulada) siguen fuera: ahí hay un motivo, no una falta de datos."""
+    usados = {i['id'] for i in [*data.get('items', []), *data.get('watchlist', [])]}
+    indice = disc.known_index(data)
+    out = []
+    for cand in sorted(disc.from_convoca(payload, hoy, 0), key=lambda c: (c['deadline'], c['external_id'])):
+        titulo, organiza, url = (' '.join(str(cand.get(k) or '').split()) for k in ('title', 'organizer', 'discovery_url'))
+        if cand['official_url'] or not titulo or not organiza or not url.startswith(f'https://{CONVOCA_HOST}/'):
+            continue
+        _nivel, banderas = disc.tier(cand)
+        if any(f.startswith(b) for f in banderas for b in BLOQUEAN if b != 'solo agregador') or disc.CATALAN.search(titulo):
+            continue
+        gen = generos(cand)
+        entrada = disc.match_known(titulo, [url], indice)
+        if not gen or (entrada and not disc.new_edition_of(entrada, cand, hoy.isoformat())):
+            continue
+        out.append({'id': slug(titulo, cand['deadline'][:4], usados), 'title': titulo, 'type': tipo(cand), 'organizer': organiza,
+                    'deadline': cand['deadline'], 'genres': gen, 'fee_eur': 0 if cand['fee'] == 'gratis' else None, 'source_url': url,
+                    'verified_at': hoy.isoformat(), **{c: cand[c] for c in CAMPOS_FUENTE if cand.get(c)}, 'published': True})
+        # Convoca repite a veces un premio con dos fichas: la segunda ya se reconoce como conocida.
+        indice.append((disc.tokens(titulo), url.rstrip('/'), cand['deadline'], out[-1]['id']))
+    return out
+
+
 CANDIDATAS = 'radar-candidates.json'  # nombres fijos: ninguna ruta llega por argumentos (Sonar S8707)
 INFORME = 'radar-promote.json'
 
@@ -337,6 +369,7 @@ def main() -> int:
     hoy = date.fromisoformat(args.today) if args.today else site_today()
     path = DATA
     data = json.loads(path.read_text(encoding='utf-8'))
+    antes = data.get('unconfirmed', [])
     pedir = lru_cache(maxsize=None)(disc.get_json)  # Convoca se usa dos veces: altas y datos que faltan
     if args.candidatas:
         candidatas = json.loads(Path(CANDIDATAS).read_text(encoding='utf-8'))['candidates']
@@ -345,17 +378,21 @@ def main() -> int:
     inicio = time.monotonic()
     informe = promover(data, candidatas, hoy)
     try:
-        informe['completadas'] = completar(data, pedir(disc.CONVOCA_URL), hoy)
+        convoca = pedir(disc.CONVOCA_URL)
+        informe['completadas'] = completar(data, convoca, hoy)
+        data['unconfirmed'] = sin_confirmar(data, convoca, hoy)
     except (OSError, ValueError) as e:  # sin Convoca, las altas siguen
         print(f'::warning::no se completan datos con Convoca: {type(e).__name__}')
         informe['completadas'] = 0
-    if informe['altas'] or informe['completadas']:
+    informe['sin_confirmar'] = len(data.get('unconfirmed', []))
+    if informe['altas'] or informe['completadas'] or data.get('unconfirmed', []) != antes:
         tmp = path.with_suffix('.json.tmp')  # un corte a mitad no deja el JSON del radar truncado
         tmp.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
         tmp.replace(path)
     if args.informe:
         Path(INFORME).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
     print(f"altas={len(informe['altas'])} descartes={len(informe['descartes'])} completadas={informe['completadas']} "
+          f"sin_confirmar={informe['sin_confirmar']} "
           f"segundos={time.monotonic() - inicio:.0f}")
     return 0
 

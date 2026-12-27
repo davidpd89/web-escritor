@@ -59,7 +59,7 @@
       const remaining = daysUntil(item.dataset.cierre, today);
       if (!status || remaining === null) return;
       item.dataset.radarClosed = String(remaining < 0);
-      status.textContent = remaining < 0 ? 'Cerrado' : remaining === 0 ? 'Cierra hoy' : 'Abierto';
+      status.textContent = remaining < 0 ? 'Cerrado' : status.dataset.abierto || (remaining === 0 ? 'Cierra hoy' : 'Abierto');
     });
   };
   // Una pestaña que se queda abierta o que se recupera al volver atrás tampoco puede anunciar un plazo que ya pasó.
