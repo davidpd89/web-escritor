@@ -6,7 +6,7 @@ Datos del autor en nuestra web (los libros son ediciones a la venta en España; 
 
 {{AUTOR}}
 
-Si llega "datos_conocidos", son datos ya verificados de este autor: úsalos como base de "intro" y "biografia" y reescríbelos con palabras propias (como mucho siete palabras seguidas iguales a las suyas). Busca en internet solo lo que no traen: obras con su año, sagas, premios o adaptaciones, y las fuentes. Su "biografia_fuente" cuenta como fuente consultada.
+Si llega "datos_conocidos", son datos ya verificados de este autor: úsalos como base de "intro" y "biografia" y reescríbelos con palabras propias (como mucho siete palabras seguidas iguales a las suyas). Busca en internet solo lo que no traen: obras con su año, sagas, premios o adaptaciones, y las fuentes. Su "biografia_fuente" cuenta como fuente consultada. Si llega "biografia_de_su_editorial", es la nota de la editorial en la ficha de un libro suyo: aprovecha sus datos sin el tono de promoción y, si está claro que habla de otra persona, no la uses.
 
 Responde con un único bloque ```json con este objeto, sin texto fuera del bloque:
 
@@ -27,10 +27,11 @@ Responde con un único bloque ```json con este objeto, sin texto fuera del bloqu
 
 Reglas:
 - `identificado`: false si no encuentras con seguridad a esta persona (homónimos, autor sin rastro en internet). En ese caso deja el resto vacío: es mejor no publicar que inventar.
-- `por_donde_empezar`: 2 o 3 obras. Prioriza las que están en nuestra lista de libros si son buena entrada; usa el título exacto de nuestra lista cuando coincida.
+- `por_donde_empezar`: 2 o 3 obras (una, si solo ha publicado una). Prioriza las que están en nuestra lista de libros si son buena entrada; usa el título exacto de nuestra lista cuando coincida.
 - `obras`: sus libros principales (hasta 30) con el año de la PRIMERA publicación original, no el de la edición española. Sin antologías de otros ni prólogos. En obras antiguas, el año de composición aproximado más aceptado, en negativo si es antes de Cristo (-400); nunca dejes una obra fuera por no tener año exacto.
 - `sagas`: solo si existen, con los libros en orden de lectura. Si no tiene, lista vacía.
 - `parecidos`: de 2 a 4, elegidos SOLO entre los candidatos dados, con el nombre escrito igual. Si ninguno se parece de verdad, lista vacía.
 - `faq`: de 3 a 5 preguntas que la gente busca de este autor en concreto (orden de lectura de una saga, su libro más famoso, adaptaciones, si sigue escribiendo, su nacionalidad…). Nada de preguntas sobre dónde comprar ni genéricas que valgan para cualquier autor.
-- `fuentes`: de 2 a 6 páginas que hayas consultado de verdad, con URL https completa.
+- `fuentes`: de 2 a 6 páginas que hayas consultado de verdad y que hablen de este autor o sello, con URL https completa. Nunca davidportodiaz.com ni la portada de un sitio general (bne.es, goodreads.com).
+- No escribas lo que no encontraste («no constan premios», «sin datos verificados»): si no lo sabes, no lo menciones.
 - No pongas enlaces, Markdown ni comillas tipográficas dentro de los textos. Cifras, premios y fechas solo si están en las fuentes.

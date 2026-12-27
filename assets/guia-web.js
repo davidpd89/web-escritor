@@ -88,9 +88,9 @@
       id: 'autores',
       ruta: /^\/recomendaciones\/autores\/?$/,
       pasos: [
-        ['header.catalogue-hero', 'Los autores', 'Todos los autores con libros aquí. Cada uno tiene su página con sus libros y por dónde empezar.'],
+        ['header.catalogue-heading', 'Los autores', 'Todos los autores con libros aquí. Cada uno tiene su página con sus libros y por dónde empezar.'],
         ['[data-filter="q"]', 'Busca un autor', 'Escribe el nombre o el apellido, en el orden que quieras.'],
-        ['[data-catalogue-views]', 'Con libros o por salir', 'Los que ya tienen libros, los que tienen uno en camino o todos.'],
+        ['[data-catalogue-views]', 'Incluir próximamente', 'Enciéndelo para ver también a los que tienen un libro por salir.'],
         ['[data-filter="orden"]', 'Ordena la lista', 'Por su libro más reciente, por orden alfabético o por edad.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos autores quedan con lo que has elegido.'],
       ],
@@ -99,7 +99,7 @@
       id: 'sellos',
       ruta: /^\/recomendaciones\/editoriales\/?$/,
       pasos: [
-        ['header.catalogue-hero', 'Las editoriales', 'Las editoriales con libros aquí, cada una con su página.'],
+        ['header.catalogue-heading', 'Las editoriales', 'Las editoriales con libros aquí, cada una con su página.'],
         // Desde #2262 el índice usa el mismo componente que autores: el buscador es [data-filter="q"] (en móvil también a la vista).
         ['[data-filter="q"]', 'Encuentra un sello', 'Basta con parte del nombre: «anag» encuentra Anagrama.'],
         ['.catalogue-grid', 'Elige uno', 'Toca una para ver qué acaba de publicar y qué va a sacar.'],

@@ -1029,6 +1029,7 @@ AMAZON_COVER_BASIS='Cubierta de la edición tomada de su ficha de Amazon.es para
 
 
 from portada_provisional import es_provisional as generated_cover  # noqa: E402,F401
+from portada_provisional import con_titulo_provisional  # noqa: E402
 
 
 
@@ -1511,6 +1512,8 @@ def audit_book(book,fetch,day):
     rating=page_rating(document)
     synopsis=page_synopsis(document)  # '' también se guarda: la ficha ya se miró y no tiene descripción
     ficha=page_ficha(document)
+    if con_titulo_provisional(book) and (titulo:=page_title(document)) and not con_titulo_provisional({'titulo':titulo}):
+        record['titulo_amazon']=titulo  # la editorial ya puso el título bueno: lo toma apply_ficha
     # 22/12: las fichas de un solo formato no pintan selector y su precio solo está en la caja de compra; 61 de 70
     # fichas leídas ese día quedaban sin ningún precio. La caja es el precio de la propia ficha (la del ASIN abierto).
     own=next((f for f,a in record['amazon'].items() if a==asin and f!='audiolibro'),None)

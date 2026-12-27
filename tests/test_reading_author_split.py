@@ -136,6 +136,13 @@ class AuthorVariantsTest(unittest.TestCase):
                           ("Electra Díaz Ortiz", "Electra D. Ortiz"), ("Lucía Etxebarria", "Lucía Etxebarria de Asteinza"),
                           ("Luis Tomas Melgar", "Luis Melgar"), ("Fidel Castro", "Fidel Castro Ruz")):
             self.assertTrue(module.misma_persona(fold(uno, otro)), uno)
+        # 27/12: «Eva Muoz» (6 libros) y «Eva Muñoz» (1): gana la entera aunque tenga menos.
+        rota = {"autores": [ficha("Eva Muoz", "Q7"), ficha("Eva Muñoz", "Q7"),
+                            ficha("Mara Torres", "Q5"), ficha("María Torres", "Q6")]}
+        self.assertEqual(module.mismo_identificador(rota, {"Eva Muoz": 6, "Eva Muñoz": 1, "Mara Torres": 1, "María Torres": 1}),
+                         ({"Eva Muoz": "Eva Muñoz"}, []))
+        self.assertTrue(module.letra_perdida("Ana Prez", "Ana Pérez (nacídramática)"))
+        self.assertFalse(module.letra_perdida("Andres Gil", "Andrés Gil"), "eso es una tilde, no una letra perdida")
         pareja = {"autores": [ficha("Ana Gil", "Q9"), ficha("Ana Gil Sanz", "Q9")]}
         dos = {"Ana Gil": 1, "Ana Gil Sanz": 1}
         self.assertEqual(module.mismo_identificador(pareja, dos, [["Ana Gil", "Ana Gil Sanz"]])[0], {}, "firman juntas un libro")

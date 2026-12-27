@@ -42,11 +42,16 @@ _SPACE_RUN = re.compile(r"\s{2,}")
 _LETTER = re.compile(r"[^\W\d_]")
 
 
+_SPACE_COLON = re.compile(r"\s:")
+
+
 def _glue_colons(text: str) -> str:
     """«letra  :: sub» → «letra: sub» en una pasada lineal (sin regex con retroceso, Sonar S8786).
 
     Exige letra antes del hueco y, tras los dos puntos y sus espacios, un carácter que no sea espacio ni «)».
     """
+    if not _SPACE_COLON.search(text):  # casi todos: 160.000 llamadas por construcción recorrían la sinopsis letra a letra
+        return text
     out, i, n = [], 0, len(text)
     while i < n:
         if text[i].isspace() and i and _LETTER.match(text[i - 1]):

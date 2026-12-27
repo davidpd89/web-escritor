@@ -26,6 +26,7 @@ Reglas:
 - `fundacion`: año de fundación del sello si consta en las fuentes; si no, null.
 - `colecciones`: de 0 a 6 colecciones o líneas actuales del sello. Si no tiene colecciones conocidas, lista vacía.
 - `faq`: de 3 a 5 preguntas que la gente busca de este sello en concreto (a qué grupo pertenece, quién lo fundó, qué autores publica, si acepta manuscritos, qué colecciones tiene…). Nada de preguntas sobre dónde comprar ni genéricas que valgan para cualquier editorial.
-- `fuentes`: de 2 a 6 páginas que hayas consultado de verdad, con URL https completa.
+- `fuentes`: de 2 a 6 páginas que hayas consultado de verdad y que hablen de este autor o sello, con URL https completa. Nunca davidportodiaz.com ni la portada de un sitio general (bne.es, goodreads.com).
+- No escribas lo que no encontraste («no constan premios», «sin datos verificados»): si no lo sabes, no lo menciones.
 - `mas_vendidos_amazon`, `mejor_valorados_amazon` y `categorias_amazon_frecuentes`, si aparecen, son datos de la tienda de Amazon España sobre los libros de este sello que tenemos: úsalos como pista de qué publica y qué lee su público (por ejemplo, para elegir autores, libros clave y preguntas), pero no digas que son los más vendidos ni cites puestos o puntuaciones, y no copies textos de Amazon.
 - No pongas enlaces, Markdown ni comillas tipográficas dentro de los textos. Cifras, premios y fechas solo si están en las fuentes.

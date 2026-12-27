@@ -38,6 +38,12 @@ class SinHuecos(unittest.TestCase):
             self.assertIsNone(rt.autor_si_vacio(args, 'out'))
         self.assertEqual((ficha.call_count, args.ocioso), (2, 600))
 
+    def test_chatgpt_sin_send_propio_tambien_escribe_fichas(self):
+        """27/12: con la cola de libros vacía ChatGPT esperaba para siempre: su `send` es None, el de serie."""
+        with mock.patch.object(rt, 'ficha_intercalada', return_value=True) as ficha:
+            self.assertTrue(rt.autor_si_vacio(self.args(send=None), 'out'))
+        self.assertEqual(ficha.call_count, 1)
+
     def test_un_rechazo_no_es_falta_de_trabajo(self):
         with mock.patch.object(rt, 'ficha_intercalada', return_value=False) as ficha:
             self.assertIs(rt.autor_si_vacio(self.args(), 'out'), False)

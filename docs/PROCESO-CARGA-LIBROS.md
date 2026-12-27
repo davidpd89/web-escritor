@@ -41,7 +41,7 @@ De todos los que se abren se conserva la ficha. Los que ya se ven autopublicados
 **Orden (David, 26/12): presente, futuro y después pasado, agrupado por autor.** Es el mismo al leer fichas, al publicar y al escribir los textos:
 
 1. Lo que sale de hoy a 7 días; después, semana a semana.
-2. Lo ya salido, lo más reciente primero.
+2. Lo salido en los últimos 90 días (`RECIENTE`), lo más reciente primero: el 82 % de los clics de Google es de esos libros. Hasta el 27/12 eran 7 días y faltaban 1.583 de octubre a diciembre. Pasada la primera semana, solo en español y con portada.
 3. Del fondo, los más leídos de Amazon (50 opiniones o más, `MUY_LEIDO`), de más a menos opiniones: son los que la gente busca.
 4. El resto del fondo, autor por autor y todos sus libros seguidos: primero los autores con un libro más cercano a hoy y, dentro de la misma semana, los más leídos (número de opiniones).
 
@@ -158,6 +158,10 @@ Escriben a la vez Meta, Gemini, ChatGPT y Copilot, cada una con lotes distintos 
 Cada texto pasa un verificador. Los rechazos se guardan con su motivo, y antes de poner o endurecer una regla se mide con textos reales cuántos buenos rechazaría: `python scripts/banco_reglas_textos.py`.
 
 La sinopsis de la editorial no se reescribe: se deja entera y se añade texto propio. Medido con Search Console (24/11 a 21/12, libros comparables de la web): con texto propio, 950 clics por mil fichas frente a 711; con la sinopsis entera, 30 impresiones por ficha frente a 20 sin ella. Son comparaciones, no un experimento.
+
+Al escribir la ficha de un autor sin página en Amazon ni biografía, la IA recibe la nota que su editorial puso en la ficha de uno de sus libros (`biografia_editorial`). Está en 88 de 400 autores mirados el 27/12. Los que tienen esa nota y un libro reciente se escriben antes que el resto de autores sin identificar.
+
+De las fuentes que da la IA para un autor o un sello solo valen las que hablan de él: ni esta web, ni la portada de un sitio general, ni la página de otra persona. Las frases sobre lo que no se encontró («No constan premios…») se quitan, salvo que traigan además un dato (`scripts/texto_fuentes.py`). La construcción aplica lo mismo a lo ya publicado.
 
 ## Pendiente
 

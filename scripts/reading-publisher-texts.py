@@ -183,7 +183,7 @@ def validate(p, t, year=None):
     year = year or datetime.now(ZoneInfo('Europe/Madrid')).year
     errors, out = [], {'slug': p['slug'], 'identificado': True}
     for field, lo, hi in (('intro', 40, 110), ('historia', 100, 320)):
-        text = clean_text(t.get(field))
+        text = au.sin_frases_prohibidas(au.texto_fuentes.sin_ausencias(clean_text(t.get(field))), lo)
         errors += au._text_errors(field, text, lo, hi)
         out[field] = text
     name = fold(p['nombre'])
@@ -211,7 +211,7 @@ def validate(p, t, year=None):
     sources, urls = [], set()
     for x in t.get('fuentes') or []:
         u = clean_text(x.get('url')) if isinstance(x, dict) else ''
-        if re.fullmatch(r'https://[^\s<>"]+', u) and not au.BAD_SOURCE.search(u) and u not in urls:
+        if re.fullmatch(r'https://[^\s<>"]+', u) and not au.BAD_SOURCE.search(u) and u not in urls and au.texto_fuentes.fuente_util(u, p['nombre']):
             urls.add(u)
             sources.append({'titulo': clean_text(x.get('titulo')) or re.sub(r'^https://(www\.)?', '', u).split('/')[0], 'url': u})
     out['fuentes'] = sources[:6]

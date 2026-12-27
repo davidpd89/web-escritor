@@ -77,6 +77,21 @@ class KnownFactsTest(unittest.TestCase):
         self.assertEqual(rat.known_facts(a), {'biografia': 'Ana Pérez es novelista.', 'biografia_fuente': 'https://editorial.es/ana',
                                               'biografia_amazon': 'Ana Pérez nació en Valladolid.', 'descripcion_wikidata': 'escritora española'})
 
+    def test_biografia_que_da_la_editorial_en_la_ficha_del_libro(self):
+        """27/12: el autor sin página en Amazon llegaba al modelo sin nada, con su biografía ya guardada en el PC."""
+        def libro(asin, *autores):
+            return {'autores': list(autores), 'formatos_compra': [{'fuente_url': f'https://www.amazon.es/dp/{asin}'}, {}]}
+        relleno = ' ha publicado varios libros de cuentos y trabaja como profesora de instituto en Cádiz desde 2004.'
+        bios = {'8400000001': 'Marcos Villar (Baiona, 1972).' + relleno, '8400000002': 'Ana Gil Ros es escritora,' + relleno,
+                '8400000003': 'Estudió ilustración en la escuela Llotja y' + relleno, '8400000004': '-'}
+        leer = lambda asin: {'bloque': {'bio_editorial': bios.get(asin)}}  # noqa: E731
+        ana = {'nombre': 'Ana Gil'}
+        self.assertEqual(rat.biografia_editorial(ana, [libro('8400000001', 'Ana Gil')], leer), '', 'habla de otra persona')
+        self.assertTrue(rat.biografia_editorial(ana, [libro('8400000004', 'Ana Gil'), libro('8400000002', 'Ana Gil')], leer).startswith('Ana Gil Ros'))
+        self.assertTrue(rat.biografia_editorial(ana, [libro('8400000003', 'Ana Gil')], leer).startswith('Estudió'))
+        self.assertEqual(rat.biografia_editorial(ana, [libro('8400000002', 'Ana Gil', 'Luis Sol')], leer), '', 'dos autores')
+        self.assertEqual(rat.biografia_editorial(ana, [libro('8499999999', 'Ana Gil')], lambda asin: None), '')
+
     def test_bio_descartada_no_se_pasa(self):
         self.assertEqual(rat.known_facts({'biografia_breve': 'Otra persona.', 'biografia_descartada': True}), {})
 
@@ -106,13 +121,15 @@ class ValidateTest(unittest.TestCase):
         for frase in ('La saga disponible en el catálogo español forma parte de su obra.', 'Nació en Uruguay, según las fichas de autor de sus libros.',
                       'Las obras recogidas en esta web son pocas.', 'Consta en las fichas consultadas.'):
             self.assertTrue(rat.SOBRE_LA_WEB.search(frase), frase)
-            _, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' ' + frase), year=2026)
-            self.assertTrue(any(e.startswith('intro: habla de la web') for e in errors), (frase, errors))
+            text, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' ' + frase), year=2026)
+            self.assertNotIn(frase, text['intro'] if not errors else '', errors)  # se quita o se pide corregir, nunca se publica
+            text, errors = rat.validate(PAYLOAD, answer(intro=frase + ' ' + INTRO), year=2026)
+            self.assertTrue(any(e.startswith('intro: habla de la web') for e in errors) or not rat.SOBRE_LA_WEB.search(text['intro']), (frase, errors))
         for frase in ('Su catálogo incluye cuentos ilustrados.', 'Amplió su catálogo con una colección infantil.', 'Publica en el catálogo de Grijalbo.'):
             self.assertFalse(rat.SOBRE_LA_WEB.search(frase), frase)
 
     def test_promotion_links_and_short_bio_are_errors(self):
-        _, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' Una autora imprescindible.', biografia='Corta en https://x.es'), year=2026)
+        _, errors = rat.validate(PAYLOAD, answer(intro='Ana Pérez es una autora imprescindible. ' + INTRO, biografia='Corta en https://x.es'), year=2026)
         self.assertTrue(any(e.startswith('intro: valoración') for e in errors))
         self.assertTrue(any(e.startswith('biografia:') and 'palabras' in e for e in errors))
         self.assertTrue(any('sin enlaces' in e for e in errors))
@@ -190,9 +207,9 @@ class ImprovePassTest(unittest.TestCase):
         self.assertNotIn('faq: ', sent[0].split('parecidos')[0])
         self.assertEqual(len(text['parecidos']), 2)
 
-    def test_como_mucho_dos_pasadas_extra(self):
+    def test_sin_mejorar_nada_no_se_pide_otra(self):
         text, errors, sent = self.run_turns([json.dumps(answer())] * 6)
-        self.assertEqual((errors, len(sent)), ([], rat.IMPROVE_PASSES))
+        self.assertEqual((errors, len(sent)), ([], 1), 'si la primera no quita ninguna parte floja no se pide otra')
 
     def test_una_mejora_rota_o_peor_no_pisa_la_ficha_valida(self):
         peor = answer(parecidos=[])  # mismas partes flojas y menos completa
@@ -254,6 +271,32 @@ class BuilderTest(unittest.TestCase):
             (folder / 'otro.json').write_text(json.dumps({**text, 'slug': 'otro', 'fuentes': [{'url': 'http://x.es'}]}), encoding='utf-8')
             (folder / 'roto.json').write_text('{', encoding='utf-8')
             self.assertEqual(list(builder.load_author_texts(Path(tmp))), ['ana-perez'])
+
+    def test_una_frase_prohibida_se_quita_sin_gastar_otro_turno(self):
+        dato = 'Publicó en 2001 una novela sobre los pueblos de la sierra que se tradujo después al francés y al italiano.'
+        mala = 'Su prosa brillante es inolvidable.'
+        largo = ' '.join([dato] * 9)
+        self.assertEqual(rat.sin_frases_prohibidas(largo + ' ' + mala + '\n\n' + dato, 100), largo + '\n\n' + dato)
+        corto = dato + ' ' + mala
+        self.assertEqual(rat.sin_frases_prohibidas(corto, 40), corto)  # sin texto de sobra se pide corregir
+        self.assertEqual(rat.sin_frases_prohibidas(mala + ' ' + largo, 100), mala + ' ' + largo)  # la primera presenta al autor
+
+    def test_correcciones_que_se_evitan(self):
+        """Los motivos de las doce primeras correcciones que dejó el registro el 27/12."""
+        for antes, limpio in (('En el catálogo español figura su novela.', 'Figura su novela.'),
+                              ('Escribe cuentos. En el catálogo español, destaca uno.', 'Escribe cuentos. Destaca uno.'),
+                              ('Su obra, en el catálogo español, es breve.', 'Su obra es breve.'),
+                              ('La saga disponible en el catálogo español, de 2020, sigue.', 'La saga disponible, de 2020, sigue.')):
+            self.assertEqual(rat.sin_en_el_catalogo(antes), limpio)
+        self.assertIsNone(rat.habla_de_fuentes('Dirige la editorial Pilar de la Fuente.'))
+        self.assertEqual(rat.habla_de_fuentes('Nació en 1950 según las fuentes.'), 'las fuentes')
+        bueno = {'titulo': 'La niebla', 'motivo': 'Es la primera novela de la serie de la inspectora Sanz.'}
+        malo = {'titulo': 'El río', 'motivo': 'Es una novela brillante sobre la vida junto al río.'}
+        una = [{'titulo': 'Wikipedia', 'url': 'https://es.wikipedia.org/wiki/Ana'}]
+        text, errors = rat.validate({**PAYLOAD, 'datos_conocidos': {'biografia': 'Ana…'}}, answer(por_donde_empezar=[malo, bueno], fuentes=una), year=2026)
+        self.assertEqual((errors, text['por_donde_empezar']), ([], [bueno]))
+        _, errors = rat.validate({k: v for k, v in PAYLOAD.items() if k != 'datos_conocidos'}, answer(por_donde_empezar=[malo], fuentes=una), year=2026)
+        self.assertEqual([e.split(':')[0].split(' ')[0] for e in errors], ['por_donde_empezar', 'fuentes'])
 
     def test_wikidata_de_un_homonimo_no_es_fuente_ni_identidad(self):
         text, _ = rat.validate(PAYLOAD, answer(), year=2026)

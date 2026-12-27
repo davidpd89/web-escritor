@@ -80,7 +80,10 @@ class PublisherPagesTest(unittest.TestCase):
         cabe = builder.title_that_fits
         titulo = 'Comunismo queer: Notas para una subversión de la heterosexualidad'
         self.assertEqual(cabe('Libros parecidos a ' + t for t in builder.short_titles(titulo)), 'Libros parecidos a Comunismo queer')
-        self.assertEqual(cabe(['x' * 90, 'y' * 80]), 'y' * 80)
+        # 27/12: sin subtítulo que quitar seguía saliendo «… Monedas Raras de 2 · 7d531741» (7 de 50 en la web).
+        largo = 'Guía de Coleccionismo de Monedas Raras de 2 Euros de toda Europa'
+        self.assertEqual(cabe('Libros parecidos a ' + t for t in builder.short_titles(largo)), 'Libros parecidos a Guía de Coleccionismo de Monedas Raras…')
+        self.assertEqual(cabe(['x' * 90, 'y' * 80]), 'y' * 61 + '…')
 
     def test_la_descripcion_nombra_a_los_autores_mas_valorados(self):
         books = libros(6, autores=6)

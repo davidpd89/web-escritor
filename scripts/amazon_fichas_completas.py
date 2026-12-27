@@ -5,7 +5,7 @@ ajenos: son material de trabajo y no se publican). Cada fichero guarda el bloque
 que hoy no se usa se puede aprovechar mañana sin volver a pedir la página.
 
 Cola: los libros del documento maestro (fondo.jsonl) que no están en la web. Primero los que salen de hoy en adelante,
-semana a semana; después los salidos en los últimos ATRAS días; al final el fondo, autor por autor (`del_fondo`).
+semana a semana; después los salidos en los últimos RECIENTE días; al final el fondo, autor por autor (`del_fondo`).
 `nuevos.json` apunta cómo quedó cada uno:
   leido          ficha completa guardada: lista para publicar
   sin_portada    Amazon enseña su imagen gris; se relee cuando el listado diario ya traiga cubierta
@@ -40,7 +40,10 @@ PUBLICAR_CADA = 3600     # segundos entre subidas de las fichas listas
 # Opiniones con las que un libro del fondo se lee aunque su autor no esté en la web: «Patria» o «El asesinato de
 # Pitágoras» no habrían entrado nunca (7.359 así el 26/12/2026).
 MUY_LEIDO = 50
-ATRAS = 7               # días hacia atrás que se leen antes que el fondo
+ATRAS = 7               # días hacia atrás que se leen sin mirar en qué país se publicó
+# Novedad: el 82 % de los clics de Google es de libros de los últimos 90 días. Con 7, los de octubre y noviembre esperaban
+# detrás del fondo, que ya llenaba LISTOS_MAX: 1.583 en español y con cubierta sin leer el 27/12 («Diario de un gato asesino»).
+RECIENTE = 90
 TANDA = 16              # fichas por petición con el lector ligero
 # Libros leídos que esperan a la carga: con estos no se abre más fondo, y no se suben más. Son unos 4 KB cada uno y la
 # rama pública los guarda en un solo fichero (6.000 son unos 25 MB; GitHub rechaza los de 100). Hasta el 26/12 eran 3.000:
@@ -151,7 +154,7 @@ def faltan(fondo, en_web, hoy, atras=ATRAS):
 def cola_de(fondo, en_web, hoy, autores, atras=ATRAS):
     """[(isbn, fila)] sin publicar, en su orden de lectura: `faltan` y, detrás, el fondo (`del_fondo`): los MUY_LEIDO
     y luego autor por autor."""
-    desde = (hoy - timedelta(days=atras)).isoformat()
+    desde, reciente = ((hoy - timedelta(days=d)).isoformat() for d in (atras, RECIENTE))
     cerca, viejos = [], []
     for isbn in fondo:  # una sola vuelta: son más de 800.000 filas guardadas como texto
         if isbn in en_web:
@@ -165,6 +168,8 @@ def cola_de(fondo, en_web, hoy, autores, atras=ATRAS):
         if fecha >= desde:
             if not lejana(fecha, hoy):
                 cerca.append((isbn, fila))
+        elif fecha >= reciente and isbn.startswith(ISBN_ESPANOL) and portada_real(fila.get('imagen')):
+            cerca.append((isbn, fila))
         elif autores and (suyo := del_fondo(isbn, fila, autores)):
             viejos.append((suyo, isbn, fila))
     leidos = Counter()  # opiniones de los libros de cada autor
@@ -222,9 +227,9 @@ def caduca(hoy):
 
 
 def orden_listo(fecha, hoy):
-    """Orden de subida: `cercania`, con todo el fondo (salido hace más de ATRAS días) igualado."""
+    """Orden de subida: `cercania`, con todo el fondo (salido hace más de RECIENTE días) igualado."""
     tramo, dias = cercania(fecha, hoy)
-    return (tramo, dias) if tramo < 2 or (tramo == 2 and dias <= ATRAS) else (3, 0)
+    return (tramo, dias) if tramo < 2 or (tramo == 2 and dias <= RECIENTE) else (3, 0)
 
 
 def portada_real(imagen):

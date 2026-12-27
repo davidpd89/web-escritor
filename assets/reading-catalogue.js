@@ -442,7 +442,7 @@ const readingOffers = (() => {
     const el = document.createElement('li');
     if (card.attrs) for (const [name, value] of card.attrs) el.setAttribute(name, value);
     else {
-      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); if (!HUB) el.setAttribute('data-card', 'libro');
+      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); el.setAttribute('data-card', 'libro');
       for (const key in card.dataset) el.setAttribute('data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()), card.dataset[key]);
     }
     return card.el = el;
