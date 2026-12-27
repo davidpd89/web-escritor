@@ -2843,6 +2843,8 @@ RELEVO_FICHAS = 300
 RELEVO_MAX_S = 60 * 60   # el árbol de Amazon y lo demás que no entra en la clave de la cola se releen cada hora
 RELEVO_LOCK_STALE_S = 5 * 60  # el preparador renueva el cerrojo cada RELEVO_LATIDO_S: uno parado más que esto murió
 RELEVO_LATIDO_S = 30
+# Quien espera la lista de otro carril lo dice: en silencio, el vigilante cerró por colgadas a Copilot, ChatGPT y Meta (27/12).
+RELEVO_AVISO_S = 5 * 60
 RELEVO_REINTENTO_S = 2 * 60   # tras un preparador fallido, antes de lanzar otro (el carril sigue con el relevo que tenga)
 RELEVO_GUARDAR = 3            # relevos por código que se conservan: un carril puede estar leyendo el anterior
 # 26/12 08:23-08:35: tras un cambio de código, Copilot y Gemini pararon 12 min esperando su relevo con uno de hacía 7 min
@@ -3401,11 +3403,14 @@ class Lotes:
         if self._preparador is None and time.time() >= self._reintento_en and not relevo_ocupado(self.relevo.carpeta):
             print('Relevo pedido: otro proceso carga el catálogo y prepara los próximos lotes', flush=True)
             self._preparador = lanzar_preparador(self.out, self.relevo.codigo, self.args.refresh_data)
+        aviso = time.time() + RELEVO_AVISO_S
         while esperar and (self._preparador is not None or relevo_ocupado(self.relevo.carpeta)):
-            if self._preparador is not None:
-                self._preparador.wait()
-            else:
-                time.sleep(5)  # el de otro carril: su relevo vale también para este
+            if self._preparador is not None and self._preparador.poll() is not None:
+                break
+            time.sleep(5)
+            if time.time() >= aviso:
+                print('Esperando la lista de otro proceso (en marcha)', flush=True)
+                aviso = time.time() + RELEVO_AVISO_S
             self.vigilar_relevo()
         if esperar:
             self.relevo.mirar()
