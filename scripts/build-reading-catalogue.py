@@ -2869,6 +2869,11 @@ def book_faq(b, data=None):
     if included(b, 'ebook'):
         faq.append((f'¿Está {title} en Kindle Unlimited?', 'Sí: Amazon lo ofrecía dentro de Kindle Unlimited el '
                     + fecha_es(b['formatos_en_suscripcion']['ebook']) + '. Conviene confirmarlo en su ficha, porque el catálogo cambia.'))
+    # «Título + pdf gratis» es la búsqueda de Google con más clics por impresión (7,4 %, 26/12/2026): se contesta con lo legal.
+    if (any(o['formato'] == 'ebook' for o in prices) or included(b, 'ebook')) and is_released(b, HOY or site_clock.site_today().isoformat()):
+        faq.append((f'¿Se puede leer {title} gratis o en PDF?', 'Aquí no enlazamos copias en PDF. En digital está en Kindle, y Amazon suele dejar leer una muestra gratis antes de comprarlo.'
+                    + (' Con Kindle Unlimited se lee sin pagarlo aparte.' if included(b, 'ebook') else '')
+                    + ' En España, tu biblioteca pública puede tenerlo en préstamo gratuito en eBiblio.'))
     if b.get('narradores'):
         long = f' y dura {duracion_texto(b["duracion_audiolibro_min"])}' if b.get('duracion_audiolibro_min') else ''
         faq.append((f'¿Quién narra el audiolibro de {title}?', f'Lo narra{"n" if len(b["narradores"]) > 1 else ""} {_spanish_list(b["narradores"])}{long}.'))

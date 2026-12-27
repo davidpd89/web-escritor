@@ -143,12 +143,15 @@ rp.promover(d, [cand(official_url='https://convocaliteraria.com/premios/x')], HO
 check(not d['items'], 'agregador como URL oficial -> fuera')
 d = data_vacia()
 rp.promover(d, [cand(official_url='http://alhauringr.example/bases')], HOY, fetch=fetch_ok, hilos=1)
-check(not d['items'], 'URL sin HTTPS -> fuera (el contrato la rechazaría)')
+check(d['items'] and d['items'][0]['source_url'] == 'https://alhauringr.example/bases', 'URL http -> se prueba y se enlaza por HTTPS')
+d = data_vacia()
+rp.promover(d, [cand(official_url='ftp://alhauringr.example/bases')], HOY, fetch=fetch_ok, hilos=1)
+check(not d['items'], 'otro protocolo -> fuera (el contrato lo rechazaría)')
 d = data_vacia()
 rp.promover(d, [cand(deadline='2026-12-14')], HOY, fetch=lambda u: PAGINA.replace('15 de enero de 2027', '14 de diciembre de 2026'), hilos=1)
 check(not d['items'], 'cierra en menos de una semana -> fuera')
 d = data_vacia()
-rp.promover(d, [cand(genres=['otro'])], HOY, fetch=fetch_ok, hilos=1)
+rp.promover(d, [cand(genres=['otro'], title='XXIII Certamen «Gerald Brenan»')], HOY, fetch=fetch_ok, hilos=1)
 check(not d['items'], 'sin género literario -> fuera')
 
 # Lo ya conocido no se duplica; dos candidatas del mismo premio entran una vez; ids únicos.
@@ -182,6 +185,30 @@ check(rp.requisitos('<h2>REQUISITOS DEL PARTICIPANTE</h2><p>Podrán tomar parte 
       == 'Podrán tomar parte las personas residentes en España.', 'sin el título del apartado')
 check(rp.requisitos('<li>2- Pueden participar alumnos matriculados en secundaria.</li>')
       == 'Pueden participar alumnos matriculados en secundaria.', 'sin el número de la base')
+
+# Premio, requisitos y envío: los que da la fuente, y nada más (27/12).
+d = data_vacia()
+rp.promover(d, [cand(prize='600 € y diploma', eligibility='Mayores de 18 años', submission_mode='Obra inédita')], HOY, fetch=fetch_ok, hilos=1)
+check([d['items'][0].get(k) for k in rp.CAMPOS_FUENTE] == ['600 € y diploma', 'Mayores de 18 años', 'Obra inédita'], 'datos de la fuente en la ficha')
+builder.validate(d['items'][0])
+CONVOCA = {'title': 'XXIII Certamen de Relato Breve Gerald Brenan', 'deadline': '2027-01-15', 'prize_text': 'Primer premio de 600 €.',
+           'eligibility': {'open_to': 'mayores 18 años', 'unpublished_work': True},
+           'length': {'min': None, 'max': 4000, 'unit': 'palabras'}, 'submission': {'by_email': True, 'anonymous': True}}
+d['items'][0].pop('submission_mode')
+check(rp.completar(d, {'contests': [CONVOCA]}, HOY) == 1 and d['items'][0]['prize'] == '600 € y diploma',
+      'completar rellena lo que falta y no pisa lo escrito')
+check(d['items'][0]['submission_mode'] == 'Hasta 4.000 palabras; se envía por correo electrónico; con seudónimo o plica; obra inédita',
+      f"envío: {d['items'][0]['submission_mode']}")
+d['items'][0].pop('prize')
+check(rp.completar(d, {'contests': [{**CONVOCA, 'deadline': '2027-02-15'}]}, HOY) == 0, 'otra edición no completa')
+check('prize' not in rp.disc.datos_convoca({'prize_text': '300 € al primer premi, 200 € al segon'}), 'texto en catalán no se copia')
+
+# Género desde el título o repetido en las bases; una mención suelta no basta.
+check(rp.generos(cand(genres=[], title='PREMIO DE POESIA BLAS DE OTERO')) == ['poesía'], 'género desde el título')
+check(rp.generos(cand(genres=[], title='Concurso de microrrelatos Villa de Canet')) == ['microrrelato'], 'microrrelato no es además relato')
+check(rp.generos_del_texto('un relato. Los relatos serán inéditos. Cada relato… y un poema', rp.CITAS_MIN) == ['relato'], 'género repetido en las bases')
+
+check(rp.requisitos('C: 175 € - Premio juvenil: autores mayores de 16 años.') == '', 'trozo suelto de una tabla no es un requisito')
 
 # Microrrelato y tipos.
 check(rp.generos(cand(title='Concurso de microrrelatos Abracadabra')) == ['microrrelato'], 'microrrelato desde el título')
