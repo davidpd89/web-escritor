@@ -834,6 +834,10 @@ html.v1 .catalogue-card-rating__star{color:#f0a500;font-size:1.15em;line-height:
 html.v1 .catalogue-card[data-card="libro"] h3{display:flex;align-items:center;min-height:2.2em;text-align:left;}
 html.v1 .catalogue-card[data-card="libro"] h3 a{display:-webkit-box;min-width:0;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+/* Varios autores (card_author_links): una sola línea; el que no cabe salta entero, con su coma, a la línea oculta. */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author:has(.catalogue-author__mas){display:flex;flex-wrap:wrap;align-items:flex-start;max-height:max(24px,calc(1.45em + .4rem));}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author:has(.catalogue-author__mas)>a:first-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author__mas{white-space:pre;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{height:24px;align-items:center;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{font-weight:400;text-decoration:underline;text-decoration-color:rgba(23,20,18,.28);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a:hover{color:var(--color-accent);text-decoration-color:currentColor;}

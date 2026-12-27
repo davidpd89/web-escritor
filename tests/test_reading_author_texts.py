@@ -316,8 +316,10 @@ class BuilderTest(unittest.TestCase):
         text['fecha_revision'] = '2026-11-23'
         a = {'nombre': 'Ana Pérez', 'slug': 'ana-perez'}
         book = {'id': 'isbn-9788400000001', 'titulo': 'La niebla (Edición especial)', 'slug': 'la-niebla'}
-        nav, before, after = builder.author_text_sections(a, text, [book], {'Luis Gómez': {'nombre': 'Luis Gómez', 'slug': 'luis-gomez'}})
-        self.assertIn('href="#sagas"', nav)
+        parts = builder.author_text_parts(a, text, [book], {'Luis Gómez': {'nombre': 'Luis Gómez', 'slug': 'luis-gomez'}})
+        before = ''.join(parts[k][2] for k in ('empezar', 'obras', 'sagas'))
+        after = parts['biografia'][2] + parts['parecidos'][2]
+        self.assertEqual(parts['sagas'][0], 'sagas')
         self.assertIn('href="' + builder.url(book) + '"', before)  # obra del catálogo: a su ficha
         self.assertIn('tag=davidporto-21', before)  # «El río» no está: búsqueda de Amazon con el tag
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', before)
@@ -338,23 +340,16 @@ class BuilderTest(unittest.TestCase):
 
     def test_ancient_work_shows_bc_label(self):
         text, _ = rat.validate(PAYLOAD, answer(obras=[{'titulo': 'Tao Te King', 'anio': -400}], sagas=[]), year=2026)
-        _, before, _ = builder.author_text_sections({'nombre': 'Ana Pérez', 'slug': 'ana-perez'}, text, [], {})
+        before = builder.author_text_parts({'nombre': 'Ana Pérez', 'slug': 'ana-perez'}, text, [], {})['obras'][2]
         self.assertIn('400 a. C.', before)
         self.assertNotIn('-400', before)
 
-    def test_index_links_only_the_editions_section_that_exists(self):
-        """Autor con solo próximas ediciones: el índice no enlaza #author-books (pa11y 10/12, Javier González Alcázar)."""
-        text, _ = rat.validate(PAYLOAD, answer(), year=2026)
-        a = {'nombre': 'Ana Pérez', 'slug': 'ana-perez'}
-        book = {'id': 'isbn-9788400000001', 'titulo': 'La niebla', 'slug': 'la-niebla'}
-        nav, _, _ = builder.author_text_sections(a, text, [book], {}, ('author-upcoming', 'Próximas ediciones'))
-        self.assertIn('href="#author-upcoming"', nav)
-        self.assertNotIn('#author-books', nav)
-        nav, _, _ = builder.author_text_sections(a, text, [book], {}, None)
-        self.assertNotIn('#author-books', nav)
-        self.assertNotIn('#author-upcoming', nav)
+    def test_tabs_link_only_the_sections_that_exist(self):
+        """Autor con solo próximas ediciones: las pestañas no enlazan #author-books (pa11y 10/12, Javier González Alcázar).
+        Desde el 27/12 las pestañas (ficha_pestanas, como en la ficha de libro) salen de los bloques que se pintan."""
         source = (Path(__file__).resolve().parents[1] / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
-        self.assertIn("('author-books','Ediciones en España') if items else", source)
+        self.assertIn("('author-upcoming','Próximas',upcoming_html),('author-books','Libros',items)", source)
+        self.assertIn(") if on]", source)
 
 
 class LoopTest(unittest.TestCase):

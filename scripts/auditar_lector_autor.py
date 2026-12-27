@@ -77,15 +77,16 @@ def page_data(page):
     out = {}
     h1 = re.search(r'<h1[^>]*>(.*?)</h1>', page, re.S)
     out['h1'] = strip_tags(h1.group(1)) if h1 else ''
-    hero = re.search(r'<header class="catalogue-author-hero.*?</header>', page, re.S)
+    # Desde el 27/12 la cabecera es la rejilla de la ficha de libro (article.catalogue-book-layout).
+    hero = re.search(r'<header class="catalogue-author-hero.*?</header>|<article class="catalogue-book-layout">.*?</article>', page, re.S)
     hero = hero.group(0) if hero else ''
     img = re.search(r'<img class="catalogue-author-photo"([^>]*)>', hero)
     if img:
         attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', img.group(1)))
         out['foto'] = {'src': attrs.get('src', ''), 'w': attrs.get('width'), 'h': attrs.get('height'), 'alt': htmllib.unescape(attrs.get('alt', ''))}
     out['bio_hero'] = [strip_tags(p) for p in re.findall(r'<p>(.*?)</p>', hero, re.S)]
-    bio = re.search(r'<section class="catalogue-author-text" aria-labelledby="biografia">(.*?)</section>', page, re.S)
-    out['bio_seccion'] = [strip_tags(p) for p in re.findall(r'<p>(.*?)</p>', bio.group(1), re.S)] if bio else []
+    bio = re.search(r'<section class="catalogue-author-text" aria-labelledby="biografia">(.*?)</section>|<h2 id="biografia">[^<]*</h2></summary>(.*?)</details>', page, re.S)
+    out['bio_seccion'] = [strip_tags(p) for p in re.findall(r'<p>(.*?)</p>', bio.group(1) or bio.group(2), re.S)] if bio else []
     faq = re.search(r'id="author-faq".*?</section>', page, re.S)
     out['faq'] = strip_tags(faq.group(0)) if faq else ''
     out['cards'] = []

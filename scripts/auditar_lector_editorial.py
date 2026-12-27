@@ -187,7 +187,7 @@ def audit_page(slug, nombre, page, ctx=None):
         fails.append('h1-distinto-del-sello')
     cards = []
     for section in ('publisher-upcoming', 'publisher-recent', 'publisher-books'):
-        m = re.search(r'<section aria-labelledby="%s">(.*?)</section>' % section, page, re.S)
+        m = re.search(r'<section[^>]*aria-labelledby="%s"[^>]*>(.*?)</section>' % section, page, re.S)
         for card in re.findall(r'<li class="catalogue-card"[^>]*>', m.group(1) if m else ''):
             attrs = {k: htmllib.unescape(v) for k, v in re.findall(r'data-([\w-]+)="([^"]*)"', card)}
             attrs['seccion'] = section
