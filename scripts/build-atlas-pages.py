@@ -570,9 +570,8 @@ def render_entry(atlas: Atlas, slug: str) -> str:
     if page.get("related"):
         related = "".join(f'<li><a href="/atlas-literario/{r}/">{esc(atlas.pages[r]["title"])}</a></li>' for r in page["related"])
         aside.append(f'<section aria-labelledby="atlas-relacionado"><h2 id="atlas-relacionado">Sigue por aquí</h2><ul class="atlas-plain">{related}</ul></section>')
+    # Sin FAQPage: retirado en todo el sitio (A.7, tests/test-faq-schema-retirement.py); las preguntas quedan visibles.
     city = atlas.city_by_slug.get(slug)
-    if city:
-        extra.append(faq_jsonld(canonical, city_faq(city)))
     schema = jsonld(canonical, page["title"], page["description"], atlas.ed["verified"], crumbs, extra)
     sections = "".join(f'<h2>{esc(s["h"])}</h2>' + "".join(f"<p>{esc(p)}</p>" for p in s["p"]) for s in page["sections"])
     main = (
@@ -1049,11 +1048,6 @@ def faq_block(faq: list[tuple[str, str]]) -> str:
     return ficha_preguntas("atlas-preguntas", "Preguntas", "".join(detail_question(q, f"<p>{esc(a)}</p>") for q, a in faq))
 
 
-def faq_jsonld(canonical: str, faq: list[tuple[str, str]]) -> dict:
-    return {"@type": "FAQPage", "@id": canonical + "#faq", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
-
-
 def legacy_city_body(atlas: Atlas, slug: str) -> str:
     """El texto de las fichas que ya existían (Barcelona: Sant Jordi, Qué sabemos, Antes de ir, Fuentes), entero y plegado."""
     page = atlas.pages[slug]
@@ -1125,7 +1119,7 @@ def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
         place["geo"] = {"@type": "GeoCoordinates", "latitude": city["coord"][0], "longitude": city["coord"][1]}
     if city.get("wikipedia"):
         place["sameAs"] = [city["wikipedia"], f"https://www.wikidata.org/wiki/{city['qid']}"]
-    schema = jsonld(canonical, h1, description, atlas.ed["verified"], crumbs, [place, faq_jsonld(canonical, faq)])
+    schema = jsonld(canonical, h1, description, atlas.ed["verified"], crumbs, [place])
     heading = (f'<h1>{esc(h1)}</h1><div class="bk-firma"><p>{esc(city_counts(city))}</p>'
                + (f'<p>{esc(city["pais"])}</p>' if city.get("pais") else "") + "</div>")
     header = ficha_cabecera(fan(city["libros"]), heading, start_box(city), f"<p>{city_paragraph(city)}</p>")

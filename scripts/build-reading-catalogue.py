@@ -8496,7 +8496,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     orphans += [p for p in (root / 'recomendaciones/editoriales/pagina').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/editoriales').glob('*/pagina/*/index.html') if p.relative_to(root).as_posix() not in outputs]
     fases.marca('huérfanas')
-    require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')
+    require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas. '
+            f'Son {len(orphans)}: ' + ', '.join(p.relative_to(root).parent.as_posix() for p in orphans[:10]))
     # El registro versionado no entra en la huella de materializar: si solo cambia él, la caché de generados
     # devuelve el registro anterior. Un cambio a mano en el registro necesita tocar también una fuente.
     registry = json.loads((root / 'data/content-registry.json').read_text(encoding='utf-8'))
