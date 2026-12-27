@@ -974,12 +974,30 @@ def fichas_de_autor_y_sello():
     return caidas
 
 
+def altas_de_autor():
+    """Ficha mínima para los autores que estrena el lote: solo datos nuestros, sin red ni búsquedas. Sin ella, un autor
+    nuevo con dos libros incumple el contrato en cada vuelta de montaje (52030764875, 27/12: «72 Kilos»)."""
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        path = ROOT / AUTORES_DATOS[0]
+        payload = json.loads(path.read_text(encoding='utf-8'))
+        hechas = authors_enrich.altas(payload, ROOT, datetime.now(ZoneInfo('Europe/Madrid')).date())
+        if any(hechas.values()):
+            path.write_text(json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='')
+            reading_quarantine.build.load_author_records(path)
+        print('Autores del lote: ' + json.dumps(hechas), flush=True)
+    except Exception as exc:  # noqa: BLE001 - el contrato sigue ahí para lo que no se haya podido dar de alta
+        print(f'::warning::Altas de autor fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+
+
 def publicar_recuperado(report, **kwargs):
     """`assemble` de un lote recuperado, con sus fases de autor y sello antes y su aviso de fase caída después.
 
     Con libros esperando, ningún repaso va por delante de publicarlos (24/12): autores y sellos quedan para su job."""
     if report.get('new_books'):
         sinopsis_guardadas()
+        altas_de_autor()
         caidas = []
     else:
         caidas = fichas_de_autor_y_sello()

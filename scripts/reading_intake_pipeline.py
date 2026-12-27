@@ -401,7 +401,9 @@ def alta_autores(payload, catalogue, today, minimo=MIN_BOOKS_NEW_AUTHOR, con_ama
     inventadas: la ficha es bibliográfica) y la clave impide crear una segunda ficha de la misma persona.
 
     `con_amazon` ({author_key: ID de Amazon}): el identificador con el que nace la ficha; de él cuelgan su foto y su
-    biografía. Una firma con aclaraciones («Josep Maria Panes (Compilador)») espera a que la carga la limpie."""
+    biografía. Una firma con aclaraciones («Josep Maria Panes (Compilador)») espera a que la carga la limpie; con dos
+    títulos ya no: es su nombre («72 Kilos», «Paola Calasanz (Dulcinea)») y el contrato de fichas la exige, así que
+    esperar paraba la carga en cada vuelta (52030764875, 27/12)."""
     con_amazon = con_amazon or {}
     index = books_by_author(catalogue)
     people = {}
@@ -433,7 +435,8 @@ def alta_autores(payload, catalogue, today, minimo=MIN_BOOKS_NEW_AUTHOR, con_ama
         name = preferred_name({n: len(b) for n, b in signatures.items()})
         works = {(b['titulo'].strip().casefold(), tuple(sorted(author_key(n) for n in b['autores']))) for b in books}
         # dos ISBN de la misma obra (título y autores iguales) cuentan como un libro: no bastan para una ficha
-        if len(works) < minimo or FIRMA_CON_ACLARACION.search(name) or not may_have_card(name) or name in COLLECTIVE_AUTHORS or not slug(name):
+        en_espera = FIRMA_CON_ACLARACION.search(name) and len({b['titulo'].strip().casefold() for b in books}) < 2
+        if len(works) < minimo or en_espera or not may_have_card(name) or name in COLLECTIVE_AUTHORS or not slug(name):
             continue
         record = author_record(name, _new_author_slug(name, used), books, today)
         if key in con_amazon:
