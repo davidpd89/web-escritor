@@ -28,8 +28,8 @@ ROTULO = re.compile(r'\b(?:libro|tomo|vol|volumen|volume|num|numero|n|no|parte|b
 # «(Cuatrovientos +12)»), una fecha («(Centenario Generación del 27)») o una cifra pegada al nombre («(Español Somos8)»).
 NO_ENTREGA = re.compile(r'(?:\+[\s,.:;#-]*|(?:^|\s)(?:de|del)[\s,.:;#-]*|[^\W\d_º°])$')
 # Estuches y packs: reúnen varias entregas y no son ninguna («Divergente (estuche con: …)», «Pack Wistoria: volumen 1
-# y 2», «(edición pack con: …)»).
-PACK = re.compile(r'\b(?:pack|estuche|box ?set)\b')
+# y 2», «(edición pack con: …)», «Saga La Catedral del Mar»; el cómic «Saga nº 01» sí es un tomo.
+PACK = re.compile(r'\b(?:pack|estuche|box ?set)\b|^saga (?!.*\d)\w')
 GENERICO = re.compile(r'^(?:(?:la|el)\s+)?(?:serie|saga|trilogia|bilogia|tetralogia|coleccion)\s+(?:(?:de|del)\s+)?')
 ARTICULO = re.compile(r'^(?:la|el|los|las|the)\s+')
 _CATALOGO = None
@@ -190,18 +190,48 @@ def _subserie(libro, nombre):
     return t if re.search(r'\b' + serie + r'\s*[.:]\s*\w', _plain(libro['titulo'])) else None
 
 
+COLECCION_FIRMAS = 4  # con 4 autores o más sin relación, los 15 nombres del 27/12/2026 eran colecciones; con 3 ya hay sagas
+SELLO_COMUN = frozenset('editorial ediciones edicion editores libros books press grupo publishing publicaciones comics comic '
+                        'infantil juvenil espana independently published'.split())
+SERIE_DICHA = re.compile(r'^(?:trilogia|bilogia|tetralogia|saga)\b')
+
+
+def colecciones(libros):
+    """Claves de «serie» de Amazon que son una colección de editorial y no una saga: la firman autores sin relación
+    («Andanzas», «Guías De cerca Lonely Planet») o lleva el nombre del sello («Planeta Internacional», «Espasa Narrativa»).
+    Ahí el número no es un orden de lectura."""
+    firmas, claves = {}, set()
+    for libro in libros:
+        amazon = libro.get('saga_amazon')
+        clave = nombre_serie(amazon.get('nombre') or '') if isinstance(amazon, dict) else ''
+        if not clave or libro.get('estado') != 'publicado':
+            continue
+        autores, grupos = set(libro.get('autores') or ()), firmas.setdefault(clave, [])
+        firmas[clave] = [g for g in grupos if not g & autores] + [autores.union(*(g for g in grupos if g & autores))]
+        nombre = _plain(amazon['nombre'])
+        sello = {w for w in re.findall(r'[a-z0-9]{4,}', _plain(libro.get('editorial') or '')) if w not in SELLO_COMUN}
+        if sello and sello <= set(re.findall(r'[a-z0-9]+', nombre)) and not SERIE_DICHA.match(nombre):
+            claves.add(clave)
+    return claves | {k for k, grupos in firmas.items() if len(grupos) >= COLECCION_FIRMAS}
+
+
 def subseries(libros):
     """{id(libro): (clave, número) de su subserie} de los libros a los que Amazon da el número de otro tomo de la serie.
 
     Amazon numera «Magic Animals. Misiones especiales 2» como «Magic Animals» 2, el mismo número que «Magic Animals 2.
     La invasión de las ranas gigantes». Solo cuenta si choca con un tomo de la serie: «Criaturas imposibles: Gran
-    fenómeno internacional: 1» es el 1 de la serie aunque el título añada un lema."""
-    por_numero = {}
+    fenómeno internacional: 1» es el 1 de la serie aunque el título añada un lema.
+
+    El número dentro de una colección de editorial tampoco vale: ahí solo cuenta el título, o None."""
+    por_numero, de_sello = {}, colecciones(libros)
     for libro in libros:
         if dicho := _amazon(libro):
             por_numero.setdefault(dicho, []).append(libro)
     salida = {}
     for (nombre, _), mismos in por_numero.items():
+        if nombre in de_sello:
+            salida.update((id(x), t if (t := del_titulo(x['titulo'])) and t[0] not in de_sello else None) for x in mismos)
+            continue
         sub = {id(x): t for x in mismos if (t := _subserie(x, nombre))}
         if sub and len(sub) < len(mismos):
             salida.update(sub)
