@@ -9,8 +9,8 @@
 3. Se busca cada título en Prime Video y en la música de Amazon. Un resultado solo vale si es de Prime Video y coinciden
    título y año con una adaptación conocida; Amazon rellena con otras películas y con libros cuando no la tiene.
 
-Lo buscado se guarda por título con su fecha y no se repite hasta pasados `--dias`. Un 503 o un captcha para la pasada y
-conserva lo hecho; la siguiente sigue donde se quedó.
+Lo buscado se guarda por título con su fecha y no se repite hasta pasados `--dias`. Si Amazon frena (503 o página
+corta) se espera cada vez más; al tercer freno seguido la pasada para, conserva lo hecho y la siguiente continúa.
 """
 import argparse
 import glob
@@ -38,7 +38,8 @@ PREFIJOS = ('PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX wd: <http
 SERIES = {'Q5398426', 'Q1259759', 'Q581714', 'Q63952888', 'Q117467246'}
 TIPOS = sorted(SERIES | {'Q11424', 'Q24862', 'Q506240', 'Q202866', 'Q29168811', 'Q93204', 'Q229390'})
 ARTICULO = re.compile(r'^(el|la|los|las|un|una|the|a|an) ')
-PAUSA = 5
+PAUSA = 7
+ESPERAS = (120, 420)  # segundos tras el primer y el segundo freno seguidos de Amazon
 TITULOS_POR_OBRA = 4
 
 
@@ -148,7 +149,7 @@ def cruce(obras):
 
 
 class Frenado(Exception):
-    """Amazon pide captcha o corta: se para la pasada."""
+    """Amazon pide captcha o corta."""
 
 
 def pagina(texto, indice):
@@ -247,10 +248,16 @@ def buscar(obras, usadas, maximo, dias):
     CACHE.parent.mkdir(parents=True, exist_ok=True)
     hoy = date.today().isoformat()
     for i, (clave, texto, indice, lector) in enumerate(pendientes[:maximo], 1):
-        try:
-            cache[clave] = {'fecha': hoy, 'r': lector(pagina(texto, indice))}
-        except Frenado as exc:
-            print(f'::warning::Pasada parada en {i}: {exc}', flush=True)
+        for espera in (*ESPERAS, None):
+            try:
+                cache[clave] = {'fecha': hoy, 'r': lector(pagina(texto, indice))}
+                break
+            except Frenado as exc:
+                print(f'{i}: Amazon frena ({exc}); ' + (f'espero {espera} s' if espera is not None else 'paro'), flush=True)
+                if espera is not None:
+                    time.sleep(espera)
+        if clave not in cache or cache[clave]['fecha'] != hoy:
+            print(f'::warning::Pasada parada en {i} de {len(pendientes)}; la siguiente continúa', flush=True)
             break
         if i % 10 == 0:
             CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding='utf-8')

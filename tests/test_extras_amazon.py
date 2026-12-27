@@ -109,7 +109,7 @@ class Pantalla(unittest.TestCase):
 
     def test_un_corte_de_amazon_conserva_lo_buscado(self):
         obra = {'titulos': {'mujercitas'}, 'autores': {'x y'}, 'piezas': {'F1': pieza(('Mujercitas', 'Little Women'), [2019])}}
-        respuestas = [[VIDEO], pantalla.Frenado('captcha')]
+        respuestas = [pantalla.Frenado('captcha'), [VIDEO], *[pantalla.Frenado('captcha')] * 3]
 
         def pagina(_texto, _indice):
             r = respuestas.pop(0)
@@ -119,9 +119,10 @@ class Pantalla(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as d, mock.patch.object(pantalla, 'CACHE', Path(d) / 'c.json'), \
                 mock.patch.object(pantalla, 'pagina', pagina), mock.patch.object(pantalla, 'leer_video', lambda c: c), \
-                mock.patch.object(pantalla, 'PAUSA', 0):
+                mock.patch.object(pantalla, 'PAUSA', 0), mock.patch.object(pantalla, 'ESPERAS', (0, 0)):
             cache = pantalla.buscar({'Q1': obra}, ['Q1'], 10, 30)
             self.assertEqual(list(cache), ['v:mujercitas'])
+            self.assertEqual(respuestas, [])
             self.assertEqual(json.loads((Path(d) / 'c.json').read_text(encoding='utf-8')), cache)
         self.assertEqual(pantalla.por_obra(obra, cache)['video'][0]['asin'], 'B0CBLFGBBW')
 
