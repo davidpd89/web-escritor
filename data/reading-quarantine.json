@@ -2,83 +2,143 @@
   "libros": [
     {
       "categorias": [
-        "infantil"
+        "divulgacion-cientifica",
+        "psicologia"
       ],
-      "causa": "contrato de datos test_every_amazon_link_carries_tag_and_sponsored_rel: AssertionError: 'amazon.es/s?' unexpectedly found in '<a class=\"catalogue-format\" data-p",
-      "desde": "2026-12-26",
-      "fuente": "https://www.amazon.es/dp/1919155074",
-      "huella": "73a49f374fc947e0d243dd27724ea5a1490cf21e6f22b61c61bb4c077f4692fd",
+      "causa": "contrato de datos texto sin mojibake: texto con señales de codificación rota: '\\xcN\\xbN'",
+      "desde": "2026-12-27",
+      "fuente": "https://www.amazon.es/dp/8411322963",
+      "huella": "8fb733b794930fef10c27830d126e16160819dd7e8a21f7c375fbc025cf035b1",
       "intentos": 1,
-      "isbn": "9781919155074",
+      "isbn": "9788411322966",
       "libro": {
-        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9781919155074&tag=davidporto-21",
-        "anio_publicacion": 2026,
+        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788411322966&tag=davidporto-21",
+        "anio_publicacion": 2024,
         "autores": [
-          "Ruth Arrola"
+          "Susan Cain"
         ],
         "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
         "categorias_amazon": [
-          "Infantil > Animales y mascotas > Elefantes",
-          "Infantil > Animales y mascotas > Ranas y sapos",
-          "Infantil > Humor"
+          "Ciencias, tecnología y medicina > Medicina > Psicología clínica",
+          "Libros universitarios y de estudios superiores > Negocios y finanzas > Comunicación empresarial"
         ],
-        "descripcion_breve": "Hekima y el hipopótamo que no quería compartir, de Ruth Arrola. Edición de Harizti Press en castellano, en tapa blanda. Consta de 32 páginas. La editorial la incluye en infantil. Publicación editorial: 25 de diciembre de 2026.",
+        "descripcion_breve": "El poder de los introvertidos (Divulgación), de Susan Cain. Edición de RBA Libros en castellano, en tapa blanda. Consta de 464 páginas. La editorial la incluye en psicología, ciencia. Publicación editorial: 22 de mayo de 2024.",
         "descripcion_original_confirmada": true,
         "dimensiones_cm": [
-          21.59,
-          0.2,
-          21.59
+          14.0,
+          2.7,
+          21.3
         ],
-        "edad_recomendada": "De 3 a 8 años",
-        "edicion": "Tapa blanda · Harizti Press",
-        "editorial": "Harizti Press",
+        "edicion": "Tapa blanda · RBA Libros",
+        "editorial": "RBA Libros",
+        "editorial_catalogo_slug": "rba-libros",
         "estado": "publicado",
-        "fecha_actualizacion": "2026-12-26",
-        "fecha_publicacion": "2026-12-25",
-        "fecha_verificacion": "2026-12-26",
+        "fecha_actualizacion": "2026-12-27",
+        "fecha_publicacion": "2024-05-22",
+        "fecha_verificacion": "2026-12-27",
         "formato_edicion": "tapa-blanda",
         "formatos_compra": [
           {
-            "fecha_verificacion": "2026-12-26",
-            "formato": "ebook",
-            "fuente_url": "https://www.amazon.es/dp/B0HXRCZXGC",
-            "precio_centimos": 299,
-            "url": "https://www.amazon.es/dp/B0HXRCZXGC?tag=davidporto-21"
+            "fecha_verificacion": "2026-12-27",
+            "formato": "tapa-blanda",
+            "fuente_url": "https://www.amazon.es/dp/8411322963",
+            "precio_centimos": 2080,
+            "precio_referencia_centimos": 2190,
+            "url": "https://www.amazon.es/dp/8411322963?tag=davidporto-21"
           }
         ],
-        "fuente_bibliografica_url": "https://www.amazon.es/dp/1919155074",
-        "fuente_edad_url": "https://www.amazon.es/dp/1919155074",
-        "fuente_publicacion_url": "https://www.amazon.es/dp/1919155074",
-        "id": "isbn-9781919155074",
+        "fuente_bibliografica_url": "https://www.amazon.es/dp/8411322963",
+        "fuente_publicacion_url": "https://www.amazon.es/dp/8411322963",
+        "id": "isbn-9788411322966",
         "idioma": "es",
-        "isbn13": "9781919155074",
-        "numero_paginas": 32,
-        "peso_g": 113,
-        "portada_alto": 800,
-        "portada_ancho": 800,
+        "isbn13": "9788411322966",
+        "mas_vendidos_amazon": {
+          "fecha": "2026-12-26",
+          "puestos": [
+            {
+              "categoria": "Libros",
+              "puesto": 34190
+            },
+            {
+              "categoria": "Comunicación empresarial",
+              "puesto": 46
+            },
+            {
+              "categoria": "Psicología clínica",
+              "puesto": 53
+            },
+            {
+              "categoria": "Psicología",
+              "puesto": 659
+            }
+          ]
+        },
+        "numero_paginas": 464,
+        "otros_idiomas": [
+          {
+            "asin": "0141029196",
+            "idioma": "en"
+          },
+          {
+            "asin": "8543108705",
+            "idioma": "pt"
+          },
+          {
+            "asin": "2709642514",
+            "idioma": "fr"
+          },
+          {
+            "asin": "8845294064",
+            "idioma": "it"
+          },
+          {
+            "asin": "3442157641",
+            "idioma": "de"
+          },
+          {
+            "asin": "9029589558",
+            "idioma": "nl"
+          },
+          {
+            "asin": "6067222817",
+            "idioma": "ro"
+          }
+        ],
+        "peso_g": 200,
+        "portada_alto": 1050,
+        "portada_ancho": 690,
         "portada_edicion_verificada": true,
-        "portada_fecha_revision": "2026-12-26",
-        "portada_fuente_url": "https://m.media-amazon.com/images/I/61mWWuL96GL.jpg",
-        "portada_local": "/assets/reading-covers/isbn-9781919155074.webp",
+        "portada_fecha_revision": "2026-12-27",
+        "portada_fuente_url": "https://m.media-amazon.com/images/I/51V841asorL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9788411322966.webp",
         "portada_sustituida": true,
-        "precios_amazon_revision": "2026-12-26",
-        "publico_amazon": "infantil",
+        "precios_amazon_revision": "2026-12-27",
+        "pvp_centimos": 2190,
+        "pvp_fecha_verificacion": "2026-12-26",
         "resenas": [
           {
-            "fecha_verificacion": "2026-12-26",
+            "fecha_verificacion": "2026-12-27",
             "titulo": "Buscar reseñas en Goodreads",
-            "url": "https://www.goodreads.com/search?q=9781919155074"
+            "url": "https://www.goodreads.com/search?q=9788411322966"
           }
         ],
-        "sinopsis_breve": "El sol abrasa el Serengeti, el río se seca y solo queda una charca de barro. Korofi, el Gran Hipopótamo, ya ha tomado una…",
-        "sinopsis_completa": "Un pájaro diminuto. Un hipopótamo testarudo. ¡Y un estornudo gigantesco!\n\nEl sol abrasa el Serengeti, el río se seca y solo queda una charca de barro. Korofi, el Gran Hipopótamo, ya ha tomado una decisión. «¡Esta es MI charca! ¡No pienso compartirla!»\n\nPor suerte, a Hekima, un pequeño picabueyes, se le ocurre una gran idea. Para ponerla en práctica hará falta una ranita valiente, un junco flexible y el ¡ACHÍS! más grande que se haya oído en toda la sabana.\n\nHekima y el hipopótamo que no quería compartir es un álbum ilustrado divertido y tierno sobre el ingenio, la amistad y la alegría de hacer sitio para los demás. Ideal para leer en voz alta en casa o en el aula, con un estornudo que los peques querrán imitar una y otra vez.",
-        "sinopsis_fuente_url": "https://www.amazon.es/dp/1919155074",
+        "sinopsis_breve": "Los introvertidos son hombres y mujeres que prefieren escuchar antes que hablar, trabajan mejor solos que en equipo y suelen ser discretos con sus…",
+        "sinopsis_completa": "Los introvertidos son hombres y mujeres que prefieren escuchar antes que hablar, trabajan mejor solos que en equipo y suelen ser discretos con sus méritos y sus logros. En un mundo que potencia el ideal extrovertido, ha llegado el momento de reivindicar las virtudes de la introversión, fundamentales para que la sociedad progrese.\n\nCon esta lúcida obra, Susan Cain destierra unos cuantos prejuicios, y establece un elogio justificado y documentado de las personas introvertidas, que son más creativas, decididas y disfrutan de un mundo interior más rico y reposado.",
+        "sinopsis_fuente_url": "https://www.amazon.es/dp/8411322963",
         "sinopsis_tipo": "extracto_editorial",
-        "slug": "hekima-y-el-hipopotamo-que-no-queria-compartir-9781919155074",
-        "titulo": "Hekima y el hipopótamo que no quería compartir"
+        "slug": "el-poder-de-los-introvertidos-divulgacion-9788411322966",
+        "titulo": "El poder de los introvertidos (Divulgación)",
+        "traductores": [
+          "David LeÃ³n gomez"
+        ],
+        "traductores_fuente": {
+          "fecha": "2026-12-26",
+          "origen": "amazon_ficha_firma",
+          "url": "https://www.amazon.es/dp/8411322963"
+        }
       },
-      "motivo": "isbn-9781919155074: contrato de datos test_every_amazon_link_carries_tag_and_sponsored_rel: AssertionError: 'amazon.es/s?' unexpectedly found in '<a class=\"catalogue-format\" data-purchase-format=\"tapa-blanda\" href=\"https://www.amazon.es/s?k=9781919155074&amp;tag=davidporto-21&amp;language=es_ES\" target=\"_blank\" rel=\"sponsored nofo",
-      "ultimo_intento": "2026-12-26"
+      "motivo": "isbn-9788411322966: contrato de datos texto sin mojibake: texto con señales de codificación rota: '\\xc3\\xb3'",
+      "ultimo_intento": "2026-12-27"
     },
     {
       "categorias": [
@@ -87,7 +147,7 @@
       "causa": "portada duplicada",
       "desde": "2026-12-25",
       "fuente": "https://www.amazon.es/dp/8433974661",
-      "intentos": 14,
+      "intentos": 19,
       "isbn": "9788433974662",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788433974662&tag=davidporto-21",
@@ -131,7 +191,7 @@
         "titulo": "El alba la tarde o la noche: 685 (Panorama de narrativas)"
       },
       "motivo": "isbn-9788433974662: portada duplicada (igual que isbn-9791387600679)",
-      "ultimo_intento": "2026-12-26"
+      "ultimo_intento": "2026-12-27"
     },
     {
       "categorias": [
@@ -140,8 +200,8 @@
       "causa": "reparar_en_origen titulo_vacio: título vacío o ilegible: 'A'",
       "desde": "2026-12-21",
       "fuente": "https://www.amazon.es/dp/1329655435",
-      "huella": "bd543c1694a26d3c2942b73e0c8f373f2c5efd0cb19a4a80923901396f624c44",
-      "intentos": 12,
+      "huella": "8dfcc91528e4ed968cbfb0a5a493a16f4c5dae16739444faa92a5c833af44c25",
+      "intentos": 14,
       "isbn": "9781329655430",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9781329655430&tag=davidporto-21",
@@ -194,7 +254,7 @@
         "titulo": "A"
       },
       "motivo": "isbn-9781329655430: reparar_en_origen titulo_vacio: título vacío o ilegible: 'A'",
-      "ultimo_intento": "2026-12-26"
+      "ultimo_intento": "2026-12-27"
     }
   ],
   "schema_version": 1

@@ -8,10 +8,10 @@
       "desde": "2026-12-26"
     },
     {
-      "regla": "test_every_amazon_link_carries_tag_and_sponsored_rel",
-      "ejemplo": "isbn-9781919155074: isbn-9781919155074: contrato de datos test_every_amazon_link_carries_tag_and_sponsored_rel: AssertionError: 'amazon.es/s?' unexpectedly found in '<a class=\"catalogue-format\" data-purchase-format=\"tapa",
+      "regla": "texto sin mojibake",
+      "ejemplo": "isbn-9788411322966: isbn-9788411322966: contrato de datos texto sin mojibake: texto con señales de codificación rota: '\\xc3\\xb3'",
       "veces": 1,
-      "desde": "2026-12-26"
+      "desde": "2026-12-27"
     }
   ]
 }
