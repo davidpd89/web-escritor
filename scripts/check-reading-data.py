@@ -417,6 +417,10 @@ def main(argv=None):
     if argv[:1] == ['--grupo']:
         return run_group(argv[1], argv[2:])
     units, scripts_solo, artefacto = elegidos(argv)
+    # Cada página se trocea una vez para todos los contratos (scripts/html_eventos.py), como en run-python-contracts.sh.
+    # 27/12: aquí faltaba y la pasada de main se fue a 45 min, con dos contratos sin acabar en 900 s.
+    if os.environ.get('RUNNER_TEMP'):
+        os.environ.setdefault('HTML_EVENTOS_DIR', str(Path(os.environ['RUNNER_TEMP']) / 'html-eventos'))
     start = time.monotonic()
     corridos, unit_fallos = run_units(units) if units else (0, [])
     for f in unit_fallos:

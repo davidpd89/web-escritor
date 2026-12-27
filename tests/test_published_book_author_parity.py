@@ -11,6 +11,8 @@ from reading_intake_core import display_author_page  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 
 class BookEntities(HTMLParser):
+    SOLO = ('script',)
+
     def __init__(self):
         super().__init__()
         self.active = False

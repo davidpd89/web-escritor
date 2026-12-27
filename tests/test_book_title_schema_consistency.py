@@ -11,6 +11,8 @@ from reading_titles import display_title  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 
 class JSONLD(HTMLParser):
+    SOLO = ('script',)
+
     def __init__(self):
         super().__init__()
         self.reading = False
