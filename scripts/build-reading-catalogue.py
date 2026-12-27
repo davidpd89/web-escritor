@@ -8638,7 +8638,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += category_registry_entries(categories_with_page)
     registry['entries'] += [{'id': 'reading-index-lanzamientos-' + slug, 'url': LAUNCHES_BASE + slug + '/', 'label': 'Próximos lanzamientos de ' + LAUNCH_GENRES[slug]['nombre'],
                              'shortLabel': 'Próximos: ' + LAUNCH_GENRES[slug]['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub',
-                             'discoverability': 'secondary', 'audience': ['reader']} for slug in launches]
+                             'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'],
+                             'sourceFile': LAUNCHES_BASE.lstrip('/') + slug + '/index.html'} for slug in launches]
     if week_page:
         registry['entries'] += [{'id': 'reading-index-novedades-semana', 'url': WEEK_URL, 'label': 'Libros que salen esta semana', 'shortLabel': 'Novedades de la semana', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': WEEK_URL.lstrip('/') + 'index.html'}]
     registry['entries'] += [{'id': 'reading-index-formato-' + FORMAT_PAGES[f]['slug'], 'url': FORMAT_PAGES[f]['url'], 'label': FORMAT_PAGES[f]['h1'], 'shortLabel': FORMAT_PAGES[f]['name'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': FORMAT_PAGES[f]['url'].lstrip('/') + 'index.html'} for f in format_pages]
