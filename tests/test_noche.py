@@ -352,8 +352,6 @@ class AperturaPerdidaTest(unittest.TestCase):
         self.assertEqual(libro['intentos'][0]['run'], 7)
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class CargaMuertaTest(unittest.TestCase):
@@ -473,3 +471,7 @@ class EstadoPorFaseTest(unittest.TestCase):
                 self.assertEqual(noche.main(['cerrar', '--resultado', 'success']), 0)
         entrada = escribir.call_args.args[0]['intentos'][-1]
         self.assertEqual((entrada['resultado'], entrada['firma']), ('degradado', 'altas de Amazon'))
+
+
+if __name__ == '__main__':
+    unittest.main()

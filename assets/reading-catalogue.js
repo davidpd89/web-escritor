@@ -48,6 +48,7 @@
   document.querySelector('main').after(barra);
   new IntersectionObserver(([entrada]) => {
     barra.hidden = entrada.isIntersecting || entrada.boundingClientRect.top > 0;
+    document.documentElement.toggleAttribute('data-compra-fija', !barra.hidden);
   }).observe(compra);
 })();
 
