@@ -150,7 +150,8 @@ def check_radar():
     html=(ROOT/"convocatorias-escritores/index.html").read_text(encoding="utf-8")
     if html!=b.build_html(items,generated_for,watchlist):fail("radar HTML drifted from builder")
     if STATIC_DAYS.search(html):fail("radar HTML contains static countdown")
-    if "connect-src 'none'" not in html:fail("radar CSP connect-src changed")
+    # El motor del catálogo pide /recomendaciones/ofertas-estado.json: solo a la propia web.
+    if "connect-src 'self';" not in html:fail("radar CSP connect-src changed")
     ics=b.build_ics(items,generated_for).encode("utf-8")
     if (ROOT/"convocatorias-escritores/deadlines.ics").read_bytes()!=ics:fail("ICS drifted from builder")
     events=parse_ics()

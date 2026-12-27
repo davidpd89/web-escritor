@@ -88,9 +88,9 @@
       id: 'autores',
       ruta: /^\/recomendaciones\/autores\/?$/,
       pasos: [
-        ['header.catalogue-hero', 'Los autores', 'Todos los autores con libros aquí. Cada uno tiene su página con sus libros y por dónde empezar.'],
+        ['header.catalogue-heading', 'Los autores', 'Todos los autores con libros aquí. Cada uno tiene su página con sus libros y por dónde empezar.'],
         ['[data-filter="q"]', 'Busca un autor', 'Escribe el nombre o el apellido, en el orden que quieras.'],
-        ['[data-catalogue-views]', 'Con libros o por salir', 'Los que ya tienen libros, los que tienen uno en camino o todos.'],
+        ['[data-catalogue-views]', 'Incluir próximamente', 'Enciéndelo para ver también a los que tienen un libro por salir.'],
         ['[data-filter="orden"]', 'Ordena la lista', 'Por su libro más reciente, por orden alfabético o por edad.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos autores quedan con lo que has elegido.'],
       ],
@@ -99,7 +99,7 @@
       id: 'sellos',
       ruta: /^\/recomendaciones\/editoriales\/?$/,
       pasos: [
-        ['header.catalogue-hero', 'Las editoriales', 'Las editoriales con libros aquí, cada una con su página.'],
+        ['header.catalogue-heading', 'Las editoriales', 'Las editoriales con libros aquí, cada una con su página.'],
         // Desde #2262 el índice usa el mismo componente que autores: el buscador es [data-filter="q"] (en móvil también a la vista).
         ['[data-filter="q"]', 'Encuentra un sello', 'Basta con parte del nombre: «anag» encuentra Anagrama.'],
         ['.catalogue-grid', 'Elige uno', 'Toca una para ver qué acaba de publicar y qué va a sacar.'],
@@ -119,18 +119,18 @@
       ruta: /^\/atlas-literario\/?$/,
       pasos: [
         ['header.catalogue-hero', 'El atlas literario', 'Lugares reales donde pasan los libros: para leer antes de viajar o viajar sin moverte.'],
-        ['#atlas-search-form', 'Busca un lugar', 'Escribe una ciudad, un libro o un autor, o elige un país.'],
-        ['ul.atlas-grid', 'Los lugares', 'Toca un lugar para ver qué libros pasan allí y qué es real y qué inventado.'],
+        ['.catalogue-search-area', 'Busca una ciudad', 'Escribe una ciudad, un autor o un libro, o filtra por país.'],
+        ['ul.atlas-grid', 'Las ciudades', 'Toca una ciudad para ver sus autores, los libros que pasan en ella y sus lugares.'],
       ],
     },
     {
       id: 'convocatorias',
       ruta: /^\/convocatorias-escritores\/?$/,
       pasos: [
-        ['header.tool-hero', 'Concursos y convocatorias', 'Premios y convocatorias abiertas para escritores, con su fecha de cierre.'],
-        ['section.tool-finder', 'Filtra', 'Busca por nombre o filtra por tipo, género y situación.'],
-        ['section[data-radar-section="active"]', 'Abiertas', 'Las que aún admiten obras, de la que cierra antes a la que cierra después.'],
-        ['section[data-radar-section="expired"]', 'Cerradas', 'Las que ya cerraron, para tenerlas en cuenta en la próxima edición.'],
+        ['header.catalogue-heading', 'Concursos literarios', 'Premios, concursos y becas con el plazo abierto, comprobados con sus bases.'],
+        ['.catalogue-filters', 'Filtra', 'Por género, premio, quién puede participar o cómo se envía la obra.'],
+        ['ul.catalogue-grid', 'Los concursos', 'Del que cierra antes al que cierra después. «Ver bases» abre la página oficial.'],
+        ['.catalogue-views', 'Los que ya cerraron', 'Activa «Incluir cerrados» para ver los del último año: casi todos vuelven a convocarse.'],
       ],
     },
     {

@@ -78,10 +78,10 @@ try{
     try{
       const r=await page.goto(O+'/convocatorias-escritores/?qa_filter_fuzz=1',{waitUntil:'domcontentloaded',timeout:25000});
       assert.equal(r?.status(),200,'radar fuzz: HTTP');
-      await page.waitForFunction(()=>document.querySelector('[data-radar-search]'));
+      await page.waitForFunction(()=>{const s=document.querySelector('[data-radar-search]');return s&&!s.disabled});
       // The closed section ships in the HTML (SEO) but is hidden until the checkbox
       // is ticked, so the default corpus excludes it.
-      const total=await page.locator('[data-radar-item]:not([data-radar-kind="expired"])').count();
+      const total=Number((await page.locator('[data-radar-count]').textContent()).match(/\d+/)[0]);
       // The open corpus shrinks for legitimate reasons: a call older than STALE_DAYS without re-verification
       // leaves the page (2026-11-03: 36 -> 9 open). A fixed floor failed on correct data; the page must
       // instead render exactly what its published data says is open or watched, and never be empty.
@@ -91,22 +91,22 @@ try{
       assert.ok(total>0,'radar fuzz: empty corpus, nothing open or watched');
       for(const [i,value] of FUZZ.entries()){
         await page.locator('[data-radar-search]').fill(value);
-        await page.waitForTimeout(30);
+        await page.waitForTimeout(400);
         const state=await page.evaluate(()=>({
           value:document.querySelector('[data-radar-search]')?.value,
           countText:document.querySelector('[data-radar-count]')?.textContent||'',
           visible:[...document.querySelectorAll('[data-radar-item]')].filter(x=>!x.hidden).length,
         }));
         assert.equal(state.value,value,'radar fuzz '+i+': input value mutated unexpectedly');
-        assert.match(state.countText,/^\d+\s+convocatoria(?:s)?\s+visible(?:s)?$/,'radar fuzz '+i+': invalid count text '+state.countText);
+        assert.match(state.countText,/^\d+ concursos?\b/,'radar fuzz '+i+': invalid count text '+state.countText);
         assert.ok(state.visible>=0&&state.visible<=total,'radar fuzz '+i+': visible count outside corpus');
         await noScriptInjection(page,'radar fuzz '+i);
       }
       const clear=page.locator('[data-radar-clear]').first();
-      if(await clear.count()) await clear.click();
+      if(await clear.isVisible()) await clear.click();
       else await page.locator('[data-radar-search]').fill('');
-      await page.waitForTimeout(30);
-      assert.equal(await page.locator('[data-radar-item]:not([hidden])').count(),total,'radar fuzz: clear did not restore corpus');
+      await page.waitForTimeout(400);
+      assert.equal(Number((await page.locator('[data-radar-count]').textContent()).match(/\d+/)[0]),total,'radar fuzz: clear did not restore corpus');
       assert.deepEqual(errors,[],'radar fuzz page errors: '+errors.join(' | '));
     }catch(e){failures.push(String(e?.message||e))}
     finally{await context.close()}

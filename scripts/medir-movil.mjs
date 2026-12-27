@@ -61,10 +61,8 @@ async function interacciones(page, clave) {
       await q.click({ timeout: 5000 });
       await q.pressSequentially('premio', { delay: 120 });
     }));
-    out.push(await interaccion(page, 'filtrar tipo', async () => {
-      const s = page.locator('select[data-radar-type]').first();
-      const vals = await s.locator('option').evaluateAll((o) => o.map((x) => x.value));
-      await s.selectOption(vals[vals.length - 1], { timeout: 5000 });
+    out.push(await interaccion(page, 'incluir cerrados', async () => {
+      await page.locator('[data-catalogue-toggle]').first().click({ timeout: 5000 });
     }));
     return out;
   }

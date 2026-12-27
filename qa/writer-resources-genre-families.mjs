@@ -123,34 +123,6 @@ try {
     await context.close();
   }
 
-  // 8. Radar: la familia Relato reúne relato corto, microrrelato... y explica la coincidencia.
-  {
-    const { context, page, errors } = await open('/convocatorias-escritores/');
-    const groups = await page.locator('[data-radar-genre] optgroup').evaluateAll(gs => gs.map(g => g.querySelectorAll('option').length));
-    assert.equal(groups.length, 2);
-    assert.ok(groups[0] <= 14);
-    const relato = new Set(taxonomy.families.find(f => f.id === 'relato').tags);
-    await page.selectOption('[data-radar-genre]', 'familia:relato');
-    const items = await page.locator('[data-radar-item]').evaluateAll(list => list.map(i => ({ hidden: i.hidden, kind: i.dataset.radarKind || 'active', unavailable: i.dataset.radarUnavailable, genres: i.dataset.genres.split('|'), note: i.querySelector('[data-genre-match]')?.hidden === false ? i.querySelector('[data-genre-match]').textContent : '' })));
-    const visible = items.filter(i => !i.hidden);
-    // Un radar sin fichas vigentes (todas caducadas) es un estado válido: no hay nada que comprobar.
-    if (items.length > 0) assert.ok(visible.length > 0);
-    if (visible.length > 0) assert.ok(visible.some(i => !i.genres.includes('relato')), 'la familia no amplía la etiqueta «relato»');
-    for (const i of visible) {
-      assert.ok(i.genres.some(g => relato.has(g)), `radar: ${i.genres} no pertenece a Relato`);
-      assert.match(i.note, /^Aparece en «Cuento, relato y microrrelato» porque las bases declaran: .+\. Comprueba los requisitos/);
-    }
-    for (const i of items.filter(i => i.hidden && i.kind !== 'expired' && i.unavailable !== 'true')) assert.ok(!i.genres.some(g => relato.has(g)), `radar: ${i.genres} queda fuera`);
-    // Exacta: sin notas y solo esa etiqueta.
-    const exactValue = await page.locator('[data-radar-genre] optgroup:nth-of-type(2) option', { hasText: /^Microrrelato$/ }).getAttribute('value');
-    await page.selectOption('[data-radar-genre]', exactValue);
-    const exact = (await page.locator('[data-radar-item]:not([hidden])').evaluateAll(list => list.map(i => ({ genres: i.dataset.genres.split('|'), note: !i.querySelector('[data-genre-match]').hidden }))));
-    assert.ok(exact.length > 0 && exact.every(i => i.genres.includes('microrrelato') && !i.note));
-    await page.locator('[data-radar-clear]').click();
-    assert.equal(await page.locator('[data-genre-match]:not([hidden])').count(), 0);
-    assert.deepEqual(errors, []);
-    await context.close();
-  }
 
   // 9. Sin JS: fichas completas, sin notas vacías ni el mapa de familias a la vista.
   for (const path of ['/editoriales/', '/convocatorias-escritores/']) {

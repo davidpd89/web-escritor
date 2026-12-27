@@ -15,7 +15,6 @@ on:
       - 'scripts/genre_families.py'
       - 'scripts/build-radar-opportunities.py'
       - 'qa/writer-resources-genre-families.mjs'
-      - 'qa/data-radar-pairwise-filters.mjs'
       - 'assets/v1-tools.css'
       - 'scripts/build-editoriales.py'
       - 'qa/editoriales-index-design-browser.mjs'
@@ -104,7 +103,6 @@ jobs:
           python3 scripts/build-editoriales.py --data data/editoriales.json --output . --check
           python3 scripts/build-radar-opportunities.py --data data/radar-opportunities.json --out convocatorias-escritores --check
           node qa/writer-resources-genre-families.mjs
-          node qa/data-radar-pairwise-filters.mjs
 
       - name: Upload Editoriales visual evidence
         if: always()

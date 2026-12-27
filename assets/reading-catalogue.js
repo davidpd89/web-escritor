@@ -155,8 +155,17 @@ const catalogueRules = (() => {
   };
   // Fichas con varias ediciones (autor, sello): `data-dates` con todas; sin el atributo manda la fecha de la ficha.
   const dates = d => (d.dates || '').split(/\s+/).filter(x => Number.isFinite(exactDay(x))).sort();
-  const releasedBy = (d, day, ds = dates(d), lower = bounds(d).lower) => d.dates === undefined ? !lower || lower <= day : !ds.length || ds.some(x => x <= day);
-  const upcomingBy = (d, day, ds = dates(d), lower = bounds(d).lower) => d.dates === undefined ? Boolean(lower) && lower > day : ds.some(x => x > day);
+  // Concursos (data-cierre, 27/12): lo que se ve por defecto son los abiertos y el conmutador añade los cerrados. Sin día
+  // de cierre (próxima convocatoria) sigue abierto. Van del que cierra antes al que cierra después; los cerrados, detrás.
+  const openCall = (d, day) => !d.cierre || d.cierre >= day;
+  const byDeadline = (a, b, day) => {
+    const x = openCall(a, day), y = openCall(b, day);
+    if (x !== y) return x ? -1 : 1;
+    if (!a.cierre || !b.cierre) return a.cierre ? -1 : b.cierre ? 1 : 0;
+    return x ? a.cierre.localeCompare(b.cierre) : b.cierre.localeCompare(a.cierre);
+  };
+  const releasedBy = (d, day, ds = dates(d), lower = bounds(d).lower) => d.cierre !== undefined ? openCall(d, day) : d.dates === undefined ? !lower || lower <= day : !ds.length || ds.some(x => x <= day);
+  const upcomingBy = (d, day, ds = dates(d), lower = bounds(d).lower) => d.cierre !== undefined ? !openCall(d, day) : d.dates === undefined ? Boolean(lower) && lower > day : ds.some(x => x > day);
   const freshBy = (d, day, ds = dates(d)) => d.dates === undefined ? inWeek(d.published, day) : ds.some(x => inWeek(x, day));
   // Vista: sin «estado», ya publicados; al buscar texto, todos. «Incluir próximamente» (#2577) pone estado=todos.
   const view = v => v.estado || (v.q && v.q.trim() ? 'todos' : 'publicados');
@@ -182,7 +191,7 @@ const catalogueRules = (() => {
   const categories = d => (d.categories || '').split(' ');
   // Texto donde busca el buscador: `search` del índice o, sin él (índice v2, #2744), título, autor, editorial e ISBN.
   const searchSource = (d, isbn = '') => d.search || `${d.title} ${d.author} ${d.publisher || ''} ${d.isbn || isbn || ''}`;
-  return {searchSource, pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
+  return {searchSource, byDeadline, pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
 })();
 // </reglas-catalogo>
 
@@ -445,7 +454,7 @@ const readingOffers = (() => {
     const el = document.createElement('li');
     if (card.attrs) for (const [name, value] of card.attrs) el.setAttribute(name, value);
     else {
-      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); if (!HUB) el.setAttribute('data-card', 'libro');
+      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); el.setAttribute('data-card', 'libro');
       for (const key in card.dataset) el.setAttribute('data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()), card.dataset[key]);
     }
     return card.el = el;
@@ -806,7 +815,7 @@ const readingOffers = (() => {
     }
   }
   // Los de Amazon, en orden alfabético (los grandes, en su orden fijo): el del JSON.
-  const FIXED_ORDER = ['grupo', 'edad', 'formato', 'idioma', ...ROUTE_KEYS];
+  const FIXED_ORDER = ['grupo', 'edad', 'formato', 'idioma', 'premio', 'plazo', ...ROUTE_KEYS];
   const ROUTE_FACETS = ROUTE_KEYS.filter(k => FACETS.includes(k));
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   let market = { offers: [], ratings: [], sales_ranks: [] };
@@ -1601,6 +1610,7 @@ const readingOffers = (() => {
     const compare = (a, b) => {
 
 
+      if (a.dataset.cierre !== undefined && (v.orden === 'editorial' || v.orden === 'premio_desc')) return (v.orden === 'premio_desc' ? nullable(Number(a.dataset.premio) || null, Number(b.dataset.premio) || null, true) : 0) || catalogueRules.byDeadline(a.dataset, b.dataset, today());
       if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.valoracion) return nullable(rating(a), rating(b)) || nullable(dateOf(a), dateOf(b), true);
       // «Sagas» marcada: cada saga junta y sus libros en orden de lectura.
@@ -1721,7 +1731,7 @@ const readingOffers = (() => {
       else if (k === 'precio_min') text = 'Desde ' + value.replace('.', ',') + ' €';
       else if (k === 'precio_max') text = 'Hasta ' + value.replace('.', ',') + ' €';
       else if (k === 'precio_formato') { const t = textOf(f.selectedOptions[0]); text = 'Precio en ' + (t === 'Kindle' ? t : t.toLocaleLowerCase('es')); }
-      else if (k === 'estado') text = value === 'todos' ? 'Publicados y próximos' : textOf(f.selectedOptions[0]);
+      else if (k === 'estado') text = f.selectedOptions[0]?.dataset.chip || (value === 'todos' ? 'Publicados y próximos' : textOf(f.selectedOptions[0]));
       else if (f.type === 'date') text = name + ' ' + dateText(value);
       else if (f.tagName === 'SELECT') text = textOf(f.selectedOptions[0]);
       else text = name + ': ' + value;
@@ -2226,7 +2236,7 @@ const readingOffers = (() => {
 
     let renderedDay = today();
     const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
-    setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
+    setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); for (const e of ['focus', 'pageshow']) window.addEventListener(e, refreshDay);
     // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
     // Con texto escrito (o en el enlace) se prepara antes el texto de búsqueda a trozos (warmSearch).
     if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) await warmSearch();

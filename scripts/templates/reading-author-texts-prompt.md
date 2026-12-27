@@ -32,5 +32,6 @@ Reglas:
 - `sagas`: solo si existen, con los libros en orden de lectura. Si no tiene, lista vacía.
 - `parecidos`: de 2 a 4, elegidos SOLO entre los candidatos dados, con el nombre escrito igual. Si ninguno se parece de verdad, lista vacía.
 - `faq`: de 3 a 5 preguntas que la gente busca de este autor en concreto (orden de lectura de una saga, su libro más famoso, adaptaciones, si sigue escribiendo, su nacionalidad…). Nada de preguntas sobre dónde comprar ni genéricas que valgan para cualquier autor.
-- `fuentes`: de 2 a 6 páginas que hayas consultado de verdad, con URL https completa.
+- `fuentes`: de 2 a 6 páginas que hayas consultado de verdad y que hablen de este autor o sello, con URL https completa. Nunca davidportodiaz.com ni la portada de un sitio general (bne.es, goodreads.com).
+- No escribas lo que no encontraste («no constan premios», «sin datos verificados»): si no lo sabes, no lo menciones.
 - No pongas enlaces, Markdown ni comillas tipográficas dentro de los textos. Cifras, premios y fechas solo si están en las fuentes.
