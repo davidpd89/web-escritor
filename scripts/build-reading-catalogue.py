@@ -1683,6 +1683,9 @@ def load_publisher_texts(root):
         if t is None:
             print(f'::warning::{path.name}: texto de editorial ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
             continue
+        # El título de la página citada sale tal cual en «Fuentes»: «historias para el corazon» dejó main en rojo (27/12).
+        for f in t['fuentes']:
+            f['titulo'] = publishable_prose(f['titulo'], ()) or urlparse(f['url']).netloc.removeprefix('www.')
         texts[t['slug']] = t
     return texts
 
