@@ -296,6 +296,26 @@ SOBRE_LA_WEB = re.compile(
     r'\ben (?:la|esta) web (?:constan|figuran|se)|\brecogid[oa]s? en (?:la|esta) web\b|\bcatalogad[oa]s? en (?:la|esta) web\b', re.I)
 
 
+def habla_de_fuentes(text):
+    """La expresión que habla de las fuentes o de datos ausentes. El apellido «de la Fuente» no lo es."""
+    return next((m[0] for m in rt.META.finditer(text) if not re.fullmatch(r'[Ll]as? Fuentes?', m[0])), None)
+
+
+def frase_prohibida(text):
+    return any(r.search(text) for r in (rt.OPINION, rt.AI_TELLS, SOBRE_LA_WEB)) or habla_de_fuentes(text)
+
+
+# «En el catálogo español figura…» sobra entero: sin él la frase dice lo mismo (3 de las 12 primeras correcciones con motivo, 27/12).
+_EN_EL_CATALOGO = r'n el cat[aá]logo (?:español|bibliográfico|de referencia|de la web)\b'
+CATALOGO_AL_EMPEZAR = re.compile(r'(?:^|(?<=[.!?] )|(?<=\n))E' + _EN_EL_CATALOGO + r',? +(\w)')
+CATALOGO_EN_MEDIO = re.compile(r'(,?) e' + _EN_EL_CATALOGO + r'(,?)')
+
+
+def sin_en_el_catalogo(text):
+    text = CATALOGO_AL_EMPEZAR.sub(lambda m: m[1].upper(), text)
+    return CATALOGO_EN_MEDIO.sub(lambda m: m[2] if not m[1] else '', text)
+
+
 def _text_errors(label, text, minimum, maximum):
     errors = []
     n = words(text)
@@ -307,8 +327,8 @@ def _text_errors(label, text, minimum, maximum):
         errors.append(f'{label}: sin enlaces, Markdown ni HTML')
     if rt.OPINION.search(text):
         errors.append(f'{label}: valoración o adjetivo de promoción («{rt.OPINION.search(text).group(0)}»)')
-    if rt.META.search(text):
-        errors.append(f'{label}: habla de las fuentes o de datos ausentes («{rt.META.search(text).group(0)}»)')
+    if fuente := habla_de_fuentes(text):
+        errors.append(f'{label}: habla de las fuentes o de datos ausentes («{fuente}»)')
     if rt.AI_TELLS.search(text):
         errors.append(f'{label}: muletilla («{rt.AI_TELLS.search(text).group(0)}»)')
     if web := SOBRE_LA_WEB.search(text):
@@ -316,16 +336,18 @@ def _text_errors(label, text, minimum, maximum):
     return errors
 
 
-def sin_frases_prohibidas(text, minimum):
+def sin_frases_prohibidas(text, minimum, presenta=True):
     """Quita las frases con adjetivos de promoción, muletillas o que hablan de las fuentes si queda texto de sobra (un 20 % más del
     mínimo). La primera, que presenta al autor, no se toca. 27/12: pedir que se reescribiera una costaba otro turno del navegador, y
     había 5.000 correcciones para 2.100 fichas."""
-    if not any(r.search(text) for r in (rt.OPINION, rt.META, rt.AI_TELLS, SOBRE_LA_WEB)):
+    text = sin_en_el_catalogo(text)
+    if not frase_prohibida(text):
         return text
     parrafos = [texto_fuentes.frases(p) for p in text.split('\n\n')]
+    primera = parrafos[0][0]
     for frases in parrafos:
         for f in list(frases):
-            if f is parrafos[0][0] or not any(r.search(f) for r in (rt.OPINION, rt.META, rt.AI_TELLS, SOBRE_LA_WEB)):
+            if presenta and f is primera or not frase_prohibida(f):
                 continue
             if sum(words(x) for p in parrafos for x in p) - words(f) >= minimum * 1.2:
                 frases.remove(f)
@@ -366,8 +388,11 @@ def validate(p, t, year=None):
     if surname and surname not in fold(out['intro']):
         errors.append('intro: debe nombrar al autor')
     start = [x for x in t.get('por_donde_empezar') or [] if isinstance(x, dict) and clean_text(x.get('titulo')) and clean_text(x.get('motivo'))]
-    out['por_donde_empezar'] = [{'titulo': clean_text(x['titulo']), 'motivo': sin_numero_de_coleccion(clean_text(x['motivo']))}
+    out['por_donde_empezar'] = [{'titulo': clean_text(x['titulo']), 'motivo': sin_frases_prohibidas(sin_numero_de_coleccion(clean_text(x['motivo'])), 10, False)}
                                 for x in start[:3]]
+    # Un motivo que no pasa se cae si queda otro bueno: pedir otra vez la ficha entera por él era un tercio de las correcciones.
+    buenos = [x for x in out['por_donde_empezar'] if not _text_errors('', x['motivo'], 5, 70)]
+    out['por_donde_empezar'] = buenos or out['por_donde_empezar']
     if not out['por_donde_empezar']:
         errors.append('por_donde_empezar: de 2 a 3 obras con su motivo')
     for x in out['por_donde_empezar']:
@@ -419,7 +444,8 @@ def validate(p, t, year=None):
             urls.add(u)
             sources.append({'titulo': clean_text(x.get('titulo')) or re.sub(r'^https://(www\.)?', '', u).split('/')[0], 'url': u})
     out['fuentes'] = sources[:6]
-    if len(out['fuentes']) < 2:
+    # Con su biografía de Amazon, de la editorial o Wikidata delante, una página más que hable del autor basta.
+    if len(out['fuentes']) < (1 if p.get('datos_conocidos') else 2):
         errors.append('fuentes: al menos dos páginas consultadas que hablen de este autor, con URL https completa (ni davidportodiaz.com ni la portada de un sitio)')
     return out, errors
 
