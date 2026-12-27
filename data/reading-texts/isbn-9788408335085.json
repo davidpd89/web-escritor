@@ -1,38 +1,35 @@
 {
   "id": "isbn-9788408335085",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes quieran leer las tres tragedias rurales de Federico García Lorca juntas hallarán aquí 288 páginas en tapa dura. Bodas de sangre, Yerma y La casa de Bernarda Alba condensan su poética de la tierra.",
+      "texto": "Interesa a los lectores de Federico García Lorca que quieren su trilogía rural en un solo volumen. Bodas de sangre, Yerma y La casa de Bernarda Alba forman su trilogía dramática de la tierra española.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada obra plantea un destino cerrado: una boda truncada por un antiguo amor, la esterilidad de Yerma y la represión familiar de Bernarda Alba. El lirismo y los símbolos conviven con una denuncia social y moral muy directa.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Austral Editorial agrupa en un solo tomo las tres piezas de 1933, 1934 y 1947 sin separarlas en volúmenes sueltos. Facilita seguir la evolución desde el lirismo simbólico hacia el realismo dramático final.",
+      "texto": "Austral Editorial reúne las tres piezas en tapa dura y 288 páginas, de Bodas de sangre de 1933 a La casa de Bernarda Alba de 1947. Yerma, de 1934, queda en el centro como poema trágico sobre fecundidad y moral sexual.",
       "evidencias": [
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las obras recorren el destino anunciado, el conflicto ante la fecundidad y la violencia de un entorno doméstico represivo. Combinan símbolo poético y crítica social sobre las normas de su tiempo.",
-      "evidencias": [
+        "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La casa de Bernarda Alba, este volumen amplía el marco con el fatalismo amoroso de Bodas de sangre y el poema trágico de Yerma. Con Así que pasen cinco años comparte la dramaturgia de Lorca, pero sustituye el sueño alegórico por la tragedia rural.",
+      "texto": "La casa de Bernarda Alba: Drama de mujeres en los pueblos de España: 16 aísla una de las tres obras y su choque entre ansia de vida y prejuicios. Así que pasen cinco años: Leyenda del tiempo aplaza el amor entre sueños y máscaras, lejos del mundo rural de la trilogía.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -44,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dd82a7cfc8be7e2a",
-  "origen": "gemini-web"
+  "fuente_hash": "7e1d7b5c6cf99673",
+  "origen": "meta-web"
 }

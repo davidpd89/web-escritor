@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mendel, el de los libros interesa a lectores de relatos sobre la cultura escrita y su vulnerabilidad ante el autoritarismo. Jakob Mendel vive dedicado al comercio de libros antiguos en la Viena de los cafés intelectuales. Su aislamiento del mundo exterior lo deja expuesto a los cambios políticos que terminan destruyendo su existencia cotidiana.",
+      "texto": "Pieza mínima de 56 páginas para amantes de las librerías de viejo y los retratos de personajes aislados. Sigue a Jakob Mendel entre volúmenes y el café Gluck en una Viena cada vez más hostil.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Jakob Mendel concentra su vida en los libros usados y en el café Gluck, donde mantiene contacto con otros intelectuales. Su dedicación absoluta al conocimiento literario contrasta con la escasa atención que presta a los acontecimientos políticos. El avance del totalitarismo convierte esa desconexión en una debilidad y conduce el relato hacia un desenlace trágico.",
+      "texto": "La memoria prodigiosa del librero choca con el avance político que ignora hasta ser arrastrado por él. El conflicto mide la fragilidad del refugio intelectual frente a la historia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Mendel, el de los libros se presenta con una nueva traducción de Max Castro Santana, notas y un prólogo explicativo. La edición de Editorial Letra Minúscula contiene 56 páginas en tapa blanda. Los materiales adicionales ofrecen claves para interpretar el destino de Jakob Mendel dentro del contexto político que transforma su vida.",
+      "texto": "Tapa blanda de Editorial Letra Minúscula con traducción de Max Castro Santana, notas y prólogo. Su brevedad permite leerla de una sentada con claves de contexto añadidas.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edicion",
+        "editorial",
         "traduccion",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mendel, el de los libros comparte con Viaje al pasado la influencia de los acontecimientos históricos sobre experiencias individuales. Jakob Mendel queda atrapado por el avance del totalitarismo; Viaje al pasado presenta una relación amorosa alterada por la Gran Guerra. Ambos utilizan conflictos personales para mostrar cómo la historia modifica vidas aparentemente privadas.",
+      "texto": "Con Cuentos de Stefan Zweig comparte el formato breve, pero aquí el interés se concentra en un solo oficio y no en un mosaico. Frente a Miedo y otros relatos de amor, desplaza la pasión amorosa hacia la devoción bibliófila.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411489423"
+        "isbn-9788410900066",
+        "isbn-9788408320463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3845647421389b5a",
-  "origen": "copilot-web"
+  "fuente_hash": "7e0478205fa6fedd",
+  "origen": "gemini-web"
 }

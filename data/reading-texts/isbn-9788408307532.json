@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aventura de Geronimo Stilton para lectores iniciales atraídos por los acertijos contrarreloj. Tras toparse con los carteles de Míster Optikus, el ratón acaba encerrado en un escape room lleno de espejos y trampillas.",
+      "texto": "Es el número 101 de Geronimo Stilton, adecuado para los lectores que disfrutan de sus trampas y de sus pruebas con el reloj en contra. La ciudad amanece empapelada con Míster Optikus antes de que el protagonista quede atrapado en un escape room. Sus espejos, trampillas y palomas sostienen el enredo de principio a fin.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura se apoya en juegos tipográficos y una maquetación ágil pensada para pasar página deprisa. Funciona como lectura autónoma en voz alta o en solitario.",
+      "texto": "Los juegos tipográficos y la maquetación fragmentada pautan la huida entre espejos y trampillas. Funciona bien para lectura compartida donde el cambio de letra marca los golpes de humor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Seis años marca la referencia de este tomo en tapa blanda de ciento veintiocho páginas. El ritmo breve y el diseño facilitan el salto a capítulos cortos.",
+      "texto": "Seis años abren la franja de estas 128 páginas traducidas por Miguel García para Destino Infantil & Juvenil. Tapa blanda y Kindle sostienen un recorrido corto de ritmo de carrera, con juegos tipográficos que facilitan el paso de página. Su extensión encaja en lecturas compartidas o autónomas breves.",
       "evidencias": [
         "edad_recomendada",
-        "formatos_disponibles",
         "numero_paginas",
+        "traduccion",
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En El misterio de la góndola de cristal el gancho parte de una nota hallada en Venecia, mientras aquí manda el encierro en el laberinto de Míster Optikus. Con Persecución en Nueva York comparte el desplazamiento constante de la trama.",
+      "texto": "A diferencia de El misterio de la góndola de cristal, reemplaza la pista postal en Venecia por un encierro de escape room. Con Persecución en Nueva York comparte el acoso en movimiento, pero reduce el viaje a un circuito de trampas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6d3eea7d33e080d3",
+  "fuente_hash": "ec18215cd3ccab0c",
   "origen": "gemini-web"
 }

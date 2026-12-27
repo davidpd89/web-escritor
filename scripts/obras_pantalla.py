@@ -11,6 +11,7 @@ from pathlib import Path
 
 DATOS = 'data/reading-pantalla.json'
 TEXTOS = 'data/reading-screen-texts'
+MAX_PIEZAS = 14  # una saga con decenas de adaptaciones (Poirot) enseña estas; las demás están en la página de su libro
 
 
 def plano(texto):
@@ -37,7 +38,7 @@ def grupos(books, datos):
             for obra in v.get(clave) or ():
                 if libro_id in por_id and (datos['obras'].get(obra) or {}).get('piezas'):
                     de_obra.setdefault(obra, {}).setdefault(libro_id, orden)
-    juntos = {}
+    juntos, de_saga = {}, {}
     # La de más libros da nombre y slug al grupo; las «de-…» (sin obra propia en Wikidata) van detrás.
     for obra, suyos in sorted(de_obra.items(), key=lambda x: (x[0].startswith('de-'), -len(x[1]), x[0])):
         propios = sorted((por_id[i] for i, orden in suyos.items() if orden == min(suyos.values())), key=lambda b: (len(b['titulo']), b['id']))
@@ -46,13 +47,25 @@ def grupos(books, datos):
         autores = {plano(a) for i in suyos for a in por_id[i]['autores']}
         clave = re.sub(r' [0-9]{1,2}$', '', plano(nombre))  # «Los Juegos del Hambre 1» es la misma obra
         grupo = next((g for g in juntos.get(clave, ()) if g['autores'] & autores), None)
+        # Tomos sueltos con las mismas películas de saga y los mismos libros: es la saga («Las dos torres»).
+        firma = frozenset(suyos) if min(suyos.values()) else None
+        grupo = grupo or de_saga.get(firma)
         if grupo is None:
             grupo = {'nombre': nombre[:1].upper() + nombre[1:], 'autores': set(), 'obras': [], 'libros': {}}
             juntos.setdefault(clave, []).append(grupo)
+        if firma:
+            de_saga.setdefault(firma, grupo)
         grupo['obras'].append(obra)
         grupo['autores'] |= autores
         for i, orden in suyos.items():
             grupo['libros'][i] = min(orden, grupo['libros'].get(i, orden))
+    # La saga reúne las películas de sus tomos: «El Señor de los Anillos» las tiene en Wikidata repartidas por volúmenes.
+    tomos = {}
+    for libro_id, v in (datos.get('libros') or {}).items():
+        for saga in v.get('saga') or ():
+            for tomo in v.get('libro') or ():
+                if libro_id in por_id and tomo != saga and tomo not in tomos.setdefault(saga, []):
+                    tomos[saga].append(tomo)
     salida = []
     for g in sorted((g for gs in juntos.values() for g in gs), key=lambda g: (-len(g['libros']), g['obras'][0])):
         piezas, musica = {}, {}
@@ -60,6 +73,13 @@ def grupos(books, datos):
             for x in datos['obras'][obra]['piezas']:
                 piezas.setdefault(x['id'], x)
             for m in datos['obras'][obra].get('musica') or ():
+                musica.setdefault(m['asin'], m)
+        for tomo in sorted({t for obra in g['obras'] for t in tomos.get(obra, ())} - set(g['obras'])):
+            suyo = datos['obras'].get(tomo) or {}
+            for x in suyo.get('piezas') or ():
+                if len(piezas) < MAX_PIEZAS:
+                    piezas.setdefault(x['id'], x)
+            for m in suyo.get('musica') or ():
                 musica.setdefault(m['asin'], m)
         salida.append({'slug': g['obras'][0].lower(), 'nombre': g['nombre'], 'obras': g['obras'], 'piezas': list(piezas.values()), 'musica': list(musica.values()),
                        'libros': [(orden, por_id[i]) for i, orden in sorted(g['libros'].items(), key=lambda x: (x[1], x[0]))]})

@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última novela de Sherlock Holmes interesa a aficionados al misterio detectivesco con una estructura narrativa doble. Arthur Conan Doyle combina la investigación de un crimen en Inglaterra con una historia ambientada en una comunidad minera estadounidense.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Un mensaje cifrado relacionado con el profesor Moriarty introduce un misterio que lleva a Holmes y Watson hasta Sussex. La narración reserva una segunda parte para explicar los antecedentes del caso y las relaciones que permiten comprender el crimen investigado.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "El texto paralelo permite seguir la novela tanto en inglés como en español y consultar ambos idiomas durante la lectura. La versión española incorpora una nueva traducción realizada por Fernanda García Pérez, un dato relevante para quienes desean trabajar con el original.",
+      "texto": "La última novela de Sherlock Holmes interesa a lectores de misterio clásico que también quieren practicar inglés. Arthur Conan Doyle combina una investigación en Sussex con antecedentes criminales situados en una región minera estadounidense. Esta edición presenta el texto en inglés y español de forma paralela para facilitar la comparación.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El valle del terror en su versión española contiene la misma investigación vinculada al profesor Moriarty, presentada como una nueva traducción. La diferencia de este volumen bilingüe es que permite consultar también el texto inglés durante la lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Un mensaje relacionado con Moriarty conduce a Holmes y Watson hasta un asesinato cometido en una mansión de Sussex. La investigación ocupa la primera parte de la novela, mientras la segunda reconstruye los acontecimientos que explican el crimen en Estados Unidos. Esta estructura combina deducción detectivesca y relato retrospectivo de violencia y lealtades.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El valle del terror ofrece el original inglés junto a su versión española en páginas de texto paralelo. La traducción corresponde a Fernanda García Pérez y permite contrastar directamente ambos idiomas. El volumen recupera una novela publicada inicialmente entre 1914 y 1915, presentada aquí en una edición bilingüe de tapa dura.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "traduccion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El valle del terror, en su edición de nueva traducción al español, comparte exactamente la investigación de Holmes relacionada con Moriarty. La diferencia está en la presentación: este volumen incorpora el texto inglés en paralelo, mientras el otro se anuncia como traducción española. La versión bilingüe añade una utilidad lingüística a la lectura del misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
         "isbn-9781836472636"
@@ -39,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "69ec7c9829e638c8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "850966e290f39acf",
+  "origen": "copilot-web"
 }

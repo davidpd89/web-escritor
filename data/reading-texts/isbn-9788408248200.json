@@ -4,44 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último tramo de la trilogía Save atraerá a quienes buscan romances donde las decisiones personales tienen consecuencias familiares y académicas. El futuro universitario de Ruby y la necesidad de independencia de James proporcionan objetivos concretos más allá de la reconciliación sentimental.",
+      "texto": "Lectores desde los 14 años que vienen de la segunda entrega cierran la trilogía con Ruby suspendida de Maxton Hall. James intenta limpiar su nombre mientras lucha contra su padre y contra el destino escrito para él.",
       "evidencias": [
-        "titulo",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 14 años, la historia permite acercarse a situaciones de presión familiar y deterioro de la reputación escolar. Resultan especialmente delicados el control paterno sobre las decisiones de James y la angustia de Ruby ante la posible pérdida de sus aspiraciones.",
+      "texto": "Los 14 años acompañan la desesperación de Ruby tras ser suspendida de Maxton Hall, con Oxford amenazado por una mancha grave en su expediente académico. Todo apunta a James como responsable y una terrible verdad sorprende a ambos. James además lucha contra su padre y contra el destino escrito para él.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La reparación del daño académico sufrido por Ruby discurre en paralelo al intento de James por emanciparse de las expectativas paternas. El romance adquiere así una dimensión de cooperación, en la que recuperar la confianza implica afrontar obstáculos externos a la pareja.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Save Me presenta la aspiración de Ruby de acceder a Oxford como motor de sus decisiones escolares. Save Us recupera ese mismo objetivo cuando una sanción amenaza con frustrarlo, transformando la ambición inicial en una lucha por recuperar su reputación y su futuro.",
+      "texto": "Save You deja a Ruby destrozada por la traición de James y sin querer perdonarlo. Save Me abre con su beca y su meta de Oxford, frente a este cierre con su expediente amenazado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408236924"
+        "isbn-9788408244806"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: repite otro bloque",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d8cbfbe48d230350",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47b75639b1404760",
+  "origen": "meta-web"
 }

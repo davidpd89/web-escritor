@@ -4,36 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores que quieren abordar la recopilación de 67 cuentos de Edgar Allan Poe desde su primera mitad. Este volumen de 640 páginas en Alianza Editorial reúne las piezas más marcadas por el terror y lo sobrenatural.",
+      "texto": "Recomendado a lectores de Poe que busquen sus narraciones de terror, lo sobrenatural y la reflexión metafísica en la traducción de Julio Cortázar. Este primer volumen forma parte de una recopilación en dos tomos y concentra los cuentos dominados por esas vertientes, junto con relatos de marcado componente analítico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Privilegia la inquietud metafísica, el análisis y los escenarios sombríos frente a la sátira o la contemplación paisajística. Quien busque las estampas grotescas y humorísticas del proyecto deberá pasar al siguiente tomo.",
+      "texto": "El volumen agrupa narraciones en las que el terror, la presencia de lo sobrenatural y las preocupaciones metafísicas ocupan el primer plano. El gusto por el análisis completa una selección que reúne distintas formas de inquietud dentro de la narrativa breve de Poe.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Primer volumen de una edición en dos entregas en tapa dura con traducción de Julio Cortázar. Su valor reside en el orden temático del conjunto, que separa el horror inicial de las exploraciones posteriores.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Julio Cortázar firma la traducción de esta recopilación de cuentos de Poe, organizada en dos volúmenes. El primero concentra los relatos de terror, sobrenatural y reflexión metafísica, mientras que el segundo recoge otras líneas narrativas del autor.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Cuentos, 2, que recoge los relatos contemplativos, satíricos y grotescos, este tomo concentra el terror y la especulación sobrenatural. Frente a Cuentos de misterio y terror, cambia la antología breve por la arquitectura de ciclo completo.",
+      "texto": "Cuentos, 2 completa esta recopilación y reúne relatos contemplativos, grotescos y satíricos, frente al predominio del terror y lo sobrenatural en este primer volumen. Cuentos de misterio y terror ofrece una selección independiente de trece relatos, sin la división temática en dos tomos de la colección de Alianza.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -47,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "50f46210cbf2287e",
-  "origen": "gemini-web"
+  "fuente_hash": "eb188577eb77b933",
+  "origen": "chatgpt-web"
 }

@@ -4,19 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 17 años, conviene a quienes continúan The Walking Dead en formato integral de 632 páginas con bocetos y análisis de portadas. Robert Kirkman y Charlie Adlard firman esta entrega en tapa dura.",
+      "texto": "El segundo integral de The Walking Dead interesa a lectores adultos que quieren continuar la historia del apocalipsis zombi. La epidemia ha destruido las estructuras sociales y obliga a vivir bajo una amenaza permanente. La recopilación incorpora bocetos, páginas inéditas en color y análisis de las cubiertas de los capítulos.",
       "evidencias": [
-        "edad_recomendada",
-        "saga_amazon",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Etiquetada desde 17 años, concentra violencia explícita, desesperación y dilemas de mando en un paisaje devastado. Exige tolerancia al desgaste emocional sostenido.",
+      "texto": "The Walking Dead se recomienda a partir de los 17 años y presenta una sociedad devastada por muertos que atacan a las personas. La pérdida de gobiernos, servicios y seguridad convierte la supervivencia en una lucha cotidiana. La violencia asociada a la epidemia y el ambiente de amenaza justifican tratarlo como una lectura adulta.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -24,17 +20,18 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La desaparición de las comodidades obliga a medir cada decisión frente a hordas y facciones. El conflicto gira en torno a asumir responsabilidades sin garantías.",
+      "texto": "La epidemia de The Walking Dead ha transformado a los muertos en depredadores y eliminado las instituciones que organizaban la vida diaria. Los supervivientes deben sustituir las antiguas rutinas de consumo por decisiones relacionadas con su seguridad. El conflicto se centra en las consecuencias humanas de vivir sin protección social frente a una amenaza constante.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Walking Dead nº 01/08: 1 (Terror) presenta el estallido inicial, mientras este segundo tomo amplía el recorrido con extras editoriales. The Walking Dead nº 03/08: 3 (Terror) da el siguiente paso en la misma línea.",
+      "texto": "The Walking Dead nº 01/08 inicia la recopilación integral que continúa este segundo volumen. The Walking Dead nº 03/08 prosigue después la misma historia de supervivencia entre zombis. La segunda entrega conserva el formato extenso y los materiales adicionales sobre el dibujo y las portadas, por lo que permite seguir la colección en orden.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410471108",
@@ -45,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b003b9d2fe677746",
-  "origen": "gemini-web"
+  "fuente_hash": "eaa35e9a7497b905",
+  "origen": "copilot-web"
 }

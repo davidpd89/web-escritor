@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, Lasgol empezando su formación en Norghana sirve a quien entra en la saga por el primer libro. Su misión personal es limpiar el nombre de su padre, conocido por todos como el Traidor.",
+      "texto": "A partir de 12 años, resulta idóneo para quienes entran por primera vez en Norghana y su cuerpo de guardabosques. Este primer libro sigue a Lasgol decidido a limpiar la fama de su padre.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada parte de los 12 años para una historia de montañas heladas y un cuerpo de élite que protege al rey. El peso delicado está en la deshonra familiar de Lasgol y en el mal que acecha al pueblo.",
+      "texto": "La edad mínima de 12 años encaja con una fantasía de formación y estigma familiar sin crudeza extrema. El peso recae en la desconfianza del entorno hacia el apellido del protagonista.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,27 +21,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Norghana necesita nuevos guardabosques y Lasgol tiene derecho a formarse entre ellos. Ese ingreso se cruza con su empeño por demostrar que su padre no merece el nombre de Traidor.",
+      "texto": "Abre la serie en 448 páginas combinando reclutamiento en el norte con una deuda de honor heredada. El conflicto obliga a Lasgol a ganarse un sitio entre quienes protegen el reino.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El carácter de edición limitada de coleccionista distingue este ejemplar del primer libro frente a otras presentaciones. Se ofrece en tapa dura, con 448 páginas, para conservar el arranque de Lasgol en Norghana.",
+      "texto": "Edición limitada de coleccionista de HarperCollins en tapa dura, pensada para quienes buscan el arranque de la serie en formato físico. Alterna con la rústica de la misma ficha.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Despertar del Inmortal ya muestra a los Panteras intentando impedir que traigan lo inimaginable al reino. El Hijo del Traidor, en cambio, presenta a Lasgol antes del grupo, centrado en su padre y en entrar a formarse.",
+      "texto": "Coincide con El Hijo del Traidor en el punto de partida de la leyenda de Lasgol, pero cambia la escala respecto a El Despertar del Inmortal: aquí manda la prueba inicial, no la guerra continental.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491399704",
@@ -52,6 +52,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c6728c8cb84b67f8",
-  "origen": "meta-web"
+  "fuente_hash": "1530bd33e51fa1eb",
+  "origen": "gemini-web"
 }

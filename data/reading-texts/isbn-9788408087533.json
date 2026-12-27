@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciudad de ceniza es la segunda entrega de Cazadores de sombras, una saga de seis libros recomendada desde los 14 años. Interesa a lectores de fantasía urbana con intrigas criminales y conflictos sentimentales. Clary debe afrontar una serie de asesinatos mientras sus vínculos con Simon y Jace complican sus decisiones.",
+      "texto": "Desde los 14 años, la segunda entrega de seis sacude la ciudad con una ola de asesinatos. Lectores de la saga siguen a Clary sospechando de Valentine y a Jace tentado de traicionar sus creencias.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 14 años, Ciudad de ceniza presenta asesinatos, sospechas de traición y relaciones afectivas conflictivas. Clary cree que Valentine puede estar detrás de las muertes, mientras Jace parece dispuesto a ayudar a su padre. La tensión combina violencia criminal con el miedo a perder la confianza en personas cercanas.",
-      "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años acompañan una ola de asesinatos en la ciudad y la posible traición de Jace, dispuesto a ayudar a su padre Valentine contra todo lo que cree. Simon, su mejor amigo, se está convirtiendo en algo más para Clary mientras el mundo subterráneo no la deja ir.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Clary intenta recuperar una vida alejada de los cazadores de sombras mientras su amistad con Simon adquiere una dimensión sentimental. La presencia de Jace y una sucesión de crímenes impiden esa separación. Las sospechas sobre Valentine y la lealtad de Jace hacia su padre convierten el conflicto en una combinación de investigación y dilemas personales.",
+      "texto": "El mundo subterráneo y Jace no están preparados para dejar ir a Clary, aunque ella quisiera tener más tiempo para Simon y dejar atrás a los cazadores. La ola de asesinatos la obliga a mirar hacia Valentine como responsable, justo cuando Jace parece dispuesto a traicionar sus creencias por su padre.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ciudad de ceniza continúa la historia iniciada en Ciudad de hueso, donde se presentan los cazadores de sombras y los secretos familiares de Clary. Esta segunda entrega incorpora asesinatos y dudas sobre la lealtad de Jace. Cazadores de sombras 3: ciudad de cristal desarrolla después una amenaza que obliga a colaborar a distintos grupos sobrenaturales.",
+      "texto": "Cazadores de sombras 3: ciudad de cristal viaja al hogar ancestral para salvar a su madre, con Simon encarcelado. Ciudad de hueso abre runas y demonios, frente a esta ola de asesinatos.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408089766",
@@ -45,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "43e1d0a5ef051411",
-  "origen": "copilot-web"
+  "fuente_hash": "b2301c3ac3c225b2",
+  "origen": "meta-web"
 }

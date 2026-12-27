@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 16 años, A través de mi ventana ofrece el comienzo de Hermanos Hidalgo en una edición ilustrada. Interesa a lectores de romance juvenil que siguen la relación entre Raquel y Ares. El acercamiento entre ambos combina una atracción prolongada con las decisiones de la protagonista sobre sus deseos y su autonomía.",
+      "texto": "Seguidores de la novela que prefieren objeto editorial tienen en A través de mi ventana su versión ilustrada. Mantiene el pulso entre Raquel y Ares en 432 páginas pensadas para releer.",
       "evidencias": [
-        "edad_recomendada",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A través de mi ventana está recomendado a partir de los 16 años y desarrolla una relación sentimental basada en la atracción y la seducción. Raquel lleva tiempo observando a Ares sin que exista comunicación entre ellos. La historia plantea el deseo de conseguir una relación y la necesidad de mantener los propios límites personales.",
+      "texto": "Orientada desde 16 años, conserva el tira y afloja sentimental y los límites personales de la pareja. La encuadernación vistosa no suaviza el componente de provocación del relato.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,38 +21,29 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La relación entre Raquel y Ares comienza marcada por una atracción unilateral y una distancia que parece difícil de superar. Los encuentros posteriores modifican la percepción que ambos tienen del otro. La novela combina el acercamiento romántico con la decisión de Raquel de no sacrificar su identidad para conseguir que sus sentimientos sean correspondidos.",
+      "texto": "El salto de miradas furtivas a trato directo articula una comedia romántica de campus y barrio. Su motor es la resistencia mutua antes de ceder al vínculo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "A través de mi ventana incorpora ilustraciones en acuarela de Naranjalidad y contenido adicional inédito. Esta edición de Alfaguara se presenta en tapa dura y reúne 432 páginas. Las imágenes y los materiales complementarios distinguen el volumen de las presentaciones convencionales de la novela.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "otros_papeles",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "A través de mi ventana comparte con A través de ti el universo de los hermanos Hidalgo y las relaciones sentimentales que los rodean. La primera se centra en el acercamiento entre Raquel y Ares; la segunda presenta la experiencia de una joven que ha crecido junto a Artemis, Ares y Apolo. Sigue mi voz también explora el amor juvenil, pero mediante una conexión nacida de la radio.",
+      "texto": "Frente a A través de ti, se queda en el primer encuentro sin desplegar la continuación del ciclo. Con Mi amor cambia el registro de conquista vecinal por una propuesta más personal de la autora.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418483509",
-        "isbn-9788410395756",
-        "isbn-9791387871680"
+        "isbn-9788418483509"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: empieza con una fórmula gastada («Esta edición de»): abre con el dato propio de este libro",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fea6dcff452434e0",
-  "origen": "copilot-web"
+  "fuente_hash": "bb237c0ad5861db3",
+  "origen": "gemini-web"
 }

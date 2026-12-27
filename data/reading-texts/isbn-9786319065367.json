@@ -1,36 +1,38 @@
 {
   "id": "isbn-9786319065367",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A quien lee novela histórica de ambiente católico le espera Marie en Bois-Joli, a orillas del Loira. Su familia afronta la persecución religiosa y la guerra de la Vendée durante la Revolución francesa.",
+      "texto": "Recomendable para lectores de ficción histórica centrada en crisis familiares y convulsiones de 1793. El volumen sigue la memoria de Marie desde Bois-Joli entre huidas, cárceles y lealtades extremas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las memorias familiares narran combates, desplazamientos, masacres y prisiones que destruyen la tranquilidad del hogar. Padres, hijos, sacerdotes y vecinos se unen por la solidaridad y la confianza en la Providencia.",
+      "modulo": "encaje_documentado",
+      "texto": "Adopta la forma de memorias para retratar cómo la guerra civil y la represión revolucionaria quiebran la vida cotidiana. Su conflicto gira en torno a sostener la fe y los lazos domésticos bajo acoso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa cercada se inspira en Alojzije Stepinac para construir su novela. Una familia de bandidos en 1793 se sitúa mucho antes, en el oeste de Francia, con los insurgentes de la Vendée llamados bandidos por las autoridades.",
+      "texto": "Conecta con Las arenas de Gabès en el peso del desarraigo y las lealtades divididas en tiempos de conflicto. Difiere de La catedral del mar en el formato de testimonio íntimo y en el escenario de la Vendée.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786319089462"
+        "isbn-9791370206703",
+        "isbn-9788466388177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a3e3d2cf6bd21b8d",
-  "origen": "meta-web"
+  "fuente_hash": "b949c2c0548fd373",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 6 años, lectores que busquen sustos de broma tienen aquí la segunda entrega de Los Buscasustos. Geronimo Stilton y Rebeldia Strong investigan el Museo Egipcio en 128 páginas.",
+      "texto": "Segundo caso de Los Buscasustos, dirigido a lectores que buscan sustos ligeros y chistes absurdos. Geronimo Stilton y Rebeldia Strong siguen el rastro de momias hasta el Museo Egipcio.",
       "evidencias": [
-        "edad_recomendada",
+        "titulo",
         "saga_amazon",
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Con 128 páginas en tapa blanda y traducción de Miguel García, se adapta a la franja de 6 años para completar una investigación en pocas sesiones. Publicado por Destino Infantil & Juvenil dentro de Los Buscasustos, reparte el seguimiento de las momias entre escenas breves y diálogo.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "traduccion",
-        "edad_recomendada",
-        "editorial",
-        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Seis años sirven de orientación para estas 128 páginas traducidas por Miguel García. Disponible en tapa blanda y Kindle, mantiene una longitud breve dentro de la colección.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "traduccion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con ¡Fantasmas en la ciudad! comparte la agencia paranormal de Los Buscasustos, pero aquí el rastro conduce a momias en el museo. Frente a El hechizo de medianoche, cambia la aventura pictórica por una farsa detectivesca.",
+      "texto": "Frente a ¡Fantasmas en la ciudad!, traslada el caos sobrenatural de la agencia hacia el rastro egipcio y el robo de papel higiénico. Con El hechizo de medianoche comparte el escenario museístico, pero aquí manda la investigación de pareja.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "425fdf8850850354",
+  "fuente_hash": "fe9a93cbb3380783",
   "origen": "gemini-web"
 }

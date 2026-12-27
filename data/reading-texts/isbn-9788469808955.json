@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 8 a 11 años, Román y su ataúd negro interesan a quien lee muerte con humor y cocina. Pide un curso por su décimo aniversario, coincidiendo con el Día de los Difuntos, y recibe a Escarlatina y a lady Horreur.",
+      "texto": "Escarlatina, la cocinera cadáver abre una serie de tres libros para lectores de 8 a 11 años aficionados a la fantasía macabra. Román Casas recibe una cocinera fallecida en lugar del curso de cocina que esperaba. La aventura lo lleva al Inframundo junto a Escarlatina, lady Horreur y el gato Dodoto.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "De 8 a 11 años, la historia utiliza humor negro y personajes sobrenaturales para tratar la muerte. Aparecen un ataúd, una cocinera cadáver, una araña inquietante y un mundo gobernado por Amanito. El contenido puede impresionar a lectores sensibles a los cementerios y los muertos, aunque predomina el tono cómico.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Lady Horreur, araña con acento francés, acompaña una odisea de muerte recomendada de 8 a 11 años. El Inframundo bajo el tirano Amanito se cuenta con aventura, misterio y mucho humor.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Román sueña con ser un prestigioso chef y activa a Escarlatina siguiendo las instrucciones del ataúd. Con el gato Dodoto viajan en mortibús hasta donde los muertos viven bajo Amanito.",
+      "texto": "El cumpleaños de Román Casas coincide con el Día de los Difuntos y su regalo consiste en activar a Escarlatina, una cocinera del siglo XIX. Ambos viajan al Inframundo en el mortibús y descubren el dominio del tirano Amanito. La novela combina la afición de Román por la cocina con una aventura entre muertos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Verne y la vida secreta de las mujeres planta es juvenil con fantasía e historia y Premio Lazarillo 2015. Esmeraldina, la pequeña fantasma es precuela con fantasmas, antes del mortibús de Román.",
+      "texto": "Esmeraldina, la pequeña fantasma funciona como precuela de Escarlatina, la cocinera cadáver y desarrolla otra historia dentro del mismo universo sobrenatural. Escarlatina sigue a Román en el Inframundo, mientras que Esmeraldina presenta a una niña que se convierte en fantasma. Ambas tratan la muerte mediante aventuras y humor.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788469816806",
+        "isbn-9788414364222",
         "isbn-9788469825006"
       ]
     }
@@ -41,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1e39a13a6faf0f52",
-  "origen": "meta-web"
+  "fuente_hash": "69792b0bd686d5dd",
+  "origen": "copilot-web"
 }

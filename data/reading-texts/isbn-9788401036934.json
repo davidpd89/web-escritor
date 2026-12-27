@@ -3,36 +3,30 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "El cuarto caso de Nora Kelly interesa a lectores de investigaciones sobre desapariciones antiguas en lugares aislados. Una expedición de montaña cuyo destino permanece parcialmente sin aclarar proporciona el punto de partida para la búsqueda de nuevas respuestas.",
-      "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "La aparición de nuevos restos humanos, quince años después de la tragedia, permite retomar una investigación inconclusa. Nora Kelly y Corrie Swanson deben reconstruir lo sucedido mientras una amenaza presente dificulta el esclarecimiento definitivo del caso.",
+      "texto": "En 2008, nueve excursionistas desaparecieron en las montañas Manzano tras abandonar precipitadamente su campamento durante una tormenta. Quince años después, el hallazgo de nuevos cadáveres permite reabrir el misterio. La investigación de Nora Kelly y Corrie Swanson combina la reconstrucción de aquella noche con una amenaza que continúa activa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Huesos olvidados, primera novela de la serie, comparte el misterio de una expedición cuyo desenlace oculta acontecimientos violentos. Aquella historia incorpora el canibalismo y un secreto enterrado, mientras que La montaña muerta gira alrededor de una desaparición colectiva investigada años después.",
+      "texto": "Huesos olvidados también investiga una expedición desaparecida mediante restos humanos y pistas históricas, pero retrocede hasta los pioneros de California. El aguijon del escorpion utiliza otro hallazgo arqueológico para investigar una muerte antigua en Nuevo México. La montaña muerta traslada ese procedimiento a una tragedia de montañismo más reciente.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788401027758"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: telegrama: faltan artículos y posesivos",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4aea63a10e0c6837",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8e9ec1b1093d55f9",
+  "origen": "copilot-web"
 }

@@ -1,39 +1,37 @@
 {
   "id": "isbn-9791388573286",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa al personal sanitario que ya domina el primer tomo y quiere construir sus propios asistentes. Como segundo volumen de Atención sanitarIA, baja a las plantillas, las listas de comprobación y el control de sus fuentes en 506 páginas.",
+      "texto": "Los médicos, las enfermeras y otros profesionales sanitarios interesados en aplicar la inteligencia artificial a su trabajo encontrarán una guía de orientación práctica. Este segundo tomo de Atención sanitarIA explica cómo crear asistentes clínicos personalizados y desarrollar proyectos de investigación, con especial atención a la seguridad y al rigor científico.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El recorrido sanitario entra en RAG, agentes, skills y revisión de datos sin perder criterio clínico. Acompaña desde la pregunta inicial hasta el borrador de artículo con un enfoque práctico y verificable.",
+      "modulo": "contenido_y_uso",
+      "texto": "El libro explica cómo configurar asistentes personalizados, organizar proyectos y utilizar herramientas como las skills, los sistemas RAG y los agentes. También enseña a construir un asistente clínico con sus propias instrucciones, fuentes y límites. Sus casos prácticos, plantillas y listas de comprobación ayudan a los profesionales sanitarios a consultar estudios científicos, analizar datos y preparar publicaciones con rigor.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En IA en la práctica clínica comparte autoría y consulta médica, pero aquí el peso pasa del uso cotidiano a fabricar herramientas e investigar. Con Desarrollo Multiplataforma con Inteligencia Artificial coincide en crear soluciones, aunque sin el marco hospitalario ni las listas de comprobación.",
+      "texto": "IA en la práctica clínica. Tomo I, de Ana Zugasti Murillo, Andrea Bonetti y Emilio Soria Olivas, comparte el estudio de las aplicaciones de la inteligencia artificial a la asistencia sanitaria. Este segundo tomo amplía ese recorrido hacia la creación de asistentes personalizados y el desarrollo de investigaciones, con herramientas para analizar evidencias científicas y preparar publicaciones.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786630450613"
+        "isbn-9791388573262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b5a87bb52674254e",
-  "origen": "gemini-web"
+  "fuente_hash": "0de5e33278d6bc01",
+  "origen": "chatgpt-web"
 }

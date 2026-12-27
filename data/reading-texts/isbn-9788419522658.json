@@ -4,47 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de 9 años que prefieren resolver enigmas con Amanda Black a seguir una novela. La heredera del culto de Maat entra en los archivos Black y pide ayuda con los casos de sus antepasados.",
+      "texto": "Los lectores de Amanda Black que disfrutan resolviendo acertijos encontrarán una propuesta interactiva ambientada en los archivos de la familia. La heredera del culto de Maat acompaña una colección de enigmas y misiones relacionados con los secretos de sus antepasados y el universo de la serie.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro se usa resolviendo su colección de acertijos, misterios y enigmas junto a Amanda Black. Las aventuras y misiones permiten explorar el universo de la serie y los secretos de la familia Black por partes.",
+      "texto": "El lector acompaña a Amanda en una incursión por los archivos Black y participa en la resolución de acertijos, enigmas y misterios. Las actividades permiten explorar el universo de la serie mediante pequeños retos que requieren observar pistas, relacionar información y encontrar soluciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Las 128 páginas en tapa dura, con ilustraciones de David G. Forés, reúnen actividades para lectores desde los 9 años. La extensión breve se reparte en enigmas sueltos de los archivos Black, no en una sola historia seguida.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "otros_papeles",
-        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black 2 - El amuleto perdido sigue la serie de novelas de la heroína. Amanda Black - 51 enigmas por resolver cambia la novela por acertijos en los archivos, frente a los fantasmas de Misterio S.A. 1 - Los fantasmas no existen.",
+      "texto": "Misterio S.A. 2 - No entres al parque comparte el planteamiento interactivo de aventura y misterio dentro de una serie infantil de los mismos autores. Amanda Black - 51 enigmas por resolver se centra específicamente en acertijos y actividades vinculados a los archivos familiares, sin desarrollar una aventura narrativa convencional.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418054327",
-        "isbn-9791387695552"
+        "isbn-9791387994457"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "edad_y_formato: formato: «versión Kindle permiten» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: edad_y_formato"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b34b1df48cd7e5d2",
-  "origen": "meta-web"
+  "fuente_hash": "10d61f710361acd4",
+  "origen": "chatgpt-web"
 }

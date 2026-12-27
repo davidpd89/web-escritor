@@ -4,28 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 5 años, el cuarto Mi primer cómic interesa a quien lee en letra mayúscula sus historias fáciles. Spidey, Fantasma y Miles ponen freno a Doc Ock y Rhino, que campan a sus anchas por su vecindario.",
+      "texto": "Niños y niñas de 5 a 6 años que empiezan a leer por sí mismos siguen a Spidey, a Fantasma y a Miles contra Doc Ock y Rhino. Mi primer cómic 4 usa la letra mayúscula, las historias fáciles de seguir y el vocabulario adecuado para su edad.",
       "evidencias": [
+        "sinopsis_editorial",
         "edad_recomendada",
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Sus treinta y dos páginas en tapa dura encajan de 5 a 6 años con su letra mayúscula y su vocabulario adecuado. Sus historias fáciles de seguir contra Doc Ock y Rhino ayudan a leer por sí mismo.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spidey y su superequipo. Empieza la aventura abre la colección contra Duende Verde, Doc Ock y Rhino. Spidey y su superequipo. Hora de balancearse es el tercero, justo antes de esta alerta.",
+      "texto": "Spidey y su superequipo. Empieza la aventura presenta al equipo frente al Duende Verde, Doc Ock y Rhino. Spidey y su superequipo. Hora de balancearse cambia la ayuda a Black Panther, Hulk y Ms. Marvel.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,9 +24,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "edad_y_formato: repite otro bloque",
+    "faltan módulos: edad_y_formato"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1b2d613be6cd58c4",
+  "fuente_hash": "5b9edaed1cbc50cb",
   "origen": "meta-web"
 }

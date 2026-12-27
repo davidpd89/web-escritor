@@ -51,6 +51,16 @@ class PaginasPantalla(unittest.TestCase):
         self.assertEqual([(g['url'], len(g['libros'])) for g in paginas],
                          [('/recomendaciones/en-pantalla/el-faro/', 2), ('/recomendaciones/en-pantalla/el-faro-otra-persona/', 1)])
 
+    def test_la_saga_reune_las_peliculas_de_sus_tomos(self):
+        libros = [libro('uno', 'El faro', 'Luis Mar'), libro('dos', 'La costa', 'Luis Mar'), libro('tres', 'Los tres tomos', 'Luis Mar')]
+        obras = {'Q1': {'nombre': 'Saga del mar', 'piezas': [pieza('S1')]}, 'Q2': {'nombre': 'El faro', 'piezas': [pieza('P1')], 'musica': [{'asin': 'B0M', 'titulo': 'x'}]}}
+        datos = {'obras': obras, 'libros': {'uno': {'libro': ['Q2'], 'saga': ['Q1']}, 'dos': {'saga': ['Q1']}}}
+        saga, tomo = m.obras_pantalla.grupos(libros, datos)
+        self.assertEqual([(g['nombre'], [p['id'] for p in g['piezas']], len(g['musica'])) for g in (saga, tomo)], [('Saga del mar', ['S1', 'P1'], 1), ('El faro', ['P1'], 1)])
+        # Un único libro con toda la saga: los tomos no tienen libro propio y todo es la misma página.
+        [unica] = m.obras_pantalla.grupos(libros, {'obras': obras, 'libros': {'tres': {'saga': ['Q1', 'Q2']}}})
+        self.assertEqual((unica['slug'], [p['id'] for p in unica['piezas']]), ('q1', ['S1', 'P1']))
+
     def test_sin_texto_propio_no_hay_pagina(self):
         self.textos.clear()
         self.assertEqual(m.paginas_pantalla(self.data), [])

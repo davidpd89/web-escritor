@@ -4,31 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 6 años, lectores que busquen una comedia corta sobre pruebas deportivas tienen aquí el tomo 103 de Geronimo Stilton. El narrador afronta un campeonato en monopatín sin sentido del equilibrio.",
+      "texto": "Acomoda a los lectores jóvenes que se ríen con los apuros deportivos de un narrador sin equilibrio. Geronimo Stilton afronta aquí un campeonato de velocidad por parejas sobre monopatín en su entrega 103. Destino Infantil & Juvenil publica esta aventura de tono ligero con el sello de la colección.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "En 128 páginas de tapa blanda y con traducción de Miguel García, encaja a partir de 6 años en lecturas cortas de sobremesa. Editado por Destino Infantil & Juvenil, su paginación acotada acompaña un conflicto puntual centrado en el campeonato de monopatín.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "traduccion",
-        "edad_recomendada",
+        "titulo",
+        "autores",
         "editorial",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Seis años marcan la franja inicial para estas 128 páginas con traducción de Miguel García. En tapa blanda y Kindle, el volumen reúne el torneo en un tramo breve que encaja con lectores que prefieren capítulos cortos. Su extensión mantiene el pulso de la serie sin exigir largas sesiones.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "traduccion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de El Reino de la Fantasía. Primer viaje, que abre una odisea épica, este libro concentra el riesgo en una carrera por parejas. Con El hechizo de medianoche comparte el humor de Geronimo Stilton, pero prescinde del museo encantado.",
+      "texto": "A diferencia de El Reino de la Fantasía. Primer viaje, deja atrás los reinos mágicos para centrarse en una prueba deportiva en pareja. Con El hechizo de medianoche comparte el humor del protagonista, pero rebaja lo fantástico a un susto de pista.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -40,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ce05348990e311b9",
+  "fuente_hash": "93e00a7c0d7e0c52",
   "origen": "gemini-web"
 }

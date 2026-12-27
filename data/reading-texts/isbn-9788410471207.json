@@ -4,19 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 17 años, sirve a seguidores de la saga de Robert Kirkman y Charlie Adlard que quieren el sexto tramo integral en tapa dura. Son 616 páginas con traducción de Ignacio Bentz.",
+      "texto": "El sexto integral de The Walking Dead interesa a lectores adultos de cómic de terror sobre supervivencia tras un colapso social. La epidemia ha eliminado las instituciones y obliga a los supervivientes a afrontar necesidades inmediatas. La edición reúne una parte extensa de la serie con material gráfico adicional.",
       "evidencias": [
-        "edad_recomendada",
-        "autores",
-        "saga_amazon",
-        "formatos_disponibles",
-        "numero_paginas",
-        "traduccion"
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendada desde 17 años, su crudeza combina mordiscos, descomposición social y decisiones límite sin red institucional. No es lectura apta para quien rechace el terror gráfico prolongado.",
+      "texto": "The Walking Dead está recomendado a partir de los 17 años, aunque su terror zombi y la violencia contra los vivos lo sitúan entre las lecturas adultas. La epidemia convierte a los muertos en depredadores y destruye las estructuras sociales. El miedo, la amenaza constante y la supervivencia en condiciones extremas dominan su contenido.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -24,17 +21,18 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tras el colapso de los servicios y el comercio, la premisa mide cómo sostener vínculos y responsabilidades cuando los muertos mandan. El conflicto pesa más en la convivencia que en el espectáculo.",
+      "texto": "La desaparición de los gobiernos, los servicios y el comercio transforma las necesidades de los supervivientes de The Walking Dead. Los muertos reanimados representan una amenaza permanente y obligan a reorganizar la convivencia. La historia contrapone las comodidades de la sociedad anterior con la responsabilidad de mantenerse con vida.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Walking Dead nº 05/08: 5 (Terror) prepara el terreno de este tramo con el mismo equipo creativo, mientras este volumen suma extras de portadas y bocetos. The walking dead n? 07/08 (Terror) encamina la colección hacia su desenlace.",
+      "texto": "The Walking Dead nº 05/08 precede al sexto integral y comparte la supervivencia en un mundo dominado por zombis. The walking dead n? 07/08 continúa después la serie hacia sus últimas entregas. El sexto volumen mantiene el formato integral con páginas a color, bocetos y comentarios sobre las portadas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410471221",
@@ -45,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5afa9d162ffd767a",
-  "origen": "gemini-web"
+  "fuente_hash": "4d6d6ac081ffa1a2",
+  "origen": "copilot-web"
 }
