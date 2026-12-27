@@ -53,6 +53,28 @@ class AcentoAudiolibro(unittest.TestCase):
         with mock.patch.object(builder, '_acentos_audiolibro', dict):
             self.assertIn('Escúchalo con la prueba gratis', builder.trial_links(libro, {}))
 
+    def test_ofrece_la_grabacion_castellana_si_enlazamos_la_latina(self):
+        libro = self.libro()
+        codigo = self.codigo(libro)
+        otra = {codigo: {'codigo': 'B0CASTELLA', 'voces': ['Emma Vilarasau', 'Daniel Muelas', 'Otra'], 'minutos': 101}}
+        with mock.patch.object(builder, '_audiolibros_castellanos', lambda: otra):
+            faq, filas = self.textos({codigo: 'latino'})
+            self.assertIn('También hay una en castellano, con la voz de Emma Vilarasau y Daniel Muelas.', faq)
+            self.assertEqual(filas['Audiolibro en castellano'], 'Con la voz de Emma Vilarasau y Daniel Muelas (1 h 41 min)')
+            with mock.patch.object(builder, '_acentos_audiolibro', lambda: {codigo: 'latino'}):
+                self.assertIn('/dp/B0CASTELLA?tag=', builder.castellano_enlazado(libro, 'x'))
+            faq, filas = self.textos({codigo: 'castellano'})  # si ya enlazamos la castellana, sobra
+            self.assertNotIn('También hay una en castellano', faq)
+            self.assertNotIn('Audiolibro en castellano', filas)
+
+    def test_los_castellanos_guardados_estan_completos(self):
+        ruta = builder.ROOT / 'data/reading-audiolibros-castellanos.json'
+        acentos = json.loads((builder.ROOT / 'data/reading-audiolibros.json').read_text(encoding='utf-8'))
+        for latino, otra in json.loads(ruta.read_text(encoding='utf-8')).items():
+            self.assertEqual(acentos.get(latino), 'latino', latino)
+            self.assertNotEqual(acentos.get(otra['codigo'], 'castellano'), 'latino', otra)
+            self.assertTrue(re.fullmatch(r'[A-Z0-9]{10}', otra['codigo']) and otra['voces'] and otra['minutos'] > 0, otra)
+
     def test_el_fichero_solo_tiene_acentos_conocidos(self):
         datos = json.loads((builder.ROOT / 'data/reading-audiolibros.json').read_text(encoding='utf-8'))
         self.assertTrue(datos)

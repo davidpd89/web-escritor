@@ -2944,7 +2944,8 @@ def book_faq(b, data=None):
         long = f' y dura {duracion_texto(b["duracion_audiolibro_min"])}' if b.get('duracion_audiolibro_min') else ''
         faq.append((f'¿Quién narra el audiolibro de {title}?', f'Lo narra{"n" if len(b["narradores"]) > 1 else ""} {_spanish_list(b["narradores"])}{long}.'))
     if acento := acento_audiolibro(b):
-        faq.append((f'¿El audiolibro de {title} está en castellano o en español latino?', f'La grabación que enlazamos está en {acento}, según Audible.'))
+        faq.append((f'¿El audiolibro de {title} está en castellano o en español latino?', f'La grabación que enlazamos está en {acento}, según Audible.'
+                    + (f' También hay una en castellano, con la voz de {_spanish_list(otra["voces"][:2])}.' if (otra := audiolibro_castellano(b)) else '')))
     if hit := amazon_rating_fresh(b):
         shown, votes, day = rating_facts(hit)
         faq.append((f'¿Qué opinan los lectores de {title}?',
@@ -3057,6 +3058,28 @@ def acento_audiolibro(b):
     enlace, así que si mañana enlazamos otra grabación el dato deja de salir en vez de mentir. '' si no consta."""
     codigo = re.search(r'/dp/([A-Z0-9]{10})', digital_offer(b, 'audiolibro').get('url') or '')
     return ACENTOS_AUDIOLIBRO.get(_acentos_audiolibro().get(codigo[1]), '') if codigo else ''
+
+
+@functools.cache
+def _audiolibros_castellanos():
+    ruta = ROOT / 'data/reading-audiolibros-castellanos.json'
+    return json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else {}
+
+
+def audiolibro_castellano(b):
+    """{codigo, voces, minutos} de la grabación en castellano de la misma obra cuando la que enlazamos es la latina
+    (28/12: «El Principito» o «Piense y hágase rico» tienen las dos). None si no consta."""
+    codigo = re.search(r'/dp/([A-Z0-9]{10})', digital_offer(b, 'audiolibro').get('url') or '')
+    otra = _audiolibros_castellanos().get(codigo[1]) if codigo else None
+    return otra if otra and acento_audiolibro(b) == ACENTOS_AUDIOLIBRO['latino'] else None
+
+
+def castellano_enlazado(b, texto):
+    """La voz de la grabación en castellano, con enlace a ella en Amazon."""
+    otra = audiolibro_castellano(b)
+    href = amazon_es('https://www.amazon.es/dp/' + otra['codigo'] + '?tag=' + AUTHOR_TAG)
+    return Marca(f'<a href="{esc(href)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="audiolibro-castellano-ficha">{esc(texto)}'
+                 '<span class="sr-only"> (en Amazon, otra pestaña)</span></a>')
 
 
 def sin_audiolibros_de_otra_lengua(books):
@@ -4796,7 +4819,7 @@ def technical_rows(data, b):
     rows = [('Autor' if len(b['autores']) == 1 else 'Autores', Marca(author_links(b))), ('Editorial', Marca(publisher_link(b))),
             ('Publicación', publication_date_label(b)), ('Formato', b['edicion'].split(' · ')[0]), ('Páginas', str(b.get('numero_paginas') or '')),
             ('Idioma', LANGUAGES.get(b.get('idioma'), b.get('idioma'))), ('ISBN', b.get('isbn13')), ('Edad recomendada', b.get('edad_recomendada')), ('Saga', en_saga),
-            *((k, oficio_enlazado(data, b, {'Traducción': 'traductores', 'Narración del audiolibro': 'narradores'}[k])) if k in ('Traducción', 'Narración del audiolibro') else (k, acento_enlazado(b, v) if k == 'Voz del audiolibro' else v)
+            *((k, oficio_enlazado(data, b, {'Traducción': 'traductores', 'Narración del audiolibro': 'narradores'}[k])) if k in ('Traducción', 'Narración del audiolibro') else (k, castellano_enlazado(b, v) if k == 'Audiolibro en castellano' else acento_enlazado(b, v) if k == 'Voz del audiolibro' else v)
               for k, v in (*(r for r in edition_data_rows(b) if r[0] != 'Publicación'), *([('Ilustración', oficio_enlazado(data, b, 'ilustradores'))] if b.get('ilustradores') else []), *amazon_edition_rows(b))),
             ('País del autor' if len(b['autores']) == 1 else 'País de la autoría', ', '.join(countries))]
     return [(k, v) for k, v in rows if v]
@@ -4848,6 +4871,8 @@ def amazon_edition_rows(b):
         rows.append(('Narración del audiolibro', ', '.join(b['narradores'])))
     if acento := acento_audiolibro(b):
         rows.append(('Voz del audiolibro', acento[:1].upper() + acento[1:]))
+    if otra := audiolibro_castellano(b):
+        rows.append(('Audiolibro en castellano', f'Con la voz de {_spanish_list(otra["voces"][:2])} ({duracion_texto(otra["minutos"])})'))
     if b.get('duracion_audiolibro_min'):
         rows.append(('Duración del audiolibro', duracion_texto(b['duracion_audiolibro_min'])))
     mv = b.get('mas_vendidos_amazon')

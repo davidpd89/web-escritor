@@ -87,6 +87,17 @@ class FichaAudiolibroTests(unittest.TestCase):
         audit.apply_ficha_completa(libro, {'asin': 'B0AUDIO001', 'fecha': '2026-12-25'}, {'narradores': ['Ana'], 'duracion_min': 99}, {})
         self.assertEqual((libro['narradores'], libro['duracion_audiolibro_min']), (['Otra'], 10))
 
+    def test_la_voz_es_la_de_la_grabacion_enlazada(self):
+        def libro():
+            return {'id': 'x', 'narradores': ['Leyla Rangel'], 'duracion_audiolibro_min': 541,
+                    'formatos_compra': [{'formato': 'audiolibro', 'url': 'https://www.amazon.es/dp/B0GXC55332?tag=x'}]}
+        voces = ['Alicia Valadés', 'Laia Flórez']
+        for codigo, minutos, esperado in (('B0GXC55332', 522, (voces, 522)), ('B0GXC55332', None, (voces, None)),
+                                          ('B0CKFX6PZS', 522, (['Leyla Rangel'], 541))):
+            b = libro()
+            audit.apply_ficha_completa(b, {'asin': 'X', 'fecha': '2026-12-28', 'amazon': {'audiolibro': codigo}}, {'narradores': voces, 'duracion_min': minutos}, {})
+            self.assertEqual((b['narradores'], b.get('duracion_audiolibro_min')), esperado)
+
     def test_la_grabacion_en_otra_lengua_no_es_de_este_libro(self):
         """«Los perversos narcisistas» enlazaba la grabación francesa, con su narrador y su precio (27/12)."""
         def paginas(idioma):
