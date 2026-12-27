@@ -61,6 +61,24 @@ class PaginasPantalla(unittest.TestCase):
         [unica] = m.obras_pantalla.grupos(libros, {'obras': obras, 'libros': {'tres': {'saga': ['Q1', 'Q2']}}})
         self.assertEqual((unica['slug'], [p['id'] for p in unica['piezas']]), ('q1', ['S1', 'P1']))
 
+    def test_datos_de_wikidata_nombre_comun_tomos_y_reparto(self):
+        spec = importlib.util.spec_from_file_location('lep', ROOT / 'scripts/libros_en_pantalla.py')
+        lep = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(lep)
+        tipo = next(iter(lep.TIPOS))
+        filas = lambda *f: {'filas': list(f)}  # noqa: E731
+        obras = lep.adaptaciones({
+            'relacion': filas({'f': 'P1', 'w': 'SAGA', 'tipo': tipo}, {'f': 'P2', 'w': 'TOMO', 'tipo': tipo}),
+            'nombres': filas({'w': 'SAGA', 'l': 'Harry Potter', 'i': 'mul'}, {'w': 'TOMO', 'l': 'El retorno', 'i': 'es'}),
+            'titulos': filas({'f': 'P1', 'l': 'Harry Potter', 'i': 'mul'}, {'f': 'P2', 'l': 'The Return', 'i': 'en'}, {'f': 'P2', 'l': 'Original', 'i': 'mul'}),
+            'autores': filas({'w': 'SAGA', 'l': 'Ana'}, {'w': 'TOMO', 'l': 'Ana'}), 'estrenos': filas({'f': 'P1', 'l': '2001'}, {'f': 'P2', 'l': '2003'}),
+            'fama': filas({'f': 'P1', 'l': '9'}, {'f': 'P2', 'l': '9'}), 'partes': filas({'w': 'TOMO', 's': 'SAGA'}, {'w': 'TOMO', 's': 'OTRA'})})
+        self.assertEqual((obras['SAGA']['nombre'], obras['SAGA']['piezas']['P1']['titulos'], obras['TOMO']['piezas']['P2']['titulos']),
+                         ('Harry Potter', {'en': 'Harry Potter'}, {'en': 'The Return'}))
+        self.assertEqual(lep.usadas_en({'x': {'saga': ['SAGA']}}, obras), ['SAGA', 'TOMO'])
+        self.assertEqual(lep.leer_detalles({'direccion': filas({'f': 'P1', 'l': 'David Lynch'}), 'reparto': filas({'f': 'P1', 'l': 'David Lynch', 'n': '90'}, {'f': 'P1', 'l': 'Sting', 'n': '80'})}),
+                         {'P1': {'direccion': ['David Lynch'], 'reparto': ['Sting']}})
+
     def test_sin_texto_propio_no_hay_pagina(self):
         self.textos.clear()
         self.assertEqual(m.paginas_pantalla(self.data), [])

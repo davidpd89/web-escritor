@@ -60,7 +60,7 @@ def grupos(books, datos):
         for i, orden in suyos.items():
             grupo['libros'][i] = min(orden, grupo['libros'].get(i, orden))
     # La saga reúne las películas de sus tomos: «El Señor de los Anillos» las tiene en Wikidata repartidas por volúmenes.
-    tomos = {}
+    tomos = {o: list(x['tomos']) for o, x in datos['obras'].items() if x.get('tomos')}
     for libro_id, v in (datos.get('libros') or {}).items():
         for saga in v.get('saga') or ():
             for tomo in v.get('libro') or ():

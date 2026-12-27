@@ -118,6 +118,8 @@ CONSULTAS = {
     'nombres': 'SELECT DISTINCT ?w ?l (LANG(?l) AS ?i) WHERE { ' + _DE + '?w rdfs:label ?l . ' + _IDIOMAS + ' }',
     # Los tomos de una serie de libros adaptada: «Festín de cuervos» → «Canción de hielo y fuego».
     'tomos': 'SELECT DISTINCT ?w ?l WHERE { ' + _DE + '?t wdt:P179 ?w ; rdfs:label ?l . ' + _IDIOMAS + ' }',
+    # Qué obra adaptada es tomo de qué serie: «El retorno del Rey» → «El Señor de los Anillos», aunque su libro suelto no esté.
+    'partes': 'SELECT DISTINCT ?w ?s WHERE { ' + _DE + '?w wdt:P179 ?s . }',
     'titulos': 'SELECT DISTINCT ?f ?l (LANG(?l) AS ?i) WHERE { ' + _DE + '?f rdfs:label ?l . ' + _IDIOMAS + ' }',
     'estrenos': 'SELECT DISTINCT ?f ?l WHERE { ' + _DE + '{ ?f wdt:P577 ?l } UNION { ?f wdt:P580 ?l } }',
     'fama': 'SELECT DISTINCT ?f ?l WHERE { ' + _DE + '?f wikibase:sitelinks ?l . }',
@@ -163,7 +165,7 @@ def refrescar_wikidata(libros, dias=WIKIDATA_DIAS):
         for nombre, cuerpo in CONSULTAS.items():
             _filas(guardado, nombre, cuerpo, limite)
         obras = adaptaciones(guardado)
-        piezas = sorted({p for o in usadas_en(cruce(obras, libros)) for p in elegidas(obras[o])})
+        piezas = sorted({p for o in usadas_en(cruce(obras, libros), obras) for p in elegidas(obras[o])})
         # Los libros cambian cada día y las piezas con ellos: solo se vuelven a pedir si faltan detalles de alguna.
         pedidas = set((guardado.get('direccion') or {}).get('clave', '').split())
         clave = ' '.join(sorted(pedidas | set(piezas))) if set(piezas) - pedidas else (guardado.get('direccion') or {}).get('clave', '')
@@ -216,6 +218,9 @@ def adaptaciones(guardado):
             obras[f['w']]['propios'].add(norm(f['l']))
             if f['i'] == 'es' or not obras[f['w']]['nombre']:
                 obras[f['w']]['nombre'] = re.sub(r'\s*\([^)]*\)$', '', f['l'])
+    for f in filas('partes'):
+        if f['w'] in obras and f['s'] in obras and f['w'] != f['s']:
+            obras[f['s']].setdefault('partes', set()).add(f['w'])
     for f in filas('tomos'):
         if f['w'] in obras:
             obras[f['w']]['tomos'].add(norm(f['l']))
@@ -260,8 +265,10 @@ def cruce(obras, libros):
     return salida
 
 
-def usadas_en(asignados):
-    return sorted({o for v in asignados.values() for obras in v.values() for o in obras})
+def usadas_en(asignados, obras=None):
+    """Las obras de los libros y, con `obras`, también los tomos de sus series."""
+    suyas = {o for v in asignados.values() for de in v.values() for o in de}
+    return sorted(suyas | {p for o in suyas for p in (obras or {}).get(o, {}).get('partes', ()) if p in obras})
 
 
 def elegidas(obra):
@@ -373,7 +380,7 @@ class Pantalla:
             self.hilo.start()
         obras = adaptaciones(_leer(LOCAL / 'pantalla-wikidata.json', {}))
         self.dia = hoy if obras else ''  # la primera vez, hasta que Wikidata termine
-        usadas = usadas_en(cruce(obras, libros))
+        usadas = usadas_en(cruce(obras, libros), obras)
         self.cola = por_buscar(obras, usadas, self.cache, hoy)
         print(f'Películas y bandas sonoras: {len(self.cola)} búsquedas pendientes de {len(usadas)} obras', flush=True)
         return len(self.cola)
@@ -464,7 +471,8 @@ def leer_detalles(guardado):
     for nombre, tope in (('direccion', 2), ('creacion', 2), ('musica', 1), ('reparto', 4), ('pais', 2)):
         for f in sorted((guardado.get(nombre) or {}).get('filas') or (), key=orden.get(nombre, lambda f: f['l'])):
             lista = salida[f['f']].setdefault(nombre, [])
-            if len(lista) < tope and f['l'] not in lista:
+            # El director que asoma en su película (Lynch en «Dune») no es del reparto: ya está en su línea.
+            if len(lista) < tope and f['l'] not in lista and not (nombre == 'reparto' and f['l'] in salida[f['f']].get('direccion', ())):
                 lista.append(f['l'])
     for f in (guardado.get('minutos') or {}).get('filas') or ():
         try:
@@ -483,7 +491,10 @@ def reunir(libros):
     if not obras:
         return None
     cache, detalles, asignados = _leer(LOCAL / 'pantalla-busquedas.json', {}), leer_detalles(guardado), cruce(obras, libros)
-    fichas = {o: f for o in usadas_en(asignados) if (f := ficha_obra(obras[o], detalles, cache)).get('piezas')}
+    fichas = {o: f for o in usadas_en(asignados, obras) if (f := ficha_obra(obras[o], detalles, cache)).get('piezas')}
+    for o in usadas_en(asignados):
+        if o in fichas and (partes := sorted(p for p in obras[o].get('partes', ()) if p in fichas)):
+            fichas[o]['tomos'] = partes
     asignados = {i: {k: r for k, os in v.items() if (r := [o for o in os if o in fichas])} for i, v in sorted(asignados.items())}
     return {'obras': fichas, 'libros': {i: v for i, v in asignados.items() if v}}
 
