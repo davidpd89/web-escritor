@@ -220,6 +220,23 @@ check(rp.slug('4.º Premio de Poesía Vicuña', '2026', usados) == 'poesia-vicun
 check(all(builder.slug_ok(rp.slug(t, '2027', set())) for t in ('«»', 'Premio', 'XI', 'Ñandú & Cía. ' * 20)),
       'cualquier título da un id válido para el contrato')
 
+# Sin confirmar (David, 27/12): solo lo que Convoca da abierto sin página oficial, y nunca lo que pide cuota.
+SOLO = {**CONVOCA, 'id': 1, 'title': 'Concurso de Cuentos Villa del Prado Verde', 'entity': 'Ayuntamiento de Villa', 'status': 'open',
+        'language_codes': ['es'], 'deadline': '2027-01-20', 'genre': ['cuento'], 'fee': {}, 'sources': [], 'official_record': None,
+        'bases_reading': None, 'source_url': 'https://convocaliteraria.com/premios/villa/', 'convoca_url': 'https://convocaliteraria.com/premios/villa/'}
+lista = rp.sin_confirmar(data_vacia(), {'contests': [SOLO]}, HOY)
+check(len(lista) == 1 and lista[0]['source_url'].startswith('https://convocaliteraria.com/'), 'la que solo conoce Convoca sale sin confirmar')
+builder.validate(lista[0])
+for motivo, cambio in {'con página oficial': {'source_url': 'https://villa.example/bases'}, 'con cuota': {'fee': {'amount_eur': 10}},
+                       'cerrada': {'deadline': '2026-12-01'}, 'retirada': {'status': 'closed'}, 'sin organizador': {'entity': ''}}.items():
+    check(rp.sin_confirmar(data_vacia(), {'contests': [{**SOLO, **cambio}]}, HOY) == [], f'{motivo}: no entra sin confirmar')
+check(len(rp.sin_confirmar(data_vacia(), {'contests': [SOLO, {**SOLO, 'id': 2}]}, HOY)) == 1, 'el mismo premio dos veces en Convoca sale una')
+check(rp.sin_confirmar({'items': [{**lista[0]}], 'watchlist': []}, {'contests': [SOLO]}, HOY) == [], 'dada de alta con sus bases, deja de estar sin confirmar')
+tarjeta = builder.card(lista[0], unconfirmed=True)
+check('Sin confirmar' in tarjeta and 'Ver en Convoca' in tarjeta and 'Ver bases' not in tarjeta, 'la tarjeta lo dice y no promete bases')
+pagina = builder.render_page_body([], HOY, [], lista)
+check('"numberOfItems":0' in pagina and lista[0]['title'] not in builder.build_ics([], HOY), 'ni en los datos para Google ni en el calendario')
+
 if fails:
     print(f'\n{len(fails)} fallos')
     sys.exit(1)

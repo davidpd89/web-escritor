@@ -11,7 +11,7 @@ const OUT = process.env.QA_OUT || 'qa-artifacts/concursos';
 const URL_PAGINA = `${ORIGIN}/convocatorias-escritores/`;
 fs.mkdirSync(OUT, { recursive: true });
 const radar = JSON.parse(fs.readFileSync('convocatorias-escritores/opportunities.json', 'utf8'));
-const abiertos = [...radar.items, ...(radar.watchlist || [])], cerrados = radar.expired || [];
+const abiertos = [...radar.items, ...(radar.unconfirmed || []), ...(radar.watchlist || [])], cerrados = radar.expired || [];
 
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 const errores = [];
@@ -41,6 +41,13 @@ try {
     assert.equal(await page.locator('.section-context [aria-current="page"]').getAttribute('href'), '/convocatorias-escritores/');
     assert.equal((await page.locator('.section-context__title').textContent()).trim(), 'Herramientas', 'los concursos van en el menú de escritores');
     assert.equal(await page.locator('[data-radar-calendar]').getAttribute('href'), '/convocatorias-escritores/deadlines.ics');
+
+    // Las que solo conoce Convoca lo dicen y no prometen las bases, también después de que el JS ponga los estados al día.
+    const dudosa = page.locator('.radar-card--unconfirmed:visible').first();
+    if (await dudosa.count()) {
+      assert.equal((await dudosa.locator('[data-radar-status]').textContent()).trim(), 'Sin confirmar');
+      assert.match(await dudosa.locator('[data-radar-source]').textContent(), /Ver en Convoca/);
+    }
 
     // 2. Conmutador de cerrados, orden por premio y vuelta atrás.
     if (cerrados.length) {

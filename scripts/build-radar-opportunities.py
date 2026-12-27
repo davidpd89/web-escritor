@@ -5,7 +5,9 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import os
 import re
+import tempfile
 from decimal import Decimal
 from datetime import date, timedelta
 import sys
@@ -235,10 +237,14 @@ def etiquetas(item):
     return "".join(chips)
 
 
-def card(item, expired=False, watch=False):
+SIN_CONFIRMAR = ("Sin confirmar", "datos de Convoca (CC BY 4.0), que no enlaza las bases oficiales. Confírmalos con quien convoca antes de enviar nada.")
+
+
+def card(item, expired=False, watch=False, unconfirmed=False):
     """Tarjeta del catálogo con la fecha de cierre en el lugar de la portada."""
     deadline = "" if watch else item["deadline"]
-    clase = "watch" if watch else "expired" if expired else ""
+    clase = "watch" if watch else "expired" if expired else "unconfirmed" if unconfirmed else ""
+    que, boton = ("Ficha", "Ver en Convoca") if unconfirmed else ("Bases", "Ver bases")
     name = esc(item["title"])
     bases = f'href="{esc(item["source_url"])}" target="_blank" rel="noopener noreferrer"'
     if watch:
@@ -247,7 +253,7 @@ def card(item, expired=False, watch=False):
         hoja = '<span class="concurso-hoja concurso-hoja--sin-fecha" aria-hidden="true"><small>Plazo</small><b>?</b><small>por anunciar</small></span>'
     else:
         day = iso_date(deadline, "deadline")
-        estado = "Cerrado" if expired else "Abierto"
+        estado = "Cerrado" if expired else SIN_CONFIRMAR[0] if unconfirmed else "Abierto"
         cuando = f'{"Cerró" if expired else "Cierra"} el <time datetime="{esc(deadline)}">{fecha_larga(deadline)}</time>'
         corta = f'{"Cerró" if expired else "Cierra"} {day.day} {MESES[day.month - 1][:3]}'
         hoja = f'<span class="concurso-hoja" aria-hidden="true"><small>{MESES[day.month - 1]}</small><b>{day.day}</b><small>{day.year}</small></span>'
@@ -257,19 +263,19 @@ def card(item, expired=False, watch=False):
              "premio": importe(item) or "", "type": item["type"], "genres": "|".join(item["genres"]).lower(), "verified-at": item["verified_at"]}
     data = "".join(f' data-{k}="{esc(v)}"' for k, v in attrs.items() if v != "" or k == "cierre")
     lineas = [("Premio", item.get("prize"))] if item.get("prize") else []
-    detalle = [("Situación", item.get("status_note")), ("Quién puede participar", item.get("eligibility")), ("Cómo presentarse", item.get("submission_mode")),
+    detalle = [SIN_CONFIRMAR if unconfirmed else ("", ""), ("Situación", item.get("status_note")), ("Quién puede participar", item.get("eligibility")), ("Cómo presentarse", item.get("submission_mode")),
                *notas(item), ("Referencia", item.get("reference_note"))]
     premio = "".join(f'<p class="concurso-premio">{"" if v.lower().startswith("premio") else f"<span>{t}:</span> "}{esc(v)}</p>' for t, v in lineas)
     texto = " ".join(f"<strong>{t}:</strong> {esc(frase(v))}" for t, v in detalle if v)
     return (f'<li class="catalogue-card radar-card{" radar-card--" + clase if clase else ""}" data-catalogue-book data-radar-item{f""" data-radar-kind="{clase}" """.rstrip() if clase else ""}{data} data-card="libro">'
-            f'<a class="catalogue-card__cover" {bases} aria-label="Bases de {name} (otra pestaña)">{hoja}</a><div>'
-            f'<p class="eyebrow catalogue-when"><span class="catalogue-date" data-radar-fecha data-corta="{corta}">{cuando}</span><span class="concurso-estado" data-radar-status>{esc(estado)}</span></p>'
+            f'<a class="catalogue-card__cover" {bases} aria-label="{que} de {name} (otra pestaña)">{hoja}</a><div>'
+            f'<p class="eyebrow catalogue-when"><span class="catalogue-date" data-radar-fecha data-corta="{corta}">{cuando}</span><span class="concurso-estado" data-radar-status{f""" data-abierto="{SIN_CONFIRMAR[0]}" """.rstrip() if unconfirmed else ""}>{esc(estado)}</span></p>'
             f'<h3><a {bases}>{name}</a></h3><p class="catalogue-author">{esc(item["organizer"])}</p>{premio}'
             f'<ul class="catalogue-tags catalogue-tags--compact">{etiquetas(item)}</ul>'
             + (f'<details class="concurso-detalle"><summary aria-label="Requisitos y envío de {name}"><span class="catalogue-card__description">{texto}</span></summary></details>' if texto
                else '<p class="catalogue-card__description">Requisitos y forma de envío, en las bases oficiales.</p>')
             + f'<div class="catalogue-card__actions"><a class="catalogue-buy-link catalogue-card__buy" data-radar-source data-radar-source-type="{esc(item["type"])}" {bases}'
-            f' aria-label="Ver las bases de {name} (otra pestaña)">Ver bases <span aria-hidden="true">↗</span></a></div></div></li>')
+            f' aria-label="{f"Ver {name} en Convoca" if unconfirmed else f"Ver las bases de {name}"} (otra pestaña)">{boton} <span aria-hidden="true">↗</span></a></div></div></li>')
 
 
 def watch_card(item):
@@ -311,7 +317,8 @@ def expired_items(items, today):
 
 SORTS = (("editorial", "Cierran antes"), ("premio_desc", "Premio · de mayor a menor"), ("nombre", "Nombre · A–Z"))
 PREGUNTAS = (
-    ("¿Cómo se elige lo que aparece aquí?", "Cada convocatoria se comprueba con sus bases o con la web de quien la organiza: fecha límite, premio, requisitos y forma de envío. La que lleva más de 30 días sin volver a comprobarse se retira hasta que se revisa."),
+    ("¿Cómo se elige lo que aparece aquí?", "Salvo las marcadas «Sin confirmar», cada convocatoria se comprueba con sus bases o con la web de quien la organiza: fecha límite, premio, requisitos y forma de envío. La que lleva más de 30 días sin volver a comprobarse se retira hasta que se revisa."),
+    ("¿Qué significa «Sin confirmar»?", "Que solo conocemos el concurso por Convoca, un recopilador, y su ficha no enlaza las bases oficiales. Puede tener algún dato cambiado: escribe a quien lo convoca antes de enviar tu obra."),
     ("¿Qué pasa cuando se cierra el plazo?", "Sale de la lista el mismo día. Las que cerraron en el último año se pueden ver con «Incluir cerrados»: casi todas vuelven a convocarse y sus bases sirven para prepararse."),
     ("¿Hay que pagar por participar?", "La mayoría de los concursos literarios son gratuitos. Si las bases piden una cuota de inscripción, léelas con calma antes de enviar nada."),
     ("¿Quién organiza estos concursos?", "Ayuntamientos, diputaciones, editoriales, fundaciones y asociaciones. Esta web no organiza ninguno ni recibe obras: el envío se hace siempre como digan las bases oficiales."),
@@ -339,11 +346,13 @@ def filtros(items):
     return filter_panel(buscador, panel, date_fields(("Cierra desde", "Cierra hasta"), "Fecha de cierre"), fila)
 
 
-def render_page_body(items, today, watchlist=None):
+def render_page_body(items, today, watchlist=None, unconfirmed=None):
     active, watch, expired = active_items(items, today), watch_items(watchlist or [], today), expired_items(items, today)
-    abiertas = active + watch
+    dudosas = active_items(unconfirmed or [], today)
+    abiertas = active + watch + dudosas
+    en_plazo = sorted([(i, False) for i in active] + [(i, True) for i in dudosas], key=lambda x: x[0]["deadline"])  # todas por fecha de cierre
     total = len(abiertas) + len(expired)
-    cards = "\n".join([*(card(item) for item in active), *(watch_card(item) for item in watch), *(card(item, expired=True) for item in expired)])
+    cards = "\n".join([*(card(item, unconfirmed=duda) for item, duda in en_plazo), *(watch_card(item) for item in watch), *(card(item, expired=True) for item in expired)])
     cuenta = f'{miles(len(abiertas))} {"concurso" if len(abiertas) == 1 else "concursos"}'
     schema = json.dumps({
         "@context": "https://schema.org",
@@ -430,7 +439,7 @@ def render_page_body(items, today, watchlist=None):
   <link rel="stylesheet" href="/assets/v1-families.css?v=2" />
   <link rel="stylesheet" href="/assets/v1-tools.css?v=7" />
   <link rel="stylesheet" href="/assets/reading-catalogue.css?v=118">
-  <link rel="stylesheet" href="/assets/radar-convocatorias.css?v=7">
+  <link rel="stylesheet" href="/assets/radar-convocatorias.css?v=8">
   <script defer src="/assets/reading-catalogue.js?v=111"></script>
   <script type="application/ld+json">{schema}</script>
 </head>
@@ -463,7 +472,7 @@ def render_page_body(items, today, watchlist=None):
   <footer class="site-footer"></footer>
 
   <script defer src="/assets/v1-shell.js?v=56"></script>
-  <script src="/assets/radar-convocatorias.js?v=10" defer></script>
+  <script src="/assets/radar-convocatorias.js?v=11" defer></script>
 </body>
 </html>'''
 
@@ -514,7 +523,7 @@ def build_ics(items, today):
     lines.extend(["END:VCALENDAR", ""])
     return "\r\n".join(fold_ics_line(line) for line in lines)
 
-def public_json(items, today, watchlist=None):
+def public_json(items, today, watchlist=None, unconfirmed=None):
     # "items" sigue significando lo mismo que el primer dia -- lo que esta en
     # plazo -- para no romper a nadie que ya lo consuma. Las cerradas van en su
     # propia clave, con su fecha, para que se puedan distinguir sin adivinar.
@@ -522,15 +531,18 @@ def public_json(items, today, watchlist=None):
         "generated_for": today.isoformat(),
         "items": active_items(items, today),
         "watchlist": watch_items(watchlist or [], today),
+        "unconfirmed": active_items(unconfirmed or [], today),
         "expired": expired_items(items, today),
     }
     return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
-def load_items(path):
+def load_items(path, key="items"):
     payload = json.loads(Path(path).read_text(encoding="utf-8"))
     if not isinstance(payload, dict) or not isinstance(payload.get("items"), list):
         raise ValueError("dataset: se esperaba objeto con items[]")
-    items = payload["items"]
+    items = payload.get(key, [])
+    if not isinstance(items, list):
+        raise ValueError(f"dataset: {key} debe ser una lista")
     ids = set()
     for item in items:
         validate(item)
@@ -561,6 +573,15 @@ def ensure_disjoint_ids(items, watchlist):
         raise ValueError(f"dataset: ids repetidos entre items y watchlist: {overlapping_ids}")
 
 
+def acotar(ruta):
+    """--data y --out, solo dentro del repo o del temporal (Sonar S8707: ruta de argv sin acotar)."""
+    real = Path(ruta).resolve()
+    for base in (Path(__file__).resolve().parents[1], os.environ.get("RUNNER_TEMP"), tempfile.gettempdir()):
+        if base and real.is_relative_to(Path(base).resolve()):
+            return real
+    raise SystemExit(f"build-radar-opportunities: {ruta} fuera del repo y del temporal")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data", required=True)
@@ -568,32 +589,35 @@ def main():
     parser.add_argument("--today", default=site_today().isoformat())
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    items = load_items(args.data)
-    watchlist = load_watchlist(args.data)
+    data = acotar(args.data)
+    items = load_items(data)
+    watchlist = load_watchlist(data)
+    unconfirmed = load_items(data, "unconfirmed")
     ensure_disjoint_ids(items, watchlist)
+    ensure_disjoint_ids(items + watchlist, unconfirmed)
     today = iso_date(args.today, "today")
     if args.check:
         states = {name: sum(state(item, today) == name and item.get("published") for item in items) for name in ("open", "closing_soon", "stale", "expired")}
         print(f"OK items={len(items)} active={states['open'] + states['closing_soon']} watch={len(watch_items(watchlist, today))} stale={states['stale']} expired={states['expired']}")
         return
-    out = Path(args.out)
+    out = acotar(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    (out / "index.html").write_text(build_html(items, today, watchlist), encoding="utf-8", newline="\n")
-    (out / "opportunities.json").write_text(public_json(items, today, watchlist), encoding="utf-8", newline="\n")
+    (out / "index.html").write_text(build_html(items, today, watchlist, unconfirmed), encoding="utf-8", newline="\n")
+    (out / "opportunities.json").write_text(public_json(items, today, watchlist, unconfirmed), encoding="utf-8", newline="\n")
     (out / "deadlines.ics").write_text(build_ics(items, today), encoding="utf-8", newline="")
     active = len(active_items(items, today))
     watch = len(watch_items(watchlist, today))
     expired = len(expired_items(items, today))
     print(f"built active={active} watch={watch} expired={expired} hidden={len(items) - active - expired}")
 
-def build_html(items, today, watchlist=None):
+def build_html(items, today, watchlist=None, unconfirmed=None):
     """Pagina completa del radar, con el shell generado desde el contrato.
 
     El shell ya no vive en la plantilla de este fichero: lo pone
     scripts/build-site-shell.py desde data/navigation.json, igual que en el
     resto del sitio. Ver scripts/site_shell.py.
     """
-    html = inject_shell_auto(render_page_body(items, today, watchlist))
+    html = inject_shell_auto(render_page_body(items, today, watchlist, unconfirmed))
     # Una seccion vacia (sin vigilancia, sin activas) deja la linea de su
     # sangria sola; `git diff --check` la rechaza y el refresco nocturno
     # no publicaba (19/11). Se limpia toda linea, no el caso concreto.

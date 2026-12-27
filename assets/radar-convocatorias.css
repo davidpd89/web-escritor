@@ -10,6 +10,9 @@ html.v1[data-radar-page] .concurso-hoja small:last-child{color:var(--color-muted
 html.v1[data-radar-page] .radar-card--expired .concurso-hoja small:first-child{background:var(--color-muted)}
 html.v1[data-radar-page] .catalogue-card[data-card="libro"] h3 a{-webkit-line-clamp:3;line-clamp:3}
 html.v1[data-radar-page] .concurso-estado{flex:none;color:var(--color-accent);font-weight:700}
+html.v1[data-radar-page] .radar-card--unconfirmed .concurso-hoja small:first-child{background:var(--color-muted)}
+html.v1[data-radar-page] .radar-card--unconfirmed .catalogue-when{flex-wrap:wrap}
+html.v1[data-radar-page] .radar-card--unconfirmed .concurso-estado,
 html.v1[data-radar-page] .radar-card--expired .concurso-estado,
 html.v1[data-radar-page] .radar-card[data-radar-closed="true"] .concurso-estado{color:var(--color-muted)}
 html.v1[data-radar-page] .concurso-premio{display:-webkit-box;margin:.35rem 0;overflow:hidden;font-size:.9375rem;line-height:1.4;overflow-wrap:anywhere;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3}

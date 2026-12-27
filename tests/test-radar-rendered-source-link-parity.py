@@ -29,7 +29,7 @@ class Cards(HTMLParser):
                 self.title = None
 
 data = json.loads((ROOT / 'convocatorias-escritores/opportunities.json').read_text(encoding='utf-8'))
-items = data.get('items', []) + data.get('watchlist', []) + data.get('expired', [])
+items = data.get('items', []) + data.get('watchlist', []) + data.get('expired', []) + data.get('unconfirmed', [])
 expected = Counter((item['title'].lower(), item['source_url']) for item in items)
 parser = Cards()
 parser.feed((ROOT / 'convocatorias-escritores/index.html').read_text(encoding='utf-8'))

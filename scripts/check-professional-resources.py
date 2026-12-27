@@ -139,6 +139,8 @@ def check_radar():
     pub=load(Path("convocatorias-escritores/opportunities.json"));generated_for=iso(pub.get("generated_for"),"generated_for");expected=b.active_items(items,generated_for);expected_watch=b.watch_items(watchlist,generated_for)
     if pub.get("items")!=expected:fail("radar public JSON drifted from source/builder at its generated_for clock")
     if pub.get("watchlist",[])!=expected_watch:fail("radar public watchlist drifted from source/builder")
+    unconfirmed=b.load_items(ROOT/"data/radar-opportunities.json","unconfirmed");b.ensure_disjoint_ids(items+watchlist,unconfirmed)
+    if pub.get("unconfirmed",[])!=b.active_items(unconfirmed,generated_for):fail("radar public unconfirmed list drifted from source/builder")
     radar_errors=[]
     for day in clock_window():
         try:
@@ -148,7 +150,7 @@ def check_radar():
         except AssertionError as e:radar_errors.append(str(e))
     else:fail(radar_errors[0])
     html=(ROOT/"convocatorias-escritores/index.html").read_text(encoding="utf-8")
-    if html!=b.build_html(items,generated_for,watchlist):fail("radar HTML drifted from builder")
+    if html!=b.build_html(items,generated_for,watchlist,unconfirmed):fail("radar HTML drifted from builder")
     if STATIC_DAYS.search(html):fail("radar HTML contains static countdown")
     # El motor del catálogo pide /recomendaciones/ofertas-estado.json: solo a la propia web.
     if "connect-src 'self';" not in html:fail("radar CSP connect-src changed")
