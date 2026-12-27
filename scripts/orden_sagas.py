@@ -84,6 +84,11 @@ def _mismo_largo(texto):
     return ''.join((unicodedata.normalize('NFD', c)[0].lower() or c)[:1] for c in texto)
 
 
+def textos_de(libro):
+    """Dónde se lee cómo se escribe la serie de este libro: su título, su sinopsis y quien lo firma."""
+    return libro['titulo'], libro.get('sinopsis_completa') or libro.get('descripcion_breve'), *libro['autores']
+
+
 def nombre_saga(amazon, textos=()):
     """El nombre de la serie de Amazon como se enseña: el artículo delante («CHICOS DE TOMMEN, LOS») y sin gritar.
     Las mayúsculas y las tildes salen de cómo lo escriben el título y la sinopsis de sus propios libros («HARRY POTTER» →
@@ -305,7 +310,7 @@ def con_nombre(libros, autores, textos, b=None):
             grupos.setdefault((autor, dicho[0]), {}).setdefault(dicho[1], []).append(libro)
             votos = nombres.setdefault((autor, dicho[0]), {})
             amazon, titulo = (libro.get('saga_amazon') or {}).get('nombre') or '', _dice(libro['titulo'])
-            for nombre, peso in ((nombre_visible(del_texto), 100), (nombre_saga(amazon, (libro['titulo'], libro.get('sinopsis'), *libro['autores'])), 10),
+            for nombre, peso in ((nombre_visible(del_texto), 100), (nombre_saga(amazon, textos_de(libro)), 10),
                                  (nombre_visible(titulo[2]) if titulo else '', 1)):
                 if nombre and nombre_serie(nombre) == dicho[0]:
                     votos[nombre] = votos.get(nombre, 0) + peso

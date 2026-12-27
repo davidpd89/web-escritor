@@ -181,6 +181,11 @@ class NombreDeAmazon(unittest.TestCase):
                 ('Los Diarios de la Boticaria', [], 'Los Diarios de la Boticaria')):
             self.assertEqual(orden_sagas.nombre_saga(amazon, textos), visto)
 
+    def test_lee_la_sinopsis_del_libro_y_su_firma(self):
+        libro = {'titulo': 'Uno', 'autores': ['Romano Guardini'], 'sinopsis_completa': 'Vuelve la familia de Ethan Cole.'}
+        self.assertEqual(orden_sagas.nombre_saga('LA FAMILIA COLE', orden_sagas.textos_de(libro)), 'La familia Cole')
+        self.assertEqual(orden_sagas.nombre_saga('ROMANO GUARDINI', orden_sagas.textos_de(libro)), 'Romano Guardini')
+
 
 class Colecciones(unittest.TestCase):
     """«Te receto un gato» no es el libro 1 de la saga «Planeta Internacional»: es la colección de su editorial."""
