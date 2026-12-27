@@ -10,6 +10,8 @@ FAMILIES = {'recomendaciones', 'libros', 'cuaderno', 'fragmento', 'universo', 'a
 ROOT_PAGES = {'index.html', 'eventos.html', 'ferias.html', 'premios.html', '404.html', 'offline.html', 'autor.html', 'prensa.html'}
 
 class Audit(HTMLParser):
+    SOLO = ('meta',)
+
     def __init__(self):
         super().__init__()
         self.policies = []
