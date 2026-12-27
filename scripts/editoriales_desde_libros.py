@@ -47,7 +47,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from catalogo_amazon import publisher_key, publisher_key_index  # noqa: E402
 from reading_autopublicado import motivo as autopublicado  # noqa: E402
 from reading_catalogue_publishers import (GROUPS, SIN_SELLO, PublisherError, bare_name, catalogue_publisher, clean_group,  # noqa: E402
-                                          display_name)
+                                          display_name, nombre_de_sello)
+from reading_catalogue_publishers import _HAY_DOMINIO as HAY_DOMINIO  # noqa: E402
 from reading_intake_core import normalize_text  # noqa: E402
 from reading_ttl_source import ttl_canonical, ttl_publisher  # noqa: E402
 
@@ -79,13 +80,22 @@ def link(book, slug, name, catalogue: bool):
     book['editorial'] = name
 
 
-def group_for(publisher, maker):
+def group_for(publisher, maker, sellos=None):
     """Grupo a guardar: la empresa de «Datos del fabricante» limpia; el propio sello si esa empresa es el sello con
     otra escritura («Editorial UNED» de «Uned», «ElSeptimoCielo», «CAPITÁN SWING LIBROS»), que la ficha muestra
-    como independiente; el sello también si no hay empresa, como `ttl_edition`. Mayúsculas → «Grupo Anaya»."""
+    como independiente; el sello también si no hay empresa, como `ttl_edition`. Mayúsculas → «Grupo Anaya».
+    Sin forma jurídica («Ediciones Akal S.A.»). Una dirección web («www.sandamaso.es», «Olelibros.com», 27/12) es el
+    propio sello si su nombre la contiene, o el sello de `sellos` (nombre compacto → nombre) que se llama así."""
     group = clean_group(maker)
+    web = bool(group) and bool(HAY_DOMINIO.search(group))
+    group = bare_name(group, parentesis=False)
     own, theirs = publisher_key(publisher), publisher_key(group)
     compact = lambda text: text.replace(' ', '')  # noqa: E731
+    if web:
+        name = compact(normalize_text(group))
+        if name in compact(normalize_text(publisher)):
+            return publisher
+        group = (sellos or {}).get(name) or group[:1].upper() + group[1:]
     if not group or compact(own) == compact(theirs) or compact(normalize_text(publisher)) == compact(
             normalize_text(group)) or (
             theirs.startswith(own + ' ') and not normalize_text(group).startswith('grupo')):
@@ -96,13 +106,62 @@ def group_for(publisher, maker):
 def reparar_grupos(store):
     """Aplica `group_for` a las fichas ya creadas («CAPITÁN SWING LIBROS» → el sello, «GRUPO ANAYA» → «Grupo Anaya»).
     Devuelve cuántas cambian; idempotente."""
+    sellos = {normalize_text(item['nombre']).replace(' ', ''): item['nombre'] for item in store['editoriales']}
     changed = 0
     for item in store['editoriales']:
-        group = group_for(item['nombre'], item.get('grupo', ''))
+        group = group_for(item['nombre'], item.get('grupo', ''), sellos)
         if group != item.get('grupo'):
             item['grupo'] = group
             changed += 1
     return changed
+
+
+def _empresa(item):
+    """Clave de la empresa de una ficha; la del propio sello si es independiente."""
+    return publisher_key(bare_name(clean_group(item.get('grupo', '')))) or publisher_key(item['nombre'])
+
+
+def reparar_nombres(store, books, directory_names=frozenset()):
+    """Aplica `nombre_de_sello` a las fichas ya creadas («Fandogamia Editorial, C.b.», «Docecalles.com», «Ediciones
+    Camelot0», 27/12) y lleva el nombre nuevo a sus libros. El slug se conserva: las direcciones publicadas no cambian.
+
+    Si el nombre limpio es el de otra ficha (por nombre o por clave) de la misma empresa, son el mismo sello dado de
+    alta dos veces («Docecalles.com» y «Doce Calles»): sus libros y fuentes pasan a esa ficha y la sobrante se quita.
+    Con otra empresa («Edita.es» de CEP i Nansa frente a «Editorial Edita») o un nombre del directorio, se deja como
+    está. Devuelve cuántas fichas cambian (renombradas + fusionadas); idempotente."""
+    items = store['editoriales']
+    by_name = {normalize_text(item['nombre']): item for item in items}
+    by_key = collections.defaultdict(list)
+    for item in items:
+        by_key[publisher_key(item['nombre'])].append(item)
+    renamed, merged = {}, {}
+    for item in items:
+        new = nombre_de_sello(item['nombre'], item.get('grupo', ''), mayusculas=False)
+        key = publisher_key(new)
+        if new == item['nombre'] or not key or len(new) < 2 or normalize_text(new) in directory_names:
+            continue
+        others = [o for o in (by_name.get(normalize_text(new)), *by_key[key]) if o is not None and o is not item
+                  and o['slug'] not in merged]
+        if not others:
+            item['nombre'] = new
+            renamed[item['slug']] = item
+            continue
+        target = others[0]
+        if any(o is not target for o in others) or _empresa(target) != _empresa(item):
+            continue
+        for source in item['fuentes']:
+            if source['url'] not in {s['url'] for s in target['fuentes']} and len(target['fuentes']) < 5:
+                target['fuentes'].append(source)
+        merged[item['slug']] = target
+    if merged:
+        store['editoriales'] = [item for item in items if item['slug'] not in merged]
+    for book in books:
+        slug = book.get('editorial_catalogo_slug')
+        target = merged.get(slug) or renamed.get(slug)
+        if target:
+            book['editorial_catalogo_slug'] = target['slug']
+            book['editorial'] = target['nombre']
+    return len(renamed) + len(merged)
 
 
 def lector(consulta):
@@ -115,8 +174,8 @@ def lector(consulta):
             page = ttl_canonical(document) if document else ''
             publisher, maker = ttl_publisher(document) if document else ('', '')
             # Edición bilingüe del mismo sello: «Vegueta Ediciones S. L. / Vegueta Edicions».
-            # Algunos traen un cero pegado al final («Salto al Vacío0»).
-            name = re.sub(r'(?<=[^\W\d_])0$', '', publisher.split(' / ')[0].strip())
+            # Algunos traen un cero pegado al final («Salto al Vacío0», «Lefebvre-El Derecho, S.A.0»).
+            name = re.sub(r'(?:(?<=[^\W\d_])|(?<=\.))0$', '', publisher.split(' / ')[0].strip())
             leidos[isbn] = (name, maker, page) if page and name else None
         return leidos[isbn]
     return leer
@@ -201,7 +260,9 @@ def asignar(books, store, directory, directory_names, directory_slugs, consulta,
         elif kind == 'catalogo':
             link(book, slug, catalogue_names[slug], catalogue=True)
             stats['enlazados_ficha_existente'] += 1
-        elif key:
+        elif key or isbns_registrados([book]):
+            # Sin clave el nombre es solo oficio («Editorial», «Ediciones»: 69 libros de Lefebvre-El Derecho el
+            # 27/12): no hay sello que confirmar por nombre, pero el registro de su ISBN sí lo dice (`por_isbn`).
             pending[key].append(book)
     candidates = sorted((k for k, v in pending.items() if len(v) >= minimo), key=lambda k: (-len(pending[k]), k))
     stats['claves_candidatas'] = len(candidates)
@@ -263,6 +324,9 @@ def asignar(books, store, directory, directory_names, directory_slugs, consulta,
             stats['cortado_por_plazo'] += 1
             break
         try:
+            if not key:  # nombre solo de oficio: cada libro a su sello por el ISBN; la memoria va por ISBN
+                por_isbn(pending[key])
+                continue
             found = confirm(key, pending[key], leer) or marca_de(key, pending[key], leer)
             if not found and por_isbn(pending[key]):
                 continue
@@ -345,10 +409,12 @@ def procesar(root, *, minimo=1, max_sellos=None, consulta=None, today=None, escr
     today = today or date.today().isoformat()
     stats = asignar(catalogue['libros'], store, directory, names, slugs, consulta, minimo, today, max_sellos,
                     intentos=attempts if consulta is not None else None, stop=stop)
+    stats['nombres_reparados'] = reparar_nombres(store, catalogue['libros'], names)
     stats['grupos_reparados'] = reparar_grupos(store)
     stats['libros_sin_enlace_despues'] = sum(1 for b in catalogue['libros'] if not linked(b))
     stats['intentos_anotados'] = len(attempts)
     changed = bool(stats['enlazados_ficha_existente'] or stats['enlazados_ficha_nueva'] or stats['grupos_reparados']
+                   or stats['nombres_reparados']
                    or stats['enlazados_por_isbn'] or stats['autoedicion'] or stats['enlazados_extranjeros']
                    or stats['reenlazados_al_directorio'])
     if escribir:

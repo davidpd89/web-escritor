@@ -181,6 +181,53 @@ class CataloguePublisherTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertTrue(make(name)[0]['slug'])
 
+    def test_razon_social_dominio_y_cero_pegado_no_entran_en_el_nombre(self):
+        """27/12: «Conais Gestión, S.a.l.», «Docecalles.com», «Liberlibro.com A.c.» o «…Bernal0» eran nombres de ficha."""
+        ttl = 'https://www.todostuslibros.com/libros/x_978-84-1-111111-1'
+        casos = [('Conais Gestión, S.a.l.', 'Conais Gestión, S.a.l.', 'Conais Gestión', 'Conais Gestión'),
+                 ('Librooks Barcelona S.l.l.', 'Librooks', 'Librooks Barcelona', 'Librooks'),
+                 ('Fandogamia Editorial, C.b.', 'Fandogamia Editorial, C.b.', 'Fandogamia Editorial', 'Fandogamia Editorial'),
+                 ('Liberlibro.com A.c.', 'Liberlibro.com A.c.', 'Liberlibro', 'Liberlibro'),
+                 ('Docecalles.com', 'Doce Calles', 'Doce Calles', 'Doce Calles'),
+                 ('Www.siglantana.com', 'Editorial Siglantana', 'Editorial Siglantana', 'Editorial Siglantana'),
+                 ('Editorial Masonica.es', 'Editorial Masonica.es', 'Editorial Masonica', 'Editorial Masonica'),
+                 ('María del Carmen Bengoechea Bernal0', 'María del Carmen Bengoechea Bernal0',
+                  'María del Carmen Bengoechea Bernal', 'María del Carmen Bengoechea Bernal'),
+                 ('Lefebvre-El Derecho, S.A.0', 'Lefebvre-El Derecho', 'Lefebvre-El Derecho', 'Lefebvre-El Derecho'),
+                 ('A Fin de Cuentos Editorial', 'MiEditorial A fin de cuentos editorial', 'A Fin de Cuentos Editorial',
+                  'A Fin de Cuentos Editorial')]
+        for raw, group, nombre, grupo in casos:
+            with self.subTest(raw=raw):
+                item, _ = make(raw, source=ttl, group=group)
+                self.assertEqual((item['nombre'], item['grupo']), (nombre, grupo))
+        # Siglas y cifras que son nombre se quedan: «Cp67», «Hgn3», «Revista 5w»; «S.A.C.S.» no es forma jurídica.
+        for raw in ('Cp67', 'Revista 5w', 'Editorial Independiente S.A.C.S.'):
+            with self.subTest(raw=raw):
+                self.assertEqual(make(raw, source=ttl, group=raw)[0]['nombre'], raw)
+
+    def test_clave_no_junta_un_dominio_con_otro_sello(self):
+        """«Edita.es» (CEP i Nansa, 979-13-991006) y «Editorial Edita» (979-13-88539) son dos sellos."""
+        from reading_catalogue_publishers import publisher_key
+        self.assertNotEqual(publisher_key('Edita.es'), publisher_key('Editorial Edita'))
+        self.assertEqual(publisher_key('Ediciones Camelot0'), publisher_key('Ediciones Camelot'))
+        self.assertEqual(publisher_key('Conais Gestión, S.a.l.'), publisher_key('Conais Gestión'))
+
+    def test_rotulos_del_fabricante_no_son_grupo(self):
+        """«MiEditorial (Atención al usuario)» es el contacto de la plataforma, no la empresa (ficha de 978-84-19684-59-2)."""
+        self.assertEqual(clean_group('MiEditorial'), '')
+        self.assertEqual(clean_group('MiEditorial (At. al usuario)'), '')
+        self.assertEqual(clean_group('MiEditorial A fin de cuentos editorial'), 'A fin de cuentos editorial')
+        self.assertEqual(clean_group('Normativa de seguridad - Ediciones Morata'), 'Ediciones Morata')
+        self.assertEqual(clean_group('Seguridad del producto - Antonio Ramos Alves'), 'Antonio Ramos Alves')
+        self.assertEqual(clean_group('Contacta Con La Editorial Betagarri Liburuak'), 'Betagarri Liburuak')
+        self.assertEqual(clean_group('GRUPO EDITORIAL LUIS VIVES, Experiencia del cliente.'), 'GRUPO EDITORIAL LUIS VIVES')
+        self.assertEqual(clean_group('Editorial'), '')
+        self.assertEqual(clean_group('Grupo Planeta'), 'Grupo Planeta')
+
+    def test_mayuscula_tras_guion_se_respeta(self):
+        self.assertEqual(display_name('LEFEBVRE-EL DERECHO'), 'Lefebvre-El Derecho')
+        self.assertEqual(display_name('Ra-ma'), 'Ra-ma')
+
 
 if __name__ == '__main__':
     unittest.main()
