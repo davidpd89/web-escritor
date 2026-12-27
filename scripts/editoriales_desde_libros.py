@@ -121,6 +121,19 @@ def _empresa(item):
     return publisher_key(bare_name(clean_group(item.get('grupo', '')))) or publisher_key(item['nombre'])
 
 
+def url_sello(slug):
+    return f'/recomendaciones/editoriales/{slug}/'
+
+
+def apuntar_retiradas(store, merged):
+    """Apunta en `retiradas` las fichas unidas a otra: reparto_workers.reglas_sellos redirige su dirección a la
+    heredera (sin esto, 404). Si la heredera de una retirada antigua se une ahora a otra, la sigue."""
+    herederas = {url_sello(slug): url_sello(target['slug']) for slug, target in merged.items()}
+    antiguas = {r['url']: [herederas.get(h, h) for h in r['sustituidaPor']] for r in store.get('retiradas', [])}
+    todas = {**antiguas, **{url: [heredera] for url, heredera in herederas.items()}}
+    store['retiradas'] = [{'url': url, 'sustituidaPor': todas[url]} for url in sorted(todas)]
+
+
 def reparar_nombres(store, books, directory_names=frozenset()):
     """Aplica `nombre_de_sello` a las fichas ya creadas («Fandogamia Editorial, C.b.», «Docecalles.com», «Ediciones
     Camelot0», 27/12) y lleva el nombre nuevo a sus libros. El slug se conserva: las direcciones publicadas no cambian.
@@ -155,6 +168,7 @@ def reparar_nombres(store, books, directory_names=frozenset()):
         merged[item['slug']] = target
     if merged:
         store['editoriales'] = [item for item in items if item['slug'] not in merged]
+        apuntar_retiradas(store, merged)
     for book in books:
         slug = book.get('editorial_catalogo_slug')
         target = merged.get(slug) or renamed.get(slug)

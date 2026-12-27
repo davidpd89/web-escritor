@@ -134,9 +134,21 @@ class AsignarTest(unittest.TestCase):
         self.assertEqual([(b['editorial'], b['editorial_catalogo_slug']) for b in books],
                          [('Fandogamia Editorial', 'fandogamia-editorial-c-b'), ('Doce Calles', 'doce-calles'),
                           ('Edita.es', 'edita-es')])
+        retirada = {'url': '/recomendaciones/editoriales/docecalles-com/',
+                    'sustituidaPor': ['/recomendaciones/editoriales/doce-calles/']}
+        self.assertEqual(store['retiradas'], [retirada])  # sin apuntarla, su dirección publicada daría 404
         self.assertEqual(mod.reparar_nombres(store, books, {'alfaguara'}), 0)
+        self.assertEqual(store['retiradas'], [retirada])
         self.assertEqual(mod.reparar_grupos(store), 1)  # «Fandogamia Editorial, C.b.» como grupo: el propio sello
         self.assertEqual(store['editoriales'][0]['grupo'], 'Fandogamia Editorial')
+
+    def test_retirada_sigue_a_su_heredera(self):
+        store = {'editoriales': []}
+        mod.apuntar_retiradas(store, {'a-com': {'slug': 'a'}})
+        mod.apuntar_retiradas(store, {'a': {'slug': 'b'}})
+        self.assertEqual({r['url']: r['sustituidaPor'] for r in store['retiradas']}, {
+            '/recomendaciones/editoriales/a-com/': ['/recomendaciones/editoriales/b/'],
+            '/recomendaciones/editoriales/a/': ['/recomendaciones/editoriales/b/']})
 
     def test_grupo_sin_razon_social_ni_direccion_web(self):
         sellos = {'olelibros': 'Olelibros', 'libroslibres': 'Libros Libres'}

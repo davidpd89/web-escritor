@@ -2249,7 +2249,8 @@ def publisher_records(root=ROOT):
 @fallo_general
 def load_publisher_records(path):
     payload = json.loads(path.read_text(encoding='utf-8'))
-    require(set(payload) == {'schema_version', 'editoriales'} and payload['schema_version'] == 1, 'Contrato de sellos inválido')
+    # `retiradas` (opcional): fichas unidas a otra, para la redirección (editoriales_desde_libros.apuntar_retiradas).
+    require(set(payload) - {'retiradas'} == {'schema_version', 'editoriales'} and payload['schema_version'] == 1, 'Contrato de sellos inválido')
     slugs, names, keys = set(), set(), set()
     for p in payload['editoriales']:
         require(set(p) == {'slug', 'nombre', 'grupo', 'fuentes', 'fecha_verificacion'}, 'Campos de sello inválidos')
