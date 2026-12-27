@@ -905,7 +905,11 @@ def data_origin(intro: str, rows: list[str]) -> str:
 
 
 def src(url: str | None, text: str) -> str:
-    return f'<a href="{esc(url)}" rel="noopener noreferrer">{esc(text)}</a>' if url else esc(text)
+    if not url:
+        return esc(text)
+    if re.match(r"https://www\.amazon\.es/", url):  # también en las fuentes: sin identificador, el clic no da comisión
+        return f'<a href="{esc(url + ("&" if "?" in url else "?") + "tag=davidporto-21")}" {AMAZON_REL}>{esc(text)}</a>'
+    return f'<a href="{esc(url)}" rel="noopener noreferrer">{esc(text)}</a>'
 
 
 def books_block(city: dict) -> str:
