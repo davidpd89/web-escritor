@@ -121,11 +121,11 @@ def nombre_genero(ruta, datos):
 
 def con_genero_web(libro, datos, canales=(), nombres=None):
     """El libro del publicador con su género: encabezados del resumen, carteles y ficha. Con `canales` (los temáticos), el
-    género propio que lo lleva a su canal (`nombres`: {id: nombre}): un manga en «Cómic» no puede decir «Arte y
-    fotografía». Si no lo tiene, el de la primera ruta de la web que acoge ese canal."""
+    rótulo es el de la web, salvo que el bot haya corregido el canal: entonces, el género propio que lo lleva a él
+    (`nombres`: {id: nombre}), porque un manga en «Cómic» no puede decir «Arte y fotografía»."""
     casa = canal_de(libro, canales) if canales else None
     rutas = list(libro.get('rutas') or ())
-    if casa:
+    if casa and casa is not canal_de_amazon(libro, canales):
         propio = next((g for g in generos_de(libro)[0]
                        if not g.startswith('tema-') and g in (casa.get('categories') or ()) and g in (nombres or {})), None)
         if propio:
@@ -149,19 +149,21 @@ def _claves(ruta):
     return ['/'.join(partes[:n]) for n in range(len(partes), 0, -1)]
 
 
-# Cuánto pesa cada señal (David, 25/12/2026: «ve canal a canal, que cada libro encaje en su género»). La ruta de Amazon
-# sola fallaba: 17 mangas de enero iban a «Arte», «La asistenta» a «Narrativa», un poemario a «Ensayo» y novela romántica
-# adulta a «Juvenil». La clasificación propia, y sobre todo el veredicto revisado, acierta casi siempre.
+# Manda la categoría de Amazon, la misma que enseña la web (David, 27/12/2026: «si está así en Amazon, no pasa nada»). El
+# bot solo la corrige cuando salta a la vista, con los géneros que el libro ya trae: ni consultas a una IA ni revisión del
+# catálogo. Cada corrección queda anotada en el resumen del envío (`nota_de`).
 COMIC = 'comic-y-novela-grafica'
-# Dicen poco por sí solos: ceden ante un género concreto del mismo libro.
-GENERICOS = ('ensayo', 'filosofia', 'narrativa', 'relatos', 'manuales-y-formacion', 'guias-y-referencia')
+MANUALES = {'manuales-y-formacion', 'guias-y-referencia'}
 FICCION = {'misterio-y-thriller', 'misterio', 'romance', 'romantasy', 'fantasia', 'fantasia-oscura', 'terror', 'ciencia-ficcion',
            'novela-historica', 'aventuras', 'humor'}
-# Con uno de estos, una temática suelta («tema-arte-y-diseno») no basta para respaldar la ruta: «Instalaciones de
-# fontanería» no es Arte ni «Tu piel no está rota», Ocio.
-CONCRETOS_FRENTE_A_TEMA = {'manuales-y-formacion', 'nutricion-y-bienestar'}
+NOVELESCOS = FICCION | {'narrativa', 'relatos', 'clasicos'}
+# Cajones de Amazon: no dicen de qué va el libro, así que el género propio los concreta sin contradecirlos.
+CAJONES = {('novela', ''), ('novela', 'contemporanea-y-literaria'), ('estudio-y-trabajo', 'universitarios'), ('estudio-y-trabajo', 'consulta')}
 CUADERNO_PRIMARIA = re.compile(r'\b(?:[1-6]\.?\s?[ºo°]\.?\s*(?:de\s+)?|educaci[oó]n\s+)primaria\b', re.I)
-SECUNDARIA = re.compile(r'\b(?:[1-4]\.?\s?[ºo°]\.?\s*(?:de\s+)?eso|bachillerato|selectividad|evau|ebau)\b', re.I)
+# Secundaria, certificados de profesionalidad, unidades formativas y temarios son de estudio.
+CURSO = re.compile(r'\b(?i:[1-4]\.?\s?[ºo°]\.?\s*(?:de\s+)?eso|bachillerato|selectividad|evau|ebau|temarios?|oposiciones)\b'
+                   r'|\b(?:[A-Z]{3}_[A-Z]_\w+|[A-Z]{4}\d{4}|[UM]F\d{4})\b')
+VIDEOJUEGO = re.compile(r'\bvideojuegos?\b', re.I)
 # La colección que el sello escribe en el título: «(Novela negra)», «(DARK ROMANCE)», «(Manga Shonen)».
 COLECCION = (
     (re.compile(r'\([^)]*\b(?:manga|manhwa|manhua|webtoon|sh[oôō]nen|sh[oôō]jo|seinen|josei)\b[^)]*\)', re.I), COMIC),
@@ -170,106 +172,86 @@ COLECCION = (
     (re.compile(r'\((?:novela |n\. ?)hist[oó]rica\)', re.I), 'novela-historica'),
     (re.compile(r'\(teatro\)', re.I), 'teatro'),
 )
-# Dicen el formato del libro, no de qué trata: la «guía» de GTA VI salió en Estudio e idiomas el 27/12/2026.
-MANUALES = {'manuales-y-formacion', 'guias-y-referencia'}
-MATERIA_DE_LA_RUTA = ('ocio-y-viajes', 'salud-y-crecimiento', 'cocina', 'estudio-y-trabajo')
-# Certificados de profesionalidad, unidades formativas y temarios: son de estudio aunque Amazon los ponga en Jardinería.
-CURSO = re.compile(r'\b(?:[A-Z]{3}_[A-Z]_\w+|[A-Z]{3,4}\d{4}|[UM]F\d{4})\b|\b(?i:temarios?|oposici(?:ón|ones))\b')
-# Guías prácticas que Amazon y las reglas echan a autoayuda o psicología por palabras sueltas del texto.
-MATERIA_PRACTICA = (
-    (re.compile(r'\b(?:bolsa|etfs?|invertir|inversi[oó]n(?:es)?|criptomonedas?)\b', re.I), 'economia-y-empresa'),
-    (re.compile(r'\b(?:entrenamiento de|entrenar al?|ejercicios de) (?:f[uú]tbol|baloncesto|balonmano|voleibol|tenis|p[aá]del)\b', re.I),
-     'ocio-y-aficiones'),
-)
 
 
 def generos_de(libro):
-    """(géneros del libro del principal al menos, revisado). Con veredicto (`gen`, `pub`), los suyos y en su orden: el
-    primero es el principal. Sin él, los del catálogo, los genéricos detrás de los concretos."""
+    """(géneros propios del libro, revisado). Con veredicto (`gen`, `pub`), los suyos y en su orden: el primero es el
+    principal. Sin él, los del catálogo, los genéricos detrás de los concretos."""
     veredicto = libro.get('veredicto') or {}
     if veredicto.get('gen'):
         generos = [g for g in veredicto['gen'] if g != 'infantil']
         if veredicto.get('pub') == 'i':
             return ['infantil', *generos], True
         return sorted(generos, key=lambda g: g in MANUALES), True
-    antiguas = list(libro.get('categories') or [])
-    return sorted(antiguas, key=lambda c: (c.startswith('tema-'), c in GENERICOS)), False
+    genericos = {'ensayo', 'filosofia', 'narrativa', 'relatos', *MANUALES}
+    return sorted(libro.get('categories') or (), key=lambda c: (c.startswith('tema-'), c in genericos)), False
 
 
-def canal_de(libro, canales):
-    """El canal temático (dict) de un libro, o None. `canales`: los temáticos de una plataforma.
-
-    1. Infantil va a infantil y cómic o manga a cómic, diga lo que diga la ruta de Amazon.
-    2. Con veredicto de clasificación manda su género principal (y juvenil, si es para ese público y Amazon lo confirma).
-    3. Sin veredicto (los libros recién llegados), la primera ruta de Amazon vale si algún género propio del libro la
-       respalda; si ninguno la respalda, decide el género propio. Una ruta de novela solo genérica («Contemporánea»)
-       cede ante un género concreto.
-    4. Sin géneros propios, la primera ruta que tenga canal.
-    """
+def canal_de_amazon(libro, canales):
+    """El canal de la categoría principal de la web; si no tiene canal, el de la siguiente."""
     por_ruta = {}
     for c in canales:
         for r in c.get('rutas') or ():
             por_ruta.setdefault(r, c)
-    rutas = [r for r in libro.get('rutas') or () if r]
+    return next((por_ruta[k] for r in libro.get('rutas') or () if r for k in _claves(r) if k in por_ruta), None)
+
+
+def _correccion(libro):
+    """Géneros propios que sustituyen a la categoría de Amazon, o () si no hay nada evidente que corregir."""
+    ruta = next(iter(libro.get('rutas') or ()), None)
     titulo = libro.get('title') or ''
     propios, revisado = generos_de(libro)
-    generos = {g for g in propios if not g.startswith('tema-')}
-
-    def de_ruta(ruta):
-        return next((por_ruta[k] for k in _claves(ruta) if k in por_ruta), None)
-
-    def de_genero(*ids):
-        return next((c for g in ids for c in canales if g in (c.get('categories') or ())), None)
-
-    infantil, comic, estudio = (por_ruta.get(k) for k in (f'{INFANTIL}/infantil', 'comic-y-manga', 'estudio-y-trabajo'))
-    primera = rutas[0] if rutas else None
-    novela = bool(primera) and primera[0] == 'novela'
-    if infantil and ('infantil' in propios or CUADERNO_PRIMARIA.search(titulo) and not novela):
-        return infantil
-    if estudio and not revisado and SECUNDARIA.search(titulo) and not novela and not generos & FICCION:
-        return estudio
+    generos = [g for g in propios if not g.startswith('tema-')]
+    if not ruta:
+        return propios
+    novela, menores = ruta[0] == 'novela', ruta[0] == INFANTIL
     coleccion = next((g for patron, g in COLECCION if patron.search(titulo)), '')
-    es_comic = COMIC in generos or coleccion == COMIC or (primera and not revisado and (
-        primera[0] == 'comic-y-manga' or primera[0] == INFANTIL and primera[2] == 'comic-y-novela-grafica'))
-    if comic and es_comic:
-        return comic
-    juvenil = por_ruta.get(f'{INFANTIL}/juvenil')
-    ruta_juvenil = any(r[0] == INFANTIL for r in rutas)  # Amazon lo tiene en Infantil y juvenil, sea cual sea el tramo
-    if (primera and propios and set(propios) <= MANUALES and not CURSO.search(titulo)
-            and (primera[0] in MATERIA_DE_LA_RUTA or 'guias-y-referencia' in propios and not novela) and (c := de_ruta(primera))):
-        return c  # solo se sabe que es un manual o una guía: de qué trata lo dice la categoría de Amazon
-    if revisado:
-        if juvenil and libro['veredicto'].get('pub') == 'j' and (ruta_juvenil or generos & set(juvenil['categories'])):
-            return juvenil
-        if primera and primera[:2] == ('novela', 'accion-y-aventura') and 'aventuras' in generos:
-            return de_ruta(primera)
-        if c := de_genero(*propios):
-            return c
-    if 'teatro' in generos and (not primera or primera[0] in ('novela', 'poesia', 'teatro')) and (c := de_genero('teatro')):
-        return c  # una comedia de Lope es teatro, aunque las reglas le vean también humor, historia o público juvenil
-    if coleccion and (c := de_genero(coleccion)) and not (juvenil and 'juvenil' in generos and ruta_juvenil):
-        return c
-    if primera and primera[0] not in ('novela', INFANTIL, 'poesia', 'teatro'):
-        materia = next((g for patron, g in MATERIA_PRACTICA if patron.search(titulo)), '')
-        if materia and generos <= {'desarrollo-personal', 'psicologia', *GENERICOS} and (c := de_genero(materia)):
-            return c
-    por_primera = de_ruta(primera) if primera else None
-    if not propios:
-        return por_primera or next((c for r in rutas[1:] if (c := de_ruta(r))), None)
-    if por_primera:
-        respaldan = {g for g in propios if g in (por_primera.get('categories') or ())}
-        if generos & CONCRETOS_FRENTE_A_TEMA:
-            respaldan &= generos
-        solo_generica = novela and primera[1] in ('', 'contemporanea-y-literaria') and respaldan <= {'narrativa', 'relatos'}
-        estudio_generico = (primera[0] == 'estudio-y-trabajo' and primera[1] in ('universitarios', 'consulta')
-                            and respaldan <= MANUALES and generos - set(GENERICOS))
-        # Una novela con ruta de género («Histórica > Bélica») y solo «narrativa» propia se queda en su género.
-        novela_concreta = novela and not solo_generica and generos <= {'narrativa', 'relatos'}
-        if novela_concreta or respaldan and not estudio_generico and not (solo_generica and generos & FICCION):
-            return por_primera
-        if solo_generica and (c := de_genero(*(g for g in propios if g in FICCION))):
-            return c
-    return de_genero(*propios) or por_primera or next((c for r in rutas[1:] if (c := de_ruta(r))), None)
+    # Público y formato: no admiten matices.
+    if 'infantil' in propios or CUADERNO_PRIMARIA.search(titulo) and not novela:
+        return ('infantil',)
+    if COMIC in (*generos, coleccion) or not revisado and ruta[2] == COMIC:
+        return (COMIC,)
+    if CURSO.search(titulo) and not (novela or menores or set(generos) & FICCION):
+        return ('manuales-y-formacion',)
+    if VIDEOJUEGO.search(titulo) and not (novela or menores):
+        return ('ocio-y-aficiones',)
+    if coleccion == 'teatro' or 'teatro' in generos and (novela or generos[0] == 'teatro'):
+        return ('teatro',)
+    if generos[:1] == ['poesia'] and (revisado or novela):
+        return ('poesia',)
+    if menores and revisado:
+        publico = libro['veredicto'].get('pub')
+        return ('juvenil',) if publico == 'j' else generos if publico == 'a' else ()
+    # Un cajón de Amazon se concreta con el género propio.
+    if ruta[:2] in CAJONES:
+        if novela:
+            concretos = [g for g in (coleccion, *generos) if g in FICCION]
+        else:
+            concretos = [] if not revisado and MANUALES & set(generos) and set(generos) <= MANUALES | {'ensayo'} else \
+                [g for g in generos if g not in MANUALES]
+        if concretos:
+            return concretos
+    # Una novela en una categoría de no ficción, o al revés: solo si está revisado.
+    if revisado and generos and not menores and ruta[0] not in ('comic-y-manga', 'poesia', 'teatro') and not set(generos) <= MANUALES:
+        if novela != (generos[0] in NOVELESCOS):
+            return generos
+    return ()
+
+
+def canal_de(libro, canales):
+    """El canal temático (dict) de un libro, o None. `canales`: los temáticos de una plataforma."""
+    libro = {**libro, 'rutas': [tuple(r) for r in libro.get('rutas') or () if r]}
+    corregido = next((c for g in _correccion(libro) for c in canales if g in (c.get('categories') or ())), None)
+    return corregido or canal_de_amazon(libro, canales) or next(
+        (c for g in generos_de(libro)[0] for c in canales if g in (c.get('categories') or ())), None)
+
+
+def nota_de(libro, canales):
+    """«Amazon lo tiene en X; publicado en Y» si el bot ha corregido la categoría; '' si la ha respetado."""
+    amazon, casa = canal_de_amazon(libro, canales), canal_de(libro, canales)
+    if not amazon or not casa or amazon is casa:
+        return ''
+    return f'{libro.get("title")}: Amazon lo tiene en «{amazon.get("name")}»; publicado en «{casa.get("name")}»'
 
 
 # Audiolibros -------------------------------------------------------------------------------------------------------

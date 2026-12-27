@@ -159,6 +159,11 @@ jobs:
                   out.write('\nPortadas revisadas al publicar (tipográficas y caídas):\n')
                   for fix in fixes[:200]:
                       out.write(f"- {fix.get('title')}: {fix.get('verdict')} ({fix.get('source') or '-'})\n")
+              notas = data.get('notas_canal', [])
+              if notas:
+                  out.write('\nCategoría de Amazon corregida por el bot:\n')
+                  for nota in notas[:200]:
+                      out.write(f'- {nota}\n')
               out.write('Durable state is checkpointed per batch of sends. No private runtime artifacts uploaded.\n')
 
       # Marca que scripts/pulso.py busca cada día: el ciclo corrió en su ventana y acabó bien, hubiera o no algo
