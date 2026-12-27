@@ -272,3 +272,71 @@ html.v1 [data-family="atlas"] .atlas-visita h3{margin:0;font:700 1rem/1.35 var(-
 html.v1 [data-family="atlas"] .atlas-visita p{margin:0;font:400 .92rem/1.5 var(--font-ui);}
 html.v1 [data-family="atlas"] .atlas-visita p:last-child{margin-top:auto;}
 html.v1 [data-family="atlas"] .atlas-visita__ver{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:.2em;}
+/* Tarjeta de ciudad: bandera y nombre delante, con la letra del catálogo; las portadas, debajo. */
+html.v1 .pais-flag{display:inline-block;flex:none;width:28px;height:21px;border-radius:3px;box-shadow:0 0 0 1px rgba(27,25,23,.14);background:url("/assets/banderas-paises.webp?v=1") 0 0/28px auto no-repeat}
+html.v1 .pais-flag--us{background-position-y:-21px}
+html.v1 .pais-flag--gb{background-position-y:-42px}
+html.v1 .pais-flag--it{background-position-y:-63px}
+html.v1 .pais-flag--de{background-position-y:-84px}
+html.v1 .pais-flag--fr{background-position-y:-105px}
+html.v1 .pais-flag--jp{background-position-y:-126px}
+html.v1 .pais-flag--co{background-position-y:-147px}
+html.v1 .pais-flag--ca{background-position-y:-168px}
+html.v1 .pais-flag--mx{background-position-y:-189px}
+html.v1 .pais-flag--ar{background-position-y:-210px}
+html.v1 .pais-flag--ch{background-position-y:-231px}
+html.v1 .pais-flag--at{background-position-y:-252px}
+html.v1 .pais-flag--se{background-position-y:-273px}
+html.v1 .pais-flag--ie{background-position-y:-294px}
+html.v1 .pais-flag--be{background-position-y:-315px}
+html.v1 .pais-flag--cz{background-position-y:-336px}
+html.v1 .pais-flag--pt{background-position-y:-357px}
+html.v1 .pais-flag--cu{background-position-y:-378px}
+html.v1 .pais-flag--pe{background-position-y:-399px}
+html.v1 .pais-flag--br{background-position-y:-420px}
+html.v1 .pais-flag--cl{background-position-y:-441px}
+html.v1 .pais-flag--ru{background-position-y:-462px}
+html.v1 .pais-flag--eg{background-position-y:-483px}
+html.v1 .pais-flag--uy{background-position-y:-504px}
+html.v1 .pais-flag--kr{background-position-y:-525px}
+html.v1 .pais-flag--nl{background-position-y:-546px}
+html.v1 .pais-flag--ps{background-position-y:-567px}
+html.v1 .pais-flag--no{background-position-y:-588px}
+html.v1 .pais-flag--gr{background-position-y:-609px}
+html.v1 .pais-flag--ve{background-position-y:-630px}
+html.v1 .pais-flag--hu{background-position-y:-651px}
+html.v1 .pais-flag--lv{background-position-y:-672px}
+html.v1 .pais-flag--pl{background-position-y:-693px}
+html.v1 .pais-flag--tr{background-position-y:-714px}
+html.v1 .pais-flag--dk{background-position-y:-735px}
+html.v1 .pais-flag--fi{background-position-y:-756px}
+html.v1 .pais-flag--ma{background-position-y:-777px}
+html.v1 .pais-flag--in{background-position-y:-798px}
+html.v1 .pais-flag--cn{background-position-y:-819px}
+html.v1 .pais-flag--ua{background-position-y:-840px}
+html.v1 .pais-flag--ro{background-position-y:-861px}
+html.v1 .pais-flag--hr{background-position-y:-882px}
+html.v1 .pais-flag--rs{background-position-y:-903px}
+html.v1 .pais-flag--il{background-position-y:-924px}
+html.v1 .pais-flag--au{background-position-y:-945px}
+html.v1 .pais-flag--nz{background-position-y:-966px}
+html.v1 .pais-flag--za{background-position-y:-987px}
+html.v1 .pais-flag--ec{background-position-y:-1008px}
+html.v1 .pais-flag--bo{background-position-y:-1029px}
+html.v1 .pais-flag--gt{background-position-y:-1050px}
+html.v1 .pais-flag--ni{background-position-y:-1071px}
+html.v1 .pais-flag--do{background-position-y:-1092px}
+html.v1 .pais-flag--pr{background-position-y:-1113px}
+html.v1 .pais-flag--dz{background-position-y:-1134px}
+html.v1 .pais-flag--lb{background-position-y:-1155px}
+html.v1 .pais-flag--is{background-position-y:-1176px}
+html.v1 .pais-flag--gb-sct{background-position-y:-1197px}
+html.v1 .pais-flag--ng{background-position-y:-1218px}
+html.v1 .pais-flag--ke{background-position-y:-1239px}
+html.v1 .pais-flag--vn{background-position-y:-1260px}
+html.v1 .atlas-catalogue .atlas-city-card__head{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.6rem;align-items:center;padding:0 .5rem .2rem}
+html.v1 .atlas-catalogue .atlas-city-card .atlas-city-card__head h3{padding:0;font:700 1.25rem/1.2 var(--font-ui);letter-spacing:-.01em}
+html.v1 .atlas-catalogue .atlas-city-card__head h3 a{color:var(--color-accent)}
+html.v1 .atlas-catalogue .atlas-city-card .atlas-city-card__head .atlas-card__meta{grid-column:2;padding:0;font:400 .82rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none}
+html.v1 .atlas-catalogue .atlas-city-card .atlas-card__summary{font-family:var(--font-ui)}
+html.v1 .atlas-pais{display:inline-flex;align-items:center;gap:.5rem}

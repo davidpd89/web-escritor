@@ -525,8 +525,7 @@ def entry_books(atlas: Atlas, page: dict) -> str:
     items = "".join(book_item({**b, "portada": b.get("portada_local"), "amazon": b.get("amazon_busqueda_isbn")}) for b in rows)
     heading = esc(page["books_title"])
     return (f'<h2 id="atlas-lecturas">{heading}</h2>'
-            f'<div class="atlas-carousel" tabindex="0" role="region" aria-labelledby="atlas-lecturas"><ul class="atlas-books">{items}</ul></div>'
-            '<p class="atlas-note">Los enlaces de Amazon son de afiliado: si compras, el autor recibe una pequeña comisión.</p>')
+            f'<div class="atlas-carousel" tabindex="0" role="region" aria-labelledby="atlas-lecturas"><ul class="atlas-books">{items}</ul></div>')
 
 
 def visits_list(atlas: Atlas, slug: str) -> str:
@@ -542,8 +541,7 @@ def visits_list(atlas: Atlas, slug: str) -> str:
         rows.append(f'<li class="atlas-visita"><h3>{esc(v["titulo"])}</h3><p>{esc(v["texto"])} Dura {esc(v["duracion"])}.</p>'
                     f'<p><a class="atlas-visita__ver" href="{esc(href)}" {AMAZON_REL} data-gc="viator-{slug}">Ver fechas y precio'
                     f'<span class="sr-only">: {esc(v["titulo"])} (otra pestaña, enlace de afiliado)</span></a></p></li>')
-    return (f'<ul class="atlas-visitas">{"".join(rows)}</ul><p class="atlas-note">Mira el idioma del guía antes de reservar. '
-            'Los enlaces a Viator son de afiliado: si reservas, el autor recibe una pequeña comisión y tú pagas lo mismo.</p>')
+    return (f'<ul class="atlas-visitas">{"".join(rows)}</ul><p class="atlas-note">Mira el idioma del guía antes de reservar.</p>')
 
 
 VISITS_TITLE = "Visitas guiadas para lectores"
@@ -704,6 +702,28 @@ def plural(n: int, one: str, many: str) -> str:
     return f"{n} {one if n == 1 else many}"
 
 
+# Banderas del nombre de cada ciudad (David, 27/12): sprite assets/banderas-paises.webp, dibujos de flag-icons (MIT), una por fila
+# en este orden; la fila la fija la clase `pais-flag--<iso>` de assets/v1-atlas.css (tests/test_atlas_banderas.py).
+BANDERAS = {
+    "España": "es", "Estados Unidos": "us", "Reino Unido": "gb", "Italia": "it", "Alemania": "de", "Francia": "fr",
+    "Japón": "jp", "Colombia": "co", "Canadá": "ca", "México": "mx", "Argentina": "ar", "Suiza": "ch",
+    "Austria": "at", "Suecia": "se", "Irlanda": "ie", "Bélgica": "be", "República Checa": "cz", "Portugal": "pt",
+    "Cuba": "cu", "Perú": "pe", "Brasil": "br", "Chile": "cl", "Rusia": "ru", "Egipto": "eg", "Uruguay": "uy",
+    "Corea del Sur": "kr", "Países Bajos": "nl", "Palestina": "ps", "Noruega": "no", "Grecia": "gr",
+    "Venezuela": "ve", "Hungría": "hu", "Letonia": "lv", "Polonia": "pl", "Turquía": "tr", "Dinamarca": "dk",
+    "Finlandia": "fi", "Marruecos": "ma", "India": "in", "China": "cn", "Ucrania": "ua", "Rumanía": "ro",
+    "Croacia": "hr", "Serbia": "rs", "Israel": "il", "Australia": "au", "Nueva Zelanda": "nz", "Sudáfrica": "za",
+    "Ecuador": "ec", "Bolivia": "bo", "Guatemala": "gt", "Nicaragua": "ni", "República Dominicana": "do",
+    "Puerto Rico": "pr", "Argelia": "dz", "Líbano": "lb", "Islandia": "is", "Escocia": "gb-sct", "Nigeria": "ng",
+    "Kenia": "ke", "Vietnam": "vn",
+}
+
+
+def bandera(pais: str | None) -> str:
+    """La bandera del país, de adorno (el nombre va escrito al lado); '' si no tenemos su dibujo."""
+    return f'<span class="pais-flag pais-flag--{BANDERAS[pais]}" aria-hidden="true"></span>' if pais in BANDERAS else ""
+
+
 def render_city_card(atlas: Atlas, city: dict) -> str:
     """Tarjeta con el estilo del catálogo. Tres portadas distintas (una por obra y por imagen: Nueva York enseñaba dos veces
     «Un hombre de honor»); los autores que se nombran son los más buscados (ciudades.json ya los trae en ese orden)."""
@@ -732,9 +752,10 @@ def render_city_card(atlas: Atlas, city: dict) -> str:
     )
     return (
         f'<li class="atlas-card atlas-city-card" data-atlas-card {attrs}>'
+        # Primero la ciudad y luego las portadas: con ellas arriba no se veía de qué ciudad era cada tarjeta (David, 27/12).
+        f'<div class="atlas-city-card__head">{bandera(city.get("pais"))}<h3><a href="{city_url(city)}">{esc(name)}</a></h3>'
+        f'<p class="atlas-card__meta"><span>{esc(city.get("pais") or "")}</span></p></div>'
         f'<a class="atlas-city-card__media" href="{city_url(city)}" tabindex="-1" aria-hidden="true">{covers}</a>'
-        f'<p class="atlas-card__meta"><span>{esc(city.get("pais") or "")}</span></p>'
-        f'<h3><a href="{city_url(city)}">{esc(name)}</a></h3>'
         f'<p class="atlas-card__summary">{esc(city_counts(city))}</p>'
         + (f'<p class="atlas-city-card__names">{esc(names)}</p>' if names else "")
         + f'<p class="atlas-card__actions"><a class="text-action" href="{city_url(city)}">Ver ciudad'
@@ -763,10 +784,10 @@ def render_city_hub(atlas: Atlas, cities: list[dict]) -> str:
             if c[k]:
                 counts[("tiene", k)] = counts.get(("tiene", k), 0) + 1
     country_opts = sorted(countries.items(), key=lambda kv: -counts[("pais", kv[0])])
-    facets = (brc.facet_group("pais", "País", country_opts, False, counts)
+    facets = (brc.facet_group("pais", "País", country_opts, True, counts)
               + brc.facet_group("tiene", "Qué encontrarás", [("autores", "Autores de la ciudad"),
                                                               ("libros", "Libros ambientados allí"),
-                                                              ("lugares", "Lugares en los libros")], False, counts))
+                                                              ("lugares", "Lugares en los libros")], True, counts))
     search = ('<label class="catalogue-search"><span class="sr-only">Buscar por ciudad, autor o libro</span>'
               '<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" '
               'placeholder="Buscar por ciudad, autor o libro"></label>')
@@ -965,7 +986,7 @@ def start_box(atlas: Atlas, city: dict) -> str:
             f'<p><a class="atlas-empieza__titulo" href="{book_url(b)}">{esc(b["titulo"])}</a>'
             f'<span>{esc(and_list(b["autores"][:2]))}</span></p></div>'
             + boton_amazon(b["amazon"], "Ver en Amazon", f"Ver en Amazon: {b['titulo']}, enlace de afiliado")
-            + '<p class="atlas-note">Enlace de afiliado: si compras, el autor recibe una pequeña comisión.</p></aside>')
+            + '</aside>')
 
 
 def data_origin(intro: str, rows: list[str]) -> str:
@@ -1008,7 +1029,7 @@ def books_block(city: dict) -> str:
         "atlas-libros", f"Libros ambientados en {esc(city_name(city))}",
         f'<div class="atlas-carousel" tabindex="0" role="region" aria-label="Libros ambientados en {esc(city_name(city))}">'
         f'<ul class="atlas-books">{items}</ul></div>'
-        '<p class="atlas-note">Los enlaces de Amazon son de afiliado: si compras, el autor recibe una pequeña comisión.</p>' + origin)
+        + origin)
 
 
 REL_TEXT = {"nació allí": "Nació aquí", "vivió allí": "Vivió aquí", "murió allí": "Murió aquí"}
@@ -1195,7 +1216,7 @@ def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
         place["sameAs"] = [city["wikipedia"], f"https://www.wikidata.org/wiki/{city['qid']}"]
     schema = jsonld(canonical, h1, description, atlas.ed["verified"], crumbs, [place])
     heading = (f'<h1>{esc(h1)}</h1><div class="bk-firma"><p>{esc(city_counts(city))}</p>'
-               + (f'<p>{esc(city["pais"])}</p>' if city.get("pais") else "") + "</div>")
+               + (f'<p class="atlas-pais">{bandera(city["pais"])}{esc(city["pais"])}</p>' if city.get("pais") else "") + "</div>")
     header = ficha_cabecera(fan(city["libros"]), heading, start_box(atlas, city), f"<p>{city_paragraph(city)}</p>")
     visits = visits_list(atlas, city["slug"])
     tabs = [(i, t) for i, t, ok in (("atlas-libros", "Libros", city["libros"]), ("atlas-autores", "Autores", city["autores"]),

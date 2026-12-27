@@ -128,7 +128,7 @@ class AtlasPagesTest(unittest.TestCase):
             for href, attrs in links:
                 self.assertIn(f"?pid=P00340840&amp;mcid=42383&amp;medium=link&amp;campaign=atlas-{slug}", href)
                 self.assertIn('rel="sponsored nofollow noopener noreferrer"', attrs)
-            self.assertIn("Los enlaces a Viator son de afiliado", html, slug)
+            self.assertNotIn("comisión", html, slug)  # va en el aviso legal (David, 27/12)
         for visit in data["visitas"].values():
             self.assertNotRegex(visit["titulo"] + visit["texto"], "€|EUR|precio")
         self.assertNotIn("viator.com", (ROOT / "atlas-literario" / "sevilla" / "index.html").read_text(encoding="utf-8"))
