@@ -2327,15 +2327,37 @@ def git(*args, cwd=ROOT, capture=False, timeout=None):
 FETCH_TIMEOUT = 300
 
 
+RAMAS_ALTAS = 'automation/reading-datos-*'
+
+
+def altas_en_camino(clave):
+    """(commit, id del catálogo) de la carga más reciente que aún no está en main, o None. `clave`: el catálogo de main.
+
+    27/12 (David): las altas pasan horas en su rama mientras la carga las comprueba, y las IA esperaban a que entrasen.
+    El catálogo de esa rama es el de main más las altas. Solo vale si main no ha cambiado el suyo desde que salió: si ya
+    entró, o entró otra carga, manda main. Los textos se publican con el catálogo de main: el de un alta espera."""
+    try:
+        refs = git('for-each-ref', '--sort=-committerdate', '--count=1', '--format=%(objectname)', f'refs/remotes/origin/{RAMAS_ALTAS}', capture=True)
+        if not (commit := (refs or '').strip()):
+            return None
+        base = git('merge-base', 'origin/main', commit, capture=True).strip()
+        if git('rev-parse', f'{base}:{catalogue_store.SHARDS}', capture=True).strip() != clave:
+            return None
+        nueva = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
+    except subprocess.SubprocessError:
+        return None
+    return (commit, nueva) if nueva != clave else None
+
+
 def catalogo_en_main():
-    """(commit de origin/main, id del catálogo en él) tras un fetch: dice si main trae otro catálogo sin leerlo."""
-    git('fetch', '-q', 'origin', 'main', timeout=FETCH_TIMEOUT)
+    """(commit, id del catálogo en él) tras un fetch: el de origin/main o el de la carga en camino, sin leerlo."""
+    git('fetch', '-q', 'origin', 'main', f'+refs/heads/{RAMAS_ALTAS}:refs/remotes/origin/{RAMAS_ALTAS}', timeout=FETCH_TIMEOUT)
     commit = git('rev-parse', 'origin/main', capture=True).strip()
     try:
         key = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
     except subprocess.CalledProcessError:
         key = git('rev-parse', f'{commit}:{catalogue_store.LEGACY}', capture=True).strip()
-    return commit, key
+    return altas_en_camino(key) or (commit, key)
 
 
 def refreshed_catalogue(data, seen):
@@ -2809,7 +2831,8 @@ RELEVO_REINTENTO_S = 2 * 60   # tras un preparador fallido, antes de lanzar otro
 RELEVO_GUARDAR = 3            # relevos por código que se conservan: un carril puede estar leyendo el anterior
 # 26/12 08:23-08:35: tras un cambio de código, Copilot y Gemini pararon 12 min esperando su relevo con uno de hacía 7 min
 # al lado. Se usa el del código anterior mientras se prepara el propio; un texto que ya no valga vuelve a la cola por su hash.
-RELEVO_PRESTADO_S = 60 * 60
+# 27/12: con una hora no bastaba; el relevo nuevo tardó 61 min, el viejo caducó y las cuatro IA pararon a la vez.
+RELEVO_PRESTADO_S = 6 * 3600
 RELEVO_AJENO_S = 12 * 3600    # los de otro código (carriles ya relanzados) se borran pasado esto
 SALIDA_CODIGO_NUEVO = 3       # el código en disco ya no es el del carril: acaba su turno y vuelve con el nuevo
 
