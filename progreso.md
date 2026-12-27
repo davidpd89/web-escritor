@@ -6,3 +6,4 @@
 - 16:25 · min 59 · Vuelta de montaje en 41 min: 2 fallos de datos: test_reading_author_split.AuthorSplitTest.test_retired_profiles_point_to_existing_heirs; test_reading_text_encoding.ReadingTextEncodingTest.test_published_books_have_no_mojibake
 - 16:30 · min 65 · Páginas y buscador
 - 16:49 · min 83 · Contratos
+- 16:49 · min 83 · Vuelta de montaje en 18 min: 1 fallos de datos: test_reading_author_split.AuthorSplitTest.test_retired_profiles_point_to_existing_heirs
