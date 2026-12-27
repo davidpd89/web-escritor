@@ -61,6 +61,24 @@ def generados_en_disco(root: Path) -> set[str]:
     return encontrados
 
 
+# 27/12: una prueba suelta que lista páginas construía la web entera (~1 GB y 15 min) sin que nadie lo pidiera; al
+# cortarla quedaba el proceso huérfano. Tres veces en una noche, y el PC con 0,5 GB libres.
+LIBRE_PARA_CONSTRUIR_MB = 4096
+
+
+def cabe_en_local(libre_mb=None) -> bool:
+    """¿Se puede construir sin pedirlo? En Actions, siempre; en un PC, solo con memoria de sobra."""
+    if os.environ.get('GITHUB_ACTIONS') or os.environ.get('CONSTRUIR_SIEMPRE'):
+        return True
+    if libre_mb is None:
+        try:
+            import psutil
+        except ImportError:
+            return True
+        libre_mb = psutil.virtual_memory().available / 2 ** 20
+    return libre_mb >= LIBRE_PARA_CONSTRUIR_MB
+
+
 def _materializar_si_falta(root: Path) -> None:
     """Tras el corte, un job que no materializó vería el sitio sin fichas y pasaría en vacío: materializa aquí.
 
@@ -77,6 +95,9 @@ def _materializar_si_falta(root: Path) -> None:
     # job «Construir generados» la construye una vez y ahí se comprueban; la puerta los da por delegados.
     if os.environ.get('GITHUB_ACTIONS') and os.environ.get('WEB_ESCRITOR_LLAMANTE') == 'puerta_previa':
         raise RuntimeError('la puerta de la PR no construye recomendaciones/: este contrato necesita lo generado')
+    if not cabe_en_local():
+        raise RuntimeError(f'faltan las páginas generadas y construirlas aquí pide {LIBRE_PARA_CONSTRUIR_MB} MB libres: '
+                           'déjalo a la CI o corre antes `python scripts/materializar_generados.py --asegurar`')
     resumen = os.environ.get('GITHUB_STEP_SUMMARY')
     if resumen:   # en CI es correcto pero lento: el job debería usar .github/actions/materializar (con caché)
         with open(resumen, 'a', encoding='utf-8', newline='\n') as f:
