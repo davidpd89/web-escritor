@@ -53,3 +53,15 @@ def test_una_persona_los_conserva(datos):
     n = nodo(datos, 'Ana Ruiz Prueba')
     assert n['@type'] == 'Person'
     assert SOLO_PERSONA <= set(n)
+
+
+def test_el_pais_se_escribe_como_en_espanol(datos):
+    """Wikidata da «Imperio aleman (1871-1949)» para Lou Andreas-Salomé: la línea de vida lo copiaba tal cual y
+    check-copy-tildes dejó main en rojo (27/12)."""
+    base, libros = datos
+    a = {**autor('Ana Ruiz Prueba'), 'pais': 'Imperio aleman (1871-1949)'}
+    libros = [{**b, 'autores': [a['nombre']]} for b in libros]
+    plantilla = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+    html = m.render_author(a, {**base, 'libros': libros}, libros, plantilla, [a])
+    assert 'Imperio alemán' in html
+    assert 'Imperio aleman' not in html

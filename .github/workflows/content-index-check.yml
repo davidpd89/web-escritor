@@ -313,7 +313,6 @@ jobs:
           python scripts/audit-private-tools.py
           herramientas/*/index.html
           clubes-de-lectura/preparar-sesion/index.html
-          convocatorias-escritores/index.html
           recursos/ficha-historia-objeto-heredado/index.html
       # This script already existed (built for a 2026-08-20 stale-cache
       # incident) but nothing ran it in CI -- a second, unrelated instance

@@ -1,8 +1,16 @@
-// QA del catálogo del Atlas: filtros combinados, búsqueda, restablecer, URL y sin JS.
+// QA del índice de ciudades del Atlas: filtros combinados, búsqueda, restablecer, URL, teclado y sin JS.
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
 const BASE = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
+// Marca un filtro como lo haría quien visita la página: en el móvil abre antes la hoja de filtros y luego el grupo.
+const filtrar = async (page, grupo, valor) => {
+  const hoja = page.locator('[data-catalogue-refine]');
+  if (!(await hoja.isVisible())) await page.locator('[data-catalogue-refine-toggle]').click();
+  const facet = page.locator(`[data-facet-group="${grupo}"]`);
+  if (!(await facet.evaluate((el) => el.open))) await facet.locator('summary').click();
+  await page.locator(`input[data-facet="${grupo}"][value="${valor}"]`).check();
+};
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 try {
   for (const width of [390, 1280]) {
@@ -12,25 +20,30 @@ try {
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
     await page.goto(`${BASE}/atlas-literario/`);
-    await page.waitForSelector('[data-atlas-filters] fieldset:not([disabled])');
+    await page.waitForSelector('[data-catalogue-filters] fieldset:not([disabled])', { state: 'attached' });
     // El recuento del estado es el total de coincidencias; en pantalla se muestran de 24 en 24.
     const visible = async () => parseInt(await page.locator('[data-atlas-count]').innerText(), 10);
     const rendered = () => page.locator('[data-atlas-card]:not([hidden])').count();
     const total = await visible();
-    assert.ok(total >= 40, `${width}: catálogo con ${total} entradas`);
+    assert.ok(total >= 20, `${width}: índice con ${total} ciudades`);
+    assert.equal(total, await page.locator('[data-atlas-card]').count(), `${width}: el recuento es el de las tarjetas`);
     assert.equal(await rendered(), Math.min(total, 24), `${width}: primera página`);
     if (total > 24) {
       await page.locator('[data-atlas-more]').click();
       assert.equal(await rendered(), Math.min(total, 48), `${width}: mostrar más`);
     }
 
-    await page.locator('input[data-facet="pais"][value="IE"]').check();
-    const ireland = await visible();
-    assert.ok(ireland > 0 && ireland < total, `${width}: filtro de país`);
-    await page.locator('input[data-facet="tipo"][value="library"]').check();
-    const irelandLibraries = await visible();
-    assert.ok(irelandLibraries >= 1 && irelandLibraries < ireland, `${width}: filtros combinados`);
-    assert.ok(page.url().includes('pais=IE') && page.url().includes('tipo=library'), `${width}: estado en la URL`);
+    const cumplen = (pais, tiene) => page.evaluate(([a, b]) => [...document.querySelectorAll('[data-atlas-card]')]
+      .filter((el) => a.includes(el.dataset.pais) && (!b || el.dataset.tiene.split(' ').includes(b))).length, [pais, tiene]);
+    await filtrar(page, 'pais', 'espana');
+    const spain = await visible();
+    assert.ok(spain > 0 && spain < total, `${width}: filtro de país`);
+    assert.equal(spain, await cumplen(['espana']), `${width}: solo ciudades de España`);
+    await filtrar(page, 'pais', 'irlanda');
+    assert.equal(await visible(), await cumplen(['espana', 'irlanda']), `${width}: dos países suman`);
+    await filtrar(page, 'tiene', 'lugares');
+    assert.equal(await visible(), await cumplen(['espana', 'irlanda'], 'lugares'), `${width}: filtros combinados`);
+    assert.ok(page.url().includes('pais=espana') && page.url().includes('tiene=lugares'), `${width}: estado en la URL`);
 
     await page.getByRole('button', { name: 'Restablecer' }).click();
     await page.waitForFunction((n) => parseInt(document.querySelector('[data-atlas-count]').textContent, 10) === n, total);
@@ -46,9 +59,9 @@ try {
     await page.waitForFunction((n) => parseInt(document.querySelector('[data-atlas-count]').textContent, 10) === n, total);
 
     // Estado compartible: abrir con filtros en la URL.
-    await page.goto(`${BASE}/atlas-literario/?autor=james-joyce`);
-    await page.waitForSelector('[data-atlas-filters] fieldset:not([disabled])');
-    assert.ok((await visible()) >= 2, `${width}: filtros desde la URL`);
+    await page.goto(`${BASE}/atlas-literario/?pais=espana`);
+    await page.waitForSelector('[data-catalogue-filters] fieldset:not([disabled])', { state: 'attached' });
+    assert.equal(await visible(), spain, `${width}: filtros desde la URL`);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${width}: sin desborde`);
     assert.deepEqual(errors, [], `${width}: sin errores de consola`);
     await context.close();
@@ -74,7 +87,7 @@ try {
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
     await page.goto(`${BASE}/atlas-literario/`);
-    await page.waitForSelector('[data-atlas-filters] fieldset:not([disabled])');
+    await page.waitForSelector('[data-catalogue-filters] fieldset:not([disabled])', { state: 'attached' });
     const total = await page.locator('[data-atlas-card]').count();
     // El catálogo real crece: se recorren todas las tandas de 24, sea cual sea el total.
     assert.ok(total > 24, `${width}: el catálogo real necesita más de una tanda (${total})`);
@@ -94,7 +107,7 @@ try {
     assert.notEqual(info.tag, 'BODY', `${width}: el siguiente Tab sigue en el contenido`);
 
     // Restablecer por teclado no deja el foco en el botón deshabilitado.
-    await page.locator('input[data-facet="pais"][value="IE"]').check();
+    await filtrar(page, 'pais', 'irlanda');
     assert.equal(await page.locator('[data-atlas-more-wrap]').isHidden(), true, `${width}: total <= 24 sin botón`);
     await page.getByRole('button', { name: 'Restablecer' }).focus();
     await page.keyboard.press('Enter');
@@ -113,7 +126,7 @@ try {
     const big = await fixture.newPage();
     big.on('pageerror', (e) => errors.push(e.message));
     await big.goto(`${BASE}/atlas-literario/`);
-    await big.waitForSelector('[data-atlas-filters] fieldset:not([disabled])');
+    await big.waitForSelector('[data-catalogue-filters] fieldset:not([disabled])', { state: 'attached' });
     const bigTotal = await big.locator('[data-atlas-card]').count();
     await big.locator('[data-atlas-more]').focus();
     await big.keyboard.press('Enter');
@@ -133,7 +146,7 @@ try {
   const nojs = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 900 } });
   const page = await nojs.newPage();
   await page.goto(`${BASE}/atlas-literario/`);
-  assert.ok((await page.locator('[data-atlas-card]:visible').count()) >= 40, 'sin JS se ven todas las entradas');
+  assert.ok((await page.locator('[data-atlas-card]:visible').count()) >= 20, 'sin JS se ven todas las ciudades');
   await nojs.close();
   console.log('PASS atlas catalogue: filtros, búsqueda, URL, restablecer, vacío, teclado en Mostrar más y sin JS');
 } finally {
