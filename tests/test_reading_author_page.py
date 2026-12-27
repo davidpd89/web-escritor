@@ -138,6 +138,11 @@ class AuthorLeadTest(unittest.TestCase):
         muerto = {**a, 'fallecimiento': '2020'}
         self.assertTrue(builder.author_lead(muerto, [], True, 'x').startswith('Abhijit Banerjee (1961–2020) fue economista indio.'))
 
+    def test_wikidata_description_without_accents_is_repaired(self):
+        # 27/12 (run 52168864370): «escritor ingles» de Wikidata tumbó check-copy-tildes en main.
+        a = {'nombre': 'Hilaire Belloc', 'wikidata_descripcion': 'escritor ingles', 'nacimiento': '1870', 'fallecimiento': '1953'}
+        self.assertTrue(builder.author_lead(a, [], True, 'x').startswith('Hilaire Belloc (1870–1953) fue escritor inglés.'))
+
     def test_without_description_keeps_genre_line_and_collectives_the_count(self):
         a = {'nombre': 'Ana Pérez'}
         self.assertTrue(builder.author_lead(a, ['novela'], True, 'x').startswith('Ana Pérez escribe sobre todo novela.'))
