@@ -8,8 +8,8 @@
       "desde": "2026-12-26"
     },
     {
-      "regla": "sinopsis que empieza gritando",
-      "ejemplo": "isbn-9781506537139: isbn-9781506537139: contrato de datos sinopsis que empieza gritando: ENFRENTA TUS MIEDOS\"Si tienes miedos en tu vida y estos te detienen para seguir ",
+      "regla": "test_every_amazon_link_carries_tag_and_sponsored_rel",
+      "ejemplo": "isbn-9781919155074: isbn-9781919155074: contrato de datos test_every_amazon_link_carries_tag_and_sponsored_rel: AssertionError: 'amazon.es/s?' unexpectedly found in '<a class=\"catalogue-format\" data-purchase-format=\"tapa",
       "veces": 1,
       "desde": "2026-12-26"
     }

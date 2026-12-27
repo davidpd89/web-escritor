@@ -68,7 +68,7 @@ class WeekPageTest(unittest.TestCase):
         self.assertEqual(builder.week_range_label(date(2026, 12, 28)), '28 de diciembre de 2026 al 3 de enero de 2027')
 
     def test_empty_week_still_renders_with_message(self):
-        html = self.render('1990-01-03')
+        html = self.render('1500-01-03')  # 1990 dejó de estar vacío con la carga del 26/12
         self.assertIn('no hay libros con día de salida', html)
 
     def test_discoverable_from_llms_categories_index_and_map(self):

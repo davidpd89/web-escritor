@@ -429,8 +429,6 @@ class Aprendizaje(unittest.TestCase):
             self.assertEqual(origen.informe_reglas_nuevas(tmp), '')
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class PaginasDeEstuche(unittest.TestCase):
@@ -482,3 +480,7 @@ class EtiquetaDeTienda(unittest.TestCase):
             self.assertEqual(origen.reparar([libro]).get('etiqueta_de_tienda'), 1)
             self.assertEqual((libro['titulo'], libro['descripcion_breve']), (titulo, breve))
             self.assertNotIn('etiqueta_de_tienda', origen.reparar([libro]))
+
+
+if __name__ == '__main__':
+    unittest.main()

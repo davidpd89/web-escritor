@@ -26,8 +26,6 @@ class TextosPropiosRotosTest(unittest.TestCase):
             self.assertEqual(set(builder.load_own_texts(root)), {'bueno'})
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class PaginasDerivadasHuerfanasTest(unittest.TestCase):
@@ -61,3 +59,7 @@ class PaginasDerivadasHuerfanasTest(unittest.TestCase):
             self.assertTrue((root / 'recomendaciones/pagina/2/index.html').exists())
             self.assertFalse((root / 'recomendaciones/pagina/3/index.html').exists())
             self.assertFalse((root / 'recomendaciones/autores/nuevo/index.html').exists())
+
+
+if __name__ == '__main__':
+    unittest.main()

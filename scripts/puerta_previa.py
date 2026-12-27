@@ -39,10 +39,12 @@ from __future__ import annotations
 import argparse
 import collections
 import concurrent.futures as cf
+import contextlib
 import json
 import os
 import re
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -170,6 +172,10 @@ def tocados(base: str = 'origin/main', cwd: Path = RAIZ) -> tuple[list[str], lis
 def claves(ruta: str) -> list[str]:
     """Cómo puede nombrar un contrato a este fichero: ruta, nombre y, en módulos Python, nombre de módulo."""
     p = Path(ruta)
+    # «index.html» a secas lo nombra medio repo: #3262 (27/12) tocó convocatorias-escritores/index.html, eligió 587
+    # contratos y agotó la máquina dos veces. Una página se nombra por su ruta o por su carpeta.
+    if p.name == 'index.html' and p.parent.parts:
+        return [ruta, p.parent.as_posix()]
     if p.suffix != '.py':
         return [ruta, p.name]
     # Un módulo se nombra por su ruta de import. En un paquete (scripts/agente/guarda.py) el nombre suelto
@@ -381,6 +387,15 @@ def arbol_de_prueba(raiz: Path, destino: Path) -> Path:
     return destino
 
 
+def matar_grupo(p: subprocess.Popen) -> None:
+    """Termina un proceso lanzado con grupo propio y todo lo que haya lanzado."""
+    if os.name == 'nt':
+        subprocess.run(['taskkill', '/F', '/T', '/PID', str(p.pid)], capture_output=True, check=False)
+        return
+    with contextlib.suppress(ProcessLookupError):
+        os.killpg(p.pid, signal.SIGKILL)
+
+
 def correr_uno(contrato: str, raiz: Path, temporal: Path) -> tuple[str, int, float, str]:
     entorno = dict(os.environ, CONTRATO_ACTUAL=contrato, CONTRATOS_SIN_RED=os.environ.get('CONTRATOS_SIN_RED', '1'))
     entorno['PYTHONPATH'] = os.pathsep.join(p for p in (str(raiz / 'tests' / 'sin_red'), entorno.get('PYTHONPATH')) if p)
@@ -399,12 +414,17 @@ def correr_uno(contrato: str, raiz: Path, temporal: Path) -> tuple[str, int, flo
     else:
         orden = [sys.executable, 'scripts/run-unittest-contract.py', contrato]
     t = time.monotonic()
-    try:
-        r = subprocess.run(orden, cwd=raiz, env=entorno, capture_output=True, text=True, encoding='utf-8',
-                           errors='replace', timeout=PLAZO_S, check=False)
-        rc, salida = r.returncode, r.stdout + r.stderr
-    except subprocess.TimeoutExpired:
-        rc, salida = 124, f'sin terminar en {PLAZO_S} s'
+    # Grupo propio: al agotar el plazo se corta también lo que el contrato haya lanzado. Matar solo al hijo dejaba vivas
+    # las construcciones de la web, que se sumaban hasta agotar la memoria (27/12: máquina colgada 25 min).
+    with subprocess.Popen(orden, cwd=raiz, env=entorno, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+                          encoding='utf-8', errors='replace', start_new_session=os.name != 'nt') as p:
+        try:
+            fuera, error = p.communicate(timeout=PLAZO_S)
+            rc, salida = p.returncode, fuera + error
+        except subprocess.TimeoutExpired:
+            matar_grupo(p)
+            p.communicate()
+            rc, salida = 124, f'sin terminar en {PLAZO_S} s'
     return contrato, rc, time.monotonic() - t, salida
 
 

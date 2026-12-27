@@ -694,8 +694,6 @@ class ReadingTelegramTests(unittest.TestCase):
             self.assertNotIn("@test", printed)
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class DigestPartsTests(unittest.TestCase):
@@ -852,3 +850,7 @@ class GenreGroupingTests(unittest.TestCase):
         self.assertTrue(any(k.startswith("sep-2026-11-19-fantasia") for k in keys))
         self.assertTrue(any(k.startswith("digest2-2026-11-19-") and k.endswith("-2") for k in keys))
         self.assertEqual(len(keys), len(set(keys)))
+
+
+if __name__ == "__main__":
+    unittest.main()

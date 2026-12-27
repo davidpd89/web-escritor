@@ -46,6 +46,18 @@ class UltimaObra(unittest.TestCase):
         self.assertIn('Última edición:</span>', html)
         self.assertIn('>Vieja</a>', html)
 
+    def test_casa_el_titulo_de_amazon_con_la_saga_alrededor(self):
+        own = {'obras': [{'titulo': 'Rey de la ira', 'anio': 2022, 'saga': 'Pecados'}, {'titulo': 'Rey de la gula', 'anio': 2026, 'saga': 'Pecados'}],
+               'sagas': [{'nombre': 'Pecados', 'libros': ['Rey de la ira', 'Rey de la gula']}]}
+        html = self.ver(libro('Rey de la IRA: 1 (Pecados)', '2026-12-03'), libro('Pecados 6. Rey de la gula. Edición Especial', '2026-10-07'), own=own)
+        self.assertIn('Última publicación:</span> <a href="/recomendaciones/libros/s-2026-10-07/">', html)
+        # Un tomo nuevo de una serie es una publicación nueva, no otra edición (manga, 26/12).
+        for saga in ({}, {'saga': 'Honey Lemon Soda'}):
+            serie = {'obras': [{'titulo': 'Honey Lemon Soda', 'anio': 2016, **saga}]}
+            self.assertIn('Última publicación:</span>', self.ver(libro('Honey lemon soda 4 (Shôjo)', '2026-11-19'), own=serie))
+        # Una obra de una sola palabra no se busca dentro de otro título.
+        self.assertNotEqual(m.obra_del_libro('La sombra de Eva', {'eva': 'eva'}), 'eva')
+
     def test_sin_bibliografia_o_con_obra_nueva_queda_como_estaba(self):
         for own in (None, {}, OWN):
             self.assertIn('Última publicación:</span>', self.ver(libro('Suelta', '2026-09-03'), own=own))
