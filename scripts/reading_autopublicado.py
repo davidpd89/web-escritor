@@ -36,7 +36,8 @@ PLATAFORMAS = SELLOS_DE_PAGO + (
     # libros a la vista). Las que combinan edición propia y servicios (NPQ, Cuatro Hojas, Ediquid) no entran.
     'editorial letra minuscula', 'editorial musa', 'mascaron de proa', 'uno editorial', 'esstudio ediciones', 'authors crib',
     'libros para el infinito', 'editorial autores de argentina', 'circulo lector', 'punto didot', 'liber factory',
-    'editorial portable', 'editorial anafora', 'rubric', 'imprimelibros')
+    'editorial portable', 'editorial anafora', 'rubric', 'imprimelibros', 'servicios de escritura jphc',
+    'galaxia literaria', 'coleccion dorada')
 # 978-84-09: la Agencia del ISBN lo asigna a autores-editores (autoedición), sin sello que respalde la ficha.
 ISBN_AUTOR_EDITOR = ('9788409',)
 # Un sello con nombre de empresa no es el autor firmando como editor («Susaeta Ediciones», «RBA Coleccionables»).
