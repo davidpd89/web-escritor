@@ -20,7 +20,7 @@ class TextosPropiosRotosTest(unittest.TestCase):
             root = Path(tmp)
             folder = root / builder.TEXTS_DIR
             folder.mkdir(parents=True)
-            (folder / 'bueno.json').write_text(json.dumps({'id': 'bueno', 'bloques': [{'modulo': modulo}]}), encoding='utf-8')
+            (folder / 'bueno.json').write_text(json.dumps({'id': 'bueno', 'bloques': [{'modulo': modulo, 'texto': 'Una novela sobre un faro y quien lo cuida.'}]}), encoding='utf-8')
             (folder / 'roto.json').write_text(json.dumps({'id': 'roto', 'bloques': [{'modulo': 'inventado'}]}), encoding='utf-8')
             (folder / 'ajeno.json').write_text(json.dumps({'id': 'otro', 'bloques': [{'modulo': modulo}]}), encoding='utf-8')
             self.assertEqual(set(builder.load_own_texts(root)), {'bueno'})
