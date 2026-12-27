@@ -2,6 +2,7 @@
 """El Atlas publicado se genera desde el dataset y respeta el contrato de publicación."""
 from __future__ import annotations
 
+import importlib.util
 import json
 import re
 import subprocess
@@ -14,6 +15,9 @@ import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml 
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "atlas" / "editorial.json"
+_spec = importlib.util.spec_from_file_location("build_atlas_pages", ROOT / "scripts" / "build-atlas-pages.py")
+MODULE = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(MODULE)
 PERMITTED_LABELS = {"hecho", "tradicion", "atribucion", "ficcion"}
 
 
@@ -128,6 +132,21 @@ class AtlasPagesTest(unittest.TestCase):
         for visit in data["visitas"].values():
             self.assertNotRegex(visit["titulo"] + visit["texto"], "€|EUR|precio")
         self.assertNotIn("viator.com", (ROOT / "atlas-literario" / "sevilla" / "index.html").read_text(encoding="utf-8"))
+
+    def test_start_book_is_the_best_seller_of_the_city_and_not_a_loose_volume(self) -> None:
+        def book(slug, title):
+            return {"slug": slug, "titulo": title, "autores": ["A"], "portada": "/p.webp", "amazon": "https://a"}
+
+        def rank(n):
+            return {"mas_vendidos_amazon": {"puestos": [{"categoria": "Libros", "puesto": n}]}}
+        viaje = book("viaje", "Un viaje por Europa")
+        city = {"libros": [book("grafica", "Max (novela gráfica)"), viaje, book("sexto", "La torre (Saga 6)"),
+                           book("poco", "Poco vendido"), book("mucho", "Muy vendido")]}
+        atlas = type("A", (), {"cities": [city, {"libros": [viaje]}, {"libros": [viaje]}],
+                               "published": {"grafica": rank(1), "viaje": rank(2), "sexto": rank(3), "poco": rank(900), "mucho": rank(50)}})
+        self.assertEqual(MODULE.start_book(atlas, city)["slug"], "mucho")
+        self.assertEqual(MODULE.start_book(atlas, {"libros": [viaje]})["slug"], "viaje")
+        self.assertIsNone(MODULE.start_book(atlas, {"libros": []}))
 
     def test_no_wikidata_codes_are_shown_as_names(self) -> None:
         # 27/12/2026: Londres enseñaba «Rodaje de Q122741016»; Wikidata guarda «Hamnet» solo como nombre común («mul»).

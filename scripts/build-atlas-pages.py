@@ -933,14 +933,31 @@ def fan(books: list[dict]) -> str:
             + "</div>")
 
 
-def start_book(city: dict) -> dict | None:
-    """«Empieza por este libro»: el primero (ya van por autor más buscado) que tenga portada y Amazon."""
-    return next((b for b in city["libros"] if b.get("portada") and b.get("amazon")), None) or next(
-        (b for b in city["libros"] if b.get("amazon")), None)
+# No se empieza por un tomo suelto de una serie, una novela gráfica o un lote de varios libros.
+NOT_A_START = re.compile(r"novela gr[aá]fica|c[oó]mic|estuche|\bbox\b|\bpack\b|\btomo\b|\bvol\b|volumen|\bparte\b|\||\bn[ºo°]\s*\d"
+                         r"|[ .:]\d{1,2}\s*\)|\b[IVX]{2,4}\b", re.I)
 
 
-def start_box(city: dict) -> str:
-    b = start_book(city)
+def amazon_rank(book: dict) -> int | None:
+    """Puesto en los más vendidos de «Libros» de Amazon."""
+    ranks = (book.get("mas_vendidos_amazon") or {}).get("puestos") or []
+    return next((r["puesto"] for r in ranks if r.get("categoria") == "Libros"), None)
+
+
+def start_book(atlas: Atlas, city: dict) -> dict | None:
+    """«Empieza por este libro»: el más vendido de los que pasan sobre todo en esta ciudad. Antes salía el primero de la
+    lista: en Barcelona, una novela gráfica en vez de «La sombra del viento»."""
+    ready = [b for b in city["libros"] if b.get("amazon")]
+    here = [b for b in ready if b.get("portada") and not NOT_A_START.search(b["titulo"])]
+    # Un libro que recorre media Europa («Dime quién soy») saldría en cinco ciudades: solo si no hay otro.
+    own = [b for b in here if sum(b["slug"] == x["slug"] for c in atlas.cities for x in c["libros"]) < 3]
+    ranked = [(amazon_rank(atlas.published.get(b["slug"], {})), i, b) for i, b in enumerate(own or here)]
+    ranked = sorted((r for r in ranked if r[0]), key=lambda r: r[:2])
+    return ranked[0][2] if ranked else next(iter(own or here or ready), None)
+
+
+def start_box(atlas: Atlas, city: dict) -> str:
+    b = start_book(atlas, city)
     if not b:
         return ""
     return ('<aside class="bk-compra atlas-empieza atlas-start-card" aria-labelledby="atlas-empieza"><h2 id="atlas-empieza">Empieza por este libro</h2>'
@@ -1179,7 +1196,7 @@ def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
     schema = jsonld(canonical, h1, description, atlas.ed["verified"], crumbs, [place])
     heading = (f'<h1>{esc(h1)}</h1><div class="bk-firma"><p>{esc(city_counts(city))}</p>'
                + (f'<p>{esc(city["pais"])}</p>' if city.get("pais") else "") + "</div>")
-    header = ficha_cabecera(fan(city["libros"]), heading, start_box(city), f"<p>{city_paragraph(city)}</p>")
+    header = ficha_cabecera(fan(city["libros"]), heading, start_box(atlas, city), f"<p>{city_paragraph(city)}</p>")
     visits = visits_list(atlas, city["slug"])
     tabs = [(i, t) for i, t, ok in (("atlas-libros", "Libros", city["libros"]), ("atlas-autores", "Autores", city["autores"]),
                                     ("atlas-sitios", "Lugares", city["lugares"]), ("atlas-visitas", "Visitas", visits), ("atlas-ciudad", "La ciudad", True),
