@@ -45,3 +45,10 @@ class OficiosLibro(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+def test_el_actor_sale_con_su_personaje():
+    import extras_amazon
+    pieza = {'id': 'F1', 'titulo': 'Reina Roja', 'anio': 2024, 'tipo': 'Serie', 'reparto': ['Vicky Luengo', 'Hovik Keuchkerian'],
+             'papeles': {'Vicky Luengo': 'Antonia Scott'}}
+    assert 'Vicky Luengo (Antonia Scott) y Hovik Keuchkerian' in extras_amazon.lista_piezas([pieza], 'x-21', '2026-12-27')

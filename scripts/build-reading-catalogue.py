@@ -7331,6 +7331,12 @@ def pantalla_tipo(g):
     return extras_amazon.que_son(g['piezas'])
 
 
+def reparto_ld(nombre, personaje=None):
+    """Un actor para los datos estructurados; con su personaje, como pide schema.org (PerformanceRole)."""
+    actor = {'@type': 'Person', 'name': nombre}
+    return {'@type': 'PerformanceRole', 'actor': actor, 'characterName': personaje} if personaje else actor
+
+
 def render_pantalla(g, data, template):
     """Página de una obra: qué se ha hecho con ella, qué cambia respecto al libro, qué leer antes, su música y sus libros."""
     t, nombre, tag, today = g['texto'], esc(g['nombre']), AUTHOR_TAG, HOY or site_clock.site_today().isoformat()
@@ -7375,7 +7381,7 @@ def render_pantalla(g, data, template):
         *({'@type': 'TVSeries' if p['tipo'] in extras_amazon.SERIES else 'Movie', '@id': canonical + '#' + p['id'], 'name': p['titulo'], 'dateCreated': str(p['anio']),
            'sameAs': 'https://www.wikidata.org/wiki/' + p['id'], 'isBasedOn': {'@id': canonical + '#obra'},
            **({'director': [{'@type': 'Person', 'name': n} for n in p['direccion']]} if p.get('direccion') else {}),
-           **({'actor': [{'@type': 'Person', 'name': n} for n in p['reparto']]} if p.get('reparto') else {})} for p in g['piezas']),
+           **({'actor': [reparto_ld(n, (p.get('papeles') or {}).get(n)) for n in p['reparto']]} if p.get('reparto') else {})} for p in g['piezas']),
         _breadcrumb_schema(trail)]}
     page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', summary, schema, mejores[0])
     return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)

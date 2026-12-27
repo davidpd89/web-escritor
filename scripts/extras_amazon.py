@@ -263,7 +263,9 @@ def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-fi
     """Una tarjeta por adaptación: qué es, de cuándo, quién la hizo, su texto propio ({id: texto}) y dónde verla."""
     fichas = []
     for p in piezas:
-        datos = [(k, _lista(p[c])) for k, c in (('Dirección', 'direccion'), ('Creación', 'creacion'), ('Reparto', 'reparto'), ('Música', 'musica')) if p.get(c)]
+        papeles = p.get('papeles') or {}
+        nombres = {**p, 'reparto': [f'{n} ({papeles[n]})' if n in papeles else n for n in p.get('reparto') or ()]}
+        datos = [(k, _lista(nombres[c])) for k, c in (('Dirección', 'direccion'), ('Creación', 'creacion'), ('Reparto', 'reparto'), ('Música', 'musica')) if nombres.get(c)]
         meta = [p['tipo'], *([', '.join(p['pais'])] if p.get('pais') else []), *([_duracion(p['minutos'])] if p.get('minutos') and p['tipo'] not in SERIES else [])]
         boton = ''
         if p.get('asin') and tag:
