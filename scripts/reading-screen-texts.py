@@ -16,17 +16,19 @@ import importlib.util
 import json
 import re
 import sys
-from collections import Counter
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import obras_pantalla  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / '.local/reading-screen-texts'
 OUT, STATE = BASE / 'out', BASE / 'state.json'
 PROMPT = ROOT / 'scripts/templates/reading-screen-texts-prompt.md'
-PUBLISHED = 'data/reading-screen-texts'
-DATOS = 'data/reading-pantalla.json'
+PUBLISHED, DATOS = obras_pantalla.TEXTOS, obras_pantalla.DATOS
 VERSION = 1
 MAX_ATTEMPTS = 3
 REFRESH_DAYS = 180  # temporadas nuevas y estrenos
@@ -47,52 +49,19 @@ rt, catalogue = au.rt, au.catalogue
 read_json, write_json, fold, clean_text = au.read_json, au.write_json, au.fold, au.clean_text
 
 
-def _corto(titulo):
-    """El título sin edición ni subtítulo: «El principito: Incluye las acuarelas del autor» → «El principito»."""
-    return re.split(r'\s*[(\[:]|\s+-\s+|\s+n[º.]', titulo)[0].strip(' .,') or titulo
-
-
 def obras_adaptadas(books, root=ROOT):
-    """Payload de cada obra con alguna adaptación y algún libro en la web, primero las que salen en más libros. Wikidata separa
-    a veces la misma obra (el libro, la saga y «lo que adapta la película»): con el mismo nombre y autor es una sola ficha."""
-    datos = read_json(root / DATOS, {}) or {}
-    por_id, de_obra = {b['id']: b for b in books if b['estado'] == 'publicado'}, {}
-    for libro_id, v in (datos.get('libros') or {}).items():
-        for orden, clave in enumerate(('libro', 'saga')):  # delante, los libros que son la propia obra
-            for obra in v.get(clave) or ():
-                if libro_id in por_id and (datos['obras'].get(obra) or {}).get('piezas'):
-                    de_obra.setdefault(obra, {}).setdefault(libro_id, orden)
-    grupos = {}
-    # La de más libros da nombre y slug al grupo; las «de-…» (sin obra propia en Wikidata) van detrás.
-    for obra, suyos in sorted(de_obra.items(), key=lambda x: (x[0].startswith('de-'), -len(x[1]), x[0])):
-        propios = sorted((por_id[i] for i, orden in suyos.items() if orden == min(suyos.values())), key=lambda b: (len(b['titulo']), b['id']))
-        sagas = Counter(n for b in propios if (n := (b.get('saga_amazon') or {}).get('nombre'))) if min(suyos.values()) else None
-        nombre = _corto(datos['obras'][obra].get('nombre') or (sagas and sagas.most_common(1)[0][0]) or propios[0]['titulo'])
-        autores = {fold(a) for i in suyos for a in por_id[i]['autores']}
-        grupo = next((g for g in grupos.get(fold(nombre), ()) if g['autores'] & autores), None)
-        if grupo is None:
-            grupo = {'nombre': nombre, 'autores': set(), 'obras': [], 'libros': {}}
-            grupos.setdefault(fold(nombre), []).append(grupo)
-        grupo['obras'].append(obra)
-        grupo['autores'] |= autores
-        for i, orden in suyos.items():
-            grupo['libros'][i] = min(orden, grupo['libros'].get(i, orden))
-    grupos = sorted((g for gs in grupos.values() for g in gs), key=lambda g: (-len(g['libros']), g['obras'][0]))
-    return [_payload(g, por_id, datos['obras']) for g in grupos]
+    """Payload de cada obra con alguna adaptación y algún libro en la web, primero las que salen en más libros."""
+    return [_payload(g) for g in obras_pantalla.grupos(books, obras_pantalla.leer(root))]
 
 
-def _payload(grupo, por_id, fichas):
-    libros, piezas, musica = {}, {}, {}
-    for i, _ in sorted(grupo['libros'].items(), key=lambda x: (x[1], x[0])):
-        libros.setdefault(catalogue.edition_key(por_id[i]['titulo']), {'titulo': por_id[i]['titulo'], 'autores': por_id[i]['autores'][:2]})
-    for obra in grupo['obras']:
-        for x in fichas[obra]['piezas']:
-            piezas.setdefault(x['id'], {k: x[k] for k in CAMPOS if x.get(k)})
-        for m in fichas[obra].get('musica') or ():
-            musica.setdefault(m['titulo'])
-    p = {'slug': grupo['obras'][0].lower(), 'nombre': grupo['nombre'], 'libros_en_la_web': list(libros.values())[:MAX_LIBROS],
-         'adaptaciones': list(piezas.values())[:MAX_PIEZAS]}
-    return {**p, **({'bandas_sonoras': list(musica)[:4]} if musica else {}), 'obras': grupo['obras']}
+def _payload(grupo):
+    libros = {}
+    for _, b in grupo['libros']:
+        libros.setdefault(catalogue.edition_key(b['titulo']), {'titulo': b['titulo'], 'autores': b['autores'][:2]})
+    musica = list(dict.fromkeys(m['titulo'] for m in grupo['musica']))[:4]
+    return {'slug': grupo['slug'], 'nombre': grupo['nombre'], 'libros_en_la_web': list(libros.values())[:MAX_LIBROS],
+            'adaptaciones': [{k: x[k] for k in CAMPOS if x.get(k)} for x in grupo['piezas'][:MAX_PIEZAS]],
+            **({'bandas_sonoras': musica} if musica else {}), 'obras': grupo['obras']}
 
 
 def _obras(datos):
@@ -144,7 +113,7 @@ def _fuentes(filas, nombres):
     for x in filas or []:
         u = clean_text(x.get('url')) if isinstance(x, dict) else ''
         if re.fullmatch(r'https://[^\s<>"]+', u) and not au.BAD_SOURCE.search(u) and any(au.texto_fuentes.fuente_util(u, n) for n in nombres):
-            fuentes.setdefault(u, clean_text(x.get('titulo')) or re.sub(r'^https://(www\.)?', '', u).split('/')[0])
+            fuentes.setdefault(u, clean_text(x.get('titulo')) or (urlsplit(u).hostname or u).removeprefix('www.'))
     return [{'titulo': n, 'url': u} for u, n in list(fuentes.items())[:6]]
 
 
@@ -291,13 +260,12 @@ def main(argv=None):
     obras = _obras(None)
     if args.cmd == 'prompt':
         print(build_prompt(next(p for p in obras if p['slug'] == args.slug)))
-        return 0
+        return
     filas = pendientes(obras, read_json(STATE, {}))
     print(f'{len(filas)} pendientes de {len(obras)}')
     for p in filas[:20]:
         print(p['slug'], p['nombre'], len(p['adaptaciones']))
-    return 0
 
 
 if __name__ == '__main__':
-    raise SystemExit(main())
+    main()

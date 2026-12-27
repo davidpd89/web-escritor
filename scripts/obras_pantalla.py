@@ -1,0 +1,83 @@
+"""Las obras de los libros llevadas al cine, a series o con banda sonora (data/reading-pantalla.json), una por obra de verdad.
+
+Lo usan la construcción (página de cada obra) y scripts/reading-screen-texts.py (su texto propio): con dos cuentas distintas,
+un texto podía quedarse sin página.
+"""
+import json
+import re
+import unicodedata
+from collections import Counter
+from pathlib import Path
+
+DATOS = 'data/reading-pantalla.json'
+TEXTOS = 'data/reading-screen-texts'
+
+
+def plano(texto):
+    return ' '.join(re.findall(r'\w+', unicodedata.normalize('NFKD', texto).encode('ascii', 'ignore').decode().lower()))
+
+
+def corto(titulo):
+    """El título sin edición ni subtítulo: «El principito: Incluye las acuarelas del autor» → «El principito»."""
+    titulo = ' '.join(titulo.split())
+    return re.sub(r'(?:[(\[:]| - | n[º.]).*', '', titulo).strip(' .,') or titulo
+
+
+def leer(root):
+    ruta = Path(root) / DATOS
+    return json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else {'libros': {}, 'obras': {}}
+
+
+def grupos(books, datos):
+    """[{slug, nombre, obras, libros: [(orden, libro)], piezas, musica}], primero las que salen en más libros. `orden` 0: el
+    libro es la obra; 1: es de su saga. Wikidata separa a veces la misma obra: con el mismo nombre y autor es una sola."""
+    por_id, de_obra = {b['id']: b for b in books if b['estado'] == 'publicado'}, {}
+    for libro_id, v in (datos.get('libros') or {}).items():
+        for orden, clave in enumerate(('libro', 'saga')):
+            for obra in v.get(clave) or ():
+                if libro_id in por_id and (datos['obras'].get(obra) or {}).get('piezas'):
+                    de_obra.setdefault(obra, {}).setdefault(libro_id, orden)
+    juntos = {}
+    # La de más libros da nombre y slug al grupo; las «de-…» (sin obra propia en Wikidata) van detrás.
+    for obra, suyos in sorted(de_obra.items(), key=lambda x: (x[0].startswith('de-'), -len(x[1]), x[0])):
+        propios = sorted((por_id[i] for i, orden in suyos.items() if orden == min(suyos.values())), key=lambda b: (len(b['titulo']), b['id']))
+        sagas = Counter(n for b in propios if (n := (b.get('saga_amazon') or {}).get('nombre'))) if min(suyos.values()) else None
+        nombre = corto(datos['obras'][obra].get('nombre') or (sagas and sagas.most_common(1)[0][0]) or propios[0]['titulo'])
+        autores = {plano(a) for i in suyos for a in por_id[i]['autores']}
+        grupo = next((g for g in juntos.get(plano(nombre), ()) if g['autores'] & autores), None)
+        if grupo is None:
+            grupo = {'nombre': nombre[:1].upper() + nombre[1:], 'autores': set(), 'obras': [], 'libros': {}}
+            juntos.setdefault(plano(nombre), []).append(grupo)
+        grupo['obras'].append(obra)
+        grupo['autores'] |= autores
+        for i, orden in suyos.items():
+            grupo['libros'][i] = min(orden, grupo['libros'].get(i, orden))
+    salida = []
+    for g in sorted((g for gs in juntos.values() for g in gs), key=lambda g: (-len(g['libros']), g['obras'][0])):
+        piezas, musica = {}, {}
+        for obra in g['obras']:
+            for x in datos['obras'][obra]['piezas']:
+                piezas.setdefault(x['id'], x)
+            for m in datos['obras'][obra].get('musica') or ():
+                musica.setdefault(m['asin'], m)
+        salida.append({'slug': g['obras'][0].lower(), 'nombre': g['nombre'], 'obras': g['obras'], 'piezas': list(piezas.values()), 'musica': list(musica.values()),
+                       'libros': [(orden, por_id[i]) for i, orden in sorted(g['libros'].items(), key=lambda x: (x[1], x[0]))]})
+    return salida
+
+
+def leer_textos(root):
+    """{slug: texto propio}, con los campos que pinta la página; uno incompleto se ignora con aviso."""
+    textos = {}
+    for ruta in sorted((Path(root) / TEXTOS).glob('*.json')):
+        try:
+            t = json.loads(ruta.read_text(encoding='utf-8'))
+            bien = t['slug'] == ruta.stem and t['identificado'] is True and all(isinstance(t[k], str) and t[k] for k in ('intro', 'diferencias', 'leer_o_ver')) \
+                and all(p['id'] and p['texto'] for p in t['piezas']) and all(q['pregunta'] and q['respuesta'] for q in t['faq']) \
+                and all(f['titulo'] and re.fullmatch(r'https://[^\s<>"]+', f['url']) for f in t['fuentes'])
+        except (KeyError, TypeError, ValueError):
+            bien = False
+        if bien:
+            textos[ruta.stem] = t
+        else:
+            print(f'::warning::{ruta.name}: texto de película ignorado (incompleto o roto)', flush=True)
+    return textos
