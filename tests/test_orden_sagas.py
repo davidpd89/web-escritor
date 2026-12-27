@@ -181,6 +181,38 @@ class NombreDeAmazon(unittest.TestCase):
                 ('Los Diarios de la Boticaria', [], 'Los Diarios de la Boticaria')):
             self.assertEqual(orden_sagas.nombre_saga(amazon, textos), visto)
 
+    def test_lee_la_sinopsis_del_libro_y_su_firma(self):
+        libro = {'titulo': 'Uno', 'autores': ['Romano Guardini'], 'sinopsis_completa': 'Vuelve la familia de Ethan Cole.'}
+        self.assertEqual(orden_sagas.nombre_saga('LA FAMILIA COLE', orden_sagas.textos_de(libro)), 'La familia Cole')
+        self.assertEqual(orden_sagas.nombre_saga('ROMANO GUARDINI', orden_sagas.textos_de(libro)), 'Romano Guardini')
+
+
+class Colecciones(unittest.TestCase):
+    """«Te receto un gato» no es el libro 1 de la saga «Planeta Internacional»: es la colección de su editorial."""
+
+    @staticmethod
+    def libro(i, serie, numero, autor, editorial='Sello Uno', titulo=''):
+        return {'id': i, 'slug': i, 'titulo': titulo or 'Título ' + i, 'autores': [autor], 'estado': 'publicado', 'editorial': editorial,
+                'fecha_publicacion': '2025-01-01', 'saga_amazon': {'nombre': serie, 'numero': numero}}
+
+    def test_se_reconocen_por_el_sello_o_por_firmas_sin_relacion(self):
+        libros = [self.libro('a', 'Planeta Internacional', 1, 'Ana', 'Editorial Planeta'), self.libro('u', 'Trilogía del Umbral', 1, 'Ana', 'Umbral'),
+                  *(self.libro('b' + x, 'Andanzas', n, x) for n, x in enumerate('CDEF', 1)),
+                  *(self.libro('m' + x, 'Millennium', n, x) for n, x in enumerate('GHI', 1))]
+        self.assertEqual(orden_sagas.colecciones(libros), {'planeta internacional', 'andanzas'})
+
+    def test_una_coleccion_no_hace_saga_pero_el_titulo_si(self):
+        gatos = [self.libro('g1', 'Planeta Internacional', 1, 'Syou', 'Editorial Planeta'), self.libro('g2', 'Planeta Internacional', 2, 'Syou', 'Editorial Planeta')]
+        dichos = [self.libro('d1', 'Planeta Internacional', 7, 'Leo', 'Editorial Planeta', 'Uno (Dunas 1)'),
+                  self.libro('d2', 'Planeta Internacional', 9, 'Leo', 'Editorial Planeta', 'Dos (Dunas 2)')]
+        listas = orden_sagas.sagas(gatos + dichos, [{'nombre': 'Syou', 'slug': 'syou'}, {'nombre': 'Leo', 'slug': 'leo'}], {})
+        self.assertEqual([[[x['id'] for x in e] for e in lista] for lista in listas], [[['d1'], ['d2']]])
+
+    def test_saga_a_secas_es_un_pack_y_el_comic_saga_no(self):
+        self.assertTrue(orden_sagas.es_pack('Saga La Catedral del Mar (Best Seller | Ficción)'))
+        for titulo in ('Saga nº 01: 1 (Ciencia ficción)', 'Saga Integral nº 04', 'Saga', 'La saga de los Cano'):
+            self.assertFalse(orden_sagas.es_pack(titulo), titulo)
+
 
 class PieDeLaFicha(unittest.TestCase):
     def test_siguiente_sigue_la_saga_y_la_otra_edicion_comparte_vecinos(self):
