@@ -183,7 +183,7 @@ def validate(p, t, year=None):
     year = year or datetime.now(ZoneInfo('Europe/Madrid')).year
     errors, out = [], {'slug': p['slug'], 'identificado': True}
     for field, lo, hi in (('intro', 40, 110), ('historia', 100, 320)):
-        text = au.texto_fuentes.sin_ausencias(clean_text(t.get(field)))
+        text = au.sin_frases_prohibidas(au.texto_fuentes.sin_ausencias(clean_text(t.get(field))), lo)
         errors += au._text_errors(field, text, lo, hi)
         out[field] = text
     name = fold(p['nombre'])

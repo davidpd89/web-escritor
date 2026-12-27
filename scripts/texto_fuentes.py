@@ -52,10 +52,14 @@ def fuentes_utiles(fuentes, nombre):
     return [f for f in fuentes if fuente_util(f.get('url'), nombre)]
 
 
+def frases(parrafo):
+    return re.split(r'(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡«"])', parrafo)
+
+
 def sin_ausencias(texto):
     """El texto sin las frases que cuentan lo que no se encontró. Si no quedara nada, el de antes."""
     parrafos = []
     for parrafo in str(texto or '').split('\n\n'):
-        frases = [f for f in re.split(r'(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡«"])', parrafo) if not AUSENCIA.match(f) or CON_DATO.search(f)]
-        parrafos.append(COLETILLA.sub(lambda m: m[0] if CON_DATO.search(m[0][3:]) else '', ' '.join(frases)))
+        quedan = [f for f in frases(parrafo) if not AUSENCIA.match(f) or CON_DATO.search(f)]
+        parrafos.append(COLETILLA.sub(lambda m: m[0] if CON_DATO.search(m[0][3:]) else '', ' '.join(quedan)))
     return '\n\n'.join(p for p in parrafos if p.strip()) or texto
