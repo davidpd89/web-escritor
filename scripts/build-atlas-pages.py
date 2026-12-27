@@ -582,7 +582,7 @@ def render_entry(atlas: Atlas, slug: str) -> str:
         + f'<div class="atlas-article"><div class="atlas-article__main" data-pagefind-filter="atlas_entity:{kind}">{sections}</div>'
         + f'<aside class="atlas-aside" aria-label="Datos de la ficha">{"".join(aside)}</aside></div>'
         + (city_blocks(city) if city else "")
-        + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(atlas.ed["verified"])}">{esc(atlas.ed["verified"])}</time>. '
+        + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(atlas.ed["verified"])}">{esc(fecha_es(atlas.ed["verified"]))}</time>. '
         + 'Si ves un error, escríbenos desde la <a href="/metodologia-editorial/">metodología editorial</a>.</p>'
         + '<p><a href="/atlas-literario/">← Todo el Atlas</a></p></section></main>'
     )
@@ -808,6 +808,15 @@ def and_list(items: list[str]) -> str:
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " y " + items[-1] if items else ""
 
 
+MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre")
+
+
+def fecha_es(iso: str) -> str:
+    """«2026-10-28» → «28 de octubre de 2026»."""
+    anio, mes, dia = iso.split("-")
+    return f"{int(dia)} de {MESES[int(mes) - 1]} de {anio}"
+
+
 def city_paragraph(city: dict) -> str:
     """Un párrafo que dice algo concreto: quién nació o vivió allí, qué libros pasan allí y qué sitios salen."""
     name = city_name(city)
@@ -822,7 +831,7 @@ def city_paragraph(city: dict) -> str:
         out.append(f"Vivi{'eron' if len(lived) > 1 else 'ó'} aquí {and_list([link(a) for a in lived])}.")
     if city["libros"]:
         titles = [f'<a href="{book_url(b)}">«{esc(b["titulo"])}»</a>' for b in city["libros"][:3]]
-        out.append(f"En sus calles pasa{'n' if len(titles) > 1 else ''} {and_list(titles)}.")
+        out.append(f"La ciudad aparece en las páginas de {and_list(titles)}.")
     if city["lugares"]:
         out.append(f"En los libros sale{'n' if len(city['lugares'][:3]) > 1 else ''} {esc(and_list([p['nombre'] for p in city['lugares'][:3]]))}.")
     return " ".join(out)
@@ -1122,7 +1131,7 @@ def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
         + header + ficha_pestanas(tabs)
         + f'<div class="atlas-city" data-pagefind-filter="atlas_entity:destination">'
         + books_block(city) + authors_block(city) + places_block(city) + city_section(atlas, city, cities) + faq_block(faq) + "</div>"
-        + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(atlas.ed["verified"])}">{esc(atlas.ed["verified"])}</time>. '
+        + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(atlas.ed["verified"])}">{esc(fecha_es(atlas.ed["verified"]))}</time>. '
         + 'Si ves un error, escríbenos desde la <a href="/metodologia-editorial/">metodología editorial</a>.</p>'
         + '<p><a href="/atlas-literario/">← Todas las ciudades</a></p></section></main>'
     )
