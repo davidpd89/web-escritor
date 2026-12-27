@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T10:18:31Z",
+  "generated_at": "2026-12-27T16:17:32Z",
   "networks": [
     {
       "id": "bluesky",
       "profile_url": "https://bsky.app/profile/davidportoescritor.bsky.social",
-      "followers": 6014,
-      "observed_at": "2026-12-27T10:18:31Z",
-      "valid_until": "2026-12-29T10:18:31Z",
+      "followers": 6015,
+      "observed_at": "2026-12-27T16:17:32Z",
+      "valid_until": "2026-12-29T16:17:32Z",
       "source": "bluesky-public-appview",
       "status": "ok"
     },
     {
       "id": "mastodon",
       "profile_url": "https://mastodon.social/@davidportodiaz",
-      "followers": 1871,
-      "observed_at": "2026-12-27T10:18:31Z",
-      "valid_until": "2026-12-29T10:18:31Z",
+      "followers": 1870,
+      "observed_at": "2026-12-27T16:17:32Z",
+      "valid_until": "2026-12-29T16:17:32Z",
       "source": "mastodon-public-search",
       "status": "ok"
     },
@@ -32,11 +32,11 @@
     {
       "id": "instagram",
       "profile_url": "https://www.instagram.com/davidportodiaz/",
-      "followers": 3467,
-      "observed_at": "2026-12-27T10:18:31Z",
-      "valid_until": "2026-12-29T10:18:31Z",
-      "source": "instagram-public-profile",
-      "status": "ok"
+      "followers": null,
+      "observed_at": null,
+      "valid_until": null,
+      "source": null,
+      "status": "pending"
     },
     {
       "id": "tiktok",
@@ -51,8 +51,8 @@
       "id": "pinterest",
       "profile_url": "https://www.pinterest.com/davidportodiaz/",
       "followers": 9,
-      "observed_at": "2026-12-27T10:18:31Z",
-      "valid_until": "2026-12-29T10:18:31Z",
+      "observed_at": "2026-12-27T16:17:32Z",
+      "valid_until": "2026-12-29T16:17:32Z",
       "source": "pinterest-public-profile",
       "status": "ok"
     },
@@ -76,9 +76,9 @@
     }
   ],
   "totals": {
-    "follower_relationships": 11361,
-    "valid_until": "2026-12-29T10:18:31Z",
-    "coverage": 4,
+    "follower_relationships": 7894,
+    "valid_until": "2026-12-29T16:17:32Z",
+    "coverage": 3,
     "eligible": 8,
     "label": "Seguidores sumados en redes con datos vigentes (no personas únicas)"
   }
