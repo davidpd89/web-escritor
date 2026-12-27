@@ -5420,16 +5420,19 @@ def carousel_controls(ident, which):
             f'<button type="button" data-related-next aria-controls="{ident}-list" aria-label="Ver libros {which} siguientes">→</button></div>')
 
 
-def carousel(ident, heading, label, which, books, authors=True, full=False, here=None, more='', formato=None):
+def carousel(ident, heading, label, which, books, authors=True, full=False, here=None, more='', formato=None, destinos=None):
     """Fila de portadas con flechas; `books`: [(libro, motivo o None)]. `full` (ficha de libro): insignia, nota y precio;
-    `here`: id de la ficha abierta, que se marca y no se enlaza; `more`: enlace detrás de la fila."""
+    `here`: id de la ficha abierta, que se marca y no se enlaza; `more`: enlace detrás de la fila;
+    `destinos`: {id: (dirección, nombre)} cuando la portada representa otra cosa que su libro (una saga)."""
     def item(x, why):
-        cover, title = image(x, True, '150px' if full else '120px', 'catalogue-related__image', ''), esc(display_title(x['titulo']))
+        cover = image(x, True, '150px' if full else '120px', 'catalogue-related__image', '')
+        href, title = (destinos or {}).get(x['id']) or (url(x), display_title(x['titulo']))
+        title = esc(title)
         badge = carousel_badge(x) if full else ''
         if x['id'] == here:
             head = f'<span class="catalogue-related__cover">{badge}{cover}</span><strong aria-current="page">{title}</strong>'
         else:
-            head = f'<a class="catalogue-related__cover" href="{url(x)}" tabindex="-1" aria-hidden="true">{badge}{cover}</a><a href="{url(x)}">{title}</a>'
+            head = f'<a class="catalogue-related__cover" href="{href}" tabindex="-1" aria-hidden="true">{badge}{cover}</a><a href="{href}">{title}</a>'
         who = '<p>' + esc(', '.join(x['autores'])) + '</p>' if authors else ''
         return ('<li' + (' class="bk-aqui"' if x['id'] == here else '') + '>' + head + who + (f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')
                 + (carousel_facts(x, formato) if full else '') + '</li>')
@@ -6967,8 +6970,47 @@ def amazon_saga_name(b):
     return orden_sagas.nombre_saga(b['saga_amazon']['nombre'], orden_sagas.textos_de(b)) or b['saga_amazon']['nombre']
 
 
+def sagas_de_ficha(data, con_pagina, anchor):
+    """Sagas que la ficha ya numera y se quedaban sin página porque Amazon da el nombre de la serie y no el número (28/12: 92,
+    con «La asistenta», «Cincuenta sombras» y «Taberna Kamogawa»). Vale si Amazon nombra así dos entregas o si los tres primeros
+    números van seguidos: «Cumbres borrascosas» 1, 2 y 5 son números de colección, no una saga."""
+    ya, vistas, extra = {e['id'] for s in con_pagina for x in s['entregas'] for e in x['ediciones']}, set(), []
+    for nombre, entregas, _ in saga_index(data).values():
+        if id(entregas) in vistas:
+            continue
+        vistas.add(id(entregas))
+        numeradas = [(n, ediciones) for n, ediciones in entregas if type(n) is int and n > 0]
+        libros = [b for _, ediciones in entregas for b in ediciones]
+        if len(numeradas) < SAGA_MIN_ENTRIES or any(b['id'] in ya or b.get('idioma') != 'es' for b in libros):
+            continue
+        numeros, clave = sorted(n for n, _ in numeradas), orden_sagas.nombre_serie(nombre)
+        nombradas = sum(any(orden_sagas.nombre_serie((b.get('saga_amazon') or {}).get('nombre') or '') == clave for b in ediciones) for _, ediciones in numeradas)
+        if len(set(numeros)) < len(numeros) or numeros[-1] > 4 * len(numeros) or not (nombradas >= 2 or numeros[2] - numeros[0] == 2):
+            continue
+        filas = []
+        for n, ediciones in sorted(numeradas, key=lambda x: x[0]):
+            fuera = sorted((b for b in ediciones if is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '', b['id']), reverse=True)
+            espera = sorted((b for b in ediciones if not is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '9999', b['id']))
+            filas.append({'numero': n, 'libro': (fuera + espera)[0], 'ediciones': fuera + espera})
+        autores = Counter(a for b in libros for a in b['autores'])
+        extra.append({'nombre': nombre, 'slug': slugify(nombre), 'entregas': filas, 'autores': [a for a, _ in sorted(autores.items(), key=lambda kv: (-kv[1], kv[0]))]})
+    return extra
+
+
 def amazon_sagas(data):
-    return cached(data, 'amazon_sagas', lambda: build_amazon_sagas(published_books(data), ancla_publicados(data)))
+    def todas():
+        anchor = ancla_publicados(data)
+        sagas = build_amazon_sagas(published_books(data), anchor)
+        usadas = {s['slug'] for s in sagas}  # con el nombre ya puesto no entra otra: Amazon mete «Los héroes del Olimpo» en «Mile High»
+        for s in sorted(sagas_de_ficha(data, sagas, anchor), key=lambda s: (s['slug'], s['autores'][:1])):
+            if s['slug'] and s['slug'] not in usadas and '[' not in s['nombre']:
+                usadas.add(s['slug'])
+                sagas.append(s)
+        nombres = Counter(s['nombre'].casefold() for s in sagas)
+        for s in sagas:
+            s['homonima'] = nombres[s['nombre'].casefold()] > 1
+        return sorted(sagas, key=lambda s: s['slug'])
+    return cached(data, 'amazon_sagas', todas)
 
 
 def saga_page_of(data, b):
@@ -7045,7 +7087,7 @@ def render_saga(saga, data, template):
     first = saga['entregas'][0]
     facts += ('<p>Para empezar por el principio: «' + esc(display_title(first['libro']['titulo'])) + '» (libro 1).</p>' if first['numero'] == 1
               else '<p>La primera entrega de la saga que está en el catálogo es «' + esc(display_title(first['libro']['titulo'])) + '» (libro ' + str(first['numero']) + ').</p>')
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">' + esc(name) + '</li></ol></nav>'
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="/recomendaciones/sagas/">Sagas</a></li><li aria-current="page">' + esc(name) + '</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Sagas · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p></header>'
             '<section aria-labelledby="saga-orden"><h2 id="saga-orden">Orden de lectura de ' + esc(name) + '</h2>' + facts
             + '<ol class="catalogue-author-books">' + _book_items(shown, notes, anchor) + '</ol></section>'
@@ -7059,8 +7101,55 @@ def render_saga(saga, data, template):
                    **({'author': [{'@type': 'Person', 'name': a, **({'url': SITE + author_url(profiles[a])} if a in profiles else {})} for a in authors]} if authors else {})},
          'dateModified': max(b['fecha_actualizacion'] for b in shown), 'mainEntity': {'@id': canonical + '#orden'}},
         item_list,
-        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (name, saga_url(saga))])]}
+        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Sagas', SAGAS_BASE), (name, saga_url(saga))])]}
     return render_detail_page(template, main, canonical, title, meta_summary, schema, shown[0])
+
+
+SAGAS_FILA, SAGAS_NOMBRE = 16, 'Sagas de libros en orden'
+
+
+def render_sagas_index(sagas, data, template):
+    """Portada de las sagas (28/12: había cientos de páginas «orden de lectura» y ninguna que las reuniera): las más vendidas,
+    por género y de la A a la Z. La portada de cada una es la de su primera entrega."""
+    canonical, anchor = SITE + SAGAS_BASE, data_anchor(published_books(data))
+    primero = {id(s): s['entregas'][0]['libro'] for s in sagas}
+    por_libro = {x['libro']['id']: s for s in sagas for x in s['entregas']}
+    orden, vistas = [], set()
+    for b in best_selling_works([x['libro'] for s in sagas for x in s['entregas']], 10 ** 6):
+        s = por_libro[b['id']]
+        if id(s) not in vistas:
+            vistas.add(id(s))
+            orden.append(s)
+    destinos = {primero[id(s)]['id']: (saga_url(s), s['nombre']) for s in sagas}
+    cuantos = lambda s: f'{len(s["entregas"])} libros'  # noqa: E731
+    fila = lambda ident, titulo, lista: carousel('sagas-' + ident, titulo, titulo, 'de ' + titulo.lower(), [(primero[id(s)], cuantos(s)) for s in lista[:SAGAS_FILA]], destinos=destinos)  # noqa: E731
+    filas = fila('vendidas', 'Las más vendidas ahora', orden)
+    for slug, g in LAUNCH_GENRES.items():
+        suyas = [s for s in orden if g['ruta'] in {c['ruta'] for c in amazon_genres(primero[id(s)])}]
+        if len(suyas) >= 6:
+            filas += fila(slug, 'Sagas de ' + g['nombre'], suyas)
+    letras = {}
+    for s in sorted(sagas, key=lambda s: s['slug']):
+        letras.setdefault(s['slug'][0].upper() if s['slug'][0].isalpha() else '0-9', []).append(s)
+    item = lambda s: ('<li><a href="' + saga_url(s) + '">' + esc(s['nombre']) + '</a> <small>' + esc(', '.join([a for a in s['autores'] if a not in COLLECTIVE_AUTHORS][:2] + [cuantos(s)])) + '</small></li>')  # noqa: E731
+    lista = ''.join('<details class="bk-caja bk-plegada"><summary><h3>' + l + ' <small>(' + miles(len(ss)) + ')</small></h3></summary><ul class="bk-ranking">' + ''.join(map(item, ss)) + '</ul></details>' for l, ss in sorted(letras.items()))
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Sagas', SAGAS_BASE)]
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Sagas</li>'
+    summary = f'{miles(len(sagas))} sagas con su orden de lectura: qué libro va primero, cuántos son y dónde seguir.'
+    larga = max(sagas, key=lambda s: len(s['entregas']))
+    faq = [('¿Cómo sé por qué libro empezar una saga?', 'En la página de cada saga están sus libros numerados. El número es el que lleva el título y, si no lo dice, el que le da Amazon.'),
+           ('¿Qué sagas se venden más ahora?', 'Por ventas en Amazon: ' + '; '.join(f'«{s["nombre"]}»' + (f', de {s["autores"][0]}' if s['autores'] and s['autores'][0] not in COLLECTIVE_AUTHORS else '') for s in orden[:5]) + '.'),
+           ('¿Cuál es la saga más larga del catálogo?', f'«{larga["nombre"]}», con {len(larga["entregas"])} libros.')]
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + '<header class="bk-continuacion"><h1>' + SAGAS_NOMBRE + '</h1><p>' + esc(summary) + '</p></header>' + filas
+            + ficha_seccion('sagas-todas', 'Todas, de la A a la Z', lista)
+            + ficha_preguntas('sagas-faq', 'Preguntas', ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq)) + '</main>')
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': SAGAS_NOMBRE, 'description': summary, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': canonical + '#lista'}},
+        {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': len(sagas), 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'url': SITE + saga_url(s), 'name': s['nombre']} for i, s in enumerate(orden[:50])]}, _breadcrumb_schema(trail)]}
+    page = render_detail_page(template, main, canonical, SAGAS_NOMBRE + ': por cuál empezar | David Porto Díaz', summary, schema, primero[id(orden[0])])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
 
 
 def saga_registry_entries(sagas):
@@ -8289,7 +8378,7 @@ def menu_libros(data, books, launches, en_pantalla):
     formatos.append(['Con película o serie', '/recomendaciones/#pantalla=' + extras_amazon.EN_PANTALLA])
     grupo = lambda titulo, enlaces: {'titulo': titulo, 'enlaces': enlaces}  # noqa: E731
     menus = {'/recomendaciones/': [grupo('Novedades y lanzamientos', novedades),
-                                   grupo('Categorías', [['Todas las categorías', CATEGORIES_BASE], *([t['nombre'], t['link']] for t in tipos)]),
+                                   grupo('Categorías', [['Todas las categorías', CATEGORIES_BASE], *([[SAGAS_NOMBRE, SAGAS_BASE]] if amazon_sagas(data) else []), *([t['nombre'], t['link']] for t in tipos)]),
                                    grupo('Kindle, audio y pantalla', formatos)],
              AUTHORS_BASE: [grupo('De los libros', [['Autores', AUTHORS_BASE], *([nombre(k)['muchos'], nombre(k)['base']] for k in oficios_libro.OFICIOS if gente[k])]),
                             grupo('De sus películas y series', [[nombre(k)['muchos'], nombre(k)['base']] for k in oficios_libro.PANTALLA if gente[k]])]}
@@ -8981,7 +9070,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, publi
     view_links += ''.join(f'<li><a href="{LAUNCHES_BASE}{x}/">Próximos lanzamientos de {esc(LAUNCH_GENRES[x]["nombre"])}</a></li>' for x in launches)
     block += '<details class="directory-reading-books"><summary>Ver novedades y formatos</summary><ul class="directory-list">' + view_links + '</ul></details>'
     if sagas:
-        block += '<details class="directory-reading-books"><summary>Ver sagas y su orden de lectura</summary><ul class="directory-list">' + ''.join(f'<li><a href="{saga_url(s)}">{esc(s["nombre"])}</a></li>' for s in sagas) + '</ul></details>'
+        block += '<details class="directory-reading-books"><summary>Ver sagas y su orden de lectura</summary><ul class="directory-list"><li><a href="' + SAGAS_BASE + '">' + SAGAS_NOMBRE + '</a></li>' + ''.join(f'<li><a href="{saga_url(s)}">{esc(s["nombre"])}</a></li>' for s in sagas) + '</ul></details>'
     if categories:
         block += ('<details class="directory-reading-books"><summary>Ver categorías de libros</summary><ul class="directory-list"><li><a href="' + CATEGORIES_BASE + '">Libros por categoría</a></li>'
                   + ''.join(f'<li><a href="{c["link"]}">{esc(c["title"])}</a></li>' for c in categories) + '</ul></details>')
@@ -9124,6 +9213,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     sagas = amazon_sagas(data)
     for saga in sagas:
         outputs[saga_url(saga).lstrip('/') + 'index.html'] = render_saga(saga, data, template)
+    if sagas:
+        outputs[SAGAS_BASE.strip('/') + '/index.html'] = render_sagas_index(sagas, data, template)
     # Una saga que baja de SAGA_MIN_ENTRIES deja de tener página: noindex y vuelta al catálogo, como los géneros.
     for stale in (root / SAGAS_BASE.strip('/')).glob('*/index.html'):
         if stale.relative_to(root).as_posix() not in outputs:
@@ -9220,6 +9311,10 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id': 'reading-publisher-' + p['slug'], 'url': publisher_url(p), 'label': p['nombre'], 'shortLabel': p['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': publisher_url(p).lstrip('/') + 'index.html', **({'searchIndex': False, 'sitemap': False} if publisher_is_thin(p, books, anchor) else {})} for p in active_publishers]
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
     registry['entries'] += saga_registry_entries(sagas)
+    if sagas:
+        registry['entries'].append({'id': 'reading-index-sagas', 'url': SAGAS_BASE, 'label': SAGAS_NOMBRE, 'shortLabel': 'Sagas en orden', 'type': 'article', 'territory': 'recomendaciones',
+                                    'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'],
+                                    'sourceFile': SAGAS_BASE.lstrip('/') + 'index.html'})
     registry['entries'] += parecidos_registry_entries(pilot, by_id)
     registry['entries'] += pantalla_registry_entries(en_pantalla)
     registry['entries'] += oficio_registry_entries(gente)

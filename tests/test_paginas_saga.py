@@ -186,7 +186,28 @@ class PaginasSagaTest(unittest.TestCase):
         self.assertEqual(con['saga_amazon'], {'nombre': 'De la ficha', 'numero': 5})
         self.assertEqual(sin['saga_amazon'], {'nombre': 'Buena', 'numero': 2})
 
+    def test_serie_sin_numero_de_amazon_tiene_pagina(self):
+        """28/12: Amazon nombra la serie «La asistenta» y no numera sus libros; la ficha sí, por el título."""
+        def libro(titulo, serie):
+            b = self.book(titulo, serie or 'x', 1)
+            b['saga_amazon'] = {'nombre': serie} if serie else None
+            return b if serie else {k: v for k, v in b.items() if k != 'saga_amazon'}
+        books = [libro('La criada (La criada 1)', 'La criada'), libro('Vuelve (La criada 2)', 'La criada'), libro('Vigila (La criada 3)', 'La criada'),
+                 libro('Cumbres (Clásicos 1)', None), libro('Cumbres (Clásicos 9)', None), libro('Cumbres (Clásicos 40)', None)]
+        sagas = {s['slug']: s for s in builder.amazon_sagas({'libros': books})}
+        self.assertEqual(list(sagas), ['la-criada'])
+        self.assertEqual([x['numero'] for x in sagas['la-criada']['entregas']], [1, 2, 3])
+
+    def test_indice_de_sagas_enlaza_todas(self):
+        books, data = self.catalogue()
+        sagas = builder.amazon_sagas(data)
+        html = builder.render_sagas_index(sagas, data, self.template)
+        for s in sagas:
+            self.assertIn('href="' + builder.saga_url(s) + '"', html)
+        self.assertEqual(self.item_list(html)['numberOfItems'], len(sagas))
+
     def test_saga_paths_are_publishable(self):
+        self.assertIn("'recomendaciones/sagas/index.html'", (ROOT / 'scripts/ci_content_lane.py').read_text(encoding='utf-8'))
         refresh = importlib.util.spec_from_file_location('publish_reading_refresh_sagas', ROOT / 'scripts/publish-reading-refresh.py')
         publisher = importlib.util.module_from_spec(refresh)
         refresh.loader.exec_module(publisher)
