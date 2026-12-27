@@ -674,10 +674,16 @@ def unir_heredado(report, heredado):
     return {**report, 'new_books': heredadas + [b for b in report['new_books'] if b not in heredadas], 'stats': stats}
 
 
+def exigir_arbol_limpio():
+    cambios = subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).splitlines()
+    if cambios:  # con las rutas: el 27/12 el error no decía cuáles eran
+        raise ValueError(f'La publicación automática exige un checkout limpio: {len(cambios)} ruta(s), {"; ".join(cambios[:10])}')
+
+
 def refresh(*, publish=False):
     config = read_json(ROOT / 'data/reading-intake-config.json')
-    if publish and subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
-        raise ValueError('La publicación automática exige un checkout limpio')
+    if publish:
+        exigir_arbol_limpio()
     if publish and not config.get('autopublish'):
         raise ValueError('Autopublicación desactivada en la configuración')
     if publish:
@@ -2143,8 +2149,8 @@ def puede_publicar_aparte(job, config, *, publish, vuelve):
     Un punto de guardado sin PR no cuenta: la carga siguiente lo traslada sobre el main que haya (`carry`, sin
     rebobinarlo). Contaba, y del 20 al 24/12/2026 el barrido de precios y portadas se saltó cinco noches en verde
     porque cada carga caída dejaba uno: las preventas seguían ocultas a la espera de su cubierta."""
-    if publish and subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
-        raise ValueError('La publicación automática exige un checkout limpio')
+    if publish:
+        exigir_arbol_limpio()
     if publish and not config.get('autopublish'):
         raise ValueError('Autopublicación desactivada en la configuración')
     opened = gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--base', 'main', '--json', 'headRefName')

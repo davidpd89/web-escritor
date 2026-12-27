@@ -4,6 +4,7 @@ scripts/main_verde.py espera a main-contratos.yml si está en curso y, si está 
 de la carga, para antes de consultar las fuentes con la firma anotada para el libro de la noche.
 """
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -143,6 +144,30 @@ class MainVerdeTest(unittest.TestCase):
         self.assertEqual(env['GIT_TERMINAL_PROMPT'], '0')
         self.assertGreater(int(env['GIT_HTTP_LOW_SPEED_LIMIT']), 0)
         self.assertLessEqual(int(env['GIT_HTTP_LOW_SPEED_TIME']), 300)
+
+    def test_los_restos_de_repetir_contratos_no_llegan_a_la_carga(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+
+            def git(*orden):
+                return subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@example.com', *orden], cwd=raiz,
+                                      check=True, capture_output=True, text=True).stdout
+            git('init', '-q')
+            (raiz / '.gitignore').write_text('generado/\n', encoding='utf-8')
+            (raiz / 'pagina.html').write_text('bien\n', encoding='utf-8')
+            git('add', '-A')
+            git('commit', '-qm', 'base')
+            self.assertEqual(mv.limpiar_arbol(raiz, [].append), [])
+            (raiz / 'pagina.html').write_text('a medias\n', encoding='utf-8')
+            for carpeta in ('.pagefind.staging-1', 'generado'):
+                (raiz / carpeta).mkdir()
+                (raiz / carpeta / 'x').write_text('x', encoding='utf-8')
+            avisos = []
+            self.assertEqual(sorted(mv.limpiar_arbol(raiz, avisos.append)), ['.pagefind.staging-1/', 'pagina.html'])
+            self.assertIn('pagina.html', avisos[0])
+            self.assertEqual(git('status', '--porcelain'), '')
+            self.assertEqual((raiz / 'pagina.html').read_text(encoding='utf-8'), 'bien\n')
+            self.assertTrue((raiz / 'generado/x').exists())  # lo ignorado (dependencias, páginas) se queda
 
     def test_las_canceladas_no_cuentan(self):
         self.assertEqual(mv.estado([run(3, conclusion='cancelled'), run(2, conclusion='failure'), run(1)])[0], 'rojo')

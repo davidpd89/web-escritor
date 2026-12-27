@@ -118,7 +118,7 @@ def render(datos: dict, herramienta: str) -> str:
         '<p class="affiliate-disclosure"><strong>Enlaces afiliados:</strong> los enlaces a Amazon España de este bloque '
         f'utilizan el tag <code>{esc(tag)}</code>. Una compra puede generar una pequeña comisión para la web sin coste '
         f'adicional para ti. Ningún autor o editorial ha pagado por aparecer.{consulta} '
-        '<a href="/aviso-legal.html#afiliado">Más detalles en el aviso legal</a>.</p>'
+        '<a href="/aviso-legal#afiliado">Más detalles en el aviso legal</a>.</p>'
         '</section>\n'
         f'    {END}'
     )
