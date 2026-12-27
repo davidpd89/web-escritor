@@ -7,6 +7,7 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -85,6 +86,29 @@ class FichaAudiolibroTests(unittest.TestCase):
         libro = {'id': 'x', 'narradores': ['Otra'], 'duracion_audiolibro_min': 10}
         audit.apply_ficha_completa(libro, {'asin': 'B0AUDIO001', 'fecha': '2026-12-25'}, {'narradores': ['Ana'], 'duracion_min': 99}, {})
         self.assertEqual((libro['narradores'], libro['duracion_audiolibro_min']), (['Otra'], 10))
+
+    def test_la_grabacion_en_otra_lengua_no_es_de_este_libro(self):
+        """«Los perversos narcisistas» enlazaba la grabación francesa, con su narrador y su precio (27/12)."""
+        def paginas(idioma):
+            selector = '<div id="tmm-grid-swatch-AUDIO_DOWNLOAD"><a href="/dp/B0AUDIO001"></a></div>'
+            ficha = con_bloque({'detalles': {'Idioma': 'Español', 'ISBN-13': '978-8401043116'}, 'precios_audible': []}) + selector
+            audio = con_bloque({'detalles': {'Idioma': idioma, 'Narrado por': 'Xavier Percy'}, 'precios_audible': ['12,31 €']})
+            return lambda url: audio if 'B0AUDIO001' in url else ficha
+        def libro():
+            return {'id': 'x', 'isbn13': '9788401043116', 'idioma': 'es', 'titulo': 'Libro de prueba', 'autores': ['A'], 'formato_edicion': 'tapa-blanda',
+                    'narradores': ['Xavier Percy'], 'duracion_audiolibro_min': 287,
+                    'formatos_compra': [{'formato': 'audiolibro', 'url': 'https://www.amazon.es/dp/B0AUDIO001?tag=t-21'}]}
+        with mock.patch.object(market, 'swatch_formats', return_value={'tapa-blanda': '8401043115', 'audiolibro': 'B0AUDIO001'}), \
+                mock.patch.object(market, 'page_ficha', side_effect=lambda _d: {'precios': {'audiolibro': 1231}}):
+            frances = market.audit_book(libro(), paginas('Francés'), '2026-12-27')
+            castellano = market.audit_book(libro(), paginas('Español'), '2026-12-27')
+        self.assertEqual((frances['audiolibro_ajeno'], frances['amazon'], frances['ficha']['precios']), ('B0AUDIO001', {'tapa-blanda': '8401043115'}, {}))
+        self.assertNotIn('narradores', frances['ficha'])
+        self.assertEqual((castellano['amazon']['audiolibro'], castellano['ficha']['narradores']), ('B0AUDIO001', ['Xavier Percy']))
+        self.assertNotIn('idioma_audiolibro', castellano['ficha'])
+        book = libro()
+        self.assertIn('audiolibro_ajeno', audit.apply_ficha(book, frances))
+        self.assertEqual((book['formatos_compra'], book['asin_ajenos'], 'narradores' in book, 'duracion_audiolibro_min' in book), ([], ['B0AUDIO001'], False, False))
 
     def test_validacion_y_conservacion(self):
         self.assertIn('narradores', CAMPOS_LIBRO_FICHA)
