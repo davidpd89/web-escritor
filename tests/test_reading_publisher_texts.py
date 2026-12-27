@@ -95,6 +95,17 @@ class BuilderTest(unittest.TestCase):
             (folder / 'roto.json').write_text('{', encoding='utf-8')
             self.assertEqual(list(builder.load_publisher_texts(Path(tmp))), ['sello-norte'])
 
+    def test_source_titles_recover_their_accents(self):
+        # 27/12: «Telenovela: historias para el corazon», título de una página citada, dejó main en rojo.
+        text = self.text()
+        text['fuentes'][0]['titulo'] = 'Sello Norte: historias para el corazon'
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / builder.PUBLISHER_TEXTS_DIR
+            folder.mkdir(parents=True)
+            (folder / 'sello-norte.json').write_text(json.dumps(text, ensure_ascii=False), encoding='utf-8')
+            titles = [f['titulo'] for f in builder.load_publisher_texts(Path(tmp))['sello-norte']['fuentes']]
+        self.assertIn('Sello Norte: historias para el corazón', titles)
+
     def test_incomplete_nested_entries_are_ignored_not_a_crash(self):
         # «faq»: [{}] pasaba la validación y la construcción caía con KeyError al pintar la ficha (Codex, #1721).
         rotos = {'faq-vacia': {'faq': [{}]}, 'coleccion-sin-texto': {'colecciones': [{'nombre': 'X'}]},

@@ -48,6 +48,10 @@ class Detector(unittest.TestCase):
 
     def test_isbn_de_autor_editor_y_asin_sin_isbn(self):
         self.assertIn('978-84-09', auto.motivo(libro(isbn13='9788409123456')))
+        # «GTA VI», de «Jack Press» como autor y como sello: el ISBN es de Lulu (27/12).
+        self.assertIn('9780557', auto.motivo(libro(isbn13='9780557000005', editorial='Jack Press', autores=['Jack Press'])))
+        self.assertIn('9798237', auto.motivo(libro(isbn13='9798237000009', editorial='Grupo Editorial Inventado')))
+        self.assertIsNone(auto.motivo(libro(isbn13='9798217000003', editorial='Penguin Workshop')))
         self.assertIn('ASIN', auto.motivo(libro(isbn13='', asin='B0ABCDEFGH')))
         self.assertIsNone(auto.motivo(libro(isbn13='', asin='8433900000')))
 
