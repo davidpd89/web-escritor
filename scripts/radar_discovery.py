@@ -28,6 +28,9 @@ from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import radar_bdns  # noqa: E402
+
 AGENT = 'DavidPortoRadarDiscovery/1.0 (+https://davidportodiaz.com)'
 CONVOCA_URL = 'https://convocaliteraria.com/contests-open.json'
 BDNS_SEARCH = 'https://www.infosubvenciones.es/bdnstrans/api/convocatorias/busqueda'
@@ -43,7 +46,7 @@ AGGREGATORS = ('escritores.org', 'convocaliteraria.com', 'letrasenconcurso.com',
 # En BDNS también salen subvenciones para ORGANIZAR un certamen: no son convocatorias para escritores.
 # «Subvención» a secas no basta para descartar: muchos premios municipales en metálico se tramitan como
 # subvención en concurrencia competitiva (GPT r2, 09/12). Se descarta la financiación del certamen, no el premio.
-BDNS_NOT_FOR_WRITERS = re.compile(r'nominativ|convenio|organizaci[oó]n de|aportaci[oó]n|transferencia|'
+BDNS_NOT_FOR_WRITERS = re.compile(r'nominativ|centros? (?:escolares|educativos|docentes)|para llevar a cabo|en (?:valenci|catal)[aà]|convenio|organizaci[oó]n de|aportaci[oó]n|transferencia|'
                                   r'subvenci[oó]n (?:directa|para (?:la )?(?:celebraci|realizaci|organizaci))', re.I)
 # BOE: sumario diario por la API de datos abiertos (sin clave). Secciones III (otras disposiciones) y V-B
 # (otros anuncios oficiales), donde salen las convocatorias y sus extractos. Unos días hacia atrás para que
@@ -164,6 +167,56 @@ def tier(cand: dict) -> tuple[str, list[str]]:
     return ('lista' if not flags else 'revisar'), flags
 
 
+# Convoca escribe algunas fichas en catalán aunque el certamen admita castellano: esas no se copian a una web en español.
+CATALAN = re.compile(r"\b(?:premi|premis|amb|publicaci[óo]|i el|i la|els|dels|obres|segon|jurat|fulls|paraules|p[àa]gines|una?s? relats?)\b|[lL]·l|\bd'", re.I)
+UNIDADES = ('páginas', 'palabras', 'versos', 'caracteres')
+CAMPO_MAX = 220
+
+
+def _corto(texto) -> str:
+    """Texto de Convoca listo para la ficha: en español, sin saltos y cortado entre palabras."""
+    texto = ' '.join(str(texto or '').split()).strip(' .;,')
+    if not texto or CATALAN.search(texto):
+        return ''
+    if len(texto) > CAMPO_MAX:
+        texto = texto[:CAMPO_MAX].rsplit(' ', 1)[0].rstrip(' ,;:.(') + '…'
+    return texto[:1].upper() + texto[1:]
+
+
+def _miles(n) -> str:
+    return f'{n:,}'.replace(',', '.') if n >= 10000 or n % 1000 == 0 and n >= 1000 else f'{n}'
+
+
+def extension(length: dict) -> str:
+    """«Entre 5 y 15 páginas», «Hasta 4.000 caracteres»; '' si Convoca no da la medida."""
+    lo, hi, unidad = length.get('min'), length.get('max'), length.get('unit')
+    if unidad not in UNIDADES or not (lo or hi):
+        return ''
+    if lo and hi:
+        return f'{_miles(lo)} {unidad}' if lo == hi else f'Entre {_miles(lo)} y {_miles(hi)} {unidad}'
+    return f'Hasta {_miles(hi)} {unidad}' if hi else f'Desde {_miles(lo)} {unidad}'
+
+
+def datos_convoca(item: dict) -> dict:
+    """Premio, quién puede participar y cómo se envía, tal como los da Convoca (CC BY 4.0). Lo que no consta, no sale."""
+    elig = item.get('eligibility') or {}
+    quien = _corto(elig.get('open_to'))
+    if elig.get('no_restrictions') and quien.lower() == 'sin restricciones':
+        quien = 'Cualquier persona, sin límite de edad, residencia ni nacionalidad'
+    quien = re.sub(r'^Mayores (\d+)', r'Mayores de \1', re.sub(r'^Menores (\d+)', r'Menores de \1', quien))
+    envio = item.get('submission') or {}
+    como = [extension(item.get('length') or {})]
+    if envio.get('by_email') is not None:
+        como.append('se envía por correo electrónico' if envio['by_email'] else 'no se envía por correo electrónico')
+    if envio.get('anonymous'):
+        como.append('con seudónimo o plica')
+    if elig.get('unpublished_work'):
+        como.append('obra inédita')
+    como = '; '.join(x for x in como if x)
+    out = {'prize': _corto(item.get('prize_text')), 'eligibility': quien, 'submission_mode': como[:1].upper() + como[1:]}
+    return {k: v for k, v in out.items() if v}
+
+
 def from_convoca(payload: dict, today: date, min_days: int) -> list[dict]:
     out = []
     for item in payload.get('contests', []):
@@ -187,7 +240,7 @@ def from_convoca(payload: dict, today: date, min_days: int) -> list[dict]:
             'organizer': item.get('entity') or '', 'country': item.get('country') or '', 'deadline': deadline.isoformat(),
             'official_url': official[0] if official else '', 'discovery_url': item.get('convoca_url') or item.get('source_url') or '',
             'fee': 'gratis' if fee.get('free') else ('de pago' if fee.get('amount_eur') else 'no consta'),
-            'genres': item.get('genre') or [], 'restricted': bool(eligibility.get('residence') or eligibility.get('nationality')
+            'genres': item.get('genre') or [], **datos_convoca(item), 'restricted': bool(eligibility.get('residence') or eligibility.get('nationality')
                                                                    or eligibility.get('age_max')),
         })
     return out
@@ -257,7 +310,12 @@ def enrich_bdns(cands: list[dict], get, today: date, min_days: int) -> list[dict
             continue
         if 'direct' in str(detail.get('tipoConvocatoria') or '').lower():
             continue  # concesión directa: no hay concurso al que presentarse
-        end = str(detail.get('fechaFinSolicitud') or '')[:10]
+        end = radar_bdns.fecha_fin(detail)
+        completo = ' '.join(str(detail.get('descripcion') or cand['title']).split())
+        if BDNS_NOT_FOR_WRITERS.search(completo):
+            continue
+        cand['title'] = radar_bdns.titulo(completo)[:200] or cand['title']  # la búsqueda corta el texto; la ficha, no
+        cand['organizer'] = radar_bdns.sin_gritos(cand['organizer'])
         if end:
             try:
                 if date.fromisoformat(end) < today + timedelta(days=min_days):
@@ -265,9 +323,9 @@ def enrich_bdns(cands: list[dict], get, today: date, min_days: int) -> list[dict
                 cand['deadline'] = end
             except ValueError:
                 pass
-        docs = [d for d in detail.get('documentos') or [] if isinstance(d, dict) and d.get('id')]
+        docs = radar_bdns.bases(detail)
         if docs:
-            cand['bases_url'] = BDNS_DOCUMENT + str(docs[0]['id'])
+            cand['bases_url'] = BDNS_DOCUMENT + str(docs[0])
         text = ' '.join(str(a.get('texto') or '') for a in detail.get('anuncios') or [] if isinstance(a, dict))
         signals = text_signals(text)
         if signals['fee']:

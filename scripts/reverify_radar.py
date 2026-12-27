@@ -19,6 +19,9 @@ import urllib.request
 from datetime import date, timedelta
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import radar_bdns  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data' / 'radar-opportunities.json'
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre',
@@ -88,9 +91,15 @@ def texto_pdf(raw: bytes) -> str:
         return ''
 
 
-def descargar(url: str, timeout: int = 25) -> str:
+def _abrir(url: str, timeout: int = 25) -> bytes:
     req = urllib.request.Request(url, headers={'User-Agent': UA})
-    raw = urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()).read()
+    return urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()).read()
+
+
+def descargar(url: str, timeout: int = 25) -> str:
+    if num := radar_bdns.numero(url):  # su página se pinta con JavaScript: se lee la ficha y las bases por su API
+        return radar_bdns.en_texto(num, lambda u: _abrir(u, timeout), texto_pdf)
+    raw = _abrir(url, timeout)
     if raw[:5] == b'%PDF-':
         return texto_pdf(raw)
     return raw.decode('utf-8', 'ignore')
