@@ -165,6 +165,23 @@ class RevisionDeSagas(unittest.TestCase):
             [['Criaturas imposibles: Gran fenómeno: 1'], ['Criaturas imposibles 2']]])
 
 
+class NombreDeAmazon(unittest.TestCase):
+    def test_no_grita_y_lleva_el_articulo_delante(self):
+        for amazon, textos, visto in (
+                ('HARRY POTTER', ['Harry Potter y el cáliz de fuego'], 'Harry Potter'),
+                ('LA BENDICION DEL OFICIAL', ['Vuelve La bendición del oficial, la serie.'], 'La bendición del oficial'),
+                ('CHICOS DE TOMMEN, LOS', [], 'Los chicos de tommen'),
+                ('CHICOS DE TOMMEN, LOS', ['Llega al colegio Tommen en enero.'], 'Los chicos de Tommen'),
+                ('TRILOGÍA DE LA FAMILIA COLE', ['Conoce a la familia de Ethan Cole.'], 'Trilogía de la familia Cole'),
+                ('SERIE OUTLANDER', [], 'Outlander'), ('OBRA PERIODÍSTICA', [], 'Obra periodística'),
+                ('DUNAS', ['Dunas 2'], 'Dunas'), ('GOAT', [], 'GOAT'),
+                ('Chica Lobo, La/Wolf Girl', [], 'La Chica Lobo/Wolf Girl'),
+                ('Perla, la súper perrita', [], 'Perla, la súper perrita'),
+                ('Vuelo Y Gloria', [], 'Vuelo y Gloria'),
+                ('Los Diarios de la Boticaria', [], 'Los Diarios de la Boticaria')):
+            self.assertEqual(orden_sagas.nombre_saga(amazon, textos), visto)
+
+
 class PieDeLaFicha(unittest.TestCase):
     def test_siguiente_sigue_la_saga_y_la_otra_edicion_comparte_vecinos(self):
         ranked = ['/l/a/', '/l/casa/', '/l/m/', '/l/secreto/', '/l/secreto-bolsillo/', '/l/vigila/', '/l/z/']

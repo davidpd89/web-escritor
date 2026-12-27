@@ -80,6 +80,7 @@ FIRMA_FUNCION = re.compile(r'\s?\((?:coordinador|coordinadora|editor|editora|dir
 FIRMA_NACIMIENTO = re.compile(r'\s\(?1\d{3}-\)?$')
 FIRMA_VARIOS = re.compile(r'^\W*(?:(?:vv\.?\s?aa\.?|aa\.?\s?vv\.?)\W+varios autores|varios autores\W+(?:vv\.?\s?aa|aa\.?\s?vv)\.?)\W*$', re.I)
 ROMANO = re.compile(r'^[IVXLCDM]+$')
+SIGLA = re.compile(r'^[^AEIOUÁÉÍÓÚÜY]+$|AAA')  # «Trisha Greenhalgh OBE FRCP», «Duane E. Haines PhD FAAAS»
 
 
 def _apellido_gritado(nombre):
@@ -92,7 +93,8 @@ def _apellido_gritado(nombre):
     while i > 1 and re.fullmatch(r'[^\W\d_]{3,}(?:-[^\W\d_]{3,})?', palabras[i - 1]) and palabras[i - 1].isupper():
         i -= 1
     cola = palabras[i:]
-    if not cola or not any(len(w) >= 5 for w in cola) or any(ROMANO.match(w) for w in cola):
+    if (not cola or not any(len(w) >= 5 for w in cola) or any(ROMANO.match(w) or SIGLA.search(w) for w in cola)
+            or palabras[i - 1].endswith(')')):
         return nombre
     return ' '.join(palabras[:i] + ['-'.join(t.capitalize() for t in w.split('-')) for w in cola])
 

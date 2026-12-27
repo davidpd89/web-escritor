@@ -206,7 +206,8 @@ class FirmasPegadas(unittest.TestCase):
 
     def test_se_quedan(self):
         for nombre in ('Papa León XIV', 'RBA Coleccionables España', 'Aranzadi LA LEY', 'Luis NCT', 'Autora Anonima', 'Carlton Mellick III', 'SHYATAN',
-                       'Asociación Española de Catequetas AECA', 'Edith Wharton', 'Editorial Colex S.L.', 'Autores del siglo XXI', '3_jokseom', 'Anónimo García'):
+                       'Asociación Española de Catequetas AECA', 'Edith Wharton', 'Editorial Colex S.L.', 'Autores del siglo XXI', '3_jokseom', 'Anónimo García',
+                       'Trisha Greenhalgh OBE FRCP FRCGP', 'Duane E. Haines PhD FAAAS FAAA', 'Grupo ECoST (European Standards) ECOST'):
             libro = {'autores': [nombre]}
             self.assertEqual(n.normalizar_autores(libro), 0, f'{nombre} -> {libro}')
 
