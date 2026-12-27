@@ -1,4 +1,3 @@
-# Carga [52028166419](https://github.com/davidpd89/web-escritor/actions/runs/52028166419)
+# Carga [52030764875](https://github.com/davidpd89/web-escritor/actions/runs/52030764875)
 
-- 01:25 · min 5 · Altas
-- 01:56 · min 36 · Precios y formatos
+- 02:01 · min 1 · Montaje: 1302 altas, 0 actualizados
