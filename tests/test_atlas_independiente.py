@@ -11,7 +11,8 @@ def test_ninguna_pagina_del_atlas_carga_hojas_ni_codigo_del_catalogo():
     assert paginas
     ajenas = [(p.relative_to(ROOT).as_posix(), x) for p in paginas
               for x in re.findall(r'(?:href|src)="/assets/([^"?]+)', p.read_text(encoding='utf-8'))
-              if x.startswith(('reading-', 'v1-recommendations', 'v1-tools'))]
+              # Las portadas (reading-covers/) son imágenes de los libros, no hojas ni código del catálogo (26/12).
+              if x.startswith(('reading-', 'v1-recommendations', 'v1-tools')) and not x.startswith('reading-covers/')]
     assert ajenas == []
 
 

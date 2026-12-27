@@ -21,7 +21,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -155,6 +155,8 @@ class Atlas:
         self.routes = {r["id"]: r for r in catalogue["routes"] if r["status"] == "approved"}
         self.sources = {s["id"]: s for s in catalogue["sources"]}
         self.pages = editorial["pages"]
+        self.cities: list[dict] = []
+        self.city_by_slug: dict[str, dict] = {}
         # Solo las relaciones aprobadas se muestran; las demás son mesa editorial.
         self.rels = [r for r in catalogue["relationships"] if r["status"] == "approved"]
         self.rels_by_place: dict[str, list[dict]] = {}
@@ -563,6 +565,9 @@ def render_entry(atlas: Atlas, slug: str) -> str:
     if page.get("related"):
         related = "".join(f'<li><a href="/atlas-literario/{r}/">{esc(atlas.pages[r]["title"])}</a></li>' for r in page["related"])
         aside.append(f'<section aria-labelledby="atlas-relacionado"><h2 id="atlas-relacionado">Sigue por aquí</h2><ul class="atlas-plain">{related}</ul></section>')
+    city = atlas.city_by_slug.get(slug)
+    if city:
+        extra.append(faq_jsonld(canonical, city_faq(city)))
     schema = jsonld(canonical, page["title"], page["description"], atlas.ed["verified"], crumbs, extra)
     sections = "".join(f'<h2>{esc(s["h"])}</h2>' + "".join(f"<p>{esc(p)}</p>" for p in s["p"]) for s in page["sections"])
     main = (
@@ -571,11 +576,320 @@ def render_entry(atlas: Atlas, slug: str) -> str:
         + hero(f"{KIND_LABEL[kind]} · {page['country_label']}", page["title"], page["lead"])
         + f'<div class="atlas-article"><div class="atlas-article__main" data-pagefind-filter="atlas_entity:{kind}">{sections}</div>'
         + f'<aside class="atlas-aside" aria-label="Datos de la ficha">{"".join(aside)}</aside></div>'
+        + (city_blocks(city) if city else "")
         + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(atlas.ed["verified"])}">{esc(atlas.ed["verified"])}</time>. '
         + 'Si ves un error, escríbenos desde la <a href="/metodologia-editorial/">metodología editorial</a>.</p>'
         + '<p><a href="/atlas-literario/">← Todo el Atlas</a></p></section></main>'
     )
     return wrap(title, page["description"], canonical, schema, main)
+
+
+# ------------------------------------------------------- ciudades (David, 26/12/2026)
+# El Atlas se recorre por ciudades, como el catálogo de libros: índice con el panel común de listados (filtros, buscador,
+# orden, tarjetas) y una página por ciudad con libros ambientados allí, autores que nacieron, vivieron o murieron allí,
+# lugares que salen en los libros y preguntas. Datos: data/atlas/ciudades.json (scripts/atlas_ciudades.py), cada
+# relación con su fuente. Las ciudades que ya tenían ficha conservan su dirección y su texto, y suman los bloques.
+
+AMAZON_REL = 'rel="sponsored nofollow noopener noreferrer" target="_blank"'
+PLACE_KIND = {"se nombra en el libro": "Sale en un libro", "vivió allí": "Vivió allí", "museo o casa": "Museo o casa",
+              "rodaje": "Rodaje"}
+AUTHORS_SHOWN = 24  # el resto, en un desplegable: Madrid tiene 177 y la página no se acababa en el móvil
+CITY_ORDER = (("relevancia", "Más contenido"), ("autores", "Más autores"), ("libros", "Más libros"),
+              ("lugares", "Más lugares"), ("az", "Nombre · A-Z"))
+
+
+def _brc():
+    """Piezas comunes de los listados del catálogo (panel de filtros, grupos de casillas): el mismo HTML que libros,
+    autores y editoriales. Solo el marcado: el Atlas no carga la hoja ni el código del catálogo (David, 25/12)."""
+    if "build_reading_catalogue" not in sys.modules:
+        _load("build_reading_catalogue", "build-reading-catalogue.py")
+    return sys.modules["build_reading_catalogue"]
+
+
+def load_cities(data_path: Path) -> list[dict]:
+    path = data_path.parent / "ciudades.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))["ciudades"]
+
+
+def city_url(city: dict) -> str:
+    return f"/atlas-literario/{city['slug']}/"
+
+
+def plural(n: int, one: str, many: str) -> str:
+    return f"{n} {one if n == 1 else many}"
+
+
+def city_counts(city: dict) -> str:
+    parts = [plural(len(city["autores"]), "autor", "autores"), plural(len(city["libros"]), "libro", "libros")]
+    if city["lugares"]:
+        parts.append(plural(len(city["lugares"]), "lugar", "lugares"))
+    return " · ".join(parts)
+
+
+def city_lead(city: dict) -> str:
+    bits = []
+    if city["autores"]:
+        bits.append(f"{plural(len(city['autores']), 'autor del catálogo nació, vivió o murió', 'autores del catálogo nacieron, vivieron o murieron')} en {city['nombre']}")
+    if city["libros"]:
+        bits.append(f"{plural(len(city['libros']), 'libro se ambienta', 'libros se ambientan')} en sus calles")
+    if city["lugares"]:
+        bits.append(f"{plural(len(city['lugares']), 'lugar de la ciudad sale', 'lugares de la ciudad salen')} en libros o en la vida de sus autores")
+    text = "; ".join(bits)
+    return text[0].upper() + text[1:] + "." if text else ""
+
+
+def cover_img(src: str | None, w, h, alt: str = "") -> str:
+    if not src:
+        return '<span class="atlas-cover atlas-cover--empty" aria-hidden="true"></span>'
+    size = f' width="{int(w)}" height="{int(h)}"' if w and h else ""
+    return f'<img class="atlas-cover" src="{esc(src)}" alt="{esc(alt)}"{size} loading="lazy" decoding="async">'
+
+
+def render_city_card(city: dict) -> str:
+    covers = "".join(cover_img(b.get("portada"), b.get("portada_ancho"), b.get("portada_alto")) for b in city["libros"][:3])
+    if not covers:
+        faces = [a["foto"] for a in city["autores"] if a.get("foto")][:3]
+        covers = "".join(f'<img class="atlas-face" src="{esc(f)}" alt="" width="64" height="64" loading="lazy" decoding="async">' for f in faces)
+    has = [k for k in ("autores", "libros", "lugares") if city[k]]
+    names = ", ".join(a["nombre"] for a in city["autores"][:3])
+    attrs = card_attrs(
+        pais=slug_id(city.get("pais") or "otros"), tiene=" ".join(has), title=city["nombre"],
+        autores=str(len(city["autores"])), libros=str(len(city["libros"])), lugares=str(len(city["lugares"])),
+        search=" ".join([city["nombre"], city.get("pais") or ""] + [a["nombre"] for a in city["autores"]]
+                        + [b["titulo"] for b in city["libros"]] + [p["nombre"] for p in city["lugares"]]),
+    )
+    return (
+        f'<li class="catalogue-card atlas-card atlas-city-card" data-atlas-card {attrs}>'
+        f'<a class="atlas-city-card__media" href="{city_url(city)}" tabindex="-1" aria-hidden="true">{covers}</a>'
+        f'<p class="atlas-card__meta"><span>Ciudad</span><span>{esc(city.get("pais") or "")}</span></p>'
+        f'<h3><a href="{city_url(city)}">{esc(city["nombre"])}</a></h3>'
+        f'<p class="atlas-card__summary">{esc(city_counts(city))}</p>'
+        + (f'<p class="atlas-city-card__names">{esc(names)}</p>' if names else "")
+        + f'<p class="atlas-card__actions"><a class="text-action" href="{city_url(city)}">Ver ciudad'
+        f'<span class="sr-only">: {esc(city["nombre"])}</span></a></p></li>'
+    )
+
+
+def other_pages(atlas: Atlas, cities: list[dict]) -> list[tuple[str, dict]]:
+    """Fichas del Atlas que no son una ciudad del índice (bibliotecas, librerías, rutas, barrios): siguen enlazadas."""
+    city_slugs = {c["slug"] for c in cities}
+    return [(slug, page) for slug, page in atlas.pages.items() if slug not in city_slugs]
+
+
+def render_city_hub(atlas: Atlas, cities: list[dict]) -> str:
+    brc = _brc()
+    title = "Atlas literario: ciudades, autores y libros | David Porto Díaz"
+    description = (f"{len(cities)} ciudades con los autores que nacieron o vivieron en ellas, los libros que se ambientan "
+                   "allí y los lugares que salen en sus páginas. Filtra por país y busca por autor o libro.")
+    countries: dict[str, str] = {}
+    counts: dict[tuple, int] = {}
+    for c in cities:
+        key = slug_id(c.get("pais") or "otros")
+        countries[key] = c.get("pais") or "Otros"
+        counts[("pais", key)] = counts.get(("pais", key), 0) + 1
+        for k in ("autores", "libros", "lugares"):
+            if c[k]:
+                counts[("tiene", k)] = counts.get(("tiene", k), 0) + 1
+    country_opts = sorted(countries.items(), key=lambda kv: -counts[("pais", kv[0])])
+    facets = (brc.facet_group("pais", "País", country_opts, False, counts)
+              + brc.facet_group("tiene", "Qué encontrarás", [("autores", "Autores de la ciudad"),
+                                                              ("libros", "Libros ambientados allí"),
+                                                              ("lugares", "Lugares en los libros")], False, counts))
+    search = ('<label class="catalogue-search"><span class="sr-only">Buscar por ciudad, autor o libro</span>'
+              '<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" '
+              'placeholder="Buscar por ciudad, autor o libro"></label>')
+    order = ('<label><span class="sr-only">Ordenar</span><select name="orden" data-filter="orden" data-atlas-sort>'
+             + "".join(f'<option value="{v}">{esc(t)}</option>' for v, t in CITY_ORDER) + "</select></label>")
+    panel = brc.filter_panel(search, facets, "")
+    grid = "".join(render_city_card(c) for c in cities)
+    others = other_pages(atlas, cities)
+    other_html = ""
+    if others:
+        rows = "".join(
+            f'<li><a href="/atlas-literario/{slug}/">{esc(page["title"])}</a><small>{esc(KIND_LABEL[atlas.kind(slug)])} · '
+            f'{esc(page["country_label"])}</small></li>' for slug, page in others)
+        other_html = (f'<section class="atlas-others" aria-labelledby="atlas-otras"><h2 id="atlas-otras">Bibliotecas, librerías y rutas</h2>'
+                      f'<ul class="atlas-stops atlas-stops--plain">{rows}</ul></section>')
+    section = (
+        '<section class="catalogue-section" id="catalogo" aria-label="Buscar en el Atlas literario">'
+        f'<div class="catalogue-layout">{panel}'
+        '<div class="catalogue-main"><div class="catalogue-results-head"><h2>Ciudades</h2>'
+        f'<p role="status" aria-live="polite" data-atlas-count>{len(cities)} resultados</p>{order}</div>'
+        f'<ul class="catalogue-grid atlas-grid atlas-city-grid">{grid}</ul>'
+        '<p class="atlas-empty" data-atlas-empty hidden>No hay ciudades con esa combinación. Quita algún filtro.</p>'
+        '<p class="atlas-more" data-atlas-more-wrap hidden><button type="button" data-atlas-more>Mostrar más</button></p>'
+        '</div></div></section>'
+    )
+    schema = jsonld(
+        ATLAS_URL, title, description, atlas.ed["verified"], [("Inicio", SITE + "/"), ("Atlas literario", None)],
+        [{"@type": "ItemList", "@id": ATLAS_URL + "#list", "itemListElement": [
+            {"@type": "ListItem", "position": i, "url": SITE + city_url(c), "name": c["nombre"]} for i, c in enumerate(cities, 1)]}],
+    )
+    main = (
+        '<main id="contenido" tabindex="-1" class="v1-main reading-catalogue atlas-catalogue" data-family="atlas">'
+        + breadcrumb_html([("Inicio", "/"), ("Atlas literario", None)])
+        + hero("Ciudades literarias", "Atlas literario",
+               "Cada ciudad con sus autores, los libros que pasan en ella y los lugares que salen en sus páginas. "
+               "Todo con su fuente.")
+        + section + other_html
+        + f'<section class="atlas-tail"><p>Revisión del Atlas: <time datetime="{esc(atlas.ed["verified"])}">{esc(atlas.ed["verified"])}</time></p>'
+        + '<p><a href="/recomendaciones/">Libros recomendados</a></p></section></main>'
+    )
+    return wrap(title, description, ATLAS_URL, schema, main, hub=True)
+
+
+def source_link(url: str | None, label: str = "Fuente") -> str:
+    if not url:
+        return ""
+    return f' <a class="atlas-source" href="{esc(url)}" rel="noopener noreferrer">{esc(label)}</a>'
+
+
+def books_block(city: dict) -> str:
+    if not city["libros"]:
+        return ""
+    items = "".join(
+        f'<li class="atlas-book">'
+        f'<a class="atlas-book__cover" href="/recomendaciones/libros/{esc(b["slug"])}/">'
+        f'{cover_img(b.get("portada"), b.get("portada_ancho"), b.get("portada_alto"), "Portada de " + b["titulo"])}</a>'
+        f'<a class="atlas-book__title" href="/recomendaciones/libros/{esc(b["slug"])}/">{esc(b["titulo"])}</a>'
+        f'<span class="atlas-book__author">{esc(", ".join(b["autores"][:2]))}</span>'
+        + (f'<a class="catalogue-buy-link atlas-book__buy" href="{esc(b["amazon"])}" {AMAZON_REL}>Ver en Amazon'
+           f'<span class="sr-only">: {esc(b["titulo"])} (otra pestaña, enlace de afiliado)</span></a>' if b.get("amazon") else "")
+        + f'<small class="atlas-book__why">{esc("Lo dice la sinopsis de la editorial" if "sinopsis" in b["relacion"] else "Lo recoge Wikidata")}'
+        f'{source_link(b.get("fuente"))}</small></li>'
+        for b in city["libros"])
+    return (f'<section class="atlas-block" aria-labelledby="atlas-libros"><h2 id="atlas-libros">Libros ambientados en {esc(city["nombre"])}</h2>'
+            f'<div class="atlas-carousel" tabindex="0" aria-label="Libros ambientados en {esc(city["nombre"])}"><ul class="atlas-books">{items}</ul></div>'
+            '<p class="atlas-note">Los enlaces de Amazon son de afiliado: si compras, el autor recibe una pequeña comisión.</p></section>')
+
+
+def authors_block(city: dict) -> str:
+    if not city["autores"]:
+        return ""
+    def person(a: dict) -> str:
+        return (
+        '<li class="atlas-person">'
+        + (f'<img class="atlas-face" src="{esc(a["foto"])}" alt="" width="64" height="64" loading="lazy" decoding="async">' if a.get("foto")
+           else '<span class="atlas-face atlas-face--empty" aria-hidden="true"></span>')
+        + f'<span><a href="/recomendaciones/autores/{esc(a["slug"])}/">{esc(a["nombre"])}</a>'
+        f'<small>{esc(", ".join(a["relaciones"]).capitalize())}{" · " + plural(a["libros"], "libro", "libros") + " en el catálogo" if a.get("libros") else ""}'
+        f'{source_link(a.get("fuente"), "Wikidata")}</small></span></li>')
+    shown, rest = city["autores"][:AUTHORS_SHOWN], city["autores"][AUTHORS_SHOWN:]
+    more = (f'<details class="atlas-more-people"><summary>Ver {plural(len(rest), "autor más", "autores más")}</summary>'
+            f'<ul class="atlas-people">{"".join(person(a) for a in rest)}</ul></details>') if rest else ""
+    return (f'<section class="atlas-block" aria-labelledby="atlas-autores"><h2 id="atlas-autores">Autores de {esc(city["nombre"])}</h2>'
+            f'<ul class="atlas-people">{"".join(person(a) for a in shown)}</ul>{more}</section>')
+
+
+def place_sentence(p: dict) -> str:
+    author = p.get("autor_nombre")
+    book = p.get("libro_titulo")
+    link_author = f'<a href="/recomendaciones/autores/{esc(p["autor"])}/">{esc(author)}</a>' if author else ""
+    link_book = f'<a href="/recomendaciones/libros/{esc(p["libro_slug"])}/">{esc(book)}</a>' if book else ""
+    if p["tipo"] == "se nombra en el libro":
+        if link_book:
+            return f"Sale en {link_book}" + (f", de {link_author}" if link_author else "")
+        return f"Sale en {esc(p.get('obra') or 'una obra')}, de {link_author}" if link_author else "Sale en un libro"
+    if p["tipo"] == "vivió allí":
+        return f"{link_author} vivió aquí"
+    if p["tipo"] == "museo o casa":
+        return f"Museo o casa dedicada a {link_author}"
+    return f"Rodaje de {esc(p.get('obra') or 'una adaptación')}, de {link_author}"
+
+
+def places_block(city: dict) -> str:
+    if not city["lugares"]:
+        return ""
+    items = "".join(
+        f'<li><strong>{esc(p["nombre"])}</strong><span class="atlas-tag">{esc(PLACE_KIND[p["tipo"]])}</span>'
+        f'<small>{place_sentence(p)}.{source_link(p.get("fuente"))}</small></li>'
+        for p in city["lugares"])
+    return (f'<section class="atlas-block" aria-labelledby="atlas-sitios"><h2 id="atlas-sitios">Lugares de {esc(city["nombre"])} en los libros</h2>'
+            f'<ul class="atlas-stops atlas-stops--plain atlas-places">{items}</ul></section>')
+
+
+def city_faq(city: dict) -> list[tuple[str, str]]:
+    name = city["nombre"]
+    out = []
+    if city["autores"]:
+        born = [a["nombre"] for a in city["autores"] if "nació allí" in a["relaciones"]][:6]
+        top = ", ".join(born or [a["nombre"] for a in city["autores"][:6]])
+        out.append((f"¿Qué escritores nacieron o vivieron en {name}?",
+                    f"En el catálogo hay {plural(len(city['autores']), 'autor', 'autores')} con {name} como lugar de nacimiento, "
+                    f"residencia o muerte según Wikidata. Entre ellos: {top}."))
+    if city["libros"]:
+        titles = ", ".join(f"«{b['titulo']}»" for b in city["libros"][:5])
+        out.append((f"¿Qué libros están ambientados en {name}?",
+                    f"{plural(len(city['libros']), 'libro del catálogo se ambienta', 'libros del catálogo se ambientan')} en {name} "
+                    f"según su sinopsis editorial o Wikidata. Por ejemplo: {titles}."))
+    if city["lugares"]:
+        sites = ", ".join(dict.fromkeys(p["nombre"] for p in city["lugares"]))
+        sites = sites if len(sites) < 260 else sites[:257].rsplit(",", 1)[0] + "…"
+        out.append((f"¿Qué lugares de {name} salen en libros?",
+                    f"Con fuente documentada: {sites}. Cada uno indica si sale en un libro, si un autor vivió allí, si es una casa "
+                    "o museo o si fue escenario de un rodaje."))
+    out.append(("¿De dónde salen estos datos?",
+                "Los autores y los lugares, de Wikidata (datos abiertos CC0); los libros, de las sinopsis de las editoriales del "
+                "catálogo, buscando frases que digan dónde pasa la historia. Cada dato enlaza a su fuente."))
+    return out
+
+
+def faq_block(faq: list[tuple[str, str]]) -> str:
+    items = "".join(f'<details class="atlas-faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)
+    return f'<section class="atlas-block" aria-labelledby="atlas-preguntas"><h2 id="atlas-preguntas">Preguntas</h2>{items}</section>'
+
+
+def faq_jsonld(canonical: str, faq: list[tuple[str, str]]) -> dict:
+    return {"@type": "FAQPage", "@id": canonical + "#faq", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+
+
+def city_blocks(city: dict) -> str:
+    return (f'<div class="atlas-city" data-pagefind-filter="atlas_entity:destination">'
+            + books_block(city) + authors_block(city) + places_block(city) + faq_block(city_faq(city)) + "</div>")
+
+
+def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
+    canonical = f"{SITE}{city_url(city)}"
+    name = city["nombre"]
+    # Dos ciudades con el mismo nombre (Cambridge, Portland): el país distingue título y encabezado.
+    if sum(1 for c in cities if c["nombre"] == name) > 1:
+        wiki = unquote(urlsplit(city.get("wikipedia") or "").path.rsplit("/", 1)[-1]).replace("_", " ")
+        name = wiki if wiki.startswith(name + " (") else f"{name} ({city.get('pais') or city['qid']})"
+    title = f"{name}: autores, libros y lugares | Atlas literario"
+    if len(title) > 75:
+        title = f"{name} | Atlas literario"
+    description = f"{city_lead(city)} Atlas literario de {name}, con la fuente de cada dato."
+    if len(description) > 160:
+        description = f"Autores, libros y lugares literarios de {name}: {city_counts(city)}, con la fuente de cada dato."
+    crumbs = [("Inicio", SITE + "/"), ("Atlas literario", ATLAS_URL), (name, None)]
+    faq = city_faq(city)
+    place = {"@type": "City", "@id": canonical + "#city", "name": name}
+    if city.get("coord"):
+        place["geo"] = {"@type": "GeoCoordinates", "latitude": city["coord"][0], "longitude": city["coord"][1]}
+    if city.get("wikipedia"):
+        place["sameAs"] = [city["wikipedia"], f"https://www.wikidata.org/wiki/{city['qid']}"]
+    schema = jsonld(canonical, title.split(" | ")[0], description, atlas.ed["verified"], crumbs, [place, faq_jsonld(canonical, faq)])
+    near = [c for c in cities if c.get("pais") == city.get("pais") and c["slug"] != city["slug"]][:6]
+    related = ""
+    extra_pages = [(s, p) for s, p in atlas.pages.items() if s.startswith(city["slug"] + "-")]
+    if near or extra_pages:
+        rows = "".join(f'<li><a href="/atlas-literario/{s}/">{esc(p["title"])}</a></li>' for s, p in extra_pages)
+        rows += "".join(f'<li><a href="{city_url(c)}">{esc(c["nombre"])}</a></li>' for c in near)
+        related = (f'<section class="atlas-block" aria-labelledby="atlas-relacionado"><h2 id="atlas-relacionado">Sigue por aquí</h2>'
+                   f'<ul class="atlas-plain">{rows}</ul></section>')
+    main = (
+        '<main id="contenido" tabindex="-1" class="v1-main" data-family="atlas">'
+        + breadcrumb_html([("Inicio", "/"), ("Atlas literario", "/atlas-literario/"), (name, None)])
+        + hero(f"Ciudad · {city.get('pais') or ''}", name, city_lead(city))
+        + city_blocks(city) + related
+        + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(atlas.ed["verified"])}">{esc(atlas.ed["verified"])}</time>. '
+        + 'Si ves un error, escríbenos desde la <a href="/metodologia-editorial/">metodología editorial</a>.</p>'
+        + '<p><a href="/atlas-literario/">← Todas las ciudades</a></p></section></main>'
+    )
+    return wrap(title, description, canonical, schema, main)
 
 
 # ------------------------------------------------------- registro y mapa del sitio
@@ -594,6 +908,15 @@ def registry_entries(atlas: Atlas) -> list[dict]:
             "shortLabel": page["title"].split(":")[0][:40], "type": "article", "territory": "recomendaciones",
             "parentId": "atlas-hub", "hubId": "recommendations-hub", "discoverability": "contextual",
             "audience": ["reader"], "jobs": ["explorar-atlas"], "sourceFile": f"atlas-literario/{slug}/index.html",
+        })
+    for city in atlas.cities:
+        if city["slug"] in atlas.pages:
+            continue
+        out.append({
+            "id": "atlas-" + city["slug"], "url": city_url(city), "label": f"{city['nombre']}: autores, libros y lugares",
+            "shortLabel": city["nombre"][:40], "type": "article", "territory": "recomendaciones",
+            "parentId": "atlas-hub", "hubId": "recommendations-hub", "discoverability": "contextual",
+            "audience": ["reader"], "jobs": ["explorar-atlas"], "sourceFile": f"atlas-literario/{city['slug']}/index.html",
         })
     return out
 
@@ -621,7 +944,7 @@ def render_site_map(document: str, atlas: Atlas) -> str:
         raise ValidationError("mapa-del-sitio/index.html sin marcadores atlas-map")
     items = '<li><a href="/atlas-literario/">Atlas literario</a></li>' + "".join(
         f'<li><a href="/atlas-literario/{slug}/">{esc(page["title"])}</a></li>' for slug, page in atlas.pages.items()
-    )
+    ) + "".join(f'<li><a href="{city_url(c)}">{esc(c["nombre"])}</a></li>' for c in atlas.cities if c["slug"] not in atlas.pages)
     return document[: start + len(MAP_START)] + items + document[end:]
 
 
@@ -639,7 +962,10 @@ def load_atlas(data_path: Path) -> Atlas:
         config = json.loads(config_path.read_text(encoding="utf-8")) if config_path.is_file() else {}
         catalogue = merge_directory(catalogue, json.loads(directory_path.read_text(encoding="utf-8")), config)
     validate(catalogue, editorial)
-    return Atlas(catalogue, editorial)
+    atlas = Atlas(catalogue, editorial)
+    atlas.cities = load_cities(data_path)
+    atlas.city_by_slug = {c["slug"]: c for c in atlas.cities}
+    return atlas
 
 
 def places_for_author(atlas: Atlas, author_name: str) -> list[dict]:
@@ -677,15 +1003,19 @@ def build(data_path: Path, root: Path, check_only: bool) -> tuple[int, bool]:
     atlas = load_atlas(data_path)
     cards = build_cards(atlas)
 
-    outputs = {"atlas-literario/index.html": inject_shell_auto(render_hub(atlas, cards))}
+    hub = render_city_hub(atlas, atlas.cities) if atlas.cities else render_hub(atlas, cards)
+    outputs = {"atlas-literario/index.html": inject_shell_auto(hub)}
     for slug in atlas.pages:
         outputs[f"atlas-literario/{slug}/index.html"] = inject_shell_auto(render_entry(atlas, slug))
+    new_cities = [c for c in atlas.cities if c["slug"] not in atlas.pages]
+    for city in new_cities:
+        outputs[f"atlas-literario/{city['slug']}/index.html"] = inject_shell_auto(render_city(atlas, city, atlas.cities))
     map_path = root / "mapa-del-sitio" / "index.html"
     if map_path.is_file():
         outputs["mapa-del-sitio/index.html"] = render_site_map(map_path.read_text(encoding="utf-8"), atlas)
     routes = [{"url": "/atlas-literario/", "kind": "hub"}] + [
         {"url": f"/atlas-literario/{slug}/", "kind": atlas.kind(slug)} for slug in atlas.pages
-    ]
+    ] + [{"url": city_url(c), "kind": "destination"} for c in new_cities]
     outputs["data/atlas-routes-manifest.json"] = json.dumps(
         {"schema_version": 1, "routes": routes}, ensure_ascii=False, indent=2) + "\n"
 
@@ -710,9 +1040,9 @@ def build(data_path: Path, root: Path, check_only: bool) -> tuple[int, bool]:
         if drift:
             print("FAIL: salida desactualizada: " + ", ".join(drift))
             return len(outputs), False
-        print(f"PASS: {len(cards)} entradas en el catálogo, {len(atlas.pages)} fichas y hub, salida al día")
+        print(f"PASS: {len(atlas.cities)} ciudades, {len(atlas.pages)} fichas y hub, salida al día")
         return len(outputs), True
-    print(f"GENERATED: hub con {len(cards)} entradas + {len(atlas.pages)} ficha(s) del Atlas")
+    print(f"GENERATED: índice con {len(atlas.cities)} ciudades + {len(atlas.pages)} ficha(s) + {len(new_cities)} ciudad(es) nuevas")
     return len(outputs), True
 
 

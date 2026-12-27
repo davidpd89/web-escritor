@@ -87,3 +87,41 @@ html.v1 [data-family="atlas"] .atlas-stops--plain li{padding-left:0}
 html.v1 [data-family="atlas"] .atlas-stops--plain li::before{content:none}
 html.v1 .atlas-catalogue .atlas-more{margin:1.5rem 0 0}
 html.v1 .atlas-catalogue .atlas-more[hidden]{display:none}
+/* Atlas por ciudades (26/12/2026): tarjeta de ciudad y bloques de la página de ciudad con la paleta y tipos del sitio. */
+html.v1 .atlas-catalogue .atlas-city-card__media{display:flex;gap:.35rem;min-height:7.5rem;align-items:flex-end;text-decoration:none}
+html.v1 .atlas-catalogue .atlas-city-card__media .atlas-cover{width:30%;max-width:5.2rem;height:auto;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--color-border);background:var(--color-border)}
+html.v1 .atlas-catalogue .atlas-city-card__media .atlas-face{width:3.6rem;height:3.6rem;border-radius:999px;object-fit:cover}
+html.v1 .atlas-catalogue .atlas-city-card__names{margin:0;font:400 var(--text-xs)/1.45 var(--font-ui);color:var(--color-muted)}
+html.v1 .atlas-catalogue .catalogue-results-head select{min-height:40px;border:1px solid var(--color-border);border-radius:9px;background:#fff;font:400 .85rem var(--font-ui)}
+html.v1 .atlas-others{max-width:60rem;margin:clamp(2rem,4vw,3rem) 0}
+html.v1 .atlas-others h2{font:400 clamp(1.5rem,2.6vw,2.2rem)/1.1 var(--font-display)}
+html.v1 [data-family="atlas"] .atlas-city{max-width:72rem}
+html.v1 [data-family="atlas"] .atlas-block{padding:clamp(1.75rem,3.5vw,2.75rem) 0;border-top:1px solid var(--color-border)}
+html.v1 [data-family="atlas"] .atlas-block>h2{margin:0 0 1rem;font:400 clamp(1.6rem,2.8vw,2.4rem)/1.05 var(--font-display);letter-spacing:-.015em}
+html.v1 [data-family="atlas"] .atlas-carousel{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:.5rem}
+html.v1 [data-family="atlas"] .atlas-carousel:focus-visible{outline:2px solid var(--color-accent);outline-offset:4px}
+html.v1 [data-family="atlas"] .atlas-books{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(9.5rem,11rem);gap:1rem;list-style:none;margin:0;padding:0}
+html.v1 [data-family="atlas"] .atlas-book{display:flex;flex-direction:column;gap:.35rem;scroll-snap-align:start;font:400 var(--text-sm)/1.35 var(--font-ui)}
+html.v1 [data-family="atlas"] .atlas-book .atlas-cover{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--color-border);background:var(--color-border)}
+html.v1 [data-family="atlas"] .atlas-cover--empty{display:block;width:100%;aspect-ratio:2/3;background:var(--color-border)}
+html.v1 [data-family="atlas"] .atlas-book__title{color:inherit;font-weight:600;text-decoration:none}
+html.v1 [data-family="atlas"] .atlas-book__title:hover{text-decoration:underline;text-decoration-color:var(--color-accent)}
+html.v1 [data-family="atlas"] .atlas-book__author,html.v1 [data-family="atlas"] .atlas-book__why{color:var(--color-muted);font-size:var(--text-xs)}
+html.v1 [data-family="atlas"] .atlas-book__buy{align-self:flex-start;padding:.3rem .65rem;border:1px solid var(--color-accent);border-radius:999px;color:var(--color-accent);font-size:var(--text-xs);text-decoration:none}
+html.v1 [data-family="atlas"] .atlas-book__buy:hover{background:var(--color-accent);color:#fff}
+html.v1 [data-family="atlas"] .atlas-note{margin:.75rem 0 0;color:var(--color-muted);font:400 var(--text-xs)/1.45 var(--font-ui)}
+html.v1 [data-family="atlas"] .atlas-people{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:.75rem 1.5rem;list-style:none;margin:0;padding:0}
+html.v1 [data-family="atlas"] .atlas-person{display:flex;align-items:center;gap:.75rem;font:400 var(--text-sm)/1.35 var(--font-ui)}
+html.v1 [data-family="atlas"] .atlas-person a{font-weight:600}
+html.v1 [data-family="atlas"] .atlas-person small{display:block;color:var(--color-muted);font-size:var(--text-xs)}
+html.v1 [data-family="atlas"] .atlas-face{flex:none;width:3.5rem;height:3.5rem;border-radius:999px;object-fit:cover;background:var(--color-border)}
+html.v1 [data-family="atlas"] .atlas-face--empty{display:inline-block}
+html.v1 [data-family="atlas"] .atlas-places li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .6rem}
+html.v1 [data-family="atlas"] .atlas-places small{flex-basis:100%}
+html.v1 [data-family="atlas"] .atlas-source{color:var(--color-muted);font-size:var(--text-xs)}
+html.v1 [data-family="atlas"] .atlas-faq{border-bottom:1px solid var(--color-border)}
+html.v1 [data-family="atlas"] .atlas-faq summary{cursor:pointer;padding:.85rem 0;font:600 var(--text-base)/1.35 var(--font-ui)}
+html.v1 [data-family="atlas"] .atlas-faq p{margin:0 0 1rem;max-width:66ch;font-family:var(--font-reading)}
+@media(max-width:700px){html.v1 [data-family="atlas"] .atlas-people{grid-template-columns:minmax(0,1fr)}}
+html.v1 [data-family="atlas"] .atlas-more-people{margin-top:1rem}
+html.v1 [data-family="atlas"] .atlas-more-people>summary{cursor:pointer;margin-bottom:.75rem;color:var(--color-accent);font:600 var(--text-sm)/1.4 var(--font-ui)}
