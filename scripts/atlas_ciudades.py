@@ -390,7 +390,7 @@ AMBIGUOUS_ES = {
 }
 # Otras formas de nombrar Ciudad de México en las sinopsis.
 EXTRA_NAMES = {"México D. F.": "Q1489", "México D.F.": "Q1489", "México DF": "Q1489", "CDMX": "Q1489",
-               "Ciudad de Méjico": "Q1489"}
+               "Ciudad de Méjico": "Q1489", "A Coruña": "Q8757"}
 # Regla «titulo» (n23): la ciudad en el título («Granada, 1492», «La Valencia de…»). Fuera guías, planos y mapas.
 GUIDE = re.compile(r"\b(?:Gu[ií]a|Guide|Plano|Mapa|Callejero|Lonely Planet|Top 10|Trotamundos|Michelin|Marco Polo)\b", re.I)
 GUIDE_CATEGORY = re.compile(r"Viajes|Mapas|Guías")
