@@ -133,12 +133,7 @@
   }
 })();
 
-// <reglas-catalogo>
-// Reglas puras del listado, UNA sola copia (23/12): la QA del catálogo estuvo en rojo del 20 al 23/12 porque cinco
-// pruebas llevaban su propia versión de «qué sale por defecto» y se quedaron atrás con «Incluir próximamente» (#2577)
-// y las rutas de Amazon (#2686, #2728). Sin DOM ni estado: `d` es el dataset de una tarjeta (o una fila del índice con
-// las mismas claves camelCase) y `day` el día de Madrid (AAAA-MM-DD). El motor de abajo las usa con su memo; los QA las
-// cargan de aquí con qa/lib/reglas-catalogo.mjs (lee lo que hay entre estas dos marcas). No las copies: impórtalas.
+// <reglas-catalogo> Reglas puras del listado, UNA sola copia (23/12)
 const catalogueRules = (() => {
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   const exactDay = s => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return NaN; const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s ? t : NaN; };
@@ -214,9 +209,7 @@ const readingOffers = (() => {
   return api;
 })();
 (async () => {
-  // Portadas con margen propio (imagen casi cuadrada o apaisada): sin sombra, que dibujaba una caja alrededor del margen.
-  // En toda la página (27/12): las tarjetas de las fichas de autor, sello y libro están fuera del listado y salían con
-  // dos franjas grises encima y debajo de la portada.
+  // Portadas con margen propio (imagen casi cuadrada o apaisada)
   const markWideCover = img => { if (img.naturalWidth && img.naturalWidth / img.naturalHeight > 0.8) img.dataset.coverWide = ''; };
   document.addEventListener('load', e => { if (e.target.tagName === 'IMG' && e.target.closest('.catalogue-card__cover')) markWideCover(e.target); }, true);
   document.querySelectorAll('.catalogue-card__cover img').forEach(img => { if (img.complete) markWideCover(img); });
@@ -229,9 +222,7 @@ const readingOffers = (() => {
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
   let staticFallback = false; // la descarga del catálogo falló: el paginador vuelve a ser el estático
-  // Página 1 con filtros (QA-01, 21/12): el paginador estático llevaba a /pagina/N/, el listado completo sin filtros, y el
-  // total saltaba de la vista por defecto (sin Manuales) al catálogo entero. Con JS, el número pasa a #pagina=N: hidrata
-  // y pagina la misma vista. Sin JS y para buscadores, los enlaces siguen siendo las páginas estáticas.
+  // Página 1 con filtros (QA-01, 21/12): el paginador estático llevaba a /pagina/N/, el listado completo sin filtros, y el total saltaba de la vista por defecto (sin Manuales) al catálogo entero
   if (staticNav && !/^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') && location.pathname === BASE && root.querySelector('[data-catalogue-filters]')) {
     const goPage = n => {
       const hash = new URLSearchParams(location.hash.slice(1));
@@ -356,9 +347,7 @@ const readingOffers = (() => {
     const job = warmed.get(path); warmed.delete(path);
     return job ? job.then(blob => new Response(blob), () => ask('auto')) : ask('auto');
   };
-  // El índice se baja y se lee en reposo, con la página ya cargada (26/12): así el primer filtro no paga ni la red ni la
-  // lectura (2-6 s en un móvil lento). Todo va a trozos de SLICE_MS y no toca nada de lo que se ve: si algo falla o la web
-  // cambió de versión, se descarta y el primer toque lo lee como siempre. Con poca memoria solo se baja.
+  // El índice se baja y se lee en reposo, con la página ya cargada (26/12)
   let early = null;
   const VIEW_PATH = '/recomendaciones/indice-catalogo-vista.json', REST_PATH = '/recomendaciones/indice-catalogo-resto.json';
   const isView = data => Array.isArray(data.rest) && data.rest.length && data.rest.every(col => /^[a-z][a-z-]*$/.test(col) && !data.cols.includes(col));
@@ -414,9 +403,7 @@ const readingOffers = (() => {
     });
     textsMissing = false;
   };
-  // Índice en dos (26/12): la «vista» (indice-catalogo-vista.json) trae lo justo para saber qué libros van en cualquier
-  // pestaña, en qué orden y cuántos son; el «resto» (casillas, rutas, precios, páginas, sagas: `restCols`) llega detrás de
-  // las tarjetas. Lo que lo necesita (un filtro, un orden o los recuentos del panel) lo espera con el aviso de carga.
+  // Índice en dos (26/12): la «vista» (indice-catalogo-vista.json) trae lo justo para saber qué libros van en cualquier pestaña, en qué orden y cuántos son
   let restCols = null, restJob = null, restAdd = null;
   const readRest = () => restJob || (restJob = (async () => {
     const ahead = await (await early)?.rest;
@@ -485,9 +472,7 @@ const readingOffers = (() => {
     }
     return job;
   };
-  // Tarjetas por género (26/12): cada fichero de /recomendaciones/tarjetas/ lleva unas pocas tarjetas de la misma categoría.
-  // Los libros de un género están repartidos por todo el catálogo: «Acción y aventura» bajaba 27 páginas enteras (1 MB,
-  // 8 s en móvil lento) para pintar 48. El número de fichero sale del índice con la misma cuenta que catalogue_card_files.
+  // Tarjetas por género (26/12): cada fichero de /recomendaciones/tarjetas/ lleva unas pocas tarjetas de la misma categoría
   let shardOf = null;
   const shards = () => {
     const size = Number(root.dataset.catalogueTarjetas);
@@ -671,10 +656,7 @@ const readingOffers = (() => {
     hasDiscounts = 'catalogueDiscounts' in root.dataset || cards.some(card => card.dataset.formatDiscounts);
     searchWarm = null; searchWarmed = false;
   };
-  // Texto de búsqueda de cada tarjeta preparado a trozos antes de la primera búsqueda escrita (24/12): apply() lo
-  // normalizaba para las 26.000 de golpe, una tarea de 1,7-3 s en móvil con CPU 4x (qa/medir-primera-busqueda.mjs).
-  // El índice solo se lee al empezar a buscar, así que no hay rato libre antes: la búsqueda espera a este paso.
-  // Devuelve false si los textos no llegan: quien llama no filtra (daría «0 libros») y el siguiente intento los pide otra vez.
+  // Texto de búsqueda de cada tarjeta preparado a trozos antes de la primera búsqueda escrita (24/12)
   const warmSearch = () => searchWarm || (searchWarm = (async (epoch, list) => {
     try { await addTexts(); } catch {
       searchWarm = null;
@@ -722,12 +704,7 @@ const readingOffers = (() => {
     }
   };
 
-  // Categorías de Amazon (David, 22/12): «Tipo de libro» > «Género» > «Subgénero», dependientes entre sí, y la fila de
-  // grupos grandes. Las casillas se crean aquí a partir del JSON de la página (1.500 subgéneros en HTML doblaban su
-  // peso); las rutas son índices «tipo|género|sub,sub|grande,grande» y cada tarjeta lleva los números de las suyas.
-  // Arranque en tres trozos (TBT, 24/12): crear las 1.500 casillas, la primera maquetación (fitGrandRow) y el resto iban
-  // en una sola tarea de 0,6-1 s en móvil con CPU x4. Ceder el hilo aquí, antes de `boxes` y antes de los oyentes de la
-  // fila de grupos lo baja a ~0,2 s sin cambiar lo que se pinta (.ci/tbt-catalogo-2026-12-24.md).
+  // Categorías de Amazon (David, 22/12): «Tipo de libro» > «Género» > «Subgénero», dependientes entre sí, y la fila de grupos grandes
   const ceder = () => new Promise(resolve => setTimeout(resolve, 0));
   await ceder();
   const ROUTE_KEYS = catalogueRules.ROUTE_KEYS;
@@ -742,10 +719,7 @@ const readingOffers = (() => {
     const order = [...ROUTE_NAMES[up].keys()];
     return new Map([...of].map(([x, ys]) => [x, order.filter(y => ys.has(y))]));
   })());
-  // Tipo, Género y Subgénero no se crean al cargar (26/12): eran 6.200 de los 9.900 nodos de la página y ~0,2 s de la tarea
-  // larga del arranque en móvil con CPU 4x, para un panel cerrado. Se crean al primer toque de un control o al entrar con
-  // filtros en la dirección (como hidratar), y al abrir uno de esos grupos si aún falta. «grande» (10 casillas, la fila de
-  // grupos de arriba) sí va al cargar: sus casillas deciden qué botones de la fila se pueden tocar.
+  // Tipo, Género y Subgénero no se crean al cargar (26/12)
   const routeLists = new Map(routeData && form ? ROUTE_KEYS.map(k => [k, form.querySelector('[data-facet-group="' + k + '"] .catalogue-facet__options')])
     .filter(([k, list]) => list && !list.children.length && Array.isArray(routeData.names[k]) && routeData.names[k].some(([value, name]) => typeof value === 'string' && typeof name === 'string')) : []);
   const mountRoute = k => {
@@ -827,9 +801,7 @@ const readingOffers = (() => {
   const stamp = s => typeof s === 'string' && /T.*(?:Z|[+-]\d\d:\d\d)$/.test(s) ? Date.parse(s) : NaN;
   const fresh = (e, hours) => { const start = stamp(e.actualizado_en), end = stamp(e.caduca_en), now = Date.now(); return Number.isFinite(start) && Number.isFinite(end) && start <= now && end > now && end > start && end - start <= hours * 3600000 && now - start <= hours * 3600000; };
   const safeURL = (raw, hosts, path) => { try { const u = new URL(raw); return u.protocol === 'https:' && !u.username && !u.password && !u.port && hosts.includes(u.hostname) && path.test(u.pathname) ? u : null; } catch { return null; } };
-  // Lo fijo de una oferta o una valoración (enlace, moneda, formato, números) se mira una vez por objeto; solo la vigencia
-  // depende de la hora. Se validaba todo en cada refresco (cada minuto) y, al hidratar, en una tarea de ~1,2 s con CPU 4x
-  // (26/12): ahora `warmMarket` lo deja hecho a trozos.
+  // Lo fijo de una oferta o una valoración (enlace, moneda, formato, números) se mira una vez por objeto
   const shapeOk = new WeakMap(), once = (x, test) => { let ok = shapeOk.get(x); if (ok === undefined) shapeOk.set(x, ok = test(x)); return ok; };
   const offerShape = o => { const u = safeURL(o.url, ['amazon.es', 'www.amazon.es'], /\/(?:dp|gp\/product)\/[A-Z0-9]{10}(?:\/|$)/); return Boolean(o.moneda === 'EUR' && o.tipo === 'compra' && ['tapa-blanda', 'tapa-dura', 'bolsillo', 'ebook', 'audiolibro'].includes(o.formato) && Number.isSafeInteger(o.precio_centimos) && o.precio_centimos > 0 && o.precio_centimos < 100000000 && u && /^[A-Za-z0-9-]+$/.test(u.searchParams.get('tag') || '')); };
   const validOffer = o => fresh(o, 24) && once(o, offerShape);
@@ -1049,9 +1021,7 @@ const readingOffers = (() => {
   };
   const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
 
-  // Lo calculado de cada tarjeta (fechas, rutas, categorías) va en la propia tarjeta: no depende del mercado, así que
-  // refrescar precios (cada minuto y al volver a la pestaña) ya no lo tira entero. Solo los formatos dependen de las
-  // ofertas: llevan la época del mercado en que se calcularon (marketEpoch).
+  // Lo calculado de cada tarjeta (fechas, rutas, categorías) va en la propia tarjeta
   let marketEpoch = 0;
   const memoFor = card => card.memo || (card.memo = {});
   const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = catalogueRules.categories(card.dataset)); };
@@ -1062,10 +1032,7 @@ const readingOffers = (() => {
   const groupBox = (value, facet = 'grupo') => boxesOf(facet).find(b => b.value === value);
   const chipBox = s => groupBox(s.value, s.dataset.facetFor || 'grupo');
   const syncShowOnly = () => { for (const s of showOnly) { const b = chipBox(s); s.checked = Boolean(b?.checked); } };
-  // Categorías en cascada, como en Pasajes (David, 22/12; árbol D6 23/12, ADR 0012): un solo camino Tipo de libro >
-  // Género > Subgénero > Sub-subgénero (facetas grande > tipo > gen > sub). Arriba, lo elegido en chips con ×; debajo,
-  // solo los hijos con libros del último nivel. Un tipo con un único género baja directo al subgénero. Los géneros
-  // de primer nivel son como mucho 12 por tipo (config/generos-jerarquia.json); en Infantil y juvenil son las edades.
+  // Categorías en cascada, como en Pasajes (David, 22/12; árbol D6 23/12, ADR 0012)
   const tiposDe = new Map();
   for (const r of routeTable) for (const g of r.grande) { if (!tiposDe.has(g)) tiposDe.set(g, new Set()); r.tipo.forEach(t => tiposDe.get(g).add(t)); }
   const skipTipo = g => (tiposDe.get(g)?.size || 0) <= 1;
@@ -1178,10 +1145,7 @@ const readingOffers = (() => {
     if (target) target.focus({preventScroll: true});
     if (!counting) cascadeFocus = '';
   }
-  // Al quitar «Infantil y juvenil ×» la fila de grupos aparece justo debajo del cursor (y al elegir uno, sus géneros): el
-  // segundo toque de un doble clic, o el de quien repite porque la lista tarda, volvía a marcar una categoría (David,
-  // 24/12). Se ignora un toque en el mismo punto que el que acaba de cambiar la categoría, hasta 0,7 s después de pintar,
-  // caiga donde caiga: al subir la lista, debajo puede quedar la etiqueta de una tarjeta, que también filtra.
+  // Al quitar «Infantil y juvenil ×» la fila de grupos aparece justo debajo del cursor (y al elegir uno, sus géneros)
   let routeTap = null, repeated = false;
   const onRoute = event => event.target.closest?.('.catalogue-cascade, .catalogue-show-only--grandes');
   root.addEventListener('pointerdown', event => {
@@ -1281,9 +1245,7 @@ const readingOffers = (() => {
       if (!el.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || 'ISBN ' + (card.dataset.isbn || ''); el.append(title); }
     });
   };
-  // Huella de las entradas del mercado que valen ahora (sus posiciones en cada lista): si es la de antes, los recuentos y
-  // la lista siguen igual y la época no cambia. Cada minuto (refresh) se volvía a filtrar y a contar el catálogo entero
-  // sin que cambiara nada: ~1 s de tarea seguida y ~3 s de recuento con CPU 4x por minuto en el móvil (26/12).
+  // Huella de las entradas del mercado que valen ahora (sus posiciones en cada lista)
   let marketSeen = '', marketAdopted = 0;
   function renderMarket() {
     offersIndex = new Map(); ratingsIndex = new Map(); ranksIndex = new Map();
@@ -1358,10 +1320,7 @@ const readingOffers = (() => {
     return m[key] || (m[key] = new Set(k === 'grupo' ? cardGroups(card) : cardCategories(card)));
   }
   let dateLimits = {low: '', high: ''}, syncDates = () => {};
-  // Recuentos del panel en dos pasos (23/12, primer toque en móvil): `facetTally` recorre las tarjetas y `renderFacets`
-  // pinta. El recorrido de las 26.000 era una sola tarea de 2-4 s con CPU 4x que retrasaba también el pintado de las
-  // tarjetas de la vista pedida; ahora va a trozos (renderFacetsLater) y su resultado se guarda para el mismo estado, así
-  // que buscar dentro de un filtro o «Ver todas» solo repintan.
+  // Recuentos del panel en dos pasos (23/12, primer toque en móvil)
   const facetSources = () => ({pagesField: form.querySelector('select[data-filter="paginas"]'), priceField: form.querySelector('[data-filter="precio_min"]'), dateField: form.querySelector('[data-filter="desde"]')});
   function facetTally(v) {
     const totalsBy = new Map(FACETS.map(k => [k, new Set()])), countsBy = new Map(FACETS.map(k => [k, new Map()]));
@@ -1400,10 +1359,7 @@ const readingOffers = (() => {
   const tallyAll = (v, key = facetKey(v)) => { if (facetCache?.key !== key) { const t = facetTally(v); for (const card of cards) t.add(card); facetCache = {key, counts: t.done()}; } return facetCache.counts; };
   // Ceder el hilo entre trozos: scheduler.yield donde existe (vuelve antes que otras tareas), si no setTimeout.
   const yieldTask = () => globalThis.scheduler?.yield ? globalThis.scheduler.yield() : new Promise(resolve => setTimeout(resolve, 0));
-  // Los recuentos del panel no pasan por delante de las tarjetas (26/12): la continuación de scheduler.yield va antes que
-  // las respuestas de red, y mientras se pintaba la vista pedida (data-catalogue-painting, esperando el HTML de su página)
-  // los 2-3 s de recuento con CPU 4x retrasaban esas 48 tarjetas hasta acabar todo el panel. Con la pintura pendiente se
-  // cede con setTimeout, en la cola normal, y la respuesta de la página entra entre trozo y trozo.
+  // Los recuentos del panel no pasan por delante de las tarjetas (26/12)
   const yieldBehindPaint = () => root.dataset.cataloguePainting ? new Promise(resolve => setTimeout(resolve, 0)) : yieldTask();
   const SLICE_MS = 35;
   // Recorre `list` a trozos de SLICE_MS; `stale()` cierto entre trozos lo abandona (devuelve false).
@@ -1435,11 +1391,7 @@ const readingOffers = (() => {
   };
   // Lo último pintado en el panel (clave y si ya estaba listo): el mismo estado no se repinta (1.500 casillas, ~0,3 s).
   let shownState = null, filterMoved = false, firstFacets = null, paintedKey = '';
-  // Con el índice entero, los recuentos de la pestaña tocada acaban mientras llega el HTML de su página, así que el panel
-  // se pinta con ella aunque enseguida se marque otra cosa; el orden de las casillas es el de su primera pintura
-  // (data-base) y el «Ver todas» se crea entonces. Con el índice partido esos recuentos esperan al resto: si al llegar ya se
-  // ha pedido otro estado (un filtro que esperaba al resto), el panel se pinta antes con el de la pestaña, como pasaba, y
-  // luego con el nuevo. Devuelve la clave de lo pintado.
+  // Con el índice entero, los recuentos de la pestaña tocada acaban mientras llega el HTML de su página, así que el panel se pinta con ella aunque enseguida se marque otra cosa
   const firstFacetsFor = v => (async () => {
     await paintDone.catch(() => {}); await addRest();
     const t = facetTally(v), key = facetKey(v);
@@ -1555,18 +1507,13 @@ const readingOffers = (() => {
         more.textContent = expanded ? 'Ver menos' : 'Ver todas (' + shown.length + ')';
         more.setAttribute('aria-expanded', String(expanded));
       }
-      // Los grupos «fuera de escena» (el antiguo tipo/género y el de los grupos grandes) siguen filtrando, pero no se ven.
-      // El que ya se ha visto y se queda sin libros sigue en su sitio con «sin libros»: al esconderlo, lo de debajo (las
-      // fechas que se estaban cambiando) subía de golpe en el móvil (David, 24/12).
+      // Los grupos «fuera de escena» (el antiguo tipo/género y el de los grupos grandes) siguen filtrando, pero no se ven
       const barren = !query && own.every(b => labelOf(b).hidden), offstage = group.hasAttribute('data-facet-offstage');
       if (!barren && !offstage) group.dataset.seen = '';
       group.hidden = offstage || (barren && !('seen' in group.dataset));
       group.classList.toggle('is-empty', barren);
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : barren ? '(sin libros)' : '';
-      // Marcar un tipo abre «Género» con solo los suyos; marcar un género abre «Subgénero» (David, 22/12).
-      // Un grupo grande de arriba abre también «Género» y «Subgénero» (como en el maquetado).
-      // Se abre una vez, al elegirla: si el lector lo cierra, no se le vuelve a abrir con cada filtro. Y al quitar la
-      // categoría se cierra lo que se abrió solo: quedaban «Género» y «Subgénero» desplegados enteros (David, 24/12).
+      // Marcar un tipo abre «Género» con solo los suyos
       const parent = pick(v.tipo).length || pick(v.grande).length;
       const wanted = Boolean(chosen || (k === 'gen' && parent) || (k === 'sub' && (pick(v.gen).length || parent)));
       if (wanted && !('wanted' in group.dataset)) {
@@ -2015,9 +1962,7 @@ const readingOffers = (() => {
     }
     quiz.addEventListener('toggle', () => { if (quiz.open && !started) { started = true; render(); } });
   }
-  // Casillas que mueven otra cosa, antes de que se aplique el filtro:
-  // - «Sagas» incluye lo que está por salir (David, 26/12): 98 de 966 sagas enseñaban un solo libro y a todas les faltaba el próximo.
-  // - «Todas las ediciones especiales» y cada tipo de edición se excluyen: juntas darían siempre todas.
+  // Casillas que mueven otra cosa, antes de que se aplique el filtro
   const onBox = b => {
     const facet = b.dataset.facet, view = viewField();
     if (facet === 'saga' && b.checked && view && effectiveView(values()) === 'publicados') { view.value = 'todos'; sagaView = true; }
@@ -2052,10 +1997,7 @@ const readingOffers = (() => {
   // Con el arranque en trozos (ceder) la carga de la página y el estado de ofertas pueden haber llegado antes que estos
   // oyentes: se aplican ahora, como cuando todo el arranque iba en una sola tarea.
   if (document.readyState === 'complete') refresh(); else if (!readingOffers.pending) renderMarket();
-  // El mercado (reading-market.json, 260 KB comprimidos y una tarea de ~0,3 s al leerlo con CPU 4x) no lo usa la primera
-  // pantalla: los precios de las tarjetas van en el HTML, y el mercado solo añade formatos, descuentos, valoraciones y
-  // ventas para filtrar y ordenar. Se pedía al arrancar y bajaba con las portadas y las fuentes (26/12). Ahora, con la
-  // página ya cargada y el hilo libre, o antes si se toca un control (con el índice, al hidratar).
+  // El mercado (reading-market.json, 260 KB comprimidos y una tarea de ~0,3 s al leerlo con CPU 4x) no lo usa la primera pantalla
   let marketJob = null;
   const loadMarket = () => marketJob || (marketJob = root.dataset.catalogueMarket === 'off' ? Promise.resolve() : fetch('/assets/reading-market.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); return warmMarket().then(() => { renderMarket(); if (ready) restore(); }); } }).catch(() => {   }));
   const whenIdle = () => globalThis.requestIdleCallback ? requestIdleCallback(loadMarket, { timeout: 2000 }) : setTimeout(loadMarket, 0);
@@ -2096,10 +2038,7 @@ const readingOffers = (() => {
     // Lo pesado de hidratar (leer el índice) espera a que acabe el toque y se pinte su respuesta: con el índice ya en la
     // caché, leerlo entre el pointerdown y el click retrasaba el click y con él el INP del primer toque (23/12).
     let released = Promise.resolve();
-    // Paginador antes de hidratar (QA del catálogo, 24/12): /kindle/ y /audiolibros/ no traen paginador estático y, hasta
-    // tocar un control, no había forma de pasar de la página 1 (48 de 7.784). La primera página trae el del catálogo
-    // entero (con los próximos: «de 544» cuando la vista tiene 504). Se pinta ya el de la vista que se ve, con enlaces
-    // #pagina=N: el hashchange hidrata y abre esa página, y renderPagination reutiliza este nav al acabar.
+    // Paginador antes de hidratar (QA del catálogo, 24/12)
     const preNav = !location.hash.slice(1) && !resume ? renderPrePager() : null;
     const link = navigator.connection;
     if (root.dataset.catalogueIndex && !link?.saveData && !/2g/.test(link?.effectiveType || '')) {
@@ -2143,9 +2082,7 @@ const readingOffers = (() => {
     // Se atenúa y se marca ocupada mientras llega (una precarga en reposo empeoraba el 18/12, con 4 MB; con el índice partido, no).
     setBusy('indice', true);
     const afterPaint = () => new Promise(done => { const timer = setTimeout(done, 100); requestAnimationFrame(() => setTimeout(() => { clearTimeout(timer); done(); }, 0)); });
-    // Casillas de Amazon y mercado mientras llega el índice. En el móvil, tras el toque y su pintura (no retrasan su
-    // respuesta; el panel es un diálogo cerrado); en el ordenador, en este mismo toque: el panel está a la vista y el grupo
-    // que se abra ya tiene que tener sus casillas (~50 ms sin limitar la CPU).
+    // Casillas de Amazon y mercado mientras llega el índice
     mounting = matchMedia('(max-width:900px)').matches ? released.then(afterPaint).then(() => mountRoutes()) : mountRoutes(true);
     loadMarket();
     const hydratedOk = await hydrate(() => released.then(afterPaint));
@@ -2269,9 +2206,7 @@ const readingOffers = (() => {
   const quizBox = root.querySelector('.catalogue-quiz');
   if (quizBox?.open) quizBox.dispatchEvent(new Event('toggle'));
   ready = true; markReady();
-  // Con el primer resultado ya pintado se traen los textos: al ir a buscar suelen estar. Con ahorro de datos, solo si se busca.
-  // El resto del índice (si falta) va antes: lo esperan los recuentos del panel.
-  // En autores y sellos, solo al ir a buscar: quien cambia de pestaña no los necesita.
+  // Con el primer resultado ya pintado se traen los textos
   if (textsMissing && HUB) root.querySelector('[data-filter="q"]')?.addEventListener('focus', () => readTexts().catch(() => {}), {once: true});
   else if (textsMissing && !navigator.connection?.saveData) paintDone.then(() => setTimeout(() => addRest().catch(() => {}).then(() => addTexts()).catch(() => {}), 300)).catch(() => {});
 })();
