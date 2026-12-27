@@ -39,6 +39,9 @@ def load_module(name, rel):
     return module
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import demanda_google  # noqa: E402
+
 st = load_module('reading_screen_texts_for_places', 'scripts/reading-screen-texts.py')
 au, rt, catalogue = st.au, st.rt, st.catalogue
 read_json, write_json, clean_text = au.read_json, au.write_json, au.clean_text
@@ -53,12 +56,13 @@ def con_lugar(b):
     return b['estado'] == 'publicado' and any(CON_LUGAR.search(r) for r in b.get('categorias_amazon') or [] if isinstance(r, str))
 
 
-def libros_pendientes(books, vistos):
-    """Una edición por obra, sin las ya preguntadas; primero los más vendidos, luego los más valorados y al final los más nuevos."""
+def libros_pendientes(books, vistos, buscados=None):
+    """Una edición por obra, sin las ya preguntadas; primero los que Google ya enseña, luego los más
+    vendidos, los más valorados y los más nuevos."""
     ranks, opiniones, obras, filas = rt_ranks(), valoraciones(), set(), []
     candidatos = [b for b in books if con_lugar(b)]
     preguntadas = {_obra(b) for b in candidatos if b['id'] in vistos}
-    for b in sorted(candidatos, key=lambda b: (ranks.get(b['id'], 10 ** 9), -opiniones.get(b['id'], 0), bool(b.get('autopublicado')), _al_reves(b.get('fecha_publicacion')), b['id'])):
+    for b in sorted(candidatos, key=lambda b: (-(buscados or {}).get(b.get('slug'), 0), ranks.get(b['id'], 10 ** 9), -opiniones.get(b['id'], 0), bool(b.get('autopublicado')), _al_reves(b.get('fecha_publicacion')), b['id'])):
         obra = _obra(b)
         if obra not in obras and obra not in preguntadas:
             obras.add(obra)
@@ -143,7 +147,7 @@ def candidatas(n, out=OUT, state_path=STATE, datos=None):
     if datos is None:
         datos = rt.catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     state, elegidas = read_json(state_path, {}), []
-    for p in tandas(libros_pendientes(datos['libros'], hechos(out))):
+    for p in tandas(libros_pendientes(datos['libros'], hechos(out), demanda_google.impresiones('libros'))):
         if len(elegidas) >= n:
             break
         if state.get(p['slug'], {}).get('intentos', 0) < MAX_ATTEMPTS and not au.reservada(p['slug'], out):

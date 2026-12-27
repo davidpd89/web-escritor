@@ -3683,6 +3683,8 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
         # catálogos por carril. El bucle carga el que necesita, si lo necesita.
         return loop(args) or 0
     if args.cmd == 'preparar':
+        import demanda_google
+        demanda_google.renovar()
         return preparar_relevo(args.out, args.codigo, args.refresh_data, args.horizonte, args.fichas)
     data = cargar_catalogo(ROOT / 'data/reading-catalogue.json')
     catalogue.index_categories(data)

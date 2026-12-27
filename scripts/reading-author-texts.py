@@ -33,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from gpt_modo import modo as gpt_modo  # noqa: E402
 from reading_titles import display_title  # noqa: E402
+import demanda_google  # noqa: E402
 import texto_fuentes  # noqa: E402  (fuentes que no lo son y frases de lo que no se encontró)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -241,8 +242,8 @@ def eligible(a, books):
     return a['nombre'] not in catalogue.COLLECTIVE_AUTHORS and bool(author_books(a, books))
 
 
-def pending(data, books, authors, state=None, out=OUT, today=None):
-    """Autores sin texto vigente: primero los identificados (Wikidata, biografía de Amazon o, con novedad, la de su
+def pending(data, books, authors, state=None, out=OUT, today=None, buscados=None):
+    """Autores sin texto vigente: primero los que Google ya enseña (`buscados`, de más a menos impresiones), luego los identificados (Wikidata, biografía de Amazon o, con novedad, la de su
     editorial: 2.731 autores el 27/12, entre ellos Leonardo Padura, esperaban detrás de todos); entre ellos, los que tienen
     una novedad (el 82 % de los clics de Google es de libros de los últimos 90 días), los más valorados en Amazon y los de
     más libros. Hasta el 27/12 los de un solo libro, miles, iban por orden alfabético."""
@@ -269,7 +270,7 @@ def pending(data, books, authors, state=None, out=OUT, today=None):
         novedad = any(since <= (b.get('fecha_publicacion') or '') <= until for b in mine)
         # 27/12: 3.000 autores empataban (una novedad, sin valoraciones) y salían por orden alfabético: primero la más próxima a hoy.
         lejos = min((abs((date.fromisoformat(f) - today).days) for b in mine if len(f := b.get('fecha_publicacion') or '') == 10), default=9999)
-        rows.append((not (a.get('wikidata') or a.get('biografia_amazon') or novedad and con_biografia_editorial(a, mine)), not novedad,
+        rows.append((-(buscados or {}).get(a['slug'], 0), not (a.get('wikidata') or a.get('biografia_amazon') or novedad and con_biografia_editorial(a, mine)), not novedad,
                      -len(str(max((votes.get(b.get('id')) or (0, 0))[1] for b in mine))), -len(mine), lejos // 7, a['slug'], a))
     # Sin Wikidata suelen ser marcas o sellos (Disney, DK): van al final; si GPT no los identifica, no se publican.
     return [r[-1] for r in sorted(rows, key=lambda r: r[:-1])]
@@ -706,7 +707,7 @@ def candidatas(n, out=OUT, state_path=STATE, datos=None):
     with_amazon_bios(authors, amazon_bios())
     by_slug = {a['slug']: a for a in authors}
     elegidas = []
-    for a in pending(data, books, authors, read_json(state_path, {}), out):
+    for a in pending(data, books, authors, read_json(state_path, {}), out, buscados=demanda_google.impresiones('autores')):
         if len(elegidas) >= n:
             break
         slug = a['slug']
