@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de física sin formación técnica que quieren síntesis de un premio Nobel tienen diez claves en 320 páginas. Frank Wilczek usa claridad y tono desenfadado, en traducción de Joan Lluís Riera.",
+      "texto": "Resulta apto para curiosos de la ciencia que quieren ordenar nociones físicas sin aparato matemático pesado. Frank Wilczek repasa en 320 páginas diez ejes, desde el tiempo hasta la complementariedad.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "traduccion"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Tiempo, espacio, materia, energía, complejidad y complementariedad forman comprensión del universo. Historia de ciencia fundamental, qué sabemos y cómo, se abre a descubrimientos de futuro no lejano.",
+      "texto": "Conecta los fundamentos de la teoría moderna con su historia y con horizontes aún abiertos de investigación. La traducción de Joan Lluís Riera mantiene un registro cercano y ágil para explicar fenómenos contraintuitivos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo funcionan las cosas, de David Macaulay, explica palancas, láser, molinos y wifi con claridad visual. Las diez claves de la realidad sube a conceptos esenciales de tiempo, materia y complementariedad.",
+      "texto": "Con El conocimiento esencial CIENCIA comparte el repaso de conceptos básicos, pero prioriza un hilo conceptual de autor frente al compendio enciclopédico. Frente a Cómo funcionan las cosas, desplaza el corte mecánico y visual hacia la física teórica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9789464993134",
         "isbn-9788410380202"
       ]
     }
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2131b13331cda4ae",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

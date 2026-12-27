@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atraerá a lectores de novela histórica con heroína cautiva en el siglo VIII y amor de fondo. Alana, hija de jefe de clan astur y guerrero visigodo, es entregada al emir Abderramán I.",
+      "texto": "Ambientada a finales del siglo VIII, esta novela de 384 páginas atrae a quienes buscan aventuras históricas con tensión amorosa. Isabel San Sebastián sigue la huida de Alana desde el harén de Córdoba.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mauregato escoge doncellas para el Tributo de las Cien Doncellas y Alana entra en el harén de Córdoba. Escapar hacia el norte cruza Toledo sometido al Islam y un reino de Asturias naciente.",
+      "texto": "Parte de la entrega forzosa de doncellas al emir Abderramán I para armar un relato de supervivencia y conjuras. El conflicto enfrenta el regreso hacia Asturias con los peligros del camino y las lealtades políticas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astur continúa el mundo de la Saga de la Reconquista con imagen de río que se bifurca. Amor en la tormenta salta a Extremadura a finales del siglo XV, siglos después de Alana.",
+      "texto": "Con Astur prolonga la misma saga y el horizonte peninsular, pero ancla este tramo en el cautiverio y la fuga de Alana. Frente a El palacio del agua, cambia el balneario gallego del siglo XX por la frontera altomedieval.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388058882"
+        "isbn-9788466391177"
       ]
     }
   ],
@@ -32,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9511a0d9f2f881be",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

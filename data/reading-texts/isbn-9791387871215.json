@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a lectores que quieran entender hábitos antes de cambiar ejercicio, peso o productividad. Charles Duhigg combina descubrimientos científicos con descripciones de vida laboral, social y personal.",
+      "texto": "Este clásico de divulgación conductual sirve a quienes desean desmontar automatismos en el trabajo, la salud y la vida diaria. Charles Duhigg reúne en 416 páginas estudios y casos sobre cómo se instalan y sustituyen las rutinas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial en tapa dura con cantos tintados añade cuatro apéndices inéditos para practicar ideas. Traducción de Wendolín Perla Torres presenta clásico que ayudó a tres millones de personas.",
+      "texto": "Esta tirada de bolsillo de Ediciones B corresponde a una edición limitada de campaña con traducción de Wendolín Perla Torres. Incorpora cuatro apéndices inéditos orientados a aplicar el método de trabajo sobre rutinas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
+        "edicion",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Supercomunicadores traslada método a conversaciones y conexión con otros. Más agudo, más rápido y mejor se centra en productividad; este volumen explica por qué rutinas condicionan y cómo cambiarlas.",
+      "texto": "Más agudo, más rápido y mejor comparte la firma de Charles Duhigg y el método científico, pero desplaza el eje hacia la concentración y la toma de decisiones. Supercomunicadores enfoca las rutinas en la dinámica de las conversaciones.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -35,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "03a97bb94d50d946",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

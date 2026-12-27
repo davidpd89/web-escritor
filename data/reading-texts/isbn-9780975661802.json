@@ -4,28 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de comedia romántica con librería, delito y doble vida. José F Nodar sigue a Danny Monk, que ama vender libros aunque le cuesta llegar a fin de mes, hasta que su amigo Albert le pide cometer un crimen para salvar el negocio.",
+      "texto": "Una librería con dificultades económicas sirve de escenario para lectores que buscan romances con enredos delictivos y humor. La posibilidad de perder un negocio querido y el nacimiento de una relación sentimental plantean decisiones en las que intervienen la amistad, la confianza y la honestidad.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Albert, su mejor amigo, le propone robar bajo el nombre de negocio de adquisiciones para salvar la librería. Alessia, coleccionista ávida, entra entonces y pone en riesgo los secretos de Danny.",
+      "texto": "Danny Monk recibe de su mejor amigo una propuesta ilegal que podría resolver sus problemas económicos. El encuentro con Alessia, aficionada al coleccionismo de libros, añade una complicación sentimental a sus actividades clandestinas y convierte la sinceridad en parte esencial del conflicto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor Bajo Fuego sigue a Julieta, influencer argentina en Israel que viaja a la India buscando amor. Batman vol. 07 compromete a Bruce Wayne y Selina Kyle, frente a este librero entre hurto y enamoramiento.",
+      "texto": "Amor Bajo Fuego y Libros, Bolígrafos y Hurto presentan relaciones sentimentales que surgen al romper con la rutina cotidiana. La primera novela sitúa esa búsqueda afectiva y espiritual en la India; la segunda enfrenta a un librero enamorado con las consecuencias de sus actividades delictivas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418293863",
         "isbn-9789659340897"
       ]
     }
@@ -34,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "586eee53b72e05ff",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

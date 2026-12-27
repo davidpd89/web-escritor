@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para cocineros de platos tradicionales probados en familia. Máxima Cuesta reúne recetas preparadas durante más de setenta y cinco años para familiares y amigos.",
+      "texto": "Conecta con quienes cocinan platos heredados de familia y buscan un repertorio sin pretensiones. Máxima Cuesta del Rincón reúne más de doscientas fórmulas en 160 páginas de Clan Editorial, con ilustraciones de Marina Arespacochaga Maroto.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Más de doscientas recetas prácticas y auténticas, lejos de alta cocina, con recetario especial de dulces navideños. Ilustraciones y acuarelas de Marina Arespacochaga Maroto lo hacen apto para cocinar y regalar.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
         "otros_papeles"
       ]
     },
     {
+      "modulo": "contenido_y_uso",
+      "texto": "Combina guisos y elaboraciones cotidianas de más de setenta y cinco años con un apartado de repostería navideña. Sirve tanto para consultar en los fogones como para regalar por su presencia en acuarela.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cocina madrileña ofrece 50 recetas tradicionales y 50 curiosidades con presupuesto ajustado. Las recetas coreanas de Tebi Kim mezcla picante, dulce, fermentado y umami; Recetas de la abuela transmite generaciones y Navidad dulce.",
+      "texto": "Frente a Cocina madrileña, centrada en el recetario urbano de Madrid y sus curiosidades, aquí el archivo se ancla en la memoria doméstica de su autora. Comparte la cocina casera y accesible, pero añade el bloque de dulces festivos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410943056",
         "isbn-9788498735987"
       ]
     }
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9631f9474ef9e489",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de Flash Gordon encontrarán a George Flash Gordon varado en Mongo con Hans Zarkov y Dale Arden. La novela homenajea a Alex Raymond con monstruos, espadas y fusiles de rayos en 456 páginas.",
+      "texto": "Esta novela resulta adecuada para los seguidores del pulp espacial que busquen un homenaje extenso a Alex Raymond. Alberto Moreno lleva al doctor Hans Zarkov, Dale Arden y George Flash Gordon a una expedición de rescate en Mongo.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La trama arranca tras un cataclismo en Beta Comae Berenices que deja al trío varado entre cortes rivales, monstruos y fusiles de rayos. Sus 456 páginas mezclan guerra, intriga y melodrama con el pulso de una aventura clásica.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Una cuarentena de la Confederación Galáctica sobre Beta Comae Berenices abre la inspección de Mongo. Buscar al grupo expedicionario de cartografiado deriva en accidente, guerra, romance, drama y traición bajo sus lunas.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Flash Gordon. ¡Fuga del Planeta Muerte! parte de que Flash Gordon destruyó Mongo para salvar la Tierra. Cuarteto inacabado cambia Mongo por conservatorios, escenarios y un violinista que reconstruye a Salvador Puga.",
+      "texto": "Flash Gordon. ¡Fuga del Planeta Muerte! comparte el universo del héroe, pero este volumen adapta el origen expedicionario en prosa en vez de partir de la destrucción del planeta. Cuarteto inacabado conserva la firma de Alberto Moreno, aunque abandona la ciencia ficción por un misterio musical.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8a6b1e4a03269f18",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

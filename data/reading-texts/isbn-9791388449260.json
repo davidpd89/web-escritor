@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela histórica en Al-Ándalus siguen a Nora, esclava cristiana copista en Biblioteca califal de Córdoba. Roberto Lombardero Guanes la pone bajo tutela de Lubna al-Katiba a finales del siglo X.",
+      "texto": "Atrae a lectores de ficción histórica que disfrutan de persecuciones y archivos amenazados en la Córdoba califal. Sigue a Nora, copista formada junto a Lubna al-Katiba, cuando la llegada de Almanzor precipita su huida. Sus 378 páginas sostienen el escape hacia el norte peninsular.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Muerte del califa y Almanzor en poder convierten Biblioteca en objetivo de hoguera. Huir al norte peninsular con manuscritos y secreto perseguido enfrenta pasado y sueño que alcanzan a Nora.",
+      "texto": "La quema de libros y el cambio de poder en el califato convierten una carrera de traductora en carrera de supervivencia. El conflicto enfrenta la custodia del saber con la persecución política y un secreto personal. Funciona como aventura histórica de ritmo sostenido.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tapa blanda de Avant Editorial con 378 páginas para viaje de Córdoba esplendorosa a tierras remotas del norte. Filósofos, científicos, poetas y amor en calles cordobesas preceden a persecución.",
+      "texto": "Avant Editorial publica este volumen en tapa blanda con un recorrido de 378 páginas centrado en el giro de Almanzor. Mantiene el foco en la travesía de Nora desde la biblioteca hacia tierras norteñas. Resulta manejable para una lectura seguida.",
       "evidencias": [
         "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Luna llena en al-Ándalus regresa al califato de Córdoba tras trilogía Banu Qasi. El manuscrito de las montañas entra en Biblioteca califal con Nora copista y manuscritos salvados de hoguera.",
+      "texto": "Comparte escenario cordobés y gusto por los secretos con La biblioteca de Córdoba, pero vertebra la trama en torno al rescate de volúmenes y el éxodo. Frente a La duquesa bastarda, retrocede al siglo X y cambia la corte posterior por la amenaza califal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466686785"
+        "isbn-9791388147630",
+        "isbn-9788466684255"
       ]
     }
   ],
@@ -42,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a1818de8a471938d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

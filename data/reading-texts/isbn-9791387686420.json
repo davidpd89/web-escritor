@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños de 5 a 7 años vuelven con seis niños de Bullerbyn en segundo volumen de Astrid Lindgren. Comprar levadura, jengibre, vinagre, hilo y salchicha se convierte en aventura.",
+      "texto": "De 5 a 7 años, el segundo libro de Bullerbyn continúa las experiencias de seis amigos que viven en un entorno rural. Astrid Lindgren convierte encargos domésticos, celebraciones y juegos en pequeñas aventuras. Las historias mantienen una mirada infantil sobre la amistad y la vida familiar.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "168 páginas en tapa dura para 5 a 7 años, con ilustraciones originales de Ingrid Vang Nyman. Hermanita de Olle, Navidad, Nochevieja, Pascua y Duende del Agua reparten capítulos por estaciones.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edad_recomendada",
-        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La franja recomendada de 5 a 7 años permite compartir la lectura de sus 168 páginas con un adulto o avanzar por capítulos. Las ilustraciones originales de Ingrid Vang Nyman acompañan episodios independientes de la vida en Bullerbyn. Es el segundo volumen, por lo que recupera a personajes ya presentados.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los niños de Bullerbyn 1 presenta a Lisa, Lasse, Bosse, Britta, Anna y Olle en tres granjas. Más aventuras en Bullerbyn añade hermanita de Olle y fiestas de Navidad, Nochevieja y Pascua.",
+      "texto": "Los niños de Bullerbyn 1 presenta a Lisa, Lasse, Bosse, Britta, Anna y Olle y establece el entorno de las tres granjas. Más aventuras en Bullerbyn continúa sus juegos y celebraciones. Lotta alborota también observa el mundo desde la infancia, pero se centra en las experiencias de una niña de cuatro años.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387686321"
+        "isbn-9791387686321",
+        "isbn-9791387686000"
       ]
     }
   ],
@@ -39,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "25afc510f68fba06",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

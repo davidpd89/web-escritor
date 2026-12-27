@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, pesquisa literaria de largo metraje, pensada para lectores que disfrutan de crímenes ligados a diarios ocultos y citas clásicas. Carlos Villar Flor cruza investigación policial y guiños cervantinos. Conviene a quien tolera digresiones.",
+      "texto": "Un thriller literario de 552 páginas espera a quien disfruta siguiendo huellas de escritores. El subinspector Mariana y el profesor Ayuso investigan la muerte de un joven becario. Su ruta recorre la mitad norte tras Graham Greene y el padre Morán.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años marca el umbral orientativo para una intriga con homicidio y trama política. El componente de violencia queda supeditado al rastreo documental y al viaje. Puede pesar su extensión de 552 páginas a lectores impacientes.",
-      "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años abren la lectura de este asesinato ligado a un diario perdido. Pasiones ocultas e intrigas políticas acompañan la investigación de Mariana y Ayuso. La muerte del becario y el peligro del viaje pueden inquietar a lectores jóvenes.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "La muerte de un becario empuja al subinspector Mariana y al profesor Ayuso a recorrer la mitad norte tras el padre Morán. El conflicto mezcla amenaza real con suplantación de memoria. Avanza como ruta detectivesca con carga erudita.",
+      "texto": "Realidad y ficción se confunden cuando los secretos de Greene en España cuestan una vida. Los ecos del Quijote cabalgan por las carreteras de la España interior. La amistad y la literatura sostienen la investigación tanto como el crimen.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Backstage. Un viaje literario comparte el cruce entre oficio de escritura y misterio, pero adopta el taller confesional en vez de una pesquisa criminal. La Sombra del Viento mantiene el fetichismo del libro antiguo, aunque se ancla en Barcelona.",
+      "texto": "La Sombra del Viento entra en el Cementerio de los Libros Olvidados en 1945, mientras Villar Flor viaja por la España interior tras Greene. Backstage. Un viaje literario muestra el taller de Donna Leon sin una investigación policial.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,5 +42,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b62a4a79361bec58",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

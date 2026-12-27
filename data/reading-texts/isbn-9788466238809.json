@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las trayectorias de mujeres históricas interesan a lectores de biografías y estudios sobre desigualdad de género. Paloma Corredor recupera figuras vinculadas a la ciencia, el arte, la literatura y la política. El volumen presta atención a sus aportaciones y a los mecanismos sociales que contribuyeron a relegarlas.",
+      "texto": "Resulta práctica para quienes buscan las semblanzas introductorias de sus figuras femeninas: Paloma Corredor y el Equipo Editorial condensan en 160 páginas los perfiles de sus distintos ámbitos. Encaja con las consultas rápidas sobre sus trayectorias relegadas en la ciencia, el arte o la política.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La exclusión de mujeres destacadas del reconocimiento histórico constituye el eje del volumen. Sus contribuciones a distintas disciplinas se examinan junto a las restricciones impuestas por sociedades patriarcales. El enfoque busca explicar por qué determinadas trayectorias quedaron oscurecidas pese a su participación en cambios culturales, científicos y políticos.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido examina cómo estructuras patriarcales oscurecieron aportes relevantes y recupera esos nombres desde un registro divulgativo. Su mirada privilegia la síntesis biográfica antes que el análisis historiográfico exhaustivo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Diccionario Básico de Sinónimos, Antónimos y Parónimos comparte con Grandes Mujeres de la Historia una finalidad de consulta, pero organiza información lingüística por términos. El volumen de Paloma Corredor presenta trayectorias humanas relacionadas con distintas disciplinas. Su contenido permite estudiar aportaciones históricas y desigualdad de reconocimiento, en lugar de resolver dudas de vocabulario.",
+      "texto": "Frente a Diccionario Básico de Español-Francés e Francés-Español, este volumen no funciona como una obra de consulta lingüística, sino como una galería de los perfiles históricos. Tampoco comparte la utilidad de referencia idiomática con Diccionario Básico de Español-Inglés e Inglés-Español, ya que se limita a sus retratos breves.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466242875"
+        "isbn-9788466242899",
+        "isbn-9788466242905"
       ]
     }
   ],
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8a1c9e8fd0a0dd0d",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

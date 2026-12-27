@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer tomo para estudiantes de ingeniería, técnicos y profesionales de baja tensión. Vladimir Pastor enseña diseño y cálculo de instalaciones interiores desde cero con ejercicios y planos.",
+      "texto": "Diseñar instalaciones eléctricas de baja tensión desde los fundamentos es el objetivo de este manual introductorio. Estudiantes de ingeniería y técnicos pueden familiarizarse con los criterios de cálculo mediante ejercicios y el estudio de los planos eléctricos de una oficina.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Alumbrado, tomacorrientes, máxima demanda con ETAP y distribución de luminarias forman el núcleo. También cubre ubicación de equipos, alimentadores y secciones de conductores en edificaciones.",
+      "texto": "El cálculo de la demanda eléctrica mediante ETAP forma parte de un recorrido por las decisiones técnicas de un proyecto. También se estudian la distribución de luminarias, el dimensionamiento de conductores y la colocación de dispositivos dentro de las edificaciones.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De la idea a la novela guía el desarrollo de una historia desde una idea inicial de ficción. La guía de residuos radiactivos formula recomendaciones reglamentarias para material NORM de producción de uranio y otras actividades. Aquí el trabajo es concreto y de baja tensión: alumbrado, tomacorrientes, máxima demanda con ETAP, luminarias y planos de una oficina.",
+      "texto": "Programación en Red e IA con Unity comparte la enseñanza de procedimientos técnicos mediante herramientas informáticas concretas. Su aplicación corresponde al desarrollo de videojuegos, mientras El ABC de las Instalaciones de Interiores utiliza ETAP para resolver cálculos de ingeniería eléctrica.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399149135"
+        "isbn-9791387764661"
       ]
     }
   ],
@@ -34,5 +33,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ca42fc3b1c82393b",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

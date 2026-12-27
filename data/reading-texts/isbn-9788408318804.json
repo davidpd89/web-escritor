@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores juveniles desde 14 años de thriller en mundo editorial. Ángela Fletcher desaparece en Barcelona antes de Sant Jordi tras publicar primera novela y conocer a Arán.",
+      "texto": "Un thriller juvenil de 528 páginas para los seguidores del misterio ambientado en ferias, firmas y autoras debutantes. Blue Jeans reúne en Booket una edición en tapa blanda, Kindle o audiolibro de 338 g.",
       "evidencias": [
-        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde 14 años, con desaparición de escritora joven y cadáver de otra autora emergente. Búsqueda policial frenética y conmoción en Barcelona marcan el contenido delicado.",
+      "texto": "Desde los 14 años, el relato gira en torno a una desaparición sin rastro y al hallazgo del cadáver de otra escritora. Las escenas de búsqueda y conmoción pública resultan más apropiadas para lectores ya habituados al suspense.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Festival juvenil, firmas y fiesta literaria se tuercen cuando Ángela no aparece. Hallar otro cuerpo convierte celebración de Sant Jordi en investigación sobre escritoras emergentes en peligro.",
+      "texto": "En los días previos a Sant Jordi en Barcelona, la ausencia de Ángela Fletcher coincide con la muerte de otra firma emergente. El conflicto articula el rastreo policial con las sospechas surgidas tras un festival literario.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una influencer muerta en París sitúa thriller juvenil entre influencers en París en 2023. La última vez que pienso en ti cambia gala por Sant Jordi, editoriales y escritora desaparecida.",
+      "texto": "Con Una influencer muerta en París coincide en el crimen dentro de un escaparate mediático, pero aquí el foco se sitúa en las firmas de libros y no en los premios de redes. Frente a ¿Sabes que te quiero?, cambia el romance seriado por una pesquisa de suspense.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408286219"
+        "isbn-9788408286219",
+        "isbn-9788408171737"
       ]
     }
   ],
@@ -41,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "1b811d244942692d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

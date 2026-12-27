@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los métodos numéricos se explican aquí para estudiantes universitarios de matemáticas, física, informática e ingeniería. El manual separa las técnicas de álgebra lineal y análisis matemático, y desarrolla conceptos como estabilidad, precisión y robustez. Incluye ejemplos programados en Python y materiales interactivos de Jupyter.",
+      "texto": "Pensado para los estudiantes y docentes de matemáticas, física, ingeniería o informática que trabajan con cálculo aplicado. A lo largo de sus 563 páginas, Thomas Richter, Henry Von Wahl y Thomas Wick desarrollan teoría, demostraciones y código en Python.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Traducción al español de la segunda edición alemana de Springer, firmada por Dandy Rueda Castillo y Stefan Frei, en tapa dura de 563 páginas. Incorpora materiales interactivos de Jupyter en GitHub y publicación prevista el 6 de marzo de 2027.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "traduccion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Precisión, eficiencia, robustez y estabilidad se separan por bloques de álgebra lineal y análisis matemático. El enfoque conecta la modelización clásica con redes neuronales y aprendizaje automático.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La versión española corresponde a la segunda edición alemana de Einführung in die Numerische Mathematik, publicada por Springer en 2024. Dandy Rueda Castillo y Stefan Frei firman la traducción. El volumen conserva el enfoque teórico y aplicado, con demostraciones detalladas, ejemplos en Python y cuadernos interactivos disponibles en GitHub.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La precisión, la eficiencia, la robustez y la estabilidad se estudian como propiedades diferentes de los algoritmos numéricos. Thomas Richter, Henry Von Wahl y Thomas Wick combinan fundamentos matemáticos con implementaciones en Python. También incorporan aplicaciones de modelización relacionadas con el aprendizaje automático y las redes neuronales.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Fundamentos del aprendizaje automático y Introducción a la matemática numérica comparten el estudio matemático de los algoritmos. Lucien Sina se ocupa de cómo generalizar predicciones a partir de datos limitados; Richter, Von Wahl y Wick desarrollan métodos de cálculo y sus propiedades de precisión y estabilidad. El segundo incorpora ejemplos en Python y aplicaciones relacionadas con redes neuronales.",
+      "texto": "Con Fundamentos del aprendizaje automático comparte el rigor formal aplicado a cómputo, pero aquí el eje es la discretización y estabilidad numérica. Frente a Desarrollo Multiplataforma con Inteligencia Artificial, prioriza la demostración matemática sobre el despliegue de aplicaciones.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783565944484"
+        "isbn-9783565944484",
+        "isbn-9786630450613"
       ]
     }
   ],
@@ -42,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "243efc3f9fffefac",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

@@ -3,29 +3,44 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "edad_y_formato",
-      "texto": "Las 720 páginas en tapa dura exigen constancia y espacio en mano para la franja de 9 a 12 años. Funciona más como bloque de largo aliento que como lectura rápida de fin de semana.",
+      "modulo": "para_quien",
+      "texto": "De 9 a 12 años, lectores acostumbrados a novelas largas de aventuras tienen aquí una misión de siete objetos mágicos. Geronimo Stilton regresa al Reino de la Fantasía ante una reina hostil.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 720 páginas en tapa dura y traducción de Miguel García, plantea una extensión larga para lectores de 9 a 12 años habituados a tramas continuadas. Destino Infantil & Juvenil concentra en un solo volumen la búsqueda de siete objetos mágicos y el recorrido por el Reino de la Fantasía.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "traduccion",
+        "edad_recomendada",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Tercer viaje al Reino de la Fantasía comparte el escenario mágico, pero amplía la escala a un volumen de 720 páginas. Frente a Rescate en el Reino de la Fantasía, parte de un retorno con alteraciones en el vínculo con Floridiana.",
+      "texto": "Frente a Tercer viaje al Reino de la Fantasía, este volumen multiplica la extensión y articula una cacería encadenada de reliquias. Con El gran regreso al Reino de la Fantasía comparte el escenario mágico de Geronimo Stilton, pero cambia el enigma ambiental por la prueba de los siete tesoros.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408081210"
+        "isbn-9788408081210",
+        "isbn-9788408159414",
+        "isbn-9788408074496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3d767bde8db85dbb",
+  "fuente_hash": "0d987b7e6120f440",
   "origen": "gemini-web"
 }

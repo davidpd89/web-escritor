@@ -4,16 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer volumen de Los crímenes de Chopin para lectores juveniles desde 14 años. Robos en Sevilla firmados con partitura derivan en cadáver y sospecha sobre Niko, pianista polaco.",
+      "texto": "La primera entrega de Los crímenes de Chopin encaja con los lectores juveniles que disfrutan con sus pesquisas callejeras y sus pistas musicales. Blue Jeans reúne 512 páginas en Editorial Planeta, en tapa blanda, bolsillo, Kindle o audiolibro.",
       "evidencias": [
         "saga_amazon",
-        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde 14 años, con robos, cadáver en vivienda y joven que sobrevive delinquiendo. Sospecha de asesinato, filtración periodística y amor incipiente marcan el contenido.",
+      "texto": "Desde los 14 años, la trama mezcla robos reiterados, un homicidio en un domicilio y la supervivencia de un joven fichado por la policía. El tono policial pide cierta distancia ante el delito y el acoso.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,19 +24,20 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Niko pide ayuda a detective Celia Mayo y conoce a Triana mientras Blanca Sanz recibe filtración. Investigación policial, periodismo y calles de Sevilla invitan a adivinar culpable.",
+      "texto": "Una serie de asaltos firmados con partituras deriva en un cadáver y señala a Nikolai Olejnik, que pide ayuda a Celia Mayo. En paralelo, Blanca Sanz sigue filtraciones del caso por las calles de Sevilla.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El campamento encierra diez jóvenes con una muerte extraña lejos de ciudad. Los crímenes de Chopin abre serie en Sevilla con robos firmados, pianista sospechoso y detective privada.",
+      "texto": "Con La última vez que pienso en ti comparte el ritmo de misterio juvenil con pistas cruzadas, pero aquí el motor es un ladrón con firma musical en Sevilla. Frente a El campamento, abre el caso en el tejido urbano en lugar de un recinto cerrado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408318804",
         "isbn-9788408254966"
       ]
     }
@@ -42,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "588839c5569ce42c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

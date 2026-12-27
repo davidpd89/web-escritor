@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores desde los 16 años que buscan ficción española de herencia familiar y años noventa. Dos hermanos crecen en un camping junto a Cuelgamuros, entre franquismo, punk y una banda llamada Verborrea.",
+      "texto": "Conviene a lectores de narrativa híbrida y oralidad desatada que toleran la mezcla de crónica familiar y delirio. Pablo Remón comprime en 108 páginas la historia de un grupo surgido junto a Cuelgamuros.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja de 16 años responde a un material con consumo de drogas, violencia doméstica, cárceles y desapariciones. Su estructura en caras de casete y versiones contradictorias exige distancia ante la sátira.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Padre autoritario y bebedor, drogas, cárceles, desapariciones y una riada que arrasa el camping marcan la lectura desde los 16 años. Realidad y delirio se mezclan hasta borrar verdad e invención.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Cara A y cara B de casete ordenan recuerdos y versiones contradictorias con aire de documental oral. Conciertos y camerinos convierten la herida familiar en letras de canciones y leyenda de descastados.",
+      "texto": "Una riada, un padre tiránico y la banda Verborrea articulan un relato de márgenes donde el testimonio vacila entre hecho y mito. El conflicto gira en torno a ajustar cuentas con el pasado sin fijar una verdad única.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La marcha real es teatro en un acto de Fernando Arrabal estrenado en París en 1973, lejos del camping noventero. El rey Lear reparte un reino entre tres hijas, mientras aquí el mito lo construye Teodoro y lo combate Segismundo.",
+      "texto": "Frente a El rey Lear, tragedia dinástica de largo aliento, este libro reduce el choque generacional a una crónica de camping y conciertos. Con La marcha real comparte el pulso irreverente ante el poder, pero adopta el formato de cinta dividida.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "bd4a8accb2c0f578",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

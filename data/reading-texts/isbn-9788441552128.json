@@ -4,14 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inteligencia Artificial. Guia definitiva interesa a estudiantes y profesionales que necesitan una formación amplia sobre sistemas de IA. El manual recorre su evolución histórica hasta los modelos generativos utilizados en ChatGPT, Gemini y Copilot. También incorpora cuestiones de gobernanza, implementación e innovación basadas en experiencias de la industria.",
+      "texto": "Sirve a quien estudia inteligencia artificial en un curso o por su cuenta. Diez autores recorren desde los orígenes hasta la IA generativa de ChatGPT, Gemini o Copilot. Sus 448 páginas lo acercan a un texto de referencia en español.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Inteligencia Artificial. Guia definitiva organiza el aprendizaje en capítulos que abarcan fundamentos históricos, técnicas actuales y aplicaciones generativas. Incluye contenidos sobre gobernanza y despliegue de soluciones, además de innovación tecnológica. Puede utilizarse como material de estudio individual o como apoyo en cursos de formación académica y profesional.",
+      "texto": "Organiza en capítulos el desarrollo de soluciones de IA y las técnicas recientes. Añade gobernanza, implementación e innovación tomadas de la industria. Puede usarse como guía de estudio formativa o apoyo al aprendizaje personal.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
@@ -19,13 +21,14 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inteligencia Artificial. Guia definitiva y Guía de IA Responsable sirven como materiales formativos sobre inteligencia artificial. El primero ofrece un recorrido general desde sus orígenes hasta la IA generativa y su implementación; el segundo concentra la atención en cumplimiento normativo y ética. Ambos pueden utilizarse para aprendizaje autónomo o en cursos.",
+      "texto": "Guía de IA Responsable se concentra en cumplimiento y ética, una parte que aquí es solo un bloque. Inteligencia artificial generativa en Microsoft Azure baja a una plataforma concreta, mientras este manual mantiene el panorama completo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788441552906"
+        "isbn-9788441552906",
+        "isbn-9788426742841"
       ]
     }
   ],
@@ -33,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "50d667e3526cb882",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

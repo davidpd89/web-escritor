@@ -4,32 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños de 6 a 12 años fascinados por dinosaurios acompañarán a Jason, rana robot con IA, a yacimientos fósiles. Aprenden cómo era el Tyrannosaurus rex, qué comía y cómo sobrevivía en el Cretácico tardío.",
+      "texto": "De 6 a 12 años, los lectores interesados en dinosaurios pueden conocer al Tyrannosaurus rex junto al robot Jason la Rana. La historia explica su alimentación, comportamiento y hábitat durante el Cretácico tardío. También introduce cómo la inteligencia artificial puede ayudar al estudio científico de fósiles.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Treinta y seis páginas en tapa dura o blanda sirven de 6 a 12 años con definiciones, datos curiosos y preguntas. Hábitat, comportamiento y ciclo de vida se cierran con actividad interactiva sobre fósiles y tecnología.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación de 6 a 12 años corresponde a un libro de 36 páginas con narración y contenidos científicos adaptados. Las definiciones, preguntas de comprensión y una actividad interactiva permiten comprobar lo aprendido. La extensión facilita completar el recorrido sobre el Tyrannosaurus rex en pocas sesiones.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares observa animales vivos y hielo marino. Con el Tyrannosaurus rex Jason estudia fósiles, entorno del Cretácico tardío y cómo la tecnología ayuda a científicos.",
+      "texto": "El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares comparte el mismo protagonista tecnológico y el aprendizaje sobre animales. Este volumen cambia el objeto de estudio por el Tyrannosaurus rex y sus fósiles. Las aventuras de Ulises también utiliza un viaje narrativo, pero pertenece a la tradición mitológica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798905941399"
+        "isbn-9798905941399",
+        "isbn-9791256431403"
       ]
     }
   ],
@@ -37,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ca0698a9cd6bf1e5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

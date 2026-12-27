@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Busca lectores adultos de relato bizarro, horror psicológico y gótico americano. Laura Lee Bahr reúne nueve piezas, de la ciencia ficción noir de La causa al hechizo oscuro de Cabeza de rata.",
+      "texto": "Esta colección de nueve piezas en 206 páginas, traducida por Sofía Barker Tejeda, está dirigida a los lectores curtidos en el surrealismo cruel. Laura Lee Bahr mezcla su ciencia ficción negra, su gótico y su desvarío.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Nueve cortes cambian de registro: Mentirose marina horror con gótico, Hora feliz trae alegría demoníaca y Pastel de terciopelo azul superpone onirismo. La lectura avanza por sobresaltos breves, no por una trama única.",
-      "evidencias": [
+        "numero_paginas",
+        "traduccion",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Cada relato funciona como un corte sensorial —de La causa a Pastel de terciopelo azul— que altera el pacto realista. El conflicto radica en la incomodidad física y emocional que deja su registro onírico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Fantasma arranca con el cadáver de Sarah en circunstancias extrañas y sostiene una novela. Carne de ángel fragmenta el malestar en nueve piezas con registros distintos, traducidas por Sofía Barker Tejeda.",
+      "texto": "Frente a Fantasma, abandona el misterio interpelativo de larga extensión por un menú de piezas breves y heterogéneas. Con Pesadillas y alucinaciones II comparte el gusto por lo insólito, pero opta por una estética más extrema.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "traduccion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412604276"
+        "isbn-9788412604276",
+        "isbn-9788466382243"
       ]
     }
   ],
@@ -35,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "17a75018f0399961",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

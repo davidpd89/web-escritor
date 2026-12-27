@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien lee teatro sobre identidad e interpretación, no una trama de acción. Alba Ramírez Guijarro plantea a Markos Pe conocido solo a través de cuatro personajes que hablan por él.",
+      "texto": "Atrae a lectores de dramaturgia experimental: Alba Ramírez Guijarro plantea una pieza breve de 82 páginas sobre el desdoblamiento escénico. Encaja con quien disfruta de textos metateatrales donde la frontera entre intérprete y personaje se vuelve porosa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Markos Pe permanece en escena sin voz propia mientras otros lo interpretan y lo describen. Esa tensión entre presencia física y ausencia convierte cada intervención en una pieza sobre cómo se construye una persona.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El núcleo dramático gira en torno al silencio de Markos Pe mientras cuatro figuras y testimonios ajenos van delineando su presencia. Más que una intriga lineal, propone un juego de espejos sobre quién habla cuando suben las luces.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Secuestrados, también de Alba Ramírez Guijarro, encierra a sus personajes en la bodega de un transatlántico sin salida clara. La ruleta suiza cambia a una bailarina acusada de un delito, con conflicto penal en lugar de silencio actoral.",
+      "texto": "Comparte con Secuestrados el trabajo formal sobre el encierro y la opacidad de la identidad, pero sustituye la bodega de un transatlántico por el dispositivo del actor. Frente a La ruleta suiza, prescinde del armazón de conflicto penal para centrarse en la voz.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "03250deda2621f4b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

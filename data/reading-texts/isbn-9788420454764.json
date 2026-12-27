@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca primera novela de Roberto Enríquez, publicada en 2010, sigue a Mateo, cliente joven de 34 años. Gordo, guapo, rico, homosexual, alcohólico e inseguro se presenta él mismo.",
+      "texto": "Mansos interesa a lectores de novelas breves e introspectivas sobre la soledad y la identidad homosexual. Bob Pop concentra la historia en una noche de Mateo, un hombre de treinta y cuatro años cuya inseguridad y necesidad de compañía lo llevan a una sauna después de beber.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mateo se describe como un hombre acomodado, inseguro y alcohólico que atraviesa una noche de desolación. Su entrada en una sauna, después de una cena y de haber bebido, transforma la búsqueda de compañía en una experiencia que pone a prueba su manera habitual de comportarse.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Tras cena y bastante alcohol, sin taxi, Mateo para en sauna para descansar, buscar compañía y no volver solo y desolado a casa. Noche que no acaba obliga a cliente manso, inseguro y paranoico, a cambiar de piel en 128 páginas publicadas originalmente en 2010.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Como las grecas (Serie ENDEBATE) pregunta en ensayo breve de 96 páginas por qué nos gusta ponernos así. Mansos lo encarna en Mateo borracho buscando compañía en sauna una noche interminable, entre alcohol, inseguridad y miedo a volver solo a casa.",
+      "texto": "Dolor de mercado también examina el amor, la amistad y la exposición de las heridas personales, pero utiliza un juego de perspectivas sobre el sufrimiento. Días simétricos adopta la forma de diario íntimo, mientras Mansos concentra su exploración emocional en una sola noche.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419951380"
+        "isbn-9791388473074",
+        "isbn-9788420455426"
       ]
     }
   ],
@@ -33,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2c5f620f16532b47",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

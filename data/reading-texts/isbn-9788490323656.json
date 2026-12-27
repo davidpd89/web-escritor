@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de comedia dramática familiar: Matthew Quick presenta a Pat Peoples con amnesia tras años en centro de salud mental. Cree vida película producida por Dios y misión ponerse en forma para recuperar exesposa.",
+      "texto": "Interesa a quienes prefieren comedias dramáticas sobre segundas oportunidades familiares: Matthew Quick sigue en 280 páginas el regreso de Pat Peoples tras su internamiento. Sirve a lectores de prosa ágil con personajes imperfectos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Madre en huelga de cocina y limpieza, padre gruñón de deportes en tele y hermano nuevo rico rodean regreso a hogar familiar. Plan de rehabilitación y reconquista choca con final feliz distinto al imaginado.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Convencido de que su vida obedece a un guion divino para recuperar a su exesposa, el protagonista choca con una casa en huelga y silencios. El conflicto mide su obsesión frente a la realidad doméstica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Todavía no me quieres, de Jonathan Lethem, comedia romántica en Los Angeles con banda musical peculiar protagonista. Un verano en NY, de Alex Aster, trae chico de su pasado, reencuentro juvenil frente a exmujer y amnesia.",
+      "texto": "Con Todavía no me quieres comparte el tono agridulce de comedia contemporánea, pero ancla el humor en la terapia familiar y no en una banda musical. Frente a Un verano en NY, prioriza el desgaste de la exrelación sobre el romance juvenil.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6945d61b4de33a00",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

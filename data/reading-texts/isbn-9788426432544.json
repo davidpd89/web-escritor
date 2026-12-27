@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien entra en Ernest Hemingway por su primera novela seguirá a Jake y lady Brett Ashley entre París y España. Expatriados, bares del Barrio Latino y corridas de toros tensan deseo y desilusión de entreguerras.",
+      "texto": "La novela interesa a lectores de ficción literaria sobre las relaciones sentimentales y el desencanto posterior a la Primera Guerra Mundial. Hemingway retrata a un grupo de expatriados que frecuentan los bares de París y después asisten a las fiestas taurinas en España. El amor imposible de Jake por Brett y las rivalidades entre sus acompañantes muestran las tensiones de una generación marcada por la guerra.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Jake, veterano herido y periodista, ama a Brett sin poder estar con ella mientras otros compiten por conquistarla. El viaje a las corridas sube calor, alcohol y pasión hasta incendiar al grupo.",
+      "texto": "Jake mantiene un vínculo sentimental imposible con Brett mientras ambos participan en la vida social de un grupo de expatriados. El desplazamiento desde París hasta las fiestas españolas intensifica los celos y las tensiones entre los personajes. La novela utiliza esos conflictos para retratar la búsqueda de placer y la falta de dirección después de la guerra.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Miguel Temprano García firma una traducción contemporánea que recupera el título original al cumplir cien años la novela. Amor Towles prologa esta edición de Lumen, atenta al lenguaje conciso antes adornado en exceso.",
+      "texto": "Miguel Temprano García firma una nueva traducción que recupera el título original y busca reproducir la concisión del estilo de Hemingway. El volumen incorpora un prólogo de Amor Towles y se publica con motivo del centenario de la primera novela del autor. Lumen lo presenta en tapa blanda, con 296 páginas.",
       "evidencias": [
-        "traduccion",
         "sinopsis_editorial",
-        "editorial"
+        "traduccion",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fiesta (Clásicos ilustrados) recorre cafés parisinos y fiestas de San Fermín buscando escapar. The Old Man The Sea opone un pescador a un marlín; aquí el grupo expatriado se consume en deseo.",
+      "texto": "Fiesta (Clásicos ilustrados) presenta la misma historia de expatriados entre París y las fiestas de San Fermín. Fiesta: El sol también se levanta se distingue por la traducción de Miguel Temprano García, que recupera el título original y busca mantener la concisión de Hemingway. También incorpora un prólogo de Amor Towles con motivo del centenario de la novela.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9791387752705",
-        "isbn-9789361901782"
+        "isbn-9791387752705"
       ]
     }
   ],
@@ -43,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5f71c9eb34bc4a2f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

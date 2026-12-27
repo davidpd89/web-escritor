@@ -4,23 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco novelas en Derry interesan a coleccionistas de Stephen King, payasos monstruosos y viajes temporales. It, Un saco de huesos, El cazador de sueños, Insomnia y 22/11/63 comparten pueblo maldito.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Amigos vuelven tras veintisiete años, Mike Noonan enviuda, Ralph Roberts insomne ve más allá y Jake Epping intenta impedir asesinato de Kennedy. Extraterrestres hostiles y poderes sobrenaturales cruzan Maine.",
+      "texto": "Las cinco novelas reunidas en este estuche interesan a lectores adultos que quieren explorar las distintas historias de Derry. Stephen King utiliza el pueblo ficticio de Maine como escenario de amenazas sobrenaturales, recuerdos traumáticos y fenómenos temporales. Cada libro desarrolla un conflicto propio.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "It presenta el regreso de antiguos amigos para enfrentarse a una amenaza de su infancia. Un saco de huesos sigue a un escritor viudo acosado por presencias, mientras Insomnia relaciona la falta de sueño con percepciones extraordinarias. El cazador de sueños y 22/11/63 amplían el conjunto hacia otros conflictos fantásticos y temporales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Pesadillas y alucinaciones II trae tempestad cada siete años, juguete carnívoro y fumadores clandestinos. Casa Negra colabora Stephen King con Peter Straub fuera de estuche de Derry.",
+      "texto": "Pesadillas y alucinaciones II comparte la variedad de amenazas sobrenaturales de Stephen King, pero reúne relatos breves independientes. Estuche Todo pasa en Derry ofrece cinco novelas completas conectadas por un mismo escenario. Casa Negra también combina terror y fantasía, aunque pertenece a otra línea narrativa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ab5aae3a4feb7759",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

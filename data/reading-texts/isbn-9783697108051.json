@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a principiantes que recuerdan la física del instituto como fórmulas aburridas. Markus Reilmann la lleva a aurora boreal, electricidad del enchufe y rascacielos con lenguaje claro.",
+      "texto": "Orienta a quienes busquen retomar la física con ejemplos cercanos a su entorno. Markus Reilmann resume en 54 páginas de tapa blanda desde magnitudes y energía hasta óptica, acústica y física atómica. Sirve para fijar nociones básicas sin detenerse en desarrollos largos.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Mecánica, termodinámica, electricidad y magnetismo, óptica y acústica y física atómica y nuclear forman los seis ámbitos. Masa, volumen, densidad, presión y energía dan base antes de distinguir teoría y experimento.",
+      "texto": "Mecánica, termodinámica, electricidad, óptica, acústica y física atómica se presentan tras una introducción sobre métodos y magnitudes. El tono evita el desarrollo matemático para fijar conceptos base.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bushcraft y supervivencia en la naturaleza para principiantes también empieza desde cero, pero preparando campamento, refugio y fuego. Física básica para principiantes construye base científica desde magnitudes hasta física nuclear.",
+      "texto": "En contraste con La física cuántica en 5 minutos al día, abarca un espectro más amplio de la física clásica antes de asomarse a lo atómico. Frente a Hongos que curan, abandona la divulgación sanitaria para explicar fenómenos físicos habituales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783697108211"
+        "isbn-9791388139147",
+        "isbn-9791388395123"
       ]
     }
   ],
@@ -33,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f4719241109d9cc6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

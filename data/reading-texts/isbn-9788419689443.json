@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de poesía actual pueden conocer a nueve poetas reunidos en Logroño en torno al fanzine Lares. La mayoría nació en el siglo XXI, en España, Rumanía, Polonia o Rusia.",
+      "texto": "Lectores atentos a la poesía emergente tienen en estas 176 páginas una muestra del grupo vinculado al fanzine Lares, nacido en Logroño. Reúne voces de España, Rumanía, Polonia y Rusia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen contrapone realismo sucio, barroco, soneto y versículo libre en una selección autogestionada por sus autores. La tensión surge entre el disfraz poético y la confesión en voz baja.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Realismo sucio y barroco contorsionista conviven con endecasílabos, versículos, poema en prosa y soneto. Cada autor seleccionó sus propios poemas, entre voces que se camuflan, se disfrazan o se confiesan.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Archipiélago 1927 mira hacia atrás, a las vanguardias poéticas de 1920-1936 y la generación del 27. Lugar reúne en cambio a poetas vivos y jóvenes vinculados a Lares, con estéticas muy dispares entre sí.",
+      "texto": "Se separa de Archipiélago 1927, centrado en el centenario de la generación del 27, al presentar poetas nacidos en su mayoría en el siglo XXI. También contrasta con Convulsos corazones al prescindir del canon histórico para mostrar una escena de fanzine.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437650685"
+        "isbn-9788437650685",
+        "isbn-9788437650623"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "207c265ccb93d35e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

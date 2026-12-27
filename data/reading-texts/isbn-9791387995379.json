@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coleccionistas de ciencia ficción clásica en cómic tienen recopilación fuera de EC en 204 páginas en tapa dura. Wally Wood aparece en historietas de Strange Worlds, Space Detective y Captain Science.",
+      "texto": "Con su repertorio de revistas clásicas fuera de EC, llama a aficionados a la historieta espacial de los años dorados. Wally Wood y Hervé Bourhis reúnen piezas de Strange Worlds o Captain Science. El 25 de diciembre de 2026 ocupa el nº 2954 en Cómics y novelas gráficas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "autores",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Naves interestelares, civilizaciones perdidas, ciudades imposibles y criaturas monstruosas pueblan planetas remotos. Detectives espaciales, científicos aventureros y viajeros del cosmos enfrentan peligros en escenarios pulp.",
+      "texto": "Ofrece una antología de aventuras cósmicas, criaturas monstruosas y detectives interestelares con estética pulp. El conflicto responde a la escala episódica de las cabeceras de quiosco.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Recopilación presentada como más completa hasta fecha de cómics de Wally Wood fuera de EC. Portada de Wally Wood y Jim Steranko distingue volumen en tapa dura de Diabolo Ediciones.",
+      "texto": "Diabolo Ediciones presenta esta recopilación en tapa dura con cubierta firmada por Wally Wood y Jim Steranko. Sus 204 páginas alcanzan un kilo de peso en un formato de gran tamaño.",
       "evidencias": [
-        "sinopsis_editorial",
         "edicion",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El britbook recorre seis décadas de música y cultura popular británica año a año. El pequeño libro de la ecologia dibuja cronología desde Thoreau hasta Monsanto, con hippies y Greenpeace.",
+      "texto": "Frente a American Paranoia ¡Arde, Hollywood, arde!, centrada en el clima político de los sesenta, aquí domina la odisea alienígena. Con El pequeño libro de la ecologia comparte el soporte dibujado, pero sustituye la cronología temática por ficción espacial.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467986358",
+        "isbn-9788410264779",
         "isbn-9788467949193"
       ]
     }
@@ -45,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5b503ee004522d00",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

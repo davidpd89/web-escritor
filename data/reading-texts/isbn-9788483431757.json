@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de 11 a 17 años de aventura histórica: Philippe Nessmann sigue en 1804 a capitanes Lewis y Clark hacia Lejano Oeste. Sacagawea, 16 años y embarazada, guía entre indios, bisontes y osos grises.",
+      "texto": "De 11 a 17 años, resulta propicio para jóvenes lectores atraídos por travesías documentadas: Philippe Nessmann recrea en 184 páginas la marcha de Lewis y Clark. Conviene a quien busca aventura geográfica con perspectiva humana.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "De 11 a 17 años, con guía de 16 años embarazada atravesando tierras de indios, bisontes y osos grises. Peligro natural y embarazo adolescente piden mediación si lector es de 9 a 12 años según género.",
+      "texto": "El arco de 11 a 17 años encaja con el protagonismo de Sacagawea, una guía de 16 años embarazada en territorios hostiles. Presenta fauna salvaje y fricciones de frontera sin recrearse en la violencia explícita.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Acompañar a los capitanes por tierras de bisontes y osos grises convierte la traducción cultural en el eje de la ruta. El conflicto gira en torno a la confianza y la orientación en un espacio desconocido.",
+      "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Expedición explora Lejano Oeste dependiendo de joven squaw discreta y valiente para atravesar territorio desconocido. Aventura histórica pone guía indígena en centro, no solo capitanes Lewis y Clark.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La catedral, de César Mallorquí, envía a Telmo Yáñez a Gran Bretaña a construir catedral con misterios terribles. Nara parte de verano de 1938, época cercana frente a expedición de 1804 en Oeste.",
+      "texto": "Con La catedral comparte la narración juvenil de época con figuras en tránsito, pero cambia el enigma arquitectónico por la exploración continental. Frente a Nara, traslada el foco desde la memoria civil de 1938 hacia la crónica de ruta.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2530dbde2e68ea4f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

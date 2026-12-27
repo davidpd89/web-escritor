@@ -4,35 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, primer volumen de Secret Academy admite a Lucas en escuela misteriosa en isla que no aparece en mapa. Isaac Palmiola suma a Úrsula y Rowling entre alumnos cuidadosamente elegidos.",
+      "texto": "Desde los 12 años, esta primera entrega de Secret Academy se dirige a lectores juveniles de aventuras escolares con enigmas. Lucas, Úrsula y Rowling ingresan en una institución aislada donde las enseñanzas son secretas y los profesores ocultan información. La historia inicia una serie de cinco libros marcada por las rivalidades y las amenazas desconocidas.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "256 páginas en tapa blanda o Kindle abren serie de cinco volúmenes para juvenil desde 12 años. Misterios, trampas y prohibición de hablar fuera sostienen lectura por capítulos sin cerrar enigmas.",
+      "texto": "Los lectores desde los 12 años encuentran una aventura de 256 páginas que abre una serie de cinco entregas. La combinación de estudiantes seleccionados, instalaciones secretas y peligros favorece una lectura continuada. Está disponible en tapa blanda y Kindle, y presenta los personajes y conflictos que sostienen la saga.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "saga_amazon",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "LeGENdarios. La llamada del lobo combina narrativa con páginas de cómic, cambiaformas y experimentos secretos. Detectives de barrio 2 mezcla misterio y humor buscando Quijote mangado, escala barrial frente a isla exclusiva.",
+      "texto": "El detective Sopapo y tú 1 también invita a descubrir misterios, pero propone una participación directa del lector en la resolución de casos. LeGENdarios. La llamada del lobo comparte los secretos y la acción, aunque introduce cambiaformas y alterna narración con páginas de cómic; La isla Fénix desarrolla una aventura continuada dentro de una academia clandestina.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388493058",
-        "isbn-9791387972042"
+        "isbn-9791388493058"
       ]
     }
   ],
@@ -40,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "143e794760e391c0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores de clásicos que buscan insatisfacción burguesa contada con prosa minuciosa. Emma se casa con Charles Bovary y choca con una realidad lejos de sus sueños románticos adolescentes.",
+      "texto": "Quienes buscan retratos implacables del desencanto doméstico y la trampa de las apariencias tienen aquí un clásico de 384 páginas. Gustave Flaubert sigue a Emma y a Charles Bovary entre lecturas románticas y estrechez provinciana.",
       "evidencias": [
-        "genero_amazon",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Monotonía, marido que no la comprende y fantasías de lujo empujan a Emma a lecturas sentimentales y amores adúlteros. Cada huida añade deudas, mentiras y desengaños, hasta amenazar con destruirlo todo.",
+      "texto": "Articula la caída de la protagonista a través de sucesivos escapes —ficciones, lujo y amantes— que agravan su deuda. El conflicto enfrenta el anhelo de intensidad con la asfixia económica y social.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Paraíso de las Damas sigue a Denise, provinciana sin recursos que llega a París con sus dos hermanos. Madame Bovary se queda en provincias y en un matrimonio asfixiante, donde escapar empeora la red de deudas.",
+      "texto": "Comparte con El Paraíso de las Damas la radiografía de las aspiraciones materiales y el escaparate, aunque aquí la ruina nace del hastío conyugal. Frente a El retrato de Dorian Gray, cambia el pacto estético por el desgaste realista.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387788414",
         "isbn-9791388015526"
       ]
     }
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "575f371f3a032dcc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

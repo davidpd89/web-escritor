@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien empieza My Hero Academia desde cero tiene tres primeros tomos juntos. Kohei Horikoshi presenta mundo de superhéroes y supervillanos e Izuku Midoriya, normal sin poder que quiere formarse.",
+      "texto": "Cofre de 592 páginas desde los 9 años pensado para quienes quieren empezar la serie con sus tres primeros tomos y postales. Kohei Horikoshi presenta el ingreso de Izuku Midoriya en un entorno dominado por poderes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Nueve años sirven de referencia para academia de héroes y poderes optimizados. Supervillanos y entrenamiento implican peleas, aunque el arranque se centra en excepción de Izuku.",
-      "evidencias": [
+        "numero_paginas",
         "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Pack de 592 páginas con tres postales de regalo ordena entrada a la serie sin comprar suelto. Minoría sin poder frente a mejores humanos entrenados plantea mérito contra don.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 9 años, contiene combates escolares, rivalidades y amenazas de villanos propias del shonen de entrenamiento. La extensión triplica la de un tomo suelto, por lo que exige continuidad de lectura.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un aspirante carente de facultades extraordinarias busca formarse junto a alumnos ya dotados en una sociedad superhumana. El conflicto nace de medir la vocación y la estrategia frente a la desigualdad de partida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 37 ya combate a Shigaraki con Deku y Dynamight en crisis. Crazy Zoo nº 04/05 acerca a Shiina a romper maldición, frente a este inicio con Izuku sin poder.",
+      "texto": "Frente a My Hero Academia nº 37, ofrece el arranque formativo del protagonista en lugar de un capítulo avanzado del conflicto. Con Crazy Zoo nº 03/05 comparte el humor de viñeta, pero aquí manda la épica escolar de superhéroes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411401876",
-        "isbn-9788491747185",
+        "isbn-9788491747178",
         "isbn-9791388102493",
         "isbn-9791388100284"
       ]
@@ -45,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5f5091ca2e81aac9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

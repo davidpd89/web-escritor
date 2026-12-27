@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 0 a 3 años, para quien busca primer objeto de tela con forma reconocible. Conejito, textura suave y cuento rimado estimulan sentidos mientras adulto lee en voz alta y nombra.",
+      "texto": "Entre los 0 y los 3 años, este conejito de tela propone un primer contacto con los cuentos mediante los sentidos. Las familias pueden compartir la lectura de sus rimas mientras el bebé descubre la textura del libro y escucha los sonidos del lenguaje.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Solo 3 páginas y 290 gramos, con tamaño 25 por 32 centímetros, lo sitúan entre juguete sensorial y libro. Para bebés manda agarrar y tocar; la rima acompaña sin exigir atención larga.",
+      "texto": "La forma de conejo y el material textil caracterizan un libro concebido para bebés de hasta tres años. Sus tres páginas contienen un cuento rimado cuya lectura combina la experiencia auditiva con el contacto táctil.",
       "evidencias": [
-        "numero_paginas",
-        "medidas_y_peso",
+        "titulo",
         "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer perrito ofrece misma tela multisensorial y cuento rimado, con perrito en lugar de conejito. No hay salto de edad ni de uso: cambia silueta animal y preferencia familiar.",
+      "texto": "Mi primer perrito. Libro de tela comparte la propuesta multisensorial destinada a los bebés y la presentación mediante una figura animal. Mi primer conejito. Libro de tela cambia el animal protagonista y ofrece un cuento en verso acompañado de una superficie suave.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788468377445"
@@ -36,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3b0e4befc8f1a1e7",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

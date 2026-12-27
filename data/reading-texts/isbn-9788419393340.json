@@ -1,38 +1,47 @@
 {
   "id": "isbn-9788419393340",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, interesa a lectores de cómic documental y actualidad política que quieran examinar las consecuencias de los gobiernos de extrema derecha. Fabien Toulmé recoge testimonios de ciudadanos y especialistas de Italia, Hungría y Brasil. La investigación contrasta las promesas políticas con sus efectos sobre los derechos y las instituciones.",
+      "texto": "A partir de 14 años, resulta indicado para quienes buscan un cómic de investigación política. En este volumen, Fabien Toulmé contrasta las promesas electorales con los testimonios recogidos en Italia, Hungría y Brasil para examinar qué ocurre cuando gobierna la extrema derecha.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra examina el ejercicio del poder de la extrema derecha mediante experiencias de ciudadanos y análisis de especialistas. Italia, Hungría y Brasil sirven de escenarios para estudiar las promesas populistas, el deterioro de derechos y las consecuencias de determinadas decisiones gubernamentales. La investigación plantea estas cuestiones desde una perspectiva documental y política.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado desde 14 años, expone testimonios sobre derechos debilitados y fracturas sociales tras cambios de gobierno. No es un cómic de ficción evasiva, sino un repaso documental que puede resultar árido o duro para lectores jóvenes sin contexto político.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como investigación gráfica apoyada en entrevistas a ciudadanos y expertos, más cerca del ensayo visual que del relato coral. El conflicto nace del choque entre el eslogan de ruptura y las consecuencias cotidianas documentadas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desobedientes: Familiares de genocidas por la Memoria, la Verdad y la Justicia comparte el interés por los derechos humanos y las consecuencias de la violencia política. La diferencia está en el enfoque: aquel libro reúne voces de familiares de responsables de genocidio, mientras La promesa y el después investiga experiencias de gobiernos de extrema derecha en distintos países.",
+      "texto": "Se aproxima a Los nadie por su vocación de reporterismo gráfico sobre crisis reales, pero desplaza el foco de una frontera concreta a dinámicas electorales en tres países. Frente a La guerra de los vecinos, abandona la alegoría para trabajar con casos identificables.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789878231297"
+        "isbn-9788419393906",
+        "isbn-9788419605443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "879d750eaf7582f8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "60fca2010a0131c6",
+  "origen": "gemini-web"
 }

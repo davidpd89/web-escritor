@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gotham gótica convoca a lectores de Batman que siguen Detective Comics. Simon Spurrier y Ram V enfrentan a Mr. Frío y Dos Caras con demonios que quieren controlar la ciudad.",
+      "texto": "Atrae a seguidores de la vertiente más sombría de Gotham: abre la etapa de Batman: Detective Comics con demonios al acecho. Mr. Frío y Dos Caras quedan expuestos a pactos que amenazan la ciudad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Villanos acechados pueden pactar con demonios mientras Bruce Wayne descubre el potencial de Arzen, joven de una dinastía poderosa. La amenaza mezcla pacto sobrenatural y relevo de poder en Gotham.",
-      "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto mezcla intriga urbana y horror gótico mientras Bruce Wayne investiga el peso de Arzen en la ciudad. La traducción de Felip Tobar Pastor sostiene un tono denso, más cercano al pacto maldito que a la aventura ligera.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Damn Them All trae a Charlie Adlard y Simon Spurrier en serie de terror sin Gotham. Batman: Detective Comics mete demonios entre Mr. Frío, Dos Caras y Bruce Wayne.",
+      "texto": "Con Damn Them All comparte la atmósfera de terror y la firma de Simon Spurrier, pero aquí el foco recae en la mitología de Gotham. Frente a Universo Sandman, mantiene un anclaje más directo en los villanos clásicos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411611312",
-        "isbn-9788411615556"
+        "isbn-9788419163059"
       ]
     }
   ],
@@ -36,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9ed931b9f1decf34",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

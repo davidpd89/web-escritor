@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesados en diseño de 1920 a 1940 encuentran más de 500 ilustraciones de Art Déco. Markus Hattstein abarca arquitectura, moda, publicidad, objetos cotidianos y transporte en 480 páginas.",
+      "texto": "Dirigido a quienes consultan repertorios ilustrados sobre la cultura material de entreguerras entre 1920 y 1940. Markus Hattstein reúne más de quinientas imágenes sobre edificios, objetos, publicidad y transporte. El tomo prioriza el catálogo.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Tecnología moderna, diseño industrial y funcionalización definen estilo decorativo marcadamente estético. Movimiento invade estilo de vida completo, no solo pintura o edificio aislado.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la estandarización estética y la modernidad técnica en 480 páginas y 1490 gramos. El enfoque cruza artes aplicadas y vida cotidiana. Su peso corresponde a una obra de sobremesa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Art nouveau 1 arranca en década de 1880 contra historicismo en arquitectura y artesanía. Art deco llega a 1920-1940 con industria, transporte, publicidad y objetos cotidianos.",
+      "texto": "Frente a Art nouveau 1, de Thomas Hauffe, centrado en el cambio de siglo y la artesanía, aquí pesa la racionalidad industrial. Con Cuadrado Círculo Triángulo, de Bruno Munari, cambia el registro hacia la experimentación formal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788425236648",
         "isbn-9783741937286"
       ]
     }
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c1e58a9a111375b3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

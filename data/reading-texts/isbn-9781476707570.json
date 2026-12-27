@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores conservadores estadounidenses: Mark R. Levin ofrece marco filosófico, histórico y práctico para revitalizar visión conservadora. Apareció en primeros meses de presidencia de Obama y fue bestseller once semanas consecutivas.",
+      "texto": "Orienta a lectores familiarizados con el debate ideológico norteamericano: Mark R. Levin articula en 272 páginas una defensa doctrinal del conservadurismo. Encaja con quien busca argumentos de combate y referencia a los Padres Fundadores.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Asalto liberal moderno a valores basados en Constitución habría creado gobierno federal masivo e inexplicable. Legado de Padres Fundadores sostiene preservar sociedad estadounidense frente a tiranía anunciada en título.",
+      "texto": "El texto contrapone el orden constitucional a la expansión del gobierno federal durante los primeros meses de la presidencia de Obama. Su enfoque es militante y programático, combinando filosofía política y réplica mediática.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cara oculta de Sheinbaum pregunta quién es Claudia Sheinbaum, primera presidenta de México, perfil frente a manifiesto. China, ¿el nuevo centro de la civilización? debate destino civilizatorio de China, geopolítica distinta a conservadurismo constitucional.",
+      "texto": "A diferencia de La cara oculta de Sheinbaum, no indaga en un perfil personal del poder sino en una doctrina de Estado. Con China, ¿el nuevo centro de la civilización? coincide en el diagnóstico geopolítico, aunque se ciñe a la disputa interna de su país.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0065f7ff85e74819",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

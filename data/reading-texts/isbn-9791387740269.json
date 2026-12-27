@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de terror zombi contado como historia oral mundial en 456 páginas. Max Brooks registra testimonios tras apocalipsis, desde ciudades de treinta millones hasta zonas remotas e inhóspitas.",
+      "texto": "Atrae a lectores de terror especulativo que prefieren el formato de entrevista antes que un protagonista único. Max Brooks reúne 456 páginas traducidas por Raúl Sastre Letona en una edición ampliada.",
       "evidencias": [
-        "numero_paginas",
         "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Victoria sobre muertos vivientes se interroga como tregua y peligro de extinción persistente. Recuerdos atormentados y resistencia humana sostienen documento de miedo, horror y precio pagado.",
+      "texto": "Reconstruye las secuelas de una plaga de muertos vivientes mediante testimonios dispersos por todo el planeta. El conflicto nace del coste humano de la supervivencia y del temor a que la tregua no dure.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Apocalipsis Z. Los días oscuros huye a Islas Canarias sin Internet ni teléfonos, en plena caída. Necrosum cierra saga de zombies de España, frente a testimonios mundiales anotados de Brooks.",
+      "texto": "Frente a Apocalipsis Z. Los días oscuros, centrada en el seguimiento cercano de supervivientes, aquí el horror se reparte en un mosaico mundial. Con Necrosum comparte el imaginario infeccioso, pero cambia el cierre de saga por un archivo coral con notas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5115b6ba4d8e3a8a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,34 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes de arquitectura recorren con David Cohn España desde la Ilustración del siglo XVIII al siglo XXI. El centro está en el siglo XX, leído dentro de fuerzas culturales e históricas más amplias.",
+      "texto": "La arquitectura moderna en España interesa a estudiantes y estudiosos de la evolución arquitectónica española desde 1750 hasta 2015. David Cohn analiza edificios y trayectorias profesionales dentro de sus contextos culturales y políticos. El recorrido concede especial atención al siglo XX y a las influencias que conectan la arquitectura con otras disciplinas artísticas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La arquitectura moderna en España incorpora un prólogo de Justo Isasi, profesor emérito de la Universidad Politécnica de Madrid. El texto de David Cohn reúne en 376 páginas una interpretación crítica de la arquitectura española desde la Ilustración hasta el siglo XXI. Su organización relaciona obras concretas con movimientos, debates profesionales y transformaciones históricas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La evolución de la arquitectura española se estudia mediante las relaciones entre edificios, profesionales y circunstancias históricas. David Cohn considera las influencias locales e internacionales, los debates ideológicos y los vínculos con el arte y la literatura. Su método busca identificar patrones que reaparecen a lo largo del tiempo, sin reducir la historia a una única interpretación.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Justo Isasi, catedrático emérito de Proyectos Arquitectónicos en la Universidad Politécnica de Madrid, firma el prólogo. Su presencia sitúa la historia crítica de Cohn en diálogo directo con la enseñanza de proyectos en España.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Obras y trayectorias se analizan con influencias locales, nacionales e internacionales, sin conclusión única. Cohn, estadounidense afincado en España, busca patrones recurrentes entre posturas ideológicas aparentemente incompatibles.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Arquitectura. Toda la historia ofrece un panorama exhaustivo y general del entorno construido. La arquitectura moderna en España acota el territorio y el periodo, 1750-2015, y somete cada obra a su contexto histórico.",
+      "texto": "Redes transnacionales en la cultura arquitectónica comparte con La arquitectura moderna en España el análisis histórico de las influencias entre profesionales y movimientos, pero se concentra en las conexiones entre Italia y España de 1976 a 2006. Arquitectura. Toda la historia ofrece una panorámica internacional más amplia. David Cohn desarrolla una lectura crítica centrada en el contexto español.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791387634674",
         "isbn-9791388023903"
       ]
     }
@@ -40,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "717f4d64729a953b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

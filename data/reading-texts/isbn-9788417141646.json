@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien analiza prensa española tiene instantánea del miércoles 10 de enero de 2018 en 96 páginas. El País, El Mundo, ABC, La Razón, La Vanguardia, El Periódico, Mundo Deportivo, Sport, As, Marca, ¡Hola!, Expansión y Cinco Días se cruzan uniendo puntos.",
+      "texto": "Los periódicos españoles del 10 de enero de 2018 sirven a Bob Pop para construir un retrato de la sociedad mediante sus noticias. El autor cruza titulares de prensa generalista, deportiva, económica y del corazón. Interesa a lectores de ensayo cultural que buscan comprender cómo los medios representan a las mujeres, el poder y las relaciones sociales.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cuántas mujeres en titulares, cuántas veces presidente del Gobierno, cuántos vivos y muertos. Protagonistas de ¡Hola! se relacionan con consejos de administración de Expansión uniendo puntos.",
+      "texto": "La presencia de mujeres y dirigentes políticos en los titulares se examina mediante periódicos publicados el mismo día. Bob Pop relaciona las revistas del corazón con las noticias económicas para identificar conexiones entre personajes y estructuras de poder. Su método convierte una selección de prensa en una representación crítica de la sociedad española de aquel momento.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como las grecas (Serie ENDEBATE) defiende actitud en ensayo breve sobre ponernos como las grecas. Un miércoles de enero hace inventario de un día de periódicos, mujeres en titulares y presidente del Gobierno, para dibujar país, mundo e instante presente.",
+      "texto": "Como las grecas comparte con Un miércoles de enero el interés de Bob Pop por cuestionar comportamientos colectivos mediante textos breves. El primero parte de una pregunta sobre el exceso, mientras que Un miércoles de enero utiliza titulares periodísticos para examinar la sociedad. Bailando la diversidad también critica normas de exclusión, aunque mediante experiencias artísticas relacionadas con distintos cuerpos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788412716566",
         "isbn-9788419951380"
       ]
     }
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a9892ac0d45cc1e0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

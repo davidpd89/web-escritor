@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños desde 3 años entran en cuentos clásicos con Los tres cerditos, Caperucita roja y Alicia en el País de las Maravillas. La recopilación junta varias joyas conocidas para elegir una cada vez.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Los 3 años se combinan con 256 páginas de recopilación, un volumen grueso para leer por cuentos sueltos. Cerditos, Caperucita y Alicia permiten variar de historia sin cambiar de libro.",
+      "texto": "A partir de 3 años, quienes buscan un repertorio base de cuentos tradicionales hallan en 256 páginas títulos como Los tres cerditos, Caperucita roja y Alicia en el País de las Maravillas. Reúne piezas cortas aptas para alternar en voz alta.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
@@ -21,8 +12,19 @@
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 928 g y 20.8 × 24.8 cm en tapa dura piden sobremesa o estantería familiar para acompañar desde 3 años. La extensión de 256 páginas reparte episodios breves sin exigir continuidad.",
+      "evidencias": [
+        "edad_recomendada",
+        "medidas_y_peso",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Mis primeros cuentos de animales recopila doce cuentos protagonizados por animales encantadores. Cuéntame un cuento espeluznante mezcla brujas, fantasmas y zombis bailarines con humor; aquí mandan clásicos como Caperucita roja.",
+      "texto": "Comparte la vocación de lectura compartida con Mis primeros cuentos de animales, pero cambia las fábulas de fauna por el canon de cuento popular. Frente a Cuéntame un cuento espeluznante, prescinde del chiste gótico y el susto amable.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -37,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0581b20fe5e6a672",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

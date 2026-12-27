@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aficionados a pintura contemporánea recorrerán más de medio siglo de trayectoria del autor. Obras representativas permiten mirar geometría, composición, belleza y vacío en 232 páginas.",
+      "texto": "Orienta a seguidores de la pintura española que quieren oír cómo piensa el taller: Guillermo Pérez Villalta repasa más de cincuenta años de obra. Suma 232 páginas en Ediciones Atalanta y alcanzó el nº 152 en Artistas individuales el 25 de diciembre de 2026.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Geometría, composición, belleza y vacío ordenan revisión de más de medio siglo de pintura propia. Análisis de obras representativas conecta procesos creativos con historia del arte y tradición. Pintura entendida como conciencia, imaginación y diálogo constante guía mirada sobre universo creativo.",
+      "texto": "Cruza geometría, composición, belleza y vacío a partir de piezas propias en un diálogo sostenido con la tradición. Su tapa dura de 1190 g privilegia la reflexión de autor antes que el catálogo cronológico.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las escalas de la pintura europea analiza papel de escala en evolución de pintura europea, con mirada histórica amplia. Desde lo alto de una escalera revisa trayectoria propia durante más de medio siglo: geometría, composición, belleza, vacío y procesos creativos.",
+      "texto": "Las escalas de la pintura europea aborda la proporción desde la historiografía académica, mientras aquí manda la memoria en primera persona. Russian painting traza un panorama nacional, lejos del examen de taller que propone este libro.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484806691"
+        "isbn-9788484806691",
+        "isbn-9783741937408"
       ]
     }
   ],
@@ -34,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ca33cd3595e59d06",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

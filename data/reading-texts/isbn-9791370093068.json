@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación entre Elizabeth Bennet y Fitzwilliam Darcy interesa a lectores de romance clásico con tensión sentimental contenida. La llegada de dos solteros adinerados a Longbourn altera las expectativas matrimoniales de las familias vecinas. Jane Austen utiliza bailes, visitas y diferencias de posición para examinar el peso del orgullo y las convenciones.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Las hermanas Bennet viven en un entorno donde el matrimonio determina buena parte de sus oportunidades sociales. La aparición de Charles Bingley y Fitzwilliam Darcy introduce nuevas expectativas y rivalidades sentimentales. Elizabeth cuestiona las actitudes de Darcy mientras ambos deben enfrentarse a sus prejuicios dentro de una sociedad regida por la apariencia.",
+      "texto": "La novela sigue a quienes disfrutan de su cortejo contenido y su ironía social. En Longbourn, la llegada de Charles Bingley y Fitzwilliam Darcy altera las expectativas de las hermanas Bennet.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Orgullo y prejuicio se presenta en una edición especial de tapa dura con cantos tintados. Incluye la traducción de José Luis López Muñoz y las ilustraciones históricas de C. E. Brock. El volumen reúne 480 páginas y combina el texto de Jane Austen con una presentación ilustrada de época.",
+      "modulo": "encaje_documentado",
+      "texto": "La novela despliega bailes, cenas y cálculo matrimonial con una prosa afilada sobre los prejuicios de clase y las convenciones sociales. Sus 480 páginas en tapa dura, publicadas por Alianza Editorial, sostienen un romance de fuego lento sin prisas.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición especial de Alianza Editorial reúne sus cantos tintados, la traducción de José Luis López Muñoz y los grabados de época de C. E. Brock. El volumen da un acabado de objeto clásico a la historia de Elizabeth.",
+      "evidencias": [
+        "editorial",
         "traduccion",
         "otros_papeles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres Borrascosas comparte con Orgullo y prejuicio el conflicto entre sentimientos intensos y relaciones difíciles, aunque presenta un amor de carácter más destructivo. Orgullo y prejuicio desarrolla la atracción mediante convenciones sociales, malentendidos y contención. Estuche Jane Austen reúne esta novela con Sentido y sensibilidad para ampliar la lectura de sus conflictos matrimoniales.",
+      "texto": "Comparte cantos tintados y aire decimonónico con Cumbres Borrascosas, aunque sin su desgarro gótico. Frente a Estuche Jane Austen, se queda en una sola novela ilustrada en vez de reunir varios títulos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -39,14 +39,13 @@
       "enlaces": [
         "isbn-9791370093044",
         "isbn-9788491058304",
-        "isbn-9788408305200",
-        "isbn-9788491058311"
+        "isbn-9788408305200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2738b2e9dda843f3",
-  "origen": "copilot-web"
+  "fuente_hash": "20beaf22ed20065d",
+  "origen": "gemini-web"
 }

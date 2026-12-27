@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños desde 9 años que quieren tres libros de biblioteca Hogwarts en estuche bolsillo. Reúne criaturas de Newt, historia del quidditch y cinco cuentos de Beedle con comentarios.",
+      "texto": "Desde los 9 años, el Estuche Biblioteca de Hogwarts reúne tres lecturas complementarias del mundo de Harry Potter. Combina las criaturas estudiadas por Newt Scamander, la historia del quidditch y los relatos de Beedle el bardo. Permite conocer aspectos de la vida mágica que aparecen como contexto en las novelas principales.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,24 +12,25 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Estuche Penguin Bolsillo con Animales fantásticos actualizado y prólogo de Newt, Quidditch como copia de ejemplar de biblioteca y Beedle traducido por Hermione Granger con comentarios de Albus Dumbledore.",
+      "texto": "El Estuche Biblioteca de Hogwarts agrupa los tres volúmenes en la colección Penguin Bolsillo. Animales fantásticos incorpora un prólogo de Newt Scamander y seis criaturas añadidas; los cuentos incluyen comentarios de Albus Dumbledore e ilustraciones de J.K. Rowling. Las traducciones corresponden a Gemma Rovira Ortega y Alicia Dellepiane Rawson.",
       "evidencias": [
-        "edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Formato bolsillo en tapa blanda para 9 años en adelante, pensado para consultar compendios y leer cuentos por separado. Tres volúmenes permiten alternar criaturas, deporte mágico y relatos.",
+      "texto": "Desde los 9 años, el estuche permite alternar tres formas de lectura: consultar animales, conocer las reglas y la historia del quidditch o leer cuentos breves. Su presentación en bolsillo reúne los volúmenes sin exigir una lectura seguida. Los relatos de Beedle el bardo incluyen notas que amplían su significado dentro del mundo mágico.",
       "evidencias": [
-        "formatos_disponibles",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos suelto se centra solo en criaturas y seis novedades. Animales fantásticos - ilustrado apuesta por ilustración; estuche suma quidditch y cuentos de Beedle.",
+      "texto": "Animales fantásticos y dónde encontrarlos permite acceder por separado al bestiario incluido en este estuche. Animales fantásticos - ilustrado desarrolla ese mismo contenido mediante una edición ilustrada. El Estuche Biblioteca de Hogwarts amplía el recorrido con la historia del quidditch y los cinco relatos de Beedle el bardo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4222b609793ded08",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

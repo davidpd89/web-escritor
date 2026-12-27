@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Francisco Ibáñez que quieren viñetas breves por temas, no una aventura larga. Mortadelo y Filemón conviven con 13, Rue del Percebe, El botones Sacarino y Rompetechos en 168 páginas.",
+      "texto": "Funciona como una antología temática para los lectores que buscan los gags breves de Francisco Ibáñez ordenados por sus asuntos. Reúne 168 páginas en tapa dura o Kindle con las escenas de Mortadelo y Filemón, El botones Sacarino o Rompetechos.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Trabajo y jefes, amistad y amor, torpeza e ingenio y caos familiar ordenan gags y tiras. El Súper y las batallas cotidianas convierten esa selección en píldoras de humor reconocible.",
+      "texto": "Agrupa chistes, tiras y viñetas bajo bloques como el trabajo, los jefes o la vida doméstica en lugar de seguir una aventura larga. El humor nace del choque diario entre torpeza y supervivencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mortadeluxe reúne historietas navideñas de Mortadelo y Filemón en edición de lujo. La vida según Ibáñez comparte personajes, pero agrupa viñetas de varias series por trabajo, familia y tiempo.",
+      "texto": "A diferencia de Mundiales del Humor, articulada en torno a tramas deportivas extensas, este libro funciona como muestrario temático. Con 7 Rebolling street comparte el retrato vecinal, pero cambia la continuidad de calle por píldoras sueltas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402432063"
+        "isbn-9788402431585",
+        "isbn-9788402431790"
       ]
     }
   ],
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f9a949b083f53036",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

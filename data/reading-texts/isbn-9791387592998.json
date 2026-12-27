@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aficionados a códices medievales recorren doce manuscritos ilustrados con Christopher de Hamel. Bibliotecario de la Biblioteca Parker de Cambridge, sigue reyes, santos, escribas, ladrones y coleccionistas durante mil años.",
+      "texto": "Atrae a bibliófilos y curiosos por la trastienda de los códices: Christopher de Hamel sigue doce manuscritos ilustrados a lo largo de un milenio. Lideró el nº 1 en Diseño de libros el 25 de diciembre de 2026, con 688 páginas en Atico de los Libros.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "mas_vendidos_amazon",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos pintados y traducción de Claudia Casanova distinguen esta edición limitada en tapa dura. Sus 688 páginas recogen el viaje de Christopher de Hamel por doce manuscritos medievales ilustrados.",
+      "texto": "La traducción de Claudia Casanova respalda esta tirada limitada con cantos pintados en tapa dura de Atico de los Libros. Salió el 19 de octubre de 2026 y pesa 1460 g.",
       "evidencias": [
         "traduccion",
         "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Doce volúmenes sirven para seguir política occidental, propietarios y viajes del conocimiento por Europa. De Hamel mezcla libro de viajes e historia detectivesca al rastrear códices por tiempo y geografía.",
+      "texto": "La obra rastrea sus robos, sus subastas y sus cambios de manos entre escribas, reyes y bibliotecas para mostrar cómo viajó el saber. Su enfoque cruza la crónica cultural y la pesquisa documental.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Románico la palabra de dios busca mensajes de canteros medievales en las piedras. 100 oficios para el recuerdo recorre labores rurales españolas, frente a manuscritos que pasaron por reyes, ladrones y bibliotecarios.",
+      "texto": "Románico la palabra de dios comparte el horizonte medieval, pero aquí el protagonismo recae en códices y coleccionistas antes que en templos. 100 oficios para el recuerdo rescata saberes antiguos, con un tono más costumbrista.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,5 +48,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9d577103e5b8ce1f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,31 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta útil a usuarios habituales de ChatGPT o Gemini que quieren dejar atrás las fórmulas improvisadas. Bonaventura Di Bello detalla marcos de trabajo y diagnóstico en 272 páginas para Hoepli Ediciones.",
+      "texto": "Quien ya usa ChatGPT o Gemini y quiere dejar atrás los prompts improvisados puede aprender a diseñarlos con su método. Bonaventura Di Bello busca las habilidades transferibles para cualquier contexto profesional de sus lectores.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Combina diseño de instrucciones, metaprompts generadores y un sitio web con materiales adicionales. Sirve para construir sistemas reutilizables en tareas profesionales más que para dar un primer vistazo a la IA.",
+      "texto": "Avanza desde los fundamentos del diseño hasta los marcos de trabajo y los metaprompts personalizados. Los diagnósticos estratégicos enseñan a crear herramientas que generan otros prompts mediante preguntas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de IA generativa para Dummies, que abre el abanico de herramientas iniciales, aquí se profundiza en arquitectura de prompts. Con IA de Google & Gemini para Dummies cambia el foco del ecosistema propio por técnicas válidas entre plataformas.",
+      "texto": "IA generativa para Dummies sirve para dar los primeros pasos con las herramientas disponibles. ChatGPT para Dummies se concentra en una sola plataforma, mientras este manual adapta las técnicas a cualquier IA.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791254990346",
-        "isbn-9791254990902"
+        "isbn-9791254990124"
       ]
     }
   ],
@@ -36,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "06510981a40e52ef",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nicholas Carr pregunta qué hace Internet con nuestras mentes a quien nota que ya no se concentra. El cerebro cambia con la tecnología usada para buscar, almacenar y compartir información.",
+      "texto": "Orienta a lectores interesados en cómo los hábitos digitales alteran la lectura sostenida: Nicholas Carr desarrolla en 344 páginas una tesis argumentativa. Resulta útil para quien busca debate cultural y neurociencia divulgativa sobre pantallas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Libro impreso y pensamiento profundo se oponen al picoteo rápido de fragmentos en Internet. Velocidad y eficiencia como ética industrial reconfiguran concentración, contemplación y reflexión, según Nicholas Carr.",
+      "texto": "El argumento contrapone la concentración del libro impreso a la fragmentación rápida de la Red, apoyándose en historia de los medios y cognición. Su enfoque es crítico y tesis-driven, orientado a examinar el coste intelectual de la inmediatez.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ruido estudia fallos del juicio humano con médicos y jueces que deciden distinto ante casos idénticos. Somos lo que nos contamos pasa a cómo los relatos construyen el mundo que vivimos.",
+      "texto": "Con Somos lo que nos contamos comparte el interés por la arquitectura cognitiva, pero se ciñe al impacto de Internet en la atención. Frente a Ruido, prescinde del estudio estadístico del juicio humano para centrarse en la ecología mediática.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5d494273bad83048",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

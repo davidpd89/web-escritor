@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarta entrega desde 9 años: para lector que ya pasó tres cursos y quiere competición con riesgo real. El cáliz elige a Harry pese al límite de diecisiete años, y Ron y Hermione ayudan ante dragones.",
+      "texto": "La cuarta entrega de Harry Potter interesa a lectores desde los 9 años que disfrutan de competiciones mágicas peligrosas. El Torneo de los Tres Magos introduce pruebas con dragones y amenazas mortales, mientras Harry depende de la ayuda de Ron y Hermione. La historia continúa la saga y requiere conocer las relaciones establecidas en los volúmenes anteriores.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Se marca a partir de 9 años, con desafíos mortales y magos tenebrosos dentro del Torneo de los Tres Magos. Salir con vida deja de ser frase hecha cuando el cáliz escoge a un menor en Halloween.",
+      "texto": "Desde los 9 años, Harry Potter y el cáliz de fuego presenta un nivel de peligro elevado para sus protagonistas. El torneo incluye dragones, adversarios vinculados a la magia tenebrosa y pruebas en las que los participantes pueden morir. La tensión aumenta porque Harry debe competir pese a que la edad mínima establecida es de diecisiete años.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,28 +21,30 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Torneo escolar con campeones elegidos ordena la lectura en pruebas y sospecha sobre quién metió su nombre. Hogwarts se abre a competición mayor de edad y Harry queda expuesto sin haber podido apuntarse.",
+      "texto": "El Torneo de los Tres Magos convierte una competición escolar en el conflicto central de Harry Potter y el cáliz de fuego. La elección inesperada de Harry obliga al protagonista a superar desafíos reservados a estudiantes mayores. La amistad con Ron y Hermione adquiere importancia ante unas pruebas que combinan rivalidad, magia y peligro físico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Portada de Jonny Duddle y bolsillo de Penguin Bolsillo distinguen este cuarto tomo manejable. Traducción de Nieves Martín Azofra y Adolfo Muñoz García en 672 páginas y 640 g, para llevar y releer.",
+      "texto": "Harry Potter y el cáliz de fuego presenta la cubierta ilustrada por Jonny Duddle dentro de la colección Penguin Bolsillo. La traducción corresponde a Nieves Martín Azofra y Adolfo Muñoz García. Esta versión de 672 páginas conserva la cuarta novela de la saga en una presentación de bolsillo, sin el tratamiento gráfico interior de las ediciones ilustradas.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "edicion",
         "traduccion",
         "numero_paginas",
-        "medidas_y_peso"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el prisionero de Azkaban con portada de Jonny Duddle es paso previo, de dementores. Harry Potter y el cáliz de fuego con ilustraciones de Xavier Bonet repite torneo para lectores más jóvenes.",
+      "texto": "Harry Potter y el prisionero de Azkaban corresponde a la entrega anterior y comparte la presentación con cubierta de Jonny Duddle. Harry Potter y el cáliz de fuego, ilustrado por Xavier Bonet, ofrece la misma cuarta novela con imágenes interiores. La edición de bolsillo mantiene el conflicto del torneo y concentra su presentación en el texto narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
         "isbn-9788418173028",
@@ -53,5 +56,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3bfe5c78281eab91",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

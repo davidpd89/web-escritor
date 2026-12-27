@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela extensa de Penelope Douglas para lectores adultos interesados en dinámicas corales de romance oscuro y tensión doméstica. Sus 648 páginas giran en torno a Macon, Army, Iron, Dallas y Trace.",
+      "texto": "Los aficionados adultos al romance oscuro con varios intereses amorosos encontrarán aquí una historia de relaciones complicadas. La protagonista se mueve entre cinco hermanos de personalidades enfrentadas, cuyas circunstancias familiares y sentimentales alimentan la incertidumbre romántica.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reúne a una narradora rodeada de cinco hermanos con pasados opuestos y secretos que afloran en la intimidad. El conflicto nace de la ambigüedad afectiva y la desconfianza bajo el mismo techo.",
+      "texto": "La atracción física convive con la desconfianza dentro de una familia marcada por personalidades difíciles. La incertidumbre sobre la identidad de uno de los hombres durante un encuentro íntimo introduce un componente de misterio en las relaciones sentimentales.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Corrupt. Edición especial en el gusto por los personajes moralmente grises, pero aquí la fricción se reparte entre cinco figuras en vez de un duelo de rencor. Frente a Credence, sustituye el aislamiento montañés por un juego de lealtades cruzadas.",
+      "texto": "Credence comparte la apuesta por una propuesta romántica atrevida. Five Brothers concreta esa intensidad mediante cinco posibles intereses sentimentales, vínculos familiares complicados y encuentros íntimos rodeados de incertidumbre.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408318057",
         "isbn-9788408325642"
       ]
     }
@@ -36,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "efa4c7a496fcecd5",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

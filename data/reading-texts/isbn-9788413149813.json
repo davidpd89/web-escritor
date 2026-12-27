@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ceniza, niebla y emperador inmortal sitúan a lectores que empiezan Mistborn en bolsillo amplio de formatos. Ladrona callejera y genio del crimen preparan revuelta aprendiendo poder de brumas.",
+      "texto": "Nacidos de la bruma inicia la Trilogía Original Mistborn con una conspiración contra un emperador inmortal. La rebelión reúne a un criminal experto en planes arriesgados y a una ladrona que debe dominar poderes extraordinarios. Interesa a lectores de fantasía épica que buscan conflictos políticos y aprendizaje mágico dentro de una historia extensa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Las brumas gobiernan la noche y el lord Legislador, emperador inmortal, domina un mundo de ceniza y niebla tras el fracaso de un héroe anterior. Una revuelta nueva se cimenta en la treta definitiva, con un genio del crimen y una joven ladrona callejera que aprende el poder de los nacidos de la bruma. Es primer libro de trilogía: plantea golpe, aprendizaje y esperanza contra un dominio absoluto.",
-      "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El lord Legislador gobierna un territorio devastado por la ceniza y las brumas después del fracaso de un antiguo héroe. Una nueva resistencia intenta desafiar su dominio mediante una estrategia criminal y el poder de una joven ladrona. Brandon Sanderson combina la preparación de una revuelta con el descubrimiento de capacidades mágicas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Héroe de las Eras ilustrado cierra la trilogía original y solo cobra sentido tras este inicio y El Pozo de la Ascensión. Mistborn trilogía original especial en estuche reúne los tres con cantos tintados para leerlos seguidos. Este volumen suelto, con traducción de Rafael Marín Trechera y varios formatos, permite probar El Imperio Final sin comprar el conjunto.",
+      "texto": "Trilogía Original Mistborn reúne los tres libros de la historia que comienza en Nacidos de la bruma. El Héroe de las Eras ocupa la tercera entrega y desarrolla el desenlace del conflicto iniciado contra el lord Legislador. Mistborn - Trilogía original también presenta la secuencia completa en una edición especial con los tres volúmenes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "traduccion",
-        "formatos_disponibles"
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788413143187",
         "isbn-9788418037290",
         "isbn-9788490708910"
       ]
@@ -36,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "cf2d026db7e694e5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

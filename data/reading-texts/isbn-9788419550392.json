@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lector recomendado estudia a Lovecraft más allá de sus relatos, a partir de 16 años. Este primer volumen de cartas se centra en su carrera literaria, su círculo de escritores y el nacimiento de los Mitos de Cthulhu.",
+      "texto": "El primer tomo del epistolario interesa a lectores que desean estudiar la formación literaria de H. P. Lovecraft. Sus cartas permiten conocer las circunstancias profesionales y las relaciones personales que acompañaron el desarrollo de su imaginario narrativo.",
       "evidencias": [
-        "edad_recomendada",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Javier Calvo selecciona, edita y traduce desde un corpus de más de doce mil páginas, en un volumen de 544 páginas. El criterio ordena este primer tomo por carrera literaria, proyectos, éxitos y fracasos, no como correspondencia completa sin selección.",
+      "texto": "Javier Calvo se ocupa tanto de la preparación editorial como de la traducción de las cartas. La selección procede de un conjunto documental superior a las doce mil páginas y concentra este primer tomo en los aspectos literarios de la correspondencia.",
       "evidencias": [
         "sinopsis_editorial",
-        "traduccion",
-        "numero_paginas"
+        "traduccion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Las cartas muestran biografía, ideas sobre literatura, amistades, rivalidades, obsesiones, temores y sueños. Funcionan como reverso de los relatos y revelan los cimientos de su mitología cósmica, con unas cien mil cartas estimadas por Lyon Sprague de Camp.",
+      "texto": "Los proyectos narrativos, las dificultades profesionales y los intercambios con otros escritores permiten reconstruir la evolución creativa de Lovecraft. El enfoque epistolar documenta también la gestación de los Mitos de Cthulhu desde la perspectiva personal de su creador.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de H. P. Lovecraft reúne los mejores relatos del clásico de terror. Escribir contra los hombres no cuenta historias: deja oír al autor en cartas sobre cómo nacieron los Mitos de Cthulhu y su carrera.",
+      "texto": "Cuentos de H. P. Lovecraft permite acceder directamente a la ficción de terror cuya gestación examina este epistolario. Frente a las historias terminadas de aquella recopilación, Escribir contra los hombres reúne documentos personales sobre los proyectos, las relaciones y las dificultades creativas del escritor.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788445020616",
-        "isbn-9791387752415"
+        "isbn-9788445020616"
       ]
     }
   ],
@@ -43,5 +42,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "67eb6d603f3c3ade",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

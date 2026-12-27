@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela gráfica introspectiva tienen 264 páginas sobre volver al lugar de la infancia en crisis vital. Óscar regresa a una ciudad suiza de los años setenta y la encuentra gris, sin nevadas por cambio climático.",
+      "texto": "Atraerá a lectores de novela gráfica que prefieren el clima de retorno y melancolía antes que el giro brusco. Guillermo Corral y Laura Pérez siguen a Óscar en un pueblo suizo sin nieve.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Regreso y duelo por un paisaje perdido durante tres largos días bajo influjo de la montaña. Imaginación y ensueño aparecen como vía para recuperar mirada maravillada, igual que nieve recién caída transforma la realidad.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Tres días entre calles grises y recuerdos de los setenta sostienen el pulso de esta obra de Salamandra. El choque entre el paisaje alterado y el ensueño tensa la crisis del protagonista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El sinsentido sigue a Francis Barbot, anciano en casita aislada a las afueras de una ciudad pequeña. El iglú pone a Óscar de paso, como fantasma entre recuerdos, en ciudad que ya no reconoce.",
+      "texto": "Con El sinsentido comparte el peso del aislamiento y la memoria en viñetas, aunque aquí el motor es un viaje de retorno y no un retiro prolongado. Frente a Outline, sustituye el umbral adolescente por el balance adulto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467985269"
+        "isbn-9788467985269",
+        "isbn-9791387740207"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "eecad70db4a0ed52",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

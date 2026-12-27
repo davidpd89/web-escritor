@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien sigue ecologismo español y quiere verlo en textos breves de intervención. Joaquín Araújo reúne 32 manifiestos escritos durante 50 años, incluso uno contra sí mismo. Tono poético convive con reivindicación pacifista, feminista y naturalista.",
+      "texto": "Interesa a lectores de ensayo ambiental que buscan proclamas breves de tono lírico antes que tratados técnicos. Joaquín Araújo compila treinta y dos textos redactados durante medio siglo. El libro incluye una autocrítica explícita.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Gratitud, soledad, bledos, belleza, contemplación y trabajo hecho a mano aparecen junto a luchas ecologistas más conocidas. Recorrido permite medir preocupaciones y algunos logros de cultura ecológica en España. Enfoque es alegato literario, no balance académico distanciado.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne reivindicaciones ecologistas, pacifistas y feministas junto a defensas de la gratitud o el trabajo manual en 160 páginas. El enfoque privilegia la prosa poética como intervención pública. Su extensión admite lecturas salteadas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Tiempos críticos selecciona artículos de George Orwell sobre artes, literatura y libertad, con política de fondo. Aquí centro pasa a manifiestos ecologistas y naturalistas de cinco décadas. En defensa de la democracia reúne escritos políticos de Thomas Mann, defensa institucional frente a llamada activista.",
+      "texto": "A diferencia de Tiempos críticos, de George Orwell, centrada en las artes, la literatura y la política, aquí predomina la ética naturalista. Con En defensa de la democracia, de Thomas Mann, cambia el registro hacia los escritos políticos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ce64b2bf6e371003",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

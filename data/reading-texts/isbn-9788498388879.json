@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primero de siete y desde 10 años: para lector que se declara de Gryffindor antes de entrar en Hogwarts. Huérfano con tíos abominables y primo Dudley, Harry recibe carta y aprende encantamientos y quidditch.",
+      "texto": "Desde los 10 años, la edición Gryffindor de La piedra filosofal interesa a lectores que quieren comenzar Harry Potter con una presentación dedicada a esa casa. Es la primera de siete novelas y presenta la llegada del protagonista a Hogwarts. El valor y la audacia asociados a Gryffindor proporcionan el motivo de esta edición conmemorativa.",
       "evidencias": [
-        "saga_amazon",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "320 páginas en tapa dura y 508 g desde 10 años dan arranque sólido sin peso de tomos ilustrados. Sombrero Seleccionador, escobas y enemigos temibles se leen en sesiones escolares o de fin de semana.",
+      "texto": "A partir de 10 años, las 320 páginas de Harry Potter y la piedra filosofal presentan el comienzo de una saga de siete novelas. La historia introduce la escuela de magia, el quidditch y las primeras amistades y enemistades de Harry. La edición conmemorativa de Gryffindor se presenta en tapa dura y conserva la traducción al castellano.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "medidas_y_peso",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal con ilustraciones de Xavier Bonet busca lectores más jóvenes en igual inicio. Harry Potter y la piedra filosofal con cantos pintados cambia Gryffindor rojo por acabados de lujo.",
+      "texto": "Harry Potter y la piedra filosofal, en la edición con cantos pintados de Dolores Avendaño, ofrece el mismo comienzo con acabados decorativos diferentes. La versión ilustrada por Xavier Bonet incorpora imágenes interiores. La edición Gryffindor del 20º aniversario destaca por su presentación roja y su homenaje a los valores de esa casa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788418796746",
@@ -41,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "677fca5e7a3e1df3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

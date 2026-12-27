@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Boston sufragista del último cuarto del siglo XIX atraerá a lectores de Henry James político y sutil. Dos psicologías femeninas se cruzan en retrato temprano de feminismo y amor entre mujeres, desde 1886.",
+      "texto": "Adecuada para lectores de realismo psicológico de largo aliento: Henry James construye en 616 páginas un retrato de lealtades y disputas en el Boston de 1886. Sirve a quien disfruta de la sátira social y el pulso político sin prisa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Relaciones precisas y matices psicológicos sostienen novela política también divertida según su presentación. Movimientos sufragistas enmarcan deseo, poder y convicciones entre dos mujeres singulares.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Richard Lansdown introduce, Sergio Pitol traduce y cronología detallada acompaña bolsillo Penguin Clásicos de 616 páginas. Textos de Alexis de Tocqueville y Henry James añaden visión social de época.",
+      "modulo": "encaje_documentado",
+      "texto": "La novela examina el choque entre activismo sufragista y afectos íntimos a través de dos figuras femeninas de fuerte relieve. Su tensión nace de los matices morales y del peso de las convenciones en el último cuarto del siglo XIX.",
       "evidencias": [
         "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Con traducción de Sergio Pitol y prólogo de Richard Lansdown, Penguin Clásicos publica este bolsillo con cronología y textos de Alexis de Tocqueville y del propio autor. Aporta un aparato contextual ausente en lecturas desnudas de la novela.",
+      "evidencias": [
+        "traduccion",
         "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de fantasmas reúne relatos sobrenaturales de 1868 a 1908 con casas y presencias inexplicables. Otra vuelta de tuerca encierra institutriz y dos niños perfectos, lejos de sufragistas bostonianas.",
+      "texto": "A diferencia de Cuentos de fantasmas, abandona el registro sobrenatural y el relato breve para sostener una comedia política extensa. Frente a Otra vuelta de tuerca, cambia el encierro gótico por la disputa ideológica en salones y tribunas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b533cb079e71ee4b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado para lectores de metaficción que reconstruyen vida de Alejandro Cisto desde textos dispersos en futuro remoto. Academia del Registro mira sociedad del siglo XX atrapada en automatismo.",
+      "texto": "Resulta apta para lectores de ciencia ficción irónica que toleran el juego de archivos y notas apócrifas. Sus 200 páginas reconstruyen desde el futuro la figura de Alejandro Cisto y su crítica al automatismo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Primera novela de ciencia ficción de Grinberg convierte apuntes de iluminado en libro reconstruido. Expansión de consciencia individual y colectiva responde a inconsciencia y enajenación contemporáneas.",
+      "texto": "Parte de un encargo de la Academia del Registro para armar una biografía a partir de fragmentos dispersos. El conflicto es más irónico que bélico: medir cuánto del ensimismamiento del siglo XX persiste en quien lee.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El prototipo plantea alternativa al petróleo y transformación de conciencia en thriller científico. La expansión del presente reconstruye a Alejandro Cisto con metaficción y crítica social.",
+      "texto": "Con El prototipo comparte la especulación sobre el salto mental, pero cambia la tensión de thriller por el pastiche documental. Frente a Los cristales de la galaxia, adopta un tono más satírico y autorreferencial.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786073869058",
         "isbn-9786073871181"
       ]
     }
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "92493238cd31283c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de novela de formación marcada por desigualdad y emigración. Rosana Mínguez Bello sigue a Abel desde Villacondes, acusado de un delito ajeno, hacia Zaragoza, Brasil y Ciudad del Cabo.",
+      "texto": "Interesa a lectores de novelas de aprendizaje marcadas por la huida y el desarraigo. Rosana Mínguez Bello sigue a Abel desde Villacondes hasta Zaragoza, Brasil y Ciudad del Cabo. La memoria del pueblo de origen atraviesa todo el trayecto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Crecer implica descubrir poderosos y servidores, dinero y supervivencia, antes de cruzar el océano. Azar, amistades, enemigos y amores deshacen planes mientras los cerezos quedan como medida de vida mejor.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Articula una travesía impulsada por una imputación falsa y por la brecha entre clases. El relato alterna etapas de partida con encuentros fortuitos en distintos continentes. Sus 304 páginas desarrollan un arco vital de largo aliento.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Arroz con leche a la veracruzana une familia, exilio republicano y memoria entre Veracruz y Galicia. Aquí la salida nace de acusación injusta y desigualdad en Villacondes, con ruta hasta Ciudad del Cabo.",
+      "texto": "Frente a Arroz con leche a la veracruzana, de Graciela Ortega Lorenzo, el desplazamiento de Abel es individual y no un exilio colectivo. Con Vado Permanente, de Fernando Viñolo Reinoso, coincide en el pulso ante el destino, aunque aquí el mapa salta entre continentes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370206666",
         "isbn-9781971710303"
       ]
     }
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b27a2885a5373576",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

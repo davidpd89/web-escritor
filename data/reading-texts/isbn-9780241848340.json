@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peques curiosos por los bichos, desde los 4 años, tienen aquí insectos explicados por cómo sobreviven. Camuflaje del insecto palo indio, migración de la monarca y ojos compuestos de la libélula emperador marcan el tono de curiosidades.",
+      "texto": "Niños y familias a partir de 4 años que curiosean bichos tienen aquí una introducción ilustrada con textos de Richard Jones. Repasa el camuflaje del insecto palo indio, la migración de la mariposa monarca y la visión de la libélula emperador.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,31 +12,35 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Textos de Richard Jones, entomólogo, con ilustraciones de Sara Bocaccini Meadows en tapa dura de DK. Suma mitos y leyendas de distintas culturas a las especies, no solo datos de alimentación o defensa.",
+      "texto": "Esta entrega en cartoné incorpora el arte de Sara Boccaccini Meadows y traducción de DK. Sus 64 páginas mantienen un formato amplio de 26.3 × 31.7 cm pensado para hojear en compañía.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edicion",
         "otros_papeles",
-        "edicion"
+        "traduccion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "64 páginas en formato grande de 26.3 × 1.3 × 31.7 cm piden mesa o regazo compartido, no lectura a solas en movimiento. Desde los 4 años funciona mirando láminas y eligiendo una habilidad cada vez.",
+      "texto": "Con 64 páginas y tapa dura de 714 g, encaja en lectura compartida desde 4 años sobre mesa o atril. Combina fichas breves de anatomía y supervivencia con relatos culturales accesibles.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "medidas_y_peso",
-        "edad_recomendada",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El baile diminuto mira los insectos desde la poesía ilustrada. Insectos los ordena por adaptaciones para alimentarse, protegerse y sobrevivir, con camuflaje, migración, ojos compuestos, historias, mitos y leyendas entre especies de todo el mundo.",
+      "texto": "Coincide en la mirada hacia los artrópodos con El baile diminuto, pero cambia el poema breve por la enciclopedia ilustrada con datos de campo. Frente a Dinosaurios: Guía para terrícolas, prescinde del marco cómico extraterrestre.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9780241856734",
         "isbn-9788413432984"
       ]
     }
@@ -45,5 +49,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "74c270e740cef7c3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

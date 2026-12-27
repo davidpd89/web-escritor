@@ -4,21 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gustará a lectores de novela japonesa delicada sobre duelo y empezar de nuevo cocinando. Akiko deja una editorial tras morir su madre y convierte su izakaya en local de sopas y sándwiches naturales.",
+      "texto": "Con traducción de Yukiko Luginbühl y Sabrina Wägerle, esta novela de 240 páginas convoca a quienes buscan relatos cálidos de reinvención tras una pérdida. Yoko Mure sigue a Akiko al convertir el izakaya materno en un local de sopas.",
       "evidencias": [
+        "traduccion",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Taro, gato callejero convertido en familia, ayudante Shima y vecinos peculiares sostienen la nueva etapa. Recuerdos maternos, secretos familiares y soledad se enfrentan entre ingredientes frescos.",
+      "texto": "Dejar la editorial y abrir un comedor con Taro y su ayudante Shima abre un espacio de consuelo y memoria. El conflicto enfrenta la soledad de Akiko y los secretos familiares con la calidez de la rutina cotidiana.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al faro deja a una familia junto al mar esperando una excursión que quizá no se cumpla, sin izakaya ni gato Taro. Dime, niña bonita deja a Manuela entre padre alcohólico y abuela protectora de él, lejos de sopas y sándwiches de Akiko.",
+      "texto": "Con Dime, niña bonita comparte el peso del duelo materno y el hogar como campo de pruebas, pero aquí manda el consuelo barrial sobre la crudeza. Frente a Al faro, cambia la introspección modernista por una fábula cotidiana de mesa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -32,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0e428663330c6a00",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

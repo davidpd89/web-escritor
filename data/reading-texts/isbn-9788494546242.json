@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se lo recomendaría a lectores de teatro que acepten una situación cerrada con muy poca información previa. Alba Ramírez Guijarro sitúa a los personajes en la bodega de un transatlántico, sin poder salir o sin saber por qué no pueden salir, en 104 páginas.",
+      "texto": "Indicada para aficionados al teatro de cámara y de situación: Alba Ramírez Guijarro condensa en 104 páginas un encierro sin explicaciones previas. Resulta idónea para quien prefiere enigmas espaciales y tensión contenida antes que grandes elencos.",
       "evidencias": [
-        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Bodega cerrada y salida imposible sin explicación sostienen situación teatral completa. Personajes se encuentran allí y desconocimiento de causa marca conflicto, sin más datos en ficha.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La acción queda atrapada en la bodega de un transatlántico, donde varios personajes ignoran tanto el motivo de su retención como la salida. El interés reside en cómo reacciona el grupo ante una clausura opaca y sin respuestas inmediatas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Markos Pe interpreta cuatro personajes y carece de voz propia en escena. Vecovurt lleva a Velkan desde Cárpatos empobrecidos hasta Nuevo Mundo, frente a bodega cerrada de transatlántico.",
+      "texto": "Con Markos Pe comparte la economía de medios y la inquietud por la identidad, aunque aquí el conflicto se ancla en un espacio físico compartido y no en un solo intérprete. A diferencia de Vecovurt, abandona el viaje histórico hacia el Nuevo Mundo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4da9b389d334381f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes de 11 a 15 años que quieran Perrault completo hallarán Cuentos de antaño y cuentos en verso. Charles Perrault, 1628-1703, reúne Bella Durmiente, Caperucita Roja, Barba Azul, Cenicienta y Pulgarcito.",
+      "texto": "Entre los 11 y los 15 años, resulta adecuado para lectores interesados en conocer los clásicos de la literatura fantástica. La recopilación permite descubrir tanto las narraciones populares de Perrault como sus composiciones en verso, ampliando el conocimiento de su producción literaria más allá de los cuentos habitualmente conocidos.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Entre 11 y 15 años, Barba Azul y Caperucita Roja traen peligro de tradiciones antiguas, no versiones para pequeños. Grisélidis, Piel de Asno y Los deseos ridículos en verso piden lectura más madura.",
+      "texto": "El intervalo recomendado comprende de los 11 a los 15 años. La presencia de narraciones tradicionales como Barba Azul y Caperucita Roja merece tenerse en cuenta si el lector es especialmente sensible a los componentes inquietantes de los cuentos clásicos.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,22 +21,23 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Grabados de Gustavo Doré del siglo XIX ilustran símbolos de narraciones de albores de humanidad. Maese Gato, Las hadas y Riquete el del Copete conviven con verso en 192 páginas traducidas por Emilio Pascual Martín.",
+      "texto": "El volumen combina ocho narraciones de los Cuentos de antaño con tres composiciones en verso: Grisélidis, Piel de Asno y Los deseos ridículos. Esta variedad permite apreciar diferentes formas narrativas y reconocer los símbolos heredados de tradiciones anteriores a la escritura de Perrault.",
       "evidencias": [
         "sinopsis_editorial",
-        "traduccion",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historias crueles ofrece ocho relatos sin censura y humor negro para adultos. Barba Azul aísla un cuento oscuro en álbum ilustrado por Gabriel Pacheco, frente a completos con Doré y verso.",
+      "texto": "Barba Azul permite profundizar en uno de los relatos incluidos en esta recopilación mediante las imágenes oníricas de Gabriel Pacheco. Frente a esa interpretación visual de un único cuento, Cuentos completos reúne once composiciones y recupera grabados decimonónicos de Gustavo Doré.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9781648000157",
         "isbn-9788414023372"
       ]
     }
@@ -44,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9bfd1d9aef4e5938",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

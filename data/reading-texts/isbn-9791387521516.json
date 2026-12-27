@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a estudiosos de Schelling y filosofía de la mitología en 488 páginas. Lecciones en la Universidad de Berlín, inéditas en español, recorren dioses desde humanidad nómada hasta Grecia.",
+      "texto": "Ciclo de lecciones de 488 páginas pensado para especialistas en idealismo alemán, religión comparada y teoría del mito. F.W.J. Schelling traza una genealogía de las deidades desde pueblos nómadas hasta Grecia.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Persas, babilonios, egipcios, fenicios, indios, chinos, pelasgos y latinos forman una conciencia universal por niveles. Filosofía positiva y empirismo corrigen el optimismo racional y regresan a lo absoluto concreto.",
+      "texto": "Examina la génesis simbólica y el desgarro de la conciencia ante lo divino, con traducción de Virginia López Domínguez. El enfoque opone un empirismo mitológico a la abstracción hegeliana.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Qué es metafísica?, de Martin Heidegger, pregunta por qué existe algo en lugar de nada. Filosofía de la mitología historiza dioses y conciencia religiosa, anticipando arquetipos de Karl Jung.",
+      "texto": "Frente a Hegel. El filósofo de la libertad, ofrece la réplica doctrinal del propio Schelling en Berlín en lugar de una biografía intelectual. Con Meditaciones metafísicas comparte la exigencia sistemática, pero desplaza la certeza individual hacia la conciencia colectiva.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370093914"
+        "isbn-9791387521288",
+        "isbn-9791370196042"
       ]
     }
   ],
@@ -33,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4d9fccd443a300e7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

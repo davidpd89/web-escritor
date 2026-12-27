@@ -4,21 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "GuÍA. Dele contexto a la IA enseña a formular peticiones que incorporen objetivos, información relevante y límites claros. Interesa a profesionales, docentes y estudiantes que utilizan herramientas generativas y necesitan reducir respuestas imprecisas. Camilo Chacón Sartori organiza el método en ocho principios aplicables a distintos modelos.",
+      "texto": "Con ocho principios breves en 76 páginas, esta guía ayuda a los docentes, los estudiantes y los creadores que reciben salidas genéricas de sus modelos. Camilo Chacón Sartori explica cómo fijar sus límites, pedir réplicas y detectar las invenciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "CriterIA y GuÍA. Dele contexto a la IA abordan errores habituales al trabajar con modelos generativos. CriterIA se concentra en conservar el juicio propio y verificar resultados; GuÍA desarrolla ocho principios para proporcionar contexto, dividir tareas y evitar que el sistema complete información ausente. Ambos plantean métodos independientes de una herramienta concreta.",
+      "texto": "Con CriterIA comparte la cautela antes de formular una consulta, pero aquí se baja a una pauta operativa de contexto. Frente a Palabras y algoritmos, deja de lado el impacto en la autoría literaria para centrarse en la ejecución diaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426742483"
+        "isbn-9788426742483",
+        "isbn-9788426739551"
       ]
     }
   ],
@@ -26,5 +28,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "46f759215028eb00",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

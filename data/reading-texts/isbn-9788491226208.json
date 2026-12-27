@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras desde 12 años de romance juvenil y deporte de élite. Andrea Tomé pone a Amanda Baldó en el Club Leckie, con Micah Leckie y Dima Bralin, tras perder los Mundiales júnior ante Sofía.",
+      "texto": "A partir de los 12 años, encaja con lectores interesados en las historias de rivalidad deportiva y ambición personal. La segunda entrega de Píntalo dorado sitúa a Amanda ante una temporada decisiva en la que deberá demostrar su talento sobre el hielo.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Con 12 años como edad recomendada, lo delicado es presión competitiva, actitud ante la prensa y rivalidad intensa con Olivia. La exigencia del patinaje español y la falta de constancia de Amanda pueden resonar en deportistas jóvenes.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es segunda entrega centrada en demostrar capacidad sobre el hielo y sostener elementos complejos. Sofía deja de ser único problema cuando Olivia ficha también y nace una rivalidad que ordena temporada y vínculos.",
-      "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, la historia permite acercarse a cuestiones como la presión competitiva, la exposición mediática y las relaciones entre deportistas. La frustración ante las oportunidades perdidas y la aparición de nuevas rivales forman parte del conflicto emocional.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La competición sobre hielo condiciona las relaciones personales de Amanda y sus aspiraciones profesionales. Su incorporación a un nuevo club y la llegada de Olivia convierten la búsqueda de reconocimiento deportivo en el principal motor de la historia.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los mejores amigos no se besan se presenta como rom-com juvenil de playa y amistad. Sueños de hielo cambia ligereza veraniega por entrenamientos, prensa y competencia directa entre compañeras de club.",
+      "texto": "Alguien nuevo plantea la preocupación por la imagen que proyectamos ante los demás, una cuestión también presente en las dificultades de Amanda con la prensa. Sueños de hielo. Píntalo dorado 2 sitúa esa preocupación dentro de un entorno deportivo marcado por la competencia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387517090"
+        "isbn-9788427224643"
       ]
     }
   ],
@@ -43,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "7251947352f72e1f",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

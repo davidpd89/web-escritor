@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de poesía espiritual y cultura india encuentran 103 poemas de Rabindranath Tagore. Naturaleza, trabajo, infancia, deseo, pérdida y muerte se vuelven conversación íntima con Dios.",
+      "texto": "Recomendable para quienes buscan poemas breves de tono contemplativo, aptos tanto para lectura solitaria como para comentar en grupo. Rabindranath Tagore reúne 103 piezas en 164 páginas bajo el sello de Ediciones Mensajero.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cada poema ofrece una escena breve, visual y accesible para lectura personal, oración o aula. Gitánjali permite avanzar por piezas cortas y detenerse en una imagen sin seguir una trama continua.",
+      "texto": "Cada texto plantea una escena recogida que convierte lo cotidiano y el duelo en conversación espiritual. Su brevedad facilita volver a pasajes concretos sin exigir un arco narrativo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Manuel Díaz Gárriz traduce directamente del bengalí y añade notas culturales y lingüísticas. También incluye pasajes del discurso del Premio Nobel de Literatura de Rabindranath Tagore.",
+      "texto": "Esta entrega en tapa blanda de Ediciones Mensajero ofrece una traducción directa del bengalí firmada por Manuel Díaz Gárriz. Suma notas culturales y lingüísticas, además de fragmentos del discurso del Nobel.",
       "evidencias": [
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El profeta, de Khalil Gibran, es una fábula espiritual en edición ilustrada. Gitánjali reparte la búsqueda en 103 poemas breves de Tagore, con notas sobre lengua y cultura india.",
+      "texto": "Con El profeta comparte la vocación meditativa y el alcance universal, pero Gitánjali conserva la forma de poemario traducido del bengalí con aparato crítico. Frente a Obras de Rabindranath Tagore, aparta la narrativa breve para concentrarse en el verso.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9781021174192",
         "isbn-9788425370021"
       ]
     }
@@ -40,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b44737f214381993",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fans de Stephen King que quieren comparar todas sus novelas con adaptaciones a cine y TV en una guía ilustrada. Andrés Antúnez ilustra y Julio Peces investiga con anécdotas y curiosidades.",
+      "texto": "Sirve a seguidores de Stephen King que cotejan cada novela suya con su paso por el cine y la televisión. Julio Peces Ruiz y Andrés Antúnez reúnen 104 páginas en Maldragón Editorial.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Tapa dura de Maldragón Editorial, 104 páginas y 800 gramos, formato de guía visual para consultar. No es novela de King, sino recorrido ilustrado por su obra y sus versiones.",
-      "evidencias": [
-        "edicion",
         "numero_paginas",
-        "medidas_y_peso",
-        "sinopsis_editorial",
         "editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Encuadernada en tapa dura por Maldragón Editorial, reúne 104 páginas con ilustraciones de Andrés Antúnez. Destaca por su formato compacto de consulta frente a enciclopedias extensas.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "El enfoque es comparativo: cada novela de Stephen King frente a su adaptación al cine y la televisión, con investigación, anécdotas y curiosidades. Sirve para contrastar qué cambia entre la página escrita y la pantalla.",
+      "texto": "Cruza su bibliografía y su pantalla mediante fichas comparativas, anécdotas y datos de rodaje. El enfoque prioriza el contraste entre el texto y su adaptación por encima del recorrido enciclopédico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ghiblipedia reúne más de 200 secretos de Studio Ghibli para fans de animación. El Universo de BTS es homenaje con citas y trivias; esta guía compara libros y pantallas de un solo autor.",
+      "texto": "A diferencia de Ghiblipedia, dedicada al catálogo de un estudio de animación, aquí el eje es el trasvase de un autor literario a distintos formatos. Coincide en la vocación de repertorio visual, pero cambia el universo de origen.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388177118",
         "isbn-9788445022405"
       ]
     }
@@ -45,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b8138c591f0dc9d4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de 8 a 16 años que entran en mitos por objetos poderosos. Emanuela Brumana y Marco Guadalupi pasan de Excalibur al Santo Grial, la piedra filosofal y el martillo de Thor.",
+      "texto": "Entre 8 y 16 años, llama la atención de quienes disfrutan con reliquias y leyendas contadas con retranca. Emanuela Brumana y Marco Guadalupi repasan piezas como Excalibur, el Santo Grial, la piedra filosofal o el martillo de Thor.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Las 64 páginas en tapa dura, con textos breves e ilustraciones, encajan en consulta salteada. Cada artefacto trae origen mítico, poderes atribuidos, leyenda y misterio sobre su posible paradero.",
+      "texto": "Su tapa dura de 64 páginas y 20 × 24,8 cm funciona como catálogo ilustrado ágil, más cercano a los tramos bajos de la franja indicada que a lectores mayores. La traducción de Juli Peradejordi Salazar sostiene textos breves pensados para hojear.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mitos y leyendas presenta dioses, héroes y monstruos en enciclopedia visual juvenil. Artefactos mágicos ordena el mito por espadas, amuletos, reliquias y tesoros, con ironía narrativa.",
+      "texto": "Frente a Hadas del mundo, centrada en criaturas del folclore, este tomo agrupa el relato en torno a objetos de poder y su paradero. Con Mitos y leyendas comparte el tono divulgativo juvenil, pero prescinde del despiece tridimensional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388217128",
         "isbn-9780241839355"
       ]
     }
@@ -36,5 +40,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "159ae21d3b4e5160",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de historia militar que siguen la campaña de Italia en su tercer volumen. Francisco Ronco Poce relata Línea Gustav, Anzio, carrera hacia Roma y avance por Toscana y Abruzos en 1944.",
+      "texto": "El avance sobre Roma interesa a lectores de historia militar que quieren seguir las operaciones de la campaña italiana de 1944. Es el tercer volumen de la serie de Francisco Ronco Poce y relata la ruptura de la Línea Gustav, la salida de Anzio y el avance hacia Roma. La narración explica cómo la resistencia alemana y las características del terreno dificultaron la ofensiva aliada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La Operación DIADEM se analiza atendiendo a la superioridad material aliada y a la resistencia alemana favorecida por el terreno. Francisco Ronco Poce sigue la ruptura del frente, la salida de Anzio y la carrera por ocupar Roma. También explica la decisión alemana de no defender la ciudad y el interés del general Clark por la entrada del 5.º Ejército estadounidense.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La Operación DIADEM se explica por fuerzas aliadas reforzadas frente a tropas alemanas sobreextendidas pero tenaces. Terreno, táctica y decisión de declarar Roma ciudad abierta marcan el enfoque operativo.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El Día D narra Normandía con la amplitud narrativa de Antony Beevor. Este volumen se concentra en Italia antes y después de Roma, con detalle de frentes, recursos y semanas de combate.",
+      "texto": "El Día D comparte con El avance sobre Roma el estudio narrativo de una gran operación aliada durante la Segunda Guerra Mundial, pero se concentra en Normandía. Erwin Rommel. Memorias aporta la perspectiva de un mando alemán sobre varias campañas, incluida Italia. Francisco Ronco Poce examina específicamente la ofensiva de 1944 que abrió el camino hacia Roma.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408105947"
+        "isbn-9788408105947",
+        "isbn-9791387799700"
       ]
     }
   ],
@@ -33,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0a7deb9a3900fdb4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

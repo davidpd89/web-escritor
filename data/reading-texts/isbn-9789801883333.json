@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de cuentos tabú con ironía y cultura pop en Caracas de años ochenta y noventa. Gaba Agudo Adriani reúne trece relatos sobre depresión, adicciones, violencia y gordofobia.",
+      "texto": "Convence a quienes buscan cuentos breves con ironía y guiños audiovisuales sobre crisis íntimas. Gaba Agudo Adriani sitúa trece piezas en la Caracas de los ochenta y noventa. El libro entra en adicciones, desamor y hogares fracturados.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Elefantes en habitación pintados de rosa estructuran familias rotas, desamor y personajes heridos. Introspección busca hacer visibles realidades evitadas mediante humor y referencias pop.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Agrupa trece relatos que sacan a la luz asuntos silenciados mediante un contraste irónico. El conflicto surge del choque entre memoria generacional y heridas personales. Sus 180 páginas permiten leerlo por piezas sueltas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Bosa, 3036 imagina futuros comunitarios desde Bosa, en Bogotá, con autoría colectiva. 13 Elefantes Rosados mira pasado caraqueño individual, tabúes íntimos y ironía generacional.",
+      "texto": "Frente a Bosa, 3036, antología de ciencia ficción comunitaria, aquí el anclaje es realista y urbano sin especulación futura. Con Cuentos completos, de Beatrix Potter, cambia por completo el registro hacia el tabú adulto y la referencia pop.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786289757903"
+        "isbn-9786289757903",
+        "isbn-9788448819101"
       ]
     }
   ],
@@ -33,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "0a9e8fe091986aa1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores a partir de 7 años que empiezan con cómic a todo color. Barbara Park convierte miedo de Junie B. Jones a autobús apestoso en humor sobre cole y autonomía.",
+      "texto": "Cómic infantil recomendado a partir de 7 años para quienes empiezan a leer solos y disfrutan del humor escolar. Barbara Park traslada a viñetas a color el rechazo de Junie B. Jones a subir al autobús.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Edad recomendada parte de 7 años y sinopsis lo sitúa desde 6 años. Primer título de serie en cómic a todo color, con formato visual y ágil para primeros lectores.",
+      "texto": "Sus 160 páginas en tapa blanda con viñetas a todo color hacen ágil el paso a lectores de 7 años, con texto dosificado. El miedo a que le tiren batido de chocolate mantiene el tono cómico sin exigir resistencia lectora.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junie B. Jones espía un poquitín mantiene cómic y travesura escolar en otro episodio. Junie B. Jones se hace la chulita también adapta personaje; este volumen arranca serie con miedo a autobús.",
+      "texto": "Mantiene el reparto y el humor escolar de Junie B. Jones espía un poquitín, pero aquí el motor es la negativa a volver en el autobús. Con Junie B. Jones se hace la chulita comparte el formato de primer cómic, con otro enredo de patio.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -38,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c85012cd78c88d0d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

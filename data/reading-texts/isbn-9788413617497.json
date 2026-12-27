@@ -4,25 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diez ensayos breves sobre dinosaurios escribe el paleontólogo Dean Lomax para lectores con curiosidad y poco tiempo. Qué hace dinosaurio a un dinosaurio, qué comían, cómo evolucionaron y por qué se extinguieron se cuenta en lenguaje claro.",
+      "texto": "Convence a quienes buscan diez calas rápidas sobre biología y extinción de dinosaurios sin leer un tratado. Dean Lomax condensa 230 millones de años, con traducción de Carmen Cremades. El formato apaisado admite lecturas cortas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "traduccion",
+        "sinopsis_editorial",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "230 millones de años se condensan en preguntas básicas de vida prehistórica, sin tratado extenso. Museos de historia natural, paleontología y Jurassic Park marcan el tono cercano de la colección.",
+      "texto": "Responde a preguntas sobre dieta, evolución y desaparición de estos reptiles en 128 páginas. El enfoque privilegia el ensayo divulgativo breve frente al catálogo exhaustivo. Su tamaño compacto acompaña viajes.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Auge y caída de los dinosaurios también reescribe ese mundo perdido con Steve Brusatte, en historia más amplia. Curiosidades de los dinosaurios en 5 minutos apuesta por datos rápidos sobre su dominio terrestre.",
+      "texto": "A diferencia de Auge y caída de los dinosaurios, de Steve Brusatte, de mayor ambición narrativa, aquí manda la síntesis en diez apartados. Con Curiosidades de los dinosaurios en 5 minutos, comparte la brevedad, pero con tono ensayístico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466394659",
@@ -34,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c05f8a9815f4a70a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

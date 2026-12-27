@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entretiene a lectores de cómic de no ficción sobre arte y literatura. Catherine Meurisse cruza a Baudelaire, Breton, Man Ray, Proust, Zola, Cézanne, George Sand y Delacroix en anécdotas.",
+      "texto": "Crónica ilustrada de 112 páginas, recomendable para aficionados a la pintura y la historia cultural que prefieren el rodeo anecdótico al manual. Catherine Meurisse cruza obras célebres con episodios de taller.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La Gioconda desaparece y Picasso y Apollinaire aparecen como principales sospechosos de su robo. Cada encuentro plantea una obra, Vista de Delft o El baño turco, desde la vida de quienes la miraron.",
+      "texto": "La premisa reúne a pintores, escritores y modelos en torno a lienzos emblemáticos y robos sonados, con traducción de Rubén Martín Giráldez. El conflicto surge del contraste entre la solemnidad del museo y las pasiones de quienes lo rodean.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La joven y el mar es un desplazamiento personal a Japón para volver a dibujar. Le pont des arts recorre siglos de arte europeo con parejas de artistas y escritores en escenas breves.",
+      "texto": "Frente a La joven y el mar, cambia la estancia autobiográfica en Japón por un fresco coral sobre artistas y cuadros. Con Wigman. La danza o la vida comparte el retrato biográfico en viñetas, con mayor dispersión de figuras.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418668715"
+        "isbn-9788418668715",
+        "isbn-9788419188649"
       ]
     }
   ],
@@ -34,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "351129dcd16ad039",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

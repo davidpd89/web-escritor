@@ -4,23 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Útil para abogados procesalistas y preparadores que trabajan con la vigésima sexta edición de 2026. Antonio Salas Carceller, José Manuel Suárez Robledano y José Antonio Seijas Quintana respaldan el aparato de consulta. Concebida para despacho.",
+      "texto": "Procesalistas civiles que consultan jurisprudencia a diario tienen aquí la edición 2026 comentada. Es la vigésima sexta edición de la Ley de Enjuiciamiento Civil. Suma legislación complementaria en 1904 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Integra comentarios de autor, concordancias, normas complementarias e índice analítico, con apoyo en formato electrónico. Facilita verificar trámites y criterios vigentes en un repertorio amplio. Orientación operativa.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "contenido_y_uso",
+      "texto": "Comentarios de autor, concordancias e índice analítico acompañan el texto procesal. La jurisprudencia actualizada se orienta a un uso práctico en la consulta. Un nuevo formato electrónico complementa el volumen en papel.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Hace tándem con Ley de Enjuiciamiento Criminal - Código comentado al cubrir el litigio civil junto al penal. Frente a Código Penal - Código comentado, se centra en las reglas del procedimiento y no en el catálogo de delitos.",
+      "texto": "Ley de Enjuiciamiento Criminal comentada comparte método práctico, pero se ocupa del proceso penal y no del civil. Código Penal comentado reúne jurisprudencia del Tribunal Supremo sobre delitos, frente a las normas de enjuiciamiento civil.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "7da27c959d59e960",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }
