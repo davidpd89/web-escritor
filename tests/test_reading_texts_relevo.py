@@ -337,17 +337,17 @@ class Relevo(unittest.TestCase):
         with mock.patch.object(rt, 'modulo_intercalado', return_value=(modulo, self.dir / 'fichas-base')):
             self.preparar(out, fichas=3)
             self.preparar(out, fichas=3)
-            self.assertEqual(modulo.candidatas.call_count, 3, 'una por tipo: el segundo relevo reutiliza las libres')
+            self.assertEqual(modulo.candidatas.call_count, 4, 'una por tipo: el segundo relevo reutiliza las libres')
             relevo = rt.Relevo(out, rt.codigo_relevo())
             relevo.mirar()
             self.assertEqual([relevo.payload(c)['slug'] for c in relevo.actual['fichas']['autor']], ['autor-0', 'autor-1'])
             libres.clear()  # todas tomadas: se calculan de nuevo
             self.preparar(out, fichas=3)
-            self.assertEqual(modulo.candidatas.call_count, 6)
+            self.assertEqual(modulo.candidatas.call_count, 8)
             libres.update({'autor-0', 'autor-1', 'autor-2'})
             self.seen = 'catalogo-B'  # catálogo nuevo: también de nuevo, aunque sigan libres
             self.preparar(out, fichas=3)
-            self.assertEqual(modulo.candidatas.call_count, 9)
+            self.assertEqual(modulo.candidatas.call_count, 12)
 
 
 if __name__ == '__main__':

@@ -47,6 +47,7 @@ STATE = ROOT / '.local/reading-texts/state.json'
 AUTHOR_OUT = ROOT / '.local/reading-author-texts/out'  # fichas de autor: scripts/reading-author-texts.py
 PUBLISHER_OUT = ROOT / '.local/reading-publisher-texts/out'  # fichas de sello: scripts/reading-publisher-texts.py
 SCREEN_OUT = ROOT / '.local/reading-screen-texts/out'  # películas y series: scripts/reading-screen-texts.py
+PLACES_OUT = ROOT / '.local/reading-places/out'  # lugares de cada libro, para el atlas: scripts/reading-places.py
 CLASIFICACION = ROOT / '.local/reading-texts/clasificacion.json'  # segunda opinión de ChatGPT sobre género y público
 VEREDICTOS = ROOT / '.local/clasificacion-veredictos/estado.json'  # scripts/reading-classification-verdicts.py
 PROMPT = ROOT / 'scripts/templates/reading-texts-prompt.md'
@@ -2033,9 +2034,9 @@ _PREPARADAS = {}
 
 
 # Lo que se escribe entre lotes de libros. Los autores van un turno sí y otro no: el 27/12 quedaban 23.000 por escribir,
-# frente a unos 260 sellos y 1.000 obras llevadas a la pantalla.
-FICHAS = {'autor': 'reading-author-texts', 'editorial': 'reading-publisher-texts', 'pantalla': 'reading-screen-texts'}
-CICLO = ('autor', 'editorial', 'autor', 'pantalla')
+# frente a unos 260 sellos, 670 obras llevadas a la pantalla y los lugares de cada libro para el atlas.
+FICHAS = {'autor': 'reading-author-texts', 'editorial': 'reading-publisher-texts', 'pantalla': 'reading-screen-texts', 'lugares': 'reading-places'}
+CICLO = ('autor', 'editorial', 'autor', 'pantalla', 'autor', 'lugares')
 
 
 def tipo_de_turno(turno):
@@ -2067,7 +2068,7 @@ def preparar_intercalada(out, datos):
 
 
 def ficha_intercalada(args, out, datos=None):
-    """Una ficha de autor, de editorial o de película (por turnos) entre lotes de libros, con el mismo chat. True/False según se
+    """Una ficha de autor, de editorial, de película o de lugares (por turnos) entre lotes de libros, con el mismo chat. True/False según se
     guardó; None si no había ninguna pendiente o falló: los libros siguen. `datos` es el catálogo ya cargado: así no
     se abre una segunda copia (~500 MB) por cada ficha."""
     _INTERCALADAS['n'] += 1
@@ -2499,9 +2500,10 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     authors_out = AUTHOR_OUT if out == OUT else out.parent / 'author-texts-none'
     publishers_out = PUBLISHER_OUT if out == OUT else out.parent / 'publisher-texts-none'
     screen_out = SCREEN_OUT if out == OUT else out.parent / 'screen-texts-none'
+    places_out = PLACES_OUT if out == OUT else out.parent / 'places-none'
     verdicts_state = VEREDICTOS if out == OUT else out.parent / 'veredictos-none.json'
     pending_verdicts = any(isinstance(e, dict) and e.get('aceptado') for e in (read_json(verdicts_state, {}) or {}).values())
-    nada_nuevo = not texts and not any(any(d.glob('*.json')) for d in (authors_out, publishers_out, screen_out))         and not pending_verdicts
+    nada_nuevo = not texts and not any(any(d.glob('*.json')) for d in (authors_out, publishers_out, screen_out, places_out))         and not pending_verdicts
     interrumpida = recuperar_interrumpida(publisher)
     if nada_nuevo and interrumpida:
         # Sin textos nuevos la PR anterior no se sustituye: se retoma por el camino de siempre (regenerar y publicar).
@@ -2553,6 +2555,8 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     # Películas y series de los libros (scripts/reading-screen-texts.py).
     if any(screen_out.glob('*.json')):
         load_module('reading_screen_texts', 'scripts/reading-screen-texts.py').copy_valid(tree, screen_out)
+    if any(places_out.glob('*.json')):
+        load_module('reading_places', 'scripts/reading-places.py').copy_valid(tree, places_out)
     # Restos de ChatGPT (marcas entity, citas, campos internos) de todo lo copiado: así no vuelven en cada tanda.
     limpieza, _ = load_module('limpiar_textos_marcado', 'scripts/limpiar_textos_marcado.py').limpiar_arbol(tree, aplicar=True)
     if limpieza:
