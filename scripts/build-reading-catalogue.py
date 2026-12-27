@@ -51,7 +51,7 @@ import idiomas_libro
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url  # noqa: F401
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
-from editoriales_wikidata import web_oficial, wikidata_url  # noqa: E402
+from editoriales_wikidata import datos_publicos, web_oficial, wikidata_url  # noqa: E402
 
 _tildes_spec = importlib.util.spec_from_file_location('check_copy_tildes', Path(__file__).resolve().parent / 'check-copy-tildes.py')
 copy_tildes = importlib.util.module_from_spec(_tildes_spec)
@@ -6426,6 +6426,19 @@ def publisher_is_thin(p, books, anchor):
             and not publisher_release_blocks(every, anchor)[0])
 
 
+FOUNDED = re.compile(r'(?:fund|naci|cre[aó]|surg|arranc|abri)[^.]{0,60}?\b(1[5-9]\d\d|20[0-3]\d)\b', re.I)
+
+
+def publisher_origin(facts, own):
+    '''«Fundada en 1949, con sede en Barcelona. » (Wikidata, 27/12/2026). Si el texto propio ya cuenta la fundación no se
+    repite, y si da otro año tampoco: la ficha no se contradice.'''
+    year, city = facts.get('fundacion'), facts.get('sede')
+    said = FOUNDED.search(' '.join(str(v) for v in own.values() if isinstance(v, (str, list, dict)))) if own else None
+    if year and not said:
+        return f'Fundada en {year}' + (f', con sede en {esc(city)}' if city else '') + '. '
+    return f'Tiene su sede en {esc(city)}. ' if city and not (own and city in str(own)) else ''
+
+
 def render_publisher(p, data, books, template, author_names=(), authors=(), page_number=1):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Ficha de un sello que aparece en el catálogo (distinta del directorio de manuscritos).
     Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/: cada página lista solo sus libros (issue #1828)."""
@@ -6457,7 +6470,8 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     own_sources = [f for f in ([{'titulo': 'Web oficial de ' + p['nombre'], 'url': web}] if web and third_party_links.alive(web) else [])
                    + (own or {}).get('fuentes', []) if f['url'] not in {s['url'] for s in p['fuentes']}]
     belongs = 'Es un sello independiente' if publisher_is_independent(p) else 'Pertenece a ' + esc(p['grupo'])
-    context = '<section aria-labelledby="publisher-context"><h2 id="publisher-context">Este sello en el catálogo</h2><p>' + belongs + ' y reúne ' + str(count) + (' libro' if count == 1 else ' libros') + ' de este catálogo (no toda su producción).</p>'
+    facts = datos_publicos(p['slug'])
+    context = '<section aria-labelledby="publisher-context"><h2 id="publisher-context">Este sello en el catálogo</h2><p>' + publisher_origin(facts, own) + belongs + ' y reúne ' + str(count) + (' libro' if count == 1 else ' libros') + ' de este catálogo (no toda su producción).</p>'
     if topics:
         context += '<p>Géneros y temas de sus libros:</p>' + tags(list(topics.values()))
     if authors:
@@ -6497,7 +6511,11 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     org_name = p['nombre'] + ' (editorial)' if p['nombre'] in author_names else p['nombre']
     org = {'@type': 'Organization', '@id': base + '#org', 'name': org_name, 'url': base}
     if wikidata_url(p['slug']):
-        org['sameAs'] = [wikidata_url(p['slug'])]
+        org['sameAs'] = [wikidata_url(p['slug']), *([facts['articulo']] if facts.get('articulo') else [])]
+    if publisher_origin(facts, own).startswith('Fundada en'):
+        org['foundingDate'] = str(facts['fundacion'])
+    if facts.get('sede'):
+        org['location'] = {'@type': 'Place', 'name': facts['sede']}
     if not publisher_is_independent(p):
         org['parentOrganization'] = {'@type': 'Organization', 'name': p['grupo']}
     if own:
