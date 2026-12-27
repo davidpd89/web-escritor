@@ -305,7 +305,7 @@ def _text_errors(label, text, minimum, maximum):
     if rt.OPINION.search(text):
         errors.append(f'{label}: valoración o adjetivo de promoción («{rt.OPINION.search(text).group(0)}»)')
     if rt.META.search(text):
-        errors.append(f'{label}: habla de las fuentes o de datos ausentes')
+        errors.append(f'{label}: habla de las fuentes o de datos ausentes («{rt.META.search(text).group(0)}»)')
     if rt.AI_TELLS.search(text):
         errors.append(f'{label}: muletilla («{rt.AI_TELLS.search(text).group(0)}»)')
     if web := SOBRE_LA_WEB.search(text):
@@ -545,7 +545,7 @@ def converse_with(p, port, wait_min, send, check, prompt, proceso, weak=None):
             return improvement(n)
         if n > REPAIR_TURNS:
             return None
-        print(f'  turno {n + 1}: corrección ({len(errors)})', flush=True)
+        print(f'  turno {n + 1}: corrección ({"; ".join(e[:70] for e in errors)})', flush=True)
         return ('Algunos campos no pasan el control. Corrígelos con las mismas reglas y vuelve a enviar el objeto COMPLETO '
                 'en un único bloque ```json:\n' + '\n'.join('- ' + e for e in errors))
 
