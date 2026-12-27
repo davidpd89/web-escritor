@@ -51,6 +51,19 @@ class TextosDePantalla(unittest.TestCase):
         self.assertNotIn('asin', self.obra['adaptaciones'][0])
         self.assertEqual(self.obra['bandas_sonoras'], ['Reina Roja (BSO)'])
 
+    def test_la_misma_obra_repartida_en_wikidata_es_una_sola_ficha(self):
+        libros = [{'id': 'a', 'estado': 'publicado', 'titulo': 'El Principito', 'autores': ['Antoine de Saint-Exupéry']},
+                  {'id': 'b', 'estado': 'publicado', 'titulo': 'El principito: Incluye las acuarelas del autor', 'autores': ['Antoine De Saint-Exupéry']},
+                  {'id': 'c', 'estado': 'publicado', 'titulo': 'El principito', 'autores': ['Otra Persona']}]
+        def obra(n):
+            return {'piezas': [{'id': n, 'tipo': 'Película', 'titulo': 'El principito', 'anio': 2015}]}
+        (self.dir / st.DATOS).write_text(json.dumps({'libros': {'a': {'libro': ['Q1']}, 'b': {'libro': ['de-Q2']}, 'c': {'libro': ['Q3']}},
+                                                     'obras': {'Q1': obra('P1'), 'de-Q2': obra('P2'), 'Q3': obra('P3')}}), encoding='utf-8')
+        fichas = {p['slug']: p for p in st.obras_adaptadas(libros, self.dir)}
+        self.assertEqual(sorted(fichas), ['q1', 'q3'])
+        self.assertEqual((fichas['q1']['obras'], [x['id'] for x in fichas['q1']['adaptaciones']]), (['Q1', 'de-Q2'], ['P1', 'P2']))
+        self.assertNotIn('de-Q2', st.build_prompt(fichas['q1']))
+
     def test_acepta_la_ficha_y_quita_lo_que_no_esta_en_la_lista(self):
         texto, errores = st.validate(self.obra, respuesta())
         self.assertEqual(errores, [])
