@@ -51,6 +51,7 @@ import canales_comunidad
 import generos_jerarquia
 import idiomas_libro
 import extras_amazon
+import obras_pantalla
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url  # noqa: F401
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -4885,7 +4886,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     saga_row,review=saga_carousel(data,b),reader_review_section(b)
     viewed,related,sold=book_carousels(data,b)
     near=viewed or related
-    screen=extras_amazon.seccion(b,faq_title(b),tag,today)
+    screen=extras_amazon.seccion(b,faq_title(b),tag,today,(pantalla_de(data).get(b['id']) or {}).get('url'))
     tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('ficha-tecnica','Ficha técnica',True),('en-la-pantalla',extras_amazon.titulo_seccion(b),screen),('resena','Reseña',review),
                                ('vieron' if viewed else 'related-books','Libros parecidos',near),('book-faq','Preguntas',True)) if on]
     main+=ficha_pestanas(tabs)
@@ -7280,6 +7281,122 @@ def render_parecidos(b, picks, data, template):
     return page
 
 
+# Páginas «del libro a la pantalla» (David, 27/12: contenido propio de las películas y de la música para quien busca la
+# película). Una por obra con texto propio (scripts/reading-screen-texts.py): sin él no hay página, solo la caja de la ficha.
+PANTALLA_BASE = '/recomendaciones/en-pantalla/'
+PANTALLA_LIBROS = 24  # libros de la obra o de su saga que enseña la página
+
+
+def paginas_pantalla(data, root=ROOT):
+    """[{…obras_pantalla.grupos, url, texto}] de las obras con texto propio, con una dirección por nombre."""
+    def build():
+        textos, vistas, out = obras_pantalla.leer_textos(root), set(), []
+        if not textos:
+            return out
+        for g in obras_pantalla.grupos(published_books(data), obras_pantalla.leer(root)):
+            if (texto := textos.get(g['slug'])) is None:
+                continue
+            slug = slugify(g['nombre']) or g['slug']
+            if slug in vistas or slug == 'pagina':  # dos obras con el mismo nombre: la segunda lleva a su autor
+                slug = slugify(g['nombre'] + ' ' + (g['libros'][0][1]['autores'] or [g['slug']])[0])
+            if slug in vistas:
+                slug = g['slug']
+            vistas.add(slug)
+            out.append({**g, 'url': PANTALLA_BASE + slug + '/', 'texto': texto})
+        return out
+    return cached(data, 'paginas_pantalla', build)
+
+
+def pantalla_de(data):
+    """{id de libro: página de su obra}, para enlazarla desde la ficha."""
+    return cached(data, 'pantalla_de', lambda: {b['id']: g for g in reversed(paginas_pantalla(data)) for _, b in g['libros']})
+
+
+def pantalla_tipo(g):
+    """«película», «serie» o «películas y series», según lo que se haya hecho de la obra."""
+    return extras_amazon.que_son(g['piezas'])
+
+
+def render_pantalla(g, data, template):
+    """Página de una obra: qué se ha hecho con ella, qué cambia respecto al libro, qué leer antes, su música y sus libros."""
+    t, nombre, tag, today = g['texto'], esc(g['nombre']), AUTHOR_TAG, HOY or site_clock.site_today().isoformat()
+    canonical, que = SITE + g['url'], pantalla_tipo(g)
+    libros = [b for _, b in g['libros']]
+    mejores = best_selling_works([b for orden, b in g['libros'] if orden == g['libros'][0][0]], 3)
+    shown = list({edition_key(b['titulo']): b for b in reversed(best_selling_works(libros, len(libros)))}.values())[::-1][:PANTALLA_LIBROS]
+    cover = ('<ul class="bk-abanico" aria-label="' + esc('Libros de ' + g['nombre']) + '">'
+             + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in mejores) + '</ul>')
+    heading = ('<h1>' + nombre + ': del libro a la pantalla</h1><div class="bk-firma"><p class="bk-grupo">' + esc(que[:1].upper() + que[1:]) + '</p>'
+               '<p class="catalogue-author-count"><a href="#pantalla-libros">' + str(len(shown)) + (' libro' if len(shown) == 1 else ' libros') + ' en el catálogo</a></p></div>')
+    buy = '<div class="bk-compra" data-barra="' + esc('El libro de ' + g['nombre']) + '"><a class="catalogue-buy-link" href="' + url(mejores[0]) + '">Ver el libro</a></div>'
+    textos = {p['id']: p['texto'] for p in t['piezas']}
+    adaptaciones = extras_amazon.lista_piezas(g['piezas'], tag, today, textos, 'prime-video-obra')
+
+    def parrafos(texto):
+        return ''.join('<p>' + esc(x.strip()) + '</p>' for x in texto.split('\n\n') if x.strip())
+    musica = parrafos(t.get('musica') or '') + extras_amazon.lista_musica(g['musica'], tag)
+    faq = ''.join(detail_question(x['pregunta'], '<p>' + esc(x['respuesta']) + '</p>') for x in t['faq'])
+    fuentes = ('<ul>' + ''.join('<li>' + (fuente_enlazada(f['url'], f['titulo']) if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in t['fuentes'])
+               + '</ul><p class="catalogue-source">Texto revisado ' + esc(_on_date(life_date_label(t['fecha_revision']))) + '. Las fechas, el reparto y la dirección son de Wikidata.</p>')
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Del libro a la pantalla', PANTALLA_BASE), (g['nombre'], g['url'])]
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + nombre + '</li>'
+    body = (ficha_pestanas([(i, x) for i, x, on in (('pantalla-versiones', 'Versiones', True), ('pantalla-diferencias', 'Libro y pantalla', True), ('pantalla-musica', 'Música', musica),
+                                                    ('pantalla-libros', 'Libros', True), ('pantalla-faq', 'Preguntas', faq)) if on])
+            + '<section class="bk-caja bk-pantalla" aria-labelledby="pantalla-versiones"><h2 id="pantalla-versiones">' + esc(que[:1].upper() + que[1:]) + ' de ' + nombre + '</h2>' + adaptaciones + '</section>'
+            + ficha_seccion('pantalla-diferencias', 'Qué cambia entre el libro y la pantalla', parrafos(t['diferencias']) + '<h3>Qué leer y qué ver antes</h3>' + parrafos(t['leer_o_ver']), 'bk-caja')
+            + (ficha_seccion('pantalla-musica', 'Música y banda sonora', musica, 'bk-caja') if musica else '')
+            + ficha_seccion('pantalla-libros', 'Libros de ' + nombre, card_grid(shown, data, data_anchor(published_books(data))))
+            + ficha_preguntas('pantalla-faq', 'Preguntas sobre ' + nombre, faq) + ficha_plegada('pantalla-fuentes', 'Fuentes', fuentes))
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + ficha_cabecera(cover, heading, buy, '<p>' + esc(t['intro']) + '</p>') + body
+            + '<div class="catalogue-end"><a class="text-action" href="' + PANTALLA_BASE + '">Más libros llevados a la pantalla</a></div></main>')
+    title = title_that_fits([f'{g["nombre"]}: libro y {que}, diferencias y orden', f'{g["nombre"]}: diferencias entre libro y {que}', f'{g["nombre"]}: libro y {que}', g['nombre']])
+    summary = first_sentence(t['intro']) if len(t['intro']) > META_LIMIT else t['intro']
+    obra = {'@type': 'CreativeWork', '@id': canonical + '#obra', 'name': g['nombre'], 'author': [{'@type': 'Person', 'name': a} for a in libros[0]['autores'][:3] if a not in COLLECTIVE_AUTHORS]}
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', '@id': canonical, 'url': canonical, 'name': title, 'description': summary, 'inLanguage': 'es', 'dateModified': t['fecha_revision'],
+         'about': {'@id': canonical + '#obra'}, 'mentions': [{'@id': SITE + url(b) + '#book'} for b in shown[:8]]}, obra,
+        *({'@type': 'TVSeries' if p['tipo'] in extras_amazon.SERIES else 'Movie', '@id': canonical + '#' + p['id'], 'name': p['titulo'], 'dateCreated': str(p['anio']),
+           'sameAs': 'https://www.wikidata.org/wiki/' + p['id'], 'isBasedOn': {'@id': canonical + '#obra'},
+           **({'director': [{'@type': 'Person', 'name': n} for n in p['direccion']]} if p.get('direccion') else {}),
+           **({'actor': [{'@type': 'Person', 'name': n} for n in p['reparto']]} if p.get('reparto') else {})} for p in g['piezas']),
+        _breadcrumb_schema(trail)]}
+    page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', summary, schema, mejores[0])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
+
+
+def render_pantalla_indice(paginas, data, template):
+    """Índice de las obras con página, de la A a la Z, con lo que se ha hecho de cada una."""
+    canonical, n = SITE + PANTALLA_BASE, len(paginas)
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Del libro a la pantalla', PANTALLA_BASE)]
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Del libro a la pantalla</li>'
+    orden = sorted(paginas, key=lambda g: obras_pantalla.plano(g['nombre']))
+    summary = f'{miles(n)} obras con película o serie: qué cambia respecto al libro, qué leer antes y su banda sonora.'
+    items = ''.join('<li><a href="' + g['url'] + '">' + esc(g['nombre']) + '</a> <small>' + esc(', '.join(a for a in g['libros'][0][1]['autores'][:1] if a not in COLLECTIVE_AUTHORS))
+                    + ' · ' + esc(', '.join(str(p['anio']) for p in sorted(g['piezas'], key=lambda p: p['anio'])[-3:])) + '</small></li>' for g in orden)
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + '<header class="bk-continuacion"><h1>Del libro a la pantalla</h1><p>' + esc(summary) + ' <a class="text-action" href="/recomendaciones/#pantalla=' + extras_amazon.EN_PANTALLA
+            + '">Ver todos los libros con película o serie</a></p></header>' + ficha_seccion('pantalla-obras', 'Obras de la A a la Z', '<ul class="bk-ranking">' + items + '</ul>') + '</main>')
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros llevados al cine y a series', 'description': summary, 'inLanguage': 'es',
+         'dateModified': max(g['texto']['fecha_revision'] for g in paginas), 'mainEntity': {'@id': canonical + '#lista'}},
+        {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': n, 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'url': SITE + g['url'], 'name': g['nombre']} for i, g in enumerate(orden)]}, _breadcrumb_schema(trail)]}
+    page = render_detail_page(template, main, canonical, 'Libros llevados al cine y a series | David Porto Díaz', summary, schema, orden[0]['libros'][0][1])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
+
+
+def pantalla_registry_entries(paginas):
+    if not paginas:
+        return []
+    comun = {'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary',
+             'audience': ['reader'], 'jobs': ['buscar-lecturas']}
+    return [{'id': 'reading-index-en-pantalla', 'url': PANTALLA_BASE, 'label': 'Libros llevados al cine y a series', 'shortLabel': 'Del libro a la pantalla', **comun,
+             'sourceFile': PANTALLA_BASE.lstrip('/') + 'index.html'}] + [
+        {'id': 'reading-pantalla-' + g['slug'], 'url': g['url'], 'label': g['nombre'] + ': del libro a la pantalla', 'shortLabel': g['nombre'], **comun,
+         'sourceFile': g['url'].lstrip('/') + 'index.html'} for g in sorted(paginas, key=lambda g: g['url'])]
+
+
 def parecidos_registry_entries(pilot, by_id):
     """Entradas del registro de las páginas del piloto; las que no pasan el umbral, fuera del sitemap y del buscador."""
     return [{'id': 'reading-parecidos-' + by_id[i]['slug'], 'url': parecidos_url(by_id[i]), 'label': 'Libros parecidos a ' + display_title(by_id[i]['titulo']),
@@ -8464,6 +8581,15 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
             gone = by_slug.get(stale.parent.name)
             outputs[stale.relative_to(root).as_posix()] = parecidos_redirect(url(gone) if gone else '/recomendaciones/')
     fases.marca(f'parecidos ({len(pilot)})')
+    en_pantalla = paginas_pantalla(data, root)
+    for g in en_pantalla:
+        outputs[g['url'].lstrip('/') + 'index.html'] = render_pantalla(g, data, template)
+    if en_pantalla:
+        outputs[PANTALLA_BASE.lstrip('/') + 'index.html'] = render_pantalla_indice(en_pantalla, data, template)
+    for stale in (root / PANTALLA_BASE.strip('/')).glob('*/index.html'):
+        if stale.relative_to(root).as_posix() not in outputs:
+            outputs[stale.relative_to(root).as_posix()] = pagina_de_paso(PANTALLA_BASE if en_pantalla else '/recomendaciones/', 'Del libro a la pantalla', 'Ver las demás obras')
+    fases.marca(f'del libro a la pantalla ({len(en_pantalla)})')
     categories_with_page = category_pages(data, books)
     for c in categories_with_page:
         outputs[c['link'].lstrip('/') + 'index.html'] = render_category(c, data, books, template, active_authors)
@@ -8508,6 +8634,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
     registry['entries'] += saga_registry_entries(sagas)
     registry['entries'] += parecidos_registry_entries(pilot, by_id)
+    registry['entries'] += pantalla_registry_entries(en_pantalla)
     registry['entries'] += category_registry_entries(categories_with_page)
     if week_page:
         registry['entries'] += [{'id': 'reading-index-novedades-semana', 'url': WEEK_URL, 'label': 'Libros que salen esta semana', 'shortLabel': 'Novedades de la semana', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': WEEK_URL.lstrip('/') + 'index.html'}]

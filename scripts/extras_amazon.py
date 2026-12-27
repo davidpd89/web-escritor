@@ -32,6 +32,7 @@ LISTA_BODA = AMAZON + '/wedding/'
 VIGENCIA_DIAS = 60  # «Incluida con Prime» caduca: sin volver a verla en este plazo solo se dice que está en Prime Video
 MAX_VIDEOS = 2
 A_LA_VISTA = 3  # adaptaciones antes del desplegable
+MAX_MUSICA = 3  # bandas sonoras con botón en la página de la obra
 EN_PANTALLA, EN_PRIME, CON_MUSICA, BEBES = 'con-adaptacion', 'en-prime-video', 'con-banda-sonora', 'embarazo-y-bebes'
 SERIES = {'Serie', 'Miniserie', 'Serie de animación', 'Anime'}
 MASCULINO = {'Telefilme', 'Documental', 'Cortometraje', 'Anime'}
@@ -244,38 +245,59 @@ def _duracion(minutos):
     return (f'{horas} h' if horas else '') + (' ' if horas and resto else '') + (f'{resto} min' if resto else '')
 
 
-def titulo_seccion(libro):
-    """«Película», «Serie» o «Películas y series»: el nombre de la pestaña; '' si no hay ninguna."""
-    piezas = en_pantalla(libro)['piezas']
+def que_son(piezas):
+    """«película», «series», «películas y series»… según lo que haya; '' si no hay nada."""
     series = sum(p['tipo'] in SERIES for p in piezas)
     cine = len(piezas) - series
-    if not piezas:
-        return ''
     if series and cine:
-        return 'Películas y series'
-    return ('Serie' if series == 1 else 'Series') if series else 'Película' if cine == 1 else 'Películas'
+        return 'películas y series'
+    return ('serie' if series == 1 else 'series') if series else 'película' if cine == 1 else 'películas' if cine else ''
 
 
-def seccion(libro, titulo, tag, hoy):
-    """Apartado de la ficha con cada adaptación: qué es, de cuándo, quién la hizo y dónde verla."""
-    hay = en_pantalla(libro)
-    if not hay['piezas']:
-        return ''
+def titulo_seccion(libro):
+    """«Película», «Serie» o «Películas y series»: el nombre de la pestaña; '' si no hay ninguna."""
+    return que_son(en_pantalla(libro)['piezas']).capitalize()
+
+
+def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-ficha', a_la_vista=None):
+    """Una tarjeta por adaptación: qué es, de cuándo, quién la hizo, su texto propio ({id: texto}) y dónde verla."""
     fichas = []
-    for p in hay['piezas']:
+    for p in piezas:
         datos = [(k, _lista(p[c])) for k, c in (('Dirección', 'direccion'), ('Creación', 'creacion'), ('Reparto', 'reparto'), ('Música', 'musica')) if p.get(c)]
         meta = [p['tipo'], *([', '.join(p['pais'])] if p.get('pais') else []), *([_duracion(p['minutos'])] if p.get('minutos') and p['tipo'] not in SERIES else [])]
         boton = ''
         if p.get('asin') and tag:
-            boton = (f'<a class="bk-pantalla__ver" href="{AMAZON}/dp/{p["asin"]}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="prime-video-seccion-ficha">'
+            boton = (f'<a class="bk-pantalla__ver" href="{AMAZON}/dp/{p["asin"]}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{medicion}">'
                      + ('Incluida con Prime' if _con_prime(p, hoy) else 'Ver en Prime Video')
                      + f'<span class="sr-only">: {escape(titulo_y_anio(p))}, en Prime Video (otra pestaña)</span></a>')
+        texto = (textos or {}).get(p['id'])
         fichas.append(f'<li><h3>{escape(titulo_y_anio(p))}</h3><p class="bk-pantalla__meta">{escape(" · ".join(meta))}</p>'
                    + (f'<p class="bk-pantalla__original">Título original: {escape(p["original"])}</p>' if p.get('original') else '')
+                   + (f'<p>{escape(texto)}</p>' if texto else '')
                    + ('<dl>' + ''.join(f'<div><dt>{k}</dt><dd>{escape(v)}</dd></div>' for k, v in datos) + '</dl>' if datos else '') + boton + '</li>')
-    vista = A_LA_VISTA if len(fichas) > A_LA_VISTA + 1 else len(fichas)  # nunca un desplegable para una sola
-    return (f'<section class="bk-caja bk-pantalla" aria-labelledby="en-la-pantalla"><h2 id="en-la-pantalla">{escape(hay["saga"] or titulo)} en la pantalla</h2><ul>{"".join(fichas[:vista])}</ul>'
-            + (f'<details><summary>Ver otras {len(fichas) - vista} adaptaciones</summary><ul>{"".join(fichas[vista:])}</ul></details>' if fichas[vista:] else '') + '</section>')
+    # Nunca un desplegable para una sola.
+    vista = a_la_vista if a_la_vista and len(fichas) > a_la_vista + 1 else len(fichas)
+    return (f'<ul>{"".join(fichas[:vista])}</ul>'
+            + (f'<details><summary>Ver otras {len(fichas) - vista} adaptaciones</summary><ul>{"".join(fichas[vista:])}</ul></details>' if fichas[vista:] else ''))
+
+
+def lista_musica(musica, tag):
+    """Botones de las bandas sonoras en Amazon Music, con la etiqueta de afiliado."""
+    if not musica or not tag:
+        return ''
+    return '<div class="bk-pruebas">' + ''.join(
+        f'<a class="bk-prueba bk-prueba--music" href="{AMAZON}/dp/{m["asin"]}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="amazon-music-obra-pagina">'
+        f'<span><strong>Amazon Music</strong> {escape(m["titulo"])}<span class="sr-only"> (en Amazon; otra pestaña)</span></span></a>' for m in musica[:MAX_MUSICA]) + '</div>'
+
+
+def seccion(libro, titulo, tag, hoy, pagina=None):
+    """Apartado de la ficha con cada adaptación; con `pagina`, el enlace a la de la obra."""
+    hay = en_pantalla(libro)
+    if not hay['piezas']:
+        return ''
+    mas = f'<p class="bk-pantalla__mas"><a class="text-action" href="{pagina}">Qué cambia entre el libro y la pantalla</a></p>' if pagina else ''
+    return (f'<section class="bk-caja bk-pantalla" aria-labelledby="en-la-pantalla"><h2 id="en-la-pantalla">{escape(hay["saga"] or titulo)} en la pantalla</h2>'
+            + lista_piezas(hay['piezas'], tag, hoy, a_la_vista=A_LA_VISTA) + mas + '</section>')
 
 
 def pregunta(libro, titulo, hoy):
