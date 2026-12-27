@@ -100,7 +100,11 @@ DEL_LIBRO = {'ritmo', 'magistral', 'brillante'}
 # El lector no tiene que ver el proceso: dudas sobre las fuentes o referencias a «la sinopsis» delatan una ficha hueca.
 META = re.compile(r'informaci[oó]n disponible|no se (detalla|especifica|indica|menciona|concreta|precisa|aclara|confirma)|'
                   r'no (existe|hay|consta) (una |ninguna )?(confirmaci|informaci|dato)|sin (una )?confirmaci|no (concreta|precisa|aclara|detalla|confirma)n?\b|'
-                  r'\b(la|las|esta|estas) (sinopsis|evidencias?|fuentes?|datos disponibles)\b|seg[uú]n (la|los) (sinopsis|datos)', re.I)
+                  r'\b(la|las|esta|estas) (sinopsis|evidencias?|fuentes?|datos disponibles)\b|seg[uú]n (la|los) (sinopsis|datos)|'
+                  # 27/12: «la edad indicada en evidencias es de 5 a 9 años», «los datos disponibles no permiten…». «Medicina basada en
+                  # evidencias» es del libro.
+                  r'(?<!basad[oa] )(?<!basad[oa]s )\ben evidencias(?=[.,;]| (?:es|son|va|consta|figura)\b)|'
+                  r'\blos datos (disponibles|facilitados|aportados|proporcionados)\b', re.I)
 # Muletillas de texto generado en español: suenan a plantilla y no informan.
 # «Comparte las categorías Infancia e Infantil y juvenil» describe el menú de la web, no el libro.
 TAXONOMY = re.compile(r'\bcategor[ií]as?\b', re.I)
