@@ -173,6 +173,8 @@ class EnAmazon(unittest.TestCase):
         p = pieza(('Drácula, de Bram Stoker', "Bram Stoker's Dracula"), [1992])
         self.assertTrue(pantalla.casa_musica({'titulo': "Bram Stoker's Dracula: Original Motion Picture Soundtrack"}, p))
         self.assertFalse(pantalla.casa_musica({'titulo': 'Dracula Untold (Original Motion Picture Soundtrack)'}, p))
+        for otra in ('Dracula (From "Flashdance" Soundtrack)', "Dracula (From '100 Dinge' Soundtrack)", 'Dracula (Original Theater Soundtrack)'):
+            self.assertFalse(pantalla.casa_musica({'titulo': otra}, p), otra)
 
     def test_primero_la_que_se_llama_como_el_libro(self):
         obra = {'nombre': 'Don Quijote', 'propios': {'don quijote de la mancha'}, 'titulos': {'don quijote de la mancha'},

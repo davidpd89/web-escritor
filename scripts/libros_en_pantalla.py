@@ -316,7 +316,13 @@ def casa_video(hallado, pieza, titulos_obra=()):
     return any(abs(hallado['anio'] - a) <= 1 for a in pieza['anios'])
 
 
+# Canción suelta de otra película («Maniac (From "Flashdance" Soundtrack)» en un cuento de Poe) o música de teatro, corto o videojuego.
+NO_ES_BANDA = re.compile(r'''\(from\s+["'“”‘’«]|\b(?:theat(?:er|re)|short film|game soundtrack)\b''', re.I)
+
+
 def casa_musica(hallado, pieza):
+    if NO_ES_BANDA.search(hallado['titulo']):
+        return False
     antes = re.split(r'[(\[:]|\s[-–]\s|original|soundtrack|banda sonora|music from', hallado['titulo'], maxsplit=1, flags=re.I)[0]
     return norm(antes) in {norm(t) for t in pieza['titulos'].values()} - {''}
 
