@@ -15,12 +15,26 @@ PUESTO = re.compile(rf'\b{_NUMERO} (?:en|de)\b[^.!?;]*?(?:\b{_DIA}|\bAmazon\b)|(
 COLETILLA = re.compile(rf',? (?:y )?(?:con|en|alcanzando|ocupando|marcando|registrando) el {_NUMERO} en [^.!?;]*?{_DIA}(?=[.!?]?$)', re.I)
 SOLO_FISICO = re.compile(r'(?:Pesa|Mide) \d[\d.,]*(?: ×| x| g\b| gramos| kg| cm| por)(?:[\d.,×x ]|\b(?:g|gramos|kg|cm|y|mide|pesa|con|medidas|de|por)\b)*[.!]?', re.I)
 MIN_PALABRAS = 8
+# 27/12: 1.583 bloques de los primeros encargos llevaban la fecha como la guarda el catálogo («con fecha 2026-10-15»).
+MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
+FECHA_CRUDA = re.compile(r'(\bde |\ben |\bes |\bfecha (?:editorial |de publicación )?|\bfechad[oa] )?(?<![\w/-])((?:19|20)\d\d)-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])(?![\w/-])')
+IDIOMA_CRUDO = re.compile(r'\b(?:en|con|e|y) idioma es\b(?=[.,;)]|$)')
+
+
+def fechas_legibles(texto):
+    """«2026-10-15» → «15 de octubre de 2026», con el artículo que pide lo de delante."""
+    def legible(m):
+        antes, (anio, mes, dia) = m[1] or '', m.groups()[1:]
+        antes = {'de ': 'del ', 'en ': 'el ', 'es ': 'es el '}.get(antes, antes + ('el ' if antes.startswith('fechad') else 'del ' if antes else ''))
+        return f'{antes}{int(dia)} de {MESES[int(mes) - 1]} de {anio}'
+    return IDIOMA_CRUDO.sub('en español', FECHA_CRUDA.sub(legible, texto))
 
 
 def sin_puestos(texto):
-    """El mismo texto sin esas frases; vacío si no decía nada más."""
+    """El mismo texto sin esas frases y con las fechas legibles; vacío si no decía nada más."""
     if not re.search(r'\d', texto):
         return texto
+    texto = fechas_legibles(texto)
     fuera, frases = False, []
     for frase in FRASE.split(texto):
         if SOLO_FISICO.fullmatch(frase):

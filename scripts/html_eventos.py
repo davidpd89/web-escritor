@@ -21,9 +21,11 @@ tokeniza de verdad: la clase lo detecta y desactiva la caché para esa subclase.
 """
 from __future__ import annotations
 
+import functools
 import hashlib
 import marshal
 import os
+import re
 import sys
 import tempfile
 import zlib
@@ -148,8 +150,33 @@ def _cacheable(cls) -> bool:
     return True
 
 
+_VACIAS = ('meta', 'link', 'img', 'input', 'source', 'base')
+
+
+@functools.lru_cache(maxsize=None)
+def _patron(etiquetas):
+    partes = [rf'<(?:{"|".join(t)})\b{resto}' for t, resto in (
+        ([e for e in etiquetas if e in _VACIAS], r'[^>]*>'),) if t]
+    partes += [rf'<{e}\b[^>]*>.*?</{e}\s*>' for e in etiquetas if e not in _VACIAS]
+    # Comentarios, guiones y estilos se saltan enteros: dentro puede haber texto que parezca una etiqueta.
+    salto = '|'.join([r'<!--.*?-->'] + [rf'<{e}\b[^>]*>.*?</{e}\s*>' for e in ('script', 'style') if e not in etiquetas])
+    return re.compile(f'(?:{salto})|({"|".join(partes)})', re.S | re.I)
+
+
+def solo(texto: str, etiquetas) -> str:
+    """Solo los elementos `etiquetas` de una página, enteros y en su orden. 27/12: diez contratos troceaban 36.000
+    páginas de 80 KB para mirar un guión o un enlace, y en main dos ya no acababan en 900 s. Vale para HTML bien
+    cerrado y con `>` escapado en los atributos, el que escriben los constructores (tests/test_html_eventos.py)."""
+    return '\n'.join(m for m in _patron(tuple(etiquetas)).findall(texto) if m)
+
+
 class HTMLParser(_hp.HTMLParser):
-    """`html.parser.HTMLParser` que reproduce los eventos de la caché cuando puede."""
+    """`html.parser.HTMLParser` que reproduce los eventos de la caché cuando puede.
+
+    Una subclase que solo mira unas etiquetas las declara en `SOLO`: ve los mismos eventos de esas etiquetas y de su
+    contenido, sin trocear el resto de la página (getpos() no vale entonces)."""
+
+    SOLO: tuple[str, ...] = ()
 
     def __init__(self, *, convert_charrefs: bool = True):
         super().__init__(convert_charrefs=convert_charrefs)
@@ -163,6 +190,9 @@ class HTMLParser(_hp.HTMLParser):
         self.__real = False
 
     def feed(self, data):
+        if self.SOLO:
+            self.__real = True
+            return super().feed(solo(data, self.SOLO))
         directorio = _directorio()
         if (self.__real or self.__pendientes is not None or directorio is None or len(data) < MIN_CHARS
                 or not _cacheable(type(self))):

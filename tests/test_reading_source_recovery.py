@@ -433,6 +433,14 @@ class QuarantineRoundsTests(unittest.TestCase):
    return published
  def test_more_than_three_rounds_with_new_books_still_publish(self):
   self.assertEqual(len(self.run_rounds([['a'],['b'],['c'],['d'],['e']])),1)
+ def test_a_published_book_that_cannot_change_sets_aside_the_new_one_it_names(self):
+  # 27/12: el contrato nombraba a dos libros ya publicados que recomendaban un alta; revertirlos no hacía nada.
+  with patch.object(refresh.reading_quarantine,'committed',lambda root:{'libros':[{'id':'viejo'}]}), \
+    patch.object(refresh.catalogue_store,'load',lambda p:{'libros':[{'id':'viejo'},{'id':'isbn-9788419260451'},{'id':'isbn-9788419260444'}]}):
+   named={'viejo':'recomienda otra edición de la misma obra: isbn-9788419260451'}
+   self.assertEqual(list(refresh.altas_citadas(named,{'viejo':'x'})),['isbn-9788419260451'])
+   self.assertEqual(refresh.altas_citadas(named,{'viejo':'x','isbn-9788419260451':'y'}),{})
+   self.assertEqual(refresh.altas_citadas({'viejo':'sin sinopsis'},{}),{})
  def test_a_round_naming_the_same_books_stops_the_load(self):
   with self.assertRaisesRegex(RuntimeError,'no se resuelven apartando libros'):
    self.run_rounds([['a'],['a']])

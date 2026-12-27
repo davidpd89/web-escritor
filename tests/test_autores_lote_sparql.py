@@ -246,5 +246,32 @@ class Pasada(unittest.TestCase):
         self.assertEqual(stats['lotes'], 3)
 
 
+class TiempoGarantizado(unittest.TestCase):
+    """27/12: con una carga esperando, el job cedía antes del primer lote y miró 0 de 23.136 autores."""
+
+    def pasada(self, autores, cands, **kw):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            fichas = [{'slug': f'a{i}', 'nombre': f'Autor {i}', 'descripcion': 'x', 'fuentes': []} for i in range(autores)]
+            (root / 'data/reading-authors.json').write_text(json.dumps({'autores': fichas}), encoding='utf-8')
+            with patch.object(enrich, 'LOTE', 2), patch.object(enrich, 'candidatos_lote', side_effect=cands) as lote, \
+                    patch.object(enrich, 'search', side_effect=AssertionError('no toca de uno en uno')), \
+                    patch.object(enrich, 'catalogo_por_autor', return_value={}), \
+                    patch.object(enrich, 'fill_bios_by_qid', return_value=0), patch.object(enrich, 'fill_places_by_qid', return_value=0):
+                stats = enrich.run(root, photos=False, today=HOY, log=lambda m: None, new_authors=False, stop=lambda: True, **kw)
+            return stats, lote.call_count
+
+    def test_los_lotes_siguen_aunque_el_resto_ceda_el_turno(self):
+        vacio = lambda nombres: {n: [] for n in nombres}  # noqa: E731
+        self.assertEqual(self.pasada(6, vacio)[1], 0)
+        stats, lotes = self.pasada(6, vacio, stop_lotes=lambda: False)
+        self.assertEqual((lotes, stats['mirados']), (3, 6))
+
+    def test_tres_lotes_seguidos_sin_respuesta_paran_la_fase(self):
+        stats, lotes = self.pasada(20, OSError('caída'), stop_lotes=lambda: False)
+        self.assertEqual((lotes, stats['mirados']), (enrich.LOTES_FALLIDOS, 0))
+
+
 if __name__ == '__main__':
     unittest.main()

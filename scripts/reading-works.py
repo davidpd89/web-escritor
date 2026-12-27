@@ -74,6 +74,15 @@ CORPORATE = re.compile(r'\b(?:ediciones|editorial|editores|editions|publishing|e
                        r'autores|anonimo|colectivo)\b|\bs ?[al]\b$')
 
 
+def plain_title(builder):
+    """Título sin acentos y sin la colección que lleva «selección» en el nombre: «(CLÁSICOS - Tus Libros-Selección)» de
+    Anaya es el texto íntegro, y tomarla por un resumen dejaba sin comparador «El retrato de Dorian Gray»."""
+    def plain(title):
+        return builder.BRACKETS.sub(lambda m: ' ' if 'seleccion' in m.group(0) and builder._bracket_key(m.group(0)) in builder.COLLECTIONS
+                                    else m.group(0), builder._plain(title))
+    return plain
+
+
 def state(group, plain):
     """`verificada` solo si nada hace dudar; si no, `probable` (ronda GPT 08/12: agrupar ≠ verificar; ante la
     duda, no publicar). Se parte del grupo ya hecho por `groups()` (mismos autores y misma clave de título).
@@ -157,7 +166,8 @@ def refresh(check):
     registry = read()
     before = dumps(registry)
     books = builder.published_books(data)
-    stats = update(registry, groups(books, builder), builder._plain, builder.display_title, [b['id'] for b in books])
+    builder.learn_collections(books)
+    stats = update(registry, groups(books, builder), plain_title(builder), builder.display_title, [b['id'] for b in books])
     after = dumps(registry)
     estados = defaultdict(int)
     for o in registry['obras'].values():

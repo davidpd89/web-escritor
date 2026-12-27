@@ -12,6 +12,8 @@ import jsonld_reglas  # noqa: E402  (reglas compartidas con scripts/auditar_json
 ROOT = Path(__file__).resolve().parents[1]
 
 class Scripts(HTMLParser):
+    SOLO = ('script',)
+
     def __init__(self):
         super().__init__()
         self.active = False

@@ -974,12 +974,30 @@ def fichas_de_autor_y_sello():
     return caidas
 
 
+def altas_de_autor():
+    """Ficha mínima para los autores que estrena el lote: solo datos nuestros, sin red ni búsquedas. Sin ella, un autor
+    nuevo con dos libros incumple el contrato en cada vuelta de montaje (52030764875, 27/12: «72 Kilos»)."""
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        path = ROOT / AUTORES_DATOS[0]
+        payload = json.loads(path.read_text(encoding='utf-8'))
+        hechas = authors_enrich.altas(payload, ROOT, datetime.now(ZoneInfo('Europe/Madrid')).date())
+        if any(hechas.values()):
+            path.write_text(json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='')
+            reading_quarantine.build.load_author_records(path)
+        print('Autores del lote: ' + json.dumps(hechas), flush=True)
+    except Exception as exc:  # noqa: BLE001 - el contrato sigue ahí para lo que no se haya podido dar de alta
+        print(f'::warning::Altas de autor fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+
+
 def publicar_recuperado(report, **kwargs):
     """`assemble` de un lote recuperado, con sus fases de autor y sello antes y su aviso de fase caída después.
 
     Con libros esperando, ningún repaso va por delante de publicarlos (24/12): autores y sellos quedan para su job."""
     if report.get('new_books'):
         sinopsis_guardadas()
+        altas_de_autor()
         caidas = []
     else:
         caidas = fichas_de_autor_y_sello()
@@ -1093,6 +1111,11 @@ AUTORES_DATOS = ('data/reading-authors.json', 'data/reading-authors-wikidata.jso
 # La fase va la última y precios agota el plazo antes: del 08/12 al 11/12 salió «plazo agotado tras 0/2627» y ningún
 # autor nuevo tuvo foto. Tiene siempre este rato, aunque el plazo común ya haya vencido: sobra para las altas de un día.
 AUTORES_MINIMO = 10 * 60
+# La identidad por lotes (100 autores por consulta) tiene este rato en el job Autores pendientes aunque haya una carga
+# esperando. El 26/12 cedió el turno antes del primer lote: miró 0 de 23.136, y 21.620 autores no se habían buscado nunca.
+# Acabado el atraso son unos segundos. 0 = sin rato propio (dentro de la carga, que tiene sus libros por publicar).
+LOTES_AUTORES = {'garantizado': 0}
+LOTES_AUTORES_JOB = 25 * 60
 
 
 def autores_refresh():
@@ -1114,7 +1137,9 @@ def autores_refresh():
     except Exception as exc:  # catalogo-estado ilegible no frena el resto de la pasada
         fotos_amazon = {'error': type(exc).__name__}
         print(f'::warning::Fotos de Amazon fallidas: {type(exc).__name__}: {exc}', flush=True)
-    stats = authors_enrich.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
+    garantia, inicio_wikidata = LOTES_AUTORES['garantizado'], time.monotonic()
+    propio = {'stop_lotes': lambda: plazo() and time.monotonic() - inicio_wikidata >= garantia} if garantia else {}
+    stats = authors_enrich.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True), **propio)
     stats['fotos_amazon'] = fotos_amazon
     try:  # los que Wikidata no casó: foto de cabecera de su Wikipedia, con el mismo plazo
         stats['fotos_wikipedia'] = author_photos.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
@@ -1713,24 +1738,48 @@ def entradas(quarantined, ids):
                              default=str) for h in quarantined if h['libro']['id'] in ids)
 
 
+def altas_citadas(named, flagged):
+    """{id: motivo} de los libros de esta carga que citan los motivos de otros que ya no se pueden apartar más.
+
+    Un contrato entre dos libros señala al que recomienda, que puede estar ya publicado y sin cambios: revertirlo no hace
+    nada y lo que sobra es el recién llegado al que apunta (52030764875, 27/12: tres vueltas iguales y 1.302 altas sin
+    publicar por dos ediciones de «Nacidos de la bruma»)."""
+    citas = {i: f'contrato de datos: lo cita {origen}, ya publicado y sin cambios ({motivo[:160]})'
+             for origen, motivo in named.items() for i in re.findall(r'isbn-\d{13}', motivo) if i not in flagged and i not in named}
+    if not citas:
+        return {}
+    publicados = {b['id'] for b in (reading_quarantine.committed(ROOT) or {}).get('libros', [])}
+    nuevas = {b['id'] for b in catalogue_store.load(ROOT / reading_quarantine.CATALOGUE)['libros']} - publicados
+    return {i: motivo for i, motivo in citas.items() if i in nuevas}
+
+
+# Páginas derivadas (continuaciones del catálogo, autores, sellos) que el builder rechaza si se quedan sin datos.
+DERIVADAS = tuple('recomendaciones/' + c + '/*/index.html' for c in (
+    'pagina', 'autores', 'autores/pagina', 'editoriales', 'editoriales/pagina', 'editoriales/*/pagina', 'autores/*/pagina'))
+
+
 def drop_orphan_pages(quarantined):
-    """La página de un libro nuevo apartado ya se generó y registró: el builder no borra, así que se quita aquí."""
+    """La página de un libro nuevo apartado ya se generó y registró: el builder no borra, así que se quita aquí.
+
+    También sobran las derivadas que el intento fallido generó y nunca se publicaron: el builder las rechaza como
+    huérfanas y un solo libro apartado pararía el lote. A git se le pregunta una vez por todas: desde el corte del HTML
+    las ~25.000 derivadas no están en HEAD y con dos órdenes por página eran ~9 min por vuelta (52030764875, 27/12)."""
     live = {b['slug'] for b in catalogue_store.load(ROOT / reading_quarantine.CATALOGUE)['libros']}
-    for h in quarantined:
-        slug = h['libro'].get('slug')
-        page = f'recomendaciones/libros/{slug}/index.html'
-        if slug and slug not in live and not subprocess.run(['git', 'cat-file', '-e', 'HEAD:' + page], cwd=ROOT).returncode == 0:
-            subprocess.run(['git', 'rm', '-q', '--cached', '--ignore-unmatch', '--', page], cwd=ROOT, check=True)
-            (ROOT / page).unlink(missing_ok=True)
-    # Las páginas derivadas (continuaciones del catálogo, autores, sellos) que el intento fallido generó y nunca se
-    # publicaron también sobran: el builder las rechaza como huérfanas y un solo libro apartado pararía el lote.
-    for folder in ('recomendaciones/pagina', 'recomendaciones/autores', 'recomendaciones/autores/pagina', 'recomendaciones/editoriales',
-                   'recomendaciones/editoriales/pagina', 'recomendaciones/editoriales/*/pagina', 'recomendaciones/autores/*/pagina'):
-        for path in sorted(ROOT.glob(folder + '/*/index.html')):
-            rel = path.relative_to(ROOT).as_posix()
-            if subprocess.run(['git', 'cat-file', '-e', 'HEAD:' + rel], cwd=ROOT).returncode != 0:
-                subprocess.run(['git', 'rm', '-q', '--cached', '--ignore-unmatch', '--', rel], cwd=ROOT, check=True)
-                path.unlink(missing_ok=True)
+    apartadas = {h['libro'].get('slug') for h in quarantined} - live - {None, ''}
+    paginas = {f'recomendaciones/libros/{slug}/index.html' for slug in apartadas}
+    paginas.update(path.relative_to(ROOT).as_posix() for patron in DERIVADAS for path in ROOT.glob(patron))
+
+    def rutas(*orden):
+        salida = subprocess.run(['git', *orden, '--', 'recomendaciones'], cwd=ROOT, check=True, capture_output=True).stdout
+        return {r.decode('utf-8') for r in salida.split(b'\0') if r}
+
+    sobran = paginas - rutas('ls-tree', '-r', '-z', '--name-only', 'HEAD')
+    en_indice = sobran & rutas('ls-files', '-z')
+    if en_indice:
+        subprocess.run(['git', 'update-index', '--force-remove', '-z', '--stdin'], cwd=ROOT, check=True,
+                       input=b''.join(r.encode('utf-8') + b'\0' for r in sorted(en_indice)))
+    for page in sobran:
+        (ROOT / page).unlink(missing_ok=True)
 
 
 _shrink_spec = importlib.util.spec_from_file_location('check_catalogue_shrink', ROOT / 'scripts/check-catalogue-shrink.py')
@@ -1988,7 +2037,12 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         # relación con los que se repiten aquí. Ni basta con que los repetidos estén en ella: si ya lo estaban
         # igual en la vuelta anterior, nada cambió y la siguiente vuelta sería idéntica hasta el timeout del job
         # (R3-08 GPT, 25/11). Solo es avance que cambie la entrada de algún repetido (revertido → retirado, 16/11).
-        if repeated and entradas(quarantined, named) == antes:
+        citadas = altas_citadas(named, flagged) if repeated and entradas(quarantined, named) == antes else {}
+        if citadas:
+            print('Se apartan las altas que citan: ' + ', '.join(citadas), flush=True)
+            flagged.update(citadas)
+            quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
+        elif repeated and entradas(quarantined, named) == antes:
             if stage == 'código':
                 # Apartar los libros que cita no lo arregla: el fallo está en el código de main. Lo decide la QA de la PR.
                 ajenos.update(f['test'] for f in failures)
@@ -2201,6 +2255,7 @@ def autores_job(*, publish=False):
         return None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
     CEDER['si'] = Cesion()
+    LOTES_AUTORES['garantizado'] = LOTES_AUTORES_JOB
     # Las sinopsis, primero: iban las últimas y el 25/12 se quedaron en cero por falta de tiempo.
     caidas = sinopsis_del_job(config) + fichas_de_autor_y_sello()
     for fase, exc in caidas:

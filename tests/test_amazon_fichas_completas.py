@@ -84,6 +84,19 @@ class Cola(unittest.TestCase):
         self.assertEqual([i[-1] for i, _ in fc.cola_de(fondo, set(), date(2026, 12, 26), autores)], ['2', '4', '6', '3'])
         self.assertEqual(fc.cola_de(fondo, set(), date(2026, 12, 26), {}), [])  # con bastantes leídos no se abre fondo
 
+    def test_las_novedades_de_90_dias_van_antes_que_el_fondo(self):
+        """27/12: con 7 días, 1.583 novedades de octubre a diciembre esperaban detrás de todo el fondo, sin leer."""
+        def libro(fecha, **cambios):
+            return {'fecha': fecha, 'titulo': 'Novela', 'imagen': '71abc', 'autores': [{'nombre': 'Eva Poco'}], **cambios}
+        fondo = {'9788400000001': libro('2016-01-01', opiniones=900, precio_centimos=900), '9788400000002': libro('2026-10-07'),
+                 '9788400000003': libro('2026-11-24'), '9781530000004': libro('2026-11-10'), '9788400000005': libro('2026-11-10', imagen='01gris'),
+                 '9788400000006': libro('2026-09-20'), '9788400000007': libro('2027-01-10')}
+        cola = [i[-1] for i, _ in fc.cola_de(fondo, set(), date(2026, 12, 26), {'x': (1, 3)})]
+        self.assertEqual(cola, ['7', '3', '2', '1'])
+        # También cuando ya hay bastantes leídos y no se abre fondo; y a la carga van antes que el fondo.
+        self.assertEqual([i[-1] for i, _ in fc.cola_de(fondo, set(), date(2026, 12, 26), {})], ['7', '3', '2'])
+        self.assertLess(fc.orden_listo('2026-10-07', date(2026, 12, 26)), fc.orden_listo('2016-01-01', date(2026, 12, 26)))
+
     def test_solo_lo_que_sale_en_seis_meses(self):
         fondo = {'a': {'fecha': '2027-06-26'}, 'b': {'fecha': '2027-06-27'}, 'c': {'fecha': '2079-01-02'}, 'd': {'fecha': HOY}}
         self.assertEqual([i for i, _ in fc.faltan(fondo, set(), date(2026, 12, 25))], ['d', 'a'])

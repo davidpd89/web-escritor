@@ -1799,6 +1799,28 @@ class PortadaDeLaApi(unittest.TestCase):
     def test_intake_asks_amazon_for_the_cover(self):
         self.assertIn('images.primary.large', ca.RESOURCES)
 
+    def test_las_portadas_se_preparan_a_la_vez_y_cada_fallo_es_de_su_libro(self):
+        """27/12: una detrás de otra eran 30 min de cada carga."""
+        import threading
+        juntas = threading.Barrier(2, timeout=10)  # si fueran en serie, la primera esperaría hasta caducar
+        def bajar(url):
+            juntas.wait()
+            if 'mala' in url:
+                raise OSError('caída')
+            return url.encode()
+        def ficha(nombre):
+            return {'item': {'images': {'primary': {'large': {'url': f'https://m.media-amazon.com/images/I/{nombre}.jpg'}}}}}
+        buena, mala, rota = ficha('buena'), ficha('mala'), {'item': {}}
+        def tipografica(record):
+            if record is rota:
+                raise ValueError('sin datos')
+            return b'T', b't', (1, 1)
+        out = ca.portadas([buena, mala, rota], bajar, lambda raw: (raw, b's', (650, 988)), tipografica)
+        self.assertEqual(out[id(buena)].result()[0], b'https://m.media-amazon.com/images/I/buena.jpg')
+        self.assertEqual(out[id(mala)].result(), (b'T', b't', (1, 1), False))
+        with self.assertRaises(ValueError):
+            out[id(rota)].result()
+
     def test_real_cover_wins_and_typographic_is_the_fallback(self):
         fetched = []
         typographic = lambda record: (b't', b'ts', (600, 900))  # noqa: E731
@@ -1945,7 +1967,7 @@ class ReenlazarPublicados(unittest.TestCase):
         fuente = (Path(__file__).resolve().parents[1] / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8')
         cuerpo = fuente[fuente.index('def aplicar('):fuente.index('def owners(')]
         rechazo = cuerpo.index("if not real:\n                # Solo entran libros con cubierta")
-        self.assertLess(cuerpo.index('cover_for(record'), rechazo)
+        self.assertLess(cuerpo.index('covers[id(record)].result()'), rechazo)
         self.assertLess(rechazo, cuerpo.index("raise Rejected('sin portada')"))
         self.assertLess(cuerpo.index("raise Rejected('sin portada')"), cuerpo.index('book = make_book('))
 

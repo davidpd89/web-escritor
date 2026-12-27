@@ -170,5 +170,54 @@ class Trinquete(unittest.TestCase):
         self.assertEqual(usan, [])
 
 
+
+class SoloEtiquetas(unittest.TestCase):
+    """`SOLO` ve exactamente lo que vería el troceado completo dentro de esas etiquetas."""
+    PAGINA = ('<!DOCTYPE html><html><head><meta http-equiv="Content-Security-Policy" content="default-src \'self\'">'
+              '<script type="application/ld+json">{"a": "<a href=x>no</a> &amp;"}</script><style>a{}</style></head><body>'
+              '<!-- <a href="/oculto">no</a> --><header><a href="/x?a=1&amp;b=2" class="y"><span>Uno &amp; dos</span></a></header>'
+              '<article><p>texto</p><A HREF="/z">Tres</A ><img src="/i.webp"></article></body></html>')
+
+    @staticmethod
+    def dentro(base, texto, etiqueta, solo):
+        class R(base):
+            SOLO = (etiqueta,) if solo else ()
+
+            def __init__(self):
+                super().__init__()
+                self.log, self.abierta = [], False
+
+            def handle_starttag(self, tag, attrs):
+                self.abierta = self.abierta or tag == etiqueta
+                if self.abierta:
+                    self.log.append((tag, attrs))
+                if tag in html_eventos._VACIAS and tag == etiqueta:
+                    self.abierta = False
+
+            def handle_data(self, data):
+                if self.abierta:
+                    self.log.append(data)
+
+            def handle_endtag(self, tag):
+                if self.abierta:
+                    self.log.append('/' + tag)
+                if tag == etiqueta:
+                    self.abierta = False
+        p = R()
+        p.feed(texto)
+        p.close()
+        return p.log
+
+    def test_mismos_eventos_que_la_pagina_entera(self):
+        reales = [p.read_text(encoding='utf-8') for p in sorted(ROOT.glob('*.html'))[:15]]
+        reales += [p.read_text(encoding='utf-8') for p in sorted((ROOT / 'recomendaciones/libros').glob('*/index.html'))[::900]]
+        for i, texto in enumerate([self.PAGINA, *reales]):
+            for etiqueta in ('script', 'a', 'meta', 'img'):
+                with self.subTest(pagina=i, etiqueta=etiqueta):
+                    entero = self.dentro(html_eventos.HTMLParser, texto, etiqueta, False)
+                    self.assertEqual(self.dentro(html_eventos.HTMLParser, texto, etiqueta, True), entero)
+        self.assertEqual(len([e for e in self.dentro(html_eventos.HTMLParser, self.PAGINA, 'a', True) if e[0] == 'a']), 2)
+
+
 if __name__ == '__main__':
     unittest.main()

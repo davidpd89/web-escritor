@@ -100,7 +100,11 @@ DEL_LIBRO = {'ritmo', 'magistral', 'brillante'}
 # El lector no tiene que ver el proceso: dudas sobre las fuentes o referencias a «la sinopsis» delatan una ficha hueca.
 META = re.compile(r'informaci[oó]n disponible|no se (detalla|especifica|indica|menciona|concreta|precisa|aclara|confirma)|'
                   r'no (existe|hay|consta) (una |ninguna )?(confirmaci|informaci|dato)|sin (una )?confirmaci|no (concreta|precisa|aclara|detalla|confirma)n?\b|'
-                  r'\b(la|las|esta|estas) (sinopsis|evidencias?|fuentes?|datos disponibles)\b|seg[uú]n (la|los) (sinopsis|datos)', re.I)
+                  r'\b(la|las|esta|estas) (sinopsis|evidencias?|fuentes?|datos disponibles)\b|seg[uú]n (la|los) (sinopsis|datos)|'
+                  # 27/12: «la edad indicada en evidencias es de 5 a 9 años», «los datos disponibles no permiten…». «Medicina basada en
+                  # evidencias» es del libro.
+                  r'(?<!basad[oa] )(?<!basad[oa]s )\ben evidencias(?=[.,;]| (?:es|son|va|consta|figura)\b)|'
+                  r'\blos datos (disponibles|facilitados|aportados|proporcionados)\b', re.I)
 # Muletillas de texto generado en español: suenan a plantilla y no informan.
 # «Comparte las categorías Infancia e Infantil y juvenil» describe el menú de la web, no el libro.
 TAXONOMY = re.compile(r'\bcategor[ií]as?\b', re.I)
@@ -2008,7 +2012,7 @@ def autor_si_vacio(args, out, datos=None):
     """Sin libros para este carril, escribe una ficha de autor o de editorial con su mismo chat en vez de esperar: los
     libros se agotan y quedan miles de autores y sellos sin texto. Si no queda ninguna de una clase prueba la otra (25/12:
     los cuatro carriles parados casi una hora sin mirar las editoriales). None = nada que hacer."""
-    if not getattr(args, 'autores_si_vacio', False) or getattr(args, 'send', None) is None:
+    if not getattr(args, 'autores_si_vacio', False):  # sin `send` es ChatGPT, el de serie: esperaba parado con 38 fichas libres (27/12)
         return None
     for _ in range(2):
         done = ficha_intercalada(args, out, datos)
@@ -2795,7 +2799,9 @@ RELEVO_DIR = '.cache/relevo'
 RELEVO_LOCK = 'preparando.lock'
 RELEVO_HORIZONTE = 1500  # libros de cabeza de cola con payload, más los demás de sus autores (--agrupar-autor los junta)
 RELEVO_MINIMO = 300      # con menos libros con payload en la cola se pide otro relevo, antes de quedarse sin ellos
-RELEVO_FICHAS = 120      # fichas de autor y de editorial candidatas, sin reservar: el carril reserva la suya al usarla
+# Fichas de autor y de editorial candidatas, sin reservar: el carril reserva la suya al usarla. 27/12: con los libros
+# acabados, 120 de cada se gastan antes de que llegue el relevo siguiente (30 min).
+RELEVO_FICHAS = 300
 RELEVO_MAX_S = 60 * 60   # el árbol de Amazon y lo demás que no entra en la clave de la cola se releen cada hora
 RELEVO_LOCK_STALE_S = 5 * 60  # el preparador renueva el cerrojo cada RELEVO_LATIDO_S: uno parado más que esto murió
 RELEVO_LATIDO_S = 30

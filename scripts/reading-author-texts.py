@@ -121,6 +121,34 @@ def with_amazon_bios(authors, bios):
     return authors
 
 
+# Fichas de Amazon que el lector guarda en este PC (scripts/amazon_fichas_completas.py).
+FICHAS = Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'amazon-fichas-estado/reading-amazon-audit/completas'
+FICHAS_POR_AUTOR = 6
+PERSONA_AL_EMPEZAR = re.compile(r"\W*((?:[A-ZÁÉÍÓÚÜÑÇ][\w.'’-]*\s+){1,4}[A-ZÁÉÍÓÚÜÑÇ][\w'’-]+)\s*(?:\(|,|\.|es\b|naci|\w+ó\b)")
+
+
+def habla_de(bio, nombre):
+    """False si la biografía empieza nombrando a otra persona: la de «Petra Bienvenido» es la de Marcos Villar."""
+    m = PERSONA_AL_EMPEZAR.match(bio)
+    return not m or bool({w for w in fold(m[1]).split() if len(w) > 2} & set(fold(nombre).split()))
+
+
+def biografia_editorial(a, mine, leer=None):
+    """La biografía que la editorial pone en la ficha de Amazon de un libro suyo, para quien no tiene página de autor.
+
+    27/12: en 253 de 2.500 fichas guardadas estaba y el modelo investigaba a ciegas a ese autor. Solo de libros con un
+    único autor: con dos no se sabe de quién habla. Se lee al coger el autor, no para los 20.000 pendientes."""
+    import amazon_fichas_completas as fichas
+    leer = leer or fichas.Almacen(FICHAS).leer
+    solos = [b for b in mine if len(b.get('autores') or ()) == 1][:FICHAS_POR_AUTOR]
+    for b in solos:
+        for asin in dict.fromkeys(filter(None, (fichas.asin_de(f.get('fuente_url')) for f in b.get('formatos_compra') or ()))):
+            bio = ' '.join((((leer(asin) or {}).get('bloque') or {}).get('bio_editorial') or '').split())
+            if len(bio) >= 80 and habla_de(bio, a['nombre']):
+                return bio[:2500]
+    return ''
+
+
 _BOOKS_BY_AUTHOR = {}
 
 
@@ -167,6 +195,8 @@ def payload(a, data, books, authors):
     if a.get('identificadores', {}).get('wikipedia'):
         p['wikipedia'] = a['identificadores']['wikipedia']
     known = known_facts(a)
+    if not known.get('biografia') and not known.get('biografia_amazon') and (bio := biografia_editorial(a, mine)):
+        known['biografia_de_su_editorial'] = bio
     if known:
         p['datos_conocidos'] = known
     return p
@@ -385,7 +415,8 @@ def weak_parts(p, text):
     if len(faq) < 3 or min(words(x['respuesta']) for x in faq) < MIN_ANSWER:
         weak.append('faq: de 3 a 5 preguntas concretas sobre este autor, cada respuesta de 15 a 50 palabras con datos (año, título, premio)')
     start = text.get('por_donde_empezar', [])
-    if len(start) < 2 or min(words(x['motivo']) for x in start) < MIN_REASON + 2:
+    # Con un solo libro en la web puede no haber escrito otro: 46 de 358 fichas gastaban ahí sus dos mejoras (27/12).
+    if len(start) < min(2, len(p.get('libros_en_la_web', []))) or min((words(x['motivo']) for x in start), default=0) < MIN_REASON + 2:
         weak.append('por_donde_empezar: de 2 a 3 obras, cada motivo de 15 a 40 palabras (qué la hace buena entrada)')
     if len(text.get('obras', [])) < min(3, len(p.get('libros_en_la_web', []))):
         weak.append('obras: lista sus libros principales con el año de primera publicación (hay más en nuestra web)')
@@ -464,7 +495,7 @@ def converse_with(p, port, wait_min, send, check, prompt, proceso, weak=None):
     rt.instant_power = high_power if gpt_modo(proceso) == 'high' else INSTANT_POWER
     instant = gpt_modo(proceso) == 'instant'
     result = {'text': None, 'errors': ['sin respuesta'], 'weak': []}
-    passes = {'n': 0, 'active': False}
+    passes = {'n': 0, 'active': False, 'flojas': None}
 
     def rank(text, flaws):
         # Identificada gana a «no identificada»; luego menos partes flojas; luego más completa.
@@ -473,6 +504,10 @@ def converse_with(p, port, wait_min, send, check, prompt, proceso, weak=None):
     def improvement(n):
         if not (instant and weak and result['weak'] and passes['n'] < IMPROVE_PASSES):
             return None
+        # Si la mejora anterior no quitó ninguna parte floja, otra igual tampoco: 128 de 171 segundas (27/12).
+        if result['text'].get('identificado') is not False and passes['flojas'] is not None and len(result['weak']) >= passes['flojas']:
+            return None
+        passes['flojas'] = len(result['weak'])
         passes['n'] += 1
         passes['active'] = True
         print(f'  turno {n + 1}: mejora {passes["n"]}/{IMPROVE_PASSES} ({len(result["weak"])} partes flojas)', flush=True)

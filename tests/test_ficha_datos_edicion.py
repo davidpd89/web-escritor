@@ -124,13 +124,29 @@ class FichaRenderizada(unittest.TestCase):
         try:
             m.saga_of = lambda data, b: ('Serie', [(n, [x]) for n, x in enumerate(tomos, 1)], 1)
             pregunta, respuesta = m.saga_faq(tomos[1], self.data)
-            self.assertEqual(pregunta, '¿En qué orden se lee la saga «Serie»?')
-            self.assertEqual(respuesta, 'Tomo 2 es el libro 2 de la saga «Serie». Orden de lectura: 1. Tomo 1; 2. Tomo 2; 3. Tomo 3.')
+            self.assertEqual(pregunta, '¿Cuántos libros son y en qué orden se lee la saga «Serie»?')
+            self.assertEqual(respuesta, 'Tomo 2 es el libro 2 de la saga «Serie», que en este catálogo tiene 3. Orden de lectura: 1. Tomo 1; 2. Tomo 2; 3. Tomo 3.')
             m.saga_of = lambda data, b: ('Serie', [(3, [tomos[1]]), (4, [tomos[2]])], 0)
             self.assertEqual(m.saga_faq(tomos[1], self.data), ('¿Qué número de la saga «Serie» es Tomo 2?',
                                                                'Tomo 2 es el libro 3 de la saga «Serie». Después, Tomo 3 (libro 4).'))
         finally:
             m.saga_of = antes
+
+    def test_la_pagina_de_autor_dice_cuantos_libros_son_y_el_orden(self):
+        tomos = [{**self.original, 'id': f's{n}', 'titulo': f'Tomo {n} (Serie {n})', 'fecha_publicacion': f'202{n + 4}-03-01'} for n in (1, 2, 3)]
+        entregas = [(n, [x]) for n, x in enumerate(tomos, 1)]
+        antes, ancla = m.saga_of, m.data_anchor
+        try:
+            m.data_anchor = lambda books: '2026-12-26'
+            m.saga_of = lambda data, b: ('Serie', entregas, 0)
+            self.assertEqual(m.author_saga_faq(self.data, tomos), [('¿Cuántos libros son y en qué orden se lee «Serie»?',
+                             'En este catálogo son 3 libros. Orden de lectura: 1. Tomo 1; 2. Tomo 2; 3. Tomo 3 (sale el 1 de marzo de 2027).')])
+            propia = {'faq': [{'pregunta': '¿En qué orden se lee la Serie de Ana?', 'respuesta': 'Por orden.'}]}
+            self.assertEqual(m.author_saga_faq(self.data, tomos, propia), [])
+            m.saga_of = lambda data, b: ('Serie', entregas[1:], 0)  # falta el primero: no se dice «orden de lectura»
+            self.assertEqual(m.author_saga_faq(self.data, tomos), [])
+        finally:
+            m.saga_of, m.data_anchor = antes, ancla
 
     def test_empieza_aqui_en_la_cabecera_del_autor(self):
         libro = {**self.original, 'titulo': 'Marfil (Enfrentados 1)', 'fecha_publicacion': '2020-01-01'}
