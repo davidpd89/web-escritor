@@ -32,6 +32,8 @@ import amazon_fichas_completas  # noqa: E402
 import amazon_fichas_planas  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 import orden_sagas  # noqa: E402
+import portada_provisional  # noqa: E402
+from reading_titles import tidy_title  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, contradice_castellano, idioma_de  # noqa: E402
@@ -700,6 +702,9 @@ def apply_ficha(book, record, asins=None):
     if record.get('estado') != 'ok' or not record.get('asin'):
         return []
     ficha, puestos = record.get('ficha') or {}, []
+    if portada_provisional.con_titulo_provisional(book) and record.get('titulo_amazon'):
+        book['titulo'] = tidy_title(record['titulo_amazon'])  # «Untitled Sl6101» → el título que la editorial ya anunció
+        puestos.append('titulo')
     if not book.get('edad_recomendada') and (texto := age_text(ficha.get('edad'))):
         book['edad_recomendada'] = texto
         book['fuente_edad_url'] = f"https://www.amazon.es/dp/{record['asin']}"
