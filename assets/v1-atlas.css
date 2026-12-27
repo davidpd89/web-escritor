@@ -264,3 +264,11 @@ html.v1 main.atlas-ficha .atlas-empieza>h2{margin:0 0 .7rem;font:700 1.02rem/1.3
 /* La regla general de h2 del shell (v1-shell.css) pesa más que la de la ficha: :not(.sr-only) iguala y supera su peso. */
 html.v1 main.atlas-ficha .bk-plegada>summary h2:not(.sr-only){font:700 1.05rem/1.3 var(--font-ui);letter-spacing:0;margin:0;}
 html.v1 main.atlas-ficha .bk-bloque>h2:not(.sr-only),html.v1 main.atlas-ficha .bk-caja>h2:not(.sr-only){font:700 1.3rem/1.3 var(--font-ui);letter-spacing:-.01em;}
+
+/* Visitas guiadas (Viator): misma caja en la página de ciudad y en las fichas de sitio y ruta. */
+html.v1 [data-family="atlas"] .atlas-visitas{list-style:none;margin:0 0 .75rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:1rem;}
+html.v1 [data-family="atlas"] .atlas-visita{display:flex;flex-direction:column;gap:.4rem;margin:0;padding:1rem;border:1px solid var(--color-border,#d9dce2);border-radius:10px;}
+html.v1 [data-family="atlas"] .atlas-visita h3{margin:0;font:700 1rem/1.35 var(--font-ui);}
+html.v1 [data-family="atlas"] .atlas-visita p{margin:0;font:400 .92rem/1.5 var(--font-ui);}
+html.v1 [data-family="atlas"] .atlas-visita p:last-child{margin-top:auto;}
+html.v1 [data-family="atlas"] .atlas-visita__ver{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:.2em;}

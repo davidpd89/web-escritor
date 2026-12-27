@@ -2,7 +2,9 @@
 """El Atlas publicado se genera desde el dataset y respeta el contrato de publicación."""
 from __future__ import annotations
 
+import importlib.util
 import json
+import re
 import subprocess
 import sys
 import unittest
@@ -13,6 +15,9 @@ import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml 
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "atlas" / "editorial.json"
+_spec = importlib.util.spec_from_file_location("build_atlas_pages", ROOT / "scripts" / "build-atlas-pages.py")
+MODULE = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(MODULE)
 PERMITTED_LABELS = {"hecho", "tradicion", "atribucion", "ficcion"}
 
 
@@ -95,6 +100,59 @@ class AtlasPagesTest(unittest.TestCase):
         self.assertNotIn(">Fuente</a>", html)  # un solo «De dónde salen estos datos» por sección
         self.assertIn("tag=davidporto-21", html)
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', html)
+
+    def test_entries_show_prices_questions_city_link_and_tagged_books(self) -> None:
+        # 27/12/2026: las fichas ampliadas enseñan listas y preguntas, su propia fecha, su ciudad y sus libros.
+        pages = json.loads(DATA.read_text(encoding="utf-8"))["pages"]
+        amplias = {slug: page for slug, page in pages.items() if page.get("books")}
+        self.assertTrue(amplias)
+        for slug, page in amplias.items():
+            html = (ROOT / "atlas-literario" / slug / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f'datetime="{page["verified"]}"', html, slug)
+            self.assertLessEqual(len(page["seo_title"]), 75, slug)
+            self.assertIn(page["books_title"], html, slug)
+            self.assertIn("tag=davidporto-21", html, slug)
+            for section in page["sections"]:
+                self.assertTrue(section.get("p") or section.get("li") or section.get("qa"), (slug, section["h"]))
+                self.assertEqual({"h", "p", "li", "after", "qa"} | set(section), {"h", "p", "li", "after", "qa"}, slug)
+        self.assertIn('href="/atlas-literario/praga/"',
+                      (ROOT / "atlas-literario" / "biblioteca-strahov-praga" / "index.html").read_text(encoding="utf-8"))
+
+    def test_guided_visits_are_tagged_declared_and_without_price(self) -> None:
+        data = json.loads((ROOT / "data" / "atlas" / "visitas.json").read_text(encoding="utf-8"))
+        self.assertEqual({k for keys in data["paginas"].values() for k in keys}, set(data["visitas"]))
+        for slug, keys in data["paginas"].items():
+            html = (ROOT / "atlas-literario" / slug / "index.html").read_text(encoding="utf-8")
+            links = re.findall(r'<a class="atlas-visita__ver" href="([^"]+)" ([^>]+)>', html)
+            self.assertEqual(len(links), len(keys), slug)
+            for href, attrs in links:
+                self.assertIn(f"?pid=P00340840&amp;mcid=42383&amp;medium=link&amp;campaign=atlas-{slug}", href)
+                self.assertIn('rel="sponsored nofollow noopener noreferrer"', attrs)
+            self.assertIn("Los enlaces a Viator son de afiliado", html, slug)
+        for visit in data["visitas"].values():
+            self.assertNotRegex(visit["titulo"] + visit["texto"], "€|EUR|precio")
+        self.assertNotIn("viator.com", (ROOT / "atlas-literario" / "sevilla" / "index.html").read_text(encoding="utf-8"))
+
+    def test_start_book_is_the_best_seller_of_the_city_and_not_a_loose_volume(self) -> None:
+        def book(slug, title):
+            return {"slug": slug, "titulo": title, "autores": ["A"], "portada": "/p.webp", "amazon": "https://a"}
+
+        def rank(n):
+            return {"mas_vendidos_amazon": {"puestos": [{"categoria": "Libros", "puesto": n}]}}
+        viaje = book("viaje", "Un viaje por Europa")
+        city = {"libros": [book("grafica", "Max (novela gráfica)"), viaje, book("sexto", "La torre (Saga 6)"),
+                           book("poco", "Poco vendido"), book("mucho", "Muy vendido")]}
+        atlas = type("A", (), {"cities": [city, {"libros": [viaje]}, {"libros": [viaje]}],
+                               "published": {"grafica": rank(1), "viaje": rank(2), "sexto": rank(3), "poco": rank(900), "mucho": rank(50)}})
+        self.assertEqual(MODULE.start_book(atlas, city)["slug"], "mucho")
+        self.assertEqual(MODULE.start_book(atlas, {"libros": [viaje]})["slug"], "viaje")
+        self.assertIsNone(MODULE.start_book(atlas, {"libros": []}))
+
+    def test_no_wikidata_codes_are_shown_as_names(self) -> None:
+        # 27/12/2026: Londres enseñaba «Rodaje de Q122741016»; Wikidata guarda «Hamnet» solo como nombre común («mul»).
+        for page in sorted((ROOT / "atlas-literario").glob("*/index.html")):
+            text = re.sub(r"<script.*?</script>", "", page.read_text(encoding="utf-8"), flags=re.S)
+            self.assertEqual(re.findall(r">[^<]*\bQ\d{3,}\b[^<]*<", text), [], page.parent.name)
 
     def test_every_page_in_manifest_is_in_the_catalogue_data(self) -> None:
         editorial = json.loads(DATA.read_text(encoding="utf-8"))

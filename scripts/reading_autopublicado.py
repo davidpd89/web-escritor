@@ -40,6 +40,10 @@ PLATAFORMAS = SELLOS_DE_PAGO + (
     'galaxia literaria', 'coleccion dorada')
 # 978-84-09: la Agencia del ISBN lo asigna a autores-editores (autoedición), sin sello que respalde la ficha.
 ISBN_AUTOR_EDITOR = ('9788409',)
+# Bloques de ISBN que reparte una plataforma: el autor escribe el sello que quiere («Jack Press», «Woods Press»), pero el
+# número es de la plataforma. Medido el 27/12 en 35.365 libros: 978-0-557 (Lulu), 96 y ninguno de una editorial;
+# 979-8-23, 130 repartidos entre decenas de sellos de una sola persona.
+ISBN_PLATAFORMA = ('9780557', '979823')
 # Un sello con nombre de empresa no es el autor firmando como editor («Susaeta Ediciones», «RBA Coleccionables»).
 _EMPRESA = re.compile(r'\b(editorial|editoriales|ediciones|edicions|edicion|edition|editions|editores|editora|press|'
                       r'publishing|publishers|publications|books|libros|libretas|coleccionables|grupo|group|sl|sa|'
@@ -60,6 +64,8 @@ def motivo(book) -> str | None:
         return f"plataforma de autopublicación: {book['editorial']}"
     if isbn.startswith(ISBN_AUTOR_EDITOR):
         return 'ISBN de autor-editor (978-84-09)'
+    if isbn.startswith(ISBN_PLATAFORMA):
+        return f'ISBN de una plataforma de autopublicación ({isbn[:7]})'
     sello = book.get('editorial_catalogo_slug') or book.get('editorial_slug')
     if editorial and not sello and len(editorial.split()) >= 2 and not _EMPRESA.search(editorial):
         autores = book.get('autores') if isinstance(book.get('autores'), list) else []

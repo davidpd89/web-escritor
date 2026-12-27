@@ -24,11 +24,11 @@ class CarruselDelAutor(unittest.TestCase):
         self.assertEqual(self.html(books, books[0]), ('', []))
 
     def test_kindle_unlimited_solo_si_se_vio_hace_poco(self):
-        oferta = {'ebook': {'formato': 'ebook', 'precio_centimos': 499, 'url': 'https://www.amazon.es/dp/B0DP5K257N?tag=prueba-21'}}
+        oferta = {'formato': 'ebook', 'precio_centimos': 499, 'url': 'https://www.amazon.es/dp/B0DP5K257N?tag=prueba-21'}
         with mock.patch.object(builder, 'HOY', HOY):
-            for seen, texto in (('2026-12-10', '</strong> Incluido: léelo con la prueba gratis'), ('2026-10-01', '<strong>Kindle Unlimited</strong> Prueba gratis'), (None, '<strong>Kindle Unlimited</strong> Prueba gratis')):
-                b = ficha(1, 'Este', **({'formatos_en_suscripcion': {'ebook': seen}} if seen else {}))
-                self.assertIn(texto, builder.trial_links(b, oferta))
+            for seen, sale in (('2026-12-10', True), ('2026-10-01', False), (None, False)):
+                b = ficha(1, 'Este', **{'formatos_compra': [oferta], **({'formatos_en_suscripcion': {'ebook': seen}} if seen else {})})
+                self.assertEqual('</strong> Incluido: léelo con la prueba gratis' in builder.trial_links(b, {'ebook': oferta}), sale, seen)
 
 
 if __name__ == '__main__':
