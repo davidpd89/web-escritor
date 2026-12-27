@@ -2,8 +2,8 @@
 """Documentación para las IA: lo que dicen otras webs de una obra, buscado en Google antes de escribir (27/12, David).
 
 Las IA buscaban por su cuenta y volvían con poco: de muchos libros, ningún lugar; de muchas películas, solo el reparto.
-Aquí un Edge propio (el de `escaneo_posicionamiento.py`) busca con las palabras que usa quien escribe de eso, abre las webs
-y guarda los párrafos que hablan del asunto en `.local/documentacion/<tipo>/<clave>.json`, fuera de git. El encargo de la IA
+Aquí se lee primero la Wikipedia en español y en inglés, por su API, y luego un Edge propio (el de
+`escaneo_posicionamiento.py`) busca en Google con las palabras que usa quien escribe de eso, abre las webs y guarda los párrafos que hablan del asunto en `.local/documentacion/<tipo>/<clave>.json`, fuera de git. El encargo de la IA
 los lleva como apoyo, con su URL: son hechos para contrastar y contar con texto propio, nunca para copiar.
 
 - `pantalla`: en qué cambia la película o la serie respecto al libro. Clave: el slug de la obra.
@@ -18,6 +18,9 @@ import json
 import re
 import sys
 import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from datetime import date
 from pathlib import Path
 
@@ -30,6 +33,10 @@ PAGINAS = {'pantalla': 5, 'lugares': 3}
 PARRAFO = (60, 700)     # más corto es un rótulo; más largo se corta
 POR_PAGINA = {'pantalla': 1800, 'lugares': 900}
 VALE_DIAS = 180
+PAUSA_S = 40           # entre búsquedas: seguidas, Google pidió comprobación a las 28 (27/12)
+BLOQUEO_S = 30 * 60    # con el buscador bloqueado se espera, no se insiste
+BUSQUEDA_WIKI = {'es': {'pantalla': '{nombre} película OR serie novela', 'lugares': '"{titulo}" {autor} novela'},
+                 'en': {'pantalla': '{original} film OR series novel'}}
 FOROS = ('reddit.com', 'quora.com', 'forocoches.com')  # opiniones sueltas, sin firma ni contraste
 # Lo que hace útil un párrafo para cada encargo.
 UTIL = {
@@ -74,14 +81,58 @@ def de_la_obra(tipo, item, texto):
     return any(escaneo.fold(n) in t for n in (item['nombre'], item.get('original')) if n)
 
 
+class Bloqueado(Exception):
+    """El buscador no da resultados de nada: no es que esta obra no los tenga."""
+
+
+def _wiki(idioma, **pide):
+    peticion = urllib.request.Request(f'https://{idioma}.wikipedia.org/w/api.php?' + urllib.parse.urlencode({'format': 'json', 'formatversion': 2, **pide}),
+                                      headers={'User-Agent': 'catalogo-libros/1.0'})
+    for intento in range(1, 7):
+        try:
+            with urllib.request.urlopen(peticion, timeout=30) as r:
+                return json.load(r).get('query') or {}
+        except urllib.error.HTTPError as exc:  # el cupo es por ordenador, compartido con la descarga de Wikidata
+            espera = exc.headers.get('Retry-After') or ''
+            if exc.code not in (429, 503) or intento == 6:
+                raise
+            time.sleep(int(espera) + 1 if espera.isdigit() else 20 * intento)
+    return {}
+
+
+def wikipedia(tipo, item, wiki=_wiki):
+    """Lo que dicen de la obra hasta dos artículos por idioma."""
+    paginas = []
+    for idioma, plantillas in BUSQUEDA_WIKI.items():
+        if tipo not in plantillas:
+            continue
+        q = plantillas[tipo].format(**{'nombre': item.get('nombre'), 'original': item.get('original') or item.get('nombre'), 'titulo': item.get('titulo'), 'autor': item.get('autor')})
+        try:
+            for hallado in wiki(idioma, action='query', list='search', srsearch=q, srlimit=3).get('search') or ():
+                if escaneo.fold(hallado['title']) == escaneo.fold(item.get('autor') or ''):
+                    continue  # su biografía no dice dónde pasa este libro
+                texto = ((wiki(idioma, action='query', prop='extracts', explaintext=1, titles=hallado['title']).get('pages') or [{}])[0]).get('extract') or ''
+                util = parrafos(tipo, texto)
+                # En el artículo de otra obra se la nombra de pasada: vale si sale en su título o al empezar.
+                if util and de_la_obra(tipo, item, hallado['title'] + ' ' + texto[:1200]) and len([p for p in paginas if p['idioma'] == idioma]) < 2:
+                    paginas.append({'url': f'https://{idioma}.wikipedia.org/wiki/' + urllib.parse.quote(hallado['title'].replace(' ', '_')),
+                                    'titulo': hallado['title'] + ' (Wikipedia)', 'texto': util, 'idioma': idioma})
+        except (OSError, ValueError) as exc:
+            print(f'  Wikipedia {idioma}: {type(exc).__name__}', flush=True)
+    return paginas
+
+
 def admitida(url):
     return escaneo.url_admitida(url) and not any(x in url for x in FOROS)
 
 
 def documentar(tipo, item, edge):
-    paginas, vistas, abiertas = [], set(), 0
-    for q in consultas(tipo, item):
-        for url in edge.buscar(q)[1]:
+    paginas, vistas, abiertas, resultados = [], set(), 0, 0
+    for n, q in enumerate(consultas(tipo, item)):
+        time.sleep(PAUSA_S if n else 0)
+        urls = edge.buscar(q)[1]
+        resultados += len(urls)
+        for url in urls:
             if len(paginas) >= PAGINAS[tipo] or abiertas >= 2 * PAGINAS[tipo]:
                 break
             redirige = bool(re.match(r'https://www\.google\.[a-z.]+/(goto|url)\?', url))
@@ -98,6 +149,8 @@ def documentar(tipo, item, edge):
             util = parrafos(tipo, pagina['texto'])
             if util and final not in {p['url'] for p in paginas} and admitida(final) and de_la_obra(tipo, item, pagina['titulo'] + '\n' + pagina['texto']):
                 paginas.append({'url': final, 'titulo': pagina['titulo'], 'texto': util})
+    if not resultados:
+        raise Bloqueado(q)
     return paginas
 
 
@@ -160,22 +213,29 @@ def main():
     print(f'{len(filas)} por documentar', flush=True)
     if not filas:
         return
-    seguidas = 0
+    bloqueos = 0
+    escaneo.PAGINAS = 1  # una sola página de resultados por búsqueda
     with escaneo.EdgeEscaneo() as edge:
         for n, (clave, item) in enumerate(filas, 1):
+            paginas = wikipedia(args.tipo, item)
             try:
-                paginas = documentar(args.tipo, item, edge)
+                paginas += [p for p in documentar(args.tipo, item, edge) if 'wikipedia.org' not in p['url']]
+                bloqueos = 0
+            except Bloqueado:
+                # Una búsqueda rara puede no dar nada; dos seguidas es el buscador. Con lo de Wikipedia basta por ahora.
+                bloqueos += 1
+                if bloqueos >= 2:
+                    print(f'El buscador no responde: espero {BLOQUEO_S // 60} min', flush=True)
+                    time.sleep(BLOQUEO_S)
+                if not paginas:
+                    paginas = None
             except Exception as exc:  # noqa: BLE001 - sin guardar: se vuelve a buscar otro día
                 print(f'{clave}: {type(exc).__name__}: {str(exc)[:120]}', flush=True)
-                paginas, seguidas = None, seguidas + 1
+                paginas = paginas or None
             if paginas is not None:
-                seguidas = 0 if paginas else seguidas + 1
                 escaneo.escribir_json(ruta(args.tipo, clave), {'fecha': date.today().isoformat(), 'item': item, 'paginas': paginas})
                 print(f'{n}/{len(filas)} {clave} «{item.get("nombre") or item.get("titulo")}»: {len(paginas)} páginas, {sum(len(p["texto"]) for p in paginas)} caracteres', flush=True)
-            if seguidas >= 12:
-                print('Doce seguidas sin nada: el buscador no responde; se deja para luego', flush=True)
-                return
-            time.sleep(2)
+            time.sleep(PAUSA_S)
 
 
 if __name__ == '__main__':

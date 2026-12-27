@@ -4,6 +4,8 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import documentar_obras as d  # noqa: E402
@@ -58,3 +60,20 @@ def test_lo_viejo_se_vuelve_a_buscar(tmp_path):
     f.parent.mkdir(parents=True)
     f.write_text(json.dumps({'fecha': '2020-01-01', 'paginas': []}), encoding='utf-8')
     assert d.guardada('pantalla', 'x', tmp_path) is None
+
+
+def test_sin_ningun_resultado_es_el_buscador_y_no_la_obra():
+    with pytest.raises(d.Bloqueado):
+        d.documentar('lugares', {'titulo': 'El patio', 'autor': 'Ana Ruiz'}, Edge({}))
+
+
+def test_wikipedia_solo_el_articulo_de_la_obra():
+    textos = {'El patio (novela)': 'El patio es una novela de Ana Ruiz.\n' + LARGO, 'Lavapiés': 'Lavapiés es un barrio.\n' + LARGO}
+
+    def wiki(idioma, **pide):
+        if pide.get('list') == 'search':
+            return {'search': [{'title': t} for t in textos]}
+        return {'pages': [{'extract': textos[pide['titles']]}]}
+    paginas = d.wikipedia('lugares', {'titulo': 'El patio', 'autor': 'Ana Ruiz'}, wiki)
+    assert [p['url'] for p in paginas] == ['https://es.wikipedia.org/wiki/El_patio_%28novela%29']
+    assert paginas[0]['texto'] == LARGO
