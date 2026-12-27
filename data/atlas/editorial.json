@@ -213,20 +213,58 @@
       ]
     },
     "biblioteca-trinity-college-dublin": {
-      "description": "El Long Room de Trinity College, en Dublín, guarda el Libro de Kells. Qué es hecho verificable y qué comparaciones con el cine no están confirmadas.",
-      "lead": "El Long Room es la sala principal de la Biblioteca Antigua de Trinity College, en Dublín, y una de las bibliotecas más reconocibles del mundo. Es también un buen ejemplo de cómo una imagen potente genera rumores que nadie ha confirmado.",
+      "description": "Cuánto cuesta ver la biblioteca de Trinity College y el Libro de Kells, a qué hora abre, y por qué ahora las estanterías del Long Room están casi vacías.",
+      "lead": "El Long Room es una de las salas de lectura más fotografiadas del mundo. Si vas ahora, la verás distinta a las fotos: han sacado nueve de cada diez libros para restaurar el edificio.",
       "sections": [
         {
-          "h": "Lo que es",
+          "h": "Entradas y horario",
           "p": [
-            "La Biblioteca Antigua se construyó en el siglo XVIII, entre 1712 y 1732, según el diseño del ingeniero Thomas Burgh. En 1860 se elevó el techo para dar cabida a más libros, y de ahí viene la bóveda de cañón que hoy se ve. Alberga el Libro de Kells, un manuscrito iluminado del siglo IX que llegó al colegio en 1661.",
-            "La Biblioteca de Trinity es biblioteca de depósito legal: en Irlanda, los editores deben entregarle un ejemplar de sus publicaciones."
+            "La misma entrada incluye el Libro de Kells, el Long Room y una exposición digital en otro edificio, el Pabellón Rojo. Se reserva día y hora en la web oficial."
+          ],
+          "li": [
+            "Visita por libre: desde 21,50 euros. Unos 90 minutos.",
+            "Con paseo guiado por el campus: desde 33,50 euros. Unas dos horas.",
+            "Con guía dentro de la Biblioteca Antigua: desde 65 euros. Unos 75 minutos y pocas plazas.",
+            "Horario: de lunes a jueves, de 8:30 a 18:30; viernes y sábado, de 8:30 a 19:00; domingo, de 9:00 a 18:30."
+          ]
+        },
+        {
+          "h": "Por qué las estanterías están vacías",
+          "p": [
+            "Trinity prepara una obra grande para proteger el edificio del fuego, el polvo y la contaminación. Antes ha tenido que vaciarlo: el 90 % de los libros del Long Room ya no está en la sala. Cada uno se ha limpiado, medido y etiquetado antes de ir a un almacén con clima controlado. Volverán cuando termine la obra.",
+            "Entre los estantes cuelga Gaia, un globo terráqueo gigante instalado en 2023. Cuando la Biblioteca Antigua cierre por las obras, el Libro de Kells se verá en la antigua imprenta del campus."
+          ]
+        },
+        {
+          "h": "Qué se ve",
+          "p": [
+            "El Long Room mide casi 65 metros. Se construyó entre 1712 y 1732 con el techo plano y libros solo abajo. En 1860 ya no cabían más: se levantó el tejado, y de ahí salieron la bóveda y la galería de arriba.",
+            "A los lados hay una fila de bustos de mármol de filósofos y escritores; el de Jonathan Swift, de Roubiliac, es el más valorado. Desde 2022 están también Ada Lovelace, Rosalind Franklin y Augusta Gregory.",
+            "En la sala se guardan el arpa medieval que sirve de emblema a Irlanda y una de las pocas copias que quedan de la Proclamación de 1916.",
+            "El Libro de Kells es un manuscrito de los Evangelios del siglo IX. Se enseña abierto por dos páginas, que cambian varias veces al año para conservarlo."
           ]
         },
         {
           "h": "Lo que se dice",
           "p": [
-            "El Long Room se compara con frecuencia con el Archivo Jedi de Star Wars. Es una comparación visual de espectadores: el equipo de la película no la ha confirmado, así que no debe presentarse como origen del decorado."
+            "Se repite que el Archivo Jedi de Star Wars copia el Long Room. El parecido es evidente, pero el equipo de la película no lo ha confirmado."
+          ]
+        },
+        {
+          "h": "Preguntas habituales",
+          "qa": [
+            [
+              "¿Merece la pena ir con las estanterías vacías?",
+              "Si vas por la arquitectura y el Libro de Kells, sí: los dos se ven igual. Si vas por la foto de los libros, ahora no la harás."
+            ],
+            [
+              "¿Se puede ver el Libro de Kells entero?",
+              "En la vitrina, solo dos páginas. Entero está digitalizado en la web de la biblioteca."
+            ],
+            [
+              "¿Cómo se llega?",
+              "Está dentro del campus de Trinity College, en el centro de Dublín, y se va a pie."
+            ]
           ]
         }
       ],
@@ -237,30 +275,57 @@
         },
         {
           "label": "hecho",
-          "text": "El Libro de Kells, manuscrito iluminado, llegó a Trinity College en 1661."
+          "text": "El Libro de Kells llegó a Trinity College en 1661."
         },
         {
           "label": "hecho",
-          "text": "La bóveda de cañón del Long Room se añadió en 1860, al elevar el techo."
+          "text": "La bóveda del Long Room es de 1860, cuando se levantó el tejado."
+        },
+        {
+          "label": "tradicion",
+          "text": "El arpa se llama «de Brian Boru», pero es de unos cuatro siglos después de aquel rey."
         },
         {
           "label": "atribucion",
-          "text": "La relación del Long Room con el Archivo Jedi de Star Wars es una comparación popular, no un dato confirmado."
+          "text": "La relación del Long Room con el Archivo Jedi es una comparación popular, no un dato confirmado."
         }
       ],
       "practical": [
-        "Es una de las visitas más concurridas de Dublín: compra la entrada anticipada en la web oficial.",
-        "Está dentro del campus universitario, a pie del centro."
+        "Precios y horario consultados el 27 de diciembre de 2026.",
+        "Reserva antes: es una de las visitas con más gente de Dublín.",
+        "Antes de comprar, mira en la web oficial si las obras han cambiado la visita."
       ],
       "title": "La Biblioteca de Trinity College y el Long Room",
       "country_label": "Irlanda",
       "sources": [
+        "visittrinity-kells",
+        "tcd-long-room",
+        "tcd-obras",
         "tcd-ie-library",
         "bookofkells-ie"
       ],
       "related": [
-        "dublin"
-      ]
+        "dublin",
+        "biblioteca-strahov-praga",
+        "biblioteca-de-alejandria"
+      ],
+      "seo_title": "Biblioteca de Trinity College (Dublín): entradas y qué ver",
+      "books_title": "Libros de antiguos alumnos de Trinity",
+      "books": [
+        {
+          "slug": "dracula-edicion-coleccionista-9788427256194",
+          "title": "Drácula"
+        },
+        {
+          "slug": "de-profundis-clasica-9788408310501",
+          "title": "De profundis"
+        },
+        {
+          "slug": "el-fantasma-de-canterville-y-otros-relatos-clasicos-ilustrados-9788417430054",
+          "title": "El fantasma de Canterville"
+        }
+      ],
+      "verified": "2026-12-27"
     },
     "biblioteca-strahov-praga": {
       "description": "Cuánto cuesta la entrada a la Biblioteca de Strahov, en Praga, cuándo abre, qué se ve desde la puerta de las dos salas y cómo llegar en tranvía.",
@@ -975,40 +1040,93 @@
       ]
     },
     "biblioteca-de-alejandria": {
-      "description": "La Biblioteca de Alejandría existió y fue enorme, pero no la destruyó un único incendio. Qué es historia documentada y qué es leyenda, y la biblioteca actual.",
-      "lead": "La antigua Biblioteca de Alejandría fue una de las mayores del mundo antiguo, y su final se cuenta casi siempre como un solo incendio. La realidad es una decadencia larga y peor documentada.",
+      "description": "Dónde estaba la Biblioteca de Alejandría, quién trabajó en ella y cómo desapareció de verdad. Y la de hoy: entradas, horario y qué se visita.",
+      "lead": "Estaba en el barrio de los palacios de Alejandría y no ardió entera en una noche: se fue apagando durante siglos. Hoy hay otra biblioteca en la ciudad, y esa sí se visita.",
       "sections": [
         {
-          "h": "Qué fue",
+          "h": "Dónde estaba",
           "p": [
-            "La biblioteca formaba parte del Mouseion, un centro de estudio fundado bajo los reyes Ptolomeos, en el siglo III antes de Cristo. Reunía rollos de papiro de todo el mundo conocido."
+            "En el Brucheion, el barrio de los palacios reales de Alejandría, en la costa de Egipto. Formaba parte del Museion, el «templo de las musas»: un centro de estudio donde los sabios vivían y trabajaban a sueldo del rey.",
+            "No queda ningún resto que se pueda señalar como la biblioteca. Hubo una segunda, más pequeña, en el templo de Serapis, el Serapeo."
+          ]
+        },
+        {
+          "h": "Quién la fundó y qué guardaba",
+          "p": [
+            "Se atribuye a los dos primeros reyes Ptolomeos, en el siglo III antes de Cristo. La idea pudo ser de Demetrio de Falero, un ateniense exiliado; lo más probable es que se levantara ya con Ptolomeo II.",
+            "Guardaba rollos de papiro. Nadie sabe cuántos: las cifras antiguas llegan a cientos de miles y no hay forma de comprobarlas."
+          ]
+        },
+        {
+          "h": "Los sabios que trabajaron allí",
+          "p": [],
+          "li": [
+            "Zenódoto de Éfeso ordenó textos por orden alfabético, el uso más antiguo que se conoce.",
+            "Calímaco escribió los Pinakes, una lista de autores y obras en 120 rollos. Se suele considerar el primer catálogo de una biblioteca.",
+            "Eratóstenes calculó cuánto mide la vuelta a la Tierra.",
+            "Aristarco de Samotracia preparó los textos de Homero."
           ]
         },
         {
           "h": "Cómo desapareció",
           "p": [
-            "No hay un único día de destrucción. Hubo daños en distintos episodios, como el incendio de 48 antes de Cristo durante la guerra de Julio César, y un declive gradual por falta de apoyo y por los conflictos. La historia de que el califa Omar ordenó quemarla en el año 642 procede de textos escritos siglos después y los historiadores la consideran una leyenda."
+            "No hubo un único incendio. Esto es lo que se sabe, por orden:"
+          ],
+          "li": [
+            "Año 145 antes de Cristo: Ptolomeo VIII expulsa a los sabios. Empieza el declive.",
+            "Año 48 antes de Cristo: un incendio de la guerra de Julio César quema libros, quizá solo los de un almacén junto al puerto.",
+            "Hacia el 20 antes de Cristo: el geógrafo Estrabón cuenta que ha estado en el Museion, así que seguía en pie.",
+            "Año 272: las tropas de Aureliano arrasan el barrio de los palacios. Si la biblioteca existía aún, casi seguro que acabó ahí.",
+            "Año 391: destruyen el Serapeo, donde estuvo la segunda biblioteca."
+          ],
+          "after": [
+            "La historia del califa Omar, que habría usado los libros como leña, la cuentan autores muy posteriores. Los historiadores la tienen por leyenda."
           ]
         },
         {
-          "h": "La de hoy",
+          "h": "La biblioteca de hoy: entradas y horario",
           "p": [
-            "La Bibliotheca Alexandrina se inauguró en 2002 como homenaje a la antigua. Es una biblioteca y un centro cultural moderno; no conserva restos de la original."
+            "La Bibliotheca Alexandrina abrió en 2002, frente al mar. Es una biblioteca pública con museos y exposiciones, y no conserva nada de la antigua. Precios para visitantes extranjeros, en libras egipcias:"
+          ],
+          "li": [
+            "Biblioteca principal, con visita guiada: 150; estudiantes, 20.",
+            "Entrada conjunta con el Museo de Antigüedades y el de Manuscritos: 300; estudiantes, 120.",
+            "Museo de Antigüedades: de domingo a jueves, de 9:30 a 16:45; sábados, de 10:00 a 13:45. Los viernes cierra."
+          ],
+          "after": [
+            "Las entradas se compran en la taquilla de la calle Port Said."
+          ]
+        },
+        {
+          "h": "Preguntas habituales",
+          "qa": [
+            [
+              "¿Quién quemó la Biblioteca de Alejandría?",
+              "Nadie en concreto. El fuego del año 48 antes de Cristo, con Julio César en la ciudad, es el más citado, pero la biblioteca siguió funcionando después."
+            ],
+            [
+              "¿Murió Hipatia por defender la biblioteca?",
+              "No. Cuando la mataron, en el siglo V, la gran biblioteca llevaba mucho tiempo desaparecida."
+            ],
+            [
+              "¿Se puede ver la original?",
+              "No. Lo que se visita es la biblioteca moderna."
+            ]
           ]
         }
       ],
       "facts": [
         {
           "label": "hecho",
-          "text": "La antigua biblioteca formó parte del Mouseion, fundado bajo los Ptolomeos en el siglo III antes de Cristo."
+          "text": "La antigua biblioteca formó parte del Museion, en el barrio de los palacios de Alejandría."
         },
         {
           "label": "hecho",
-          "text": "Su desaparición fue gradual: no existe un único episodio que la destruyera."
+          "text": "Su desaparición fue gradual: no se conoce un único episodio que la destruyera."
         },
         {
           "label": "tradicion",
-          "text": "La historia de que el califa Omar ordenó quemarla se transmite en fuentes muy posteriores y se considera leyenda."
+          "text": "Que el califa Omar ordenara quemarla se cuenta en textos muy posteriores y se considera leyenda."
         },
         {
           "label": "hecho",
@@ -1016,18 +1134,39 @@
         }
       ],
       "practical": [
-        "La biblioteca actual se visita en Alejandría y tiene visitas guiadas.",
-        "Consulta horarios y entradas en su web oficial."
+        "Precios y horario consultados el 27 de diciembre de 2026.",
+        "El viernes está cerrada.",
+        "Los menores de 4 años no entran en el Museo de Antigüedades."
       ],
       "title": "La Biblioteca de Alejandría: historia y mito",
       "country_label": "Egipto",
       "sources": [
-        "bibalex-org"
+        "bibalex-org",
+        "bibalex-entradas",
+        "bibalex-museo",
+        "wikipedia-biblioteca-alejandria"
       ],
       "related": [
         "biblioteca-joanina-coimbra",
         "biblioteca-strahov-praga"
-      ]
+      ],
+      "seo_title": "Biblioteca de Alejandría: dónde estaba y cómo desapareció",
+      "books_title": "Libros sobre la Biblioteca de Alejandría",
+      "books": [
+        {
+          "slug": "el-infinito-en-un-junco-la-invencion-de-los-libros-en-el-mundo-antiguo-105-9788417860790",
+          "title": "El infinito en un junco"
+        },
+        {
+          "slug": "la-biblioteca-desaparecida-150-biblioteca-de-ensayo-serie-mayor-9788410415607",
+          "title": "La biblioteca desaparecida"
+        },
+        {
+          "slug": "la-alfombra-de-cleopatra-mitos-errores-y-falacias-en-torno-a-dos-personajes-9788437650104",
+          "title": "La alfombra de Cleopatra"
+        }
+      ],
+      "verified": "2026-12-27"
     },
     "ruta-don-quijote": {
       "description": "La ruta de Don Quijote en coche, etapa a etapa: molinos de Consuegra y Campo de Criptana, El Toboso, Argamasilla y Almagro, con distancias y días.",
