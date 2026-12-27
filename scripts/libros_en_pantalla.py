@@ -108,7 +108,10 @@ def consulta(cuerpo, intentos=15):
 
 _TIPO = '?f wdt:P31 ?tipo . VALUES ?tipo { ' + ' '.join('wd:' + t for t in TIPOS) + ' } '
 _DE = _TIPO + '{ ?f wdt:P144 ?w } UNION { ?w wdt:P4969 ?f } '
-_IDIOMAS = 'FILTER(LANG(?l)="es" || LANG(?l)="en")'
+# «mul» es el nombre común a todos los idiomas: Wikidata borra el español cuando es igual («Harry Potter», y muchos actores).
+_IDIOMAS = 'FILTER(LANG(?l) IN ("es", "en", "mul"))'
+_EN_ES = 'FILTER(LANG(?l)="es" || (LANG(?l)="mul" && NOT EXISTS { ?p rdfs:label ?e . FILTER(LANG(?e)="es") }))'
+CONSULTA_VERSION = 2  # al cambiar una consulta: lo guardado con la anterior se vuelve a pedir
 CONSULTAS = {
     'relacion': 'SELECT DISTINCT ?f ?tipo ?w WHERE { ' + _DE + '}',
     'autores': 'SELECT DISTINCT ?w ?l WHERE { ' + _DE + '?w wdt:P50 ?a . ?a rdfs:label ?l . ' + _IDIOMAS + ' }',
@@ -127,13 +130,13 @@ CONSULTAS = {
 DETALLES = {
     # El título del artículo en español: «Luna nueva» cuando la ficha de Wikidata solo lo trae en inglés.
     'titulo_es': '?p schema:about ?f ; schema:isPartOf <https://es.wikipedia.org/> ; schema:name ?l .',
-    'direccion': '?f wdt:P57 ?p . ?p rdfs:label ?l . FILTER(LANG(?l)="es")',
-    'creacion': '?f wdt:P170 ?p . ?p rdfs:label ?l . FILTER(LANG(?l)="es")',
-    'musica': '?f wdt:P86 ?p . ?p rdfs:label ?l . FILTER(LANG(?l)="es")',
+    'direccion': '?f wdt:P57 ?p . ?p rdfs:label ?l . ' + _EN_ES,
+    'creacion': '?f wdt:P170 ?p . ?p rdfs:label ?l . ' + _EN_ES,
+    'musica': '?f wdt:P86 ?p . ?p rdfs:label ?l . ' + _EN_ES,
     # Con oficio de actor (cine, televisión, teatro o doblaje): hay personajes mal enlazados, como san Juan Diego en un reparto.
     'reparto': '?f wdt:P161 ?p . VALUES ?oficio { wd:Q33999 wd:Q10800557 wd:Q10798782 wd:Q2259451 wd:Q2405480 } '
-               '?p wdt:P106 ?oficio ; rdfs:label ?l ; wikibase:sitelinks ?n . FILTER(LANG(?l)="es")',
-    'pais': '?f wdt:P495 ?p . ?p rdfs:label ?l . FILTER(LANG(?l)="es")',
+               '?p wdt:P106 ?oficio ; rdfs:label ?l ; wikibase:sitelinks ?n . ' + _EN_ES,
+    'pais': '?f wdt:P495 ?p . ?p rdfs:label ?l . ' + _EN_ES,
     'minutos': '?f wdt:P2047 ?l .',
 }
 _REFRESCO = threading.Lock()
@@ -142,11 +145,11 @@ _REFRESCO = threading.Lock()
 def _filas(guardado, nombre, cuerpo, limite, clave=''):
     """La consulta guardada o hecha ahora. Una a una: si el servicio falla a medias, lo ya traído no se repite."""
     previo = guardado.get(nombre) or {}
-    if previo.get('fecha', '') <= limite or previo.get('clave', '') != clave:
+    if previo.get('fecha', '') <= limite or previo.get('clave', '') != clave or previo.get('version') != CONSULTA_VERSION:
         filas = consulta(cuerpo)
         if not filas and previo.get('filas'):
             raise ValueError(f'Wikidata devolvió «{nombre}» vacía; se conserva la anterior')
-        guardado[nombre] = {'fecha': date.today().isoformat(), 'clave': clave, 'filas': filas}
+        guardado[nombre] = {'fecha': date.today().isoformat(), 'clave': clave, 'version': CONSULTA_VERSION, 'filas': filas}
         _guardar(LOCAL / 'pantalla-wikidata.json', guardado)
         print(f'Películas: Wikidata, {nombre}: {len(filas)}', flush=True)
     return guardado[nombre]['filas']
@@ -191,7 +194,11 @@ def adaptaciones(guardado):
         obras['de-' + f['f']]['autores'].add(f['l'])
     for f in (*filas('titulos'), *filas('de_autor_titulos')):
         if f['f'] in piezas:
-            piezas[f['f']]['titulos'][f['i']] = re.sub(r'\s*\([^)]*\)$', '', f['l'])  # «Magic Tree House (película)»
+            titulo = re.sub(r'\s*\([^)]*\)$', '', f['l'])  # «Magic Tree House (película)»
+            if f['i'] == 'mul':
+                piezas[f['f']]['titulos'].setdefault('en', titulo)
+            else:
+                piezas[f['f']]['titulos'][f['i']] = titulo
     for f in filas('titulo_es'):
         if f['f'] in piezas:
             piezas[f['f']]['titulos'].setdefault('es', re.sub(r'\s*\([^)]*\)$', '', f['l']))
