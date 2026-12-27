@@ -71,6 +71,17 @@ class RelatedBooksTest(unittest.TestCase):
                 vistos.append(o)
         incumplen('relacionados sin otra edición de la misma obra', malos)
 
+    def test_la_edicion_dentro_del_parentesis_de_la_saga_no_borra_el_tomo(self):
+        """27/12: «(Trilogía Original Mistborn: edición ilustrada 1)» perdía el 1 y se recomendaba junto al tomo 1 normal."""
+        def obra(titulo):
+            return builder.related_work({'autores': ['Brandon Sanderson'], 'titulo': titulo})
+        normal = obra('Nacidos de la bruma (Trilogía Original Mistborn 1): El Imperio Final')
+        self.assertEqual(normal, obra('Nacidos de la bruma (Trilogía Original Mistborn: edición ilustrada 1): El imperio final'))
+        self.assertEqual(obra('Harry Potter y el misterio del príncipe (Harry Potter 6)'),
+                         obra('Harry Potter y el misterio del príncipe (Harry Potter edición con ilustraciones de Xavier Bonet 6)'))
+        self.assertNotEqual(obra('Saga (Saga: edición ilustrada 1)'), obra('Saga (Saga: edición ilustrada 2)'))
+        self.assertEqual(obra('Dune (Edición especial 2024)'), obra('Dune (Bolsillo)'))
+
     def test_la_coleccion_no_separa_obras_y_la_entrega_si(self):
         data = {'categorias': [{'id': 'distopia', 'nombre': 'Distopía', 'tipo': 'genero', 'orden': 1}], 'libros': []}
         template = self.books[0]

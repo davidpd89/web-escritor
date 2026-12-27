@@ -1972,7 +1972,10 @@ def title_that_fits(options, limit=62):
     """La primera forma que cabe (o la última). 62: con «: página 12» detrás no llega a 75, que es donde
     render_detail_page corta el <title> y le pega un código (27/12: «Libros parecidos a Comunismo queer… · 4da78b71»)."""
     options = list(options)
-    return next((t for t in options if len(t) <= limit), options[-1])
+    if fits := next((t for t in options if len(t) <= limit), None):
+        return fits
+    # Ni la más corta cabe (un título largo sin subtítulo que quitar): por palabras, sin acabar en «de» o «y».
+    return re.sub(r'(?:[\s,;:·–-]+\w{0,3})+$', '', options[-1][:limit - 1].rsplit(' ', 1)[0]) + '…'
 
 
 def short_titles(title):
@@ -2877,7 +2880,7 @@ def saga_faq(b, data):
     nombre, entregas, mio = saga
     if not entregas[mio][0] or len(entregas) < 2:
         return None
-    hoy = data_anchor(published_books(data))
+    hoy = ancla_publicados(data)
     answer = f'{faq_title(b)} es el libro {entregas[mio][0]} de la saga «{nombre}».'
     titulo = lambda i: faq_title(b if i == mio else _entrega(entregas[i], hoy))
     if saga_completa(entregas):
@@ -3205,7 +3208,13 @@ def data_anchor(books):
     Así el portal cambia de día aunque una noche no haya carga, y la salida sigue siendo determinista."""
     if HOY:
         return HOY
-    return max((b.get('fecha_actualizacion') or b.get('fecha_verificacion') or '' for b in books), default='')
+    # Una vez por lista: cada ficha de sello la pide varias veces y releía los 31.000 libros (la carga no fija HOY).
+    return una_vez('ancla', (books,), lambda: max((b.get('fecha_actualizacion') or b.get('fecha_verificacion') or '' for b in books), default=''))
+
+
+def ancla_publicados(data):
+    """data_anchor() de los libros publicados, una vez por catálogo: autores, sagas y fichas la piden en cada página."""
+    return cached(data, 'anchor', lambda: data_anchor(published_books(data)))
 
 
 def upcoming_books(books):
@@ -4872,7 +4881,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     if external:
         extra+='<details class="catalogue-details"><summary>Opiniones y referencias externas ('+str(len(external))+')</summary><ul>'+''.join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">{esc(r["titulo"])}{NEW_TAB}</a></li>' for r in external)+'</ul></details>'
     destination=amazon_destination(b)
-    anchor=cached(data,'anchor',lambda:data_anchor(published_books(data)))
+    anchor=ancla_publicados(data)
     offer=main_offer(b, anchor)
     # Botón «Ver en Amazon · precio» (diseño D4 tarea 8). El nombre accesible empieza por el texto visible (WCAG 2.5.3)
     # y añade el formato al que lleva, que la caja de formatos ya enseña.
@@ -5172,8 +5181,20 @@ def _related_head(pool, book, wanted, own_public, age, authors, weight):
     return heapq.nsmallest(RELATED_HEAD,ranked)
 
 
+@functools.lru_cache(maxsize=None)
+def entrega(title):
+    """Números de entrega de los paréntesis. Penguin mete la edición dentro del de la saga («(Trilogía Original Mistborn:
+    edición ilustrada 1)»): edition_subject lo descarta entero y, sin el 1, dos ediciones del mismo tomo parecían dos
+    obras y se recomendaban juntas (la carga 52030764875 cayó por eso, 27/12/2026). El número final se conserva."""
+    numeros = tuple(re.findall(r'\d+', edition_subject(title)))
+    if numeros:
+        return numeros
+    marcados = (a or b for a, b in BRACKETS.findall(_plain(title)))
+    return tuple(p.split()[-1] for p in marcados if EDITION_WORDS.search(p) and re.fullmatch(r'\d{1,3}', p.split()[-1]))
+
+
 def related_work(b):
-    return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
+    return (frozenset(b['autores']),edition_key(b['titulo']),entrega(b['titulo']))
 
 
 def same_work_as(anchor,other):
@@ -5417,7 +5438,7 @@ def author_carousel_books(data, book):
         for x in published_books(data):
             for n in dict.fromkeys(x['autores']):
                 out.setdefault(n, []).append(x)
-        ratings, hoy = audit_ratings(), data_anchor(published_books(data))
+        ratings, hoy = audit_ratings(), ancla_publicados(data)
         for libros in out.values():
             libros.sort(key=lambda x: (not (x.get("fecha_publicacion") or "") > hoy, -(ratings.get(x['id']) or (0, 0))[1], x['id']))
         return out
@@ -5470,7 +5491,7 @@ def _entrega(entrega, hoy):
 def saga_shelves(data, books, tope=None, full=False):
     """Una fila de portadas por cada saga de `books` (ficha de autor o de sello), en orden de lectura; las de más libros
     delante. En un sello solo entran los libros que publica él. `full`: insignia, nota y precio, como en la ficha de libro."""
-    hoy, mios, sagas = data_anchor(published_books(data)), {b['id'] for b in books}, {}
+    hoy, mios, sagas = ancla_publicados(data), {b['id'] for b in books}, {}
     for b in books:
         if saga := saga_of(data, b):
             sagas[id(saga[1])] = saga
@@ -5490,7 +5511,7 @@ def saga_carousel(data, b):
     if not (saga := saga_of(data, b)):
         return ''
     nombre, entregas, mio = saga
-    hoy, page = data_anchor(published_books(data)), saga_page_of(data, b)
+    hoy, page = ancla_publicados(data), saga_page_of(data, b)
     desde = 0 if mio < 5 else mio - 2  # que la de esta ficha se vea sin mover la fila
     filas = []
     for i, (numero, _) in list(enumerate(entregas))[desde:desde + SAGA_CAROUSEL]:
@@ -5588,7 +5609,7 @@ def _start_saga_item(data, b, authors):
             return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', 'Es el primer libro de la saga «' + name + '»: puedes empezar por aquí.'
         first = own['libros'][0]
         key = edition_key(first)
-        anchor = cached(data, 'anchor', lambda: data_anchor(published_books(data)))
+        anchor = ancla_publicados(data)
         hits = sorted((x for x in same_author_books(data, b) if edition_key(x['titulo']) == key),
                       key=lambda x: (x.get('idioma') != 'es', not is_released(x, anchor), x['id']))
         if not hits and not numbered:
@@ -6654,7 +6675,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     context = '<p>' + publisher_origin(facts, own) + belongs + ' y reúne ' + str(count) + (' libro' if count == 1 else ' libros') + ' de este catálogo (no toda su producción).</p>'
     if authors:
         # 27/12 (David): los autores con más libros en el sello, con cuántos y enlace a su ficha.
-        profiles = {a['nombre']: a for a in profiles_list}
+        profiles = una_vez('autores-por-nombre', (profiles_list,), lambda: {a['nombre']: a for a in profiles_list})
         books_by = {n: sum(n in b['autores'] for b in every) for n in authors}
         named = sorted(authors, key=lambda n: -books_by[n])[:PUBLISHER_AUTHORS_SHOWN]
         rest = len(authors) - len(named)
@@ -6739,7 +6760,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
         for b in every:
             for n in b['autores']:
                 weight[n] += ratings.get(b['id'], (0, 0))[1]
-        known = {a['nombre'] for a in profiles_list}
+        known = una_vez('autores-por-nombre', (profiles_list,), lambda: {a['nombre']: a for a in profiles_list})
         leading = sorted(authors, key=lambda n: (n not in known, -weight[n]))[:3]
         meta = fill_meta(meta, [(str(news) + ' novedades y próximos lanzamientos.') if news > 1 else '',
                                 ('Autores: ' + _join_es(leading) + '.') if leading else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(every)])
@@ -6931,7 +6952,7 @@ def amazon_saga_name(b):
 
 
 def amazon_sagas(data):
-    return cached(data, 'amazon_sagas', lambda: build_amazon_sagas(published_books(data), data_anchor(published_books(data))))
+    return cached(data, 'amazon_sagas', lambda: build_amazon_sagas(published_books(data), ancla_publicados(data)))
 
 
 def saga_page_of(data, b):
@@ -8243,7 +8264,7 @@ def publisher_hub_spec():
 def render_publishers_index(catalogue_publishers, books, template, data=None, page_number=1):
     """Sellos con libros en el catálogo, todos con su ficha de catálogo (también los del directorio, 09/12), con el
     mismo componente que el índice de autores y el catálogo (render_hub_index)."""
-    rows = publisher_rows(catalogue_publishers, books, data, data_anchor(books))
+    rows = una_vez('filas-sellos', (catalogue_publishers, books, data), lambda: publisher_rows(catalogue_publishers, books, data, data_anchor(books)))
     return render_hub_index(publisher_hub_spec(), rows, books, template, data, page_number)
 
 
@@ -8300,7 +8321,8 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, publi
     block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a> · <a href="' + PHOTO_CREDITS_URL + '">Créditos de las fotos de autores</a></p>'
     if continuation_links:
         block += '<details class="directory-reading-books"><summary>Ver todas las páginas del catálogo</summary><ul class="directory-list">' + continuation_links + '</ul></details>'
-    publisher_links = ''.join(f'<li><a href="{publisher_url(p)}">{esc(p["nombre"])}</a></li>' for p in publishers if any(book_publisher_slug(b) == p['slug'] for b in books) and not publisher_is_thin(p, books, data_anchor(books)))
+    con_libros = {book_publisher_slug(b) for b in books}
+    publisher_links = ''.join(f'<li><a href="{publisher_url(p)}">{esc(p["nombre"])}</a></li>' for p in publishers if p['slug'] in con_libros and not publisher_is_thin(p, books, data_anchor(books)))
     if publisher_links:
         block += '<details class="directory-reading-books"><summary>Ver editoriales del catálogo</summary><ul class="directory-list">' + publisher_links + '</ul></details>'
     view_links = '<li><a href="' + WEEK_URL + '">Libros que salen esta semana</a></li>' + ''.join('<li><a href="' + FORMAT_PAGES[f]['url'] + '">' + esc(FORMAT_PAGES[f]['title']) + '</a></li>' for f in FORMAT_PAGES if format_page_books(books, f))
@@ -8419,7 +8441,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     fases.marca(f'fichas de autor ({len(active_authors)}, {sum(author_pages_of.values())} páginas)')
     catalogue_publishers = all_publisher_records(root)
     author_pages = max(1, math.ceil(len(una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))) / CATALOGUE_PAGE_SIZE))
-    publisher_hub_rows = publisher_rows(catalogue_publishers, books, data, data_anchor(books))
+    publisher_hub_rows = una_vez('filas-sellos', (catalogue_publishers, books, data), lambda: publisher_rows(catalogue_publishers, books, data, data_anchor(books)))
     publisher_index_pages = max(1, math.ceil(len(publisher_hub_rows) / CATALOGUE_PAGE_SIZE))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
@@ -8434,9 +8456,10 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     require('pagina' not in slugs_with_books, 'Un sello con slug «pagina» chocaría con /recomendaciones/editoriales/pagina/N/')
     active_publishers = [p for p in catalogue_publishers if p['slug'] in slugs_with_books]
     publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
+    author_names = {a['nombre'] for a in authors}
     for p in active_publishers:
         for number in range(1, publisher_pages[p['slug']] + 1):
-            outputs[publisher_page_url(p, number).lstrip('/') + 'index.html'] = render_publisher(p, data, books, template, {a['nombre'] for a in authors}, active_authors, number)
+            outputs[publisher_page_url(p, number).lstrip('/') + 'index.html'] = render_publisher(p, data, books, template, author_names, active_authors, number)
     fases.marca(f'fichas de sello ({len(active_publishers)})')
     for number in range(1, publisher_index_pages + 1):
         outputs[catalogue_page_url(number, PUBLISHERS_BASE).lstrip('/') + 'index.html'] = render_publishers_index(catalogue_publishers, books, template, data, number)
