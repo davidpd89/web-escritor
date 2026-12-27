@@ -216,7 +216,8 @@ class Publicador:
         self.rt, self.ruta, self.reloj, self.al_dia = rt, Path(ruta), reloj, al_dia
         self.horas = horas or HORAS_PUBLICAR
         base = Path(out).resolve().parent.parent
-        self.carpetas = [Path(out), base / 'reading-author-texts/out', base / 'reading-publisher-texts/out']
+        self.carpetas = [Path(out), base / 'reading-author-texts/out', base / 'reading-publisher-texts/out',
+                         base / 'reading-screen-texts/out']
         try:
             self.estado = json.loads(self.ruta.read_text(encoding='utf-8'))
         except (OSError, ValueError):
