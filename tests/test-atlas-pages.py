@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 import unittest
@@ -112,6 +113,27 @@ class AtlasPagesTest(unittest.TestCase):
                 self.assertEqual({"h", "p", "li", "after", "qa"} | set(section), {"h", "p", "li", "after", "qa"}, slug)
         self.assertIn('href="/atlas-literario/praga/"',
                       (ROOT / "atlas-literario" / "biblioteca-strahov-praga" / "index.html").read_text(encoding="utf-8"))
+
+    def test_guided_visits_are_tagged_declared_and_without_price(self) -> None:
+        data = json.loads((ROOT / "data" / "atlas" / "visitas.json").read_text(encoding="utf-8"))
+        self.assertEqual({k for keys in data["paginas"].values() for k in keys}, set(data["visitas"]))
+        for slug, keys in data["paginas"].items():
+            html = (ROOT / "atlas-literario" / slug / "index.html").read_text(encoding="utf-8")
+            links = re.findall(r'<a class="atlas-visita__ver" href="([^"]+)" ([^>]+)>', html)
+            self.assertEqual(len(links), len(keys), slug)
+            for href, attrs in links:
+                self.assertIn(f"?pid=P00340840&amp;mcid=42383&amp;medium=link&amp;campaign=atlas-{slug}", href)
+                self.assertIn('rel="sponsored nofollow noopener noreferrer"', attrs)
+            self.assertIn("Los enlaces a Viator son de afiliado", html, slug)
+        for visit in data["visitas"].values():
+            self.assertNotRegex(visit["titulo"] + visit["texto"], "€|EUR|precio")
+        self.assertNotIn("viator.com", (ROOT / "atlas-literario" / "sevilla" / "index.html").read_text(encoding="utf-8"))
+
+    def test_no_wikidata_codes_are_shown_as_names(self) -> None:
+        # 27/12/2026: Londres enseñaba «Rodaje de Q122741016»; Wikidata guarda «Hamnet» solo como nombre común («mul»).
+        for page in sorted((ROOT / "atlas-literario").glob("*/index.html")):
+            text = re.sub(r"<script.*?</script>", "", page.read_text(encoding="utf-8"), flags=re.S)
+            self.assertEqual(re.findall(r">[^<]*\bQ\d{3,}\b[^<]*<", text), [], page.parent.name)
 
     def test_every_page_in_manifest_is_in_the_catalogue_data(self) -> None:
         editorial = json.loads(DATA.read_text(encoding="utf-8"))

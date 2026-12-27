@@ -49,7 +49,8 @@ OUT = DATA / "atlas" / "ciudades.json"
 ENDPOINT = "https://query.wikidata.org/sparql"
 # Cliente genérico (norma): sin correo ni nombre de persona.
 USER_AGENT = "atlas-ciudades/1.0 (consulta por lotes de datos CC0 de Wikidata)"
-LANGS = "es,en,ca,gl,eu,pt,fr,it,de"
+# «mul» (igual en todos los idiomas): Wikidata borra el español cuando coincide; sin él salía «Q8337» por «Harry Potter».
+LANGS = "es,mul,en,ca,gl,eu,pt,fr,it,de"
 PAUSE = 2.0
 BATCH = 150
 
@@ -151,7 +152,7 @@ API = "https://www.wikidata.org/w/api.php"
 
 def api_entities(ids: list[str], props: str = "labels|claims|sitelinks") -> dict:
     query = urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(ids), "props": props,
-                                    "languages": "es|en|ca|pt|fr", "sitefilter": "eswiki", "format": "json"})
+                                    "languages": "es|mul|en|ca|pt|fr", "sitefilter": "eswiki", "format": "json"})
     for attempt in range(6):
         request = urllib.request.Request(f"{API}?{query}", headers={"User-Agent": USER_AGENT})
         try:
@@ -181,7 +182,7 @@ def _claim_ids(entity: dict, prop: str) -> list[str]:
 
 def _label(entity: dict) -> str | None:
     labels = entity.get("labels", {})
-    for lang in ("es", "en", "ca", "pt", "fr"):
+    for lang in ("es", "mul", "en", "ca", "pt", "fr"):
         if lang in labels:
             return labels[lang]["value"]
     return None
@@ -449,7 +450,7 @@ SELECT ?c ?es ?pop ?country ?countryLabel ?co WHERE {
  ?c wdt:P31/wdt:P279? wd:Q515 .
  ?c wdt:P17 ?country . OPTIONAL { ?c wdt:P625 ?co }
  ?c rdfs:label ?es FILTER(lang(?es)="es")
- SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+ SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul,en". }
 }""")
         big = {}
         for r in rows:
@@ -684,6 +685,14 @@ def site_rows(query_body: str, author_qids: list[str]) -> list[dict]:
     return rows
 
 
+def film_name(film: str | None, work: str | None) -> str | None:
+    """«Hamnet» o «Blow-Up (adaptación de Las babas del diablo)». Un código sin nombre (Q123) no se enseña."""
+    named = [None if not x or re.fullmatch(r"Q\d+", x) else x for x in (film, work)]
+    if not named[0]:
+        return None
+    return named[0] if not named[1] or named[0] == named[1] else f"{named[0]} (adaptación de {named[1]})"
+
+
 PLACE_TAIL = """
   ?place wdt:P625 ?c .
   OPTIONAL { ?place wdt:P131 ?in1 . OPTIONAL { ?in1 wdt:P131 ?in2 . } }
@@ -725,7 +734,7 @@ def cmd_lugares(args) -> int:
   VALUES ?a { {AUTHORS} }
   ?w wdt:P50 ?a . ?f wdt:P144 ?w ; wdt:P915 ?place .
 """ + PLACE_TAIL + "}", qids):
-        add(r, TYPE_FILM, wd_url(qid(r, "f")), qid(r, "a"), f"{val(r, 'fLabel')} (adaptación de {val(r, 'wLabel')})")
+        add(r, TYPE_FILM, wd_url(qid(r, "f")), qid(r, "a"), film_name(val(r, 'fLabel'), val(r, 'wLabel')))
     print(f"  rodajes: {len(found) - n}", file=sys.stderr)
     # Residencia del autor (P551) que es un edificio o calle, no una ciudad.
     n = len(found)
@@ -740,7 +749,7 @@ def cmd_lugares(args) -> int:
     for r in [] if raw else site_rows("""SELECT DISTINCT ?a ?w ?wLabel ?city WHERE {
   VALUES ?a { {AUTHORS} }
   ?w wdt:P50 ?a ; wdt:P840 ?city .
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul". }
 }""", qids):
         works.append({"autor": qid(r, "a"), "obra": qid(r, "w"), "titulo": val(r, "wLabel"), "ciudad": qid(r, "city")})
     print(f"  obras ambientadas en una ciudad: {len(works)}", file=sys.stderr)
@@ -782,7 +791,7 @@ DISTRICT_QUERY = """SELECT ?city ?l ?lLabel ?alias ?c WHERE {
   FILTER NOT EXISTS { ?l wdt:P31 wd:Q5 }
   OPTIONAL { ?l wdt:P625 ?c }
   OPTIONAL { ?l skos:altLabel ?alias FILTER(lang(?alias) = "es") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul". }
 }"""
 
 
@@ -792,7 +801,7 @@ NEIGHBOURHOOD_QUERY = """SELECT ?city ?l ?lLabel ?alias ?c WHERE {
   FILTER NOT EXISTS { ?l wdt:P31 wd:Q5 }
   OPTIONAL { ?l wdt:P625 ?c }
   OPTIONAL { ?l skos:altLabel ?alias FILTER(lang(?alias) = "es") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul". }
 }"""
 
 
@@ -831,7 +840,7 @@ def landmarks(cities: list[str], cache: dict) -> dict:
   FILTER NOT EXISTS { ?l wdt:P31 wd:Q5 }
   OPTIONAL { ?l wdt:P625 ?c }
   OPTIONAL { ?l skos:altLabel ?alias FILTER(lang(?alias) = "es") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,mul". }
 }""" % " ".join("wd:" + c for c in chunk)
         try:
             rows = sparql(query, tries=2)
