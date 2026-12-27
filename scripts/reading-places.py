@@ -54,11 +54,11 @@ def con_lugar(b):
 
 
 def libros_pendientes(books, vistos):
-    """Una edición por obra, sin las ya preguntadas; primero los más vendidos y, después, los más nuevos."""
-    ranks, obras, filas = rt_ranks(), set(), []
+    """Una edición por obra, sin las ya preguntadas; primero los más vendidos, luego los más valorados y al final los más nuevos."""
+    ranks, opiniones, obras, filas = rt_ranks(), valoraciones(), set(), []
     candidatos = [b for b in books if con_lugar(b)]
     preguntadas = {_obra(b) for b in candidatos if b['id'] in vistos}
-    for b in sorted(candidatos, key=lambda b: (ranks.get(b['id'], 10 ** 9), _al_reves(b.get('fecha_publicacion')), b['id'])):
+    for b in sorted(candidatos, key=lambda b: (ranks.get(b['id'], 10 ** 9), -opiniones.get(b['id'], 0), bool(b.get('autopublicado')), _al_reves(b.get('fecha_publicacion')), b['id'])):
         obra = _obra(b)
         if obra not in obras and obra not in preguntadas:
             obras.add(obra)
@@ -77,6 +77,12 @@ def _al_reves(fecha):
 def rt_ranks(root=ROOT):
     market = read_json(root / 'assets/reading-market.json', {}) or {}
     return {r['libro_id']: r['posicion'] for r in market.get('sales_ranks') or [] if r.get('libro_id') and isinstance(r.get('posicion'), int)}
+
+
+def valoraciones(root=ROOT):
+    """Cuántas opiniones tiene cada libro: de los conocidos hay lugares documentados, y son los que se buscan."""
+    market = read_json(root / 'assets/reading-market.json', {}) or {}
+    return {r['libro_id']: r['numero_valoraciones'] for r in market.get('ratings') or [] if r.get('libro_id') and isinstance(r.get('numero_valoraciones'), int)}
 
 
 def tandas(books):

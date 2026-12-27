@@ -101,11 +101,13 @@ def _limpio(valor, minimo):
 def _faq(filas):
     faq = []
     for x in filas or []:
+        if len(faq) == 5:
+            break
         if isinstance(x, dict):
             q, r = clean_text(x.get('pregunta')), clean_text(x.get('respuesta'))
             if q.endswith('?') and r and not au.SHOP_QUESTION.search(q) and not au._text_errors('', r, 4, 90):
                 faq.append({'pregunta': q if q.startswith('¿') else '¿' + q, 'respuesta': r})
-    return faq[:5]
+    return faq
 
 
 def _fuentes(filas, nombres):

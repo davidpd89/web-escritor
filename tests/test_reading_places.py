@@ -30,7 +30,8 @@ class LugaresTest(unittest.TestCase):
 
     def test_una_edicion_por_obra_solo_con_lugar_y_sin_repetir(self):
         libros = [libro('a', 'La sombra del viento'), libro('a2', 'La sombra del viento'), libro('b', 'El prisionero del cielo'), libro('c', 'Álgebra lineal', 'Ciencias > Matemáticas')]
-        with mock.patch.object(rp, 'rt_ranks', return_value={'b': 3}):
+        with mock.patch.object(rp, 'rt_ranks', return_value={'b': 3}), mock.patch.object(rp, 'valoraciones', return_value={'d': 900}):
+            self.assertEqual([b['id'] for b in rp.libros_pendientes([*libros, libro('d', 'Marina')], set())], ['b', 'd', 'a'])
             self.assertEqual([b['id'] for b in rp.libros_pendientes(libros, set())], ['b', 'a'])
             self.assertEqual([b['id'] for b in rp.libros_pendientes(libros, {'a2'})], ['b'])
 
