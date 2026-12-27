@@ -21,7 +21,6 @@ import json
 import re
 import sys
 import unicodedata
-from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
@@ -682,11 +681,12 @@ def load_cities(data_path: Path) -> list[dict]:
         # Lo mismo con los autores: la ficha de autor solo existe si le queda algún libro en la web (misma regla que
         # build-reading-catalogue: active_authors). 27/12: la carga #3331 marcó autopublicados los de Letra Minúscula y
         # Londres, Barcelona y Madrid enlazaban a Chesterton, Valverde y Llorente sin ficha (content-index-check rojo).
-        counts = Counter(name for b in published.values() for name in b.get("autores") or [])
+        # El recuento se queda el de ciudades.json: tomarlo del catálogo vivo dejaría el HTML del Atlas desfasado en
+        # cada carga que sume un libro a cualquier autor (y el --check en rojo).
+        names = {name for b in published.values() for name in b.get("autores") or []}
 
         def alive(authors: list[dict]) -> list[dict]:
-            return [{**a, "libros": counts[a["nombre"]]} if a.get("libros") else a
-                    for a in authors if counts.get(a.get("nombre"))]
+            return [a for a in authors if a.get("nombre") in names]
         for city in cities:
             city["libros"] = fresh(city["libros"])
             city["autores"] = alive(city.get("autores", []))

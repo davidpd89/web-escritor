@@ -72,7 +72,7 @@ class PortadaDelCatalogoTest(unittest.TestCase):
             (root / "atlas" / "ciudades.json").write_text(json.dumps({"ciudades": [city]}), encoding="utf-8")
             B.published_books.cache_clear()
             [loaded] = B.load_cities(root / "atlas" / "catalogue.json")
-        self.assertEqual([(a["slug"], a["libros"]) for a in loaded["autores"]], [("virginia-woolf", 1)])
+        self.assertEqual([(a["slug"], a["libros"]) for a in loaded["autores"]], [("virginia-woolf", 28)])
         self.assertEqual(loaded["lugares"][0]["autores"], [])
         self.assertNotIn("gilbert-keith-chesterton", B.authors_block({**loaded, "nombre": "Londres"}))
 
