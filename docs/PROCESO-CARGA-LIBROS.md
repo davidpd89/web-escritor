@@ -161,6 +161,8 @@ La sinopsis de la editorial no se reescribe: se deja entera y se añade texto pr
 
 Al escribir la ficha de un autor sin página en Amazon ni biografía, la IA recibe la nota que su editorial puso en la ficha de uno de sus libros (`biografia_editorial`). Está en 88 de 400 autores mirados el 27/12. Los que tienen esa nota y un libro reciente se escriben antes que el resto de autores sin identificar.
 
+De las fuentes que da la IA para un autor o un sello solo valen las que hablan de él: ni esta web, ni la portada de un sitio general, ni la página de otra persona. Las frases sobre lo que no se encontró («No constan premios…») se quitan, salvo que traigan además un dato (`scripts/texto_fuentes.py`). La construcción aplica lo mismo a lo ya publicado.
+
 ## Pendiente
 
 1. Ver la primera carga nocturna con el orden nuevo.
