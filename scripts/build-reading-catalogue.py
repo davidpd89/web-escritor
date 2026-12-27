@@ -1974,7 +1974,7 @@ def title_that_fits(options, limit=62):
     if fits := next((t for t in options if len(t) <= limit), None):
         return fits
     # Ni la más corta cabe (un título largo sin subtítulo que quitar): por palabras, sin acabar en «de» o «y».
-    return re.sub(r'(?:[\s,;:·–-]+\w{0,3})+$', '', options[-1][:limit].rsplit(' ', 1)[0]) + '…'
+    return re.sub(r'(?:[\s,;:·–-]+\w{0,3})+$', '', options[-1][:limit - 1].rsplit(' ', 1)[0]) + '…'
 
 
 def short_titles(title):
