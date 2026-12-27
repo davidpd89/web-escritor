@@ -179,6 +179,15 @@ def _collective(name: str) -> str:
 # dos; quien entraba en una no veía los libros de la otra. Lista cerrada y comprobada libro a libro: quitar iniciales
 # por regla juntaría a James Robinson (cómic) con James A. Robinson (economía). Grafía que se muestra: variantes.
 AUTORES_UNIFICADOS = {
+    # 27/12: dos fichas con el mismo identificador de Amazon, o la firma partida por la fuente.
+    'Cyndarion': ('. Cyndarion',),
+    'Dante Alighieri': ('Dante',),
+    'Diego de Hojeda': ('Hojeda',),
+    'Elena Crespi i Asensio': ('Elena Crespi',),
+    'Emily Brontë': ('Emily Bront',),
+    'Iñigo Saldise Alda': ('I-igo Saldise Alda',),
+    'Liudmyla Pytel': ('Pytel',),
+    'Marco Aurelio': ('Marcus Aurelius',),
     'Alana S. Portero': ('Alana Portero',),
     'Alba Quintas Garciandia': ('Alba Quintas',),
     'Alejandro Páez Varela': ('Alejandro Pez Varela',),
