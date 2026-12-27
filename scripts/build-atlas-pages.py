@@ -618,7 +618,6 @@ def render_entry(atlas: Atlas, slug: str) -> str:
             f'<li><a href="/atlas-literario/{r}/">{esc(atlas.pages[r]["title"])}</a></li>' for r in page.get("related", []))
         aside.append(f'<section aria-labelledby="atlas-relacionado"><h2 id="atlas-relacionado">Sigue por aquí</h2><ul class="atlas-plain">{related}</ul></section>')
     # Sin FAQPage: retirado en todo el sitio (A.7, tests/test-faq-schema-retirement.py); las preguntas quedan visibles.
-    city = atlas.city_by_slug.get(slug)
     schema = jsonld(canonical, page["title"], page["description"], verified, crumbs, extra)
     sections = "".join(section_html(s) for s in page["sections"])
     visits = visits_list(atlas, slug)
@@ -629,7 +628,6 @@ def render_entry(atlas: Atlas, slug: str) -> str:
         + hero(f"{KIND_LABEL[kind]} · {page['country_label']}", page["title"], page["lead"])
         + f'<div class="atlas-article"><div class="atlas-article__main" data-pagefind-filter="atlas_entity:{kind}">{sections}</div>'
         + f'<aside class="atlas-aside" aria-label="Datos de la ficha">{"".join(aside)}</aside></div>'
-        + (city_blocks(city) if city else "")
         + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(verified)}">{esc(fecha_es(verified))}</time>. '
         + 'Si ves un error, escríbenos desde la <a href="/metodologia-editorial/">metodología editorial</a>.</p>'
         + '<p><a href="/atlas-literario/">← Todo el Atlas</a></p></section></main>'
@@ -676,11 +674,41 @@ def load_cities(data_path: Path) -> list[dict]:
                     out.append({**b, "portada": now.get("portada_local"), "portada_ancho": now.get("portada_ancho"),
                                 "portada_alto": now.get("portada_alto")})
             return out
+        con_pagina = author_pages(data_path.parent.parent, published)
         for city in cities:
             city["libros"] = fresh(city["libros"])
+            city["autores"] = fresh_authors(city.get("autores", []), con_pagina)
             for place in city.get("lugares", []):
                 place["libros"] = fresh(place.get("libros", []))
+                place["autores"] = fresh_authors(place.get("autores", []), con_pagina)
     return cities
+
+
+def author_pages(data_dir: Path, published: dict) -> dict:
+    """{slug: ficha} de los autores con algún libro en la web; la dirección vieja de una ficha unificada lleva a la que la sustituye."""
+    path = data_dir / "reading-authors.json"
+    if not path.is_file():
+        return {}
+    firmas = {n for b in published.values() for n in b.get("autores", [])}
+    fichas = {a["slug"]: a for a in json.loads(path.read_text(encoding="utf-8"))["autores"] if a["nombre"] in firmas}
+    bajas = data_dir / "reading-author-retirements.json"
+    for baja in json.loads(bajas.read_text(encoding="utf-8"))["retiradas"] if bajas.is_file() else []:
+        vieja, nuevas = baja["url"].strip("/").split("/")[-1], [u.strip("/").split("/")[-1] for u in baja["sustituidaPor"]]
+        if vieja not in fichas and len(nuevas) == 1 and nuevas[0] in fichas:
+            fichas[vieja] = fichas[nuevas[0]]
+    return fichas
+
+
+def fresh_authors(authors: list[dict], con_pagina: dict) -> list[dict]:
+    """Los autores que siguen teniendo página (27/12: Londres enlazaba a «Gilbert Keith Chesterton», ya unido a G. K.)."""
+    if not con_pagina:
+        return authors
+    out = {}
+    for a in authors:
+        ficha = con_pagina.get(a.get("slug"))
+        if ficha:
+            out.setdefault(ficha["slug"], {**a, "slug": ficha["slug"], "nombre": ficha["nombre"]})
+    return list(out.values())
 
 
 @functools.lru_cache(maxsize=2)  # lo piden las ciudades y las fichas: son 30.000 ficheros

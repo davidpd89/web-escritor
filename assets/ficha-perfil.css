@@ -91,7 +91,7 @@ html.v1 .bk-perfil .bk-continuacion h1{margin:0 0 .4rem;color:var(--catalogue-bl
   html.v1 .bk-perfil .bk-plegada__cuerpo{padding:0 1rem 1.1rem;}
   html.v1 .bk-perfil .bk-fila .catalogue-grid:has(>.catalogue-card[data-card="libro"]){grid-auto-columns:44%;}
   /* La barra de abajo (bk-fija) no tapa el final de la página. */
-  html.v1 body:has(main.bk-perfil){padding-bottom:calc(72px + env(safe-area-inset-bottom));}
+  html.v1 main.bk-perfil~.site-footer{margin-bottom:calc(72px + env(safe-area-inset-bottom));}
 }
 html.v1 .bk-perfil .bk-bloque.bk-caja>p+p{margin-top:.85rem;}
 html.v1 .bk-perfil .bk-bloque.bk-caja>p{max-width:75ch;}

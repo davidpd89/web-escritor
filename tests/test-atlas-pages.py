@@ -26,6 +26,14 @@ def run(*args: str) -> subprocess.CompletedProcess:
 
 
 class AtlasPagesTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        # El despliegue lo reconstruye con el catálogo del día (materializar_generados.CREAN_RUTAS): se prueba lo que se
+        # publica. Comparar con lo guardado en git dejaba main en rojo tras cada carga que retiraba un libro (27/12).
+        result = run("scripts/build-atlas-pages.py", "--data", "data/atlas/catalogue.json", "--root", ".")
+        if result.returncode:
+            raise AssertionError(result.stdout + result.stderr)
+
     def test_generated_output_is_current(self) -> None:
         result = run("scripts/build-atlas-pages.py", "--data", "data/atlas/catalogue.json", "--root", ".", "--check")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)

@@ -37,6 +37,8 @@ CREAN_RUTAS = (
     # del commit y una convocatoria que vencía ayer seguía publicada hasta que radar-clock-refresh fusionaba (17/12:
     # Post-deploy deep audit rojo, «diversidad-entre-piratas-2026: expired»). Sin --today manda site_today()/CATALOGO_HOY.
     ('build-radar-opportunities.py', '--data', 'data/radar-opportunities.json', '--out', 'convocatorias-escritores'),
+    # El Atlas enlaza libros y autores del catálogo: sin esto seguía enlazando los retirados tras cada carga (27/12: 25 enlaces rotos).
+    ('build-atlas-pages.py', '--data', 'data/atlas/catalogue.json', '--root', '.'),
     ('build-page-order.py',),
 )
 INDEXAN = (
