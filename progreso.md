@@ -8,3 +8,4 @@
 - 08:23 · min 163 · Vuelta de montaje en 41 min: 2 fallos de datos: test_reading_text_encoding.ReadingTextEncodingTest.test_published_books_have_no_mojibake; tests/test-published-jsonld-integrity.py
 - 08:28 · min 169 · Páginas y buscador
 - 08:47 · min 188 · Contratos
+- 08:50 · min 191 · Vuelta de montaje en 21 min: 1 fallos de datos: tests/test-published-jsonld-integrity.py
