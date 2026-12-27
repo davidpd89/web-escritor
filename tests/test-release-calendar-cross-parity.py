@@ -58,6 +58,8 @@ class AnchorCollector(HTMLParser):
 
 
 def calendar_links(html):
+    if CALENDAR_HREF not in html or 'Añadir al calendario' not in html:
+        return []  # nueve de cada diez fichas: sin trocear la página (27/12, no acababa en 900 s)
     parser = AnchorCollector()
     parser.feed(html)
     return [

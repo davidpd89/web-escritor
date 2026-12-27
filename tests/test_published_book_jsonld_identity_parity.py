@@ -15,6 +15,8 @@ from contrato_libros import incumplen  # noqa: E402
 SITE = 'https://davidportodiaz.com'
 
 class StructuredData(HTMLParser):
+    SOLO = ('script',)
+
     def __init__(self):
         super().__init__()
         self.active = False

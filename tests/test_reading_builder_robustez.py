@@ -53,9 +53,26 @@ class PaginasDerivadasHuerfanasTest(unittest.TestCase):
             git('commit', '-qm', 'base')
             put('recomendaciones/pagina/3/index.html')
             put('recomendaciones/autores/nuevo/index.html')
+            put('recomendaciones/libros/apartado/index.html')
+            put('recomendaciones/libros/vivo/index.html')
             git('add', '-A')
-            with patch.object(refresh, 'ROOT', root), patch.object(refresh.catalogue_store, 'load', lambda p: {'libros': []}):
-                refresh.drop_orphan_pages([])
+            for n in range(40):  # desde el corte del HTML las generadas ni están en HEAD ni en el índice
+                put(f'recomendaciones/autores/sin-seguir-{n}/index.html')
+            de_verdad, ordenes = subprocess.run, []
+
+            def contar(orden, *a, **k):
+                ordenes.append(orden)
+                return de_verdad(orden, *a, **k)
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.subprocess, 'run', contar), \
+                    patch.object(refresh.catalogue_store, 'load', lambda p: {'libros': [{'slug': 'vivo'}]}):
+                refresh.drop_orphan_pages([{'libro': {'slug': 'apartado'}}, {'libro': {'slug': 'vivo'}}, {'libro': {}}])
+            self.assertLessEqual(len(ordenes), 3, 'git se consulta una vez por todas, no por página')
+            self.assertFalse(list((root / 'recomendaciones/autores').glob('*/index.html')))
+            self.assertFalse((root / 'recomendaciones/libros/apartado/index.html').exists())
+            self.assertTrue((root / 'recomendaciones/libros/vivo/index.html').exists())
+            indice = de_verdad(['git', 'ls-files'], cwd=root, capture_output=True, text=True, check=True).stdout.split()
+            self.assertEqual(indice, ['data/reading-catalogue.json', 'recomendaciones/libros/vivo/index.html',
+                                      'recomendaciones/pagina/2/index.html'])
             self.assertTrue((root / 'recomendaciones/pagina/2/index.html').exists())
             self.assertFalse((root / 'recomendaciones/pagina/3/index.html').exists())
             self.assertFalse((root / 'recomendaciones/autores/nuevo/index.html').exists())

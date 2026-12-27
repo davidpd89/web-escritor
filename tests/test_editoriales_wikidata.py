@@ -71,6 +71,59 @@ class EmparejarDatos(unittest.TestCase):
         self.assertEqual(w.normalizar('Editorial Plaza & Janés, S.A.'), 'plaza janes')
 
 
+class SegundaSenalPorPais(unittest.TestCase):
+    """27/12/2026: solo 65 de 1.000 sellos emparejaban; Wikidata apenas guarda prefijos de ISBN de editoriales españolas."""
+    ENTIDAD = {'qid': 'Q3', 'nombre': 'Constitución y Leyes', 'alias': ['Colex'], 'prefijos': [], 'grupo': '',
+               'web': 'https://www.colex.es/', 'paises': ['Q29'], 'fundacion': 1981, 'sede': 'Madrid'}
+    COLEX = {'slug': 'colex', 'name': 'Colex', 'website_url': None}
+
+    def test_pais_del_isbn_confirma_y_trae_los_datos(self):
+        ok, _, _ = w.emparejar_datos([self.ENTIDAD], [self.COLEX], {'colex': ['9788483420010', '9791370650285']})
+        self.assertEqual((ok['colex']['confirmado_por'], ok['colex']['fundacion'], ok['colex']['sede']), ('pais', 1981, 'Madrid'))
+
+    def test_un_libro_u_otro_pais_no_bastan(self):
+        for isbns in (['9788483420010'], ['9780000000002', '9780000000019', '9788483420010']):
+            with self.subTest(isbns=isbns):
+                self.assertEqual(w.emparejar_datos([self.ENTIDAD], [self.COLEX], {'colex': isbns})[0], {})
+
+    def test_alias_ajeno_al_nombre_y_a_la_web_no_basta(self):
+        grupo = dict(self.ENTIDAD, nombre='Grupo Ígneo', alias=['Caduceus'], web='https://grupoigneo.com/')
+        ficha = {'slug': 'caduceus', 'name': 'Caduceus', 'website_url': None}
+        self.assertEqual(w.emparejar_datos([grupo], [ficha], {'caduceus': ['9788483420010', '9788483420027']})[0], {})
+
+    def test_dos_fichas_con_la_misma_entidad_dejan_la_de_mas_libros(self):
+        otra = {'slug': 'editorial-colex', 'name': 'Editorial Colex', 'website_url': None}
+        ok, sin, _ = w.emparejar_datos([self.ENTIDAD], [self.COLEX, otra], {
+            'colex': ['9788483420010', '9788483420027', '9788483420034'], 'editorial-colex': ['9788483420041', '9788483420058']})
+        self.assertEqual((list(ok), [x['slug'] for x in sin]), (['colex'], ['editorial-colex']))
+
+    def test_un_dato_con_dos_valores_se_deja_fuera(self):
+        fila = {'e': 'http://www.wikidata.org/entity/Q9', 'eLabel': 'Sello', 'pais': 'http://www.wikidata.org/entity/Q29',
+                'nombres': 'Sello', 'sedeLabel': 'Barcelona', 'fund': '1949-01-01T00:00:00Z'}
+        entidades = {}
+        w.sumar_hispanas(entidades, [fila, dict(fila, fund='1950-01-01T00:00:00Z')])
+        self.assertNotIn('fundacion', entidades['Q9'])
+        self.assertEqual(entidades['Q9']['sede'], 'Barcelona')
+
+
+class FraseDeOrigen(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('build_reading_catalogue', ROOT / 'scripts/build-reading-catalogue.py')
+        cls.builder = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.builder)
+
+    def test_frase_con_y_sin_texto_propio(self):
+        datos = {'fundacion': 1949, 'sede': 'Barcelona'}
+        frase = self.builder.publisher_origin
+        self.assertEqual(frase(datos, None), 'Fundada en 1949, con sede en Barcelona. ')
+        self.assertEqual(frase({'sede': 'Barcelona'}, None), 'Tiene su sede en Barcelona. ')
+        self.assertEqual(frase({}, None), '')
+        # El texto propio da otro año: no se contradice en la misma página.
+        self.assertNotIn('1949', frase(datos, {'intro': 'Sello fundado en 1950 en Barcelona.'}))
+
+
 class DatosPublicados(unittest.TestCase):
     def setUp(self):
         self.datos = json.loads((ROOT / 'data/editoriales-wikidata.json').read_text(encoding='utf-8'))
@@ -80,7 +133,7 @@ class DatosPublicados(unittest.TestCase):
             with self.subTest(slug=slug):
                 self.assertRegex(e['qid'], r'^Q\d+$')
                 self.assertEqual(e['url'], 'https://www.wikidata.org/wiki/' + e['qid'])
-                self.assertIn(e['confirmado_por'], {'isbn', 'web'})
+                self.assertIn(e['confirmado_por'], {'isbn', 'web', 'pais'})
 
     def test_las_fichas_existen(self):
         slugs = {r['slug'] for r in json.loads((ROOT / 'data/editoriales.json').read_text(encoding='utf-8'))['publishers']}
