@@ -527,6 +527,7 @@ def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False
         "verification": verification,
         "deliveries": deliveries,
         "cover_fixes": cover_fixes,
+        "notas_canal": catalog.get("notas_canal") or [],
     }
     atomic_json(root / "last-run.json", report)
     return report

@@ -235,6 +235,9 @@ def from_reading_catalogue(
         "books": [canales_comunidad.con_genero_web(b, rutas, tematicos, genre_names) for b in books] if rutas else books,
         "pending": pending,
         "anuncios": canales_comunidad.anuncios(comunidades or {}, today) if today else [],
+        # Lo que hoy sale en un canal distinto del que le toca por Amazon: se anota en el resumen del envío.
+        "notas_canal": [n for b in books if today and rutas and b["release_date"] == today.isoformat()
+                        and (n := canales_comunidad.nota_de(b, tematicos))],
     }
 
 

@@ -35,64 +35,55 @@ class CanalPorCategoria(unittest.TestCase):
         self.assertEqual(canal([('novela', 'terror', ''), ('novela', 'fantasia', '')], ['fantasia', 'terror']), 'terror')
         self.assertEqual(canal([('cocina', 'bolleria', '')], ['cocina', 'tema-ocio-y-tiempo-libre']), 'cocina')
 
-    def test_el_veredicto_manda_sobre_la_ruta_de_amazon(self):
-        """Casos reales del catálogo del 25/12/2026, con la ruta que daba Amazon."""
-        casos = (
-            ('comic', ('historia-y-ensayo', 'arte-y-fotografia', 'diseno-y-moda'), ['comic-y-novela-grafica', 'romance'], 'a'),
-            ('thriller', ('novela', 'contemporanea-y-literaria', 'contemporanea'), ['misterio-y-thriller'], 'a'),
-            ('romantica', ('infantil-y-juvenil', 'juvenil', 'ficcion-literaria'), ['romance'], 'a'),
-            ('poesia', ('historia-y-ensayo', 'ensayo-y-critica-literaria', ''), ['poesia'], 'a'),
-            ('historica', ('historia-y-ensayo', 'biografias-y-memorias', ''), ['novela-historica', 'aventuras'], 'a'),
-            ('juvenil', ('infantil-y-juvenil', 'infantil', 'fantasia-y-ciencia-ficcion'), ['fantasia'], 'j'),
-            ('infantil-juvenil', ('novela', 'fantasia', ''), ['fantasia'], 'i'),
-            ('economia', ('estudio-y-trabajo', 'derecho', ''), ['manuales-y-formacion', 'derecho'], 'a'),
-            ('estudio', ('historia-y-ensayo', 'arte-y-fotografia', 'arquitectura'), ['manuales-y-formacion'], 'a'),
-            ('arte-ocio', ('historia-y-ensayo', 'arte-y-fotografia', 'musica'), ['guias-y-referencia'], 'a'),
-            ('ocio', ('ocio-y-viajes', 'deportes', 'entrenamiento-y-coaching'), ['manuales-y-formacion'], 'a'),
-            ('aventuras', ('novela', 'accion-y-aventura', 'aventuras-nauticas'), ['novela-historica', 'aventuras'], 'a'),
-        )
-        for esperado, ruta, gen, pub in casos:
-            with self.subTest(esperado, gen=gen):
-                self.assertEqual(canal([ruta], gen=gen, pub=pub), esperado)
-
-    def test_sin_veredicto_la_ruta_necesita_el_respaldo_del_genero_propio(self):
-        casos = (
-            ('historica', ('estudio-y-trabajo', 'universitarios', 'humanidades'), ['historia'], 'Civilización maya'),
-            ('desarrollo-personal', ('estudio-y-trabajo', 'universitarios', 'ciencias-sociales'), ['psicologia'], 'Trauma'),
-            ('estudio', ('historia-y-ensayo', 'arte-y-fotografia', 'arquitectura'),
-             ['tema-arte-y-diseno', 'manuales-y-formacion'], 'Instalaciones de fontanería'),
-            ('historica', ('novela', 'contemporanea-y-literaria', ''), ['narrativa', 'novela-historica'], 'Pan y rosas'),
-            ('historica', ('novela', 'historica', 'belica'), ['narrativa'], 'La tierra en invierno'),
-            ('ocio', ('ocio-y-viajes', 'deportes', 'futbol'), ['tema-ocio-y-tiempo-libre', 'ensayo'], '222 golazos'),
-            ('comic', ('infantil-y-juvenil', 'juvenil', 'comic-y-novela-grafica'), ['juvenil'], 'Wind Breaker 17'),
-            ('economia', ('salud-y-crecimiento', 'desarrollo-personal-y-autoayuda', ''), ['desarrollo-personal'], 'Invertir en ETF y bolsa'),
-            ('ocio', ('historia-y-ensayo', 'sociedad', 'psicologia'), ['psicologia', 'ensayo'], 'Entrenamiento de fútbol para niños'),
-        )
-        for esperado, ruta, categorias, titulo in casos:
-            with self.subTest(titulo):
-                self.assertEqual(canal([ruta], categorias, titulo), esperado)
-
-    def test_una_guia_va_al_tema_de_la_guia(self):
-        """La guía de GTA VI salió en «Estudio, idiomas y oposiciones» el 27/12/2026."""
-        juego = ('estudio-y-trabajo', 'informatica', cc.VIDEOJUEGOS)
-        for esperado, ruta, propias, titulo in (
-            ('ocio', juego, ['guias-y-referencia'], 'Guía de estrategia no oficial'),
-            ('ciencia', ('estudio-y-trabajo', 'informatica', 'redes-y-administracion-de-sistemas'),
-             ['guias-y-referencia', 'manuales-y-formacion'], '¿Te espía tu teléfono?'),
-            ('biografias', ('estudio-y-trabajo', 'consulta', 'enciclopedias-y-obras-de-consulta'),
-             ['guias-y-referencia', 'biografias-y-memorias'], 'Una vida'),
-            ('estudio', ('ocio-y-viajes', 'hogar-y-manualidades', 'jardineria'), ['manuales-y-formacion'], 'SEA_A_1698_06. Muestreo'),
-            ('estudio', ('estudio-y-trabajo', 'idiomas-y-lengua', ''), ['manuales-y-formacion'], 'Inglés B2'),
+    def test_manda_la_categoria_de_amazon(self):
+        """David, 27/12/2026: el canal copia la categoría de la web aunque la clasificación propia diga otra cosa."""
+        for esperado, ruta, gen in (
+            ('biografias', ('historia-y-ensayo', 'biografias-y-memorias', ''), ['historia']),
+            ('economia', ('estudio-y-trabajo', 'economia-y-empresa', ''), ['desarrollo-personal']),
+            ('ciencia', ('historia-y-ensayo', 'ciencia-y-tecnologia', 'fisica'), ['manuales-y-formacion']),
+            ('aventuras', ('novela', 'accion-y-aventura', ''), ['novela-historica', 'aventuras']),
+            ('ocio', ('estudio-y-trabajo', 'informatica', cc.VIDEOJUEGOS), ['guias-y-referencia']),
+            ('ciencia', ('estudio-y-trabajo', 'informatica', 'redes-y-administracion-de-sistemas'), ['guias-y-referencia']),
         ):
-            with self.subTest(titulo):
-                self.assertEqual(canal([ruta], propias, titulo), esperado)
-        self.assertEqual((cc.nombre_genero(juego, {}), cc.emoji(cc.clave_genero(juego))), ('Videojuegos', '🎮'))
+            with self.subTest(esperado, gen=gen):
+                self.assertEqual(canal([ruta], gen=gen), esperado)
+                self.assertEqual(canal([ruta], gen), esperado, 'sin revisar')
+        self.assertEqual((cc.nombre_genero(('estudio-y-trabajo', 'informatica', cc.VIDEOJUEGOS), {})), 'Videojuegos')
+
+    def test_solo_corrige_lo_evidente(self):
+        arte = ('historia-y-ensayo', 'arte-y-fotografia', 'diseno-y-moda')
+        contemporanea = ('novela', 'contemporanea-y-literaria', 'contemporanea')
+        for esperado, ruta, gen, pub, titulo in (
+            ('comic', arte, ['comic-y-novela-grafica', 'romance'], 'a', 'Blue Period'),
+            ('comic', arte, None, 'a', 'Uno 7 (Manga Shonen)'),
+            ('infantil-juvenil', ('novela', 'fantasia', ''), ['fantasia'], 'i', ''),
+            ('juvenil', ('infantil-y-juvenil', 'infantil', 'fantasia-y-ciencia-ficcion'), ['fantasia'], 'j', ''),
+            ('romantica', ('infantil-y-juvenil', 'juvenil', 'ficcion-literaria'), ['romance'], 'a', ''),
+            ('poesia', ('historia-y-ensayo', 'ensayo-y-critica-literaria', ''), ['poesia'], 'a', ''),
+            ('thriller', arte, ['misterio-y-thriller'], 'a', 'Una novela mal puesta'),
+            ('ensayo', ('novela', 'biografica-y-autoficcion', ''), ['ensayo', 'filosofia'], 'a', ''),
+            ('thriller', contemporanea, ['misterio-y-thriller'], 'a', 'La asistenta'),
+            ('historica', ('estudio-y-trabajo', 'universitarios', 'humanidades'), ['historia'], 'a', ''),
+            ('estudio', ('ocio-y-viajes', 'hogar-y-manualidades', 'jardineria'), ['manuales-y-formacion'], 'a', 'SEA_A_1698_06. Muestreo'),
+            ('estudio', ('historia-y-ensayo', 'politica', ''), ['manuales-y-formacion'], 'a', 'Temario 3 Auxiliares'),
+            ('ocio', ('estudio-y-trabajo', 'economia-y-empresa', ''), ['ocio-y-aficiones'], 'a', 'Uno | Colección Videojuegos'),
+        ):
+            with self.subTest(esperado, titulo=titulo, gen=gen):
+                self.assertEqual(canal([ruta], titulo=titulo, gen=gen, pub=pub), esperado)
+        self.assertEqual(canal([('historia-y-ensayo', 'politica', '')], titulo='La oposición al franquismo'), 'ensayo')
 
     def test_el_teatro_sin_revisar_va_a_teatro(self):
         """Comedias del Siglo de Oro que las reglas mandaban a Juvenil, Terror, Humor, Arte e Histórica."""
         for otra in ('juvenil', 'terror', 'humor', 'arte-y-diseno', 'historia'):
             with self.subTest(otra):
                 self.assertEqual(canal([('novela', 'clasicos', '')], [otra, 'tema-arte-y-diseno', 'teatro'], 'Una comedia'), 'poesia')
+
+    def test_la_correccion_deja_nota_y_lo_de_amazon_no(self):
+        tematicos = [g for g in GRUPOS.values() if g.get('rutas') and g['platform'] == 'telegram']
+        libro = {'title': 'Uno', 'rutas': [('historia-y-ensayo', 'arte-y-fotografia', '')], 'categories': []}
+        self.assertEqual(cc.nota_de(libro, tematicos), '')
+        self.assertEqual(cc.nota_de({**libro, 'veredicto': {'gen': ['comic-y-novela-grafica'], 'pub': 'a'}}, tematicos),
+                         'Uno: Amazon lo tiene en «Arte, cine y música»; publicado en «Cómic, manga y novela gráfica»')
 
     def test_cambiar_de_canal_no_repite_lo_ya_publicado(self):
         config = [c for c in canales() if c['group'] in {'ocio', 'estudio'}]
@@ -129,9 +120,9 @@ class CanalPorCategoria(unittest.TestCase):
         self.assertEqual(canal([('historia-y-ensayo', 'sociedad', 'psicologia')]), 'desarrollo-personal')
         self.assertEqual(canal([('historia-y-ensayo', 'sociedad', 'filosofia')]), 'ensayo')
 
-    def test_solo_novela_se_afina_con_las_categorias_antiguas_del_mismo_tipo(self):
+    def test_solo_novela_se_afina_con_el_genero_propio(self):
         self.assertEqual(canal([('novela', '', '')], ['misterio-y-thriller']), 'thriller')
-        self.assertEqual(canal([('novela', '', '')], ['ensayo']), 'ensayo')  # «Literatura y religión» no es una novela aunque Amazon lo ponga ahí
+        self.assertEqual(canal([('novela', '', '')], ['ensayo']), 'narrativa')  # sin revisar no se contradice a Amazon
 
     def test_sin_categoria_de_la_web_deciden_las_antiguas(self):
         self.assertEqual(canal([], ['poesia']), 'poesia')
