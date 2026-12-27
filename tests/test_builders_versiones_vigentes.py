@@ -42,7 +42,10 @@ class BuildersVersionesVigentesTest(unittest.TestCase):
     def test_scripts_citan_la_version_vigente(self):
         # Solo código versionado: con listar() exigía materializar lo generado y la puerta de la PR lo daba por
         # delegado, así que #3270 subió el atlas a ?v=6 sin tocar TRACKED_ASSETS y main quedó rojo (27/12).
-        ficheros = arbol_publicado.versionados(ROOT, 'scripts/*.py')
+        # Y las plantillas (como builder_sources): #3321 subió reading-catalogue.css a ?v=119 en
+        # scripts/templates/reading-catalogue.html.tmpl sin tocar TRACKED_ASSETS y las 64.000 fichas salían rojas.
+        ficheros = [*arbol_publicado.versionados(ROOT, 'scripts/*.py'),
+                    *arbol_publicado.versionados(ROOT, 'scripts/templates/*.tmpl')]
         textos = {f: (ROOT / f).read_text(encoding='utf-8') for f in ficheros if f and f not in EXENTOS and (ROOT / f).is_file()}
         self.assertTrue(textos)
         errores = desfases(textos, _tracked_assets())
