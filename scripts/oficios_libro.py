@@ -97,3 +97,49 @@ def personas(books, oficio, obra):
 def enlaces(gente):
     """{(oficio, nombre tal como sale en la ficha): página}, para enlazar desde la ficha de cada libro."""
     return {(p['oficio'], n): p['url'] for p in gente for n in p['formas']}
+
+
+# Quienes actúan, dirigen o ponen música en las películas y series de los libros (data/reading-pantalla.json).
+PANTALLA = {
+    'actores': {'base': '/recomendaciones/actores/', 'campo': 'reparto', 'uno': 'Reparto de películas y series', 'muchos': 'Actores y actrices', 'id': 'actor',
+                'titulo': 'Actores y actrices de películas y series basadas en libros', 'schema': 'Actor'},
+    'directores': {'base': '/recomendaciones/directores/', 'campo': 'direccion', 'uno': 'Dirección de cine y series', 'muchos': 'Directores', 'id': 'director',
+                   'titulo': 'Directores de películas y series basadas en libros', 'schema': 'Dirección'},
+    'musicos': {'base': '/recomendaciones/musicos/', 'campo': 'musica', 'uno': 'Música de películas y series', 'muchos': 'Músicos', 'id': 'musico',
+                'titulo': 'Músicos de películas y series basadas en libros', 'schema': 'Composición'},
+}
+
+
+def personas_pantalla(grupos, oficio):
+    """[{nombre, slug, url, piezas: [(pieza, grupo, papel)]}] de un oficio de PANTALLA. Con una sola película no hay página; con
+    dos, un actor la tiene si consta a quién interpreta. `grupos`: los de obras_pantalla.grupos (cada obra, sus piezas y libros)."""
+    datos, gente = PANTALLA[oficio], {}
+    # Una película repetida en dos grupos (el tomo y su saga) es del que tiene menos libros: «Las dos torres», de su tomo.
+    de_pieza = {}
+    for g in grupos:
+        for x in g['piezas']:
+            otro = de_pieza.get(x['id'])
+            if otro is None or len(g['libros']) < len(otro[1]['libros']):
+                de_pieza[x['id']] = (x, g)
+    for x, g in de_pieza.values():
+        for nombre in x.get(datos['campo']) or ():
+            slug = llave(nombre)
+            if not slug or slug == 'pagina' or len(nombre) > 60 or NO_PERSONA.search(nombre):
+                continue
+            p = gente.setdefault(slug, {'nombres': Counter(), 'piezas': []})
+            p['nombres'][nombre] += 1
+            p['piezas'].append((x, g, (x.get('papeles') or {}).get(nombre, '') if oficio == 'actores' else ''))
+    salida = []
+    for slug, p in gente.items():
+        if len(p['piezas']) < 2 or (oficio == 'actores' and len(p['piezas']) == 2 and not any(papel for _, _, papel in p['piezas'])):
+            continue
+        # Delante, la que se puede ver; después, con personaje y la más nueva.
+        piezas = sorted(p['piezas'], key=lambda x: (not x[0].get('asin'), not x[2], -x[0]['anio']))
+        salida.append({'nombre': p['nombres'].most_common(1)[0][0], 'slug': slug, 'url': datos['base'] + slug + '/', 'oficio': oficio,
+                       'piezas': piezas, 'formas': set(p['nombres'])})
+    return sorted(salida, key=lambda p: (-len(p['piezas']), p['slug']))
+
+
+def enlaces_pantalla(gente):
+    """{(campo de la pieza, nombre): página}, para enlazar cada nombre desde la película."""
+    return {(PANTALLA[p['oficio']]['campo'], n): p['url'] for p in gente for n in p['formas']}

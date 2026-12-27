@@ -106,6 +106,78 @@ html.v1 .section-context__links a[aria-current="page"]{
   color:var(--dp-context-ink,var(--dp-v4-blue-ink));
   font-weight:600;
 }
+/* Desplegables de «Catálogo» y «Autores»: el hueco de la flecha está desde el primer pintado; la pone buildLibraryMenus(). */
+html.v1 .section-context__links :is(a[href="/recomendaciones/"],a[href="/recomendaciones/autores/"]){padding-right:1.7rem}
+html.v1 .section-context__toggle{
+  align-self:stretch;
+  flex:none;
+  width:1.7rem;
+  margin-left:-1.7rem;
+  padding:0;
+  border:0;
+  background:none;
+  color:var(--dp-context-ink,var(--dp-v4-blue-ink));
+  cursor:pointer;
+}
+html.v1 .section-context__toggle::before{
+  content:"";
+  display:block;
+  width:.42rem;
+  height:.42rem;
+  margin:-.2rem auto 0;
+  border:solid currentColor;
+  border-width:0 1.5px 1.5px 0;
+  transform:rotate(45deg);
+  transition:transform 140ms ease;
+}
+html.v1 .section-context__toggle[aria-expanded="true"]::before{margin-top:.15rem;transform:rotate(225deg)}
+html.v1 .section-context__toggle:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+html.v1 .section-context__panel{
+  position:absolute;
+  top:100%;
+  left:0;
+  display:flex;
+  gap:1.6rem;
+  width:max-content;
+  max-width:100%;
+  max-height:min(72vh,34rem);
+  box-sizing:border-box;
+  padding:1.1rem 1.3rem 1.2rem;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  background:#fff;
+  border:1px solid var(--dp-v4-rule);
+  border-top:2px solid var(--dp-v4-blue-ink);
+  border-radius:0 0 10px 10px;
+  box-shadow:0 18px 40px rgba(27,25,23,.16);
+}
+html.v1 .section-context__panel[hidden]{display:none}
+html.v1 .section-context__panel p{
+  margin:0 0 .45rem;
+  color:var(--dp-v4-ink);
+  font:700 .7rem/1.3 var(--font-ui);
+  letter-spacing:.07em;
+  text-transform:uppercase;
+}
+html.v1 .section-context__panel ul{margin:0;padding:0;list-style:none}
+html.v1 .section-context__panel ul.is-wide{columns:2;column-gap:1.2rem}
+html.v1 .section-context__panel li{margin:0;break-inside:avoid}
+html.v1 .section-context__panel a{
+  display:block;
+  padding:.38rem .5rem;
+  margin-left:-.5rem;
+  border-radius:6px;
+  color:#3e3a35;
+  font:400 .9rem/1.3 var(--font-ui);
+  text-decoration:none;
+}
+html.v1 .section-context__panel a:hover,
+html.v1 .section-context__panel a:focus-visible,
+html.v1 .section-context__panel a[aria-current="page"]{background:var(--dp-v4-blue);color:var(--dp-v4-blue-ink)}
+@media (max-width:760px){
+  html.v1 .section-context__panel{flex-direction:column;gap:1rem;width:100%;max-height:70vh;padding:1rem 1rem 1.2rem;border-radius:0}
+  html.v1 .section-context__panel a{padding-block:.62rem}
+}
 html.v1[data-editorial-context="manecillas"]{--dp-context-hover:#eadedb;--dp-context-active:#e5d4d0;--dp-context-ink:#67473c}
 html.v1[data-editorial-context="samuel"]{--dp-context-hover:#d7e9ef;--dp-context-active:#c9e1e8;--dp-context-ink:var(--color-accent)}
 html.v1[data-editorial-context="obras"]{--dp-context-hover:#eee8dc;--dp-context-active:#e5ddcf;--dp-context-ink:#56473b}
@@ -288,6 +360,7 @@ html.v1 .editorial-media-slot>img{position:absolute;inset:0;width:100%;height:10
   html.v1 .section-context__inner{padding-inline:0;grid-template-columns:auto minmax(0,1fr)}
   html.v1 .section-context__title{padding-inline:.8rem;margin:0;font-size:.64rem;background:var(--dp-v4-stone-deep)}
   html.v1 .section-context__links a{padding-inline:.65rem;font-size:.8rem}
+  html.v1 .section-context__links :is(a[href="/recomendaciones/"],a[href="/recomendaciones/autores/"]){padding-right:1.7rem}
   html.v1 .v1-masthead{padding-top:1.65rem;padding-bottom:1.7rem}
   html.v1 .v1-masthead h1{font-size:clamp(1.95rem,8.4vw,2.55rem)}
   html.v1 .v1-masthead__lead{font-size:1rem}

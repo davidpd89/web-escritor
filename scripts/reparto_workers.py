@@ -95,6 +95,9 @@ CABECERAS_SITIO = ''.join(f'''
 /recomendaciones/tarjetas/*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
+/recomendaciones/menu.json
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 /*.txt
   Content-Type: text/plain; charset=utf-8
 

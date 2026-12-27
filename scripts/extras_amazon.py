@@ -237,7 +237,7 @@ def bloque(libro, tag, hoy):
 
 
 def _lista(nombres):
-    return nombres[0] if len(nombres) == 1 else ', '.join(nombres[:-1]) + (' e ' if re.match(r'h?i(?!e)', nombres[-1], re.I) else ' y ') + nombres[-1]
+    return nombres[0] if len(nombres) == 1 else ', '.join(nombres[:-1]) + (' e ' if re.match(r'(?:<[^>]+>)?h?i(?!e)', nombres[-1], re.I) else ' y ') + nombres[-1]
 
 
 def _duracion(minutos):
@@ -259,13 +259,18 @@ def titulo_seccion(libro):
     return que_son(en_pantalla(libro)['piezas']).capitalize()
 
 
-def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-ficha', a_la_vista=None):
-    """Una tarjeta por adaptación: qué es, de cuándo, quién la hizo, su texto propio ({id: texto}) y dónde verla."""
-    fichas = []
+def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-ficha', a_la_vista=None, gente=None):
+    """Una tarjeta por adaptación: qué es, de cuándo, quién la hizo, su texto propio ({id: texto}) y dónde verla. `gente`:
+    {(campo, nombre): página} de quienes tienen la suya."""
+    fichas, gente = [], gente or {}
+
+    def nombre(campo, n, papel=''):
+        url = gente.get((campo, n))
+        return (f'<a href="{url}">{escape(n)}</a>' if url else escape(n)) + (f' ({escape(papel)})' if papel else '')
     for p in piezas:
         papeles = p.get('papeles') or {}
-        nombres = {**p, 'reparto': [f'{n} ({papeles[n]})' if n in papeles else n for n in p.get('reparto') or ()]}
-        datos = [(k, _lista(nombres[c])) for k, c in (('Dirección', 'direccion'), ('Creación', 'creacion'), ('Reparto', 'reparto'), ('Música', 'musica')) if nombres.get(c)]
+        datos = [(k, _lista([nombre(c, n, papeles.get(n, '') if c == 'reparto' else '') for n in p[c]]))
+                 for k, c in (('Dirección', 'direccion'), ('Creación', 'creacion'), ('Reparto', 'reparto'), ('Música', 'musica')) if p.get(c)]
         meta = [p['tipo'], *([', '.join(p['pais'])] if p.get('pais') else []), *([_duracion(p['minutos'])] if p.get('minutos') and p['tipo'] not in SERIES else [])]
         boton = ''
         if p.get('asin') and tag:
@@ -276,7 +281,7 @@ def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-fi
         fichas.append(f'<li><h3>{escape(titulo_y_anio(p))}</h3><p class="bk-pantalla__meta">{escape(" · ".join(meta))}</p>'
                    + (f'<p class="bk-pantalla__original">Título original: {escape(p["original"])}</p>' if p.get('original') else '')
                    + (f'<p>{escape(texto)}</p>' if texto else '')
-                   + ('<dl>' + ''.join(f'<div><dt>{k}</dt><dd>{escape(v)}</dd></div>' for k, v in datos) + '</dl>' if datos else '') + boton + '</li>')
+                   + ('<dl>' + ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in datos) + '</dl>' if datos else '') + boton + '</li>')
     # Nunca un desplegable para una sola.
     vista = a_la_vista if a_la_vista and len(fichas) > a_la_vista + 1 else len(fichas)
     return (f'<ul>{"".join(fichas[:vista])}</ul>'
@@ -292,14 +297,14 @@ def lista_musica(musica, tag):
         f'<span><strong>Amazon Music</strong> {escape(m["titulo"])}<span class="sr-only"> (en Amazon; otra pestaña)</span></span></a>' for m in musica[:MAX_MUSICA]) + '</div>'
 
 
-def seccion(libro, titulo, tag, hoy, pagina=None):
+def seccion(libro, titulo, tag, hoy, pagina=None, gente=None):
     """Apartado de la ficha con cada adaptación; con `pagina`, el enlace a la de la obra."""
     hay = en_pantalla(libro)
     if not hay['piezas']:
         return ''
     mas = f'<p class="bk-pantalla__mas"><a class="text-action" href="{pagina}">Qué cambia entre el libro y la pantalla</a></p>' if pagina else ''
     return (f'<section class="bk-caja bk-pantalla" aria-labelledby="en-la-pantalla"><h2 id="en-la-pantalla">{escape(hay["saga"] or titulo)} en la pantalla</h2>'
-            + lista_piezas(hay['piezas'], tag, hoy, a_la_vista=A_LA_VISTA) + mas + '</section>')
+            + lista_piezas(hay['piezas'], tag, hoy, a_la_vista=A_LA_VISTA, gente=gente) + mas + '</section>')
 
 
 def pregunta(libro, titulo, hoy):
