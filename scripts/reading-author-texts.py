@@ -149,6 +149,17 @@ def biografia_editorial(a, mine, leer=None):
     return ''
 
 
+_CON_BIOGRAFIA = {}
+
+
+def con_biografia_editorial(a, mine):
+    """Se recuerda: pending() se recalcula a menudo y abrir las fichas de 10.000 autores lleva unos 6 segundos."""
+    key = (a['slug'], len(mine))
+    if key not in _CON_BIOGRAFIA:
+        _CON_BIOGRAFIA[key] = bool(biografia_editorial(a, mine))
+    return _CON_BIOGRAFIA[key]
+
+
 _BOOKS_BY_AUTHOR = {}
 
 
@@ -230,7 +241,8 @@ def eligible(a, books):
 
 
 def pending(data, books, authors, state=None, out=OUT, today=None):
-    """Autores sin texto vigente: primero los identificados (Wikidata o biografía de Amazon); entre ellos, los que tienen
+    """Autores sin texto vigente: primero los identificados (Wikidata, biografía de Amazon o, con novedad, la de su
+    editorial: 2.731 autores el 27/12, entre ellos Leonardo Padura, esperaban detrás de todos); entre ellos, los que tienen
     una novedad (el 82 % de los clics de Google es de libros de los últimos 90 días), los más valorados en Amazon y los de
     más libros. Hasta el 27/12 los de un solo libro, miles, iban por orden alfabético."""
     state = state or {}
@@ -253,7 +265,8 @@ def pending(data, books, authors, state=None, out=OUT, today=None):
         if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:
             continue
         mine = author_books(a, books)
-        rows.append((not (a.get('wikidata') or a.get('biografia_amazon')), not any(since <= (b.get('fecha_publicacion') or '') <= until for b in mine),
+        novedad = any(since <= (b.get('fecha_publicacion') or '') <= until for b in mine)
+        rows.append((not (a.get('wikidata') or a.get('biografia_amazon') or novedad and con_biografia_editorial(a, mine)), not novedad,
                      -len(str(max((votes.get(b.get('id')) or (0, 0))[1] for b in mine))), -len(mine), a['slug'], a))
     # Sin Wikidata suelen ser marcas o sellos (Disney, DK): van al final; si GPT no los identifica, no se publican.
     return [r[-1] for r in sorted(rows, key=lambda r: r[:-1])]
