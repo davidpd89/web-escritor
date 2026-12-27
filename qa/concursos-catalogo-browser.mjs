@@ -37,7 +37,7 @@ try {
     const lista = await visibles(page);
     assert.ok(lista.every((x) => !x.cierre || x.cierre >= radar.generated_for), 'se ve un concurso cerrado sin pedirlo');
     const fechas = lista.map((x) => x.cierre).filter(Boolean);
-    assert.deepEqual(fechas, [...fechas].sort(), 'no van por fecha de cierre');
+    assert.deepEqual(fechas, [...fechas].sort((a, b) => a.localeCompare(b)), 'no van por fecha de cierre');
     assert.equal(await page.locator('.section-context [aria-current="page"]').getAttribute('href'), '/convocatorias-escritores/');
     assert.equal((await page.locator('.section-context__title').textContent()).trim(), 'Herramientas', 'los concursos van en el menú de escritores');
     assert.equal(await page.locator('[data-radar-calendar]').getAttribute('href'), '/convocatorias-escritores/deadlines.ics');
