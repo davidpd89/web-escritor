@@ -41,6 +41,7 @@ def load_module(name, rel):
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import demanda_google  # noqa: E402
+import documentar_obras  # noqa: E402
 
 st = load_module('reading_screen_texts_for_places', 'scripts/reading-screen-texts.py')
 au, rt, catalogue = st.au, st.rt, st.catalogue
@@ -99,7 +100,8 @@ def tandas(books):
 
 
 def build_prompt(p):
-    return PROMPT.read_text(encoding='utf-8').replace('{{SLUG}}', p['slug']).replace('{{LIBROS}}', json.dumps(p['libros'], ensure_ascii=False, indent=1))
+    return PROMPT.read_text(encoding='utf-8').replace('{{SLUG}}', p['slug']).replace('{{LIBROS}}', json.dumps(p['libros'], ensure_ascii=False, indent=1)) \
+        + documentar_obras.apartado('lugares', {b['id']: b['titulo'] for b in p['libros']})
 
 
 def _lugar(x):
