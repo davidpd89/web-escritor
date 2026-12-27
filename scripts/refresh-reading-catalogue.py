@@ -1093,6 +1093,11 @@ AUTORES_DATOS = ('data/reading-authors.json', 'data/reading-authors-wikidata.jso
 # La fase va la última y precios agota el plazo antes: del 08/12 al 11/12 salió «plazo agotado tras 0/2627» y ningún
 # autor nuevo tuvo foto. Tiene siempre este rato, aunque el plazo común ya haya vencido: sobra para las altas de un día.
 AUTORES_MINIMO = 10 * 60
+# La identidad por lotes (100 autores por consulta) tiene este rato en el job Autores pendientes aunque haya una carga
+# esperando. El 26/12 cedió el turno antes del primer lote: miró 0 de 23.136, y 21.620 autores no se habían buscado nunca.
+# Acabado el atraso son unos segundos. 0 = sin rato propio (dentro de la carga, que tiene sus libros por publicar).
+LOTES_AUTORES = {'garantizado': 0}
+LOTES_AUTORES_JOB = 25 * 60
 
 
 def autores_refresh():
@@ -1114,7 +1119,9 @@ def autores_refresh():
     except Exception as exc:  # catalogo-estado ilegible no frena el resto de la pasada
         fotos_amazon = {'error': type(exc).__name__}
         print(f'::warning::Fotos de Amazon fallidas: {type(exc).__name__}: {exc}', flush=True)
-    stats = authors_enrich.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
+    garantia, inicio_wikidata = LOTES_AUTORES['garantizado'], time.monotonic()
+    propio = {'stop_lotes': lambda: plazo() and time.monotonic() - inicio_wikidata >= garantia} if garantia else {}
+    stats = authors_enrich.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True), **propio)
     stats['fotos_amazon'] = fotos_amazon
     try:  # los que Wikidata no casó: foto de cabecera de su Wikipedia, con el mismo plazo
         stats['fotos_wikipedia'] = author_photos.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
@@ -2201,6 +2208,7 @@ def autores_job(*, publish=False):
         return None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
     CEDER['si'] = Cesion()
+    LOTES_AUTORES['garantizado'] = LOTES_AUTORES_JOB
     # Las sinopsis, primero: iban las últimas y el 25/12 se quedaron en cero por falta de tiempo.
     caidas = sinopsis_del_job(config) + fichas_de_autor_y_sello()
     for fase, exc in caidas:
