@@ -41,7 +41,7 @@ De todos los que se abren se conserva la ficha. Los que ya se ven autopublicados
 **Orden (David, 26/12): presente, futuro y después pasado, agrupado por autor.** Es el mismo al leer fichas, al publicar y al escribir los textos:
 
 1. Lo que sale de hoy a 7 días; después, semana a semana.
-2. Lo ya salido, lo más reciente primero.
+2. Lo salido en los últimos 90 días (`RECIENTE`), lo más reciente primero: el 82 % de los clics de Google es de esos libros. Hasta el 27/12 eran 7 días y faltaban 1.583 de octubre a diciembre. Pasada la primera semana, solo en español y con portada.
 3. Del fondo, los más leídos de Amazon (50 opiniones o más, `MUY_LEIDO`), de más a menos opiniones: son los que la gente busca.
 4. El resto del fondo, autor por autor y todos sus libros seguidos: primero los autores con un libro más cercano a hoy y, dentro de la misma semana, los más leídos (número de opiniones).
 
