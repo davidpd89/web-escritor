@@ -42,7 +42,8 @@ class Detector(unittest.TestCase):
         for sello in ('Independently Published', 'Sello: Independently Published', 'Lulu.com', 'Lulu Press, Inc.',
                       'Createspace Independent Publishing Platform', 'Amazon KDP', 'Self Publisher', 'Autoeditado',
                       'Grupo Editorial Círculo Rojo', 'Bubok Publishing', 'Palibrio',
-                      'PublishDrive', 'Bookmundo', 'Lucid Page Media', 'tiptop', 'Luprion', 'EduMaterial'):
+                      'PublishDrive', 'Bookmundo', 'Lucid Page Media', 'tiptop', 'Luprion', 'EduMaterial',
+                      'Editorial Letra Minúscula', 'Mascarón de Proa', 'Edición Punto Didot'):
             self.assertTrue(auto.motivo(libro(editorial=sello)), sello)
 
     def test_isbn_de_autor_editor_y_asin_sin_isbn(self):

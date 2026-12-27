@@ -31,7 +31,12 @@ PLATAFORMAS = SELLOS_DE_PAGO + (
     'selfpublishing', 'kindle direct',
     # 26/12: plataformas que faltaban y sellos que fabrican en serie (Lucid Page Media: 71 libros de 71 autores en dos
     # meses; Tiptop: «El libro no oficial del váter para fans de…», uno por grupo de música).
-    'publishdrive', 'bookmundo', 'lucid page media', 'tiptop', 'luprion', 'edumaterial')
+    'publishdrive', 'bookmundo', 'lucid page media', 'tiptop', 'luprion', 'edumaterial',
+    # 27/12: su propia ficha de sello, investigada en internet, dice que se dedican a la autoedición (Letra Minúscula tenía 194
+    # libros a la vista). Las que combinan edición propia y servicios (NPQ, Cuatro Hojas, Ediquid) no entran.
+    'editorial letra minuscula', 'editorial musa', 'mascaron de proa', 'uno editorial', 'esstudio ediciones', 'authors crib',
+    'libros para el infinito', 'editorial autores de argentina', 'circulo lector', 'punto didot', 'liber factory',
+    'editorial portable', 'editorial anafora', 'rubric', 'imprimelibros')
 # 978-84-09: la Agencia del ISBN lo asigna a autores-editores (autoedición), sin sello que respalde la ficha.
 ISBN_AUTOR_EDITOR = ('9788409',)
 # Un sello con nombre de empresa no es el autor firmando como editor («Susaeta Ediciones», «RBA Coleccionables»).
