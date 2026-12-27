@@ -5074,8 +5074,20 @@ def _related_head(pool, book, wanted, own_public, age, authors, weight):
     return heapq.nsmallest(RELATED_HEAD,ranked)
 
 
+@functools.lru_cache(maxsize=None)
+def entrega(title):
+    """Números de entrega de los paréntesis. Penguin mete la edición dentro del de la saga («(Trilogía Original Mistborn:
+    edición ilustrada 1)»): edition_subject lo descarta entero y, sin el 1, dos ediciones del mismo tomo parecían dos
+    obras y se recomendaban juntas (la carga 52030764875 cayó por eso, 27/12/2026). El número final se conserva."""
+    numeros = tuple(re.findall(r'\d+', edition_subject(title)))
+    if numeros:
+        return numeros
+    marcados = (a or b for a, b in BRACKETS.findall(_plain(title)))
+    return tuple(p.split()[-1] for p in marcados if EDITION_WORDS.search(p) and re.fullmatch(r'\d{1,3}', p.split()[-1]))
+
+
 def related_work(b):
-    return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
+    return (frozenset(b['autores']),edition_key(b['titulo']),entrega(b['titulo']))
 
 
 def same_work_as(anchor,other):
