@@ -83,8 +83,9 @@ class Cableado(unittest.TestCase):
         self.assertIn('catalogue_mode', previa['outputs'])
         # Se busca el checkout por su acción, no por posición: el paso de borrador (ADR 0008 F2) va antes.
         checkout = [p for p in previa['steps'] if str(p.get('uses', '')).startswith('actions/checkout')]
-        self.assertEqual(len(checkout), 1)
-        self.assertEqual(checkout[0].get('with', {}).get('fetch-depth'), 2)
+        self.assertTrue(checkout)
+        for paso in checkout:  # el segundo intento (26/12) trae lo mismo que el primero
+            self.assertEqual(paso.get('with', {}).get('fetch-depth'), 2, paso.get('name'))
 
     def test_el_humo_corre_solo_con_modo_y_tras_construir(self):
         humo = self.jobs['catalogo-humo']

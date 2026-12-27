@@ -1727,8 +1727,6 @@ class Client(unittest.TestCase):
         self.assertEqual((out['peticiones'], out['nodos_leidos'], out['errores']), (1, 1, 0))
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class PublisherKey(unittest.TestCase):
@@ -1954,3 +1952,7 @@ class ReenlazarPublicados(unittest.TestCase):
     def test_aplicar_lo_ejecuta_en_la_carga(self):
         fuente = (Path(__file__).resolve().parents[1] / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8')
         self.assertIn("repairs = reparar_local(catalogue, root, resolve=publisher_for, skip=set(added))", fuente)
+
+
+if __name__ == '__main__':
+    unittest.main()

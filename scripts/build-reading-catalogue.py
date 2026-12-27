@@ -38,6 +38,7 @@ from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
 import reading_cover_store as cover_store
 import reading_evidence
+from texto_sin_puestos import sin_puestos
 import edicion_especial
 import seo_grupos
 import portada_provisional
@@ -1120,9 +1121,15 @@ def book_meta_description(data, b):
         seen = {}
         for x in books:
             seen.setdefault(visible_meta(meta_synopsis(x)), set()).add(x['id'])
-        _SHARED_META.update(key=key, shared={text for text, ids in seen.items() if len(ids) > 1})
+        shared = {text for text, ids in seen.items() if len(ids) > 1}
+        titled = Counter(visible_meta(x['titulo'] + ': ' + meta_synopsis(x)) for x in books if visible_meta(meta_synopsis(x)) in shared)
+        _SHARED_META.update(key=key, shared=shared, titled={text for text, n in titled.items() if n > 1})
     text = meta_synopsis(b)
-    return b['titulo'] + ': ' + text if visible_meta(text) in _SHARED_META['shared'] else text
+    if visible_meta(text) not in _SHARED_META['shared']:
+        return text
+    titled = b['titulo'] + ': ' + text
+    # Mismo título y misma contracubierta («Fuente Ovejuna» para ESO en dos ISBN, 26/12): la distingue su edición.
+    return edition_meta(b) if visible_meta(titled) in _SHARED_META['titled'] and (b.get('isbn13') or '').strip() else titled
 TEXTS_DIR = 'data/reading-texts'
 OWN_TEXTS = {}
 # Títulos visibles de cada módulo de orientación (scripts/reading-texts.py decide cuáles admite cada familia).
@@ -1176,6 +1183,9 @@ def load_own_texts(root):
             texto = publishable_prose(x.get('texto', ''))
             if texto is None:
                 print(f"::warning::{path.name}: bloque {x['modulo']} retirado (marcado, nombres internos o tildes sin arreglo)", flush=True)
+                continue
+            # La comparación con otros libros no se toca: sus enlaces se casan con los títulos que nombra.
+            if x['modulo'] != 'lecturas_afines' and not (texto := sin_puestos(texto)):
                 continue
             blocks.append({**x, 'texto': texto})
         if blocks:
@@ -1485,7 +1495,7 @@ def saga_schema(b, saga, canonical):
         return {'isPartOf': {'@type': 'BookSeries', '@id': canonical + '#saga', 'name': saga['nombre']},
                 **({'position': i + 1} if i is not None else {})}
     if b.get('saga_amazon'):
-        return {'isPartOf': {'@type': 'BookSeries', '@id': canonical + '#saga', 'name': b['saga_amazon']['nombre']},
+        return {'isPartOf': {'@type': 'BookSeries', '@id': canonical + '#saga', 'name': amazon_saga_name(b)},
                 **({'position': b['saga_amazon']['numero']} if b['saga_amazon'].get('numero') else {})}
     return {}
 
@@ -2831,6 +2841,11 @@ def book_faq(b, data=None):
     if included(b, 'ebook'):
         faq.append((f'¿Está {title} en Kindle Unlimited?', 'Sí: Amazon lo ofrecía dentro de Kindle Unlimited el '
                     + fecha_es(b['formatos_en_suscripcion']['ebook']) + '. Conviene confirmarlo en su ficha, porque el catálogo cambia.'))
+    # «Título + pdf gratis» es la búsqueda de Google con más clics por impresión (7,4 %, 26/12/2026): se contesta con lo legal.
+    if (any(o['formato'] == 'ebook' for o in prices) or included(b, 'ebook')) and is_released(b, HOY or site_clock.site_today().isoformat()):
+        faq.append((f'¿Se puede leer {title} gratis o en PDF?', 'Aquí no enlazamos copias en PDF. En digital está en Kindle, y Amazon suele dejar leer una muestra gratis antes de comprarlo.'
+                    + (' Con Kindle Unlimited se lee sin pagarlo aparte.' if included(b, 'ebook') else '')
+                    + ' En España, tu biblioteca pública puede tenerlo en préstamo gratuito en eBiblio.'))
     if b.get('narradores'):
         long = f' y dura {duracion_texto(b["duracion_audiolibro_min"])}' if b.get('duracion_audiolibro_min') else ''
         faq.append((f'¿Quién narra el audiolibro de {title}?', f'Lo narra{"n" if len(b["narradores"]) > 1 else ""} {_spanish_list(b["narradores"])}{long}.'))
@@ -4583,9 +4598,9 @@ def isbn_facts_block(data, b, _pilot=False):
             facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {place + 1} de {len(saga['libros'])} de la saga «{esc(saga['nombre'])}».</p>")
     elif (amz := b.get('saga_amazon')) and amz.get('numero'):
         de = f" de {amz['total']}" if amz.get('total') else ''
-        facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {amz['numero']}{de} de la saga «{esc(amz['nombre'])}».</p>")
+        facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {amz['numero']}{de} de la saga «{esc(amazon_saga_name(b))}».</p>")
     elif amz:
-        facts.append(f"<p>{esc(display_title(b['titulo']))} forma parte de la serie «{esc(amz['nombre'])}».</p>")
+        facts.append(f"<p>{esc(display_title(b['titulo']))} forma parte de la serie «{esc(amazon_saga_name(b))}».</p>")
     pool = related_pool(data)
     if CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and b['id'] in pool['cats']:
         near = related_reciprocal(data, pool)[b['id']][0][:2]
@@ -4780,9 +4795,9 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
-    if (series_page := saga_page_of(data, b)) and not saga and b.get('saga_amazon') and schema['@graph'][0].get('isPartOf', {}).get('name') == b['saga_amazon']['nombre']:
+    if (series_page := saga_page_of(data, b)) and not saga and b.get('saga_amazon') and schema['@graph'][0].get('isPartOf', {}).get('name') == amazon_saga_name(b):
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
     if faq:
         schema['@graph'].append(edition_faq_schema(canonical,faq))
@@ -5353,18 +5368,31 @@ def author_carousel(data, book):
     return carousel('author-books', 'Otros libros de ' + book['autores'][0], 'Otros libros del autor', 'del autor', [(x, None) for x in books], authors=False, full=True) if books else ''
 
 
+def biography_source_line(a):
+    """La línea «Nota biográfica: …» con su enlace y su licencia; vacía si el autor no tiene nota con fuente."""
+    if not a.get('biografia_breve') or not a.get('biografia_fuente_url'):
+        return ''
+    label = 'Nota biográfica: ' + esc(a.get('biografia_fuente_nombre') or 'editorial')
+    if not third_party_links.dead(a['biografia_fuente_url']):
+        label = '<a href="' + esc(a['biografia_fuente_url']) + '" target="_blank" rel="noopener noreferrer">' + label + ' ↗' + NEW_TAB + '</a>'
+    return '<p class="catalogue-source">' + label + (' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '') + '</p>'
+
+
 def author_about(b):
-    """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Solo con
-    texto propio del autor."""
+    """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Sin texto
+    propio, las de su nota biográfica, con la fuente a la vista; sin ninguna de las dos no sale."""
     a = _author_by_name(author_records()).get(b['autores'][0]) if b.get('autores') else None
     if a is None or a['nombre'] in COLLECTIVE_AUTHORS:
         return ''
     intro = ((AUTHOR_TEXTS.get(a['slug']) or {}).get('intro') or '').strip()
+    source = '' if intro else biography_source_line(a)
+    if not intro and source:
+        intro = a['biografia_breve'].strip()
     if not intro:
         return ''
-    text = ' '.join(re.split(r'(?<=[.!?])\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
+    text = ' '.join(re.split(r'(?<=[.!?])(?<!\b[A-ZÁÉÍÓÚÑ]\.)\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
     return ('<section class="bk-caja bk-autor" aria-labelledby="sobre-autor">' + author_photo(a) + '<div><h2 id="sobre-autor">Sobre ' + esc(a['nombre']) + '</h2><p>' + esc(text)
-            + '</p><p><a href="' + author_url(a) + '">Todos sus libros y por dónde empezar</a></p></div></section>')
+            + '</p>' + source + '<p><a href="' + author_url(a) + '">Todos sus libros y por dónde empezar</a></p></div></section>')
 
 
 # «Por dónde empezar» en la ficha (David, 23/12): qué leer primero de la saga o del autor de este libro. Solo con
@@ -5956,7 +5984,18 @@ def _join_titles(titles, last=' y '):
     return titles[0] if len(titles) == 1 else ', '.join(titles[:-1]) + last + titles[-1]
 
 
-def author_seo(a, selected, own, genres, has_bio, person_like):
+def author_saga_names(data, a, selected):
+    """[(saga, entregas)] del autor para su título en Google, de más a menos libros. Solo sagas con página y de una o dos firmas:
+    Amazon llama saga también a colecciones de editorial («Andanzas», «Contraluz»), donde firman muchos."""
+    count = {}
+    for b in selected:
+        s = saga_page_of(data, b)
+        if s and len(s['autores']) <= 2 and a['nombre'] in s['autores'] and _saga_name_key(s['nombre']) != _saga_name_key(a['nombre']):
+            count[s['slug']] = (s['nombre'].strip(), len(s['entregas']))
+    return sorted(count.values(), key=lambda x: (-x[1], x[0]))
+
+
+def author_seo(a, selected, own, genres, has_bio, person_like, sagas=()):
     """(title, description) de la ficha de autor, con lo que se busca («libros de X», «X libros en orden», «por dónde
     empezar con X») y datos propios de la persona (oficio, títulos, sagas, editorial) en vez de una plantilla común."""
     name = a['nombre']
@@ -5973,6 +6012,12 @@ def author_seo(a, selected, own, genres, has_bio, person_like):
     def fit(options, limit):
         return next((o for o in options if o and len(o) <= limit), options[-1])
 
+    # «Orden» y nombre de saga es lo que se busca de un autor de series, y con la frase común el CTR era del 0,84 % en la
+    # posición 8 (Search Console, 24/12): el título dice qué sagas son.
+    names = [s for s, _ in sagas]
+    in_order = [o for o in ('Libros de ' + name + ' en orden: ' + tail for tail in
+                            ([names[0] + ', ' + names[1] + ' y más'] if len(names) > 2 else []) + ([_join_titles(names[:2])] if len(names) > 1 else [])
+                            + ([names[0] + ' y más'] if len(names) > 1 else []) + names[:1]) if len(o) <= 60]
     if own:
         starts = [_short_title(x['titulo']) for x in own.get('por_donde_empezar', [])]
         starts = [s for s in starts if s][:3]
@@ -5982,7 +6027,7 @@ def author_seo(a, selected, own, genres, has_bio, person_like):
                     for n in (3, 2, 1) if len(starts) >= n for r in (rest, ' Orden de lectura y biografía.')]
                    + [name + ': libros en orden de publicación, por dónde empezar' + (', sagas' if saga else '') + ' y biografía.'], 158)
         years = (' (' + a['nacimiento'][:4] + '–' + a['fallecimiento'][:4] + ')') if a.get('fallecimiento') and a.get('nacimiento') else ''
-        title = fit([name + years + ': libros en orden' + (', sagas' if saga else '') + ' y por dónde empezar',
+        title = fit(in_order[:1] + [name + years + ': libros en orden' + (', sagas' if saga else '') + ' y por dónde empezar',
                      name + years + ': libros en orden y por dónde empezar', name + ': libros en orden y biografía'], 60)
         return title, meta
     if not person_like:
@@ -6004,7 +6049,11 @@ def author_seo(a, selected, own, genres, has_bio, person_like):
     meta = fit([lead + _some(titles, n) + '. Sinopsis, novedades' + tail_bio + ' y dónde comprarlos.' for n in (3, 2, 1) if len(titles) >= n]
                + ['Libros de ' + name + ': ' + _join_titles(titles[:n]) + '. Sinopsis' + tail_bio + ' y dónde comprarlos.' for n in (2, 1) if len(titles) >= n]
                + ['Libros de ' + name + ': ' + str(len(selected)) + ' títulos con sinopsis, novedades' + tail_bio + ' y dónde comprarlos.'], 158)
-    title = fit(['Libros de ' + name + ': ' + _some(titles, n) for n in (2, 1) if len(titles) >= n]
+    if names:
+        listed = [s + ' (' + str(n) + ' libros)' for s, n in sagas]
+        meta = fit(['Libros de ' + w + ' en orden: ' + _some(listed, n) + '. Sinopsis, novedades' + tail_bio + ' y dónde comprarlos.'
+                    for n in (3, 2, 1) for w in (who, name) if len(listed) >= n] + [meta], 158)
+    title = fit(in_order[:1] + ['Libros de ' + name + ': ' + _some(titles, n) for n in (2, 1) if len(titles) >= n]
                 + ['Libros de ' + name + (' y biografía' if has_bio else ': títulos y novedades')], 60)
     return title, meta
 
@@ -6104,8 +6153,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     if own:
         bio=own['intro']
         has_bio=True
-    bio_label='Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'editorial')
-    biography_source='' if own else ('<p class="catalogue-source">'+(bio_label if third_party_links.dead(a['biografia_fuente_url']) else '<a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">'+bio_label+' ↗'+NEW_TAB+'</a>')+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
+    biography_source='' if own else biography_source_line(a)
     context='<section aria-labelledby="author-context"><h2 id="author-context">Su obra en este catálogo</h2><p>'+esc(summary)+'</p>'
     if topics:
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()))
@@ -6141,7 +6189,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     count_anchor='#author-books' if items else ('#author-upcoming' if coming else '')
     count_html=('<a href="'+count_anchor+'">'+count_text+'</a>') if count_anchor else count_text
     breakdown_html=('<span class="catalogue-author-breakdown"> · '+str(len(upcoming))+(' próxima edición' if len(upcoming)==1 else ' próximas ediciones')+'</span>') if upcoming else ''
-    life=life_line(a) if person_like else ''
+    life=life_line(a,birthplace=True) if person_like else ''
     chips=''.join('<li><a href="'+tag_href(g)+'"'+genre_attr([g])+'>'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
     cta=('<p class="catalogue-author-cta"><a class="catalogue-buy-link" href="'+esc(amazon_author_destination(a,selected))+'"'+sponsored+'>'+amazon_author_label(a,selected)+' <span aria-hidden="true">↗</span>'+NEW_TAB+'</a></p>') if person_like else ''
     photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+'</figure>') if person_like else ''
@@ -6176,11 +6224,15 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
           +hero+toc+before+shelves+books_html
           +extra+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
           +(author_photo_credit_line(a) if photo and a.get('foto') else '')+'</main>')
-    person={'@type':'Person' if person_like else 'Organization','@id':base+'#person','name':a['nombre'],'url':base,'description':bio}
+    person={'@type':'Organization' if es_organizacion(a) else 'Person','@id':base+'#person','name':a['nombre'],'url':base,'description':bio}
     if a.get('nacimiento'):
         person['birthDate']=a['nacimiento']
     if a.get('fallecimiento'):
         person['deathDate']=a['fallecimiento']
+    if person_like and a.get('lugar_nacimiento'):
+        person['birthPlace']={'@type':'Place','name':a['lugar_nacimiento']}
+    if person_like and (country:=nombre_de_lugar(a.get('pais') or '')):
+        person['nationality']={'@type':'Country','name':country}
     if a.get('foto'):
         person['image']=photo_object(a)
     if genres and person_like:
@@ -6204,7 +6256,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         graph.append({'@type':'ItemList','@id':canonical+'#libros','name':'Libros de '+a['nombre'],'numberOfItems':len(selected),
                       'itemListElement':[{'@type':'ListItem','position':i,'url':SITE+url(b)} for i,b in enumerate(listed,1)]})
     schema={'@context':'https://schema.org','@graph':graph}
-    title,meta=author_seo(a,selected,own,genres,has_bio,person_like)
+    title,meta=author_seo(a,selected,own,genres,has_bio,person_like,author_saga_names(data,a,selected))
     if not first:
         title=a['nombre']+': página '+str(page_number)
         meta='Página '+str(page_number)+' de '+str(pages)+' de los libros de '+a['nombre']+' en el catálogo, de los más recientes a los más antiguos.'
@@ -6566,10 +6618,21 @@ def build_amazon_sagas(books, anchor):
                     parent[root(i)] = root(first_by_author[name])
                 else:
                     first_by_author[name] = i
+        # «Vicente Raga» y «Vicente Raga Segarra» firman la misma serie: dentro de una misma saga son la misma persona.
+        signed = {name: set(_saga_name_key(name).split()) for name in first_by_author}
+        for name, words in signed.items():
+            for other, longer in signed.items():
+                if len(words) > 1 and words < longer:
+                    parent[root(first_by_author[name])] = root(first_by_author[other])
         components = {}
         for i, b in enumerate(members):
             components.setdefault(root(i), []).append(b)
-        for comp in components.values():
+        # Amazon pone a «Los héroes del Olimpo» (Riordan) en «Mile High» (Tomforde): entre homónimas, si los títulos de
+        # una dicen la serie y los de otra no la nombran nunca, la que no la nombra no tiene página.
+        says = {i: any(key in _saga_name_key(b['titulo']) for b in comp) for i, comp in components.items()}
+        for i, comp in components.items():
+            if any(says.values()) and not says[i]:
+                continue
             by_number = {}
             for b in comp:
                 by_number.setdefault(b['saga_amazon']['numero'], []).append(b)
@@ -6593,7 +6656,8 @@ def build_amazon_sagas(books, anchor):
                 for a in b['autores']:
                     authors[a] = authors.get(a, 0) + 1
             name = sorted(names.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
-            sagas.append({'nombre': name, 'slug': slugify(name), 'entregas': entries,
+            shown = orden_sagas.nombre_saga(name, [x for b in comp for x in (b['titulo'], b.get('sinopsis'), *b['autores'])]) or name
+            sagas.append({'nombre': shown, 'slug': slugify(name), 'entregas': entries,  # la dirección no cambia
                           'autores': [a for a, _ in sorted(authors.items(), key=lambda kv: (-kv[1], kv[0]))]})
     used = set()
     for saga in sorted(sagas, key=lambda s: (s['slug'], s['autores'][0] if s['autores'] else '')):
@@ -6605,7 +6669,15 @@ def build_amazon_sagas(books, anchor):
             slug, n = f'{base}-{n}', n + 1
         used.add(slug)
         saga['slug'] = slug
+    named = Counter(s['nombre'].casefold() for s in sagas)
+    for saga in sagas:
+        saga['homonima'] = named[saga['nombre'].casefold()] > 1
     return sorted(sagas, key=lambda s: s['slug'])
+
+
+def amazon_saga_name(b):
+    """La serie de Amazon de este libro como se enseña: «Los chicos de Tommen», no «CHICOS DE TOMMEN, LOS»."""
+    return orden_sagas.nombre_saga(b['saga_amazon']['nombre'], (b['titulo'], b.get('sinopsis'), *b['autores'])) or b['saga_amazon']['nombre']
 
 
 def amazon_sagas(data):
@@ -6669,7 +6741,7 @@ def render_saga(saga, data, template):
     authors = [a for a in saga['autores'] if a not in COLLECTIVE_AUTHORS][:3]
     by = (' de ' + _spanish_list(authors)) if authors else ''
     heading = 'Saga ' + name + ': orden de lectura'
-    title = name + ': orden de lectura de la saga'
+    title = name + (by if saga.get('homonima') else '') + ': orden de lectura de la saga'
     summary = ('Orden de lectura de la saga «' + name + '»' + by + ': ' + str(count) + ' libros en castellano en el catálogo, '
                'por su número de tomo, con edición, fecha y precio de cada uno.')
     meta_summary = saga_meta_description(name, authors, count)
@@ -7063,6 +7135,12 @@ def build_amazon_categories(data, books):
             genres.append(child)
         item['generos'] = sorted(genres, key=lambda c: (-len(c['libros']), c['nombre'].casefold(), c['slug']))
         tree.append(item)
+    # Dos tipos con un género del mismo nombre («Europea» en Poesía y en Teatro, carga del 26/12) daban el mismo título.
+    repeated = Counter(g['title'] for t in tree for g in t['generos'])
+    for t in tree:
+        for g in t['generos']:
+            if repeated[g['title']] > 1:
+                g['title'] += ' (' + t['nombre'] + ')'
     return tree
 
 
@@ -7393,6 +7471,19 @@ def first_sentence(text, limit=160):
 AUTHOR_TAG = 'davidporto-21'
 # Obras colectivas, no personas: tienen ficha, pero no tarjeta de autor (ni foto, ni página de autor en Amazon).
 COLLECTIVE_AUTHORS = frozenset({'Varios autores', 'Anónimo'})
+# Firmas que no son una persona (27/12: unas 60, en 700 libros: Susaeta, Disney, Departamento de Documentación Iberley…). Las
+# marcas sin una palabra que las delate van por su nombre; «Company» suelto no vale: Flavia Company es escritora.
+MARCAS_FIRMANTES = frozenset({'Disney', 'Walt Disney', 'Marvel', 'DK', 'Bluey', 'Hasbro', 'Netflix', 'Nickelodeon', 'Lefebvre', 'Mattel', 'LEGO',
+                              'The Pokémon Company', 'Wizards of the Coast', 'National Geographic', 'Magicbox', 'IAEA', 'Great Minds'})
+FIRMA_DE_ORGANIZACION = re.compile(
+    r'^(?:equipo|departamento|editorial|ediciones|grupo|instituto|universidad|ministerio|fundaci[oó]n|asociaci[oó]n|museo|colectivo|real academia|academia)\s+\S'
+    r'|\S\s+(?:S\.?L\.?U?|S\.A\.(?:C\.)?|Inc|Ltd|Books|Publishing|Entertainment|Studios|Editorial|Ediciones|Publications)\.?$', re.I)
+
+
+def es_organizacion(a):
+    """Si quien firma es un sello, una marca o una institución: va a Google como Organization, no como persona."""
+    nombre = a['nombre']
+    return a.get('entidad') == 'organizacion' or nombre in COLLECTIVE_AUTHORS or nombre in MARCAS_FIRMANTES or bool(FIRMA_DE_ORGANIZACION.search(nombre))
 
 
 def slugify(text):
@@ -7414,13 +7505,14 @@ def life_date_label(value):
     return f'{d.day} de {MONTHS_ES[d.month]} de {d.year}'
 
 
-def life_line(a):
+def life_line(a, birthplace=False):
     born, died = life_date_label(a.get('nacimiento')), life_date_label(a.get('fallecimiento'))
+    place = birthplace and a.get('lugar_nacimiento') or ''
     if born and died:
-        return born + ' – ' + died
+        return (place + ', ' if place else '') + born + ' – ' + died
     if died:
         return 'Falleció: ' + died
-    return ('Nació: ' + born) if born else ''
+    return 'Nació: ' + ', '.join(x for x in (place, born) if x) if born or place else ''
 
 
 def author_century(a):

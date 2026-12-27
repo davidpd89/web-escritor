@@ -10,7 +10,7 @@ pasaba a ficha: el radar tenía 165 fichas pero solo 10 abiertas. Este script ci
   mayoría de las palabras del título. Si no, la candidata se queda fuera y se informa el motivo.
 - Los campos salen de la candidata (Convoca, CC BY 4.0; BDNS; BOE) y de lo que la página confirma. La cuota solo es 0
   si la fuente la declara gratuita y las bases no piden pago; si no consta, queda en null («no consta»).
-- eligibility, prize y submission_mode quedan vacíos: no se deducen.
+- eligibility, prize y submission_mode salen de Convoca cuando los da; si no, quedan vacíos: no se deducen.
 
 Las fichas entran publicadas con verified_at = hoy; a partir de ahí las mantiene reverify_radar.py (renueva o deja
 caducar a los 30 días). Lo que no se confirma queda en el informe para revisión.
@@ -29,6 +29,7 @@ import time
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,7 +56,7 @@ ARRANQUE = re.compile(r'\b(?:Podr[áa]n?|Pueden?|Abiert[oa]|Dirigid[oa]|Destinad
 # Géneros del descubridor -> etiqueta pública (la que ya usan las fichas hechas a mano).
 GENEROS = {'cuento': 'cuento', 'relato': 'relato', 'microrrelato': 'microrrelato', 'poesia': 'poesía',
            'novela': 'novela', 'ensayo': 'ensayo', 'teatro': 'teatro', 'comic': 'cómic', 'periodismo': 'periodismo',
-           'no_ficcion': 'no ficción', 'infantil': 'literatura infantil y juvenil'}
+           'no_ficcion': 'no ficción', 'traduccion': 'traducción', 'infantil': 'literatura infantil y juvenil'}
 # Pago en las bases: importe junto a «cuota/derechos/tasa de inscripción/participación/lectura».
 _IMPORTE = r'[1-9]\d*(?:[.,]\d+)?\s*(?:€|euros?\b|eur\b|usd\b|us\$|\$)'
 PAGO = re.compile(r'(?:(?:cuota|derechos?|tasa|precio|coste)\s+de\s+(?:inscripci[oó]n|participaci[oó]n|lectura)'
@@ -81,6 +82,21 @@ def bloqueada(cand: dict) -> str:
     return ''
 
 
+# Género que nombra el título («Concurso de Relatos Breves»), cuando la fuente no lo clasifica.
+GENERO_EN_TEXTO = (('microrrelato', r'micro-?r?relat|microcuent'), ('poesía', r'poesia|poemas?|haiku|versos'),
+                   ('novela', r'novelas?'), ('teatro', r'teatro|microteatro|dramaturg'), ('ensayo', r'ensayos?'),
+                   ('cuento', r'cuentos?'), ('relato', r'relatos?|narrativa|narracion'), ('traducción', r'traduccion'),
+                   ('cómic', r'comics?|historieta'), ('periodismo', r'periodis'))
+CITAS_MIN = 3  # en unas bases, el género de verdad se repite; una mención suelta no basta
+
+
+def generos_del_texto(texto: str, minimo: int = 1) -> list[str]:
+    """Géneros nombrados al menos `minimo` veces. Un «concurso de microrrelatos» no es además de relatos."""
+    t = _norm(texto)
+    out = [g for g, patron in GENERO_EN_TEXTO if len(re.findall(rf'\b(?:{patron})', t)) >= minimo]
+    return out[:3]
+
+
 def generos(cand: dict) -> list[str]:
     micro = 'microrrelat' in _norm(cand.get('title', ''))
     out = []
@@ -91,7 +107,7 @@ def generos(cand: dict) -> list[str]:
             etiqueta = 'microrrelato'
         if etiqueta and etiqueta not in out:
             out.append(etiqueta)
-    return out
+    return out or generos_del_texto(cand.get('title', ''))
 
 
 def tipo(cand: dict) -> str:
@@ -179,7 +195,29 @@ def requisitos(pagina: str) -> str:
     if len(frase) > ELEGIBILIDAD_MAX:
         corte = frase.rfind(' ', 0, ELEGIBILIDAD_MAX - 1)
         frase = frase[:corte if corte > 0 else ELEGIBILIDAD_MAX - 1].rstrip(' ,;:') + '…'
-    return frase[:1].upper() + frase[1:]
+    # Unas bases en PDF parten las frases («N participar en el concurso todos…»): si no arranca como un requisito, no se copia.
+    return frase[:1].upper() + frase[1:] if ARRANQUE.match(frase[:1].upper() + frase[1:]) or REQUISITO.match(frase) else ''
+
+
+CAMPOS_FUENTE = ('prize', 'eligibility', 'submission_mode')
+
+
+def completar(data: dict, payload: dict, hoy: date) -> int:
+    """Rellena premio, requisitos y envío que falten en las fichas abiertas con lo que Convoca da de la misma edición
+    (mismo premio y mismo cierre). Nunca cambia un dato ya escrito."""
+    indice = [(disc.tokens(i.get('title', '')), (i.get('source_url') or '').rstrip('/'), i.get('deadline') or '', i)
+              for i in data.get('items', []) if (i.get('deadline') or '') >= hoy.isoformat()]
+    n = 0
+    for item in payload.get('contests') or []:
+        urls = [item.get('source_url'), (item.get('bases_reading') or {}).get('document_url')]
+        mismas = [e for e in indice if e[2] == item.get('deadline')]
+        entrada = disc.match_known(item.get('title') or '', [u for u in urls if u and not disc.is_aggregator(u)], mismas)
+        if not entrada:
+            continue
+        nuevos = {k: v for k, v in disc.datos_convoca(item).items() if not entrada[3].get(k)}
+        entrada[3].update(nuevos)
+        n += bool(nuevos)
+    return n
 
 
 def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
@@ -193,16 +231,18 @@ def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
         return None, 'sin plazo'
     if (date.fromisoformat(cand['deadline']) - hoy).days < DIAS_MIN:
         return None, 'cierra en menos de una semana'
+    if cand['official_url'].startswith('http://'):  # casi todas responden también por HTTPS: si no, la descarga falla
+        cand = {**cand, 'official_url': 'https://' + cand['official_url'][len('http://'):]}
     if not cand['official_url'].startswith('https://'):
         return None, 'la URL oficial no es HTTPS'
-    gen = generos(cand)
-    if not gen:
-        return None, 'sin género literario reconocible'
     try:
         pagina = fetch(cand['official_url'])
     except Exception as e:  # noqa: BLE001 - cualquier fallo de red deja la candidata fuera, nunca dentro
         return None, f'fuente inaccesible: {str(e)[:60]}'
     texto = rv._texto(pagina) if '<' in pagina else pagina.lower()
+    gen = generos(cand) or generos_del_texto(texto, CITAS_MIN)
+    if not gen:
+        return None, 'sin género literario reconocible'
     if not rv.fecha_en_texto(pagina, cand['deadline']):
         return None, rv.motivo_sin_plazo(pagina, cand['deadline'])
     # «Hasta el 31 de enero» sin año confirma el día, pero no la edición: sin el año del plazo en ninguna parte de
@@ -237,7 +277,10 @@ def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
     if not ficha['organizer']:
         return None, 'sin organizador'
     if any(f.startswith(RESTRINGIDA) for f in cand.get('flags', [])) or cand.get('restricted'):
-        ficha['eligibility'] = requisitos(pagina) or ELEGIBILIDAD_GENERICA
+        ficha['eligibility'] = cand.get('eligibility') or requisitos(pagina) or ELEGIBILIDAD_GENERICA
+    for campo in CAMPOS_FUENTE:
+        if cand.get(campo):
+            ficha.setdefault(campo, cand[campo])
     return ficha, ''
 
 
@@ -294,19 +337,25 @@ def main() -> int:
     hoy = date.fromisoformat(args.today) if args.today else site_today()
     path = DATA
     data = json.loads(path.read_text(encoding='utf-8'))
+    pedir = lru_cache(maxsize=None)(disc.get_json)  # Convoca se usa dos veces: altas y datos que faltan
     if args.candidatas:
         candidatas = json.loads(Path(CANDIDATAS).read_text(encoding='utf-8'))['candidates']
     else:
-        candidatas = disc.discover(data, disc.get_json, hoy)['candidates']
+        candidatas = disc.discover(data, pedir, hoy)['candidates']
     inicio = time.monotonic()
     informe = promover(data, candidatas, hoy)
-    if informe['altas']:
+    try:
+        informe['completadas'] = completar(data, pedir(disc.CONVOCA_URL), hoy)
+    except (OSError, ValueError) as e:  # sin Convoca, las altas siguen
+        print(f'::warning::no se completan datos con Convoca: {type(e).__name__}')
+        informe['completadas'] = 0
+    if informe['altas'] or informe['completadas']:
         tmp = path.with_suffix('.json.tmp')  # un corte a mitad no deja el JSON del radar truncado
         tmp.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
         tmp.replace(path)
     if args.informe:
         Path(INFORME).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
-    print(f"altas={len(informe['altas'])} descartes={len(informe['descartes'])} "
+    print(f"altas={len(informe['altas'])} descartes={len(informe['descartes'])} completadas={informe['completadas']} "
           f"segundos={time.monotonic() - inicio:.0f}")
     return 0
 

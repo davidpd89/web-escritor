@@ -258,5 +258,23 @@ class PaginasSagaTest(unittest.TestCase):
         self.assertLessEqual(builder.saga_shelves(data, books, 1).count('</h2>'), 1)
 
 
+    def test_homonimas_mal_atribuidas_y_misma_persona(self):
+        """Carga del 26/12: «Mile High» de Riordan (dato erróneo de Amazon) y «Vicente Raga» / «Vicente Raga Segarra»
+        daban dos páginas con el mismo título cada una."""
+        una, otra = ('Liz Prueba',), ('Rick Prueba',)
+        books = [self.book(f'Rozando el cielo {n} (Mile High {n})', 'Mile High', n, authors=una) for n in (1, 2, 3)]
+        books += [self.book(f'Los héroes del Olimpo {n}', 'Mile High', n, authors=otra) for n in (1, 2, 3)]
+        books += [self.book(f'Las doce puertas {n}', 'Las doce puertas', n, authors=('Vicente Raga',)) for n in (1, 2, 3)]
+        books += [self.book(f'Las doce puertas libro {n}', 'Las doce puertas', n, authors=('Vicente Raga Segarra',)) for n in (3, 4, 5)]
+        books += [self.book(f'Norte {n}', 'Norte', n, authors=(quien,)) for quien in ('Ana Prueba', 'Luis Prueba') for n in (1, 2, 3)]
+        data = self.data(books)
+        sagas = {s['slug']: s for s in builder.amazon_sagas(data)}
+        self.assertEqual(sorted(sagas), ['las-doce-puertas', 'mile-high', 'norte', 'norte-luis-prueba'])
+        self.assertEqual(sagas['mile-high']['autores'], ['Liz Prueba'])
+        self.assertEqual(len(sagas['las-doce-puertas']['entregas']), 5)
+        titulos = [re.search('<title>(.*?)</title>', builder.render_saga(s, data, self.template))[1] for s in sagas.values()]
+        self.assertEqual(len(set(titulos)), len(titulos), titulos)
+
+
 if __name__ == '__main__':
     unittest.main()

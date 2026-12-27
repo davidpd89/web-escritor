@@ -104,8 +104,6 @@ class BuiltHubTests(unittest.TestCase):
         self.assertNotIn('Grupo ANAYA', html)
 
 
-if __name__ == '__main__':
-    unittest.main()
 
 
 class GenreSectionTests(unittest.TestCase):
@@ -124,3 +122,7 @@ class GenreSectionTests(unittest.TestCase):
         self.assertEqual(heads, ['novela', 'cocina', 'otros'])
         self.assertLess(html.index('data-section-head="novela"'), html.index('value="fantasia"'))
         self.assertIn('data-section="cocina"><input type="checkbox" id="genero=cocina"', html)
+
+
+if __name__ == '__main__':
+    unittest.main()

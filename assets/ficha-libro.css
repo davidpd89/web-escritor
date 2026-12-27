@@ -74,7 +74,7 @@ html.v1 .bk .bk-prueba::before{width:24px;height:24px;background:var(--bk-oro);}
 html.v1 .bk .bk-prueba::after{content:"→" / "";margin-left:auto;color:var(--bk-oro);font-weight:700;}
 html.v1 .bk .bk-prueba strong{display:block;font-size:.9rem;}
 html.v1 .bk .catalogue-translations{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--bk-linea);}
-html.v1 .bk .catalogue-translations h3{color:var(--bk-gris);font:700 .8rem/1.4 var(--font-ui);letter-spacing:0;text-transform:none;}
+html.v1 .bk .catalogue-translations h2{color:var(--bk-gris);font:700 .8rem/1.4 var(--font-ui);letter-spacing:0;text-transform:none;}
 html.v1 .bk .bk-compra .catalogue-translations ul{display:flex;flex-wrap:wrap;gap:.1rem 1rem;}
 
 /* Los textos solo para lector de pantalla van en posición absoluta: sin esto se salían de las filas y ensanchaban la página. */
@@ -105,7 +105,8 @@ html.v1 .bk .bk-autor{display:flex;flex-wrap:wrap;align-items:center;gap:1.3rem;
 html.v1 .bk .bk-autor .catalogue-author-photo{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;}
 html.v1 .bk .bk-autor>:last-child{flex:1 1 9rem;min-width:0;}
 html.v1 .bk .bk-autor p{margin-top:.35rem;font-size:.93rem;line-height:1.55;}
-html.v1 .bk .bk-autor p+p{font-weight:700;}
+html.v1 .bk .bk-autor p+p:last-child{font-weight:700;}
+html.v1 .bk .bk-autor .catalogue-source{margin:0;font-size:.78rem;}
 
 /* Carruseles. */
 html.v1 .bk .catalogue-related{margin:0 0 2.2rem;padding:0;border:0;}
@@ -191,6 +192,6 @@ html.v1 .bk .bk-preguntas .catalogue-author-start li{margin:0 0 .6rem;padding:0;
   .bk-fija>span{display:-webkit-box;flex:1 1 0;min-width:0;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;}
   html.v1 .bk-fija a.catalogue-buy-link{letter-spacing:0;text-transform:none;flex:none;width:auto;min-height:44px;padding:.5rem 1rem;border-radius:8px;}
   /* Los botones flotantes suben para no taparla. */
-  html.v1 body:has(.bk-fija:not([hidden])) :is(.assistant-widget,.dp-telegram-fab,.dp-guia-boton,.dp-guia-aviso){bottom:calc(76px + env(safe-area-inset-bottom));}
+  html.v1[data-compra-fija] :is(.assistant-widget,.dp-telegram-fab,.dp-guia-boton,.dp-guia-aviso){bottom:calc(76px + env(safe-area-inset-bottom));}
 }
 @media print{html.v1 .bk :is(.bk-pestanas,.catalogue-genre-channel,.bk-mas__boton){display:none;}html.v1 .bk [data-recorte]{display:block;}}
