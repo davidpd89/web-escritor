@@ -26,7 +26,7 @@ import re
 import sys
 import time
 import unicodedata
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -267,8 +267,10 @@ def pending(data, books, authors, state=None, out=OUT, today=None):
             continue
         mine = author_books(a, books)
         novedad = any(since <= (b.get('fecha_publicacion') or '') <= until for b in mine)
+        # 27/12: 3.000 autores empataban (una novedad, sin valoraciones) y salían por orden alfabético: primero la más próxima a hoy.
+        lejos = min((abs((date.fromisoformat(f) - today).days) for b in mine if len(f := b.get('fecha_publicacion') or '') == 10), default=9999)
         rows.append((not (a.get('wikidata') or a.get('biografia_amazon') or novedad and con_biografia_editorial(a, mine)), not novedad,
-                     -len(str(max((votes.get(b.get('id')) or (0, 0))[1] for b in mine))), -len(mine), a['slug'], a))
+                     -len(str(max((votes.get(b.get('id')) or (0, 0))[1] for b in mine))), -len(mine), lejos // 7, a['slug'], a))
     # Sin Wikidata suelen ser marcas o sellos (Disney, DK): van al final; si GPT no los identifica, no se publican.
     return [r[-1] for r in sorted(rows, key=lambda r: r[:-1])]
 

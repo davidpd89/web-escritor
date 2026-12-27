@@ -36,3 +36,12 @@ def test_novedad_con_biografia_de_su_editorial_no_espera_al_final(monkeypatch, t
         orden = [a['nombre'] for a in m.pending({'libros': books}, books, authors, {}, tmp_path, date(2026, 12, 27))]
         assert orden == ['Leonardo Padura', 'Abel Antiguo', 'Marca Sin Identificar']
     assert sorted(leidos) == ['leonardo-padura', 'marca-sin-identificar']  # una vez cada uno
+
+
+def test_a_igualdad_primero_la_novedad_mas_proxima(monkeypatch, tmp_path):
+    fechas = {'Ana': '2026-10-05', 'Bea': '2026-12-24', 'Zoe': '2026-12-26'}
+    books = [{'id': n, 'titulo': n, 'autores': [n + ' Ruiz'], 'fecha_publicacion': f, 'estado': 'publicado'} for n, f in fechas.items()]
+    authors = [{'nombre': n + ' Ruiz', 'slug': n.lower() + '-ruiz', 'wikidata': 'Q1'} for n in fechas]
+    monkeypatch.setattr(m.catalogue, 'audit_ratings', dict)
+    orden = [a['slug'] for a in m.pending({'libros': books}, books, authors, {}, tmp_path, date(2026, 12, 27))]
+    assert orden == ['bea-ruiz', 'zoe-ruiz', 'ana-ruiz']
