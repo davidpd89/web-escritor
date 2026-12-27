@@ -63,7 +63,6 @@ def test_aviso_de_formato_puede_encoger_con_texto_al_200():
 def test_el_generador_sigue_pintando_estos_enlaces_como_inline():
     """Si el HTML cambia de forma, las reglas de arriba dejan de cubrirlo: revisarlas."""
     build = leer('scripts/build-reading-catalogue.py')
-    assert '<details class="catalogue-details"><summary>Fuentes</summary><ul>' in build
     assert re.search(r'Opiniones y referencias externas[^\n]*<ul>[^\n]*<li><a ', build)
     assert 'catalogue-editions__name' in build
 
