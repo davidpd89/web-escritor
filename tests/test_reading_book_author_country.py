@@ -31,7 +31,7 @@ class AuthorCountryTest(unittest.TestCase):
         rows = source[source.index('def technical_rows('):source.index('def data_strip(')]
         self.assertIn("'País del autor'", rows)
         self.assertIn("author_countries(b)", rows)
-        self.assertIn("'nationality':{'@type':'Country','name':a['pais']}", render)
+        self.assertIn("'nationality':{'@type':'Country','name':nombre_de_lugar(a['pais'])}", render)
 
 
 if __name__ == '__main__':

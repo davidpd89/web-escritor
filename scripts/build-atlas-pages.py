@@ -807,8 +807,8 @@ def other_pages(atlas: Atlas, cities: list[dict]) -> list[tuple[str, dict]]:
 def render_city_hub(atlas: Atlas, cities: list[dict]) -> str:
     brc = _brc()
     title = "Atlas literario: ciudades, autores y libros | David Porto Díaz"
-    description = (f"{len(cities)} ciudades con los autores que nacieron o vivieron en ellas, los libros que se ambientan "
-                   "allí y los lugares que salen en sus páginas. Filtra por país y busca por autor o libro.")
+    description = (f"{len(cities)} ciudades con sus autores, los libros que se ambientan allí y los lugares que salen "
+                   "en sus páginas. Filtra por país y busca por autor o libro.")
     countries: dict[str, str] = {}
     counts: dict[tuple, int] = {}
     for c in cities:

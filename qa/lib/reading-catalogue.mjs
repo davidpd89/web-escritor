@@ -43,9 +43,12 @@ export function esProvisional(book) {
   try { host = new URL(book.portada_fuente_url || '').hostname; } catch { host = ''; }
   return COVER_HOSTS.includes(host) || String(book.autorizacion_o_base_uso || '').startsWith(GENERATED_BASIS);
 }
+// Título de trabajo de la editorial («Untitledja4687»): no sale hasta tener el bueno (portada_provisional.con_titulo_provisional).
+const TITULO_PROVISIONAL = /^untitled ?[a-z]{0,6}\d{3,}$/i;
 export function enLaWeb(book) {
   // Ni autopublicados (KDP, Lulu, autor-editor; David, 23/12): `autopublicado: true` lo deriva la carga.
-  return book.estado === 'publicado' && book.autopublicado !== true && !esProvisional(book);
+  return book.estado === 'publicado' && book.autopublicado !== true && !esProvisional(book)
+    && !TITULO_PROVISIONAL.test(String(book.titulo || '').trim());
 }
 
 // Tarjetas por página del catálogo estático: se lee del generador para que los QA no se queden con un número viejo
