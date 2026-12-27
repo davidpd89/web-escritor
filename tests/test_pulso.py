@@ -284,6 +284,18 @@ class PrDirty(unittest.TestCase):
         self.assertTrue(bien)
         self.assertEqual(estado['dirty'], {})
 
+    def test_pr_retenida_con_no_fusionar_no_avisa(self):
+        # 27/12 lote 0519: #3268 «NO FUSIONAR: falta que David vea las capturas» avisaba en DIRTY sin pedir nada.
+        retenida = dict(self.pr(3268), body='**NO FUSIONAR: falta que David vea las capturas.**\n\nPR 2...')
+        normal = dict(self.pr(8), body='Arregla algo.')
+        _, _, estado = self.vuelta([retenida, normal], {})
+        bien, texto, estado = self.vuelta([retenida, normal], estado)
+        self.assertFalse(bien)
+        self.assertIn('#8', texto)
+        self.assertNotIn('3268', texto)
+        bien, _, _ = self.vuelta([retenida], estado)
+        self.assertTrue(bien)
+
     def test_el_aviso_no_se_repite_si_nada_cambia(self):
         _, _, estado = self.vuelta([self.pr(7)], {})
         bien, texto, estado = self.vuelta([self.pr(7)], estado)
