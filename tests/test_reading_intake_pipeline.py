@@ -265,6 +265,16 @@ class ContractTests(unittest.TestCase):
             self.assertTrue(builder.author_in_title(x, t), t)
             self.assertLessEqual(len(t), 75, t)
 
+    def test_two_editions_are_told_apart_by_publisher_not_isbn(self):
+        largo = 'Antifrágil: Las cosas que se benefician del desorden y del azar'
+        a = {**self.book, 'id': 'a', 'isbn13': '9788408149637', 'autores': ['Nassim Nicholas Taleb'], 'titulo': largo, 'editorial': 'Booket'}
+        b = {**a, 'id': 'b', 'isbn13': '9788449330674', 'editorial': 'Ediciones Paidós'}
+        self.assertEqual([builder.book_title(x, [a, b]) for x in (a, b)],
+                         ['Antifrágil · Nassim Nicholas Taleb · Booket', 'Antifrágil · Nassim Nicholas Taleb · Ediciones Paidós'])
+        # Mismo sello: el título no basta para distinguirlas y vuelve el ISBN.
+        c = {**a, 'id': 'c', 'isbn13': '9788408149999'}
+        self.assertIn('9788408149637', builder.book_title(a, [a, c]))
+
     def test_special_edition_title_never_collides_with_the_plain_edition(self):
         plain = {**self.book, 'id': 'a', 'titulo': 'La señora Dalloway', 'autores': ['Virginia Woolf']}
         special = {**plain, 'id': 'b', 'titulo': 'La señora Dalloway (edición especial limitada con cantos tintados)'}

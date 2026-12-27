@@ -36,6 +36,26 @@ def answer(**over):
     return t
 
 
+class SellosDelDirectorioTest(unittest.TestCase):
+    """27/12: Alfaguara, Planeta o Grijalbo no tenían historia: el carril no veía sus libros."""
+
+    def test_los_sellos_del_directorio_tambien_esperan_texto(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'data').mkdir()
+            (root / 'data/reading-publishers.json').write_text(json.dumps({'schema_version': 1, 'editoriales': [PUB]}), encoding='utf-8')
+            (root / 'data/editoriales.json').write_text(json.dumps({'publishers': [
+                {'slug': 'casa-sur', 'name': 'Casa Sur', 'group': 'Casa Sur · Grupo Faro', 'publish': True},
+                {'slug': 'sello-norte', 'name': 'Repetido', 'publish': True}]}), encoding='utf-8')
+            comun = {'estado': 'publicado', 'autores': ['Ana Prueba'], 'fecha_publicacion': '2026-01-01'}
+            data = {'libros': [{**comun, 'id': 'a', 'titulo': 'Uno', 'editorial_slug': 'casa-sur'},
+                               {**comun, 'id': 'b', 'titulo': 'Dos', 'editorial_slug': 'casa-sur'},
+                               {**comun, 'id': 'c', 'titulo': 'Tres', 'editorial_catalogo_slug': 'sello-norte'}]}
+            _, books, publishers = rpt.context(root, data)
+            self.assertEqual([(p['slug'], p['grupo'], len(rpt.publisher_books(p, books))) for p in publishers],
+                             [('sello-norte', 'Grupo Faro', 1), ('casa-sur', 'Grupo Faro', 2)])
+
+
 class ValidateTest(unittest.TestCase):
     def test_valid_answer_is_cleaned(self):
         text, errors = rpt.validate(PUB, answer(), year=2026)

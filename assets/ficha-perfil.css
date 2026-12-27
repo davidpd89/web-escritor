@@ -7,6 +7,17 @@ html.v1 main.bk-perfil .catalogue-book-layout{grid-template-columns:200px minmax
 html.v1 .bk-perfil .catalogue-cover-panel .catalogue-author-photo{width:200px;max-width:100%;box-shadow:0 10px 28px rgba(21,28,41,.18);}
 html.v1 .bk-perfil .catalogue-cover-panel .catalogue-author-photo--initials{font-size:3.4rem;}
 html.v1 .bk-perfil .catalogue-cover-panel .catalogue-book-cover{display:block;width:100%;height:auto;}
+/* Sello sin logo (remate 2): abanico con sus tres libros más vendidos, en el mismo ancho que la foto del autor. Cada
+   portada en un marco 2:3 con object-fit:cover, que recorta el margen blanco de las portadas cuadradas (Ivrea), así que
+   la sombra va pegada a la portada. El más vendido, el primero, delante y en el centro; los giros no salen del recuadro. */
+html.v1 .bk-perfil .bk-abanico{position:relative;width:200px;max-width:100%;aspect-ratio:1;margin:0;padding:0;list-style:none;}
+html.v1 .bk-perfil .bk-abanico li{position:absolute;top:8%;width:52%;transform-origin:50% 100%;}
+html.v1 .bk-perfil .bk-abanico li:nth-child(1){left:24%;top:0;z-index:3;}
+html.v1 .bk-perfil .bk-abanico li:nth-child(2){left:12%;z-index:2;transform:rotate(-9deg);}
+html.v1 .bk-perfil .bk-abanico li:nth-child(3){right:12%;z-index:1;transform:rotate(9deg);}
+html.v1 .bk-perfil .bk-abanico a{display:block;}
+html.v1 .bk-perfil .bk-abanico a:focus-visible{outline:2px solid var(--catalogue-blue);outline-offset:2px;}
+html.v1 .bk-perfil .catalogue-cover-panel .bk-abanico .catalogue-book-cover{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:0 6px 16px rgba(21,28,41,.22);}
 html.v1 .bk-perfil .bk-firma{gap:.1rem .9rem;color:var(--bk-gris);font:400 .92rem/1.5 var(--font-ui);}
 html.v1 .bk-perfil .bk-firma :is(.catalogue-author-life,.catalogue-author-count){margin:0;color:var(--bk-gris);font:400 .92rem/1.5 var(--font-ui);}
 html.v1 .bk-perfil .bk-firma .catalogue-author-count a{color:var(--catalogue-blue);font-weight:700;}
@@ -46,6 +57,11 @@ html.v1 .bk-perfil .bk-plegada .catalogue-details{margin-top:.8rem;}
    fecha y sus enlaces. La rejilla dejaba una fila con uno o dos libros sueltos y alargaba mucho la página. */
 html.v1 .bk-perfil .bk-fila .catalogue-grid:has(>.catalogue-card[data-card="libro"]){grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:200px;gap:1rem;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:.6rem;scroll-snap-type:x proximity;scrollbar-width:thin;}
 html.v1 .bk-perfil .bk-fila .catalogue-grid>li{scroll-snap-align:start;}
+/* Remate 2: las flechas del carrusel de la ficha de libro (mismo JS), a la derecha del título; solo salen si la fila
+   no cabe, y en el móvil se esconden como allí (se desliza con el dedo). */
+html.v1 .bk-perfil .bk-fila .catalogue-related__head{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;min-height:44px;margin-bottom:.8rem;}
+html.v1 .bk-perfil .bk-fila .catalogue-related__head h2{margin:0;}
+html.v1 .bk-perfil .bk-fila .catalogue-grid:focus-visible{outline:2px solid var(--catalogue-blue);outline-offset:2px;}
 
 /* Sello: autores con más libros y géneros que publica, con su recuento. */
 html.v1 .bk-perfil .bk-ranking{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(15rem,100%),1fr));gap:.25rem 1.5rem;font:400 .92rem/1.5 var(--font-ui);}

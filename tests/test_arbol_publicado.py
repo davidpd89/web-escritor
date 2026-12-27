@@ -16,6 +16,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,6 +56,9 @@ def _git(cwd, *args):
 
 class Repo(unittest.TestCase):
     def setUp(self):
+        siempre = unittest.mock.patch.dict(os.environ, CONSTRUIR_SIEMPRE="1")  # el builder de estas pruebas es de mentira
+        siempre.start()
+        self.addCleanup(siempre.stop)
         self.dir = Path(tempfile.mkdtemp())
         _git(self.dir, 'init', '-q')
         for rel in ('index.html', 'libros/index.html', 'recomendaciones/a/index.html', 'recomendaciones/año.html',
@@ -154,6 +158,15 @@ class Repo(unittest.TestCase):
                        capture_output=True, check=True)
         self.assertEqual((self.dir / 'data/content-registry.json').read_text(encoding='utf-8'), '{"v": 1}')
         self.assertTrue((self.dir / 'assets/page-order.generated.js').exists())
+
+    def test_en_un_pc_sin_memoria_no_construye_la_web_por_sorpresa(self):
+        with unittest.mock.patch.dict(os.environ):
+            os.environ.pop('GITHUB_ACTIONS', None)
+            os.environ.pop('CONSTRUIR_SIEMPRE', None)
+            self.assertFalse(arbol_publicado.cabe_en_local(1500))
+            self.assertTrue(arbol_publicado.cabe_en_local(9000))
+            os.environ['GITHUB_ACTIONS'] = 'true'
+            self.assertTrue(arbol_publicado.cabe_en_local(1500))
 
     def test_en_ci_avisa_en_el_resumen_del_job(self):
         _git(self.dir, 'rm', '-r', '-q', '--cached', 'assets/page-order.generated.js')

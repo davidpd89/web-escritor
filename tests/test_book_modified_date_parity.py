@@ -10,6 +10,8 @@ import portada_provisional  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 
 class Schemas(HTMLParser):
+    SOLO = ('script',)
+
     def __init__(self):
         super().__init__()
         self.capture = False

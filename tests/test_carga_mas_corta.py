@@ -249,10 +249,38 @@ class RepasosDespuesDePublicar(unittest.TestCase):
         llamadas = []
         with patch.object(refresh, 'fichas_de_autor_y_sello', lambda: llamadas.append('fichas') or []), \
                 patch.object(refresh, 'sinopsis_guardadas', lambda: 0), \
+                patch.object(refresh, 'altas_de_autor', lambda: llamadas.append('altas')), \
                 patch.object(refresh, 'assemble', lambda report, **k: llamadas.append('assemble') or 'ok'):
             refresh.publicar_recuperado({'new_books': ['isbn-1'], 'updated_books': [], 'stats': {}})
             refresh.publicar_recuperado({'new_books': [], 'updated_books': [], 'stats': {}})
-        self.assertEqual(llamadas, ['assemble', 'fichas', 'assemble'])
+        self.assertEqual(llamadas, ['altas', 'assemble', 'fichas', 'assemble'])
+
+    def test_los_autores_del_lote_recuperado_tienen_su_ficha_sin_red(self):
+        """52030764875 (27/12): «72 Kilos» llegó con dos libros y sin ficha, y el contrato falló en cada vuelta."""
+        refresh = self.refresh
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            ruta = root / 'data/reading-authors.json'
+            ruta.write_text(json.dumps({'autores': []}), encoding='utf-8')
+            hechas = []
+
+            def altas(payload, raiz, hoy):
+                self.assertEqual(raiz, root)
+                payload['autores'].append({'nombre': '72 Kilos'})
+                return {'altas': 1, 'actualizados': 0}
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'altas', altas), \
+                    patch.object(refresh.authors_enrich, 'run', side_effect=AssertionError('sin búsquedas')), \
+                    patch.object(refresh.git_estado, 'foto', lambda *a: {}), \
+                    patch.object(refresh.git_estado, 'restaurar', lambda *a: hechas.append('deshecho')), \
+                    patch.object(refresh.reading_quarantine.build, 'load_author_records', lambda p: hechas.append('validado')), \
+                    redirect_stdout(io.StringIO()):
+                refresh.altas_de_autor()
+                self.assertEqual(hechas, ['validado'])
+                self.assertEqual(json.loads(ruta.read_text(encoding='utf-8'))['autores'], [{'nombre': '72 Kilos'}])
+                with patch.object(refresh.authors_enrich, 'altas', side_effect=ValueError('roto')):
+                    refresh.altas_de_autor()  # no tumba la carga
+            self.assertEqual(hechas, ['validado', 'deshecho'])
 
     def test_las_sinopsis_van_en_el_job_de_autores(self):
         self.assertIn('sinopsis_del_job(config) + fichas_de_autor_y_sello()', self.fuente)

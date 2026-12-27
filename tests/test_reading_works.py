@@ -74,6 +74,23 @@ class WorksRegistryTest(unittest.TestCase):
         self.assertEqual(estado([book('a', 'La sombra del viento', 'Ruiz'), book('b', 'La sombra del viento (Booket)', 'Ruiz')]), ['verificada'])
         self.assertEqual(estado([book('a', 'El nombre de la rosa', 'Eco'), book('b', 'El nombre de la rosa (Lumen)', 'Eco')]), ['verificada'])
 
+    def test_dos_colecciones_de_editorial_no_parten_la_obra(self):
+        '''27/12: «Mamá está dormida (Novela)» de Booket y «(Autores Españoles e Iberoamericanos)» de Planeta eran dos obras.'''
+        otros = [book(f'o{i}', f'Libro {t} ({c})', autor=f'Autor {t}') for i, (t, c) in enumerate(
+            (t, c) for t in ('uno', 'dos', 'tres') for c in ('Novela', 'Iberoamericanos', 'Tus Libros-Selección', 'Tomo I', 'Tomo II', 'Manga Shonen'))]
+        obra = [book('a', 'Dormida (Novela)', 'Huerta'), book('b', 'Dormida (Iberoamericanos)', 'Huerta'),
+                book('c', 'Dormida (Clásicos a Medida)', 'Huerta'), book('d', 'Dormida (pack con: Dormida | Otra) (Novela)', 'Huerta'),
+                book('e', 'Dormida (Tus Libros-Selección)', 'Huerta')]
+        aparte = [book('t1', 'Comentario (Tomo I)', 'Yebra'), book('t2', 'Comentario (Tomo II)', 'Yebra'),
+                  book('q1', 'Manual (Química)', 'Rodrigo'), book('q2', 'Manual (Hostelería)', 'Rodrigo'),
+                  book('m1', 'Hero (novela) (Manga Shonen)', 'Kohei'), book('m2', 'Hero (Manga Shonen)', 'Kohei')]
+        self.addCleanup(builder.learn_collections, [])
+        self.assertEqual(len(builder.group_editions(obra[:2])), 2)  # sin catálogo no se sabe que son colecciones
+        builder.learn_collections(otros + obra + aparte)
+        found = works.groups(obra + aparte, builder)
+        self.assertEqual([[b['id'] for b in g] for g in found], [['a', 'b', 'e']])
+        self.assertEqual(works.state(found[0], works.plain_title(builder)), 'verificada')
+
     def test_json_ld_solo_para_obras_verificadas_con_dos_ediciones_publicadas(self):
         books = [book('a', '1984'), book('b', '1984 (Bolsillo)'), book('x', 'Isla'), book('y', 'Isla (Bolsillo)'), book('z', 'Sola')]
         registry = {'ediciones': {'a': 'w_000001', 'b': 'w_000001', 'x': 'w_000002', 'y': 'w_000002', 'z': 'w_000003'},
