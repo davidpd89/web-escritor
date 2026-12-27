@@ -38,6 +38,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import confirmar_fallos  # noqa: E402
 import gh_listas  # noqa: E402
+import git_estado  # noqa: E402
 
 FLUJO = 'main-contratos.yml'
 ACTIVOS = ('in_progress', 'queued', 'waiting', 'pending', 'requested')
@@ -298,9 +299,7 @@ def limpiar_arbol(raiz, imprimir=print):
     """Deja el checkout como estaba antes de repetir los contratos. Alguno reconstruye la web en el propio árbol y, si se
     corta por tiempo, deja sus restos: la carga manual del 27/12 (run 52085200966) murió justo después con «exige un
     checkout limpio», sin consultar nada. Lo ignorado por git se queda. Devuelve las rutas que había cambiadas."""
-    estado = subprocess.run(['git', 'status', '--porcelain', '--untracked-files=normal'], cwd=raiz, capture_output=True,
-                            text=True, check=True, timeout=300).stdout
-    rutas = [linea[3:] for linea in estado.splitlines()]
+    rutas = git_estado.rutas(raiz, untracked='normal')
     if rutas:
         imprimir(f'::notice::Los contratos repetidos dejaron {len(rutas)} ruta(s) cambiadas ({", ".join(rutas[:8])}): '
                  'se restaura el checkout.')

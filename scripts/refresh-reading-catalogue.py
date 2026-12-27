@@ -675,9 +675,9 @@ def unir_heredado(report, heredado):
 
 
 def exigir_arbol_limpio():
-    cambios = subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).splitlines()
-    if cambios:  # con las rutas: el 27/12 el error no decía cuáles eran
-        raise ValueError(f'La publicación automática exige un checkout limpio: {len(cambios)} ruta(s), {"; ".join(cambios[:10])}')
+    if subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
+        cambios = git_estado.rutas(ROOT)  # con las rutas: el 27/12 el error no decía cuáles eran
+        raise ValueError(f'La publicación automática exige un checkout limpio: {len(cambios)} ruta(s), {", ".join(cambios[:10])}')
 
 
 def refresh(*, publish=False):
