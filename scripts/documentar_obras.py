@@ -30,6 +30,7 @@ PAGINAS = {'pantalla': 5, 'lugares': 3}
 PARRAFO = (60, 700)     # más corto es un rótulo; más largo se corta
 POR_PAGINA = {'pantalla': 1800, 'lugares': 900}
 VALE_DIAS = 180
+FOROS = ('reddit.com', 'quora.com', 'forocoches.com')  # opiniones sueltas, sin firma ni contraste
 # Lo que hace útil un párrafo para cada encargo.
 UTIL = {
     'pantalla': re.compile(r'\b(?:diferenci|adapta|pel[ií]cula|serie|temporada|novela|libro|guion|director|rodaj|banda sonora|'
@@ -73,6 +74,10 @@ def de_la_obra(tipo, item, texto):
     return any(escaneo.fold(n) in t for n in (item['nombre'], item.get('original')) if n)
 
 
+def admitida(url):
+    return escaneo.url_admitida(url) and not any(x in url for x in FOROS)
+
+
 def documentar(tipo, item, edge):
     paginas, vistas, abiertas = [], set(), 0
     for q in consultas(tipo, item):
@@ -80,7 +85,7 @@ def documentar(tipo, item, edge):
             if len(paginas) >= PAGINAS[tipo] or abiertas >= 2 * PAGINAS[tipo]:
                 break
             redirige = bool(re.match(r'https://www\.google\.[a-z.]+/(goto|url)\?', url))
-            if url in vistas or not redirige and not escaneo.url_admitida(url):
+            if url in vistas or not redirige and not admitida(url):
                 continue
             vistas.add(url)
             abiertas += 1
@@ -91,7 +96,7 @@ def documentar(tipo, item, edge):
                 continue
             final = re.sub(r'#.*$', '', pagina['url'])
             util = parrafos(tipo, pagina['texto'])
-            if util and final not in {p['url'] for p in paginas} and escaneo.url_admitida(final) and de_la_obra(tipo, item, pagina['titulo'] + '\n' + pagina['texto']):
+            if util and final not in {p['url'] for p in paginas} and admitida(final) and de_la_obra(tipo, item, pagina['titulo'] + '\n' + pagina['texto']):
                 paginas.append({'url': final, 'titulo': pagina['titulo'], 'texto': util})
     return paginas
 

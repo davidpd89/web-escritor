@@ -30,6 +30,7 @@ def test_guarda_solo_los_parrafos_utiles_de_paginas_que_hablan_del_libro():
         'https://a.es/ruta': 'Ana Ruiz firma El patio.\n' + LARGO + '\nAcepta las cookies para seguir navegando por esta página web sin anuncios molestos.',
         'https://b.es/otro': 'El patio de mi casa. ' + LARGO,          # no nombra a su autora
         'https://www.amazon.es/dp/1': 'Ana Ruiz El patio ' + LARGO,    # tienda: ni se abre
+        'https://www.reddit.com/r/libros/1': 'Ana Ruiz El patio ' + LARGO,
         'https://c.es/lenta': None})
     paginas = d.documentar('lugares', {'titulo': 'El patio', 'autor': 'Ana Ruiz'}, edge)
     assert [p['url'] for p in paginas] == ['https://a.es/ruta']
