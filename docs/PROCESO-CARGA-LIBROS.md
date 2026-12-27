@@ -159,6 +159,8 @@ Cada texto pasa un verificador. Los rechazos se guardan con su motivo, y antes d
 
 La sinopsis de la editorial no se reescribe: se deja entera y se añade texto propio. Medido con Search Console (24/11 a 21/12, libros comparables de la web): con texto propio, 950 clics por mil fichas frente a 711; con la sinopsis entera, 30 impresiones por ficha frente a 20 sin ella. Son comparaciones, no un experimento.
 
+Al escribir la ficha de un autor sin página en Amazon ni biografía, la IA recibe la nota que su editorial puso en la ficha de uno de sus libros (`biografia_editorial`). Está en 88 de 400 autores mirados el 27/12.
+
 ## Pendiente
 
 1. Ver la primera carga nocturna con el orden nuevo.
