@@ -15,7 +15,7 @@ const radarWatch=radarPublic.watchlist||[];
 // ensena antes de que nadie marque «Mostrar vencidas». Las cerradas estan en
 // el HTML a proposito (es el motivo de conservarlas) pero no a la vista.
 const radarExpired=radarPublic.expired||[];
-const radarAll=[...radarItems,...radarWatch,...radarExpired];
+const radarAll=[...radarItems,...(radarPublic.unconfirmed||[]),...radarWatch,...radarExpired];
 const radarDefault=[...radarItems,...radarWatch];
 const fixedToday=radarPublic.generated_for;
 const sizes=[[320,900],[390,900],[768,1000],[1024,900],[1440,1000],[1728,1000],[844,390]];
