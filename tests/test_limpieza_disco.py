@@ -346,7 +346,9 @@ class CachesTest(unittest.TestCase):
     def test_simulacro_no_borra_y_lista(self):
         import io, contextlib
         buf = io.StringIO()
-        with unittest.mock.patch.object(ld.Path, 'home', return_value=self.home),                 unittest.mock.patch.object(ld, 'lineas_de_procesos', return_value='python.exe'),                 unittest.mock.patch.dict(os.environ, {'LIMPIEZA_TMP_REVISAR': str(self.home / 'no-existe')}),                 contextlib.redirect_stdout(buf):
+        with unittest.mock.patch.object(ld.Path, 'home', return_value=self.home),                 unittest.mock.patch.object(ld, 'lineas_de_procesos', return_value='python.exe'), unittest.mock.patch.object(ld, 'bases_de_perfiles', return_value=[]), \
+                unittest.mock.patch.object(ld.tempfile, 'gettempdir', return_value=str(self.home / 'no-existe')), \
+                                unittest.mock.patch.dict(os.environ, {'LIMPIEZA_TMP_REVISAR': str(self.home / 'no-existe')}),                 contextlib.redirect_stdout(buf):
             ld.main(['--simulacro', '--sin-worktrees', '--minimo-gb', '0'])
         self.assertIn('borraría caché', buf.getvalue())
         self.assertEqual(len(list((self.home / '.cache/puppeteer/chrome').iterdir())), 3)
@@ -361,6 +363,50 @@ class CachesTest(unittest.TestCase):
         envejecer(grande, 40 * DIA)
         self.assertEqual([p.name for p, _ in ld.a_revisar_en_tmp(self.home, 30, 100)], ['grande.bin'])
         self.assertTrue(grande.exists())
+
+
+class CachesDeNavegadorTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.base = Path(self.tmp.name)
+        self.perfil = self.base / 'grupo' / '.edge-prueba'
+        for rel in ('Local State', 'Default/Cache/Cache_Data/f', 'Default/Code Cache/js/f', 'Default/Network/Cookies',
+                    'Default/Service Worker/CacheStorage/f', 'Default/IndexedDB/f', 'Default/Extensions/f'):
+            ruta = self.perfil / rel
+            ruta.parent.mkdir(parents=True, exist_ok=True)
+            ruta.write_bytes(b'x' * 1000)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def limpiar(self, procesos='python.exe', minimo=1, de_verdad=True):
+        with unittest.mock.patch('builtins.print'):
+            return ld.limpiar_perfiles([self.perfil], procesos, minimo, de_verdad)
+
+    def test_encuentra_el_perfil_hasta_el_nivel_pedido(self):
+        self.assertEqual(ld.perfiles_de_navegador([(self.base, 2)]), [self.perfil])
+        self.assertEqual(ld.perfiles_de_navegador([(self.base, 1)]), [])
+
+    def test_solo_sale_la_cache_y_quedan_sesiones_y_datos(self):
+        self.assertEqual(self.limpiar(), 2000)
+        self.assertFalse((self.perfil / 'Default/Cache').exists())
+        for rel in ('Local State', 'Default/Network/Cookies', 'Default/Service Worker/CacheStorage/f',
+                    'Default/IndexedDB/f', 'Default/Extensions/f'):
+            self.assertTrue((self.perfil / rel).exists(), rel)
+
+    def test_perfil_abierto_no_se_toca(self):
+        for procesos in (f'msedge.exe --user-data-dir="{self.perfil}"'.lower(),
+                         f'msedge.exe --user-data-dir={self.perfil.as_posix()}'.lower()):
+            self.assertEqual(self.limpiar(procesos), 0)
+        (self.perfil / 'lockfile').write_text('')
+        self.assertEqual(self.limpiar(), 0)
+        self.assertTrue((self.perfil / 'Default/Cache/Cache_Data/f').exists())
+
+    def test_sin_procesos_pequena_o_simulacro_no_borra(self):
+        self.assertEqual(self.limpiar(procesos=''), 0)
+        self.assertEqual(self.limpiar(minimo=5000), 0)
+        self.assertEqual(self.limpiar(de_verdad=False), 2000)
+        self.assertTrue((self.perfil / 'Default/Cache/Cache_Data/f').exists())
 
 
 class SlugTest(unittest.TestCase):

@@ -15,7 +15,10 @@ Norma: nadie borra a mano. Esta orden corre sola (tarea de Windows, `--instalar`
 3. quita versiones viejas de cachés regenerables (`~/.cache/puppeteer`, `~/.cache/codex-runtimes`: todas menos la
    más reciente, con más de `--horas-cache` sin tocar y sin proceso que las use) y, con el disco justo, vacía la caché
    de npm. `C:/tmp` solo se lista (`revisar`): es un cajón compartido y no hay forma de saber qué es regenerable;
-4. avisa (código 2) si el disco queda por debajo de `--minimo-gb` libres.
+4. vacía la caché web (`Cache`, `Code Cache`, `GPUCache`...) de los perfiles de navegador CERRADOS que pasan de
+   `--minimo-cache-mb` (27/12: 105 perfiles, 14 GB). El navegador la rehace sola. Nunca se tocan cookies, sesiones,
+   extensiones ni datos de las webs (Service Worker, IndexedDB, Local Storage);
+5. avisa (código 2) si el disco queda por debajo de `--minimo-gb` libres.
 
   python scripts/limpieza_disco.py --simulacro     # lista lo que borraría (también sin --borrar), no borra nada
   python scripts/limpieza_disco.py                 # informe, no borra nada
@@ -28,6 +31,7 @@ import argparse
 import fnmatch
 import os
 import shutil
+import stat
 import subprocess
 import sys
 import tempfile
@@ -57,11 +61,15 @@ if exist "%D%copia.tar" del /q "%D%copia.tar"
 '''
 # Solo lo que crean herramientas de forma desechable. Nunca perfiles con nombre propio (edge-mini-9263, .qa-edge-*)
 # ni la carpeta de la sesión de Claude en curso (va por proceso vivo y por edad).
-PATRONES = ('scoped_dir*', 'tmp*', 'ph-*', 'pt[0-9]*', 'playwright*', '*.tmp', 'pytest-of-*', 'chrome_*')
+PATRONES = ('scoped_dir*', 'tmp*', 'ph-*', 'pt[0-9]*', 'playwright*', '*.tmp', 'pytest-of-*', 'chrome_*',
+            'rrss_test_*')  # 27/12: 83.692 carpetas que dejan las pruebas de RRSS
 # Cachés regenerables bajo el HOME: cada hijo es una herramienta y dentro, una carpeta por versión (puppeteer/chrome/win64-X).
 # Se conserva siempre la más reciente de cada carpeta.
 CACHES_VERSIONADAS = ('.cache/puppeteer/chrome', '.cache/puppeteer/chrome-headless-shell', '.cache/codex-runtimes')
 HORAS_CACHE = 24 * 14
+# Lo único que se vacía de un perfil de navegador: copias de lo ya descargado, sin sesiones ni datos de las webs.
+CACHES_PERFIL = ('Cache', 'Code Cache', 'GPUCache', 'DawnGraphiteCache', 'DawnWebGPUCache')
+MINIMO_CACHE_MB = 300  # por debajo no compensa: el navegador tendría que volver a descargarla
 AVISO_GB = 10  # el pulso (config/pulso.json, comprobación `disco`) avisa al móvil por debajo de esto
 PATRONES_CLAUDE = ('*',)  # dentro de %TEMP%/claude/<proyecto>/: carpetas de sesión
 
@@ -137,6 +145,70 @@ def caches_viejas(home: Path, horas: float, procesos: str | None, ahora: float |
             if ultima_escritura(d) <= limite:
                 res.append(d)
     return res
+
+
+def bases_de_perfiles() -> list[tuple[Path, int]]:
+    """Dónde hay perfiles de navegador y a cuántos niveles como mucho."""
+    local = os.environ.get('LOCALAPPDATA')
+    return [(Path.home(), 1), (Path('C:/temp'), 1), (ROOT.parent, 2)] + ([(Path(local), 3)] if local else [])
+
+
+def es_enlace(e: os.DirEntry) -> bool:
+    """Enlace o junction (Python 3.11 no trae `is_junction`). Si no se puede leer, cuenta como enlace: no se entra."""
+    try:
+        return e.is_symlink() or bool(getattr(e.stat(follow_symlinks=False), 'st_file_attributes', 0)
+                                      & stat.FILE_ATTRIBUTE_REPARSE_POINT)
+    except OSError:
+        return True
+
+
+def perfiles_de_navegador(bases: list[tuple[Path, int]]) -> list[Path]:
+    """Carpetas de datos de Chrome/Edge (`Local State` + `Default`). No sigue enlaces ni entra en un perfil."""
+    res, pila = set(), list(bases)
+    while pila:
+        carpeta, nivel = pila.pop()
+        try:
+            hijos = {e.name: e for e in os.scandir(carpeta)}
+        except OSError:
+            continue
+        if 'Local State' in hijos and 'Default' in hijos:
+            res.add(carpeta)
+        elif nivel > 0:
+            pila += [(Path(e.path), nivel - 1) for e in hijos.values()
+                     if e.name not in ('.git', 'node_modules', 'Temp') and not es_enlace(e) and e.is_dir(follow_symlinks=False)]
+    return sorted(res)
+
+
+def perfil_abierto(perfil: Path, procesos: str) -> bool:
+    """El navegador mantiene `lockfile` mientras vive; además se mira si algún proceso nombra el perfil."""
+    return (perfil / 'lockfile').exists() or str(perfil).lower().replace('\\', '/') in procesos.replace('\\', '/')
+
+
+def caches_de_perfil(perfil: Path) -> list[Path]:
+    subs = [d for d in perfil.iterdir() if d.is_dir() and (d.name == 'Default' or d.name.startswith('Profile '))]
+    return [d / c for d in subs for c in CACHES_PERFIL if (d / c).is_dir()]
+
+
+def limpiar_perfiles(perfiles: list[Path], procesos: str, minimo: int, de_verdad: bool) -> int:
+    """Vacía la caché web de los perfiles cerrados. Sin lista de procesos no toca ninguno."""
+    total = 0
+    for perfil in perfiles if procesos else []:
+        try:
+            if perfil_abierto(perfil, procesos):
+                continue
+            medidas = [(c, tamano(c)) for c in caches_de_perfil(perfil)]
+        except OSError:
+            continue
+        size = sum(n for _, n in medidas)
+        if size < minimo:
+            continue
+        print(f"{'borro' if de_verdad else 'borraría'} caché web {perfil} ({size / 1e9:.1f} GB)")
+        for cache, n in medidas:
+            if (perfil / 'lockfile').exists():  # se ha abierto mientras tanto
+                break
+            if not de_verdad or borrar(cache):
+                total += n
+    return total
 
 
 def cache_npm() -> Path | None:
@@ -234,6 +306,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--horas', type=float, default=float(os.environ.get('LIMPIEZA_HORAS', 24)))
     p.add_argument('--minimo-gb', type=float, default=float(os.environ.get('LIMPIEZA_MINIMO_GB', 25)))
     p.add_argument('--horas-cache', type=float, default=HORAS_CACHE)
+    p.add_argument('--minimo-cache-mb', type=float, default=MINIMO_CACHE_MB)
     p.add_argument('--sin-worktrees', action='store_true')
     p.add_argument('--log', help='añadir la salida a este fichero (la tarea corre con pythonw, sin consola)')
     a = p.parse_args(argv)
@@ -265,6 +338,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{'borro' if a.borrar else 'borraría'} caché {path} ({size / 1e9:.1f} GB)")
         if not a.borrar or borrar(path):
             cachelib += size
+    cachelib += limpiar_perfiles(perfiles_de_navegador(bases_de_perfiles()), procesos, int(a.minimo_cache_mb * 1e6), a.borrar)
     if shutil.disk_usage(ROOT).free / 1e9 < a.minimo_gb and (npm := cache_npm()):
         size = tamano(npm)
         print(f"{'borro' if a.borrar else 'borraría'} caché npm {npm} ({size / 1e9:.1f} GB)")
