@@ -1,0 +1,301 @@
+{
+  "_nota": "Bloque «Libros para escribir mejor» (scripts/build-libros-escribir.py). Cada ASIN comprobado a mano en Amazon.es el 27/12/2026: existe, es ese libro, en español y disponible. Cambiar aquí y regenerar con python scripts/build-libros-escribir.py.",
+  "tag": "davidporto-21",
+  "verificado_amazon": "2026-12-27",
+  "herramientas": [
+    "dialogo",
+    "dialogo-convenciones",
+    "personajes",
+    "nombres-personajes",
+    "repeticiones",
+    "legibilidad",
+    "manuscrito",
+    "limpiador-manuscritos",
+    "variedad-lexica",
+    "distribucion-pov",
+    "contador-palabras",
+    "tiempo-lectura-voz-alta",
+    "metadatos-libro",
+    "kit-prensa-escritores"
+  ],
+  "libros": [
+    {
+      "id": "mckee-dialogo",
+      "titulo": "El diálogo",
+      "autor": "Robert McKee",
+      "asin": "849065428X",
+      "isbn13": "9788490654286",
+      "herramientas": [
+        "dialogo",
+        "dialogo-convenciones",
+        "tiempo-lectura-voz-alta"
+      ],
+      "frase": "Para que cada réplica haga avanzar la escena en lugar de rellenarla, en novela, teatro y pantalla."
+    },
+    {
+      "id": "king",
+      "titulo": "Mientras escribo",
+      "autor": "Stephen King",
+      "asin": "849759732X",
+      "isbn13": "9788497597326",
+      "herramientas": [
+        "dialogo",
+        "repeticiones",
+        "manuscrito"
+      ],
+      "frase": "Mitad memorias, mitad caja de herramientas: consejos directos sobre adverbios, diálogo, revisión y escribir cada día."
+    },
+    {
+      "id": "lodge",
+      "titulo": "El arte de la ficción",
+      "autor": "David Lodge",
+      "asin": "8499425771",
+      "isbn13": "9788499425771",
+      "herramientas": [
+        "dialogo",
+        "nombres-personajes",
+        "repeticiones",
+        "distribucion-pov"
+      ],
+      "frase": "Capítulos breves, cada uno sobre una técnica (nombres, repetición, punto de vista…) explicada con un fragmento de novela."
+    },
+    {
+      "id": "arte-ficcion",
+      "titulo": "El arte de escribir ficción",
+      "autor": "Varios autores",
+      "asin": "841178228X",
+      "isbn13": "9788411782289",
+      "herramientas": [
+        "dialogo",
+        "distribucion-pov"
+      ],
+      "frase": "Apuntes de escritores contemporáneos sobre su oficio, para comparar cómo resuelve cada uno la voz y la escena."
+    },
+    {
+      "id": "rae-libro-estilo",
+      "titulo": "Libro de estilo de la lengua española",
+      "autor": "Real Academia Española",
+      "asin": "8467053798",
+      "isbn13": "9788467053791",
+      "herramientas": [
+        "dialogo-convenciones",
+        "legibilidad",
+        "limpiador-manuscritos",
+        "metadatos-libro"
+      ],
+      "frase": "La referencia de la RAE para dudas de puntuación, rayas, comillas, mayúsculas y escritura en pantalla."
+    },
+    {
+      "id": "sousa",
+      "titulo": "Manual de estilo de la lengua española",
+      "autor": "José Martínez de Sousa",
+      "asin": "8497048628",
+      "isbn13": "9788497048620",
+      "herramientas": [
+        "dialogo-convenciones",
+        "limpiador-manuscritos"
+      ],
+      "frase": "Para fijar criterios de ortotipografía (rayas, comillas, cursivas, cifras) y aplicarlos igual en todo el manuscrito."
+    },
+    {
+      "id": "mckee-personaje",
+      "titulo": "El personaje",
+      "autor": "Robert McKee",
+      "asin": "8490658692",
+      "isbn13": "9788490658697",
+      "herramientas": [
+        "personajes",
+        "nombres-personajes"
+      ],
+      "frase": "Para construir personajes con deseos y contradicciones que se distingan por lo que hacen, no por su ficha."
+    },
+    {
+      "id": "vogler",
+      "titulo": "El viaje del escritor",
+      "autor": "Christopher Vogler",
+      "asin": "8423440249",
+      "isbn13": "9788423440245",
+      "herramientas": [
+        "personajes",
+        "manuscrito"
+      ],
+      "frase": "Las etapas del viaje del héroe aplicadas a la estructura: sirve para comprobar si cada capítulo mueve al protagonista."
+    },
+    {
+      "id": "segovia",
+      "titulo": "De lector a escritor",
+      "autor": "Sofía Segovia",
+      "asin": "6073851545",
+      "isbn13": "9786073851541",
+      "herramientas": [
+        "personajes"
+      ],
+      "frase": "El manual de una novelista para pasar de lector a escritor y contar historias que el lector recuerde."
+    },
+    {
+      "id": "wood",
+      "titulo": "Los mecanismos de la ficción",
+      "autor": "James Wood",
+      "asin": "8430618163",
+      "isbn13": "9788430618163",
+      "herramientas": [
+        "personajes",
+        "nombres-personajes",
+        "variedad-lexica",
+        "distribucion-pov"
+      ],
+      "frase": "Ensayo breve sobre cómo funciona la novela por dentro: estilo indirecto libre, detalle y construcción del personaje."
+    },
+    {
+      "id": "cassany-cocina",
+      "titulo": "La cocina de la escritura",
+      "autor": "Daniel Cassany",
+      "asin": "8433913921",
+      "isbn13": "9788433913920",
+      "herramientas": [
+        "repeticiones",
+        "legibilidad",
+        "variedad-lexica"
+      ],
+      "frase": "Recetas claras para frases legibles: párrafos, puntuación, léxico preciso y cómo revisar un borrador."
+    },
+    {
+      "id": "palabros",
+      "titulo": "Palabros: del mal uso del español y cómo hacerlo mejor",
+      "autor": "Fernando Vilches",
+      "asin": "8419018813",
+      "isbn13": "9788419018816",
+      "herramientas": [
+        "repeticiones",
+        "limpiador-manuscritos",
+        "variedad-lexica"
+      ],
+      "frase": "Repasa usos erróneos frecuentes del español para cazar palabras mal empleadas antes de enviar el texto."
+    },
+    {
+      "id": "grijelmo",
+      "titulo": "El estilo del periodista",
+      "autor": "Álex Grijelmo",
+      "asin": "8430609490",
+      "isbn13": "9788430609499",
+      "herramientas": [
+        "legibilidad",
+        "metadatos-libro",
+        "kit-prensa-escritores"
+      ],
+      "frase": "Consejos de claridad y precisión pensados para los medios: útiles para notas de prensa, sinopsis y textos que se leen a la primera."
+    },
+    {
+      "id": "cassany-describir",
+      "titulo": "Describir el escribir",
+      "autor": "Daniel Cassany",
+      "asin": "8408184245",
+      "isbn13": "9788408184249",
+      "herramientas": [
+        "manuscrito"
+      ],
+      "frase": "Explica cómo planifican, redactan y revisan quienes escriben bien: ayuda a ordenar las pasadas de corrección de un capítulo."
+    },
+    {
+      "id": "mckee-guion",
+      "titulo": "El guión. Story",
+      "autor": "Robert McKee",
+      "asin": "8484284468",
+      "isbn13": "9788484284468",
+      "herramientas": [
+        "manuscrito",
+        "tiempo-lectura-voz-alta"
+      ],
+      "frase": "Escenas, secuencias y actos explicados a fondo; sirve igual para medir el ritmo de una novela que el de un guion."
+    },
+    {
+      "id": "snyder",
+      "titulo": "¡Salva al gato!",
+      "autor": "Blake Snyder",
+      "asin": "8484285820",
+      "isbn13": "9788484285823",
+      "herramientas": [
+        "tiempo-lectura-voz-alta"
+      ],
+      "frase": "Su plantilla de quince momentos ayuda a cuadrar la extensión y el ritmo de un guion, un pódcast o una lectura en voz alta."
+    },
+    {
+      "id": "vargas",
+      "titulo": "Cartas a un joven novelista",
+      "autor": "Mario Vargas Llosa",
+      "asin": "8420462055",
+      "isbn13": "9788420462059",
+      "herramientas": [
+        "distribucion-pov"
+      ],
+      "frase": "Cartas sobre el narrador, el punto de vista y el tiempo de la novela, con ejemplos de clásicos."
+    },
+    {
+      "id": "cameron",
+      "titulo": "El camino de la escritura",
+      "autor": "Julia Cameron",
+      "asin": "8403524129",
+      "isbn13": "9788403524125",
+      "herramientas": [
+        "contador-palabras"
+      ],
+      "frase": "Ejercicios para escribir a diario sin esperar a la inspiración: buen complemento para una meta de palabras."
+    },
+    {
+      "id": "brande",
+      "titulo": "Para ser escritor",
+      "autor": "Dorothea Brande",
+      "asin": "8461699033",
+      "isbn13": "9788461699032",
+      "herramientas": [
+        "contador-palabras"
+      ],
+      "frase": "Un clásico sobre el hábito: escribir cada día a una hora fija y separar la escritura de la corrección."
+    },
+    {
+      "id": "goldberg",
+      "titulo": "El gozo de escribir",
+      "autor": "Natalie Goldberg",
+      "asin": "8419685100",
+      "isbn13": "9788419685100",
+      "herramientas": [
+        "contador-palabras"
+      ],
+      "frase": "Capítulos cortos y prácticas de escritura libre para soltar la mano y mantener la constancia."
+    },
+    {
+      "id": "dillard",
+      "titulo": "La vida en la escritura",
+      "autor": "Annie Dillard",
+      "asin": "8412899083",
+      "isbn13": "9788412899085",
+      "herramientas": [
+        "contador-palabras"
+      ],
+      "frase": "Ensayo sobre la rutina, la duda y el trabajo diario que hay detrás de terminar un libro."
+    },
+    {
+      "id": "rosal",
+      "titulo": "Código Editorial",
+      "autor": "Álex Rosal",
+      "asin": "B0HKSPJXPQ",
+      "isbn13": "9791399206531",
+      "herramientas": [
+        "metadatos-libro",
+        "kit-prensa-escritores"
+      ],
+      "frase": "Guía para presentar tu libro a editoriales: qué miran primero y cómo superar sus filtros."
+    },
+    {
+      "id": "colomer",
+      "titulo": "Aprende a escribir",
+      "autor": "Álvaro Colomer",
+      "asin": "8410214482",
+      "isbn13": "9788410214484",
+      "herramientas": [
+        "kit-prensa-escritores"
+      ],
+      "frase": "Métodos y rutinas de autores contemporáneos contados por ellos: ideas para explicar tu propio proceso en entrevistas."
+    }
+  ]
+}
