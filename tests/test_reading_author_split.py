@@ -199,6 +199,13 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertEqual(changed, [("x", ["Lope De Vega"], ["Lope de Vega"])])
         self.assertEqual(authors["autores"][0], {"nombre": "Lope de Vega", "slug": "lope-de-vega", "descripcion": "Libros de Lope de Vega."})
         self.assertEqual(module.corregir_grafia_de_fichas(catalogue, authors), ([], {}))
+        # Lo que la limpieza quita de la firma del libro no puede volver desde la ficha; si ya hay una ficha con el
+        # nombre bueno, la mala se queda como está.
+        authors = {"autores": [{"nombre": n, "slug": str(i)} for i, n in enumerate(
+            ("Anna MILBOURNE", "Auto Laura Cosci", "Whymper Edward *", "Suzu Yuki", "Guión: Suzu Yuki", "RBA Coleccionables"))]}
+        module.corregir_grafia_de_fichas({"libros": []}, authors)
+        self.assertEqual([a["nombre"] for a in authors["autores"]],
+                         ["Anna Milbourne", "Laura Cosci", "Whymper Edward", "Suzu Yuki", "Guión: Suzu Yuki", "RBA Coleccionables"])
 
     def test_published_catalogue_has_one_spelling_per_person(self):
         """Contrato de datos: salvo dos ediciones que quedarían con título y autores idénticos (las reúne la carga)."""

@@ -33,6 +33,7 @@ from git_estado import en_commit, quitar_del_indice
 from reading_intake_fetch import write_if_changed
 from reading_ratings_refresh import write_changed
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import portada_provisional
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -622,7 +623,9 @@ def retired_pages(data, root):
     La build no borra fichas (una URL cambiada no debe perder su página en silencio) y para si encuentra una sin
     dato. Retirar un libro es distinto: su ficha, la de un autor o sello que se queda sin libros y la última página
     del listado sobran. Solo se quitan rutas de entidades que siguen en los datos; una URL desconocida sigue parando."""
-    published = [b for b in data['libros'] if b.get('estado') == 'publicado']
+    # La misma regla que la build: un autopublicado o sin portada sigue 'publicado' en los datos y no tiene página (27/12:
+    # 347 fichas de sellos de autopublicación pararon dos cargas).
+    published = [b for b in data['libros'] if portada_provisional.en_la_web(b)]
     live_books = {b['slug'] for b in published}
     pages = [f"recomendaciones/libros/{b['slug']}/index.html" for b in data['libros']
              if b.get('slug') and b['slug'] not in live_books]

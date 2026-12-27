@@ -5,9 +5,11 @@ Origen: carga del 2026-11-13 (Nacho con nutrición, «Madrid siglo 21» sin gén
 import copy
 import json
 import sys
+import tempfile
 import unittest
 import unittest.mock
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -177,6 +179,22 @@ class RepairTests(unittest.TestCase):
             self.assertIn(f'recomendaciones/libros/{slug}/index.html', pages)
         live = {b['slug'] for b in self.data['libros'] if b['estado'] == 'publicado'}
         self.assertFalse([p for p in pages if p.startswith('recomendaciones/libros/') and p.split('/')[2] in live])
+
+
+class RetiradosDeLaWebTests(unittest.TestCase):
+    """Un autopublicado sigue 'publicado' en los datos pero no tiene página: la suya se quita antes de la build (27/12)."""
+
+    def test_autopublicado_pierde_su_ficha(self):
+        libros = [{'id': s, 'slug': s, 'estado': 'publicado', 'titulo': s.title(), 'autores': [], 'editorial': 'Sello',
+                   'portada': f'/assets/images/{s}.webp', 'autopublicado': s == 'fuera'} for s in ('dentro', 'fuera')]
+        with tempfile.TemporaryDirectory() as tmp:
+            for s in ('dentro', 'fuera'):
+                ficha = Path(tmp) / f'recomendaciones/libros/{s}/index.html'
+                ficha.parent.mkdir(parents=True)
+                ficha.write_text('x', encoding='utf-8')
+            with mock.patch.object(q.build, 'author_records', return_value=[]), \
+                    mock.patch.object(q.build, 'all_publisher_records', return_value=[]):
+                self.assertEqual(q.retired_pages({'libros': libros}, Path(tmp)), ['recomendaciones/libros/fuera/index.html'])
 
 
 class FallbackSignalTests(unittest.TestCase):
