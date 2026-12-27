@@ -50,6 +50,7 @@ import amazon_rutas_catalogo
 import canales_comunidad
 import generos_jerarquia
 import idiomas_libro
+import extras_amazon
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url  # noqa: F401
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -218,7 +219,7 @@ def genre_channel_cta(group, source="book", config=None):
     )
 
 
-FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=1">'
+FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=2">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
 PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=1">'
@@ -2752,7 +2753,7 @@ def extra_tokens(b):
     """[(grupo, valor)] de los grupos del panel que no son categorías: edición especial, incluido en Kindle Unlimited y
     lenguas a las que está traducido (David, 25/12). Los llevan data-categories y los recuentos."""
     return ([('edicion', t) for t in edition_tokens(b)] + ([('suscripcion', KINDLE_UNLIMITED)] if included(b, 'ebook') else [])
-            + [('idioma', t) for t in idiomas_libro.fichas_filtro(b)] + ([('saga', DE_SAGA)] if b['id'] in EN_SAGA else []))
+            + [('idioma', t) for t in idiomas_libro.fichas_filtro(b)] + ([('saga', DE_SAGA)] if b['id'] in EN_SAGA else []) + extras_amazon.tokens(b))
 
 
 def edition_badge(b):
@@ -2932,6 +2933,8 @@ def book_faq(b, data=None):
         faq.append((f'¿Se puede leer {title} gratis o en PDF?', 'Aquí no enlazamos copias en PDF. En digital está en Kindle, y Amazon suele dejar leer una muestra gratis antes de comprarlo.'
                     + (' Con Kindle Unlimited se lee sin pagarlo aparte.' if included(b, 'ebook') else '')
                     + ' En España, tu biblioteca pública puede tenerlo en préstamo gratuito en eBiblio.'))
+    if screen := extras_amazon.pregunta(b, title, HOY or site_clock.site_today().isoformat()):
+        faq.append(screen)
     if b.get('narradores'):
         long = f' y dura {duracion_texto(b["duracion_audiolibro_min"])}' if b.get('duracion_audiolibro_min') else ''
         faq.append((f'¿Quién narra el audiolibro de {title}?', f'Lo narra{"n" if len(b["narradores"]) > 1 else ""} {_spanish_list(b["narradores"])}{long}.'))
@@ -3964,6 +3967,8 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
         facets += facet_group('saga', 'Sagas', [(DE_SAGA, 'Libros de una saga, en orden')], counts=counts)
     if counts is None or counts.get(('suscripcion', KINDLE_UNLIMITED), 0):
         facets += facet_group('suscripcion', 'Kindle Unlimited', [(KINDLE_UNLIMITED, 'Incluidos en Kindle Unlimited')], counts=counts)
+    if screen := [(v, t) for v, t in extras_amazon.OPCIONES if (counts or {}).get(('pantalla', v), 0)]:
+        facets += facet_group('pantalla', 'En la pantalla', screen, counts=counts)
     if languages := idiomas_libro.opciones_filtro(counts):
         facets += facet_group('idioma', 'Traducido a', languages, counts=counts)
     # El panel aprobado ordena tipo, género, formato y precio, páginas y fecha de publicación.
@@ -4849,7 +4854,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     button=boton_amazon(destination,buy_text,buy_label) if destination else ''
     formats,trials,rest=format_box(b, anchor=anchor).partition('<div class="bk-pruebas">')
     # data-barra: nombre accesible de la barra de compra del móvil (reading-catalogue.js la crea desde esta caja).
-    buy='<div class="bk-compra" data-barra="Comprar este libro">'+formats+button+trials+rest+languages_box(b)+'</div>'
+    buy='<div class="bk-compra" data-barra="Comprar este libro">'+formats+button+trials+rest+extras_amazon.bloque(b, book_tag(b, {o['formato']: o for o in purchase_formats(b)}), HOY or site_clock.site_today().isoformat())+languages_box(b)+'</div>'
     cover=image(b, sizes='(max-width: 700px) 32vw, 250px')
     amazon_href = amazon_destination(b)
     if amazon_href:
