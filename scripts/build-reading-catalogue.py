@@ -7302,7 +7302,8 @@ def paginas_pantalla(data, root=ROOT):
         if not textos:
             return out
         for g in obras_pantalla.grupos(published_books(data), obras_pantalla.leer(root)):
-            if (texto := textos.get(g['slug'])) is None:
+            # La obra principal del grupo puede cambiar al llegar otra: vale el texto de cualquiera de las suyas.
+            if (texto := next((textos[o.lower()] for o in g['obras'] if o.lower() in textos), None)) is None:
                 continue
             slug = slugify(g['nombre']) or g['slug']
             if slug in vistas or slug == 'pagina':  # dos obras con el mismo nombre: la segunda lleva a su autor

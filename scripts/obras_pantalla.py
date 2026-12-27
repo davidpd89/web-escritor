@@ -20,7 +20,9 @@ def plano(texto):
 
 def corto(titulo):
     """El título sin edición ni subtítulo: «El principito: Incluye las acuarelas del autor» → «El principito»."""
-    titulo = ' '.join(titulo.split())
+    titulo = re.sub(r'-? \d{4}$', '', ' '.join(titulo.split()))
+    titulo = re.sub(r'^serie (?!de )', '', titulo, flags=re.I)
+    titulo = titulo.capitalize() if titulo.isupper() and len(titulo) > 4 else titulo
     return re.sub(r'(?:[(\[:]| - | n[º.]).*', '', titulo).strip(' .,') or titulo
 
 
@@ -38,12 +40,27 @@ def grupos(books, datos):
             for obra in v.get(clave) or ():
                 if libro_id in por_id and (datos['obras'].get(obra) or {}).get('piezas'):
                     de_obra.setdefault(obra, {}).setdefault(libro_id, orden)
+    # Los tomos que son una obra con sus propias películas: «La Comunidad del Anillo» también es de «El Señor de los Anillos».
+    for obra, suyos in de_obra.items():
+        for tomo in datos['obras'][obra].get('tomos') or ():
+            for libro_id, orden in list((de_obra.get(tomo) or {}).items()):
+                if orden == 0:
+                    suyos.setdefault(libro_id, 1)
     juntos, de_saga = {}, {}
     # La de más libros da nombre y slug al grupo; las «de-…» (sin obra propia en Wikidata) van detrás.
     for obra, suyos in sorted(de_obra.items(), key=lambda x: (x[0].startswith('de-'), -len(x[1]), x[0])):
         propios = sorted((por_id[i] for i, orden in suyos.items() if orden == min(suyos.values())), key=lambda b: (len(b['titulo']), b['id']))
         sagas = Counter(n for b in propios if (n := (b.get('saga_amazon') or {}).get('nombre'))) if min(suyos.values()) else None
-        nombre = corto(datos['obras'][obra].get('nombre') or (sagas and sagas.most_common(1)[0][0]) or propios[0]['titulo'])
+        nombre = corto(datos['obras'][obra].get('nombre') or '')
+        # Wikidata la llama a veces de otra forma que sus libros («A Christmas Carol», «Diary of a Wimpy Kid»): manda el libro.
+        titulos = Counter(corto(b['titulo']) for b in propios if not re.match(r'(?:pack|estuche)\b', b['titulo'], re.I))
+        con_nombre = sum(plano(nombre) in plano(por_id[i]['titulo']) for i in suyos) if nombre else 0
+        if sagas and not con_nombre:
+            nombre = corto(sagas.most_common(1)[0][0])
+        elif titulos and not min(suyos.values()):
+            comun = max(titulos, key=lambda t: (titulos[t], -len(t)))
+            nombre = comun if titulos[comun] > con_nombre else nombre
+        nombre = nombre or corto(propios[0]['titulo'])
         autores = {plano(a) for i in suyos for a in por_id[i]['autores']}
         clave = re.sub(r' [0-9]{1,2}$', '', plano(nombre))  # «Los Juegos del Hambre 1» es la misma obra
         grupo = next((g for g in juntos.get(clave, ()) if g['autores'] & autores), None)
@@ -59,6 +76,22 @@ def grupos(books, datos):
         grupo['autores'] |= autores
         for i, orden in suyos.items():
             grupo['libros'][i] = min(orden, grupo['libros'].get(i, orden))
+    # Con los mismos libros es la misma página, y una «de-…» metida en otra obra de su autor también («Greg» en «Diario de Greg»).
+    lista = [g for gs in juntos.values() for g in gs]
+    def peso(g):  # la principal: la que da título a más libros y, a igualdad, la que reúne tomos
+        return (not g['obras'][0].startswith('de-'), sum(orden == 0 for orden in g['libros'].values()),
+                bool(datos['obras'][g['obras'][0]].get('tomos')), len(g['libros']))
+
+    for g in sorted(lista, key=peso):
+        suelta = g['obras'][0].startswith('de-')
+        dentro = [x for x in lista if x is not g and x['autores'] & g['autores'] and (
+            set(g['libros']) == set(x['libros']) or suelta and not x['obras'][0].startswith('de-') and set(g['libros']) < set(x['libros']))]
+        if dentro:
+            otra = max(dentro, key=lambda x: (-len(x['libros']), peso(x)))
+            otra['obras'] += g['obras']
+            for i, orden in g['libros'].items():
+                otra['libros'][i] = min(orden, otra['libros'][i])
+            lista.remove(g)
     # La saga reúne las películas de sus tomos: «El Señor de los Anillos» las tiene en Wikidata repartidas por volúmenes.
     tomos = {o: list(x['tomos']) for o, x in datos['obras'].items() if x.get('tomos')}
     for libro_id, v in (datos.get('libros') or {}).items():
@@ -67,7 +100,7 @@ def grupos(books, datos):
                 if libro_id in por_id and tomo != saga and tomo not in tomos.setdefault(saga, []):
                     tomos[saga].append(tomo)
     salida = []
-    for g in sorted((g for gs in juntos.values() for g in gs), key=lambda g: (-len(g['libros']), g['obras'][0])):
+    for g in sorted(lista, key=lambda g: (-len(g['libros']), g['obras'][0])):
         piezas, musica = {}, {}
         for obra in g['obras']:
             for x in datos['obras'][obra]['piezas']:

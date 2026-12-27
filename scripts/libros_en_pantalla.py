@@ -60,11 +60,16 @@ def norm(texto):
     return ARTICULO.sub('', ' '.join(re.findall(r'[a-z0-9]+', texto)))
 
 
+# «El hobbit. Ilustrado por Alan Lee», «El hobbit. Edición especial con cantos decorados»: la coletilla es de la edición.
+EDICION = re.compile(r'\s*[.,:;–-]\s+(?:(?:nueva|primera|segunda)\s+)?(?:edici[oó]n|ilustrad[oa]s?|ilustraciones|versi[oó]n|traducci[oó]n|texto)\b', re.I)
+
+
 def claves(titulo):
     """Las formas en que el título de una edición puede nombrar la obra: entero, sin subtítulo, sin número de tomo y sin la
     saga delante («Los juegos del hambre 2 - En llamas»). El autor también tiene que casar."""
     trozos = SEPARADOR.split(titulo)
-    formas = {norm(titulo), norm(trozos[-1]), norm(titulo.split(':')[0]), norm(re.split(r' [-–|/] ', titulo)[0])}
+    formas = {norm(titulo), norm(trozos[-1]), norm(titulo.split(':')[0]), norm(re.split(r' [-–|/] ', titulo)[0]),
+              norm(EDICION.split(titulo)[0])}
     return {f for f in formas | {re.sub(r' \d+$', '', f) for f in formas} if len(f) > 2}
 
 
@@ -89,7 +94,7 @@ def _guardar(ruta, valor):
 
 # --- Wikidata -------------------------------------------------------------------------------------------------------
 
-def consulta(cuerpo, intentos=15):
+def consulta(cuerpo, intentos=40):
     """Filas de Wikidata. QLever reparte 600 s de consulta por hora y al agotarlos dice cuánto esperar: se espera eso."""
     peticion = urllib.request.Request(QLEVER, data=urllib.parse.urlencode({'query': PREFIJOS + cuerpo}).encode(),
                                       headers={'User-Agent': 'catalogo-libros/1.0', 'Accept': 'application/sparql-results+json'})
@@ -100,9 +105,10 @@ def consulta(cuerpo, intentos=15):
             return [{k: v['value'].rsplit('/entity/', 1)[-1] for k, v in fila.items()} for fila in filas]
         except urllib.error.HTTPError as exc:
             espera = exc.headers.get('Retry-After') or ''
-            if exc.code != 429 or intento == intentos or not espera.isdigit():
+            espera = espera if espera.isdigit() else '300'  # a veces rechaza sin decir cuánto
+            if exc.code != 429 or intento == intentos:
                 raise
-            time.sleep(int(espera) + 5)
+            time.sleep(max(60, int(espera)) + 5)  # dice «7 s», pero a los 7 s sigue sin cupo (27/12)
     return []
 
 
