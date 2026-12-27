@@ -67,7 +67,7 @@
     },
     /* `key` es el id del sistema visual (CSS data-editorial-context), no la
        sección del menú: «Libros recomendados» conserva el de cuaderno y el
-       directorio editorial/concursos el de herramientas para no perder estilos. */
+       directorio editorial el de herramientas para no perder estilos. */
     {
       key: 'cuaderno', label: 'Libros recomendados', home: '/recomendaciones/',
       matches: (path) => path.startsWith('/recomendaciones/') || path.startsWith('/atlas-literario/'),
@@ -75,30 +75,29 @@
         ['/recomendaciones/', 'Catálogo'],
         ['/recomendaciones/autores/', 'Autores'],
         ['/recomendaciones/editoriales/', 'Editoriales'],
-        ['/atlas-literario/', 'Atlas literario'],
-        ['/convocatorias-escritores/', 'Concursos']
+        ['/atlas-literario/', 'Atlas literario']
       ]
     },
     {
       key: 'herramientas', label: 'Libros recomendados', home: '/recomendaciones/',
-      matches: (path) => path.startsWith('/editoriales/') || path.startsWith('/convocatorias-escritores/'),
+      matches: (path) => path.startsWith('/editoriales/'),
       links: [
         ['/recomendaciones/', 'Catálogo'],
         ['/recomendaciones/autores/', 'Autores'],
         ['/recomendaciones/editoriales/', 'Editoriales'],
-        ['/atlas-literario/', 'Atlas literario'],
-        ['/convocatorias-escritores/', 'Concursos']
+        ['/atlas-literario/', 'Atlas literario']
       ]
     },
     {
       key: 'herramientas', label: 'Herramientas', home: '/herramientas/',
-      matches: (path) => path.startsWith('/herramientas/') || path === '/clubes-de-lectura/preparar-sesion/' || path === '/recursos/ficha-historia-objeto-heredado/',
+      matches: (path) => path.startsWith('/herramientas/') || path.startsWith('/convocatorias-escritores/') || path === '/clubes-de-lectura/preparar-sesion/' || path === '/recursos/ficha-historia-objeto-heredado/',
       links: [
         ['/herramientas/', 'Todas las herramientas'],
         ['/herramientas/manuscrito/', 'Manuscrito'],
         ['/herramientas/dialogo/', 'Diálogo'],
         ['/herramientas/repeticiones/', 'Repeticiones'],
-        ['/herramientas/metadatos-libro/', 'Publicar y promocionar']
+        ['/herramientas/metadatos-libro/', 'Publicar y promocionar'],
+        ['/convocatorias-escritores/', 'Concursos']
       ]
     },
     {

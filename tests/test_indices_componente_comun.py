@@ -11,7 +11,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = (ROOT / 'scripts' / 'build-reading-catalogue.py').read_text(encoding='utf-8')
+# Las piezas del panel viven en panel_catalogo.py desde que también las usa la página de concursos (27/12).
+SOURCE = '\n'.join((ROOT / 'scripts' / n).read_text(encoding='utf-8') for n in ('build-reading-catalogue.py', 'panel_catalogo.py'))
 SPEC = importlib.util.spec_from_file_location('brc_indices', ROOT / 'scripts' / 'build-reading-catalogue.py')
 BRC = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(BRC)
@@ -135,9 +136,9 @@ class PiezasComunesConElCatalogoTests(unittest.TestCase):
     def test_catalogo_e_indices_llaman_a_las_mismas_piezas(self):
         for name in ('render_filters', 'render_hub_filters'):
             self.assertIn('search_box(', body(name), name)
-            self.assertIn('date_section(', body(name), name)
+            self.assertIn('date_fields(', body(name), name)
             self.assertNotIn('type="search"', body(name), f'{name}: el buscador es search_box, no una copia')
-            self.assertNotIn('type="date"', body(name), f'{name}: las fechas son date_section, no una copia')
+            self.assertNotIn('type="date"', body(name), f'{name}: las fechas son date_fields, no una copia')
         for name in ('render_hub', 'render_hub_index'):
             self.assertIn('view_switch()', body(name), name)
             self.assertIn('sort_select(', body(name), name)

@@ -12,7 +12,6 @@ import argparse
 import html
 import json
 import re
-import ssl
 import sys
 import time
 import urllib.request
@@ -93,7 +92,7 @@ def texto_pdf(raw: bytes) -> str:
 
 def _abrir(url: str, timeout: int = 25) -> bytes:
     req = urllib.request.Request(url, headers={'User-Agent': UA})
-    return urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()).read()
+    return urllib.request.urlopen(req, timeout=timeout).read()
 
 
 def descargar(url: str, timeout: int = 25) -> str:

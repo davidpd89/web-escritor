@@ -152,7 +152,7 @@
     const content = {
       'works-hub': ['Obras', 'Las dos novelas publicadas, fragmentos y rutas de lectura.'],
       'notebook-hub': ['Cuaderno', 'Archivo de artículos del autor.'],
-      'recommendations-hub': ['Libros recomendados', 'Catálogo de libros, editoriales y concursos.'],
+      'recommendations-hub': ['Libros recomendados', 'Catálogo de libros, autores y editoriales.'],
       'tools-hub': ['Herramientas', 'Utilidades gratuitas para problemas concretos de escritura.'],
       author: ['Autor', 'Biografía, obra y trayectoria de David Porto Díaz.'],
       press: ['Prensa', 'Material de prensa, agenda y apariciones verificables.'],

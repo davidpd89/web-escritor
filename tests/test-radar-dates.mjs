@@ -1,6 +1,6 @@
 // window.DPRadarDates (assets/radar-convocatorias.js) has zero regression
 // coverage anywhere in the suite despite being real, pure date-civil-math
-// logic (parseCivil/daysUntil/daysSince/relativeLabel) reused by both the
+// logic (parseCivil/daysUntil/daysSince) reused by both the
 // per-card status text and the "closes soon" filter checkbox. It deliberately
 // does all arithmetic in UTC millis (Date.UTC) specifically to sidestep
 // local-timezone DST shifts, so this is exactly the kind of logic worth
@@ -17,7 +17,7 @@ const code = fs.readFileSync(path.join(__dirname, '../assets/radar-convocatorias
 const sandbox = { window: {}, document: { querySelectorAll: () => [], querySelector: () => null, addEventListener: () => {} } };
 vm.createContext(sandbox);
 vm.runInContext(code, sandbox);
-const { parseCivil, siteCivilDate, daysUntil, daysSince, relativeLabel, SITE_TIME_ZONE } = sandbox.window.DPRadarDates;
+const { parseCivil, siteCivilDate, daysUntil, daysSince, SITE_TIME_ZONE } = sandbox.window.DPRadarDates;
 
 // Basic validity / invalid-calendar-date rejection (e.g. 2027-02-29 does not exist)
 assert.ok(parseCivil('2026-09-03'), 'fecha válida debe parsear');
@@ -54,11 +54,5 @@ assert.equal(daysUntil('2026-09-10', '2026-09-03'), daysSince('2026-09-03', '202
 
 // A deadline in the past yields a negative day count, not null or a clamp to 0
 assert.equal(daysUntil('2026-01-01', '2026-09-03'), -245, 'un plazo ya pasado debe dar un número negativo real');
-
-// relativeLabel boundary values
-assert.equal(relativeLabel(0), 'hoy');
-assert.equal(relativeLabel(1), 'mañana');
-assert.equal(relativeLabel(2), 'faltan 2 días');
-assert.equal(relativeLabel(-1), 'plazo finalizado');
 
 console.log('tests/test-radar-dates: OK');

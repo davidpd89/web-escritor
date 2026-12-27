@@ -34,6 +34,8 @@ class FragmentTargets(unittest.TestCase):
             if u.path not in ('', '.', '/convocatorias-escritores/', '/convocatorias-escritores/index.html'):
                 continue
             target = unquote(u.fragment)
+            if target.startswith('estado='):
+                continue  # vista del catálogo («Incluir cerrados»), no un ancla
             self.assertIn(target, doc.ids, f'/convocatorias-escritores/: ancla inexistente {href}')
             checked += 1
         self.assertGreater(checked, 0, '/convocatorias-escritores/: no se comprobaron anclas locales')

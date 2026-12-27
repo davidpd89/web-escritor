@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import html
 import json
 import math
 import re
@@ -16,7 +15,9 @@ from urllib.parse import urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_clock import site_today  # noqa: E402
 from site_shell import inject_shell_auto  # noqa: E402
-from genre_families import families_for, families_json, genre_select_options, load_families  # noqa: E402
+from genre_families import families_for, load_families, normalize  # noqa: E402
+from miles_es import miles  # noqa: E402
+from panel_catalogo import date_fields, esc, facet_group, filter_panel, search_box, sort_select, view_switch  # noqa: E402
 
 FAMILIES = load_families()
 
@@ -28,8 +29,9 @@ STALE_DAYS = 30
 # vez de rehacer la ficha. Pasado el ano se cae de la pagina, pero el dato se
 # queda en data/radar-opportunities.json.
 EXPIRED_WINDOW_DAYS = 365
-TITLE = "Concursos, becas y manuscritos para escritores | David Porto Díaz"
-DESCRIPTION = "Radar de concursos, premios, becas, ayudas y convocatorias para escritores, verificados contra su fuente oficial y ordenados por fecha límite."
+PAGE_SIZE = 48  # tarjetas por página, como el catálogo
+TITLE = "Concursos literarios abiertos: plazos, premios y bases | David Porto Díaz"
+DESCRIPTION = "Concursos literarios, premios, becas y convocatorias para escritores con el plazo abierto: filtra por género, premio y forma de envío, y consulta las bases oficiales."
 CANONICAL = "https://davidportodiaz.com/convocatorias-escritores/"
 SHARE_IMAGE = "https://davidportodiaz.com/assets/david-porto-imagen-compartir.jpg"
 SHARE_IMAGE_WIDTH = 1731
@@ -52,9 +54,6 @@ def iso_date(value, field):
         return date.fromisoformat(value)
     except Exception as exc:
         raise ValueError(f"{field}: fecha ISO inválida: {value!r}") from exc
-
-def esc(value):
-    return html.escape(str(value or ""), quote=True)
 
 def slug_ok(value):
     return isinstance(value, str) and bool(re.fullmatch(r"[a-z0-9][a-z0-9-]{2,79}", value))
@@ -153,40 +152,128 @@ def state(item, today):
         return "closing_soon"
     return "open"
 
-def card(item, expired=False):
-    genres = ", ".join(item["genres"])
-    prize = f'<div><dt>Premio/ayuda</dt> <dd>{esc(item.get("prize"))}</dd></div>' if item.get("prize") else ""
-    eligibility = f'<div><dt>Quién puede participar</dt> <dd>{esc(item.get("eligibility"))}</dd></div>' if item.get("eligibility") else ""
-    submission_mode = f'<div><dt>Cómo presentarse</dt> <dd>{esc(item.get("submission_mode"))}</dd></div>' if item.get("submission_mode") else ""
-    note = f'<p class="radar-note">{esc(item.get("editorial_note"))}</p>' if item.get("editorial_note") else ""
-    deadline_label = iso_date(item["deadline"], "deadline").strftime("%d/%m/%Y")
-    classes = "radar-card radar-card--expired" if expired else "radar-card"
-    kind_attr = ' data-radar-kind="expired"' if expired else ""
-    badge = "Plazo finalizado" if expired else "Plazo verificado"
-    deadline_term = "Cerró el" if expired else "Fecha límite"
-    return f'''<article class="{classes}" data-radar-item{kind_attr} data-type="{esc(item['type'])}" data-genres="{esc('|'.join(item['genres']).lower())}" data-families="{esc('|'.join(families_for(item['genres'], FAMILIES)))}" data-title="{esc(item['title'].lower())}" data-organizer="{esc(item['organizer'].lower())}" data-deadline="{esc(item['deadline'])}" data-verified-at="{esc(item['verified_at'])}">
-<div class="radar-card__top"><span class="radar-badge" data-radar-status>{esc(badge)}</span><span>{esc(item['type'].capitalize())}</span></div>
-<h2>{esc(item['title'])}</h2><p class="radar-org">{esc(item['organizer'])}</p>
-<dl><div><dt>{deadline_term}</dt> <dd><time datetime="{esc(item['deadline'])}">{deadline_label}</time></dd></div><div><dt>Géneros</dt> <dd>{esc(genres)}</dd></div>{prize}{eligibility}{submission_mode}</dl>
-<p class="radar-match" data-genre-match hidden></p>
-{note}
-<p><a class="button secondary" data-radar-source data-radar-source-type="{esc(item['type'])}" href="{esc(item['source_url'])}" target="_blank" rel="noopener noreferrer" aria-label="Consultar convocatoria y bases: {esc(item['title'])}">Consultar convocatoria y bases</a></p></article>'''
+MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre")
+WATCH_LABEL = {"announced": "Próxima apertura", "recurring": "Próxima edición", "verification": "Pendiente de verificar"}
+SIN_FAMILIA = ("otros", "Otros géneros")
+# Facetas del panel. Las opciones «sin-…» solo se ven si tienen fichas (reading-catalogue.js), como en el catálogo.
+PREMIOS = (("premio-10000", "10.000 € o más", 10000), ("premio-3000", "De 3.000 a 9.999 €", 3000), ("premio-1000", "De 1.000 a 2.999 €", 1000), ("premio-menos-1000", "Menos de 1.000 €", 1))
+PARTICIPA = (("cualquier-pais", "De cualquier país"), ("residentes", "Solo residentes de un lugar"), ("menores", "Admite menores de 18"), ("sin-requisitos", "Requisitos en las bases"))
+ENVIO = (("email", "Por correo electrónico"), ("web", "Formulario o sede electrónica"), ("papel", "En papel"), ("sin-envio", "Según las bases"))
+_CIFRA = r"(\d{1,3}(?:\.\d{3})+|\d+)(?:,\d+)?"
+IMPORTE = re.compile(rf"(?<![\d.,]){_CIFRA}\s*(?:€|euros?\b|USD\b|dólares)|(?:€|\bUSD|\bUS\$)\s*{_CIFRA}", re.I)
+RESIDENTES = re.compile(r"\bresident\w* en|\bresidencia en (?!cualquier)|\boriund|\bempadronad|nacionalidad española|\bcarné de", re.I)
+CUALQUIER_PAIS = re.compile(r"cualquier (?:edad,? (?:y |o )?|persona, sin l[ií]mite de edad, )?(?:nacionalidad|pa[ií]s|residencia)|\binternacional|sin (?:l[ií]mite|restricci[oó]n|limitaci[oó]n) de [^.;]*(?:nacionalidad|residencia|procedencia)|nacionales y extranjeros", re.I)
+MENORES = re.compile(r"cualquier edad|sin l[ií]mite de edad|(?:mayores de|desde|a partir de|de) (?:\d|1[0-7]) (?:años|a \d+ años)|categor[ií]as? infantil|\binfantil, juvenil|menores con autorizaci", re.I)
+# Lo que las bases descartan («No se envía por correo electrónico») no cuenta como vía de envío.
+NO_ENVIO = re.compile(r"no se env[ií]a por correo electr[oó]nico|no es una convocatoria por email|sin adjuntos", re.I)
+VIAS = (("email", re.compile(r"correos? electr[oó]nicos?|correos? oficial(?:es)?|cuerpo del correo|correo indicado|env[ií]o (?:digital|electr[oó]nico)|\be-?mail\b|\w@\w", re.I)),
+        ("web", re.compile(r"formulario|\bonline\b|en l[ií]nea|sede electr|electr[oó]nica|telem[aá]tic|portal|plataforma|p[aá]gina web", re.I)),
+        ("papel", re.compile(r"\bpapel\b|postal|impres|triplicado|cuadruplicado|\bcopias\b|\bejemplares\b|registro general|certificado|presencial|en mano|encuadernad", re.I)))
+
+
+def fecha_larga(value):
+    day = iso_date(value, "deadline")
+    return f"{day.day} de {MESES[day.month - 1]} de {day.year}"
+
+
+def importe(item):
+    """El mayor importe que dicen las bases, en euros (o dólares): «2.000 € y 500 €» son 2.000."""
+    return max((int((a or b).replace(".", "")) for a, b in IMPORTE.findall(item.get("prize") or "")), default=0)
+
+
+def premio_facetas(item):
+    texto, mayor = item.get("prize") or "", importe(item)
+    out = [next(v for v, _t, desde in PREMIOS if mayor >= desde)] if mayor else ["sin-importe"]
+    return out + (["publicacion"] if re.search(r"publicaci|edici[oó]n de la obra|editorial", texto, re.I) else [])
+
+
+def participa_facetas(item):
+    texto = item.get("eligibility") or ""
+    residentes = bool(RESIDENTES.search(texto))
+    out = (["residentes"] if residentes else ["cualquier-pais"] if CUALQUIER_PAIS.search(texto) else []) + (["menores"] if MENORES.search(texto) else [])
+    return out or ["sin-requisitos"]
+
+
+def envio_facetas(item):
+    texto = NO_ENVIO.sub("", item.get("submission_mode") or "")
+    return [via for via, patron in VIAS if patron.search(texto)] or ["sin-envio"]
+
+
+def genero_facetas(item):
+    return families_for(item["genres"], FAMILIES) or [SIN_FAMILIA[0]]
+
+
+def facetas(item):
+    """{faceta: [valores]} de una convocatoria: lo que filtra el panel."""
+    return {"genero": genero_facetas(item), "premio": premio_facetas(item), "participa": participa_facetas(item), "envio": envio_facetas(item), "modalidad": ["tipo-" + item["type"]]}
+
+
+NOTA_AUTOMATICA = re.compile(r"Alta automática: .*?\) el (?P<dia>[^.]+)\. Descubierta en (?P<fuente>.+?)\. Lee las bases completas[^.]*\.\s*")
+
+
+def notas(item):
+    """La nota para quien lee. La del alta automática se queda en la fecha de comprobación y en la fuente; Convoca (CC BY 4.0) obliga a citarla."""
+    nota = item.get("editorial_note") or ""
+    m = NOTA_AUTOMATICA.search(nota)
+    if not m:
+        return [("Nota", nota)]
+    fuente = m["fuente"].replace("convocaliteraria.com, ", "")
+    return [("Nota", NOTA_AUTOMATICA.sub("", nota).strip()), ("Comprobado", f"el {m['dia']}. Fuente: {fuente}")]
+
+
+def frase(texto):
+    texto = str(texto or "").strip()
+    return texto if not texto or texto[-1] in ".!?…»" else texto + "."
+
+
+def etiquetas(item):
+    """Hasta dos géneros tal como los declaran las bases; cada uno filtra por su familia."""
+    chips = []
+    for tag in item["genres"][:2]:
+        familia = (families_for([tag], FAMILIES) or [SIN_FAMILIA[0]])[0]
+        chips.append(f'<li><a href="#genero={esc(familia)}">{esc(tag[:1].upper() + tag[1:])}</a></li>')
+    return "".join(chips)
+
+
+def card(item, expired=False, watch=False):
+    """Tarjeta del catálogo con la fecha de cierre en el lugar de la portada."""
+    deadline = "" if watch else item["deadline"]
+    clase = "watch" if watch else "expired" if expired else ""
+    name = esc(item["title"])
+    bases = f'href="{esc(item["source_url"])}" target="_blank" rel="noopener noreferrer"'
+    if watch:
+        estado, cuando = WATCH_LABEL[item.get("watch_kind", "announced")], esc(item.get("expected_window") or "Fecha aún no publicada")
+        corta = "Por anunciar"
+        hoja = '<span class="concurso-hoja concurso-hoja--sin-fecha" aria-hidden="true"><small>Plazo</small><b>?</b><small>por anunciar</small></span>'
+    else:
+        day = iso_date(deadline, "deadline")
+        estado = "Cerrado" if expired else "Abierto"
+        cuando = f'{"Cerró" if expired else "Cierra"} el <time datetime="{esc(deadline)}">{fecha_larga(deadline)}</time>'
+        corta = f'{"Cerró" if expired else "Cierra"} {day.day} {MESES[day.month - 1][:3]}'
+        hoja = f'<span class="concurso-hoja" aria-hidden="true"><small>{MESES[day.month - 1]}</small><b>{day.day}</b><small>{day.year}</small></span>'
+    attrs = {"book-id": item["id"], "title": item["title"], "publisher": item["organizer"], "sort-name": item["title"].casefold(),
+             "search": " ".join(filter(None, (item["title"], item["organizer"], item["type"], *item["genres"], item.get("prize"), item.get("eligibility"), item.get("submission_mode")))),
+             "categories": " ".join(v for valores in facetas(item).values() for v in valores), "cierre": deadline, "published": deadline,
+             "premio": importe(item) or "", "type": item["type"], "genres": "|".join(item["genres"]).lower(), "verified-at": item["verified_at"]}
+    data = "".join(f' data-{k}="{esc(v)}"' for k, v in attrs.items() if v != "" or k == "cierre")
+    lineas = [("Premio", item.get("prize"))] if item.get("prize") else []
+    detalle = [("Situación", item.get("status_note")), ("Quién puede participar", item.get("eligibility")), ("Cómo presentarse", item.get("submission_mode")),
+               *notas(item), ("Referencia", item.get("reference_note"))]
+    premio = "".join(f'<p class="concurso-premio">{"" if v.lower().startswith("premio") else f"<span>{t}:</span> "}{esc(v)}</p>' for t, v in lineas)
+    texto = " ".join(f"<strong>{t}:</strong> {esc(frase(v))}" for t, v in detalle if v)
+    return (f'<li class="catalogue-card radar-card{" radar-card--" + clase if clase else ""}" data-catalogue-book data-radar-item{f""" data-radar-kind="{clase}" """.rstrip() if clase else ""}{data} data-card="libro">'
+            f'<a class="catalogue-card__cover" {bases} aria-label="Bases de {name} (otra pestaña)">{hoja}</a><div>'
+            f'<p class="eyebrow catalogue-when"><span class="catalogue-date" data-radar-fecha data-corta="{corta}">{cuando}</span><span class="concurso-estado" data-radar-status>{esc(estado)}</span></p>'
+            f'<h3><a {bases}>{name}</a></h3><p class="catalogue-author">{esc(item["organizer"])}</p>{premio}'
+            f'<ul class="catalogue-tags catalogue-tags--compact">{etiquetas(item)}</ul>'
+            + (f'<details class="concurso-detalle"><summary aria-label="Requisitos y envío de {name}"><span class="catalogue-card__description">{texto}</span></summary></details>' if texto
+               else '<p class="catalogue-card__description">Requisitos y forma de envío, en las bases oficiales.</p>')
+            + f'<div class="catalogue-card__actions"><a class="catalogue-buy-link catalogue-card__buy" data-radar-source data-radar-source-type="{esc(item["type"])}" {bases}'
+            f' aria-label="Ver las bases de {name} (otra pestaña)">Ver bases <span aria-hidden="true">↗</span></a></div></div></li>')
+
 
 def watch_card(item):
-    genres = ", ".join(item["genres"])
-    watch_kind = item.get("watch_kind", "announced")
-    badge = {"announced": "Próxima apertura", "recurring": "Próxima edición a vigilar", "verification": "Pendiente de verificar"}[watch_kind]
-    expected_label = "Próxima apertura" if watch_kind == "announced" else "Cuándo revisar"
-    expected = f'<div><dt>{expected_label}</dt> <dd>{esc(item.get("expected_window") or "Fecha aún no publicada")}</dd></div>'
-    reference = f'<div><dt>Fuente y referencia</dt> <dd>{esc(item["reference_note"])}</dd></div>'
-    note = f'<p class="radar-note">{esc(item.get("editorial_note"))}</p>' if item.get("editorial_note") else ""
-    return f'''<article class="radar-card radar-card--watch" data-radar-item data-radar-kind="watch" data-watch-kind="{esc(watch_kind)}" data-type="{esc(item['type'])}" data-genres="{esc('|'.join(item['genres']).lower())}" data-families="{esc('|'.join(families_for(item['genres'], FAMILIES)))}" data-title="{esc(item['title'].lower())}" data-organizer="{esc(item['organizer'].lower())}" data-deadline="" data-verified-at="{esc(item['verified_at'])}">
-<div class="radar-card__top"><span class="radar-badge" data-radar-status>{esc(badge)}</span><span>{esc(item['type'].capitalize())}</span></div>
-<h2>{esc(item['title'])}</h2><p class="radar-org">{esc(item['organizer'])}</p>
-<dl><div><dt>Estado</dt> <dd>{esc(item['status_note'])}</dd></div><div><dt>Géneros</dt> <dd>{esc(genres)}</dd></div>{expected}{reference}</dl>
-<p class="radar-match" data-genre-match hidden></p>
-{note}
-<p><a class="button secondary" data-radar-source data-radar-source-type="{esc(item['type'])}" href="{esc(item['source_url'])}" target="_blank" rel="noopener noreferrer" aria-label="Consultar convocatoria y bases: {esc(item['title'])}">Consultar convocatoria y bases</a></p></article>'''
+    return card(item, watch=True)
 
 
 def watch_items(items, today):
@@ -222,58 +309,72 @@ def expired_items(items, today):
     ]
     return sorted(expired, key=lambda item: item["deadline"], reverse=True)
 
+SORTS = (("editorial", "Cierran antes"), ("premio_desc", "Premio · de mayor a menor"), ("nombre", "Nombre · A–Z"))
+PREGUNTAS = (
+    ("¿Cómo se elige lo que aparece aquí?", "Cada convocatoria se comprueba con sus bases o con la web de quien la organiza: fecha límite, premio, requisitos y forma de envío. La que lleva más de 30 días sin volver a comprobarse se retira hasta que se revisa."),
+    ("¿Qué pasa cuando se cierra el plazo?", "Sale de la lista el mismo día. Las que cerraron en el último año se pueden ver con «Incluir cerrados»: casi todas vuelven a convocarse y sus bases sirven para prepararse."),
+    ("¿Hay que pagar por participar?", "La mayoría de los concursos literarios son gratuitos. Si las bases piden una cuota de inscripción, léelas con calma antes de enviar nada."),
+    ("¿Quién organiza estos concursos?", "Ayuntamientos, diputaciones, editoriales, fundaciones y asociaciones. Esta web no organiza ninguno ni recibe obras: el envío se hace siempre como digan las bases oficiales."),
+)
+
+
+def filtros(items):
+    """Panel del catálogo con las facetas de los concursos; los recuentos son los de la vista por defecto."""
+    counts, usados = {}, set()
+    for item, abierto in items:
+        for faceta, valores in facetas(item).items():
+            for v in valores:
+                usados.add((faceta, v))
+                if abierto:
+                    counts[faceta, v] = counts.get((faceta, v), 0) + 1
+    grupo = lambda key, label, options, opened=False: facet_group(key, label, [(v, t) for v, t in options if (key, v) in usados], opened, counts) if any((key, v) in usados for v, _t in options) else ""
+    familias = [(f["id"], f["label"]) for f in FAMILIES] + [SIN_FAMILIA]
+    panel = (grupo("genero", "Género", familias) + grupo("premio", "Premio", [(v, t) for v, t, _n in PREMIOS] + [("publicacion", "Incluye publicación"), ("sin-importe", "Sin importe en las bases")])
+             + grupo("participa", "Quién puede participar", PARTICIPA) + grupo("envio", "Cómo se envía", ENVIO)
+             + grupo("modalidad", "Tipo de convocatoria", [("tipo-" + t, t.capitalize()) for t in sorted(ALLOWED_TYPES)]))
+    vivos = sorted(((v, t) for v, t in familias if counts.get(("genero", v), 0)), key=lambda x: (-counts["genero", x[0]], normalize(x[1])))
+    chips = "".join(f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(v)}" data-show-only data-facet-for="genero" disabled><span>{esc(t)}</span></label>' for v, t in vivos)
+    fila = f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Género</legend>{chips}</fieldset>' if len(vivos) > 1 else ""
+    buscador = search_box("Buscar por concurso, convocante o género", "Concurso, convocante o género").replace('data-filter="q"', 'data-filter="q" data-radar-search')
+    return filter_panel(buscador, panel, date_fields(("Cierra desde", "Cierra hasta"), "Fecha de cierre"), fila)
+
+
 def render_page_body(items, today, watchlist=None):
-    active = active_items(items, today)
-    watch = watch_items(watchlist or [], today)
-    expired = expired_items(items, today)
-    active_cards = "\n".join(card(item) for item in active) or '<p data-radar-empty>No hay oportunidades verificadas activas ahora mismo.</p>'
-    watch_cards = "\n".join(watch_card(item) for item in watch)
-    expired_cards = "\n".join(card(item, expired=True) for item in expired)
-    visible_pool = active + watch + expired
-    disabled_controls = " disabled" if not visible_pool else ""
-    types = sorted({item["type"] for item in visible_pool})
-    options = lambda values: "\n".join(f'<option value="{esc(value)}">{esc(value.capitalize())}</option>' for value in values)
-    watch_section = (
-        f'<section class="radar-section radar-section--watch" data-radar-section="watch">'
-        f'<div class="radar-section__head"><p class="eyebrow">En seguimiento</p>'
-        f'<h2>Próximas aperturas y premios a vigilar</h2>'
-        f'<p>Se distinguen las próximas aperturas, los premios recurrentes y las convocatorias pendientes de verificar. '
-        f'Las fuentes secundarias y las bases incompletas se identifican en cada ficha. Estas fichas no se añaden al calendario hasta confirmar las bases y el plazo.</p></div>'
-        f'<div class="radar-grid" data-radar-grid>{watch_cards}</div></section>'
-        if watch_cards else ""
-    )
-    # Oculta por defecto con CSS puro (ver el selector :has() en
-    # assets/radar-convocatorias.css), no con JavaScript: asi no aparece ni un
-    # fotograma antes de esconderse, no desplaza nada al cargar y la casilla
-    # sigue funcionando sin JavaScript, que en esta pagina importa porque su
-    # CSP no admite estilos ni scripts inline.
-    expired_section = (
-        f'<section class="radar-section radar-section--expired" data-radar-section="expired">'
-        f'<div class="radar-section__head"><p class="eyebrow">Fuera de plazo</p>'
-        f'<h2>Convocatorias ya cerradas</h2>'
-        f'<p>Se conservan {len(expired)} fichas cuyo plazo termin\u00f3 en el \u00faltimo a\u00f1o: '
-        f'las bases, la cuant\u00eda y la fuente oficial siguen siendo \u00fatiles para quien busca ese premio, '
-        f'y cuando se abra la edici\u00f3n siguiente solo habr\u00e1 que actualizar la fecha. '
-        f'No entran en el calendario descargable ni cuentan como convocatorias activas.</p></div>'
-        f'<div class="radar-grid" data-radar-grid>{expired_cards}</div></section>'
-        if expired_cards else ""
-    )
+    active, watch, expired = active_items(items, today), watch_items(watchlist or [], today), expired_items(items, today)
+    abiertas = active + watch
+    total = len(abiertas) + len(expired)
+    cards = "\n".join([*(card(item) for item in active), *(watch_card(item) for item in watch), *(card(item, expired=True) for item in expired)])
+    cuenta = f'{miles(len(abiertas))} {"concurso" if len(abiertas) == 1 else "concursos"}'
     schema = json.dumps({
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        "name": "Convocatorias para escritores",
+        "name": "Concursos literarios para escritores",
+        "description": DESCRIPTION,
         "url": CANONICAL,
         "inLanguage": "es",
+        "dateModified": today.isoformat(),
         "isPartOf": {"@id": "https://davidportodiaz.com/#website"},
         "breadcrumb": {
             "@type": "BreadcrumbList",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://davidportodiaz.com/"},
-                {"@type": "ListItem", "position": 2, "name": "Libros recomendados", "item": "https://davidportodiaz.com/recomendaciones/"},
+                {"@type": "ListItem", "position": 2, "name": "Escritores", "item": "https://davidportodiaz.com/herramientas/"},
                 {"@type": "ListItem", "position": 3, "name": "Concursos", "item": CANONICAL},
             ],
         },
-    }, ensure_ascii=False, separators=(",", ":"))
+        "mainEntity": {
+            "@type": "ItemList",
+            "name": "Concursos literarios con el plazo abierto",
+            "numberOfItems": len(active),
+            "itemListElement": [{"@type": "ListItem", "position": i, "name": f'{item["title"]} (cierra el {fecha_larga(item["deadline"])})'} for i, item in enumerate(active, 1)],
+        },
+    }, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    vistas = ('<nav class="catalogue-views" aria-label="Vistas de concursos" data-catalogue-views>'
+              + view_switch("Incluir cerrados", "Añade los concursos que cerraron en el último año") + "</nav>") if expired else ""
+    estado = ('<select hidden aria-label="Vista de concursos" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Abiertos</option>'
+              '<option value="publicados">Solo abiertos</option><option value="proximos">Cerrados</option><option value="todos" data-chip="Abiertos y cerrados">Todos</option></select>')
+    vacio = '<p data-radar-empty>No hay oportunidades verificadas activas ahora mismo.</p>' if not active else ""
+    preguntas = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in PREGUNTAS)
     # El header/dialog de abajo son placeholders minimos: apply_shell() en
     # build-site-shell.py los sustituye por completo (via HEADER_RE/DIALOG_RE)
     # antes de que inject_shell_auto() devuelva el HTML, asi que cualquier
@@ -284,7 +385,7 @@ def render_page_body(items, today, watchlist=None):
 <html lang="es" class="v1" data-radar-page>
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="index,follow,max-image-preview:large">
   <title>{TITLE}</title>
@@ -328,7 +429,9 @@ def render_page_body(items, today, watchlist=None):
   <link rel="stylesheet" href="/assets/v1-components.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-families.css?v=2" />
   <link rel="stylesheet" href="/assets/v1-tools.css?v=7" />
+  <link rel="stylesheet" href="/assets/reading-catalogue.css?v=118">
   <link rel="stylesheet" href="/assets/radar-convocatorias.css?v=7">
+  <script defer src="/assets/reading-catalogue.js?v=111"></script>
   <script type="application/ld+json">{schema}</script>
 </head>
 <body data-back-to-top>
@@ -338,45 +441,23 @@ def render_page_body(items, today, watchlist=None):
 
   <dialog class="explore-dialog" id="explore-dialog" aria-labelledby="explore-title" data-explore-dialog></dialog>
 
-  <main id="contenido" tabindex="-1" class="v1-main" data-family="tool">
-    <nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Concursos</li></ol></nav>
-
-    <header class="tool-hero">
-      <p class="eyebrow">Radar para escritores · fuentes verificadas</p>
-      <h1>Concursos que todavía están a tiempo.</h1>
-      <p class="tool-hero__lead">Concursos, premios, ayudas, becas, residencias y vías de envío de manuscritos revisadas contra la fuente oficial. Cuando pasa la fecha límite salen de la lista activa y quedan en «Convocatorias ya cerradas», que puedes mostrar con una casilla; si la verificación supera 30 días, la ficha se retira hasta volver a comprobarla.</p>
-      <p class="tool-note"><strong>Importante:</strong> esta web no organiza estas convocatorias ni garantiza que sigan abiertas después de la fecha mostrada. Confirma siempre en la fuente oficial antes de enviar.</p>
-      <p class="tool-hero__actions"><a class="button secondary" data-radar-calendar href="/convocatorias-escritores/deadlines.ics" download="convocatorias-escritores.ics">Añadir fechas a mi calendario</a></p>
-    </header>
-
-    <noscript><p class="tool-note" role="status">JavaScript está desactivado. La lista completa y sus fuentes siguen visibles, pero los filtros y la búsqueda necesitan JavaScript.</p></noscript>
-
-    <section class="tool-finder" aria-label="Filtrar convocatorias">
-      <div class="tool-options">
-        <div class="tool-field"><label class="tool-field-label" for="radar-search">Buscar</label><input class="tool-input" id="radar-search" type="search" autocomplete="off" enterkeyhint="search" data-radar-search{disabled_controls} placeholder="Entidad, premio, género…"></div>
-        <div class="tool-field"><label class="tool-field-label" for="radar-type">Tipo</label><select class="tool-select" id="radar-type" data-radar-type{disabled_controls}><option value="">Todos</option>{options(types)}</select></div>
-        <div class="tool-field"><label class="tool-field-label" for="radar-genre">Género</label><select class="tool-select" id="radar-genre" aria-describedby="radar-genre-ayuda" data-radar-genre{disabled_controls}><option value="">Todos</option>{genre_select_options([item["genres"] for item in visible_pool], FAMILIES, exact_label=lambda g: g.capitalize(), counts=False)}</select></div>
-        <div class="tool-field"><label class="tool-field-label" for="radar-kind">Situación</label><select class="tool-select" id="radar-kind" data-radar-kind{disabled_controls}><option value="">Todas</option><option value="active">En plazo</option><option value="watch">Próximas / a vigilar</option></select></div>
-      </div>
-      <p class="tool-note radar-genre-scope" id="radar-genre-ayuda">Una familia reúne variantes (por ejemplo, Cuento, relato y microrrelato incluye relato corto y microrrelato); la etiqueta exacta es la que declaran las bases. Que coincida el género no significa que cumplas los requisitos: revísalos en las bases oficiales.</p>
-      <label class="tool-check"><input type="checkbox" data-radar-soon{disabled_controls}> <span>Cierra en 7 días</span></label>
-      <label class="tool-check"><input type="checkbox" id="radar-expired" data-radar-expired{disabled_controls}> <span>Mostrar vencidas</span></label>
-      <div class="tool-actions"><button type="button" class="text-action" data-radar-clear{disabled_controls}>Limpiar</button></div>
-      <p class="tool-count"><span role="status" aria-live="polite" data-radar-count>{len(active) + len(watch)} convocatorias verificadas</span> · Copia la dirección de la página para compartir esta selección.</p>
-    </section>
-
-    <section class="radar-section" data-radar-section="active">
-      <div class="radar-section__head"><p class="eyebrow">En plazo</p><h2>Convocatorias abiertas</h2><p>Ordenadas por fecha límite. Cuando el plazo termina, la ficha pasa sola a las cerradas.</p></div>
-      <div class="radar-grid" data-radar-grid>{active_cards}</div>
-    </section>
-    {watch_section}
-    {expired_section}
-    <div class="radar-empty" data-radar-filter-empty hidden><p>No hay coincidencias con estos filtros.</p><button type="button" class="button secondary" data-radar-empty-clear>Limpiar filtros</button></div>
-    <script type="application/json" data-genre-families>{families_json(FAMILIES)}</script>
-
-    <section class="v1-section">
-      <div class="tool-findings-block"><h2>Cómo se mantiene este radar</h2><p>Una lista de fuentes oficiales se revisa para detectar posibles cambios y nuevas convocatorias. Nada se publica automáticamente: una oportunidad solo aparece después de revisar la fuente oficial, su fecha límite y sus condiciones básicas. Una convocatoria activa que lleva más de 30 días sin volver a comprobarse deja de mostrarse aquí aunque su plazo siga abierto. Y cuando el plazo termina, la ficha no se borra: pasa a las cerradas, donde sigue a mano durante un año con sus bases y su fuente oficial, porque casi todas estas convocatorias vuelven a abrir al año siguiente.</p></div>
-    </section>
+  <main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue concursos-hub" data-reading-catalogue data-catalogue-total="{total}" data-catalogue-page-size="{PAGE_SIZE}" data-catalogue-base="/convocatorias-escritores/" data-noun-one="concurso" data-noun-many="concursos" data-catalogue-market="off" data-family="recomendaciones">
+    <header class="catalogue-heading"><h1>Concursos literarios</h1></header>
+    <section class="catalogue-section" id="catalogo" aria-label="Buscar concursos"><div class="catalogue-layout">{filtros([(i, True) for i in abiertas] + [(i, False) for i in expired])}
+      <div class="catalogue-main"><div class="catalogue-results-head">{vistas}<div class="catalogue-results-controls">{estado}{sort_select(SORTS)}</div>
+        <div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count data-radar-count>{cuenta}</p><button type="button" class="catalogue-clear-link" data-catalogue-clear data-radar-clear hidden>Eliminar filtros</button></div>
+        <div class="catalogue-active" data-catalogue-active hidden></div></div>
+        <h2 class="sr-only">Los concursos</h2>{vacio}
+        <ul class="catalogue-grid" data-radar-grid>
+{cards}
+        </ul>
+        <div class="catalogue-empty" data-catalogue-empty data-radar-filter-empty{'' if not total else ' hidden'}><h2>No hay concursos con estos filtros</h2><p>Prueba con otros filtros o elimina los que tienes puestos.</p></div>
+        <noscript><p>La lista completa y sus bases siguen visibles. Los filtros y la búsqueda necesitan JavaScript.</p></noscript>
+      </div></div></section>
+    <p class="catalogue-intro">Concursos literarios, premios, becas y envíos de manuscritos con el plazo abierto, comprobados con sus bases oficiales. Confirma siempre las condiciones en la fuente antes de enviar tu obra. Parte de los datos viene de <a href="https://convocaliteraria.com/" target="_blank" rel="noopener noreferrer">Convoca Literaria</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, y de la Base de Datos Nacional de Subvenciones; aquí se resumen y se ordenan.</p>
+    <p><a class="text-action" data-radar-calendar href="/convocatorias-escritores/deadlines.ics" download="convocatorias-escritores.ics">Añadir las fechas a mi calendario</a> · <a class="text-action" href="/herramientas/">Herramientas para escritores</a></p>
+    <section class="catalogue-faq" aria-label="Preguntas frecuentes"><h2>Preguntas frecuentes</h2>{preguntas}</section>
+    <nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/herramientas/">Escritores</a></li><li aria-current="page">Concursos</li></ol></nav>
   </main>
 
   <footer class="site-footer"></footer>
@@ -385,6 +466,7 @@ def render_page_body(items, today, watchlist=None):
   <script src="/assets/radar-convocatorias.js?v=10" defer></script>
 </body>
 </html>'''
+
 
 def ics_escape(value):
     # RFC 5545 TEXT must escape logical newlines, not leak bare CR bytes.

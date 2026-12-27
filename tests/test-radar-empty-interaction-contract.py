@@ -12,8 +12,8 @@ sys.modules[spec.name]=r
 spec.loader.exec_module(r)
 html=r.render_page_body([],date(2026,10,24),[])
 assert 'No hay oportunidades verificadas activas ahora mismo.' in html
-assert '<article class="radar-card' not in html
-assert '0 convocatorias verificadas' in html
+assert 'data-radar-item' not in html
+assert '>0 concursos<' in html
 
 class Controls(HTMLParser):
     def __init__(self):
@@ -24,7 +24,7 @@ class Controls(HTMLParser):
             return
         attributes=dict(attrs)
         if any(name.startswith('data-radar-') for name in attributes) and any(name in attributes for name in ('data-radar-search','data-radar-type','data-radar-genre','data-radar-kind','data-radar-soon','data-radar-expired','data-radar-clear')):
-            if 'disabled' not in attributes:
+            if 'disabled' not in attributes and 'hidden' not in attributes:
                 self.active.append((tag,attributes.get('id','')))
 
 parser=Controls()

@@ -17,13 +17,13 @@ class Cards(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag == 'article' and 'radar-card' in a.get('class', '').split():
+        if tag == 'li' and 'radar-card' in a.get('class', '').split():
             self.current = {'title': '', 'url': None, 'kind': a.get('data-radar-kind', '')}
             self.depth = 1
         elif self.current is not None:
             if tag not in ('br', 'img', 'input', 'meta', 'link', 'hr', 'source', 'wbr'):
                 self.depth += 1
-            if tag == 'h2':
+            if tag == 'h3':
                 self.heading = True
             if tag == 'a' and 'data-radar-source' in a:
                 self.current['url'] = a.get('href')
@@ -35,7 +35,7 @@ class Cards(HTMLParser):
     def handle_endtag(self, tag):
         if self.current is None:
             return
-        if tag == 'h2':
+        if tag == 'h3':
             self.heading = False
         self.depth -= 1
         if self.depth == 0:

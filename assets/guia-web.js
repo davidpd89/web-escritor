@@ -127,10 +127,10 @@
       id: 'convocatorias',
       ruta: /^\/convocatorias-escritores\/?$/,
       pasos: [
-        ['header.tool-hero', 'Concursos y convocatorias', 'Premios y convocatorias abiertas para escritores, con su fecha de cierre.'],
-        ['section.tool-finder', 'Filtra', 'Busca por nombre o filtra por tipo, género y situación.'],
-        ['section[data-radar-section="active"]', 'Abiertas', 'Las que aún admiten obras, de la que cierra antes a la que cierra después.'],
-        ['section[data-radar-section="expired"]', 'Cerradas', 'Las que ya cerraron, para tenerlas en cuenta en la próxima edición.'],
+        ['header.catalogue-heading', 'Concursos literarios', 'Premios, concursos y becas con el plazo abierto, comprobados con sus bases.'],
+        ['.catalogue-filters', 'Filtra', 'Por género, premio, quién puede participar o cómo se envía la obra.'],
+        ['ul.catalogue-grid', 'Los concursos', 'Del que cierra antes al que cierra después. «Ver bases» abre la página oficial.'],
+        ['.catalogue-views', 'Los que ya cerraron', 'Activa «Incluir cerrados» para ver los del último año: casi todos vuelven a convocarse.'],
       ],
     },
     {
