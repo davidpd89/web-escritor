@@ -1971,7 +1971,10 @@ def title_that_fits(options, limit=62):
     """La primera forma que cabe (o la última). 62: con «: página 12» detrás no llega a 75, que es donde
     render_detail_page corta el <title> y le pega un código (27/12: «Libros parecidos a Comunismo queer… · 4da78b71»)."""
     options = list(options)
-    return next((t for t in options if len(t) <= limit), options[-1])
+    if fits := next((t for t in options if len(t) <= limit), None):
+        return fits
+    # Ni la más corta cabe (un título largo sin subtítulo que quitar): por palabras, sin acabar en «de» o «y».
+    return re.sub(r'(?:[\s,;:·–-]+\w{0,3})+$', '', options[-1][:limit - 1].rsplit(' ', 1)[0]) + '…'
 
 
 def short_titles(title):
