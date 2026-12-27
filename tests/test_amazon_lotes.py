@@ -18,7 +18,7 @@ A, B, C, D = '9788408000006', '9788408000013', '9791300000007', '9791300000014'
 
 
 def libro(isbn, titulo, asin=None, **mas):
-    return {'id': f'isbn-{isbn}', 'isbn13': isbn, 'titulo': titulo, 'estado': 'publicado', 'fecha_publicacion': '2026-12-20',
+    return {'id': f'isbn-{isbn}', 'isbn13': isbn, 'titulo': titulo, 'estado': 'publicado', 'fecha_publicacion': '2026-12-01',
             'formatos_compra': [{'formato': 'tapa-blanda', 'fuente_url': f'https://www.amazon.es/dp/{asin}'}] if asin else [], **mas}
 
 
@@ -76,6 +76,14 @@ class Lotes(unittest.TestCase):
         lotes = amazon_lotes.Lotes(Lector([]), pausa=(0, 0))
         self.assertEqual(lotes.poner_cola([libro(A, 'Uno'), libro(B, 'Dos')], '2026-12-25'), 1)
         self.assertEqual(lotes.cola[0]['isbn13'], B)
+
+    def test_recien_salido_se_pregunta_a_diario(self):
+        # «El Libro Azul de la Persuasión Grupal»: leído el día de salida, Amazon aún no enseñaba tapa dura ni Kindle.
+        lotes = amazon_lotes.Lotes(Lector([]), pausa=(0, 0))
+        lotes.hechos.update({A: '2026-12-26', B: '2026-12-26'})
+        libros = [libro(A, 'Uno', fecha_publicacion='2026-12-26'), libro(B, 'Dos', fecha_publicacion='2026-10-01')]
+        lotes.poner_cola(libros, '2026-12-27')
+        self.assertEqual([b['isbn13'] for b in lotes.cola], [A])
 
     def test_los_aparcados_por_la_carga_van_detras_y_una_vez_al_mes(self):
         fuera = amazon_lotes.aparcados({'8408000012': {'motivo': 'sin materia'}, '0003883566': {'isbn13': '9780003883565'},

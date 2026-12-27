@@ -117,7 +117,9 @@
     segunda_mano: [...document.querySelectorAll('#olpLinkWidget_feature_div, #usedAccordionRow, #usedBuySection')]
       .map(e => T(e.innerText)).filter(Boolean).join(' | ') || null,
     precio: T(q('#corePriceDisplay_desktop_feature_div .apex-pricetopay-value [aria-hidden="true"]')?.textContent) ||
-      T(q('#corePriceDisplay_desktop_feature_div .a-price .a-offscreen')?.textContent) || null,
+      T(q('#corePriceDisplay_desktop_feature_div .a-price .a-offscreen')?.textContent) ||
+      // La ficha del Kindle no lleva ese bloque: su precio de compra va aquí (27/12, B0HXTPLMXJ).
+      (formatos.some(f => f.seleccionado && /kindle/i.test(f.nombre)) && T(q('.apex-core-price-identifier .apex-pricetopay-accessibility-label')?.textContent)) || null,
     // Audible pinta el de socio y el de compra; el de socio es siempre el menor (lo elige reading_amazon_market).
     precios_audible: [...document.querySelectorAll('.adbl_bb_pay_price .a-offscreen')].map(e => T(e.textContent)).filter(Boolean),
     // Id de la imagen principal de esta ficha (papel, Kindle o Audible): la portada propia de su formato.
