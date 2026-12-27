@@ -17,6 +17,13 @@ def test_cada_clase_apunta_a_su_fila():
     assert filas == {iso: 21 * n for n, iso in enumerate(isos) if n}
 
 
+def test_el_atlas_puede_leer_el_menu_y_contar_clics():
+    pagina = atlas.inject_shell_auto(atlas.wrap('T', 'D', 'https://davidportodiaz.com/atlas-literario/', {}, '<main id="contenido"></main>', hub=True))
+    politica = re.search(r'Content-Security-Policy" content="([^"]*)"', pagina)
+    assert politica and "connect-src 'none'" not in politica[1] and 'goatcounter' in politica[1]
+    assert pagina.count('src="/script.js') == 1
+
+
 def test_las_ciudades_publicadas_tienen_bandera():
     ciudades = json.loads((RAIZ / 'data/atlas/ciudades.json').read_text(encoding='utf-8'))['ciudades']
     assert [c['nombre'] for c in ciudades if c['publicada'] and c.get('pais') not in atlas.BANDERAS] == []

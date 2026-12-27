@@ -258,12 +258,19 @@ def jsonld(canonical: str, name: str, description: str, modified: str, crumbs: l
     }
 
 
+CSP_COLECCIONES = re.compile(r'<meta http-equiv="Content-Security-Policy" content="[^"]*">')
+MEDICION = '<script defer src="/script.js?v=202610-launch-36"></script>'
+
+
 def wrap(title: str, description: str, canonical: str, schema: dict, main: str, hub: bool = False, css: str | None = None) -> str:
     page = _topics.head(title, description, canonical, schema)
     if CSS_OLD not in page:
         raise ValidationError("head de las colecciones cambió: revisa CSS_OLD")
     page = page.replace(CSS_OLD, css or (CSS_HUB if hub else CSS_PAGE))
-    footer = _topics.SHELL_FOOTER
+    # La política de las colecciones (connect-src 'none') no dejaba leer los desplegables del menú ni contar los clics en
+    # Viator y Amazon (28/12). Sin ella, la carcasa pone la pública, la misma del catálogo.
+    page = CSP_COLECCIONES.sub("", page, count=1)
+    footer = _topics.SHELL_FOOTER.replace("</body>", MEDICION + "</body>", 1)
     if hub:
         footer = footer.replace("</body>", HUB_SCRIPT + "</body>", 1)
     return page + main + footer
