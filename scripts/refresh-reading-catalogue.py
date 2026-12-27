@@ -1720,24 +1720,33 @@ def entradas(quarantined, ids):
                              default=str) for h in quarantined if h['libro']['id'] in ids)
 
 
+# Páginas derivadas (continuaciones del catálogo, autores, sellos) que el builder rechaza si se quedan sin datos.
+DERIVADAS = tuple('recomendaciones/' + c + '/*/index.html' for c in (
+    'pagina', 'autores', 'autores/pagina', 'editoriales', 'editoriales/pagina', 'editoriales/*/pagina', 'autores/*/pagina'))
+
+
 def drop_orphan_pages(quarantined):
-    """La página de un libro nuevo apartado ya se generó y registró: el builder no borra, así que se quita aquí."""
+    """La página de un libro nuevo apartado ya se generó y registró: el builder no borra, así que se quita aquí.
+
+    También sobran las derivadas que el intento fallido generó y nunca se publicaron: el builder las rechaza como
+    huérfanas y un solo libro apartado pararía el lote. A git se le pregunta una vez por todas: desde el corte del HTML
+    las ~25.000 derivadas no están en HEAD y con dos órdenes por página eran ~9 min por vuelta (52030764875, 27/12)."""
     live = {b['slug'] for b in catalogue_store.load(ROOT / reading_quarantine.CATALOGUE)['libros']}
-    for h in quarantined:
-        slug = h['libro'].get('slug')
-        page = f'recomendaciones/libros/{slug}/index.html'
-        if slug and slug not in live and not subprocess.run(['git', 'cat-file', '-e', 'HEAD:' + page], cwd=ROOT).returncode == 0:
-            subprocess.run(['git', 'rm', '-q', '--cached', '--ignore-unmatch', '--', page], cwd=ROOT, check=True)
-            (ROOT / page).unlink(missing_ok=True)
-    # Las páginas derivadas (continuaciones del catálogo, autores, sellos) que el intento fallido generó y nunca se
-    # publicaron también sobran: el builder las rechaza como huérfanas y un solo libro apartado pararía el lote.
-    for folder in ('recomendaciones/pagina', 'recomendaciones/autores', 'recomendaciones/autores/pagina', 'recomendaciones/editoriales',
-                   'recomendaciones/editoriales/pagina', 'recomendaciones/editoriales/*/pagina', 'recomendaciones/autores/*/pagina'):
-        for path in sorted(ROOT.glob(folder + '/*/index.html')):
-            rel = path.relative_to(ROOT).as_posix()
-            if subprocess.run(['git', 'cat-file', '-e', 'HEAD:' + rel], cwd=ROOT).returncode != 0:
-                subprocess.run(['git', 'rm', '-q', '--cached', '--ignore-unmatch', '--', rel], cwd=ROOT, check=True)
-                path.unlink(missing_ok=True)
+    apartadas = {h['libro'].get('slug') for h in quarantined} - live - {None, ''}
+    paginas = {f'recomendaciones/libros/{slug}/index.html' for slug in apartadas}
+    paginas.update(path.relative_to(ROOT).as_posix() for patron in DERIVADAS for path in ROOT.glob(patron))
+
+    def rutas(*orden):
+        salida = subprocess.run(['git', *orden, '--', 'recomendaciones'], cwd=ROOT, check=True, capture_output=True).stdout
+        return {r.decode('utf-8') for r in salida.split(b'\0') if r}
+
+    sobran = paginas - rutas('ls-tree', '-r', '-z', '--name-only', 'HEAD')
+    en_indice = sobran & rutas('ls-files', '-z')
+    if en_indice:
+        subprocess.run(['git', 'update-index', '--force-remove', '-z', '--stdin'], cwd=ROOT, check=True,
+                       input=b''.join(r.encode('utf-8') + b'\0' for r in sorted(en_indice)))
+    for page in sobran:
+        (ROOT / page).unlink(missing_ok=True)
 
 
 _shrink_spec = importlib.util.spec_from_file_location('check_catalogue_shrink', ROOT / 'scripts/check-catalogue-shrink.py')
