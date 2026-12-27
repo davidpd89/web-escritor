@@ -125,7 +125,7 @@ class PaginasSagaTest(unittest.TestCase):
         books, data = self.catalogue()
         for saga in builder.amazon_sagas(data):
             html = builder.render_saga(saga, data, self.template)
-            listed = html.split('<ol class="bk-ranking">', 1)[1].split('</ol>', 1)[0]
+            listed = html.split('<ol class="bk-ranking bk-ranking--papel">', 1)[1].split('</ol>', 1)[0]
             cards = re.findall(r'<a [^>]*href="(/recomendaciones/libros/[^"#]+/)"', listed)
             in_html = list(dict.fromkeys(cards))
             in_schema = [i['url'].removeprefix(builder.SITE) for i in self.item_list(html)['itemListElement']]
