@@ -2941,6 +2941,8 @@ def book_faq(b, data=None):
     if b.get('narradores'):
         long = f' y dura {duracion_texto(b["duracion_audiolibro_min"])}' if b.get('duracion_audiolibro_min') else ''
         faq.append((f'¿Quién narra el audiolibro de {title}?', f'Lo narra{"n" if len(b["narradores"]) > 1 else ""} {_spanish_list(b["narradores"])}{long}.'))
+    if acento := acento_audiolibro(b):
+        faq.append((f'¿El audiolibro de {title} está en castellano o en español latino?', f'La grabación que enlazamos está en {acento}, según Audible.'))
     if hit := amazon_rating_fresh(b):
         shown, votes, day = rating_facts(hit)
         faq.append((f'¿Qué opinan los lectores de {title}?',
@@ -3037,6 +3039,34 @@ def digital_offer(b, fmt):
     if fmt in solo_terceros(b):
         return {}
     return next((o for o in b.get('formatos_compra') or [] if o.get('formato') == fmt), {})
+
+
+@functools.cache
+def _acentos_audiolibro():
+    ruta = ROOT / 'data/reading-audiolibros.json'
+    return json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else {}
+
+
+ACENTOS_AUDIOLIBRO = {'castellano': 'castellano (español de España)', 'latino': 'español latino'}
+
+
+def acento_audiolibro(b):
+    """«castellano» o «español latino»: la voz del audiolibro que enlazamos, según Audible. Va por el código de Amazon del
+    enlace, así que si mañana enlazamos otra grabación el dato deja de salir en vez de mentir. '' si no consta."""
+    codigo = re.search(r'/dp/([A-Z0-9]{10})', digital_offer(b, 'audiolibro').get('url') or '')
+    return ACENTOS_AUDIOLIBRO.get(_acentos_audiolibro().get(codigo[1]), '') if codigo else ''
+
+
+def sin_audiolibros_de_otra_lengua(books):
+    """Fuera el audiolibro grabado en otra lengua (27/12: «Kenobi», en español, ofrecía la grabación inglesa de Jonathan
+    Davis). El fichero de acentos guarda su lengua («en», «pt», «gl») en vez de un acento."""
+    ajenos = {k for k, v in _acentos_audiolibro().items() if v not in ACENTOS_AUDIOLIBRO}
+    for b in books:
+        malos = [o for o in b.get('formatos_compra') or [] if o.get('formato') == 'audiolibro' and ajenos & set(re.findall(r'/dp/([A-Z0-9]{10})', o['url']))]
+        if malos and b.get('idioma', 'es') == 'es':
+            b['formatos_compra'] = [o for o in b['formatos_compra'] if o not in malos]
+            for campo in ('narradores', 'duracion_audiolibro_min'):
+                b.pop(campo, None)
 
 
 def trial_offers(b):
@@ -4813,6 +4843,8 @@ def amazon_edition_rows(b):
         rows.append(('Peso', f"{b['peso_g']} g"))
     if b.get('narradores'):
         rows.append(('Narración del audiolibro', ', '.join(b['narradores'])))
+    if acento := acento_audiolibro(b):
+        rows.append(('Voz del audiolibro', acento[:1].upper() + acento[1:]))
     if b.get('duracion_audiolibro_min'):
         rows.append(('Duración del audiolibro', duracion_texto(b['duracion_audiolibro_min'])))
     mv = b.get('mas_vendidos_amazon')
@@ -8679,6 +8711,7 @@ def main():
 
 def _construir_y_comparar(args, root):
     data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
+    sin_audiolibros_de_otra_lengua(data['libros'])
     books, outputs = render_outputs(root, data)
     comparar = _Fases('comparar con disco')
     drift = []
