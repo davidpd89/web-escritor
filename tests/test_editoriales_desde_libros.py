@@ -97,6 +97,69 @@ class AsignarTest(unittest.TestCase):
         self.assertEqual(stats['enlazados_por_isbn'], 2)
         self.assertEqual({b['editorial'] for b in books}, {'Lumen'})
 
+    def test_nombre_solo_de_oficio_cada_libro_va_a_su_sello_por_el_isbn(self):
+        """27/12: 69 libros de Lefebvre-El Derecho con editorial «Editorial» no entraban en la cola (clave vacía). El
+        registro trae «Lefebvre-El Derecho, S.A.0»: sello limpio, la razón social del propio sello no es grupo."""
+        books = [book('9791388366000', 'Editorial'), book('9791387925000', 'Editorial'),
+                 book('9780000000002', 'Editorial')]
+        pages = {i: ttl_page(i, 'Lefebvre-El Derecho, S.A.0', 'Lefebvre-El Derecho, S.A.')
+                 for i in ('9791388366000', '9791387925000')}
+        stats, store, calls = self.run_asignar(books, pages, minimo=1)
+        self.assertEqual([(p['slug'], p['nombre'], p['grupo']) for p in store['editoriales']],
+                         [('lefebvre-el-derecho', 'Lefebvre-El Derecho', 'Lefebvre-El Derecho')])
+        self.assertEqual([b.get('editorial_catalogo_slug') for b in books], ['lefebvre-el-derecho'] * 2 + [None])
+        self.assertEqual(books[2]['editorial'], 'Editorial')  # sin ISBN español no hay registro: se queda en texto
+        self.assertEqual((stats['enlazados_por_isbn'], sorted(calls)), (2, ['9791387925000', '9791388366000']))
+
+    def test_repara_nombres_de_fichas_y_junta_las_duplicadas_de_la_misma_empresa(self):
+        def ficha(slug, nombre, grupo):
+            return {'slug': slug, 'nombre': nombre, 'grupo': grupo, 'fuentes': [{'titulo': 't', 'url': f'https://x/{slug}'}]}
+        store = {'editoriales': [
+            ficha('fandogamia-editorial-c-b', 'Fandogamia Editorial, C.b.', 'Fandogamia Editorial, C.b.'),
+            ficha('doce-calles', 'Doce Calles', 'Doce Calles'),
+            ficha('docecalles-com', 'Docecalles.com', 'Doce Calles'),
+            ficha('editorial-edita', 'Editorial Edita', 'Editorial Edita'),
+            ficha('edita-es', 'Edita.es', 'Grupo Editorial - CEP i Nansa'),
+            ficha('harpercollins', 'HarperCollins', 'HarperCollins'),
+            ficha('alfaguara-com', 'Alfaguara.com', 'Alfaguara')]}
+        books = [book('1', 'Fandogamia Editorial, C.b.', editorial_catalogo_slug='fandogamia-editorial-c-b'),
+                 book('2', 'Docecalles.com', editorial_catalogo_slug='docecalles-com'),
+                 book('3', 'Edita.es', editorial_catalogo_slug='edita-es')]
+        self.assertEqual(mod.reparar_nombres(store, books, {'alfaguara'}), 2)
+        self.assertEqual([(p['slug'], p['nombre']) for p in store['editoriales']],
+                         [('fandogamia-editorial-c-b', 'Fandogamia Editorial'), ('doce-calles', 'Doce Calles'),
+                          ('editorial-edita', 'Editorial Edita'), ('edita-es', 'Edita.es'),
+                          ('harpercollins', 'HarperCollins'), ('alfaguara-com', 'Alfaguara.com')])
+        self.assertEqual(len(store['editoriales'][1]['fuentes']), 2)
+        self.assertEqual([(b['editorial'], b['editorial_catalogo_slug']) for b in books],
+                         [('Fandogamia Editorial', 'fandogamia-editorial-c-b'), ('Doce Calles', 'doce-calles'),
+                          ('Edita.es', 'edita-es')])
+        retirada = {'url': '/recomendaciones/editoriales/docecalles-com/',
+                    'sustituidaPor': ['/recomendaciones/editoriales/doce-calles/']}
+        self.assertEqual(store['retiradas'], [retirada])  # sin apuntarla, su dirección publicada daría 404
+        self.assertEqual(mod.reparar_nombres(store, books, {'alfaguara'}), 0)
+        self.assertEqual(store['retiradas'], [retirada])
+        self.assertEqual(mod.reparar_grupos(store), 1)  # «Fandogamia Editorial, C.b.» como grupo: el propio sello
+        self.assertEqual(store['editoriales'][0]['grupo'], 'Fandogamia Editorial')
+
+    def test_retirada_sigue_a_su_heredera(self):
+        store = {'editoriales': []}
+        mod.apuntar_retiradas(store, {'a-com': {'slug': 'a'}})
+        mod.apuntar_retiradas(store, {'a': {'slug': 'b'}})
+        self.assertEqual({r['url']: r['sustituidaPor'] for r in store['retiradas']}, {
+            '/recomendaciones/editoriales/a-com/': ['/recomendaciones/editoriales/b/'],
+            '/recomendaciones/editoriales/a/': ['/recomendaciones/editoriales/b/']})
+
+    def test_grupo_sin_razon_social_ni_direccion_web(self):
+        sellos = {'olelibros': 'Olelibros', 'libroslibres': 'Libros Libres'}
+        self.assertEqual(mod.group_for('Foca Ediciones', 'Ediciones Akal S.A.'), 'Ediciones Akal')
+        self.assertEqual(mod.group_for('Ediciones Universidad San Dámaso', 'www.sandamaso.es', sellos),
+                         'Ediciones Universidad San Dámaso')
+        self.assertEqual(mod.group_for('Cuac', 'Olelibros.com', sellos), 'Olelibros')
+        self.assertEqual(mod.group_for('Voz de Papel', 'www.libroslibres.com', sellos), 'Libros Libres')
+        self.assertEqual(mod.group_for('Libros Libres', 'www.libroslibres.com', sellos), 'Libros Libres')
+        self.assertEqual(mod.group_for('Sello', 'www.otraempresa.com'), 'Otraempresa')
+
     def test_el_autor_como_editorial_que_el_registro_da_por_autoedicion(self):
         books = [book('9788411111111', 'Enrique Ruiz', autores=['Enrique Ruiz Pérez'])]
         stats, store, _ = self.run_asignar(books, {'9788411111111': ttl_page('9788411111111', 'Autoedición', '')}, minimo=1)
