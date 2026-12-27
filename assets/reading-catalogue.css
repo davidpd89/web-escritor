@@ -302,8 +302,7 @@ html.v1 .catalogue-milestones span:first-child{font-weight:700;}
 /* 10/12: */
 html.v1 .catalogue-milestones>li{min-width:0;overflow-wrap:anywhere;}
 html.v1 .catalogue-milestone-date{color:var(--catalogue-muted,#5c5c5c);}
-/* 03/12: el botón heredaba la fuente de titular; «Otras ediciones» salía a 1,7rem. Sin nowrap (04/12): con el precio
-   desbordaba a 320 px con letra al 200 % (reflow WCAG 1.4.10). */
+/* 03/12: el botón heredaba la fuente de titular */
 html.v1 .catalogue-author-books .catalogue-buy-link{margin-top:auto;gap:.4rem;justify-content:center;flex-direction:row;padding:.6rem .8rem;font:700 .85rem/1.2 var(--font-ui);letter-spacing:.01em;text-transform:none;white-space:normal;flex-wrap:wrap;text-wrap:balance;}
 @media(max-width:450px){html.v1 .catalogue-author-books .catalogue-buy-link{gap:.25rem;padding:.55rem .4rem;font-size:.74rem;}}
 html.v1 .catalogue-author-books p a{font:inherit;}
@@ -407,12 +406,11 @@ html.v1 .reading-catalogue .catalogue-panel-head button{min-height:30px;padding:
 html.v1 .reading-catalogue .catalogue-panel-head .catalogue-panel-apply{display:none;}
 html.v1 .catalogue-refine .catalogue-facets{margin:.25rem 0 0;gap:0;}
 html.v1 .catalogue-refine .catalogue-facet{border-color:#1714121c;}
-/* Una sola raya entre secciones: la pone cada sección encima, también la primera visible; la cabecera «Filtros» no lleva. */
+/* Una sola raya entre secciones: la pone cada sección encima, también la primera visible */
 html.v1 .catalogue-refine .catalogue-facet>summary{min-height:40px;padding:.3rem .45rem;font-size:.7rem;letter-spacing:.08em;color:var(--color-muted);}
 html.v1 .catalogue-refine .catalogue-facet>summary::after{content:'⌄';position:static;width:auto;height:auto;margin-left:auto;border:0;background:none;transform:none;}
 html.v1 .catalogue-refine .catalogue-facet:not([open])>summary::after{transform:rotate(-90deg);}
-/* Cada lista larga se desplaza dentro de su sección (David, 24/12): abrir «Género» no empuja las demás a 4.000 px. El
-   degradado de abajo avisa de que hay más y desaparece al llegar al final; el subtítulo del tipo queda a la vista. */
+/* Cada lista larga se desplaza dentro de su sección (David, 24/12) */
 html.v1 .catalogue-refine .catalogue-facet__options{position:relative;max-height:18.5rem;overflow-y:auto;overscroll-behavior:auto;scrollbar-width:thin;scroll-padding-top:1.9rem;background:linear-gradient(#fff,#fff) bottom/100% 1.6rem no-repeat local,linear-gradient(#fff0,#17141224) bottom/100% .7rem no-repeat scroll,#fff;}
 html.v1 .catalogue-refine .catalogue-facet__section{position:sticky;top:0;z-index:1;margin:0;padding:.45rem .45rem .25rem;background:#fff;}
 html.v1 .catalogue-refine .catalogue-check{padding:.35rem .45rem;min-height:32px;border-radius:9px;}
@@ -449,12 +447,8 @@ html.v1 .catalogue-sort-sheet::backdrop,html.v1 dialog.catalogue-refine::backdro
   html.v1 .catalogue-layout{grid-template-columns:minmax(0,1fr);gap:1rem;}
   html.v1 .catalogue-layout .catalogue-sidebar{position:static;}
   html.v1 .reading-catalogue .catalogue-refine{position:fixed;inset:auto 0 0;height:86vh;height:86dvh;max-height:86vh;max-height:86dvh;width:100%;padding:.5rem max(1rem,env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left));overflow:auto;overscroll-behavior:contain;border:0;border-radius:20px 20px 0 0;scroll-padding-top:4.75rem;}
-  /* Alto fijo (24/12, aprobado por David): pegado abajo y con max-height, el panel cambiaba de alto al cambiar
-     desde/hasta o páginas (el número de filtros cambia) y su borde de arriba saltaba: CLS 0,46-0,65 en Pixel 7 e
-     iPhone 13. Ahora mide siempre 86dvh (86vh de reserva) y los filtros se desplazan dentro; con pocos queda hueco.
-     QA: qa/panel-filtrar-cls.mjs; contrato: tests/test_panel_filtrar_alto_fijo.py. */
-  /* scroll-padding-top (24/12): al llevar el foco o el desplazamiento a una casilla, que no quede bajo la cabecera fija
-     («Filtros · Ver N libros»); el toque caía en la cabecera y la casilla no se marcaba (qa/catalogue-user-profiles.mjs). */
+  /* Alto fijo (24/12, aprobado por David): pegado abajo y con max-height, el panel cambiaba de alto al cambiar desde/hasta o páginas (el número de filtros cambia) y su borde de arriba saltaba */
+  /* scroll-padding-top (24/12): al llevar el foco o el desplazamiento a una casilla, que no quede bajo la cabecera fija («Filtros · Ver N libros») */
   html.v1 .catalogue-panel-head{position:sticky;top:-.5rem;z-index:2;background:#fff;padding:.75rem .25rem;}
   html.v1 .catalogue-panel-head [data-catalogue-fold]{display:none;}
   html.v1 .reading-catalogue .catalogue-panel-head .catalogue-panel-apply{display:block;min-height:42px;padding:0 1rem;background:var(--color-accent);color:#fff;font-size:.9rem;letter-spacing:0;text-transform:none;}
@@ -465,12 +459,11 @@ html.v1 .catalogue-sort-sheet::backdrop,html.v1 dialog.catalogue-refine::backdro
   html.v1 .catalogue-mobile-tools{display:flex;position:fixed;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:var(--z-sticky);border-radius:999px;background:var(--dp-ink);box-shadow:0 10px 30px #17141247;}
   html.v1 .reading-catalogue .catalogue-mobile-tools button,html.v1 .reading-catalogue .catalogue-mobile-tools .catalogue-refine-toggle{display:flex!important;align-items:center;justify-content:center;min-height:48px;width:auto;margin:0;padding:0 1.15rem;border:0;border-radius:999px;background:transparent;color:#fff;font-size:.85rem;text-transform:none;letter-spacing:0;}
 
-  /* Sin hueco final (P10-8), salvo mientras el aviso flotante de la guía está en pantalla: sin ese margen tapaba el final de la página. */
+  /* Sin hueco final (P10-8), salvo mientras el aviso flotante de la guía está en pantalla */
   html.v1 body:has(.dp-guia-aviso) .catalogue-layout{padding-bottom:4rem;}
   html.v1 body:has(.catalogue-layout) .dp-guia-aviso{position:fixed;bottom:calc(5rem + env(safe-area-inset-bottom));}
 }
-/* Escritorio (20/12): el aviso de la guía, abajo a la izquierda, tapaba la columna de filtros («Género», «Formato»):
-   en el catálogo va abajo a la derecha, sobre la rejilla, donde no oculta ningún control. */
+/* Escritorio (20/12): el aviso de la guía, abajo a la izquierda, tapaba la columna de filtros («Género», «Formato») */
 @media (min-width:901px){html.v1 body:has(.catalogue-layout) .dp-guia-aviso{left:auto;right:1rem;}}
 html.v1 .reading-catalogue .catalogue-heading{margin:1rem 0 1.5rem;padding:0;border:0;box-shadow:none;}
 html.v1 .reading-catalogue .catalogue-heading h1{margin:0;font:700 .8rem/1.3 var(--font-ui);letter-spacing:.18em;text-transform:uppercase;}
@@ -487,18 +480,30 @@ html.v1 [data-catalogue-toggle][aria-checked="true"] .catalogue-views__switch::a
 @media(forced-colors:active){html.v1 [data-catalogue-toggle][aria-checked="true"] .catalogue-views__switch{background:Highlight;border-color:Highlight;}html.v1 [data-catalogue-toggle][aria-checked="true"] .catalogue-views__switch::after{background:Canvas;}}
 /* Kindle y Audiolibros (20/12): botones de verdad, separados del conmutador; pulsado = vista de ese formato. */
 html.v1 .catalogue-results-head>.catalogue-views{gap:.35rem;}
-html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{border:1px solid var(--catalogue-blue,var(--color-accent));background:#fff;color:var(--catalogue-blue,var(--color-accent));font-weight:700;padding:.4rem .9rem;}
+html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{border:1px solid var(--catalogue-blue,var(--color-accent));background:#fff;color:var(--catalogue-blue,var(--color-accent));font-weight:700;padding:.4rem .7rem;}
+/* Con «Películas» y «Eliminar filtros» el orden no cabía y bajaba de línea. */
+@media(min-width:901px){html.v1 .reading-catalogue .catalogue-results-head .catalogue-results-controls .catalogue-sort select{width:13rem;max-width:13rem;}}
 @media(hover:hover){html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format:hover{background:var(--dp-sky,#eef5fb);}}
 html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format[aria-pressed="true"]{background:var(--catalogue-blue,var(--color-accent));color:#fff;box-shadow:none;}
 html.v1 .catalogue-views__format[aria-pressed="true"]::after{content:"\00d7";margin-left:.45rem;font-weight:800;}
 @media(forced-colors:active){html.v1 .catalogue-views__format[aria-pressed="true"]{border:3px solid Highlight;}}
-html.v1 .catalogue-format-intro{order:5;flex-basis:100%;min-width:0;overflow-wrap:anywhere;box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:.5rem 1rem;margin:0 0 1rem;padding:.8rem 1rem;border:1px solid var(--color-border);border-left:4px solid var(--catalogue-blue,var(--color-accent));border-radius:6px;background:#fff;font:500 .9rem/1.45 var(--font-ui);}
-html.v1 .catalogue-format-intro[hidden]{display:none;}
-html.v1 .catalogue-format-intro p{margin:0;}
-html.v1 .catalogue-format-intro__trial{display:inline-flex;align-items:center;min-height:44px;margin-left:.25rem;padding:0 .9rem;border-radius:999px;background:var(--color-accent);color:#fff;font-weight:700;text-decoration:none;}
-@media(hover:hover){html.v1 .catalogue-format-intro__trial:hover{background:var(--color-accent-hover);}}
-html.v1 .catalogue-format-intro__trial:focus-visible{outline:3px solid var(--color-accent);outline-offset:2px;}
-html.v1 .catalogue-format-intro__notice{grid-column:1/-1;color:var(--color-muted);}
+html.v1 .catalogue-afiliacion{margin:1.5rem 0 0;color:var(--color-muted);font:400 .8rem/1.5 var(--font-ui);}
+html.v1 .catalogue-aviso{order:5;flex-basis:100%;box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.6rem 1.1rem;min-width:0;margin:0 0 1rem;padding:1rem 1.2rem;border:1px solid #cfe0f3;border-radius:14px;background:linear-gradient(100deg,#e8f2fc,#f7fbff 65%);color:var(--color-text);font:400 .92rem/1.5 var(--font-ui);overflow-wrap:anywhere;}
+html.v1 .catalogue-aviso[hidden]{display:none;}
+html.v1 .catalogue-aviso::before{content:"";width:48px;height:48px;border-radius:50%;background:var(--icono) center/26px no-repeat,var(--catalogue-blue,var(--color-accent));}
+html.v1 .catalogue-aviso strong{display:block;font:700 1.08rem/1.35 var(--font-ui);}
+html.v1 .catalogue-aviso p{margin:.1rem 0 0;}
+html.v1 .catalogue-aviso__canal{display:inline-flex;align-items:center;min-height:32px;color:var(--catalogue-blue,var(--color-accent));font-weight:600;font-size:.85rem;text-underline-offset:.2em;}
+html.v1 .catalogue-aviso__boton{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.3rem 1.3rem;border-radius:999px;background:var(--catalogue-blue,var(--color-accent));color:#fff;font:700 .95rem/1.25 var(--font-ui);text-align:center;text-decoration:none;}
+@media(hover:hover){html.v1 .catalogue-aviso__boton:hover{background:var(--color-accent-hover);}}
+html.v1 .catalogue-aviso__boton:focus-visible{outline:3px solid var(--color-accent);outline-offset:2px;}
+@media(max-width:640px){html.v1 .catalogue-aviso{grid-template-columns:auto minmax(0,1fr);padding:.9rem 1rem;}html.v1 .catalogue-aviso::before{align-self:start;width:40px;height:40px;background-size:22px,auto;}html.v1 .catalogue-aviso__boton{grid-column:1/-1;}}
+html.v1 .catalogue-aviso--ku{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M4 5.500A2.500 2.500 0 0 1 6.500 3H20v15H6.500A2.500 2.500 0 0 0 4 20.500zM4 20.500V5.500M20 18v3H6.500A2.500 2.500 0 0 1 4 20'/%3E%3C/svg%3E");}
+html.v1 .catalogue-aviso--audible{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z'/%3E%3C/svg%3E");}
+html.v1 .catalogue-aviso--video{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='M10 9l5 3-5 3z'/%3E%3C/svg%3E");}
+html.v1 .catalogue-aviso--music{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M9 18V6l11-2v12'/%3E%3Ccircle cx='6.500' cy='18' r='2.500'/%3E%3Ccircle cx='17.500' cy='16' r='2.500'/%3E%3C/svg%3E");}
+html.v1 .catalogue-aviso--student{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6'/%3E%3C/svg%3E");}
+html.v1 .catalogue-aviso--bebe{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M4 11a8 8 0 0 1 8-8v8zM4 11h16a8 8 0 0 1-16 0zM20 11V7h2'/%3E%3Ccircle cx='8' cy='21' r='1'/%3E%3Ccircle cx='16' cy='21' r='1'/%3E%3C/svg%3E");}
 /* En la vista solo se ve la casilla de compra de su formato: el resto de formatos tiene su propia vista. */
 html.v1 .reading-catalogue[data-format-mode="ebook"] .catalogue-formats--card li:not([data-cell-format="ebook"]),
 html.v1 .reading-catalogue[data-format-mode="audiolibro"] .catalogue-formats--card li:not([data-cell-format="audiolibro"]){display:none;}
@@ -529,11 +534,15 @@ html.v1 .reading-catalogue .catalogue-results-controls .catalogue-sort select{wi
 @media(max-width:900px){
   html.v1 .catalogue-results-head>.catalogue-views{order:0;flex-basis:100%;margin:0;}
   html.v1 .catalogue-results-head>.catalogue-views a{flex:1 1 auto;min-width:0;padding:.4rem .3rem;font-size:.75rem;white-space:normal;text-align:center;}
-  /* Los tres en una fila: «Audiolibros» caía solo a la segunda. En pantallas estrechas parte el texto del conmutador.
-     Con la letra ampliada no caben y se salían de la pantalla: el conmutador pide 7rem y, si no los hay, bajan de línea. */
+  /* Los tres en una fila: «Audiolibros» caía solo a la segunda */
   html.v1 .catalogue-results-head>.catalogue-views a[data-catalogue-toggle]{flex:1 1 7rem;}
   html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{flex:0 0 auto;padding:.4rem .5rem;white-space:nowrap;}
   html.v1 .catalogue-layout .catalogue-results-head .catalogue-results-controls .catalogue-sort{display:block;}
+}
+/* En el móvil no caben los cuatro: el conmutador en su fila y los tres botones iguales debajo. */
+@media(max-width:480px){
+  html.v1 .catalogue-results-head>.catalogue-views a[data-catalogue-toggle]{flex-basis:100%;}
+  html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{flex:1 1 auto;}
 }
 html.v1 .catalogue-daily .catalogue-channel{color:var(--color-accent);}
 
@@ -541,7 +550,7 @@ html.v1 .catalogue-daily .catalogue-channel{color:var(--color-accent);}
 /* ---------- Tarjeta de libro sin caja (maqueta aprobada el 11/12/2026) ---------- */
 html.v1 .catalogue-grid:has(>.catalogue-card[data-card="libro"]){grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:2.75rem 1.25rem;}
 html.v1 .catalogue-card[data-card="libro"]{position:relative;display:flex;flex-direction:column;gap:0;padding:.4rem .6rem .75rem;border:0;border-top:0;background:none;box-shadow:none;contain-intrinsic-size:auto 840px;}
-/* Alto estimado de la tarjeta de libro (medido el 25/12 en 360-1280 px: 815-1050 px). Con 700 px el listado crecia ~3000 px al pintarse y Atras desde una ficha caia en el pie en vez de en la tarjeta. */
+/* Alto estimado de la tarjeta de libro (medido el 25/12 en 360-1280 px: 815-1050 px) */
 @media(min-width:768px){html.v1 .catalogue-card[data-card="libro"]{contain-intrinsic-size:auto 1000px;}}
 html.v1 .catalogue-card[data-card="libro"]>div{flex:1;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-card__cover{position:relative;z-index:2;display:flex;flex-shrink:0;aspect-ratio:2/3;max-height:none;margin-bottom:1rem;}
@@ -550,7 +559,7 @@ html.v1 .catalogue-cover-box:has(.pcover-box){display:block;width:100%;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box img{display:block;width:auto;max-width:100%;max-height:100%;box-shadow:none;object-fit:contain;}
 html.v1 .catalogue-card[data-card="libro"]:hover .catalogue-cover-box{transform:translateY(-3px);box-shadow:0 2px 4px rgba(23,20,18,.12),0 16px 32px rgba(23,20,18,.16);}
 /* cinta «Novedad» / «Próximamente» en la esquina inferior derecha de la portada (modelo Acantilado) */
-/* El span cubre la portada (sin salirse de ella); la cinta es su ::after, con el texto según data-estado que pone el JS. */
+/* El span cubre la portada (sin salirse de ella) */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty{position:absolute;inset:0;z-index:1;clip-path:inset(0);font-size:0;line-height:0;visibility:visible;pointer-events:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty[hidden]{display:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty::after{position:absolute;right:-34px;bottom:14px;width:120px;transform:rotate(-45deg);padding:.38rem 0;background:var(--color-accent);color:#fff;text-align:center;font:700 .56rem/1 var(--font-ui);letter-spacing:.16em;text-transform:uppercase;box-shadow:0 1px 3px rgba(0,0,0,.18);}
@@ -626,7 +635,7 @@ html.v1 .catalogue-author-books a.catalogue-list-ficha{max-width:100%;overflow-w
 html.v1 .catalogue-author-books a.catalogue-list-ficha:hover{color:var(--color-accent);text-decoration-color:currentColor;}
 html.v1 .catalogue-more-author{margin:0 0 .75rem;font:600 .85rem/1.5 var(--font-ui);}
 html.v1 .catalogue-more-author a{display:inline-block;padding-block:.5rem;color:var(--color-accent-hover);text-underline-offset:3px;}
-/* jerarquía de la tarjeta (13/12, petición de David): título > autor > tipo y géneros > descripción; géneros como etiqueta */
+/* jerarquía de la tarjeta (13/12, petición de David) */
 html.v1 .catalogue-card[data-card="libro"] h3{font-size:clamp(1.3rem,1.15rem + .4vw,1.5rem);line-height:1.1;color:#171412;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-when{margin:0 0 .35rem;color:#6b4a00;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author{margin:.45rem 0 0;color:#171412;font-weight:600;font-size:.875rem;}
@@ -642,7 +651,7 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{color:#4
   html.v1 .catalogue-main .catalogue-results-head{margin-bottom:.5rem;}
 }
 
-/* editoriales y autores en el diseño nuevo (13/12): misma jerarquía que la tarjeta de libro; sin subrayado dentro de la portada tipográfica */
+/* editoriales y autores en el diseño nuevo (13/12) */
 html.v1 .catalogue-author-books a .pcover,html.v1 .catalogue-author-books a .pcover *{text-decoration:none!important;border-bottom:0!important;background-image:none!important;}
 html.v1 .catalogue-author-books li>a>span:last-child{display:block;margin-top:.5rem;color:#171412;font-family:var(--font-ui);font-weight:700;font-size:1.05rem;line-height:1.2;text-decoration:none;}
 html.v1 .catalogue-author-books li>a:hover>span:last-child{color:var(--color-accent-hover);text-underline-offset:.2em;}
@@ -656,8 +665,7 @@ html.v1 .catalogue-author-books li>a:hover>span:last-child{text-decoration:under
 html.v1 .reading-catalogue .catalogue-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem .75rem;}
 html.v1 .reading-catalogue .catalogue-heading .catalogue-shortcuts{display:flex;align-items:center;gap:.25rem;margin:0;}
 html.v1 .reading-catalogue .catalogue-heading .catalogue-views__week{min-height:44px;margin:0 .25rem 0 0;font:500 .8rem/1.3 var(--font-ui);color:var(--color-muted);text-decoration:none;}
-/* Móvil (fila 002, jefe 24/12 por delegación de David): Telegram y Discord en la línea del título, a la derecha;
-   «Resumen de la semana» debajo, solo. El h1 sigue siendo texto; el escritorio no cambia. */
+/* Móvil (fila 002, jefe 24/12 por delegación de David) */
 @media(max-width:700px){
   html.v1 .reading-catalogue .catalogue-heading{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:0 .25rem;}
   html.v1 .reading-catalogue .catalogue-heading>h1{grid-column:1;grid-row:1;min-width:0;}
@@ -713,8 +721,7 @@ html.v1 .reading-catalogue .catalogue-show-only__item input{width:18px;height:18
 html.v1 .reading-catalogue .catalogue-show-only__item:has(input:checked){background:#eef3fa;font-weight:700;}
 html.v1 .reading-catalogue .catalogue-show-only__item:has(input:disabled){cursor:default;}
 html.v1 .reading-catalogue .catalogue-show-only__item:has(input:focus-visible){outline:3px solid var(--catalogue-deep);outline-offset:2px;}
-/* Grupos grandes de Amazon (David, 22/12): botones en el azul de la web; marcado = relleno azul. En móvil, una fila
-   que se desliza en vez de cinco líneas de botones que empujan el listado. Sin libros con lo elegido: atenuado. */
+/* Grupos grandes de Amazon (David, 22/12): botones en el azul de la web */
 html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{border-color:var(--catalogue-blue);color:var(--catalogue-deep);}
 html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none;}
 html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{position:relative;}
@@ -722,9 +729,7 @@ html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__i
 @media(hover:hover){html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item:hover:not(:has(input:disabled)){background:var(--catalogue-pale);}}
 @media(hover:hover){html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item:has(input:checked):hover{background:var(--catalogue-deep);}}
 html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item.is-empty{opacity:.45;border-style:dashed;}
-/* Fila de grupos (fila 004, jefe 24/12 por delegación de David): sin scroll lateral, como mucho 2 líneas. El alto
-   queda fijado desde el HTML (CLS 0) y reading-catalogue.js esconde los chips que no caben para que «Ver todas»,
-   el último, siempre se vea. El relleno de 5 px deja ver el contorno de foco dentro del recorte. */
+/* Fila de grupos (fila 004, jefe 24/12 por delegación de David) */
 html.v1 .reading-catalogue .catalogue-show-only--grandes{flex-wrap:wrap;max-height:calc(max(88px,4.2rem) + .4rem + 10px);overflow:hidden;padding:5px;margin:calc(.6rem - 5px) -5px 0;}
 html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{flex:0 0 auto;max-width:100%;}
 html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item[hidden]{display:none;}
@@ -749,9 +754,7 @@ html.v1 .catalogue-search-area .quick-genres .genres-sheet__grid a{display:flex;
 html.v1 .quick-genres .genres-sheet__head button{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:var(--catalogue-deep);text-transform:none;box-shadow:none;padding:0;}
 html.v1 .quick-genres .genres-sheet__head strong{font:700 1.1rem/1.2 var(--font-ui);text-transform:none;letter-spacing:0;}
 html.v1 .quick-genres--rutas{display:block;margin:0;}
-/* Cascada de categorías (David, 22/12, como Pasajes): camino elegido en chips con × y debajo los hijos del último
-   nivel con su recuento. Sustituye a la fila de grupos mientras haya algo elegido. Texto en caja normal, no el botón
-   en mayúsculas del catálogo; en móvil los hijos van en una fila que se desliza para no empujar los libros. */
+/* Cascada de categorías (David, 22/12, como Pasajes) */
 html.v1 .reading-catalogue .catalogue-cascade{margin:.6rem 0 0;}
 html.v1 .reading-catalogue .catalogue-cascade[hidden]{display:none;}
 html.v1 .reading-catalogue .catalogue-cascade__path,html.v1 .reading-catalogue .catalogue-cascade__kids{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;margin:0;padding:0;list-style:none;}
@@ -775,8 +778,7 @@ html.v1 .catalogue-rating-line{min-width:0;overflow-wrap:anywhere;margin:0 0 .15
 html.v1 .catalogue-rating-line a{max-width:100%;display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 .4rem;min-height:24px;color:inherit;text-decoration:none;}
 html.v1 .catalogue-rating-line a:hover{text-decoration:underline;text-underline-offset:3px;}
 html.v1 .catalogue-rating-line a>*{min-width:0;}
-/* Un solo texto pintado con degradado hasta la nota; con el texto al 200 % en móvil la columna mide menos que las cinco
-   estrellas: se recortan dentro de su hueco y la cifra sigue entera. */
+/* Un solo texto pintado con degradado hasta la nota */
 html.v1 .catalogue-rating-line__icons{--nota:0%;display:inline-block;max-width:100%;overflow:hidden;white-space:nowrap;font-size:1.05rem;line-height:1;letter-spacing:.05em;}
 html.v1 .catalogue-rating-line__icons::before{content:'★★★★★';display:inline-block;background:linear-gradient(90deg,#f0a500 var(--nota),#cfcac2 var(--nota));-webkit-background-clip:text;background-clip:text;color:transparent;}
 html.v1 .catalogue-rating-line__icons[data-half="1"]{--nota:10%;}
@@ -793,7 +795,7 @@ html.v1 .catalogue-rating-line__icons[data-half="10"]{--nota:100%;}
 /* Formatos (tapa dura, Kindle, Kindle Unlimited, Audible…) con aspecto de enlace: azul y subrayado. */
 html.v1 .catalogue-format>span:first-child,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format>span:first-child{color:var(--color-accent);text-decoration:underline;text-underline-offset:2px;}
 html.v1 a.catalogue-format:hover>span:first-child,html.v1 a.catalogue-format:focus-visible>span:first-child{color:var(--color-accent-hover);text-decoration-thickness:2px;}
-/* Compara las ediciones (D4, tarea 7; diseño aprobado por David el 23/12/2026): de 2 a 4 columnas repartidas; desde 5 y en móvil, desplazamiento lateral con la primera columna fija. Cabecera en blanco. */
+/* Compara las ediciones (D4, tarea 7; diseño aprobado por David el 23/12/2026) */
 html.v1 .catalogue-editions{margin-block:2rem;}
 html.v1 .catalogue-editions h2,html.v1 .catalogue-editions-faq h2{color:var(--color-text);}
 html.v1 .catalogue-editions__scroll{overflow-x:auto;border:1px solid var(--catalogue-rule);border-radius:12px;background:#fff;}
@@ -815,18 +817,12 @@ html.v1 .catalogue-editions__table[data-editions-scroll] :is(thead th,td){width:
 html.v1 .catalogue-editions__table[data-editions-scroll] :is(th[scope="row"],thead td:first-child){position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--catalogue-rule);}
 @media (max-width:700px){html.v1 .catalogue-editions__table{width:auto;min-width:100%;}html.v1 .catalogue-editions__table :is(thead th,td){width:10rem;min-width:10rem;}html.v1 .catalogue-editions__table th[scope="row"]{width:7rem;min-width:7rem;}html.v1 .catalogue-editions__table :is(th[scope="row"],thead td:first-child){position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--catalogue-rule);}}
 html.v1 .catalogue-editions-faq{margin-block:2rem;}
-/* Tarjetas iguales (diseño aprobado por David el 23/12/2026, maqueta «Tarjetas iguales», todo a la izquierda): todas
-   miden lo mismo. Título en un hueco fijo de 2 líneas (1 línea: centrada en vertical); fecha y nota, autores, editorial
-   y etiquetas en 1 línea; la sinopsis llena lo que queda hasta los precios y corta en la última línea entera. Cada
-   bloque tiene altura fija, así que la tarjeta solo varía con las filas de precio (37 px; 45 px en móvil): 3 formatos =
-   7 líneas de sinopsis, 4 formatos = 5. Vista Kindle o Audiolibros: una sola fila de precio. La nota va en la línea de
-   la fecha, a la derecha (David, 24/12): no ocupa altura. Precios, sin tocar. */
+/* Tarjetas iguales (diseño aprobado por David el 23/12/2026, maqueta «Tarjetas iguales», todo a la izquierda) */
 html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(6 * 1.55em - 37px + 1.45rem);--card-syn3:calc(6 * 1.55em + 1.45rem);--card-syn1:calc(9 * 1.55em + 1.45rem);}
 @media(max-width:640px){html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(4 * 1.55em + 1.45rem);--card-syn3:calc(4 * 1.55em + 45px + 1.45rem);--card-syn1:calc(10 * 1.55em + 1.45rem);}}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-when,html.v1 .catalogue-card[data-card="libro"] .catalogue-when:empty{display:flex;flex-flow:row nowrap;align-items:center;gap:.35rem;min-height:1.4em;overflow:hidden;white-space:nowrap;container-type:inline-size;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-date{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
-/* La fecha larga y la nota no caben juntas en una columna estrecha: ahí se ve la corta («30 sep 2026»), en todas las
-   tarjetas de la rejilla, y el texto accesible sigue siendo el largo. */
+/* La fecha larga y la nota no caben juntas en una columna estrecha */
 @container (max-width:14.75rem){html.v1 .catalogue-card[data-card="libro"] .catalogue-date[data-corta]{font-size:0;}html.v1 .catalogue-card[data-card="libro"] .catalogue-date[data-corta]::after{content:attr(data-corta);font-size:var(--text-xs);}}
 @container (max-width:9rem){html.v1 .catalogue-card[data-card="libro"] .catalogue-date[data-corta]::after,html.v1 .catalogue-card[data-card="libro"] .catalogue-card-rating{font-size:.68rem;letter-spacing:0;}}
 html.v1 .catalogue-card-rating{display:inline-flex;flex:none;align-items:center;gap:.2rem;margin-left:auto;color:var(--color-text);font:600 var(--text-xs)/1.4 var(--font-ui);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -834,7 +830,7 @@ html.v1 .catalogue-card-rating__star{color:#f0a500;font-size:1.15em;line-height:
 html.v1 .catalogue-card[data-card="libro"] h3{display:flex;align-items:center;min-height:2.2em;text-align:left;}
 html.v1 .catalogue-card[data-card="libro"] h3 a{display:-webkit-box;min-width:0;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
-/* Varios autores (card_author_links): una sola línea; el que no cabe salta entero, con su coma, a la línea oculta. */
+/* Varios autores (card_author_links): una sola línea */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author:has(.catalogue-author__mas){display:flex;flex-wrap:wrap;align-items:flex-start;max-height:max(24px,calc(1.45em + .4rem));}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author:has(.catalogue-author__mas)>a:first-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author__mas{white-space:pre;}
@@ -844,16 +840,25 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a:hover{color:var(-
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a{display:block;line-height:24px;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{flex-wrap:wrap;height:24px;overflow:hidden;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact li{min-width:0;max-width:100%;}
-/* Etiqueta mas larga que la tarjeta (p. ej. «Desarrollo personal y autoayuda» en movil): puntos suspensivos, no corte seco (t19). text-overflow solo actua en cajas de bloque; la altura sigue en 24px. */
+/* Etiqueta mas larga que la tarjeta (p. ej. «Desarrollo personal y autoayuda» en movil) */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact :is(a,span){display:block;max-width:100%;padding-block:0;line-height:22px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
 /* La caja de la sinopsis mide sus líneas justas (sin asomar la siguiente) y lo que sobra del hueco va a su margen. */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{--syn-min:var(--card-syn4);--syn-lines:5;flex:none;height:calc(var(--syn-lines) * 1.55em);margin-bottom:calc(var(--syn-min) - var(--syn-lines) * 1.55em);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--syn-lines);line-clamp:var(--syn-lines);}
 html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(4))) .catalogue-card__description{--syn-min:var(--card-syn3);--syn-lines:7;}
+/* Con cinco filas se quitan dos líneas; con dos o una no se estira */
+html.v1 .catalogue-card[data-card="libro"]:has(.catalogue-formats--card li:nth-child(5)) .catalogue-card__description{--syn-min:calc(3 * 1.55em + .8rem);--syn-lines:3;}
+html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(3))) .catalogue-card__description{--syn-min:calc(8 * 1.55em + .8rem);--syn-lines:8;}
 /* [data-card][data-card]: más específico que las reglas de 3 formatos de arriba (en esta vista se ve una sola fila). */
 html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-min:var(--card-syn1);--syn-lines:10;}
 @media(max-width:640px){
 html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-lines:11;}
 }
+/* La sinopsis llena el hueco que quede hasta los formatos (David, 27/12): el corte cuenta las líneas enteras que caben. */
+@supports (-webkit-line-clamp:round(down,100cqh / 1px,1)){
+html.v1 .catalogue-card[data-card="libro"][data-card][data-card] .catalogue-card__description:has(>span){display:block;flex:1 0 calc(var(--syn-min) - .65rem);height:auto;margin-bottom:0;container-type:size;}
+html.v1 .catalogue-card[data-card="libro"][data-card][data-card] .catalogue-card__description:has(>span)>span{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:round(down,100cqh / 1.55em,1);line-clamp:round(down,100cqh / 1.55em,1);}
+}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format__o{color:var(--color-muted);font:400 .7rem/1 var(--font-ui);}
 /* Banderas de las traducciones (David, 25/12): sprite de scripts/idiomas_libro.py, 20x13 por fila. */
 html.v1 .lang-flag{display:block;flex:none;width:20px;height:13px;border-radius:2px;background:url("/assets/banderas-idiomas.png?v=1") 0 0/20px auto no-repeat;box-shadow:0 0 0 1px rgba(23,20,18,.18);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-langs{position:absolute;right:5px;bottom:26%;z-index:2;display:flex;flex-direction:column;align-items:center;gap:4px;}

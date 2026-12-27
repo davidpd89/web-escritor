@@ -50,6 +50,7 @@ import amazon_rutas_catalogo
 import canales_comunidad
 import generos_jerarquia
 import idiomas_libro
+import extras_amazon
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url  # noqa: F401
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -218,7 +219,7 @@ def genre_channel_cta(group, source="book", config=None):
     )
 
 
-FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=1">'
+FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=2">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
 PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=1">'
@@ -864,8 +865,9 @@ CARD_TITLE_CHARS = 44   # dos líneas de la tarjeta (~22 caracteres por línea a
 # Tarjetas iguales (David, 23/12): la sinopsis llena el hueco hasta los precios y el CSS la corta en la última línea
 # entera (7 líneas como mucho). El texto de origen tiene que sobrar en cualquier ancho: con 200/150 caracteres se
 # quedaba una línea en blanco. La cabecera ya mide lo mismo con o sin «Novedad», así que el corte es el mismo.
+# 27/12 (David, «no autoajustas la sinopsis»): con menos filas de formatos el hueco es mayor y el texto también.
 CARD_SYNOPSIS = 320
-CARD_SYNOPSIS_BADGE = CARD_SYNOPSIS
+CARD_SYNOPSIS_FILAS = {0: 640, 1: 600, 2: 540, 3: 440}
 NOVELTY_DAYS = 30       # «Novedad» desde el día de salida hasta un mes después; antes, «Próximamente»
 
 
@@ -1021,10 +1023,8 @@ def cut(text, limit):
     return text[:limit].rsplit(' ', 1)[0].rstrip(' ,;:-–—') + '…'
 
 
-def card_synopsis(b, limit=None, anchor=None):
+def card_synopsis(b, limit=CARD_SYNOPSIS):
     """Primer tramo de la sinopsis completa, con margen para que llene el hueco de la tarjeta (lo corta el CSS)."""
-    if limit is None:
-        limit = CARD_SYNOPSIS_BADGE if badge(b, anchor) else CARD_SYNOPSIS
     return cut(card_text(b), limit)
 
 
@@ -2516,8 +2516,9 @@ def price_discount(b, o, anchor=None):
     if o['formato'] in DIGITAL_FORMATS and base in paper:
         return None
     # 2026-11-05: ebooks «-70 %» contra 22,39 € (papel de otra edición). Un Kindle no cuesta el 80 % del papel:
-    # esa referencia es la «versión impresa», no un descuento.
-    if o['formato'] == 'ebook' and paper and base * 5 >= min(paper) * 4:
+    # esa referencia es la «versión impresa», no un descuento. Salvo que la rebaja sea pequeña: frente al papel siempre es
+    # grande, y un 5 % es el del propio Kindle (David, 27/12, «El palacio del agua»: 261 libros lo callaban).
+    if o['formato'] == 'ebook' and paper and base * 5 >= min(paper) * 4 and (base - o.get('precio_centimos', 0)) * 10 > base:
         return None
     if not o.get('precio_centimos') or base <= o['precio_centimos']:
         return None
@@ -2752,7 +2753,7 @@ def extra_tokens(b):
     """[(grupo, valor)] de los grupos del panel que no son categorías: edición especial, incluido en Kindle Unlimited y
     lenguas a las que está traducido (David, 25/12). Los llevan data-categories y los recuentos."""
     return ([('edicion', t) for t in edition_tokens(b)] + ([('suscripcion', KINDLE_UNLIMITED)] if included(b, 'ebook') else [])
-            + [('idioma', t) for t in idiomas_libro.fichas_filtro(b)] + ([('saga', DE_SAGA)] if b['id'] in EN_SAGA else []))
+            + [('idioma', t) for t in idiomas_libro.fichas_filtro(b)] + ([('saga', DE_SAGA)] if b['id'] in EN_SAGA else []) + extras_amazon.tokens(b))
 
 
 def edition_badge(b):
@@ -2925,13 +2926,15 @@ def book_faq(b, data=None):
         faq.append((f'¿En qué formatos está {title}?', f'En {_spanish_list(names)}. El más barato en Amazon es {low_name}, por {money(low["precio_centimos"])}'
                     + (f' (precio del {fecha_es(low["fecha_verificacion"])})' if low.get('fecha_verificacion') else '') + '.'))
     if included(b, 'ebook'):
-        faq.append((f'¿Está {title} en Kindle Unlimited?', 'Sí: Amazon lo ofrecía dentro de Kindle Unlimited el '
+        faq.append((f'¿Está {title} en Kindle Unlimited?', 'Sí: Amazon lo ofrecía dentro de Kindle Unlimited, que ahora se llama Kindle+, el '
                     + fecha_es(b['formatos_en_suscripcion']['ebook']) + '. Conviene confirmarlo en su ficha, porque el catálogo cambia.'))
     # «Título + pdf gratis» es la búsqueda de Google con más clics por impresión (7,4 %, 26/12/2026): se contesta con lo legal.
     if (any(o['formato'] == 'ebook' for o in prices) or included(b, 'ebook')) and is_released(b, HOY or site_clock.site_today().isoformat()):
         faq.append((f'¿Se puede leer {title} gratis o en PDF?', 'Aquí no enlazamos copias en PDF. En digital está en Kindle, y Amazon suele dejar leer una muestra gratis antes de comprarlo.'
-                    + (' Con Kindle Unlimited se lee sin pagarlo aparte.' if included(b, 'ebook') else '')
+                    + (' Con Kindle+ (antes Kindle Unlimited) se lee sin pagarlo aparte.' if included(b, 'ebook') else '')
                     + ' En España, tu biblioteca pública puede tenerlo en préstamo gratuito en eBiblio.'))
+    if screen := extras_amazon.pregunta(b, title, HOY or site_clock.site_today().isoformat()):
+        faq.append(screen)
     if b.get('narradores'):
         long = f' y dura {duracion_texto(b["duracion_audiolibro_min"])}' if b.get('duracion_audiolibro_min') else ''
         faq.append((f'¿Quién narra el audiolibro de {title}?', f'Lo narra{"n" if len(b["narradores"]) > 1 else ""} {_spanish_list(b["narradores"])}{long}.'))
@@ -3016,6 +3019,7 @@ def _trial_tag(o):
     return (parse_qs(urlparse(o.get('url') or '').query).get('tag') or [''])[0]
 
 
+KINDLE_PLUS = 'Kindle+'  # Amazon le cambió el nombre a Kindle Unlimited; comprobado en su web el 27/12/2026
 INCLUDED_DAYS = 45  # Kindle Unlimited cambia: sin volver a verlo en este plazo no se afirma
 
 
@@ -3025,26 +3029,40 @@ def included(b, fmt):
     return bool(seen) and (date.fromisoformat(HOY or site_clock.site_today().isoformat()) - date.fromisoformat(seen)).days <= INCLUDED_DAYS
 
 
-def trial_links(b, by_format):
-    """Botones «Kindle Unlimited» y «Audible» de la ficha (David, 26/12), en lugar de las líneas pequeñas y del aviso largo.
+def digital_offer(b, fmt):
+    """El Kindle o el audiolibro del libro en Amazon, con precio o sin él; {} si no lo hay o Amazon no lo vende."""
+    if fmt in solo_terceros(b):
+        return {}
+    return next((o for o in b.get('formatos_compra') or [] if o.get('formato') == fmt), {})
 
-    Con audiolibro comprobado, Audible abre la prueba de ese título (bonus de 10-15 €) y su casilla queda para comprarlo.
-    Solo se dice que el libro está en Kindle Unlimited si Amazon lo enseñó hace poco (included). Que la prueba se renueva de
-    pago lo dice el nombre accesible, y la afiliación, «Cómo recomendamos», como en el resto de la web. Sin etiqueta de
-    afiliado no se ofrece nada."""
-    tag = book_tag(b, by_format)
-    if not tag:
+
+def trial_offers(b):
+    """{formato: oferta} de lo que se puede leer o escuchar gratis con la prueba de su servicio: el ebook que Amazon enseñó
+    hace poco dentro de Kindle+ y el audiolibro que exista. Nada más (David, 27/12: «que Audible solo salga cuando el libro
+    tenga audiolibro»). Del 15/12 al 27/12 las dos pruebas salían en todos y parecía que cualquier libro estaba incluido."""
+    offers = {'ebook': digital_offer(b, 'ebook') if included(b, 'ebook') else {}, 'audiolibro': digital_offer(b, 'audiolibro')}
+    return {f: o for f, o in offers.items() if o and _trial_tag(o)}
+
+
+def trial_url(fmt, offer):
+    tag = _trial_tag(offer)
+    return audible_trial_url(offer, tag) if fmt == 'audiolibro' else KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(tag)
+
+
+def trial_links(b, by_format):
+    """Botones «Kindle+» y «Audible» de la ficha (David, 26/12), solo si este libro está en ese servicio (trial_offers).
+
+    Audible abre la prueba de ese título (bonus de 10-15 €); comprarlo va en su casilla de «Formatos y precios». Que la prueba
+    se renueva de pago lo dice el nombre accesible, y la afiliación, «Cómo recomendamos», como en el resto de la web."""
+    offers = trial_offers(b)
+    if not offers:
         return ''
-    ebook, audio = by_format.get('ebook') or {}, by_format.get('audiolibro') or {}
-    inside = included(b, 'ebook')
-    atag = _trial_tag(audio) if audio.get('precio_centimos') else ''
-    buttons = [('ku', 'kindle-unlimited-incluido-ficha' if inside else 'kindle-unlimited-prueba-ficha' if ebook.get('precio_centimos') else 'kindle-unlimited-prueba-casilla-sin-formato-ficha',
-                KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(_trial_tag(ebook) or tag), 'Kindle Unlimited', 'Incluido: léelo con la prueba gratis' if inside else 'Prueba gratis'),
-               ('audible', 'audible-prueba-casilla-ficha' if atag else 'audible-prueba-casilla-sin-formato-ficha',
-                audible_trial_url(audio, atag) if atag else AUDIBLE_TRIAL + '&tag=' + quote_plus(tag), 'Audible', 'Escúchalo con la prueba gratis' if atag else 'Prueba gratis')]
-    return ('<div class="bk-pruebas"><p>Léelo o escúchalo gratis</p>' + ''.join(
-        f'<a class="bk-prueba bk-prueba--{key}" href="{esc(href)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{gc}"><span><strong>{name}</strong> {text}'
-        '<span class="sr-only"> (suscripción de Amazon que se renueva de pago; otra pestaña)</span></span></a>' for key, gc, href, name, text in buttons) + '</div>')
+    text = {'ebook': ('ku', 'kindle-unlimited-incluido-ficha', KINDLE_PLUS, 'Incluido: léelo con la prueba gratis'),
+            'audiolibro': ('audible', 'audible-prueba-casilla-ficha', 'Audible', 'Escúchalo con la prueba gratis')}
+    title = 'Léelo o escúchalo gratis' if len(offers) == 2 else 'Léelo gratis' if 'ebook' in offers else 'Escúchalo gratis'
+    return (f'<div class="bk-pruebas"><p>{title}</p>' + ''.join(
+        f'<a class="bk-prueba bk-prueba--{text[f][0]}" href="{esc(trial_url(f, o))}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{text[f][1]}"><span><strong>{text[f][2]}</strong> {text[f][3]}'
+        '<span class="sr-only"> (suscripción de Amazon que se renueva de pago; otra pestaña)</span></span></a>' for f, o in offers.items()) + '</div>')
 
 
 PAPER_PAIR = ('tapa-dura', 'tapa-blanda', 'bolsillo')
@@ -3060,6 +3078,8 @@ def card_paper_rows(b, by_format, own):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
         if o and not (f == 'bolsillo' and not o.get('precio_centimos')):
             rows.append((f, o))
+    # Tapas solo con precio (David, 27/12); sin ninguna con precio se queda la de esta edición, «Ver».
+    rows = [r for r in rows if r[1].get('precio_centimos')] or rows
     if len(rows) > CARD_PAPER_ROWS:
         # Tarjeta de alto fijo: como mucho dos filas de papel (con Kindle y audiolibro, 4). Se queda la de esta
         # edición y la más barata del resto; la ficha sigue enseñando todas (22/12, tapa dura+blanda+bolsillo).
@@ -3092,12 +3112,6 @@ def paper_pair_cell(b, by_format, own, anchor):
     return ''.join(cells)
 
 
-# Tarjeta sin Kindle o sin audiolibro comprobado (David, 15/12): la fila no desaparece, ofrece la prueba gratuita del
-# servicio. Se nombra el servicio, no el libro, para no afirmar que esta obra está en Kindle Unlimited o en Audible.
-CARD_TRIALS = {'ebook': ('Kindle Unlimited', KINDLE_UNLIMITED_TRIAL + '?tag=', 'kindle-unlimited-prueba-tarjeta'),
-               'audiolibro': ('Audible', AUDIBLE_TRIAL + '&tag=', 'audible-prueba-tarjeta')}
-
-
 def book_tag(b, by_format):
     """Etiqueta de afiliado del propio libro (la de cualquiera de sus enlaces de compra); '' si no hay."""
     for raw in [o.get('url') for o in by_format.values()] + [b.get('amazon_busqueda_isbn'), b.get('url_amazon_afiliada')]:
@@ -3106,12 +3120,17 @@ def book_tag(b, by_format):
     return ''
 
 
-def card_trial_cell(f, tag, where='tarjeta'):
-    name, base, gc = CARD_TRIALS[f]
-    gc = gc.replace('-tarjeta', '-' + where)
-    return (f'<li data-cell-format="{f}"><a class="catalogue-format is-trial" data-trial-format="{f}" data-gc="{gc}" href="{esc(base + quote_plus(tag))}" '
-            f'target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{name}</span> <strong>Prueba gratis</strong>'
-            f'<span class="sr-only"> (suscripción de Amazon que se renueva de pago; otra pestaña)</span></a></li>')
+def card_trial_cell(f, o):
+    """Fila de la tarjeta para el libro que está en Kindle+ o tiene audiolibro: abre la prueba. Con precio guarda la compra en
+    data-buy-*: en la vista Kindle o Audiolibros la fila pasa a comprarlo (la prueba va arriba, una vez)."""
+    name, gc = (KINDLE_PLUS, 'kindle-unlimited-prueba-tarjeta') if f == 'ebook' else ('Audible', 'audible-prueba-casilla-tarjeta')
+    price = money(o['precio_centimos']) if o.get('precio_centimos') else ''
+    buy = f' data-purchase-format="{f}" data-buy-href="{esc(amazon_es(o["url"]))}" data-buy-price="{price or "Ver precio"}"'
+    what = 'el ebook' if f == 'ebook' else 'el audiolibro'
+    alt = f' <em class="catalogue-format__o" aria-hidden="true">o {price}</em>' if price else ''
+    return (f'<li data-cell-format="{f}"><a class="catalogue-format is-trial" data-trial-format="{f}"{buy} data-gc="{gc}" href="{esc(trial_url(f, o))}" '
+            f'target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{name}</span> <strong>Prueba gratis{alt}</strong>'
+            f'<span class="sr-only"> (suscripción de Amazon que se renueva de pago{f"; {what} cuesta {price}" if price else ""}; otra pestaña)</span></a></li>')
 
 
 def format_box(b, compact=False, anchor=None, trial=True):
@@ -3124,6 +3143,7 @@ def format_box(b, compact=False, anchor=None, trial=True):
     by_format = {o['formato']: o for o in purchase_formats(b)}
     main = None if compact else primary_format(b)
     own = b.get('formato_edicion')
+    trials = trial_offers(b) if compact else {}
     cells = []
     for f in BOX_ORDER:
         if compact and f in PAPER_PAIR:
@@ -3135,13 +3155,10 @@ def format_box(b, compact=False, anchor=None, trial=True):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
         if o and f == 'bolsillo' and not o.get('precio_centimos'):
             o = None  # El bolsillo solo se enseña con precio: sin él no hay fila.
-        if compact and o and f == 'audiolibro' and o.get('precio_centimos') and (atag := _trial_tag(o)):
-            # Audiolibro comprobado: la casilla abre la prueba de Audible de este título (mfpdp, bonus de 10-15 € frente
-            # al 5 % de la compra). El precio sigue a la vista para el lector de pantalla. En la ficha la prueba tiene su
-            # propio botón (trial_links) y la casilla compra el audiolibro.
-            label, where = 'Prueba Audible', 'tarjeta'
-            # data-buy-*: en la vista Audiolibros la casilla pasa a ser la compra directa (la prueba va arriba, una vez).
-            cells.append(f'<li data-cell-format="audiolibro"><a class="catalogue-format is-trial{" is-primary" if f == main else ""}" data-purchase-format="audiolibro" data-gc="audible-prueba-casilla-{where}" href="{esc(audible_trial_url(o, atag))}" data-buy-href="{esc(amazon_es(o["url"]))}" data-buy-price="{money(o["precio_centimos"])}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{label}</strong><span class="sr-only">: prueba gratuita de Audible que después se renueva de pago; el audiolibro cuesta {money(o["precio_centimos"])} en Amazon (otra pestaña)</span></a></li>')
+        # Con un descuento vigente se enseña el precio rebajado: el filtro de ofertas promete esa insignia.
+        rebaja = o and anchor and o.get('fecha_verificacion') and price_discount(b, o, anchor)
+        if compact and f in trials and not rebaja:
+            cells.append(card_trial_cell(f, trials[f]))
         elif o:
             price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver precio'
             found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
@@ -3149,14 +3166,9 @@ def format_box(b, compact=False, anchor=None, trial=True):
             badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
             said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
             cells.append(f'<li data-cell-format="{f}"><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} en Amazon (otra pestaña)</span></a></li>')
-        else:
-            # Tarjeta y ficha igual: Kindle y audiolibro sin precio comprobado ofrecen la prueba del servicio (15/12,
-            # David); las tapas sin precio no ocupan hueco (14/12). La ficha llevaba antes a una búsqueda genérica de
-            # Amazon por título en la sección del formato (David, 20/12: «no has transferido el funcionamiento»).
-            # Desde el 26/12 la ficha las ofrece en sus dos botones (trial_links), no en la lista de formatos.
-            if compact and f in CARD_TRIALS and (tag := book_tag(b, by_format)):
-                cells.append(card_trial_cell(f, tag, 'tarjeta'))
-            continue
+    # La película, la serie o la banda sonora del libro (David, 27/12): una fila, solo donde la hay.
+    if compact:
+        cells.append(extras_amazon.fila_tarjeta(b, book_tag(b, by_format), HOY or site_clock.site_today().isoformat()))
     if compact:
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
@@ -3963,7 +3975,10 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
     if (counts or {}).get(('saga', DE_SAGA), 0):
         facets += facet_group('saga', 'Sagas', [(DE_SAGA, 'Libros de una saga, en orden')], counts=counts)
     if counts is None or counts.get(('suscripcion', KINDLE_UNLIMITED), 0):
-        facets += facet_group('suscripcion', 'Kindle Unlimited', [(KINDLE_UNLIMITED, 'Incluidos en Kindle Unlimited')], counts=counts)
+        facets += facet_group('suscripcion', KINDLE_PLUS, [(KINDLE_UNLIMITED, 'Incluidos en Kindle+ (antes Unlimited)')], counts=counts)
+    for key, label, options in extras_amazon.GRUPOS:
+        if options := [(v, t) for v, t in options if (counts or {}).get((key, v), 0)]:
+            facets += facet_group(key, label, options, counts=counts)
     if languages := idiomas_libro.opciones_filtro(counts):
         facets += facet_group('idioma', 'Traducido a', languages, counts=counts)
     # El panel aprobado ordena tipo, género, formato y precio, páginas y fecha de publicación.
@@ -4150,6 +4165,13 @@ NOSCRIPT_CATALOGO = ('<noscript><p>Puedes consultar todas las fichas recorriendo
                      '<a href="/recomendaciones/autores/" target="_self">autor</a>, '
                      '<a href="/recomendaciones/editoriales/" target="_self">editorial</a> o '
                      '<a href="/recomendaciones/novedades-de-la-semana/" target="_self">novedades de la semana</a>.</p></noscript>')
+
+
+# Los avisos de los filtros ya no llevan la línea «Publicidad · Enlace de afiliado…» (David, 27/12) y era lo único que lo decía en
+# el catálogo, cuyas tarjetas enlazan directas a Amazon: se dice una vez, al pie del listado, con la renovación de las pruebas.
+POLICY_URL = '/recomendaciones/politica-de-recomendaciones/'
+CATALOGO_AFILIACION = (f'<p class="catalogue-afiliacion">Los enlaces a Amazon son de afiliado: si compras, nos paga una comisión sin coste extra para ti. '
+                       f'Las pruebas gratis se renuevan de pago si no las cancelas. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>')
 
 
 def catalogue_pager(number, pages, base='/recomendaciones/'):
@@ -4390,29 +4412,17 @@ def audiolibro_de_muestra(books):
 
 
 def format_intro(f, current, audio=None):
-    """Cabecera de la vista Kindle o Audiolibros: primero la prueba gratis (quien aún no tiene el servicio), luego la
-    compra directa (quien ya lo tiene). Está en todas las páginas del catálogo y el JS la muestra al entrar en la vista."""
-    attrs = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
+    """Aviso de la vista Kindle o Audiolibros: la prueba gratis y, para quien ya la tiene, cómo se compra. Está en todas las
+    páginas del catálogo y el JS lo muestra al entrar en la vista; el dibujo es el de los demás filtros (extras_amazon.aviso)."""
     canal = next(g for g in _community_config()['groups'] if g['id'] == ('kindle' if f == 'ebook' else 'audiolibros'))
     if f == 'ebook':
-        trial, gc, name = KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(AUTHOR_TAG), 'kindle-unlimited-prueba-vista', 'Kindle Unlimited'
-        new = '¿Aún no tienes Kindle Unlimited?'
-        have = '¿Ya lo tienes o prefieres comprar?'
-        buy = 'Pulsa el precio Kindle de cada libro y lo compras directamente en Amazon.'
-        dias = ''  # la duración la cambia Amazon: 30 días o, como el 25/12/2026, 2 meses
+        datos = ('ku', '¿Aún no tienes Kindle+?', 'Muchos de estos ebooks van incluidos (antes se llamaba Kindle Unlimited). ¿Prefieres comprarlos? Pulsa el precio.',
+                 'Pruébalo gratis', KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(AUTHOR_TAG), 'kindle-unlimited-prueba-vista', KINDLE_PLUS)
     else:
-        trial, gc, name = audible_trial_url(audio or {}, AUTHOR_TAG), 'audible-prueba-vista', 'Audible'
-        new = '¿Aún no tienes Audible?'
-        have = '¿Ya eres socio o prefieres comprar?'
-        buy = 'Pulsa el precio del audiolibro de cada libro y lo compras directamente en Amazon.'
-        dias = ' 30 días'
-    return (f'<div class="catalogue-format-intro" data-format-intro="{f}"' + ('' if current == f else ' hidden') + '>'
-            f'<p class="catalogue-format-intro__step"><strong>{new}</strong> <a class="catalogue-format-intro__trial" href="{esc(trial)}"{attrs} data-gc="{gc}">'
-            f'Pruébalo gratis{dias} <span aria-hidden="true">↗</span><span class="sr-only"> ({name}; otra pestaña)</span></a></p>'
-            f'<p class="catalogue-format-intro__step"><strong>{have}</strong> {buy}</p>'
-            f'<p class="catalogue-format-intro__step"><strong>¿Los quieres cada día?</strong> <a href="{esc(canal["invite"])}" rel="noopener" data-gc="telegram-canal-{canal["id"]}">{esc(canal["name"])} en Telegram</a></p>'
-            f'<p class="catalogue-format-intro__notice"><small>Publicidad · Enlace de afiliado. Prueba gratis{dias and " de" + dias} para usuarios elegibles. '
-            'Después, renovación automática de pago salvo cancelación.</small></p></div>')
+        datos = ('audible', '¿Aún no tienes Audible?', 'Escucha tu primer audiolibro con la prueba. ¿Ya eres socio o prefieres comprarlos? Pulsa el precio.',
+                 'Pruébalo gratis 30 días', audible_trial_url(audio or {}, AUTHOR_TAG), 'audible-prueba-vista', 'Audible')
+    canal = f'<a class="catalogue-aviso__canal" href="{esc(canal["invite"])}" rel="noopener" data-gc="telegram-canal-{canal["id"]}">{esc(canal["name"])} en Telegram</a>'
+    return extras_amazon.aviso(f'data-format-intro="{f}"', *datos, renueva=True, extra=canal, visible=current == f)
 
 
 # Sin editorial ni páginas la línea queda vacía: todas las tarjetas miden lo mismo (David, 23/12, «tarjetas iguales»).
@@ -4447,8 +4457,10 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
+    formats = format_box(b, compact=True, anchor=anchor)
+    synopsis_html = esc(card_synopsis(b, CARD_SYNOPSIS_FILAS.get(formats.count('<li'), CARD_SYNOPSIS)))
     return card_box(attrs, cover_link, f'<span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}{idiomas_libro.en_portada(b)}</span>',
-                    f'<p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{card_author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}',
+                    f'<p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{card_author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description"><span>{synopsis_html}</span></p>{formats}',
                     url(b), display_title(b["titulo"]), affiliate_cta + share_button(b))
 
 
@@ -4483,7 +4495,8 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
              + view_switch()
              + ''.join(f'<a class="catalogue-views__format" href="{"/recomendaciones/" if f == fmt else FORMAT_PAGES[f]["url"]}" role="button" aria-pressed="{"true" if f == fmt else "false"}" data-format-view="{f}" data-gc="vista-{FORMAT_PAGES[f]["slug"]}">{esc(FORMAT_PAGES[f]["name"])}</a>' for f in FORMAT_PAGES)
-             + '</nav>' + ''.join(format_intro(f, fmt, audiolibro_de_muestra(books)) for f in FORMAT_PAGES))
+             + extras_amazon.boton_vista(books)
+             + '</nav>' + ''.join(format_intro(f, fmt, audiolibro_de_muestra(books)) for f in FORMAT_PAGES) + extras_amazon.avisos_filtro(AUTHOR_TAG))
     # Sin enlace «Ver los próximos»: la pestaña «Próximamente» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
     upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana</a>' + catalogue_channel_links(icons=True) + '</div>'
@@ -4504,7 +4517,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
         show = sort = upcoming = views = ''
     # Página 1: el recuento de la vista por defecto, el mismo que da el JS al cargar; las demás son el listado completo.
     static_count = f'{(sum(in_default_view(b, anchor, ctx["group_of"][b["id"]]) for b in pool) if page_number == 1 else len(pool)):,} libros'.replace(',', '.')
-    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear-all>Quitar filtros</button>' if books and filters else '') + '</div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
+    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear-all>Quitar filtros</button>' if books and filters else '') + '</div>' + CATALOGO_AFILIACION + NOSCRIPT_CATALOGO + '</div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     # Las vistas pertenecen a la barra de resultados, junto al contador y al orden.
@@ -4534,7 +4547,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
             meta = FORMAT_PAGES[fmt]
             title = meta['title'] + ' | David Porto Díaz'
             description = (f'{len(pool):,}'.replace(',', '.') + ' libros en ' + meta['thing'] + ' con precio en Amazon: novedades y próximos lanzamientos. '
-                           + ('Prueba Kindle Unlimited gratis o compra cada libro directamente.' if fmt == 'ebook' else 'Prueba Audible gratis o compra cada audiolibro directamente.'))
+                           + ('Prueba Kindle+ (antes Kindle Unlimited) gratis o compra cada libro directamente.' if fmt == 'ebook' else 'Prueba Audible gratis o compra cada audiolibro directamente.'))
             page = page.replace('<h1>Catálogo</h1>', f'<h1>{esc(meta["heading"])}</h1>')
             page = page.replace('<li aria-current="page">Libros recomendados</li>', f'<li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">{esc(meta["name"])}</li>')
         else:
@@ -4556,7 +4569,6 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     return inject_shell_auto(page)
 
 
-POLICY_URL = '/recomendaciones/politica-de-recomendaciones/'
 _MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
 
 
@@ -4847,9 +4859,10 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     buy_text='Ver en Amazon'+(' · '+money(offer['precio_centimos']) if offer else '')
     buy_label=buy_text+(' · '+FORMATS[fmt] if (fmt:=primary_format(b)) else '')
     button=boton_amazon(destination,buy_text,buy_label) if destination else ''
+    tag,today=book_tag(b, {o['formato']: o for o in purchase_formats(b)}),HOY or site_clock.site_today().isoformat()
     formats,trials,rest=format_box(b, anchor=anchor).partition('<div class="bk-pruebas">')
     # data-barra: nombre accesible de la barra de compra del móvil (reading-catalogue.js la crea desde esta caja).
-    buy='<div class="bk-compra" data-barra="Comprar este libro">'+formats+button+trials+rest+languages_box(b)+'</div>'
+    buy='<div class="bk-compra" data-barra="Comprar este libro">'+formats+button+trials+rest+extras_amazon.bloque(b, tag, today)+languages_box(b)+'</div>'
     cover=image(b, sizes='(max-width: 700px) 32vw, 250px')
     amazon_href = amazon_destination(b)
     if amazon_href:
@@ -4875,10 +4888,11 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     saga_row,review=saga_carousel(data,b),reader_review_section(b)
     viewed,related,sold=book_carousels(data,b)
     near=viewed or related
-    tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('ficha-tecnica','Ficha técnica',True),('resena','Reseña',review),
+    screen=extras_amazon.seccion(b,faq_title(b),tag,today)
+    tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('ficha-tecnica','Ficha técnica',True),('en-la-pantalla',extras_amazon.titulo_seccion(b),screen),('resena','Reseña',review),
                                ('vieron' if viewed else 'related-books','Libros parecidos',near),('book-faq','Preguntas',True)) if on]
     main+=ficha_pestanas(tabs)
-    main+=saga_row+compare+edition_data_section(b,technical_rows(data,b))+review+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
+    main+=saga_row+compare+edition_data_section(b,technical_rows(data,b))+screen+review+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
     main+=(related if viewed else '')+parecidos_link(data,b)+sold
     main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+'</main>'
     authors=author_records()

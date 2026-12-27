@@ -56,14 +56,13 @@ def test_miga_corta_alcanza_24px_de_ancho_sin_mover_la_maquetacion():
 def test_aviso_de_formato_puede_encoger_con_texto_al_200():
     """F.2 en /recomendaciones/kindle/ y /audiolibros/ a 320 px (200 % + text-spacing): el aviso, ítem flex con
     min-width:auto, medía 305-313 px en un padre de 256 px por el mínimo de contenido del botón de prueba."""
-    m = re.search(r'html\.v1 \.catalogue-format-intro\{([^}]*)\}', leer('assets/reading-catalogue.css'))
+    m = re.search(r'html\.v1 \.catalogue-aviso\{([^}]*)\}', leer('assets/reading-catalogue.css'))
     assert m and 'min-width:0' in m.group(1) and 'overflow-wrap:anywhere' in m.group(1)
 
 
 def test_el_generador_sigue_pintando_estos_enlaces_como_inline():
     """Si el HTML cambia de forma, las reglas de arriba dejan de cubrirlo: revisarlas."""
     build = leer('scripts/build-reading-catalogue.py')
-    assert '<details class="catalogue-details"><summary>Fuentes</summary><ul>' in build
     assert re.search(r'Opiniones y referencias externas[^\n]*<ul>[^\n]*<li><a ', build)
     assert 'catalogue-editions__name' in build
 

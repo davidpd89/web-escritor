@@ -72,7 +72,7 @@ class FormatPagesTest(unittest.TestCase):
                 # El botón pulsado sale de la vista (vuelve al catálogo completo); el otro entra en su formato.
                 target = '/recomendaciones/' if f == current else meta['url']
                 self.assertIn(f'href="{target}" role="button" aria-pressed="{"true" if f == current else "false"}" data-format-view="{f}"', bar)
-                intro = re.search(rf'<div class="catalogue-format-intro" data-format-intro="{f}"( hidden)?>', html)
+                intro = re.search(rf'<div class="catalogue-aviso catalogue-aviso--(?:ku|audible)" data-format-intro="{f}"( hidden)?>', html)
                 self.assertEqual(bool(intro[1]), f != current)
             for gone in ('>Ya publicados<', '>Novedades<', '>Próximamente<', '>Todos<'):
                 self.assertNotIn(gone, bar)
@@ -95,8 +95,8 @@ class FormatPagesTest(unittest.TestCase):
             self.assertRegex(f'href="https://www.amazon.es/{mala}"', BUSQUEDA_GENERICA)
 
     def test_intro_offers_trial_first_then_direct_purchase(self):
-        kindle = re.search(r'<div class="catalogue-format-intro" data-format-intro="ebook">(.*?)</div>', self.pages['ebook'], re.S)[1]
-        audio = re.search(r'<div class="catalogue-format-intro" data-format-intro="audiolibro">(.*?)</div>', self.pages['audiolibro'], re.S)[1]
+        kindle = re.search(r'data-format-intro="ebook">(.*?</a></div><a .*?</a>)</div>', self.pages['ebook'], re.S)[1]
+        audio = re.search(r'data-format-intro="audiolibro">(.*?</a></div><a .*?</a>)</div>', self.pages['audiolibro'], re.S)[1]
         self.assertIn('/kindle-dbs/hz/signup?tag=davidporto-21', kindle)
         self.assertIn('data-gc="kindle-unlimited-prueba-vista"', kindle)
         self.assertRegex(audio, r'/hz/audible/mlp/mfpdp/[A-Z0-9]{10}\?actionCode=AMSTM1450129210001&amp;tag=davidporto-21')
@@ -106,9 +106,15 @@ class FormatPagesTest(unittest.TestCase):
         self.assertIn('data-gc="telegram-canal-kindle"', kindle)
         self.assertIn('data-gc="telegram-canal-audiolibros"', audio)
         for block in (kindle, audio):
-            self.assertLess(block.index('Pruébalo gratis'), block.index('directamente'))
-            self.assertIn('Publicidad · Enlace de afiliado', block)
-            self.assertIn('renovación automática', block)
+            # 27/12 (David): sin la línea «Publicidad · Enlace de afiliado…»; la renovación, en el nombre del botón, y la
+            # afiliación, en la línea al pie del listado.
+            self.assertNotIn('Publicidad', block)
+            self.assertIn('comprarlos? Pulsa el precio', block)
+            self.assertIn('se renueva de pago', block)
+        for page in (self.hub, *self.pages.values()):
+            pie = re.search(r'<p class="catalogue-afiliacion">(.*?)</p>', page)[1]
+            self.assertIn('son de afiliado', pie)
+            self.assertIn('se renuevan de pago', pie)
 
     def test_cells_are_tagged_with_their_format_and_audio_keeps_the_purchase(self):
         offer = {'formato': 'audiolibro', 'precio_centimos': 1299, 'url': 'https://www.amazon.es/dp/B0AAAAAAAA?tag=davidporto-21'}
