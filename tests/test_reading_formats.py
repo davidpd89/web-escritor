@@ -227,6 +227,13 @@ class FormatBoxTest(unittest.TestCase):
         # La ficha (no compacta) sigue con las cuatro casillas.
         self.assertNotIn('catalogue-format-pair', m.format_box(both))
 
+    def test_card_hides_the_unpriced_cover_when_another_has_a_price(self):
+        hard = {'formato': 'tapa-dura', 'url': URL.replace('B0TEST1234', '8427248423')}
+        soft = {**BOOK['formatos_compra'][1], 'precio_centimos': 1200}
+        book = {**BOOK, 'formato_edicion': 'tapa-dura', 'formatos_compra': [hard, soft]}
+        self.assertEqual(re.findall(r'data-purchase-format="([^"]+)"', m.format_box(book, compact=True)), ['tapa-blanda'])
+        self.assertIn('data-purchase-format="tapa-dura"', m.format_box({**book, 'formatos_compra': [hard]}, compact=True))
+
     def test_card_without_affiliate_tag_offers_no_trial(self):
         untagged = {**CON_TODO, 'formatos_compra': [{**o, 'url': o['url'].split('?')[0]} for o in CON_TODO['formatos_compra']]}
         for compact in (True, False):

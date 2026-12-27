@@ -3078,6 +3078,8 @@ def card_paper_rows(b, by_format, own):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
         if o and not (f == 'bolsillo' and not o.get('precio_centimos')):
             rows.append((f, o))
+    # Tapas solo con precio (David, 27/12); sin ninguna con precio se queda la de esta edición, «Ver».
+    rows = [r for r in rows if r[1].get('precio_centimos')] or rows
     if len(rows) > CARD_PAPER_ROWS:
         # Tarjeta de alto fijo: como mucho dos filas de papel (con Kindle y audiolibro, 4). Se queda la de esta
         # edición y la más barata del resto; la ficha sigue enseñando todas (22/12, tapa dura+blanda+bolsillo).
