@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import portada_provisional  # noqa: E402
 from reading_catalogue_publishers import LEGAL_FORM, publisher_key  # noqa: E402
 
-DOMINIO = re.compile(r'^\s*www\.|\w\.(?:com|es|net|org|eu|cat|info)\b', re.I)
+DOMINIO = re.compile(r'(?:^\s*www\.)|(?:\w\.(?:com|es|net|org|eu|cat|info)\b)', re.I)
 CIFRA_SUELTA = re.compile(r'(?:[^\W\d_]{2}|\.)0$')  # «Bernal0», «S.A.0»: el registro pega un cero
 ROTULO = re.compile(r'^mi\s?editorial\b|normativa de seguridad|seguridad (?:del|de) producto|contacta con|'
                     r'(?:experiencia|atenci[oó]n|servicio) (?:del|al) cliente', re.I)

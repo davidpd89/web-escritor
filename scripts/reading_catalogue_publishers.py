@@ -43,8 +43,8 @@ _TRAILING_PAREN = re.compile(r'\([^()]*\)\s*$')  # sin espacio delante: lineal (
 # «Ediciones Camelot0»): no es parte del nombre. Solo tras dos letras o un punto, para no tocar «Cp67» ni «Hgn3».
 _CERO_PEGADO = re.compile(r'(?:(?<=[^\W\d_]{2})|(?<=\.))0$')
 # Dirección web por nombre («Docecalles.com», «Www.siglantana.com», «Editorial Masonica.es»): el sello es la marca.
-_DOMINIO = re.compile(r'^(?i:www)\.(?=\w)|(?<=\w)\.(?i:com|es|net|org|eu|cat|info)$')
-_HAY_DOMINIO = re.compile(r'^\s*(?i:www)\.\w|\w\.(?i:com|es|net|org|eu|cat|info)\b')
+_DOMINIO = re.compile(r'(?:^(?i:www)\.(?=\w))|(?:(?<=\w)\.(?i:com|es|net|org|eu|cat|info)$)')
+_HAY_DOMINIO = re.compile(r'(?:^\s*(?i:www)\.\w)|(?:\w\.(?i:com|es|net|org|eu|cat|info)\b)')
 
 
 def bare_name(raw: str, *, parentesis: bool = True) -> str:
@@ -106,7 +106,7 @@ _NO_ES_GRUPO = re.compile(r'(?:contacto|informaci[oó]n) de (?:contacto|segurida
 # Alves», «Contacta Con La Editorial Betagarri Liburuak», «GRUPO EDITORIAL LUIS VIVES, Experiencia del cliente.».
 _ROTULO_DELANTE = re.compile(r'^(?:mi\s?editorial\b(?:\s*\(at(?:enci[oó]n)?\.?\s+al\s+(?:usuario|cliente)\))?'
                              r'|(?:normativa de seguridad|seguridad (?:del|de) producto|contacta con la editorial)\b\s*[-:–]?)\s*', re.I)
-_ROTULO_DETRAS = re.compile(r'\s*[,\-–]\s*(?:experiencia|atenci[oó]n|servicio) (?:del|al) cliente\.?$', re.I)
+_ROTULO_DETRAS = re.compile(r'[,\-–]\s*(?:experiencia|atenci[oó]n|servicio) (?:del|al) cliente\.?$', re.I)
 
 
 def clean_group(text: str) -> str:
