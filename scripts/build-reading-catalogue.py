@@ -6091,10 +6091,13 @@ def author_lead(a, genre_names, person_like, summary):
     la frase de géneros. Un colectivo se queda con el recuento."""
     tail = ' Aquí están sus ediciones con fecha y sello, y los próximos lanzamientos.'
     dead = bool(a.get('fallecimiento'))
-    if person_like and a.get('wikidata_descripcion'):
+    # Wikidata a veces escribe sin tilde («clerigo frances»): 27/12 (#3331, run 52168864370) dos entradillas tumbaron
+    # check-copy-tildes en main. Se reparan aquí, como el resto de la prosa; si no es reparable, frase de géneros.
+    desc = copy_tildes.repair_prose(a.get('wikidata_descripcion') or '') if person_like else None
+    if desc:
         born = (a.get('nacimiento') or '')[:4]
         years = born + ('–' + a['fallecimiento'][:4] if dead and born else '')
-        return (a['nombre'] + (' (' + years + ')' if years else '') + (' fue ' if dead else ' es ') + a['wikidata_descripcion'] + '.'
+        return (a['nombre'] + (' (' + years + ')' if years else '') + (' fue ' if dead else ' es ') + desc + '.'
                 + (' En este catálogo, sobre todo ' + ' y '.join(genre_names) + '.' if genre_names else '') + tail)
     if genre_names and person_like:
         return a['nombre'] + (' escribió sobre todo ' if dead else ' escribe sobre todo ') + ' y '.join(genre_names) + '.' + tail
