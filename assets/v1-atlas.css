@@ -125,3 +125,136 @@ html.v1 [data-family="atlas"] .atlas-faq p{margin:0 0 1rem;max-width:66ch;font-f
 @media(max-width:700px){html.v1 [data-family="atlas"] .atlas-people{grid-template-columns:minmax(0,1fr)}}
 html.v1 [data-family="atlas"] .atlas-more-people{margin-top:1rem}
 html.v1 [data-family="atlas"] .atlas-more-people>summary{cursor:pointer;margin-bottom:.75rem;color:var(--color-accent);font:600 var(--text-sm)/1.4 var(--font-ui)}
+
+/* Página de ciudad con la estructura de las fichas (n22, 27/12/2026). Copia propia de las reglas de ficha-libro.css que
+   usa: el Atlas no carga hojas del catálogo (25/12). */
+html.v1 main.atlas-ficha{--bk-linea:#e3e8ef;--bk-fondo:#f7f9fc;--bk-suave:#eef5fb;--bk-gris:#56606d;--bk-verde:#2b7a78;--bk-oro:#946500;padding-top:.75rem;padding-bottom:2rem;}
+html.v1 .atlas-ficha :is(h1,h2,p,ul,dl,dd){margin:0;}
+html.v1 main.atlas-ficha{overflow-wrap:anywhere;}
+html.v1 .atlas-ficha ul{padding:0;list-style:none;}
+html.v1 .atlas-ficha .book-breadcrumb{margin:0 0 1rem;padding:0;border:0;}
+html.v1 .atlas-ficha .book-breadcrumb ol{display:flex;flex-wrap:wrap;gap:.15rem .4rem;margin:0;padding:0;font:400 .82rem/1.5 var(--font-ui);list-style:none;}
+html.v1 .atlas-ficha h2{color:var(--color-text);font:700 1.3rem/1.3 var(--font-ui);letter-spacing:-.01em;}
+html.v1 .atlas-ficha .catalogue-book-layout{display:grid;grid-template:"portada cabecera compra" auto "portada texto compra" 1fr/250px minmax(0,1fr) 300px;gap:0 2rem;align-items:start;margin:0;}
+html.v1 .atlas-ficha .catalogue-cover-panel{grid-area:portada;position:static;padding:0;border:0;background:none;box-shadow:none;}
+html.v1 .atlas-ficha .catalogue-cover-panel .catalogue-book-cover{border-radius:6px;box-shadow:0 10px 28px rgba(21,28,41,.22);}
+html.v1 .atlas-ficha .catalogue-book-heading{grid-area:cabecera;min-width:0;margin:0;padding:0;border:0;}
+html.v1 .atlas-ficha .catalogue-book-heading h1{max-width:none;margin:0;color:var(--catalogue-blue);font:700 clamp(1.5rem,2.6vw,2.25rem)/1.18 var(--font-ui);letter-spacing:-.015em;text-wrap:balance;}
+html.v1 .atlas-ficha .bk-firma{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem 1rem;margin-top:.4rem;}
+html.v1 .atlas-ficha .bk-firma p{margin:0;}
+html.v1 .atlas-ficha .bk-firma .catalogue-author{color:var(--catalogue-blue);font-size:1rem;}
+html.v1 .atlas-ficha .bk-texto{grid-area:texto;min-width:0;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--bk-linea);}
+html.v1 .atlas-ficha .bk-texto>p{margin-top:.75rem;}
+html.v1 .atlas-ficha .bk-compra{grid-area:compra;min-width:0;padding:1.1rem;border:1px solid var(--bk-linea);border-radius:12px;background:#fff;box-shadow:0 4px 18px rgba(21,28,41,.06);}
+html.v1 .atlas-ficha .bk-compra a.catalogue-buy-link{width:100%;min-height:50px;margin:.8rem 0 0;border-radius:8px;background:var(--catalogue-blue);font:700 1rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none;}
+html.v1 .atlas-ficha .book-breadcrumb li:nth-last-child(2)::after{content:none;}
+html.v1 .atlas-ficha .bk-pestanas{display:flex;gap:1.6rem;margin:2rem 0 1.5rem;border-bottom:1px solid var(--bk-linea);overflow-x:auto;scrollbar-width:none;}
+html.v1 .atlas-ficha .bk-pestanas a{flex:none;display:inline-flex;align-items:center;min-height:44px;color:var(--bk-gris);font:700 .9rem/1.3 var(--font-ui);text-decoration:none;}
+html.v1 .atlas-ficha .bk-pestanas a:first-child{color:var(--catalogue-blue);box-shadow:inset 0 -3px var(--catalogue-blue);}
+html.v1 .atlas-ficha .bk-caja{margin:0 0 2.2rem;padding:1.4rem 1.5rem;border-radius:12px;background:var(--bk-fondo);}
+html.v1 .atlas-ficha .bk-caja>h2{margin-bottom:.8rem;}
+html.v1 .atlas-ficha .bk-preguntas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1rem;align-items:start;}
+html.v1 .atlas-ficha .bk-preguntas .catalogue-own-text{display:contents;}
+html.v1 .atlas-ficha .bk-preguntas details{margin:0;padding:0;border:1px solid var(--bk-linea);border-radius:8px;background:#fff;}
+html.v1 .atlas-ficha .bk-preguntas summary{position:relative;display:flex;align-items:center;min-height:48px;padding:.6rem 2.4rem .6rem 1rem;color:var(--color-text);font:600 .9rem/1.45 var(--font-ui);list-style:none;}
+html.v1 .atlas-ficha .bk-preguntas summary::-webkit-details-marker{display:none;}
+html.v1 .atlas-ficha .bk-preguntas summary::after{content:"+" / "";position:absolute;right:1rem;color:var(--catalogue-blue);font-size:1.2rem;}
+html.v1 .atlas-ficha .bk-preguntas details[open]>summary::after{content:"–" / "";}
+html.v1 .atlas-ficha .bk-preguntas details>:not(summary){max-width:none;margin:0;padding:0 1rem .9rem;color:#384250;font-size:.88rem;line-height:1.6;}
+html.v1 .atlas-ficha .bk-preguntas details>:is(ul,ol){padding-left:2rem;list-style:disc;}
+html.v1 .atlas-ficha .bk-preguntas .catalogue-author-start li{margin:0 0 .6rem;padding:0;border:0;background:none;list-style:none;}
+@media(max-width:1080px){
+  html.v1 .atlas-ficha .catalogue-book-layout{grid-template:"portada cabecera" auto "portada compra" 1fr "texto texto" auto/200px minmax(0,1fr);}
+  html.v1 .atlas-ficha .bk-compra{margin-top:1.4rem;}
+}
+@media(max-width:700px){
+  html.v1 main.atlas-ficha{padding-top:.4rem;}
+  html.v1 .atlas-ficha .book-breadcrumb{margin-bottom:.7rem;}
+  html.v1 .atlas-ficha .catalogue-book-layout{grid-template:"portada cabecera" auto "compra compra" auto "texto texto" auto/minmax(100px,31%) minmax(0,1fr);gap:0 1rem;}
+  html.v1 .atlas-ficha .catalogue-book-heading h1{font-size:clamp(1.15rem,5.6vw,1.5rem);}
+  html.v1 .atlas-ficha .bk-compra{margin-top:1rem;padding:.9rem;}
+  html.v1 .atlas-ficha .bk-pestanas{gap:1.2rem;margin:1.3rem 0 1.1rem;}
+  html.v1 .atlas-ficha .bk-caja{padding:1.1rem 1rem;}
+}
+/* Ficha de autor y sello (PR #3268, ficha-perfil.css), con la misma rejilla: imagen, lo esencial y la caja de la derecha. */
+html.v1 main.atlas-ficha .catalogue-book-layout{grid-template-columns:200px minmax(0,1fr) 300px;}
+html.v1 .atlas-ficha .bk-firma{gap:.1rem .9rem;color:var(--bk-gris);font:400 .92rem/1.5 var(--font-ui);}
+html.v1 .atlas-ficha .bk-texto p{font-size:.97rem;line-height:1.6;}
+html.v1 .atlas-ficha .bk-bloque{margin:0 0 2.2rem;min-width:0;}
+html.v1 .atlas-ficha .bk-bloque>h2{margin-bottom:.8rem;}
+html.v1 .atlas-ficha :is(.bk-bloque,.bk-plegada) h3{margin:1.1rem 0 .5rem;font:700 1rem/1.35 var(--font-ui);}
+html.v1 .atlas-ficha .bk-plegada{margin:0 0 .8rem;padding:0;}
+html.v1 .atlas-ficha .bk-plegada>summary{position:relative;display:flex;align-items:center;min-height:56px;padding:.8rem 3rem .8rem 1.5rem;list-style:none;cursor:pointer;}
+html.v1 .atlas-ficha .bk-plegada>summary::-webkit-details-marker{display:none;}
+html.v1 .atlas-ficha .bk-plegada>summary::after{content:"+" / "";position:absolute;right:1.5rem;color:var(--catalogue-blue);font:700 1.3rem/1 var(--font-ui);}
+html.v1 .atlas-ficha .bk-plegada[open]>summary::after{content:"–" / "";}
+html.v1 .atlas-ficha .bk-plegada>summary:focus-visible{outline:2px solid var(--catalogue-blue);outline-offset:-2px;border-radius:12px;}
+html.v1 .atlas-ficha .bk-plegada>summary h2{font-size:1.05rem;}
+html.v1 .atlas-ficha .bk-plegada__cuerpo{padding:0 1.5rem 1.3rem;font:400 .93rem/1.6 var(--font-ui);}
+html.v1 .atlas-ficha .bk-plegada__cuerpo>*+*{margin-top:.6rem;}
+html.v1 .atlas-ficha .bk-preguntas details>p{padding:0 1rem 1rem;font:400 .92rem/1.6 var(--font-ui);}
+
+/* Cabecera de ciudad: abanico de tres portadas a la izquierda, «Empieza por este libro» a la derecha. */
+html.v1 .atlas-ficha .atlas-abanico{position:relative;width:100%;aspect-ratio:1/1;}
+html.v1 .atlas-ficha .atlas-abanico__img{position:absolute;bottom:4%;width:56%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:5px;background:var(--bk-linea);box-shadow:0 8px 22px rgba(21,28,41,.22);}
+html.v1 .atlas-ficha .atlas-abanico__img:nth-child(1){left:2%;transform:rotate(-9deg);transform-origin:bottom right;}
+html.v1 .atlas-ficha .atlas-abanico__img:nth-child(2){left:22%;z-index:2;bottom:8%;}
+html.v1 .atlas-ficha .atlas-abanico__img:nth-child(3){right:2%;transform:rotate(9deg);transform-origin:bottom left;}
+html.v1 .atlas-ficha .atlas-abanico--vacio{aspect-ratio:1/1;border-radius:12px;background:var(--bk-fondo);}
+html.v1 .atlas-ficha .atlas-empieza h2{margin:0 0 .7rem;font:700 1.02rem/1.3 var(--font-ui);}
+html.v1 .atlas-ficha .atlas-empieza__libro{display:flex;gap:.8rem;align-items:flex-start;}
+html.v1 .atlas-ficha .atlas-empieza__libro img,html.v1 .atlas-ficha .atlas-empieza__libro .atlas-cover--empty{flex:none;width:64px;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:4px;}
+html.v1 .atlas-ficha .atlas-empieza__libro p{display:flex;flex-direction:column;gap:.2rem;font:400 .86rem/1.4 var(--font-ui);color:var(--bk-gris);}
+html.v1 .atlas-ficha .atlas-empieza__titulo{color:var(--color-text);font-weight:700;font-size:.95rem;}
+html.v1 .atlas-ficha .atlas-empieza .atlas-note{margin-top:.6rem;}
+
+/* Libros: el carrusel va dentro de su caja (27/12: la captura de Madrid medía 13.088 px de ancho y la de Barcelona 6.368).
+   La causa: los textos .sr-only de cada libro van en position:absolute y, con el carrusel sin posicionar, se salían de su
+   recorte y alargaban la página. position:relative los encierra; contain:inline-size evita que su contenido lo ensanche. */
+html.v1 [data-family="atlas"] .atlas-city,html.v1 [data-family="atlas"] .atlas-city>section{min-width:0;max-width:100%;}
+html.v1 [data-family="atlas"] .atlas-carousel{position:relative;max-width:100%;contain:inline-size;overflow-x:auto;overscroll-behavior-x:contain;}
+html.v1 .atlas-ficha .atlas-book__buy{align-self:flex-start;padding:.25rem .6rem;border:1px solid var(--catalogue-blue);border-radius:999px;color:var(--catalogue-blue);font:600 .78rem/1.3 var(--font-ui);text-decoration:none;}
+
+/* Lugares: una tarjeta por sitio con las portadas de sus libros al lado. */
+html.v1 .atlas-ficha .atlas-lugares{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(21rem,100%),1fr));gap:1rem;}
+html.v1 .atlas-ficha .atlas-lugar{display:flex;gap:1rem;align-items:flex-start;padding:1rem;border:1px solid var(--bk-linea);border-radius:12px;background:#fff;}
+html.v1 .atlas-ficha .atlas-lugar__portadas{display:flex;flex:none;}
+html.v1 .atlas-ficha .atlas-lugar__portadas a+a{margin-left:-1.2rem;}
+html.v1 .atlas-ficha .atlas-lugar__portada{display:block;width:48px;height:auto;aspect-ratio:2/3;object-fit:cover;border:2px solid #fff;border-radius:4px;box-shadow:0 3px 10px rgba(21,28,41,.18);}
+html.v1 .atlas-ficha .atlas-lugar h3{margin:0;font:700 1rem/1.3 var(--font-ui);}
+html.v1 .atlas-ficha .atlas-lugar__cuenta{color:var(--catalogue-blue);font:600 .82rem/1.4 var(--font-ui);}
+html.v1 .atlas-ficha .atlas-lugar p+p{margin-top:.3rem;font:400 .88rem/1.5 var(--font-ui);color:var(--bk-gris);}
+
+/* Un solo «De dónde salen estos datos» por sección, plegado al final. */
+html.v1 .atlas-ficha .atlas-origen{margin-top:1rem;color:var(--bk-gris);font:400 .84rem/1.5 var(--font-ui);}
+html.v1 .atlas-ficha .atlas-origen>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--catalogue-blue);font-weight:600;}
+html.v1 .atlas-ficha .atlas-origen ul{columns:2 18rem;margin-top:.5rem;}
+html.v1 .atlas-ficha .atlas-origen li{break-inside:avoid;margin-bottom:.2rem;}
+html.v1 .atlas-ficha .atlas-ciudad__lead{margin-bottom:1rem;font:400 1rem/1.6 var(--font-ui);}
+html.v1 .atlas-ficha .atlas-cerca{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;}
+
+@media(max-width:1080px){
+  html.v1 main.atlas-ficha .catalogue-book-layout{grid-template-columns:160px minmax(0,1fr);}
+}
+@media(max-width:700px){
+  html.v1 main.atlas-ficha .catalogue-book-layout{grid-template-columns:minmax(96px,30%) minmax(0,1fr);}
+  html.v1 .atlas-ficha .bk-plegada>summary{padding:.7rem 2.6rem .7rem 1rem;}
+  html.v1 .atlas-ficha .bk-plegada>summary::after{right:1rem;}
+  html.v1 .atlas-ficha .bk-plegada__cuerpo{padding:0 1rem 1.1rem;}
+  html.v1 .atlas-ficha .atlas-origen ul{columns:1;}
+}
+
+/* Índice (27/12): cabecera compacta como la del catálogo (antes, media pantalla vacía antes del buscador) y tarjeta de
+   ciudad con el estilo de las del catálogo: fondo blanco, sin caja gris ni línea dorada. */
+html.v1 main.atlas-catalogue{padding-top:.75rem;}
+html.v1 .atlas-catalogue .atlas-breadcrumb{margin-bottom:.6rem;}
+html.v1 .atlas-catalogue .catalogue-hero{padding:.25rem 0 1rem;background:none;}
+html.v1 .atlas-catalogue .catalogue-hero h1{margin:.15rem 0 .35rem;font-size:2rem;line-height:1.1;}
+html.v1 .atlas-catalogue .catalogue-hero>p:last-child{font-size:.95rem;line-height:1.5;}
+html.v1 .atlas-catalogue .atlas-city-card{padding:0 0 .5rem;border:0;border-radius:0;background:#fff;box-shadow:none;}
+html.v1 .atlas-catalogue .atlas-city-card__media{padding:.75rem .5rem 0;border-radius:10px;background:#fff;}
+html.v1 .atlas-catalogue .atlas-city-card :is(.atlas-card__meta,h3,.atlas-card__summary,.atlas-city-card__names,.atlas-card__actions){padding:0 .5rem;}
+html.v1 main.atlas-ficha .atlas-empieza>h2{margin:0 0 .7rem;font:700 1.02rem/1.3 var(--font-ui);letter-spacing:0;}
+/* La regla general de h2 del shell (v1-shell.css) pesa más que la de la ficha: :not(.sr-only) iguala y supera su peso. */
+html.v1 main.atlas-ficha .bk-plegada>summary h2:not(.sr-only){font:700 1.05rem/1.3 var(--font-ui);letter-spacing:0;margin:0;}
+html.v1 main.atlas-ficha .bk-bloque>h2:not(.sr-only),html.v1 main.atlas-ficha .bk-caja>h2:not(.sr-only){font:700 1.3rem/1.3 var(--font-ui);letter-spacing:-.01em;}

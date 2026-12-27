@@ -11,6 +11,8 @@ Fases (cada una deja su resultado en data/atlas/ y la siguiente parte de él; na
              adaptación). -> data/atlas/ciudades-lugares.json
   libros     Busca en las sinopsis editoriales nombres de ciudad con contexto de ambientación. Con
              --muestra N imprime N casos al azar por regla para medir la precisión a mano.
+  clases     Marca cada lugar como asentamiento, municipio o región (por clase de Wikidata) y trae la entidad
+             superior de cada población, para subir los barrios a su ciudad.
   construir  Junta todo y escribe data/atlas/ciudades.json con las ciudades que llegan al mínimo.
 
 Uso:
@@ -59,13 +61,18 @@ SUBCITY = {
 }
 # Misma ciudad con dos entidades (región metropolitana o distritos especiales): se cuentan en una.
 ALIAS = {"Q23306": "Q84", "Q7473516": "Q1490", "Q11299": "Q60", "Q18419": "Q60", "Q18424": "Q60", "Q18426": "Q60", "Q18432": "Q60"}
-# Municipios y ciudades por su tipo: en Wikidata algunos (municipio de España) no cuelgan de «asentamiento humano».
-MUNICIPAL = {"Q2074737", "Q747074", "Q484170", "Q262166", "Q15284", "Q1549591", "Q515", "Q3957", "Q1093829", "Q1637706",
-             "Q200250", "Q22865", "Q5119", "Q1115575", "Q2039348", "Q42744322", "Q14762300", "Q13217644", "Q1066984"}
+# Por clase, no por lista (n22, 27/12/2026): en Wikidata el municipio de España (Q2074737), el de Galicia o el concejo
+# de Asturias no cuelgan de «asentamiento humano» (Q486972), pero sí de «municipio» (Q15284). Cuenta como población
+# la entidad que es asentamiento, o municipio que no sea a la vez país ni división de primer o segundo nivel.
+SETTLEMENT_CLASS = "Q486972"
+MUNICIPALITY_CLASS = "Q15284"
+REGION_CLASSES = ("Q6256", "Q10864048", "Q13220204")
 
 
 def settlement(p: dict | None) -> bool:
-    return bool(p) and (bool(p.get("asentamiento")) or bool(set(p.get("inst") or []) & MUNICIPAL))
+    if not p:
+        return False
+    return bool(p.get("asentamiento")) or (bool(p.get("municipio")) and not p.get("region"))
 
 
 # Lugares que no son ciudades (hospitales, países, regiones): se descartan si no se pueden subir.
@@ -234,21 +241,65 @@ def city_of(q: str, places: dict, depth: int = 0) -> str | None:
         return city_of(p["parent"][0], places, depth + 1) if p["parent"] else None
     if inst & NOT_CITY or not p.get("label") or re.fullmatch(r"Q\d+", p["label"]):
         return None
+    up = ALIAS.get((p.get("parent") or [None])[0], (p.get("parent") or [None])[0])
+    parent = places.get(up) if up and up != q else None
+    if parent and settlement(p):
+        # Población que cuelga de un distrito o municipio de una ciudad (Hampstead > Camden > Londres): es un barrio.
+        if set(parent.get("inst") or []) & SUBCITY:
+            return city_of(p["parent"][0], places, depth + 1)
+        # Misma ciudad con dos entidades y el mismo nombre (Tokio ciudad y Tokio metrópoli): se cuenta en la superior.
+        if parent.get("label") == p.get("label") and settlement(parent):
+            return city_of(p["parent"][0], places, depth + 1) or q
     return q
 
 
-def mark_settlements(places: dict, save: dict | None = None) -> None:
-    """asentamiento = instancia de (una subclase de) asentamiento humano (Q486972): fuera países y regiones."""
-    todo = [q for q, p in places.items() if "asentamiento" not in p]
-    for chunk in batches(todo, 100):
+def _class_members(chunk: list[str], classes: tuple[str, ...]) -> set[str]:
+    values = " ".join("wd:" + c for c in classes)
+    try:
         rows = sparql("SELECT DISTINCT ?c WHERE { VALUES ?c { " + " ".join("wd:" + q for q in chunk)
-                      + " } ?c wdt:P31/wdt:P279* wd:Q486972 . }")
-        yes = {qid(r, "c") for r in rows}
+                      + " } VALUES ?t { " + values + " } ?c wdt:P31/wdt:P279* ?t . }", tries=3)
+    except urllib.error.HTTPError as error:
+        # 500 = la consulta se pasa de tiempo en el servidor: se parte el lote; un lugar suelto que falla no es miembro.
+        if error.code != 500 or len(chunk) == 1:
+            if len(chunk) == 1:
+                return set()
+            raise
+        half = len(chunk) // 2
+        return _class_members(chunk[:half], classes) | _class_members(chunk[half:], classes)
+    return {qid(r, "c") for r in rows}
+
+
+def mark_settlements(places: dict, save: dict | None = None) -> None:
+    """asentamiento: subclase de asentamiento humano (Q486972); municipio: subclase de municipio (Q15284);
+    region: país o división de primer o segundo nivel. settlement() decide con las tres marcas."""
+    todo = [q for q, p in places.items() if not {"asentamiento", "municipio", "region"} <= set(p)]
+    for n, chunk in enumerate(batches(todo, 100), 1):
+        marks = {"asentamiento": _class_members(chunk, (SETTLEMENT_CLASS,)),
+                 "municipio": _class_members(chunk, (MUNICIPALITY_CLASS,)),
+                 "region": _class_members(chunk, REGION_CLASSES)}
         for q in chunk:
-            places[q]["asentamiento"] = q in yes
+            for key, yes in marks.items():
+                places[q][key] = q in yes
         if save is not None:
             save_json(OUT_WD, save)
+        if n % 10 == 0:
+            print(f"  clases: lote {n} de {len(todo) // 100 + 1}", file=sys.stderr)
         time.sleep(PAUSE)
+
+
+def refresh_classes(cache: dict) -> None:
+    """Marca las clases que falten y trae la entidad superior de cada población y de cada distrito (dos niveles),
+    para que city_of() suba los barrios a su ciudad. Solo consulta lo que no esté ya en la caché."""
+    places = cache["lugares"]
+    mark_settlements(places, cache)
+    for _ in range(2):
+        ups = sorted({p["parent"][0] for p in places.values() if p.get("parent")
+                      and (settlement(p) or set(p.get("inst") or []) & SUBCITY)} - set(places))
+        if not ups:
+            break
+        place_details(ups, places, cache)
+        mark_settlements(places, cache)
+    save_json(OUT_WD, cache)
 
 
 def cmd_wikidata(args) -> int:
@@ -569,8 +620,7 @@ def cmd_lugares(args) -> int:
     # Ciudad de cada lugar: subir por P131 hasta una población conocida.
     extra = sorted(({x for f in found for x in f["en"]} | {w["ciudad"] for w in works} | {f["lugar"] for f in found}) - {None})
     place_details(extra, cache["lugares"], cache)
-    mark_settlements(cache["lugares"], cache)
-    save_json(OUT_WD, cache)
+    refresh_classes(cache)
     for f in found:
         f["ciudad"] = next((city_of(x, cache["lugares"]) for x in f["en"]
                             if city_of(x, cache["lugares"]) and settlement(cache["lugares"][city_of(x, cache["lugares"])])), None)
@@ -729,6 +779,182 @@ def landmark_names(entry: dict) -> list[str]:
     return [n for n in names if n and not re.fullmatch(r"Q\d+", n) and len(n) >= 8 and " " in n and n[0].isupper()]
 
 
+# Mínimo para tener página (David, 27/12): 5 autores y 5 libros, o 5 autores y 4 lugares. Las que no llegan guardan sus
+# datos en ciudades.json («publicada»: false) y no tienen página ni salen en el índice hasta que lleguen.
+PAGE_AUTHORS, PAGE_BOOKS, PAGE_PLACES = 5, 5, 4
+SOLD = DATA / "reading-autores-vendidos.json"
+WORKS = DATA / "reading-works.json"
+US_STATE = "Q35657"
+
+
+def useful(city_authors: list, city_books: list, city_places: list) -> bool:
+    return len(city_authors) >= PAGE_AUTHORS and (len(city_books) >= PAGE_BOOKS or len(city_places) >= PAGE_PLACES)
+
+
+def author_popularity(authors: list[dict], author_books: dict):
+    """Clave de orden: primero los que más busca la gente. Señales que hay en el repositorio: la lista de autores muy
+    vendidos en España (data/reading-autores-vendidos.json), cuántos títulos le cuenta Amazon (amazon_total_libros) y
+    cuántos libros suyos están a la venta en el catálogo. (Search Console no se guarda en el repositorio.)"""
+    sold = set(load_json(SOLD, {}).get("autores", []))
+    by_name = {a["nombre"]: a for a in authors}
+
+    def key(name: str):
+        a = by_name.get(name, {})
+        return (name not in sold, -(a.get("amazon_total_libros") or 0), -len(author_books.get(name, [])), norm(name))
+    return key
+
+
+def _sentence_case_score(title: str) -> int:
+    """Palabras en mayúscula después de la primera: «La Sombra del Viento» (2) pierde ante «La sombra del viento» (0)."""
+    return sum(1 for w in title.split()[1:] if w[:1].isupper() and len(w) > 3)
+
+
+EDITION_GROUP = re.compile(r"\s*\((?:edici[oó]n|ed\.)[^)]*\)", re.I)
+EDITION_SUBTITLE = re.compile(r"\s*:\s*(?:\d+|(?:Pr[oó]logo|Edici[oó]n|Introducci[oó]n|Incluye|Ilustrad[oa]|Un libro especial|Premio)\b.*)$", re.I)
+
+
+EDITION_PACK = re.compile(r"^(?:Estuche|Pack|Caja)\s+(?=[A-ZÁÉÍÓÚ¡¿«])")
+
+
+def clean_title(title: str, display_title) -> str:
+    """display_title y, además, fuera la edición y el número de tomo: «La Sombra del Viento (edición con cantos
+    tintados): 1 (Autores Españoles…)» -> «La Sombra del Viento»; «Nada: Prólogo de Elvira Lindo» -> «Nada»."""
+    out = display_title(EDITION_PACK.sub("", EDITION_GROUP.sub("", title)))
+    for _ in range(3):
+        cut = display_title(EDITION_SUBTITLE.sub("", out)).strip(" :.-")
+        if cut == out or sum(ch.isalpha() for ch in cut) < 2:
+            break
+        out = cut
+    return out
+
+
+def _title_norm(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", norm(text)).strip()
+
+
+class Editions:
+    """Una sola edición de cada obra (data/reading-works.json o, si no está, mismo título y mismo primer autor) y su
+    título limpio (display_title de scripts/reading_titles.py, en minúsculas de frase si alguna edición lo trae así)."""
+
+    def __init__(self, books: list[dict], known_titles: list[str] = ()):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from reading_titles import display_title
+        works = load_json(WORKS, {})
+        self.by_id = {b["id"]: b for b in books}
+        self._display = {b["id"]: clean_title(b["titulo"], display_title) for b in books}
+        # Títulos con la grafía de Wikidata o de la obra («La sombra del viento»): mandan si solo cambia la mayúscula.
+        self._known = {}
+        for t in known_titles:
+            if t and not re.fullmatch(r"Q\d+", t):
+                self._known.setdefault(_title_norm(t), t)
+        self.work = {}
+        for b in books:
+            first = norm((b.get("autores") or [""])[0])
+            self.work[b["id"]] = works.get("ediciones", {}).get(b["id"]) or f"t:{title_key(self._display[b['id']])}|{first}"
+        groups: dict[str, list[str]] = defaultdict(list)
+        for bid, w in self.work.items():
+            groups[w].append(bid)
+        self._rep, self._title = {}, {}
+        for w, ids in groups.items():
+            best = min(ids, key=lambda i: (not self.by_id[i].get("portada_local"), not self.by_id[i].get("amazon_busqueda_isbn"),
+                                           _sentence_case_score(self._display[i]), len(self._display[i]), i))
+            names = [self._display[i] for i in ids if norm(self._display[i]) == norm(self._display[best])]
+            title = min(names, key=lambda t: (_sentence_case_score(t), t))
+            known = self._known.get(_title_norm(title))
+            self._title[w] = known if known and _sentence_case_score(known) < _sentence_case_score(title) else title
+            for i in ids:
+                self._rep[i] = best
+
+    def rep(self, book_id: str) -> str:
+        return self._rep.get(book_id, book_id)
+
+    def title(self, book_id: str) -> str:
+        return self._title.get(self.work.get(book_id), self._display.get(book_id, ""))
+
+
+def qualifier(c: str, candidates: list[str], cache: dict, info) -> str:
+    """Lo que distingue dos ciudades con el mismo nombre: el país si son de países distintos; si no, el estado o la región."""
+    p = info(c)
+    twins = [x for x in candidates if info(x).get("label") == p.get("label")]
+    if len({info(x).get("country") for x in twins}) == len(twins):
+        return p.get("country_label") or c
+    places, q = cache["lugares"], c
+    for _ in range(5):
+        up = ((places.get(q) or {}).get("parent") or [None])[0]
+        if not up:
+            break
+        if up not in places:
+            place_details([up], places, cache)
+            mark_settlements(places, cache)
+        e = places.get(up) or {}
+        if US_STATE in (e.get("inst") or []) or (e.get("region") and up != e.get("country")):
+            return e.get("label") or p.get("country_label") or c
+        q = up
+    return p.get("country_label") or c
+
+
+# Palabras que se pueden quitar delante del nombre propio de un sitio (tipo de edificio y artículos), y nada más:
+# «Museo Nacional de Arte de Cataluña» no se queda en «Arte de Cataluña».
+BUILDING_WORDS = {"templo", "expiatorio", "basilica", "iglesia", "parroquia", "catedral", "santuario", "real", "y",
+                  "de", "del", "la", "el", "los", "las"}
+
+
+def common_name(label: str, aliases: list[str], seen: Counter | None = None) -> str:
+    """Nombre de uso común de un sitio. El final de nombre propio (dos palabras o más, empieza en mayúscula) que comparten
+    el nombre de Wikidata y al menos dos de sus alias: «Templo Expiatorio de la Sagrada Familia», «Templo de la Sagrada
+    Familia», «Basílica de la Sagrada Familia» -> «Sagrada Familia». Si no lo hay, el que más usan las sinopsis."""
+    words = label.split()
+    for i in range(1, len(words) - 1):
+        tail = " ".join(words[i:])
+        prefix_is_generic = all(norm(w) in BUILDING_WORDS for w in words[:i])
+        if words[i][:1].isupper() and prefix_is_generic and sum(1 for a in aliases if norm(a).endswith(norm(tail))) >= 2:
+            return tail
+    if seen:
+        return min(seen, key=lambda n: (-seen[n], len(n)))
+    return label
+
+
+def group_places(raw: list[dict], edition: "Editions", by_id: dict, author_by_slug: dict, city_hitos: dict, pop_key) -> list[dict]:
+    """Un lugar es UNA entrada con sus libros y autores dentro (antes: una línea por libro, «La Rambla» cuatro veces).
+    Nombre de uso común: el que usan las sinopsis o el alias más corto contenido en el de Wikidata («Sagrada Familia»)."""
+    groups: dict[str, dict] = {}
+    for x in raw:
+        g = groups.setdefault(x["qid"], {"qid": x["qid"], "label": x["nombre"], "coord": x.get("coord"), "vistos": Counter(),
+                                         "tipos": [], "libros": [], "autores": [], "obras": [], "relaciones": []})
+        if x.get("visto"):
+            g["vistos"][x["visto"]] += 1
+        if x["tipo"] not in g["tipos"]:
+            g["tipos"].append(x["tipo"])
+        book = edition.rep(x["libro"]) if x.get("libro") and x["libro"] in by_id else None
+        if book and book not in g["libros"]:
+            g["libros"].append(book)
+        if x.get("autor") and x["autor"] in author_by_slug and x["autor"] not in g["autores"]:
+            g["autores"].append(x["autor"])
+        if book:
+            for name in by_id[book].get("autores") or []:
+                slug = next((s for s, a in author_by_slug.items() if a["nombre"] == name), None)
+                if slug and slug not in g["autores"]:
+                    g["autores"].append(slug)
+        if x.get("obra") and not book and x["obra"] not in g["obras"]:
+            g["obras"].append(x["obra"])
+        rel = {"tipo": x["tipo"], "autor": x.get("autor"), "libro": book, "obra": x.get("obra"), "fuente": x["fuente"]}
+        if rel not in g["relaciones"]:
+            g["relaciones"].append(rel)
+    out = []
+    for g in groups.values():
+        label = g["label"]
+        name = common_name(label, city_hitos.get(g["qid"], {}).get("alias") or [], g["vistos"])
+        books = [{"id": b, "titulo": edition.title(b), "slug": by_id[b]["slug"], "portada": by_id[b].get("portada_local"),
+                  "portada_ancho": by_id[b].get("portada_ancho"), "portada_alto": by_id[b].get("portada_alto")} for b in g["libros"]]
+        authors = [{"slug": s, "nombre": author_by_slug[s]["nombre"]} for s in g["autores"]]
+        authors.sort(key=lambda a: pop_key(a["nombre"]))
+        out.append({"qid": g["qid"], "nombre": name, "nombre_wikidata": label, "coord": g["coord"], "tipos": sorted(g["tipos"]),
+                    "libros": books, "autores": authors, "obras": g["obras"], "relaciones": g["relaciones"],
+                    "fuentes": list(dict.fromkeys(r["fuente"] for r in g["relaciones"] if r["fuente"]))})
+    out.sort(key=lambda p: (-len(p["libros"]), -len(p["autores"]), norm(p["nombre"])))
+    return out
+
+
 def cmd_construir(args) -> int:
     cache = load_json(OUT_WD, None)
     places_data = load_json(OUT_PLACES, None)
@@ -770,14 +996,20 @@ def cmd_construir(args) -> int:
                     entry["relaciones"].append(AUTHOR_REL[prop])
 
     city_books: dict[str, dict] = defaultdict(dict)
+    def up(q):
+        """Ciudad de un lugar ya resuelto en otra fase, con las reglas de hoy (barrios a su ciudad, misma ciudad dos veces)."""
+        return city_of(q, P) or q
+
     for h in books_data["coincidencias"]:
         b = by_id.get(h["libro"])
+        h["ciudad"] = up(h["ciudad"])
         if b and is_city(h["ciudad"]):
             city_books[h["ciudad"]].setdefault(b["id"], {"id": b["id"], "relacion": "ambientado (sinopsis editorial)",
                                                           "fuente": b.get("sinopsis_fuente_url")})
     # Obras de Wikidata con ciudad de la narración: solo si el catálogo tiene ese título del mismo autor.
     titles = {(title_key(b["titulo"]), name): b for b in books for name in b.get("autores") or []}
     for w in places_data["obras"]:
+        w["ciudad"] = up(w["ciudad"])
         a = by_qid.get(w["autor"])
         b = a and titles.get((title_key(w["titulo"]), a["nombre"]))
         if b and is_city(w["ciudad"]) and len(title_key(w["titulo"])) >= 4:
@@ -785,6 +1017,7 @@ def cmd_construir(args) -> int:
 
     city_places: dict[str, dict] = defaultdict(dict)
     for f in places_data["lugares"]:
+        f["ciudad"] = up(f["ciudad"])
         a = by_qid.get(f["autor"])
         if not a or not is_city(f["ciudad"]):
             continue
@@ -832,6 +1065,7 @@ def cmd_construir(args) -> int:
                 if key not in city_places[c]:
                     city_places[c][key] = {"qid": lq, "nombre": e["label"], "coord": e["coord"], "tipo": TYPE_NAMED,
                                            "autor": None, "obra": None, "libro": b["id"], "fuente": b.get("sinopsis_fuente_url"),
+                                           "visto": m.group(1), "alias": e.get("alias") or [],
                                            "frase": text[max(0, m.start() - 70):m.end() + 70].replace("\n", " ")}
 
     # Solo sitios físicos (por el tipo en Wikidata) y fuera las frases de biografía del autor.
@@ -850,43 +1084,55 @@ def cmd_construir(args) -> int:
                     print(f"[{info(c).get('label')}] {x['nombre']}: …{x['frase']}…")
     slugs_used: dict[str, str] = {}
     cities = []
+    pop_key = author_popularity(authors, author_books)
+    edition = Editions(books, [w.get("titulo") for w in places_data["obras"]]
+                       + [o.get("titulo") for o in load_json(WORKS, {}).get("obras", {}).values()])
+    homonyms = Counter(info(c).get("label") for c in candidates)
     for c in sorted(candidates, key=lambda c: (-sum(counts(c)), norm(info(c).get("label") or ""))):
         p = info(c)
-        slug = EXISTING_PAGES.get(c) or slugify(p["label"])
+        full = p["label"]
+        if homonyms[p["label"]] > 1:
+            full = f"{p['label']} ({qualifier(c, candidates, cache, info)})"
+        slug = EXISTING_PAGES.get(c) or slugify(full)
         if slug in slugs_used.values() or slug in ("madrid-barrio-de-las-letras",):
-            slug = slugify(f"{p['label']} {p.get('country_label') or c}")
+            slug = slugify(f"{full} {p.get('country_label') or c}")
         slugs_used[c] = slug
-        city_auth = sorted(city_authors.get(c, {}).values(), key=lambda a: (-len(author_books[a["nombre"]]), norm(a["nombre"])))
-        city_bk = sorted(city_books.get(c, {}).values(), key=lambda x: x["id"])
-        city_pl = sorted((x for x in city_places.get(c, {}).values() if x["fuente"]), key=lambda x: (x["tipo"], norm(x["nombre"])))
+        city_auth = sorted(city_authors.get(c, {}).values(), key=lambda a: pop_key(a["nombre"]))
+        # Una sola edición de cada obra (la que mejor se ve: portada, Amazon, título limpio).
+        city_bk = {}
+        for x in city_books.get(c, {}).values():
+            rep = edition.rep(x["id"])
+            city_bk.setdefault(rep, dict(x, id=rep))
+        city_bk = sorted(city_bk.values(), key=lambda x: (min(pop_key(n) for n in by_id[x["id"]].get("autores") or [""]),
+                                                         not by_id[x["id"]].get("portada_local"), edition.title(x["id"])))
         for x in city_bk:
             b = by_id[x["id"]]
-            x.update({"titulo": b["titulo"], "slug": b["slug"], "autores": b.get("autores") or [], "portada": b.get("portada_local"),
+            x.update({"titulo": edition.title(b["id"]), "slug": b["slug"], "autores": b.get("autores") or [], "portada": b.get("portada_local"),
                       "portada_ancho": b.get("portada_ancho"), "portada_alto": b.get("portada_alto"),
                       "amazon": b.get("amazon_busqueda_isbn"), "anio": b.get("anio_publicacion")})
-        for x in city_pl:
-            if x.get("libro") and x["libro"] in by_id:
-                x["libro_titulo"], x["libro_slug"] = by_id[x["libro"]]["titulo"], by_id[x["libro"]]["slug"]
-            if x.get("autor") and x["autor"] in author_by_slug:
-                x["autor_nombre"] = author_by_slug[x["autor"]]["nombre"]
-            x.pop("frase", None)
+        city_pl = group_places([x for x in city_places.get(c, {}).values() if x["fuente"]], edition, by_id, author_by_slug,
+                               hitos.get(c, {}), pop_key)
         for x in city_auth:
             a = author_by_slug[x["slug"]]
             x.update({"foto": (a.get("foto") or {}).get("url"), "libros": len(author_books[a["nombre"]]),
                       "nacimiento": (a.get("nacimiento") or "")[:4] or None, "descripcion": a.get("wikidata_descripcion")})
-        cities.append({"qid": c, "slug": slug, "nombre": p["label"], "pais": p.get("country_label"), "pais_qid": p.get("country"),
-                       "coord": p.get("coord"), "wikipedia": p.get("eswiki"), "pagina_existente": c in EXISTING_PAGES,
+        existing = c in EXISTING_PAGES
+        cities.append({"qid": c, "slug": slug, "nombre": p["label"], "nombre_completo": full, "pais": p.get("country_label"),
+                       "pais_qid": p.get("country"), "coord": p.get("coord"), "wikipedia": p.get("eswiki"),
+                       "pagina_existente": existing, "publicada": existing or useful(city_auth, city_bk, city_pl),
                        "autores": city_auth, "libros": city_bk, "lugares": city_pl})
-    out = {"schema_version": 1, "fecha": date.today().isoformat(),
-           "criterio": f"{MIN_AUTHORS} autores o {MIN_BOOKS} libros como mínimo",
+    cities.sort(key=lambda x: not x["publicada"])
+    out = {"schema_version": 2, "fecha": date.today().isoformat(),
+           "criterio": (f"datos: {MIN_AUTHORS} autores o {MIN_BOOKS} libros; página: {PAGE_AUTHORS} autores y "
+                        f"{PAGE_BOOKS} libros, o {PAGE_AUTHORS} autores y {PAGE_PLACES} lugares"),
            "fuentes": {"wikidata": "https://www.wikidata.org/ (CC0)", "sinopsis": "sinopsis editoriales del catálogo"},
            "precision_reglas_libros": PRECISION, "ciudades": cities}
     save_json(OUT, out)
-    n_auth = len({a["slug"] for c in cities for a in c["autores"]})
-    n_books = len({b["id"] for c in cities for b in c["libros"]})
-    n_places = sum(len(c["lugares"]) for c in cities)
-    print(f"ciudades: {len(cities)}; autores distintos: {n_auth}; libros distintos: {n_books}; relaciones de lugar: {n_places} "
-          f"{dict(Counter(x['tipo'] for c in cities for x in c['lugares']))}")
+    pub = [c for c in cities if c["publicada"]]
+    n_auth = len({a["slug"] for c in pub for a in c["autores"]})
+    n_books = len({b["id"] for c in pub for b in c["libros"]})
+    print(f"ciudades con datos: {len(cities)}; con página: {len(pub)}; sin página (no llegan al mínimo): {len(cities) - len(pub)}; "
+          f"autores distintos: {n_auth}; libros distintos: {n_books}; lugares: {sum(len(c['lugares']) for c in pub)}")
 
     return 0
 
@@ -898,13 +1144,15 @@ def main() -> int:
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("wikidata")
     sub.add_parser("lugares")
+    sub.add_parser("clases", help="marca municipio/asentamiento/región y trae las entidades superiores (barrios)")
     build = sub.add_parser("construir")
     build.add_argument("--muestra-hitos", action="store_true", help="imprime los monumentos hallados en sinopsis")
     books = sub.add_parser("libros")
     books.add_argument("--muestra", type=int, default=0, help="casos al azar por regla para medir la precisión")
     books.add_argument("--semilla", type=int, default=7)
     args = parser.parse_args()
-    return {"wikidata": cmd_wikidata, "libros": cmd_libros, "lugares": cmd_lugares, "construir": cmd_construir}[args.cmd](args)
+    return {"wikidata": cmd_wikidata, "libros": cmd_libros, "lugares": cmd_lugares, "construir": cmd_construir,
+            "clases": lambda a: refresh_classes(load_json(OUT_WD, None)) or 0}[args.cmd](args)
 
 
 if __name__ == "__main__":

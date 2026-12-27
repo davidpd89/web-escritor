@@ -75,12 +75,24 @@ class AtlasPagesTest(unittest.TestCase):
         cities = json.loads((ROOT / "data" / "atlas" / "ciudades.json").read_text(encoding="utf-8"))["ciudades"]
         self.assertTrue(cities)
         for city in cities:
-            self.assertTrue(len(city["autores"]) >= 3 or len(city["libros"]) >= 5, city["slug"])
-            for item in city["autores"] + city["libros"] + city["lugares"]:
+            for item in city["autores"] + city["libros"]:
                 self.assertTrue(str(item.get("fuente") or "").startswith("https://"), (city["slug"], item))
+            # 27/12 (David): un lugar es una entrada con sus libros dentro; cada relación conserva su fuente.
+            names = [p["nombre"] for p in city["lugares"]]
+            self.assertEqual(len(names), len(set(names)), city["slug"])
+            for place in city["lugares"]:
+                self.assertTrue(place["fuentes"] and all(u.startswith("https://") for u in place["fuentes"]), (city["slug"], place["nombre"]))
+            # Mínimo útil para tener página: 5 autores y 5 libros, o 5 autores y 4 lugares (salvo las fichas de antes).
+            if city["publicada"] and not city["pagina_existente"]:
+                self.assertTrue(len(city["autores"]) >= 5 and (len(city["libros"]) >= 5 or len(city["lugares"]) >= 4), city["slug"])
+            if not city["publicada"]:
+                self.assertFalse((ROOT / "atlas-literario" / city["slug"] / "index.html").exists(), city["slug"])
         html = (ROOT / "atlas-literario" / "barcelona" / "index.html").read_text(encoding="utf-8")
         self.assertIn("Sant Jordi", html)  # el texto de la ficha que ya existía se conserva
         self.assertIn("Libros ambientados en Barcelona", html)
+        self.assertIn("<h1>Barcelona en los libros: novelas, autores y lugares</h1>", html)
+        self.assertIn("Sagrada Familia", html)
+        self.assertNotIn(">Fuente</a>", html)  # un solo «De dónde salen estos datos» por sección
         self.assertIn("tag=davidporto-21", html)
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', html)
 
@@ -90,7 +102,7 @@ class AtlasPagesTest(unittest.TestCase):
         manifest = json.loads((ROOT / "data" / "atlas-routes-manifest.json").read_text(encoding="utf-8"))
         urls = {r["url"] for r in manifest["routes"]}
         expected = {"/atlas-literario/"} | {f"/atlas-literario/{s}/" for s in editorial["pages"]}
-        self.assertEqual(urls, expected | {f"/atlas-literario/{c['slug']}/" for c in cities})
+        self.assertEqual(urls, expected | {f"/atlas-literario/{c['slug']}/" for c in cities if c["publicada"]})
 
 
 if __name__ == "__main__":
