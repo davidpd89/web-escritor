@@ -10,7 +10,7 @@ from texto_fuentes import fuente_util, fuentes_utiles, sin_ausencias  # noqa: E4
 
 class Fuentes(unittest.TestCase):
     def test_ni_esta_web_ni_portadas_ni_otra_persona(self):
-        for url in ('https://davidportodiaz.com/autores/giles-andreae/', 'https://www.bne.es/', 'https://www.goodreads.com',
+        for url in ('https://davidportodiaz.com/autores/giles-andreae/', 'https://www.bne.es/', 'https://www.goodreads.com', 'https://www.fishpond.co.nz/', 'https://en.todocoleccion.net/',
                     'https://www.todostuslibros.com/creador/nick-ackland'):
             self.assertFalse(fuente_util(url, 'Giles Andreae'), url)
 

@@ -11,14 +11,18 @@ from urllib.parse import unquote, urlsplit
 # Portadas que no dicen nada de nadie. La de una editorial o la de la propia persona sí pueden ser fuente.
 GENERICAS = re.compile(r'(?:^|\.)(?:goodreads\.com|bne\.es|viaf\.org|todostuslibros\.com|wikipedia\.org|wikidata\.org|casadellibro\.com|'
                        r'google\.[a-z.]+|worldcat\.org|openlibrary\.org|librarything\.com|lecturalia\.com|cultura\.gob\.es|fnac\.es|'
-                       r'isni\.org|dialnet\.unirioja\.es|thriftbooks\.com|linkedin\.com|instagram\.com|facebook\.com)$')
+                       r'isni\.org|dialnet\.unirioja\.es|thriftbooks\.com|linkedin\.com|instagram\.com|facebook\.com|'
+                       # Tiendas y revistas citadas por su portada en fichas de tres o más autores distintos (medido el 27/12).
+                       r'alibri\.es|abebooks\.(?:com|es)|imosver\.com|bookscouter\.com|fishpond\.[a-z.]+|todocoleccion\.net|overdrive\.com|'
+                       r'barnesandnoble\.com|marcialpons\.es|storytel\.com|publishersweekly\.com|newspanishbooks\.com|'
+                       r'americareadsspanish\.org|cervantesvirtual\.com|publishersglobal\.com|philpapers\.org|dateas\.com)$')
 PROPIA = re.compile(r'(?:^|\.)davidportodiaz\.com$')
 # Páginas de una persona con su nombre en la dirección.
 DE_PERSONA = re.compile(r'todostuslibros\.com/creador/([^/_?#]+)|goodreads\.com/author/(?:show|list)/\d+\.([^/?#]+)|'
                         r'escolio\.app/autor/([^/?#]+)|planetadelibros\.com/autor/([^/?#]+)|lecturalia\.com/autor/\d+/([^/?#]+)')
 
 AUSENCIA = re.compile(r'(?:Hasta la fecha,? |Por ahora,? |En la actualidad,? )?No (?:constan?|figuran?|hay constancia|'
-                      r'se (?:han?|ha podido|han podido) (?:encontrar|encontrado|localizar|localizado|hallado|identificado|verificar|verificado))\b', re.I)
+                      r'se (?:han?|ha podido|han podido) (?:encontrar|encontrado|localizar|localizado|hallado|identificado|documentado|verificar|verificado))\b', re.I)
 COLETILLA = re.compile(r'(?:,| y)? (?:sin que (?:consten?|se hayan? (?:encontrado|localizado|verificado))|sin constancia)\b[^.;]*(?=[.;])|'
                        r', aunque no (?:constan?|se han? (?:encontrado|localizado|verificado))\b[^.;]*(?=[.;])')
 # «No consta que recibiera premios en vida; en 2004 el gobernador…»: la frase trae además un dato y se queda como está.
