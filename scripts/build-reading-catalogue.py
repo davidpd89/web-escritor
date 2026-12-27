@@ -2801,6 +2801,35 @@ def faq_title(b):
 SAGA_FAQ_MAX = 12  # con más entregas la respuesta sería una lista interminable: el orden está en la página de la saga
 
 
+def saga_completa(entregas):
+    """Solo se llama orden de lectura a una lista sin huecos: con el 3 y el 4 a secas parecería que se empieza por el 3."""
+    return 1 < len(entregas) <= SAGA_FAQ_MAX and [str(n) for n, _ in entregas] == [str(i) for i in range(1, len(entregas) + 1)]
+
+
+def orden_de_lectura(entregas, hoy, mio=None, libro=None):
+    """« 1. Uno; 2. Dos (sale el 3 de marzo de 2027).»: las entregas por su nombre; la de esta ficha, con su edición."""
+    trozos = []
+    for i, e in enumerate(entregas):
+        x = libro if i == mio else _entrega(e, hoy)
+        sale = '' if is_released(x, hoy) or not x.get('fecha_publicacion') else f' (sale {_on_date(life_date_label(x["fecha_publicacion"]))})'
+        trozos.append(f'{e[0]}. {faq_title(x)}{sale}')
+    return 'Orden de lectura: ' + '; '.join(trozos) + '.'
+
+
+def author_saga_faq(data, selected, own=None):
+    """«¿Cuántos libros son…?» y «… en orden» por cada saga completa del autor: es lo que más se pregunta en Google con
+    su nombre (18.000 veces en un mes, 26/12/2026) y la respuesta estaba solo en las portadas. Las tres más largas; la que
+    ya responde el texto propio no se repite."""
+    hoy, sagas = data_anchor(published_books(data)), {}
+    for b in selected:
+        if saga := saga_of(data, b):
+            sagas[id(saga[1])] = saga
+    dichas = [orden_sagas._plain(x['pregunta']) for x in (own or {}).get('faq') or [] if re.search('orden|cuantos', orden_sagas._plain(x['pregunta']))]
+    return [(f'¿Cuántos libros son y en qué orden se lee «{nombre}»?', f'En este catálogo son {len(entregas)} libros. ' + orden_de_lectura(entregas, hoy))
+            for nombre, entregas, _ in sorted(sagas.values(), key=lambda s: (-len(s[1]), s[0]))
+            if saga_completa(entregas) and not any(orden_sagas.nombre_serie(nombre) in d for d in dichas)][:3]
+
+
 def saga_faq(b, data):
     """(pregunta, respuesta) con el orden de lectura de la saga; None sin saga o sin números."""
     if data is None or not (saga := saga_of(data, b)):
@@ -2811,10 +2840,9 @@ def saga_faq(b, data):
     hoy = data_anchor(published_books(data))
     answer = f'{faq_title(b)} es el libro {entregas[mio][0]} de la saga «{nombre}».'
     titulo = lambda i: faq_title(b if i == mio else _entrega(entregas[i], hoy))
-    # Solo se llama orden de lectura a una lista sin huecos: con el 3 y el 4 a secas parecería que se empieza por el 3.
-    if len(entregas) <= SAGA_FAQ_MAX and [str(n) for n, _ in entregas] == [str(i) for i in range(1, len(entregas) + 1)]:
-        return (f'¿En qué orden se lee la saga «{nombre}»?',
-                answer + ' Orden de lectura: ' + '; '.join(f'{e[0]}. {titulo(i)}' for i, e in enumerate(entregas)) + '.')
+    if saga_completa(entregas):
+        return (f'¿Cuántos libros son y en qué orden se lee la saga «{nombre}»?',
+                answer[:-1] + f', que en este catálogo tiene {len(entregas)}. ' + orden_de_lectura(entregas, hoy, mio, b))
     if mio and entregas[mio - 1][0]:
         answer += f' Antes va {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
     if mio + 1 < len(entregas) and entregas[mio + 1][0]:
@@ -6158,6 +6186,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     faq=author_faq(a,selected,genres,anchor,own) if person_like else []
     toc=before=after=''
     shelves=saga_shelves(data,selected) if first else ''
+    faq=(author_saga_faq(data,selected,own) if person_like and first else [])+faq
     if own:
         editions=('author-books','Ediciones en España') if items else (('author-upcoming','Próximas ediciones') if coming else None)
         toc,before,after=author_text_sections(a,own,selected,related_pool,editions,shelves)
