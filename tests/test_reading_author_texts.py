@@ -121,13 +121,15 @@ class ValidateTest(unittest.TestCase):
         for frase in ('La saga disponible en el catálogo español forma parte de su obra.', 'Nació en Uruguay, según las fichas de autor de sus libros.',
                       'Las obras recogidas en esta web son pocas.', 'Consta en las fichas consultadas.'):
             self.assertTrue(rat.SOBRE_LA_WEB.search(frase), frase)
-            _, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' ' + frase), year=2026)
+            text, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' ' + frase), year=2026)
+            self.assertNotIn(frase, text['intro'] if not errors else '', errors)  # se quita o se pide corregir, nunca se publica
+            _, errors = rat.validate(PAYLOAD, answer(intro=frase + ' ' + INTRO), year=2026)
             self.assertTrue(any(e.startswith('intro: habla de la web') for e in errors), (frase, errors))
         for frase in ('Su catálogo incluye cuentos ilustrados.', 'Amplió su catálogo con una colección infantil.', 'Publica en el catálogo de Grijalbo.'):
             self.assertFalse(rat.SOBRE_LA_WEB.search(frase), frase)
 
     def test_promotion_links_and_short_bio_are_errors(self):
-        _, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' Una autora imprescindible.', biografia='Corta en https://x.es'), year=2026)
+        _, errors = rat.validate(PAYLOAD, answer(intro='Ana Pérez es una autora imprescindible. ' + INTRO, biografia='Corta en https://x.es'), year=2026)
         self.assertTrue(any(e.startswith('intro: valoración') for e in errors))
         self.assertTrue(any(e.startswith('biografia:') and 'palabras' in e for e in errors))
         self.assertTrue(any('sin enlaces' in e for e in errors))
@@ -269,6 +271,15 @@ class BuilderTest(unittest.TestCase):
             (folder / 'otro.json').write_text(json.dumps({**text, 'slug': 'otro', 'fuentes': [{'url': 'http://x.es'}]}), encoding='utf-8')
             (folder / 'roto.json').write_text('{', encoding='utf-8')
             self.assertEqual(list(builder.load_author_texts(Path(tmp))), ['ana-perez'])
+
+    def test_una_frase_prohibida_se_quita_sin_gastar_otro_turno(self):
+        dato = 'Publicó en 2001 una novela sobre los pueblos de la sierra que se tradujo después al francés y al italiano.'
+        mala = 'Su prosa brillante es inolvidable.'
+        largo = ' '.join([dato] * 9)
+        self.assertEqual(rat.sin_frases_prohibidas(largo + ' ' + mala + '\n\n' + dato, 100), largo + '\n\n' + dato)
+        corto = dato + ' ' + mala
+        self.assertEqual(rat.sin_frases_prohibidas(corto, 40), corto)  # sin texto de sobra se pide corregir
+        self.assertEqual(rat.sin_frases_prohibidas(mala + ' ' + largo, 100), mala + ' ' + largo)  # la primera presenta al autor
 
     def test_wikidata_de_un_homonimo_no_es_fuente_ni_identidad(self):
         text, _ = rat.validate(PAYLOAD, answer(), year=2026)

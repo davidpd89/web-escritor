@@ -26,7 +26,7 @@ import re
 import sys
 import time
 import unicodedata
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -267,8 +267,10 @@ def pending(data, books, authors, state=None, out=OUT, today=None):
             continue
         mine = author_books(a, books)
         novedad = any(since <= (b.get('fecha_publicacion') or '') <= until for b in mine)
+        # 27/12: 3.000 autores empataban (una novedad, sin valoraciones) y salían por orden alfabético: primero la más próxima a hoy.
+        lejos = min((abs((date.fromisoformat(f) - today).days) for b in mine if len(f := b.get('fecha_publicacion') or '') == 10), default=9999)
         rows.append((not (a.get('wikidata') or a.get('biografia_amazon') or novedad and con_biografia_editorial(a, mine)), not novedad,
-                     -len(str(max((votes.get(b.get('id')) or (0, 0))[1] for b in mine))), -len(mine), a['slug'], a))
+                     -len(str(max((votes.get(b.get('id')) or (0, 0))[1] for b in mine))), -len(mine), lejos // 7, a['slug'], a))
     # Sin Wikidata suelen ser marcas o sellos (Disney, DK): van al final; si GPT no los identifica, no se publican.
     return [r[-1] for r in sorted(rows, key=lambda r: r[:-1])]
 
@@ -314,6 +316,22 @@ def _text_errors(label, text, minimum, maximum):
     return errors
 
 
+def sin_frases_prohibidas(text, minimum):
+    """Quita las frases con adjetivos de promoción, muletillas o que hablan de las fuentes si queda texto de sobra (un 20 % más del
+    mínimo). La primera, que presenta al autor, no se toca. 27/12: pedir que se reescribiera una costaba otro turno del navegador, y
+    había 5.000 correcciones para 2.100 fichas."""
+    if not any(r.search(text) for r in (rt.OPINION, rt.META, rt.AI_TELLS, SOBRE_LA_WEB)):
+        return text
+    parrafos = [texto_fuentes.frases(p) for p in text.split('\n\n')]
+    for frases in parrafos:
+        for f in list(frases):
+            if f is parrafos[0][0] or not any(r.search(f) for r in (rt.OPINION, rt.META, rt.AI_TELLS, SOBRE_LA_WEB)):
+                continue
+            if sum(words(x) for p in parrafos for x in p) - words(f) >= minimum * 1.2:
+                frases.remove(f)
+    return '\n\n'.join(' '.join(p) for p in parrafos if p)
+
+
 # Número de colección de Amazon pegado a un título citado con su editorial o su año: «Nueva York: 6 (La Línea…, 2026)»,
 # «La campaña escarlata: 2 (2014)». Es ruido del dato, no del título; el texto lo cita sin él (26/12).
 NUMERO_DE_COLECCION = re.compile(r'(?<=[^\W\d_]): \d{1,4}(?= \()')
@@ -341,7 +359,7 @@ def validate(p, t, year=None):
         return {'slug': p['slug'], 'identificado': False}, []
     errors, out = [], {'slug': p['slug'], 'identificado': True}
     for field, lo, hi in (('intro', 40, 110), ('biografia', 100, 320)):
-        text = texto_fuentes.sin_ausencias(sin_numero_de_coleccion(clean_text(t.get(field))))
+        text = sin_frases_prohibidas(texto_fuentes.sin_ausencias(sin_numero_de_coleccion(clean_text(t.get(field)))), lo)
         errors += _text_errors(field, text, lo, hi)
         out[field] = text
     surname = fold(p['nombre']).split()[-1] if fold(p['nombre']) else ''
