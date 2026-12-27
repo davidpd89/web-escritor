@@ -1738,6 +1738,21 @@ def entradas(quarantined, ids):
                              default=str) for h in quarantined if h['libro']['id'] in ids)
 
 
+def altas_citadas(named, flagged):
+    """{id: motivo} de los libros de esta carga que citan los motivos de otros que ya no se pueden apartar más.
+
+    Un contrato entre dos libros señala al que recomienda, que puede estar ya publicado y sin cambios: revertirlo no hace
+    nada y lo que sobra es el recién llegado al que apunta (52030764875, 27/12: tres vueltas iguales y 1.302 altas sin
+    publicar por dos ediciones de «Nacidos de la bruma»)."""
+    citas = {i: f'contrato de datos: lo cita {origen}, ya publicado y sin cambios ({motivo[:160]})'
+             for origen, motivo in named.items() for i in re.findall(r'isbn-\d{13}', motivo) if i not in flagged and i not in named}
+    if not citas:
+        return {}
+    publicados = {b['id'] for b in (reading_quarantine.committed(ROOT) or {}).get('libros', [])}
+    nuevas = {b['id'] for b in catalogue_store.load(ROOT / reading_quarantine.CATALOGUE)['libros']} - publicados
+    return {i: motivo for i, motivo in citas.items() if i in nuevas}
+
+
 # Páginas derivadas (continuaciones del catálogo, autores, sellos) que el builder rechaza si se quedan sin datos.
 DERIVADAS = tuple('recomendaciones/' + c + '/*/index.html' for c in (
     'pagina', 'autores', 'autores/pagina', 'editoriales', 'editoriales/pagina', 'editoriales/*/pagina', 'autores/*/pagina'))
@@ -2022,7 +2037,12 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         # relación con los que se repiten aquí. Ni basta con que los repetidos estén en ella: si ya lo estaban
         # igual en la vuelta anterior, nada cambió y la siguiente vuelta sería idéntica hasta el timeout del job
         # (R3-08 GPT, 25/11). Solo es avance que cambie la entrada de algún repetido (revertido → retirado, 16/11).
-        if repeated and entradas(quarantined, named) == antes:
+        citadas = altas_citadas(named, flagged) if repeated and entradas(quarantined, named) == antes else {}
+        if citadas:
+            print('Se apartan las altas que citan: ' + ', '.join(citadas), flush=True)
+            flagged.update(citadas)
+            quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
+        elif repeated and entradas(quarantined, named) == antes:
             if stage == 'código':
                 # Apartar los libros que cita no lo arregla: el fallo está en el código de main. Lo decide la QA de la PR.
                 ajenos.update(f['test'] for f in failures)
