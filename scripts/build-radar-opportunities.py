@@ -375,7 +375,7 @@ def render_page_body(items, today, watchlist=None, unconfirmed=None):
             "@type": "ItemList",
             "name": "Concursos literarios con el plazo abierto",
             "numberOfItems": len(active),
-            "itemListElement": [{"@type": "ListItem", "position": i, "name": f'{item["title"]} (cierra el {fecha_larga(item["deadline"])})'} for i, item in enumerate(active, 1)],
+            "itemListElement": [{"@type": "ListItem", "position": i, "name": f'{item["title"]} (cierra el {fecha_larga(item["deadline"])})', "url": item["source_url"]} for i, item in enumerate(active, 1)],
         },
     }, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     vistas = ('<nav class="catalogue-views" aria-label="Vistas de concursos" data-catalogue-views>'
