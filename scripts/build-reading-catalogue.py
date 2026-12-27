@@ -1244,6 +1244,7 @@ WORK_OF = {}
 
 def load_works(root, books):
     """Índices de obra para el JSON-LD: solo obras `verificada` con ≥2 ediciones publicadas hoy."""
+    learn_collections(books)
     path = root / WORKS_PATH
     registry = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
     obras, ediciones = registry.get('obras') or {}, registry.get('ediciones') or {}
@@ -5658,7 +5659,8 @@ def edition_key(title):
 
 # Paréntesis que, enteros, dicen que el libro es OTRA cosa que el texto original: «Odisea (cómic)» no es una edición de
 # «Odisea». Solo el paréntesis completo: «(Mi primer cómic)» es una colección y «Austral Cómic» un sello.
-ADAPTATION_BRACKET = re.compile(r'\((?:comic|novela grafica|manga|graphic novel|adaptad[ao][^)]{0,40}|'
+# También las colecciones que solo publican adaptaciones («Clásicos a Medida» de Anaya, «Clásicos en cómic» de SM).
+ADAPTATION_BRACKET = re.compile(r'\((?:(?:clasicos - )?clasicos a medida|clasicos en comic|pack con[^)]*|album ilustrado|edicion[^)]{0,30} adaptada|comic|novela grafica|manga|graphic novel|adaptad[ao][^)]{0,40}|'
                                 r'version (?:libre|juvenil|infantil)|resumen)\)')
 
 
@@ -5682,7 +5684,35 @@ def edition_subject(title):
     # ficha recomendaba dos ediciones del mismo tomo (#2635, 22/12/2026).
     plain = EDITION_INNER_BRACKET.sub(' ', ADAPTATION_BRACKET.sub(' ', _plain(title)))
     parts = [a or b for a, b in BRACKETS.findall(plain)]  # la adaptación ya va en la clave
-    return ' '.join(re.sub(r'[^a-z0-9]+', ' ', p).strip() for p in parts if not EDITION_WORDS.search(p)).strip()
+    manga = 'manga' in plain  # «My Hero Academia nº 01 (novela): 1 (Manga Shonen)» no es el tomo 1 del manga
+    return ' '.join(p for p in (_bracket_key(p) for p in parts if not EDITION_WORDS.search(p))
+                    if manga or p not in COLLECTIONS).strip()
+
+
+def _bracket_key(text):
+    return re.sub(r'[^a-z0-9]+', ' ', text).strip()
+
+
+# Colecciones de editorial aprendidas del catálogo: un paréntesis que llevan libros de 3 autores o más. «(Novela)» de
+# Booket y «(Autores Españoles e Iberoamericanos)» de Planeta no hacen de «Mamá está dormida» dos obras: así se quedaban
+# partidas 229 obras, sin comparador de ediciones y contadas dos veces en la página del autor (27/12/2026).
+COLLECTIONS: set = set()
+COLLECTION_AUTHORS = 3
+# Un tomo no es una colección aunque lo lleven muchos autores.
+NOT_A_COLLECTION = re.compile(r'\d|\b(?:tomo|volumen|vol|parte|libro [ivx]+)\b')
+
+
+def learn_collections(books):
+    '''Rellena COLLECTIONS con el catálogo entero. Vacía las claves memorizadas, que dependen de ella.'''
+    authors = {}
+    for b in books:
+        plain = EDITION_INNER_BRACKET.sub(' ', ADAPTATION_BRACKET.sub(' ', _plain(b['titulo'])))
+        for a, c in BRACKETS.findall(plain):
+            if (key := _bracket_key(a or c)) and b.get('autores') and not NOT_A_COLLECTION.search(key):
+                authors.setdefault(key, set()).add(b['autores'][0])
+    COLLECTIONS.clear()
+    COLLECTIONS.update(k for k, who in authors.items() if len(who) >= COLLECTION_AUTHORS)
+    edition_subject.cache_clear()
 
 
 def group_editions(selected):
