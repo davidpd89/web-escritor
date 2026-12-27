@@ -41,6 +41,7 @@ PROMPT = ROOT / 'scripts/templates/reading-author-texts-prompt.md'
 PUBLISHED = 'data/reading-author-texts'
 VERSION = 1
 MAX_ATTEMPTS = 3
+NOVELTY_DAYS = 90  # un libro es novedad 90 días; los que salen en 45 cuentan ya
 REPAIR_TURNS = 2
 # 11/12: Instant devuelve las partes secundarias más cortas que Alta (autores parecidos 21,6 -> 15,8 palabras; fichas sin parecidos
 # 4,5 % -> 21 %). Se sigue en Instant y, en el mismo chat, se pide mejorar SOLO lo que una comprobación automática detecta flojo
@@ -199,10 +200,13 @@ def eligible(a, books):
 
 
 def pending(data, books, authors, state=None, out=OUT, today=None):
-    """Autores sin texto vigente: primero los identificados (Wikidata o biografía de Amazon) y, entre ellos, los que más
-    libros tienen en la web (más búsquedas y más clics a Amazon)."""
+    """Autores sin texto vigente: primero los identificados (Wikidata o biografía de Amazon); entre ellos, los que tienen
+    una novedad (el 82 % de los clics de Google es de libros de los últimos 90 días), los más valorados en Amazon y los de
+    más libros. Hasta el 27/12 los de un solo libro, miles, iban por orden alfabético."""
     state = state or {}
     today = today or datetime.now(ZoneInfo('Europe/Madrid')).date()
+    since, until = ((today + timedelta(days=d)).isoformat() for d in (-NOVELTY_DAYS, NOVELTY_DAYS // 2))
+    votes = catalogue.audit_ratings()
     rows = []
     for a in authors:
         if not eligible(a, books):
@@ -218,9 +222,11 @@ def pending(data, books, authors, state=None, out=OUT, today=None):
         entry = state.get(a['slug'], {})
         if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:
             continue
-        rows.append((len(author_books(a, books)), bool(a.get('wikidata') or a.get('biografia_amazon')), a['slug'], a))
+        mine = author_books(a, books)
+        rows.append((not (a.get('wikidata') or a.get('biografia_amazon')), not any(since <= (b.get('fecha_publicacion') or '') <= until for b in mine),
+                     -len(str(max((votes.get(b.get('id')) or (0, 0))[1] for b in mine))), -len(mine), a['slug'], a))
     # Sin Wikidata suelen ser marcas o sellos (Disney, DK): van al final; si GPT no los identifica, no se publican.
-    return [r[-1] for r in sorted(rows, key=lambda r: (not r[1], -r[0], r[2]))]
+    return [r[-1] for r in sorted(rows, key=lambda r: r[:-1])]
 
 
 def build_prompt(p):
