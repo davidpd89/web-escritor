@@ -46,6 +46,13 @@ class AcentoAudiolibro(unittest.TestCase):
             self.assertEqual(builder.accent_books([libro], 'castellano'), [])
             self.assertIn('/audiolibros/en-espanol-latino/', builder.acento_enlazado(libro, 'Español latino'))
 
+    def test_el_boton_de_audible_dice_el_acento(self):
+        libro = self.libro()
+        with mock.patch.object(builder, '_acentos_audiolibro', lambda: {self.codigo(libro): 'castellano'}):
+            self.assertIn('En castellano, con la prueba gratis', builder.trial_links(libro, {}))
+        with mock.patch.object(builder, '_acentos_audiolibro', dict):
+            self.assertIn('Escúchalo con la prueba gratis', builder.trial_links(libro, {}))
+
     def test_el_fichero_solo_tiene_acentos_conocidos(self):
         datos = json.loads((builder.ROOT / 'data/reading-audiolibros.json').read_text(encoding='utf-8'))
         self.assertTrue(datos)

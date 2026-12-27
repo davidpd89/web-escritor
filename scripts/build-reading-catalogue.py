@@ -3093,7 +3093,8 @@ def trial_links(b, by_format):
     if not offers:
         return ''
     text = {'ebook': ('ku', 'kindle-unlimited-incluido-ficha', KINDLE_PLUS, 'Incluido: léelo con la prueba gratis'),
-            'audiolibro': ('audible', 'audible-prueba-casilla-ficha', 'Audible', 'Escúchalo con la prueba gratis')}
+            'audiolibro': ('audible', 'audible-prueba-casilla-ficha', 'Audible',
+                           f'En {acento.split(" (")[0]}, con la prueba gratis' if (acento := acento_audiolibro(b)) else 'Escúchalo con la prueba gratis')}
     title = 'Léelo o escúchalo gratis' if len(offers) == 2 else 'Léelo gratis' if 'ebook' in offers else 'Escúchalo gratis'
     return (f'<div class="bk-pruebas"><p>{title}</p>' + ''.join(
         f'<a class="bk-prueba bk-prueba--{text[f][0]}" href="{esc(trial_url(f, o))}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{text[f][1]}"><span><strong>{text[f][2]}</strong> {text[f][3]}'
