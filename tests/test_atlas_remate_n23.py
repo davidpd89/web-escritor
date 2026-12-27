@@ -55,6 +55,27 @@ class PortadaDelCatalogoTest(unittest.TestCase):
         self.assertEqual(loaded["libros"][0]["portada"], book["portada_local"])
         self.assertEqual(loaded["lugares"][0]["libros"][0]["portada"], book["portada_local"])
 
+    def test_autor_sin_libros_en_la_web_no_se_enlaza(self) -> None:
+        """27/12 (#3331): Letra Minúscula pasó a autopublicado y Londres seguía enlazando a Chesterton sin ficha."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "data"
+            (root / "atlas").mkdir(parents=True)
+            (root / "reading-catalogue" / "libros").mkdir(parents=True)
+            vivo = {"slug": "orlando", "titulo": "Orlando", "estado": "publicado", "autores": ["Virginia Woolf"]}
+            auto = {"slug": "ortodoxia", "titulo": "Ortodoxia", "estado": "publicado", "autopublicado": True,
+                    "autores": ["Gilbert Keith Chesterton"]}
+            (root / "reading-catalogue" / "libros" / "00.json").write_text(json.dumps([vivo, auto]), encoding="utf-8")
+            woolf = {"nombre": "Virginia Woolf", "slug": "virginia-woolf", "relaciones": ["nació allí"], "libros": 28}
+            gkc = {"nombre": "Gilbert Keith Chesterton", "slug": "gilbert-keith-chesterton", "relaciones": ["nació allí"], "libros": 2}
+            city = {"slug": "londres", "libros": [], "autores": [woolf, gkc],
+                    "lugares": [{"nombre": "Fleet Street", "libros": [], "autores": [gkc]}]}
+            (root / "atlas" / "ciudades.json").write_text(json.dumps({"ciudades": [city]}), encoding="utf-8")
+            B.published_books.cache_clear()
+            [loaded] = B.load_cities(root / "atlas" / "catalogue.json")
+        self.assertEqual([(a["slug"], a["libros"]) for a in loaded["autores"]], [("virginia-woolf", 28)])
+        self.assertEqual(loaded["lugares"][0]["autores"], [])
+        self.assertNotIn("gilbert-keith-chesterton", B.authors_block({**loaded, "nombre": "Londres"}))
+
 
 def libro(ident: str, titulo: str, sinopsis: str, cats=("Literatura y ficción > Ficción contemporánea",)) -> dict:
     return {"id": ident, "titulo": titulo, "sinopsis_tipo": "extracto_editorial", "sinopsis_completa": sinopsis,

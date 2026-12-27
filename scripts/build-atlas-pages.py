@@ -674,22 +674,24 @@ def load_cities(data_path: Path) -> list[dict]:
                     out.append({**b, "portada": now.get("portada_local"), "portada_ancho": now.get("portada_ancho"),
                                 "portada_alto": now.get("portada_alto")})
             return out
-        con_pagina = author_pages(data_path.parent.parent, published)
+        # Lo mismo con los autores: su ficha solo existe si le queda algún libro en la web (27/12, #3331: Londres enlazaba a
+        # Chesterton sin ficha). El recuento sigue siendo el de ciudades.json.
+        firmas = {n for b in published.values() for n in b.get("autores") or []}
+        fichas = author_pages(data_path.parent.parent, firmas)
         for city in cities:
             city["libros"] = fresh(city["libros"])
-            city["autores"] = fresh_authors(city.get("autores", []), con_pagina)
+            city["autores"] = fresh_authors(city.get("autores", []), fichas, firmas)
             for place in city.get("lugares", []):
                 place["libros"] = fresh(place.get("libros", []))
-                place["autores"] = fresh_authors(place.get("autores", []), con_pagina)
+                place["autores"] = fresh_authors(place.get("autores", []), fichas, firmas)
     return cities
 
 
-def author_pages(data_dir: Path, published: dict) -> dict:
+def author_pages(data_dir: Path, firmas: set) -> dict:
     """{slug: ficha} de los autores con algún libro en la web; la dirección vieja de una ficha unificada lleva a la que la sustituye."""
     path = data_dir / "reading-authors.json"
     if not path.is_file():
         return {}
-    firmas = {n for b in published.values() for n in b.get("autores", [])}
     fichas = {a["slug"]: a for a in json.loads(path.read_text(encoding="utf-8"))["autores"] if a["nombre"] in firmas}
     bajas = data_dir / "reading-author-retirements.json"
     for baja in json.loads(bajas.read_text(encoding="utf-8"))["retiradas"] if bajas.is_file() else []:
@@ -699,13 +701,11 @@ def author_pages(data_dir: Path, published: dict) -> dict:
     return fichas
 
 
-def fresh_authors(authors: list[dict], con_pagina: dict) -> list[dict]:
-    """Los autores que siguen teniendo página (27/12: Londres enlazaba a «Gilbert Keith Chesterton», ya unido a G. K.)."""
-    if not con_pagina:
-        return authors
+def fresh_authors(authors: list[dict], fichas: dict, firmas: set) -> list[dict]:
+    """Los autores que siguen teniendo página, cada uno con la dirección y el nombre de su ficha de hoy."""
     out = {}
     for a in authors:
-        ficha = con_pagina.get(a.get("slug"))
+        ficha = fichas.get(a.get("slug")) or (a if a.get("nombre") in firmas else None)
         if ficha:
             out.setdefault(ficha["slug"], {**a, "slug": ficha["slug"], "nombre": ficha["nombre"]})
     return list(out.values())
