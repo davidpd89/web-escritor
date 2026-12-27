@@ -152,6 +152,18 @@ class AutoresRetiradosTest(unittest.TestCase):
         self.assertNotIn('/recomendaciones/autores/c/', reglas)
         self.assertEqual(rw.reglas_autores([], retiradas), [])
 
+    def test_un_sello_unido_a_otro_redirige_a_la_ficha_que_queda(self):
+        base = '/recomendaciones/editoriales/'
+        retiradas = [{'url': base + 'docecalles-com/', 'sustituidaPor': [base + 'doce-calles/']},
+                     {'url': base + 'sin-heredera/', 'sustituidaPor': [base + 'no-publicada/']},
+                     {'url': base + 'viva/', 'sustituidaPor': [base + 'doce-calles/']}]
+        todos = [base.strip('/') + x for x in ('/index.html', '/doce-calles/index.html', '/viva/index.html')]
+        reglas = tabla(rw.reglas_sellos(todos, retiradas))
+        self.assertEqual(reglas[base + 'docecalles-com/'], base + 'doce-calles/')
+        self.assertEqual(reglas[base + 'sin-heredera'], base)
+        self.assertNotIn(base + 'viva/', reglas)
+        self.assertEqual(rw.reglas_sellos([], retiradas), [])
+
 
 if __name__ == '__main__':
     unittest.main()

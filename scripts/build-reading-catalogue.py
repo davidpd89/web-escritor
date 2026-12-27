@@ -6084,7 +6084,8 @@ def author_seo(a, selected, own, genres, has_bio, person_like, sagas=()):
     # «Orden» y nombre de saga es lo que se busca de un autor de series, y con la frase común el CTR era del 0,84 % en la
     # posición 8 (Search Console, 24/12): el título dice qué sagas son.
     names = [s for s, _ in sagas]
-    in_order = [o for o in ('Libros de ' + name + ' en orden: ' + tail for tail in
+    # Si no cabe con «Libros de», mejor sin él que sin la saga: «Jussi Adler-Olsen en orden: Los casos del Departamento Q».
+    in_order = [o for o in (start + name + ' en orden: ' + tail for start in ('Libros de ', '') for tail in
                             ([names[0] + ', ' + names[1] + ' y más'] if len(names) > 2 else []) + ([_join_titles(names[:2])] if len(names) > 1 else [])
                             + ([names[0] + ' y más'] if len(names) > 1 else []) + names[:1]) if len(o) <= 60]
     if own:

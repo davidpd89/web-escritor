@@ -72,6 +72,7 @@ class IndiceLigeroTests(unittest.TestCase):
         for (tag, _inner), row, (text,) in zip(self.cards, rows, words):
             attrs = attrs_of(tag)
             search = attrs.pop('data-search')
+            self.assertEqual(attrs.pop('data-card'), 'libro', 'la misma marca que pone el JS a todas (assets/reading-catalogue.js)')
             self.assertEqual({k: v for k, v in zip(index['cols'], row) if v != ''}, {k[5:]: v for k, v in attrs.items()})
             self.assertEqual(attrs['data-title'] + ' ' + text, search, 'el JS rehace data-search con el nombre y el texto')
 

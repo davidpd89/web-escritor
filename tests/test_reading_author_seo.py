@@ -59,6 +59,9 @@ class AuthorSeoTest(unittest.TestCase):
         self.assertEqual(title, 'Libros de Ana Huang en orden: Twisted y Reyes del pecado')
         self.assertTrue(meta.startswith('Libros de Ana Huang en orden: Twisted (4 libros) y Reyes del pecado (3 libros).'), meta)
         self.assertLessEqual(len(meta), 158)
+        # 27/12: no cabía con «Libros de» y el título de Sarah J. Maas, Sanderson o Läckberg se quedaba sin su saga.
+        maas = b.author_seo({**a, 'nombre': 'Sarah J. Maas'}, libros, None, [], True, True, [('Una corte de rosas y espinas', 5)])[0]
+        self.assertEqual(maas, 'Sarah J. Maas en orden: Una corte de rosas y espinas')
         larga = b.author_seo(a, libros, None, [], True, True, [('Una saga con un nombre larguísimo que no cabe en Google', 4)])[0]
         self.assertEqual(larga, 'Libros de Ana Huang: Twisted 1, Twisted 2 y más')
 

@@ -41,6 +41,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PLAN = ROOT / 'config' / 'workers-reparto.json'
 RETIRADOS = ROOT / 'config' / 'generos-retirados.json'
 AUTORES_RETIRADOS = ROOT / 'data' / 'reading-author-retirements.json'
+SELLOS = ROOT / 'data' / 'reading-publishers.json'  # su lista `retiradas`: fichas de sello unidas a otra
 API = 'https://api.cloudflare.com/client/v4'
 WRANGLER = 'wrangler@4.169.0'
 A_LA_VEZ = 4  # Workers que suben en paralelo
@@ -173,8 +174,20 @@ def reglas_autores(todos, retiradas=None):
     nunca se redirige (las reglas van antes que los assets). `reglas_por_worker` pone cada una en el Worker de su URL."""
     if retiradas is None:
         retiradas = json.loads(AUTORES_RETIRADOS.read_text(encoding='utf-8')).get('retiradas', [])
-    todos = set(todos)
-    if 'recomendaciones/autores/index.html' not in todos:
+    return reglas_retiradas(todos, retiradas, 'autores')
+
+
+def reglas_sellos(todos, retiradas=None):
+    """Lo mismo para las fichas de sello unidas a otra («Docecalles.com» en «Doce Calles», 27/12): daban 404."""
+    if retiradas is None:
+        retiradas = json.loads(SELLOS.read_text(encoding='utf-8')).get('retiradas', [])
+    return reglas_retiradas(todos, retiradas, 'editoriales')
+
+
+def reglas_retiradas(todos, retiradas, seccion):
+    """Reglas 301 de las fichas retiradas de una sección a su heredera publicada o, si no hay, al índice de la sección."""
+    todos, indice = set(todos), f'/recomendaciones/{seccion}/'
+    if indice.lstrip('/') + 'index.html' not in todos:
         return []
     reglas = []
     for r in sorted(retiradas, key=lambda r: r['url']):
@@ -186,7 +199,7 @@ def reglas_autores(todos, retiradas=None):
             viejo = origen.rsplit('/', 1)[-1]
             destino = max(vivas, key=lambda h: difflib.SequenceMatcher(None, viejo, h.strip('/').rsplit('/', 1)[-1]).ratio())
         else:
-            destino = '/recomendaciones/autores/'
+            destino = indice
         reglas += [f'{origen}/ {destino} 301', f'{origen} {destino} 301']
     return reglas
 
@@ -419,7 +432,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
     if out.exists():
         shutil.rmtree(out)
     todos = {r for rs in asignacion.values() for r in rs}
-    retiradas = reglas_por_worker(reglas_generos(todos) + reglas_autores(todos), plan)
+    retiradas = reglas_por_worker(reglas_generos(todos) + reglas_autores(todos) + reglas_sellos(todos), plan)
     for w, rels in asignacion.items():
         destino = out / w / 'dist'
         for rel in rels:
