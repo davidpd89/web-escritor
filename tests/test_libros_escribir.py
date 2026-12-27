@@ -37,7 +37,7 @@ def test_lista_de_herramientas_del_json():
     assert DATA["tag"] == TAG
     ids = {libro["id"] for libro in DATA["libros"]}
     for slug, libros in DATA["herramientas"].items():
-        assert 3 <= len(libros) <= 4 and len(set(libros)) == len(libros), slug
+        assert 5 <= len(libros) <= 6 and len(set(libros)) == len(libros), slug
         assert set(libros) <= ids, slug
 
 
@@ -49,6 +49,14 @@ def test_libros_completos_y_sin_repetir():
     for libro in libros:
         assert re.fullmatch(r"[0-9A-Z]{10}", libro["asin"]), libro
         assert libro["titulo"].strip() and libro["autor"].strip() and 20 < len(libro["frase"]) <= 75, libro
+
+
+def test_solo_libros_bien_valorados():
+    """Remate 2 (27/12): nada con menos de 20 opiniones ni nota por debajo de 4 en Amazon.es; precio siempre a la vista."""
+    for libro in DATA["libros"]:
+        amazon = libro["amazon"]
+        assert amazon["valoraciones"] >= 20 and amazon["nota"] >= 4, libro["id"]
+        assert amazon["precio_centimos"] > 0 and amazon["fecha"], libro["id"]
 
 
 def test_portadas_propias_del_almacen():
@@ -72,7 +80,7 @@ def test_cada_herramienta_lleva_su_bloque(slug):
     assert bloques == [slug], f"{slug}: {bloques}"
     bloque = BLOQUE_RE.search(texto).group(0)
     enlaces = re.findall(r"<a [^>]*href=\"https://www\.amazon\.es[^>]*>", bloque)
-    assert 3 <= len({re.search(r'href="([^"]+)"', e).group(1) for e in enlaces}) <= 4
+    assert 5 <= len({re.search(r'href="([^"]+)"', e).group(1) for e in enlaces}) <= 6
     assert len(re.findall(r'<li>', bloque)) == len(DATA["herramientas"][slug])
     assert len(re.findall(r'<img class="libros-escribir__img" src="/assets/reading-covers/isbn-', bloque)) == len(DATA["herramientas"][slug])
     assert "amazon" not in " ".join(re.findall(r'<img [^>]*>', bloque)).lower()

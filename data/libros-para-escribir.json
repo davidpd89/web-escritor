@@ -1,78 +1,119 @@
 {
-  "_nota": "Bloque «Libros para escribir mejor» (scripts/build-libros-escribir.py). Cada ASIN comprobado a mano en Amazon.es el 27/12/2026: existe, es ese libro, en español y disponible. Solo van libros con portada propia en el almacén del catálogo (remate del 27/12). Portada, nota y precio se refrescan con python scripts/build-libros-escribir.py --actualizar.",
+  "_nota": "Bloque «Libros para escribir mejor» (scripts/build-libros-escribir.py). Cada ASIN comprobado en Amazon.es el 27/12/2026: existe, es ese libro (ISBN en la ficha), en español, se puede comprar, y su nota, opiniones y precio son los guardados. Solo libros con 20 opiniones o más y nota 4 o más. Solo van libros con portada propia en el almacén del catálogo (remate del 27/12). Portada, nota y precio se refrescan con python scripts/build-libros-escribir.py --actualizar.",
   "tag": "davidporto-21",
   "verificado_amazon": "2026-12-27",
   "herramientas": {
     "dialogo": [
       "segovia",
-      "arte-ficcion",
-      "colomer"
+      "vargas-llosa",
+      "borges",
+      "munoz-molina",
+      "vilarroya",
+      "cameron"
     ],
     "dialogo-convenciones": [
-      "palabros",
-      "arte-ficcion",
-      "segovia"
+      "segovia",
+      "borges",
+      "vargas-llosa",
+      "cameron",
+      "munoz-molina",
+      "ferrante"
     ],
     "personajes": [
       "segovia",
-      "arte-ficcion",
-      "colomer"
+      "vilarroya",
+      "vargas-llosa",
+      "munoz-molina",
+      "borges",
+      "ferrante"
     ],
     "nombres-personajes": [
       "segovia",
-      "colomer",
-      "arte-ficcion"
+      "vilarroya",
+      "borges",
+      "vargas-llosa",
+      "munoz-molina",
+      "marina"
     ],
     "repeticiones": [
-      "palabros",
-      "cassany-describir",
-      "arte-ficcion"
+      "borges",
+      "cameron",
+      "segovia",
+      "bukowski",
+      "vargas-llosa",
+      "ferrante"
     ],
     "legibilidad": [
-      "cassany-describir",
-      "palabros",
-      "colomer"
+      "borges",
+      "cameron",
+      "segovia",
+      "woolf",
+      "bukowski",
+      "vargas-llosa"
     ],
     "manuscrito": [
-      "cassany-describir",
-      "rosal",
-      "palabros",
-      "colomer"
+      "cameron",
+      "segovia",
+      "borges",
+      "bukowski",
+      "ferrante",
+      "woolf"
     ],
     "limpiador-manuscritos": [
-      "palabros",
-      "cassany-describir",
-      "rosal"
+      "cameron",
+      "segovia",
+      "borges",
+      "bukowski",
+      "woolf",
+      "ferrante"
     ],
     "variedad-lexica": [
-      "palabros",
-      "cassany-describir",
-      "arte-ficcion"
+      "borges",
+      "segovia",
+      "vargas-llosa",
+      "cameron",
+      "munoz-molina",
+      "bukowski"
     ],
     "distribucion-pov": [
-      "arte-ficcion",
       "segovia",
-      "colomer"
+      "vargas-llosa",
+      "munoz-molina",
+      "vilarroya",
+      "borges",
+      "ferrante"
     ],
     "contador-palabras": [
       "cameron",
-      "dillard",
-      "colomer"
+      "bukowski",
+      "woolf",
+      "marina",
+      "segovia",
+      "ferrante"
     ],
     "tiempo-lectura-voz-alta": [
-      "arte-ficcion",
+      "borges",
       "segovia",
-      "palabros"
+      "vargas-llosa",
+      "munoz-molina",
+      "cameron",
+      "woolf"
     ],
     "metadatos-libro": [
-      "rosal",
-      "colomer",
-      "dillard"
+      "cameron",
+      "woolf",
+      "ferrante",
+      "segovia",
+      "bukowski",
+      "borges"
     ],
     "kit-prensa-escritores": [
-      "rosal",
-      "colomer",
-      "dillard"
+      "ferrante",
+      "woolf",
+      "cameron",
+      "bukowski",
+      "borges",
+      "segovia"
     ]
   },
   "libros": [
@@ -91,109 +132,9 @@
       },
       "amazon": {
         "precio_centimos": 2550,
-        "fecha": "2026-12-26",
+        "fecha": "2026-12-27",
         "nota": 4.8,
         "valoraciones": 50
-      }
-    },
-    {
-      "id": "arte-ficcion",
-      "titulo": "El arte de escribir ficción",
-      "autor": "Varios autores",
-      "asin": "841178228X",
-      "isbn13": "9788411782289",
-      "frase": "Escritores de hoy cuentan cómo resuelven la voz y la escena.",
-      "catalogo_id": "isbn-9788411782289",
-      "portada": {
-        "src": "/assets/reading-covers/isbn-9788411782289.webp",
-        "ancho": 336,
-        "alto": 500
-      },
-      "amazon": {
-        "precio_centimos": 2137,
-        "fecha": "2026-12-26",
-        "nota": 3.4,
-        "valoraciones": 3
-      }
-    },
-    {
-      "id": "colomer",
-      "titulo": "Aprende a escribir",
-      "autor": "Álvaro Colomer",
-      "asin": "8410214482",
-      "isbn13": "9788410214484",
-      "frase": "Métodos y rutinas de autores actuales, contados por ellos.",
-      "catalogo_id": "isbn-9788410214484",
-      "portada": {
-        "src": "/assets/reading-covers/isbn-9788410214484.webp",
-        "ancho": 329,
-        "alto": 500
-      },
-      "amazon": {
-        "precio_centimos": 1890,
-        "fecha": "2026-12-26",
-        "nota": 3.9,
-        "valoraciones": 17
-      }
-    },
-    {
-      "id": "palabros",
-      "titulo": "Palabros",
-      "autor": "Fernando Vilches",
-      "asin": "8419018813",
-      "isbn13": "9788419018816",
-      "frase": "Usos erróneos del español, para cazarlos antes de enviar el texto.",
-      "catalogo_id": "isbn-9788419018816",
-      "portada": {
-        "src": "/assets/reading-covers/isbn-9788419018816.webp",
-        "ancho": 330,
-        "alto": 500
-      },
-      "amazon": {
-        "precio_centimos": 2080,
-        "fecha": "2026-12-26",
-        "nota": 4.6,
-        "valoraciones": 7
-      }
-    },
-    {
-      "id": "cassany-describir",
-      "titulo": "Describir el escribir",
-      "autor": "Daniel Cassany",
-      "asin": "8408184245",
-      "isbn13": "9788408184249",
-      "frase": "Cómo planifican, redactan y revisan quienes escriben bien.",
-      "catalogo_id": "isbn-9788408184249",
-      "portada": {
-        "src": "/assets/reading-covers/isbn-9788408184249.webp",
-        "ancho": 331,
-        "alto": 500
-      },
-      "amazon": {
-        "precio_centimos": 1040,
-        "fecha": "2026-12-26",
-        "nota": 3.9,
-        "valoraciones": 30
-      }
-    },
-    {
-      "id": "rosal",
-      "titulo": "Código Editorial",
-      "autor": "Álex Rosal",
-      "asin": "B0HKSPJXPQ",
-      "isbn13": "9791399206531",
-      "frase": "Qué miran primero las editoriales y cómo superar sus filtros.",
-      "catalogo_id": "isbn-9791399206531",
-      "portada": {
-        "src": "/assets/reading-covers/isbn-9791399206531.webp",
-        "ancho": 326,
-        "alto": 500
-      },
-      "amazon": {
-        "precio_centimos": 1900,
-        "fecha": "2026-12-26",
-        "nota": 4.4,
-        "valoraciones": 3
       }
     },
     {
@@ -211,27 +152,169 @@
       },
       "amazon": {
         "precio_centimos": 1985,
-        "fecha": "2026-12-26"
+        "fecha": "2026-12-27",
+        "nota": 4.5,
+        "valoraciones": 154
       }
     },
     {
-      "id": "dillard",
-      "titulo": "La vida en la escritura",
-      "autor": "Annie Dillard",
-      "asin": "8412899083",
-      "isbn13": "9788412899085",
-      "frase": "La rutina y la duda que hay detrás de terminar un libro.",
-      "catalogo_id": "isbn-9788412899085",
+      "id": "borges",
+      "titulo": "El aprendizaje del escritor",
+      "autor": "Jorge Luis Borges",
+      "asin": "8426431712",
+      "isbn13": "9788426431714",
+      "frase": "Borges cuenta en un seminario cómo escribe, corrige y traduce.",
+      "catalogo_id": "isbn-9788426431714",
       "portada": {
-        "src": "/assets/reading-covers/isbn-9788412899085.webp",
-        "ancho": 403,
+        "src": "/assets/reading-covers/isbn-9788426431714.webp",
+        "ancho": 329,
         "alto": 500
       },
       "amazon": {
-        "precio_centimos": 1415,
-        "fecha": "2026-12-26",
-        "nota": 5.0,
-        "valoraciones": 2
+        "precio_centimos": 1795,
+        "fecha": "2026-12-27",
+        "nota": 4.5,
+        "valoraciones": 362
+      }
+    },
+    {
+      "id": "vargas-llosa",
+      "titulo": "La verdad de las mentiras",
+      "autor": "Mario Vargas Llosa",
+      "asin": "8410496089",
+      "isbn13": "9788410496088",
+      "frase": "Ensayos sobre grandes novelas del siglo XX y cómo están hechas.",
+      "catalogo_id": "isbn-9788410496088",
+      "portada": {
+        "src": "/assets/reading-covers/isbn-9788410496088.webp",
+        "ancho": 316,
+        "alto": 500
+      },
+      "amazon": {
+        "precio_centimos": 1985,
+        "fecha": "2026-12-27",
+        "nota": 4.5,
+        "valoraciones": 137
+      }
+    },
+    {
+      "id": "woolf",
+      "titulo": "Un cuarto propio",
+      "autor": "Virginia Woolf",
+      "asin": "8426430988",
+      "isbn13": "9788426430984",
+      "frase": "El clásico sobre el dinero y el espacio propio que pide escribir.",
+      "catalogo_id": "isbn-9788426430984",
+      "portada": {
+        "src": "/assets/reading-covers/isbn-9788426430984.webp",
+        "ancho": 329,
+        "alto": 500
+      },
+      "amazon": {
+        "precio_centimos": 1891,
+        "fecha": "2026-12-27",
+        "nota": 4.6,
+        "valoraciones": 195
+      }
+    },
+    {
+      "id": "bukowski",
+      "titulo": "La enfermedad de escribir",
+      "autor": "Charles Bukowski",
+      "asin": "8433948768",
+      "isbn13": "9788433948762",
+      "frase": "Cartas de Bukowski sobre escribir, publicar y la vida literaria.",
+      "catalogo_id": "isbn-9788433948762",
+      "portada": {
+        "src": "/assets/reading-covers/isbn-9788433948762.webp",
+        "ancho": 329,
+        "alto": 500
+      },
+      "amazon": {
+        "precio_centimos": 1225,
+        "fecha": "2026-12-27",
+        "nota": 4.5,
+        "valoraciones": 93
+      }
+    },
+    {
+      "id": "ferrante",
+      "titulo": "La frantumaglia",
+      "autor": "Elena Ferrante",
+      "asin": "8426404413",
+      "isbn13": "9788426404411",
+      "frase": "Cartas y entrevistas de Ferrante sobre cómo nacen sus novelas.",
+      "catalogo_id": "isbn-9788426404411",
+      "portada": {
+        "src": "/assets/reading-covers/isbn-9788426404411.webp",
+        "ancho": 326,
+        "alto": 500
+      },
+      "amazon": {
+        "precio_centimos": 2366,
+        "fecha": "2026-12-27",
+        "nota": 4.7,
+        "valoraciones": 22
+      }
+    },
+    {
+      "id": "munoz-molina",
+      "titulo": "El verano de Cervantes",
+      "autor": "Antonio Muñoz Molina",
+      "asin": "843225150X",
+      "isbn13": "9788432251504",
+      "frase": "Un novelista lee el Quijote para ver cómo lo escribió Cervantes.",
+      "catalogo_id": "isbn-9788432251504",
+      "portada": {
+        "src": "/assets/reading-covers/isbn-9788432251504.webp",
+        "ancho": 329,
+        "alto": 500
+      },
+      "amazon": {
+        "precio_centimos": 1230,
+        "fecha": "2026-12-27",
+        "nota": 4.3,
+        "valoraciones": 242
+      }
+    },
+    {
+      "id": "vilarroya",
+      "titulo": "Somos lo que nos contamos",
+      "autor": "Óscar Vilarroya",
+      "asin": "8434441071",
+      "isbn13": "9788434441071",
+      "frase": "Por qué los relatos nos atrapan, explicado desde la neurociencia.",
+      "catalogo_id": "isbn-9788434441071",
+      "portada": {
+        "src": "/assets/reading-covers/isbn-9788434441071.webp",
+        "ancho": 320,
+        "alto": 500
+      },
+      "amazon": {
+        "precio_centimos": 2080,
+        "fecha": "2026-12-27",
+        "nota": 4.4,
+        "valoraciones": 31
+      }
+    },
+    {
+      "id": "marina",
+      "titulo": "Teoría de la inteligencia creadora",
+      "autor": "José Antonio Marina",
+      "asin": "8433950940",
+      "isbn13": "9788433950949",
+      "frase": "Ensayo de Marina sobre cómo la inteligencia crea ideas nuevas.",
+      "catalogo_id": "isbn-9788433950949",
+      "portada": {
+        "src": "/assets/reading-covers/isbn-9788433950949-v3bd3feb5.webp",
+        "ancho": 319,
+        "alto": 500
+      },
+      "amazon": {
+        "precio_centimos": 1605,
+        "fecha": "2026-12-27",
+        "nota": 4.6,
+        "valoraciones": 21
       }
     }
   ],
@@ -357,6 +440,71 @@
         "asin": "8419685100",
         "isbn13": "9788419685100",
         "frase": "Capítulos cortos y prácticas de escritura libre para soltar la mano y mantener la constancia."
+      }
+    ]
+  },
+  "descartados_por_nota": {
+    "_nota": "Tienen portada en el catálogo, pero en Amazon.es no llegan a 20 opiniones o a nota 4: se cambiaron por libros mejor valorados (remate 2, 27/12/2026).",
+    "libros": [
+      {
+        "id": "arte-ficcion",
+        "titulo": "El arte de escribir ficción",
+        "autor": "Varios autores",
+        "asin": "841178228X",
+        "isbn13": "9788411782289",
+        "frase": "Escritores de hoy cuentan cómo resuelven la voz y la escena.",
+        "catalogo_id": "isbn-9788411782289",
+        "motivo": "Amazon.es el 26/12/2026: 3,4 con 3 opiniones (menos de 20 opiniones o nota por debajo de 4)"
+      },
+      {
+        "id": "colomer",
+        "titulo": "Aprende a escribir",
+        "autor": "Álvaro Colomer",
+        "asin": "8410214482",
+        "isbn13": "9788410214484",
+        "frase": "Métodos y rutinas de autores actuales, contados por ellos.",
+        "catalogo_id": "isbn-9788410214484",
+        "motivo": "Amazon.es el 26/12/2026: 3,9 con 17 opiniones (menos de 20 opiniones o nota por debajo de 4)"
+      },
+      {
+        "id": "palabros",
+        "titulo": "Palabros",
+        "autor": "Fernando Vilches",
+        "asin": "8419018813",
+        "isbn13": "9788419018816",
+        "frase": "Usos erróneos del español, para cazarlos antes de enviar el texto.",
+        "catalogo_id": "isbn-9788419018816",
+        "motivo": "Amazon.es el 26/12/2026: 4,6 con 7 opiniones (menos de 20 opiniones o nota por debajo de 4)"
+      },
+      {
+        "id": "cassany-describir",
+        "titulo": "Describir el escribir",
+        "autor": "Daniel Cassany",
+        "asin": "8408184245",
+        "isbn13": "9788408184249",
+        "frase": "Cómo planifican, redactan y revisan quienes escriben bien.",
+        "catalogo_id": "isbn-9788408184249",
+        "motivo": "Amazon.es el 26/12/2026: 3,9 con 30 opiniones (menos de 20 opiniones o nota por debajo de 4)"
+      },
+      {
+        "id": "rosal",
+        "titulo": "Código Editorial",
+        "autor": "Álex Rosal",
+        "asin": "B0HKSPJXPQ",
+        "isbn13": "9791399206531",
+        "frase": "Qué miran primero las editoriales y cómo superar sus filtros.",
+        "catalogo_id": "isbn-9791399206531",
+        "motivo": "Amazon.es el 26/12/2026: 4,4 con 3 opiniones (menos de 20 opiniones o nota por debajo de 4)"
+      },
+      {
+        "id": "dillard",
+        "titulo": "La vida en la escritura",
+        "autor": "Annie Dillard",
+        "asin": "8412899083",
+        "isbn13": "9788412899085",
+        "frase": "La rutina y la duda que hay detrás de terminar un libro.",
+        "catalogo_id": "isbn-9788412899085",
+        "motivo": "Amazon.es el 26/12/2026: 5,0 con 2 opiniones (menos de 20 opiniones o nota por debajo de 4)"
       }
     ]
   }

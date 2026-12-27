@@ -88,3 +88,44 @@ Mismo árbol, rama y PR (#3276). Sigue con «NO FUSIONAR» hasta que David vea l
   si lo hace la carga nocturna.
 - Siguen los de p18: GoatCounter no cuenta estos clics (CSP `connect-src 'none'`) y falta un tag propio de herramientas.
 - Si David quiere más de 8 libros, hay que traer al catálogo (con portada) algunos de `sin_portada`.
+
+## Remate 2 (27/12/2026): 6 libros por herramienta, solo bien valorados, nota y precio alineados
+Mismo árbol, rama y PR (#3276). Sigue con «NO FUSIONAR»: lo decide David con las capturas `final2-`.
+
+### Cambios
+- `git merge origin/main` (trae la guarda de #3282).
+- **Rojo de «Contratos de lo tocado» (run 52053186051)**: `actualizar()` llamaba `libro` a las entradas del bloque y
+  `test_reading_book_fields_writers` las tomaba por fichas del catálogo. Variable renombrada a `entrada`; ni BOOK_FIELDS ni
+  la lista de excepciones cambian.
+- **6 libros por herramienta** (antes 3-4; el generador admite 5-6). 10 libros, todos con portada propia en el almacén y
+  comprobados hoy en Amazon.es con curl (una petición cada 20 s, sin captcha): ISBN-13 en la ficha, título, autor, español,
+  se puede comprar, nota, opiniones y precio (el que se paga, con el 5 % ya descontado):
+  Segovia (4,8 · 50 · 25,50 €), Cameron (4,5 · 154 · 19,85 €; antes salía sin nota), Borges *El aprendizaje del escritor*
+  (4,5 · 362 · 17,95 €), Vargas Llosa *La verdad de las mentiras* (4,5 · 137 · 19,85 €), Woolf *Un cuarto propio*
+  (4,6 · 195 · 18,91 €), Bukowski *La enfermedad de escribir* (4,5 · 93 · 12,25 €), Ferrante *La frantumaglia*
+  (4,7 · 22 · 23,66 €), Muñoz Molina *El verano de Cervantes* (4,3 · 242 · 12,30 €), Vilarroya *Somos lo que nos contamos*
+  (4,4 · 31 · 20,80 €), Marina *Teoría de la inteligencia creadora* (4,6 · 21 · 16,05 €).
+- **Fuera por nota u opiniones** (a `descartados_por_nota` en el JSON, con el motivo): *El arte de escribir ficción* (3,4 · 3),
+  Colomer (3,9 · 17), *Palabros* (4,6 · 7), Cassany *Describir el escribir* (3,9 · 30), Rosal (4,4 · 3), Dillard (5,0 · 2).
+  Descartados al buscar: Ernaux *La escritura como un cuchillo* (papel sin venta directa de Amazon), Orwell *Recuerdos de una
+  librería* y Albalat *El arte de escribir en 20 lecciones* (sin opiniones), Etxebarria (manual de escritura terapéutica).
+- **Nota y precio a la misma altura**: nota (o precio si no hay nota), precio y botón van al pie de la tarjeta
+  (`margin-top:auto`); todas las tarjetas de la fila miden lo mismo. CSS `?v=2`, 3.924 bytes. Paleta, tipografía y tamaños, igual.
+- Las 8 frases nuevas (62-65 caracteres) las redacté yo a partir de título y subtítulo comprobados: ChatGPT (Edge 9263) no
+  respondía y la norma prohíbe tocar ese Edge. Conviene que David las lea.
+- Test nuevo `test_solo_libros_bien_valorados` (≥20 opiniones, nota ≥4, precio y fecha); los de cantidad pasan a 5-6.
+
+### Verificaciones
+- `test_libros_escribir.py` + `test_reading_book_fields_writers.py` + los 4 rápidos de la norma: 91 aprobados.
+  `test_un_solo_azul`, `test_html_eventos`, `test_builders_lf`, `test_scripts_sin_salida_al_importar`, `test_salida_qa_js`,
+  `test_gpt_modo`, `test-form-error-aria-association`, `test-perf-font-face-sitewide`: aprobados. `--check` del generador: al día.
+- Navegador (Playwright Chromium headless, servidor propio en hilo, ya cerrados; portadas reescritas al almacén como al publicar):
+  **14 herramientas × 390 y 1366 px: 28/28 OK**. A 1366 px se ven los 6 libros enteros sin desplazar (fila de 1.004 px en 1.257);
+  nota, precio y botón con el mismo `top` en las 6 tarjetas aunque 3-5 títulos ocupen dos líneas; sin portadas rotas, sin
+  desborde de página, sin errores ni 404 propios, sin hojas del catálogo. A 390 px la fila se desliza (835 px en 370).
+- Capturas: `C:/GIT/web-escritor/.ci/capturas-herramientas/final2-{personajes,repeticiones,manuscrito}-{390,1366}.png`.
+
+### Pendiente
+- Que David vea las capturas y decida la fusión (no tiene auto-merge).
+- Los contratos que construyen el catálogo o recorren el árbol publicado quedan para Actions (no se construyó la web en local).
+- Siguen los de antes: refrescar nota y precio con `--actualizar` (o en la carga nocturna), GoatCounter y tag propio.
