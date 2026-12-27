@@ -4825,7 +4825,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b)),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b)),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
     if (series_page := saga_page_of(data, b)) and not saga and b.get('saga_amazon') and schema['@graph'][0].get('isPartOf', {}).get('name') == amazon_saga_name(b):
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
@@ -5398,18 +5398,31 @@ def author_carousel(data, book):
     return carousel('author-books', 'Otros libros de ' + book['autores'][0], 'Otros libros del autor', 'del autor', [(x, None) for x in books], authors=False, full=True) if books else ''
 
 
+def biography_source_line(a):
+    """La línea «Nota biográfica: …» con su enlace y su licencia; vacía si el autor no tiene nota con fuente."""
+    if not a.get('biografia_breve') or not a.get('biografia_fuente_url'):
+        return ''
+    label = 'Nota biográfica: ' + esc(a.get('biografia_fuente_nombre') or 'editorial')
+    if not third_party_links.dead(a['biografia_fuente_url']):
+        label = '<a href="' + esc(a['biografia_fuente_url']) + '" target="_blank" rel="noopener noreferrer">' + label + ' ↗' + NEW_TAB + '</a>'
+    return '<p class="catalogue-source">' + label + (' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '') + '</p>'
+
+
 def author_about(b):
-    """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Solo con
-    texto propio del autor."""
+    """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Sin texto
+    propio, las de su nota biográfica, con la fuente a la vista; sin ninguna de las dos no sale."""
     a = _author_by_name(author_records()).get(b['autores'][0]) if b.get('autores') else None
     if a is None or a['nombre'] in COLLECTIVE_AUTHORS:
         return ''
     intro = ((AUTHOR_TEXTS.get(a['slug']) or {}).get('intro') or '').strip()
+    source = '' if intro else biography_source_line(a)
+    if not intro and source:
+        intro = a['biografia_breve'].strip()
     if not intro:
         return ''
-    text = ' '.join(re.split(r'(?<=[.!?])\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
+    text = ' '.join(re.split(r'(?<=[.!?])(?<!\b[A-ZÁÉÍÓÚÑ]\.)\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
     return ('<section class="bk-caja bk-autor" aria-labelledby="sobre-autor">' + author_photo(a) + '<div><h2 id="sobre-autor">Sobre ' + esc(a['nombre']) + '</h2><p>' + esc(text)
-            + '</p><p><a href="' + author_url(a) + '">Todos sus libros y por dónde empezar</a></p></div></section>')
+            + '</p>' + source + '<p><a href="' + author_url(a) + '">Todos sus libros y por dónde empezar</a></p></div></section>')
 
 
 # «Por dónde empezar» en la ficha (David, 23/12): qué leer primero de la saga o del autor de este libro. Solo con
@@ -6170,8 +6183,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     if own:
         bio=own['intro']
         has_bio=True
-    bio_label='Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'editorial')
-    biography_source='' if own else ('<p class="catalogue-source">'+(bio_label if third_party_links.dead(a['biografia_fuente_url']) else '<a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">'+bio_label+' ↗'+NEW_TAB+'</a>')+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
+    biography_source='' if own else biography_source_line(a)
     context='<section aria-labelledby="author-context"><h2 id="author-context">Su obra en este catálogo</h2><p>'+esc(summary)+'</p>'
     if topics:
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()))
@@ -6207,7 +6219,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     count_anchor='#author-books' if items else ('#author-upcoming' if coming else '')
     count_html=('<a href="'+count_anchor+'">'+count_text+'</a>') if count_anchor else count_text
     breakdown_html=('<span class="catalogue-author-breakdown"> · '+str(len(upcoming))+(' próxima edición' if len(upcoming)==1 else ' próximas ediciones')+'</span>') if upcoming else ''
-    life=life_line(a) if person_like else ''
+    life=life_line(a,birthplace=True) if person_like else ''
     chips=''.join('<li><a href="'+tag_href(g)+'"'+genre_attr([g])+'>'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
     cta=('<p class="catalogue-author-cta"><a class="catalogue-buy-link" href="'+esc(amazon_author_destination(a,selected))+'"'+sponsored+'>'+amazon_author_label(a,selected)+' <span aria-hidden="true">↗</span>'+NEW_TAB+'</a></p>') if person_like else ''
     photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+'</figure>') if person_like else ''
@@ -6243,11 +6255,15 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
           +hero+toc+before+shelves+books_html
           +extra+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
           +(author_photo_credit_line(a) if photo and a.get('foto') else '')+'</main>')
-    person={'@type':'Person' if person_like else 'Organization','@id':base+'#person','name':a['nombre'],'url':base,'description':bio}
+    person={'@type':'Organization' if es_organizacion(a) else 'Person','@id':base+'#person','name':a['nombre'],'url':base,'description':bio}
     if a.get('nacimiento'):
         person['birthDate']=a['nacimiento']
     if a.get('fallecimiento'):
         person['deathDate']=a['fallecimiento']
+    if person_like and a.get('lugar_nacimiento'):
+        person['birthPlace']={'@type':'Place','name':a['lugar_nacimiento']}
+    if person_like and (country:=nombre_de_lugar(a.get('pais') or '')):
+        person['nationality']={'@type':'Country','name':country}
     if a.get('foto'):
         person['image']=photo_object(a)
     if genres and person_like:
@@ -7492,6 +7508,19 @@ def first_sentence(text, limit=160):
 AUTHOR_TAG = 'davidporto-21'
 # Obras colectivas, no personas: tienen ficha, pero no tarjeta de autor (ni foto, ni página de autor en Amazon).
 COLLECTIVE_AUTHORS = frozenset({'Varios autores', 'Anónimo'})
+# Firmas que no son una persona (27/12: unas 60, en 700 libros: Susaeta, Disney, Departamento de Documentación Iberley…). Las
+# marcas sin una palabra que las delate van por su nombre; «Company» suelto no vale: Flavia Company es escritora.
+MARCAS_FIRMANTES = frozenset({'Disney', 'Walt Disney', 'Marvel', 'DK', 'Bluey', 'Hasbro', 'Netflix', 'Nickelodeon', 'Lefebvre', 'Mattel', 'LEGO',
+                              'The Pokémon Company', 'Wizards of the Coast', 'National Geographic', 'Magicbox', 'IAEA', 'Great Minds'})
+FIRMA_DE_ORGANIZACION = re.compile(
+    r'^(?:equipo|departamento|editorial|ediciones|grupo|instituto|universidad|ministerio|fundaci[oó]n|asociaci[oó]n|museo|colectivo|real academia|academia)\s+\S'
+    r'|\S\s+(?:S\.?L\.?U?|S\.A\.(?:C\.)?|Inc|Ltd|Books|Publishing|Entertainment|Studios|Editorial|Ediciones|Publications)\.?$', re.I)
+
+
+def es_organizacion(a):
+    """Si quien firma es un sello, una marca o una institución: va a Google como Organization, no como persona."""
+    nombre = a['nombre']
+    return a.get('entidad') == 'organizacion' or nombre in COLLECTIVE_AUTHORS or nombre in MARCAS_FIRMANTES or bool(FIRMA_DE_ORGANIZACION.search(nombre))
 
 
 def slugify(text):
@@ -7513,13 +7542,14 @@ def life_date_label(value):
     return f'{d.day} de {MONTHS_ES[d.month]} de {d.year}'
 
 
-def life_line(a):
+def life_line(a, birthplace=False):
     born, died = life_date_label(a.get('nacimiento')), life_date_label(a.get('fallecimiento'))
+    place = birthplace and a.get('lugar_nacimiento') or ''
     if born and died:
-        return born + ' – ' + died
+        return (place + ', ' if place else '') + born + ' – ' + died
     if died:
         return 'Falleció: ' + died
-    return ('Nació: ' + born) if born else ''
+    return 'Nació: ' + ', '.join(x for x in (place, born) if x) if born or place else ''
 
 
 def author_century(a):
