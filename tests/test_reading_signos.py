@@ -15,9 +15,15 @@ ROTOS = {
     'vuelva a empezar».Todo sigue': 'vuelva a empezar». Todo sigue',
     'enáTambién esto pasaráádesatará': 'en También esto pasará desatará',
     'de Latinoamérica.áá«Cees': 'de Latinoamérica. «Cees',
+    # La letra con tilde perdida, con textos reales del catálogo.
+    'Un cat logo con la recopilaci n de sus obras': 'Un catálogo con la recopilación de sus obras',
+    'compa ero po tico durante a os, con autonom a, protecci n y a n m s': 'compañero poético durante años, con autonomía, protección y aún más',
+    'La Poes a (Colecci N La Cr Tica Literaria por el C Lebre Cr Tico)': 'La Poesía (Colección La Crítica Literaria por el Célebre Crítico)',
+    'una campa a contra el estr s': 'una campaña contra el estrés',
 }
 SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
-         'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana')
+         'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
+         'volver a casa, dar a luz y tiran a matar', 'L O A O', 'Pe a pa', 'Marca m s en la talla', 'Plan a o plan b')
 
 
 class SignosDeFuenteTest(unittest.TestCase):

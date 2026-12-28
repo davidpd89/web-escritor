@@ -3,8 +3,13 @@
 Medido el 28/12/2026 sobre 41.292 fichas: 105 textos con caracteres invisibles donde iban comillas o rayas, unos 1.250
 con dos frases pegadas («los minerales.Los metales») y un puñado como «enáTambién esto pasaráádesatará». Las tres
 clases se deshacen sin adivinar nada; un texto sano sale idéntico y una segunda pasada no cambia nada.
+
+La cuarta, vista recorriendo la web ese mismo día: la letra con tilde se perdió y dejó un hueco («cat logo», «Colecci N»).
+Solo se une cuando las dos mitades no son palabras y con una única letra dan una del vocabulario de las sinopsis.
 """
+import functools
 import re
+from pathlib import Path
 
 # Windows-1252 leído como Latin-1: «“» llega como U+0093, que no se ve. Los cinco bytes sin letra asignada se quitan.
 CONTROLES = {n: bytes([n]).decode('cp1252', 'ignore') for n in range(0x80, 0xA0)}
@@ -43,10 +48,73 @@ def frases_pegadas(texto):
     return PALABRA.sub(_separar, texto) if PEGADAS.search(texto) else texto
 
 
+VOCABULARIO = Path(__file__).resolve().parents[1] / 'config' / 'vocabulario-sinopsis.txt'
+MITADES = re.compile(r'(?<!\w)([^\W\d_]+) ([^\W\d_]+)(?!\w)')
+LETRAS = re.compile(r'[^\W\d_]+')
+# En un texto que ya ha demostrado estar roto, una consonante suelta también es una mitad: «m todos», «a n».
+CONSONANTE = frozenset('bcdfghjklmnpqrstvwxz')
+
+
+@functools.lru_cache(maxsize=1)
+def _mitades():
+    """(palabras, {(antes, después): palabra}) de cada palabra con tilde o eñe; las ambiguas («est n») no entran."""
+    try:
+        palabras = frozenset(VOCABULARIO.read_text(encoding='utf-8').split())
+    except OSError:
+        return frozenset(), {}
+    uniones = {}
+    for palabra in palabras:
+        for i, letra in enumerate(palabra):
+            if letra in 'áéíóúñü' and 0 < i < len(palabra) - 1:
+                uniones.setdefault((palabra[:i], palabra[i + 1:]), set()).add(palabra)
+    return palabras, {**{k: min(v) for k, v in uniones.items() if len(v) == 1}, ('m', 's'): 'más'}
+
+
+def _hueco(antes, despues):
+    """(palabra, segura) que forman las dos mitades, o None. «campa a» es segura; «gustar a» y «tiran a» son «a» de verdad."""
+    palabras, uniones = _mitades()
+    antes, despues = antes.lower(), despues.lower()
+    palabra = uniones.get((antes, despues))
+    if not palabra:
+        return None
+    if despues == 'a' and palabra[len(antes)] != 'ñ':
+        return (palabra, False) if antes not in palabras else None
+    if len(antes) + len(despues) >= 4 and (antes not in palabras or despues not in palabras):
+        return palabra, True
+    return (palabra, False) if {antes, despues} & CONSONANTE or (antes, despues) == ('a', 'os') else None
+
+
+def letras_perdidas(texto):
+    """Une «cat logo» → «catálogo». Lo dudoso («m s», «Poes a») solo se une si el texto tiene dos huecos seguros."""
+    sueltas = LETRAS.findall(texto.lower())
+    if _mitades()[1].keys().isdisjoint(zip(sueltas, sueltas[1:])):
+        return texto  # casi todos: sin mirar par a par, que el catálogo entero son 180.000 textos
+    seguros, desde = set(), 0
+    while m := MITADES.search(texto, desde):
+        hueco = _hueco(*m.groups())
+        if hueco and hueco[1]:
+            seguros.add(hueco[0])
+        desde = m.start(2)
+    if not seguros:
+        return texto
+    salida, desde = [], 0
+    while m := MITADES.search(texto, desde):
+        hueco = _hueco(*m.groups())
+        if hueco and (hueco[1] or len(seguros) > 1):
+            antes, letra = m[1], hueco[0][len(m[1])]
+            resto = m[2] if m[2].isupper() and antes.isupper() else m[2].lower()
+            salida += [texto[desde:m.start()], antes, letra.upper() if antes.isupper() and len(antes) > 1 else letra, resto]
+            desde = m.end()
+        else:
+            salida.append(texto[desde:m.start(2)])
+            desde = m.start(2)
+    return ''.join(salida) + texto[desde:]
+
+
 def reparar_signos(texto):
-    """El texto con las tres clases deshechas."""
+    """El texto con las cuatro clases deshechas."""
     texto = controles_de_windows(texto)
     if 'á' in texto:
         for patron, bien in ESPACIO_COMO_A:
             texto = patron.sub(bien, texto)
-    return frases_pegadas(texto)
+    return letras_perdidas(frases_pegadas(texto))

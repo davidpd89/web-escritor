@@ -407,6 +407,8 @@ class UnirFichasTest(unittest.TestCase):
         salida = self.unir([ficha('b', 20, ('T', 'u1'), ('V', 'u2'))], [ficha('m', 27, ('T main', 'u1'), ('V', 'u2'))],
                            [ficha('r', 28, ('T rama', 'u1'), ('N', 'u3'))])
         self.assertEqual(salida, [ficha('m', 28, ('T main', 'u1'), ('N', 'u3'))])
+        una, otra = ('T', 'u1'), ('V', 'u2')
+        self.assertEqual(self.unir([ficha('b', 20, una, otra)], [ficha('b', 20, una)], [ficha('b', 20, otra)]), [ficha('b', 20, una)])
 
     def test_una_ficha_retirada_no_vuelve(self):
         b = [{'slug': 'a'}, {'slug': 'z', 'n': 1}]
