@@ -83,5 +83,19 @@ class ReglaDeOrigen(unittest.TestCase):
         self.assertEqual(librero.repara_sinopsis_de_librero(b), 0)
 
 
+class CondicionesDeVenta(unittest.TestCase):
+    """28/12, «Cazadores de microbios» (isbn-9788434583740)."""
+
+    def test_las_condiciones_de_venta_son_anuncio(self):
+        for texto in ('Col. Biblioteca científica Salvat, 35. Disponemos de toda la colección. Con fotos.',
+                      'El servicio contra reembolso tiene un coste adicional de 3 euros.', 'Envío contra reembolso.'):
+            self.assertIsNotNone(origen.REGLAS['sinopsis_de_librero'].detecta(libro(texto)), texto)
+
+    def test_la_novela_que_habla_de_dinero_no(self):
+        for texto in ('Exigió el reembolso de la deuda, que tenía un coste adicional: su vida.',
+                      'Disponemos de toda la noche, dijo el coleccionista.'):
+            self.assertIsNone(origen.REGLAS['sinopsis_de_librero'].detecta(libro(texto)), texto)
+
+
 if __name__ == '__main__':
     unittest.main()

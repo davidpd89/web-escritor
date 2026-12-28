@@ -338,7 +338,7 @@ class AmazonAuditTests(unittest.TestCase):
             record = audit_book(book, lambda url: PAGE, '2026-11-03')
             stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', fetch_bytes=lambda url: b'img',
                                         convert=lambda raw: (b'big', b'small', (800, 1200)))
-            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0, 'repaired': {}, 'accents_repaired': 0})
+            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'retired': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0, 'repaired': {}, 'accents_repaired': 0})
             saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             self.assertTrue(saved['portada_sustituida'])
             self.assertEqual((tree / saved['portada_local'].lstrip('/').replace('.webp', '-320.webp')).read_bytes(), b'small')
@@ -550,6 +550,93 @@ class UnSoloEdge(unittest.TestCase):
         self.assertEqual({k: visto[k] for k in ('pestanas', 'puerto', 'horas', 'perfil', 'cerrar_edge')},
                          {'pestanas': 4, 'puerto': 9275, 'horas': 23.5, 'perfil': Path('perfil-lector'),
                           'cerrar_edge': False})
+
+
+class FichaDeOtraObra(unittest.TestCase):
+    """28/12: Amazon ofrece bajo un título ediciones que son otro libro. Casos reales de la PR #3355."""
+
+    MONTECRISTO = {'id': 'isbn-9788497941617', 'titulo': 'El Conde de Montecristo: 002', 'isbn13': '9788497941617',
+                   'editorial': 'Edimat Libros', 'numero_paginas': 720, 'categorias_amazon': ['Literatura y ficción']}
+    GALDOS = {'id': 'isbn-9788475063911', 'titulo': 'La sombra; La fontana de oro; El audaz', 'isbn13': '9788475063911',
+              'editorial': 'Turner', 'numero_paginas': 875}
+
+    def leido(self, sinopsis='', **ficha):
+        return {'estado': 'ok', 'asin': 'B0HTDPD6RL', 'sinopsis_v': audit.SINOPSIS_V, 'ficha_v': audit.FICHA_V,
+                'sinopsis_amazon': sinopsis, 'ficha': ficha}
+
+    def test_otra_obra_no_presta_ni_sinopsis_ni_creditos(self):
+        texto = ('Edmundo Dantés, un joven marino injustamente encarcelado, descubre el secreto de un tesoro y regresa '
+                 'convertido en conde para vengarse de quienes le traicionaron. ') * 3
+        ajena = self.leido(texto, isbn13='9798146203546', paginas=56, editorial='Independently published',
+                           ilustradores=['DDGBUILDINGS'], migas=['Libros', 'Cómics, manga y novelas gráficas'])
+        libro = dict(self.MONTECRISTO)
+        self.assertIn('56 páginas', audit.ficha_de_otra_obra(libro, ajena))
+        self.assertEqual(audit.apply_synopsis(libro, ajena), 0)
+        audit.apply_ficha(libro, ajena)
+        self.assertNotIn('ilustradores', libro)
+        self.assertEqual(libro['numero_paginas'], 720)
+        propia = self.leido(texto, isbn13='9788497941617', paginas=720)
+        self.assertEqual(audit.apply_synopsis(libro, propia), 1)
+
+    def test_lo_ya_heredado_de_otra_obra_se_retira(self):
+        ajena = self.leido(isbn13='9798146203546', paginas=56, editorial='Independently published', pvp_centimos=1295,
+                           ilustradores=['DDGBUILDINGS'], otros_papeles=[{'nombre': 'X', 'papel': 'Editor'}])
+        url = 'https://www.amazon.es/dp/B0HTDPD6RL'
+        heredado = dict(self.MONTECRISTO, sinopsis_breve='a', sinopsis_completa='b', sinopsis_tipo='extracto_editorial',
+                        sinopsis_fuente_url=url, edad_recomendada='A partir de 6 años', fuente_edad_url=url,
+                        pvp_centimos=1295, pvp_fecha_verificacion='2026-12-20', ilustradores=['DDGBUILDINGS'],
+                        ilustradores_fuente={'origen': 'amazon_ficha_firma', 'url': url})
+        self.assertEqual(audit.retirar_heredado(heredado, ajena), ['sinopsis', 'edad', 'pvp', 'ilustradores'])
+        self.assertEqual(heredado, self.MONTECRISTO)
+        self.assertEqual(audit.retirar_heredado(heredado, ajena), [])
+        # Lo que puso otra fuente, o la ficha del propio libro, no se toca.
+        propio = dict(self.MONTECRISTO, sinopsis_breve='a', sinopsis_completa='b', pvp_centimos=2000,
+                      sinopsis_fuente_url='https://www.edimat.es/montecristo', ilustradores=['Otra persona'])
+        antes = dict(propio)
+        self.assertEqual(audit.retirar_heredado(propio, ajena), [])
+        self.assertEqual(audit.retirar_heredado(propio, self.leido(isbn13='9788497941617', pvp_centimos=2000)), [])
+        self.assertEqual(propio, antes)
+
+    def test_un_comic_no_describe_la_novela_de_otro_sello(self):
+        comic = self.leido(isbn13='9798146203546', editorial='Independently published',
+                           migas=['Libros', 'Cómics, manga y novelas gráficas'])
+        self.assertIn('cómic', audit.ficha_de_otra_obra(self.MONTECRISTO, comic))
+        # El mismo sello: su propia edición especial, mal colocada por Amazon.
+        self.assertIsNone(audit.ficha_de_otra_obra(dict(self.MONTECRISTO, editorial='Norma Editorial'), self.leido(
+            isbn13='9788467969795', editorial='NORMA EDITORIAL, S.A.', migas=['Libros', 'Cómics, manga y novelas gráficas'])))
+        # Sin categorías en el libro no se puede asegurar.
+        self.assertIsNone(audit.ficha_de_otra_obra(dict(self.MONTECRISTO, categorias_amazon=[]), comic))
+
+    def test_las_palabras_genericas_no_hacen_el_mismo_sello(self):
+        def mismo(suyo, leido):
+            return audit._mismo_sello({'editorial': suyo}, {'ficha': {'editorial': leido}})
+        for suyo, leido in (('Editorial Alma', 'Editorial Anagrama'), ('Ediciones Akal, S.L.', 'Ediciones Valdemar SL'),
+                            ('Alma', None), (None, None)):
+            self.assertFalse(mismo(suyo, leido), (suyo, leido))
+        for suyo, leido in (('Alma', 'Editorial Alma'), ('Norma Editorial', 'NORMA EDITORIAL, S.A.'),
+                            ('Grupo Libro', 'Grupo Libro')):
+            self.assertTrue(mismo(suyo, leido), (suyo, leido))
+
+    def test_la_sinopsis_que_cita_dos_veces_otra_obra(self):
+        fortunata = '«Fortunata y Jacinta» retrata el Madrid de la Restauración. En «Fortunata y Jacinta», Galdós culmina.'
+        ficha = {'isbn13': '9788446018957', 'paginas': 1216, 'editorial': 'Akal'}
+        self.assertIn('Fortunata', audit.ficha_de_otra_obra(self.GALDOS, self.leido(fortunata, **ficha)))
+        for valida in ('«Fortunata y Jacinta» es otra de sus novelas.',
+                       fortunata + ' Antes había escrito «La fontana de oro».'):
+            self.assertIsNone(audit.ficha_de_otra_obra(self.GALDOS, self.leido(valida, **ficha)))
+        # Con el mismo ISBN, o sin ISBN en la ficha (libro electrónico), no hay otra edición que valga.
+        for isbn in ('9788475063911', None):
+            self.assertIsNone(audit.ficha_de_otra_obra(self.GALDOS, self.leido(fortunata, isbn13=isbn, paginas=20)))
+
+    def test_otra_edicion_de_la_misma_obra(self):
+        libro = {'id': 'isbn-9788477020998', 'titulo': 'La compañia blanca', 'isbn13': '9788477020998',
+                 'editorial': 'Valdemar', 'numero_paginas': 315}
+        ficha = {'isbn13': '9788477026754', 'paginas': 612, 'traductores': ['Amando Lázaro Ros'], 'saga': 'Gótica'}
+        self.assertEqual(audit.ficha_aplicable(libro, self.leido(editorial='Valdemar', **ficha))['traductores'],
+                         ['Amando Lázaro Ros'])
+        de_otro = audit.ficha_aplicable(libro, self.leido(editorial='Alba', **ficha))
+        self.assertNotIn('traductores', de_otro)
+        self.assertEqual(de_otro['saga'], 'Gótica')
 
 
 if __name__ == '__main__':

@@ -20,6 +20,7 @@ from urllib.request import Request, urlopen
 
 import fecha_cercana
 from reading_editorial_sources import editorial_excerpt, editorial_synopsis
+from reading_sinopsis_corte import unir_renglones
 from reading_sinopsis_idioma import sin_cola
 from reading_sinopsis_librero import anuncio_de_librero
 
@@ -64,6 +65,7 @@ def sinopsis_de(texto):
         return None  # «Barcelona. 24 cm. 462 p. […] Este libro es de segunda mano»: lo escribe el vendedor, no la editorial
     completa = editorial_synopsis(texto) if texto else ''
     completa = completa if isinstance(completa, str) else '\n\n'.join(completa or [])
+    completa = unir_renglones(completa)
     if not 60 <= len(completa) <= 4500:
         return None
     breve = editorial_excerpt(texto)

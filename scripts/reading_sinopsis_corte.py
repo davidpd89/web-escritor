@@ -85,6 +85,48 @@ def _cola(texto):
     return parrafo[fines[-1].end():], True
 
 
+# --- renglones de imprenta convertidos en párrafos (28/12/2026) ------------------------------------------------------
+# «La compañia blanca» llegó de Amazon con cada renglón del original como un párrafo («…narra las peripecias y aventuras
+# que» / «acontecen a tres amigos…») y, además, cortada a media frase: el detector de cortes mira el último párrafo y ahí
+# solo había medio renglón. 538 fichas publicadas tenían la misma forma. Un poema también parte la frase, pero en versos:
+# solo se une la cadena en la que algún renglón pasa de VERSO_MAXIMO (medido: por debajo son versos, listas y pareados).
+# El renglón que sigue en mayúscula se deja: la mitad de las veces es otra frase tras un punto que falta.
+PARRAFO = SALTO + SALTO
+VERSO_MAXIMO = 60
+
+
+def _sigue(antes, despues):
+    """La frase de `antes` continúa en `despues`: acaba en letra o coma y sigue en minúscula."""
+    return bool(antes) and (antes[-1].isalpha() or antes[-1] == ',') and despues[:1].islower()
+
+
+def unir_renglones(texto):
+    """El texto con las frases partidas en renglones otra vez enteras; idéntico si no las tiene (o si son versos)."""
+    if not isinstance(texto, str) or PARRAFO not in texto:
+        return texto
+    parrafos = [p.strip() for p in texto.split(PARRAFO)]
+    cadenas = [[parrafos[0]]]
+    for parrafo in parrafos[1:]:
+        if _sigue(cadenas[-1][-1], parrafo):
+            cadenas[-1].append(parrafo)
+        else:
+            cadenas.append([parrafo])
+    unidos = [p for c in cadenas for p in ([' '.join(c)] if max(map(len, c)) > VERSO_MAXIMO else c)]
+    return texto if len(unidos) == len(parrafos) else PARRAFO.join(unidos)
+
+
+def detecta_sinopsis_en_renglones(book):
+    texto = book.get('sinopsis_completa')
+    return 'sinopsis con las frases partidas en renglones' if unir_renglones(texto) != texto else None
+
+
+def repara_sinopsis_en_renglones(book, ctx=None):
+    if not detecta_sinopsis_en_renglones(book):
+        return 0
+    book['sinopsis_completa'] = unir_renglones(book['sinopsis_completa'])
+    return 1
+
+
 def sinopsis_cortada(texto, fuente_url=''):
     """Motivo si la sinopsis está cortada por la fuente; None si cumple o si no se puede asegurar."""
     if not isinstance(texto, str):
@@ -115,6 +157,46 @@ def sinopsis_cortada(texto, fuente_url=''):
     if len(palabras) >= 3 and len(ultima) <= 4:
         return 'palabra cortada a mitad'
     return None
+
+
+def sinopsis_sin_final(texto):
+    """El último párrafo no termina ninguna frase y acaba en una palabra que no puede cerrarla («…de última hora, la»).
+    `sinopsis_cortada` lo deja pasar por si es una lista o una firma, pero ninguna acaba en artículo o preposición: 34
+    fichas publicadas el 28/12. «cada una» y «solo puede quedar uno» sí cierran frase."""
+    if not isinstance(texto, str) or not texto.strip():
+        return None
+    palabras = PALABRAS.findall(_cola(texto.rstrip())[0])
+    if (len(palabras) >= 6 and texto.rstrip()[-1].isalpha() and palabras[-1] in VACIAS - {'uno', 'unos', 'unas'}
+            and palabras[-2].lower() != 'cada'):
+        return 'párrafo final sin terminar'
+    return None
+
+
+def detecta_sinopsis_sin_final(book):
+    return sinopsis_sin_final(book.get('sinopsis_completa'))
+
+
+def descarta_completa(book):
+    """Fuera la sinopsis completa rechazada, y la breve si está igual de cortada: sola en la ficha seguiría
+    viéndose cortada y el libro no volvería a la cola de lectura."""
+    texto = book.pop('sinopsis_completa').strip()
+    breve = book.get('sinopsis_breve')
+    breve = breve.strip() if isinstance(breve, str) else ''
+    if (breve and (sinopsis_sin_final(breve) or texto.startswith(breve) and breve[-1].isalnum())
+            and book.get('sinopsis_tipo') != 'resumen_propio'):
+        for campo in CAMPOS_SINOPSIS:
+            book.pop(campo, None)
+
+
+def repara_sinopsis_sin_final(book, ctx=None):
+    """Hasta la última frase completa; sin ninguna, fuera el texto: vuelve a la cola de lectura."""
+    if not detecta_sinopsis_sin_final(book):
+        return 0
+    if arreglada := recortar_a_frase(book['sinopsis_completa']):
+        book['sinopsis_completa'] = arreglada
+    else:
+        descarta_completa(book)
+    return 1
 
 
 def recortar_a_frase(texto):
@@ -154,7 +236,7 @@ def repara_sinopsis_cortada(book, ctx=None):
         if arreglada:
             book['sinopsis_completa'] = arreglada
         else:
-            del book['sinopsis_completa']
+            descarta_completa(book)
     if solo_breve_cortada(book):
         for campo in CAMPOS_SINOPSIS:
             book.pop(campo, None)
