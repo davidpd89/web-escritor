@@ -43,11 +43,11 @@ import shutil
 from html.parser import HTMLParser
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY_PATH = ROOT / "data" / "content-registry.json"
-SRC_DIR = ROOT / ".pagefind-src"
 OUT_DIR = ROOT / "pagefind"
 MANIFEST_NAME = "eligible-manifest.json"
 
@@ -297,7 +297,7 @@ def _lock_path(out_dir: Path) -> Path:
 def _acquire_lock(out_dir: Path) -> Path | None:
     """Exclusive build lock next to `out_dir` (O_EXCL works on Windows and Linux).
 
-    Concurrent builds share `.pagefind-src` and the promotion step; the
+    Concurrent builds share the staging directory and the promotion step; the
     second one fails instead of deleting the first one's work.
     """
     lock = _lock_path(out_dir)
@@ -448,12 +448,14 @@ def main() -> int:
 
     root = Path(args.root).resolve()
     out_dir = Path(args.out).resolve() if args.out else root / "pagefind"
-    src_dir = root / ".pagefind-src"
 
     if args.check:
         return check(root, out_dir)
     with cerrojo('build-pagefind-index'):   # pagefind: 0,9-1,7 GB de RAM
-        return build(root, out_dir, src_dir)
+        # La copia temporal va FUERA del repositorio: dentro, cualquier contrato que recorra los *.html a la vez la leía
+        # y encontraba páginas a medio escribir (carga del 28/12, 2 h 48 min perdidas).
+        with tempfile.TemporaryDirectory(prefix='pagefind-src-', ignore_cleanup_errors=True) as tmp:
+            return build(root, out_dir, Path(tmp) / 'src')
 
 
 if __name__ == "__main__":

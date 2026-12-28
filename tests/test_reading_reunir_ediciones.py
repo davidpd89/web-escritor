@@ -49,7 +49,8 @@ class ReunirEdiciones(unittest.TestCase):
         self.assertEqual(q.repair_reunir_ediciones(libros, ROOT, 'x'), 0)
 
     def test_va_la_ultima_de_las_reparaciones(self):
-        self.assertIs(q.REPAIRS[-1], q.repair_reunir_ediciones)
+        # Detrás solo va el reparto de formatos entre ediciones, que necesita las obras ya reunidas.
+        self.assertEqual(q.REPAIRS[-2:], type(q.REPAIRS)([q.repair_reunir_ediciones, q.repair_familia_formatos]))
 
     def test_el_contrato_admite_la_edicion_en_borrador(self):
         datos = {'libros': [libro('isbn-a', '9788400000001'), libro('isbn-b', '9788400000002', estado='borrador')]}

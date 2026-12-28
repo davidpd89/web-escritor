@@ -64,3 +64,14 @@ def test_la_ficha_no_repite_la_tapa_sin_precio():
     assert 'Ver precio' not in caja.replace('Audiolibro</span> <strong>Ver precio', '') and '11,35' in caja
     solo = {**b, 'formatos_compra': []}
     assert 'Tapa blanda' in m.format_box(solo, trial=False)
+
+
+def test_el_libro_no_se_queda_con_una_revision_anterior_al_precio_que_recibe():
+    b, d = copy.deepcopy([BOLSILLO, DURA])
+    d['precios_amazon_revision'] = '2026-12-20'
+    completar_familia([b, d])
+    assert d['precios_amazon_revision'] == '2026-12-27'
+    assert 'precios_amazon_revision' not in b
+    d['precios_amazon_revision'] = '2026-12-20'  # ya guardado mal: sin formatos nuevos que añadir también se cura
+    assert completar_familia([b, d]) == 0
+    assert d['precios_amazon_revision'] == '2026-12-27'

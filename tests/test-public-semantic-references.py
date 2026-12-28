@@ -164,7 +164,8 @@ class AuditParser(HTMLParser):
                 )
 
         for target, line in self.fragments:
-            if target and target not in id_set:
+            # «#estado=todos» es un filtro del catálogo, no un ancla: lo lee el JS.
+            if target and '=' not in target and target not in id_set:
                 errors.append(
                     f"{self.source}:{line}: same-page fragment #{target} has no matching id"
                 )

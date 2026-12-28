@@ -201,7 +201,20 @@ def completar_familia(books):
         if nuevos:
             b['formatos_compra']=sorted([*(b.get('formatos_compra') or []),*nuevos.values()],key=lambda o:FORMAT_ORDER.index(o['formato']))
             total+=len(nuevos)
+    revision_al_dia(books)
     return total
+
+
+def revision_al_dia(books):
+    """La revisión de un libro nunca es anterior al precio más nuevo que tiene, venga de donde venga (28/12: 26 libros
+    recibieron el de su edición hermana y el contrato de fechas dejó main en rojo). Repasa todos: cura también lo guardado."""
+    n=0
+    for b in books:
+        ultima=max((o.get('fecha_verificacion','') for o in b.get('formatos_compra') or [] if o.get('precio_centimos')),default='')
+        if b.get('precios_amazon_revision') and b['precios_amazon_revision']<ultima:
+            b['precios_amazon_revision']=ultima
+            n+=1
+    return n
 
 
 def verified_formats(book):

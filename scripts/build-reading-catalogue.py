@@ -9210,7 +9210,8 @@ def registry_entries(books):
     return [{"id": "reading-book-" + b["id"], "url": url(b), "label": b["titulo"], "shortLabel": b["titulo"], "type": "article", "territory": "recomendaciones", "parentId": "recommendations-hub", "hubId": "recommendations-hub", "discoverability": "secondary", "audience": ["reader"], "jobs": ["buscar-lecturas"], "sourceFile": url(b).lstrip('/') + 'index.html'} for b in books]
 
 
-RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-')
+RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-',
+             *(f'reading-{o["id"]}-' for o in {**oficios_libro.OFICIOS, **oficios_libro.PANTALLA}.values()))  # un oficio nuevo entra solo
 
 
 # Ids que solo crea este builder: si ya no se generan, la entrada vieja se retira (retired_entries), no se arrastra.
@@ -9323,6 +9324,7 @@ def load_texts(root, data=None):
 def preparar_estado(root, data, books):
     """Textos, obras, categorías y sagas que usan las plantillas. Una sola función para el builder y sus pruebas: a mano,
     la prueba del catálogo se quedó sin las sagas (#3141) y dejó en rojo los contratos de main."""
+    sin_audiolibros_de_otra_lengua(data['libros'])
     load_texts(root, data)
     WORK_EDITIONS.clear()
     WORK_OF.clear()
@@ -9569,7 +9571,6 @@ def main():
 
 def _construir_y_comparar(args, root):
     data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
-    sin_audiolibros_de_otra_lengua(data['libros'])
     books, outputs = render_outputs(root, data)
     comparar = _Fases('comparar con disco')
     drift = []

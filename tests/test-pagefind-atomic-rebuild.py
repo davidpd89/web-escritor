@@ -146,3 +146,14 @@ with tempfile.TemporaryDirectory() as d:
     print("PASS primera construccion sin indice previo")
 
 print("test-pagefind-atomic-rebuild: OK")
+
+# La copia temporal del HTML nunca se escribe dentro del repositorio: los contratos que recorren *.html a la vez la leían a medias.
+with tempfile.TemporaryDirectory() as d:
+    from contextlib import nullcontext
+    argv = ["build-pagefind-index.py", "--root", d]
+    with mock.patch.object(bpi, "cerrojo", return_value=nullcontext()), mock.patch.object(bpi.sys, "argv", argv):
+        with mock.patch.object(bpi, "build", return_value=0) as fake_build:
+            assert bpi.main() == 0
+    build_root, _out, build_src = fake_build.call_args.args
+    assert not build_src.resolve().is_relative_to(build_root), build_src
+    print("PASS la copia temporal queda fuera del repositorio")
