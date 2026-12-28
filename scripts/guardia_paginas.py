@@ -100,7 +100,7 @@ def main(argv):
     finally:
         tocado = guardia.recoger()
         if tocado:
-            with open(marca, 'w', encoding='utf-8') as fh:
+            with open(marca, 'w', encoding='utf-8') as fh:  # NOSONAR: la marca la crea nuestro propio lanzador, no llega de fuera
                 fh.write(tocado)
     return 0
 
