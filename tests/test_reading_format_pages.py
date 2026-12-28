@@ -50,6 +50,21 @@ class CeldasTest(unittest.TestCase):
         builder.DIGITAL_REPETIDO.update(builder.digitales_repetidos(libros))
         self.assertEqual([b['id'] for b in builder.format_page_books(libros, 'ebook')], ['9788432251436', '9788432200000'])
         self.assertEqual(builder.book_formats(libros[0]), {'tapa-blanda'})  # en papel sigue saliendo
+        # Una edición que aún no ha salido no se queda la casilla: escondería el Kindle que ya se vende.
+        futura = {**libro('9788432299999', 'Futura', 'B0AAAAAAAA'), 'fecha_publicacion': '', 'anio_publicacion': 2099, 'formato_edicion': 'ebook'}
+        self.assertIn('9788432299999', builder.digitales_repetidos([*libros, futura]))
+
+    def test_el_ahorro_frente_al_papel_solo_usa_precios_vigentes(self):
+        def oferta(formato, precio, dia):
+            return {'formato': formato, 'precio_centimos': precio, 'fecha_verificacion': dia, 'url': 'https://www.amazon.es/dp/B0AAAAAAAA?tag=davidporto-21'}
+        kindle = oferta('ebook', 1139, '2026-12-28')
+
+        def ahorro(dia_papel, **mas):
+            b = {'id': 'x', 'titulo': 'X', 'formatos_compra': [kindle, oferta('tapa-dura', 2270, dia_papel)], **mas}
+            return builder.ahorro_papel(b, kindle, '2026-12-28')
+        self.assertEqual(ahorro('2026-12-28'), 50)
+        self.assertIsNone(ahorro('2026-11-01'))
+        self.assertEqual(ahorro('2026-11-01', pvp_centimos=2000), 43)  # el precio de portada no caduca
 
 
 class FormatPagesTest(unittest.TestCase):

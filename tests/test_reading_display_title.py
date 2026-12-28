@@ -27,6 +27,17 @@ class DisplayTitleTest(unittest.TestCase):
             with self.subTest(original=original):
                 self.assertEqual(display_title(original), esperado)
 
+    def test_el_numero_de_la_entrega_se_conserva_aunque_detras_venga_el_anuncio(self):
+        casos = {
+            'Los Gatos Guerreros | El augurio de las estrellas 6 - La última esperanza | A partir de 9 años':
+                'Los Gatos Guerreros | El augurio de las estrellas 6 - La última esperanza',
+            'JoJo’s Bizarre Adventure | Colección Mundo Manganime: XXX (Manga)': 'JoJo’s Bizarre Adventure | Colección Mundo Manganime: XXX',
+            'Jane Eyre | Charlotte Brontë | Colección Grandes Autores': 'Jane Eyre',
+        }
+        for original, esperado in casos.items():
+            with self.subTest(original=original):
+                self.assertEqual(display_title(original), esperado)
+
     def test_titulo_que_amazon_corta_por_el_medio_se_queda_en_el_ultimo_tramo_entero(self):
         # 26/12: 175 publicados enseñaban el corte de Amazon en la tarjeta y en el <h1>.
         casos = {

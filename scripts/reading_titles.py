@@ -133,9 +133,10 @@ def _nombra(grupo, titulo):
 # Gatos Guerreros | El augurio… 6») ni la colección que lleva el número del tomo («Colección Mundo Manganime: XXX»), que
 # dejaría varios tomos con el mismo título (28/12/2026, 256 títulos a la vista con barra).
 ESCAPARATE = re.compile(
-    r'(?:colecci[oó]n\b(?!.*(?:\d|:\s*[ivxlc]+)\s*$)|softcover\b|hardcover\b|a partir de \d|\+\s*\d+ a[nñ]os|spin-off\b|ideal para\b'
+    r'(?:colecci[oó]n\b(?!.*(?:\d|:\s*[ivxlc]+)\s*(?:\([^)]*\)\s*)*$)|softcover\b|hardcover\b|a partir de \d|\+\s*\d+ a[nñ]os|spin-off\b|ideal para\b'
     r'|(?:una? )?(?:libro|cuentos?|novela|gu[ií]a)\s+(?:\w+\s+)?(?:infantil|interactivo|did[aá]ctico|gr[aá]fica|ilustrad[oa]|ideal|feroz|para|sobre|de expansi[oó]n)\b)', re.I)
 VARIAS_OBRAS = re.compile(r'\b(?:contiene|pack|estuche|lata|s[uú]per humor)\b', re.I)
+ENTREGA = re.compile(r'(?<!\d)\d{1,3}(?!\d)')  # número de tomo; un año (cuatro cifras) no lo es
 COLECCION_FINAL = re.compile(r'\s*[:.]\s*colecci[oó]n$', re.I)
 
 
@@ -145,8 +146,13 @@ def sin_escaparate(titulo):
     if not barra or VARIAS_OBRAS.search(titulo) or cabeza.count('(') != cabeza.count(')'):
         return titulo
     corta = COLECCION_FINAL.sub('', cabeza).rstrip(' -–—:.,;')
-    if corta == cabeza.rstrip(' -–—:.,;') and not any(ESCAPARATE.match(t.strip()) for t in resto.split('|')):
+    tramos = resto.split('|')
+    anuncio = next((i for i, t in enumerate(tramos) if ESCAPARATE.match(t.strip())), None)
+    if corta == cabeza.rstrip(' -–—:.,;') and anuncio is None:
         return titulo
+    # «Los Gatos Guerreros | El augurio de las estrellas 6 - … | A partir de 9 años»: el tramo con el número de la entrega es título.
+    if entregas := [i for i, t in enumerate(tramos[:anuncio]) if ENTREGA.search(t)]:
+        return (cabeza + barra + '|'.join(tramos[:entregas[-1] + 1])).rstrip()
     return corta if sum(c.isalpha() for c in corta) >= 2 else titulo
 
 

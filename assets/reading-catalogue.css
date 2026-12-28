@@ -513,6 +513,7 @@ html.v1 .reading-catalogue[data-format-mode="pantalla:en-prime-video"] .catalogu
 html.v1 .reading-catalogue[data-format-mode="pantalla:con-banda-sonora"] .catalogue-formats--card li:not([data-cell-view="pantalla:con-banda-sonora"]){display:none;}
 /* La banda sonora de un libro que ya enseña su película: solo en la vista Música. */
 html.v1 .reading-catalogue:not([data-format-mode="pantalla:con-banda-sonora"]) .catalogue-formats--card li[hidden]{display:none;}
+html.v1 .reading-catalogue[data-format-mode="pantalla:con-banda-sonora"] .catalogue-formats--card li[hidden][data-cell-view="pantalla:con-banda-sonora"]{display:list-item!important;} /* también antes de que arranque el JS */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format__obra{padding:.45rem .5rem;font:600 var(--text-xs)/1.3 var(--font-ui);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 html.v1 .catalogue-view-row .catalogue-shortcuts{display:flex;align-items:center;gap:.5rem;margin:0;font-size:.8rem;}
 html.v1 .catalogue-view-row .catalogue-views__week{font:500 .8rem/1.3 var(--font-ui);color:var(--color-muted);text-decoration:none;margin-right:.5rem;}

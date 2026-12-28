@@ -2487,7 +2487,9 @@ def ahorro_papel(b, o, anchor):
     frente a 22,70 € en papel. Se compara con el precio más bajo del papel, para no exagerar."""
     if o.get('formato') != 'ebook' or not o.get('precio_centimos') or not o.get('fecha_verificacion') or not anchor or not offer_is_current(o, anchor):
         return None
-    papel = min(print_list_prices(b), default=0)
+    # El PVP no caduca; el precio de Amazon del papel, sí: uno viejo daría un ahorro que ya no existe.
+    vigentes = [p['precio_centimos'] for p in purchase_formats(b) if p['formato'] not in DIGITAL_FORMATS and p.get('precio_centimos') and p.get('fecha_verificacion') and offer_is_current(p, anchor)]
+    papel = min([*vigentes, *filter(None, [b.get('pvp_centimos')])], default=0)
     pct = ((papel - o['precio_centimos']) * 200 + papel) // (2 * papel) if papel else 0
     return pct if pct >= AHORRO_PAPEL_MIN else None
 
@@ -3963,7 +3965,7 @@ def facet_counts(data, books, anchor):
         # Tipo de libro de cada género (filtros por tipo y subgénero, David 21/12): cuántos libros de ese género caen
         # en cada tipo; el género se pinta bajo el tipo que más libros le da (genre_sections).
         keys += [('seccion', cid, group) for kind, cid in keys if kind == 'genero']
-        keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
+        keys += [('formato', f) for f in book_formats(b)]  # los mismos que filtra la tarjeta: sin el Kindle repetido entre ediciones
         keys += extra_tokens(b)
         keys += list(route_facet_keys(b))
         for key in keys:
@@ -4311,7 +4313,7 @@ def digitales_repetidos(books):
                 productos.setdefault((o['formato'], codigo[1]), {})[b['id']] = b
 
     def preferencia(b, formato):
-        return (b.get('formato_edicion') != formato, (b.get('fecha_publicacion') or '') > anchor, not b.get('isbn13', '').startswith(('97884', '97913')),
+        return (release_lower_bound(b) > anchor, b.get('formato_edicion') != formato, not b.get('isbn13', '').startswith(('97884', '97913')),
                 portada_provisional.es_provisional(b), bool(edicion_especial.etiqueta(b)), len(b['titulo']), b['id'])
     repetidos = {}
     for (formato, _), ediciones in productos.items():
