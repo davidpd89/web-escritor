@@ -206,6 +206,48 @@ class PaginasSagaTest(unittest.TestCase):
             saga = {'entregas': [entrega(('tapa-dura', 2000), ('bolsillo', 1000), ('ebook', 500)), entrega(('tapa-blanda', 1500))]}
             self.assertEqual(builder.saga_precios(saga), [('en papel', 2500)])
 
+    def test_que_tomos_trae_un_estuche(self):
+        """Títulos reales de Amazon (28/12). Con la duda, ninguno: un estuche con otros libros no se puede comparar."""
+        tomos = builder.orden_sagas.tomos_de_pack
+        roja = [(1, 'Reina roja'), (2, 'Loba Negra'), (3, 'Rey blanco')]
+        medialuna = [(1, 'Casa de tierra y sangre'), (2, 'Casa de cielo y aliento'), (3, 'Casa de llama y sombra')]
+        after = [(1, 'After'), (2, 'After. En mil pedazos'), (3, 'After. Almas perdidas'), (4, 'After. Amor infinito')]
+        numerada = lambda n: [(i, f'Tomo {i} con su título') for i in range(1, n + 1)]  # noqa: E731
+        for titulo, saga, entregas, esperado in (
+                ('Trilogía Reina Roja (edición pack con: Reina roja | Loba negra | Rey blanco) (Antonia Scott)', 'Antonia Scott', roja, [1, 2, 3]),
+                ('Universo Reina roja (estuche con: Reina roja | Loba negra | Rey blanco | Cicatriz | El paciente)', 'Antonia Scott', roja, []),
+                ('Estuche Ciudad Medialuna (contiene: Casa de tierra y sangre | Casa de cielo y aliento | Casa de llama y sombra)', 'Ciudad Medialuna', medialuna, [1, 2, 3]),
+                ('Estuche After: Incluye After, After. En mil pedazos, After. Almas perdidas y After. Amor infinito: 2 (Bestseller)', 'After', after, [1, 2, 3, 4]),
+                ('Estuche Boni vs. Mono 1-2', 'Boni vs. Mono', numerada(6), [1, 2]),
+                ('Pack Serie larga 1-4', 'Serie larga', numerada(6), [1, 2, 3, 4]),
+                ('Estuche El Rulas (1, 2, 3) (Jóvenes influencers)', 'El Rulas', numerada(5), [1, 2, 3]),
+                ('Estuche El Rulas 1 + El Ruso 1 (Jóvenes influencers)', 'El Rulas', numerada(5), []),
+                ('Anna Kadabra. Estuche Aventuras legendarias 1 y 2', 'Anna Kadabra', numerada(10), []),
+                ('Anna Kadabra. Estuche Aventuras legendarias 1 y 2', 'Anna Kadabra. Aventuras legendarias', numerada(4), [1, 2]),
+                ('Estuche Trilogía Culpables (Culpables) (Best Seller | Ficción)', 'Culpables', numerada(4), [1, 2, 3]),
+                ('Estuche Harari (contiene: Sapiens | 21 lecciones para el siglo XXI | Homo Deus): La voz más influyente', 'Sapiens',
+                 [(2, 'Homo Deus'), (3, '21 lecciones para el siglo XXI')], []),
+                ('Pack Amanecer Rojo: Amanecer Rojo - Hijo Dorado - Mañana Azul (Novelas ficción)', 'Amanecer Rojo',
+                 [(1, 'Amanecer Rojo I Deluxe Edition'), (2, 'Hijo dorado'), (3, 'Mañana azul')], []),
+                ('Pack Dirty Diana (Novela)', 'Dirty Diana', numerada(3), [])):
+            with self.subTest(titulo, saga=saga):
+                self.assertEqual(tomos(titulo, saga, entregas), esperado)
+
+    def test_la_frase_del_estuche_dice_lo_que_sale_a_cuenta(self):
+        frase = builder.estuche_frase
+        self.assertEqual(frase([1, 2], 'en papel', 3000, 3500).replace(chr(160), ' '), 'Los libros 1 y 2 en papel: 30,00 € el estuche y 35,00 € sueltos. Ahorras 5,00 € con el estuche.')
+        self.assertIn('Sale mejor comprarlos sueltos', frase([1, 2], 'en papel', 3500, 3000))
+        self.assertTrue(frase([1, 2], 'en Kindle', 3000, 3010).endswith(', casi lo mismo.'))
+
+    def test_la_ficha_de_un_tomo_ofrece_su_estuche(self):
+        estuche = {'id': 'isbn-pack', 'titulo': 'Estuche Faro', 'slug': 'estuche-faro'}
+        with mock.patch.object(builder, 'estuche_de', lambda data: {'isbn-1': (estuche, [1, 2], 'en papel', 3000, 3500)}), \
+                mock.patch.object(builder, 'url', lambda b: '/recomendaciones/libros/' + b['slug'] + '/'):
+            html = builder.estuche_pregunta({'id': 'isbn-1', 'titulo': 'Faro 1'}, {'libros': []})
+            self.assertIn('href="/recomendaciones/libros/estuche-faro/"', html)
+            self.assertIn('Ahorras', html)
+            self.assertEqual(builder.estuche_pregunta({'id': 'isbn-9', 'titulo': 'Otro'}, {'libros': []}), '')
+
     def test_indice_de_sagas_enlaza_todas(self):
         books, data = self.catalogue()
         sagas = builder.amazon_sagas(data)

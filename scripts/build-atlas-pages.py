@@ -262,6 +262,13 @@ CSP_COLECCIONES = re.compile(r'<meta http-equiv="Content-Security-Policy" conten
 MEDICION = '<script defer src="/script.js?v=202610-launch-36"></script>'
 
 
+# La letra es `font-display: optional`: si no llega con la página, la primera visita se queda en Arial (28/12). El catálogo
+# ya la precarga; el atlas usa las mismas dos, títulos del menú y texto.
+FONT_CSS = '<link rel="stylesheet" href="/assets/v1-fonts.css'
+FONT_PRELOAD = "".join(f'<link rel="preload" href="/assets/fonts/{f}.woff2" as="font" type="font/woff2" crossorigin>'
+                       for f in ("is-normal-400-latin", "mr-normal-400-700-latin"))
+
+
 def wrap(title: str, description: str, canonical: str, schema: dict, main: str, hub: bool = False, css: str | None = None) -> str:
     page = _topics.head(title, description, canonical, schema)
     if CSS_OLD not in page:
@@ -270,6 +277,7 @@ def wrap(title: str, description: str, canonical: str, schema: dict, main: str, 
     # La política de las colecciones (connect-src 'none') no dejaba leer los desplegables del menú ni contar los clics en
     # Viator y Amazon (28/12). Sin ella, la carcasa pone la pública, la misma del catálogo.
     page = CSP_COLECCIONES.sub("", page, count=1)
+    page = page.replace(FONT_CSS, FONT_PRELOAD + FONT_CSS, 1)
     footer = _topics.SHELL_FOOTER.replace("</body>", MEDICION + "</body>", 1)
     if hub:
         footer = footer.replace("</body>", HUB_SCRIPT + "</body>", 1)

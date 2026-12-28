@@ -178,6 +178,52 @@ def es_pack(titulo):
     return bool(PACK.search(_plain(titulo)))
 
 
+# Lo que un estuche dice de sí mismo y no es un tomo.
+PACK_RELLENO = set('y e con de del la el los las contiene contienen incluye incluyen libro libros tomo tomos vol vols volumen volumenes '
+                   'estuche pack box set edicion especial limitada premium serie saga trilogia bilogia tetralogia formada por completa coleccion'.split())
+PACK_CUANTOS = {'bilogia': 2, 'trilogia': 3, 'tetralogia': 4}
+
+
+def _palabras(texto):
+    return re.findall(r'[a-z0-9]+', texto)
+
+
+def tomos_de_pack(titulo, saga, entregas):
+    """Los números de la saga que trae un estuche, o [] si su título no lo deja claro (28/12: comparar el estuche con los
+    tomos sueltos exige saber exactamente cuáles son). `entregas`: [(número, título corto)].
+
+    Vale la lista de títulos («contiene: A | B»), si no nombra nada más; los números tras el nombre («Boni vs. Mono 1-2»), y
+    «Trilogía X» a secas."""
+    plano = ' '.join(_plain(titulo).split())
+    marcado, vistos = plano, []
+    for n, t in sorted(entregas, key=lambda x: -len(x[1])):
+        t = ' '.join(_plain(t).split())
+        if len(t) >= 4 and (nuevo := re.sub(r'(?<![a-z0-9])' + re.escape(t) + r'(?![a-z0-9])', f' §{n}§ ', marcado)) != marcado:
+            marcado = nuevo
+            vistos.append(n)
+    if len(vistos) > 1:
+        ini, fin = marcado.index('§'), marcado.rindex('§') + 1
+        antes = re.split(r'[(:\[]', marcado[:ini])[-1]
+        dentro = re.sub(r'§\d+§', ' ', marcado[ini:fin])
+        despues = re.split(r'[(:)\]]', marcado[fin:])[0]
+        # El nombre de la saga dentro de la lista también sobra: es otro tomo («Sapiens | 21 lecciones… | Homo Deus»).
+        sobra = set(_palabras(antes + ' ' + dentro + ' ' + despues)) - PACK_RELLENO
+        return sorted(vistos) if not {x for x in sobra if not x.isdigit()} else []
+    cuerpo = re.sub(r'\((?![\d\s,y-]+\))[^)]*\)?', ' ', plano).split(':')[0]
+    nombre = [x for x in _palabras(_plain(saga)) if x not in PACK_RELLENO]
+    hay = [x for x in _palabras(cuerpo) if x not in PACK_RELLENO]
+    if not nombre or hay[:len(nombre)] != nombre:
+        return []
+    resto, numeros = hay[len(nombre):], {n for n, _ in entregas}
+    if len(resto) > 1 and all(x.isdigit() for x in resto):
+        dados = [int(x) for x in resto]
+        if len(dados) == 2 and dados[0] < dados[1] <= dados[0] + 20 and re.search(r'\d\s*-\s*\d', cuerpo):
+            dados = list(range(dados[0], dados[1] + 1))
+        return dados if set(dados) <= numeros and len(set(dados)) == len(dados) else []
+    cuantos = next((c for p, c in PACK_CUANTOS.items() if p in _palabras(cuerpo)), 0)
+    return list(range(1, cuantos + 1)) if cuantos and not resto and set(range(1, cuantos + 1)) <= numeros else []
+
+
 def _amazon(libro):
     """(clave, número) de `saga_amazon`, o None."""
     amazon = libro.get('saga_amazon')

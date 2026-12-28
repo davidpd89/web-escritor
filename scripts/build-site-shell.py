@@ -964,6 +964,7 @@ STANDALONE_CSP_PAGES = ("offline.html", "video-ios-test/index.html")
 # inyecte: su style-src lleva los hashes de sus <style> en vez de 'unsafe-inline'.
 # Ir anadiendo paginas aqui a medida que se limpian (deuda de style-src).
 STRICT_STYLE_PAGES = ("david-porto-diaz/index.html",)
+STRICT_STYLE_DIRS = ("atlas-literario/",)
 
 
 def inline_style_hashes(text: str) -> list[str]:
@@ -1000,6 +1001,19 @@ def sync_standalone_csp(text: str, rel_path: str) -> str:
     return text[: match.start(2)] + policy + text[match.end(2) :]
 
 
+def after_charset(text: str, charset_end: int) -> int:
+    """Dónde insertar los <meta> del shell: la línea siguiente al charset, sin salir nunca del <head>.
+
+    Con el <head> en una sola línea (atlas, temas del Cuaderno) la línea siguiente ya es el <body>, y el navegador ignora
+    entera una política declarada ahí (28/12).
+    """
+    newline = text.find("\n", charset_end)
+    head_end = text.lower().find("</head>", charset_end)
+    if newline == -1 or -1 < head_end < newline:
+        return charset_end
+    return newline + 1
+
+
 def apply_public_csp(text: str, rel_path: str) -> str:
     """Inserta/renueva el CSP publico del shell -- nunca toca un CSP que ya
     exista fuera de nuestros marcadores.
@@ -1013,7 +1027,8 @@ def apply_public_csp(text: str, rel_path: str) -> str:
     marker_pattern = re.compile(re.escape(CSP_START) + r"[\s\S]*?" + re.escape(CSP_END))
 
     policy = PUBLIC_CSP
-    if rel_path.replace("\\", "/") in STRICT_STYLE_PAGES:
+    ruta = rel_path.replace("\\", "/")
+    if ruta in STRICT_STYLE_PAGES or ruta.startswith(STRICT_STYLE_DIRS):
         style_hashes = " ".join(f"'{h}'" for h in inline_style_hashes(text))
         policy = policy.replace(
             "style-src 'self' 'unsafe-inline';", f"style-src 'self' {style_hashes};".replace(" ;", ";")
@@ -1034,10 +1049,8 @@ def apply_public_csp(text: str, rel_path: str) -> str:
     charset_match = CHARSET_RE.search(text)
     if not charset_match:
         raise BuildError(f"{rel_path}: no se encontró <meta charset> para insertar el CSP")
-    insert_at = text.find("\n", charset_match.end())
-    if insert_at == -1:
-        insert_at = charset_match.end()
-    return text[: insert_at + 1] + wrapped + "\n" + text[insert_at + 1 :]
+    insert_at = after_charset(text, charset_match.end())
+    return text[:insert_at] + wrapped + "\n" + text[insert_at:]
 
 
 EXISTING_REFERRER_RE = re.compile(r'<meta\s+name=["\']referrer["\']|<meta\s+http-equiv=["\']Referrer-Policy["\']', re.I)
@@ -1057,10 +1070,8 @@ def apply_referrer_policy(text: str, rel_path: str) -> str:
     charset_match = CHARSET_RE.search(text)
     if not charset_match:
         raise BuildError(f"{rel_path}: no se encontró <meta charset> para insertar el Referrer-Policy")
-    insert_at = text.find("\n", charset_match.end())
-    if insert_at == -1:
-        insert_at = charset_match.end()
-    return text[: insert_at + 1] + wrapped + "\n" + text[insert_at + 1 :]
+    insert_at = after_charset(text, charset_match.end())
+    return text[:insert_at] + wrapped + "\n" + text[insert_at:]
 
 
 def replace_or_insert_block(text: str, regex: re.Pattern[str], generated: str, start: str, end: str) -> tuple[str, bool]:

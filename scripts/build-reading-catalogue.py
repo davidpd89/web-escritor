@@ -2955,7 +2955,7 @@ def book_faq(b, data=None):
 
 def book_faq_html(b, data=None, before='', after=''):
     """Bloque «Preguntas frecuentes» del final: nuestro texto (`before`), lo que responden los datos y lo demás (`after`)."""
-    items = before + ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in book_faq(b, data)) + after
+    items = before + ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in book_faq(b, data)) + estuche_pregunta(b, data) + after
     return ficha_preguntas('book-faq', 'Preguntas frecuentes', items)
 
 
@@ -7108,6 +7108,56 @@ def saga_precios(saga):
     return out
 
 
+def saga_estuches(saga, data):
+    """[(estuche, números, formato, céntimos, céntimos sueltos)] de los que dicen qué tomos traen y se pueden comparar: el
+    estuche en papel (o en Kindle) con la edición más barata de cada uno de esos tomos. El de más tomos, primero."""
+    packs = cached(data, 'estuches', lambda: [b for b in published_books(data) if b.get('idioma') == 'es' and orden_sagas.es_pack(b['titulo'])])
+    tomos = {x['numero']: x for x in saga['entregas']}
+    out = []
+    for b in packs:
+        if not set(b['autores']) & set(saga['autores']):
+            continue
+        numeros = orden_sagas.tomos_de_pack(b['titulo'], saga['nombre'], [(n, faq_title(x['libro'])) for n, x in tomos.items()])
+        if len(numeros) < 2:
+            continue
+        for como, formatos in (('en papel', PAPER_PAIR), ('en Kindle', ('ebook',))):
+            precio = min((o['precio_centimos'] for o in amazon_prices(b) if o['formato'] in formatos), default=None)
+            sueltos = [min((o['precio_centimos'] for e in tomos[n]['ediciones'] for o in amazon_prices(e) if o['formato'] in formatos), default=None) for n in numeros]
+            if precio and None not in sueltos:
+                out.append((b, numeros, como, precio, sum(sueltos)))
+    return sorted(out, key=lambda x: (-len(x[1]), x[2] != 'en papel', x[3], x[0]['id']))
+
+
+def estuche_frase(numeros, como, precio, sueltos):
+    """«Los libros 1, 2 y 3 en papel: 34,06 € el estuche y 38,85 € sueltos. Ahorras 4,79 €.»"""
+    frase = f'Los libros {_spanish_list([str(n) for n in numeros])} {como}: {money(precio)} el estuche y {money(sueltos)} sueltos'
+    ahorro = sueltos - precio
+    return frase + (f'. Ahorras {money(ahorro)} con el estuche.' if ahorro >= 50 else f'. Sale mejor comprarlos sueltos, {money(-ahorro)} menos.' if ahorro <= -50 else ', casi lo mismo.')
+
+
+def estuche_de(data):
+    """{id de cada edición de un tomo: el mejor estuche que lo trae}, para decirlo en su ficha."""
+    def todos():
+        out = {}
+        for saga in amazon_sagas(data):
+            for x in saga_estuches(saga, data):
+                for e in saga['entregas']:
+                    if e['numero'] in x[1]:
+                        for b in e['ediciones']:
+                            out.setdefault(b['id'], x)
+        return out
+    return cached(data, 'estuche_de', todos)
+
+
+def estuche_pregunta(b, data):
+    """«¿Hay estuche…?» en la ficha de un tomo, con enlace; '' si no lo hay o no se sabe qué trae."""
+    hallado = estuche_de(data).get(b['id']) if data else None
+    if not hallado:
+        return ''
+    estuche, *datos = hallado
+    return detail_question(f'¿Hay un estuche con {faq_title(b)}?', '<p>Sí: <a href="' + url(estuche) + '">' + esc(faq_title(estuche)) + '</a>. ' + esc(estuche_frase(*datos)) + '</p>')
+
+
 def render_saga(saga, data, template):
     """Página de una saga: orden de lectura con la tarjeta de las listas del catálogo (list_book) y una nota «Libro N»
     por entrega; el ItemList repite la lista del HTML en el mismo orden, con posiciones 1..N sin huecos."""
@@ -7150,6 +7200,13 @@ def render_saga(saga, data, template):
                   and (audit_ratings().get(x['libro']['id']) or (0, 0))[1] < 10]  # con opiniones es una reedición, no «el siguiente»
     if pendientes:
         faq.append((f'¿Cuándo sale el siguiente de {name}?', '; '.join(f'«{corto(x["libro"])}» (libro {x["numero"]}): {publication_date_label(x["libro"])}' for x in pendientes[:3]) + '.'))
+    estuches = saga_estuches(saga, data)
+    en_estuche = list({x[0]['id']: x[0] for x in estuches}.values())[:4]
+    estuches = [x for x in estuches if x[0] in en_estuche]
+    if estuches:
+        faq.append((f'¿Sale a cuenta el estuche de {name}?', estuche_frase(*estuches[0][1:])))
+    comparados = ('<ul class="bk-ranking bk-ranking--papel">' + ''.join('<li><a href="' + url(b) + '">' + esc(faq_title(b)) + '</a> <small>' + esc(estuche_frase(*x)) + '</small></li>' for b, *x in estuches)
+                  + '</ul><p class="catalogue-source">Precios de Amazon; de cada tomo suelto, su edición más barata.</p>' + card_grid(en_estuche, data, anchor)) if estuches else ''
     chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in author_genres(data, shown)[:3])
     cover = ('<ul class="bk-abanico" aria-label="' + esc('Primeros libros de ' + name) + '">'
              + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in shown[:3]) + '</ul>')
@@ -7160,9 +7217,10 @@ def render_saga(saga, data, template):
     crumbs = '<li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="/recomendaciones/sagas/">Sagas</a></li><li aria-current="page">' + esc(name) + '</li>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
             + ficha_cabecera(cover, cabecera, buy, '<p>' + esc(summary) + '</p>' + facts)
-            + ficha_pestanas([('saga-orden', 'Orden de lectura'), ('saga-libros', 'Libros'), ('saga-faq', 'Preguntas')])
+            + ficha_pestanas([(i, t) for i, t, on in (('saga-orden', 'Orden de lectura', True), ('saga-libros', 'Libros', True), ('saga-estuche', 'Estuche', estuches), ('saga-faq', 'Preguntas', True)) if on])
             + ficha_seccion('saga-orden', 'Orden de lectura de ' + esc(name), '<ol class="bk-ranking bk-ranking--papel">' + orden + '</ol>', 'bk-caja')
             + ficha_seccion('saga-libros', 'Los libros de ' + esc(name), card_grid(shown, data, anchor))
+            + (ficha_seccion('saga-estuche', 'Estuche o tomos sueltos', comparados) if estuches else '')
             + ficha_preguntas('saga-faq', 'Preguntas sobre ' + esc(name), ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
             + '<div class="catalogue-end"><a class="text-action" href="' + SAGAS_BASE + '">Todas las sagas, de la A a la Z</a></div></main>')
     item_list = {'@type': 'ItemList', '@id': canonical + '#orden', 'name': 'Orden de lectura de ' + name, 'itemListOrder': 'https://schema.org/ItemListOrderAscending',
