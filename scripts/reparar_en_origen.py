@@ -38,6 +38,7 @@ import amazon_rutas_catalogo  # noqa: E402
 import mojibake  # noqa: E402
 import orden_sagas  # noqa: E402
 import reading_normalizar  # noqa: E402
+import reading_titulos_tildes  # noqa: E402
 from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, price_outliers, subir_revision  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
@@ -700,6 +701,8 @@ REGLAS_DE_LOTE = {
                          'tests/test_sinopsis_repetida_smoke.py) y repara_sinopsis_repetida (retira la sinopsis que no es suya)',
     'editorial_grafia_unica': 'scripts/reparar_en_origen.py: grafias_de_editorial (detector, el mismo del contrato '
                               'tests/test_editorial_grafia_unica.py) y repara_grafia_de_editorial (una grafía por sello)',
+    'titulo_sin_tilde': 'scripts/reading_titulos_tildes.py: titulos_sin_tilde (detector) y repara_titulos_sin_tilde (la '
+                        'tilde que la sinopsis de la misma ficha sí escribe); control: tests/test_reading_titulos_tildes.py',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
 FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
@@ -778,6 +781,7 @@ def reparar_de_lote(libros):
     la carga siguiente. Una regla de lote nueva va aquí, no en quien llama. Devuelve {regla: libros reparados}."""
     cuenta = {'sinopsis_repetida': repara_sinopsis_repetida(libros),       # la sinopsis frente a las de todo el catálogo
               'editorial_grafia_unica': repara_grafia_de_editorial(libros),  # un sello, una grafía
+              'titulo_sin_tilde': reading_titulos_tildes.repara_titulos_sin_tilde(libros),  # «Guia» → «Guía»
               'saga_numero_del_titulo': orden_sagas.corrige_numeros(libros)}  # el número impreso manda sobre el de Amazon
     return {regla: n for regla, n in cuenta.items() if n}
 
