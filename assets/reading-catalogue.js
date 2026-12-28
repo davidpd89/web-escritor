@@ -779,6 +779,8 @@ const readingOffers = (() => {
   const mountRoutes = (now = false) => routesMounted || (routesMounted = (async () => { for (const k of [...routeLists.keys()]) { if (!now) await ceder(); mountRoute(k); } })());
   // Abrir Tipo, Género o Subgénero antes de que estén creadas (clic o teclado en su cabecera): se crean en ese mismo toque.
   form?.addEventListener('click', event => { const group = event.target.closest?.('summary')?.parentElement; if (group && routeLists.has(group.dataset.facetGroup)) mountRoute(group.dataset.facetGroup); }, true);
+  // Una sección baja del panel se despliega bajo el borde: al abrirla a mano se sube lo justo para que se vea lo que trae.
+  form?.addEventListener('click', event => { const group = event.target.closest?.('summary')?.closest('details.catalogue-facet'); if (group) setTimeout(() => { if (group.open) group.scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); }, 50); });
   await ceder();
   const boxesOf = k => boxesByFacet.get(k) || [];
   const labelOfBox = new WeakMap(), labelOf = box => { let label = labelOfBox.get(box); if (label === undefined) labelOfBox.set(box, label = box.closest('label')); return label; };
