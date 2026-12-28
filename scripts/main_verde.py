@@ -43,14 +43,19 @@ import git_estado  # noqa: E402
 FLUJO = 'main-contratos.yml'
 ACTIVOS = ('in_progress', 'queued', 'waiting', 'pending', 'requested')
 # 15 y no 45 (25/12): un rojo ya no para la carga, así que esperar más solo la retrasaba (con fusiones seguidas siempre
-# hay una comprobación en curso). Agotada la espera se decide con la última terminada.
-ESPERA_MIN = 15
+# hay una comprobación en curso). Agotada la espera se decide con la última terminada. 3 desde el 28/12: main-contratos tarda
+# más de una hora, así que 15 min casi nunca bastaban para verlo acabar y se perdían enteros en cada carga.
+ESPERA_MIN = 3
 CADA_S = 60
+# 28/12: con 14 contratos rojos en main, repetirlos sobre este HEAD costó 48 y 51 min a dos cargas seguidas (algunos
+# reconstruyen la web entera). La repetición solo sirve para no apuntar uno que ya se arregló: tope para todos juntos.
+# Lo que no dé tiempo a repetir se apunta como rojo de main, que es lo último que se sabe de él.
+REPETIR_MIN = 5
 # Relojes (cron de reading-catalogue-sync.yml) tras los que esta noche queda otro -> hora UTC (h, m) de ese otro.
 # El último no difiere nunca. tests/test_main_verde.py comprueba que son todos los crons del workflow menos el último
 # y que cada valor es el cron siguiente.
 RELOJ_CON_SIGUIENTE = {'17 22 * * *': (23, 47), '47 23 * * *': (1, 17)}
-ESPERA_CON_SIGUIENTE_MIN = 15
+ESPERA_CON_SIGUIENTE_MIN = 3
 DIFERIDA = 'carga-diferida.json'     # en $RUNNER_TEMP; noche.py cerrar la apunta `aplazado`
 
 
@@ -274,18 +279,22 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
             return 0
     imprimir(f'{FLUJO} en rojo (run {run["databaseId"]}, {run.get("headSha", "")[:10]}): repito {len(fallidos)} '
              'contrato(s) sobre este HEAD.')
+    limite = reloj() + REPETIR_MIN * 60
+
+    def con_tope(cmd):
+        queda = limite - reloj()
+        return ejecutar(cmd, queda) if queda > 1 else (124, f'sin repetir: agotados los {REPETIR_MIN} min')
     siguen, vencidos = [], []
     for modo in ('script', 'unittest', 'node'):
         grupo = [f for f in fallidos if modo_de(f) == modo]
         if grupo:
-            siguen += confirmar_fallos.confirmar(modo, grupo, ejecutar, imprimir, timeouts=vencidos)[0]
+            siguen += confirmar_fallos.confirmar(modo, grupo, con_tope, imprimir, timeouts=vencidos)[0]
     # 24/12 (carga 51485990753): test-ci-content-lane.py fallaba en main por contenido y, repetido en la carga, se quedó
-    # sin tiempo al materializar el catálogo entero (688 s de 900). Un plazo vencido no confirma el rojo de main: no
-    # dice si el contrato pasa o falla en este HEAD. Aviso y fuera de la firma; la puerta de la PR de datos lo pasa.
+    # sin tiempo al materializar el catálogo entero (688 s de 900). Entonces apuntarlo paraba la carga; ya no: solo evita
+    # culpar a los libros de esta noche. Sin repetición completa vale lo último que se sabe de él: rojo en main.
     if vencidos:
-        imprimir(f'::warning title=Contrato sin terminar::{", ".join(vencidos)} no terminó al repetirlo: no confirma '
-                 f'el rojo de {FLUJO} y no para la carga.')
-        siguen = [f for f in siguen if f not in vencidos]
+        imprimir(f'::warning title=Contrato sin terminar::{", ".join(vencidos)} no terminó al repetirlo: queda apuntado '
+                 f'con el rojo de {FLUJO} y no para la carga.')
     if not siguen:
         imprimir('::warning::Los contratos rojos de main ya pasan sobre este HEAD: la carga sigue.')
         return 0
