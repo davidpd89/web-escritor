@@ -303,6 +303,31 @@ class PaginasSagaTest(unittest.TestCase):
         saga = builder.build_amazon_sagas(books, '2026-12-25')[0]
         self.assertEqual(builder.saga_number_of(saga, tomo), 2)
 
+    def test_la_saga_dice_que_entra_en_la_suscripcion(self):
+        books, data = self.catalogue()
+        saga = next(s for s in builder.amazon_sagas(data) if s['nombre'] == 'El faro')
+        for e in (e for x in saga['entregas'] for e in x['ediciones']):
+            e['formatos_en_suscripcion'] = {}
+        self.assertEqual(builder.saga_suscripcion(saga), [])
+        hoy = builder.HOY or builder.site_clock.site_today().isoformat()
+        for x in saga['entregas']:
+            x['ediciones'][0]['formatos_en_suscripcion'] = {'ebook': hoy}
+        saga['entregas'][0]['ediciones'][0]['formatos_en_suscripcion']['audiolibro'] = hoy
+        (_, texto), = builder.saga_suscripcion(saga)
+        self.assertIn(f'Los {len(saga["entregas"])} libros están incluidos en Kindle+', texto)
+        self.assertIn('en la suscripción de Audible está el libro 1;'.lower(), texto.lower())
+
+    def test_la_ficha_dice_que_libro_va_despues(self):
+        books, data = self.catalogue()
+        faro = {b['saga_amazon']['numero']: b for b in books if b['saga_amazon']['nombre'] == 'El faro' and b['idioma'] == 'es'}
+        siguiente = builder.saga_siguiente(data, faro[1])['libro']
+        for html in (builder.siguiente_pregunta(faro[1], data), builder.saga_link(data, faro[1])):
+            self.assertIn('href="' + builder.url(siguiente) + '"', html)
+        # Falta el 3: del 2 no se dice que siga el 4; y el último no tiene siguiente
+        for b in (faro[2], faro[4]):
+            self.assertEqual(builder.siguiente_pregunta(b, data), '')
+            self.assertNotIn('Siguiente', builder.saga_link(data, b))
+
     def test_casilla_sagas_y_orden_de_sus_resultados(self):
         """David, 25/12: «un filtro que ponga Sagas, igual que ediciones especiales». La tarjeta lleva nombre y puesto."""
         books, data = self.catalogue()

@@ -2955,7 +2955,7 @@ def book_faq(b, data=None):
 
 def book_faq_html(b, data=None, before='', after=''):
     """Bloque «Preguntas frecuentes» del final: nuestro texto (`before`), lo que responden los datos y lo demás (`after`)."""
-    items = before + ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in book_faq(b, data)) + estuche_pregunta(b, data) + after
+    items = before + ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in book_faq(b, data)) + siguiente_pregunta(b, data) + estuche_pregunta(b, data) + after
     return ficha_preguntas('book-faq', 'Preguntas frecuentes', items)
 
 
@@ -7067,6 +7067,33 @@ def saga_number_of(saga, b):
     return next(x['numero'] for x in saga['entregas'] if any(e['id'] == b['id'] for e in x['ediciones']))
 
 
+def saga_siguiente(data, b):
+    """La entrega que va justo después de esta ficha en la página de su saga; None si es la última, si falta la siguiente o si
+    los números de los dos títulos no son seguidos (Amazon numeró 2 los sudokus de «Nivel 4», 28/12)."""
+    page = saga_page_of(data, b) if data else None
+    if not page:
+        return None
+    numero = saga_number_of(page, b)
+    x = next((x for x in page['entregas'] if x['numero'] == numero + 1), None)
+    cifras = [re.search(r'\d+', faq_title(l)) for l in (b, x['libro'])] if x else []
+    return None if cifras and all(cifras) and int(cifras[1][0]) != int(cifras[0][0]) + 1 else x
+
+
+def siguiente_pregunta(b, data):
+    """«¿Qué libro va después de…?»: con el título de cada tomo se busca más que con el nombre de la saga (28/12)."""
+    x = saga_siguiente(data, b)
+    if not x or faq_title(x['libro']) == faq_title(b):  # tomos sin número en el título: «¿Qué va después de X? X»
+        return ''
+    libro, page = x['libro'], saga_page_of(data, b)
+    # Con varias ediciones u opiniones, una fecha futura es la de una reedición, no la del estreno
+    nuevo = (not is_released(libro, HOY or site_clock.site_today().isoformat()) and len(x['ediciones']) == 1
+             and (audit_ratings().get(libro['id']) or (0, 0))[1] < 10)
+    return detail_question(f'¿Qué libro va después de {faq_title(b)}?',
+                           '<p><a href="' + url(libro) + '">' + esc(faq_title(libro)) + '</a>, el libro ' + str(x['numero'])
+                           + ' de la saga «' + esc(page['nombre']) + '»' + (', que sale el ' + esc(publication_date_label(libro)) if nuevo else '')
+                           + '. Aquí está el <a href="' + saga_url(page) + '">orden de lectura completo</a>.</p>')
+
+
 def saga_link(data, b):
     """«Libro 3 de la saga «…»»: enlace a la página de la saga o, si no tiene, a sus portadas en esta ficha, con la clase del enlace «Más del autor» (sin diseño nuevo)."""
     page, saga = saga_page_of(data, b), saga_of(data, b)
@@ -7074,7 +7101,8 @@ def saga_link(data, b):
         return ''
     numero = saga_number_of(page, b) if page else saga[1][saga[2]][0]
     return ('<p class="catalogue-more-author"><a href="' + (saga_url(page) if page else '#saga-libros') + '">'
-            + (f'Libro {numero} de la saga' if numero else 'Pertenece a la saga') + ' «' + esc(page['nombre'] if page else saga[0]) + '»</a></p>')
+            + (f'Libro {numero} de la saga' if numero else 'Pertenece a la saga') + ' «' + esc(page['nombre'] if page else saga[0]) + '»</a>'
+            + ('<br><a href="' + url(x['libro']) + '" data-gc="saga-siguiente">Siguiente: ' + esc(faq_title(x['libro']) if faq_title(x['libro']) != faq_title(b) else f'libro {x["numero"]}') + '</a>' if (x := saga_siguiente(data, b)) else '') + '</p>')
 
 
 def saga_missing_numbers(saga):
@@ -7126,6 +7154,23 @@ def saga_estuches(saga, data):
             if precio and None not in sueltos:
                 out.append((b, numeros, como, precio, sum(sueltos)))
     return sorted(out, key=lambda x: (-len(x[1]), x[2] != 'en papel', x[3], x[0]['id']))
+
+
+def saga_incluidas(saga, fmt):
+    """Números de las entregas que entran en la suscripción de ese formato en alguna de sus ediciones."""
+    return [x['numero'] for x in saga['entregas'] if any(included(e, fmt) for e in x['ediciones'])]
+
+
+def saga_suscripcion(saga):
+    """«¿Está en Kindle+ o en Audible?»: [(pregunta, respuesta)], o nada si no entra ninguna entrega."""
+    total, frases = len(saga['entregas']), []
+    for fmt, plan in (('ebook', 'Kindle+ (antes Kindle Unlimited)'), ('audiolibro', 'la suscripción de Audible')):
+        dentro = saga_incluidas(saga, fmt)
+        if len(dentro) == total:
+            frases.append(f'Los {total} libros están incluidos en {plan}.')
+        elif dentro:
+            frases.append(f'En {plan} {"está el libro" if len(dentro) == 1 else "están los libros"} {_spanish_list([str(n) for n in dentro])}; el resto se compra aparte.')
+    return [(f'¿Está {saga["nombre"]} en Kindle+ o en Audible?', ' '.join(frases) + ' Conviene confirmarlo en Amazon, porque el catálogo cambia.')] if frases else []
 
 
 def estuche_frase(numeros, como, precio, sueltos):
@@ -7200,6 +7245,7 @@ def render_saga(saga, data, template):
                   and (audit_ratings().get(x['libro']['id']) or (0, 0))[1] < 10]  # con opiniones es una reedición, no «el siguiente»
     if pendientes:
         faq.append((f'¿Cuándo sale el siguiente de {name}?', '; '.join(f'«{corto(x["libro"])}» (libro {x["numero"]}): {publication_date_label(x["libro"])}' for x in pendientes[:3]) + '.'))
+    faq += saga_suscripcion(saga)
     estuches = saga_estuches(saga, data)
     en_estuche = list({x[0]['id']: x[0] for x in estuches}.values())[:4]
     estuches = [x for x in estuches if x[0] in en_estuche]
@@ -7260,6 +7306,10 @@ def render_sagas_index(sagas, data, template):
         suyas = [s for s in orden if g['ruta'] in {c['ruta'] for c in amazon_genres(primero[id(s)])}]
         if len(suyas) >= 6:
             filas += fila(slug, 'Sagas de ' + g['nombre'], suyas)
+    for ident, titulo, fmt in (('kindle', 'Sagas enteras en Kindle+', 'ebook'), ('audible', 'Sagas enteras para escuchar en Audible', 'audiolibro')):
+        enteras = [s for s in orden if not saga_missing_numbers(s) and len(saga_incluidas(s, fmt)) == len(s['entregas'])]
+        if len(enteras) >= 6:
+            filas += fila(ident, titulo, enteras)
     letras = {}
     for s in sorted(sagas, key=lambda s: s['slug']):
         letras.setdefault(s['slug'][0].upper() if s['slug'][0].isalpha() else '0-9', []).append(s)
@@ -7593,6 +7643,20 @@ def reparto_ld(nombre, personaje=None):
     return {'@type': 'PerformanceRole', 'actor': actor, 'characterName': personaje} if personaje else actor
 
 
+def pantalla_continuacion(g, libro, data):
+    """«Ya la he visto, ¿por qué libro sigo?»: la entrega siguiente a la adaptada. Solo si todo sale de una misma obra y lleva
+    el nombre de ese tomo, no el de la saga: con «InuYasha» o «Harry Bosch» no sabemos hasta dónde llega lo que ha visto."""
+    x = saga_siguiente(data, libro) if len(g['obras']) == 1 else None
+    nombre = slugify(g['nombre'])
+    if not x or not slugify(faq_title(libro)).endswith(nombre) or slugify(saga_page_of(data, libro)['nombre']).startswith(nombre) or faq_title(x['libro']) == faq_title(libro):
+        return ''
+    page = saga_page_of(data, libro)
+    return detail_question(f'Ya he visto {g["nombre"]} en la pantalla, ¿por qué libro sigo?',
+                           '<p>Lo que has visto parte de «' + esc(faq_title(libro)) + '», el libro ' + str(x['numero'] - 1) + ' de la saga «' + esc(page['nombre'])
+                           + '». El siguiente es <a href="' + url(x['libro']) + '">' + esc(faq_title(x['libro'])) + '</a>. Si prefieres empezar desde el principio, este es el <a href="'
+                           + saga_url(page) + '">orden de lectura</a>.</p>')
+
+
 def render_pantalla(g, data, template):
     """Página de una obra: qué se ha hecho con ella, qué cambia respecto al libro, qué leer antes, su música y sus libros."""
     t, nombre, tag, today = g['texto'], esc(g['nombre']), AUTHOR_TAG, HOY or site_clock.site_today().isoformat()
@@ -7613,7 +7677,7 @@ def render_pantalla(g, data, template):
     def parrafos(texto):
         return ''.join('<p>' + esc(x.strip()) + '</p>' for x in texto.split('\n\n') if x.strip())
     musica = parrafos(t.get('musica') or '') + extras_amazon.lista_musica(g['musica'], tag)
-    faq = ''.join(detail_question(x['pregunta'], '<p>' + esc(x['respuesta']) + '</p>') for x in t['faq'])
+    faq = pantalla_continuacion(g, mejores[0], data) + ''.join(detail_question(x['pregunta'], '<p>' + esc(x['respuesta']) + '</p>') for x in t['faq'])
     fuentes = ('<ul>' + ''.join('<li>' + (fuente_enlazada(f['url'], f['titulo']) if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in t['fuentes'])
                + '</ul><p class="catalogue-source">Texto revisado ' + esc(_on_date(life_date_label(t['fecha_revision']))) + '. Las fechas, el reparto y la dirección son de Wikidata.</p>')
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Del libro a la pantalla', PANTALLA_BASE), (g['nombre'], g['url'])]
