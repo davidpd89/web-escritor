@@ -140,10 +140,11 @@ CONSULTAS = {
 API = 'https://www.wikidata.org/w/api.php'
 PERSONAS = {'direccion': 'P57', 'creacion': 'P170', 'musica': 'P86', 'reparto': 'P161', 'pais': 'P495'}
 PROPIEDADES = {*PERSONAS.values(), 'P2047', 'P136'}
-DETALLE_VERSION = 5  # al sumar una propiedad: las fichas guardadas sin ella se vuelven a pedir
+DETALLE_VERSION = 6  # al sumar una propiedad: las fichas guardadas sin ella se vuelven a pedir
 DETALLES = ('titulo_es', 'titulo_en', *PERSONAS, 'minutos', 'adultos')
 # Parodias porno: Wikidata las da por adaptaciones y el 28/12 dos salían en la obra de Batman. Por género y, si no lo dice, por título.
-GENEROS_ADULTOS = {'Q185529'}
+GENEROS_ADULTOS = {'Q185529', 'Q16254232', 'Q128145358'}  # cine porno, parodia porno y porno gay
+NO_ADULTAS = {'Q3210561'}  # «La novia ensangrentada», de Vicente Aranda: terror de 1972 que Wikidata da también por porno
 TITULO_ADULTO = obras_pantalla.TITULO_ADULTO
 REPARTO = 30  # Wikidata no los da por importancia: con 12 faltaba Jennifer Lawrence en «Los juegos del hambre»
 MINUTOS = {'Q7727': 1, 'Q25235': 60, 'Q11574': 1 / 60}
@@ -256,7 +257,7 @@ def detalles_api(piezas):
         for valor, _notas in _valores(e, 'P2047'):
             if factor := MINUTOS.get(valor.get('unit', '').rsplit('/', 1)[-1]):
                 filas['minutos'].append({'f': f, 'l': str(float(valor['amount']) * factor)})
-        if any(valor['id'] in GENEROS_ADULTOS for valor, _notas in _valores(e, 'P136')):
+        if f not in NO_ADULTAS and any(valor['id'] in GENEROS_ADULTOS for valor, _notas in _valores(e, 'P136')):
             filas['adultos'].append({'f': f, 'l': 'sí'})
     gente = entidades(quien, 'labels|descriptions|sitelinks')
     for nombre, f, persona, papel, dicho in enlaces:

@@ -141,6 +141,14 @@ class Cruce(unittest.TestCase):
             self.assertEqual(self.obras(**tabla)['Q1']['piezas'], {}, tabla)
         self.assertTrue(self.obras(titulos=[{'f': 'F1', 'i': 'es', 'l': 'Sexo, mentiras y cintas de vídeo'}])['Q1']['piezas'])
 
+    def test_el_genero_de_wikidata_aparta_las_porno(self):
+        """28/12: Alicia, Harry Potter y Cincuenta sombras llevaban una; «La novia ensangrentada» es cine de terror."""
+        def con(genero):
+            return {'claims': {'P136': [{'mainsnak': {'datavalue': {'value': {'id': genero}}}}]}}
+        obras = {'F1': con('Q185529'), 'F2': con('Q16254232'), 'F3': con('Q128145358'), 'F4': con('Q599558'), 'Q3210561': con('Q185529')}
+        with mock.patch.object(pantalla, 'entidades', lambda ids, props: obras if 'claims' in props else {}):
+            self.assertEqual({f['f'] for f in pantalla.detalles_api(obras)['adultos']}, {'F1', 'F2', 'F3'})
+
     def test_ni_sin_estrenar_ni_sin_articulo(self):
         for tabla in ({'estrenos': [{'f': 'F1', 'l': '2999-01-01'}]}, {'fama': []}):
             self.assertEqual(self.obras(**tabla)['Q1']['piezas'], {}, tabla)
