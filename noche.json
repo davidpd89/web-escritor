@@ -1,53 +1,17 @@
 {
- "dia": "2026-12-28",
+ "dia": "2026-12-29",
  "intentos": [
   {
-   "run": 52186576262,
+   "run": 52389319657,
    "intento": 1,
-   "sha": "bc04aa82e762c9a346adb6191e26f91206dbc96f",
-   "motivo": "respaldo",
-   "inicio": "2026-12-27T23:32:03Z",
-   "fin": "2026-12-28T02:42:40Z",
-   "resultado": "aplazado",
+   "sha": "08defd946dcd1f47803f431b3ba520b0b2bc59af",
+   "motivo": "mediodia",
+   "inicio": "2026-12-28T21:32:57Z",
+   "fin": null,
+   "resultado": "en_curso",
    "clase": null,
    "firma": null,
-   "codigo": "865e756cd78e5753496f1ec03f735d8ff9658816"
-  },
-  {
-   "run": 52194225492,
-   "intento": 1,
-   "sha": "bc04aa82e762c9a346adb6191e26f91206dbc96f",
-   "motivo": "cadena",
-   "inicio": "2026-12-28T02:43:50Z",
-   "fin": "2026-12-28T06:23:18Z",
-   "resultado": "fallido",
-   "clase": "corte",
-   "firma": null,
-   "codigo": "865e756cd78e5753496f1ec03f735d8ff9658816"
-  },
-  {
-   "run": 52258076112,
-   "intento": 1,
-   "sha": "667e734661e8c72d358c4092100a92bacc289e1a",
-   "motivo": "manual",
-   "inicio": "2026-12-28T08:52:56Z",
-   "fin": "2026-12-28T11:24:18Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "regla: contratos sin resolver",
-   "codigo": "d414272f1dafed67f87e399eb4b5fb43db44b53c"
-  },
-  {
-   "run": 52289610001,
-   "intento": 1,
-   "sha": "3332acab1a2c3cff675820ae3d4bdf1c4b29db68",
-   "motivo": "manual",
-   "inicio": "2026-12-28T12:06:39Z",
-   "fin": "2026-12-28T14:26:24Z",
-   "resultado": "publicado",
-   "clase": null,
-   "firma": null,
-   "codigo": "2da579e12bc2e1c7d1f51cfd0441fd6f5c8abe5d"
+   "codigo": "724a05383029aea2aad0a736b21f3429c776f9d0"
   }
  ]
 }
