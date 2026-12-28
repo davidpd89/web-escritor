@@ -11,7 +11,9 @@ on:
 concurrency:
   # ADR 0009 (23/12, decisión de David: se prueba lo fusionado en vez de frenar cada PR): sin pull_request, coalesce en
   # main y de noche: un run activo (no se cancela) y como mucho uno pendiente, el del último commit.
-  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  # 28/12: un workflow_dispatch en una rama compartía el grupo de main y el siguiente push lo cancelaba en cola
+  # (run 52341267533): nunca llegaba a correr. Cada rama que no es main va en su propio grupo.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || github.ref == 'refs/heads/main' && 'main' || github.ref }}
   cancel-in-progress: false
 
 # R5-8: el token por defecto del repo es de escritura; en pull_request basta con leer.

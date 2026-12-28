@@ -9,6 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import materializar_generados as mat  # noqa: E402
 
+# Builders de la cadena que escriben en la raíz sin --out/--output: sus rutas también van en la caché de generados.
+SALIDAS_SIN_FLAG = {'build-atlas-pages.py': ('atlas-literario', 'data/atlas-routes-manifest.json')}
+
 
 def _load(name, file):
     spec = importlib.util.spec_from_file_location(name, ROOT / 'scripts' / file)
@@ -199,6 +202,22 @@ jobs:
                     salida = builder[builder.index(flag) + 1]
                     if salida != '.':
                         self.assertIn(salida, rutas, f'{builder[0]} escribe en {salida}/ y la caché no lo lleva')
+        # 28/12 (run 52325056899): build-atlas-pages escribe en la raíz sin --out; con acierto de caché quedaba el
+        # atlas-literario/ del commit (París enlazaba un libro autopublicado) junto al pagefind de la regenerada.
+        nombres = {b[0] for b in mat.BUILDERS}
+        for builder, salidas in SALIDAS_SIN_FLAG.items():
+            self.assertIn(builder, nombres, f'{builder} ya no está en la cadena: quítalo de SALIDAS_SIN_FLAG')
+            for salida in salidas:
+                self.assertIn(salida, rutas, f'{builder} escribe {salida} y la caché no lo lleva')
+
+    def test_salidas_sin_flag_son_las_que_escribe_el_atlas(self):
+        """Si build-atlas-pages empieza a escribir otra ruta, SALIDAS_SIN_FLAG (y la caché) la deben llevar."""
+        import re
+        texto = (ROOT / 'scripts/build-atlas-pages.py').read_text(encoding='utf-8')
+        escritas = set(re.findall(r'outputs\[f?"(?!data/)([^"/{]+)/', texto)) | set(re.findall(r'outputs\["(data/[^"]+)"\]', texto))
+        cubiertas = set(SALIDAS_SIN_FLAG['build-atlas-pages.py']) | {'mapa-del-sitio'}
+        self.assertTrue(escritas, 'no se encontraron salidas en build-atlas-pages.py')
+        self.assertLessEqual(escritas, cubiertas)
 
     def test_fuentes_son_el_cierre_de_imports_de_los_builders(self):
         import ast
