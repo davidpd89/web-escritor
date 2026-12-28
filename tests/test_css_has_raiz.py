@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 # Cuántos quedaban tras quitar los del radar (25/12/2026). Solo puede bajar.
-TOPE_HAS_RAIZ = 9  # 25/12: -105 de v1-identity.css (/autor); -428 de editoriales, noveris, v1-shell, herramientas-index y clubes-samuel
+TOPE_HAS_RAIZ = 6  # 25/12: -105 de v1-identity.css (/autor); -428 de editoriales, noveris, v1-shell, herramientas-index y clubes-samuel
 
 COMENTARIO = re.compile(r"/\*.*?\*/", re.S)
 SUJETO_RAIZ = re.compile(r"^\s*(?:html[^\s>+~]*\s+)?(?:html|body)[^\s>+~,]*:has\(")
