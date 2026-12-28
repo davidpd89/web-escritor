@@ -8791,8 +8791,11 @@ def format_page_books(books, f):
     return [b for b in books if f in book_formats(b)]
 
 
-def first_sentence(text, limit=160):
-    sentence = re.split(r'(?<=[.!?])\s+', text, 1)[0]
+def first_sentence(text, limit=160, minimo=50):
+    """La primera frase; si es muy corta («Haikyu.») se le suman las siguientes hasta que diga algo."""
+    sentence, *resto = re.split(r'(?<=[.!?])\s+', text.strip())
+    while resto and len(sentence) < minimo:
+        sentence += ' ' + resto.pop(0)
     return sentence if len(sentence) <= limit else sentence[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:') + '…'
 
 
@@ -9334,7 +9337,7 @@ def registry_entries(books):
     return [{"id": "reading-book-" + b["id"], "url": url(b), "label": b["titulo"], "shortLabel": b["titulo"], "type": "article", "territory": "recomendaciones", "parentId": "recommendations-hub", "hubId": "recommendations-hub", "discoverability": "secondary", "audience": ["reader"], "jobs": ["buscar-lecturas"], "sourceFile": url(b).lstrip('/') + 'index.html'} for b in books]
 
 
-RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-',
+RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-', 'reading-pantalla-',
              *(f'reading-{o["id"]}-' for o in {**oficios_libro.OFICIOS, **oficios_libro.PANTALLA}.values()))  # un oficio nuevo entra solo
 
 

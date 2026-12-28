@@ -38,7 +38,7 @@ class RegistroIdempotente(unittest.TestCase):
 
     def test_lo_que_deja_de_generarse_no_se_arrastra(self):
         # Sagas, categorías y «parecidos» que salen: declaradas como retiradas, sin página ni sitemap.
-        ids = ['reading-saga-x', 'reading-category-x', 'reading-parecidos-x']
+        ids = ['reading-saga-x', 'reading-category-x', 'reading-parecidos-x', 'reading-pantalla-x']
         for e in builder.merge_registry([_e(i, sourceFile='recomendaciones/x/index.html') for i in ids], []):
             self.assertEqual((e['status'], e['sourceFile'], e['sitemap']), ('deprecated', '', False), e['id'])
 
@@ -49,6 +49,15 @@ class RegistroIdempotente(unittest.TestCase):
         sueltas = [e['id'] for e in entradas if e['id'].startswith('reading-') and e['id'] not in fijas
                    and not e['id'].startswith(builder.GENERATED_ID_PREFIXES)]
         self.assertEqual(sueltas, [])
+
+    def test_la_descripcion_no_se_queda_en_una_frase_minima(self):
+        # 28/12: «Haikyu. …» dejaba la descripción de la página en «Haikyu.».
+        texto = 'Haikyu. El manga de Haruichi Furudate sobre voleibol tiene serie y películas. ' + 'Otra frase más. ' * 12
+        self.assertEqual(builder.first_sentence(texto), 'Haikyu. El manga de Haruichi Furudate sobre voleibol tiene serie y películas.')
+        self.assertEqual(builder.first_sentence('Corta.'), 'Corta.')
+        larga = 'Una primera frase con todo lo que hace falta para entender la página. Y otra.'
+        self.assertEqual(builder.first_sentence(larga), larga[:-7].strip())
+        self.assertLessEqual(len(builder.first_sentence('Haikyu. ' + 'palabra ' * 60)), 160)
 
     def test_ningun_id_repetido(self):
         generadas = [_e('reading-book-a'), _e('reading-autores-creditos-fotos')]

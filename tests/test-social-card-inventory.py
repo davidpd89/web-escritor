@@ -18,7 +18,7 @@ with tempfile.TemporaryDirectory() as tmp:
     assert m.html_inventory(root) == [root / 'public.html']
     (root / 'scratch.html').write_text('<html></html>')
     (root / '.git').write_text('gitdir: worktree')
-    with patch.object(m.subprocess, 'run', return_value=SimpleNamespace(stdout=b'public.html\0')) as git:
+    with patch.object(m.arbol_publicado, 'run', return_value=SimpleNamespace(stdout=b'public.html\0')) as git:
         assert m.html_inventory(root) == [root / 'public.html']
         assert '-z' in git.call_args.args[0]
 # Portadas en el almacén externo (#1588): no están en el checkout; el despliegue reescribe la ruta a la URL del almacén.
