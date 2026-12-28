@@ -333,7 +333,7 @@ class FormatBoxTest(unittest.TestCase):
 
     def test_real_catalogue_has_no_catch_all_type(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        m.index_categories(data)  # sin el índice recalcula las categorías en cada libro (minutos)
+        m.index_categories(data, reparto=False)  # sin el índice recalcula las categorías en cada libro (minutos)
         self.addCleanup(setattr, m, 'CATEGORY_INDEX', None)
         groups = {m.book_group(m.categories(data, b)) for b in data['libros'] if b['estado'] == 'publicado'}
         self.assertNotIn('otros', groups)

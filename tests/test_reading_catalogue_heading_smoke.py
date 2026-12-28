@@ -23,7 +23,7 @@ class CatalogueHeadingSmoke(unittest.TestCase):
         builder=module('catalogue_heading_builder','build-reading-catalogue.py')
         checker=module('catalogue_heading_checker','check-heading-structure.py')
         data=reading_catalogue_store.load(ROOT/'data/reading-catalogue.json')
-        builder.index_categories(data)
+        builder.index_categories(data, reparto=False)
         books=builder.published_books(data)[:8]
         template=(ROOT/'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         scratch=ROOT/'.ci'

@@ -23,7 +23,7 @@ class RelatedBooksTest(unittest.TestCase):
         cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         cls.books = [b for b in cls.data['libros'] if portada_provisional.en_la_web(b)]
         cls.by_url = {builder.url(b): b for b in cls.books}
-        builder.index_categories(cls.data)  # sin índice, cada ficha recorre todas las relaciones: minutos
+        builder.index_categories(cls.data, reparto=True)  # sin índice, cada ficha recorre todas las relaciones: minutos
         # Dos recorridos del catálogo entero pedían el mismo ranking por libro (2N); los datos no cambian entre
         # tests, así que se calcula una vez (CI-019 de la auditoría de Actions, 177 s el fichero en #1881).
         cls._related_cache = {}

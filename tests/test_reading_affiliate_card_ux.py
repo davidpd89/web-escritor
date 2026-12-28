@@ -44,6 +44,7 @@ class AffiliateNavigationTest(unittest.TestCase):
         cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         cls.books = builder.validate(cls.data, ROOT)
+        builder.index_categories(cls.data, reparto=False)  # pinta unas pocas fichas: índice sin reparto (minutos)
         cls.imported = next(b for b in cls.books if b["id"].startswith("isbn-"))
         # Segundo libro de la carga, con fecha de publicación (no hay libros hechos a mano).
         cls.dated = next(b for b in cls.books if b["id"] != cls.imported["id"] and b.get("fecha_publicacion"))

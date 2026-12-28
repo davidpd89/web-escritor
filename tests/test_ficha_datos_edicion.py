@@ -77,7 +77,7 @@ class FichaRenderizada(unittest.TestCase):
     def setUpClass(cls):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         cls.data = data
-        m.index_categories(data)  # sin el índice, cada ficha recalcula los parecidos de todo el catálogo (minutos)
+        m.index_categories(data, reparto=True)  # sin el índice, cada ficha recalcula los parecidos de todo el catálogo (minutos)
         cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         cls.original = next(b for b in data['libros'] if b['estado'] == 'publicado' and b.get('isbn13') and m.amazon_destination(b))
 

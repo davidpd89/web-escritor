@@ -720,11 +720,18 @@ def source_linkable(u):
 # Índice libro → categorías que main() activa solo mientras pinta: sin él, cada ficha recorre todas las relaciones
 # por cada libro afín y el coste crece con el cubo del catálogo. Fuera de main() (tests) se calcula al vuelo.
 CATEGORY_INDEX = None
+# False: solo lo que necesita cada ficha, sin lo que se decide mirando todo el catálogo: los afines salen de _related_base,
+# sin reparto recíproco, y no hay piloto «Esta edición en datos».
+REPARTO = True
 
 
-def index_categories(data):
-    """Activa el índice para `data` (main() y los tests que pintan el catálogo real). Mutar data después lo invalida."""
-    global CATEGORY_INDEX
+def index_categories(data, reparto=True):
+    """Activa el índice para `data` (main() y los tests que pintan el catálogo real). Mutar data después lo invalida.
+
+    `reparto=False` es para quien pinta unas pocas fichas: el reparto recíproco calcula los afines de TODOS los libros
+    antes de pintar la primera (28/12: 45.887; varios contratos tardaban de 4 a 9 min cada uno solo por eso)."""
+    global CATEGORY_INDEX, REPARTO
+    REPARTO = reparto
     index = {}
     for r in data['libro_categorias']:
         index.setdefault(r['libro_id'], set()).add(r['categoria_id'])
@@ -4790,7 +4797,8 @@ def isbn_facts_block(data, b, _pilot=False):
     Formato, páginas y fecha; otras ediciones del mismo título; lugar en la saga y en su orden de lectura; dos libros
     parecidos con el motivo que ya usa el carrusel. Cada frase se omite si falta su dato; sin dos datos no hay bloque."""
     if not _pilot:
-        return pilot_blocks(data).get(b['id'], '') if catalogue_cache(data) is not None else ''
+        # Sin reparto (pocas fichas) tampoco se elige el piloto: pinta los bloques de cientos de libros para escoger.
+        return pilot_blocks(data).get(b['id'], '') if REPARTO and catalogue_cache(data) is not None else ''
     facts = []
     kind = (b.get('edicion') or '').split(' · ')[0]
     own = [x for x in (kind and 'formato: ' + kind.lower(), b.get('numero_paginas') and etiqueta_paginas(b['numero_paginas']),
@@ -4817,7 +4825,7 @@ def isbn_facts_block(data, b, _pilot=False):
         facts.append(f"<p>{esc(display_title(b['titulo']))} forma parte de la serie «{esc(amazon_saga_name(b))}».</p>")
     pool = related_pool(data)
     if CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and b['id'] in pool['cats']:
-        near = related_reciprocal(data, pool)[b['id']][0][:2]
+        near = related_final(data, b, pool)[0][:2]
         if len(near) == 2:
             facts.append('<p>Si te gusta ' + esc(display_title(b['titulo'])) + ', compara con ' + ' y '.join('<a href="' + url(x) + '">' + esc(display_title(x['titulo'])) + '</a>' for x in near) + '.</p>')
     return detail_question('Esta edición en datos', ''.join(facts), 'catalogue-isbn-facts') if len(facts) >= 2 else ''
@@ -5411,6 +5419,11 @@ def amazon_related(data, book, tope=AMAZON_RELATED_MAX):
     return out
 
 
+def related_final(data, book, pool):
+    """Afines de una ficha con el índice activo: los del reparto recíproco o, con REPARTO en False, solo los suyos."""
+    return related_reciprocal(data, pool)[book['id']] if REPARTO else _related_base(data, book)
+
+
 CAROUSEL_MIN, CAROUSEL_MAX = 5, 12  # con menos de cinco portadas el hueco queda a medio llenar
 
 
@@ -5418,7 +5431,7 @@ def related_ranked(data, book, amazon):
     """[(libro, motivo)] del reparto por categorías, con los de Amazon delante y sin los del carrusel del autor."""
     pool=related_pool(data)
     indexed=CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and book['id'] in pool['cats']
-    ranked,(authors,weight,mine)=(related_reciprocal(data,pool)[book['id']] if indexed else _related_base(data,book))
+    ranked,(authors,weight,mine)=(related_final(data,book,pool) if indexed else _related_base(data,book))
     ranked=[(None,related_reason(data,candidate,authors,weight,mine),candidate) for candidate in ranked]
     if amazon:
         taken={related_work(c) for _,_,c in amazon}  # por obra: el resto podía traer otra edición de la misma

@@ -28,7 +28,7 @@ class CatalogueGEO(unittest.TestCase):
         cls.books = builder.validate(cls.data, ROOT)
         # Como main(): tras validate se activa el índice. Sin él cada ficha recalculaba los derivados de todo el
         # catálogo y la clase pasaba de 900 s con 24.000 libros (carga 51472105310).
-        builder.index_categories(cls.data)
+        builder.index_categories(cls.data, reparto=False)
 
     def graph(self, b):
         html = builder.render_book(self.data, b, self.template)
@@ -152,7 +152,7 @@ class EditionMetaWithoutSynopsis(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
-        builder.index_categories(cls.data)
+        builder.index_categories(cls.data, reparto=False)
         cls.books = [b for b in cls.data['libros'] if b['estado'] == 'publicado'
                      and not builder.has_real_synopsis(b) and b.get('autores') and b.get('isbn13')]
 

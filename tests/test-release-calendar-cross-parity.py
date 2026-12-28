@@ -159,6 +159,7 @@ class ReleaseCalendarCrossParity(unittest.TestCase):
         template = (
             ROOT / 'scripts/templates/reading-catalogue.html.tmpl'
         ).read_text(encoding='utf-8')
+        builder.index_categories(data, reparto=False)  # pinta unas pocas fichas: índice sin reparto (minutos)
         html = builder.render_book(data, published_book, template)
         self.assertEqual(
             len(calendar_links(html)), 1,

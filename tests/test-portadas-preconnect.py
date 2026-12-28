@@ -33,6 +33,7 @@ assert 'crossorigin' not in found[0], 'el preconnect de imágenes va sin crossor
 assert template.index(found[0]) < template.index('rel="stylesheet"'), 'el preconnect va antes de las hojas de estilo'
 
 data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+m.index_categories(data, reparto=False)  # sin índice, pintar una ficha rehace los derivados de todo el catálogo (6 min)
 book = next(b for b in data['libros'] if b['estado'] == 'publicado')
 assert len(preconnects(m.render_book(data, book, template))) == 1, 'la ficha generada lleva el preconnect'
 assert len(preconnects(m.render_hub(data, [book], template))) == 1, 'el listado generado lleva el preconnect'

@@ -451,6 +451,7 @@ class Ficha(unittest.TestCase):
         cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         cls.libro = next(b for b in cls.data['libros'] if b['estado'] == 'publicado' and b.get('isbn13'))
+        bc.index_categories(cls.data, reparto=False)  # pinta unas pocas fichas: índice sin reparto (minutos)
 
     def tearDown(self):
         bc.READER_REVIEWS.clear()
