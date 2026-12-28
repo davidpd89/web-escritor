@@ -230,6 +230,7 @@ jobs:
             "$perfiles=solo"                                                      # 137 s
             'node qa/reading-catalogue-v2-browser.mjs'                            # 61 s
             "$q node qa/catalogue-pagination-shareable-url.mjs"                   # 47 s
+            "$q node qa/reading-catalogue-atras-browser.mjs"                      # 30 s
             "$perfiles=generos"                                                   # 34 s
             'node qa/reading-novedades-browser.mjs'                               # 30 s
             "$q node qa/catalogue-random-walk.mjs"                                # 28 s

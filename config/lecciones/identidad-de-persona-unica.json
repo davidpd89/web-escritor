@@ -1,0 +1,12 @@
+{
+  "id": "identidad-de-persona-unica",
+  "clase": "cada pagina inventa la identidad de lo que nombra",
+  "invariante": "Una persona lleva el mismo @id en todas sus paginas: el de su ficha de autor o, sin ella, el de su primer oficio con pagina (persona_jsonld). Las palabras de los nombres de data/reading-pantalla.json no son faltas de tilde, y sus titulos se reparan en el unico lector (obras_pantalla.leer). El 28/12 Check content indexes estuvo en rojo en main todo el dia por 114 personas partidas, Frances de la Tour y Corazon de tinta.",
+  "control": [
+    "scripts/build-reading-catalogue.py",
+    "scripts/obras_pantalla.py",
+    "scripts/check-copy-tildes.py",
+    "tests/test_identidad_persona.py"
+  ],
+  "estado": "automatica"
+}

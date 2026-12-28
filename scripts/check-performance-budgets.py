@@ -143,6 +143,10 @@ def metric_bucket(path: Path) -> str:
 
 
 TEXT_SUFFIXES = {".css", ".js", ".mjs", ".json", ".html", ".svg", ".txt", ".xml"}
+# Lo publicado va minificado (minificar_assets.py): los comentarios no se descargan. Contarlos empujaba a borrar la
+# explicación del código para caber (28/12/2026: 1.602 bytes nuevos en el catálogo, 767 de código).
+_JS_COMMENTS = re.compile(rb"^[ \t]*//.*\n?", re.MULTILINE)
+COMMENT_LINES = {".js": _JS_COMMENTS, ".mjs": _JS_COMMENTS, ".css": re.compile(rb"^[ \t]*/\*.*?\*/[ \t]*\n?", re.MULTILINE | re.DOTALL)}
 
 
 def served_size(path: Path) -> int:
@@ -155,9 +159,12 @@ def served_size(path: Path) -> int:
     reason -- a budget nobody can run before pushing is a budget that only
     ever fails after the fact. Binary assets are read as-is.
     """
-    if path.suffix.lower() not in TEXT_SUFFIXES:
+    suffix = path.suffix.lower()
+    if suffix not in TEXT_SUFFIXES:
         return path.stat().st_size
-    return len(path.read_bytes().replace(b"\r\n", b"\n"))
+    data = path.read_bytes().replace(b"\r\n", b"\n")
+    comments = COMMENT_LINES.get(suffix)
+    return len(comments.sub(b"", data) if comments else data)
 
 
 def metrics_for(files: list[Path]) -> dict[str, int]:

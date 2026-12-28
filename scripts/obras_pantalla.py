@@ -3,6 +3,8 @@
 Lo usan la construcción (página de cada obra) y scripts/reading-screen-texts.py (su texto propio): con dos cuentas distintas,
 un texto podía quedarse sin página.
 """
+import functools
+import importlib.util
 import json
 import re
 import unicodedata
@@ -28,9 +30,24 @@ def corto(titulo):
     return re.sub(r'(?:[(\[:]| - | n[º.]).*', '', titulo).strip(' .,') or titulo
 
 
+@functools.lru_cache(maxsize=1)
+def _tildes():
+    spec = importlib.util.spec_from_file_location('tildes_pantalla', Path(__file__).resolve().parent / 'check-copy-tildes.py')
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+    return modulo.restore_accents
+
+
 def leer(root):
+    """Los datos, con las tildes que Wikidata se come en el nombre de la obra y el título de cada pieza («Corazon de tinta» dejó
+    en rojo «Check content indexes» el 28/12). Todo el que lea el fichero pasa por aquí. Ni personas, ni papeles, ni discos."""
     ruta = Path(root) / DATOS
-    return json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else {'libros': {}, 'obras': {}}
+    datos = json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else {'libros': {}, 'obras': {}}
+    for obra in datos['obras'].values():
+        for cosa, campo in ((obra, 'nombre'), *((x, 'titulo') for x in obra.get('piezas') or ())):
+            if cosa.get(campo):
+                cosa[campo] = _tildes()(cosa[campo])
+    return datos
 
 
 def grupos(books, datos):

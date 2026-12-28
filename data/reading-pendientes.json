@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "pendientes": [
+  {
+   "libro": "isbn-9781944586591",
+   "regla": "tests/test-reading-amazon-primary-destination-parity.py",
+   "motivo": "contrato de datos py: AssertionError: recomendaciones/libros/la-evangelizacion-como-toda-la-iglesia-habla-de-jesus-edificando-iglesias-s-9781944586591/index.html: compra esperada 'https://www.amazon.es/dp/B0DNLMDZ5M?tag=davidporto-21&language=es_ES'; destinos en",
+   "desde": "2026-12-28"
+  },
+  {
+   "libro": "isbn-9788408319733",
+   "regla": "tests/test-reading-amazon-edition-links-parity.py",
+   "motivo": "contrato de datos py: recomendaciones/libros/primer-amor-heart-bones-bestseller-9788408319733/index.html: audiolibro: falta el enlace exacto https://www.amazon.es/dp/B08N2WPLBB?tag=davidporto-21",
+   "desde": "2026-12-28"
+  },
+  {
+   "libro": "isbn-9788410391567",
+   "regla": "tests/test-reading-amazon-edition-links-parity.py",
+   "motivo": "contrato de datos py: recomendaciones/libros/tan-solo-amigos-titania-fresh-9788410391567/index.html: audiolibro: falta el enlace exacto https://www.amazon.es/dp/B0FCYV8JFK?tag=davidporto-21",
+   "desde": "2026-12-28"
+  },
+  {
+   "libro": "isbn-9788411004886",
+   "regla": "tests/test-reading-amazon-edition-links-parity.py",
+   "motivo": "contrato de datos py: recomendaciones/libros/la-primera-salva-historia-de-la-independencia-de-los-estados-unidos-9788411004886/index.html: audiolibro: falta el enlace exacto https://www.amazon.es/dp/B07YX84F6K?tag=davidporto-21",
+   "desde": "2026-12-28"
+  },
+  {
+   "libro": "isbn-9788419509567",
+   "regla": "tests/test-reading-amazon-edition-links-parity.py",
+   "motivo": "contrato de datos py: -ricas-recetas-y-rituales-para-compartir-con-la-gente-que-quieres-neop-9788419509567/index.html: audiolibro: falta el enlace exacto https://www.amazon.es/dp/B0FKTS313Q?tag=davidporto-21",
+   "desde": "2026-12-28"
+  },
+  {
+   "libro": "isbn-9788421681794",
+   "regla": "tests/test-reading-amazon-edition-links-parity.py",
+   "motivo": "contrato de datos py: recomendaciones/libros/junie-b-jones-granjera-castellano-a-partir-de-6-anos-personajes-y-series-ju-9788421681794/index.html: audiolibro: falta el enlace exacto https://www.amazon.es/dp/B08QSNBJNR?tag=davidporto-21",
+   "desde": "2026-12-28"
+  },
+  {
+   "libro": "isbn-9788466683722",
+   "regla": "tests/test-reading-amazon-edition-links-parity.py",
+   "motivo": "contrato de datos py: recomendaciones/libros/el-secreto-de-villa-carlotta-ediciones-b-9788466683722/index.html: audiolibro: falta el enlace exacto https://www.amazon.es/dp/B0HTW2GDVJ?tag=davidporto-21",
+   "desde": "2026-12-28"
+  },
+  {
+   "libro": "isbn-9788467081718",
+   "regla": "tests/test-reading-amazon-edition-links-parity.py",
+   "motivo": "contrato de datos py: recomendaciones/libros/la-pelirroja-de-auschwitz-novela-historica-9788467081718/index.html: audiolibro: falta el enlace exacto https://www.amazon.es/dp/B09XSHX5VN?tag=davidporto-21",
+   "desde": "2026-12-28"
+  },
+  {
+   "libro": "isbn-9788492649037",
+   "regla": "tests/test-reading-amazon-edition-links-parity.py",
+   "motivo": "contrato de datos py: recomendaciones/libros/el-tesoro-de-sierra-madre-154-narrativa-del-acantilado-9788492649037/index.html: audiolibro: falta el enlace exacto https://www.amazon.es/dp/B0DKPDF3WZ?tag=davidporto-21",
+   "desde": "2026-12-28"
+  }
+ ]
+}

@@ -39,7 +39,7 @@ import mojibake  # noqa: E402
 import orden_sagas  # noqa: E402
 import reading_normalizar  # noqa: E402
 import reading_titulos_tildes  # noqa: E402
-from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, price_outliers  # noqa: E402
+from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, price_outliers, subir_revision  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
@@ -366,7 +366,8 @@ def detecta_precios(book, hoy=None):
 
 def repara_precios(book, ctx, hoy=None):
     """Un precio que no es de fiar se retira (la oferta sigue, sin precio, hasta que el barrido traiga otro) y las
-    fechas se acotan: verificación ≤ revisión ≤ hoy. Nunca se inventa un precio."""
+    fechas se acotan: verificación ≤ revisión ≤ hoy, subiendo la revisión (el precio se comprobó ese día: bajar su fecha
+    perdía un dato cierto). Nunca se inventa un precio."""
     hoy = hoy or date.today()
     cambios = 0
     revision = _fecha(book.get('precios_amazon_revision'))
@@ -375,8 +376,8 @@ def repara_precios(book, ctx, hoy=None):
         cambios += 1
     for opcion in _ofertas_con_precio(book):
         comprobada = _fecha(opcion.get('fecha_verificacion'))
-        if comprobada and revision and comprobada > revision:
-            opcion['fecha_verificacion'] = revision.isoformat()
+        if comprobada and comprobada > hoy:
+            opcion['fecha_verificacion'] = hoy.isoformat()
             cambios += 1
         precio = opcion['precio_centimos']
         if precio_de_socio_audible(opcion.get('formato'), precio, opcion.get('precio_referencia_centimos')):
@@ -388,7 +389,8 @@ def repara_precios(book, ctx, hoy=None):
             opcion.pop('precio_centimos')
             opcion.pop('precio_referencia_centimos', None)  # una referencia sin precio no se puede mostrar
             cambios += 1
-    return cambios + len(drop_price_outliers(book))  # precio de revendedor: la oferta sigue, sin precio
+    cambios += len(drop_price_outliers(book))  # precio de revendedor: la oferta sigue, sin precio
+    return cambios + subir_revision(book)
 
 
 # --- fecha de publicación imposible (15/12/2026) ------------------------------------------------------------------
