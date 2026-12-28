@@ -414,6 +414,28 @@ class UnirFichasTest(unittest.TestCase):
         self.assertEqual(self.unir(b, [{'slug': 'a'}], toca), [{'slug': 'a'}])
         self.assertEqual(self.unir(b, toca, [{'slug': 'a'}]), [{'slug': 'a'}])
 
+    def test_lo_que_solo_vale_junto_sale_de_un_solo_lado(self):
+        def amazon(dia, *libros):
+            return {'slug': 'a', 'amazon_leido': f'2026-12-{dia}', 'amazon_libros': list(libros),
+                    'amazon_libro_popular': libros[0]}
+        b, m, r = amazon(20, 'a', 'b'), amazon(27, 'a', 'd'), amazon(28, 'c', 'a', 'b')
+        self.assertEqual(self.unir([b], [m], [r]), [r])
+        self.assertEqual(self.unir([b], [r], [m]), [r])
+        yo = {'slug': 'a', 'wikidata': 'Q1', 'nacimiento': '1950', 'pais': 'Chile', 'pais_wikidata': 'Q298'}
+        otro = {'slug': 'a', 'wikidata': 'Q2', 'nacimiento': '1801', 'fallecimiento': '1870'}
+        self.assertEqual(self.unir([{'slug': 'a'}], [yo], [otro]), [yo])
+        en_main, en_rama = {'nacimiento': '1951'}, {'pais': 'Perú', 'pais_wikidata': 'Q419'}
+        self.assertEqual(self.unir([yo], [yo | en_main], [yo | en_rama]), [yo | en_main | en_rama])
+
+    def test_los_sellos_unidos_en_la_rama_conservan_su_redireccion(self):
+        def js(*retiradas, **sello):
+            return rr.catalogue_store.dumps({'editoriales': [{'slug': 'a', **sello}], 'schema_version': 1,
+                                             'retiradas': [{'url': u, 'sustituidaPor': ['/a/']} for u in retiradas]})
+        salida = json.loads(rr.unir_fichas('data/reading-publishers.json', js('/v/'), js('/v/', '/m/', grupo='G'),
+                                           js('/v/', '/r/')))
+        self.assertEqual([x['url'] for x in salida['retiradas']], ['/v/', '/m/', '/r/'])
+        self.assertEqual(salida['editoriales'], [{'slug': 'a', 'grupo': 'G'}])
+
     def test_lo_que_no_tiene_esa_forma_lo_decide_una_persona(self):
         self.assertIsNone(rr.unir_fichas(self.RUTA, None, self.js(), self.js()))
         self.assertIsNone(rr.unir_fichas(self.RUTA, '{}', self.js(), self.js()))

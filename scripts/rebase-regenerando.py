@@ -322,11 +322,30 @@ FICHAS_EN_LISTA = {
 }
 
 
+# Campos de un autor que solo valen juntos: mezclar los de dos lecturas da una ficha que el catálogo rechaza (el libro
+# más popular es el primero de `amazon_libros`; un país sin su QID) o la vida de otra persona.
+_PAREJAS = ('nacimiento', 'fallecimiento'), ('pais', 'pais_wikidata')
+_BIOGRAFIA = 'biografia_breve', 'biografia_fuente_url', 'biografia_fuente_nombre', 'biografia_fecha_revision'
+_IDENTIDAD = ('wikidata', 'wikidata_descripcion', 'identificadores', 'foto', 'lugar_nacimiento', *_PAREJAS[0],
+              *_PAREJAS[1], *_BIOGRAFIA)
+
+
+def _bloques(antes: dict, main: dict, rama: dict) -> list[list[str]]:
+    """Campos de la ficha agrupados por lo que se decide junto: la lectura de Amazon entera; la identidad entera si los
+    lados no hablan de la misma persona de Wikidata y, si es la misma, cada pareja y la biografía."""
+    campos = sorted(antes.keys() | main.keys() | rama.keys())
+    grupos = [[x for x in campos if x.startswith('amazon_')],
+              *([_IDENTIDAD] if main.get('wikidata') != rama.get('wikidata') else [*_PAREJAS, _BIOGRAFIA])]
+    juntos = [[x for x in campos if x in grupo] for grupo in grupos]
+    sueltos = set(campos).difference(*juntos)
+    return [grupo for grupo in juntos if grupo] + [[x] for x in campos if x in sueltos]
+
+
 def unir_fichas(ruta: str, base: str | None, main: str | None, rama: str | None) -> str | None:
     """Autores, sellos y perfiles retirados tocados por los dos lados: ficha a ficha y campo a campo.
 
-    Lo que cambió un solo lado se toma de él. Si chocan, vale main; las listas se unen (las fuentes, una por enlace) y
-    la fecha de verificación es la más reciente. Una ficha retirada en un lado no vuelve aunque el otro la tocara: su
+    Lo que cambió un solo lado se toma de él. Si chocan, vale main; las listas se unen (las fuentes, una por enlace), la
+    fecha de verificación es la más reciente y lo que solo vale junto (`_bloques`) sale entero de un lado. Una ficha retirada en un lado no vuelve aunque el otro la tocara: su
     página ya redirige a otra. None si no tiene esa forma."""
     lista, clave = FICHAS_EN_LISTA[ruta]
     if base is None or main is None or rama is None:
@@ -348,20 +367,25 @@ def unir_fichas(ruta: str, base: str | None, main: str | None, rama: str | None)
                 out.append(m.get(i) or r[i])
             continue
         antes, ficha = b.get(i, {}), dict(m[i])
-        for campo in antes.keys() | m[i].keys() | r[i].keys():
-            vb, vm, vr = (x.get(campo, NO_ESTA) for x in (antes, m[i], r[i]))
+        for bloque in _bloques(antes, m[i], r[i]):
+            vb, vm, vr = ([x.get(campo, NO_ESTA) for campo in bloque] for x in (antes, m[i], r[i]))
             if vr == vb or vr == vm:
                 continue
+            nuevo = vm
             if vm == vb:
-                ficha[campo] = vr
-            elif isinstance(vm, list) and isinstance(vr, list):
-                ficha[campo] = _unir_lista(vb if isinstance(vb, list) else [], vm, vr, por='url')
-            elif campo == 'fecha_verificacion' and isinstance(vm, str) and isinstance(vr, str):
-                ficha[campo] = max(vm, vr)
-            if ficha.get(campo) is NO_ESTA:
-                ficha.pop(campo)
+                nuevo = vr
+            elif 'amazon_leido' in bloque:
+                nuevo = vr if str(r[i].get('amazon_leido', '')) > str(m[i].get('amazon_leido', '')) else vm
+            elif len(bloque) == 1 and isinstance(vm[0], list) and isinstance(vr[0], list):
+                nuevo = [_unir_lista(vb[0] if isinstance(vb[0], list) else [], vm[0], vr[0], por='url')]
+            elif bloque == ['fecha_verificacion'] and isinstance(vm[0], str) and isinstance(vr[0], str):
+                nuevo = [max(vm[0], vr[0])]
+            ficha.update(zip(bloque, nuevo))
+        ficha = {campo: v for campo, v in ficha.items() if v is not NO_ESTA}
         out.append(ficha)
     salida = {**lados[1], lista: out}
+    if lista != 'retiradas' and any('retiradas' in x for x in lados):  # las direcciones viejas de los sellos unidos
+        salida['retiradas'] = _unir_lista(*(x.get('retiradas') for x in lados), por='url')
     escribir = next((e for e in _escritores() if e(lados[1]) == main.replace('\r\n', '\n')), catalogue_store.dumps)
     texto = escribir(salida)
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
