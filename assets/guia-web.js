@@ -299,6 +299,7 @@
     observadorAviso?.disconnect();
     observadorAviso = null;
     aviso?.remove();
+    document.documentElement.removeAttribute('data-guia-aviso');
     aviso = null;
     if (boton) boton.hidden = false;
   };
@@ -433,6 +434,8 @@
     });
     if (boton) boton.hidden = true; // el aviso ocupa su sitio
     document.body.append(aviso);
+    // El CSS aparta lo que el aviso taparía con esta marca: un :has() en body recalcula la página entera a cada cambio.
+    document.documentElement.setAttribute('data-guia-aviso', document.querySelector('.catalogue-layout') ? 'catalogo' : '');
     // Si cambia su caja (fuente cargada, zoom, texto), se vuelve a comprobar el foco.
     if (typeof ResizeObserver === 'function') {
       observadorAviso = new ResizeObserver(() => recolocar(aviso));

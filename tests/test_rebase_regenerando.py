@@ -382,6 +382,88 @@ class UnirLibrosTest(unittest.TestCase):
         self.assertIsNone(rr.unir_libros(None, '[]', '[]'))
 
 
+class UnirFichasTest(unittest.TestCase):
+    """28/12 (#3376, run 52365196293): el barrido de precios y una tanda de Amazon tocaron autores distintos."""
+    RUTA = 'data/reading-authors.json'
+
+    @staticmethod
+    def js(*autores):
+        return rr.catalogue_store.dumps({'autores': list(autores), 'schema_version': 1})
+
+    def unir(self, b, m, r):
+        return json.loads(rr.unir_fichas(self.RUTA, self.js(*b), self.js(*m), self.js(*r)))['autores']
+
+    def test_cada_lado_aporta_lo_suyo_y_las_altas_de_los_dos(self):
+        b = [{'slug': 'a', 'descripcion': 'v'}, {'slug': 'b', 'descripcion': 'v'}]
+        m = [{'slug': 'a', 'descripcion': 'v', 'amazon_autor_id': 'M'}, {'slug': 'b', 'descripcion': 'v'}, {'slug': 'm'}]
+        r = [{'slug': 'a', 'descripcion': 'r'}, {'slug': 'b', 'descripcion': 'v'}, {'slug': 'r'}]
+        self.assertEqual(self.unir(b, m, r), [{'slug': 'a', 'descripcion': 'r', 'amazon_autor_id': 'M'},
+                                              {'slug': 'b', 'descripcion': 'v'}, {'slug': 'm'}, {'slug': 'r'}])
+
+    def test_si_chocan_vale_main_una_fuente_por_enlace_y_la_fecha_mas_reciente(self):
+        def ficha(texto, dia, *fuentes):
+            return {'slug': 'a', 'descripcion': texto, 'fecha_verificacion': f'2026-12-{dia}',
+                    'fuentes': [{'titulo': t, 'url': u} for t, u in fuentes]}
+        salida = self.unir([ficha('b', 20, ('T', 'u1'), ('V', 'u2'))], [ficha('m', 27, ('T main', 'u1'), ('V', 'u2'))],
+                           [ficha('r', 28, ('T rama', 'u1'), ('N', 'u3'))])
+        self.assertEqual(salida, [ficha('m', 28, ('T main', 'u1'), ('N', 'u3'))])
+
+    def test_una_ficha_retirada_no_vuelve(self):
+        b = [{'slug': 'a'}, {'slug': 'z', 'n': 1}]
+        toca = [{'slug': 'a'}, {'slug': 'z', 'n': 2}]
+        self.assertEqual(self.unir(b, [{'slug': 'a'}], toca), [{'slug': 'a'}])
+        self.assertEqual(self.unir(b, toca, [{'slug': 'a'}]), [{'slug': 'a'}])
+
+    def test_lo_que_solo_vale_junto_sale_de_un_solo_lado(self):
+        def amazon(dia, *libros):
+            return {'slug': 'a', 'amazon_leido': f'2026-12-{dia}', 'amazon_libros': list(libros),
+                    'amazon_libro_popular': libros[0]}
+        b, m, r = amazon(20, 'a', 'b'), amazon(27, 'a', 'd'), amazon(28, 'c', 'a', 'b')
+        self.assertEqual(self.unir([b], [m], [r]), [r])
+        self.assertEqual(self.unir([b], [r], [m]), [r])
+        yo = {'slug': 'a', 'wikidata': 'Q1', 'nacimiento': '1950', 'pais': 'Chile', 'pais_wikidata': 'Q298'}
+        otro = {'slug': 'a', 'wikidata': 'Q2', 'nacimiento': '1801', 'fallecimiento': '1870'}
+        self.assertEqual(self.unir([{'slug': 'a'}], [yo], [otro]), [yo])
+        en_main, en_rama = {'nacimiento': '1951'}, {'pais': 'Perú', 'pais_wikidata': 'Q419'}
+        self.assertEqual(self.unir([yo], [yo | en_main], [yo | en_rama]), [yo | en_main | en_rama])
+
+    def test_los_sellos_unidos_en_la_rama_conservan_su_redireccion(self):
+        def js(*retiradas, **sello):
+            return rr.catalogue_store.dumps({'editoriales': [{'slug': 'a', **sello}], 'schema_version': 1,
+                                             'retiradas': [{'url': u, 'sustituidaPor': ['/a/']} for u in retiradas]})
+        salida = json.loads(rr.unir_fichas('data/reading-publishers.json', js('/v/'), js('/v/', '/m/', grupo='G'),
+                                           js('/v/', '/r/')))
+        self.assertEqual([x['url'] for x in salida['retiradas']], ['/v/', '/m/', '/r/'])
+        self.assertEqual(salida['editoriales'], [{'slug': 'a', 'grupo': 'G'}])
+
+    def test_un_sello_que_se_une_a_otro_arrastra_las_bajas_que_apuntaban_a_el(self):
+        def js(destino, *sellos):
+            return rr.catalogue_store.dumps({'editoriales': [{'slug': s, 'nombre': s} for s in sellos], 'schema_version': 1,
+                                             'retiradas': [{'url': '/a/', 'sustituidaPor': [destino]}]})
+        salida = json.loads(rr.unir_fichas('data/reading-publishers.json', js('/b/', 'b', 'c'), js('/b/', 'b', 'c', 'm'),
+                                           js('/c/', 'c')))
+        self.assertEqual(salida['retiradas'], [{'url': '/a/', 'sustituidaPor': ['/c/']}])
+        self.assertEqual([x['slug'] for x in salida['editoriales']], ['c', 'm'])
+
+    def test_el_mismo_sello_con_dos_grafias_lo_decide_una_persona(self):
+        def js(*sellos):
+            return rr.catalogue_store.dumps({'editoriales': [{'slug': s, 'nombre': n} for s, n in sellos], 'schema_version': 1})
+        ruta, una, otra = 'data/reading-publishers.json', ('editorial-prueba', 'Editorial Prueba'), ('prueba-ediciones', 'Prueba Ediciones')
+        self.assertIsNone(rr.unir_fichas(ruta, js(), js(una), js(otra)))
+        self.assertIsNotNone(rr.unir_fichas(ruta, js(), js(una), js(('otro', 'Otro Sello'))))
+
+    def test_lo_que_no_tiene_esa_forma_lo_decide_una_persona(self):
+        self.assertIsNone(rr.unir_fichas(self.RUTA, None, self.js(), self.js()))
+        self.assertIsNone(rr.unir_fichas(self.RUTA, '{}', self.js(), self.js()))
+        self.assertIsNone(rr.unir_fichas(self.RUTA, self.js(), self.js({'slug': 'a'}, {'slug': 'a'}), self.js()))
+
+    def test_los_ficheros_de_verdad_tienen_esa_forma_y_no_cambian_de_formato(self):
+        for ruta in rr.FICHAS_EN_LISTA:
+            with self.subTest(ruta=ruta):
+                texto = (rr.ROOT / ruta).read_text(encoding='utf-8')
+                self.assertEqual(rr.unir_fichas(ruta, texto, texto, texto), texto)
+
+
 class UnirLugaresTest(unittest.TestCase):
     """28/12 (#3340, run 52245373558): la tanda de textos y el atlas añadieron libros distintos a libros-lugares.json."""
 

@@ -1184,7 +1184,7 @@ def cmd_construir(args) -> int:
         h["ciudad"] = up(h["ciudad"])
         if b and is_city(h["ciudad"]):
             city_books[h["ciudad"]].setdefault(b["id"], {"id": b["id"], "relacion": "ambientado (sinopsis editorial)",
-                                                          "fuente": b.get("sinopsis_fuente_url")})
+                                                          "fuente": b.get("sinopsis_fuente_url") or b.get("fuente_bibliografica_url")})
     # Obras de Wikidata con ciudad de la narración: solo si el catálogo tiene ese título del mismo autor.
     titles = {(title_key(b["titulo"]), name): b for b in books for name in b.get("autores") or []}
     for w in places_data["obras"]:
