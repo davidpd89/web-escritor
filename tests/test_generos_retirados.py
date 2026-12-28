@@ -133,7 +133,8 @@ class AutoresRetiradosTest(unittest.TestCase):
         reglas = tabla(rw.reglas_autores(todos))
         for r in self.RETIRADAS:
             destino = reglas[r['url']]
-            self.assertIn(destino, [h for h in r['sustituidaPor']], r['url'])
+            # Sin herederas (su libro también se retiró) la dirección vieja va al índice de autores.
+            self.assertIn(destino, r['sustituidaPor'] or ['/recomendaciones/autores/'], r['url'])
             self.assertIn(destino.strip('/') + '/index.html', todos)
             self.assertNotIn(destino, reglas, 'sin cadenas: ' + r['url'])
             self.assertEqual(reglas[r['url'].rstrip('/')], destino)

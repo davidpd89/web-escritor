@@ -94,6 +94,28 @@ class RutasTest(unittest.TestCase):
             self.assertEqual(sorted(staged.splitlines()),
                              ['A	rec/nuevo/index.html', 'D	rec/otro/index.html', 'D	rec/viejo/index.html'])
 
+    def test_soltar_deja_fuera_del_commit_lo_que_no_se_publica(self):
+        """#3351: `registrar` preparaba la carpeta entera y lo rechazado seguía en el índice al confirmar."""
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            git(repo, 'init', '-q')
+            git(repo, 'config', 'user.email', 'qa@example.invalid'); git(repo, 'config', 'user.name', 'qa')
+            (repo / 'rec').mkdir()
+            for name in ('viejo.txt', 'borrado.txt', 'bueno.html'):
+                (repo / 'rec' / name).write_text('a', encoding='utf-8')
+            git(repo, 'add', '-A'); git(repo, 'commit', '-qm', 'base')
+            for name in ('viejo.txt', 'bueno.html', 'nuevo[1].txt', 'nuevo1.txt'):
+                (repo / 'rec' / name).write_text('b', encoding='utf-8')
+            (repo / 'rec/borrado.txt').unlink()
+            git(repo, 'add', '-A', '--', 'rec')
+            fuera = ['rec/viejo.txt', 'rec/borrado.txt', 'rec/nuevo[1].txt']
+            self.assertEqual(sorted(git_estado.soltar(repo, [*fuera, 'no/preparada.txt'])), sorted(fuera))
+            staged = subprocess.check_output(['git', 'diff', '--cached', '--name-only'], cwd=repo, text=True)
+            self.assertEqual(sorted(staged.split()), ['rec/bueno.html', 'rec/nuevo1.txt'])
+            self.assertEqual((repo / 'rec/viejo.txt').read_text(encoding='utf-8'), 'b')
+            self.assertFalse((repo / 'rec/borrado.txt').exists())
+            self.assertEqual(git_estado.soltar(repo, fuera), [])
+
     def test_preparar_omite_lo_ignorado_sin_seguimiento(self):
         """pagefind/ fuera de git (#1778): merge-main lo sigue pasando; `git add pagefind` fallaba por ignorado."""
         with tempfile.TemporaryDirectory() as tmp:
