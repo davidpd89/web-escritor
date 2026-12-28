@@ -1,8 +1,8 @@
 {
-  "_": "Visitas guiadas de Viator (afiliado, 8 %) que tratan de verdad del libro o el autor de cada página. Sin precio: cambia. Elegidas a mano el 27/12/2026.",
+  "_": "Visitas guiadas de Viator (afiliado, 8 %) que tratan de verdad del libro o el autor de cada página. Sin precio: cambia. Elegidas a mano.",
   "pid": "P00340840",
   "mcid": "42383",
-  "revisado": "2026-12-27",
+  "revisado": "2026-12-28",
   "visitas": {
     "letras": {
       "titulo": "Barrio de las Letras, Cervantes y plaza de Santa Ana",
@@ -237,6 +237,42 @@
       "texto": "Decorados y vestuario de las películas en los estudios de Warner, con el viaje desde Londres.",
       "duracion": "6 h",
       "url": "https://www.viator.com/es-ES/tours/London/Fully-Guided-Tour-Warner-Bros-Studio-Tour-London-The-Making-of-Harry-Potter/d737-6295P23"
+    },
+    "ny_escritores": {
+      "titulo": "Escritores de Greenwich Village",
+      "texto": "Autores, teatro y vida bohemia del barrio a principios del siglo XX. En inglés.",
+      "duracion": "1 h 30 min",
+      "url": "https://www.viator.com/es-ES/tours/New-York-City/Bohemian-Culture-Walk-of-Greenwich-Village/d687-14783P4"
+    },
+    "ny_comic": {
+      "titulo": "Nueva York de los superhéroes",
+      "texto": "A pie por donde nacieron las editoriales de cómic y sus autores. En inglés.",
+      "duracion": "2 h",
+      "url": "https://www.viator.com/es-ES/tours/New-York-City/Superheroes-in-New-York-Walking-Tour/d687-31003P22"
+    },
+    "chicago_museo": {
+      "titulo": "Museo de los Escritores Americanos",
+      "texto": "Entrada de fecha flexible, con exposiciones interactivas sobre autores de Estados Unidos.",
+      "duracion": "A tu ritmo",
+      "url": "https://www.viator.com/es-ES/tours/Chicago/American-Writers-Museum-Admission/d673-65450P1"
+    },
+    "cdmx_autor": {
+      "titulo": "El Centro Histórico con un escritor",
+      "texto": "Paseo privado con un autor y fotógrafo que vive en el barrio. En español o inglés.",
+      "duracion": "De 2 a 4 h",
+      "url": "https://www.viator.com/es-ES/tours/Mexico-City/Private-Tour-in-Mexico-City-with-an-Award-Wining-Author/d628-479281P1"
+    },
+    "bruselas_comic": {
+      "titulo": "Ruta del cómic con audioguía",
+      "texto": "Trece murales del centro, de Tintín a Lucky Luke, a tu ritmo. En español.",
+      "duracion": "2 h",
+      "url": "https://www.viator.com/es-ES/tours/Brussels/A-self-guided-walk-along-Brussels-comic-book-route/d458-472599P24"
+    },
+    "lisboa_escritor": {
+      "titulo": "Lisboa con un escritor portugués",
+      "texto": "Empieza en Largo do Carmo, con la revolución de 1974 que cuenta en su libro. En español, entre otros idiomas.",
+      "duracion": "2 h",
+      "url": "https://www.viator.com/es-ES/tours/Lisbon/Walking-tour-with-a-local-writer/d538-115725P1"
     }
   },
   "paginas": {
@@ -343,6 +379,22 @@
     ],
     "el-ateneo-grand-splendid-buenos-aires": [
       "bsas_audio"
+    ],
+    "nueva-york": [
+      "ny_escritores",
+      "ny_comic"
+    ],
+    "chicago": [
+      "chicago_museo"
+    ],
+    "ciudad-de-mexico": [
+      "cdmx_autor"
+    ],
+    "bruselas": [
+      "bruselas_comic"
+    ],
+    "lisboa": [
+      "lisboa_escritor"
     ]
   }
 }
