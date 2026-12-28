@@ -1776,6 +1776,8 @@ def drop_orphan_pages():
     «parecidos» (27/12, 52105111456: 5.927). A git se le pregunta una vez por todas: con dos órdenes por página eran ~9 min
     por vuelta (52030764875, 27/12)."""
     paginas = {path.relative_to(ROOT).as_posix() for path in (ROOT / 'recomendaciones').rglob('index.html')}
+    if not paginas:
+        return
 
     def rutas(*orden):
         salida = subprocess.run(['git', *orden, '--', 'recomendaciones'], cwd=ROOT, check=True, capture_output=True).stdout
