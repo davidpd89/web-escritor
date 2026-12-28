@@ -190,6 +190,15 @@ class EnAmazon(unittest.TestCase):
         for otra in ('Dracula (From "Flashdance" Soundtrack)', "Dracula (From '100 Dinge' Soundtrack)", 'Dracula (Original Theater Soundtrack)'):
             self.assertFalse(pantalla.casa_musica({'titulo': otra}, p), otra)
 
+    def test_el_disco_de_una_serie_no_es_de_la_pelicula(self):
+        nombres = ('El proceso', 'The Trial')
+        for titulo in ('The Trial (Original Television Soundtrack)', 'The Trial: Music From The HBO Original Series', 'The Trial (Season 2)'):
+            self.assertFalse(pantalla.casa_musica({'titulo': titulo}, pieza(nombres, [1962], 'Película')), titulo)
+            self.assertTrue(pantalla.casa_musica({'titulo': titulo}, pieza(nombres, [2023], 'Serie')), titulo)
+        # Amazon rotula así muchas series: no se descarta.
+        self.assertTrue(pantalla.casa_musica({'titulo': 'The Trial (Motion Picture Soundtrack)'}, pieza(nombres, [2019], 'Serie')))
+        self.assertTrue(pantalla.casa_musica({'titulo': 'The Trial (Soundtrack from the Netflix Film)'}, pieza(nombres, [1962], 'Película')))
+
     def test_primero_la_que_se_llama_como_el_libro(self):
         obra = {'nombre': 'Don Quijote', 'propios': {'don quijote de la mancha'}, 'titulos': {'don quijote de la mancha'},
                 'piezas': {'A': pieza(('Donkey Xote', 'Donkey Xote'), [2007]), 'B': pieza(('El caballero Don Quijote', ''), [2002])}}
