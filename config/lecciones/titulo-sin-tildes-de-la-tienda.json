@@ -1,0 +1,10 @@
+{
+  "id": "titulo-sin-tildes-de-la-tienda",
+  "clase": "catalogo",
+  "invariante": "Ningun titulo se publica sin una tilde que la sinopsis de su propia ficha si escribe, cuando el catalogo confirma que esa palabra se escribe con ella. La regla de lote titulo_sin_tilde pasa por todo el catalogo en cada carga; no se arreglan titulos sueltos.",
+  "control": [
+    "scripts/reading_titulos_tildes.py",
+    "tests/test_reading_titulos_tildes.py"
+  ],
+  "estado": "automatica"
+}

@@ -1,0 +1,111 @@
+"""Títulos que la tienda guarda sin tildes («Guia», «jubilacion», «Mexico») y su propia sinopsis escribe bien.
+
+Medido el 28/12/2026 en las 41.292 fichas: unas 600 palabras de título sin su tilde. No hay diccionario que mantener:
+la prueba está en los datos. Una palabra del título recibe la tilde solo si se cumple todo:
+- la sinopsis de esa misma ficha la escribe con tilde, de una única forma, y nunca sin ella;
+- en las sinopsis del catálogo la forma con tilde sale en MIN_FICHAS fichas o más, y la forma sin tilde en, como mucho,
+  un MAX_SIN_TILDE de esas: «como/cómo», «esta/está», «dragon/dragón» o «paris/parís» son dos palabras válidas (o un
+  nombre extranjero) y no se tocan;
+- el título no la lleva ya con tilde (las ediciones bilingües repiten el nombre: «Asterix in Britain. Astérix en…»);
+- su tramo del título no está en otro idioma («Parenting with a Global Vision», «A Força Aerea Portuguesa»).
+Un título con una tilde confirmada así es español mal acentuado: en él se completan también las palabras que el catálogo
+escribe con tilde casi siempre (INEQUIVOCA), aunque su sinopsis no las use («Psicologia y psicoanalisis»).
+Solo el acento agudo: la eñe y la diéresis distinguen palabras. Se conserva la mayúscula o minúscula de cada letra.
+"""
+from __future__ import annotations
+
+import functools
+import re
+import unicodedata
+from collections import Counter
+
+AGUDO = chr(0x301)
+MIN_LETRAS, MIN_FICHAS, MAX_SIN_TILDE = 4, 5, 0.04
+INEQUIVOCA = (50, 0.01)  # fichas con tilde como mínimo y proporción sin ella como máximo
+PALABRA = re.compile(r'[^\W\d_]+')
+TRAMO = re.compile(r'[^:/()\[\].]+')
+# Palabras de enlace que no existen en español: delatan el idioma del tramo.
+EXTRANJERAS = frozenset('the of and for with from your my an at on by to in du des les et der und von il do das em '
+                        'um uma os'.split())
+
+
+@functools.lru_cache(maxsize=200_000)
+def sin_agudo(palabra):
+    """La palabra sin acentos agudos; eñes y diéresis se quedan."""
+    return unicodedata.normalize('NFC', ''.join(c for c in unicodedata.normalize('NFD', palabra) if c != AGUDO))
+
+
+def _palabras(texto):
+    return {p.lower() for p in PALABRA.findall(unicodedata.normalize('NFC', texto if isinstance(texto, str) else ''))}
+
+
+def _con_su_caja(original, nueva):
+    return ''.join(n.upper() if o.isupper() else n for o, n in zip(original, nueva))
+
+
+def _extranjero(tramo):
+    return bool(_palabras(tramo) & EXTRANJERAS) or any(c in 'ãõç' for c in tramo.lower())
+
+
+def _candidatas(libro):
+    """{palabra del título sin tilde: la única forma con tilde que usa su sinopsis}."""
+    titulo = _palabras(libro.get('titulo'))
+    sueltas = {p for p in titulo if len(p) >= MIN_LETRAS and sin_agudo(p) == p}
+    if not sueltas:
+        return {}
+    sinopsis = _palabras(libro.get('sinopsis_completa'))
+    formas = {}
+    for palabra in sinopsis:
+        llana = sin_agudo(palabra)
+        if llana != palabra and llana in sueltas:
+            formas.setdefault(llana, []).append(palabra)
+    return {llana: con[0] for llana, con in formas.items()
+            if len(con) == 1 and llana not in sinopsis and con[0] not in titulo}
+
+
+def _corrige(titulo, seguras):
+    def palabra(m):
+        con = seguras.get(m[0].lower())
+        return _con_su_caja(m[0], con) if con else m[0]
+
+    def tramo(m):
+        return m[0] if _extranjero(m[0]) else PALABRA.sub(palabra, m[0])
+
+    return TRAMO.sub(tramo, unicodedata.normalize('NFC', titulo))
+
+
+def titulos_sin_tilde(libros):
+    """{posición en `libros`: título corregido}: el detector de la regla de lote `titulo_sin_tilde`."""
+    pendientes = {i: c for i, libro in enumerate(libros) if (c := _candidatas(libro))}
+    if not pendientes:
+        return {}
+    llanas = {p for i in pendientes for p in _palabras(libros[i]['titulo']) if len(p) >= MIN_LETRAS and sin_agudo(p) == p}
+    fichas, formas = Counter(), {}
+    for libro in libros:
+        for palabra in _palabras(libro.get('sinopsis_completa')):
+            if (llana := sin_agudo(palabra)) in llanas:
+                fichas[palabra] += 1
+                if llana != palabra:
+                    formas.setdefault(llana, set()).add(palabra)
+
+    def segura(llana, con, minimo, maximo):
+        return fichas[con] >= minimo and fichas[llana] <= fichas[con] * maximo
+
+    # Una palabra con dos formas acentuadas (raro) nunca es inequívoca.
+    inequivocas = {llana: con for llana, varias in formas.items()
+                   if len(varias) == 1 and segura(llana, con := next(iter(varias)), *INEQUIVOCA)}
+    cambios = {}
+    for i, candidatas in pendientes.items():
+        titulo = libros[i]['titulo']
+        confirmadas = {a: b for a, b in candidatas.items() if segura(a, b, MIN_FICHAS, MAX_SIN_TILDE)}
+        if confirmadas and _corrige(titulo, confirmadas) != titulo:
+            cambios[i] = _corrige(titulo, inequivocas | confirmadas)
+    return cambios
+
+
+def repara_titulos_sin_tilde(libros):
+    """Pone la tilde en su sitio. Devuelve los libros cambiados."""
+    cambios = titulos_sin_tilde(libros)
+    for i, titulo in cambios.items():
+        libros[i]['titulo'] = titulo
+    return len(cambios)
