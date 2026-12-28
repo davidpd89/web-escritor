@@ -83,7 +83,7 @@ def main():
         time.sleep(1)
     print(f'{len(datos["visitas"])} visitas: {len(retiradas)} retiradas, {len(dudas)} sin respuesta')
     if args.quitar and retiradas:
-        VISITAS.write_text(json.dumps(quitar(datos, retiradas), ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+        VISITAS.write_text(json.dumps(quitar(datos, retiradas), ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     return 1 if retiradas else 0
 
 
