@@ -949,7 +949,7 @@ jobs:
           pasos=('node qa/reading-catalogue-browser.mjs')
           if [ "$MODO" = full ]; then
             pasos+=("$q node qa/catalogue-pagination-shareable-url.mjs" 'node qa/reading-catalogue-v2-browser.mjs'
-                    "$q node qa/reading-catalogue-script-failure-smoke.mjs")
+                    "$q node qa/reading-catalogue-script-failure-smoke.mjs" "$q node qa/reading-catalogue-atras-browser.mjs")
           fi
           mkdir -p "$RUNNER_TEMP/humo"
           pids=()

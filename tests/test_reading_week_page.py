@@ -22,6 +22,9 @@ class WeekPageTest(unittest.TestCase):
         cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         cls.books = builder.published_books(cls.data)  # sin validate: no exige portadas locales
         cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+        # La misma preparación que la web. Sin el índice activo, las sagas de todo el catálogo se recalculaban en cada libro y
+        # la prueba no acababa en 900 s (28/12).
+        builder.preparar_estado(ROOT, cls.data, cls.books)
 
     def render(self, day):
         builder.HOY = day
