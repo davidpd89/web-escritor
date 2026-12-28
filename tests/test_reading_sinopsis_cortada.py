@@ -180,6 +180,52 @@ class SoloBreveCortada(unittest.TestCase):
             self.assertEqual(corte.repara_sinopsis_cortada(libro), 0)
 
 
+class RenglonesDeImprenta(unittest.TestCase):
+    """28/12: «La compañia blanca» (isbn-9788477020998) llegó con cada renglón convertido en párrafo y cortada."""
+
+    PARTIDA = ('Ambientada en el siglo XIV, La Compañía Blanca narra las peripecias y aventuras que\n\n'
+               'acontecen a tres amigos en su lucha contra las fuerzas del rey usurpador.\n\n'
+               'Una novela llena de humor y de acción, en una época de caballeros andantes\n\n'
+               'que Conan Doyle supo recrear con')
+
+    def test_une_la_frase_partida_y_recorta_la_que_quedo_a_medias(self):
+        self.assertEqual(corte.unir_renglones(self.PARTIDA).count('\n\n'), 1)
+        libro = {'sinopsis_completa': self.PARTIDA}
+        self.assertEqual(corte.repara_sinopsis_en_renglones(libro), 1)
+        self.assertEqual(corte.repara_sinopsis_en_renglones(libro), 0)
+        self.assertEqual(corte.repara_sinopsis_sin_final(libro), 1)
+        self.assertEqual(corte.repara_sinopsis_sin_final(libro), 0)
+        self.assertTrue(libro['sinopsis_completa'].endswith('del rey usurpador.'), libro['sinopsis_completa'])
+
+    def test_lo_que_si_cierra_la_frase_no_es_un_corte(self):
+        for texto in ('Lo que no ha cambiado es el espíritu del Torneo: sólo puede quedar uno',
+                      'Han hecho este cómic con cariño: compra siete ejemplares para cada una',
+                      'Edición ilustrada, tapa dura, papel de calidad y cinta marcapáginas', 'Autor de La', None):
+            self.assertIsNone(corte.sinopsis_sin_final(texto), texto)
+
+    def test_sin_frase_completa_tampoco_queda_la_breve_con_el_mismo_trozo(self):
+        """isbn-9781105127274: quitar solo la completa dejaba la ficha con «…el enfoque de» en la breve."""
+        trozo = 'Este libro de texto presenta la materia desde el enfoque de'
+        base = {'sinopsis_completa': trozo, 'sinopsis_fuente_url': 'https://x.es/1'}
+        libro = {**base, 'sinopsis_breve': trozo, 'sinopsis_tipo': 'editorial'}
+        self.assertEqual(corte.repara_sinopsis_sin_final(libro), 1)
+        self.assertEqual(libro, {})
+        for breve, tipo in (('Un manual para empezar.', 'editorial'), (trozo, 'resumen_propio')):
+            libro = {**base, 'sinopsis_breve': breve, 'sinopsis_tipo': tipo}
+            corte.repara_sinopsis_sin_final(libro)
+            self.assertNotIn('sinopsis_completa', libro)
+            self.assertEqual(libro['sinopsis_breve'], breve)
+
+    def test_versos_listas_y_parrafos_normales_quedan_igual(self):
+        for texto in ('Verde que te quiero verde,\n\nverde viento, verdes ramas,\n\nel barco sobre la mar',
+                      'Incluye:\n\nmapas a color\n\ntablas de conjugación\n\nsoluciones',
+                      'Una historia de amor que cambió para siempre la vida de todos los vecinos del pueblo.\n\n'
+                      'iPhone y otras palabras que empiezan en minúscula.',
+                      'La novela que ha conquistado a millones de lectores en todo el mundo durante décadas\n\n'
+                      'Hayden Houston pasó su infancia viajando.', '', None, 7):
+            self.assertEqual(corte.unir_renglones(texto), texto)
+
+
 class ContratoDelCatalogo(unittest.TestCase):
     def test_ninguna_sinopsis_publicada_esta_cortada_por_la_fuente(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
