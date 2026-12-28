@@ -2770,6 +2770,8 @@ DE_SAGA = 'de-saga'
 # {id: «nombre de la saga|0003»} de los libros con saga: la casilla «Sagas» del panel (David, 25/12) y el orden de sus
 # resultados. Lo llena render_outputs; vacío, no hay casilla.
 EN_SAGA: dict[str, str] = {}
+# {id: formatos digitales que ya representa otra edición}. Lo llena preparar_estado con `digitales_repetidos`.
+DIGITAL_REPETIDO: dict[str, set[str]] = {}
 
 
 def extra_tokens(b):
@@ -4294,7 +4296,28 @@ CARD_OPTIONAL_ATTRS = ('data-isbn', 'data-publisher', 'data-published', 'data-pu
 
 def book_formats(b):
     """Formatos del libro tal como los filtra el catálogo (data-formats): ofertas comprobadas y el de la propia edición."""
-    return set([o['formato'] for o in purchase_formats(b)] + ([b['formato_edicion']] if b.get('formato_edicion') else []))
+    return set([o['formato'] for o in purchase_formats(b)] + ([b['formato_edicion']] if b.get('formato_edicion') else [])) - DIGITAL_REPETIDO.get(b['id'], set())
+
+
+def digitales_repetidos(books):
+    """{id: {formato}} de las ediciones cuyo Kindle o audiolibro es el mismo producto de Amazon que el de otra: la normal, la
+    limitada y la latinoamericana llevan a la misma página, y el filtro la enseñaba dos o tres veces (28/12: 1.649 tarjetas de
+    más en Kindle y 1.122 en audiolibros). La casilla se queda con una; su botón de compra y el catálogo sin filtrar no cambian."""
+    anchor, productos = data_anchor(books), {}
+    for b in books:
+        for o in purchase_formats(b):
+            codigo = o['formato'] in DIGITAL_FORMATS and re.search(r'/dp/([A-Z0-9]{10})', o.get('url') or '')
+            if codigo:
+                productos.setdefault((o['formato'], codigo[1]), {})[b['id']] = b
+
+    def preferencia(b, formato):
+        return (b.get('formato_edicion') != formato, (b.get('fecha_publicacion') or '') > anchor, not b.get('isbn13', '').startswith(('97884', '97913')),
+                portada_provisional.es_provisional(b), bool(edicion_especial.etiqueta(b)), len(b['titulo']), b['id'])
+    repetidos = {}
+    for (formato, _), ediciones in productos.items():
+        for b in sorted(ediciones.values(), key=lambda b: preferencia(b, formato))[1:]:
+            repetidos.setdefault(b['id'], set()).add(formato)
+    return repetidos
 
 
 def card_attr_pairs(b, cats, anchor):
@@ -9400,6 +9423,8 @@ def preparar_estado(root, data, books):
     index_categories(data)
     EN_SAGA.clear()
     EN_SAGA.update({i: f'{nombre}|{puesto:04d}' for i, (nombre, _, puesto) in saga_index(data).items()})
+    DIGITAL_REPETIDO.clear()
+    DIGITAL_REPETIDO.update(digitales_repetidos(books))
 
 
 def fuente_enlazada(url_fuente, titulo):

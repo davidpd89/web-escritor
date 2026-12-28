@@ -31,6 +31,20 @@ class CeldasTest(unittest.TestCase):
         self.assertRegex(texto(libro(1139)), r'-50\s?% que en papel')
         self.assertNotIn('que en papel', texto(libro(2200)))  # un 3 % no es una rebaja que anunciar
 
+    def test_el_mismo_kindle_sale_una_vez_en_su_filtro(self):
+        """28/12: «Quizá sí quiero» salía dos veces en Kindle, por la edición normal y por la limitada."""
+        def libro(i, titulo, asin, **otros):
+            return {'id': i, 'titulo': titulo, 'autores': ['Autora'], 'isbn13': i, 'formato_edicion': 'tapa-blanda', 'fecha_publicacion': '2026-01-01',
+                    'fecha_actualizacion': '2026-12-27', **otros,
+                    'formatos_compra': [{'formato': 'ebook', 'precio_centimos': 799, 'fecha_verificacion': '2026-12-27', 'url': f'https://www.amazon.es/dp/{asin}?tag=davidporto-21'}]}
+        libros = [libro('9786073948531', 'Libro', 'B0AAAAAAAA'), libro('9788432251993', 'Libro (edición limitada)', 'B0AAAAAAAA'),
+                  libro('9788432251436', 'Libro de siempre', 'B0AAAAAAAA'), libro('9788432200000', 'Otro', 'B0BBBBBBBB')]
+        self.assertEqual(builder.digitales_repetidos(libros), {'9786073948531': {'ebook'}, '9788432251993': {'ebook'}})
+        self.addCleanup(builder.DIGITAL_REPETIDO.clear)
+        builder.DIGITAL_REPETIDO.update(builder.digitales_repetidos(libros))
+        self.assertEqual([b['id'] for b in builder.format_page_books(libros, 'ebook')], ['9788432251436', '9788432200000'])
+        self.assertEqual(builder.book_formats(libros[0]), {'tapa-blanda'})  # en papel sigue saliendo
+
 
 class FormatPagesTest(unittest.TestCase):
     @classmethod

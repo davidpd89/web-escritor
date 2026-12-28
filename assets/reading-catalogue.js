@@ -1255,7 +1255,8 @@ const readingOffers = (() => {
   const estadoOk = (card, v) => catalogueRules.viewOk(effectiveView(v), () => hasReleased(card), () => hasUpcoming(card), () => isFresh(card));
 
   const freshDate = card => (card.dataset.dates === undefined ? [card.dataset.published || ''] : cardDates(card)).filter(inWeek).sort().pop() || '';
-  const cardFormats = card => { const m = memoFor(card); if (m.formatsEpoch !== marketEpoch) { m.formatsEpoch = marketEpoch; m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)]); } return m.formats; };
+  // Los digitales, solo los del índice: el generador ya dejó uno por producto (digitales_repetidos).
+  const cardFormats = card => { const m = memoFor(card); if (m.formatsEpoch !== marketEpoch) { m.formatsEpoch = marketEpoch; m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato).filter(f => f !== 'ebook' && f !== 'audiolibro')]); } return m.formats; };
 
   const pruneOffers = readingOffers.prune;
   const matchingOffers = (card, v) => [...offersFor(card.dataset.bookId).map(o => ({formato: o.formato, pct: discount(o)})), ...formatDiscounts(card)].filter(o => (!priceFormats(v).length || priceFormats(v).includes(o.formato)) && (!v.descuento || o.pct >= Number(v.descuento)));
@@ -1690,7 +1691,8 @@ const readingOffers = (() => {
       }
       for (const el of els) if (el.hidden) el.hidden = false;
     };
-    // Con tarjetas sin HTML, la paginación espera a que se pinten.
+    // La paginación cambia en el acto: si esperase a las tarjetas, un segundo toque rápido en «Siguiente» volvería a la misma página.
+    renderPagination(pages);
     const paint = ++paintJob;
     // La lista de antes se queda, atenuada, hasta que lo primero de la nueva está listo: sin huecos en blanco entre medias.
     if (grid && lead.length) {
@@ -1700,7 +1702,7 @@ const readingOffers = (() => {
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
     const mode = form && formatRoutes[''] ? formatMode(v) : '';
     const highlight = () => { if (grid) { const els = page.map(elementOf); markHits(els, terms, fuzzyQuery === v.q); if (formatRoutes['']) modeCards(els, mode); if (form) routeTags(page, v); } };
-    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
+    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); delete root.dataset.cataloguePainting; }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');

@@ -231,12 +231,22 @@
     return d;
   }
 
+  // Quien ya ha filtrado, buscado o pasado de página está eligiendo libro: el foco salta entonces al título del listado,
+  // así que no basta con mirar dónde está. En esa visita el aviso no se abre por bajar la página (tapaba «Siguiente»).
+  const CATALOGUE_CONTROLS = '[data-catalogue-filters], [data-catalogue-refine], [data-catalogue-views], .catalogue-pagination, [role="search"]';
+  let usedCatalogue = false;
+  for (const type of ["click", "change"]) {
+    document.addEventListener(type, (event) => {
+      if (event.target instanceof Element && event.target.closest(CATALOGUE_CONTROLS)) usedCatalogue = true;
+    }, { capture: true, passive: true });
+  }
+
   // Control de entrada, o dentro de filtros, buscador o paginación del catálogo: el usuario está operando ahí.
   function userIsInteracting() {
     const active = document.activeElement;
     if (!(active instanceof HTMLElement) || active === document.body) return false;
     if (active.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName)) return true;
-    return Boolean(active.closest('[data-catalogue-filters], [data-catalogue-refine], .catalogue-pagination, [role="search"]'));
+    return Boolean(active.closest(CATALOGUE_CONTROLS));
   }
 
   function showPopup() {
@@ -272,6 +282,7 @@
   }
 
   function onScroll() {
+    if (usedCatalogue) return;
     const ratio = window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
     if (ratio >= 0.7 && showPopup()) window.removeEventListener("scroll", onScroll);
   }

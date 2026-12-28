@@ -51,6 +51,13 @@ try {
   await page.focus('#plain');
   await page.evaluate(() => document.activeElement.blur());
   assert.equal(await abre(), true, 'sin foco en controles del catálogo se abre como antes');
+  // Tras pasar de página el foco va al título: el aviso tampoco debe tapar «Siguiente» al volver a bajar.
+  await page.reload();
+  await page.evaluate(() => localStorage.clear());
+  await page.addScriptTag({ content: stubs });
+  await page.addScriptTag({ content: popup });
+  await page.evaluate(() => { document.querySelector('#next').click(); document.activeElement.blur(); });
+  assert.equal(await abre(), false, 'no debe abrirse por bajar la página después de usar la paginación');
   console.log('ok');
 } finally {
   if (browser) await browser.close();
