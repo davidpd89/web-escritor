@@ -43,8 +43,17 @@ class AuditoriaAmbitoTest(unittest.TestCase):
         wf = yaml.safe_load((ROOT / '.github/workflows/postdeploy-deep-audit.yml').read_text(encoding='utf-8'))
         job = wf['jobs']['production-parity']
         self.assertEqual(job['env']['AUDIT_SCOPE'],
-                         "${{ github.event_name == 'workflow_run' && 'muestra' || 'completo' }}")
+                         "${{ github.event_name == 'workflow_run' && 'muestra' || 'tanda' }}")
         self.assertIn("workflow_run' && 45", str(job['timeout-minutes']))
+
+    def test_una_auditoria_que_falla_o_no_acaba_no_deja_sin_correr_las_demas(self):
+        """28/12: la primera agotó los 170 min del job y diez comprobaciones no llegaron a correr."""
+        wf = yaml.safe_load((ROOT / '.github/workflows/postdeploy-deep-audit.yml').read_text(encoding='utf-8'))
+        pasos = [p for p in wf['jobs']['production-parity']['steps'] if str(p.get('run', '')).startswith('node qa/')]
+        self.assertGreater(len(pasos), 10)
+        for paso in pasos:
+            self.assertIn('!cancelled()', str(paso.get('if')), paso['name'])
+            self.assertLessEqual(paso.get('timeout-minutes', 999), 30, paso['name'])
 
 
 if __name__ == '__main__':
