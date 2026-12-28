@@ -43,10 +43,6 @@ class OficiosLibro(unittest.TestCase):
         self.assertEqual(personas([libro(i, autor='Albert Uderzo', ilustradores=['Albert Uderzo']) for i in range(4)], 'ilustradores'), [])
 
 
-if __name__ == '__main__':
-    unittest.main()
-
-
 def test_la_i_catalana_entre_apellidos_no_hace_otra_persona():
     libros = [libro(i, traductores=['Albert Vitó Godina' if i % 2 else 'Albert Vitó i Godina']) for i in range(4)]
     assert [(p['slug'], p['obras']) for p in personas(libros)] == [('albert-vito-godina', 4)]
@@ -57,3 +53,7 @@ def test_el_actor_sale_con_su_personaje():
     pieza = {'id': 'F1', 'titulo': 'Reina Roja', 'anio': 2024, 'tipo': 'Serie', 'reparto': ['Vicky Luengo', 'Hovik Keuchkerian'],
              'papeles': {'Vicky Luengo': 'Antonia Scott'}}
     assert 'Vicky Luengo (Antonia Scott) y Hovik Keuchkerian' in extras_amazon.lista_piezas([pieza], 'x-21', '2026-12-27')
+
+
+if __name__ == '__main__':
+    unittest.main()

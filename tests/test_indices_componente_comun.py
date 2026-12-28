@@ -32,7 +32,9 @@ class IndicesComponenteComunTests(unittest.TestCase):
     def test_solo_hay_un_constructor_de_indice(self):
         constructores = re.findall(r'^def (render_\w*index\w*)\(', SOURCE, re.M)
         # categorías es un árbol de secciones como géneros (#2796), no un directorio filtrable.
-        permitidos = {'render_hub_index', 'render_authors_index', 'render_publishers_index', 'render_categories_index', 'render_llms_index'}
+        # render_sagas_index (28/12, #3345): portada de carruseles como la de categorías, no una lista de fichas del hub.
+        permitidos = {'render_hub_index', 'render_authors_index', 'render_publishers_index', 'render_categories_index', 'render_llms_index',
+                      'render_sagas_index'}
         self.assertLessEqual(set(constructores), permitidos, 'un índice nuevo debe usar render_hub_index, no su propio constructor')
 
     def test_el_indice_de_editoriales_no_vuelve_a_su_formulario_ni_js_propios(self):

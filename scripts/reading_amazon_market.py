@@ -200,6 +200,11 @@ def completar_familia(books):
             nuevos.pop(raro['formato'],None)
         if nuevos:
             b['formatos_compra']=sorted([*(b.get('formatos_compra') or []),*nuevos.values()],key=lambda o:FORMAT_ORDER.index(o['formato']))
+            # Como el barrido al poner un precio: la revisión sube a la fecha del más reciente. 28/12: la oferta del 27
+            # copiada a 6 libros con revisión del 26 dejó main rojo (test_market_published_offer_chronology).
+            visto=max(str(o.get('fecha_verificacion') or '')[:10] for o in nuevos.values())
+            if b.get('precios_amazon_revision') and b['precios_amazon_revision']<visto:
+                b['precios_amazon_revision']=visto
             total+=len(nuevos)
     return total
 

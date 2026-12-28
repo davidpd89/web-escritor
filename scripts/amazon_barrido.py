@@ -264,10 +264,19 @@ def leer_estado(path):
 
 
 def guardar_estado(path, est):
+    """Escribe el estado; True si quedó guardado. 28/12 09:26: un lector tenía abierto estado.json, el «Acceso denegado»
+    de Windows al reemplazarlo mató el hilo del barrido y estuvo 3 h parado. Se reintenta (meta_control.replace_retry)
+    y, si sigue ocupado, el barrido sigue: el estado se guarda en la vuelta siguiente."""
+    from meta_control import replace_retry  # noqa: PLC0415 - mismo directorio scripts/
     path = Path(path)
     tmp = path.with_suffix('.tmp')
     tmp.write_text(json.dumps(est, ensure_ascii=False), encoding='utf-8')
-    tmp.replace(path)
+    try:
+        replace_retry(tmp, path)
+    except PermissionError as exc:
+        print(f'estado sin guardar esta vez (ocupado): {exc}', file=sys.stderr, flush=True)
+        return False
+    return True
 
 
 def rotar(actual, rotar_mb=ROTAR_MB, archivos=ARCHIVOS, sello=None):
