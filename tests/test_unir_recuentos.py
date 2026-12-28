@@ -59,6 +59,15 @@ def test_veredictos_una_linea_por_libro():
     assert texto == linea({'a': {'v': 2}, 'b': {'v': 1}, 'c': {'v': 1}})
 
 
+def test_un_veredicto_es_de_un_lado_o_del_otro():
+    """Con el género de main y la huella de la rama, el libro no volvería a revisarse nunca."""
+    linea = rr._una_linea_por_clave
+    base, main, rama = ({'a': {'gen': [g], 'h': h}} for g, h in (('romance', 'b'), ('misterio', 'm'), ('romance', 'r')))
+    assert rr.unir_recuento(linea(base), linea(main), linea(rama), rr.VEREDICTOS) == linea(rama)
+    assert rr.unir_recuento(linea(base), linea(main), linea({}), rr.VEREDICTOS) == linea(main)
+    assert rr.unir_recuento(linea(base), linea(base), linea({}), rr.VEREDICTOS) == linea({})
+
+
 def test_un_vacio_no_gana_a_un_dato():
     def lado(fuente):
         return {'ciudades': [{'slug': 'a', 'libros': [{'id': 'x', 'fuente': fuente}]}]}

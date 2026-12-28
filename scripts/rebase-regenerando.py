@@ -316,9 +316,9 @@ def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | N
 # Recuentos que cada tanda de textos rehace enteros a partir de lo que había en main al empezar. 28/12 (#3384, run
 # 52380633268): #3357 entró mientras se montaba la tanda siguiente y regenerar-pr abortaba con «Conflictos que no son
 # generados» en los cuatro, teniendo la rama todo lo de main y más.
+VEREDICTOS = 'data/reading-classification-verdicts.json'
 RECUENTOS = {
-    'data/atlas/ciudades-libros.json', 'data/atlas/ciudades-wikidata.json', 'data/atlas/ciudades.json',
-    'data/reading-classification-verdicts.json',
+    'data/atlas/ciudades-libros.json', 'data/atlas/ciudades-wikidata.json', 'data/atlas/ciudades.json', VEREDICTOS,
 }
 _SENAS = ('slug',), ('id',), ('qid',), ('ciudad', 'libro', 'regla'), ('ciudad', 'libro'), ('url',)
 
@@ -334,8 +334,10 @@ def _senas(listas: list[list]) -> tuple | None:
     return None
 
 
-def _tres_bandas(base, main, rama):
-    """Une dos lecturas del mismo dato: lo que cambió un solo lado, de él; si chocan, por dentro y, al final, la rama."""
+def _tres_bandas(base, main, rama, enteros=False):
+    """Une dos lecturas del mismo dato: lo que cambió un solo lado, de él; si chocan, por dentro y, al final, la rama.
+
+    Con `enteros`, cada valor de primer nivel es de un lado o del otro: el género y la huella de un veredicto van juntos."""
     if rama == main or rama == base:
         return main
     if main == base:
@@ -344,7 +346,8 @@ def _tres_bandas(base, main, rama):
         b = base if isinstance(base, dict) else {}
         out = {}
         for k in [*rama, *(k for k in main if k not in rama)]:
-            v = _tres_bandas(b.get(k, NO_ESTA), main.get(k, NO_ESTA), rama.get(k, NO_ESTA))
+            vb, vm, vr = (x.get(k, NO_ESTA) for x in (b, main, rama))
+            v = (vm if vr == vb or vr is NO_ESTA else vr) if enteros else _tres_bandas(vb, vm, vr)
             if v is not NO_ESTA:
                 out[k] = v
         return out
@@ -359,7 +362,7 @@ def _tres_bandas(base, main, rama):
     return main if rama is NO_ESTA or rama is None else rama  # un vacío no gana a un dato
 
 
-def unir_recuento(base: str | None, main: str | None, rama: str | None) -> str | None:
+def unir_recuento(base: str | None, main: str | None, rama: str | None, ruta: str = '') -> str | None:
     """Recuento del atlas o veredictos: la unión de los dos, escrita como la escribe main. None si no se puede."""
     if base is None or main is None or rama is None:
         return None
@@ -373,7 +376,7 @@ def unir_recuento(base: str | None, main: str | None, rama: str | None) -> str |
     escribir = next((e for e in (*_escritores(), _una_linea_por_clave, _sangria_uno) if e(m) == lf), None)
     if escribir is None:
         return None
-    texto = escribir(_tres_bandas(b, m, r))
+    texto = escribir(_tres_bandas(b, m, r, enteros=ruta == VEREDICTOS))
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
 
 
@@ -546,7 +549,7 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
             como = 'fichas unidas campo a campo'
         elif ruta == LUGARES and (texto := unir_lugares(*lados)) is not None:
             como = 'lugares unidos por libro (los que cambió la rama, de la rama)'
-        elif ruta in RECUENTOS and (texto := unir_recuento(*lados)) is not None:
+        elif ruta in RECUENTOS and (texto := unir_recuento(*lados, ruta)) is not None:
             como = 'recuento unido (lo que cambió un solo lado, de él; si chocan, la rama)'
         elif (de_textos and (ruta == OPINIONES or ruta.startswith(FICHAS_DE_TEXTO))
               and (texto := unir_textos(ruta, *lados)) is not None):
@@ -828,7 +831,7 @@ def recontar_atlas(onto: str) -> bool:
 
     28/12 (#3384): la tanda se contó con el código anterior a #3379 y 63 libros no llevaban la fuente que exige el
     contrato del atlas; unir los datos no lo arregla. Si no se puede (Wikidata sin responder) queda lo unido."""
-    if not git('diff', '--name-only', onto, 'HEAD', '--', CIUDADES).stdout.strip():
+    if not git('diff', '--name-only', '-z', '--no-renames', onto, 'HEAD', '--', CIUDADES).stdout.strip():
         return False
     try:
         materializar._py(ROOT, 'atlas_ciudades.py', 'construir')
