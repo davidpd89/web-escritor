@@ -42,6 +42,9 @@ runs:
     # Clave = huella de materializar_generados.py: día de Madrid (o CATALOGO_HOY) + fuentes versionadas según git.
     # v4 (19/12): la caché no llevaba convocatorias-escritores/ (salida del radar, depende del día) y tras medianoche
     # los jobs restauraban el pagefind de hoy con el HTML del commit: «pagefind/ is stale» en toda PR.
+    # 28/12: tampoco llevaba atlas-literario/ (build-atlas-pages la reescribe con el catálogo de hoy, sin --out). Con
+    # acierto de caché quedaba la página del commit (París enlazaba un libro autopublicado, sin ficha) junto al
+    # pagefind construido con la regenerada: «broken» en internal-graph y «pagefind/ is stale» (run 52325056899).
     # 07/12: con hashFiles('**/*.html', …) la clave dependía de lo que hubiera en el árbol (node_modules, pasos previos)
     # y un mismo SHA dio tres claves: cada job fallaba la caché y reconstruía (87 min de runner por PR).
     - id: huella
@@ -59,6 +62,8 @@ runs:
           sitemap*.xml
           mapa-del-sitio/index.html
           convocatorias-escritores
+          atlas-literario
+          data/atlas-routes-manifest.json
           assets/page-order.generated.js
           pagefind
           data/content-registry.json
@@ -97,6 +102,8 @@ runs:
           sitemap*.xml
           mapa-del-sitio/index.html
           convocatorias-escritores
+          atlas-literario
+          data/atlas-routes-manifest.json
           assets/page-order.generated.js
           pagefind
           data/content-registry.json
@@ -121,6 +128,8 @@ runs:
           sitemap*.xml
           mapa-del-sitio/index.html
           convocatorias-escritores
+          atlas-literario
+          data/atlas-routes-manifest.json
           assets/page-order.generated.js
           pagefind
           data/content-registry.json
