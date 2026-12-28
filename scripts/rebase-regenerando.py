@@ -230,6 +230,45 @@ def _unir_lista(base, main, rama):
     return out + [x for k, x in r.items() if k not in m and b.get(k) != x]
 
 
+# Lugares comprobados de los libros (reading-places.copy_valid): cada publicación añade libros y conserva lo que ya
+# estaba. 28/12 (#3340, run 52245373558): la tanda de textos y el atlas de #3345 añadieron libros distintos y
+# regenerar-pr abortaba con «Conflictos que no son generados: data/atlas/libros-lugares.json».
+LUGARES = 'data/atlas/libros-lugares.json'
+
+
+def unir_lugares(base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Unión por libro: la rama gana en los libros que ella cambió; lo demás, de main. None si no tiene esa forma."""
+    if main is None or rama is None:
+        return None
+    try:
+        b, m, r = (json.loads(x) if x is not None else {} for x in (base, main, rama))
+    except ValueError:
+        return None
+    if not all(isinstance(x, dict) and isinstance(x.get('libros', {}), dict) for x in (b, m, r)):
+        return None
+    lb, lm, lr = (x.get('libros', {}) for x in (b, m, r))
+    quitados = {k for k in lb if (k not in lr and lm.get(k) == lb[k]) or (k not in lm and lr.get(k) == lb[k])}
+    unidos = {**lr, **lm, **{k: v for k, v in lr.items() if v != lb.get(k)}}
+    salida = {**r, **m, 'libros': {k: unidos[k] for k in sorted(unidos) if k not in quitados}}
+    texto = json.dumps(salida, ensure_ascii=False, indent=2) + '\n'
+    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+
+
+def revision_al_dia(libro: dict) -> dict:
+    """La revisión de precios del libro no puede ser anterior a ningún precio que enseña (contrato
+    test_market_published_offer_chronology). 28/12 (#3337, main rojo desde el 27/12): al unir campo a campo, la oferta
+    leída el 27 venía de la rama y `precios_amazon_revision` chocaba y quedaba la de main (26). Se sube a la fecha
+    del precio más reciente, como hace el barrido de Amazon al poner uno."""
+    revision = libro.get('precios_amazon_revision')
+    if not isinstance(revision, str):
+        return libro
+    fechas = [str(o.get('fecha_verificacion'))[:10] for o in libro.get('formatos_compra') or ()
+              if isinstance(o, dict) and 'precio_centimos' in o and o.get('fecha_verificacion')]
+    if fechas and max(fechas) > revision:
+        libro['precios_amazon_revision'] = max(fechas)
+    return libro
+
+
 def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | None:
     """Un trozo del catálogo tocado por los dos lados: se une libro a libro y campo a campo.
 
@@ -265,7 +304,7 @@ def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | N
                 libro[campo] = _unir_lista(vb if isinstance(vb, list) else [], vm, vr)
             if libro.get(campo) is NO_ESTA:
                 libro.pop(campo)
-        out.append(libro)
+        out.append(revision_al_dia(libro))
     texto = catalogue_store.dumps(out)
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
 
@@ -328,6 +367,8 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
             como = 'relaciones unidas como conjunto (altas de los dos lados, bajas de cada uno)'
         elif es_trozo_de_libros(ruta) and (texto := unir_libros(*lados)) is not None:
             como = 'libros unidos campo a campo'
+        elif ruta == LUGARES and (texto := unir_lugares(*lados)) is not None:
+            como = 'lugares unidos por libro (los que cambió la rama, de la rama)'
         elif (de_textos and (ruta == OPINIONES or ruta.startswith(FICHAS_DE_TEXTO))
               and (texto := unir_textos(ruta, *lados)) is not None):
             como = 'tanda de textos: gana la ficha de la rama'
