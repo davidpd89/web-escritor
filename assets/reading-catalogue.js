@@ -273,6 +273,9 @@ const readingOffers = (() => {
   }
   const asked = continuation.length > 0 && [...askedFor.values()].some(Boolean);
   if (asked) root.classList.add('catalogue-is-loading');
+  // La fila de filtros aplicados guarda su sitio desde ya: al aparecer empujaba 50 px las tarjetas ya pintadas (recarga en móvil, 28/12).
+  const chipRow = root.querySelector('[data-catalogue-active]');
+  if (asked && chipRow && [...askedFor].some(([k, value]) => value && !['pagina', 'orden', 'tipo', 'gen', 'sub', 'grande'].includes(k))) chipRow.hidden = false;
 
   const MARK = '<li class="catalogue-card" data-catalogue-book';
   const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
