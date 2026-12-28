@@ -41,6 +41,7 @@ import reading_author_links as third_party_links  # noqa: E402
 from author_names import nombre_de_lugar, photo_credit_name  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from reading_signos import reparar_signos  # noqa: E402
 from reading_author_wikipedia import WikipediaSummaries, fill_bios_by_qid  # noqa: E402
 
 AUTHORS = ROOT / 'data/reading-authors.json'
@@ -253,7 +254,9 @@ def names_of(entity: dict, *, alias: bool = True) -> set[str]:
 DE_WIKIDATA = ('wikidata', 'wikidata_descripcion', 'identificadores', 'nacimiento', 'fallecimiento', 'pais', 'pais_wikidata',
                'lugar_nacimiento')
 _ANIO = r'(1\d{3}|20[0-2]\d)'
-_NACIDO = re.compile(rf'\bnaci(?:ó|d[oa])\b[^.;()0-9]{{0,60}}(?:\d{{1,2}} de \w+ de )?{_ANIO}\b')
+# Entre «nacido» y su año no puede empezar otra cosa: «nacido en Alemania y nacionalizado estadounidense en 1940» (28/12: Einstein).
+_HASTA_SU_ANIO = r'(?:(?!nacionaliz|vinculad|afincad|residente|desde|became)[^.;()0-9]){0,60}'
+_NACIDO = re.compile(rf'\bnaci(?:ó|d[oa])\b{_HASTA_SU_ANIO}(?:\d{{1,2}} de \w+ de )?{_ANIO}\b')
 _NACIDO_ENTRE_PARENTESIS = re.compile(rf'\((?:[^()0-9]{{2,40}}, {_ANIO}|{_ANIO}\s*[-–]\s*\d{{4}})\)')
 _NO_CONFUNDIR = re.compile(r'(?:no debe|sin) confundir(?:se|lo|la)? con ([^.;]{3,240})', re.I)
 MARGEN_NACIMIENTO = 10  # años: por debajo suele ser la misma persona con la fecha mal en una de las dos fuentes
@@ -290,6 +293,53 @@ def es_homonimo(author: dict, text: str) -> bool:
     return mismo_nombre and bool((enlazado and enlazado in otro) or rasgos & _raices(aviso[1]))
 
 
+# Lo que sigue al nombre al empezar una biografía de Amazon: «(Zaragoza, 1960)», «(1950-2023)», « nació en Popayán en 1978»,
+# « was born in Madrid, 1986». Se admite un apellido o dos más entre medias («Diana García Palacios (Madrid, 1981)»).
+_MAS_APELLIDOS = r'(?:,? (?:de |del |la )*[A-ZÁÉÍÓÚÑÜ][\w-]+){0,3},? ?'
+_TRAS_EL_NOMBRE = re.compile(
+    _MAS_APELLIDOS + rf'(?:\((?:[^()0-9]{{2,60}}, |(?:n\.|born|nacid[oa])[^()]{{0,25}}? )?{_ANIO}(?:\s*[-–]\s*\d{{4}})?\)'
+    rf'|[^.;()0-9]{{0,40}}?\b(?:naci(?:ó|d[oa])|born)\b{_HASTA_SU_ANIO}(?:\d{{1,2}} de \w+ de(?:l)? |\d{{1,2}},? )?{_ANIO}\b)')
+_SELLO = re.compile(r'\bes (?:el|un|una) (?:nuevo |nueva )?(?:sello|editorial|imprenta)\b')
+
+
+def nacido_segun_amazon(name: str, text: str) -> int | None:
+    """Año de nacimiento con el que se presenta al autor su biografía de Amazon, o None.
+
+    Solo el que va pegado a su nombre, al empezar: más adelante hay años de premios y de libros, y muchas biografías de
+    Amazon son del traductor, del ilustrador o del prologuista (28/12: Radclyffe Hall, John Stuart Mill)."""
+    words = name.split()
+    inicio = re.match(rf'[^.;()]{{0,40}}?\b{re.escape(words[0])}\b', text)
+    if not inicio:
+        return None
+    resto = text[inicio.end():]
+    for word in words[1:]:  # «Arancha Rodríguez nació…» para «Arancha Rodríguez Fernández»
+        sigue = re.match(rf'[^.;()]{{0,20}}?\b{re.escape(word)}\b', resto[:40])
+        if not sigue:
+            if word is words[1]:
+                return None
+            break
+        resto = resto[sigue.end():]
+    m = _TRAS_EL_NOMBRE.match(resto)
+    return int(next(g for g in m.groups() if g)) if m else None
+
+
+def contradice_amazon(author: dict) -> bool:
+    """La biografía de Amazon presenta a otra persona que el elemento de Wikidata enlazado, o a un sello editorial.
+
+    28/12: 19 fichas sin texto propio contaban la vida de otro: el nutricionista Carlos Ríos era un novelista argentino;
+    el pediatra Carlos González, un beisbolista; la cantante María Jiménez, una traductora uruguaya; y Origen, el sello
+    de Penguin Random House, un teólogo del siglo III."""
+    text = author.get('amazon_biografia') or ''
+    enlazado = (author.get('nacimiento') or '')[:4]
+    if not author.get('wikidata') or not text:
+        return False
+    if re.match(re.escape(author['nombre']) + r'\b', text, re.I) and _SELLO.match(text[len(author['nombre']):].lstrip()):
+        return True
+    anio = nacido_segun_amazon(author['nombre'], text)
+    # El año enlazado en cualquier parte del texto basta para que sea la misma persona.
+    return bool(anio and enlazado.isdigit() and abs(anio - int(enlazado)) > MARGEN_NACIMIENTO and enlazado not in text)
+
+
 def soltar_identidad(author: dict, report: dict, today: dt.date) -> None:
     """Quita de la ficha lo que vino de un Q-id ajeno y lo deja descartado: ninguna pasada posterior lo vuelve a elegir."""
     entry = report.get(author['slug']) or {}
@@ -319,10 +369,10 @@ def soltar_homonimos(payload: dict, report: dict, root: Path, today: dt.date) ->
             sueltos += 1
             continue
         path = root / 'data/reading-author-texts' / f"{author['slug']}.json"
-        if author.get('tipo') != 'bibliografico' or not author.get('wikidata') or not path.is_file():
+        if author.get('tipo') != 'bibliografico' or not author.get('wikidata'):
             continue
-        own = json.loads(path.read_text(encoding='utf-8'))
-        if es_homonimo(author, f"{own.get('intro') or ''} {own.get('biografia') or ''}"):
+        own = json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
+        if es_homonimo(author, f"{own.get('intro') or ''} {own.get('biografia') or ''}") or contradice_amazon(author):
             soltar_identidad(author, report, today)
             sueltos += 1
     return sueltos
@@ -679,6 +729,9 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     if photos is None:
         photos = cover_store.store_dir() is not None
     stats_sueltas = soltar_fotos_sin_fichero(payload, report, root)
+    for author in payload['autores']:  # comillas invisibles y frases pegadas, igual que en las sinopsis de los libros
+        if author.get('amazon_biografia'):
+            author['amazon_biografia'] = reparar_signos(author['amazon_biografia'])
     homonimos = soltar_homonimos(payload, report, root, today)
     nuevas = altas(payload, root, today) if new_authors and not only else {'altas': 0, 'actualizados': 0}
     pending = [a for a in payload['autores'] if a['nombre'] not in COLLECTIVE

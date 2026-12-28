@@ -93,10 +93,41 @@ class Homonimos(unittest.TestCase):
             # 26/12 (Ana María Romero Yebra): la primera «nacida…» lleva otro año; la biografía da el bueno después.
             (False, ficha(nacimiento='1945'), 'Eva Nueva es una poeta nacida en Madrid y vinculada a Almería desde 1981. '
                                               'Eva Nueva nació en Madrid el 23 de octubre de 1945.'),
+            # 28/12 (Albert Einstein): el año es el de la nacionalidad.
+            (False, ficha(nacimiento='1879-03-14'),
+             'Eva Nueva fue una física nacida en Alemania y nacionalizada estadounidense en 1940.'),
         ]
         for esperado, autor, texto in casos:
             with self.subTest(texto):
                 self.assertEqual(enrich.es_homonimo(autor, texto), esperado)
+
+    def test_la_biografia_de_amazon_presenta_a_otra_persona(self):
+        """28/12: el nutricionista Carlos Ríos contaba la vida de un novelista argentino; 19 fichas así, sin texto propio."""
+        casos = [
+            (True, 'Carlos González', '1985', 'Carlos González (Zaragoza, 1960) es licenciado en Medicina.'),
+            (True, 'María Jiménez', '1980', 'María Jiménez (1950-2023) fue una cantante.'),
+            (True, 'Eva Nueva', '1936', 'Eva Nueva was born in Madrid, 1986.'),
+            (True, 'Arancha Rodríguez Fernández', '1950', 'Arancha Rodríguez nació en Popayán en 1978.'),
+            (True, 'Diana García', '1950', 'Diana García Palacios (Madrid, 1981) es psicóloga.'),
+            (True, 'Origen', '0185', 'Origen es el sello de divulgación de la casa.'),
+            # La misma persona, o un texto que no habla de ella.
+            (False, 'Carlos González', '1960', 'Carlos González (Zaragoza, 1960) es licenciado en Medicina.'),
+            (False, 'Eva Nueva', '1936', 'Pedro Ruiz (Madrid, 1981) ha traducido a Eva Nueva.'),
+            (False, 'Eva Nueva', '1936', 'Eva Nueva ganó en 1981 el premio Nadal.'),
+            (False, 'Eva Nueva', '1936', 'Eva Nueva (Madrid, 1981), así consta por error: nació en 1936.'),
+            (False, 'Eva Nueva', '', 'Eva Nueva (Madrid, 1981) es escritora.'),
+        ]
+        for esperado, nombre, enlazado, texto in casos:
+            with self.subTest(texto):
+                autor = {'nombre': nombre, 'wikidata': 'Q7', 'nacimiento': enlazado, 'amazon_biografia': texto}
+                self.assertEqual(enrich.contradice_amazon(autor), esperado)
+        with tempfile.TemporaryDirectory() as tmp:  # sin fichero de texto propio también se suelta
+            autor = {'slug': 'eva', 'nombre': 'Eva Nueva', 'tipo': 'bibliografico', 'wikidata': 'Q7', 'nacimiento': '1936',
+                     'amazon_biografia': 'Eva Nueva (Madrid, 1981) es escritora.'}
+            report = {}
+            self.assertEqual(enrich.soltar_homonimos({'autores': [autor]}, report, Path(tmp), HOY), 1)
+        self.assertNotIn('wikidata', autor)
+        self.assertEqual(report['eva']['descartados'], ['Q7'])
 
     def test_un_qid_descartado_que_vuelve_se_suelta(self):
         """26/12: la carga #3054 (rama anterior a #2983) devolvió Q583076 a juan-martinez, ya descartado como homónimo."""

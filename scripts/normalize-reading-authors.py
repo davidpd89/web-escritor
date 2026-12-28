@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import difflib
 import json
 import re
 import sys
@@ -135,6 +136,42 @@ def misma_persona(palabras):
         len({p[0][0] for p in palabras}) == 1 or all(set(p) <= set(larga) for p in palabras))
 
 
+TITULOS = {'md', 'mph', 'phd', 'mba', 'msc', 'dr', 'dra', 'op', 'sj', 'osb', 'ocd', 'ofm'}
+# Comparten identificador y está bien así: quien firma a propósito con dos nombres, o una pareja con un solo perfil de
+# Amazon. Son dos fichas; no hay nada que unir ni que avisar.
+FIRMAS_DISTINTAS = [
+    {'Geronimo Stilton', 'Elisabetta Dami'}, {'J.K. Rowling', 'Robert Galbraith'}, {'Benjamin Black', 'John Banville'},
+    {'Jean Giraud', 'MOEBIUS'}, {'Amelia Mayo', 'Júlia Díez'}, {'Benedicto XVI', 'Joseph Ratzinger'},
+    {'El Torres', 'Juan Antonio Torres García'}, {'Tres Iniciados', 'William Walker Atkinson'},
+    {'Cyndarion', 'Cyndarion y Galitica'}, {'Luis Fresno', 'Fresno, Carlos y Luis'},
+]
+
+
+def misma_firma(una, otra, *, wikidata=False):
+    """True si dos firmas que ya comparten identificador son la misma persona escrita de dos maneras (28/12: 37 parejas
+    avisaban en cada carga y había que decidirlas a mano). Además de `misma_persona`: una errata o una transcripción
+    («Lewis Caroll», «Dostoyevski»), un título académico al final («Marc S. Sabatine, MD, MPH»), un segundo nombre y
+    un segundo apellido a la vez («Fernando Cabal» / «Fernando Luis Cabal Riera») y, solo si el identificador es de
+    Wikidata, el segundo apellido con «y» («José Zorrilla y Moral»). Un coautor siempre trae nombre y apellido."""
+    a, b = ([w for w in _name_words(n)] for n in (una, otra))
+    for palabras in (a, b):
+        while len(palabras) > 2 and palabras[-1] in TITULOS:
+            palabras.pop()
+    if a == b or misma_persona([a, b]):
+        return True
+    if len(a) < 2 or len(b) < 2:
+        return False
+    corta, larga = sorted((a, b), key=len)
+    if a[0] == b[0] and difflib.SequenceMatcher(None, ''.join(a), ''.join(b)).ratio() >= 0.9 and len(larga) - len(corta) <= 1:
+        return True
+    if {'y', 'e', 'i', 'and'} & set(larga):
+        cola = larga[len(corta):]
+        return wikidata and larga[:len(corta)] == corta and len(cola) == 2 and cola[0] in {'y', 'e', 'i'}
+    if corta[0] == larga[0] and len(larga) - len(corta) == 2 and corta[-1] == larga[-2] and larga[1] != corta[1]:
+        return corta[1:] == larga[2:-1]
+    return False
+
+
 def letra_perdida(nombre, entero):
     """True si `nombre` es `entero` sin sus letras con tilde o eñe: «Eva Muoz» / «Eva Muñoz», «Ana Prez» / «Ana Pérez
     (nacídramática)». Solo entre fichas con el mismo identificador: «Mara Torres» y «María Torres» son dos personas
@@ -149,7 +186,7 @@ def mismo_identificador(authors, cuenta, firmas=()):
 
     24/12: 15 personas tenían dos fichas con el mismo identificador. El identificador solo no basta: «Kishimoto» (una
     comedia romántica) llevaba el de Masashi Kishimoto. Se pide además que los nombres casen
-    (`misma_persona`) y que no firmen juntos ningún libro (`firmas`: los autores de cada uno); lo demás lo avisa el
+    (`misma_firma`) y que no firmen juntos ningún libro (`firmas`: los autores de cada uno); lo demás lo avisa el
     control y se decide en `AUTORES_UNIFICADOS`. Gana la elegida allí y, si no, la de más libros: el 28/12 «Marta del
     Riego Anta» acabó como «Marta del Riego», al revés de lo decidido, y el contrato apartó el libro."""
     mapping, avisos = {}, []
@@ -159,7 +196,6 @@ def mismo_identificador(authors, cuenta, firmas=()):
             if a.get(campo) and cuenta.get(a['nombre']):
                 grupos[a[campo]].append(a)
         for ident, fichas in grupos.items():
-            palabras = [_name_words(a['nombre']) for a in fichas]
             if len(fichas) < 2:
                 continue
             nombres = {a['nombre'] for a in fichas}
@@ -170,16 +206,23 @@ def mismo_identificador(authors, cuenta, firmas=()):
                 mapping.update(rotas)
                 fichas = [a for a in fichas if a['nombre'] not in rotas]
                 nombres -= rotas.keys()
-                palabras = [_name_words(a['nombre']) for a in fichas]
                 if len(fichas) < 2:
                     continue
-            if misma_persona(palabras) and not any(len(nombres & set(f)) > 1 for f in firmas):
-                best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', _persona_unica(a['nombre']) != a['nombre'],
-                                                -cuenta[a['nombre']], a['nombre']))
-                mapping.update({a['nombre']: best['nombre'] for a in fichas
-                                if a is not best and a.get('tipo') == 'bibliografico'})
-            else:
-                avisos.append(f'{campo} {ident}: ' + ' / '.join(sorted(a['nombre'] for a in fichas)))
+            # Cada ficha se compara con la que se queda: en un grupo de tres se unen las que casan y se avisa del resto.
+            juntas = any(len(nombres & set(f)) > 1 for f in firmas)
+            best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', _persona_unica(a['nombre']) != a['nombre'],
+                                              -cuenta[a['nombre']], a['nombre']))
+            quedan = [best['nombre']]
+            for a in fichas:
+                if a is best or mapping.get(a['nombre']) == best['nombre']:
+                    continue
+                if (not juntas and a.get('tipo') == 'bibliografico'
+                        and misma_firma(a['nombre'], best['nombre'], wikidata=campo == 'wikidata')):
+                    mapping[a['nombre']] = best['nombre']
+                else:
+                    quedan.append(a['nombre'])
+            if len(quedan) > 1 and not any(set(quedan) <= f for f in FIRMAS_DISTINTAS):
+                avisos.append(f'{campo} {ident}: ' + ' / '.join(sorted(quedan)))
     # Una cadena A → B → C por dos identificadores acaba en la última ficha.
     for origen in list(mapping):
         vistos = {origen}

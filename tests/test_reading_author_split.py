@@ -152,6 +152,23 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertEqual(module.mismo_identificador(riego, {"Marta del Riego": 5, "Marta del Riego Anta": 1})[0],
                          {"Marta del Riego": "Marta del Riego Anta"})
 
+        # 28/12: 37 parejas avisaban en cada carga y había que decidirlas a mano.
+        for uno, otro in (("Lewis Caroll", "Lewis Carroll"), ("Fiódor Dostoyevski", "Fiódor Dostoievski"),
+                          ("Marc S. Sabatine, MD, MPH", "Marc S. Sabatine"), ("Fernando Luis Cabal Riera", "Fernando Cabal")):
+            self.assertTrue(module.misma_firma(uno, otro), uno)
+        self.assertTrue(module.misma_firma("José Zorrilla y Moral", "José Zorrilla", wikidata=True))
+        self.assertFalse(module.misma_firma("José Zorrilla y Moral", "José Zorrilla"), "un perfil de Amazon puede ser de dos")
+        for uno, otro in (("Hans Thörn Durefelt", "Martina Thörn Durefelt"), ("Milo Manara", "Milo Manara Jean-Pierre Enard"),
+                          ("Kishimoto", "Masashi Kishimoto"), ("Janet Hall", "Janet Ahlberg"),
+                          ("Sonia Calaza López", "Sonia Calaza Lopez E Ixusko Ordeñana Gez")):
+            self.assertFalse(module.misma_firma(uno, otro, wikidata=True), uno)
+        # De un grupo de tres se unen las dos que casan y se avisa de la otra.
+        tres = {"autores": [ficha("Lewis Carroll", "Q3"), ficha("Lewis Caroll", "Q3"), ficha("Otra Persona", "Q3")]}
+        self.assertEqual(module.mismo_identificador(tres, {"Lewis Carroll": 5, "Lewis Caroll": 1, "Otra Persona": 1}),
+                         ({"Lewis Caroll": "Lewis Carroll"}, ["wikidata Q3: Lewis Carroll / Otra Persona"]))
+        firmas = {"autores": [ficha("J.K. Rowling", "Q4"), ficha("Robert Galbraith", "Q4")]}
+        self.assertEqual(module.mismo_identificador(firmas, {"J.K. Rowling": 5, "Robert Galbraith": 1}), ({}, []))
+
     def test_direccion_de_una_ficha_nueva_con_letras_especiales(self):
         from reading_intake_pipeline import _new_author_slug
         for nombre, direccion in (("Stanisław Lem", "stanislaw-lem"), ("Søren Kierkegaard", "soren-kierkegaard"),

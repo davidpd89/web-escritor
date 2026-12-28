@@ -40,5 +40,13 @@ class SignosDeFuenteTest(unittest.TestCase):
         self.assertEqual(reading_normalizar.normalizar([libro]), 0)
 
 
+    def test_letra_de_mac_en_un_nombre(self):
+        """28/12, isbn-9788493669577: el autor salía como «Nikoli Ggol»."""
+        from reading_normalizar import firma_limpia
+        self.assertEqual(firma_limpia('Nikol' + chr(0x87) + 'i G' + chr(0x97) + 'gol'), 'Nikolái Gógol')
+        self.assertEqual(firma_limpia('Ana Mu' + chr(0x96) + 'oz'), 'Ana Muñoz')
+        self.assertEqual(firma_limpia('Kevin O' + chr(0x92) + 'Neil'), firma_limpia('Kevin O’Neil'))
+
+
 if __name__ == '__main__':
     unittest.main()
