@@ -882,4 +882,4 @@ html.v1 .lang-flag--gl{background-position:0 -13px;}html.v1 .lang-flag--eu{backg
 /* Botones entre oficios (autores, traductores, voces, reparto): fila propia bajo el título; en móvil la cabecera es una rejilla. */
 html.v1 .reading-catalogue .catalogue-heading>.oficios-nav{flex-basis:100%;grid-column:1/-1;margin:.25rem 0 0;}
 html.v1 .oficios-nav a{min-height:36px;padding:.25rem .75rem;font-size:.8125rem;}
-html.v1 .reading-catalogue .catalogue-tags.catalogue-tags--compact.oficios-nav a[aria-current="page"]{background:var(--catalogue-blue,#1f4e96);border-color:transparent;color:#fff;}
+html.v1 .reading-catalogue .catalogue-tags.catalogue-tags--compact.oficios-nav a[aria-current="page"]{background:var(--color-accent);border-color:transparent;color:#fff;}
