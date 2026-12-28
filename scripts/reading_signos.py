@@ -1,10 +1,11 @@
-"""Signos que la fuente rompe al copiar un texto: comillas de Windows, frases pegadas y espacios convertidos en «á».
+"""Signos que la fuente rompe al copiar un texto: comillas de Windows, frases pegadas, espacios convertidos en «á» y tildes sueltas.
 
 Medido el 28/12/2026 sobre 41.292 fichas: 105 textos con caracteres invisibles donde iban comillas o rayas, unos 1.250
 con dos frases pegadas («los minerales.Los metales») y un puñado como «enáTambién esto pasaráádesatará». Las tres
-clases se deshacen sin adivinar nada; un texto sano sale idéntico y una segunda pasada no cambia nada.
+clases (y la tilde suelta, medida aparte) se deshacen sin adivinar nada; un texto sano sale idéntico y una segunda pasada no cambia nada.
 """
 import re
+import unicodedata
 
 # Windows-1252 leído como Latin-1: «“» llega como U+0093, que no se ve. Los cinco bytes sin letra asignada se quitan.
 CONTROLES = {n: bytes([n]).decode('cp1252', 'ignore') for n in range(0x80, 0xA0)}
@@ -28,10 +29,34 @@ PEGADAS = re.compile(f'(?:(?<=[{_MINUSCULA}]{{3}})|(?<=[{_MINUSCULA}][»”]))([
 DIRECCION = re.compile(r'https?:|www\.|[@/#_]|\.(?:com|org|net|es|cat|info|exe)\b', re.I)
 
 
+# La tecla de la tilde suelta («´», «`»), en vez de un apóstrofo («O´Keeffe», «d´urgència») o de la tilde de la vocal
+# («evolucio´n», «ma`s»). Lo que no es claramente una de las dos («Ihya `ulum», «`discurso´», «p´racticas») se queda.
+APOSTROFOS = (
+    re.compile(rf'([^\W\d_])[´`](?=[{_MAYUSCULA}])'),        # O´Keeffe, Ana´D
+    re.compile(r'\b([DdLl])[´`](?=[^\W\d_])'),                # d´urgència, l´obispu
+    re.compile(r'([^\W\d_])[´`](?=[ltd]\b)'),                 # Li´l, Vela´l
+    re.compile(r'([b-df-hj-np-tv-z])[´`](?=s\b)'),            # audry´s, Benjamin´s
+)
+TILDES_EN_VOCAL = (
+    re.compile(rf'(?<=[^\W\d_])([aeiou])´(?=[{_MINUSCULA}]{{2}}|[an]\b)'),       # ine´ditos, di´a, evolucio´n
+    re.compile(r'\b((?:[Mm]|[Jj]am|[Aa]dem|[Dd]etr|[Aa]tr|[Qq]uiz)a)[´`](?=s\b)'),  # ma`s
+)
+
+
 def controles_de_windows(texto):
     if not any('\x80' <= c <= '\x9f' for c in texto):
         return texto
     return ELIPSIS.sub('…', texto).translate(CONTROLES)
+
+
+def tildes_sueltas(texto):
+    if '´' not in texto and '`' not in texto:
+        return texto
+    for patron in APOSTROFOS:
+        texto = patron.sub(r"\1'", texto)
+    for patron in TILDES_EN_VOCAL:
+        texto = patron.sub('\\1\u0301', texto)
+    return unicodedata.normalize('NFC', texto)
 
 
 def _separar(m):
@@ -44,9 +69,9 @@ def frases_pegadas(texto):
 
 
 def reparar_signos(texto):
-    """El texto con las tres clases deshechas."""
+    """El texto con las cuatro clases deshechas."""
     texto = controles_de_windows(texto)
     if 'á' in texto:
         for patron, bien in ESPACIO_COMO_A:
             texto = patron.sub(bien, texto)
-    return frases_pegadas(texto)
+    return frases_pegadas(tildes_sueltas(texto))

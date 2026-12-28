@@ -15,9 +15,13 @@ ROTOS = {
     'vuelva a empezar».Todo sigue': 'vuelva a empezar». Todo sigue',
     'enáTambién esto pasaráádesatará': 'en También esto pasará desatará',
     'de Latinoamérica.áá«Cees': 'de Latinoamérica. «Cees',
+    'Alejandro O´Keeffe y Ana`D': "Alejandro O'Keeffe y Ana'D",
+    'legislació d´urgència, l´obispu Vela´l Santu': "legislació d'urgència, l'obispu Vela'l Santu",
+    'la evolucio´n de textos ine´ditos, un di´a ma`s': 'la evolución de textos inéditos, un día más',
 }
 SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
-         'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana')
+         'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
+         'Ihya `ulum ad-din', '`El discurso´ de', 'al-Ghabra`a', 'Kobayashi´s', 'Expo´29')
 
 
 class SignosDeFuenteTest(unittest.TestCase):
@@ -31,6 +35,15 @@ class SignosDeFuenteTest(unittest.TestCase):
         for texto in SANOS:
             with self.subTest(texto=texto):
                 self.assertEqual(reparar_signos(texto), texto)
+
+    def test_la_entrada_lo_aplica_a_quien_ilustra_y_a_los_demas_papeles(self):
+        libro = {'ilustradores': ['Alejandro O´Keeffe'], 'traductores': ['Josefina D´Alessio'],
+                 'otros_papeles': [{'papel': 'Ilustrador', 'nombre': 'Alejandro O´Keeffe'}]}
+        self.assertGreater(reading_normalizar.normalizar([libro]), 0)
+        self.assertEqual(libro['ilustradores'], ["Alejandro O'Keeffe"])
+        self.assertEqual(libro['traductores'], ["Josefina D'Alessio"])
+        self.assertEqual(libro['otros_papeles'], [{'papel': 'Ilustrador', 'nombre': "Alejandro O'Keeffe"}])
+        self.assertEqual(reading_normalizar.normalizar([libro]), 0)
 
     def test_la_entrada_lo_aplica_a_titulo_y_sinopsis(self):
         libro = {'titulo': 'Feria de monstruos.Cuando el circo', 'sinopsis_completa': 'Uno de tantos.Dos \x93casi\x94 iguales.\nTercera línea.'}

@@ -14,7 +14,7 @@ import unicodedata
 from datetime import date
 
 from reading_intake_core import Y_EN_NOMBRE, clean_author, clean_title, split_authors, strip_shouting
-from reading_signos import reparar_signos
+from reading_signos import reparar_signos, tildes_sueltas
 from reading_titles import fix_mojibake
 
 LIGADURAS = {0xFB00: 'ff', 0xFB01: 'fi', 0xFB02: 'fl', 0xFB03: 'ffi', 0xFB04: 'ffl', 0xFB05: 'st', 0xFB06: 'st'}
@@ -337,7 +337,22 @@ def normalizar_textos_de_ficha(book):
     return cambios
 
 
-FUNCIONES = (normalizar_autores, normalizar_titulo, normalizar_isbn, normalizar_fechas, normalizar_urls,
+def normalizar_personas(book):
+    """«Alejandro O´Keeffe» -> «Alejandro O'Keeffe» en quien traduce, ilustra o narra, y en los demás papeles."""
+    cambios = 0
+    for key in ('traductores', 'ilustradores', 'narradores'):
+        nombres = book.get(key)
+        if isinstance(nombres, list):
+            cambios += _set(book, key, [tildes_sueltas(n) if isinstance(n, str) else n for n in nombres])
+    papeles = book.get('otros_papeles')
+    if isinstance(papeles, list):
+        cambios += _set(book, 'otros_papeles', [
+            {**p, 'nombre': tildes_sueltas(p['nombre'])} if isinstance(p, dict) and isinstance(p.get('nombre'), str) else p
+            for p in papeles])
+    return cambios
+
+
+FUNCIONES = (normalizar_autores, normalizar_personas, normalizar_titulo, normalizar_isbn, normalizar_fechas, normalizar_urls,
              normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha)
 
 
