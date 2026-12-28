@@ -75,6 +75,7 @@ class AutoresJob(unittest.TestCase):
             read_json=lambda ruta, *a: dict(self.CONFIG),
             checkpoints=lambda root=refresh.ROOT: list(puntos),
             fichas_de_autor_y_sello=lambda: llamadas.append('fichas') or list(caidas),
+            audiolibros_del_job=lambda: llamadas.append('audiolibros') or [],
             sinopsis_del_job=lambda config: llamadas.append('sinopsis') or [],  # 24/12: ya no van en la carga
             degrade=lambda fase, exc, resto: llamadas.append(('degrade', fase)),
             save_checkpoint=lambda day, root=refresh.ROOT, branch=None: llamadas.append('guardado') or 'automation/reading-datos-x',
@@ -90,7 +91,7 @@ class AutoresJob(unittest.TestCase):
 
     def test_busca_y_publica_por_el_camino_de_la_carga(self):
         llamadas = self.correr()
-        self.assertEqual(llamadas[:4], ['sinopsis', 'fichas', 'guardado', 'follow_main'])
+        self.assertEqual(llamadas[:5], ['audiolibros', 'sinopsis', 'fichas', 'guardado', 'follow_main'])
         (_, informe, extra), = [c for c in llamadas if c[0] == 'assemble']
         self.assertEqual(informe['new_books'], [])
         self.assertEqual(informe['stats']['fuente'], refresh.AUTORES_FUENTE)
@@ -99,16 +100,16 @@ class AutoresJob(unittest.TestCase):
     def test_con_una_carga_esperando_guarda_y_suelta_el_turno(self):
         # 25/12/2026, run 51734572705: publicar con la carga esperando le quitó el turno más de una hora.
         with patch.object(refresh, 'Cesion', lambda: lambda: True):
-            self.assertEqual(self.correr(), ['sinopsis', 'fichas', 'guardado'])
+            self.assertEqual(self.correr(), ['audiolibros', 'sinopsis', 'fichas', 'guardado'])
 
     def test_no_abre_pr_encima_de_una_carga_en_vuelo(self):
         self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1']), [])
 
     def test_un_punto_de_guardado_de_una_carga_caida_no_lo_frena(self):
-        self.assertEqual(self.correr(puntos=['automation/reading-datos-2026-12-18-1'])[:2], ['sinopsis', 'fichas'])
+        self.assertEqual(self.correr(puntos=['automation/reading-datos-2026-12-18-1'])[:3], ['audiolibros', 'sinopsis', 'fichas'])
 
     def test_sin_cambios_no_hay_pr(self):
-        self.assertEqual(self.correr(cambia=False), ['sinopsis', 'fichas'])
+        self.assertEqual(self.correr(cambia=False), ['audiolibros', 'sinopsis', 'fichas'])
 
     def test_fase_caida_avisa_y_publica_lo_de_la_otra(self):
         llamadas = self.correr(caidas=[('fichas de sello', RuntimeError('ttl caído'))])

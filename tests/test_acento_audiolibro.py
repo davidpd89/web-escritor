@@ -7,6 +7,8 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import audiolibros_idioma  # noqa: E402
 from test_book_jsonld_formatos_saga import HOY, builder, ficha, formato  # noqa: E402
 
 
@@ -78,7 +80,7 @@ class AcentoAudiolibro(unittest.TestCase):
     def test_el_fichero_solo_tiene_acentos_conocidos(self):
         datos = json.loads((builder.ROOT / 'data/reading-audiolibros.json').read_text(encoding='utf-8'))
         self.assertTrue(datos)
-        self.assertLessEqual(set(datos.values()), set(builder.ACENTOS_AUDIOLIBRO) | {'en', 'pt', 'gl'})
+        self.assertLessEqual(set(datos.values()), set(builder.ACENTOS_AUDIOLIBRO) | set(audiolibros_idioma.LENGUAS.values()) | {audiolibros_idioma.OTRA})
         self.assertTrue(all(re.fullmatch(r'[A-Z0-9]{10}', k) for k in datos))
 
 

@@ -28,6 +28,7 @@ import biseccion_carga
 import catalogo_estado as estado
 import presupuesto_sitio as presupuesto
 import sinopsis_almacen
+import audiolibros_idioma
 import materializar_generados as materializar
 from reading_intake_pipeline import ingest, sinopsis_de_respaldo, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
@@ -54,7 +55,7 @@ spec.loader.exec_module(author_photos)
 # (fichas HTML, pagefind, mapas, registro) se reconstruye con el código actual y nunca se arrastra.
 SOURCE_PATHS = ('data/reading-catalogue.json', 'data/reading-catalogue', 'assets/reading-market.json', 'data/reading-authors.json',
                 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-quarantine.json', 'data/reading-covers-store.json', 'assets/reading-covers', 'assets/reading-audio',
-                'data/reading-authors-wikidata.json', 'data/reading-author-links.json', 'data/reading-works.json')
+                'data/reading-authors-wikidata.json', 'data/reading-author-links.json', 'data/reading-works.json', 'data/reading-audiolibros.json')
 
 
 def command(*args):
@@ -2237,6 +2238,20 @@ def sinopsis_del_job(config):
     return []
 
 
+def audiolibros_del_job():
+    """Lengua y acento de los audiolibros nuevos (28/12: 65 fichas en español ofrecían la grabación inglesa o italiana).
+    Diez minutos al día; si falla, se deshace solo lo suyo."""
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        audiolibros_idioma.repasar(catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros'],
+                                   ROOT / audiolibros_idioma.DATOS)
+    except Exception as exc:  # noqa: BLE001
+        print(f'::error::Idioma de audiolibros ({type(exc).__name__}: {exc}); se deshace y sigue el job', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+        return [('idioma de audiolibros', exc)]
+    return []
+
+
 def guardado_para_la_carga(job, saved):
     """Con una carga de libros esperando el turno no se monta ni se publica aquí: montar, probar y abrir la PR ocupa
     más de una hora (25/12/2026, run 51734572705: cedió a las 07:48 y soltó el turno a las 08:54). Los datos ya están
@@ -2263,7 +2278,7 @@ def autores_job(*, publish=False):
     CEDER['si'] = Cesion()
     LOTES_AUTORES['garantizado'] = LOTES_AUTORES_JOB
     # Las sinopsis, primero: iban las últimas y el 25/12 se quedaron en cero por falta de tiempo.
-    caidas = sinopsis_del_job(config) + fichas_de_autor_y_sello()
+    caidas = audiolibros_del_job() + sinopsis_del_job(config) + fichas_de_autor_y_sello()
     for fase, exc in caidas:
         degrade(fase, exc, 'lo de la otra fase se publica')
     if git_estado.foto(ROOT, *SOURCE_PATHS) == antes:
