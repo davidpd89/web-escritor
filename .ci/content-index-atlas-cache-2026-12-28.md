@@ -19,6 +19,10 @@
   tres listas (restore, restore2, save). Cambiar las rutas cambia la versión de la caché: no hay acierto viejo.
 - `tests/test_materializar_generados.py`: `SALIDAS_SIN_FLAG` + contrato de que esas salidas van en la caché y
   de que `build-atlas-pages.py` no escribe otras carpetas sin declararlas.
+- `.github/workflows/content-index-check.yml`: el `workflow_dispatch` en una rama compartía el grupo de
+  concurrencia `…-main` y el siguiente push a main lo cancelaba en cola (run 52341267533). Las ramas que no son
+  main van ahora en su propio grupo (`github.ref`); main y la noche siguen igual (ADR 0009,
+  `tests/test_ci_arquitectura.py` en verde).
 - Fila: `.ci/pendientes/actions/2026-12-28-cache-de-generados-sin-atlas-literario-c.md`.
 
 ## Verificado en local
