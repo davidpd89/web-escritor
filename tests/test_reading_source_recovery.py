@@ -416,7 +416,7 @@ class QuarantineRoundsTests(unittest.TestCase):
    def failures(*a):return [{'test':'contrato','libros':pending.pop(0)}] if pending else []
    patches=[(refresh,'ROOT',Path(tmp)),(refresh,'command',lambda *a:None),(refresh,'push',lambda *a,**k:None),(refresh,'bot_identity',lambda:None),
     (refresh,'read_json',lambda p:{'rss_enabled':False}),(refresh,'quarantine_summary',lambda *a:''),
-    (refresh,'data_contract_failures',failures),(refresh,'contratos_antes_de_construir',lambda q:(q,None)),(refresh,'code_contract_failures',lambda *a:[]),(refresh,'drop_orphan_pages',lambda q:None),
+    (refresh,'data_contract_failures',failures),(refresh,'contratos_antes_de_construir',lambda q:(q,None)),(refresh,'code_contract_failures',lambda *a:[]),(refresh,'drop_orphan_pages',lambda:None),
     (refresh.catalogue_store,'load',lambda p:{'libros':[]}),
     (catalogo_amazon,'reparar_local',lambda *a,**k:{}),
     (refresh.reading_quarantine,'split_flagged',lambda f,c:({b:'motivo' for b in f[0]['libros']},[])),

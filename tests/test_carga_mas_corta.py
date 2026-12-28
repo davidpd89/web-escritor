@@ -180,6 +180,8 @@ class Montaje(unittest.TestCase):
         montar = self.cuerpo('assemble')
         self.assertLess(montar.index('contratos_antes_de_construir(quarantined)'),
                         montar.index('quarantined = construir_paginas(quarantined)'))
+        self.assertLess(montar.index('drop_orphan_pages()'), montar.index('quarantined = construir_paginas(quarantined)'),
+                        'el generador para si quedan páginas de otro catálogo')
         self.assertIn("['--con-paginas', str(APLAZADOS)] if previos and huella_catalogo() == previos else []", montar)
 
     def test_la_comprobacion_de_lo_generado_va_una_vez_tras_las_vueltas(self):

@@ -55,6 +55,7 @@ class PaginasDerivadasHuerfanasTest(unittest.TestCase):
             put('recomendaciones/autores/nuevo/index.html')
             put('recomendaciones/parecidos/apartado/index.html')  # 27/12: esta carpeta no estaba en la lista y tumbó una carga
             put('recomendaciones/libros/apartado/index.html')
+            put('recomendaciones/libros/absorbido/index.html')  # ni vivo ni en cuarentena: 27/12, 5.926 altas perdidas
             put('recomendaciones/libros/vivo/index.html')
             git('add', '-A')
             for n in range(40):  # desde el corte del HTML las generadas ni están en HEAD ni en el índice
@@ -64,17 +65,16 @@ class PaginasDerivadasHuerfanasTest(unittest.TestCase):
             def contar(orden, *a, **k):
                 ordenes.append(orden)
                 return de_verdad(orden, *a, **k)
-            with patch.object(refresh, 'ROOT', root), patch.object(refresh.subprocess, 'run', contar), \
-                    patch.object(refresh.catalogue_store, 'load', lambda p: {'libros': [{'slug': 'vivo'}]}):
-                refresh.drop_orphan_pages([{'libro': {'slug': 'apartado'}}, {'libro': {'slug': 'vivo'}}, {'libro': {}}])
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.subprocess, 'run', contar):
+                refresh.drop_orphan_pages()
             self.assertLessEqual(len(ordenes), 3, 'git se consulta una vez por todas, no por página')
             self.assertFalse(list((root / 'recomendaciones/autores').glob('*/index.html')))
             self.assertFalse((root / 'recomendaciones/libros/apartado/index.html').exists())
             self.assertFalse((root / 'recomendaciones/parecidos/apartado/index.html').exists())
-            self.assertTrue((root / 'recomendaciones/libros/vivo/index.html').exists())
+            self.assertFalse((root / 'recomendaciones/libros/absorbido/index.html').exists())
+            self.assertFalse((root / 'recomendaciones/libros/vivo/index.html').exists(), 'la reescribe el montaje')
             indice = de_verdad(['git', 'ls-files'], cwd=root, capture_output=True, text=True, check=True).stdout.split()
-            self.assertEqual(indice, ['data/reading-catalogue.json', 'recomendaciones/libros/vivo/index.html',
-                                      'recomendaciones/pagina/2/index.html'])
+            self.assertEqual(indice, ['data/reading-catalogue.json', 'recomendaciones/pagina/2/index.html'])
             self.assertTrue((root / 'recomendaciones/pagina/2/index.html').exists())
             self.assertFalse((root / 'recomendaciones/pagina/3/index.html').exists())
             self.assertFalse((root / 'recomendaciones/autores/nuevo/index.html').exists())

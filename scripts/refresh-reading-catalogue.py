@@ -1767,18 +1767,15 @@ SIN_BUSCADOR = tuple(b for b in materializar.INDEXAN if b[0] != materializar.BUS
 APLAZADOS = ROOT / '.local/contratos-aplazados.json'  # los que en la pasada previa pidieron páginas
 
 
-def drop_orphan_pages(quarantined):
-    """La página de un libro nuevo apartado ya se generó y registró: el builder no borra, así que se quita aquí.
+def drop_orphan_pages():
+    """Quita las páginas generadas antes de pintar: el builder no borra y para si encuentra una que ya no sale de los datos.
 
-    También sobran las derivadas que el intento fallido generó y nunca se publicaron: el builder las rechaza como
-    huérfanas y un solo libro apartado pararía el lote. A git se le pregunta una vez por todas: desde el corte del HTML
-    las ~25.000 derivadas no están en HEAD y con dos órdenes por página eran ~9 min por vuelta (52030764875, 27/12)."""
-    live = {b['slug'] for b in catalogue_store.load(ROOT / reading_quarantine.CATALOGUE)['libros']}
-    apartadas = {h['libro'].get('slug') for h in quarantined} - live - {None, ''}
-    paginas = {f'recomendaciones/libros/{slug}/index.html' for slug in apartadas}
-    # Todas las demás, no una lista de carpetas: el 27/12 una de «parecidos» que nadie borraba tumbó 5.927 altas (52105111456).
-    paginas.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'recomendaciones').rglob('index.html')
-                   if not path.relative_to(ROOT).as_posix().startswith('recomendaciones/libros/'))
+    Van todas las de recomendaciones/ que git no versiona; el montaje las reescribe (~40 s para 78.000 archivos).
+    Con listas siempre faltaba algún caso: la ficha de un libro que otra edición absorbió (27/12, 52093405049: 5.926 altas),
+    las del primer intento del mismo job, que `git clean` respeta por estar ignoradas (25/12, 51823511051: 1.103), y una de
+    «parecidos» (27/12, 52105111456: 5.927). A git se le pregunta una vez por todas: con dos órdenes por página eran ~9 min
+    por vuelta (52030764875, 27/12)."""
+    paginas = {path.relative_to(ROOT).as_posix() for path in (ROOT / 'recomendaciones').rglob('index.html')}
 
     def rutas(*orden):
         salida = subprocess.run(['git', *orden, '--', 'recomendaciones'], cwd=ROOT, check=True, capture_output=True).stdout
@@ -1957,6 +1954,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         quarantined, previos = contratos_antes_de_construir(quarantined)
     # A scheduled RSS item can become due without a new book or rating. Build
     # current pages first, then advance feeds inside this SAME daily writer.
+    drop_orphan_pages()
     quarantined = construir_paginas(quarantined)
     released = held_before - {h['libro']['id'] for h in quarantined}
     rss_config=read_json(ROOT / 'data/reading-pinterest-boards.json')
@@ -2089,7 +2087,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
             raise ReglaRota('regla: contratos sin resolver', 'check-reading-data falló en contratos que no se resuelven apartando libros: '
                                + '; '.join(f['test'] for f in failures)[:600])
         released = held_before - {h['libro']['id'] for h in quarantined}
-        drop_orphan_pages(quarantined)
+        drop_orphan_pages()
         guardar_apartados(checkpoint)
     # La comprobación de lo generado (cada builder con --check: ~9 min por vuelta en el run 51485895680) solo mira que
     # repetir el montaje dé lo mismo y no nombra libros: una vez, sobre lo que se publica, no en cada vuelta.
