@@ -35,7 +35,7 @@ from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publi
 from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
-from panel_catalogo import date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
+from panel_catalogo import ID_CASILLA, date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
 import reading_cover_store as cover_store
 import reading_evidence
@@ -4632,7 +4632,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
             counts = {k: n for k, n in counts.items() if k[0] == faceta} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != faceta}
     filters = render_filters(data, group_options(groups), counts, SHOW_ONLY_GROUPS, category_pages(data, books)).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if fmt:
-        checkbox = f'id="{faceta}={valor}" name="{faceta}" value="{valor}" data-facet="{faceta}">'
+        checkbox = f'id="{ID_CASILLA}{faceta}={valor}" name="{faceta}" value="{valor}" data-facet="{faceta}">'
         require(filters.count(checkbox) == 1, 'Falta la casilla de la vista')
         filters = filters.replace(checkbox, checkbox[:-1] + ' checked>')
     if page_number > 1:

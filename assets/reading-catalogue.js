@@ -739,7 +739,7 @@ const readingOffers = (() => {
       if (typeof value !== 'string' || typeof name !== 'string') continue;
       const label = document.createElement('label'), input = document.createElement('input'), span = document.createElement('span'), small = document.createElement('small');
       label.className = 'catalogue-check';
-      input.type = 'checkbox'; input.id = k + '=' + value; input.name = k; input.value = value; input.dataset.facet = k;
+      input.type = 'checkbox'; input.id = 'casilla-' + k + '=' + value; input.name = k; input.value = value; input.dataset.facet = k;
       span.textContent = name; small.dataset.facetCount = ''; small.textContent = '(' + fmt(Number(count) || 0) + ')';
       // Sin libros, oculta desde la primera pintura, como la deja renderFacets: si no, aparecía y desaparecía al cargar.
       if (!(Number(count) > 0)) { label.hidden = true; input.disabled = true; }
