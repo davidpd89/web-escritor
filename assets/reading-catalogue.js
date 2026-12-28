@@ -2164,7 +2164,7 @@ const readingOffers = (() => {
     const hydratedOk = await hydrate(() => released.then(afterPaint));
     clearTimeout(saying);
     if (!hydratedOk) {
-      if (!reloadPending) setBusy('indice', false);
+      if (!reloadPending) { setBusy('indice', false); if (chipRow) chipRow.hidden = true; }
       // Sin índice, los enlaces #pagina=N no llevan a nada: vuelve el paginador estático (si lo hay).
       if (preNav) { preNav.remove(); if (staticNav) staticNav.hidden = false; }
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.

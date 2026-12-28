@@ -181,8 +181,12 @@ class ComparadorEdicionesTest(unittest.TestCase):
     def test_bolsillo_que_la_editorial_llama_tapa_blanda(self):
         """28/12, «El palacio del agua»: la tabla decía «Precio —» debajo de un botón de 11,35 €."""
         b = edition(1, 'tapa-blanda', price=1135)
-        b['formatos_compra'][0]['formato'] = 'bolsillo'
+        b['isbn13'] = '9788492918003'
+        b['formatos_compra'][0].update(formato='bolsillo', url=f'https://www.amazon.es/dp/8492918004?{TAG}')
         self.assertEqual(builder.edition_price(b, '2026-12-20')['precio_centimos'], 1135)
+        # El bolsillo de otro ISBN es otra edición: su precio no es el de esta.
+        otra = {**b, 'formatos_compra': [{**b['formatos_compra'][0], 'url': f'https://www.amazon.es/dp/8419130257?{TAG}'}]}
+        self.assertIsNone(builder.edition_price(otra, '2026-12-20'))
         # Una tapa dura no toma el precio del bolsillo que agrupa la ficha.
         b['formato_edicion'] = 'tapa-dura'
         self.assertIsNone(builder.edition_price(b, '2026-12-20'))

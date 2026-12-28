@@ -402,7 +402,7 @@ def _unir_registros(lados: list, clave: str) -> list[dict] | None:
                 nuevo = vr if str(r[i].get('amazon_leido', '')) > str(m[i].get('amazon_leido', '')) else vm
             elif len(bloque) == 1 and isinstance(vm[0], list) and isinstance(vr[0], list):
                 nuevo = [_unir_lista(vb[0] if isinstance(vb[0], list) else [], vm[0], vr[0], por='url')]
-                if vm[0] and vr[0] and not nuevo[0]:
+                if bloque == ['fuentes'] and vm[0] and vr[0] and not nuevo[0]:
                     nuevo = vm  # cada lado quitó una fuente distinta: vacía no valida, se queda la de main
             elif bloque == ['fecha_verificacion'] and isinstance(vm[0], str) and isinstance(vr[0], str):
                 nuevo = [max(vm[0], vr[0])]

@@ -49,7 +49,7 @@ def frases_pegadas(texto):
 
 
 VOCABULARIO = Path(__file__).resolve().parents[1] / 'config' / 'vocabulario-sinopsis.txt'
-MITADES = re.compile(r'(?<!\w)([^\W\d_]+) ([^\W\d_]+)(?!\w)')
+MITADES = re.compile(r'(?<!\w)([^\W\d_]+) {1,3}([^\W\d_]+)(?!\w)')
 LETRAS = re.compile(r'[^\W\d_]+')
 # En un texto que ya ha demostrado estar roto, una consonante suelta también es una mitad: «m todos», «a n».
 CONSONANTE = frozenset('bcdfghjklmnpqrstvwxz')
@@ -71,13 +71,14 @@ def _mitades():
 
 
 def _hueco(antes, despues):
-    """(palabra, segura) que forman las dos mitades, o None. «campa a» es segura; «gustar a» y «tiran a» son «a» de verdad."""
+    """(palabra, segura) que forman las dos mitades, o None. La «a» suelta casi siempre es de verdad («gustar a», «campa a
+    sus anchas»): nunca es segura."""
     palabras, uniones = _mitades()
     antes, despues = antes.lower(), despues.lower()
     palabra = uniones.get((antes, despues))
     if not palabra:
         return None
-    if despues == 'a' and palabra[len(antes)] != 'ñ':
+    if despues == 'a':
         return (palabra, False) if antes not in palabras else None
     if len(antes) + len(despues) >= 4 and (antes not in palabras or despues not in palabras):
         return palabra, True
@@ -102,8 +103,9 @@ def letras_perdidas(texto):
         hueco = _hueco(*m.groups())
         if hueco and (hueco[1] or len(seguros) > 1):
             antes, letra = m[1], hueco[0][len(m[1])]
-            resto = m[2] if m[2].isupper() and antes.isupper() else m[2].lower()
-            salida += [texto[desde:m.start()], antes, letra.upper() if antes.isupper() and len(antes) > 1 else letra, resto]
+            gritan = antes.isupper() and m[2].isupper()
+            letra = letra.upper() if gritan or antes.isupper() and len(antes) > 1 else letra
+            salida += [texto[desde:m.start()], antes, letra, m[2] if gritan else m[2].lower()]
             desde = m.end()
         else:
             salida.append(texto[desde:m.start(2)])
