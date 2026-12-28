@@ -1812,8 +1812,8 @@ CAMPOS_FICHA={
                               'se enlazan (build purchase_formats); agotado y preventa, registro; el aviso visible, diseño con David',
     'histograma':'registro: reparto 5★…1★ en %; no se pinta (David, 25/12)',
     'segunda_mano_centimos':'registro: «segunda mano desde»; no se pinta',
-    'narradores':'libro.narradores (apply_ficha_completa) si falta; solo de la ficha del audiolibro (audible_datos)',
-    'duracion_min':'libro.duracion_audiolibro_min (apply_ficha_completa) si falta; minutos',
+    'narradores':'libro.narradores (apply_ficha_completa) si falta o si es la grabación enlazada; solo de la ficha del audiolibro (audible_datos)',
+    'duracion_min':'libro.duracion_audiolibro_min (apply_ficha_completa), igual que la voz; minutos',
     'campos_nuevos':'aviso de la auditoría: detalle o carrusel que la ficha trae y aún no tiene destino aquí',
 }
 # Etiquetas de «Detalles del producto» con destino (o descarte) conocido; cualquier otra sale en campos_nuevos.

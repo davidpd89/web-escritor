@@ -51,6 +51,11 @@ class TextosDePantalla(unittest.TestCase):
         self.assertNotIn('asin', self.obra['adaptaciones'][0])
         self.assertEqual(self.obra['bandas_sonoras'], ['Reina Roja (BSO)'])
 
+    def test_ni_nombra_peliculas_para_adultos(self):
+        self.assertEqual(st.validate(self.obra, respuesta())[1], [])
+        for frase in ('También existe una producción pornográfica de 1978.', 'Batgirl XXX es una parodia de 2012.'):
+            self.assertTrue(st.validate(self.obra, respuesta(leer_o_ver=FRASE * 2 + frase))[1], frase)
+
     def test_la_misma_obra_repartida_en_wikidata_es_una_sola_ficha(self):
         libros = [{'id': 'a', 'estado': 'publicado', 'titulo': 'El Principito', 'autores': ['Antoine de Saint-Exupéry']},
                   {'id': 'b', 'estado': 'publicado', 'titulo': 'El principito: Incluye las acuarelas del autor', 'autores': ['Antoine De Saint-Exupéry']},

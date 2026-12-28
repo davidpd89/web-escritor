@@ -15,7 +15,7 @@ class AllowedPath(unittest.TestCase):
     def test_destination_pages_hub_sitemap_and_search_index(self):
         # 02/11 y 09/11: falló con atlas-literario/dublin y oxford, que muestran lugares del directorio.
         for path in ('atlas-literario/dublin/index.html', 'atlas-literario/oxford/index.html', 'atlas-literario/index.html',
-                     'data/atlas/directory.json', 'sitemap.xml', 'pagefind/fragment/es_1.pf_fragment'):
+                     'data/atlas/directory.json', 'data/atlas/visitas.json', 'sitemap.xml', 'pagefind/fragment/es_1.pf_fragment'):
             with self.subTest(path):
                 self.assertTrue(mod.allowed_path(path))
 
@@ -43,6 +43,25 @@ class PublicaSinEsperar(unittest.TestCase):
         self.assertRegex(abre.call_args[0][0], mod.BRANCH_RE)
         flujo = (ROOT / '.github/workflows/atlas-directory-sync.yml').read_text(encoding='utf-8')
         self.assertIn('REPARADOR_APP_PRIVATE_KEY', flujo)  # sin la App la PR no lanza CI y no se fusionaría nunca
+
+
+class VisitasDeViator(unittest.TestCase):
+    def test_solo_con_clave_y_un_fallo_no_para_el_directorio(self):
+        import os
+        import subprocess
+        from unittest import mock
+        with mock.patch.object(subprocess, 'run') as run, mock.patch.dict(os.environ):
+            os.environ.pop('VIATOR_API_KEY', None)
+            mod.revisar_visitas()
+            run.assert_not_called()
+            os.environ['VIATOR_API_KEY'] = 'x'
+            mod.revisar_visitas()
+            self.assertEqual(run.call_args[0][0][1:], ['scripts/viator_visitas.py', '--quitar'])
+            self.assertFalse(run.call_args[1]['check'])
+            run.side_effect = subprocess.TimeoutExpired('x', 1)
+            mod.revisar_visitas()
+        flujo = (ROOT / '.github/workflows/atlas-directory-sync.yml').read_text(encoding='utf-8')
+        self.assertIn('secrets.VIATOR_API_KEY', flujo)
 
 
 class ArbolYaTocado(unittest.TestCase):

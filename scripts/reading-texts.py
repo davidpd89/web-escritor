@@ -2598,6 +2598,16 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
                   f'{time.monotonic() - start:.0f} s', flush=True)
             raise subprocess.CalledProcessError(done.returncode, [sys.executable, *cmd], done.stdout, done.stderr)
         return done
+    # Con lugares nuevos, el atlas recuenta sus ciudades en la misma PR (27/12: 82 libros leídos dieron cuatro ciudades más y
+    # nadie las sumaba). Pregunta a Wikidata por lo que no conoce: si no responde, los lugares salen igual y se cuenta otro día.
+    ciudades = ['data/atlas/ciudades-libros.json', 'data/atlas/ciudades-wikidata.json', 'data/atlas/ciudades.json']
+    if 'data/atlas/libros-lugares.json' in git_estado.rutas(tree):
+        try:
+            for fase in ('libros', 'construir'):
+                run('scripts/atlas_ciudades.py', fase)
+        except subprocess.CalledProcessError:
+            print('Aviso: el atlas no ha podido recontar sus ciudades; se queda como estaba', flush=True)
+            git('checkout', '--', *ciudades, cwd=tree)
     # Veredictos de clasificación aceptados (bucle de clasificación, mismo .local): se fusionan y el catálogo se
     # rederiva con el código de main, o los contratos de veredictos tumbarían la PR. Corre en el árbol de main.
     verdicts_file = tree / 'data/reading-classification-verdicts.json'
@@ -2899,7 +2909,7 @@ def relevo_ocupado(carpeta):
     equipo sin memoria el latido se retrasó más que eso y dos preparadores hicieron a la vez el mismo cálculo (27/12)."""
     lock = Path(carpeta) / RELEVO_LOCK
     try:
-        return time.time() - lock.stat().st_mtime < RELEVO_LOCK_STALE_S or _es_preparador(lock.read_text())
+        return time.time() - lock.stat().st_mtime < RELEVO_LOCK_STALE_S or _es_preparador(lock.read_text())  # NOSONAR: la carpeta es --out, la pone nuestro lanzador
     except OSError:
         return False
 
@@ -2915,7 +2925,7 @@ def _es_preparador(pid):
 def _soltar_cerrojo_relevo(lock):
     """Solo el propio: el primero en acabar borraba el del segundo y daba paso a un tercero (27/12)."""
     try:
-        if lock.read_text() == str(os.getpid()):
+        if lock.read_text() == str(os.getpid()):  # NOSONAR: la carpeta es --out, la pone nuestro lanzador
             lock.unlink()
     except OSError:
         pass

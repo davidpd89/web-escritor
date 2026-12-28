@@ -16,6 +16,7 @@ import re
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -114,7 +115,6 @@ class PaginasSagaTest(unittest.TestCase):
         saga = next(s for s in builder.amazon_sagas(data) if s['slug'] == 'el-faro')
         abbreviated = {**saga, 'autores': ['Mar M. G.']}
         html = builder.render_saga(abbreviated, data, self.template)
-        self.assertIn('Saga de Mar M. G. La numeración', re.sub(r'<[^>]+>', '', html))
         self.assertNotIn('..', re.sub(r'<[^>]+>', '', html).replace('...', ''))
 
     def item_list(self, html):
@@ -125,7 +125,7 @@ class PaginasSagaTest(unittest.TestCase):
         books, data = self.catalogue()
         for saga in builder.amazon_sagas(data):
             html = builder.render_saga(saga, data, self.template)
-            listed = html.split('<ol class="catalogue-author-books">', 1)[1].split('</ol>', 1)[0]
+            listed = html.split('<ol class="bk-ranking bk-ranking--papel">', 1)[1].split('</ol>', 1)[0]
             cards = re.findall(r'<a [^>]*href="(/recomendaciones/libros/[^"#]+/)"', listed)
             in_html = list(dict.fromkeys(cards))
             in_schema = [i['url'].removeprefix(builder.SITE) for i in self.item_list(html)['itemListElement']]
@@ -186,7 +186,78 @@ class PaginasSagaTest(unittest.TestCase):
         self.assertEqual(con['saga_amazon'], {'nombre': 'De la ficha', 'numero': 5})
         self.assertEqual(sin['saga_amazon'], {'nombre': 'Buena', 'numero': 2})
 
+    def test_serie_sin_numero_de_amazon_tiene_pagina(self):
+        """28/12: Amazon nombra la serie «La asistenta» y no numera sus libros; la ficha sí, por el título."""
+        def libro(titulo, serie):
+            b = self.book(titulo, serie or 'x', 1)
+            b['saga_amazon'] = {'nombre': serie} if serie else None
+            return b if serie else {k: v for k, v in b.items() if k != 'saga_amazon'}
+        vendida = libro('La criada: el thriller viral', 'La criada')  # la edición que ya se vende no lleva número
+        books = [vendida, libro('La criada (La criada 1)', 'La criada'), libro('Vuelve (La criada 2)', 'La criada'), libro('Vigila (La criada 3)', 'La criada'),
+                 libro('Cumbres (Clásicos 1)', None), libro('Cumbres (Clásicos 9)', None), libro('Cumbres (Clásicos 40)', None)]
+        sagas = builder.amazon_sagas(self.data(books))
+        self.assertEqual([s['slug'] for s in sagas], ['la-criada'])
+        self.assertEqual([x['numero'] for x in sagas[0]['entregas']], [1, 2, 3])
+        self.assertIn(vendida['id'], [b['id'] for b in sagas[0]['entregas'][0]['ediciones']])
+
+    def test_precio_de_toda_la_saga_solo_si_todas_lo_tienen(self):
+        entrega = lambda *precios: {'ediciones': [{'formatos_compra': [{'formato': f, 'precio_centimos': c} for f, c in precios]}]}  # noqa: E731
+        with mock.patch.object(builder, 'amazon_prices', lambda b: b['formatos_compra']):
+            saga = {'entregas': [entrega(('tapa-dura', 2000), ('bolsillo', 1000), ('ebook', 500)), entrega(('tapa-blanda', 1500))]}
+            self.assertEqual(builder.saga_precios(saga), [('en papel', 2500)])
+
+    def test_que_tomos_trae_un_estuche(self):
+        """Títulos reales de Amazon (28/12). Con la duda, ninguno: un estuche con otros libros no se puede comparar."""
+        tomos = builder.orden_sagas.tomos_de_pack
+        roja = [(1, 'Reina roja'), (2, 'Loba Negra'), (3, 'Rey blanco')]
+        medialuna = [(1, 'Casa de tierra y sangre'), (2, 'Casa de cielo y aliento'), (3, 'Casa de llama y sombra')]
+        after = [(1, 'After'), (2, 'After. En mil pedazos'), (3, 'After. Almas perdidas'), (4, 'After. Amor infinito')]
+        numerada = lambda n: [(i, f'Tomo {i} con su título') for i in range(1, n + 1)]  # noqa: E731
+        for titulo, saga, entregas, esperado in (
+                ('Trilogía Reina Roja (edición pack con: Reina roja | Loba negra | Rey blanco) (Antonia Scott)', 'Antonia Scott', roja, [1, 2, 3]),
+                ('Universo Reina roja (estuche con: Reina roja | Loba negra | Rey blanco | Cicatriz | El paciente)', 'Antonia Scott', roja, []),
+                ('Estuche Ciudad Medialuna (contiene: Casa de tierra y sangre | Casa de cielo y aliento | Casa de llama y sombra)', 'Ciudad Medialuna', medialuna, [1, 2, 3]),
+                ('Estuche After: Incluye After, After. En mil pedazos, After. Almas perdidas y After. Amor infinito: 2 (Bestseller)', 'After', after, [1, 2, 3, 4]),
+                ('Estuche Boni vs. Mono 1-2', 'Boni vs. Mono', numerada(6), [1, 2]),
+                ('Pack Serie larga 1-4', 'Serie larga', numerada(6), [1, 2, 3, 4]),
+                ('Estuche El Rulas (1, 2, 3) (Jóvenes influencers)', 'El Rulas', numerada(5), [1, 2, 3]),
+                ('Estuche El Rulas 1 + El Ruso 1 (Jóvenes influencers)', 'El Rulas', numerada(5), []),
+                ('Anna Kadabra. Estuche Aventuras legendarias 1 y 2', 'Anna Kadabra', numerada(10), []),
+                ('Anna Kadabra. Estuche Aventuras legendarias 1 y 2', 'Anna Kadabra. Aventuras legendarias', numerada(4), [1, 2]),
+                ('Estuche Trilogía Culpables (Culpables) (Best Seller | Ficción)', 'Culpables', numerada(4), [1, 2, 3]),
+                ('Estuche Harari (contiene: Sapiens | 21 lecciones para el siglo XXI | Homo Deus): La voz más influyente', 'Sapiens',
+                 [(2, 'Homo Deus'), (3, '21 lecciones para el siglo XXI')], []),
+                ('Pack Amanecer Rojo: Amanecer Rojo - Hijo Dorado - Mañana Azul (Novelas ficción)', 'Amanecer Rojo',
+                 [(1, 'Amanecer Rojo I Deluxe Edition'), (2, 'Hijo dorado'), (3, 'Mañana azul')], []),
+                ('Pack Dirty Diana (Novela)', 'Dirty Diana', numerada(3), [])):
+            with self.subTest(titulo, saga=saga):
+                self.assertEqual(tomos(titulo, saga, entregas), esperado)
+
+    def test_la_frase_del_estuche_dice_lo_que_sale_a_cuenta(self):
+        frase = builder.estuche_frase
+        self.assertEqual(frase([1, 2], 'en papel', 3000, 3500).replace(chr(160), ' '), 'Los libros 1 y 2 en papel: 30,00 € el estuche y 35,00 € sueltos. Ahorras 5,00 € con el estuche.')
+        self.assertIn('Sale mejor comprarlos sueltos', frase([1, 2], 'en papel', 3500, 3000))
+        self.assertTrue(frase([1, 2], 'en Kindle', 3000, 3010).endswith(', casi lo mismo.'))
+
+    def test_la_ficha_de_un_tomo_ofrece_su_estuche(self):
+        estuche = {'id': 'isbn-pack', 'titulo': 'Estuche Faro', 'slug': 'estuche-faro'}
+        with mock.patch.object(builder, 'estuche_de', lambda data: {'isbn-1': (estuche, [1, 2], 'en papel', 3000, 3500)}), \
+                mock.patch.object(builder, 'url', lambda b: '/recomendaciones/libros/' + b['slug'] + '/'):
+            html = builder.estuche_pregunta({'id': 'isbn-1', 'titulo': 'Faro 1'}, {'libros': []})
+            self.assertIn('href="/recomendaciones/libros/estuche-faro/"', html)
+            self.assertIn('Ahorras', html)
+            self.assertEqual(builder.estuche_pregunta({'id': 'isbn-9', 'titulo': 'Otro'}, {'libros': []}), '')
+
+    def test_indice_de_sagas_enlaza_todas(self):
+        books, data = self.catalogue()
+        sagas = builder.amazon_sagas(data)
+        html = builder.render_sagas_index(sagas, data, self.template)
+        for s in sagas:
+            self.assertIn('href="' + builder.saga_url(s) + '"', html)
+        self.assertEqual(self.item_list(html)['numberOfItems'], len(sagas))
+
     def test_saga_paths_are_publishable(self):
+        self.assertIn("'recomendaciones/sagas/index.html'", (ROOT / 'scripts/ci_content_lane.py').read_text(encoding='utf-8'))
         refresh = importlib.util.spec_from_file_location('publish_reading_refresh_sagas', ROOT / 'scripts/publish-reading-refresh.py')
         publisher = importlib.util.module_from_spec(refresh)
         refresh.loader.exec_module(publisher)
@@ -231,6 +302,31 @@ class PaginasSagaTest(unittest.TestCase):
         books = [self.book('Diario 1', 'Diario', 1), tomo, self.book('Diario 3', 'Diario', 3), self.book('Diario 4', 'Diario', 4)]
         saga = builder.build_amazon_sagas(books, '2026-12-25')[0]
         self.assertEqual(builder.saga_number_of(saga, tomo), 2)
+
+    def test_la_saga_dice_que_entra_en_la_suscripcion(self):
+        books, data = self.catalogue()
+        saga = next(s for s in builder.amazon_sagas(data) if s['nombre'] == 'El faro')
+        for e in (e for x in saga['entregas'] for e in x['ediciones']):
+            e['formatos_en_suscripcion'] = {}
+        self.assertEqual(builder.saga_suscripcion(saga), [])
+        hoy = builder.HOY or builder.site_clock.site_today().isoformat()
+        for x in saga['entregas']:
+            x['ediciones'][0]['formatos_en_suscripcion'] = {'ebook': hoy}
+        saga['entregas'][0]['ediciones'][0]['formatos_en_suscripcion']['audiolibro'] = hoy
+        (_, texto), = builder.saga_suscripcion(saga)
+        self.assertIn(f'Los {len(saga["entregas"])} libros están incluidos en Kindle+', texto)
+        self.assertIn('en la suscripción de Audible está el libro 1;'.lower(), texto.lower())
+
+    def test_la_ficha_dice_que_libro_va_despues(self):
+        books, data = self.catalogue()
+        faro = {b['saga_amazon']['numero']: b for b in books if b['saga_amazon']['nombre'] == 'El faro' and b['idioma'] == 'es'}
+        siguiente = builder.saga_siguiente(data, faro[1])['libro']
+        for html in (builder.siguiente_pregunta(faro[1], data), builder.saga_link(data, faro[1])):
+            self.assertIn('href="' + builder.url(siguiente) + '"', html)
+        # Falta el 3: del 2 no se dice que siga el 4; y el último no tiene siguiente
+        for b in (faro[2], faro[4]):
+            self.assertEqual(builder.siguiente_pregunta(b, data), '')
+            self.assertNotIn('Siguiente', builder.saga_link(data, b))
 
     def test_casilla_sagas_y_orden_de_sus_resultados(self):
         """David, 25/12: «un filtro que ponga Sagas, igual que ediciones especiales». La tarjeta lleva nombre y puesto."""

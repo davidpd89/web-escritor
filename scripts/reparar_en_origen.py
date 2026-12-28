@@ -42,7 +42,7 @@ import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import (MOJIBAKE_TROZO, articulo_delante, basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
+from reading_titles import (MOJIBAKE_TROZO, articulo_delante, basura_de_fuente, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
                             sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
                             sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
                             sin_traduccion_inglesa, traduccion_inglesa, campana_en_titulo, sin_campana_en_titulo,
@@ -288,7 +288,24 @@ def detecta_mojibake(book):
             return f'mojibake en {clave}'
     if any(isinstance(a, str) and MOJIBAKE.search(a) for a in book.get('autores') or ()):
         return 'mojibake en autores'
-    return None
+    # 28/12: un traductor, «David León», llegó con la tilde rota y apartó su libro: solo se miraban los textos.
+    return next((f'mojibake en {clave}' for clave in PERSONAS_DEL_LIBRO if _personas_legibles(book.get(clave)) != book.get(clave)), None)
+
+
+PERSONAS_DEL_LIBRO = ('traductores', 'ilustradores', 'narradores')
+
+
+def _personas_legibles(nombres):
+    return [fix_mojibake(n) for n in nombres] if isinstance(nombres, list) else nombres
+
+
+def repara_mojibake(book, ctx):
+    hechos = reading_normalizar.normalizar_titulo(book) + reading_normalizar.normalizar_sinopsis(book)
+    for clave in PERSONAS_DEL_LIBRO:
+        if (bien := _personas_legibles(book.get(clave))) != book.get(clave):
+            book[clave] = bien
+            hechos += 1
+    return hechos
 
 
 def detecta_dos_puntos(book):
@@ -655,8 +672,7 @@ REGLAS = {
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
-    'mojibake': Regla('mojibake', detecta_mojibake,
-                      lambda b, ctx: reading_normalizar.normalizar_titulo(b) + reading_normalizar.normalizar_sinopsis(b)),
+    'mojibake': Regla('mojibake', detecta_mojibake, repara_mojibake),
     'titulo_largo': Regla('titulo_largo', _detecta_con(reading_normalizar.normalizar_titulo),
                           _repara_con(reading_normalizar.normalizar_titulo)),
     'autores': Regla('autores', _detecta_con(reading_normalizar.normalizar_autores),

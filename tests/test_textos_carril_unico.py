@@ -451,3 +451,20 @@ def test_la_orden_de_sinopsis_la_entiende_su_script(monkeypatch):
     monkeypatch.setattr(proceso, 'red', lambda *a, **k: None)
     assert sd.main(cmd[3:]) == 0
     assert visto['enviar'] is sd.enviar_carril and visto['segundos'] == cu.SINOPSIS_MIN * 60
+
+
+def test_una_publicacion_en_marcha_al_acabar_el_dia_no_para_las_ia(tmp_path):
+    vivo = types.SimpleNamespace(poll=lambda: None)
+    publicador, horas = types.SimpleNamespace(proceso=vivo), []
+
+    def supervisar(args):
+        horas.append((args.hasta, args.out))
+        if len(horas) == 3:
+            publicador.proceso = None  # lo recogió su hilo
+        return 0
+
+    assert cu.turnos(types.SimpleNamespace(hasta=23.5, out=tmp_path), publicador, supervisar) == 0
+    assert horas == [(23.5, tmp_path), (cu.PRORROGA_H, tmp_path), (cu.PRORROGA_H, tmp_path)]
+    horas.clear()
+    assert cu.turnos(types.SimpleNamespace(hasta=1, out=tmp_path), types.SimpleNamespace(proceso=None), supervisar) == 0
+    assert len(horas) == 1  # sin publicación, el turno acaba y el lanzador renueva el código

@@ -90,7 +90,7 @@ def _rutas(libro):
 
 def lista_nacimiento(libro):
     """Guías de embarazo, lactancia y crianza (por el título o porque la sinopsis no habla de otra cosa) y libros de 0 a 3 años."""
-    titulo, rutas = libro['titulo'], _rutas(libro)
+    titulo, rutas = libro.get('titulo') or '', _rutas(libro)
     if BEBE_NO.search(titulo):
         return False
     if BEBE_REGALO.search(titulo) or any(r.startswith('Infantil') for r in rutas) and BEBE_EDAD.match(libro.get('edad_recomendada') or ''):

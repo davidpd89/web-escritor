@@ -58,6 +58,16 @@ class ReadingTextEncodingTest(unittest.TestCase):
         self.assertEqual(fix_mojibake('todos sus sueñosâ€¦ y más'), 'todos sus sueños… y más')
         self.assertEqual(fix_mojibake('El origen de los Âsanas, según él'), 'El origen de los Âsanas, según él')
 
+    def test_un_traductor_roto_se_repara_en_origen(self):
+        """28/12, isbn-9788411322966: el contrato apartaba el libro y el reparador no miraba a los traductores."""
+        import reparar_en_origen
+        libro = {'titulo': 'Un libro', 'autores': ['Ana Gil'], 'traductores': ['David Le' + chr(0xC3) + chr(0xB3) + 'n']}
+        self.assertTrue(suspicious(libro))
+        self.assertEqual(reparar_en_origen.detecta_mojibake(libro), 'mojibake en traductores')
+        reparar_en_origen.repara_mojibake(libro, None)
+        self.assertEqual(libro['traductores'], ['David León'])
+        self.assertIsNone(reparar_en_origen.detecta_mojibake(libro))
+
     def test_sanskrit_and_uppercase_letters_are_not_mojibake(self):
         # Transliteración del sánscrito y mayúsculas portuguesas: letras reales, no codificación rota.
         for texto in ('El origen de los Âsanas', 'Mândûkyakârikâ', 'SÃO PAULO', 'Âtman'):

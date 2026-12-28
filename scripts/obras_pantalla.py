@@ -11,6 +11,8 @@ from pathlib import Path
 
 DATOS = 'data/reading-pantalla.json'
 TEXTOS = 'data/reading-screen-texts'
+# Parodias porno que Wikidata da por adaptaciones: ni en los datos ni en los textos
+TITULO_ADULTO = re.compile(r'xxx|\bporn|\bhentai\b|\bpussy\b', re.I)
 MAX_PIEZAS = 14  # una saga con decenas de adaptaciones (Poirot) enseña estas; las demás están en la página de su libro
 
 

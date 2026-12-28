@@ -125,6 +125,11 @@ class Reglas(unittest.TestCase):
                          {'enumeracion-desconocida'})
         self.assertEqual(self.errores({'@type': 'WebSite', 'name': 'x', 'potentialAction': {
             '@type': 'SearchAction', 'target': 'https://x/?q={q}', 'query-input': 'required name=q'}}), set())
+        # 28/12: el papel de un actor va en un PerformanceRole que repite «actor»; fuera de ahí sigue siendo un error.
+        papel = {'@type': 'PerformanceRole', 'actor': {'@type': 'Person', 'name': 'Ana'}, 'characterName': 'Katniss'}
+        for reparto in (papel, [papel]):
+            self.assertEqual(self.errores({'@type': 'Movie', 'name': 'x', 'actor': reparto}), set())
+        self.assertEqual(self.errores({'@type': 'Movie', 'name': 'x', 'director': papel}), {'propiedad-fuera-de-tipo'})
 
     def test_book_y_listas(self):
         self.assertEqual(self.errores({'@type': 'Book', '@id': 'https://x/#b', 'name': 'x', 'url': 'https://x/', 'image': 'i'}),

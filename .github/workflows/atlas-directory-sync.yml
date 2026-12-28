@@ -64,6 +64,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
+          # Revisa que las visitas guiadas enlazadas siguen a la venta (scripts/viator_visitas.py).
+          VIATOR_API_KEY: ${{ secrets.VIATOR_API_KEY }}
           REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
           REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
           REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}

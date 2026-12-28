@@ -506,6 +506,22 @@ def supervisar(args, ias=IAS, lanzar=subprocess.Popen, reloj=time.time, dormir=t
     return 0
 
 
+PRORROGA_H = 1
+
+
+def turnos(args, publicador, supervisar=supervisar):
+    """El turno del día y, mientras quede una publicación en marcha, prórrogas de una hora con las IA escribiendo.
+
+    28/12: al acabar el día se esperaba a la publicación con las cuatro IA cerradas. La de las 21 h aguardaba el CI de su
+    PR y las dejó paradas; ahora solo se cierra (y se renueva el código) cuando ya no hay publicación que esperar."""
+    codigo = supervisar(args)
+    # `proceso` se lee una vez por vuelta: el hilo del publicador lo pone a None al recoger el resultado.
+    while (proceso := publicador.proceso) is not None and proceso.poll() is None:
+        aviso('fin del día con una publicación en marcha: las IA siguen')
+        codigo = supervisar(argparse.Namespace(**{**vars(args), 'hasta': PRORROGA_H}))
+    return codigo
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--hasta', type=float, default=23.5, help='horas de trabajo')
@@ -524,7 +540,7 @@ def main(argv=None):
             hilo = threading.Thread(target=publicador.vigilar, args=(parar,), daemon=True)
             hilo.start()
             try:
-                return supervisar(args)
+                return turnos(args, publicador)
             finally:
                 parar.set()
                 hilo.join(5)

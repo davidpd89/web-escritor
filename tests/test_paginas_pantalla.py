@@ -51,6 +51,17 @@ class PaginasPantalla(unittest.TestCase):
         self.assertEqual([(g['url'], len(g['libros'])) for g in paginas],
                          [('/recomendaciones/en-pantalla/el-faro/', 2), ('/recomendaciones/en-pantalla/el-faro-otra-persona/', 1)])
 
+    def test_por_que_libro_seguir_tras_la_pelicula(self):
+        """Solo si todo lo filmado sale de un libro: con una saga entera no sabemos hasta dónde ha visto."""
+        costa = libro('cuatro', 'La costa', 'Luis Mar')
+        with mock.patch.object(m, 'saga_siguiente', lambda data, b: {'libro': costa, 'numero': 2, 'ediciones': [costa]}), \
+                mock.patch.object(m, 'saga_page_of', lambda data, b: {'nombre': 'Saga del mar', 'slug': 'saga-del-mar'}):
+            html = m.pantalla_continuacion({'nombre': 'El faro', 'obras': ['Q1']}, LIBROS[0], self.data)
+            for otra in ({'nombre': 'El faro', 'obras': ['Q1', 'Q2']}, {'nombre': 'Saga del mar', 'obras': ['Q1']}):
+                self.assertEqual(m.pantalla_continuacion(otra, LIBROS[0], self.data), '')
+        self.assertIn('href="' + m.url(costa) + '">La costa</a>', html)
+        self.assertIn('el libro 1 de la saga «Saga del mar»', html)
+
     def test_la_saga_reune_las_peliculas_de_sus_tomos(self):
         libros = [libro('uno', 'El faro', 'Luis Mar'), libro('dos', 'La costa', 'Luis Mar'), libro('tres', 'Los tres tomos', 'Luis Mar')]
         obras = {'Q1': {'nombre': 'Saga del mar', 'piezas': [pieza('S1')]}, 'Q2': {'nombre': 'El faro', 'piezas': [pieza('P1')], 'musica': [{'asin': 'B0M', 'titulo': 'x'}]}}

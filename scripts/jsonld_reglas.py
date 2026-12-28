@@ -89,6 +89,9 @@ def _vocab_errores(ruta, node, out):
         if clave not in vocab['propiedades']:
             out.append(('propiedad-desconocida', f'{ruta}: {prop} en {"/".join(map(str, tipos)) or "sin tipo"}'))
             continue
+        # Un papel repite la propiedad que lo enlaza: «actor» → PerformanceRole → «actor» (https://schema.org/Role).
+        if 'Role' in dominio and re.search(rf'\.{re.escape(clave)}(?:\[\d+\])?$', ruta):
+            continue
         dom = vocab['propiedades'][clave]
         if conocidos and dom and not dominio.intersection(dom):
             out.append(('propiedad-fuera-de-tipo', f'{ruta}: {prop} no aplica a {"/".join(conocidos)}'))

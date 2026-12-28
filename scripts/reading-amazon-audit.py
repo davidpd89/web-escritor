@@ -812,12 +812,20 @@ def apply_ficha_completa(book, record, ficha, asins):
     # ya estaba no se pisa; si es el mismo que dice la ficha y le faltaba la fuente, se le pone.
     fuente = {'origen': 'amazon_ficha_firma', 'url': f"https://www.amazon.es/dp/{record['asin']}",
               'fecha': str(record['fecha'])[:10]} if record.get('asin') and record.get('fecha') else None
+    # La voz es de una grabación, no del libro. 28/12: «El secreto de la asistenta» pasó a enlazar la castellana y seguía
+    # diciendo la narradora latina, porque solo se ponía si faltaba. Leída la que hoy enlazamos, su voz y su duración mandan.
+    leida = (record.get('amazon') or {}).get('audiolibro')
+    suya = bool(leida) and leida in {asin_from_url(o.get('url')) for o in book.get('formatos_compra') or [] if o.get('formato') == 'audiolibro'}
     narradores = ficha.get('narradores')
-    if not book.get('narradores') and isinstance(narradores, list) and narradores and all(isinstance(n, str) and n.strip() for n in narradores):
-        book['narradores'] = [n.strip() for n in narradores]
-        puestos.append('narradores')
+    if isinstance(narradores, list) and narradores and all(isinstance(n, str) and n.strip() for n in narradores):
+        narradores = [n.strip() for n in narradores]
+        if not book.get('narradores') or suya and set(book['narradores']) != set(narradores):
+            if book.get('narradores'):
+                book.pop('duracion_audiolibro_min', None)  # era la de la otra grabación
+            book['narradores'] = narradores
+            puestos.append('narradores')
     duracion = ficha.get('duracion_min')
-    if not book.get('duracion_audiolibro_min') and type(duracion) is int and 1 <= duracion <= 6000:
+    if type(duracion) is int and 1 <= duracion <= 6000 and (not book.get('duracion_audiolibro_min') or suya and book['duracion_audiolibro_min'] != duracion):
         book['duracion_audiolibro_min'] = duracion
         puestos.append('duracion_audiolibro')
     for campo in ('traductores', 'ilustradores', 'otros_papeles'):

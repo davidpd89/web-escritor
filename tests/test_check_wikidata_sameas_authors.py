@@ -49,3 +49,20 @@ def test_publisher_qid_accepted_only_on_its_own_confirmed_page(tmp_path):
 
 def test_missing_publisher_report_accepts_nothing(tmp_path):
     assert module.verified_publishers(tmp_path / "missing.json") == {}
+
+
+def test_each_page_family_is_judged_by_its_own_data(tmp_path):
+    cities_file, screen_file = tmp_path / "c.json", tmp_path / "s.json"
+    cities_file.write_text(json.dumps({"ciudades": [
+        {"slug": "madrid", "qid": "Q2807", "autores": [{"qid": "Q5682"}]}, {"slug": "paris", "qid": "Q90", "autores": []}]}), encoding="utf-8")
+    screen_file.write_text(json.dumps({"piezas": {"Q212965": {}}}), encoding="utf-8")
+    data = ({"miguel-de-cervantes": "Q5682"}, {}, module.city_qids(cities_file), module.screen_qids(screen_file))
+    own, city = ("recomendaciones/autores/miguel-de-cervantes/index.html", 1), ("atlas-literario/madrid/index.html", 1)
+    assert module.unverified_locations("Q5682", [own, city], *data) == []
+    # La misma persona en una ciudad que no la tiene, o fuera de su familia, sigue parando.
+    wrong = ("atlas-literario/paris/index.html", 1)
+    assert module.unverified_locations("Q5682", [own, city, wrong], *data) == [wrong]
+    actor = ("recomendaciones/actores/jennifer-lawrence/index.html", 1)
+    assert module.unverified_locations("Q212965", [actor], *data) == []
+    assert module.unverified_locations("Q1212", [actor], *data) == [actor]
+    assert module.city_qids(tmp_path / "x.json") == {} and module.screen_qids(tmp_path / "x.json") == set()

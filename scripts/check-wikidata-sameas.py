@@ -95,7 +95,8 @@ def author_verified(qid, locations, authors):
 # Es la verificación que esta tabla pide a una persona, así que un QID de editorial se acepta si solo aparece en la
 # página de esa editorial (o sus páginas de continuación) y coincide con data/editoriales-wikidata.json.
 PUBLISHER_REPORT = ROOT / "data" / "editoriales-wikidata.json"
-PUBLISHER_VERIFIED = {"isbn", "web"}
+# «pais» (editoriales_wikidata.py): candidata única, con el mismo nombre y el país de sus ISBN.
+PUBLISHER_VERIFIED = {"isbn", "web", "pais"}
 PUBLISHER_PAGE_RE = re.compile(r"^(?:recomendaciones/)?editoriales/([^/]+)/(?:pagina/\d+/)?index\.html$")
 
 
@@ -116,6 +117,43 @@ def publisher_verified(qid, locations, publishers):
         if not match or publishers.get(match.group(1)) != qid:
             return False
     return bool(locations)
+
+
+# Atlas, películas y reparto (28/12): sus QID salen de los datos que la página usa, y cada página solo puede citar los
+# de su propia entrada. Con una regla por familia, una ciudad o una película nueva no obliga a tocar esta tabla.
+CITIES = ROOT / "data" / "atlas" / "ciudades.json"
+SCREEN = ROOT / "data" / "reading-pantalla.json"
+CITY_PAGE_RE = re.compile(r"^atlas-literario/([^/]+)/index\.html$")
+SCREEN_PAGE_RE = re.compile(r"^recomendaciones/(?:en-pantalla|actores|directores|musicos)/[^/]+/index\.html$")
+ANY_QID_RE = re.compile(r"\bQ\d+\b")
+
+
+def city_qids(path=CITIES):
+    """slug de ciudad -> QID de su propia entrada (ella, sus autores, libros y lugares)."""
+    try:
+        cities = json.loads(path.read_text(encoding="utf-8"))["ciudades"]
+    except (FileNotFoundError, KeyError):
+        return {}
+    return {c["slug"]: set(ANY_QID_RE.findall(json.dumps(c))) for c in cities}
+
+
+def screen_qids(path=SCREEN):
+    """QID de las obras y adaptaciones traídas de Wikidata."""
+    try:
+        return set(ANY_QID_RE.findall(path.read_text(encoding="utf-8")))
+    except FileNotFoundError:
+        return set()
+
+
+def unverified_locations(qid, locations, authors, publishers, cities, screen):
+    """Referencias que ninguna regla de familia respalda: cada una se juzga por la página en la que está."""
+    def ok(location):
+        path = Path(location[0]).as_posix()
+        city = CITY_PAGE_RE.match(path)
+        return (author_verified(qid, [location], authors) or publisher_verified(qid, [location], publishers)
+                or bool(city and qid in cities.get(city.group(1), ()))
+                or bool(SCREEN_PAGE_RE.match(path) and qid in screen))
+    return [x for x in locations if not ok(x)]
 
 
 def git_tracked_html():
@@ -164,6 +202,7 @@ def main() -> int:
     refs = find_references()
     authors = verified_authors()
     publishers = verified_publishers()
+    cities, screen = city_qids(), screen_qids()
     errors = []
 
     print(f"Found {len(refs)} distinct Wikidata QID(s) referenced in tracked HTML.\n")
@@ -172,13 +211,12 @@ def main() -> int:
         if qid in KNOWN_BAD:
             errors.append(f"{qid} is KNOWN BAD ({KNOWN_BAD[qid]}) — still referenced at {where}")
             continue
-        if qid not in KNOWN_GOOD and author_verified(qid, locations, authors):
-            print(f"  {qid}: OK (author verified by enrich-reading-authors) — {where}")
-            continue
-        if qid not in KNOWN_GOOD and publisher_verified(qid, locations, publishers):
-            print(f"  {qid}: OK (publisher verified by editoriales_wikidata) — {where}")
-            continue
         if qid not in KNOWN_GOOD:
+            loose = unverified_locations(qid, locations, authors, publishers, cities, screen)
+            if not loose:
+                print(f"  {qid}: OK (verified by the data of each page) — {where}")
+                continue
+            where = ", ".join(f"{f}:{n}" for f, n in loose)
             errors.append(f"{qid} is not in KNOWN_GOOD — verify it manually against Wikidata and add it to scripts/check-wikidata-sameas.py, referenced at {where}")
             continue
         label, note = KNOWN_GOOD[qid]

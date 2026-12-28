@@ -32,6 +32,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / 'scripts'))
+import obras_pantalla  # noqa: E402
+
 DATOS = 'data/reading-pantalla.json'
 LOCAL = RAIZ / '.local/reading-amazon-audit'  # el mismo estado que el lector: sobrevive a rehacer su worktree
 QLEVER = 'https://qlever.dev/api/wikidata'
@@ -137,9 +139,13 @@ CONSULTAS = {
 # Los detalles, por la API de entidades de Wikidata: 50 por petición y sin el cupo de QLever, que el 27/12 los tuvo horas parados.
 API = 'https://www.wikidata.org/w/api.php'
 PERSONAS = {'direccion': 'P57', 'creacion': 'P170', 'musica': 'P86', 'reparto': 'P161', 'pais': 'P495'}
-PROPIEDADES = {*PERSONAS.values(), 'P2047'}
-DETALLE_VERSION = 4
-DETALLES = ('titulo_es', 'titulo_en', *PERSONAS, 'minutos')
+PROPIEDADES = {*PERSONAS.values(), 'P2047', 'P136'}
+DETALLE_VERSION = 6  # al sumar una propiedad: las fichas guardadas sin ella se vuelven a pedir
+DETALLES = ('titulo_es', 'titulo_en', *PERSONAS, 'minutos', 'adultos')
+# Parodias porno: Wikidata las da por adaptaciones y el 28/12 dos salían en la obra de Batman. Por género y, si no lo dice, por título.
+GENEROS_ADULTOS = {'Q185529', 'Q16254232', 'Q128145358'}  # cine porno, parodia porno y porno gay
+NO_ADULTAS = {'Q3210561'}  # «La novia ensangrentada», de Vicente Aranda: terror de 1972 que Wikidata da también por porno
+TITULO_ADULTO = obras_pantalla.TITULO_ADULTO
 REPARTO = 30  # Wikidata no los da por importancia: con 12 faltaba Jennifer Lawrence en «Los juegos del hambre»
 MINUTOS = {'Q7727': 1, 'Q25235': 60, 'Q11574': 1 / 60}
 OFICIO = re.compile(r'\b(?:act(?:or|ress|riz)|comedian|singer|performer|dancer|model|seiy|cantante|cómic|humorista)', re.I)
@@ -176,7 +182,7 @@ def _entidades_guardadas(ruta, props, dias):
                     x = json.loads(linea)
                 except ValueError:
                     continue  # la última línea de una descarga cortada
-                if x['props'] == props and x['dia'] >= limite:
+                if x['props'] == props and x['dia'] >= limite and ('claims' not in props or x.get('v') == DETALLE_VERSION):
                     salida[x['id']] = x['e']
     except FileNotFoundError:
         pass
@@ -203,7 +209,7 @@ def entidades(ids, props, ruta=None, dias=WIKIDATA_DIAS):
                     nuevas = {i: _recorta(e) for i, e in (datos.get('entities') or {}).items()}
                     ruta.parent.mkdir(parents=True, exist_ok=True)
                     with open(ruta, 'a', encoding='utf-8') as fh:
-                        fh.writelines(json.dumps({'id': i, 'props': props, 'dia': date.today().isoformat(), 'e': e}, ensure_ascii=False) + '\n'
+                        fh.writelines(json.dumps({'id': i, 'props': props, 'dia': date.today().isoformat(), 'v': DETALLE_VERSION, 'e': e}, ensure_ascii=False) + '\n'
                                       for i, e in nuevas.items())
                     salida.update(nuevas)
                     if n % 1000 == 0:
@@ -251,6 +257,8 @@ def detalles_api(piezas):
         for valor, _notas in _valores(e, 'P2047'):
             if factor := MINUTOS.get(valor.get('unit', '').rsplit('/', 1)[-1]):
                 filas['minutos'].append({'f': f, 'l': str(float(valor['amount']) * factor)})
+        if f not in NO_ADULTAS and any(valor['id'] in GENEROS_ADULTOS for valor, _notas in _valores(e, 'P136')):
+            filas['adultos'].append({'f': f, 'l': 'sí'})
     gente = entidades(quien, 'labels|descriptions|sitelinks')
     for nombre, f, persona, papel, dicho in enlaces:
         e = gente.get(persona) or {}
@@ -341,9 +349,10 @@ def adaptaciones(guardado):
         if f['w'] in obras:
             obras[f['w']]['tomos'].add(norm(f['l']))
     hoy = date.today().year
+    adultos = {f['f'] for f in filas('adultos')} | {k for k, p in piezas.items() if any(TITULO_ADULTO.search(t) for t in p['titulos'].values())}
     for obra in obras.values():
         # Lo anunciado para otro año aún no se puede ver, y sin artículo en ninguna Wikipedia no hay quien lo confirme.
-        obra['piezas'] = {k: p for k, p in obra['piezas'].items() if p['anios'] and min(p['anios']) <= hoy and p['fama']}
+        obra['piezas'] = {k: p for k, p in obra['piezas'].items() if k not in adultos and p['anios'] and min(p['anios']) <= hoy and p['fama']}
         obra['titulos'] = (obra['propios'] | {norm(p['titulos'].get('es')) for p in obra['piezas'].values()}) - {''}
         obra['tomos'] -= obra['titulos'] | {''}
     return {k: o for k, o in obras.items() if o['autores']}

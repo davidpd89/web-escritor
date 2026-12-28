@@ -154,6 +154,9 @@ def validate(p, t):
     out['fuentes'] = _fuentes(t.get('fuentes'), nombres)
     if len(out['fuentes']) < 2:
         errors.append('fuentes: al menos dos páginas consultadas con URL https completa')
+    if obras_pantalla.TITULO_ADULTO.search(' '.join([out['intro'], out['diferencias'], out['leer_o_ver'], *(x['texto'] for x in out['piezas']),
+                                                     *(v for q in out['faq'] for v in q.values())])):
+        errors.append('no nombres películas para adultos: habla solo de las adaptaciones de la lista')
     return out, errors
 
 

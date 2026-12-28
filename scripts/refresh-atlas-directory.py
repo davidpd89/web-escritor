@@ -3,6 +3,7 @@
 import argparse
 import importlib.util
 import json
+import os
 import re
 import subprocess
 import sys
@@ -24,17 +25,31 @@ spec.loader.exec_module(publication)
 BRANCH_RE = re.compile(r'automation/atlas-directory-[a-zA-Z0-9-]+')
 
 
+DATOS = ('data/atlas/directory.json', 'data/atlas/visitas.json')
+
+
 def allowed_path(path):
     """El directorio cambia la lista de datos, el hub, las páginas de destino (sus lugares nuevos), el mapa del
     sitio y el índice de búsqueda. Las páginas de destino faltaban: 02/11 y 09/11 falló por Dublín y Oxford."""
     if '..' in path.split('/'):
         return False
-    return path in {'data/atlas/directory.json', 'atlas-literario/index.html', 'sitemap.xml'} or bool(
+    return path in {*DATOS, 'atlas-literario/index.html', 'sitemap.xml'} or bool(
         re.fullmatch(r'pagefind/[A-Za-z0-9_./-]+', path) or re.fullmatch(r'sitemap-[a-z0-9]+(?:-[a-z0-9]+)*\.xml', path) or re.fullmatch(r'atlas-literario/[a-z0-9-]+/index\.html', path))
 
 
 def command(*args):
     subprocess.run(args, cwd=ROOT, check=True)
+
+
+def revisar_visitas():
+    """Quita del atlas las visitas de Viator que ya no se venden. Sin clave no se mira; un fallo no para el directorio."""
+    if not os.environ.get('VIATOR_API_KEY'):
+        print('Sin VIATOR_API_KEY: visitas sin revisar', flush=True)
+        return
+    try:  # sale con 1 cuando ha quitado alguna: no es un fallo
+        subprocess.run([sys.executable, 'scripts/viator_visitas.py', '--quitar'], cwd=ROOT, check=False, timeout=900)
+    except subprocess.TimeoutExpired:
+        print('::warning::La revisión de visitas de Viator no terminó', flush=True)
 
 
 def refresh(*, publish=False):
@@ -61,7 +76,8 @@ def refresh(*, publish=False):
         publication.gh('pr', 'close', str(info['number']), '--comment',
                        'La rama quedó detrás de main o con un check en rojo: se cierra y se regenera desde main en esta ejecución.')
     command(sys.executable, 'scripts/atlas_wikidata_feed.py', '--apply')
-    changed = subprocess.check_output(['git', 'status', '--porcelain', '--', 'data/atlas/directory.json'], cwd=ROOT, text=True).strip()
+    revisar_visitas()
+    changed = subprocess.check_output(['git', 'status', '--porcelain', '--', *DATOS], cwd=ROOT, text=True).strip()
     if not changed:
         print('Sin cambios en el directorio del Atlas')
         return
@@ -70,7 +86,7 @@ def refresh(*, publish=False):
         return
     data = 'data/atlas/catalogue.json'
     command(sys.executable, 'scripts/build-atlas-pages.py', '--data', data, '--root', '.')
-    command('git', 'add', '--', 'data/atlas/directory.json', 'atlas-literario')
+    command('git', 'add', '--', *DATOS, 'atlas-literario')
     for script in ('build-site-shell.py', 'build-sitemap.py', 'build-pagefind-index.py'):
         command(sys.executable, 'scripts/' + script)
     for check in (['scripts/build-atlas-pages.py', '--data', data, '--root', '.', '--check'],
@@ -99,7 +115,8 @@ def refresh(*, publish=False):
     radar_abrir_pr.abrir_y_terminar(
         branch, 'Actualizar el directorio del Atlas ' + day,
         'Actualiza el directorio del Atlas literario con lugares de Wikidata (datos CC0): librerías, bibliotecas, museos y '
-        'casas de escritores con web oficial HTTPS, coordenadas y notoriedad mínima.\n\n'
+        'casas de escritores con web oficial HTTPS, coordenadas y notoriedad mínima. Retira las visitas guiadas que Viator '
+        'ya no vende.\n\n'
         'No crea relaciones obra-lugar ni fichas editoriales. El auto-merge la fusiona cuando pasen las comprobaciones '
         'obligatorias; si no llega a entrar, la siguiente sincronización la cierra y la regenera.\n', publicador=publication)
 
