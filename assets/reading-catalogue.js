@@ -200,7 +200,7 @@ const readingOffers = (() => {
   let dayMinute = -1, dayMs = Number.NaN;
   const madridDay = () => { const minute = Math.floor(Date.now() / 60000); if (minute !== dayMinute) { dayMinute = minute; dayMs = Date.parse(madrid.format(new Date())); } return dayMs; };
   api.current = own => { const d = own || api.checked; return /^\d{4}-\d{2}-\d{2}$/.test(d || '') && (madridDay() - Date.parse(d)) / 864e5 <= MAX_DAYS; };
-  api.prune = (scope = document) => { for (const badge of scope.querySelectorAll('.catalogue-format__off')) badge.classList.toggle('is-current', api.current(badge.dataset.offerChecked)); };
+  api.prune = (scope = document) => { for (const badge of scope.querySelectorAll('.catalogue-format__off, .catalogue-format__papel')) badge.classList.toggle('is-current', api.current(badge.dataset.offerChecked)); };
   api.onChange = fn => listeners.push(fn);
   const refresh = () => { api.prune(); for (const fn of listeners) fn(); };
   api.prune();
@@ -251,7 +251,8 @@ const readingOffers = (() => {
 
   // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
   // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
-  const formatPage = /^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') ? root.dataset.catalogueFormatPage : '';
+  const MODE_KEYS = ['', 'ebook', 'audiolibro', 'pantalla:en-prime-video', 'pantalla:con-banda-sonora'];
+  const formatPage = MODE_KEYS.includes(root.dataset.catalogueFormatPage) ? root.dataset.catalogueFormatPage : '';
   // Índices de autores y sellos (26/12): sus datos llegan en indice-<hub>.json (build-reading-catalogue.py, hub_index_files)
   // y no en las 80 páginas del índice; si el JSON falla, se leen las páginas como antes.
   const HUB = /^(autores|editoriales)$/.test(root.dataset.catalogueHub || '') ? root.dataset.catalogueHub : '';
@@ -886,15 +887,34 @@ const readingOffers = (() => {
   const formatRoutes = (() => {
     try {
       const raw = JSON.parse(root.dataset.catalogueFormatRoutes || '{}'), out = {};
-      for (const k of Object.keys(raw).filter(k => ['', 'ebook', 'audiolibro'].includes(k))) { const r = raw[k]; if (r && /^\/[a-z0-9/-]*\/$/.test(r.url || '') && typeof r.title === 'string' && typeof r.h1 === 'string') out[k] = r; }
+      for (const k of Object.keys(raw).filter(k => MODE_KEYS.includes(k))) { const r = raw[k]; if (r && /^\/[a-z0-9/-]*\/$/.test(r.url || '') && typeof r.title === 'string' && typeof r.h1 === 'string' && (!k || typeof r.boton === 'string')) out[k] = r; }
       return out[''] ? out : {};
     } catch { return {}; }
   })();
-  const formatMode = v => { const f = v.formato || []; return f.length === 1 && f[0] && formatRoutes[f[0]] ? f[0] : ''; };
+  // Películas y Música (28/12) son lo mismo con otra casilla: su clave es «faceta:valor». Con un formato o un precio pedidos
+  // no hay vista: es un filtro más sobre el catálogo.
+  const modeParts = mode => mode.includes(':') ? mode.split(':') : ['formato', mode];
+  const isMode = (box, mode) => { const [k, value] = modeParts(mode); return Boolean(mode) && box.dataset.facet === k && box.value === value; };
+  const formatMode = v => {
+    const f = v.formato || [], p = v.pantalla || [];
+    if (f.length) return f.length === 1 && f[0] && formatRoutes[f[0]] ? f[0] : '';
+    if (p.length !== 1 || !formatRoutes['pantalla:' + p[0]] || /^precio_/.test(v.orden || '')) return '';
+    return Object.keys(v).some(k => /^precio_/.test(k) && v[k]) ? '' : 'pantalla:' + p[0];
+  };
+  // El estado que deja pulsar un botón: las vistas se excluyen entre sí y los demás filtros se conservan.
+  const nextView = (v, f, on) => {
+    // «Con película o serie» no es una vista, solo un filtro: se queda.
+    const [k, value] = modeParts(f), next = {...v, formato: [], pantalla: (v.pantalla || []).filter(p => !formatRoutes['pantalla:' + p])};
+    if (on) return next;
+    next[k] = [value]; next.precio_formato = '';
+    if (k === 'pantalla') for (const key of Object.keys(next)) if (/^precio_/.test(key)) next[key] = '';
+    if (/^precio_/.test(next.orden || '') && next.orden !== 'precio_' + f) next.orden = 'editorial';
+    return next;
+  };
   const modeOfPath = path => Object.keys(formatRoutes).find(k => k && formatRoutes[k].url === path) || '';
   const routeFor = mode => mode ? formatRoutes[mode].url : modeOfPath(location.pathname) ? formatRoutes[''].url : location.pathname;
   const routeOf = v => routeFor(formatMode(v));
-  const hashOf = v => stateHash(formatMode(v) ? {...v, formato: []} : v);
+  const hashOf = v => { const mode = formatMode(v); return stateHash(mode ? {...v, [modeParts(mode)[0]]: []} : v); };
   const priceField = () => fields.find(f => f.dataset.filter === 'precio_formato');
   // El orden por precio de otro formato no tiene sentido dentro de una vista: vuelve al de por defecto.
   const fitMode = () => {
@@ -911,8 +931,7 @@ const readingOffers = (() => {
       if (!formatRoutes[f]) continue;
       if (a.getAttribute('aria-pressed') !== String(on)) a.setAttribute('aria-pressed', String(on));
       // Pulsado: sale al catálogo con los demás filtros. Sin pulsar: entra en su vista con los demás filtros.
-      const orden = !on && /^precio_/.test(v.orden || '') && v.orden !== 'precio_' + f ? 'editorial' : v.orden;
-      const next = {...v, formato: on ? [] : [f], precio_formato: on ? v.precio_formato : '', orden}, key = formatMode(next), hash = hashOf(next);
+      const next = nextView(v, f, on), key = formatMode(next), hash = hashOf(next);
       const href = (key ? formatRoutes[key].url : formatRoutes[''].url) + (hash.size ? '#' + hash : '');
       if (a.getAttribute('href') !== href) a.setAttribute('href', href);
     }
@@ -922,10 +941,6 @@ const readingOffers = (() => {
     const canonical = document.querySelector('link[rel=canonical]'); if (canonical) { const href = new URL(route.url, canonical.href).href; if (canonical.href !== href) canonical.href = href; }
     if (mode) { if (root.dataset.formatMode !== mode) root.dataset.formatMode = mode; } else delete root.dataset.formatMode;
     for (const intro of root.querySelectorAll('[data-format-intro]')) { const hide = intro.dataset.formatIntro !== mode; if (intro.hidden !== hide) intro.hidden = hide; }
-    for (const a of root.querySelectorAll('[data-filter-view]')) {
-      const [k, value] = a.dataset.filterView.split('='), on = String([].concat(v[k] || []).includes(value));
-      if (a.getAttribute('aria-pressed') !== on) a.setAttribute('aria-pressed', on);
-    }
     // Un aviso como mucho: el del formato manda y, si no, el de la primera casilla marcada que tenga uno (extras_amazon.AVISOS).
     let shown = Boolean(mode);
     for (const intro of root.querySelectorAll('[data-filter-intro]')) {
@@ -941,23 +956,53 @@ const readingOffers = (() => {
   };
   // En la vista, la tarjeta lleva a la compra de ese formato: portada, título y botón; el audiolibro, a la compra (la prueba
   // de Audible va una vez, arriba); «Ver ficha», a los formatos de la ficha. Al salir de la vista se restaura.
-  const MODE_BUY = {ebook: 'Comprar en Kindle', audiolibro: 'Comprar el audiolibro'}, modeSaved = new WeakMap();
+  // En Películas y Música, botón y título llevan a la película, la serie o el disco (data-ver-href), y una línea dice cuál es:
+  // la portada es la del libro.
+  // El texto del botón de cada vista viene del servidor (formatRoutes[…].boton): lo usa también la página ya montada.
+  const modeSaved = new WeakMap();
+  const buyText = (cta, text) => { const arrow = document.createElement('span'); arrow.setAttribute('aria-hidden', 'true'); arrow.textContent = '\u2197'; cta.replaceChildren(text + ' ', arrow); };
+  // La página de una vista sale con sus tarjetas ya apuntando a lo suyo; lo general va en data-base-*. Se repone antes de aplicar
+  // la vista que toque, para que al quitarla quede el botón de siempre.
+  const baseCard = el => {
+    for (const node of el.querySelectorAll('[data-base-href]')) {
+      const {baseHref, baseLabel, baseText} = node.dataset;
+      node.setAttribute('href', baseHref);
+      if (baseLabel) node.setAttribute('aria-label', baseLabel);
+      if (baseText) { buyText(node, baseText); delete node.dataset.gc; }
+      for (const k of ['baseHref', 'baseLabel', 'baseText']) delete node.dataset[k];
+    }
+  };
+  // Segunda fila de la vista: lo que cuesta con la suscripción, con el enlace propio de su prueba.
+  const memberRow = (cell, mode) => {
+    const li = cell.closest('li').cloneNode(true), a = li.querySelector('a'), socio = cell.dataset.socio, name = li.querySelector('span'), strong = li.querySelector('strong'), sr = li.querySelector('.sr-only');
+    delete a.dataset.purchaseFormat;
+    if (name) name.textContent = mode === 'ebook' ? 'Kindle+' : 'Con Audible';
+    if (strong) strong.textContent = socio && socio !== 'Incluido' ? socio : socio ? 'Gratis con la prueba' : 'Prueba gratis';
+    if (sr) sr.textContent = ' (suscripción de Amazon que se renueva de pago; otra pestaña)';
+    return li;
+  };
   const modeCards = (els, mode) => {
+    const pantalla = mode.includes(':');
     for (const el of els) {
       let saved = modeSaved.get(el);
+      if (!saved) baseCard(el);
       if ((saved?.mode ?? '') === mode) continue;
-      if (saved) for (const [node, s] of saved.nodes) {
-        node.setAttribute('href', s.href);
-        if (s.label == null) node.removeAttribute('aria-label'); else node.setAttribute('aria-label', s.label);
-        if (s.html != null) { node.className = s.cls; node.innerHTML = s.html; if (s.gc == null) delete node.dataset.gc; else node.dataset.gc = s.gc; }
+      if (saved) {
+        for (const node of saved.extra) node.remove();
+        for (const li of saved.shown) li.hidden = true;
+        for (const [node, s] of saved.nodes) {
+          node.setAttribute('href', s.href);
+          if (s.label == null) node.removeAttribute('aria-label'); else node.setAttribute('aria-label', s.label);
+          if (s.html != null) { node.className = s.cls; node.innerHTML = s.html; if (s.gc == null) delete node.dataset.gc; else node.dataset.gc = s.gc; }
+        }
       }
-      saved = {mode, nodes: new Map()}; modeSaved.set(el, saved);
+      saved = {mode, nodes: new Map(), extra: [], shown: []}; modeSaved.set(el, saved);
       if (!mode) continue;
       const keep = (node, html = false) => { if (!saved.nodes.has(node)) saved.nodes.set(node, {href: node.getAttribute('href'), label: node.getAttribute('aria-label'), cls: node.className, html: html ? node.innerHTML : null, gc: node.dataset.gc ?? null}); return node; };
       const ficha = el.querySelector('.catalogue-card__ficha');
-      if (ficha?.getAttribute('href')) keep(ficha).setAttribute('href', ficha.getAttribute('href').split('#')[0] + '#formatos');
+      if (ficha?.getAttribute('href')) keep(ficha).setAttribute('href', ficha.getAttribute('href').split('#')[0] + (pantalla ? '#en-la-pantalla' : '#formatos'));
       // Portada de ese formato (David, 21/12): solo cambia la imagen; sin la suya, se queda la general.
-      const own = el.querySelector('.catalogue-card__cover img[data-cover-' + mode + ']');
+      const own = pantalla ? null : el.querySelector('.catalogue-card__cover img[data-cover-' + mode + ']');
       if (own) {
         keep(own.closest('.catalogue-card__cover'), true);
         const at = n => own.getAttribute('data-cover-' + mode + n), [w, h] = (at('-size') || '').split(' ');
@@ -965,24 +1010,38 @@ const readingOffers = (() => {
         own.setAttribute('src', at(''));
         if (w && h) { own.setAttribute('width', w); own.setAttribute('height', h); }
       }
-      const cell = el.querySelector('.catalogue-formats--card [data-purchase-format="' + mode + '"]');
-      const buy = cell && (cell.dataset.buyHref || cell.getAttribute('href'));
+      const cell = el.querySelector(pantalla ? '.catalogue-formats--card [data-cell-view="' + mode + '"] a' : '.catalogue-formats--card [data-purchase-format="' + mode + '"]');
+      const buy = cell && (cell.dataset.verHref || cell.dataset.buyHref || cell.getAttribute('href'));
       if (!buy) continue;
       for (const node of el.querySelectorAll('.catalogue-card__cover, h3 a')) if (/\bsponsored\b/.test(node.rel)) keep(node).setAttribute('href', buy);
       const cta = el.querySelector('.catalogue-card__buy');
       if (cta) {
-        const label = cta.getAttribute('aria-label') || '';
+        const label = cta.getAttribute('aria-label') || '', obra = cell.dataset.obra, boton = formatRoutes[mode].boton;
         keep(cta, true).setAttribute('href', buy);
-        const arrow = document.createElement('span'); arrow.setAttribute('aria-hidden', 'true'); arrow.textContent = '\u2197';
-        cta.replaceChildren(MODE_BUY[mode] + ' ', arrow);
-        if (label.includes(':')) cta.setAttribute('aria-label', MODE_BUY[mode] + label.slice(label.indexOf(':')));
+        buyText(cta, boton);
+        if (obra) { cta.setAttribute('aria-label', boton + ': ' + obra + ' (otra pestaña)'); cta.dataset.gc = 'pantalla-ver-vista'; }
+        else if (label.includes(':')) cta.setAttribute('aria-label', boton + label.slice(label.indexOf(':')));
+      }
+      if (pantalla) {
+        const li = cell.closest('li');
+        if (li.hidden) { li.hidden = false; saved.shown.push(li); }
+        const strong = cell.querySelector('strong'), obra = document.createElement('li');
+        if (strong && strong.textContent === 'Prime Video') { keep(cell, true); strong.textContent = 'Alquilar o comprar'; }
+        // «Gratis con Prime» junto a «Ver en Prime Video» no decía que lleva a otra cosa: a la prueba de Prime.
+        if (strong && strong.textContent === 'Gratis con Prime') { keep(cell, true); cell.querySelector('span').textContent = 'Con Prime'; strong.textContent = 'Gratis con la prueba'; }
+        obra.className = 'catalogue-format__obra'; obra.dataset.cellView = mode; obra.textContent = cell.dataset.obra || '';
+        li.before(obra); saved.extra.push(obra);
+        continue;
       }
       if (cell.dataset.buyHref) {
+        const member = memberRow(cell, mode), papel = Number(cell.dataset.buyPapel) || 0;
         keep(cell, true).setAttribute('href', cell.dataset.buyHref);
         cell.classList.remove('is-trial'); cell.dataset.gc = (mode === 'ebook' ? 'kindle' : mode) + '-compra-vista';
-        const name = cell.querySelector('span'); if (name) name.textContent = mode === 'ebook' ? 'Kindle' : 'Audiolibro';
+        const name = cell.querySelector('span'); if (name) name.textContent = mode === 'ebook' ? 'Kindle' : cell.dataset.socio ? 'Sin Audible' : 'Audiolibro';
         const strong = cell.querySelector('strong'); if (strong && cell.dataset.buyPrice) strong.textContent = cell.dataset.buyPrice;
+        if (strong && papel) { const em = document.createElement('em'); em.className = 'catalogue-format__papel'; if (cell.dataset.offerChecked) em.dataset.offerChecked = cell.dataset.offerChecked; em.textContent = '-' + papel + ' % que en papel'; strong.append(' ', em); readingOffers.prune(cell); }
         const sr = cell.querySelector('.sr-only'); if (sr) sr.textContent = cell.dataset.buyPrice ? ': ' + cell.dataset.buyPrice + ' en Amazon (otra pestaña)' : ' en Amazon (otra pestaña)';
+        cell.closest('li').after(member); saved.extra.push(member);
       }
     }
   };
@@ -1197,7 +1256,8 @@ const readingOffers = (() => {
   const estadoOk = (card, v) => catalogueRules.viewOk(effectiveView(v), () => hasReleased(card), () => hasUpcoming(card), () => isFresh(card));
 
   const freshDate = card => (card.dataset.dates === undefined ? [card.dataset.published || ''] : cardDates(card)).filter(inWeek).sort().pop() || '';
-  const cardFormats = card => { const m = memoFor(card); if (m.formatsEpoch !== marketEpoch) { m.formatsEpoch = marketEpoch; m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)]); } return m.formats; };
+  // Los digitales, solo los del índice: el generador ya dejó uno por producto (digitales_repetidos).
+  const cardFormats = card => { const m = memoFor(card); if (m.formatsEpoch !== marketEpoch) { m.formatsEpoch = marketEpoch; m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato).filter(f => f !== 'ebook' && f !== 'audiolibro')]); } return m.formats; };
 
   const pruneOffers = readingOffers.prune;
   const matchingOffers = (card, v) => [...offersFor(card.dataset.bookId).map(o => ({formato: o.formato, pct: discount(o)})), ...formatDiscounts(card)].filter(o => (!priceFormats(v).length || priceFormats(v).includes(o.formato)) && (!v.descuento || o.pct >= Number(v.descuento)));
@@ -1455,7 +1515,7 @@ const readingOffers = (() => {
         const count = counts.get(box.value) || 0, label = labelOf(box);
 
         // Las opciones sin libros desaparecen en vez de quedarse en gris (David, 22/12): menos scroll.
-        const hide = (!total || (!count && k !== 'grupo') || (viewMode && k === 'formato' && box.value !== viewMode) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(textIn(label)).includes(query) && !(queryFlat && compact(textIn(label)).includes(queryFlat)))) && !box.checked;
+        const hide = (!total || (!count && k !== 'grupo') || (viewMode && k === modeParts(viewMode)[0] && !isMode(box, viewMode)) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(textIn(label)).includes(query) && !(queryFlat && compact(textIn(label)).includes(queryFlat)))) && !box.checked;
         if (label.hidden !== hide) label.hidden = hide;
         const badge = label.querySelector('[data-facet-count]'), text = '(' + fmt(count) + ')';
         if (badge.textContent !== text) badge.textContent = text;
@@ -1632,7 +1692,8 @@ const readingOffers = (() => {
       }
       for (const el of els) if (el.hidden) el.hidden = false;
     };
-    // Con tarjetas sin HTML, la paginación espera a que se pinten.
+    // La paginación cambia en el acto: si esperase a las tarjetas, un segundo toque rápido en «Siguiente» volvería a la misma página.
+    renderPagination(pages);
     const paint = ++paintJob;
     // La lista de antes se queda, atenuada, hasta que lo primero de la nueva está listo: sin huecos en blanco entre medias.
     if (grid && lead.length) {
@@ -1642,7 +1703,7 @@ const readingOffers = (() => {
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
     const mode = form && formatRoutes[''] ? formatMode(v) : '';
     const highlight = () => { if (grid) { const els = page.map(elementOf); markHits(els, terms, fuzzyQuery === v.q); if (formatRoutes['']) modeCards(els, mode); if (form) routeTags(page, v); } };
-    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
+    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); delete root.dataset.cataloguePainting; }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
@@ -1656,7 +1717,7 @@ const readingOffers = (() => {
       }
       const daily = root.querySelector('[data-catalogue-daily]'); if (daily) daily.hidden = effectiveView(v) !== 'novedades';
       syncMode(v);
-      if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && fieldValue(f) && !f.disabled).length + boxes.filter(b => b.checked && !(mode && b.dataset.facet === 'formato' && b.value === mode)).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
+      if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && fieldValue(f) && !f.disabled).length + boxes.filter(b => b.checked && !isMode(b, mode)).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
@@ -1699,7 +1760,7 @@ const readingOffers = (() => {
 
     // En la vista Kindle o Audiolibros su formato no es un filtro que quitar: se sale con el botón de arriba.
     const mode = formatRoutes[''] ? formatMode(v) : '';
-    for (const box of boxes) if (box.checked && !(mode && box.dataset.facet === 'formato' && box.value === mode)) { const k = box.dataset.facet; out.push({facet: k, text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
+    for (const box of boxes) if (box.checked && !isMode(box, mode)) { const k = box.dataset.facet; out.push({facet: k, text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
     return out;
   }
 
@@ -2006,13 +2067,13 @@ const readingOffers = (() => {
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
   // Un role=switch se acciona también con Espacio (en un enlace solo responde Intro).
-  root.addEventListener('keydown', event => { if (event.key === ' ' && event.target.matches?.('[data-catalogue-toggle], [data-format-view], [data-filter-view]')) { event.preventDefault(); event.target.click(); } });
+  root.addEventListener('keydown', event => { if (event.key === ' ' && event.target.matches?.('[data-catalogue-toggle], [data-format-view]')) { event.preventDefault(); event.target.click(); } });
   // La vista estática (/recomendaciones/kindle/) queda, antes de hidratar, igual que tras pulsar el botón: menú, CTA y ficha.
   if (form && formatRoutes[''] && !hydrated) {
     const v0 = values(), m0 = formatMode(v0);
     if (m0) {
       syncMode(v0); modeCards(cards.map(card => card.el).filter(Boolean), m0);
-      for (const box of boxes) if (box.dataset.facet === 'formato' && box.value !== m0 && !box.checked) { const label = box.closest('label'); if (label) label.hidden = true; }
+      for (const box of boxes) if (box.dataset.facet === modeParts(m0)[0] && !isMode(box, m0) && !box.checked) { const label = box.closest('label'); if (label) label.hidden = true; }
     }
   }
   if (!hydrated) {
@@ -2046,7 +2107,8 @@ const readingOffers = (() => {
       if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, {once: true});
     }
     if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
-      const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
+      // Un lector de pantalla o el control por voz pulsan sin toque, foco ni tecla: vale también el clic o el cambio.
+      const events = ['pointerdown', 'focusin', 'keydown', 'click', 'change'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
         if (event.type !== 'hashchange' && event.target.closest('[data-filter="q"]') && (root.dataset.catalogueIndex || HUB)) readTexts().catch(() => {});
@@ -2138,7 +2200,7 @@ const readingOffers = (() => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
       // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
       const before = lastPath;
-      currentPage = 1; pushNext = ROUTE_KEYS.includes(b.dataset.facet) || (b.dataset.facet === 'formato' && formatRoutes[''] && routeOf(values()) !== before); apply(); pushNext = false;
+      currentPage = 1; pushNext = ROUTE_KEYS.includes(b.dataset.facet) || (['formato', 'pantalla'].includes(b.dataset.facet) && formatRoutes[''] && routeOf(values()) !== before); apply(); pushNext = false;
 
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
       // Al marcar una opción se despliega el siguiente bloque de filtros.
@@ -2162,24 +2224,15 @@ const readingOffers = (() => {
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-format-view]');
       if (!a || !formatRoutes[''] || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      const f = a.dataset.formatView, own = boxes.filter(b => b.dataset.facet === 'formato');
-      if (!own.some(b => b.value === f)) return;
+      const f = a.dataset.formatView;
+      if (!boxes.some(b => isMode(b, f))) return;
       event.preventDefault();
-      const on = a.getAttribute('aria-pressed') === 'true';
-      for (const b of own) b.checked = !on && b.value === f;
-      const pf = priceField(); if (pf) pf.value = '';
+      const next = nextView(values(), f, a.getAttribute('aria-pressed') === 'true');
+      for (const b of boxes) if (['formato', 'pantalla'].includes(b.dataset.facet)) b.checked = next[b.dataset.facet].includes(b.value);
+      for (const field of fields) if (/^precio_/.test(field.dataset.filter)) setField(field, next[field.dataset.filter] || '');
+      if (sortField && next.orden) sortField.value = next.orden;
       fitMode(); currentPage = 1; pushNext = true; apply(); pushNext = false;
       a.focus({preventScroll: true});
-    });
-
-    // «Películas»: la misma casilla del panel, a mano junto a Kindle y Audiolibros.
-    root.addEventListener('click', event => {
-      const a = event.target.closest?.('[data-filter-view]');
-      if (!a || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      const [k, value] = a.dataset.filterView.split('='), box = boxes.find(b => b.dataset.facet === k && b.value === value);
-      if (!box || box.disabled) return;
-      event.preventDefault(); box.checked = a.getAttribute('aria-pressed') !== 'true';
-      currentPage = 1; pushNext = true; apply(); pushNext = false; a.focus({preventScroll: true});
     });
 
     root.addEventListener('click', event => {

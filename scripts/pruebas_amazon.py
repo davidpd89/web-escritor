@@ -27,3 +27,8 @@ def audible_trial_url(o, tag):
     m = _ASIN_IN_URL.match(o.get('url') or '')
     base = AUDIBLE_TITLE_TRIAL.format(asin=m.group(1)) if m else AUDIBLE_TRIAL
     return base + '&tag=' + quote_plus(tag)
+
+
+def precio_socio(publico):
+    """Lo que paga un socio de Audible por el audiolibro que no va incluido: un 30 % menos, al céntimo (15,48 → 10,84 €)."""
+    return (publico * 7 + 5) // 10

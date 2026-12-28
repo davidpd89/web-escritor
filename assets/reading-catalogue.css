@@ -257,10 +257,13 @@ html.v1 .catalogue-format.is-primary{border-color:#c7861a;background:#fff1cc;box
 html.v1 .catalogue-format.is-missing{border:1px dashed var(--catalogue-rule);background:#f4f4f2;color:#67635e;}
 html.v1 .catalogue-format.is-missing strong{color:#67635e;font-weight:600;}
 
-html.v1 .catalogue-format strong:has(.catalogue-format__off){display:flex;flex-wrap:wrap;align-items:center;gap:.1em .3em;}
+html.v1 .catalogue-format strong:has(.catalogue-format__off,.catalogue-format__papel){display:flex;flex-wrap:wrap;align-items:center;gap:.1em .3em;}
 html.v1 .catalogue-format__off{padding:0 .3em;border-radius:4px;background:#b3261e;color:#fff;font:700 .72em/1.5 var(--font-ui);font-style:normal;vertical-align:.1em;max-width:100%;white-space:normal;overflow-wrap:anywhere;}
 /* Oculta (con su hueco, sin desplazar) hasta que el JS confirma que la oferta sigue vigente. */
 html.v1 .catalogue-format__off:not(.is-current){visibility:hidden;}
+/* Lo que se ahorra frente al papel (28/12): no es una rebaja, así que no lleva el rojo de las ofertas. */
+html.v1 .catalogue-format__papel{color:var(--color-accent-hover);font:700 .72em/1.3 var(--font-ui);font-style:normal;white-space:normal;}
+html.v1 .catalogue-format__papel:not(.is-current){display:none;}
 @media(max-width:640px){html.v1 .catalogue-formats:not(.catalogue-formats--card) ul{grid-template-columns:repeat(2,minmax(0,1fr));}}
 /* Flecha en desplegables y selectores: */
 html.v1:not([data-lrb-home="true"]) .reading-catalogue select{appearance:none;padding-right:2.2rem;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 1.1rem) 52%,calc(100% - .75rem) 52%;background-size:.35rem .35rem;background-repeat:no-repeat;}
@@ -505,7 +508,13 @@ html.v1 .catalogue-aviso--student{--icono:url("data:image/svg+xml,%3Csvg xmlns='
 html.v1 .catalogue-aviso--bebe{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M4 11a8 8 0 0 1 8-8v8zM4 11h16a8 8 0 0 1-16 0zM20 11V7h2'/%3E%3Ccircle cx='8' cy='21' r='1'/%3E%3Ccircle cx='16' cy='21' r='1'/%3E%3C/svg%3E");}
 /* En la vista solo se ve la casilla de compra de su formato: el resto de formatos tiene su propia vista. */
 html.v1 .reading-catalogue[data-format-mode="ebook"] .catalogue-formats--card li:not([data-cell-format="ebook"]),
-html.v1 .reading-catalogue[data-format-mode="audiolibro"] .catalogue-formats--card li:not([data-cell-format="audiolibro"]){display:none;}
+html.v1 .reading-catalogue[data-format-mode="audiolibro"] .catalogue-formats--card li:not([data-cell-format="audiolibro"]),
+html.v1 .reading-catalogue[data-format-mode="pantalla:en-prime-video"] .catalogue-formats--card li:not([data-cell-view="pantalla:en-prime-video"]),
+html.v1 .reading-catalogue[data-format-mode="pantalla:con-banda-sonora"] .catalogue-formats--card li:not([data-cell-view="pantalla:con-banda-sonora"]){display:none;}
+/* La banda sonora de un libro que ya enseña su película: solo en la vista Música. */
+html.v1 .reading-catalogue:not([data-format-mode="pantalla:con-banda-sonora"]) .catalogue-formats--card li[hidden]{display:none;}
+html.v1 .reading-catalogue[data-format-mode="pantalla:con-banda-sonora"] .catalogue-formats--card li[hidden][data-cell-view="pantalla:con-banda-sonora"]{display:list-item!important;} /* también antes de que arranque el JS */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format__obra{padding:.45rem .5rem;font:600 var(--text-xs)/1.3 var(--font-ui);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 html.v1 .catalogue-view-row .catalogue-shortcuts{display:flex;align-items:center;gap:.5rem;margin:0;font-size:.8rem;}
 html.v1 .catalogue-view-row .catalogue-views__week{font:500 .8rem/1.3 var(--font-ui);color:var(--color-muted);text-decoration:none;margin-right:.5rem;}
 html.v1 .catalogue-view-row .catalogue-views__week:hover{text-decoration:underline;}
@@ -538,10 +547,10 @@ html.v1 .reading-catalogue .catalogue-results-controls .catalogue-sort select{wi
   html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{flex:0 0 auto;padding:.4rem .5rem;white-space:nowrap;}
   html.v1 .catalogue-layout .catalogue-results-head .catalogue-results-controls .catalogue-sort{display:block;}
 }
-/* En el móvil no caben los cuatro: el conmutador en su fila y los tres botones iguales debajo. */
+/* En el móvil no caben los cinco: el conmutador en su fila y los cuatro botones debajo. */
 @media(max-width:480px){
   html.v1 .catalogue-results-head>.catalogue-views a[data-catalogue-toggle]{flex-basis:100%;}
-  html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{flex:1 1 auto;}
+  html.v1 .catalogue-results-head>.catalogue-views a.catalogue-views__format{flex:1 1 auto;padding:.4rem .3rem;font-size:.8rem;text-align:center;}
 }
 html.v1 .catalogue-daily .catalogue-channel{color:var(--color-accent);}
 
@@ -850,6 +859,7 @@ html.v1 .catalogue-card[data-card="libro"]:has(.catalogue-formats--card li:nth-c
 html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(3))) .catalogue-card__description{--syn-min:calc(8 * 1.55em + .8rem);--syn-lines:8;}
 /* [data-card][data-card]: más específico que las reglas de 3 formatos de arriba (en esta vista se ve una sola fila). */
 html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-min:var(--card-syn1);--syn-lines:10;}
+html.v1 .reading-catalogue[data-format-mode] .catalogue-card[data-card="libro"][data-card]:has(.catalogue-formats--card li+li:not([hidden])) .catalogue-card__description{--syn-min:calc(7 * 1.55em + 1rem);--syn-lines:8;}
 @media(max-width:640px){
 html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-lines:11;}
 }
@@ -872,4 +882,4 @@ html.v1 .lang-flag--gl{background-position:0 -13px;}html.v1 .lang-flag--eu{backg
 /* Botones entre oficios (autores, traductores, voces, reparto): fila propia bajo el título; en móvil la cabecera es una rejilla. */
 html.v1 .reading-catalogue .catalogue-heading>.oficios-nav{flex-basis:100%;grid-column:1/-1;margin:.25rem 0 0;}
 html.v1 .oficios-nav a{min-height:36px;padding:.25rem .75rem;font-size:.8125rem;}
-html.v1 .reading-catalogue .catalogue-tags.catalogue-tags--compact.oficios-nav a[aria-current="page"]{background:var(--catalogue-blue,#1f4e96);border-color:transparent;color:#fff;}
+html.v1 .reading-catalogue .catalogue-tags.catalogue-tags--compact.oficios-nav a[aria-current="page"]{background:var(--color-accent);border-color:transparent;color:#fff;}
