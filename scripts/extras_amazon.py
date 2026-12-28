@@ -152,31 +152,37 @@ def avisos_filtro(tag):
                    for filtro, icono, titulo, texto, boton, pagina, gc, servicio, renueva in AVISOS)
 
 
-def boton_vista(libros):
-    """«Películas», al lado de Kindle y Audiolibros: marca la casilla «Con película o serie»."""
-    if not any(en_pantalla(b)['piezas'] for b in libros):
-        return ''
-    return (f'<a class="catalogue-views__format" href="#pantalla={EN_PANTALLA}" role="button" aria-pressed="false" data-filter-view="pantalla={EN_PANTALLA}" '
-            'data-gc="vista-peliculas">Películas</a>')
+def aviso_vista(vista, tag, visible):
+    """El aviso de la vista Películas o Música (clave «faceta:valor»): el mismo texto que da su casilla."""
+    _, icono, titulo, texto, boton, pagina, gc, servicio, renueva = next(a for a in AVISOS if a[0] == vista.replace(':', '=', 1))
+    return aviso(f'data-format-intro="{vista}"', icono, titulo, texto, boton, f'{pagina}?tag={tag}', gc, servicio, renueva, visible=visible)
+
+
+def _celda(vista, nombre, texto, url, gc, titulo, mas, tag, ver='', oculta=False):
+    """Una fila de pantalla. En su vista el JS lleva la portada, el título y el botón a data-ver-href, y data-obra dice qué se
+    va a ver u oír: la portada es la del libro."""
+    return (f'<li{" hidden" if oculta else ""} data-cell-format="pantalla" data-cell-view="{vista}"><a class="catalogue-format is-trial" data-gc="{gc}" href="{url}?tag={tag}"'
+            f' data-ver-href="{ver or url}?tag={tag}" data-obra="{escape(titulo)}" target="_blank" rel="sponsored nofollow noopener noreferrer">'
+            f'<span>{nombre}</span> <strong>{texto}</strong><span class="sr-only"> ({escape(titulo)}, {mas}; otra pestaña)</span></a></li>')
 
 
 def fila_tarjeta(libro, tag, hoy):
-    """Una fila de la tarjeta del catálogo: su película o serie en Prime Video o, si no la hay, su banda sonora."""
+    """Una fila de la tarjeta del catálogo: su película o serie en Prime Video o, si no la hay, su banda sonora. Con las dos,
+    la banda sonora va oculta y solo sale en la vista Música."""
     if not tag:
         return ''
-    hay = en_pantalla(libro)
+    hay, filas = en_pantalla(libro), ''
     video = next((p for p in hay['piezas'] if p.get('asin')), None)
-    if video and _con_prime(video, hoy):
-        nombre, texto, url, gc, mas = 'Serie' if video['tipo'] in SERIES else 'Película', 'Gratis con Prime', PRIME, 'prime-prueba-tarjeta', 'prueba de Amazon Prime que se renueva de pago'
-    elif video:
-        nombre, texto, url, gc, mas = 'Serie' if video['tipo'] in SERIES else 'Película', 'Prime Video', f'{AMAZON}/dp/{video["asin"]}', 'prime-video-tarjeta', 'para alquilar o comprar'
-    elif hay['musica']:
-        nombre, texto, url, gc, mas = 'Banda sonora', 'Amazon Music', f'{AMAZON}/dp/{hay["musica"][0]["asin"]}', 'amazon-music-tarjeta', 'en Amazon'
-    else:
-        return ''
-    titulo = f'{titulo_y_anio(video)}, ' if video else ''
-    return (f'<li data-cell-format="pantalla"><a class="catalogue-format is-trial" data-gc="{gc}" href="{url}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer">'
-            f'<span>{nombre}</span> <strong>{texto}</strong><span class="sr-only"> ({escape(titulo)}{mas}; otra pestaña)</span></a></li>')
+    if video:
+        nombre, ver = 'Serie' if video['tipo'] in SERIES else 'Película', f'{AMAZON}/dp/{video["asin"]}'
+        texto, url, gc, mas = (('Gratis con Prime', PRIME, 'prime-prueba-tarjeta', 'prueba de Amazon Prime que se renueva de pago') if _con_prime(video, hoy)
+                               else ('Prime Video', ver, 'prime-video-tarjeta', 'para alquilar o comprar'))
+        filas = _celda(f'pantalla:{EN_PRIME}', nombre, texto, url, gc, titulo_y_anio(video), mas, tag, ver)
+    if hay['musica']:
+        disco = hay['musica'][0]
+        filas += _celda(f'pantalla:{CON_MUSICA}', 'Banda sonora', 'Amazon Music', f'{AMAZON}/dp/{disco["asin"]}', 'amazon-music-tarjeta',
+                        disco['titulo'], 'en Amazon', tag, oculta=bool(video))
+    return filas
 
 
 def titulo_y_anio(pieza):
