@@ -19,10 +19,10 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
+import obras_pantalla
 import orden_sagas
 
 RAIZ = Path(__file__).resolve().parents[1]
-DATOS = 'data/reading-pantalla.json'
 AMAZON = 'https://www.amazon.es'
 PRIME = AMAZON + '/pruebaprime'
 STUDENT = AMAZON + '/joinstudent'
@@ -54,8 +54,7 @@ FICCION = re.compile('ficción|Romántica|Erótica|Cómics|Infantil|Juvenil|Poli
 
 @functools.lru_cache(maxsize=4)
 def _datos(raiz):
-    ruta = Path(raiz) / DATOS
-    return json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else {'obras': {}, 'libros': {}}
+    return obras_pantalla.leer(raiz)
 
 
 def en_pantalla(libro, raiz=RAIZ):
