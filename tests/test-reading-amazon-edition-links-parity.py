@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Protege los destinos Amazon de cada formato de compra."""
+import importlib.util
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qs
@@ -20,6 +21,10 @@ class Anchors(HTMLParser):
             self.anchors.append(dict(attrs))
 
 catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+spec = importlib.util.spec_from_file_location('reading_builder', ROOT / 'scripts/build-reading-catalogue.py')
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+builder.sin_audiolibros_de_otra_lengua(catalogue['libros'])  # la web no los enseña
 errors = []
 checked = 0
 

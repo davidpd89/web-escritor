@@ -1,0 +1,10 @@
+{
+  "id": "signos-rotos-de-la-fuente",
+  "clase": "catalogo",
+  "invariante": "Ningun titulo, autor ni sinopsis se publica con signos rotos por la codificacion de la fuente: controles C1 de Windows, «á» usada como espacio («enáTambién») o frases pegadas («minerales.Los»). Medido el 28/12/2026: 1.173 sinopsis, 262 descripciones breves y 24 titulos. Se corrige en texto_plano, por donde pasa todo libro nuevo y todo el catalogo en cada carga; no se arreglan fichas sueltas.",
+  "control": [
+    "scripts/reading_signos.py",
+    "tests/test_reading_signos.py"
+  ],
+  "estado": "automatica"
+}

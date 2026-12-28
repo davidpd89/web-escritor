@@ -34,6 +34,7 @@ builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
 
 catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+builder.sin_audiolibros_de_otra_lengua(catalogue['libros'])  # la web no los enseña
 errors = []
 checked = 0
 

@@ -7869,9 +7869,10 @@ def render_oficio(p, data, template, autores):
             + '<div class="catalogue-end"><a class="text-action" href="' + o['base'] + '">' + esc(o['muchos']) + ' de la A a la Z</a></div></main>')
     rol = {'traductores': 'traducción', 'ilustradores': 'ilustración', 'narradores': 'voz de audiolibros'}[p['oficio']]
     title = title_that_fits([f'{p["nombre"]}, {rol}: {len(obras)} libros y autores', f'{p["nombre"]}: {rol} y libros', f'{p["nombre"]}: {rol}', p['nombre']])
+    persona = persona_jsonld(p, data, autores, o['uno'])
     schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': canonical + '#persona'}},
-        {'@type': 'Person', '@id': canonical + '#persona', 'name': p['nombre'], 'url': canonical, 'jobTitle': o['uno']},
+        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
+        persona,
         {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': len(obras), 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(obras[:OFICIO_TARJETAS])]}, _breadcrumb_schema(trail)]}
     page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', descripcion_corta(intro), schema, mejores[0])
@@ -7914,6 +7915,22 @@ def gente_pantalla(data):
 
 def gente_pantalla_enlaces(data):
     return cached(data, 'gente_pantalla_enlaces', lambda: {k: v for gente in gente_pantalla(data).values() for k, v in oficios_libro.enlaces_pantalla(gente).items()})
+
+
+def persona_jsonld(p, data, autores, trabajo):
+    """El nodo de quien traduce, narra, actúa, dirige…: la misma identidad en todas sus páginas. Es la de su ficha de autor si la
+    tiene; si no, la de su primer oficio con página. Una por página partía a la persona en varias para Google y dejó «Check
+    content indexes» en rojo en main (28/12, 114 personas, scripts/check-canonical-entity-ids.py)."""
+    suyo = autores.get(p['nombre'])
+    if suyo:
+        suya, ancla = author_url(suyo), '#person'
+    else:
+        primeras = cached(data, 'persona_primera_pagina', lambda: {q['nombre']: q['url'] for gente in reversed(
+            [*oficios(data).values(), *gente_pantalla(data).values()]) for q in gente})
+        suya, ancla = primeras.get(p['nombre'], p['url']), '#persona'
+    empresa = es_organizacion(suyo or {'nombre': p['nombre']})
+    return {'@type': 'Organization' if empresa else 'Person', '@id': SITE + suya + ancla, 'name': p['nombre'], 'url': SITE + suya,
+            **({} if empresa else {'jobTitle': trabajo})}
 
 
 def oficios_enlaces(data, sin=None):
@@ -8009,12 +8026,13 @@ def render_persona_pantalla(p, data, template, autores):
     title = title_that_fits([f'{p["nombre"]}: {basadas} y sus personajes', f'{p["nombre"]}: {basadas}', f'{p["nombre"]}: libros y pantalla', p['nombre']] if con_papel
                             else [f'{p["nombre"]}: {"música de " if p["oficio"] == "musicos" else ""}{basadas}', f'{p["nombre"]}: libros y pantalla', p['nombre']])
     propiedad = {'actores': 'actor', 'directores': 'director', 'musicos': 'musicBy'}[p['oficio']]
+    persona = persona_jsonld(p, data, autores, o['schema'])
     schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': canonical + '#persona'}},
-        {'@type': 'Person', '@id': canonical + '#persona', 'name': p['nombre'], 'url': canonical, 'jobTitle': o['schema']},
+        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
+        persona,
         *({'@type': 'TVSeries' if x['tipo'] in extras_amazon.SERIES else 'Movie', '@id': canonical + '#' + x['id'], 'name': x['titulo'], 'dateCreated': str(x['anio']),
            'sameAs': 'https://www.wikidata.org/wiki/' + x['id'], 'isBasedOn': {'@type': 'Book', 'name': g['nombre']},
-           propiedad: {'@type': 'PerformanceRole', 'actor': {'@id': canonical + '#persona'}, 'characterName': papel} if papel else {'@id': canonical + '#persona'}} for x, g, papel in p['piezas'][:20]),
+           propiedad: {'@type': 'PerformanceRole', 'actor': {'@id': persona['@id']}, 'characterName': papel} if papel else {'@id': persona['@id']}} for x, g, papel in p['piezas'][:20]),
         _breadcrumb_schema(trail)]}
     page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', descripcion_corta(intro), schema, libros[0])
     return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
@@ -9303,7 +9321,8 @@ def registry_entries(books):
     return [{"id": "reading-book-" + b["id"], "url": url(b), "label": b["titulo"], "shortLabel": b["titulo"], "type": "article", "territory": "recomendaciones", "parentId": "recommendations-hub", "hubId": "recommendations-hub", "discoverability": "secondary", "audience": ["reader"], "jobs": ["buscar-lecturas"], "sourceFile": url(b).lstrip('/') + 'index.html'} for b in books]
 
 
-RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-')
+RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-',
+             *(f'reading-{o["id"]}-' for o in {**oficios_libro.OFICIOS, **oficios_libro.PANTALLA}.values()))  # un oficio nuevo entra solo
 
 
 # Ids que solo crea este builder: si ya no se generan, la entrada vieja se retira (retired_entries), no se arrastra.
@@ -9416,6 +9435,9 @@ def load_texts(root, data=None):
 def preparar_estado(root, data, books):
     """Textos, obras, categorías y sagas que usan las plantillas. Una sola función para el builder y sus pruebas: a mano,
     la prueba del catálogo se quedó sin las sagas (#3141) y dejó en rojo los contratos de main."""
+    global OFFERS_SWEEP  # skipcq: PYL-W0603 - el barrido se fecha con las ofertas que quedan
+    sin_audiolibros_de_otra_lengua(data['libros'])
+    OFFERS_SWEEP = offers_sweep(books)
     load_texts(root, data)
     WORK_EDITIONS.clear()
     WORK_OF.clear()
@@ -9664,7 +9686,6 @@ def main():
 
 def _construir_y_comparar(args, root):
     data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
-    sin_audiolibros_de_otra_lengua(data['libros'])
     books, outputs = render_outputs(root, data)
     comparar = _Fases('comparar con disco')
     drift = []

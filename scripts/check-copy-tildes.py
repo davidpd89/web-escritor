@@ -26,8 +26,10 @@ Uso:
 """
 from __future__ import annotations
 
+import functools
 import html
 import io
+import json
 import re
 import sys
 from pathlib import Path
@@ -200,8 +202,28 @@ FUNCTION_WORDS = {"a", "al", "de", "del", "en", "para", "por", "sobre", "con", "
                   "u", "el", "la", "los", "las", "un", "una", "lo", "su", "sus", "que", "es", "como", "entre"}
 
 
+@functools.lru_cache(maxsize=1)
+def screen_names() -> dict[str, tuple[str, ...]]:
+    """{«frances»: («Frances de la Tour»,)}: quienes salen en data/reading-pantalla.json con una palabra de la lista en el nombre.
+
+    28/12: «Frances de la Tour» (Harry Potter, Outlander) dejó en rojo «Check content indexes» en unas 15 páginas. La frase que
+    la rodea no basta para reconocerla («de» también sigue a un idioma); el dato dice que es una persona."""
+    path = ROOT / "data/reading-pantalla.json"
+    found: dict[str, set[str]] = {}
+    if path.is_file():
+        for work in (json.loads(path.read_text(encoding="utf-8")).get("obras") or {}).values():
+            for piece in work.get("piezas") or ():
+                for name in (*piece.get("reparto", ()), *piece.get("direccion", ()), *piece.get("creacion", ()), *piece.get("musica", ())):
+                    for word in WORD_RE.findall(name):
+                        found.setdefault(word.lower(), set()).add(name)
+    return {word: tuple(sorted(names)) for word, names in found.items()}
+
+
 def technical_occurrence(text: str, m: re.Match) -> bool:
     """Una aparición concreta donde la forma sin tilde es la correcta (ver is_technical_use)."""
+    for name in screen_names().get(m.group().lower(), ()):
+        if any(n.start() <= m.start() and m.end() <= n.end() for n in re.finditer(r"\b" + re.escape(name) + r"\b", text)):
+            return True
     before = text[max(0, m.start() - 1):m.start()]
     after = text[m.end():m.end() + 5]
     if before in ("/", "-", "_", "."):
@@ -373,6 +395,7 @@ def files():
 
 
 AUTHOR_PAGE = re.compile(r"(?:^|/)recomendaciones/autores/([^/]+)/index\.html$")
+PERSON_PAGE = re.compile(r"(?:^|/)recomendaciones/(?:autores|traductores|ilustradores|narradores|actores|directores|musicos)/[^/]+/index\.html$")
 PUBLISHER_PAGE = re.compile(r"(?:^|/)recomendaciones/editoriales/([^/]+)/index\.html$")
 
 
@@ -433,11 +456,11 @@ H1_RE = re.compile(r"<h1\b[^>]*>(.*?)</h1>", re.IGNORECASE | re.DOTALL)
 
 
 def author_name_words(rel: str, src: str) -> set[str]:
-    """Palabras del nombre que titula una ficha de autor: es una firma, se publica como viene.
+    """Palabras del nombre que titula una ficha de persona (de cualquier oficio): es una firma, se publica como viene.
 
     Reconocerlo por la frase que lo rodea se quedó corto tres veces («Canónigo Aleman escribe sobre todo…»,
     «Preguntas frecuentes sobre Canónigo Aleman», 26/12, run 51869989828): el <h1> de su ficha lo dice sin adivinar."""
-    if not AUTHOR_PAGE.search(rel.replace("\\", "/")):
+    if not PERSON_PAGE.search(rel.replace("\\", "/")):
         return set()
     match = H1_RE.search(src)
     return {w.lower() for w in re.findall(r"\w+", re.sub(r"<[^>]+>", " ", match.group(1)))} if match else set()

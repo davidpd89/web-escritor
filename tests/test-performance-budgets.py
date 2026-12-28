@@ -105,6 +105,14 @@ def test_manifest_rejects_unknown_metric() -> None:
     assert any("no es metrica soportada" in item for item in errors), errors
 
 
+def test_comments_do_not_count_but_code_does() -> None:
+    root = Path(tempfile.mkdtemp(prefix="performance-budget-"))
+    write(root, "a.js", "// una linea\n  // otra\nconst u = 'https://x'; // al final\n")
+    write(root, "a.css", "/* dos\n lineas */\n.a{color:red}\n/* c */ .b{color:red}\n")
+    assert MODULE.served_size(root / "a.js") == len("const u = 'https://x'; // al final\n")
+    assert MODULE.served_size(root / "a.css") == len(".a{color:red}\n.b{color:red}\n")
+
+
 if __name__ == "__main__":
     tests = [
         test_graph_ignores_dynamic_import,
@@ -112,6 +120,7 @@ if __name__ == "__main__":
         test_enforce_mode_fails_over_limit,
         test_enforce_requires_limits,
         test_manifest_rejects_unknown_metric,
+        test_comments_do_not_count_but_code_does,
     ]
     for test in tests:
         test()
