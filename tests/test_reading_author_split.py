@@ -354,7 +354,6 @@ class AuthorSplitTest(unittest.TestCase):
         for record in retired["retiradas"]:
             old = record["url"].strip("/").split("/")[-1]
             self.assertNotIn(old, slugs, record["url"])
-            self.assertTrue(record["sustituidaPor"], record["url"])
             self.assertFalse((ROOT / record["url"].strip("/") / "index.html").exists(), record["url"])
             for heir in record["sustituidaPor"]:
                 self.assertIn(heir.strip("/").split("/")[-1], slugs, heir)
@@ -362,6 +361,29 @@ class AuthorSplitTest(unittest.TestCase):
                 # a su único libro la ficha desaparece y no hay nada que enlazar (no es un fallo de la carga).
                 if heir_name[heir.strip("/").split("/")[-1]] in autores_publicados:
                     self.assertTrue((ROOT / heir.strip("/") / "index.html").exists(), heir)
+
+    def test_una_baja_no_apunta_a_una_heredera_que_ya_no_existe(self):
+        import importlib.util
+        import tempfile
+        spec = importlib.util.spec_from_file_location("normalize_authors_herederas", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        url = module.AUTHOR_URL.format
+        with tempfile.TemporaryDirectory() as tmp:
+            module.RETIREMENTS = Path(tmp) / "bajas.json"
+            bajas = [{"url": url("a"), "nombre": "A", "retirada": "2026-12-20", "sustituidaPor": [url("b")]},
+                     {"url": url("b"), "nombre": "B", "retirada": "2026-12-21", "sustituidaPor": [url("viva")]},
+                     {"url": url("c"), "nombre": "C", "retirada": "2026-12-21", "sustituidaPor": [url("borrada"), url("viva")]},
+                     {"url": url("d"), "nombre": "D", "retirada": "2026-12-21", "sustituidaPor": [url("borrada")]},
+                     {"url": url("viva"), "nombre": "V", "retirada": "2026-12-19", "sustituidaPor": [url("a")]}]
+            module.write(module.RETIREMENTS, {"retiradas": bajas})
+            autores = {"autores": [{"nombre": "V", "slug": "viva"}]}
+            self.assertEqual(module.sanear_bajas(autores, check=True), [url(x) for x in ("a", "c", "d", "viva")])
+            self.assertEqual(module.read(module.RETIREMENTS)["retiradas"], bajas, "con --check no se escribe")
+            module.sanear_bajas(autores)
+            self.assertEqual({r["url"]: r["sustituidaPor"] for r in module.read(module.RETIREMENTS)["retiradas"]},
+                             {url("a"): [url("viva")], url("b"): [url("viva")], url("c"): [url("viva")], url("d"): []})
+            self.assertEqual(module.sanear_bajas(autores), [], "la segunda vez no hay nada que cambiar")
 
     def test_una_ficha_que_vuelve_deja_de_ser_baja(self):
         import importlib.util

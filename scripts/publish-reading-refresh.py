@@ -22,6 +22,7 @@ proceso = publication.proceso
 EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-classification-gpt.json', 'data/reading-classification-verdicts.json', 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-covers-store.json', 'data/reading-author-links.json', 'data/reading-amazon-audit.json', 'data/reading-pinterest-state.json', 'data/reading-quarantine.json', 'data/reading-works.json', 'data/reading-audiolibros.json',
          # reparar_en_origen.REGISTRO: la carga lo escribe al apartar un libro por una regla sin reparador (#2263).
          'data/reading-reglas-por-reparar.json',
+         'data/reading-pendientes.json',  # lo leve de cada libro publicado (scripts/gravedad_contratos.py)
          # normalize-reading-authors.RETIREMENTS: fichas de autor retiradas al unificar grafías (run 50567045622, 20/12).
          'data/reading-author-retirements.json',
          'data/reading-pantalla.json',  # películas, series y bandas sonoras (scripts/libros_en_pantalla.py)

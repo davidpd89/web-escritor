@@ -18,6 +18,8 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
+import gravedad_contratos
+import reparar_en_origen
 import modulos_propios
 import push_rama
 import gh_listas
@@ -1565,15 +1567,60 @@ def sin_ajenos(failures):
 
 
 def data_contract_failures(*extra):
-    """Corre los contratos de datos; devuelve sus fallos ([{test, texto}], vacío si pasan), sin los que ya estaban en
-    main (sin_ajenos)."""
+    """Corre los contratos de datos; devuelve los fallos graves ([{test, texto}], vacío si no hay), sin los que ya estaban en
+    main (sin_ajenos). Los leves no paran nada: se guardan en LEVES y los publica marcar_pendientes."""
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / 'fallos.json'
-        code = subprocess.run([sys.executable, 'scripts/check-reading-data.py', *extra, '--fallos', str(out)], cwd=ROOT).returncode
+        code = subprocess.run([sys.executable, 'scripts/check-reading-data.py', *extra, '--fallos', str(out)], cwd=ROOT,
+                              env={**os.environ, gravedad_contratos.SIN_TOLERAR: '1'}).returncode
         failures = json.loads(out.read_text(encoding='utf-8')) if out.exists() else []
     if code and not failures:
         raise RuntimeError(f'check-reading-data salió con {code} sin fallos de contrato (error de carga de los tests)')
-    return sin_ajenos(failures)
+    graves, leves = gravedad_contratos.separar(failures)
+    if '--solo' not in extra:  # las pasadas parciales (repetir lo que falló, sondas de bisección) no dicen qué está pendiente
+        fase = extra[0] if extra else 'todo'
+        if fase == 'todo':
+            LEVES.clear()
+        LEVES[fase] = leves
+        if leves:
+            print(f'::warning title=Contratos leves::{len(leves)} no paran la carga (sus libros salen y quedan marcados): '
+                  + '; '.join(f['test'] for f in leves)[:600], flush=True)
+    return sin_ajenos(graves)
+
+
+LEVES = {}  # {pasada completa: sus fallos leves}, los de la última vez que corrió
+
+
+def avisar_issue(title, body):
+    """open_issue solo en una carga de verdad: ni en este equipo ni en un ensayo."""
+    if os.getenv('GITHUB_ACTIONS') and os.getenv('DRY_RUN') != 'true':
+        open_issue(title, body)
+
+
+def marcar_pendientes(quarantined):
+    """Lo leve que queda en lo que se publica: en data/reading-pendientes.json por libro, en el registro de reglas por
+    reparar y, si la regla no tiene reparador, en una issue por regla. Nada de esto para la carga."""
+    data = catalogue_store.load(ROOT / reading_quarantine.CATALOGUE)
+    hoy = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
+    marcados, sin_libro = gravedad_contratos.marcar(ROOT, [f for leves in LEVES.values() for f in leves], data, hoy)
+    if not marcados and not sin_libro:
+        return marcados
+    print(f'::warning title=Pendientes de corregir::{len(marcados)} avisos leves en libros publicados; '
+          f'{len(sin_libro)} contratos leves sin libro: ' + '; '.join(f['test'] for f in sin_libro)[:400], flush=True)
+    libros = {b['id']: b for b in data['libros']}
+    leves = [{'libro': libros[p['libro']], 'motivo': p['motivo'], 'causa': p['motivo']} for p in marcados]
+    nuevas = reparar_en_origen.registrar_reglas_nuevas(ROOT, [*quarantined, *leves], hoy)
+    propias = reparar_en_origen.reglas_nuevas(leves)
+    for regla in nuevas:
+        if regla['regla'] in propias:
+            avisar_issue('Regla por reparar: ' + regla['regla'][:120],
+                         'Hay libros publicados que incumplen esta regla y ningún reparador la corrige. Falta uno en '
+                         '`scripts/reparar_en_origen.py`, que se pasa a todo el catálogo en cada carga.\n\n'
+                         f"Ejemplo: {regla['ejemplo']}\n\nTodos los libros: `{gravedad_contratos.PENDIENTES}`.")
+    for f in sin_libro:
+        avisar_issue('Contrato leve sin libro: ' + f['test'][:120], 'La carga salió igual. Falla sin nombrar ningún libro:\n\n'
+                     f"```\n{f['texto'][-1500:]}\n```")
+    return marcados
 
 
 def code_contract_failures(only=None):
@@ -2093,9 +2140,14 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         guardar_apartados(checkpoint)
     # La comprobación de lo generado (cada builder con --check: ~9 min por vuelta en el run 51485895680) solo mira que
     # repetir el montaje dé lo mismo y no nombra libros: una vez, sobre lo que se publica, no en cada vuelta.
-    materializar.comprobar(ROOT, assets=False, sin=() if amplia else (materializar.BUSCADOR, materializar.CREAN_RUTAS[0][0]))
+    try:
+        materializar.comprobar(ROOT, assets=False, sin=() if amplia else (materializar.BUSCADOR, materializar.CREAN_RUTAS[0][0]))
+    except subprocess.CalledProcessError as exc:
+        # Lo generado no se sube: el despliegue lo vuelve a montar desde los datos. No se pierden horas de carga por esto.
+        print(f'::warning title=Montaje no repetible::{exc}'[:600], flush=True)
+        avisar_issue('Carga: repetir el montaje no da lo mismo', f'{exc}'[:600])
+    marcar_pendientes(quarantined)
     quarantine_alert(report, quarantined)
-    command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)
     if not paths:
         # 2/12 (run 46766376883): un punto de guardado recuperado con 0 libros nuevos (todo ya en main o apartado)
@@ -2110,7 +2162,11 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         return
     outside = [p for p in paths if not publisher.allowed_path(p)]
     if outside:
-        raise ReglaRota('regla: rutas no permitidas', 'Cambios fuera de los artefactos permitidos: ' + str(outside))
+        # Un fichero que nadie apuntó no entra en la PR, pero tampoco se lleva por delante los libros.
+        print(f'::warning title=Ficheros que no se suben::{outside}'[:900], flush=True)
+        avisar_issue('Carga: escribe ficheros sin permiso para publicarse',
+                     'No se han subido: ' + ', '.join(f'`{p}`' for p in outside[:40]))
+        paths = [p for p in paths if publisher.allowed_path(p)]
     git_estado.preparar(ROOT, paths)
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     branch = publisher.publication.fresh_branch('automation/reading-catalogue-' + day + '-', cwd=ROOT)

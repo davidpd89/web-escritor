@@ -55,13 +55,35 @@ def resolve_heir_chains(payload):
         record['sustituidaPor'] = sorted({h for heir in record['sustituidaPor'] for h in live(heir, (record['url'],))} - {record['url']})
 
 
-def record_retirements(retired, changed, authors, today):
-    slugs = {a['nombre']: a['slug'] for a in authors['autores']}
-    payload = read(RETIREMENTS) if RETIREMENTS.exists() else {'retiradas': []}
+def sanear_bajas(authors, check=False):
+    """Deja las bajas anotadas como el registro de fichas de hoy, haya o no grafías que unificar. Devuelve las que cambian.
+
+    Corre en cada carga: una heredera que se va por otra causa (su libro se retira) dejaba la baja apuntando a una página que
+    ya no existe, y nadie la volvía a mirar (27/12: antonio-chica-ortega y j-p-romero costaron una vuelta con 6 sondas).
+    Sin herederas la baja se queda: su dirección sigue redirigiendo, al índice de autores (reparto_workers.reglas_retiradas).
+    """
+    if not RETIREMENTS.exists():
+        return []
+    payload = read(RETIREMENTS)
+    antes = {r['url']: list(r['sustituidaPor']) for r in payload['retiradas']}
+    vivas = {AUTHOR_URL.format(a['slug']) for a in authors['autores']}
     # Una ficha que vuelve a estar viva ya no es una baja. Con «Rafael» retirado a favor de «Dr. Rafael» y al día siguiente al
     # revés, las dos se quedaban sin sustituta y las dos direcciones acababan en el índice de autores (26/12).
-    vivas = {AUTHOR_URL.format(slug) for slug in slugs.values()}
     payload['retiradas'] = [r for r in payload['retiradas'] if r['url'] not in vivas]
+    resolve_heir_chains(payload)
+    for record in payload['retiradas']:
+        record['sustituidaPor'] = [h for h in record['sustituidaPor'] if h in vivas]
+    despues = {r['url']: r['sustituidaPor'] for r in payload['retiradas']}
+    cambian = sorted(url for url in antes if despues.get(url) != antes[url])
+    if cambian and not check:
+        write(RETIREMENTS, payload)
+    return cambian
+
+
+def record_retirements(retired, changed, authors, today):
+    slugs = {a['nombre']: a['slug'] for a in authors['autores']}
+    vivas = {AUTHOR_URL.format(slug) for slug in slugs.values()}
+    payload = read(RETIREMENTS) if RETIREMENTS.exists() else {'retiradas': []}
     known = {r['url'] for r in payload['retiradas']}
     for author in retired:
         url = AUTHOR_URL.format(author['slug'])
@@ -71,10 +93,10 @@ def record_retirements(retired, changed, authors, today):
         if url not in known and url not in vivas and heirs:
             payload['retiradas'].append({'url': url, 'nombre': author['nombre'], 'retirada': today,
                                          'sustituidaPor': heirs})
-    resolve_heir_chains(payload)
     payload['retiradas'].sort(key=lambda r: r['url'])
     write(RETIREMENTS, payload)
-    return {r['url'] for r in payload['retiradas']}
+    sanear_bajas(authors)
+    return {r['url'] for r in read(RETIREMENTS)['retiradas']}
 
 
 def remove_retired_pages(retired, recorded, root=ROOT):
@@ -313,6 +335,8 @@ def main():
             return 1
         print(f'Autores normalizados: {len(catalogue["libros"])} libros')
         return 0
+    if saneadas := sanear_bajas(authors):
+        print(f'Bajas de autor puestas al día con las fichas que hay: {saneadas}')
     sin_id = quitar_id_compartido(authors['autores'], catalogue['libros'])
     if sin_id:
         print('Coautores con el autor de Amazon de otro, retirado: ' + ', '.join(sin_id))
