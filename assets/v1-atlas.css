@@ -92,7 +92,7 @@ html.v1 .atlas-catalogue .atlas-city-card__media{display:flex;gap:.35rem;min-hei
 html.v1 .atlas-catalogue .atlas-city-card__media .atlas-cover{width:30%;max-width:5.2rem;height:auto;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--color-border);background:var(--color-border)}
 html.v1 .atlas-catalogue .atlas-city-card__media .atlas-face{width:3.6rem;height:3.6rem;border-radius:999px;object-fit:cover}
 html.v1 .atlas-catalogue .atlas-city-card__names{margin:0;font:400 var(--text-xs)/1.45 var(--font-ui);color:var(--color-muted)}
-html.v1 .atlas-catalogue .catalogue-results-head select{min-height:40px;border:1px solid var(--color-border);border-radius:9px;background:#fff;font:400 .85rem var(--font-ui)}
+html.v1 .atlas-catalogue .catalogue-results-head select{min-height:40px;border:1px solid var(--color-border);border-radius:9px;background-color:#fff;font:400 .85rem var(--font-ui)}
 html.v1 .atlas-others{max-width:60rem;margin:clamp(2rem,4vw,3rem) 0}
 html.v1 .atlas-others h2{font:400 clamp(1.5rem,2.6vw,2.2rem)/1.1 var(--font-display)}
 html.v1 [data-family="atlas"] .atlas-city{max-width:72rem}

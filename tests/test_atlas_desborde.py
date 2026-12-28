@@ -67,6 +67,36 @@ class AtlasSinDesbordeTest(unittest.TestCase):
                 browser.close()
         self.assertEqual(wide, [])
 
+    def test_atras_deshace_el_ultimo_filtro(self) -> None:
+        """29/12/2026: «atrás» tras marcar dos países sacaba del Atlas en vez de quitar el último."""
+        with sync_playwright() as pw:
+            try:
+                browser = pw.chromium.launch()
+            except Exception as error:  # pragma: no cover - sin navegador descargado
+                self.skipTest(f"Chromium de Playwright no disponible: {error}")
+            try:
+                page = browser.new_page(viewport={"width": 1366, "height": 900})
+                page.route("**/*", lambda route: route.abort() if not route.request.url.startswith(self.base) else route.continue_())
+                page.goto(self.base + "/atlas-literario/", wait_until="load")
+
+                def estado():
+                    return page.evaluate("[[...document.querySelectorAll('input[data-facet]:checked')].map(i => i.value), "
+                                         "document.querySelector('[data-atlas-count]').textContent]")
+                sin_filtros = estado()
+                paises = page.locator('input[data-facet="pais"]')
+                paises.nth(0).check()
+                con_uno = estado()
+                paises.nth(1).check()
+                self.assertNotEqual(estado(), con_uno)
+                page.go_back()
+                self.assertEqual(estado(), con_uno)
+                page.go_back()
+                self.assertEqual(estado(), sin_filtros)
+                page.go_forward()
+                self.assertEqual(estado(), con_uno)
+            finally:
+                browser.close()
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -236,7 +236,7 @@ html.v1 .catalogue-related[data-related-carousel] ul{grid-template-columns:none;
 html.v1 .catalogue-related[data-related-carousel] li{scroll-snap-align:start;border:1px solid var(--catalogue-rule);}
 html.v1 .catalogue-related__controls{display:flex;flex:none;gap:.5rem;}
 html.v1 .catalogue-related__controls button{display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:1px solid var(--color-accent);border-radius:6px;background:#fff;color:var(--color-accent-hover);font-size:1.2rem;}
-html.v1 .catalogue-related__controls button:disabled{border-color:var(--catalogue-rule);color:var(--color-muted);cursor:default;}
+html.v1 .catalogue-related__controls button:disabled,html.v1 .catalogue-related__controls button:disabled:hover{border-color:var(--catalogue-rule);background:#fff;color:var(--color-muted);cursor:default;}
 /* Fichas de autor y sello: rejilla densa y homogénea,con portada también en los índices. */
 html.v1 .catalogue-author-books li>a{display:flex;flex-direction:column;gap:.75rem;font-size:1.25rem;}
 
