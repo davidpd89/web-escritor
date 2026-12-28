@@ -37,6 +37,7 @@ class TelegramFabTest(unittest.TestCase):
         css = (ROOT / "assets" / "v1-recommendations.css").read_text(encoding="utf-8")
         self.assertIn("body:has(.catalogue-refine[open]) .dp-telegram-fab{display:none}", css)
         self.assertIn("body:has(.catalogue-mobile-tools) .dp-telegram-fab{bottom:", css)
+        self.assertIn("body:has(.catalogue-mobile-tools):has(.back-to-top.is-visible) .dp-telegram-fab{visibility:hidden}", css)
 
 
 if __name__ == "__main__":

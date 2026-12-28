@@ -1,0 +1,10 @@
+{
+  "id": "insignias-fuera-de-la-portada",
+  "clase": "catalogo",
+  "invariante": "La cinta «Novedad» y las insignias de una tarjeta van siempre sobre la imagen pintada, sea la portada 2:3 o cuadrada: con la caja fija 2:3, en los audiolibros flotaban 40 px por debajo y por encima de la portada (28/12/2026).",
+  "control": [
+    "assets/reading-catalogue.css",
+    "tests/test_cinta_sobre_la_portada.py"
+  ],
+  "estado": "automatica"
+}
