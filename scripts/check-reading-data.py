@@ -29,6 +29,10 @@ import unittest
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+if str(Path(__file__).parent) not in sys.path:  # las pruebas cargan este módulo por su ruta, sin scripts/ en el camino
+    sys.path.insert(0, str(Path(__file__).parent))
+import guardia_paginas
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA_CONTRACTS = (
     'test_reading_affiliate_card_ux', 'test_reading_card_contract', 'test_reading_catalogue_geo',
@@ -145,16 +149,16 @@ def run_scripts(root=ROOT, names=None, workers=None, aplazados=None):
     `aplazados` (una lista), corren con la guardia de páginas y ahí quedan los que las necesitan."""
     def one(name):
         with tempfile.TemporaryDirectory() as tmp:
-            fichero, marca = Path(tmp) / 'libros.json', Path(tmp) / 'aplazado'
+            fichero = Path(tmp) / 'libros.json'
             guion = str(root / 'tests' / name)
-            orden = [guion] if aplazados is None else [str(ROOT / 'scripts/guardia_paginas.py'), str(marca), guion]
+            orden = [guion] if aplazados is None else [str(ROOT / 'scripts/guardia_paginas.py'), guion]
             env = entorno_de_prueba(CONTRATO_LIBROS_FICHERO=str(fichero))
             try:
                 done = subprocess.run([sys.executable, *orden], cwd=root, capture_output=True,
                                       text=True, encoding='utf-8', errors='replace', timeout=SCRIPT_LIMITE, env=env)
             except subprocess.TimeoutExpired:
                 return {'test': 'tests/' + name, 'tipo': TIEMPO, 'texto': f'sin terminar en {SCRIPT_LIMITE} s'}
-            if marca.is_file():
+            if aplazados is not None and done.returncode == guardia_paginas.APLAZADO:
                 aplazados.append('tests/' + name)
                 return None
             if done.returncode == 0:
@@ -411,7 +415,6 @@ def run_group(out, names, sin_paginas=False):
     """Modo hijo: corre `names` en este proceso y deja {corridos, fallos, aplazados} en `out`."""
     guardia, al_cargar = None, []
     if sin_paginas:
-        import guardia_paginas
         guardia = guardia_paginas.instalar(ROOT)
         # Uno que se corta al importarse (o que ya leyó páginas al hacerlo) se aplaza entero, sin contarlo como fallo.
         cargan = []
