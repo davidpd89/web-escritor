@@ -34,7 +34,8 @@ class Reloj:
 
 
 class MainVerdeTest(unittest.TestCase):
-    def comprobar(self, secuencia, firmas=(), rcs=None, entorno=None, existen=None):
+    def comprobar(self, secuencia, firmas=(), rcs=None, entorno=None, existen=None, tarda=0):
+        self.plazos = []
         reloj, salida, llamadas = Reloj(), [], []
         estados = iter(secuencia)
         ultimo = [None]
@@ -43,8 +44,10 @@ class MainVerdeTest(unittest.TestCase):
             ultimo[0] = next(estados, ultimo[0])
             return ultimo[0]
 
-        def ejecutar(cmd):
+        def ejecutar(cmd, tiempo):
             llamadas.append(cmd)
+            self.plazos.append(tiempo)
+            reloj.t += tarda
             return (rcs or {}).get(Path(cmd[-1]).name, 1), 'traza'
         rc = mv.comprobar(consulta, lambda _id: list(firmas), ejecutar, reloj.dormir, reloj, salida.append,
                           entorno if entorno is not None else {},
@@ -84,7 +87,7 @@ class MainVerdeTest(unittest.TestCase):
         self.assertIn('ya pasan', salida)
 
     def test_un_contrato_que_no_termina_al_repetirlo_no_para_la_carga(self):
-        """Carga 51485990753 (24/12): el repetido venció el plazo; solo el que falla de verdad firma."""
+        """Carga 51485990753 (24/12): el repetido venció el plazo; se apunta con lo último que se sabe, rojo en main."""
         with tempfile.TemporaryDirectory() as tmp:
             rc, salida, _, _ = self.comprobar([[run(2, conclusion='failure')]], firmas=['tests/test-lento.py'],
                                               rcs={'test-lento.py': 124}, entorno={'RUNNER_TEMP': tmp})
@@ -94,7 +97,19 @@ class MainVerdeTest(unittest.TestCase):
                                          firmas=['tests/test-lento.py', 'tests/test_roto.py'],
                                          rcs={'test-lento.py': 124}, entorno={'RUNNER_TEMP': tmp})
             self.assertEqual(rc, 0)
-            self.assertEqual(json.loads(Path(tmp, mv.ROJOS).read_text(encoding='utf-8')), ['tests/test_roto.py'])
+            self.assertEqual(set(json.loads(Path(tmp, mv.ROJOS).read_text(encoding='utf-8'))),
+                             {'tests/test-lento.py', 'tests/test_roto.py'})
+
+    def test_repetir_los_rojos_de_main_tiene_un_tope_para_todos_juntos(self):
+        """Cargas del 28/12: 14 contratos rojos repetidos uno a uno costaron 48 y 51 min antes de mirar un solo libro."""
+        firmas = [f'tests/test_roto{i}.py' for i in range(14)]
+        with tempfile.TemporaryDirectory() as tmp:
+            rc, _, llamadas, t = self.comprobar([[run(2, conclusion='failure')]], firmas=firmas, tarda=120,
+                                                entorno={'RUNNER_TEMP': tmp})
+            self.assertEqual((rc, len(llamadas)), (0, 3))
+            self.assertEqual(self.plazos, [300, 180, 60], 'cada uno recibe solo lo que queda del tope')
+            self.assertEqual(json.loads(Path(tmp, mv.ROJOS).read_text(encoding='utf-8')), firmas,
+                             'los que no dio tiempo a repetir siguen sin atribuirse a los libros')
 
     def test_espera_a_la_comprobacion_en_curso(self):
         rc, _, llamadas, t = self.comprobar([[run(3, status='in_progress', conclusion=''), run(2, conclusion='failure')],
@@ -281,7 +296,7 @@ class CargaDiferidaTest(unittest.TestCase):
             entorno = {'RUNNER_TEMP': tmp, 'GITHUB_OUTPUT': str(salida_gh), 'EVENTO': evento, 'RELOJ': reloj_cron,
                        'MAIN_VERDE_YA_ESPERADO': 'true'}
             salida = []
-            rc = mv.comprobar(lecturas, lambda _id: list(firmas), lambda cmd: (rc_test, 'traza'), lambda _s: None,
+            rc = mv.comprobar(lecturas, lambda _id: list(firmas), lambda cmd, _tiempo: (rc_test, 'traza'), lambda _s: None,
                               lambda: 0, salida.append, entorno, existe=lambda f: True, ahora=ahora)
             diferida = Path(tmp, mv.DIFERIDA).is_file()
             out = salida_gh.read_text(encoding='utf-8') if salida_gh.exists() else ''

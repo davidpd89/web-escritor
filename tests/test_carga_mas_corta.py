@@ -188,7 +188,7 @@ class Montaje(unittest.TestCase):
         montar = self.cuerpo('assemble')
         bucle = montar[montar.index('    while True:'):montar.index('    quarantine_alert(report, quarantined)')]
         self.assertEqual(montar.count('materializar.comprobar(ROOT, assets=False'), 1)
-        self.assertNotIn('materializar.comprobar(', bucle.split('\n    materializar.comprobar(')[0])
+        self.assertNotIn('materializar.comprobar(', bucle.split('\n    try:\n        materializar.comprobar(')[0])
         self.assertIn('materializar.construir(ROOT', bucle)
 
     def test_ni_el_buscador_ni_un_segundo_pintado(self):

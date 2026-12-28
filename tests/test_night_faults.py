@@ -72,7 +72,8 @@ class RunnerMuertoTrasElCheckpoint(unittest.TestCase):
             p(refresh, 'quarantine_alert_note', lambda: '')
             p(refresh, 'quarantine_summary', lambda *a: '')
             p(refresh.git_estado, 'rutas', lambda *a: list(rutas))
-            p(refresh.git_estado, 'preparar', lambda *a, **k: None)
+            p(refresh.git_estado, 'preparar', lambda _raiz, r, **k: setattr(self, 'preparado', list(r)))
+            p(refresh.git_estado, 'soltar', lambda _raiz, r, **k: setattr(self, 'soltado', list(r)))
             p(refresh.publisher.publication, 'fresh_branch', lambda *a, **k: 'automation/reading-catalogue-2026-11-25-1')
             p(refresh, 'bot_identity', lambda *a: None)
             p(refresh.cover_store, 'flush', lambda *a: 0)
@@ -113,9 +114,17 @@ class RunnerMuertoTrasElCheckpoint(unittest.TestCase):
         self.assertEqual(pasos[-1], 'borrar')
         self.assertEqual(pasos.count('borrar'), 1)
 
-    def test_cambios_fuera_de_lo_permitido_paran_sin_borrar(self):
-        with self.assertRaises(ValueError):
-            self.noche(rutas=('scripts/otra-cosa.py',))
+    def test_un_fichero_sin_permiso_no_se_sube_ni_para_la_carga(self):
+        """28/12: antes tumbaba la noche con «Cambios fuera de los artefactos permitidos». Ahora se queda fuera y los libros salen."""
+        pasos = self.noche(rutas=('data/reading-catalogue.json', 'scripts/otra-cosa.py'))
+        self.assertEqual(pasos[-2:], ['publicar', 'borrar'])
+        self.assertEqual(self.preparado, ['data/reading-catalogue.json'])
+        self.assertEqual(self.soltado, ['scripts/otra-cosa.py'])
+
+    def test_si_solo_hay_ficheros_sin_permiso_no_se_abre_una_pr_vacia(self):
+        pasos = self.noche(rutas=('scripts/otra-cosa.py',))
+        self.assertNotIn('push', pasos)
+        self.assertEqual(pasos[-1], 'borrar')
 
 
 class ErrorDeRedSuelto(unittest.TestCase):

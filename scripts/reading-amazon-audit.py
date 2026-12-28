@@ -1264,9 +1264,9 @@ def catalogo_validado(data, previo, raiz):
     # Y las reglas por libro de la carga (reparar_en_origen): solo lo que esta publicación empeora, no lo que ya estaba.
     antes = {b['id']: b for b in (previo or {}).get('libros', [])}
     tocados = [b for b in data['libros'] if b != antes.get(b['id'])]
-    peor = reading_quarantine.preflagged(tocados, previo)
+    peor = reading_quarantine.preflagged(tocados, previo, solo_graves=False)
     if peor:
-        ya = reading_quarantine.preflagged([antes[i] for i in peor if i in antes], previo)
+        ya = reading_quarantine.preflagged([antes[i] for i in peor if i in antes], previo, solo_graves=False)
         peor = {i: motivo for i, motivo in peor.items() if i not in ya}
     limpio, apartados = reading_quarantine.isolate(data, raiz, previo, por_libro=peor)
     return limpio, [f'libro {h["libro"].get("id")}: {h["motivo"]}; vuelve a su versión de main o sale' for h in apartados]

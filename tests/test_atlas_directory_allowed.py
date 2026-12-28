@@ -75,6 +75,8 @@ class ArbolYaTocado(unittest.TestCase):
             pass
 
         def preparar(cwd, paths, env=None):
+            if estado:   # la primera llamada solo deja a la vista de los generadores lo recién hecho
+                return
             preparadas.extend(paths)
             raise Stop
 
