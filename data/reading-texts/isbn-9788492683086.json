@@ -1,40 +1,55 @@
 {
   "id": "isbn-9788492683086",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clásico subterráneo de Lewis Caroll, convoca a lectores que disfrutan del disparate verbal y los acertijos sin lógica lineal. El descenso de Alicia abre un desfile de figuras excéntricas y equívocos.",
+      "texto": "A partir de los 7 años, gusta a quien disfruta con palabras que significan dos cosas. Alicia baja a un mundo subterráneo anárquico, poblado de personajes insólitos, donde la lógica se tuerce y lo absurdo manda en cada encuentro.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Nórdica Libros presenta este ejemplar en tapa dura con el trabajo gráfico de Marta Gómez-Pintado. El dibujo refuerza la extravagancia de las escenas sin restar protagonismo a los juegos de palabras.",
+      "texto": "Marta Gómez-Pintado ilustra esta versión de Nórdica Libros, pensada también para lectores adultos. Su trabajo visual acompaña los dobles sentidos y las situaciones absurdas, de modo que la imagen forma parte de cómo se sigue el viaje de Alicia.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Los juegos de lógica se prestan a leer en voz alta y pararse en cada doble sentido. Con las ilustraciones de Marta Gómez-Pintado a la vista, un niño puede buscar al personaje insólito del que se habla antes de seguir avanzando.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 152 páginas, un lector de 7 años afronta un relato largo para leer por entregas. La tapa dura ayuda a conservarlo como libro de relectura, y el absurdo verbal sigue funcionando cuando ya se conoce el mundo subterráneo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Animal Jack 1. El corazón del bosque comparte el atractivo de la fantasía para lectores jóvenes, pero cambia la metamorfosis animal por el absurdo verbal. Frente a Capitán Cubo y la Torre Imperfecta, prescinde del ingenio geométrico para abrazar el desorden.",
+      "texto": "Animal Jack 1. El corazón del bosque da a Jack el poder de convertirse en el animal que quiera. Alicia, en cambio, no controla el mundo subterráneo que visita: su asombro nace de la lógica torcida y de los personajes insólitos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387744397",
-        "isbn-9791399333404"
+        "isbn-9791387744397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ada58fdfc6c5d12b",
-  "origen": "gemini-web"
+  "fuente_hash": "a7a9967be831b1a2",
+  "origen": "meta-web"
 }

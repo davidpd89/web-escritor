@@ -3,35 +3,42 @@
   "familia": "infantil",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Desde los 9 años, El templo olvidado continúa Amanda Black con su undécima aventura. Interesa a lectores que conocen a Amanda y siguen sus misiones junto a Eric y Benson. La búsqueda de un espíritu oculto en la jungla se complica por los movimientos de los hombres de Irma Dagon y la desaparición de su amigo.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "edad_y_formato",
-      "texto": "A partir de 9 años, esta aventura de 216 páginas combina fantasía, misterio y una expedición en plena jungla. Es el volumen 11 de una serie de 15 entregas y cuenta con ilustraciones interiores en blanco y negro, realizadas por David G. Forés.",
+      "texto": "A partir de los 9 años, esta entrega de Amanda Black ofrece 216 páginas de aventura fantástica con ilustraciones de David G. Forés. La extensión permite desarrollar una misión que incluye una jungla, tribus protectoras y una amenaza sobrenatural. El formato de tapa dura corresponde a una novela infantil de continuidad dentro de la serie.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "saga_amazon",
+        "otros_papeles",
         "sinopsis_editorial",
-        "otros_papeles"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Herederos (del Universo Amanda Black) 3 - El espejo escondido comparte el universo de aventuras creado por Juan Gómez-Jurado y Bárbara Montes y presenta una misión relacionada con un objeto de gran poder. El templo olvidado sitúa el conflicto en una jungla y añade la búsqueda de Eric y la presencia de un espíritu protegido por dos tribus.",
+      "texto": "Amanda Black 1 - Una herencia peligrosa presenta el comienzo de la serie, mientras El templo olvidado continúa sus aventuras con una misión relacionada con un espíritu peligroso. Amanda Black 2 - El amuleto perdido también pertenece a las primeras investigaciones de la protagonista. Esta undécima entrega presupone familiaridad con sus compañeros y enemigos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788410269453",
-        "isbn-9788419910776"
+        "isbn-9788417921378",
+        "isbn-9788418054327"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "3a7e66dee96b4615",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

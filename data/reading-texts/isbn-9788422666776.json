@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como primera entrega de Las aventuras del capitán Alatriste, este volumen abre una serie de ocho libros protagonizados por el mismo personaje. Interesa a lectores que quieren comenzar una colección narrativa desde su inicio y seguir la evolución de sus aventuras a lo largo de las entregas posteriores.",
+      "texto": "Interesa a completistas de Las aventuras del capitán Alatriste: corresponde al primer volumen firmado por Arturo y Carlota Pérez-Reverte. Alfaguara lo ofrece en 233 páginas sin añadir detalle argumental en su descripción.",
       "evidencias": [
         "saga_amazon",
-        "titulo"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra pertenece a una serie narrativa organizada alrededor del capitán Alatriste y ocupa su primer lugar dentro de una colección de ocho entregas. Su publicación en formato de novela permite acceder al comienzo de ese ciclo y establecer el punto de partida para continuar con los siguientes volúmenes.",
+      "texto": "La entrada funciona sobre todo como referencia de catálogo vinculada a un ejemplar de 1997 en Barcelona. Quien busque el gancho de la trama no encontrará aquí más que el encuadre de serie.",
       "evidencias": [
+        "sinopsis_editorial",
         "saga_amazon",
-        "titulo"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Maestro de Esgrima comparte la autoría de Arturo Pérez-Reverte y permite acercarse a otra de sus obras narrativas. La Canción de los Maoríes ofrece una propuesta distinta, centrada en una saga familiar. El capitán Alatriste se diferencia por su estructura seriada, con ocho entregas vinculadas al mismo protagonista.",
+      "texto": "A diferencia de El Maestro de Esgrima, con identidad propia de novela cerrada, este asiento se apoya en el arranque de saga. Con El coronel no tiene quien le escriba comparte el peso del archivo editorial, pero cambia el origen de la referencia.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420481012",
-        "isbn-9788467252293"
+        "isbn-9788422617747",
+        "isbn-9788420481012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bcc7107c536cd1af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf92ec945e64eb96",
+  "origen": "gemini-web"
 }

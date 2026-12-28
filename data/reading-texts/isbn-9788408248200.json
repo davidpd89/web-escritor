@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores desde los 14 años que vienen de la segunda entrega cierran la trilogía con Ruby suspendida de Maxton Hall. James intenta limpiar su nombre mientras lucha contra su padre y contra el destino escrito para él.",
+      "texto": "Save Us es el tercer volumen de la trilogía Save y desarrolla el desenlace de Ruby y James en Maxton Hall. Desde los 14 años, interesa a lectores que siguen su romance y sus dificultades familiares. Ruby debe afrontar una sanción escolar que amenaza sus planes de estudiar en Oxford, mientras James intenta liberarse del control paterno.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "saga_amazon"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 14 años acompañan la desesperación de Ruby tras ser suspendida de Maxton Hall, con Oxford amenazado por una mancha grave en su expediente académico. Todo apunta a James como responsable y una terrible verdad sorprende a ambos. James además lucha contra su padre y contra el destino escrito para él.",
+      "texto": "A partir de los 14 años, la novela presenta una acusación escolar grave, desconfianza sentimental y presión familiar. Ruby teme perder sus oportunidades académicas y atribuye inicialmente la responsabilidad a James. La relación se desarrolla en un contexto de conflictos con la autoridad y decisiones que afectan al futuro de ambos.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La suspensión de Ruby de Maxton Hall pone en riesgo su acceso a Oxford. Aunque sospecha de James, ambos descubren información que modifica su interpretación de lo ocurrido. Él intenta reparar el daño causado a la reputación de Ruby mientras se enfrenta a los planes que su padre ha establecido para su vida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Save You deja a Ruby destrozada por la traición de James y sin querer perdonarlo. Save Me abre con su beca y su meta de Oxford, frente a este cierre con su expediente amenazado.",
+      "texto": "Save You presenta la traición que deteriora la relación entre Ruby y James. Save Us continúa esa crisis mediante una sanción escolar y el conflicto de James con su padre. Save Me muestra el comienzo de la historia, cuando Ruby intenta mantener su discreción en Maxton Hall para alcanzar su objetivo de estudiar en Oxford.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,12 +40,9 @@
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: repite otro bloque",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "47b75639b1404760",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

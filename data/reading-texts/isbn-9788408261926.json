@@ -4,24 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía doméstica de 256 páginas, pensada para quienes buscan recetas sencillas y criterio nutricional sin caer en el conteo rígido. Conviene a hogares que quieren rebajar la ansiedad ante la mesa. Edita Editorial Planeta.",
-      "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El volumen cruza rutinas culinarias de Virginia Troconis con el aval dietético de Pablo Ojeda para combatir tanto la carencia como la rigidez. El enfoque prioriza la sostenibilidad diaria.",
+      "texto": "Comida, vamos a llevarnos bien ofrece consejos y recetas para desarrollar una relación menos rígida con la alimentación. Interesa a adultos cansados de las dietas restrictivas y del control constante de calorías. Virginia Troconis aporta experiencias cotidianas y Pablo Ojeda incorpora su perspectiva profesional como dietista.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación con los alimentos se examina desde el equilibrio entre el cuidado de la salud y el disfrute de las comidas. El libro cuestiona la obsesión por las dietas y propone consejos prácticos acompañados de recetas habituales. La combinación de experiencia personal y orientación dietética busca reducir la preocupación excesiva por comer correctamente.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "En su catálogo afín figura Reset alimentario, con el que comparte el rechazo a las dietas de choque, pero aquí el apoyo recae en recetas de uso cotidiano. Frente a Cocina comida real, suaviza el marco militante para centrarse en la calma.",
+      "texto": "Reset alimentario también cuestiona la necesidad de encadenar dietas y propone cambios sostenibles en la alimentación cotidiana. Cocina comida real se centra en recetas y en la reducción de productos ultraprocesados. Comida, vamos a llevarnos bien presta mayor atención a la relación emocional con los alimentos y al disfrute sin un control constante de calorías.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9f9c05e43c569598",
-  "origen": "gemini-web"
+  "fuente_hash": "a9bbe5580cb0d9cc",
+  "origen": "copilot-web"
 }

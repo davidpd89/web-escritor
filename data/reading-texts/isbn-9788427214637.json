@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños de 9 a 10 años pueden ayudar a Carlos a salvar la agencia de detectives de su madre. Es el primer libro de once, con un tesoro escondido de una millonaria excéntrica.",
+      "texto": "Para niños de 9 a 10 años que disfrutan tomando decisiones y resolviendo acertijos durante la lectura. El comienzo de la colección ¡Resuelve el misterio! propone participar activamente en una investigación detectivesca mediante la interpretación de pistas y la elección de posibles soluciones.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "432 páginas en tapa dura dan un caso largo para lectores de 9 a 10 años que disfrutan decidiendo. Acertijos, enigmas y secretos oscuros complican la búsqueda del culpable junto a Carlos.",
+      "texto": "El secreto de la mansión contiene 432 páginas organizadas alrededor de una investigación participativa para lectores de 9 a 10 años. Su planteamiento permite alternar el avance narrativo con momentos dedicados a examinar indicios, valorar decisiones y resolver los enigmas del caso.",
       "evidencias": [
         "numero_paginas",
         "edad_recomendada",
@@ -23,12 +22,14 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Resuelve el misterio! Escape Book 1 anuncia páginas selladas en la mansión de los enigmas. El secreto de la mansión abre en cambio la serie con Carlos, sus amigos y el tesoro de la millonaria.",
+      "texto": "La mansión de los enigmas comparte la participación activa del lector en una investigación, pero introduce el recurso físico de las páginas selladas dentro de un escape book. La escritora fantasma corresponde a la undécima entrega de la colección detectivesca que comienza con El secreto de la mansión.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788427255999",
         "isbn-9788427256279"
       ]
     }
@@ -36,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "abcd55d1dd562695",
-  "origen": "meta-web"
+  "fuente_hash": "481812b4e57454d2",
+  "origen": "chatgpt-web"
 }

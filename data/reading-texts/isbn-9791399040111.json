@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jean Teule firma La tienda de los suicidas en Libros del Zorro Rojo, con 160 páginas. Novela contemporánea y literaria es su ubicación en Amazon, junto a cómic y novela gráfica en la ficha editorial.",
+      "texto": "A aficionados al humor negro con vocación de sátira les funciona esta novela corta de Jean Teulé sobre los Tuvache. Una tienda familiar dedicada a ofrecer finales garantizados salta por los aires cuando nace Alan, un niño enamorado de existir. En 160 páginas mezcla lo macabro con una ternura inesperada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa gira en torno a un negocio familiar amenazado por su propio heredero, un choque que convierte el cinismo en comedia. El conflicto no es policial ni de suspense, sino doméstico y moral, al poner a prueba la educación de los hijos. Funciona mejor para quien disfrute de la exageración grotesca sin perder el pulso humano.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta entrega en tapa dura de Libros del Zorro Rojo incorpora ilustraciones de Bea Lozano, pensadas para subrayar el choque entre lo sombrío y lo vital. La traducción de Teresa Clavel Lledo mantiene el filo irónico del original en un formato compacto.",
+      "evidencias": [
+        "edicion",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En modo avión (Ficción), de Azafata hipóxica y Cinta Villalobos, comparte ficción contemporánea frente a los manga del entorno. La tienda de los suicidas, de Jean Teule, se distingue por Libros del Zorro Rojo y sus 160 páginas.",
+      "texto": "Con No voy a pedirle a nadie que me crea, de Juan Pablo Villalobos, comparte el gusto por el enredo disparatado, aunque Teulé aprieta más el registro fúnebre. Frente a De camino a Maynooth, traslada la sátira de la costumbre rural a un taller conceptual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425359927"
+        "isbn-9791399184518",
+        "isbn-9788433906328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f901f871713d12f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0e3eff943dd2270e",
+  "origen": "gemini-web"
 }

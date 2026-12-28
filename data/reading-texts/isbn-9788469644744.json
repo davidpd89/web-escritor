@@ -1,47 +1,44 @@
 {
   "id": "isbn-9788469644744",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 10 años, el viaje de Astérix a Helvecia interesa a niños que disfrutan de aventuras con misiones concretas. Astérix y Obélix buscan una flor necesaria para que Panorámix pueda salvar a un romano. El objetivo introduce una colaboración inesperada entre personajes de bandos enfrentados.",
+      "texto": "Entrega de Astérix desde los 10 años para lectores que buscan una aventura de viaje con guiños documentales. René Goscinny y Albert Uderzo envían a los protagonistas a Helvecia tras una flor decisiva.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Astérix en Helvecia está recomendado a partir de los 10 años y desarrolla una misión relacionada con la salud de un romano. La búsqueda de una planta medicinal introduce una situación de peligro, tratada dentro del humor habitual de la serie. La historia se centra en la aventura y la cooperación para conseguir el remedio.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Panorámix necesita una flor especial para preparar el remedio que puede salvar a un romano. Astérix y Obélix viajan a Helvecia con el encargo de encontrarla. La aventura se organiza alrededor de una búsqueda que combina desplazamiento, dificultades y ayuda a alguien perteneciente al mundo romano.",
-      "evidencias": [
+        "saga_amazon",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Astérix en Helvecia se presenta en una edición especial limitada que incorpora 16 páginas de material complementario. Los documentos originales y las curiosidades ayudan a contextualizar la creación del álbum. La traducción corresponde a Víctor Mora y las ilustraciones son de Albert Uderzo.",
+      "texto": "Tirada limitada de 2025 en tapa dura, con traducción de Víctor Mora y 16 páginas de extras. Incorpora documentos originales y notas que contextualizan la creación del álbum.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edicion",
         "traduccion",
-        "otros_papeles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 64 páginas encuadernadas en tapa dura sientan bien a partir de 10 años sin exigir sesiones largas. El formato Kindle queda por detrás del ejemplar impreso cuando interesa hojear el aparato de extras.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El combate de los jefes comparte con Astérix en Helvecia su pertenencia a las aventuras clásicas de Astérix y el interés por recuperar documentos sobre su creación. La edición de Helvecia sigue la búsqueda de una flor necesaria para salvar a un romano. Ambas publicaciones incorporan 16 páginas de curiosidades y materiales originales que amplían el conocimiento de las historietas.",
+      "texto": "A diferencia de El combate de los jefes, este viaje desplaza la tensión de la aldea hacia un encargo botánico en territorio extranjero. Con Astérix y los Juegos Olímpicos comparte el turismo satírico, pero acota la acción en la búsqueda de una flor.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788469642962",
         "isbn-9788469644706"
       ]
     }
@@ -49,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7f0021a800f8678c",
-  "origen": "copilot-web"
+  "fuente_hash": "224002ae213a9af8",
+  "origen": "gemini-web"
 }

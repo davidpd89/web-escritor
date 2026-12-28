@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de novela negra con inspectora en crisis tienen a Dolores Velázquez, de Homicidios, en 490 páginas. Un asesinato sin resolver y el acoso de la prensa la llevaron a pedir la baja.",
+      "texto": "Adecuada para lectores adultos de novela policial interesados en investigadores que arrastran conflictos profesionales sin resolver. La trayectoria de Dolores Velázquez introduce una dimensión psicológica en una pesquisa donde el pasado de la inspectora condiciona su regreso al trabajo.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 18 años figuran como referencia para asesinatos relacionados y una inspectora marcada por su fracaso profesional. La prensa y la crisis personal añaden presión al regreso de Dolores Velázquez.",
+      "texto": "La recomendación de edad comienza a los 18 años. Entre los contenidos potencialmente delicados figuran los asesinatos, la presión mediática ejercida sobre una investigadora y el deterioro emocional derivado de una experiencia profesional traumática que la obliga a abandonar temporalmente sus funciones.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El comisario Torres le comunica dos asesinatos que parecen ligados al caso que no pudo resolver hace un año. Dolores Velázquez vuelve a su puesto y viaja hasta la localidad oscense de los nuevos crímenes para investigarlos.",
+      "texto": "Dos nuevos homicidios parecen ofrecer una conexión con el caso que Dolores Velázquez dejó pendiente un año atrás. Su reincorporación al cuerpo y el traslado a una localidad de Huesca convierten la investigación en una oportunidad para esclarecer los crímenes y afrontar las consecuencias de su anterior fracaso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El guardián invisible contrasta lo racional y científico con lo legendario y mítico en el Baztán. La venganza no prescribe se centra en Dolores Velázquez, su baja y los asesinatos de Huesca.",
+      "texto": "Donde callan los niños comparte la investigación de muertes violentas, aunque introduce como punto de partida el hallazgo del cadáver de un menor. El guardián invisible incorpora al suspense criminal un contraste entre explicaciones racionales y elementos legendarios, frente al conflicto profesional y psicológico de Dolores Velázquez.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791399210729",
         "isbn-9788423370276"
       ]
     }
@@ -40,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5eceefdd8b8fa198",
-  "origen": "meta-web"
+  "fuente_hash": "0cbb84a5e7d08b59",
+  "origen": "chatgpt-web"
 }

@@ -1,46 +1,49 @@
 {
   "id": "isbn-9788411488570",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comedia de enredos de Oscar Wilde para quien busca sátira verbal sobre el matrimonio, la religión y las apariencias victorianas. Jack y Algernon sostienen una farsa de 256 páginas donde el juego de palabras pesa más que la intriga. Resulta idónea para quienes disfrutan del teatro de conversación y del equívoco calculado.",
+      "texto": "Comedia de enredo centrada en el juego verbal, adecuada para lectores de teatro clásico con gusto por la ironía. Jack y Algernon multiplican coartadas para escapar de las convenciones.",
       "evidencias": [
-        "genero_amazon",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La sátira sobre el matrimonio y la respetabilidad se sostiene en réplicas ingeniosas más que en verosimilitud. Su conflicto depende de sostener identidades incompatibles en escena.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Incorpora traducción y prólogo de Mauro Armiño en tapa dura dentro de Alianza Editorial, con 256 páginas. El aparato preliminar y el acabado diferencian este ejemplar de ediciones sin nota crítica o pensadas solo para lectura rápida. Mantiene el texto teatral en un formato de biblioteca de autor.",
+      "texto": "Alianza Editorial reúne esta comedia de 256 páginas en tapa dura con traducción y prólogo de Mauro Armiño. El aparato crítico contextualiza el choque de la obra con la moral victoriana y facilita situar su juego de engaños dentro del teatro de Oscar Wilde.",
       "evidencias": [
-        "traduccion",
-        "sinopsis_editorial",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
         "numero_paginas",
-        "edicion"
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La importancia de llamarse Ernesto / El abanico de lady Windermere, aísla una sola pieza con el prólogo de Mauro Armiño en vez de emparejar dos obras. Con El crítico como artista / La decadencia de la mentira cambia el diálogo dramático por el ensayo estético.",
+      "texto": "A diferencia de La importancia de llamarse Ernesto / El abanico de lady Windermere, aquí el foco no se reparte con otra pieza dramática en el mismo volumen. Frente a El abanico de Lady Windermere; La importancia de llamarse Ernest, concentra la lectura en la farsa de los dobles nombres.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467076097",
         "isbn-9788417244460",
-        "isbn-9788467037760"
+        "isbn-9788467037760",
+        "isbn-9788437620596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4edddd54daa6068c",
+  "fuente_hash": "90c878e33cfc7c1a",
   "origen": "gemini-web"
 }

@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788468471785",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rescate del grupo de Nami obliga a Luffy a superar pruebas religiosas en el tomo 27 de One Piece. Interesa a quienes siguen las aventuras de la tripulación en el cielo y sus conflictos con nuevas autoridades. Los compañeros capturados corren peligro de ser sacrificados durante una ceremonia.",
+      "texto": "Llegar al Cielo y volverse proscritos conviene a lectores de la serie desde los 9 años. El grupo de Nami está preso y corre peligro de acabar ofrecido a los dioses en un ritual, si nadie lo rescata.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Superar la prueba preparada por los sacerdotes ocupa 208 páginas de manga shonen desde los 9 años, solo en tapa blanda. Llegar al Cielo convierte a la banda en proscrita y el rescate del grupo de Nami, preso para un sacrificio ritual, marca el tomo.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 042 también desarrolla una operación para salvar a compañeros capturados, pero enfrenta a Luffy con el CP9 en la Torre de la justicia. Obertura sitúa el rescate en el cielo y añade pruebas sacerdotales. One Piece nº 032 muestra una etapa posterior, cuando Ener ha sido derrotado y Skypiea recupera la paz.",
+      "texto": "One Piece nº 032 ya ha derrotado a Ener y devuelve la paz a Skypiea con el toque de la campana de oro. Aquí la banda acaba de llegar al Cielo, se vuelve proscrita al mismo tiempo y afronta la prueba de los sacerdotes por Nami.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471938",
-        "isbn-9788468471839",
-        "isbn-9788411406741"
+        "isbn-9788468471839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5fdec8d0218c652e",
-  "origen": "copilot-web"
+  "fuente_hash": "27726193d310aa38",
+  "origen": "meta-web"
 }

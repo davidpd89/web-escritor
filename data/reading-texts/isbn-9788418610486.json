@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños desde los 3 años que piden Spider-Man cada noche tienen un cuento para cada día del mes. Cada historia ilustrada ocupa 6 páginas y lo muestra salvando la ciudad con sus amigos.",
+      "texto": "Desde los 3 años, Spider-Man ofrece treinta cuentos ilustrados de seis páginas cada uno para leer de forma gradual. Interesa a familias que buscan historias breves de superhéroes para compartir antes de dormir o acompañar los primeros intentos de lectura autónoma. Las aventuras de Spider-Man y sus amigos permiten mantener una rutina de un cuento diario.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 3 años, cada cuento ocupa seis páginas y combina ilustraciones con una aventura de Spider-Man. El volumen reúne treinta historias independientes, una extensión que facilita repartir la lectura durante el mes. Su estructura permite alternar la lectura acompañada con los primeros ejercicios de autonomía lectora.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Marvel. 30 cuentos para ir a dormir reparte el mes entre Vengadores, Guardianes de la Galaxia y Spider-Man. Este recopilatorio se concentra en Spider-Man y sus amigos frente a villanos de la ciudad.",
+      "texto": "Marvel. 30 cuentos para ir a dormir comparte la estructura de treinta historias ilustradas, pero amplía los protagonistas al universo Marvel. Spider-Man. Ayuda inesperada pertenece a una colección de primeros cómics y desarrolla una aventura concreta. Spider-Man concentra sus treinta relatos en el personaje y sus compañeros, con episodios breves para distribuir durante el mes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418610363"
+        "isbn-9788418610363",
+        "isbn-9788410362420"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: formato: «tapa blanda permite» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a36dd4499b05f392",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

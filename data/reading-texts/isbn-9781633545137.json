@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Fruta! da el tema de Sprout Friends, Book 5, de Rebecca Wilson Schwengber, en 40 páginas. Quien sigue Sprout Friends en castellano encuentra aquí la entrega dedicada a la fruta dentro de la serie infantil.",
+      "texto": "Entre los 3 y los 7 años, se recomienda a niños que empiezan a nombrar frutas en español. Marisol, una dinosauria recién llegada a Sproutland, permite introducir palabras como manzanas, mangos y cerezas a partir de sus preferencias. La relación con sus nuevos amigos proporciona un contexto narrativo al aprendizaje.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Marisol protagoniza una lectura de 40 páginas destinada a edades de 3 a 7 años. Es el quinto volumen de Sprout Friends y utiliza una historia sobre la llegada de una dinosauria a Sproutland para practicar nombres de frutas. Su extensión permite desarrollar el encuentro con los demás personajes mientras se introduce el vocabulario alimentario.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Tenemos Mascotas!: Sprout Friends, Book 3 trata de mascotas antes de llegar a este Book 5 de fruta. Yo quiero ser: Sprout Friends, Book 6 continúa la serie con el querer ser, ya sin fruta en el título.",
+      "texto": "¡Fruta! se relaciona con La Sopa de Rebe por su manera de introducir alimentos en español mediante personajes animales. Marisol aprende a reconocer distintas frutas a través de lo que le ofrecen sus amigos, mientras que Rebe organiza una sopa y comprueba qué verduras necesita. El primero trabaja las preferencias; el segundo, la identificación de ingredientes para una receta.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781633545144",
-        "isbn-9781633545113"
+        "isbn-9781633545120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19c1147928cced6b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "418ba4634b9bdff9",
+  "origen": "copilot-web"
 }

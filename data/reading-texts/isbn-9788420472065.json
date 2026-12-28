@@ -3,15 +3,24 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Lectores de tramas corales con giro detectivesco tienen en esta novela de Arturo Pérez-Reverte 600 páginas de enredo. El libro cruza una iglesia barroca sevillana, filtraciones y un legado corsario.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Amor, codicia, fe, traición y asesinato se superponen entre una aristócrata andaluza, un banquero celoso y el legado del capitán Xaloc. La clave se esconde junto a los viejos muelles del Guadalquivir.",
+      "texto": "Superpone misterio, aventura y guiños folletinescos alrededor de un agente enviado desde el Vaticano y una tarjeta centenaria. Pide disposición para seguir un reparto amplio y pistas encadenadas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tabla de Flandes ordena su misterio con ajedrez y un cuadro del siglo XV, en clave más lógica y artística. El asedio sitúa los asesinatos en Cádiz en 1811, donde cada bomba francesa precede al hallazgo de una muchacha.",
+      "texto": "Comparte el juego de trampas y enigmas de La tabla de Flandes, aunque despliega un escenario más abigarrado y costumbrista. Frente a El asedio, prioriza la intriga cruzada sobre el cerco militar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -22,12 +31,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6f93c9cc93eb5a6b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

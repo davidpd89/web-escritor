@@ -1,34 +1,43 @@
 {
   "id": "isbn-9788491747321",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 9 a 12 años en 212 páginas, esta novela breve conviene a los jóvenes lectores que ya conocen la escuela Yûei y quieren escenas corales fuera del combate. Traduce Daruma Serveis Lingüistics S.L. para Planeta Cómic.",
+      "texto": "Entre los 9 y los 12 años, esta cuarta novela interesa a seguidores de My Hero Academia que disfrutan de la convivencia escolar. Su atención a las actividades culturales permite conocer facetas de los futuros héroes relacionadas con la creatividad y la colaboración artística.",
       "evidencias": [
         "edad_recomendada",
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 212 páginas presentan en forma de novela acontecimientos del festival cultural de la Yûei. La incorporación de detalles ausentes del manga ofrece a los lectores de 9 a 12 años una oportunidad de ampliar su experiencia del universo mediante la lectura narrativa.",
+      "evidencias": [
         "numero_paginas",
-        "sinopsis_editorial",
-        "traduccion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En su lista de afines figura My Hero Academia nº 01 (novela): 1 (Manga Shonen), con la que comparte el formato narrativo complementario, aunque aquí manda la celebración escolar. Frente a Crazy Zoo nº 03/05: 3 (Manga Shonen), cambia el reparto animal por el aula.",
+      "texto": "My Hero Academia nº 01 (novela) y My Hero Academia nº 03 (novela) comparten la ampliación narrativa del universo del manga. Anotaciones de la Yûei. El festival distingue su propuesta mediante un acontecimiento escolar dedicado a actuaciones musicales y representaciones teatrales.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413410982",
-        "isbn-9788491747178"
+        "isbn-9788413417516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "934609a9bfaf33c0",
-  "origen": "gemini-web"
+  "fuente_hash": "266ed59e8a7e7d64",
+  "origen": "chatgpt-web"
 }

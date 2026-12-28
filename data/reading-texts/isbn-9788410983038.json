@@ -4,31 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de clásicos que quieren el proyecto lunar de Julio Verne en novela completa. El presidente del Gun-Club pretende lanzar un proyectil hasta la Luna con pasajeros dentro.",
+      "texto": "La exploración lunar mediante un proyectil tripulado interesará a aficionados a la ciencia ficción clásica. El desafío planteado por el Gun-Club permite acercarse a una concepción del viaje espacial basada en la potencia mecánica de un cañón gigantesco.",
       "evidencias": [
-        "genero_amazon",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Construir un cañón gigantesco capaz de impulsar el proyectil convierte la ingeniería en aventura. La imposibilidad aparente del plan sostiene la tensión antes del viaje alrededor de la Luna.",
+      "texto": "La empresa lunar depende de resolver un problema de ingeniería: conseguir que un cañón proporcione al proyectil el impulso necesario para alcanzar su destino. La presencia de pasajeros convierte el experimento tecnológico en una aventura humana, donde la viabilidad del proyecto condiciona la expedición.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi biblioteca Julio Verne adapta para niños el viaje de Fogg y el submarino de Nemo en estuche. Los quinientos millones de la Begún reparte una fortuna entre parientes dispares, sin cañón lunar.",
+      "texto": "De la tierra a la luna aborda los obstáculos científicos que plantea el lanzamiento de un objeto hacia el satélite terrestre. Viaje alrededor de la luna comparte esa hipótesis tecnológica, pero incorpora la dimensión humana del proyecto mediante los pasajeros que deben viajar dentro del proyectil.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427256972",
-        "isbn-9788410989245"
+        "isbn-9788497946148"
       ]
     }
   ],
@@ -36,5 +33,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b90ce10b3c91e510",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -1,26 +1,39 @@
 {
   "id": "isbn-9788490746783",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 6 años encaja esta versión en viñetas de 78 páginas para lectores que entran en la fábula por la secuencia gráfica. Editorial Verbum la presenta en tapa blanda con un recorrido ágil.",
+      "texto": "Desde los 6 años, esta versión en cómic acerca El principito a lectores que empiezan a explorar relatos ilustrados. La reflexión de Antoine de Saint-Exupéry sobre lo que no puede apreciarse únicamente con la vista conserva su lugar central. Pertenece a la serie Clásicos ilustrados.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 6 años, El principito ofrece una lectura en formato cómic dentro de la serie Clásicos ilustrados. Sus 78 páginas permiten abordar una obra breve cuyo mensaje central invita a valorar lo que los ojos no alcanzan a percibir. La combinación de imágenes y reflexión permite compartir preguntas sobre los sentimientos y los vínculos humanos.",
+      "evidencias": [
+        "edad_recomendada",
+        "titulo",
+        "saga_amazon",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Leo solito con El Principito orienta el texto a primeros lectores autónomos desde 3 años, sin la cadencia de historieta. Mi primer Principito con pictogramas sustituye las frases por iconos básicos.",
+      "texto": "Leo solito con El Principito está planteado para practicar la lectura autónoma desde edades tempranas. El principito en cómic ofrece una aproximación visual más extensa, recomendada desde los 6 años. El Principito para los más pequeños adapta la misma historia a niños de 0 a 3 años, con una propuesta de iniciación diferente.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "edad_recomendada",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788469669815",
-        "isbn-9788469663387",
+        "isbn-9788469624722",
         "isbn-9788408317449"
       ]
     }
@@ -28,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "72fcf5a956212009",
-  "origen": "gemini-web"
+  "fuente_hash": "9de70383088ab204",
+  "origen": "copilot-web"
 }

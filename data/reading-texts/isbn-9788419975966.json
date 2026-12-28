@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, las niñas y los niños que empiezan a interesarse por los cambios corporales encontrarán explicaciones sobre los pechos y su desarrollo. Alba Padró y Cristina Torrón abordan la anatomía, la pubertad, el ciclo menstrual, la lactancia y el cuidado corporal desde una perspectiva de conocimiento y aceptación.",
+      "texto": "A partir de los 9 años, Tus pechos molan ayuda a comprender los cambios del pecho durante la pubertad. Interesa a quienes empiezan a hacerse preguntas sobre su desarrollo corporal y buscan explicaciones directas. Alba Padró y Cristina Torrón (Menstruita) tratan tanto el funcionamiento de los pechos como su cuidado y aceptación.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 9 años, sus 144 páginas permiten abordar cuestiones concretas del desarrollo corporal sin recurrir a un tratado extenso. El contenido responde a preguntas sobre el ciclo menstrual, los sujetadores, la lactancia y la sensibilidad de los pechos. La organización por asuntos facilita consultar dudas particulares.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La regla mola (si sabes cómo funciona) aborda otro cambio corporal relacionado con la pubertad y explica el funcionamiento del ciclo menstrual. Tus pechos molan amplía la educación corporal hacia la anatomía de los pechos, su desarrollo, sus funciones y los cuidados asociados a las distintas etapas de la vida.",
+      "texto": "La regla mola explica la menstruación y acompaña las dudas relacionadas con la primera regla. Tus pechos molan amplía esa educación corporal hacia el desarrollo mamario, su funcionamiento y los cuidados cotidianos. El semen mola aborda el despertar sexual masculino y comparte el propósito de explicar cambios físicos sin tabúes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410050358"
+        "isbn-9788410050358",
+        "isbn-9788418798412"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: formato: «versión Kindle permiten» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c986d24c1d867573",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

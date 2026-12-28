@@ -1,31 +1,39 @@
 {
   "id": "isbn-9788468476407",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de la isla de los hombres pez ocupa el centro del tomo 63 de One Piece. Interesa a quienes siguen la serie y quieren comprender el pasado que condiciona a sus habitantes. El encuentro de Shirahoshi y Luffy con Jinbei introduce una explicación histórica y emocional dentro de la aventura.",
+      "texto": "La princesa Shirahoshi saliendo de la torre de acero conviene a lectores de la serie desde los 9 años. Acompañada de Luffy va hasta el bosque marino, donde Jinbei cuenta la triste historia arraigada a la isla.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El bosque marino y el relato de Jinbei ocupan 232 páginas desde los 9 años, algo más extenso que los tomos vecinos. Es un tramo de historia contada dentro de la aventura de piratas que buscan el tesoro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 071 traslada la aventura a un coliseo, mientras el tomo 63 dedica atención al pasado de la isla de los hombres pez. One Piece nº 074 pertenece igualmente a la continuidad de Luffy, pero el episodio de Shirahoshi y Jinbei destaca por su componente histórico y emocional.",
+      "texto": "One Piece nº 071 llega a Dressrosa, reino gobernado por Doflamingo, camino de un torneo. Este tomo se queda en la isla de los hombres pez, entre la torre de acero de Shirahoshi y el bosque marino.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468476483",
-        "isbn-9788468476513"
+        "isbn-9788468476483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "98088435a1e39605",
-  "origen": "copilot-web"
+  "fuente_hash": "4758b0f00c063ce3",
+  "origen": "meta-web"
 }

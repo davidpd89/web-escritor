@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectoras de romance histórico con una bibliotecaria en el Londres de 1890, en 600 páginas en tapa dura. Animant Crumb, de 19 años, rechaza el marido que su madre le busca y acepta trabajar en una biblioteca antigua.",
+      "texto": "Pensado para quienes abren Animant como tomo único de romance histórico ambientado entre libros y salones. Lin Rina contrapone el matrimonio convenido que espera a la joven con su marcha a Londres.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
-        "formatos_disponibles",
+        "saga_amazon",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura opone los vestidos y el matrimonio que su madre le busca a los libros que le han enseñado a soñar en grande. Thomas Reed, el bibliotecario malhumorado, despierta en Ani los sentimientos que ella solo conocía por sus lecturas.",
+      "texto": "Cruza aprendizaje laboral en una antigua biblioteca con el roce obstinado junto a Thomas Reed. Sus 600 páginas, traducidas por Ana Guelbenzu de San Eustaquio en tapa dura y Kindle, apuestan por un desarrollo pausado.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las cartas de Ani Crumb reúnen cuentos, notas y la génesis, como complemento tras esta novela de 600 páginas. El amor de Erika Ewald sigue a una pianista vienesa rutinaria, sin biblioteca londinense.",
+      "texto": "A diferencia de La biblioteca de los sueños imposibles. Las cartas de Ani Crumb, armada como apéndice epistolar, aquí se sostiene la novela completa. Con El amor de Erika Ewald cambia el escenario vienés por el Londres decimonónico.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388429279",
+        "isbn-9788418557514",
         "isbn-9788496136786"
       ]
     }
@@ -34,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0704ea5a2fac496e",
-  "origen": "meta-web"
+  "fuente_hash": "79e9d4faf86f240b",
+  "origen": "gemini-web"
 }

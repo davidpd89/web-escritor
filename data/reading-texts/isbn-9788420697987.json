@@ -1,32 +1,36 @@
 {
   "id": "isbn-9788420697987",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En 112 páginas, encaja con lectores de prosa sobria que buscan estampas de la Meseta y un cierre dialogado. Junta el regreso a la aldea con La caza de la perdiz roja.",
+      "texto": "Miguel Delibes conviene a los lectores de la prosa rural sobre los pueblos de la Meseta de principios del siglo XX. Su emigrante vuelve al pueblo que dejó y recuerda el estancamiento, la pobreza y el arraigo de su gente.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las estampas combinan distanciamiento irónico y simpatía profunda hacia el mundo rural castellano. El volumen se completa con La caza de la perdiz roja, diálogo entre el Barbas y el propio Delibes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las ratas, reparte el espacio entre la memoria del emigrante y la conversación cinegética de el Barbas y el Cazador. Con El camino comparte la raíz rural de Miguel Delibes, pero aquí pesa más la dureza y el escepticismo.",
+      "texto": "La sombra del ciprés es alargada fue la primera novela de Delibes y ganó el Premio Nadal 1947. Viejas historias de Castilla la Vieja trabaja en estampas breves y en el regreso del emigrante a su pueblo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423357222",
-        "isbn-9788423369072"
+        "isbn-9788423371129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ed3ef98a0ec0438b",
-  "origen": "gemini-web"
+  "fuente_hash": "fe34878222305b6d",
+  "origen": "meta-web"
 }

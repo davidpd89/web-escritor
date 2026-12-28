@@ -1,50 +1,37 @@
 {
   "id": "isbn-9788412809343",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yako Blesa titula Nadie su narrativa contemporánea en Menoslobos, con una sola palabra como reclamo. Quien busque ese ámbito en castellano encuentra 330 páginas, una extensión mayor que un relato breve. La fecha editorial es 2025-04-04.",
+      "texto": "La voz narrativa irreverente encaja con lectores interesados en personajes marginales y situaciones deliberadamente incómodas. Una comunidad instalada en una urbanización abandonada permite explorar las consecuencias de convertir el resentimiento y la necesidad de reconocimiento en un proyecto colectivo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Menoslobos ofrece Nadie, de Yako Blesa, solo en tapa blanda y en castellano, con ISBN 9788412809343. Esa única edición suma 330 páginas, lleva fecha 2025-04-04 y se registra en Narrativa contemporánea. No aparece Kindle ni tapa dura entre los formatos disponibles. Quien busque Nadie en digital no encuentra esa opción.",
+      "modulo": "encaje_documentado",
+      "texto": "Una secta que confía sus decisiones al azar se organiza alrededor de los propósitos revolucionarios de Lilith. El origen de esta comunidad remite a un terapeuta frustrado cuyo deseo de adquirir importancia desemboca en una situación que supera sus aspiraciones iniciales.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hijas de nadie (URSA MAIOR), de Violeta Serrano, comparte la palabra nadie con Yako Blesa. Frente a Hijas de nadie (URSA MAIOR), el título Nadie queda reducido a esa única palabra.",
+      "texto": "El perdedor plantea la caída personal de un hombre que inicialmente posee cualidades destacadas. Nadie también explora el fracaso individual, pero invierte el punto de partida al presentar a un terapeuta insatisfecho que intenta escapar de su insignificancia mediante un juego.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412848533"
+        "isbn-9789942718266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c35635975d8b54e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "72eff4afae5b31aa",
+  "origen": "chatgpt-web"
 }

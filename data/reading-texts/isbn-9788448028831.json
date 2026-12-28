@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cuenta atrás para el verano inicia una saga de tres novelas sobre amistad, recuerdos y maduración. Interesa a lectores de historias personales construidas mediante relaciones decisivas. La narradora reconstruye su paso de la adolescencia a la edad adulta a través de Lauri, Nacho, Lucía, Sara, Pol, Álex, Laura y su padre.",
+      "texto": "Primer tomo de la saga Verano, útil para quien quiere entrar desde el origen en este universo coral. Repasa los vínculos de Lauri, Nacho, Lucía, Sara, Pol, Álex y Laura en el tránsito a la madurez.",
       "evidencias": [
         "saga_amazon",
         "sinopsis_editorial"
@@ -12,21 +12,23 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La vida de la protagonista se presenta mediante recuerdos asociados a personas que influyeron en su formación. Las amistades infantiles, el primer amor y la relación con su padre funcionan como referencias para comprender sus cambios personales. La narración alterna etapas y combina experiencias inventadas con elementos que se presentan como emocionalmente reales.",
+      "texto": "La novela recorre 496 páginas hilando los recuerdos de Lauri, Nacho, Lucía, Sara, Pol, Álex y Laura para explicar el salto de la adolescencia a la madurez. Su estructura privilegia el retrato coral y el balance íntimo antes que una intriga lineal.",
       "evidencias": [
+        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cuenta atrás para el verano precede a Contando atardeceres, que desarrolla una nueva etapa sentimental después de la muerte del padre de la protagonista. La primera novela reconstruye las relaciones que marcaron su juventud; la segunda se concentra en el duelo, los reencuentros y las segundas oportunidades. Ambas utilizan la amistad como eje de la evolución personal.",
+      "texto": "Frente a Contando atardeceres, el conflicto aquí es más panorámico y menos dependiente de un único viaje. Con La chica del verano coincide en el tono confesional, pero sin el peso de la despedida final.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788448031121",
+        "isbn-9788448049201",
         "isbn-9788448042936"
       ]
     }
@@ -34,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f7b6090fb8266ac0",
-  "origen": "copilot-web"
+  "fuente_hash": "eb29fd0c9f2c381a",
+  "origen": "gemini-web"
 }

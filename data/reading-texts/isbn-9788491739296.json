@@ -1,34 +1,42 @@
 {
   "id": "isbn-9788491739296",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomo 4 de 4 de Dragon Ball para quien busca consulta enciclopédica sobre líneas temporales, personajes y técnicas. Sus 304 páginas en tapa dura amplían materiales de guías anteriores.",
+      "texto": "El cuarto compendio está destinado a aficionados a Dragon Ball desde los 6 años que buscan ampliar sus conocimientos. Su recopilación de cronologías, habilidades, personajes y escenarios interesa especialmente a quienes desean consultar detalles concretos de las distintas producciones.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La organización temática de sus contenidos permite consultar las 304 páginas sin necesidad de completar una lectura consecutiva. El formato en tapa dura y la recomendación desde los 6 años encajan con un volumen de referencia que puede explorarse según los intereses de cada aficionado.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Dragon Ball Compendio nº 03/04: Guía de animación II, amplía el archivo con datos de producciones y guías previas. Con Dragon Ball Ultimate nº 16/34 cambia la lectura secuencial de manga por un repertorio de referencia.",
+      "texto": "Dragon Ball Compendio nº 03/04: Guía de animación II comparte la función de documentar distintos aspectos de la franquicia. Mientras ese tercer volumen se especializa en la animación, el cuarto amplía la consulta hacia cronologías, objetos, poderes y técnicas de los personajes.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416636549",
-        "isbn-9788413418643"
+        "isbn-9788416636549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e707cbb4fedf58d8",
-  "origen": "gemini-web"
+  "fuente_hash": "e10dcf7630f672b3",
+  "origen": "chatgpt-web"
 }

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788468471747",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La recuperación de Alabasta depende del desenlace del combate entre Luffy y Cocodrilo en el tomo 23. Interesa a quienes siguen la historia de Bibi y el final de la rebelión. Aunque el conflicto colectivo parece resuelto, Luffy continúa herido y la Marina mantiene su persecución.",
+      "texto": "El desenlace en Alabasta conviene a lectores desde los 9 años que siguen el combate contra Cocodrilo. La revuelta ha finalizado gracias a Zoro y sus compañeros, pero Luffy, malherido, lleva las de perder.",
       "evidencias": [
         "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 240 páginas desde los 9 años, en tapa blanda o Kindle, es más extenso que los tomos vecinos. Bibi puede recuperar el control del reino si Luffy resiste y aún le quedan fuerzas ante la Marina.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 046 también presenta un cambio de rumbo para la tripulación, pero conduce a una isla misteriosa tras una tormenta. La aventura de Bibi se centra en el desenlace de una rebelión y un combate decisivo en Alabasta. One Piece nº 048 desarrolla posteriormente un conflicto sobrenatural relacionado con las sombras robadas por Moria.",
+      "texto": "One Piece nº 019 descubre que Cocodrilo es el causante de los males de la región y acerca el choque de rebeldes y tropas. Aquí la revuelta ya ha terminado y queda el combate final de Luffy.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471976",
-        "isbn-9788468471990"
+        "isbn-9788468471709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9dde1afd80eb2808",
-  "origen": "copilot-web"
+  "fuente_hash": "5b37445d12766d3e",
+  "origen": "meta-web"
 }

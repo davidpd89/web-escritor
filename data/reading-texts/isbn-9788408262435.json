@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de la Trilogía Save desde los 14 años cierran la historia de Ruby y James con ella expulsada de Maxton Hall. James parece el responsable de su peor pesadilla en este tercer volumen.",
+      "texto": "Save us cierra la trilogía Save con el desenlace de la relación entre Ruby y James. Desde los 14 años, interesa a quienes han seguido sus conflictos en Maxton Hall. La expulsión de Ruby y las sospechas sobre la responsabilidad de James ponen en peligro tanto su futuro académico como la confianza entre ambos.",
       "evidencias": [
+        "titulo",
+        "edad_recomendada",
         "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 14 años, la novela aborda una expulsión escolar, acusaciones de traición y una crisis sentimental. Ruby pierde la seguridad sobre sus posibilidades académicas y sospecha de la persona con la que mantiene una relación. La presión emocional procede de la incertidumbre sobre su futuro y de la ruptura de confianza.",
+      "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Los 14 años marcan el tercer y último volumen, con Ruby expulsada de Maxton Hall y destrozada al creer a James responsable. Su peor pesadilla se ha hecho realidad justo en el cierre de la trilogía. La historia de amor y odio entre ambos concentra el conflicto emocional para lectores jóvenes.",
+      "modulo": "encaje_documentado",
+      "texto": "La expulsión de Ruby de Maxton Hall amenaza sus aspiraciones de continuar estudiando. La posible implicación de James convierte el problema académico en un conflicto sentimental. La historia desarrolla las consecuencias de esa sospecha y la necesidad de aclarar responsabilidades antes de resolver la relación.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Save you deja a Ruby con el corazón roto y sin querer ver a James nunca más. Save me presenta su plan de Oxford, frente a esta expulsión que cierra la trilogía.",
+      "texto": "Save you desarrolla la ruptura entre Ruby y James después de una traición, mientras Save us lleva esa desconfianza a una crisis que amenaza la continuidad académica de Ruby. Save me presenta el origen de su relación en Maxton Hall. La tercera entrega reúne las consecuencias de los conflictos anteriores y su resolución.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,12 +40,9 @@
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: repite otro bloque",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "290bac08992d17a3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

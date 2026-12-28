@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, para los fans que quieran leer el guion oficial de la tercera película con material adicional de actores y creadores. Newt Scamander lidera a magos, brujas y un Muggle contra los seguidores de Grindelwald en 288 páginas en tapa dura.",
+      "texto": "Adecuado desde los 9 años para seguidores de la franquicia que prefieren el texto de rodaje a la novela. Reúne el guion de J.K. Rowling y Steve Kloves junto a notas del equipo, en Salamandra.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación empieza en los 9 años y la aventura es peligrosa, con un mago oscuro que busca controlar el mundo mágico. Hay enfrentamiento con su legión creciente de seguidores.",
+      "texto": "Indicado a partir de 9 años, el enfrentamiento frente a Grindelwald introduce amenazas bélicas y oscuridad mágica. La lectura exige familiaridad con el reparto y los códigos de escena.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -22,14 +22,16 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dumbledore no puede detener él mismo a Grindelwald y encarga la misión a Newt. El grupo se encuentra con animales conocidos y desconocidos mientras Dumbledore duda si mantenerse al margen.",
+      "texto": "Estructura la expedición de Newt Scamander en diálogos y acotaciones de cámara más que en desarrollo interior. Sus 288 páginas, traducidas por Gemma Rovira Ortega, funcionan como apéndice audiovisual.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos es el compendio de Newt Scamander sobre las criaturas, no un guion de película. Harry Potter y el cáliz de fuego ofrece la novela ilustrada por Jim Kay, con historia completa y no guion.",
+      "texto": "Frente a Animales fantásticos y dónde encontrarlos, concebido como compendio enciclopédico, aquí prima la acción coral. Con Harry Potter y el cáliz de fuego comparte universo, pero en formato de guion.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2f65edc83a96e26c",
-  "origen": "meta-web"
+  "fuente_hash": "44c6f49d15034548",
+  "origen": "gemini-web"
 }

@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788468476391",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El reencuentro de la tripulación tras dos años de separación marca el tomo 62 de One Piece. Interesa a seguidores que quieren acompañar a Luffy y sus compañeros en el comienzo de otra etapa. El viaje hacia el Nuevo Mundo exige atravesar una zona submarina antes de alcanzar la isla de los hombres pez.",
+      "texto": "Dos años separada, la banda del sombrero de paja se reúne para lectores desde los 9 años. Pone rumbo al Nuevo Mundo pasando antes por la isla de los hombres pez, a 10.000 metros de profundidad en pleno mar.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El descenso a 10.000 metros ocupa 216 páginas desde los 9 años. Las dificultades antes de llegar a la isla hacen del tomo un reencuentro y un viaje dentro de la búsqueda del gran tesoro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 065 continúa la etapa de la isla de los hombres pez y desarrolla el enfrentamiento contra Hody. El tomo 62 se centra en el desplazamiento hacia ese escenario. One Piece nº 048 comparte la estructura de aventura en un lugar peligroso, aunque sitúa la acción en Thriller Bark.",
+      "texto": "One Piece nº 048 está en Thriller Bark recuperando las sombras arrebatadas por Moria. Aquí la banda ya reunida tras dos años baja hacia la isla de los hombres pez camino del Nuevo Mundo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468476421",
-        "isbn-9788468471990",
-        "isbn-9788411406741"
+        "isbn-9788468471990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c5deddadc5967610",
-  "origen": "copilot-web"
+  "fuente_hash": "6a7446a87207c8b9",
+  "origen": "meta-web"
 }

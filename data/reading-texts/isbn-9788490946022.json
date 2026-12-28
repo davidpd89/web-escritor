@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Visión 1. Visiones Del Futuro se orienta a lectores de cómic interesados en historias relacionadas con visiones del futuro. Gabriel Hernandez Walta y Tom King firman esta obra, cuyo título identifica una entrega numerada y sitúa la anticipación de acontecimientos como referencia temática.",
+      "texto": "La Visión quiere ser humano y forma una familia para quien lee cómics de superhéroes domésticos. Ahora tiene una mujer y dos hijos que se parecen a él, tienen sus poderes y necesitan confundirse con los demás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Visión 1. Visiones Del Futuro tiene 144 páginas en tapa blanda, en una edición de Panini España. El volumen de Gabriel Hernandez Walta y Tom King está publicado en castellano y corresponde a junio de 2016.",
+      "modulo": "encaje_documentado",
+      "texto": "The Vision v2, 1-6 reúne el arranque de la serie en 144 páginas. El conflicto nace de esa familia creada para parecerse a las demás: si comparten sus poderes, la pregunta es qué puede ir mal al intentar encajar.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mr. miracle reúne a Tom King y Mitch Gerads en otra obra de superhéroes centrada en su protagonista. DC black label strange adventures contiene los números 1-12, una extensión mayor que los seis de la Visión y su familia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370134679",
+        "isbn-9791370135560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d5e1f494169aca4",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "22667ac8a31b1c10",
+  "origen": "meta-web"
 }

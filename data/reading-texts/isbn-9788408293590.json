@@ -4,22 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores escépticos que quieren una historia de España amena y documentada, sin halagar a nadie. Empieza con los caníbales de Atapuerca y llega hasta la investidura más reciente de Pedro Sánchez. Juan Eslava Galán indaga en las vidas de los poderosos.",
+      "texto": "Es una entrega de Historia para escépticos, adecuada para los lectores que quieren un repaso largo de España con su ironía y su foco en los gobernantes. Recorre desde Atapuerca hasta la investidura de Pedro Sánchez.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Juan Eslava Galán construye un panorama de anécdotas, miserias del poder y chascarrillos documentados sin solemnidad. Asume abiertamente la parcialidad del punto de vista frente a la crónica oficial.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Carlos V y Franco aparecen como ejemplos de curiosidades sobre los poderosos. El autor no pretende una historia veraz, justa y desapasionada, sino no mentir a sabiendas. Atribuye el rumbo errático de España a gobernantes incompetentes.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Amor y sexo en España contado para escépticos recorre de la prehistoria al cibersexo del siglo XXI. Historia de Roma contada para escépticos se centra en el legado romano occidental. Aquí el arco va de Atapuerca a Pedro Sánchez.",
+      "texto": "Con Amor y sexo en España contado para escépticos comparte el sarcasmo y la mirada sobre costumbres, pero amplía el arco a toda la cronología política. Frente a Historia de Roma contada para escépticos, centra el tiro en lo nacional.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b217fadaa3586cce",
-  "origen": "meta-web"
+  "fuente_hash": "7e82cf86c405c44d",
+  "origen": "gemini-web"
 }
