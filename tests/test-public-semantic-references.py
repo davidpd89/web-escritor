@@ -2,7 +2,8 @@
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass, field
+import os
+from concurrent.futures import ProcessPoolExecutor
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
@@ -27,18 +28,15 @@ VOID_TAGS = {
 }
 
 
-@dataclass
 class Node:
-    tag: str
-    attrs: Dict[str, str]
-    line: int
-    parent: Optional["Node"] = None
-    text: List[str] = field(default_factory=list)
-    img_alts: List[str] = field(default_factory=list)
+    """Una etiqueta abierta. `con_texto`: lleva dentro texto o una imagen con alt (basta para tener nombre accesible).
 
-    def accessible_text(self) -> str:
-        pieces = [*self.text, *self.img_alts]
-        return " ".join(" ".join(pieces).split()).strip()
+    Solo hace falta saber si lo hay: guardar el texto en cada antecesor costaba tres cuartas partes de la comprobación,
+    que con 71.000 páginas no acababa en sus 900 s (28/12, «Contratos del catálogo» en rojo sin ningún dato mal)."""
+    __slots__ = ("tag", "attrs", "line", "con_texto")
+
+    def __init__(self, tag: str, attrs: Dict[str, str], line: int):
+        self.tag, self.attrs, self.line, self.con_texto = tag, attrs, line, False
 
 
 class AuditParser(HTMLParser):
@@ -56,6 +54,12 @@ class AuditParser(HTMLParser):
     def _attrs(self, attrs) -> Dict[str, str]:
         return {k.lower(): (v or "") for k, v in attrs}
 
+    def _hay_texto(self) -> None:
+        for node in reversed(self.stack):
+            if node.con_texto:  # sus antecesores ya lo saben
+                return
+            node.con_texto = True
+
     def _active_interactive_ancestor(self) -> Optional[Node]:
         for node in reversed(self.stack):
             if node.tag in INTERACTIVE_TAGS:
@@ -70,15 +74,15 @@ class AuditParser(HTMLParser):
         tag = tag.lower()
         a = self._attrs(attrs)
         line, _ = self.getpos()
-        parent = self.stack[-1] if self.stack else None
-        node = Node(tag=tag, attrs=a, line=line, parent=parent)
-        self.nodes.append(node)
+        node = Node(tag, a, line)
+        if tag in {"a", "button", "dialog"} or "role" in a or "data-reading-catalogue" in a:  # lo que mira audit()
+            self.nodes.append(node)
 
         element_id = a.get("id", "").strip()
         if element_id:
             self.ids.setdefault(element_id, []).append(line)
 
-        for attr in ARIA_IDREF_ATTRS:
+        for attr in ARIA_IDREF_ATTRS & a.keys():
             raw = a.get(attr, "").strip()
             if raw:
                 for token in raw.split():
@@ -87,11 +91,8 @@ class AuditParser(HTMLParser):
         if active_desc:
             self.refs.append(("aria-activedescendant", active_desc, line, tag))
 
-        if tag == "img":
-            alt = a.get("alt", "").strip()
-            if alt:
-                for ancestor_node in self.stack:
-                    ancestor_node.img_alts.append(alt)
+        if tag == "img" and a.get("alt", "").strip():
+            self._hay_texto()
 
         if tag == "label":
             target = a.get("for", "").strip()
@@ -110,8 +111,8 @@ class AuditParser(HTMLParser):
                     f"{self.source}:{line}: nested <form> inside <form> from line {parent_form.line}"
                 )
 
-        ancestor = self._active_interactive_ancestor()
-        if ancestor and tag in INTERACTIVE_TAGS:
+        ancestor = self._active_interactive_ancestor() if tag in INTERACTIVE_TAGS else None
+        if ancestor:
             if not (tag == "input" and a.get("type", "text").lower() == "hidden"):
                 if not (tag == "a" and not a.get("href")):
                     self.errors.append(
@@ -135,10 +136,8 @@ class AuditParser(HTMLParser):
                 return
 
     def handle_data(self, data: str):
-        if not data.strip():
-            return
-        for node in self.stack:
-            node.text.append(data)
+        if data.strip():
+            self._hay_texto()
 
     def audit(self) -> List[str]:  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
         errors = list(self.errors)
@@ -181,7 +180,7 @@ class AuditParser(HTMLParser):
 
             if node.tag == "button":
                 named = bool(
-                    node.accessible_text()
+                    node.con_texto
                     or attrs.get("aria-label", "").strip()
                     or attrs.get("aria-labelledby", "").strip()
                     or attrs.get("title", "").strip()
@@ -191,7 +190,7 @@ class AuditParser(HTMLParser):
 
             if node.tag == "a" and attrs.get("href", "").strip():
                 named = bool(
-                    node.accessible_text()
+                    node.con_texto
                     or attrs.get("aria-label", "").strip()
                     or attrs.get("aria-labelledby", "").strip()
                     or attrs.get("title", "").strip()
@@ -236,17 +235,21 @@ def public_html_files() -> List[Path]:
     return sorted(files)
 
 
+def audit_page(path: Path) -> List[str]:
+    parser = AuditParser(path.relative_to(ROOT))
+    parser.feed(path.read_text(encoding="utf-8"))
+    parser.close()
+    return parser.audit()
+
+
 def main() -> int:
     files = public_html_files()
     if not files:
         raise SystemExit("No public HTML files discovered from content registry")
 
-    errors: List[str] = []
-    for path in files:
-        parser = AuditParser(path.relative_to(ROOT))
-        parser.feed(path.read_text(encoding="utf-8"))
-        parser.close()
-        errors.extend(parser.audit())
+    # En paralelo: es la más larga y acaba sola, con los demás núcleos ya libres.
+    with ProcessPoolExecutor(max_workers=os.cpu_count() if os.environ.get("GITHUB_ACTIONS") == "true" else 1) as pool:
+        errors = [error for found in pool.map(audit_page, files, chunksize=64) for error in found]
 
     if errors:
         print(f"FAIL semantic reference integrity: {len(errors)} issue(s) across {len(files)} public HTML files")
