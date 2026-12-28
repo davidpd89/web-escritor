@@ -1,0 +1,10 @@
+{
+  "id": "contratos-sin-reparto-de-afines",
+  "clase": "ci",
+  "invariante": "Una prueba que carga el catálogo real y prepara el índice dice si necesita el reparto recíproco de afines (`reparto=True`) o no (`reparto=False`): el reparto calcula los afines de las 45.000 fichas y costaba de 4 a 9 min por prueba, a veces dos veces en la misma carga, para pintar unas pocas (28/12). La web se pinta siempre con él.",
+  "control": [
+    "scripts/build-reading-catalogue.py",
+    "tests/test_indice_reparto_explicito.py"
+  ],
+  "estado": "automatica"
+}

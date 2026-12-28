@@ -22,7 +22,7 @@ class AuthorCountTest(unittest.TestCase):
                 return json.loads(Path(p).read_text(encoding='utf-8'))
         data = load(ROOT / 'data/reading-catalogue.json')
         books = builder.published_books(data)
-        builder.index_categories(data)
+        builder.index_categories(data, reparto=False)
         authors = [a for a in builder.author_records(ROOT) if any(a['nombre'] in b['autores'] for b in books[:300])][:5]
         self.assertTrue(authors)
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')

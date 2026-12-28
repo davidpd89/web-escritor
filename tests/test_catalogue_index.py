@@ -65,7 +65,7 @@ class CatalogueIndexTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        builder.index_categories(data)
+        builder.index_categories(data, reparto=True)
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS.update(builder.load_own_texts(ROOT))
         books = builder.validate(data, ROOT)

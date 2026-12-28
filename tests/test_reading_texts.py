@@ -39,7 +39,7 @@ class ReadingTextsTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        texts.catalogue.index_categories(cls.data)  # recorren todo el catálogo real: sin índice, el coste es cúbico
+        texts.catalogue.index_categories(cls.data, reparto=True)  # recorren todo el catálogo real: sin índice, el coste es cúbico
         # payload() de cada libro publicado (~18 ms con 17.000 libros) se pedía en ocho recorridos del catálogo entero
         # (pending() y tres tests): 32 min de puerta. Es determinista para los mismos datos: se calcula una vez por
         # libro y se entrega una copia, para que ningún test cambie lo que ve el siguiente.
@@ -1053,19 +1053,19 @@ class ReadingTextsTest(unittest.TestCase):
         cats = {c['id'] for c in builder.categories(self.data, self.book)}
         try:
             first = texts.affine_books(self.data, self.book, cats)
-            texts.catalogue.index_categories(self.data)  # lo que hace pending() en el lote siguiente
+            texts.catalogue.index_categories(self.data, reparto=True)  # lo que hace pending() en el lote siguiente
             with mock.patch.object(texts, '_affine_positions', wraps=texts._affine_positions) as computed:
                 self.assertEqual(texts.affine_books(self.data, self.book, cats), first)
             computed.assert_not_called()
             gone = first[0][0]['id']
             changed = {**self.data, 'libros': [{**b, 'estado': 'retirado'} if b['id'] == gone else b for b in self.data['libros']]}
-            texts.catalogue.index_categories(changed)
+            texts.catalogue.index_categories(changed, reparto=True)
             again = texts.affine_books(changed, self.book, cats)
             self.assertNotIn(gone, [x['id'] for x, _ in again])
             texts.AFFINE_INDEX = None
             self.assertEqual(again, texts.affine_books(changed, self.book, cats))
         finally:
-            texts.catalogue.index_categories(self.data)
+            texts.catalogue.index_categories(self.data, reparto=True)
 
     def test_affines_share_audience_and_are_described_by_content_not_labels(self):
         """Afines del mismo público y descritos por su sinopsis: así el texto compara libros, no etiquetas del menú."""
@@ -1109,12 +1109,12 @@ class ReadingTextsTest(unittest.TestCase):
         # entero una vez por uso, y la prueba pasaba de 6 minutos y 900 MB en local.
         antes = builder.CATEGORY_INDEX
         try:
-            builder.index_categories(self.data)
+            builder.index_categories(self.data, reparto=True)
             with mock.patch.object(builder, 'related_reciprocal', return_value=sin_relacionados):
                 page = builder.render_book(self.data, self.book, template)
                 gone = copy.deepcopy(self.data)
                 next(b for b in gone['libros'] if b['id'] == affine['id'])['estado'] = 'retirado'
-                builder.index_categories(gone)
+                builder.index_categories(gone, reparto=True)
                 without = builder.render_book(gone, self.book, template)
         finally:
             builder.CATEGORY_INDEX = antes

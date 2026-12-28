@@ -17,7 +17,7 @@ spec.loader.exec_module(builder)
 
 def hub():
     data = reading_catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-    builder.index_categories(data)
+    builder.index_categories(data, reparto=False)
     books = builder.published_books(data)[:8]
     return builder.render_hub(data, books, (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8'))
 
@@ -76,7 +76,7 @@ def test_price_and_discount_live_above_the_formats_in_one_group():
 
 def test_author_and_publisher_filters_use_the_same_panel_and_valid_form_ownership():
     data = reading_catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-    builder.index_categories(data)
+    builder.index_categories(data, reparto=False)
     authors = builder.render_author_filters(data, [], {})
     publishers = builder.render_hub_filters(data, [], {}, builder.publisher_hub_spec())
     for markup, form_id in [(authors, 'catalogue-search-form'), (publishers, 'catalogue-search-form')]:
