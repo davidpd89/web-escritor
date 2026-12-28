@@ -1,4 +1,5 @@
 """Comillas de Windows, frases pegadas y espacios convertidos en «á»: se deshacen al entrar y en cada carga (28/12/2026)."""
+import importlib.util
 import sys
 import unittest
 from pathlib import Path
@@ -18,10 +19,15 @@ ROTOS = {
     'Alejandro O´Keeffe y Ana`D': "Alejandro O'Keeffe y Ana'D",
     'legislació d´urgència, l´obispu Vela´l Santu': "legislació d'urgència, l'obispu Vela'l Santu",
     'la evolucio´n de textos ine´ditos, un di´a ma`s': 'la evolución de textos inéditos, un día más',
+    'O´KEEFFE, D´ARTAGNAN': "O'KEEFFE, D'ARTAGNAN",
+    'You´re, We´ve, He´ll': "You're, We've, He'll",
+    'Can\u0303o´n': 'Cañón',
+    'pasara´ádesatará': 'pasará desatará',
 }
 SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
          'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
-         'Ihya `ulum ad-din', '`El discurso´ de', 'al-Ghabra`a', 'Kobayashi´s', 'Expo´29')
+         'Ihya `ulum ad-din', '`El discurso´ de', 'al-Ghabra`a', 'Kobayashi´s', 'Expo´29',
+         'EVOLUCIO´N', 'UN DI´A')
 
 
 class SignosDeFuenteTest(unittest.TestCase):
@@ -44,6 +50,16 @@ class SignosDeFuenteTest(unittest.TestCase):
         self.assertEqual(libro['traductores'], ["Josefina D'Alessio"])
         self.assertEqual(libro['otros_papeles'], [{'papel': 'Ilustrador', 'nombre': "Alejandro O'Keeffe"}])
         self.assertEqual(reading_normalizar.normalizar([libro]), 0)
+
+    def test_la_ficha_de_amazon_se_compara_con_los_nombres_ya_arreglados(self):
+        """Si no, el mismo narrador parecería otro y el audiolibro perdería su duración."""
+        spec = importlib.util.spec_from_file_location('auditoria', Path(reading_normalizar.__file__).with_name('reading-amazon-audit.py'))
+        auditoria = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(auditoria)
+        ficha = {'narradores': ['Mari´a Garci´a'], 'otros_papeles': [{'papel': 'Prólogo', 'nombre': 'Ana D´Alessio'}]}
+        limpia = auditoria.con_personas_normalizadas(ficha)
+        self.assertEqual(limpia, {'narradores': ['María García'], 'otros_papeles': [{'papel': 'Prólogo', 'nombre': "Ana D'Alessio"}]})
+        self.assertEqual(ficha['narradores'], ['Mari´a Garci´a'], 'el registro leído no se cambia')
 
     def test_la_entrada_lo_aplica_a_titulo_y_sinopsis(self):
         libro = {'titulo': 'Feria de monstruos.Cuando el circo', 'sinopsis_completa': 'Uno de tantos.Dos \x93casi\x94 iguales.\nTercera línea.'}

@@ -30,9 +30,11 @@ DIRECCION = re.compile(r'https?:|www\.|[@/#_]|\.(?:com|org|net|es|cat|info|exe)\
 
 
 # La tecla de la tilde suelta («´», «`»), en vez de un apóstrofo («O´Keeffe», «d´urgència») o de la tilde de la vocal
-# («evolucio´n», «ma`s»). Lo que no es claramente una de las dos («Ihya `ulum», «`discurso´», «p´racticas») se queda.
+# («evolucio´n», «ma`s»). Lo que no es claramente una de las dos («Ihya `ulum», «`discurso´», «p´racticas», y todo en
+# mayúsculas tras más de una letra: «EVOLUCIO´N») se queda.
 APOSTROFOS = (
-    re.compile(rf'([^\W\d_])[´`](?=[{_MAYUSCULA}])'),        # O´Keeffe, Ana´D
+    re.compile(rf'(\b[^\W\d_]|[{_MINUSCULA}])[´`](?=[{_MAYUSCULA}])'),  # O´Keeffe, O´KEEFFE, Ana´D
+    re.compile(r'([^\W\d_])[´`](?=(?:re|ve|ll)\b)'),          # You´re, We´ve, He´ll
     re.compile(r'\b([DdLl])[´`](?=[^\W\d_])'),                # d´urgència, l´obispu
     re.compile(r'([^\W\d_])[´`](?=[ltd]\b)'),                 # Li´l, Vela´l
     re.compile(r'([b-df-hj-np-tv-z])[´`](?=s\b)'),            # audry´s, Benjamin´s
@@ -52,6 +54,7 @@ def controles_de_windows(texto):
 def tildes_sueltas(texto):
     if '´' not in texto and '`' not in texto:
         return texto
+    texto = unicodedata.normalize('NFC', texto)  # «Can\u0303o´n»: con la ñ en dos signos la vocal no se reconoce
     for patron in APOSTROFOS:
         texto = patron.sub(r"\1'", texto)
     for patron in TILDES_EN_VOCAL:
@@ -70,8 +73,8 @@ def frases_pegadas(texto):
 
 def reparar_signos(texto):
     """El texto con las cuatro clases deshechas."""
-    texto = controles_de_windows(texto)
+    texto = tildes_sueltas(controles_de_windows(texto))  # antes que la «á» de relleno: «pasara´ádesatará»
     if 'á' in texto:
         for patron, bien in ESPACIO_COMO_A:
             texto = patron.sub(bien, texto)
-    return frases_pegadas(tildes_sueltas(texto))
+    return frases_pegadas(texto)

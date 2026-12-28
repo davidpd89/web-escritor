@@ -33,6 +33,7 @@ import amazon_fichas_planas  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 import orden_sagas  # noqa: E402
 import portada_provisional  # noqa: E402
+import reading_normalizar  # noqa: E402
 from reading_titles import tidy_title  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, drop_foreign_asins, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
@@ -237,10 +238,17 @@ def ficha_de_otra_obra(book, record):
     return None
 
 
+def con_personas_normalizadas(ficha):
+    """La ficha con los nombres como quedan en el libro: «María Garci´a» y «María García» son la misma voz, no otra grabación."""
+    ficha = dict(ficha)
+    reading_normalizar.normalizar_personas(ficha)
+    return ficha
+
+
 def ficha_aplicable(book, record):
     """La ficha leída sin lo que no es de este libro: de otra obra, nada que la describa; de otra edición de otro sello,
-    ni traductores ni ilustradores (cada sello encarga los suyos)."""
-    ficha = record.get('ficha') or {}
+    ni traductores ni ilustradores (cada sello encarga los suyos). Los nombres, escritos como los guarda el catálogo."""
+    ficha = con_personas_normalizadas(record.get('ficha') or {})
     fuera = ()
     if ficha_de_otra_obra(book, record):
         fuera = DE_LA_OBRA
@@ -255,7 +263,7 @@ def retirar_heredado(book, record):
     va lo que tiene esa ficha como fuente o su mismo valor: lo que puso la editorial se queda, y el hueco vuelve a la cola."""
     if not record.get('asin') or not ficha_de_otra_obra(book, record):
         return []
-    ficha, fuera = record.get('ficha') or {}, []
+    ficha, fuera = con_personas_normalizadas(record.get('ficha') or {}), []
     suya = f"/dp/{record['asin']}"
 
     def quitar(nombre, *campos):
