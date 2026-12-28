@@ -42,17 +42,15 @@ class OficiosLibro(unittest.TestCase):
     def test_quien_firma_el_libro_no_cuenta_como_su_ilustrador(self):
         self.assertEqual(personas([libro(i, autor='Albert Uderzo', ilustradores=['Albert Uderzo']) for i in range(4)], 'ilustradores'), [])
 
+    def test_la_i_catalana_entre_apellidos_no_hace_otra_persona(self):
+        libros = [libro(i, traductores=['Albert Vitó Godina' if i % 2 else 'Albert Vitó i Godina']) for i in range(4)]
+        self.assertEqual([(p['slug'], p['obras']) for p in personas(libros)], [('albert-vito-godina', 4)])
 
-def test_la_i_catalana_entre_apellidos_no_hace_otra_persona():
-    libros = [libro(i, traductores=['Albert Vitó Godina' if i % 2 else 'Albert Vitó i Godina']) for i in range(4)]
-    assert [(p['slug'], p['obras']) for p in personas(libros)] == [('albert-vito-godina', 4)]
-
-
-def test_el_actor_sale_con_su_personaje():
-    import extras_amazon
-    pieza = {'id': 'F1', 'titulo': 'Reina Roja', 'anio': 2024, 'tipo': 'Serie', 'reparto': ['Vicky Luengo', 'Hovik Keuchkerian'],
-             'papeles': {'Vicky Luengo': 'Antonia Scott'}}
-    assert 'Vicky Luengo (Antonia Scott) y Hovik Keuchkerian' in extras_amazon.lista_piezas([pieza], 'x-21', '2026-12-27')
+    def test_el_actor_sale_con_su_personaje(self):
+        import extras_amazon
+        pieza = {'id': 'F1', 'titulo': 'Reina Roja', 'anio': 2024, 'tipo': 'Serie', 'reparto': ['Vicky Luengo', 'Hovik Keuchkerian'],
+                 'papeles': {'Vicky Luengo': 'Antonia Scott'}}
+        self.assertIn('Vicky Luengo (Antonia Scott) y Hovik Keuchkerian', extras_amazon.lista_piezas([pieza], 'x-21', '2026-12-27'))
 
 
 if __name__ == '__main__':

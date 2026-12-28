@@ -75,3 +75,33 @@ def test_la_ficha_no_repite_la_tapa_sin_precio():
     assert 'Ver precio' not in caja.replace('Audiolibro</span> <strong>Ver precio', '') and '11,35' in caja
     solo = {**b, 'formatos_compra': []}
     assert 'Tapa blanda' in m.format_box(solo, trial=False)
+
+
+def test_el_libro_no_se_queda_con_una_revision_anterior_al_precio_que_recibe():
+    b, d = copy.deepcopy([BOLSILLO, DURA])
+    d['precios_amazon_revision'] = '2026-12-20'
+    completar_familia([b, d])
+    assert d['precios_amazon_revision'] == '2026-12-27'
+    assert 'precios_amazon_revision' not in b
+    d['precios_amazon_revision'] = '2026-12-20'  # ya guardado mal: sin formatos nuevos que añadir también se cura
+    assert completar_familia([b, d]) == 0
+    assert d['precios_amazon_revision'] == '2026-12-27'
+
+
+def test_el_reparador_sube_la_revision_en_vez_de_bajar_la_fecha_del_precio():
+    import reparar_en_origen
+    from datetime import date
+    d = copy.deepcopy(DURA)
+    d['precios_amazon_revision'] = '2026-12-20'
+    fechas = [o['fecha_verificacion'] for o in d['formatos_compra']]
+    assert reparar_en_origen.repara_precios(d, None, date(2026, 12, 28))
+    assert [o['fecha_verificacion'] for o in d['formatos_compra']] == fechas and d['precios_amazon_revision'] == max(fechas)
+    assert reparar_en_origen.detecta_precios(d, date(2026, 12, 28)) is None
+
+
+def test_una_fecha_nula_no_para_el_lote():
+    from reading_amazon_market import revision_al_dia
+    d = copy.deepcopy(DURA)
+    d['precios_amazon_revision'] = '2026-12-20'
+    d['formatos_compra'].append({**d['formatos_compra'][0], 'fecha_verificacion': None})
+    assert revision_al_dia([d]) == 1 and d['precios_amazon_revision'] == '2026-12-27'
