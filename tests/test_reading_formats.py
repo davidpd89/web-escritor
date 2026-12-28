@@ -209,12 +209,18 @@ class FormatBoxTest(unittest.TestCase):
 
     def test_discounted_kindle_shows_its_price_instead_of_the_trial(self):
         # El filtro de ofertas promete la insignia: con descuento vigente, la tarjeta enseña el precio rebajado.
+        # Desde #3352 (28/12) la rebaja ya no esconde Kindle+: debajo va la prueba, sin repetir la compra.
         with mock.patch.object(m, 'price_discount', lambda b, o, anchor=None: (2000, 48) if o['formato'] == 'ebook' else None):
             book = {**CON_TODO, 'formatos_compra': [{**o, 'fecha_verificacion': '2026-12-27'} for o in CON_TODO['formatos_compra']]}
             card = m.format_box(book, compact=True, anchor='2026-12-27')
         self.assertIn('<span>Kindle</span> <strong>10,44 €', card)
         self.assertIn('-48 %', card)
-        self.assertNotIn('data-trial-format="ebook"', card)
+        trial = re.search(r'<a class="catalogue-format is-trial" data-trial-format="ebook"[^>]*>', card)
+        self.assertIsNotNone(trial, card)
+        self.assertNotIn('data-purchase-format', trial.group(0))
+        self.assertNotIn('data-buy-href', trial.group(0))
+        self.assertEqual(card.count('data-purchase-format="ebook"'), 1)
+        self.assertLess(card.index('<span>Kindle</span>'), card.index('data-trial-format="ebook"'))
         self.assertIn('data-trial-format="audiolibro"', card)
 
     def test_card_paper_prices_share_one_line_with_a_dash_when_one_is_missing(self):
