@@ -14,7 +14,6 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import gravedad_contratos  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 PLAZO_S = 45 * 60  # con poca memoria libre corren de uno en uno; pasado esto decide la CI de la PR
@@ -38,11 +37,11 @@ def fallos(tree, correr=subprocess.run):
 
 
 def libros_que_fallan(tree, correr=subprocess.run):
-    """{id: motivo} de los libros que nombran los contratos. Lo que no nombra ninguno se avisa y lo decide la CI."""
+    """{id: motivo} de los libros que nombran los contratos, graves y leves: aquí el libro no se pierde ni se repite nada,
+    se queda como está en main, así que no hace falta publicarlo con el fallo y marcarlo como hace la carga.
+    Lo que no nombra ninguno se avisa y lo decide la CI."""
     import reading_quarantine
-    encontrados, leves = gravedad_contratos.separar(fallos(tree, correr))
-    if leves:
-        print('::warning::Contratos leves (los libros salen; la carga los marca): ' + '; '.join(f['test'] for f in leves)[:600], flush=True)
+    encontrados = fallos(tree, correr)
     if not encontrados:
         return {}
     nombrados, sin_libro = reading_quarantine.split_flagged(encontrados, catalogue_store.load(Path(tree) / 'data/reading-catalogue.json'))

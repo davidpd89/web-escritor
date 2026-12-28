@@ -2153,6 +2153,14 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         avisar_issue('Carga: no se apuntan los pendientes', f'{type(exc).__name__}: {exc}'[:600])
     quarantine_alert(report, quarantined)
     paths = git_estado.rutas(ROOT)
+    outside = [p for p in paths if not publisher.allowed_path(p)]
+    if outside:
+        # Un fichero que nadie apuntó no entra en la PR, pero tampoco se lleva por delante los libros.
+        print(f'::warning title=Ficheros que no se suben::{outside}'[:900], flush=True)
+        avisar_issue('Carga: escribe ficheros sin permiso para publicarse',
+                     'No se han subido: ' + ', '.join(f'`{p}`' for p in outside[:40]))
+        paths = [p for p in paths if publisher.allowed_path(p)]
+        git_estado.soltar(ROOT, outside)
     if not paths:
         # 2/12 (run 46766376883): un punto de guardado recuperado con 0 libros nuevos (todo ya en main o apartado)
         # llegaba aquí sin diferencias y caía con «Cambios fuera de los artefactos permitidos: []»; la noche quedaba
@@ -2164,14 +2172,6 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
                                      f'Se conserva la rama `{source}`.')
         drop_checkpoint(checkpoint)
         return
-    outside = [p for p in paths if not publisher.allowed_path(p)]
-    if outside:
-        # Un fichero que nadie apuntó no entra en la PR, pero tampoco se lleva por delante los libros.
-        print(f'::warning title=Ficheros que no se suben::{outside}'[:900], flush=True)
-        avisar_issue('Carga: escribe ficheros sin permiso para publicarse',
-                     'No se han subido: ' + ', '.join(f'`{p}`' for p in outside[:40]))
-        paths = [p for p in paths if publisher.allowed_path(p)]
-        git_estado.soltar(ROOT, outside)
     git_estado.preparar(ROOT, paths)
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     branch = publisher.publication.fresh_branch('automation/reading-catalogue-' + day + '-', cwd=ROOT)
