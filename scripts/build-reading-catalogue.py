@@ -3210,7 +3210,7 @@ def card_trial_cell(f, o, incluido=False, menos=None, compra=True):
     if compra:
         extra += f' data-purchase-format="{f}" data-buy-href="{esc(amazon_es(o["url"]))}" data-buy-price="{price or "Ver precio"}"'
     if menos:
-        extra += f' data-buy-papel="{menos}"'
+        extra += f' data-buy-papel="{menos}"' + offer_checked_attr(o)  # el JS pinta el ahorro y caduca con su precio
     what = 'el ebook' if f == 'ebook' else 'el audiolibro'
     alt = f' <em class="catalogue-format__o" aria-hidden="true">o {price}</em>' if price and compra else ''
     return (f'<li data-cell-format="{f}"><a class="catalogue-format is-trial" data-trial-format="{f}"{extra} data-gc="{gc}" href="{esc(trial_url(f, o))}" '

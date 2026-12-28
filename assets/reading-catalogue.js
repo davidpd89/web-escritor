@@ -903,7 +903,8 @@ const readingOffers = (() => {
   };
   // El estado que deja pulsar un botón: las vistas se excluyen entre sí y los demás filtros se conservan.
   const nextView = (v, f, on) => {
-    const [k, value] = modeParts(f), next = {...v, formato: [], pantalla: []};
+    // «Con película o serie» no es una vista, solo un filtro: se queda.
+    const [k, value] = modeParts(f), next = {...v, formato: [], pantalla: (v.pantalla || []).filter(p => !formatRoutes['pantalla:' + p])};
     if (on) return next;
     next[k] = [value]; next.precio_formato = '';
     if (k === 'pantalla') for (const key of Object.keys(next)) if (/^precio_/.test(key)) next[key] = '';
@@ -1038,7 +1039,7 @@ const readingOffers = (() => {
         cell.classList.remove('is-trial'); cell.dataset.gc = (mode === 'ebook' ? 'kindle' : mode) + '-compra-vista';
         const name = cell.querySelector('span'); if (name) name.textContent = mode === 'ebook' ? 'Kindle' : cell.dataset.socio ? 'Sin Audible' : 'Audiolibro';
         const strong = cell.querySelector('strong'); if (strong && cell.dataset.buyPrice) strong.textContent = cell.dataset.buyPrice;
-        if (strong && papel) { const em = document.createElement('em'); em.className = 'catalogue-format__papel is-current'; em.textContent = '-' + papel + ' % que en papel'; strong.append(' ', em); }
+        if (strong && papel) { const em = document.createElement('em'); em.className = 'catalogue-format__papel'; if (cell.dataset.offerChecked) em.dataset.offerChecked = cell.dataset.offerChecked; em.textContent = '-' + papel + ' % que en papel'; strong.append(' ', em); readingOffers.prune(cell); }
         const sr = cell.querySelector('.sr-only'); if (sr) sr.textContent = cell.dataset.buyPrice ? ': ' + cell.dataset.buyPrice + ' en Amazon (otra pestaña)' : ' en Amazon (otra pestaña)';
         cell.closest('li').after(member); saved.extra.push(member);
       }

@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from contrato_libros import incumplen  # noqa: E402
 spec = importlib.util.spec_from_file_location('catalogue_builder_formats_pages', ROOT / 'scripts/build-reading-catalogue.py')
 builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
@@ -19,6 +20,11 @@ spec.loader.exec_module(builder)
 AMAZON_TAG = re.compile(r'<a [^>]*href="https://www\.amazon\.es/[^"]*"[^>]*>')
 
 BUSQUEDA_GENERICA = re.compile(r'amazon\.es/s\?(?!k=97[89]\d{10}(?:&|"))')
+
+def libro_de(tarjeta):
+    """El id del libro de una tarjeta: el contrato nombra al libro que falla y la carga aparta solo ese."""
+    return re.search(r'data-book-id="([^"]*)"', tarjeta)[1]
+
 
 class CeldasTest(unittest.TestCase):
     def test_el_ahorro_frente_al_papel_se_ve_y_no_exagera(self):
@@ -90,24 +96,28 @@ class FormatPagesTest(unittest.TestCase):
 
     def test_la_tarjeta_sale_ya_con_el_boton_de_su_vista(self):
         """28/12: la página decía «Comprar en Amazon» y llevaba al papel hasta que arrancaba el JS (2-5 s en un móvil)."""
+        fallos = {}
         for f, meta in builder.FORMAT_PAGES.items():
             tarjetas = re.findall(r'<li class="catalogue-card" .*?class="catalogue-buy-link catalogue-card__buy".*?</a>', self.pages[f], re.S)
             self.assertTrue(tarjetas, f)
             for t in tarjetas:
                 boton = re.search(r'<a class="catalogue-buy-link catalogue-card__buy" href="([^"]*)" data-base-href="([^"]*)" data-base-label="(Comprar en Amazon: [^"]*)" data-base-text="Comprar en Amazon"[^>]*aria-label="([^"]*)"[^>]*>([^<]*) <', t)
-                self.assertTrue(boton, f'{f}: {t[-400:]}')
-                self.assertEqual(boton[5], meta['boton'])
-                self.assertTrue(boton[4].startswith(meta['boton'] + ': '), boton[4])
-                self.assertIn('tag=davidporto-21', boton[1])
-                self.assertEqual(re.search(r'<h3><a href="([^"]*)" data-base-href=', t)[1], boton[1])  # el título, al mismo sitio
+                titulo = re.search(r'<h3><a href="([^"]*)" data-base-href=', t)  # el título, al mismo sitio
+                if not (boton and boton[5] == meta['boton'] and boton[4].startswith(meta['boton'] + ': ')
+                        and 'tag=davidporto-21' in boton[1] and titulo and titulo[1] == boton[1]):
+                    fallos[libro_de(t)] = f'{f}: la tarjeta no sale con el botón y el destino de su vista'
+        incumplen('botón de la vista', fallos)
         self.assertNotIn('data-base-href', self.hub)
         self.assertEqual({k: v.get('boton') for k, v in json.loads(builder.format_routes()).items() if k},
                          {f: m['boton'] for f, m in builder.FORMAT_PAGES.items()})  # el JS usa el mismo texto
 
     def test_peliculas_y_musica_solo_ofrecen_lo_que_se_puede_ver_u_oir(self):
+        fallos = {}
         for f in (k for k in builder.FORMAT_PAGES if ':' in k):
             for t in re.findall(r'<li class="catalogue-card" .*?class="catalogue-buy-link', self.pages[f], re.S):
-                self.assertRegex(t, rf'data-cell-view="{f}"[^>]*><a [^>]*data-ver-href="https://www\.amazon\.es/dp/[A-Z0-9]{{10}}\?tag=davidporto-21" data-obra="[^"]+"')
+                if not re.search(rf'data-cell-view="{f}"[^>]*><a [^>]*data-ver-href="https://www\.amazon\.es/dp/[A-Z0-9]{{10}}\?tag=davidporto-21" data-obra="[^"]+"', t):
+                    fallos[libro_de(t)] = f'{f}: sin enlace directo a la obra'
+        incumplen('vista de pantalla sin obra', fallos)
 
     def test_routes_buttons_and_intro_are_shared_by_hub_and_views(self):
         for html, current in [(self.hub, None)] + [(self.pages[f], f) for f in builder.FORMAT_PAGES]:
