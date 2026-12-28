@@ -29,6 +29,10 @@ import unittest
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+if str(Path(__file__).parent) not in sys.path:  # las pruebas cargan este módulo por su ruta, sin scripts/ en el camino
+    sys.path.insert(0, str(Path(__file__).parent))
+import guardia_paginas
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA_CONTRACTS = (
     'test_reading_affiliate_card_ux', 'test_reading_card_contract', 'test_reading_catalogue_geo',
@@ -145,16 +149,16 @@ def run_scripts(root=ROOT, names=None, workers=None, aplazados=None):
     `aplazados` (una lista), corren con la guardia de páginas y ahí quedan los que las necesitan."""
     def one(name):
         with tempfile.TemporaryDirectory() as tmp:
-            fichero, marca = Path(tmp) / 'libros.json', Path(tmp) / 'aplazado'
+            fichero = Path(tmp) / 'libros.json'
             guion = str(root / 'tests' / name)
-            orden = [guion] if aplazados is None else [str(ROOT / 'scripts/guardia_paginas.py'), str(marca), guion]
+            orden = [guion] if aplazados is None else [str(ROOT / 'scripts/guardia_paginas.py'), guion]
             env = entorno_de_prueba(CONTRATO_LIBROS_FICHERO=str(fichero))
             try:
                 done = subprocess.run([sys.executable, *orden], cwd=root, capture_output=True,
                                       text=True, encoding='utf-8', errors='replace', timeout=SCRIPT_LIMITE, env=env)
             except subprocess.TimeoutExpired:
                 return {'test': 'tests/' + name, 'tipo': TIEMPO, 'texto': f'sin terminar en {SCRIPT_LIMITE} s'}
-            if marca.is_file():
+            if aplazados is not None and done.returncode == guardia_paginas.APLAZADO:
                 aplazados.append('tests/' + name)
                 return None
             if done.returncode == 0:
@@ -232,6 +236,27 @@ def contracts():
 # catálogo no cambió entre medias. Ningún contrato deja de correr.
 
 
+def contrato_libros():
+    """El módulo que importan los contratos, el mismo objeto: vive en tests/, que entra en sys.path al arrancar."""
+    return importlib.import_module('contrato_libros')
+
+
+class ReglaIncumplida:
+    """Una de las reglas que una prueba declaró con `incumplen`: un fallo por regla, con el id de su prueba."""
+
+    def __init__(self, test):
+        self.test_case = test
+
+    def id(self):
+        return self.test_case.id()
+
+    def shortDescription(self):
+        return None
+
+    def __str__(self):
+        return str(self.test_case)
+
+
 class Resultado(unittest.TextTestResult):
     """Guarda los libros que declara cada contrato con `contrato_libros.incumplen` (R4-2b), por objeto de test:
     dos subTests con los mismos parámetros comparten `test.id()` y uno pisaría los libros del otro."""
@@ -248,15 +273,29 @@ class Resultado(unittest.TextTestResult):
     def startTest(self, test):
         if self.guardia and self.guardia.recoger():
             self.clases.add(type(test))
+        contrato_libros().RECOGIDOS = []
         super().startTest(test)
 
     def stopTest(self, test):
+        recogidos, contrato_libros().RECOGIDOS = contrato_libros().RECOGIDOS or [], None
+        for error in recogidos:
+            regla = ReglaIncumplida(test)
+            self.libros[id(regla)] = {'regla': error.regla, 'libros': error.libros}
+            self.failures.append((regla, f'{type(error).__name__}: {error}'))
         if self.guardia and (self.guardia.recoger() or type(test) in self.clases):
             self.aplazados.append(test.id())
         super().stopTest(test)
 
+    def _consecuencia(self, err):
+        """¿Falla después de una regla ya declarada? Sin recogerla no se habría llegado hasta ahí, y como fallo aparte no
+        nombraría ningún libro. Se deja escrito; si no era consecuencia, sale en cuanto se corrija la regla."""
+        if err is None or not contrato_libros().RECOGIDOS:
+            return False
+        print(f'(tras una regla incumplida) {err[0].__name__}: {str(err[1])[:300]}', file=sys.stderr)
+        return True
+
     def _guardar(self, test, err):
-        from contrato_libros import Incumplen
+        Incumplen = contrato_libros().Incumplen
         # unittest convierte un módulo que no importa en un _FailedTest que relanza la excepción: el tipo de fallo sale
         # de la clase de la excepción, no del texto del traceback (Codex #1634)
         if err is not None and isinstance(test, unittest.loader._FailedTest) and issubclass(err[0], NO_CARGA):
@@ -265,16 +304,22 @@ class Resultado(unittest.TextTestResult):
             self.libros[id(test)] = {'regla': err[1].regla, 'libros': err[1].libros}
 
     def addFailure(self, test, err):
+        if self._consecuencia(err):
+            return
         self._guardar(test, err)
         super().addFailure(test, err)
 
     def addError(self, test, err):  # también un `incumplen` desde setUpClass
+        if self._consecuencia(err):
+            return
         self._guardar(test, err)
         if self.guardia and not isinstance(test, unittest.TestCase):
             self.guardia.recoger()  # el setUpClass cortado es de su clase (aplazar_huecos), no de la prueba que venga detrás
         super().addError(test, err)
 
     def addSubTest(self, test, subtest, err):
+        if self._consecuencia(err):
+            return
         self._guardar(subtest, err)
         super().addSubTest(test, subtest, err)
 
@@ -411,7 +456,6 @@ def run_group(out, names, sin_paginas=False):
     """Modo hijo: corre `names` en este proceso y deja {corridos, fallos, aplazados} en `out`."""
     guardia, al_cargar = None, []
     if sin_paginas:
-        import guardia_paginas
         guardia = guardia_paginas.instalar(ROOT)
         # Uno que se corta al importarse (o que ya leyó páginas al hacerlo) se aplaza entero, sin contarlo como fallo.
         cargan = []

@@ -10,6 +10,14 @@ Los contratos en script (tests/test-*.py) no pasan por unittest: la puerta les p
 """
 import json
 import os
+from pathlib import Path
+
+# Lista mientras corre una prueba bajo check-reading-data.py: `incumplen` apunta ahí y la prueba sigue, para que se vean de
+# una vez todas las reglas que incumple. Con la primera sola, las demás no quedaban marcadas y salían en la carga siguiente
+# de una en una (Codex, #3351). None: falla en el acto.
+RECOGIDOS = None
+
+PENDIENTES = Path(__file__).resolve().parents[1] / 'data/reading-pendientes.json'
 
 
 class Incumplen(AssertionError):
@@ -26,8 +34,15 @@ class Incumplen(AssertionError):
 def incumplen(regla, libros):
     """Falla con los libros que incumplen `regla` ({id: motivo}); no hace nada si no hay ninguno."""
     libros = dict(libros)
+    if libros and not os.environ.get('CONTRATOS_SIN_PENDIENTES') and PENDIENTES.is_file():
+        # Ya publicados y marcados por la carga (scripts/gravedad_contratos.py): no ponen en rojo cada PR hasta corregirse.
+        marcados = {(p['libro'], p['regla']) for p in json.loads(PENDIENTES.read_text(encoding='utf-8'))['pendientes']}
+        libros = {k: v for k, v in libros.items() if (str(k), regla) not in marcados}
     if libros:
         error = Incumplen(regla, libros)
+        if RECOGIDOS is not None:
+            RECOGIDOS.append(error)
+            return
         destino = os.environ.get('CONTRATO_LIBROS_FICHERO')
         if destino:
             with open(destino, 'w', encoding='utf-8') as fh:

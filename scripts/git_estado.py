@@ -124,6 +124,21 @@ def preparar(cwd, paths, env=None):
     return keep
 
 
+def soltar(cwd, paths):
+    """Saca `paths` de lo preparado sin tocar el disco. `registrar` prepara carpetas enteras: lo que se decide no publicar
+    seguía en el índice y `git commit` se lo llevaba (Codex y CodeRabbit, #3351)."""
+    import os
+    fuera = set(paths)
+    out = subprocess.run(['git', 'diff', '--cached', '--name-only', '--no-renames', '-z'], cwd=cwd, capture_output=True,
+                         check=True).stdout.decode('utf-8', 'surrogateescape')
+    preparadas = [p for p in out.split('\0') if p in fuera]
+    if preparadas:
+        subprocess.run(['git', 'restore', '--staged', '--pathspec-from-file=-', '--pathspec-file-nul'], cwd=cwd, check=True,
+                       input='\0'.join(preparadas).encode('utf-8', 'surrogateescape'),
+                       env={**os.environ, 'GIT_LITERAL_PATHSPECS': '1'})
+    return preparadas
+
+
 def foto(cwd, *pathspec):
     """{ruta: bytes, o None si está borrada} de lo cambiado frente a HEAD: el punto al que vuelve `restaurar`."""
     from pathlib import Path

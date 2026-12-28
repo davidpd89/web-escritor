@@ -684,7 +684,7 @@ def drop_retired_pages(data, root):
 LAST = {'alert': False}   # alerta de tasa de la última apply(); la lee refresh-reading-catalogue para el informe
 
 
-def preflagged(books, published):
+def preflagged(books, published, solo_graves=True):
     """Libros que, ya reparados, siguen incumpliendo una regla de reparar_en_origen (mismo detector que el contrato).
 
     19/12 (run 50427799769): isbn-9781329655430 (título vacío, sin ficha previa ni fuente que lo recupere) tumbaba
@@ -694,12 +694,15 @@ def preflagged(books, published):
     También los publicados intactos (21/12, run 50700247959): el mismo libro, ya publicado tal cual, seguía llegando
     al contrato, que lo retira igual (isolate: intacto señalado sale a borrador); esperarlo costó otra vuelta de
     render y contratos (~47 min) y la carga agotó las 4 h. Solo cuentan los publicados: un borrador no llega a la web."""
+    import gravedad_contratos
     import reparar_en_origen
     out = {}
     for book in books:
         if not isinstance(book, dict) or book.get('estado') != 'publicado':
             continue
-        if pendientes := reparar_en_origen.sin_reparar(book):
+        # En la carga solo lo grave aparta; lo demás sale y queda marcado (scripts/gravedad_contratos.py, 28/12). La PR de
+        # la auditoría pide todas las reglas: ahí apartar es dejar el texto que main ya tenía, sin perder libro ni vuelta.
+        if pendientes := [p for p in reparar_en_origen.sin_reparar(book) if not solo_graves or p[0] in gravedad_contratos.REGLAS_GRAVES]:
             regla, detalle = pendientes[0]
             out[book['id']] = f'reparar_en_origen {regla}: {detalle}'
     return out

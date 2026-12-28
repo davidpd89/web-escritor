@@ -6,7 +6,7 @@ el texto del fichero entero: bastaba con que otra prueba del mismo fichero escri
 (44 de 71). Aquí decide lo que cada prueba hace: antes de construir corren todas y la que abre, lista o consulta algo
 generado, o lanza un proceso (no se ve qué lee), se corta en ese punto y queda aplazada. No hay lista que mantener.
 
-    python scripts/guardia_paginas.py MARCA tests/test-x.py   # corre un contrato en script; deja MARCA si se aplaza
+    python scripts/guardia_paginas.py tests/test-x.py   # corre un contrato en script; sale con APLAZADO si se aplaza
 """
 import os
 import runpy
@@ -19,6 +19,9 @@ CARPETAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio', 'pagefind', 'con
 FICHEROS = ('data/content-registry.json', 'assets/page-order.generated.js')
 PAGINA = ('.html', '.xml')  # build-site-shell reescribe el HTML de todo el sitio, también el escrito a mano
 AJENAS = ('tests/', 'scripts/', 'node_modules/', '.local/', '.git/')  # plantillas y ejemplos: no los toca el montaje
+
+
+APLAZADO = 77  # código de salida «el contrato necesita páginas»: ni pasa ni falla
 
 
 class NecesitaPaginas(Exception):
@@ -89,9 +92,8 @@ def instalar(root):
 
 
 def main(argv):
-    marca, script = argv
+    script, = argv
     raiz = Path(__file__).resolve().parents[1]
-    # Abrir la marca antes de la guardia: después, escribirla pasaría por ella.
     sys.argv = [script]
     sys.path[0] = str(Path(script).resolve().parent)
     guardia = instalar(raiz)
@@ -100,8 +102,9 @@ def main(argv):
     finally:
         tocado = guardia.recoger()
         if tocado:
-            with open(marca, 'w', encoding='utf-8') as fh:
-                fh.write(tocado)
+            # Pisa lo que devolviera el contrato: un `except Exception` suyo no puede convertir el corte en un «pasa».
+            print('aplazado: ' + tocado, file=sys.stderr)
+            sys.exit(APLAZADO)
     return 0
 
 

@@ -89,10 +89,10 @@ def pasa(modo, rc):
 matar_arbol = proceso.matar_arbol
 
 
-def ejecutar(cmd):
+def ejecutar(cmd, tiempo=None):
     """Supervisor común (scripts/ci/proceso.py): en su propio grupo de procesos, al vencer el plazo cae el árbol
     entero, no solo el hijo directo (R3-10 GPT, 25/11)."""
-    return proceso.ejecutar(cmd, TIEMPO_S)
+    return proceso.ejecutar(cmd, TIEMPO_S if tiempo is None else min(TIEMPO_S, tiempo))
 
 
 def confirmar(modo, ficheros, ejecutar=ejecutar, imprimir=print, timeouts=None):

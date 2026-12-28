@@ -37,7 +37,9 @@ def fallos(tree, correr=subprocess.run):
 
 
 def libros_que_fallan(tree, correr=subprocess.run):
-    """{id: motivo} de los libros que nombran los contratos. Lo que no nombra ninguno se avisa y lo decide la CI."""
+    """{id: motivo} de los libros que nombran los contratos, graves y leves: aquí el libro no se pierde ni se repite nada,
+    se queda como está en main, así que no hace falta publicarlo con el fallo y marcarlo como hace la carga.
+    Lo que no nombra ninguno se avisa y lo decide la CI."""
     import reading_quarantine
     encontrados = fallos(tree, correr)
     if not encontrados:
