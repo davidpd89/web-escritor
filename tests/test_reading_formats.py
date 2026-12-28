@@ -156,6 +156,16 @@ class FormatBoxTest(unittest.TestCase):
         unpriced = dict(book, formatos_compra=[{k: v for k, v in o.items() if k != 'precio_centimos'} for o in book['formatos_compra']])
         self.assertEqual(m.primary_format(unpriced), 'tapa-dura')
 
+    def test_la_ficha_de_bolsillo_vende_el_bolsillo(self):
+        dura, bolsillo = URL.replace('B0TEST1234', '8401036623'), URL.replace('B0TEST1234', '8466391177')
+        book = dict(BOOK, isbn13='9788466391177', fecha_publicacion='2026-12-27', formato_edicion='tapa-blanda', url_amazon_afiliada=None,
+                    formatos_compra=[{'formato': 'tapa-dura', 'url': dura, 'precio_centimos': 2175},
+                                     {'formato': 'bolsillo', 'url': bolsillo, 'precio_centimos': 1135}])
+        self.assertEqual(m.primary_format(book), 'bolsillo')
+        # Sin precio en el bolsillo, al que se vende
+        del book['formatos_compra'][1]['precio_centimos']
+        self.assertEqual(m.primary_format(book), 'tapa-dura')
+
     def test_book_without_amazon_formats_never_claims_they_do_not_exist(self):
         self.assertNotIn('is-missing', m.format_box({**BOOK, 'formatos_compra': []}))
         # «¡Ya es Navidad!»: tapa dura sin precio barrido. Su formato existe (es el ISBN); los demás

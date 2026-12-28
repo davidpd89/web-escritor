@@ -2568,7 +2568,11 @@ def amazon_destination(b):
     # El sync renueva la URL de cada formato (detailPageURL de Amazon); si el enlace propio es el
     # mismo ASIN, se usa esa URL para que portada y botón del formato lleven al mismo sitio.
     same = next((o['url'] for o in usable if own and amazon_asin(o['url']) and amazon_asin(o['url']) == amazon_asin(own)), None)
-    return amazon_es(same or own or edition or b.get('amazon_busqueda_isbn'))
+    # Delante de todo, la oferta con el ISBN de esta ficha: el bolsillo de «El palacio del agua» consta como tapa blanda y su
+    # botón vendía la tapa dura, 21,75 € en vez de 11,35 € (28/12; 666 ediciones de bolsillo).
+    isbn = b.get('isbn13') or ''
+    propia = next((o['url'] for o in usable if isbn[:3] == '978' and (amazon_asin(o['url']) or '')[:9] == isbn[3:12]), None)
+    return amazon_es(propia or same or own or edition or b.get('amazon_busqueda_isbn'))
 
 
 def amazon_asin(link):
