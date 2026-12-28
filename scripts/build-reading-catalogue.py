@@ -1642,17 +1642,46 @@ def record_titles(node, key=''):
         yield node
 
 
-def repair_text_record(node, titles=(), key=''):
+def repair_text_record(node, titles=(), key='', prose=PROSE_KEYS):
     """El mismo registro limpio (prosa y también títulos, nombres y URL), o None si algo no puede publicarse."""
     if isinstance(node, str):
-        return publishable_prose(node, titles) if key in PROSE_KEYS else copy_tildes.clean_generated(node)
+        return publishable_prose(node, titles) if key in prose else copy_tildes.clean_generated(node)
     if isinstance(node, dict):
-        out = {k: repair_text_record(v, titles, k) for k, v in node.items()}
+        out = {k: repair_text_record(v, titles, k, prose) for k, v in node.items()}
         return None if any(out[k] is None and node[k] is not None for k in out) else out
     if isinstance(node, list):
-        out = [repair_text_record(v, titles, key) for v in node]
+        out = [repair_text_record(v, titles, key, prose) for v in node]
         return None if any(o is None and v is not None for o, v in zip(out, node)) else out
     return node
+
+
+# Lo que pinta la página «del libro a la pantalla». El título de una fuente también: la página no lo exime y la fuente es
+# la misma Wikipedia que se cita en español («Captain Tsubasa - Wikipedia en ingles», run 52343182256).
+SCREEN_PROSE_KEYS = PROSE_KEYS + ('diferencias', 'leer_o_ver', 'musica', 'texto', 'titulo')
+
+
+def record_strings(node):
+    if isinstance(node, dict):
+        for v in node.values():
+            yield from record_strings(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from record_strings(v)
+    elif isinstance(node, str):
+        yield node
+
+
+def publishable_screen_text(t, name=''):
+    """El texto propio de una obra con sus tildes, o None: como los de autor y sello, uno escrito entero sin tildes se vuelve
+    a pedir, no se repara. 28/12: #3357 publicó 463 y «Check content indexes» se quedó en rojo con 13 de sus páginas."""
+    prose = ' '.join([t['intro'], t['diferencias'], t['leer_o_ver'], t.get('musica') or '', *(p['texto'] for p in t['piezas']),
+                      *(q['pregunta'] + ' ' + q['respuesta'] for q in t['faq'])])
+    # El nombre de un personaje («Frances») no se «repara»: el comprobador lo reconoce igual (copy_tildes.names_in).
+    names = tuple(w.capitalize() for w in copy_tildes.names_in(list(record_strings(t))))
+    out = None if copy_tildes.unaccented_prose(prose) else repair_text_record(t, titles=names, prose=SCREEN_PROSE_KEYS)
+    if out is None:
+        print(f'::warning::{name or t["slug"]}: texto de película ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
+    return out
 
 
 PUBLISHER_TEXTS_DIR = 'data/reading-publisher-texts'
@@ -7677,7 +7706,7 @@ PANTALLA_VISTA = 9  # adaptaciones antes del desplegable
 def paginas_pantalla(data, root=ROOT):
     """[{…obras_pantalla.grupos, url, texto}] de las obras con texto propio, con una dirección por nombre."""
     def build():
-        textos, vistas, out = obras_pantalla.leer_textos(root), set(), []
+        textos, vistas, out = {k: t for k, v in obras_pantalla.leer_textos(root).items() if (t := publishable_screen_text(v, k)) is not None}, set(), []
         if not textos:
             return out
         for g in grupos_pantalla(data, root):
