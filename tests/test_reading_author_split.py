@@ -152,6 +152,23 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertEqual(module.mismo_identificador(riego, {"Marta del Riego": 5, "Marta del Riego Anta": 1})[0],
                          {"Marta del Riego": "Marta del Riego Anta"})
 
+        # 28/12: 37 parejas avisaban en cada carga y había que decidirlas a mano.
+        for uno, otro in (("Lewis Caroll", "Lewis Carroll"), ("Fiódor Dostoyevski", "Fiódor Dostoievski"),
+                          ("Marc S. Sabatine, MD, MPH", "Marc S. Sabatine"), ("Fernando Luis Cabal Riera", "Fernando Cabal")):
+            self.assertTrue(module.misma_firma(uno, otro), uno)
+        self.assertTrue(module.misma_firma("José Zorrilla y Moral", "José Zorrilla", wikidata=True))
+        self.assertFalse(module.misma_firma("José Zorrilla y Moral", "José Zorrilla"), "un perfil de Amazon puede ser de dos")
+        for uno, otro in (("Hans Thörn Durefelt", "Martina Thörn Durefelt"), ("Milo Manara", "Milo Manara Jean-Pierre Enard"),
+                          ("Kishimoto", "Masashi Kishimoto"), ("Janet Hall", "Janet Ahlberg"),
+                          ("Sonia Calaza López", "Sonia Calaza Lopez E Ixusko Ordeñana Gez")):
+            self.assertFalse(module.misma_firma(uno, otro, wikidata=True), uno)
+        # De un grupo de tres se unen las dos que casan y se avisa de la otra.
+        tres = {"autores": [ficha("Lewis Carroll", "Q3"), ficha("Lewis Caroll", "Q3"), ficha("Otra Persona", "Q3")]}
+        self.assertEqual(module.mismo_identificador(tres, {"Lewis Carroll": 5, "Lewis Caroll": 1, "Otra Persona": 1}),
+                         ({"Lewis Caroll": "Lewis Carroll"}, ["wikidata Q3: Lewis Carroll / Otra Persona"]))
+        firmas = {"autores": [ficha("J.K. Rowling", "Q4"), ficha("Robert Galbraith", "Q4")]}
+        self.assertEqual(module.mismo_identificador(firmas, {"J.K. Rowling": 5, "Robert Galbraith": 1}), ({}, []))
+
     def test_direccion_de_una_ficha_nueva_con_letras_especiales(self):
         from reading_intake_pipeline import _new_author_slug
         for nombre, direccion in (("Stanisław Lem", "stanislaw-lem"), ("Søren Kierkegaard", "soren-kierkegaard"),
@@ -384,6 +401,28 @@ class AuthorSplitTest(unittest.TestCase):
             self.assertEqual({r["url"]: r["sustituidaPor"] for r in module.read(module.RETIREMENTS)["retiradas"]},
                              {url("a"): [url("viva")], url("b"): [url("viva")], url("c"): [url("viva")], url("d"): []})
             self.assertEqual(module.sanear_bajas(autores), [], "la segunda vez no hay nada que cambiar")
+
+    def test_el_texto_de_una_ficha_retirada_pasa_a_su_heredera(self):
+        import importlib.util
+        import tempfile
+        spec = importlib.util.spec_from_file_location("normalize_authors_textos", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        url = module.AUTHOR_URL.format
+        with tempfile.TemporaryDirectory() as tmp:
+            textos = Path(tmp) / "data/reading-author-texts"
+            textos.mkdir(parents=True)
+            for slug in ("sola", "con-texto", "nueva-2", "pareja"):
+                module.write(textos / f"{slug}.json", {"slug": slug, "intro": slug})
+            bajas = {"sola": ["nueva"], "con-texto": ["nueva-2"], "pareja": ["nueva", "nueva-2"]}
+            module.write(Path(tmp) / "data/reading-author-retirements.json",
+                         {"retiradas": [{"url": url(v), "sustituidaPor": [url(h) for h in hs]} for v, hs in bajas.items()]})
+            autores = {"autores": [{"nombre": s, "slug": s} for s in ("nueva", "nueva-2")]}
+            self.assertEqual(module.trasladar_textos(autores, Path(tmp)), {"sola": "nueva"})
+            self.assertEqual(module.read(textos / "nueva.json"), {"slug": "nueva", "intro": "sola"})
+            self.assertEqual(module.read(textos / "nueva-2.json")["intro"], "nueva-2")
+            self.assertFalse((textos / "sola.json").exists())
+            self.assertEqual(module.trasladar_textos(autores, Path(tmp)), {})
 
     def test_una_ficha_que_vuelve_deja_de_ser_baja(self):
         import importlib.util
