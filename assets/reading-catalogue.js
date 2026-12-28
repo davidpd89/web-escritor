@@ -780,7 +780,7 @@ const readingOffers = (() => {
   // Abrir Tipo, Género o Subgénero antes de que estén creadas (clic o teclado en su cabecera): se crean en ese mismo toque.
   form?.addEventListener('click', event => { const group = event.target.closest?.('summary')?.parentElement; if (group && routeLists.has(group.dataset.facetGroup)) mountRoute(group.dataset.facetGroup); }, true);
   // Una sección baja del panel se despliega bajo el borde: al abrirla a mano se sube lo justo para que se vea lo que trae.
-  form?.addEventListener('click', event => { const group = event.target.closest?.('summary')?.closest('details.catalogue-facet'); if (group) setTimeout(() => { if (group.open) group.scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); }, 50); });
+  form?.addEventListener('click', event => { const group = event.target.closest?.('summary')?.closest('details.catalogue-facet'); if (group) { delete group.dataset.sola; setTimeout(() => { if (group.open) group.scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); }, 50); } });
   await ceder();
   const boxesOf = k => boxesByFacet.get(k) || [];
   const labelOfBox = new WeakMap(), labelOf = box => { let label = labelOfBox.get(box); if (label === undefined) labelOfBox.set(box, label = box.closest('label')); return label; };
@@ -1583,6 +1583,8 @@ const readingOffers = (() => {
       if (!barren && !offstage) group.dataset.seen = '';
       group.hidden = offstage || (barren && !('seen' in group.dataset));
       group.classList.toggle('is-empty', barren);
+      // La que se abrió sola al marcar en la anterior no se queda abierta sin nada dentro
+      if (barren && 'sola' in group.dataset) { group.open = false; delete group.dataset.sola; }
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : barren ? '(sin libros)' : '';
       // Marcar un tipo abre «Género» con solo los suyos
       const parent = pick(v.tipo).length || pick(v.grande).length;
@@ -2232,7 +2234,7 @@ const readingOffers = (() => {
       if (b.checked && !ROUTE_KEYS.includes(b.dataset.facet)) {
         const sections = [...form.querySelectorAll('details.catalogue-facet')], here = sections.indexOf(b.closest('details.catalogue-facet'));
         const next = here >= 0 ? sections[here + 1] : null;
-        if (next && !next.open) { next.open = true; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }
+        if (next && !next.open) { next.open = true; next.dataset.sola = ''; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }
       }
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
