@@ -57,6 +57,7 @@ def audit_fixture(payload: bytes) -> tuple[int, str]:
         (root / "scripts").mkdir()
         (root / "data").mkdir()
         shutil.copyfile(CHECKER, root / "scripts" / CHECKER.name)
+        shutil.copyfile(ROOT / "scripts" / "mojibake.py", root / "scripts" / "mojibake.py")  # lo importa el comprobador
         (root / "data" / "content-registry.json").write_text(
             json.dumps(
                 {"defaults": {}, "entries": [{"status": "public", "sourceFile": "index.html"}]}

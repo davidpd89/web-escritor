@@ -19,6 +19,9 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Repositorio temporal con tres libros rotos a propósito, y rutas de ejemplo: prueban la guardia, no el catálogo.
+    'test_guardia_paginas.PuertaPrevia.test_los_libros_rotos_se_ven_antes_de_construir_y_solo_se_aplaza_lo_que_lee_paginas',
+    'test_guardia_paginas.QueEsUnaPagina.test_los_datos_las_plantillas_y_lo_de_fuera_no',
     # Reparto en ficheros del HTML ya generado: si falta o sobra una tarjeta, falla el troceado, no un libro.
     'test_catalogue_index.CatalogueIndexTest.test_card_files_hold_every_card_once_with_the_html_of_its_page',
     # Muestra de 40 libros con uno roto a propósito: la validación previa de la publicación de Amazon aparta ese libro.

@@ -338,7 +338,7 @@ class AssembleTest(unittest.TestCase):
                     (refresh, 'data_contract_failures', lambda *a: datos.pop(0) if datos else []),
                     (refresh, 'contratos_antes_de_construir', lambda q: (q, None)),  # su pasada: test_carga_mas_corta
                     (refresh, 'code_contract_failures', code), (refresh, 'bisect_unattributed', lambda u: dict(bisect.pop(0) if isinstance(bisect, list) else bisect)),
-                    (refresh, 'drop_orphan_pages', lambda q: None), (refresh.reading_quarantine, 'apply', apply),
+                    (refresh, 'drop_orphan_pages', lambda: None), (refresh.reading_quarantine, 'apply', apply),
                     (refresh.materializar, 'construir', lambda *a, **k: None), (refresh.materializar, 'comprobar', lambda *a, **k: None),
                     (refresh.subprocess, 'check_output', lambda *a, **k: ' M data/reading-catalogue.json\n'),
                     (refresh.git_estado, 'rutas', lambda *a, **k: ['data/reading-catalogue.json']),

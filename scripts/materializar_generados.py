@@ -47,6 +47,7 @@ INDEXAN = (
     ('build-pagefind-index.py',),
 )
 BUILDERS = CREAN_RUTAS + INDEXAN
+BUSCADOR = 'build-pagefind-index.py'
 CHECKS = ('build-reading-catalogue.py', 'build-bot-index.py', 'build-page-order.py', 'build-site-shell.py', 'build-sitemap.py',
           'build-pagefind-index.py')
 RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
@@ -147,9 +148,9 @@ def asegurar_dependencias(root: Path = ROOT) -> None:
                        cwd=root, check=True)
 
 
-def construir(root: Path = ROOT, antes_de_indexar=None, indexan=INDEXAN) -> None:
+def construir(root: Path = ROOT, antes_de_indexar=None, indexan=INDEXAN, crean=CREAN_RUTAS) -> None:
     asegurar_dependencias(root)
-    for script, *args in CREAN_RUTAS:
+    for script, *args in crean:
         _py(root, script, *args)
     (antes_de_indexar or registrar_rutas_nuevas)(root)
     for script, *args in indexan:
@@ -210,9 +211,10 @@ def asegurar(root: Path = ROOT) -> bool:
     return True
 
 
-def comprobar(root: Path = ROOT, assets: bool = True) -> None:
+def comprobar(root: Path = ROOT, assets: bool = True, sin: tuple = ()) -> None:
     for script in CHECKS:
-        _py(root, script, '--check')
+        if script not in sin:
+            _py(root, script, '--check')
     if assets:
         _py(root, 'check-asset-versions.py')
 
