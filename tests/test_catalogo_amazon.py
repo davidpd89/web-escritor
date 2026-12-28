@@ -1908,6 +1908,15 @@ class GlobalValidationIsolation(unittest.TestCase):
         self.assertEqual(dropped, [])
 
 
+class PortadasRepetidas(unittest.TestCase):
+    def test_todas_de_una_vez_y_nunca_un_publicado(self):
+        """28/12: 56 portadas repetidas costaron 56 validaciones del catálogo entero y la carga no llegó a publicar."""
+        libros = [{'id': i, 'portada_local': p} for i, p in
+                  (('n1', 'a'), ('p1', 'a'), ('p2', 'a'), ('n2', 'b'), ('n3', 'b'), ('n4', 'c'), ('n5', 'ilegible'), ('n6', 'ilegible'))]
+        huella = {'a': 'A', 'b': 'B', 'c': 'C'}.get
+        self.assertEqual(ca.portadas_repetidas(libros, {'n1', 'n2', 'n3', 'n4', 'n5', 'n6'}, huella), [('n1', 'p1'), ('n3', 'n2')])
+
+
 class InformeArtefactoTest(unittest.TestCase):
     def test_el_informe_con_nodos_sin_mapear_y_ejemplos_va_a_la_carpeta_del_artefacto(self):
         informe = {'aplicar': {'publicados': 3, 'nodos_sin_mapear': {'123': 4}, 'ejemplos': {'motivo #': [{'isbn13': 'x'}]}}}

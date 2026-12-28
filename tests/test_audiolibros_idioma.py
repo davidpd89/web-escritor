@@ -55,10 +55,10 @@ def test_repaso_guarda_solo_lo_demostrado_y_salta_lo_sabido(tmp_path):
     ai.guardar({'B000000001': 'latino'}, ruta)
     preguntados = []
 
-    def preguntar(titulo, autor, voces):
+    def consultar(titulo, autor, voces):
         preguntados.append(titulo)
         return {'Libro 2': 'en'}.get(titulo)
-    ai.repasar([libro(1), libro(2), libro(3), libro(4, idioma='ca')], ruta, hoy=date(2026, 12, 28), preguntar=preguntar)
+    ai.repasar([libro(1), libro(2), libro(3), libro(4, idioma='ca')], ruta, hoy=date(2026, 12, 28), consultar=consultar)
     assert sorted(preguntados) == ['Libro 2', 'Libro 3']
     assert json.loads(ruta.read_text(encoding='utf-8')) == {'B000000001': 'latino', 'B000000002': 'en'}
 
@@ -66,10 +66,10 @@ def test_repaso_guarda_solo_lo_demostrado_y_salta_lo_sabido(tmp_path):
 def test_si_audible_frena_se_guarda_lo_hecho(tmp_path):
     ruta, veces = tmp_path / 'a.json', []
 
-    def preguntar(*_):
+    def consultar(*_):
         veces.append(1)
         if len(veces) == 2:
             raise ai.Frenado('429')
         return 'castellano'
-    ai.repasar([libro(n) for n in range(1, 6)], ruta, preguntar=preguntar)
+    ai.repasar([libro(n) for n in range(1, 6)], ruta, consultar=consultar)
     assert len(json.loads(ruta.read_text(encoding='utf-8'))) == 1 and len(veces) == 2

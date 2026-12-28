@@ -105,7 +105,7 @@ def decidir(titulo, voces, por_titulo, por_voz=(), solo_voz=()):
     return None
 
 
-def preguntar(titulo, autor, voces):
+def consultar(titulo, autor, voces):
     por_titulo = pedir(title=titulo_corto(titulo), author=autor)
     time.sleep(PAUSA)
     if (dicho := decidir(titulo, voces, por_titulo)) or not voces:
@@ -135,7 +135,7 @@ def guardar(sabidos, ruta):
     ruta.write_bytes((json.dumps(dict(sorted(sabidos.items())), ensure_ascii=False, indent=0) + '\n').encode())
 
 
-def repasar(libros, ruta, *, minutos=10, hoy=None, preguntar=preguntar, reloj=time.monotonic):
+def repasar(libros, ruta, *, minutos=10, hoy=None, consultar=consultar, reloj=time.monotonic):
     """Pregunta por los que faltan hasta agotar `minutos` y guarda. Los que Audible no aclara vuelven a la lista: cada
     día sale otro orden, así que ninguno tapa a los nuevos."""
     sabidos = json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else {}
@@ -146,7 +146,7 @@ def repasar(libros, ruta, *, minutos=10, hoy=None, preguntar=preguntar, reloj=ti
         if reloj() >= limite:
             break
         try:
-            dicho = preguntar(b['titulo'], b['autores'][0], b.get('narradores') or [])
+            dicho = consultar(b['titulo'], b['autores'][0], b.get('narradores') or [])
         except Frenado as exc:
             print(f'::warning::Idioma de audiolibros: {exc}; se sigue mañana', flush=True)
             break

@@ -2277,7 +2277,14 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
         except (*UNEXPECTED, OSError) as exc:
             # R3-07 GPT (26/11): un fallo al leer su portada o un campo de tipo raro es de este libro, no del lote.
             drop(book['id'], f'validación: {type(exc).__name__}: {exc}'[:240])
-    # 2) El catálogo entero (duplicados entre libros): el libro nuevo que lo rompe sale y se repite.
+    # 2) Las portadas repetidas, todas de una vez: cada una costaba validar el catálogo entero (28/12, carga 52186576262:
+    # 56 repetidas, dos horas de altas y sin tiempo para publicar sus 4.477 libros).
+    def digest(cover):
+        local = cover_store.local_file(cover, root)
+        return cover_store.stored_digest(cover, root) or (local and builder._huella_portada(local)[0])
+    for book_id, owner in portadas_repetidas(catalogue['libros'], added, digest):
+        drop(book_id, f'{book_id}: portada duplicada (igual que {owner})')
+    # 3) El catálogo entero (duplicados entre libros): el libro nuevo que lo rompe sale y se repite.
     try:
         isolate_global(catalogue, added, lambda data: builder.validate(data, root), drop, base_categories)
     except builder.ValidationError:
@@ -2304,6 +2311,19 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     return {'publicados': len(added), 'enlazados': linked, **repairs, 'fallos': len(failures), 'motivos': report['motivos'],
             'nodos_sin_mapear': dict(list(report['nodos_sin_mapear'].items())[:40]),
             'ejemplos': {r: items[:2] for r, items in report['ejemplos'].items()}}
+
+
+def portadas_repetidas(books, added, digest):
+    """[(id del libro nuevo, id del que ya tiene esa imagen)]. `digest(portada)`: huella, o None si no se puede leer
+    (de ese caso decide la validación). La misma regla que builder.validate, que las aparta de una en una."""
+    owner, repeated = {}, []
+    for book in sorted(books, key=lambda b: b['id'] in added):  # los publicados mandan; entre nuevos, el primero
+        value = digest(book.get('portada_local') or '')
+        if value and value in owner and book['id'] in added:
+            repeated.append((book['id'], owner[value]))
+        elif value:
+            owner.setdefault(value, book['id'])
+    return repeated
 
 
 def owners(exc, catalogue):
