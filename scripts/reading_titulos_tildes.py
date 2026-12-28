@@ -24,9 +24,10 @@ MIN_LETRAS, MIN_FICHAS, MAX_SIN_TILDE = 4, 5, 0.04
 INEQUIVOCA = (50, 0.01)  # fichas con tilde como mínimo y proporción sin ella como máximo
 PALABRA = re.compile(r'[^\W\d_]+')
 TRAMO = re.compile(r'[^:/()\[\].]+')
-# Palabras de enlace que no existen en español: delatan el idioma del tramo.
-EXTRANJERAS = frozenset('the of and for with from your my an at on by to in du des les et der und von il do das em '
-                        'um uma os'.split())
+# Palabras de enlace que no existen en español: delatan el idioma del tramo. «les» y «os» no valen: son pronombres
+# («en que se les da…»).
+EXTRANJERAS = frozenset('the of and for with from your my an at on by to in du des et une aux avec pour der und von il '
+                        'do das em um uma ao'.split())
 
 
 @functools.lru_cache(maxsize=200_000)
@@ -99,7 +100,9 @@ def titulos_sin_tilde(libros):
         titulo = libros[i]['titulo']
         confirmadas = {a: b for a, b in candidatas.items() if segura(a, b, MIN_FICHAS, MAX_SIN_TILDE)}
         if confirmadas and _corrige(titulo, confirmadas) != titulo:
-            cambios[i] = _corrige(titulo, inequivocas | confirmadas)
+            # La palabra que el título ya escribe con tilde en otro tramo tampoco se completa (edición bilingüe).
+            puestas = _palabras(titulo)
+            cambios[i] = _corrige(titulo, {a: b for a, b in inequivocas.items() if b not in puestas} | confirmadas)
     return cambios
 
 

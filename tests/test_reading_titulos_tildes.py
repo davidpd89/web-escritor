@@ -57,6 +57,14 @@ class TituloSinTilde(unittest.TestCase):
         self.assertEqual(_corrige('Guia de jubilacion', 'Una guía.', veces=30), 'Guía de jubilacion')
         self.assertEqual(_corrige('La jubilacion', 'Un libro.', veces=60), 'La jubilacion')
 
+    def test_completar_no_toca_el_nombre_extranjero_de_una_bilingue(self):
+        self.assertEqual(_corrige('Asterix gladiator. Astérix gladiador (Edicion)', 'Una edición de Astérix.', veces=60),
+                         'Asterix gladiator. Astérix gladiador (Edición)')
+
+    def test_les_y_os_son_pronombres_espanoles(self):
+        self.assertEqual(_corrige('Guia de lo que les pasa', 'Una guía.'), 'Guía de lo que les pasa')
+        self.assertEqual(_corrige('Guia que os ayuda', 'Una guía.'), 'Guía que os ayuda')
+
     def test_la_e_espanola_no_es_otro_idioma(self):
         self.assertEqual(_corrige('Vision e historia', 'Una visión.'), 'Visión e historia')
 
