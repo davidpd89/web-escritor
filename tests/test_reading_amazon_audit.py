@@ -338,7 +338,7 @@ class AmazonAuditTests(unittest.TestCase):
             record = audit_book(book, lambda url: PAGE, '2026-11-03')
             stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', fetch_bytes=lambda url: b'img',
                                         convert=lambda raw: (b'big', b'small', (800, 1200)))
-            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0, 'repaired': {}, 'accents_repaired': 0})
+            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'retired': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0, 'repaired': {}, 'accents_repaired': 0})
             saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             self.assertTrue(saved['portada_sustituida'])
             self.assertEqual((tree / saved['portada_local'].lstrip('/').replace('.webp', '-320.webp')).read_bytes(), b'small')
@@ -577,6 +577,25 @@ class FichaDeOtraObra(unittest.TestCase):
         self.assertEqual(libro['numero_paginas'], 720)
         propia = self.leido(texto, isbn13='9788497941617', paginas=720)
         self.assertEqual(audit.apply_synopsis(libro, propia), 1)
+
+    def test_lo_ya_heredado_de_otra_obra_se_retira(self):
+        ajena = self.leido(isbn13='9798146203546', paginas=56, editorial='Independently published', pvp_centimos=1295,
+                           ilustradores=['DDGBUILDINGS'], otros_papeles=[{'nombre': 'X', 'papel': 'Editor'}])
+        url = 'https://www.amazon.es/dp/B0HTDPD6RL'
+        heredado = dict(self.MONTECRISTO, sinopsis_breve='a', sinopsis_completa='b', sinopsis_tipo='extracto_editorial',
+                        sinopsis_fuente_url=url, edad_recomendada='A partir de 6 años', fuente_edad_url=url,
+                        pvp_centimos=1295, pvp_fecha_verificacion='2026-12-20', ilustradores=['DDGBUILDINGS'],
+                        ilustradores_fuente={'origen': 'amazon_ficha_firma', 'url': url})
+        self.assertEqual(audit.retirar_heredado(heredado, ajena), ['sinopsis', 'edad', 'pvp', 'ilustradores'])
+        self.assertEqual(heredado, self.MONTECRISTO)
+        self.assertEqual(audit.retirar_heredado(heredado, ajena), [])
+        # Lo que puso otra fuente, o la ficha del propio libro, no se toca.
+        propio = dict(self.MONTECRISTO, sinopsis_breve='a', sinopsis_completa='b', pvp_centimos=2000,
+                      sinopsis_fuente_url='https://www.edimat.es/montecristo', ilustradores=['Otra persona'])
+        antes = dict(propio)
+        self.assertEqual(audit.retirar_heredado(propio, ajena), [])
+        self.assertEqual(audit.retirar_heredado(propio, self.leido(isbn13='9788497941617', pvp_centimos=2000)), [])
+        self.assertEqual(propio, antes)
 
     def test_un_comic_no_describe_la_novela_de_otro_sello(self):
         comic = self.leido(isbn13='9798146203546', editorial='Independently published',

@@ -243,6 +243,34 @@ def ficha_aplicable(book, record):
     return {k: v for k, v in ficha.items() if k not in fuera} if fuera else ficha
 
 
+def retirar_heredado(book, record):
+    """Quita del libro lo que ya había tomado de la ficha de otra obra; devuelve los campos retirados. 28/12: con la regla
+    puesta en la entrada, 33 libros seguían enseñando la sinopsis, la edad, el precio o la saga del libro ajeno. Solo se
+    va lo que tiene esa ficha como fuente o su mismo valor: lo que puso la editorial se queda, y el hueco vuelve a la cola."""
+    if not record.get('asin') or not ficha_de_otra_obra(book, record):
+        return []
+    ficha, fuera = record.get('ficha') or {}, []
+    suya = f"/dp/{record['asin']}"
+
+    def quitar(nombre, *campos):
+        for campo in campos:
+            book.pop(campo, None)
+        fuera.append(nombre)
+
+    if str(book.get('sinopsis_fuente_url') or '').endswith(suya):
+        quitar('sinopsis', 'sinopsis_breve', 'sinopsis_completa', 'sinopsis_tipo', 'sinopsis_fuente_url')
+    if str(book.get('fuente_edad_url') or '').endswith(suya):
+        quitar('edad', 'edad_recomendada', 'fuente_edad_url')
+    if book.get('pvp_centimos') and book['pvp_centimos'] == ficha.get('pvp_centimos'):
+        quitar('pvp', 'pvp_centimos', 'pvp_fecha_verificacion')
+    if book.get('saga_amazon') and book['saga_amazon'] == orden_sagas.saga_corregida(book.get('titulo') or '', saga_ficha(ficha.get('saga'))):
+        quitar('saga', 'saga_amazon')
+    for campo in ('traductores', 'ilustradores', 'otros_papeles'):
+        if book.get(campo) and book[campo] == ficha.get(campo):
+            quitar(campo, campo, campo + '_fuente')
+    return fuera
+
+
 def apply_synopsis(book, record):
     """Sinopsis de la ficha de Amazon para el libro que sigue sin ninguna; 1 si la pone."""
     if record.get('estado') != 'ok' or not sin_sinopsis(book) or not record.get('asin') or record.get('sinopsis_v') != SINOPSIS_V:
@@ -1127,7 +1155,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     if filas:
         records = amazon_listados_aplicar.combinar(records, filas, data['libros'], arbol)
     stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
-             'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}}
+             'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'retired': {}}
     # Las filas de los listados fechan con hora (para comparar valoraciones); los campos del libro solo guardan el
     # día (check-reading-data: «fecha ISO obligatoria»). Se normaliza aquí, en la única entrada al catálogo (#2651).
     published = [(book, {**records[book['id']], 'fecha': str(records[book['id']].get('fecha') or '')[:10] or today.isoformat()})
@@ -1135,6 +1163,8 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     asins = indice_asin(data['libros'], records)
     con_sinopsis = []
     for book, record in published:
+        for campo in retirar_heredado(book, record):
+            stats['retired'][campo] = stats['retired'].get(campo, 0) + 1
         stats['formats_added'] += apply_audit(book, record, tag)
         if apply_synopsis(book, record):
             stats['synopses_added'] += 1
