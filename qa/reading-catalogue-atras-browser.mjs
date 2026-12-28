@@ -105,6 +105,23 @@ try {
       assert.equal(await q.inputValue(), 'casa');
       assert.ok(await page.evaluate(() => history.length) - pasosAntes <= 1, 'escribir mientras carga: un solo paso');
     }
+    // Entrar con el filtro en ?q= (buscador de la cabecera, Google): avisa desde el principio de que esa lista no es la pedida
+    // y pide los textos a la vez que el índice. Un parámetro ajeno (utm_source) no cuenta como filtro.
+    const alEntrar = async consulta => {
+      const otra = await context.newPage(), pedidos = [];
+      otra.on('request', r => { if (/\/indice-(textos|catalogo-vista)\.json/.test(r.url())) pedidos.push(r.url().includes('textos') ? 'textos' : 'indice'); });
+      await otra.goto(`${BASE}/recomendaciones/?${consulta}`, {waitUntil: 'domcontentloaded'});
+      const cargando = await otra.evaluate(() => document.querySelector('[data-reading-catalogue]').classList.contains('catalogue-is-loading'));
+      const url = otra.url();
+      if (cargando) await listo(otra);
+      await otra.close();
+      return {cargando, pedidos: pedidos.slice(0, 2).sort((x, y) => x.localeCompare(y)), url};
+    };
+    const conTexto = await alEntrar('q=casa');
+    assert.ok(conTexto.cargando, '?q=: la lista sin filtrar se atenúa mientras carga');
+    assert.deepEqual(conTexto.pedidos, ['indice', 'textos'], '?q=: índice y textos se piden a la vez');
+    assert.ok(conTexto.url.includes('q=casa'), '?q=: el texto sigue en la dirección');
+    assert.equal((await alEntrar('utm_source=x')).cargando, false, 'utm_source no es un filtro');
     assert.deepEqual(errores, [], 'Sin errores de página');
     await context.close();
     console.log(`PASS ${viewport.width}px: ${pasos.length} pasos atrás y adelante`);

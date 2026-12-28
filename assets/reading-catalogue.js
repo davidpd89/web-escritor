@@ -265,7 +265,13 @@ const readingOffers = (() => {
 
   // Con filtros en la dirección (recargar, volver atrás, un enlace compartido) la lista del HTML no es la pedida: se atenúa
   // desde ya. Se veía el catálogo entero como si fuera el resultado durante todo el arranque (26/12).
-  const asked = continuation.length > 0 && [...new URLSearchParams(location.hash.slice(1)).values()].some(Boolean);
+  // Los filtros también llegan en ?q= (el buscador de la cabecera, Google): solo cuentan los nombres de filtro, no un utm_source (28/12).
+  const askedFor = new URLSearchParams(location.hash.slice(1));
+  if (location.search) {
+    const names = new Set([...root.querySelectorAll('[data-filter], [data-facet]')].map(f => f.dataset.filter || f.dataset.facet));
+    for (const [k, value] of new URLSearchParams(location.search)) if (names.has(k)) askedFor.append(k, value);
+  }
+  const asked = continuation.length > 0 && [...askedFor.values()].some(Boolean);
   if (asked) root.classList.add('catalogue-is-loading');
 
   const MARK = '<li class="catalogue-card" data-catalogue-book';
@@ -350,10 +356,11 @@ const readingOffers = (() => {
   };
   // El índice se baja y se lee en reposo, con la página ya cargada (26/12)
   let early = null;
-  const VIEW_PATH = '/recomendaciones/indice-catalogo-vista.json', REST_PATH = '/recomendaciones/indice-catalogo-resto.json';
+  const VIEW_PATH = '/recomendaciones/indice-catalogo-vista.json', REST_PATH = '/recomendaciones/indice-catalogo-resto.json', TEXTS_PATH = '/recomendaciones/indice-textos.json';
   const isView = data => Array.isArray(data.rest) && data.rest.length && data.rest.every(col => /^[a-z][a-z-]*$/.test(col) && !data.cols.includes(col));
   const isCurrent = data => data.version === root.dataset.catalogueVersion && data.rows.length === Number(root.dataset.catalogueTotal);
-  if (asked && root.dataset.catalogueIndex) try { for (const path of [VIEW_PATH, REST_PATH]) fetchIndex(path, true); } catch {   }
+  // Con texto en el enlace, el de los textos va a la vez: pedido tras leer el índice sumaba segundo y medio (28/12).
+  if (asked && root.dataset.catalogueIndex) try { for (const path of [VIEW_PATH, REST_PATH, ...(askedFor.get('q')?.trim() ? [TEXTS_PATH] : [])]) fetchIndex(path, true); } catch {   }
   const warmIndex = () => {
     try { for (const path of [VIEW_PATH, REST_PATH]) fetchIndex(path, true); } catch { return; }
     if (early || navigator.deviceMemory < 2) return;
@@ -388,7 +395,7 @@ const readingOffers = (() => {
   // primer filtro. Se piden tras el primer resultado, al entrar en el buscador o si el enlace ya trae texto.
   let textsMissing = false, textsJob = null;
   const readTexts = () => textsJob || (textsJob = (async () => {
-    const data = decodeIndex(HUB ? await hubFetch('-textos').catch(() => hubFetch('-textos')) : await (await fetchIndex('/recomendaciones/indice-textos.json').catch(() => fetchIndex('/recomendaciones/indice-textos.json'))).json());
+    const data = decodeIndex(HUB ? await hubFetch('-textos').catch(() => hubFetch('-textos')) : await (await fetchIndex(TEXTS_PATH).catch(() => fetchIndex(TEXTS_PATH))).json());
     if (!data || !Array.isArray(data.rows) || !data.cols.every(col => (HUB ? ['search'] : ['title', 'author', 'publisher']).includes(col))) throw new Error('Invalid catalogue texts');
     if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
     return data;
