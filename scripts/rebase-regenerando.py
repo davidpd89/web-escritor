@@ -313,6 +313,80 @@ def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | N
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
 
 
+# Recuentos que cada tanda de textos rehace enteros a partir de lo que había en main al empezar. 28/12 (#3384, run
+# 52380633268): #3357 entró mientras se montaba la tanda siguiente y regenerar-pr abortaba con «Conflictos que no son
+# generados» en los cuatro, teniendo la rama todo lo de main y más.
+RECUENTOS = {
+    'data/atlas/ciudades-libros.json', 'data/atlas/ciudades-wikidata.json', 'data/atlas/ciudades.json',
+    'data/reading-classification-verdicts.json',
+}
+_SENAS = ('slug',), ('id',), ('qid',), ('ciudad', 'libro', 'regla'), ('ciudad', 'libro'), ('url',)
+
+
+def _senas(listas: list[list]) -> tuple | None:
+    """Campos que identifican a cada fila en todas las listas, sin repetirse en ninguna."""
+    if not all(isinstance(x, dict) for lista in listas for x in lista):
+        return None
+    for campos in _SENAS:
+        claves = [[tuple(x.get(c) for c in campos) for x in lista] for lista in listas]
+        if all(None not in k for lado in claves for k in lado) and all(len(set(lado)) == len(lado) for lado in claves):
+            return campos
+    return None
+
+
+def _tres_bandas(base, main, rama):
+    """Une dos lecturas del mismo dato: lo que cambió un solo lado, de él; si chocan, por dentro y, al final, la rama."""
+    if rama == main or rama == base:
+        return main
+    if main == base:
+        return rama
+    if isinstance(main, dict) and isinstance(rama, dict):
+        b = base if isinstance(base, dict) else {}
+        out = {}
+        for k in [*rama, *(k for k in main if k not in rama)]:
+            v = _tres_bandas(b.get(k, NO_ESTA), main.get(k, NO_ESTA), rama.get(k, NO_ESTA))
+            if v is not NO_ESTA:
+                out[k] = v
+        return out
+    if isinstance(main, list) and isinstance(rama, list):
+        b = base if isinstance(base, list) else []
+        campos = _senas([b, main, rama])
+        if campos is None:
+            return rama
+        por = [{tuple(x[c] for c in campos): x for x in lado} for lado in (b, main, rama)]
+        unida = _tres_bandas(*por)
+        return list(unida.values())
+    return main if rama is NO_ESTA or rama is None else rama  # un vacío no gana a un dato
+
+
+def unir_recuento(base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Recuento del atlas o veredictos: la unión de los dos, escrita como la escribe main. None si no se puede."""
+    if base is None or main is None or rama is None:
+        return None
+    try:
+        b, m, r = (json.loads(x) for x in (base, main, rama))
+    except ValueError:
+        return None
+    if not all(isinstance(x, dict) for x in (b, m, r)):
+        return None
+    lf = main.replace('\r\n', '\n')
+    escribir = next((e for e in (*_escritores(), _una_linea_por_clave, _sangria_uno) if e(m) == lf), None)
+    if escribir is None:
+        return None
+    texto = escribir(_tres_bandas(b, m, r))
+    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+
+
+def _una_linea_por_clave(valor: dict) -> str:
+    filas = (f' {json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False, sort_keys=True)}'
+             for k, v in sorted(valor.items()))
+    return '{\n' + ',\n'.join(filas) + '\n}\n'
+
+
+def _sangria_uno(valor) -> str:
+    return json.dumps(valor, ensure_ascii=False, indent=1, sort_keys=True) + '\n'
+
+
 # Listas de fichas dentro de un JSON: ruta -> (clave de la lista, campo que identifica cada ficha). 28/12 (#3376, run
 # 52365196293): el barrido de precios tardó cuatro horas, mientras entró la tanda de datos de Amazon (#3371) y
 # regenerar-pr abortaba con «Conflictos que no son generados: data/reading-authors.json» teniendo cada lado autores
@@ -472,6 +546,8 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
             como = 'fichas unidas campo a campo'
         elif ruta == LUGARES and (texto := unir_lugares(*lados)) is not None:
             como = 'lugares unidos por libro (los que cambió la rama, de la rama)'
+        elif ruta in RECUENTOS and (texto := unir_recuento(*lados)) is not None:
+            como = 'recuento unido (lo que cambió un solo lado, de él; si chocan, la rama)'
         elif (de_textos and (ruta == OPINIONES or ruta.startswith(FICHAS_DE_TEXTO))
               and (texto := unir_textos(ruta, *lados)) is not None):
             como = 'tanda de textos: gana la ficha de la rama'
@@ -744,6 +820,25 @@ def regenerar() -> None:
         materializar._py(ROOT, 'check-asset-versions.py')
 
 
+CIUDADES = 'data/atlas/ciudades.json'
+
+
+def recontar_atlas(onto: str) -> bool:
+    """Las ciudades salen de los otros recuentos y del catálogo: si la rama trae las suyas, se rehacen con el código de main.
+
+    28/12 (#3384): la tanda se contó con el código anterior a #3379 y 63 libros no llevaban la fuente que exige el
+    contrato del atlas; unir los datos no lo arregla. Si no se puede (Wikidata sin responder) queda lo unido."""
+    if not git('diff', '--name-only', onto, 'HEAD', '--', CIUDADES).stdout.strip():
+        return False
+    try:
+        materializar._py(ROOT, 'atlas_ciudades.py', 'construir')
+    except (SystemExit, subprocess.CalledProcessError) as error:
+        print(f'  Aviso: el atlas no se ha podido recontar ({error}); queda el recuento unido')
+        git('checkout', '--', 'data/atlas')
+        return False
+    return True
+
+
 def resolver_commit(ref: str) -> str:
     """`--onto` del usuario a SHA completo: lo que llega a git después es siempre un commit, nunca una opción."""
     sha = git('rev-parse', '--verify', '--quiet', '--end-of-options', f'{ref}^{{commit}}', check=False).stdout.strip()
@@ -768,6 +863,8 @@ def main() -> int:
     integrar(a.onto,frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
     if a.rederivar_catalogo:
         print('Catálogo rederivado' if rederivar_catalogo() else 'Catálogo ya derivado')
+    if recontar_atlas(a.onto):
+        print('Ciudades del atlas recontadas con el código de main')
     if solo_datos(a.onto):
         print('Solo datos de lectura: la CI y el despliegue construyen la web; aquí no se regenera')
         dejar_como_en_main(a.onto)
