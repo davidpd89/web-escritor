@@ -135,6 +135,12 @@ class Cruce(unittest.TestCase):
                              {'id': 'c', 'titulo': 'Blade Runner', 'autores': ['Otra Persona']})
         self.assertEqual(hallado, {'a': {'libro': ['Q1']}, 'b': {'libro': ['Q1']}})
 
+    def test_ni_parodias_porno(self):
+        """28/12: Wikidata da por adaptaciones de Batman dos películas porno."""
+        for tabla in ({'titulos': [{'f': 'F1', 'i': 'en', 'l': 'Blade Runner XXX: A Porn Parody'}]}, {'adultos': [{'f': 'F1', 'l': 'sí'}]}):
+            self.assertEqual(self.obras(**tabla)['Q1']['piezas'], {}, tabla)
+        self.assertTrue(self.obras(titulos=[{'f': 'F1', 'i': 'es', 'l': 'Sexo, mentiras y cintas de vídeo'}])['Q1']['piezas'])
+
     def test_ni_sin_estrenar_ni_sin_articulo(self):
         for tabla in ({'estrenos': [{'f': 'F1', 'l': '2999-01-01'}]}, {'fama': []}):
             self.assertEqual(self.obras(**tabla)['Q1']['piezas'], {}, tabla)
