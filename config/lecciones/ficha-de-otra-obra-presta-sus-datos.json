@@ -1,0 +1,12 @@
+{
+  "id": "ficha-de-otra-obra-presta-sus-datos",
+  "clase": "dato de otra entidad aceptado por parecido",
+  "invariante": "Lo que describe la obra (sinopsis, creditos, edad, paginas) solo entra desde una ficha de Amazon con otro ISBN si nada la desmiente: ni las paginas (x2,5), ni ser un comic de otro sello, ni citar dos veces otro titulo. Los creditos de otra edicion exigen el mismo sello. Las frases partidas en renglones se unen antes de juzgar si la sinopsis esta cortada (4 fichas de la PR #3355, 28/12).",
+  "control": [
+    "scripts/reading-amazon-audit.py",
+    "scripts/reading_sinopsis_corte.py",
+    "tests/test_reading_amazon_audit.py",
+    "tests/test_reading_sinopsis_cortada.py"
+  ],
+  "estado": "automatica"
+}

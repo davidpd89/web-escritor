@@ -37,7 +37,7 @@ from reading_titles import tidy_title  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, drop_foreign_asins, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, contradice_castellano, idioma_de  # noqa: E402
-from reparar_en_origen import fecha_publicacion_imposible  # noqa: E402
+from reparar_en_origen import _palabras, fecha_publicacion_imposible  # noqa: E402
 from campos_ficha_amazon import PERSONAS_CON_FUENTE  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from cerrojo_build_pesado import pid_vivo  # noqa: E402
@@ -179,9 +179,75 @@ def due(data, records, now):
     return [b for _, _, b in sorted((x for x in books if x[0] is not None), key=orden)]
 
 
+# --- la ficha leída es otro libro (28/12/2026) ----------------------------------------------------------------------
+# Amazon agrupa bajo un título ediciones que no son la misma obra: «El Conde de Montecristo» de Edimat (720 páginas) leyó
+# una novela gráfica de 56 y heredó su sinopsis y su «ilustrador», y un tomo de Galdós con tres novelas, la sinopsis de
+# «Fortunata y Jacinta». Con el mismo ISBN no hay duda; con otro, lo que describe la obra solo entra si nada lo desmiente.
+PAGINAS_OTRA_OBRA = 2.5   # 612 frente a 315 es otra maquetación; 720 frente a 56, otro libro
+COMIC = re.compile(r'c[oó]mics?\b|manga\b|novelas? gr[aá]ficas?', re.I)
+CITA = re.compile(r'[«“"]([^»”"\n]{4,80})[»”"]')
+DE_LA_OBRA = ('edad', 'pvp_centimos', 'paginas', 'migas', 'saga', 'serie', 'fecha_publicacion', 'traductores',
+              'ilustradores', 'otros_papeles')
+
+
+def otra_edicion(book, record):
+    """True si la ficha leída dice un ISBN y no es el del libro."""
+    leido = (record.get('ficha') or {}).get('isbn13')
+    return bool(leido and book.get('isbn13') and leido != book['isbn13'])
+
+
+def _mismo_sello(book, record):
+    return bool(_palabras((record.get('ficha') or {}).get('editorial')) & _palabras(book.get('editorial')))
+
+
+def cita_otra_obra(book, texto):
+    """La obra que el texto cita entre comillas dos veces o más sin nombrar en ningún sitio la del libro, o None."""
+    propias = _palabras(book.get('titulo'))
+    if not propias or propias & _palabras(texto):
+        return None
+    veces = {}
+    for cita in CITA.findall(texto):
+        if clave := frozenset(_palabras(cita)):
+            veces.setdefault(clave, []).append(cita)
+    return next((v[0] for v in veces.values() if len(v) >= 2), None)
+
+
+def ficha_de_otra_obra(book, record):
+    """Motivo por el que la ficha leída describe otro libro; None si es la del libro o no se puede asegurar."""
+    if not otra_edicion(book, record):
+        return None
+    ficha = record.get('ficha') or {}
+    suyas, leidas = book.get('numero_paginas'), ficha.get('paginas')
+    if type(suyas) is int and type(leidas) is int and min(suyas, leidas) > 0:
+        if max(suyas, leidas) / min(suyas, leidas) > PAGINAS_OTRA_OBRA:
+            return f'{leidas} páginas frente a {suyas}'
+    rutas = ' '.join([book.get('titulo') or '', *(r for r in book.get('categorias_amazon') or [] if isinstance(r, str))])
+    # Con el mismo sello es otra edición suya mal colocada por Amazon («La bendición del oficial del cielo», Norma).
+    if (book.get('categorias_amazon') and not _mismo_sello(book, record)
+            and COMIC.search(' '.join(ficha.get('migas') or [])) and not COMIC.search(rutas)):
+        return 'la ficha es de un cómic y el libro no'
+    if obra := cita_otra_obra(book, record.get('sinopsis_amazon') or ''):
+        return f'la sinopsis habla de «{obra}»'
+    return None
+
+
+def ficha_aplicable(book, record):
+    """La ficha leída sin lo que no es de este libro: de otra obra, nada que la describa; de otra edición de otro sello,
+    ni traductores ni ilustradores (cada sello encarga los suyos)."""
+    ficha = record.get('ficha') or {}
+    fuera = ()
+    if ficha_de_otra_obra(book, record):
+        fuera = DE_LA_OBRA
+    elif otra_edicion(book, record) and not _mismo_sello(book, record):
+        fuera = ('traductores', 'ilustradores', 'otros_papeles')
+    return {k: v for k, v in ficha.items() if k not in fuera} if fuera else ficha
+
+
 def apply_synopsis(book, record):
     """Sinopsis de la ficha de Amazon para el libro que sigue sin ninguna; 1 si la pone."""
     if record.get('estado') != 'ok' or not sin_sinopsis(book) or not record.get('asin') or record.get('sinopsis_v') != SINOPSIS_V:
+        return 0
+    if ficha_de_otra_obra(book, record):
         return 0
     textos = sinopsis_de(record.get('sinopsis_amazon') or '')
     if not textos or any(idioma_de(t) for t in textos):
@@ -716,7 +782,7 @@ def apply_ficha(book, record, asins=None):
     está: la edad de la editorial o el PVP del barrido mandan. Devuelve los campos puestos."""
     if record.get('estado') != 'ok' or not record.get('asin'):
         return []
-    ficha, puestos = record.get('ficha') or {}, []
+    ficha, puestos = ficha_aplicable(book, record), []
     if record.get('audiolibro_ajeno') and drop_foreign_asins(book, [{'libro_id': book['id'], 'asin': record['audiolibro_ajeno']}]):
         for campo in ('narradores', 'duracion_audiolibro_min'):  # eran de la grabación en otra lengua
             book.pop(campo, None)

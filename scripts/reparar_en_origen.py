@@ -670,6 +670,10 @@ REGLAS = {
                           _repara_con(reading_normalizar.normalizar_titulo)),
     'autores': Regla('autores', _detecta_con(reading_normalizar.normalizar_autores),
                      _repara_con(reading_normalizar.normalizar_autores)),
+    'sinopsis_en_renglones': Regla('sinopsis_en_renglones', reading_sinopsis_corte.detecta_sinopsis_en_renglones,
+                                   reading_sinopsis_corte.repara_sinopsis_en_renglones),  # antes que la cortada
+    'sinopsis_sin_final': Regla('sinopsis_sin_final', reading_sinopsis_corte.detecta_sinopsis_sin_final,
+                                reading_sinopsis_corte.repara_sinopsis_sin_final),
     'sinopsis_cortada': Regla('sinopsis_cortada', reading_sinopsis_corte.detecta_sinopsis_cortada,
                               reading_sinopsis_corte.repara_sinopsis_cortada),
     'sinopsis_idioma': Regla('sinopsis_idioma', reading_sinopsis_idioma.detecta_sinopsis_idioma,

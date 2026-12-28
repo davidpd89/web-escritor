@@ -552,5 +552,63 @@ class UnSoloEdge(unittest.TestCase):
                           'cerrar_edge': False})
 
 
+class FichaDeOtraObra(unittest.TestCase):
+    """28/12: Amazon ofrece bajo un título ediciones que son otro libro. Casos reales de la PR #3355."""
+
+    MONTECRISTO = {'id': 'isbn-9788497941617', 'titulo': 'El Conde de Montecristo: 002', 'isbn13': '9788497941617',
+                   'editorial': 'Edimat Libros', 'numero_paginas': 720, 'categorias_amazon': ['Literatura y ficción']}
+    GALDOS = {'id': 'isbn-9788475063911', 'titulo': 'La sombra; La fontana de oro; El audaz', 'isbn13': '9788475063911',
+              'editorial': 'Turner', 'numero_paginas': 875}
+
+    def leido(self, sinopsis='', **ficha):
+        return {'estado': 'ok', 'asin': 'B0HTDPD6RL', 'sinopsis_v': audit.SINOPSIS_V, 'ficha_v': audit.FICHA_V,
+                'sinopsis_amazon': sinopsis, 'ficha': ficha}
+
+    def test_otra_obra_no_presta_ni_sinopsis_ni_creditos(self):
+        texto = ('Edmundo Dantés, un joven marino injustamente encarcelado, descubre el secreto de un tesoro y regresa '
+                 'convertido en conde para vengarse de quienes le traicionaron. ') * 3
+        ajena = self.leido(texto, isbn13='9798146203546', paginas=56, editorial='Independently published',
+                           ilustradores=['DDGBUILDINGS'], migas=['Libros', 'Cómics, manga y novelas gráficas'])
+        libro = dict(self.MONTECRISTO)
+        self.assertIn('56 páginas', audit.ficha_de_otra_obra(libro, ajena))
+        self.assertEqual(audit.apply_synopsis(libro, ajena), 0)
+        audit.apply_ficha(libro, ajena)
+        self.assertNotIn('ilustradores', libro)
+        self.assertEqual(libro['numero_paginas'], 720)
+        propia = self.leido(texto, isbn13='9788497941617', paginas=720)
+        self.assertEqual(audit.apply_synopsis(libro, propia), 1)
+
+    def test_un_comic_no_describe_la_novela_de_otro_sello(self):
+        comic = self.leido(isbn13='9798146203546', editorial='Independently published',
+                           migas=['Libros', 'Cómics, manga y novelas gráficas'])
+        self.assertIn('cómic', audit.ficha_de_otra_obra(self.MONTECRISTO, comic))
+        # El mismo sello: su propia edición especial, mal colocada por Amazon.
+        self.assertIsNone(audit.ficha_de_otra_obra(dict(self.MONTECRISTO, editorial='Norma Editorial'), self.leido(
+            isbn13='9788467969795', editorial='NORMA EDITORIAL, S.A.', migas=['Libros', 'Cómics, manga y novelas gráficas'])))
+        # Sin categorías en el libro no se puede asegurar.
+        self.assertIsNone(audit.ficha_de_otra_obra(dict(self.MONTECRISTO, categorias_amazon=[]), comic))
+
+    def test_la_sinopsis_que_cita_dos_veces_otra_obra(self):
+        fortunata = '«Fortunata y Jacinta» retrata el Madrid de la Restauración. En «Fortunata y Jacinta», Galdós culmina.'
+        ficha = {'isbn13': '9788446018957', 'paginas': 1216, 'editorial': 'Akal'}
+        self.assertIn('Fortunata', audit.ficha_de_otra_obra(self.GALDOS, self.leido(fortunata, **ficha)))
+        for valida in ('«Fortunata y Jacinta» es otra de sus novelas.',
+                       fortunata + ' Antes había escrito «La fontana de oro».'):
+            self.assertIsNone(audit.ficha_de_otra_obra(self.GALDOS, self.leido(valida, **ficha)))
+        # Con el mismo ISBN, o sin ISBN en la ficha (libro electrónico), no hay otra edición que valga.
+        for isbn in ('9788475063911', None):
+            self.assertIsNone(audit.ficha_de_otra_obra(self.GALDOS, self.leido(fortunata, isbn13=isbn, paginas=20)))
+
+    def test_otra_edicion_de_la_misma_obra(self):
+        libro = {'id': 'isbn-9788477020998', 'titulo': 'La compañia blanca', 'isbn13': '9788477020998',
+                 'editorial': 'Valdemar', 'numero_paginas': 315}
+        ficha = {'isbn13': '9788477026754', 'paginas': 612, 'traductores': ['Amando Lázaro Ros'], 'saga': 'Gótica'}
+        self.assertEqual(audit.ficha_aplicable(libro, self.leido(editorial='Valdemar', **ficha))['traductores'],
+                         ['Amando Lázaro Ros'])
+        de_otro = audit.ficha_aplicable(libro, self.leido(editorial='Alba', **ficha))
+        self.assertNotIn('traductores', de_otro)
+        self.assertEqual(de_otro['saga'], 'Gótica')
+
+
 if __name__ == '__main__':
     unittest.main()

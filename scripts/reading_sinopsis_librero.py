@@ -28,6 +28,11 @@ ANUNCIO = (
     re.compile(r'\bTodos nuestros libros son de segunda mano\b', re.I),
     re.compile(r'\bseñales de su anterior propietario\b', re.I),
     re.compile(r'\bFirma (?:del? )?anterior propietario\b', re.I),
+    # 28/12, «Cazadores de microbios»: «Disponemos de toda la colección. Con fotos. El servicio contra reembolso tiene un
+    # coste adicional de 3 euros». Condiciones de venta: 0 casos en las 45.601 fichas publicadas ese día.
+    re.compile(r'\b(?:env[ií]os?|servicio|pagos?) (?:a )?contra ?reembolso\b', re.I),
+    re.compile(r'\bDisponemos de toda la colección\b', re.I),
+    re.compile(r'\bcoste adicional de \d+(?:[.,]\d+)?\s?(?:€|euros?\b)', re.I),
 )
 
 
