@@ -2190,7 +2190,9 @@ const readingOffers = (() => {
         typing = 0;
         // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
         if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(ok => { warmWait = false; if (ok !== false) run(); }); } return; }
-        linkDates(document.activeElement !== f); currentPage = 1; pushNext = !typed(f) || editing !== f; editing = typed(f) ? f : null; apply(); pushNext = false;
+        linkDates(document.activeElement !== f); currentPage = 1; const url = location.href, going = typed(f) && editing === f; pushNext = !going; apply(); pushNext = false;
+        // Si no ha dejado paso (un espacio suelto), el siguiente cambio aún tiene que dejarlo.
+        editing = going || (typed(f) && location.href !== url) ? f : null;
       };
       clearTimeout(typing);
       if (f.dataset.filter === 'q' && f.value) {
@@ -2265,7 +2267,7 @@ const readingOffers = (() => {
     if (touched) {
       fitMode(); applyStep();
       // Quien empezó a escribir antes de cargar sigue en el mismo paso.
-      editing = fields.find(f => f === document.activeElement && typed(f) && f.value) || null;
+      editing = fields.find(f => f === document.activeElement && typed(f) && f.value.trim()) || null;
     } else restore();
   }
   setBusy('indice', false);

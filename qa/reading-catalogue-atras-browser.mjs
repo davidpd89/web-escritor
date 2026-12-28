@@ -14,7 +14,7 @@ const reposo = async p => { await p.waitForTimeout(400); await listo(p); };
 const estado = p => p.evaluate(() => ({
   url: location.pathname + location.hash,
   total: document.querySelector('[data-catalogue-count]').textContent,
-  marcadas: [...document.querySelectorAll('[data-catalogue-filters] input[data-facet]:checked')].map(x => x.dataset.facet + '=' + x.value).sort(),
+  marcadas: [...document.querySelectorAll('[data-catalogue-filters] input[data-facet]:checked')].map(x => x.dataset.facet + '=' + x.value).sort((a, b) => a.localeCompare(b)),
   campos: [...document.querySelectorAll('[data-filter]')].map(x => x.dataset.filter + '=' + (x.type === 'checkbox' ? x.checked : x.value)),
 }));
 
@@ -62,6 +62,14 @@ try {
       await page.goForward(); await reposo(page);
       assert.deepEqual(await estado(page), estados[i], `«Adelante» repone ${pasos[i - 1][0]}`);
     }
+    // Empezar con un espacio no gasta el paso: lo que se escribe después se deshace igual.
+    await page.goto(BASE + '/recomendaciones/#gen=terror', {waitUntil: 'load'}); await page.reload(); await listo(page);
+    const antesEspacio = await estado(page);
+    await page.locator('[data-filter="q"]').click(); await page.keyboard.type(' '); await reposo(page);
+    await page.keyboard.type('casa', {delay: 60}); await reposo(page);
+    assert.notEqual((await estado(page)).url, antesEspacio.url, 'espacio y texto: el filtro llega a la dirección');
+    await page.goBack(); await reposo(page);
+    assert.deepEqual(await estado(page), antesEspacio, '«Atrás» deshace lo escrito tras un espacio');
     // Una fecha con el foco puesto también se deshace.
     const antesFecha = await estado(page);
     await page.evaluate(() => { const x = document.querySelector('[data-filter="desde"]'); for (let d = x.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; document.querySelector('[data-catalogue-filters]').closest('[hidden]')?.removeAttribute('hidden'); x.focus(); x.value = '2015-01-01'; x.dispatchEvent(new Event('change', {bubbles: true})); });
