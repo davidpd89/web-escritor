@@ -1591,6 +1591,7 @@ const readingOffers = (() => {
     fitGrandRow();
   }
   let sagaView = false;
+  let typing = 0, typedPending = false;  // lo tecleado que aún no se ha filtrado; «Atrás» lo descarta
   const viewField = () => fields.find(f => f.dataset.filter === 'estado');
   let facetJob = 0, restoredHash = null, lastPath = location.pathname, textWait = 0, restWait = false;
   const saveUrl = (v, push) => { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (push && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; };
@@ -2176,7 +2177,7 @@ const readingOffers = (() => {
     syncDates = () => linkDates(false);
     // Texto: la primera pulsación filtra al momento; dentro de una ráfaga (<180 ms entre letras) se espera a que se deje
     // de teclear. Filtrar en cada letra repintaba la rejilla varias veces por palabra.
-    let typing = 0, lastTyped = -Infinity, warmWait = false;
+    let lastTyped = -Infinity, warmWait = false;
     // Escribir en una misma casilla cuenta como un solo paso del historial.
     const typed = f => f.tagName === 'INPUT' && !['date', 'checkbox'].includes(f.type);
     fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
@@ -2189,12 +2190,13 @@ const readingOffers = (() => {
       const run = () => {
         typing = 0;
         // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
-        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(ok => { warmWait = false; if (ok !== false) run(); }); } return; }
+        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(ok => { warmWait = false; if (ok !== false && typedPending) run(); }); } return; }
+        typedPending = false;
         linkDates(document.activeElement !== f); currentPage = 1; const url = location.href, going = typed(f) && editing === f; pushNext = !going; apply(); pushNext = false;
         // Si no ha dejado paso (un espacio suelto), el siguiente cambio aún tiene que dejarlo.
         editing = going || (typed(f) && location.href !== url) ? f : null;
       };
-      clearTimeout(typing);
+      clearTimeout(typing); typedPending = true;
       if (f.dataset.filter === 'q' && f.value) {
         const now = performance.now(), burst = now - lastTyped < 180;
         lastTyped = now;
@@ -2232,7 +2234,7 @@ const readingOffers = (() => {
     window.addEventListener('hashchange', () => { if (location.hash !== restoredHash) restore(); });
     // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
     // Los pasos de la cascada (pushState con otro hash) tampoco lo lanzan en todos los motores: se compara también el hash.
-    window.addEventListener('popstate', () => { editing = null; if (location.pathname !== lastPath || location.hash !== restoredHash) restore(true); });
+    window.addEventListener('popstate', () => { clearTimeout(typing); typedPending = false; editing = null; if (location.pathname !== lastPath || location.hash !== restoredHash) restore(true); });
 
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-format-view]');

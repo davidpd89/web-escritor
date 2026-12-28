@@ -70,6 +70,20 @@ try {
     assert.notEqual((await estado(page)).url, antesEspacio.url, 'espacio y texto: el filtro llega a la dirección');
     await page.goBack(); await reposo(page);
     assert.deepEqual(await estado(page), antesEspacio, '«Atrás» deshace lo escrito tras un espacio');
+    // «Atrás» con letras aún sin filtrar (ráfaga de tecleo): se queda en la página a la que vuelve y no crea otro paso.
+    await page.goto(BASE + '/recomendaciones/#gen=terror', {waitUntil: 'load'}); await page.reload(); await listo(page);
+    const antesRafaga = await estado(page);
+    await page.evaluate(() => { const s = document.querySelector('[data-filter="orden"]'); s.value = [...s.options].find(o => !o.selected && !o.disabled && !/^precio_/.test(o.value)).value; s.dispatchEvent(new Event('input', {bubbles: true})); });
+    await reposo(page);
+    await page.evaluate(() => {
+      const q = document.querySelector('[data-filter="q"]');
+      for (const letras of ['c', 'ca', 'cas']) { q.value = letras; q.dispatchEvent(new Event('input', {bubbles: true})); }
+      history.back();
+    });
+    await page.waitForTimeout(500); await reposo(page);
+    const trasRafaga = await estado(page);
+    assert.ok([antesRafaga.url, antesRafaga.url + '&orden=' + trasRafaga.campos.find(c => c.startsWith('orden=')).slice(6)].includes(trasRafaga.url), `«Atrás» durante el tecleo no vuelve a filtrar solo: ${trasRafaga.url}`);
+    assert.ok(trasRafaga.campos.includes('q='), '«Atrás» durante el tecleo descarta lo que no se había filtrado');
     // Una fecha con el foco puesto también se deshace.
     const antesFecha = await estado(page);
     await page.evaluate(() => { const x = document.querySelector('[data-filter="desde"]'); for (let d = x.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; document.querySelector('[data-catalogue-filters]').closest('[hidden]')?.removeAttribute('hidden'); x.focus(); x.value = '2015-01-01'; x.dispatchEvent(new Event('change', {bubbles: true})); });
