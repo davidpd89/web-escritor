@@ -203,6 +203,19 @@ class RenglonesDeImprenta(unittest.TestCase):
                       'Edición ilustrada, tapa dura, papel de calidad y cinta marcapáginas', 'Autor de La', None):
             self.assertIsNone(corte.sinopsis_sin_final(texto), texto)
 
+    def test_sin_frase_completa_tampoco_queda_la_breve_con_el_mismo_trozo(self):
+        """isbn-9781105127274: quitar solo la completa dejaba la ficha con «…el enfoque de» en la breve."""
+        trozo = 'Este libro de texto presenta la materia desde el enfoque de'
+        base = {'sinopsis_completa': trozo, 'sinopsis_fuente_url': 'https://x.es/1'}
+        libro = {**base, 'sinopsis_breve': trozo, 'sinopsis_tipo': 'editorial'}
+        self.assertEqual(corte.repara_sinopsis_sin_final(libro), 1)
+        self.assertEqual(libro, {})
+        for breve, tipo in (('Un manual para empezar.', 'editorial'), (trozo, 'resumen_propio')):
+            libro = {**base, 'sinopsis_breve': breve, 'sinopsis_tipo': tipo}
+            corte.repara_sinopsis_sin_final(libro)
+            self.assertNotIn('sinopsis_completa', libro)
+            self.assertEqual(libro['sinopsis_breve'], breve)
+
     def test_versos_listas_y_parrafos_normales_quedan_igual(self):
         for texto in ('Verde que te quiero verde,\n\nverde viento, verdes ramas,\n\nel barco sobre la mar',
                       'Incluye:\n\nmapas a color\n\ntablas de conjugación\n\nsoluciones',

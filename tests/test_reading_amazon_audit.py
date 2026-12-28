@@ -607,6 +607,16 @@ class FichaDeOtraObra(unittest.TestCase):
         # Sin categorías en el libro no se puede asegurar.
         self.assertIsNone(audit.ficha_de_otra_obra(dict(self.MONTECRISTO, categorias_amazon=[]), comic))
 
+    def test_las_palabras_genericas_no_hacen_el_mismo_sello(self):
+        def mismo(suyo, leido):
+            return audit._mismo_sello({'editorial': suyo}, {'ficha': {'editorial': leido}})
+        for suyo, leido in (('Editorial Alma', 'Editorial Anagrama'), ('Ediciones Akal, S.L.', 'Ediciones Valdemar SL'),
+                            ('Alma', None), (None, None)):
+            self.assertFalse(mismo(suyo, leido), (suyo, leido))
+        for suyo, leido in (('Alma', 'Editorial Alma'), ('Norma Editorial', 'NORMA EDITORIAL, S.A.'),
+                            ('Grupo Libro', 'Grupo Libro')):
+            self.assertTrue(mismo(suyo, leido), (suyo, leido))
+
     def test_la_sinopsis_que_cita_dos_veces_otra_obra(self):
         fortunata = '«Fortunata y Jacinta» retrata el Madrid de la Restauración. En «Fortunata y Jacinta», Galdós culmina.'
         ficha = {'isbn13': '9788446018957', 'paginas': 1216, 'editorial': 'Akal'}

@@ -176,6 +176,18 @@ def detecta_sinopsis_sin_final(book):
     return sinopsis_sin_final(book.get('sinopsis_completa'))
 
 
+def descarta_completa(book):
+    """Fuera la sinopsis completa rechazada, y la breve si está igual de cortada: sola en la ficha seguiría
+    viéndose cortada y el libro no volvería a la cola de lectura."""
+    texto = book.pop('sinopsis_completa').strip()
+    breve = book.get('sinopsis_breve')
+    breve = breve.strip() if isinstance(breve, str) else ''
+    if (breve and (sinopsis_sin_final(breve) or texto.startswith(breve) and breve[-1].isalnum())
+            and book.get('sinopsis_tipo') != 'resumen_propio'):
+        for campo in CAMPOS_SINOPSIS:
+            book.pop(campo, None)
+
+
 def repara_sinopsis_sin_final(book, ctx=None):
     """Hasta la última frase completa; sin ninguna, fuera el texto: vuelve a la cola de lectura."""
     if not detecta_sinopsis_sin_final(book):
@@ -183,7 +195,7 @@ def repara_sinopsis_sin_final(book, ctx=None):
     if arreglada := recortar_a_frase(book['sinopsis_completa']):
         book['sinopsis_completa'] = arreglada
     else:
-        del book['sinopsis_completa']
+        descarta_completa(book)
     return 1
 
 
@@ -224,7 +236,7 @@ def repara_sinopsis_cortada(book, ctx=None):
         if arreglada:
             book['sinopsis_completa'] = arreglada
         else:
-            del book['sinopsis_completa']
+            descarta_completa(book)
     if solo_breve_cortada(book):
         for campo in CAMPOS_SINOPSIS:
             book.pop(campo, None)

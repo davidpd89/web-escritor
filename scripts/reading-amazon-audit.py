@@ -196,8 +196,14 @@ def otra_edicion(book, record):
     return bool(leido and book.get('isbn13') and leido != book['isbn13'])
 
 
+# «Editorial Alma» y «Editorial Anagrama» no son el mismo sello por compartir «Editorial».
+SELLO_GENERICO = frozenset('editorial editoriales edicion ediciones edicions editores editora editor editions edition '
+                           'publishing publishers publications press books book libros libro grupo group sa sl slu sau ltd inc llc del las los the and'.split())
+
+
 def _mismo_sello(book, record):
-    return bool(_palabras((record.get('ficha') or {}).get('editorial')) & _palabras(book.get('editorial')))
+    leido, propio = (_palabras(x) for x in ((record.get('ficha') or {}).get('editorial'), book.get('editorial')))
+    return bool((leido & propio) - SELLO_GENERICO or leido and leido == propio)
 
 
 def cita_otra_obra(book, texto):
