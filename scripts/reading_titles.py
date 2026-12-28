@@ -127,6 +127,29 @@ def _nombra(grupo, titulo):
     return bool(propias & set(key(titulo).split()))
 
 
+# Coletilla de escaparate tras una barra: «Jane Eyre | Charlotte Brontë | Colección Grandes Autores…», «Op pop – Libro
+# pop-up… | A partir de 3 años», «Creado para soñar | Softcover | …». Basta un tramo así para que todo lo que sigue a la
+# primera barra sea anuncio. No se toca la barra que separa obras («contiene: Odisea | Iliada»), la de una saga («Los
+# Gatos Guerreros | El augurio… 6») ni la colección que lleva el número del tomo («Colección Mundo Manganime: XXX»), que
+# dejaría varios tomos con el mismo título (28/12/2026, 256 títulos a la vista con barra).
+ESCAPARATE = re.compile(
+    r'(?:colecci[oó]n\b(?!.*(?:\d|:\s*[ivxlc]+)\s*$)|softcover\b|hardcover\b|a partir de \d|\+\s*\d+ a[nñ]os|spin-off\b|ideal para\b'
+    r'|(?:una? )?(?:libro|cuentos?|novela|gu[ií]a)\s+(?:\w+\s+)?(?:infantil|interactivo|did[aá]ctico|gr[aá]fica|ilustrad[oa]|ideal|feroz|para|sobre|de expansi[oó]n)\b)', re.I)
+VARIAS_OBRAS = re.compile(r'\b(?:contiene|pack|estuche|lata|s[uú]per humor)\b', re.I)
+COLECCION_FINAL = re.compile(r'\s*[:.]\s*colecci[oó]n$', re.I)
+
+
+def sin_escaparate(titulo):
+    """El título sin la coletilla comercial que sigue a la primera barra; igual si la barra separa obras o sagas."""
+    cabeza, barra, resto = titulo.partition(' | ')
+    if not barra or VARIAS_OBRAS.search(titulo) or cabeza.count('(') != cabeza.count(')'):
+        return titulo
+    corta = COLECCION_FINAL.sub('', cabeza).rstrip(' -–—:.,;')
+    if corta == cabeza.rstrip(' -–—:.,;') and not any(ESCAPARATE.match(t.strip()) for t in resto.split('|')):
+        return titulo
+    return corta if sum(c.isalpha() for c in corta) >= 2 else titulo
+
+
 @functools.lru_cache(maxsize=1 << 17)  # el generador lo pide 1,5 millones de veces para 28.000 títulos
 def display_title(title):
     """Título para mostrar sin las etiquetas que Amazon añade al final entre paréntesis: colección, sello o campaña
@@ -134,7 +157,7 @@ def display_title(title):
     tarjetas ni relacionados. Solo al mostrar: el dato conserva el paréntesis, que la taxonomía y los textos usan
     como señal. Se conserva el grupo con número de serie («(Pecados placenteros 2)»), salvo que lleve « | » (campaña),
     y el que continúa el título («(y otros relatos)»). Nunca deja el título vacío y siempre es un prefijo del original."""
-    out = sin_corte_de_amazon(title.strip())
+    out = sin_escaparate(sin_corte_de_amazon(title.strip()))
     sin_isbn = ISBN_FINAL.sub('', out)
     if sum(c.isalpha() for c in sin_isbn) >= 2:
         out = sin_isbn

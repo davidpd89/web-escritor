@@ -51,6 +51,27 @@ class DisplayTitleTest(unittest.TestCase):
                         '¡Entendámonos! ... ¡Divagando!'):
             self.assertEqual(display_title(intacto), intacto)
 
+    def test_quita_la_coletilla_comercial_tras_la_barra(self):
+        # 28/12/2026: 256 títulos se veían con barra; 67 eran anuncio de la editorial.
+        casos = {
+            'Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos': 'Jane Eyre',
+            'Donna Karan | Colección Leyendas de la Moda | Libro LX': 'Donna Karan',
+            'Rob&Ot 8. De excursión | Novela gráfica en letra mayúscula | A partir de 5 años': 'Rob&Ot 8. De excursión',
+            'Creado para soñar | Softcover | Created to Dream: Las 6 fases': 'Creado para soñar',
+            'Pactos familiares: COLECCIÓN | DERECHO. DEONTOLOGÍA. TECNOLOGÍA (monografico)': 'Pactos familiares',
+        }
+        for original, esperado in casos.items():
+            with self.subTest(original=original):
+                self.assertEqual(display_title(original), esperado)
+        # La barra que separa obras, sagas o tomos es parte del título.
+        for intacto in ('Pack Homero (contiene: La odisea | La Ilíada)',
+                        'Los Gatos Guerreros | El augurio de las estrellas 6 - La última esperanza',
+                        'JoJo’s Bizarre Adventure | Colección Mundo Manganime: XXX',
+                        'Henry Ford | Mi vida y mi obra: Autobiografía',
+                        'Grabada sobre metal | Incizione su metallo'):
+            with self.subTest(intacto=intacto):
+                self.assertEqual(display_title(intacto), intacto)
+
     def test_quita_grupos_anidados_y_edad_lectora(self):
         # 08/12: el paréntesis anidado y la cifra de la edad dejaban la coletilla de categoría en el H1.
         casos = {
