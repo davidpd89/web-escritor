@@ -1,0 +1,10 @@
+{
+  "id": "pagina-retirada-durante-el-montaje",
+  "clase": "catalogo",
+  "invariante": "Una página versionada que un paso del montaje retira del disco deja de ser árbol publicado para los pasos siguientes: arbol_publicado.listar la quita (git ls-files -d), sin confundirla con un checkout parcial. Antes build-site-shell la abría y se paraba todo (28/12, Bruselas, #3357).",
+  "control": [
+    "scripts/arbol_publicado.py",
+    "tests/test_arbol_publicado.py"
+  ],
+  "estado": "automatica"
+}
