@@ -1853,12 +1853,13 @@ const readingOffers = (() => {
     if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); }
   }
   const pageFromHash = raw => /^\d+$/.test(raw || '') ? Math.max(1, Math.min(100000, Number(raw))) : 1;
-  function restore() { loadState(); apply(false); }
-  function loadState() {
+  function restore(back) { loadState(back); apply(false); }
+  // «back»: al volver atrás se repone todo, también la fecha que tiene el foco (un repaso normal no la pisa mientras se escribe).
+  function loadState(back) {
     restoredHash = location.hash;
     const params = new URLSearchParams(location.hash.slice(1));
     currentPage = pageFromHash(params.get('pagina'));
-    for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); setField(f, f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v); }
+    for (const f of fields) { if (!back && f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); setField(f, f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v); }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
     // La ruta de la vista (/recomendaciones/kindle/) es su formato: la URL no lo repite en el hash.
     const pathKey = formatRoutes[''] ? modeOfPath(location.pathname) : '', [pathFacet, pathValue] = pathKey.includes(':') ? pathKey.split(':') : ['formato', pathKey];
@@ -2199,6 +2200,13 @@ const readingOffers = (() => {
       }
       run();
     }));
+    // «Desde 20 € hasta 15 €» se entiende como de 15 a 20: al salir de la casilla se ponen en orden.
+    const prices = ['precio_min', 'precio_max'].map(k => form.querySelector(`[data-filter="${k}"]`));
+    prices.forEach(f => f?.addEventListener('change', () => {
+      const [low, high] = prices.map(x => x?.value);
+      if (!low || !high || Number(low) <= Number(high)) return;
+      setField(prices[0], high); setField(prices[1], low); currentPage = 1; apply();
+    }));
     [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
     boxes.forEach(b => b.addEventListener('change', () => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
@@ -2222,7 +2230,7 @@ const readingOffers = (() => {
     window.addEventListener('hashchange', () => { if (location.hash !== restoredHash) restore(); });
     // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
     // Los pasos de la cascada (pushState con otro hash) tampoco lo lanzan en todos los motores: se compara también el hash.
-    window.addEventListener('popstate', () => { editing = null; if (location.pathname !== lastPath || location.hash !== restoredHash) restore(); });
+    window.addEventListener('popstate', () => { editing = null; if (location.pathname !== lastPath || location.hash !== restoredHash) restore(true); });
 
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-format-view]');
@@ -2254,7 +2262,11 @@ const readingOffers = (() => {
     // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
     // Con texto escrito (o en el enlace) se prepara antes el texto de búsqueda a trozos (warmSearch).
     if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) await warmSearch();
-    if (touched) { fitMode(); applyStep(); } else restore();
+    if (touched) {
+      fitMode(); applyStep();
+      // Quien empezó a escribir antes de cargar sigue en el mismo paso.
+      editing = fields.find(f => f === document.activeElement && typed(f) && f.value) || null;
+    } else restore();
   }
   setBusy('indice', false);
   setupQuiz();

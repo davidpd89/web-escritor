@@ -62,6 +62,27 @@ try {
       await page.goForward(); await reposo(page);
       assert.deepEqual(await estado(page), estados[i], `«Adelante» repone ${pasos[i - 1][0]}`);
     }
+    // Una fecha con el foco puesto también se deshace.
+    const antesFecha = await estado(page);
+    await page.evaluate(() => { const x = document.querySelector('[data-filter="desde"]'); for (let d = x.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; document.querySelector('[data-catalogue-filters]').closest('[hidden]')?.removeAttribute('hidden'); x.focus(); x.value = '2015-01-01'; x.dispatchEvent(new Event('change', {bubbles: true})); });
+    await reposo(page);
+    assert.notEqual((await estado(page)).url, antesFecha.url, 'fecha: el filtro llega a la dirección');
+    await page.goBack(); await reposo(page);
+    assert.deepEqual(await estado(page), antesFecha, '«Atrás» deshace la fecha que tiene el foco');
+    // Precio al revés (de 20 a 15): se ponen en orden al salir de la casilla.
+    if (viewport.width >= 900) {
+      await page.goto(BASE + '/recomendaciones/#precio_min=20', {waitUntil: 'load'}); await page.reload(); await listo(page);
+      await escribir('precio_max', '15'); await page.keyboard.press('Tab'); await reposo(page);
+      const campos = (await estado(page)).campos;
+      assert.ok(campos.includes('precio_min=15') && campos.includes('precio_max=20'), 'precio al revés: se ordena');
+      // Escribir desde antes de que cargue el catálogo: un solo paso.
+      await page.goto(BASE + '/recomendaciones/', {waitUntil: 'commit'});
+      const q = page.locator('[data-filter="q"]'); await q.waitFor(); await q.click();
+      const pasosAntes = await page.evaluate(() => history.length);
+      await page.keyboard.type('ca'); await listo(page); await reposo(page); await page.keyboard.type('sa', {delay: 60}); await reposo(page);
+      assert.equal(await q.inputValue(), 'casa');
+      assert.ok(await page.evaluate(() => history.length) - pasosAntes <= 1, 'escribir mientras carga: un solo paso');
+    }
     assert.deepEqual(errores, [], 'Sin errores de página');
     await context.close();
     console.log(`PASS ${viewport.width}px: ${pasos.length} pasos atrás y adelante`);
