@@ -1,0 +1,44 @@
+"""Comillas de Windows, frases pegadas y espacios convertidos en «á»: se deshacen al entrar y en cada carga (28/12/2026)."""
+import sys
+import unittest
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_normalizar  # noqa: E402
+from reading_signos import reparar_signos  # noqa: E402
+
+ROTOS = {
+    'curso sobre la \x93muerte de la fotografía\x94, 1943 \x96 2024': 'curso sobre la “muerte de la fotografía”, 1943 – 2024',
+    'Tyler O\x92Neil': 'Tyler O’Neil',
+    'oscuras cavernas\x8a un mundo': 'oscuras cavernas… un mundo',
+    'los minerales.Los metales': 'los minerales. Los metales',
+    'su vida?¿Quieres descubrirlo': 'su vida? ¿Quieres descubrirlo',
+    'vuelva a empezar».Todo sigue': 'vuelva a empezar». Todo sigue',
+    'enáTambién esto pasaráádesatará': 'en También esto pasará desatará',
+    'de Latinoamérica.áá«Cees': 'de Latinoamérica. «Cees',
+}
+SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
+         'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana')
+
+
+class SignosDeFuenteTest(unittest.TestCase):
+    def test_cada_clase_se_deshace_y_no_vuelve_a_cambiar(self):
+        for roto, bien in ROTOS.items():
+            with self.subTest(roto=ascii(roto)):
+                self.assertEqual(reparar_signos(roto), bien)
+                self.assertEqual(reparar_signos(bien), bien)
+
+    def test_lo_que_ya_esta_bien_no_se_toca(self):
+        for texto in SANOS:
+            with self.subTest(texto=texto):
+                self.assertEqual(reparar_signos(texto), texto)
+
+    def test_la_entrada_lo_aplica_a_titulo_y_sinopsis(self):
+        libro = {'titulo': 'Feria de monstruos.Cuando el circo', 'sinopsis_completa': 'Uno de tantos.Dos \x93casi\x94 iguales.\nTercera línea.'}
+        reading_normalizar.normalizar([libro])
+        self.assertEqual(libro['titulo'], 'Feria de monstruos. Cuando el circo')
+        self.assertEqual(libro['sinopsis_completa'], 'Uno de tantos. Dos “casi” iguales.\nTercera línea.')
+        self.assertEqual(reading_normalizar.normalizar([libro]), 0)
+
+
+if __name__ == '__main__':
+    unittest.main()

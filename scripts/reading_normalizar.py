@@ -14,6 +14,7 @@ import unicodedata
 from datetime import date
 
 from reading_intake_core import Y_EN_NOMBRE, clean_author, clean_title, split_authors, strip_shouting
+from reading_signos import reparar_signos
 from reading_titles import fix_mojibake
 
 LIGADURAS = {0xFB00: 'ff', 0xFB01: 'fi', 0xFB02: 'fl', 0xFB03: 'ffi', 0xFB04: 'ffl', 0xFB05: 'st', 0xFB06: 'st'}
@@ -51,6 +52,7 @@ def texto_plano(value, parrafos=False):
         value = ETIQUETA.sub(' ', value).translate(ANGULOS)
     value = SUSTITUTO.sub('', value)
     value = fix_mojibake(unicodedata.normalize('NFC', value.translate(LIGADURAS).translate(INVISIBLES)))
+    value = reparar_signos(value)
     if parrafos:
         return '\n'.join(clean_title(linea) for linea in value.split('\n')).strip('\n ')
     return clean_title(value)
