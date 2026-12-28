@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asesinato en el Orient Express interesa a lectores que buscan una publicación antigua de Agatha Christie. El ejemplar de RBA Libros está fechado en 2010 y contiene 199 páginas, principalmente en español. Presenta una ilustración en blanco y negro en la cubierta y un estado de conservación descrito como bueno.",
+      "texto": "Hércules Poirot protagoniza este misterio ferroviario de Agatha Christie, dirigido a lectores del enigma detectivesco. Asesinato en el Orient Express pertenece a sus investigaciones y plantea una lectura centrada en el esclarecimiento de un crimen. La novela se presenta en una edición española de RBA Libros.",
       "evidencias": [
+        "titulo",
+        "saga_amazon",
+        "genero_amazon",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "autores",
-        "editorial"
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La pertenencia de Asesinato en el Orient Express a la serie Hercule Poirot sitúa la investigación detectivesca en el centro de la lectura. La obra corresponde al misterio criminal internacional, con el detective como figura que articula el esclarecimiento del caso. Su planteamiento es el de una novela individual, no una colección de investigaciones independientes.",
+      "texto": "El Orient Express proporciona el escenario ferroviario de esta novela criminal vinculada a Hércules Poirot. El interés se concentra en la investigación detectivesca, dentro de la tradición de misterio internacional de Agatha Christie. La obra pertenece a una serie protagonizada por el mismo investigador, sin requerir aquí una estructura de relatos independientes.",
       "evidencias": [
+        "titulo",
         "saga_amazon",
         "genero_amazon",
-        "titulo"
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los trabajos de Hércules reúne doce relatos protagonizados por Poirot, mientras Parker Pyne investiga ofrece otros doce casos de un investigador distinto. Asesinato en el Orient Express se presenta como una novela individual en una edición de 2010. Su ejemplar incluye una ilustración en blanco y negro en la cubierta.",
+      "texto": "Los trabajos de Hércules reúne doce casos breves de Poirot, mientras Asesinato en el Orient Express presenta una investigación en forma de novela. El enigmático míster Quin también ofrece doce relatos detectivescos, pero cambia de protagonista. La diferencia principal está entre seguir un único misterio y leer una sucesión de casos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "titulo",
+        "saga_amazon",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788408325680",
-        "isbn-9788408318132"
+        "isbn-9788408331520",
+        "isbn-9788408325680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a7078d61112ac768",
+  "fuente_hash": "5ae07ab41aa174d0",
   "origen": "copilot-web"
 }

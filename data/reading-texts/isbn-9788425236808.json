@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "François Cheng firma Mirar Y Pensar La Belleza, un texto breve centrado en la belleza desde la filosofía y el arte. Sus 80 páginas lo sitúan como lectura de ensayo, no como tratado extenso de historia del arte.",
+      "texto": "Encaja con quienes buscan estética comparada en formato breve: 80 páginas reúnen dos reflexiones de François Cheng. La traducción de Cristina Martínez Zélich preserva el cruce entre filosofía y arte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo enlaza belleza y bondad desde la pintura china, la noción de santidad y las virtudes asociadas a la naturaleza. Con colaboración de Xavier Antich i Valero en la edición, defiende una mirada moral sobre lo sensible.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía) comparte el cruce entre arte y pensamiento filosófico. Frente a ese volumen de Varios autores, Mirar Y Pensar La Belleza lleva una sola firma, François Cheng, y se concentra en la belleza.",
+      "texto": "Con Alfabeto natural comparte la meditación estética ligada al paisaje, pero aquí el arco cruza explícitamente Oriente y Occidente. Frente a El oscuro mito del arte, rehúye la polémica disciplinar para ofrecer una ética contemplativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425454257"
+        "isbn-9791399263213",
+        "isbn-9788478486656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d6106fd479e64f1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "c43ca72aa6a2e336",
+  "origen": "gemini-web"
 }

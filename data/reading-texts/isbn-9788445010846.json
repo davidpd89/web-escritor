@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, quien sigue a Drizzt empieza Transiciones con una paz inquietante. Los enanos de Mithril Hall conviven con los orcos del Reino de Muchas Flechas, unidos bajo el rey Obould.",
+      "texto": "Desde 14 años, encaja con lectores de fantasía que prefieren negociaciones armadas y dilemas de posguerra. Bruenor y Drizzt Do'Urden miden una tregua inestable entre Mithril Hall y el Reino de Muchas Flechas.",
       "evidencias": [
         "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada a partir de los 14 años en sus 480 páginas, esta apertura de Transiciones trata las secuelas de un conflicto devastador entre los enanos de Mithril Hall y los orcos del Reino de Muchas Flechas. La desconfianza entre las facciones y las luchas internas pesan más que el heroísmo sin matices.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Las tribus orcas, acostumbradas al conflicto permanente, empiezan a enfrentarse entre sí desde los 14 años. Lo delicado es imponer una paz perdurable en la Columna del Mundo tras una guerra que casi destruye a los enanos.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Bruenor y los enanos quieren poner fin a la guerra, pero harán falta algo más que espadas y hachas. Incluso Drizzt Do'Urden tendrá que aprender a ver su mundo bajo una luz diferente ante los orcos.",
+      "texto": "Las disputas internas entre orcos y el esfuerzo por sostener la paz exigen recursos políticos además del acero. Traducida por Emma Fondevila, abre el ciclo con un giro de perspectiva para sus veteranos.",
       "evidencias": [
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Espadas del Cazador nº 01/03 Los mil orcos: 1 (D&D Reinos Olvidados) sigue la leyenda de Drizzt en plena invasión orca. El rey Orco cambia la invasión por una paz frágil entre Mithril Hall y Muchas Flechas.",
+      "texto": "A diferencia de Las Espadas del Cazador nº 02/03 Los senderos de la muerte, este arranque aborda las consecuencias diplomáticas de la contienda. Con Las Espadas del Cazador nº 03/03 Las Dos Espadas contrasta por apostar por la contención frente al asedio total.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445010983"
+        "isbn-9788445010976",
+        "isbn-9788445010990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "50982b0d98e21e77",
-  "origen": "meta-web"
+  "fuente_hash": "fdf45263a320a1a0",
+  "origen": "gemini-web"
 }

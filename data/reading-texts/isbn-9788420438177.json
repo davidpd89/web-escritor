@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noventa y un capítulos breves más un epílogo recorren España hasta el final de la Transición. Conviene a quien prefiere una mirada personal y ácida antes que un manual neutro de historia.",
+      "texto": "Lectores que buscan un repaso histórico sin solemnidad académica hallan en la obra de Arturo Pérez-Reverte 91 capítulos y un epílogo. Alfaguara condensa en 256 páginas su lectura personal del pasado nacional.",
       "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta entrega en tapa dura de Alfaguara reúne el recorrido completo hasta el cierre de la Transición en un volumen compacto. Su rasgo distintivo es el tono de columnista más que el aparato crítico.",
+      "evidencias": [
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Los orígenes y los grandes acontecimientos hasta la Transición se cuentan desde la subjetividad declarada del autor. Lecturas, experiencia y sentido común sostienen un tono divertido y poco ortodoxo, más de interpretación que de síntesis académica.",
+      "texto": "La obra relee los episodios fundacionales y las tensiones políticas con su ironía y su escepticismo declarados. Funciona como un panorama de carácter antes que como un manual cronológico exhaustivo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enviado Especial ayuda a comprender esa misma mirada literaria desde textos de corresponsal, no desde un recorrido cronológico. Cabo Trafalgar se concentra en un solo combate naval de 1805, frente a este panorama de siglos en capítulos cortos.",
+      "texto": "Comparte el pulso de reportero de Enviado Especial / Special Correspondent, pero amplía el foco de la crónica puntual a varios siglos. Frente a Cabo Trafalgar, renuncia a un solo combate para abarcar el conjunto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786073875196",
         "isbn-9788420467177",
         "isbn-9788420470078"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: empieza con una fórmula gastada («La edición en»): abre con el dato propio de este libro",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "75297f428e38aaa7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Reina del Sur (Best Seller | Ficción) alcanza las 544 páginas y reúne misterio, narrativa contemporánea y aventuras en Penguin Bolsillo. Encaja con quien busca una lectura extensa de Arturo Pérez-Reverte con disponibilidad en Tapa blanda, Kindle y Audiolibro desde el 2015-05-21.",
+      "texto": "Thriller de 544 páginas para los lectores de novela negra que buscan ascensos duros, lealtades fracturadas y contrabando. Arturo Pérez-Reverte despliega una trama de supervivencia y cálculo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
         "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La amenaza constante y la traición articulan un relato de largo aliento sobre el precio del poder. El conflicto enfrenta el instinto de conservación de la protagonista con un entorno donde cada alianza es reversible.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El club Dumas (Best Seller | Ficción), de Arturo Pérez-Reverte, comparte el sello Penguin Bolsillo y el cruce con el misterio, mientras La Reina del Sur (Best Seller | Ficción) alcanza 544 páginas y suma Audiolibro. Con respecto a La tabla de Flandes (Best Seller | Ficción), de Arturo Pérez-Reverte, mantiene el catálogo de afines de este autor en narrativa contemporánea.",
+      "texto": "Con Trilogía de Falcó comparte el pulso de violencia, cálculo y supervivencia en la narrativa de Arturo Pérez-Reverte. Difiere de La tabla de Flandes al trocar el enigma artístico y retrospectivo por una crónica criminal abierta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490628348",
-        "isbn-9788466357869"
+        "isbn-9788466357869",
+        "isbn-9788466353922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cc2e1df4867a261",
+  "encargo": 2,
+  "fuente_hash": "75c2af0f23a487a7",
   "origen": "gemini-web"
 }

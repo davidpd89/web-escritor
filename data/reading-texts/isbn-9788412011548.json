@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las 320 páginas de Días Ajenos: Otoño · Invierno corresponden a una obra de Bob Pop que Somos Libros sitúa entre el ensayo y la narrativa contemporánea. El título delimita su referencia estacional al otoño y el invierno, dentro de una línea que también cuenta con un volumen dedicado a primavera y verano.",
+      "texto": "La segunda parte de Días Ajenos se dirige a lectores interesados en formas poco convencionales de escritura autobiográfica. Bob Pop reconstruye su experiencia cotidiana mediante textos de otros diaristas, estableciendo conexiones entre sus lecturas y sus propios recuerdos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La identidad personal se construye mediante un diálogo entre la memoria individual y la escritura de otros autores. Los diarios de figuras como Alejandra Pizarnik, Franz Kafka y Susan Sontag proporcionan materiales para interpretar las experiencias del propio escritor.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Días Ajenos: Primavera · Verano comparte autor y denominación con Días Ajenos: Otoño · Invierno, de Bob Pop. Los títulos diferencian sus referencias estacionales, mientras que el volumen de otoño e invierno consta de 320 páginas y Somos Libros lo clasifica entre el ensayo y la narrativa contemporánea. La comparación se apoya en esa relación editorial, sin establecer un orden de lectura obligatorio.",
+      "texto": "Días Ajenos: Primavera · Verano contiene la primera mitad del proyecto autobiográfico elaborado mediante diarios ajenos. Días simétricos conserva el interés por la escritura cotidiana, pero presenta una aproximación más personal frente al procedimiento de composición literaria compartida de este volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412011562"
+        "isbn-9788412011562",
+        "isbn-9788420455426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f02b94f9489b61a",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "c46fe47088f15d27",
+  "origen": "chatgpt-web"
 }

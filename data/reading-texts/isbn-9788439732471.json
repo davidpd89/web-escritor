@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a los lectores que quieran entrar en la saga de los Buendía-Iguarán en una edición para guardar. Milagros, obsesiones, tragedias, incestos y rebeldías recorren sus 400 páginas.",
+      "texto": "Recomendable para quienes releen la saga de los Buendía-Iguarán en un formato conmemorativo. Gabriel García Márquez entrelaza milagros, obsesiones y ciclos repetidos a lo largo de generaciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La aventura fabulosa de una familia representa a la vez el mito y la historia, la tragedia y el amor. Fantasías, adulterios, descubrimientos y condenas se suceden como un mundo entero en miniatura.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "El 50 aniversario de su publicación trae ilustraciones inéditas de Luisa Rivera y una tipografía creada por Gonzalo García Barcha. Random House la edita en tapa dura como edición conmemorativa.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula crónica doméstica, mito y decadencia colectiva sin un protagonista único, siguiendo los milagros, rebeldías y condenas de los Buendía-Iguarán. Sus 400 páginas condensan el recorrido familiar con densidad simbólica.",
       "evidencias": [
         "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Lanzada en tapa dura por Random House por el 50 aniversario, suma ilustraciones de Luisa Rivera y tipografía de Gonzalo García Barcha. Prioriza el cuidado gráfico sobre el bolsillo.",
+      "evidencias": [
+        "edicion",
         "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amor en los tiempos del cólera, también ilustrado por Luisa Rivera, concentra la espera en Fermina Daza y Florentino Ariza durante medio siglo. El coronel no tiene quien le escriba la reduce a 128 páginas y una carta oficial.",
+      "texto": "Frente a El amor en los tiempos del cólera, centrado en un cortejo de décadas, aquí el foco abarca varias estirpes. Con Dos soledades no comparte ficción, pero sí el taller literario del boom.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788439735427",
-        "isbn-9788439740728"
+        "isbn-9788420454160"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b5e069673b8bd0e2",
-  "origen": "meta-web"
+  "fuente_hash": "144b4a3c7378fa64",
+  "origen": "gemini-web"
 }

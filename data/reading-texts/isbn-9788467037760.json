@@ -4,36 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doble volumen teatral de 240 páginas en Austral Editorial para quien busca el ingenio escénico de Oscar Wilde en tapa blanda. Junta La importancia de llamarse Ernesto y El abanico de lady Windermere con traducción de Ricardo Baeza.",
+      "texto": "Esta edición doble de 240 páginas en Austral Editorial sirve a los lectores interesados en cómo Wilde renovó el teatro inglés decimonónico. Enfrenta la farsa verbal con el melodrama de costumbres.",
       "evidencias": [
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "formatos_disponibles",
-        "traduccion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reelabora el melodrama y la comedia clásica inglesa para reírse de las convenciones victorianas sin perder al público. El enfoque privilegia el réplica a réplica sobre la intriga, con traducción de Ricardo Baeza en Austral Editorial. En 240 páginas en tapa blanda, el volumen refleja la tensión entre el dandismo de Oscar Wilde y la moral dominante de su época.",
+      "texto": "Examina la hipocresía social, el escándalo público y la distancia entre reputación y conducta. El enfoque utiliza el epigrama y la parodia para elevar convenciones teatrales previas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La importancia de llamarse Ernesto en edición individual, suma una segunda pieza para comparar su evolución dramática. Con La importancia de llamarse Ernesto (Ed. Integra) cambia el volumen doble por una edición centrada en una sola farsa.",
+      "texto": "Frente a El abanico de Lady Windermere; La importancia de llamarse Ernest, aquí se propone un cotejo directo de ambas piezas en traducción de Ricardo Baeza. Con La importancia de llamarse Ernesto amplía el registro hacia el conflicto moral de la otra comedia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
+        "isbn-9788437620596",
         "isbn-9788411488570",
         "isbn-9788417244460"
       ]
@@ -42,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8c0fb3471163ee46",
+  "fuente_hash": "be61144b58dd8b47",
   "origen": "gemini-web"
 }

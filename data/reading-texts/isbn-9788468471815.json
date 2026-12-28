@@ -1,24 +1,34 @@
 {
   "id": "isbn-9788468471815",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enfrentamiento contra Ener domina el tomo 30 de One Piece, con la supervivencia de los habitantes del cielo en juego. Interesa a quienes siguen las batallas de Luffy contra enemigos de poderes extraordinarios. Los demás combatientes van cayendo mientras el protagonista parece conservar una posibilidad de victoria.",
+      "texto": "Un simple chico contra todo un dios conviene a lectores de la serie desde los 9 años. Ener quiere acabar con los habitantes del cielo y navegar hasta la tierra sin límite, y solo Luffy parece capaz.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los guerreros que caen uno tras otro ocupan 208 páginas de manga shonen desde los 9 años, solo en tapa blanda. El combate desigual contra Ener sostiene el tomo dentro de la búsqueda del tesoro.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 031 continúa la amenaza de Ener cuando Luffy queda fuera de combate y la campana del Dorado adquiere importancia. El Capricho desarrolla la fase anterior, centrada en los enfrentamientos contra el adversario. One Piece nº 010 también muestra a la tripulación preparándose para combatir, pero pertenece a otro conflicto.",
+      "texto": "One Piece nº 031 deja a Luffy fuera de combate y pone la última esperanza en hacer sonar la campana del Dorado. Este tomo anterior desvela los planes de Ener contra los habitantes del cielo y muestra a los guerreros cayendo uno tras otro.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471617",
         "isbn-9788468471822"
       ]
     }
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1d26bc6ce157e69c",
-  "origen": "copilot-web"
+  "fuente_hash": "e523444e220e0111",
+  "origen": "meta-web"
 }

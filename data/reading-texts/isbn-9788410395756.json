@@ -4,49 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes a partir de 16 años que buscan dramas íntimos sobre identidad conectan con Sigue mi voz. Klara encuentra refugio en un espacio radiofónico mientras lidia con su autoestima y su salud anímica.",
+      "texto": "Desde los 16 años, Sigue mi voz propone un romance construido a través de la escucha y la confianza. Interesa a lectores de historias sentimentales donde la recuperación personal tiene tanto peso como el enamoramiento. Klara desarrolla sentimientos por alguien cuya voz conoce gracias a un programa de radio.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon",
-        "mas_vendidos_amazon"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 16 años, la historia de Klara trata cuestiones de autoestima y salud mental dentro de una relación romántica. La superación de dificultades personales ocupa un lugar importante en el relato. Son asuntos que pueden resultar sensibles para lectores que estén atravesando problemas similares.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La premisa plantea un afecto construido únicamente a través de la voz de un locutor. El conflicto gira en torno a reconstruir la confianza propia sin depender de una presencia física.",
+      "texto": "La relación de Klara con su programa favorito de radio plantea una forma de enamoramiento sin contacto visual previo. La novela utiliza esa conexión para explorar la aceptación personal y la posibilidad de recuperar actividades que se habían abandonado. El conflicto sentimental avanza junto al trabajo de la protagonista sobre su propia autoestima.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Destaca por sus cantos pintados en tapa blanda dentro del sello Montena. A diferencia de otros tirajes de la autora, prioriza el acabado físico de colección sobre el reclamo de campaña.",
+      "texto": "Sigue mi voz incorpora cantos pintados en esta edición especial de Montena, publicada en septiembre de 2025. El elemento distintivo es el acabado exterior del volumen, que acompaña una historia sobre Klara y su vínculo con una voz de radio. La novela mantiene su orientación hacia lectores a partir de los 16 años.",
       "evidencias": [
+        "titulo",
         "edicion",
-        "editorial",
-        "afines_catalogo"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A través de mi ventana, sustituye el vecindario y el choque familiar por la intimidad de la escucha diaria. Con A través de ti comparte el tono juvenil, pero prescinde del entramado de saga.",
+      "texto": "A través de mi ventana también presenta un enamoramiento juvenil, pero parte de la atracción de Raquel por su vecino Ares. Sigue mi voz construye la conexión sentimental mediante un programa de radio y concede especial importancia a la salud mental. A través de ti continúa el universo de los Hidalgo con conflictos ligados a la convivencia y las apariencias.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418483509",
-        "isbn-9788419366078"
+        "isbn-9788419366078",
+        "isbn-9791387871680"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_sensibilidad: «Quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: edad_y_sensibilidad"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "f14c57f83c081a58",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

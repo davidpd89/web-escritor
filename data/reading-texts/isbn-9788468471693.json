@@ -1,24 +1,33 @@
 {
   "id": "isbn-9788468471693",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viaje de Nanohana a Yuba traslada la aventura de Luffy desde el puerto hasta el desierto. Interesa a quienes siguen los esfuerzos de Bibi por impedir los planes de Cocodrilo. La huida del capitán Smoker conduce a la tripulación hacia una ciudad donde se concentran las fuerzas rebeldes.",
+      "texto": "Cambiar los peligros del mar por los del desierto conviene a lectores desde los 9 años. Para escapar del capitán Smoker dejan Nanohana y Bibi los conduce a Yuba, donde están las fuerzas rebeldes.",
       "evidencias": [
         "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 224 páginas desde los 9 años, en tapa blanda o Kindle, el tomo supera en extensión a varios vecinos. Bibi quiere detener los planes de Cocodrilo y la tierra firme trae problemas propios.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 019 continúa el conflicto cuando el rey descubre las maniobras de Cocodrilo y las fuerzas rivales están próximas al combate. Ace en escena presenta el desplazamiento previo hacia Yuba. One Piece nº 021 desarrolla las consecuencias posteriores, con enfrentamientos contra Baroque Works y una rebelión que ya ha estallado.",
+      "texto": "One Piece nº 021 ya muestra a Luffy derrotado, a Bibi sin detener a los rebeldes y el choque con las fuerzas reales, con Plutón desvelado. Aquí la banda aún viaja de Nanohana a Yuba huyendo del capitán Smoker, cambiando los peligros del mar por los del desierto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471709",
         "isbn-9788468471723"
       ]
     }
@@ -26,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d2895d416d82dac0",
-  "origen": "copilot-web"
+  "fuente_hash": "8567183bc08f1ed9",
+  "origen": "meta-web"
 }

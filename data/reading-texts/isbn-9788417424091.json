@@ -3,35 +3,41 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de 7 años, esta aventura ocupa 160 páginas y combina humor, amistad y una misión fantástica en el mundo de Ur. Es el tercer libro de Rexcatadores y está disponible en tapa blanda y Kindle, con una narración pensada para lectores infantiles.",
+      "modulo": "para_quien",
+      "texto": "A partir de los 7 años, El palacio submarino continúa Rexcatadores con su tercera aventura fantástica. Interesa a niños que siguen las misiones de Max, Rex y sus compañeros. El grupo debe recuperar un arma peligrosa en Ur y enfrentarse a la Bruja del Mar, cuya relación familiar con Pía complica la misión.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
         "saga_amazon",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años, sus 160 páginas desarrollan una aventura de grupo con magia, humor y una amenaza contra el reino de Ur. La narración combina personajes recurrentes con un conflicto concreto: impedir que un arma permita dominar a sus habitantes. Se presenta en tapa blanda y forma parte de una serie de cuatro entregas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de Punta Escondida inicia Rexcatadores y presenta el encuentro de Max con sus abuelos, Pía y Rex durante unas vacaciones inesperadas. El palacio submarino continúa aquella serie con los personajes ya reunidos y sustituye el descubrimiento de un entorno insólito por una misión para recuperar un arma peligrosa.",
+      "texto": "El misterio de Punta Escondida presenta el comienzo de Rexcatadores y combina humor con aventuras fantásticas. El palacio submarino continúa la serie mediante una misión para recuperar un arma y proteger Ur. Amanda Black 2 - El amuleto perdido también pertenece a una colección infantil de misterios, pero sigue a otra protagonista.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416712649"
+        "isbn-9788416712649",
+        "isbn-9788418054327"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8ad80d7c9a67f9c0",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

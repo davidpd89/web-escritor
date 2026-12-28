@@ -1,24 +1,34 @@
 {
   "id": "isbn-9788468471822",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La campana del Dorado concentra la esperanza de detener a Ener en el tomo 31 de One Piece. Interesa a quienes siguen el desenlace del conflicto y el pasado de los descendientes de Calgara. La ausencia de Luffy en el combate aumenta la importancia de encontrar otra forma de impedir la destrucción.",
+      "texto": "Luffy fuera de combate frente al dios Ener conviene a lectores de la serie desde los 9 años. La última esperanza está en la campana del Dorado y en desbloquear la memoria de los descendientes de Calgara.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Hacer sonar la campana ocupa 208 páginas de manga shonen desde los 9 años, solo en tapa blanda. Los planes de destrucción de Ener sostienen un tomo de esperanza dentro de la búsqueda del tesoro.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 017 también presenta una alianza de personajes contra un enemigo poderoso, el rey Wapol, aunque sitúa el conflicto en la isla de Tambor. Aquí estoy concentra la amenaza en Ener y la campana del Dorado. One Piece nº 011 pertenece a una fase anterior de la trayectoria de Luffy.",
+      "texto": "One Piece nº 017 une a Luffy y la banda con Chopper contra Chessmarimo y el Rey Wapol, regresado a la isla de Tambor. Aquí el rival es el dios Ener, Luffy está fuera de combate y la salida pasa por la campana del Dorado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471624",
         "isbn-9788468471686"
       ]
     }
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "72a78646638b007a",
-  "origen": "copilot-web"
+  "fuente_hash": "38f35d97eeb683e6",
+  "origen": "meta-web"
 }

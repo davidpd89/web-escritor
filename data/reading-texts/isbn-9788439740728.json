@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a los lectores que quieran un García Márquez breve y despojado, en 128 páginas ilustradas. Un viejo coronel espera cada viernes la carta que reconozca los derechos por sus servicios.",
+      "texto": "Interesa a lectores de prosa contenida que buscan una edición ilustrada de Gabriel García Márquez. La novela sigue la espera semanal de un coronel retirado ante el silencio oficial de la patria.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una historia de injusticia y violencia contada con economía expresiva, tras el barroquismo de La hojarasca. La patria permanece muda mientras el coronel acude al puerto a esperar respuesta.",
+      "texto": "Plantea una economía expresiva austera frente al barroquismo de La hojarasca, sostenida en el desgaste cotidiano de un coronel que acude cada viernes al puerto. Sus 128 páginas concentran la tensión entre miseria, violencia y orgullo sin digresiones.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Luisa Rivera ilustra esta edición en tapa dura de Random House por el 40.º aniversario del Nobel de García Márquez. La novela fue escrita en París a mediados de los cincuenta y rechazada por varios editores.",
+      "texto": "Publicada en tapa dura por Random House con motivo del 40.º aniversario del Nobel, incorpora dibujos de Luisa Rivera y también se ofrece en Kindle. Actualiza el formato de la novela sin alterar su brevedad.",
       "evidencias": [
-        "autores",
         "edicion",
         "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amor en los tiempos del cólera, también ilustrado por Luisa Rivera, cambia la espera del coronel por un amor no correspondido durante medio siglo. Cien años de soledad amplía la escala a la saga de los Buendía-Iguarán.",
+      "texto": "Frente a El amor en los tiempos del cólera, desplegado en medio siglo de exuberancia tropical, aquí manda la sequedad del puerto. Con Cien años de soledad comparte ilustradora, pero sin saga familiar.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788439735427",
@@ -44,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2f01636ee7c3b49f",
-  "origen": "meta-web"
+  "fuente_hash": "283e2d1fa31842d1",
+  "origen": "gemini-web"
 }

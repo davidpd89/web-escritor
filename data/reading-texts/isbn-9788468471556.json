@@ -1,32 +1,42 @@
 {
   "id": "isbn-9788468471556",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El engaño del capitán Kuro contra Kaya desencadena el conflicto del tomo 4 de One Piece. Interesa a quienes siguen las primeras alianzas de Luffy y la defensa de sus amigos. El supuesto mayordomo prepara un ataque para quedarse con la fortuna de la joven.",
+      "texto": "A partir de 9 años, este cuarto tomo sirve para ver a la banda plantar cara al Capitán Kuro en la aldea. Kuro se ha hecho pasar por mayordomo de Kaya para atacar el pueblo y heredar su fortuna, y Luffy, Zoro y Nami ayudan a Usuff porque saben lo que siente por ella.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "saga_amazon",
-        "afines_catalogo"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 9 años como referencia, sus 208 páginas cuentan un engaño doméstico que acaba en guerra pirata. La edición en tapa blanda y Kindle presenta el arco del Capitán Kuro en un solo tomo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 02 (3 en 1) recopila aventuras de la formación inicial de la tripulación. Luna creciente desarrolla una amenaza concreta contra Kaya y su herencia. One Piece nº 009 presenta otro conflicto de protección, cuando Luffy se enfrenta a Arlong por los problemas de Nami.",
+      "texto": "One Piece nº 009 Lágrimas lleva a Luffy a una isla de hombres-pez, lejos de la aldea de Kaya. One Piece nº 039 La disputa cambia el villano infiltrado por el CP9 y el secreto de Plutón.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411406727",
-        "isbn-9788468471600"
+        "isbn-9788468471600",
+        "isbn-9788468471907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5864112cc08c9fa3",
-  "origen": "copilot-web"
+  "fuente_hash": "25771de2cd100bd9",
+  "origen": "meta-web"
 }

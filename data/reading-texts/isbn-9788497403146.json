@@ -1,33 +1,44 @@
 {
   "id": "isbn-9788497403146",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 9 a 12 años, encaja con lectores que siguen la travesía de Ulises por el Mediterráneo con apoyo gráfico. La firma de Javier Almodóvar García y las láminas de Cristina Blanch acompañan el poema.",
+      "texto": "El regreso a Ítaca diez años después de Troya conviene a lectores de 9 a 12 años. Ulises cruza el Mediterráneo hacia Penélope y Telémaco mientras los pretendientes saquean el palacio esperando nuevo marido.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "otros_papeles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 128 páginas en tapa blanda encajan de 9 a 12 años, adaptadas por Javier Almodóvar García e ilustradas por Cristina Blanch. Tempestades, sirenas, Escila, Caribdis y Polifemo marcan el viaje.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Odisea: 1 (Mini Clásicos) comprime el argumento en un álbum de 24 páginas, mientras esta edición de Castalia Ediciones alcanza 128 páginas con mayor detalle. Odisea (GRANDES OBRAS CLÁSICAS) apunta a un recorrido clásico más amplio.",
+      "texto": "Leo solito la Odisea presenta los clásicos como una lectura divertida para los más pequeños de la casa. Esta edición, pensada para lectores de 9 a 12 años, cuenta el regreso de Ulises a Ítaca con el texto adaptado por Javier Almodóvar García y las ilustraciones de Cristina Blanch.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9788408055808",
-        "isbn-9788498459036"
+        "isbn-9788469646137",
+        "isbn-9788498253351"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "44d15321021149e8",
-  "origen": "gemini-web"
+  "fuente_hash": "fb4177b69474da41",
+  "origen": "meta-web"
 }

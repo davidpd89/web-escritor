@@ -1,43 +1,51 @@
 {
   "id": "isbn-9788421686720",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Astérix gladiador interesa a lectores de 8 a 10 años que disfrutan de los cómics clásicos de aventuras y humor. Forma parte de la serie Astérix, creada por Albert Uderzo y René Goscinny. La presentación restaurada y ampliada facilita apreciar los dibujos y seguir las peripecias del protagonista y sus compañeros.",
+      "texto": "De 8 a 10 años, el álbum clásico de Astérix gladiador conviene a quien colecciona la Gran Colección. El pequeño guerrero galo vuelve con sus amigos y enemigos en versión más grande y restaurada.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Astérix gladiador se presenta dentro de La Gran Colección, con páginas de mayor tamaño, dibujos restaurados y colores revisados. La traducción es de Víctor Mora. El volumen incorpora al final materiales relacionados con la historia editorial del álbum, incluidas planchas originales y reproducciones de publicaciones de otros países.",
+      "texto": "Las traducciones revisadas y unos colores e imágenes más nítidos distinguen esta versión más grande y restaurada del álbum clásico. Al final se añaden curiosidades para los fans, con planchas en su color original o en blanco y negro y muestras de cómo se editó en otros países.",
       "evidencias": [
         "sinopsis_editorial",
-        "traduccion",
-        "formatos_disponibles"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 64 páginas en tapa dura o Kindle se indican de 8 a 10 años para el álbum de gladiador. El tamaño mayor y las páginas finales de curiosidades lo orientan también a fans que coleccionan.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los godos y La hoz de oro pertenecen a la misma serie que Astérix gladiador. Los tres comparten el humor y las aventuras del guerrero galo, pero cada álbum constituye una entrega diferente. Sus versiones de La Gran Colección mantienen el formato ampliado, la restauración gráfica y los materiales editoriales complementarios.",
+      "texto": "Astérix y los godos comparte la Gran Colección restaurada y más grande del pequeño guerrero galo. Astérix gladiador cambia el frente a la arena, con las mismas planchas y curiosidades finales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "saga_amazon"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788421686713",
-        "isbn-9788421686706"
+        "isbn-9788421686713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7b5c0d4216f77a36",
-  "origen": "copilot-web"
+  "fuente_hash": "671ee3d686e588ac",
+  "origen": "meta-web"
 }

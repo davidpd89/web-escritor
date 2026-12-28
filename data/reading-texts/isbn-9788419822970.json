@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Convoca a los lectores de comedia romántica universitaria que disfrutan del choque entre sus departamentos y las dobles identidades. Elsie Hannaway y Jack Smith sostienen sus 480 páginas en la traducción de Nerea Gilabert Giménez.",
+      "texto": "La teoría del amor combina una comedia romántica con la rivalidad entre físicos teóricos y experimentales. Interesa a lectores de romances adultos ambientados en el mundo universitario. Elsie Hannaway alterna la docencia precaria con trabajos como pareja fingida, hasta que Jack Smith amenaza sus aspiraciones profesionales.",
       "evidencias": [
-        "numero_paginas",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Elsie Hannaway, física teórica que cobra como novia falsa por las noches, topa con Jack Smith, el director experimentalista que hundió la fama de su mentor y controla la titularidad en el MIT. El sabotaje académico choca con la atracción en estas 480 páginas de Ali Hazelwood. Combina comedia de enredo laboral con tensión romántica.",
+      "texto": "La precariedad laboral de Elsie explica su doble vida como profesora y acompañante sentimental contratada. El conflicto se complica cuando Jack, responsable de un departamento del MIT, interviene en sus oportunidades académicas. La relación enfrenta rivalidades científicas con una cuestión personal: la costumbre de Elsie de adaptar su identidad para agradar.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La teoría del amor incorpora material exclusivo en el que Ali Hazelwood relaciona cada capítulo con canciones de Taylor Swift. Esta edición especial de Contraluz, publicada en agosto de 2025, cuenta con traducción de Nerea Gilabert Giménez. El añadido musical permite acompañar la lectura con las referencias elegidas por la autora.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a La química del amor, traslada el pique científico desde la NASA hacia el departamento de Física del MIT. Frente a Del odio al amor, ofrece una novela extensa en lugar de relatos breves.",
+      "texto": "La química del amor también enfrenta a dos científicos obligados a colaborar, aunque sitúa el conflicto profesional en la NASA. La teoría del amor utiliza la rivalidad entre especialidades de la física y añade relaciones fingidas. Del odio al amor comparte el entorno científico y la tensión romántica, pero reúne tres historias breves protagonizadas por ingenieras.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,12 +42,9 @@
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: empieza con una fórmula gastada («En tapa dura»): abre con el dato propio de este libro",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "559f92888117bd4f",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

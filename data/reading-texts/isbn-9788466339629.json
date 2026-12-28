@@ -3,26 +3,33 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "La retirada del 30 de junio de 1520 obliga a elegir entre botín y vida sobre puentes anegados. El conflicto se estrecha hasta un hombre que sueña su porvenir mientras pelea sin soltar el oro.",
+      "modulo": "para_quien",
+      "texto": "Conecta con lectores de narrativa bélica: recrea la retirada de Tenochtitlán durante la noche del 30 de junio de 1520. Arturo Pérez-Reverte concentra el relato en un soldado de mirada añil.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "El bolsillo de Penguin Bolsillo, de 2017, presenta la narración breve con prólogo de Pere Gimferrer. También está en Kindle, y su extensión de 72 páginas lo deja como lectura de una sentada.",
+      "modulo": "encaje_documentado",
+      "texto": "El barro, la lluvia y el peso del oro enfrentan al combatiente entre salvar el botín o escapar con vida. Esa disyuntiva sostiene una narración breve de 72 páginas.",
       "evidencias": [
-        "edicion",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo edita este relato en formato de bolsillo e incorpora el prólogo de Pere Gimferrer. El texto conserva la dimensión de pieza breve centrada en el desastre de la conquista.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cabo Trafalgar recrea otro desastre militar, el combate naval de 1805 frente a la armada británica de Nelson. Línea de fuego se anuncia como epopeya de la Guerra Civil, frente a esta huida nocturna de las huestes de Hernán Cortés.",
+      "texto": "A diferencia de Cabo Trafalgar, volcada en el combate naval de 1805, aquí el cerco ocurre en calzadas inundadas. Con Línea de fuego comparte la mirada sobre el desgaste del soldado, pero cambia el escenario a otro conflicto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,12 +40,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "32e3ebd66e9af778",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

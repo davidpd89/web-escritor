@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El formato de relatos breves convierte este libro en una opción para lectores que prefieren historias independientes sobre comportamientos cotidianos y sus zonas más oscuras. La combinación de situaciones reconocibles, humor, rareza y violencia permite acercarse a diferentes conflictos humanos sin seguir una única trama extensa.",
+      "texto": "Recomendable para aficionados al cuento breve que detectan anomalías bajo la rutina diaria. Claudia Piñeiro encadena escenas donde una generosidad aislada, un prestigio o un vínculo ocultan grietas en Alfaguara.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alterna microconflictos domésticos, duelos y estallidos de violencia sin pedir continuidad argumental, con un escritor que se oculta o una pareja en su propio infierno. Sus 240 páginas funcionan como muestrario de rarezas reconocibles.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El volumen reúne cuentos construidos alrededor de pequeñas situaciones de la vida diaria que revelan obsesiones, contradicciones y comportamientos inesperados. Algunas historias se mueven en el terreno de lo absurdo y otras desembocan en la violencia o el crimen, con personajes enfrentados a aspectos ocultos de su propia identidad.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El canto invisible comparte la atención a los conflictos íntimos y a los silencios que condicionan las relaciones humanas, aunque desarrolla una novela centrada en el duelo y la amistad. Las maldiciones también explora las zonas oscuras del comportamiento humano, pero organiza su relato alrededor de la política, la ambición y las relaciones de poder, frente a la variedad de situaciones independientes de estos cuentos.",
+      "texto": "Frente a Las maldiciones, construida como novela de aparato político, aquí manda el golpe corto de cada cuento. Con El canto invisible comparte el peso del silencio, pero fragmentado en voces.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b27ad75100f38513",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9809bc6c254f4e71",
+  "origen": "gemini-web"
 }

@@ -1,24 +1,34 @@
 {
   "id": "isbn-9788468471846",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El desafío de Davy enfrenta a Luffy con la banda de Foxy en el tomo 33 de One Piece. Interesa a quienes disfrutan de pruebas de habilidad e ingenio dentro de la aventura pirata. El riesgo consiste en perder a un compañero, no únicamente en resultar derrotado en un combate.",
+      "texto": "La lucha contra Davy, prueba de habilidad, fuerza e ingenio, conviene a lectores desde los 9 años. El Zorro Plateado desafía a Luffy y el joven capitán podría perder a algún miembro de la tripulación.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Reparar el barco espera tras la banda Foxy en 240 páginas de manga shonen desde los 9 años, solo en tapa blanda. No es una batalla al uso, sino un combate singular con tripulantes en juego.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 032 prepara el encuentro con la banda de Foxy después de la derrota de Ener. La lucha contra Davy desarrolla ese conflicto mediante una competición que pone en peligro la unidad del grupo. One Piece nº 002 presenta enfrentamientos piratas anteriores, sin el sistema de pruebas que caracteriza este episodio.",
+      "texto": "One Piece nº 032 deja Skypiea en paz tras Ener y anuncia que habrá que competir contra la banda Foxy. Aquí esa competencia toma forma de lucha contra Davy: habilidad, fuerza e ingenio, con el riesgo de perder a un miembro de la tripulación.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471532",
         "isbn-9788468471839"
       ]
     }
@@ -26,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3363cd042c2eb8a7",
-  "origen": "copilot-web"
+  "fuente_hash": "7a25e84e9c0923af",
+  "origen": "meta-web"
 }

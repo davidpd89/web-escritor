@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer álbum de la serie, para lectores de Conan que busquen la versión francobelga. Jean-David Morvan y Pierre Alary adaptan a Robert E. Howard siguiendo el original hasta el detalle.",
+      "texto": "Recomendable a partir de 14 años para aficionados al cómic de aventuras que buscan fidelidad a los relatos de Robert E. Howard. Jean-David Morvan y Pierre Alary abren Conan Rey Integral.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Se recomienda desde los 14 años, en un cómic de acción y aventura con el cimmerio como protagonista. Es un álbum breve, de 64 páginas, pensado para público juvenil y adulto aficionado.",
+      "texto": "Indicado desde los 14 años, contiene combates frontales, saqueos y violencia propia del relato de espada y brujería. El álbum conmemorativo de Planeta Cómic conserva la crudeza del original.",
       "evidencias": [
         "edad_recomendada",
-        "genero_amazon",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La propuesta es redescubrir al Conan más auténtico con sabor francés, en álbumes fieles a las novelas. Planeta celebra con esta edición sus 40 años publicando al personaje.",
-      "evidencias": [
         "sinopsis_editorial",
         "editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Traslada la narrativa clásica de frontera a una secuencia de álbum francobelga de 64 páginas, dentro de la conmemoración de los 40 años en Planeta Cómic. Prioriza la acción directa y el trazo de época sobre el desarrollo introspectivo, también en Kindle.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El coloso negro es el segundo álbum, con otro equipo, para seguir la colección en orden. El número 06 adapta relatos de Howard más adelante, sin ser el arranque de La reina de la Costa Negra.",
+      "texto": "A diferencia de Conan: El cimmerio nº 02: El coloso negro, con otro equipo creativo, este primer álbum sienta el pulso de la serie. Con Conan: El cimmerio nº 06 comparte el ciclo, pero en otro episodio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411120531"
@@ -44,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8d00d695fead14ba",
-  "origen": "meta-web"
+  "fuente_hash": "4534ca10a0615583",
+  "origen": "gemini-web"
 }

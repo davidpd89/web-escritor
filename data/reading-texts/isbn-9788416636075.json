@@ -1,12 +1,20 @@
 {
   "id": "isbn-9788416636075",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo compendio de Dragon Ball, pensado para lectores interesados en el recorrido televisivo y cinematográfico desde 1986. Reúne 358 páginas en tapa dura. Conviene como consulta de referencia.",
+      "texto": "A partir de los 6 años, esta guía interesa a aficionados que desean conocer la trayectoria audiovisual de Dragon Ball. Su recorrido por las producciones animadas iniciadas en 1986 aporta una perspectiva documental para lectores interesados tanto en las series como en las películas.",
       "evidencias": [
-        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 358 páginas en tapa dura conforman una obra de consulta recomendada editorialmente desde los 6 años. Por su extensión y orientación histórica, admite una lectura selectiva centrada en las producciones animadas que despierten mayor curiosidad en cada aficionado.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -14,20 +22,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Dragon Ball Compendio nº 03/04: Guía de animación II: 3 comparte el formato de guía de archivo, pero este tomo cubre el primer bloque de adaptaciones. Frente a Dragon Ball Broly (novela), cambia la ficción por el catálogo.",
+      "texto": "Dragon Ball Compendio nº 03/04: Guía de animación II continúa el proyecto documental dedicado al universo de Dragon Ball. Esta segunda entrega introduce el recorrido histórico por las producciones audiovisuales, mientras que la tercera amplía la colección de información sobre la franquicia.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416636549",
-        "isbn-9788491739784"
+        "isbn-9788416636549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "754e5c0b9959b9b0",
-  "origen": "gemini-web"
+  "fuente_hash": "4a6ccb39e59ba047",
+  "origen": "chatgpt-web"
 }

@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de biografía novelada sobre el arquitecto español de Nueva York. Javier Moro cuenta a Rafael Guastavino desde su hijo, entre Valencia, Barcelona y la emigración de 1881.",
+      "texto": "Dirigido a lectores de biografía novelada interesados en la emigración tardía y la obra constructiva de Rafael Guastavino. Javier Moro reconstruye el trayecto desde Valencia y Barcelona hasta Norteamérica.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura cruza epopeya de edificios emblemáticos con familia desgarrada entre dos continentes. Padre e hijo, inseparables y rivales, levantan monumentos mientras sobreviven arruinados y sin inglés.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La caída de los gigantes sigue a cinco familias ante la Primera Guerra Mundial, en panorama más amplio. Assassin's Creed. Renaissance es novela de videojuego, sin cartas inéditas ni arquitectura neoyorquina.",
+      "modulo": "encaje_documentado",
+      "texto": "Articula rivalidad y complicidad entre padre e hijo, cartas inéditas y ambición profesional tras el desembarco de 1881. Sus 432 páginas, en Booket y Kindle, combinan crónica familiar y pulso aventurero.",
       "evidencias": [
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El olvido del fuego: 33, de estructura poética y elegíaca, aquí manda la novela histórica documentada. Con Assassin's Creed. Renaissance cambia el registro realista por la ficción de franquicia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445008560",
-        "isbn-9788401337635"
+        "isbn-9791399056747",
+        "isbn-9788445008560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "25bc15f6239f7d90",
-  "origen": "meta-web"
+  "fuente_hash": "2d97351761b6cd2f",
+  "origen": "gemini-web"
 }

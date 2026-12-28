@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788468471853",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llegada a Water Seven introduce nuevos problemas para la tripulación en el tomo 34 de One Piece. Interesa a quienes siguen la búsqueda de un carpintero naval y los misterios del pasado de Robin. La aparición del almirante Aokiji altera los planes de Luffy y sus compañeros.",
+      "texto": "Water Seven, la Ciudad del Agua, conviene a lectores de la serie desde los 9 años que buscan carpintero. Antes, Luffy se impone contra Davy frente a Zorro Plateado gracias a la fuerza del peinado afro.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "saga_amazon"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La aparición de Aokiji, el Faisán azul, ocupa 240 páginas de manga shonen desde los 9 años, solo en tapa blanda y más extenso que los vecinos. Camino de Water Seven a buscar carpintero, lo que sabe del pasado de Robin la muestra inquieta.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 033 desarrolla el desafío contra Davy que precede a la llegada a Water Seven. El tomo 34 cierra ese enfrentamiento y abre un conflicto relacionado con Aokiji y Robin. One Piece nº 002 pertenece a una etapa anterior de la serie, centrada en las primeras aventuras de Luffy.",
+      "texto": "One Piece nº 033 enfrenta a la temible banda Foxy antes de poder reparar el barco. Este tomo ya deja atrás la lucha contra Davy, con el peinado afro de Luffy, y se dirige a Water Seven a buscar carpintero entre los problemas de Aokiji.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471846",
-        "isbn-9788468471532"
+        "isbn-9788468471846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "92854aa28ca6c922",
-  "origen": "copilot-web"
+  "fuente_hash": "3329b10f3a21e912",
+  "origen": "meta-web"
 }

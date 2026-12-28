@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el humor relacionado con los impuestos y el ámbito jurídico. Su planteamiento se distancia de las preferencias de quienes buscan exclusivamente formación técnica sobre fiscalidad.",
+      "texto": "Para los lectores a partir de 16 años de sátira social sobre el contribuyente convertido en dato procesable. Daniel Gómez-Olano González convierte a Pelayo Augusto en apestado social por un algoritmo tras una comprobación tributaria.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 118 páginas en castellano, una extensión que limita el volumen físico del ejemplar. Su cubierta flexible facilita llevarlo en una bolsa o mochila para leer fuera de casa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "16 años marca el suelo de las 118 páginas de esta mordaz sátira sobre la opacidad algorítmica. El software Solución Final Tributaria y la indefensión del individuo frente a las decisiones automatizadas dan su tono inquietante.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El periplo judicial de Pelayo lo asesora Jaime Pérez-Dávila, vanidoso abogado de élite. La Agencia Tributaria implementa su software mientras la novela disecciona un sistema fiscal olvidado de la dignidad del ciudadano.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con No hay Derecho... sin humor: Diccionario jurídico inventado la combinación de asuntos jurídicos y humor. La diferencia temática reside en la atención a lo tributario frente al planteamiento de diccionario jurídico de la obra de Toni Díaz Galindo.",
+      "texto": "La conjura de los necios presenta al corpulento Ignatius J. en una novela grotescamente cómica de John Kennedy Toole. El cantar de Renardo reinterpreta el poema satírico con Joann Sfar, frente al algoritmo tributario contra Pelayo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409912575"
+        "isbn-9788419737342",
+        "isbn-9791387927141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "663b3b0807f516d2",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "690decd1c9440a2b",
+  "origen": "meta-web"
 }

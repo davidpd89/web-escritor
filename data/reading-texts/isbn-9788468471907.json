@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788468471907",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La captura de Robin por el CP9 desencadena una persecución en el tomo 39 de One Piece. Interesa a quienes siguen la disputa por Plutón y el intento de liberar a los prisioneros. Sanji actúa por separado mientras varios grupos relacionados con Luffy unen fuerzas para continuar la búsqueda.",
+      "texto": "Robin en las garras del CP9 marca este tomo para lectores de la serie desde los 9 años. Junto a ella están arrestados Usuff y Franky, y Sanji les sigue los pasos en solitario para liberarles.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La persecución de Galley la Company, el clan de Franky y el grupo de Luffy ocupa 204 páginas de manga shonen desde los 9 años, solo en tapa blanda. Robin, única capaz de desvelar los secretos de Plutón, está arrestada con Usuff y Franky.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 036 plantea las primeras preguntas sobre la relación de Robin con el CP9 y el arma Plutón. La disputa muestra las consecuencias de ese conflicto cuando varios personajes son arrestados. One Piece nº 038 también desarrolla la búsqueda de Robin, pero añade la desaparición de Luffy y Zoro tras una explosión.",
+      "texto": "One Piece nº 036 pregunta qué relación tienen los miembros del CP9 con Nico Robin, la joven arqueóloga, y con los atentados al alcalde. Aquí Robin ya ha caído en sus garras junto a Usuff y Franky, y Sanji les sigue los pasos en solitario.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471877",
-        "isbn-9788468471891"
+        "isbn-9788468471877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7a6360bad1d9132c",
-  "origen": "copilot-web"
+  "fuente_hash": "2515f5d8e086c3a3",
+  "origen": "meta-web"
 }

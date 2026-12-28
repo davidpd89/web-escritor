@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elisabeth Sanxay Holding firma El Diablo entre nosotros: 17 (Centellas), de misterio, con 240 páginas. El título lo identifica como el n.º 17 de Centellas, dato clave si se sigue esa colección.",
+      "texto": "El Diablo entre nosotros interesa desde los 12 años a lectores de suspense clásico con hoteles aislados y secretos criminales. Karen Peterson acepta trabajar en un establecimiento de la isla de Riquezas. Una tormenta coincide con confesiones de asesinato, fotografías perturbadoras y rumores sobre una presencia diabólica.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aristas Martínez lo edita en tapa blanda con 240 páginas en castellano. Solo consta ese impreso entre los formatos disponibles.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los asesinatos, las confesiones criminales y la supuesta aparición del Diablo crean una atmósfera inquietante en esta lectura recomendada desde los 12 años. La acción transcurre en un hotel de una isla azotada por una tormenta. Las nuevas muertes y la sensación de encierro pueden afectar a lectores sensibles al miedo y la violencia.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Karen Peterson cambia su viaje a La Habana por un empleo en un hotel de la isla de Riquezas. Durante una tormenta descubre que huéspedes y trabajadores ocultan información sobre varios asesinatos. Las explicaciones sobrenaturales conviven con sospechas humanas, mientras el aislamiento del establecimiento intensifica la desconfianza.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los misterios de Hagar: 16 (centellas), de Fergus Hume, lleva el 16 de centellas, justo antes del 17 de El Diablo entre nosotros: 17 (Centellas). Cosechadora universal: 18 (centellas), de John Darnielle, lleva el 18, mientras Elisabeth Sanxay Holding ocupa el 17 con el diablo entre nosotros.",
+      "texto": "Al otro lado del paraíso comparte con El Diablo entre nosotros un hotel como escenario de relaciones tensas y secretos personales. La novela de Elisabeth Sanxay Holding añade asesinatos, una tormenta y rumores sobrenaturales. Bettý también desarrolla suspense psicológico alrededor de una relación inquietante, aunque desde una situación de encarcelamiento.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419550323",
-        "isbn-9788419550293"
+        "isbn-9788410988880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75effa9905bbc598",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4f90d92ccbb847b2",
+  "origen": "copilot-web"
 }

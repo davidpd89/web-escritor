@@ -3,15 +3,23 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "La montaña muerta es la cuarta entrega de Nora Kelly, una serie de investigaciones con trasfondo histórico. Interesa a lectores de misterios criminales relacionados con expediciones desaparecidas. El caso reúne a Nora Kelly y Corrie Swanson para investigar la muerte de nueve montañeros en Nuevo México, con un cadáver que continúa sin aparecer.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "En 2008, nueve excursionistas desaparecieron en las montañas Manzano tras abandonar precipitadamente su campamento durante una tormenta. Quince años después, el hallazgo de nuevos cadáveres permite reabrir el misterio. La investigación de Nora Kelly y Corrie Swanson combina la reconstrucción de aquella noche con una amenaza que continúa activa.",
+      "texto": "La desaparición de nueve excursionistas en las montañas Manzano dejó indicios difíciles de explicar: una huida nocturna sin calzado ni abrigo. Quince años después, el hallazgo de nuevos restos permite reabrir la investigación. La búsqueda de la última víctima introduce una amenaza que parece empeñada en mantener enterrado el secreto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Huesos olvidados también investiga una expedición desaparecida mediante restos humanos y pistas históricas, pero retrocede hasta los pioneros de California. El aguijon del escorpion utiliza otro hallazgo arqueológico para investigar una muerte antigua en Nuevo México. La montaña muerta traslada ese procedimiento a una tragedia de montañismo más reciente.",
+      "texto": "Huesos olvidados también combina una expedición trágica con crímenes antiguos y restos humanos. La montaña muerta centra el misterio en unos montañeros que huyeron de su campamento durante una ventisca. El aguijon del escorpion comparte la investigación de enigmas del pasado, aunque incorpora minas abandonadas, leyendas apaches y experimentos secretos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -21,10 +29,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: telegrama: faltan artículos y posesivos",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8e9ec1b1093d55f9",

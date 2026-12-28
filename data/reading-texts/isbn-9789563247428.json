@@ -1,40 +1,51 @@
 {
   "id": "isbn-9789563247428",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madres y padres primerizos se reconocerán en Josefina, Manuel y el Gí al cruzar al otro lado del espejo. Sol Díaz relata ese inicio como antropóloga gráfica en terreno, entre goce, tormenta y amor.",
+      "texto": "Atrae a madres y padres primerizos que prefieran la viñeta al manual: Sol Díaz sigue a Josefina, Manuel y Gí en el vuelco de la crianza. Editorial Catalonia reúne 118 páginas de observación íntima.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Retrata el desconcierto, el cansancio y el afecto de los primeros meses como un salto al otro lado del espejo. Funciona mejor para quien busque identificación emocional que pautas médicas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Sol Díaz firma también la mirada gráfica que sostiene el relato de Josefina, Manuel y Gí. Son 118 páginas en tapa blanda y Kindle sobre convertirse en incubadora, guardiana y traductora del mundo.",
+      "texto": "Editorial Catalonia publica en 2019 este volumen en tapa blanda y Kindle, con 118 páginas de trazo cercano. Destaca por su enfoque de diario ilustrado frente a guías técnicas de crianza.",
       "evidencias": [
-        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ahora nos toca a nosotros reflexiona sobre cuidar a quienes antes cuidaron de nosotros. Josefina, Manuel y el Gí mira el extremo contrario: la llegada del primer hijo y la identidad que se desarma.",
+      "texto": "Se aparta de Dai Dark 02 y TÚ y yo somos polos opuestos en su registro y en su género, ya que aquí no hay acción de manga ni comedia escolar. Frente a El oso bipolar, conserva una mirada centrada en el vínculo doméstico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786076803158"
+        "isbn-9788467981148",
+        "isbn-9791387718350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d27bdc5e62b8077b",
-  "origen": "meta-web"
+  "fuente_hash": "0fa43258edee7349",
+  "origen": "gemini-web"
 }

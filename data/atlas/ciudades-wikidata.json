@@ -18851,6 +18851,7 @@
   "Q11997597": "representante",
   "Q1200957": "destino turístico",
   "Q120560": "basílica menor",
+  "Q1220959": "edificio de administración pública",
   "Q12317349": "biblioteca central",
   "Q123705": "barrio",
   "Q1248784": "aeropuerto",
@@ -18901,20 +18902,25 @@
   "Q1767829": "comprehensive university",
   "Q1769139": "biblioteca de referencia",
   "Q1785071": "fuerte",
+  "Q1802963": "mansión",
+  "Q180516": "habitación",
   "Q18142": "torre",
   "Q18225059": "teatro a la italiana",
   "Q182683": "bienal",
+  "Q18810687": "institución política",
   "Q190068": "sinécdoque",
   "Q1930585": "columna triunfal",
   "Q1935049": "escuela militar",
   "Q1966910": "academia nacional",
   "Q19860854": "estructura arquitectónica desaparecida",
+  "Q2037332": "cladding",
   "Q20639856": "club deportivo profesional",
   "Q2065736": "bien cultural",
   "Q207694": "museo de arte",
   "Q2085381": "editorial",
   "Q21000333": "calle comercial",
   "Q210272": "patrimonio cultural",
+  "Q2114972": "palacio presidencial",
   "Q2120466": "universidad pontificia",
   "Q21850178": "santuario católico",
   "Q2190251": "centro artístico",
@@ -18948,6 +18954,7 @@
   "Q29518746": "rambla",
   "Q2983893": "barrio",
   "Q3052382": "fondo documental",
+  "Q3152824": "institución cultural",
   "Q317557": "iglesia parroquial",
   "Q3196771": "museo de arte",
   "Q3257518": "lonja",
@@ -18978,6 +18985,7 @@
   "Q4989906": "monumento",
   "Q515": "ciudad",
   "Q52154375": "distrito y barrio de Los Ángeles",
+  "Q52177058": "edificio cívico",
   "Q53060": "puerta",
   "Q5341295": "organización educativa",
   "Q53536964": "residencia real",
@@ -59610,6 +59618,66 @@
     "label": "Estadio Municipal de Anoeta"
    }
   },
+  "Q10400": {
+   "Q1130617": {
+    "alias": [
+     "Estadio de los Juegos Mediterraneos",
+     "Estadio Mediterraneo",
+     "Estadio Mediterráneo",
+     "Estadio Municipal De Los Juegos Mediterráneos",
+     "UD Almería Stadium"
+    ],
+    "coord": [
+     36.84,
+     -2.43528
+    ],
+    "label": "Estadio de los Juegos Mediterráneos"
+   },
+   "Q24024872": {
+    "alias": [
+     "Cerro de San Cristobal",
+     "Cerro de San Cristóbal",
+     "Alcazaba de Almeria",
+     "Alcazaba de Almería",
+     "Alcazaba y Murallas del Cerro de San Cristobal",
+     "Conjunto Monumental de la Alcazaba de Almeria",
+     "Conjunto monumental de la Alcazaba y las Murallas del Cerro de San Cristobal",
+     "Conjunto monumental de la Alcazaba y las Murallas del Cerro de San Cristóbal",
+     "Murallas de Jairan",
+     "Murallas de Jairán",
+     "Murallas del Cerro de San Cristobal",
+     "Murallas del Cerro de San Cristóbal"
+    ],
+    "coord": [
+     36.84111,
+     -2.47194
+    ],
+    "label": "Alcazaba y Murallas del Cerro de San Cristóbal"
+   },
+   "Q632277": {
+    "alias": [
+     "Aeropuerto de Almeria",
+     "ALMERIA"
+    ],
+    "coord": [
+     36.84389,
+     -2.37
+    ],
+    "label": "Aeropuerto de Almería"
+   },
+   "Q743570": {
+    "alias": [
+     "Isla Alboran",
+     "Isla Alborán",
+     "Isla de Alboran"
+    ],
+    "coord": [
+     35.93944,
+     -3.03528
+    ],
+    "label": "Isla de Alborán"
+   }
+  },
   "Q1055": {
    "Q1219": {
     "alias": [
@@ -60349,6 +60417,122 @@
      14.42083
     ],
     "label": "Sinagoga Española (Praga)"
+   }
+  },
+  "Q1156": {
+   "Q117196": {
+    "alias": [],
+    "coord": [
+     19.2,
+     72.9
+    ],
+    "label": "Salsete"
+   },
+   "Q1661242": {
+    "alias": [
+     "IITB"
+    ],
+    "coord": [
+     19.13361,
+     72.91694
+    ],
+    "label": "IIT Bombay"
+   },
+   "Q175304": {
+    "alias": [],
+    "coord": [
+     18.9625,
+     72.93389
+    ],
+    "label": "Isla Elefanta"
+   },
+   "Q1795504": {
+    "alias": [
+     "Sup' de Co Lyon",
+     "École de management de Lyon",
+     "EM Lyon",
+     "EM Lyon Business School",
+     "Emlyon",
+     "ESC Lyon",
+     "Early Makers Group",
+     "Ecole de commerce de Lyon",
+     "École de commerce de Lyon",
+     "Ecole de management de Lyon",
+     "Ecole supérieure de commerce de Lyon",
+     "École supérieure de commerce de Lyon",
+     "EM Lyon Recherche",
+     "EM-Lyon",
+     "Emlyon Recherche",
+     "Sup de Co Lyon"
+    ],
+    "coord": [
+     45.74154,
+     4.83939
+    ],
+    "label": "Emlyon Business School"
+   },
+   "Q19104": {
+    "alias": [
+     "Taj Mahal Palace"
+    ],
+    "coord": [
+     18.92164,
+     72.83317
+    ],
+    "label": "Taj Mahal Palace & Tower"
+   },
+   "Q504368": {
+    "alias": [],
+    "coord": [
+     19.08861,
+     72.86806
+    ],
+    "label": "Aeropuerto Internacional Chhatrapati Shivaji"
+   },
+   "Q576952": {
+    "alias": [],
+    "coord": [
+     18.96833,
+     72.80972
+    ],
+    "label": "Antilia"
+   },
+   "Q646414": {
+    "alias": [],
+    "coord": [
+     19.07583,
+     72.8775
+    ],
+    "label": "Metro de Bombay"
+   },
+   "Q76421": {
+    "alias": [
+     "Atentados de noviembre de 2008 en Bombay",
+     "Atentados del 26 de noviembre de 2008 en Bombay",
+     "Atentados del 26 de noviembre de 2008 en Mumbai"
+    ],
+    "coord": [
+     18.92194,
+     72.83333
+    ],
+    "label": "Atentados de Bombay de 2008"
+   },
+   "Q796994": {
+    "alias": [
+     "Bse sensex",
+     "Sensex",
+     "SENSEX"
+    ],
+    "coord": null,
+    "label": "BSE Sensex"
+   },
+   "Q891895": {
+    "alias": [
+     "11-J",
+     "Atentados del 11 de julio de 2006 en Mumbai"
+    ],
+    "coord": null,
+    "label": "atentados del 11 de julio de 2006 en Bombay"
    }
   },
   "Q11959": {
@@ -61268,6 +61452,7 @@
     "label": "Comerica Park"
    }
   },
+  "Q126148": {},
   "Q1297": {
    "Q1050470": {
     "alias": [
@@ -61766,6 +61951,18 @@
      -75.16667
     ],
     "label": "Citizens Bank Park"
+   }
+  },
+  "Q1348": {
+   "Q1145306": {
+    "alias": [
+     "University of Calcutta"
+    ],
+    "coord": [
+     22.575,
+     88.3628
+    ],
+    "label": "Universidad de Calcuta"
    }
   },
   "Q138518": {
@@ -66542,6 +66739,7 @@
     "label": "Museo de Historia del Arte de Viena"
    }
   },
+  "Q1748": {},
   "Q1754": {
    "Q1019992": {
     "alias": [
@@ -66810,6 +67008,120 @@
      -6.25464
     ],
     "label": "Biblioteca del Trinity College"
+   }
+  },
+  "Q1764": {
+   "Q1140538": {
+    "alias": [
+     "Vikingur",
+     "Vikingur Reykjavik",
+     "Vikingur Reykjavík",
+     "Víkingur Reykjavík"
+    ],
+    "coord": null,
+    "label": "Víkingur"
+   },
+   "Q116693": {
+    "alias": [],
+    "coord": [
+     64.25999,
+     -21.65153
+    ],
+    "label": "Esja"
+   },
+   "Q131279": {
+    "alias": [
+     "Abingi",
+     "Allthing",
+     "Alpingi",
+     "Althing",
+     "AlThingi",
+     "Parlamento de Islandia",
+     "Parlamento islandes",
+     "Parlamento islandés"
+    ],
+    "coord": [
+     64.1468,
+     -21.94037
+    ],
+    "label": "Alþingi"
+   },
+   "Q151212": {
+    "alias": [],
+    "coord": [
+     64.14356,
+     -21.87897
+    ],
+    "label": "Laugardalsvöllur"
+   },
+   "Q1542418": {
+    "alias": [],
+    "coord": [
+     64.12361,
+     -21.92694
+    ],
+    "label": "Universidad de Reikiavik"
+   },
+   "Q177174": {
+    "alias": [],
+    "coord": [
+     64.1485,
+     -21.93578
+    ],
+    "label": "Faloteca islandesa"
+   },
+   "Q221702": {
+    "alias": [
+     "KR",
+     "Knattspyrnufelag Reykjavikur",
+     "Knattspyrnufelag Reykjavíkur",
+     "Knattspyrnufélag Reykjavikur",
+     "Knattspyrnufélag Reykjavíkur",
+     "KR Reykjavik"
+    ],
+    "coord": null,
+    "label": "KR Reykjavík"
+   },
+   "Q626963": {
+    "alias": [],
+    "coord": [
+     64.1419,
+     -21.94811
+    ],
+    "label": "Museo Nacional de Islandia"
+   },
+   "Q627423": {
+    "alias": [
+     "NULI",
+     "UIY"
+    ],
+    "coord": [
+     64.14278,
+     -21.95056
+    ],
+    "label": "Biblioteca nacional y universitaria de Islandia"
+   },
+   "Q843204": {
+    "alias": [
+     "RKV",
+     "Aeropuerto de Reikiávik",
+     "Aeropuerto de Reykjavik",
+     "Aeropuerto de Reykjavík",
+     "BIRK"
+    ],
+    "coord": [
+     64.13,
+     -21.94056
+    ],
+    "label": "Aeropuerto de Reikiavik"
+   },
+   "Q945753": {
+    "alias": [],
+    "coord": [
+     64.14482,
+     -21.94222
+    ],
+    "label": "Tjörnin"
    }
   },
   "Q1773": {
@@ -70236,6 +70548,7 @@
     "label": "St Andrew's Stadium"
    }
   },
+  "Q226013": {},
   "Q23154": {},
   "Q233129": {},
   "Q23337": {
@@ -70275,6 +70588,139 @@
    }
   },
   "Q23436": {},
+  "Q23556": {
+   "Q1058931": {
+    "alias": [],
+    "coord": [
+     33.7575,
+     -84.40083
+    ],
+    "label": "Georgia Dome"
+   },
+   "Q1509333": {
+    "alias": [],
+    "coord": [
+     33.7528,
+     -84.3861
+    ],
+    "label": "Universidad Estatal de Georgia"
+   },
+   "Q214861": {
+    "alias": [
+     "Aeropuerto de Atlanta",
+     "Aeropuerto Internacional de Atlanta",
+     "Aeropuerto Internacional Hartsfield Jackson",
+     "Aeropuerto Internacional Hartsfield Jackson de Atlanta",
+     "Aeropuerto Internacional Hartsfield-Jackson de Atlanta"
+    ],
+    "coord": [
+     33.63667,
+     -84.42806
+    ],
+    "label": "Aeropuerto Internacional Hartsfield-Jackson"
+   },
+   "Q272059": {
+    "alias": [],
+    "coord": null,
+    "label": "Atlanta Falcons"
+   },
+   "Q499486": {
+    "alias": [],
+    "coord": [
+     33.77083,
+     -84.38611
+    ],
+    "label": "Bank of America Plaza"
+   },
+   "Q583725": {
+    "alias": [
+     "Centros para el Control y Prevencion de Enfermedades"
+    ],
+    "coord": [
+     33.79944,
+     -84.32833
+    ],
+    "label": "Centros para el Control y Prevención de Enfermedades"
+   },
+   "Q621043": {
+    "alias": [
+     "Emory College"
+    ],
+    "coord": [
+     33.7925,
+     -84.32417
+    ],
+    "label": "Universidad Emory"
+   },
+   "Q7007552": {
+    "alias": [],
+    "coord": [
+     33.75528,
+     -84.40083
+    ],
+    "label": "Mercedes-Benz Stadium"
+   },
+   "Q766711": {
+    "alias": [],
+    "coord": [
+     33.7587,
+     -84.3984
+    ],
+    "label": "Anexo:Yudo en los Juegos Olímpicos de Atlanta 1996"
+   },
+   "Q795345": {
+    "alias": [
+     "Estadio Olimpico del Centenario",
+     "Estadio Olímpico del Centenario"
+    ],
+    "coord": [
+     33.73556,
+     -84.38944
+    ],
+    "label": "Centennial Olympic Stadium"
+   },
+   "Q864855": {
+    "alias": [
+     "Georgia Institute of Technology",
+     "Georgia Tech",
+     "Instituto de Tecnologia de Georgia",
+     "Instituto Tecnologico de Georgia",
+     "Instituto Tecnológico de Georgia",
+     "Universidad de Georgia Tech"
+    ],
+    "coord": [
+     33.77581,
+     -84.39469
+    ],
+    "label": "Instituto de Tecnología de Georgia"
+   }
+  },
+  "Q23768": {
+   "Q646089": {
+    "alias": [
+     "Feria Internacional de Electronica de Consumo",
+     "Feria Internacional de Electrónica de Consumo",
+     "International Consumer Electronics Show"
+    ],
+    "coord": [
+     36.1315,
+     -115.152
+    ],
+    "label": "Consumer Electronics Show"
+   },
+   "Q845846": {
+    "alias": [
+     "Stratosphere",
+     "Stratosphere Las Vegas",
+     "Stratosphere Tower"
+    ],
+    "coord": [
+     36.14746,
+     -115.15603
+    ],
+    "label": "The STRAT Hotel, Casino & SkyPod"
+   }
+  },
   "Q239": {
    "Q1071706": {
     "alias": [
@@ -70707,6 +71153,402 @@
      14.19301
     ],
     "label": "Estadio Diego Armando Maradona"
+   }
+  },
+  "Q270": {
+   "Q1017790": {
+    "alias": [],
+    "coord": [
+     52.21639,
+     20.98111
+    ],
+    "label": "Ochota"
+   },
+   "Q1020136": {
+    "alias": [],
+    "coord": [
+     52.23333,
+     20.95722
+    ],
+    "label": "Wola"
+   },
+   "Q1139084": {
+    "alias": [
+     "Centro historico de Varsovia"
+    ],
+    "coord": [
+     52.24972,
+     21.01222
+    ],
+    "label": "Centro histórico de Varsovia"
+   },
+   "Q1247360": {
+    "alias": [
+     "Targowek"
+    ],
+    "coord": [
+     52.28222,
+     21.06417
+    ],
+    "label": "Targówek"
+   },
+   "Q127098": {
+    "alias": [],
+    "coord": [
+     52.26639,
+     20.97722
+    ],
+    "label": "Żoliborz"
+   },
+   "Q144488": {
+    "alias": [],
+    "coord": [
+     52.24028,
+     21.01917
+    ],
+    "label": "Universidad de Varsovia"
+   },
+   "Q153306": {
+    "alias": [
+     "Muzeum Narodowe w Warszawie"
+    ],
+    "coord": [
+     52.23167,
+     21.02472
+    ],
+    "label": "Museo Nacional de Varsovia"
+   },
+   "Q154607": {
+    "alias": [
+     "Barrio judio de Varsovia",
+     "Barrio judío de Varsovia",
+     "Ghetto de Varsovia"
+    ],
+    "coord": [
+     52.22967,
+     21.01222
+    ],
+    "label": "Gueto de Varsovia"
+   },
+   "Q1634585": {
+    "alias": [],
+    "coord": [
+     52.2,
+     21.01694
+    ],
+    "label": "Mokotów"
+   },
+   "Q1637419": {
+    "alias": [],
+    "coord": [
+     52.25198,
+     21.05083
+    ],
+    "label": "Praga"
+   },
+   "Q167566": {
+    "alias": [],
+    "coord": [
+     52.23167,
+     21.00639
+    ],
+    "label": "Palacio de la Cultura y la Ciencia"
+   },
+   "Q167935": {
+    "alias": [],
+    "coord": [
+     52.24539,
+     21.0075
+    ],
+    "label": "Biblioteca Załuski"
+   },
+   "Q168844": {
+    "alias": [
+     "Banco de Polonia"
+    ],
+    "coord": null,
+    "label": "Narodowy Bank Polski"
+   },
+   "Q1718656": {
+    "alias": [],
+    "coord": [
+     52.22028,
+     21.01056
+    ],
+    "label": "Universidad Politécnica de Varsovia"
+   },
+   "Q179693": {
+    "alias": [
+     "Estadio Nacional",
+     "Estadio Nacional de Varsovia",
+     "Stadion Narodowy"
+    ],
+    "coord": [
+     52.23944,
+     21.04556
+    ],
+    "label": "Estadio Nacional de Polonia"
+   },
+   "Q1887504": {
+    "alias": [
+     "Wilanow"
+    ],
+    "coord": [
+     52.16667,
+     21.08333
+    ],
+    "label": "Wilanów"
+   },
+   "Q28320872": {
+    "alias": [],
+    "coord": [
+     52.22863,
+     20.99918
+    ],
+    "label": "Varso"
+   },
+   "Q29293": {
+    "alias": [
+     "ESCP",
+     "ESCP EAP",
+     "ESCP-EAP",
+     "ESCP-EAP European School of Management",
+     "ESCP-Europe",
+     "ESCPEurope",
+     "European School of Management"
+    ],
+    "coord": [
+     52.52419,
+     13.2892
+    ],
+    "label": "ESCP Business School"
+   },
+   "Q3136583": {
+    "alias": [
+     "ZPAV"
+    ],
+    "coord": [
+     52.22436,
+     21.04046
+    ],
+    "label": "Związek Producentów Audio Video"
+   },
+   "Q320028": {
+    "alias": [
+     "Subte de Varsovia"
+    ],
+    "coord": [
+     52.21667,
+     21.03333
+    ],
+    "label": "Metro de Varsovia"
+   },
+   "Q345276": {
+    "alias": [],
+    "coord": [
+     52.21512,
+     21.03582
+    ],
+    "label": "Palacio Łazienki"
+   },
+   "Q345279": {
+    "alias": [
+     "Palacio Lazienki",
+     "Palacio Łazienki",
+     "Palacio sobre el Agua",
+     "Parque Lazienki"
+    ],
+    "coord": [
+     52.21278,
+     21.03278
+    ],
+    "label": "Parque Łazienki"
+   },
+   "Q376169": {
+    "alias": [],
+    "coord": [
+     52.243,
+     21.011
+    ],
+    "label": "Gran Teatro Wielki"
+   },
+   "Q429069": {
+    "alias": [],
+    "coord": [
+     52.24944,
+     20.99306
+    ],
+    "label": "Museo POLIN de Historia de los Judíos Polacos"
+   },
+   "Q465071": {
+    "alias": [
+     "Aeropuerto de Varsovia",
+     "Aeropuerto de Varsovia Frederic Chopin",
+     "Aeropuerto de Varsovia Frédéric Chopin",
+     "Aeropuerto de Varsovia-Frederic Chopin",
+     "Aeropuerto de Varsovia-Fredéric Chopin",
+     "Aeropuerto Frederic Chopin",
+     "Aeropuerto Internacional de Okecie",
+     "Aeropuerto Internacional de Okęcie",
+     "Aeropuerto Internacional de Varsovia Frederic Chopin",
+     "Aeropuerto Internacional de Varsovia Fredéric Chopin",
+     "Aeropuerto Internacional de Varsovia Frédéric Chopin",
+     "Aeropuerto Internacional de Varsovia-Frederic Chopin",
+     "Aeropuerto Internacional de Varsovia-Fredéric Chopin",
+     "Aeropuerto Internacional de Varsovia-Frédéric Chopin",
+     "Aeropuerto Internacional Okęcie",
+     "Varsovia-Frédéric Chopin",
+     "WAW"
+    ],
+    "coord": [
+     52.16583,
+     20.96722
+    ],
+    "label": "Aeropuerto de Varsovia-Frédéric Chopin"
+   },
+   "Q47473": {
+    "alias": [
+     "Palacio de Wilanow",
+     "Palacio Wilanow",
+     "Palacio Wilanów"
+    ],
+    "coord": [
+     52.16528,
+     21.09028
+    ],
+    "label": "Palacio de Wilanów"
+   },
+   "Q559291": {
+    "alias": [
+     "Masacre de Wola"
+    ],
+    "coord": [
+     52.23869,
+     20.98351
+    ],
+    "label": "Matanza de Wola"
+   },
+   "Q601176": {
+    "alias": [],
+    "coord": [
+     52.23222,
+     21.00833
+    ],
+    "label": "Q601176"
+   },
+   "Q608932": {
+    "alias": [],
+    "coord": [
+     52.24278,
+     21.01583
+    ],
+    "label": "Palacio Presidencial de Varsovia"
+   },
+   "Q648754": {
+    "alias": [],
+    "coord": [
+     52.24889,
+     21.01361
+    ],
+    "label": "Catedral de San Juan de Varsovia"
+   },
+   "Q651690": {
+    "alias": [
+     "Polish Academy of Sciences"
+    ],
+    "coord": [
+     52.2317,
+     21.0064
+    ],
+    "label": "Academia de Ciencias de Polonia"
+   },
+   "Q693034": {
+    "alias": [
+     "Estacion Warszawa Centralna"
+    ],
+    "coord": [
+     52.22861,
+     21.00306
+    ],
+    "label": "Estación Warszawa Centralna"
+   },
+   "Q705173": {
+    "alias": [
+     "IPN"
+    ],
+    "coord": [
+     52.18136,
+     20.99828
+    ],
+    "label": "Instituto de la Memoria Nacional"
+   },
+   "Q7095": {
+    "alias": [],
+    "coord": [
+     52.23333,
+     21.01667
+    ],
+    "label": "Warszawa-Śródmieście"
+   },
+   "Q7101": {
+    "alias": [],
+    "coord": [
+     52.23861,
+     20.91333
+    ],
+    "label": "Bemowo"
+   },
+   "Q756098": {
+    "alias": [],
+    "coord": [
+     52.24778,
+     21.01417
+    ],
+    "label": "Castillo Real de Varsovia"
+   },
+   "Q856423": {
+    "alias": [
+     "Biblioteca nacional de polonia"
+    ],
+    "coord": [
+     52.21389,
+     21.00333
+    ],
+    "label": "Biblioteca Nacional de Polonia"
+   },
+   "Q857351": {
+    "alias": [
+     "Concurso Internacional de Piano Frederic Chopin",
+     "Concurso Internacional de Piano Fredéric Chopin"
+    ],
+    "coord": [
+     52.23444,
+     21.01111
+    ],
+    "label": "Concurso Internacional de Piano Frédéric Chopin"
+   },
+   "Q927194": {
+    "alias": [],
+    "coord": null,
+    "label": "Acuerdos de la Mesa Redonda"
+   },
+   "Q928642": {
+    "alias": [
+     "Estadio del Ejercito Polaco"
+    ],
+    "coord": [
+     52.22046,
+     21.04063
+    ],
+    "label": "Estadio del Ejército Polaco"
+   },
+   "Q958585": {
+    "alias": [],
+    "coord": [
+     52.24725,
+     21.01339
+    ],
+    "label": "Columna de Segismundo"
    }
   },
   "Q2749": {
@@ -71585,7 +72427,193 @@
    }
   },
   "Q329984": {},
+  "Q334": {
+   "Q1054746": {
+    "alias": [],
+    "coord": [
+     1.38333,
+     103.8
+    ],
+    "label": "Pulau Ujong"
+   },
+   "Q1145497": {
+    "alias": [
+     "Curtin University",
+     "WAIT"
+    ],
+    "coord": [
+     -32.00486,
+     115.89367
+    ],
+    "label": "Universidad John Curtin"
+   },
+   "Q1454776": {
+    "alias": [
+     "Rio Singapur"
+    ],
+    "coord": [
+     1.28833,
+     103.85361
+    ],
+    "label": "Río Singapur"
+   },
+   "Q1515558": {
+    "alias": [
+     "Singapore Exchange"
+    ],
+    "coord": null,
+    "label": "Bolsa de Singapur"
+   },
+   "Q1812824": {
+    "alias": [],
+    "coord": [
+     1.35389,
+     103.97472
+    ],
+    "label": "Changi"
+   },
+   "Q1928550": {
+    "alias": [
+     "Ubin"
+    ],
+    "coord": [
+     1.41194,
+     103.96389
+    ],
+    "label": "Pulau Ubin"
+   },
+   "Q2709506": {
+    "alias": [
+     "Zoologico de Singapur"
+    ],
+    "coord": [
+     1.40471,
+     103.79105
+    ],
+    "label": "Zoológico de Singapur"
+   },
+   "Q40129": {
+    "alias": [],
+    "coord": [
+     1.28444,
+     103.85583
+    ],
+    "label": "Marina Bay"
+   },
+   "Q40176": {
+    "alias": [],
+    "coord": [
+     1.3,
+     103.8
+    ],
+    "label": "Metro de Singapur"
+   },
+   "Q4216846": {
+    "alias": [],
+    "coord": [
+     1.31078,
+     103.86564
+    ],
+    "label": "Kallang"
+   },
+   "Q721064": {
+    "alias": [
+     "Universidad tecnologica de Nanyang"
+    ],
+    "coord": [
+     1.34472,
+     103.68139
+    ],
+    "label": "Universidad Tecnológica de Nanyang"
+   },
+   "Q73633794": {
+    "alias": [],
+    "coord": null,
+    "label": "Campeonato Mundial de Natación de 2025"
+   },
+   "Q738236": {
+    "alias": [
+     "NUS",
+     "National University of Singapore"
+    ],
+    "coord": [
+     1.29664,
+     103.77639
+    ],
+    "label": "Universidad Nacional de Singapur"
+   },
+   "Q759229": {
+    "alias": [],
+    "coord": null,
+    "label": "Q759229"
+   }
+  },
   "Q33486": {},
+  "Q33959": {
+   "Q100989093": {
+    "alias": [
+     "atentado de apuñalamiento en Niza de 2020"
+    ],
+    "coord": [
+     43.70333,
+     7.26611
+    ],
+    "label": "atentado de Niza de 2020"
+   },
+   "Q127372": {
+    "alias": [],
+    "coord": [
+     43.70513,
+     7.19262
+    ],
+    "label": "Allianz Riviera"
+   },
+   "Q1849491": {
+    "alias": [],
+    "coord": [
+     43.69111,
+     7.2475
+    ],
+    "label": "Paseo de los Ingleses"
+   },
+   "Q25893254": {
+    "alias": [],
+    "coord": [
+     43.69111,
+     7.2475
+    ],
+    "label": "Atentado de Niza de 2016"
+   },
+   "Q508362": {
+    "alias": [],
+    "coord": [
+     43.72744,
+     7.29907
+    ],
+    "label": "Observatorio de Niza"
+   },
+   "Q821557": {
+    "alias": [
+     "Aeropuerto de Niza",
+     "Aeropuerto de Niza Costa Azul",
+     "Aeropuerto de Niza Cote d'Azur",
+     "Aeropuerto de Niza Côte d'Azur",
+     "Aeropuerto de Niza-Costa Azul",
+     "Aeropuerto de Niza-Cote d'Azur",
+     "Aeropuerto de Niza-Côte d'Azur",
+     "Aeropuerto Internacional Cote d'Azur",
+     "Aeropuerto Internacional de la Costa Azul",
+     "LFMN",
+     "Niza-Costa Azul",
+     "NCE"
+    ],
+    "coord": [
+     43.66528,
+     7.215
+    ],
+    "label": "Aeropuerto Internacional Niza Costa Azul"
+   }
+  },
   "Q340": {
    "Q1032248": {
     "alias": [],
@@ -72180,6 +73208,42 @@
     "label": "King's College"
    }
   },
+  "Q35765": {
+   "Q28958341": {
+    "alias": [],
+    "coord": [
+     34.65002,
+     135.38366
+    ],
+    "label": "Expo 2025"
+   },
+   "Q303026": {
+    "alias": [],
+    "coord": [
+     34.69375,
+     135.50211
+    ],
+    "label": "Metro de Osaka"
+   },
+   "Q490592": {
+    "alias": [
+     "Barrio de Tennoji"
+    ],
+    "coord": [
+     34.65778,
+     135.51944
+    ],
+    "label": "Barrio de Tennōji"
+   },
+   "Q876485": {
+    "alias": [],
+    "coord": [
+     34.68111,
+     135.50972
+    ],
+    "label": "Chūō-ku"
+   }
+  },
   "Q36091": {
    "Q137723290": {
     "alias": [
@@ -72257,6 +73321,24 @@
      -114.02028
     ],
     "label": "Aeropuerto Internacional de Calgary"
+   }
+  },
+  "Q36471": {
+   "Q1241298": {
+    "alias": [],
+    "coord": [
+     40.75369,
+     14.47744
+    ],
+    "label": "Villa de los Misterios"
+   },
+   "Q43332": {
+    "alias": [],
+    "coord": [
+     40.75056,
+     14.48972
+    ],
+    "label": "Pompeya"
    }
   },
   "Q37320": {
@@ -72507,6 +73589,36 @@
      -90.38167
     ],
     "label": "Ladue"
+   }
+  },
+  "Q3820": {
+   "Q2975999": {
+    "alias": [],
+    "coord": [
+     33.90295,
+     35.51779
+    ],
+    "label": "Puerto de Beirut"
+   },
+   "Q469482": {
+    "alias": [
+     "UAB",
+     "American University of Beirut",
+     "AUB"
+    ],
+    "coord": [
+     33.89996,
+     35.48228
+    ],
+    "label": "Universidad Americana de Beirut"
+   },
+   "Q668329": {
+    "alias": [],
+    "coord": [
+     33.82111,
+     35.48833
+    ],
+    "label": "Aeropuerto Internacional Rafic Hariri"
    }
   },
   "Q38283": {
@@ -73331,6 +74443,60 @@
    }
   },
   "Q47265": {},
+  "Q47492": {
+   "Q1674165": {
+    "alias": [],
+    "coord": [
+     31.51312,
+     34.44046
+    ],
+    "label": "Universidad Islámica de Gaza"
+   },
+   "Q2919372": {
+    "alias": [],
+    "coord": [
+     31.52417,
+     34.44417
+    ],
+    "label": "Hospital Al-Shifa"
+   },
+   "Q3584217": {
+    "alias": [],
+    "coord": [
+     31.50396,
+     34.46203
+    ],
+    "label": "iglesia de San Porfirio"
+   },
+   "Q739415": {
+    "alias": [],
+    "coord": [
+     31.504,
+     34.4644
+    ],
+    "label": "Gran Mezquita de Gaza"
+   }
+  },
+  "Q47716": {
+   "Q737517": {
+    "alias": [
+     "Fuerte Sumter"
+    ],
+    "coord": [
+     32.7525,
+     -79.87444
+    ],
+    "label": "Fort Sumter"
+   },
+   "Q755314": {
+    "alias": [],
+    "coord": [
+     32.86167,
+     -79.90202
+    ],
+    "label": "Torneo de Charleston"
+   }
+  },
   "Q48278": {
    "Q654751": {
     "alias": [
@@ -74429,6 +75595,65 @@
     "label": "Juegos Olímpicos de Turín 2006"
    }
   },
+  "Q5083": {
+   "Q1193117": {
+    "alias": [],
+    "coord": [
+     47.59139,
+     -122.3325
+    ],
+    "label": "T-Mobile Park"
+   },
+   "Q219563": {
+    "alias": [],
+    "coord": [
+     47.65417,
+     -122.30806
+    ],
+    "label": "Universidad de Washington"
+   },
+   "Q221718": {
+    "alias": [],
+    "coord": null,
+    "label": "The Seattle Times"
+   },
+   "Q5317": {
+    "alias": [
+     "Aguja del Espacio"
+    ],
+    "coord": [
+     47.6204,
+     -122.3491
+    ],
+    "label": "Space Needle"
+   },
+   "Q612736": {
+    "alias": [],
+    "coord": [
+     47.59528,
+     -122.33167
+    ],
+    "label": "Lumen Field"
+   },
+   "Q908703": {
+    "alias": [],
+    "coord": [
+     47.60453,
+     -122.33054
+    ],
+    "label": "Columbia Center"
+   },
+   "Q977529": {
+    "alias": [
+     "KeyArena"
+    ],
+    "coord": [
+     47.62222,
+     -122.35417
+    ],
+    "label": "Climate Pledge Arena"
+   }
+  },
   "Q5092": {
    "Q1141336": {
     "alias": [
@@ -74492,6 +75717,7 @@
   "Q51103": {},
   "Q523240": {},
   "Q52535": {},
+  "Q5690": {},
   "Q5818": {
    "Q10749904": {
     "alias": [
@@ -74594,6 +75820,74 @@
      -4.02056
     ],
     "label": "Alcázar de Toledo"
+   }
+  },
+  "Q5838": {
+   "Q108285843": {
+    "alias": [],
+    "coord": [
+     34.55861,
+     69.22028
+    ],
+    "label": "Atentado de Kabul de 2021"
+   },
+   "Q1354097": {
+    "alias": [],
+    "coord": [
+     34.51778,
+     69.12806
+    ],
+    "label": "Universidad de Kabul"
+   },
+   "Q1900234": {
+    "alias": [],
+    "coord": [
+     34.503,
+     69.16
+    ],
+    "label": "Bagh-e Babur"
+   },
+   "Q4789171": {
+    "alias": [],
+    "coord": [
+     34.5236,
+     69.1789
+    ],
+    "label": "Palacio presidencial de Kabul"
+   },
+   "Q715467": {
+    "alias": [
+     "Museo de kabul",
+     "Museo Nacional Afgano",
+     "Museo Nacional de Afganistan",
+     "Museo Nacional de Afganistán"
+    ],
+    "coord": [
+     34.4675,
+     69.12
+    ],
+    "label": "Museo Nacional de Kabul"
+   },
+   "Q744802": {
+    "alias": [
+     "KBL",
+     "Aeropuerto de Kabul",
+     "Aeropuerto Internacional Hamid Karzai",
+     "OAKB"
+    ],
+    "coord": [
+     34.56586,
+     69.21231
+    ],
+    "label": "Aeropuerto Internacional de Kabul"
+   },
+   "Q902222": {
+    "alias": [],
+    "coord": [
+     34.4648,
+     69.10894
+    ],
+    "label": "Palacio Darul Aman"
    }
   },
   "Q585": {
@@ -77689,6 +78983,7 @@
     "label": "Mill Ends Park"
    }
   },
+  "Q619138": {},
   "Q62": {
    "Q1061104": {
     "alias": [
@@ -81590,6 +82885,715 @@
     "label": "Centro de Los Ángeles"
    }
   },
+  "Q656": {
+   "Q1132624": {
+    "alias": [
+     "Dvortsovaya Ploshchad",
+     "Plaza del Hermitage"
+    ],
+    "coord": [
+     59.93903,
+     30.31578
+    ],
+    "label": "Plaza del Palacio"
+   },
+   "Q1137992": {
+    "alias": [],
+    "coord": [
+     59.9327,
+     30.3251
+    ],
+    "label": "Canal Griboedova"
+   },
+   "Q1194336": {
+    "alias": [],
+    "coord": [
+     59.94356,
+     30.33183
+    ],
+    "label": "Campo de Marte"
+   },
+   "Q1229016": {
+    "alias": [],
+    "coord": [
+     59.93083,
+     30.30944
+    ],
+    "label": "Palacio Mariinski"
+   },
+   "Q1258473": {
+    "alias": [],
+    "coord": [
+     59.88629,
+     29.90972
+    ],
+    "label": "Palacio Peterhof"
+   },
+   "Q1277585": {
+    "alias": [],
+    "coord": [
+     59.94167,
+     30.30444
+    ],
+    "label": "Kunstkamera"
+   },
+   "Q1322251": {
+    "alias": [],
+    "coord": null,
+    "label": "Jornadas de Julio"
+   },
+   "Q132783": {
+    "alias": [
+     "Hermitage",
+     "Ermitage",
+     "Museo del Ermitage",
+     "Museo Hermitage"
+    ],
+    "coord": [
+     59.94056,
+     30.31361
+    ],
+    "label": "Museo del Hermitage"
+   },
+   "Q1379834": {
+    "alias": [
+     "Universidad Politecnica Estatal de San Petersburgo"
+    ],
+    "coord": [
+     60.00617,
+     30.37668
+    ],
+    "label": "Universidad Politécnica Estatal de San Petersburgo"
+   },
+   "Q139318": {
+    "alias": [
+     "Estacion Moskovsky"
+    ],
+    "coord": [
+     59.92872,
+     30.36243
+    ],
+    "label": "Estación Moskovsky"
+   },
+   "Q148970": {
+    "alias": [],
+    "coord": [
+     59.94111,
+     30.30848
+    ],
+    "label": "puente del Palacio"
+   },
+   "Q154738": {
+    "alias": [],
+    "coord": [
+     59.75833,
+     30.6
+    ],
+    "label": "Kolpino"
+   },
+   "Q155587": {
+    "alias": [],
+    "coord": [
+     59.73624,
+     30.0862
+    ],
+    "label": "Q155587"
+   },
+   "Q155863": {
+    "alias": [],
+    "coord": [
+     59.99083,
+     29.77472
+    ],
+    "label": "Kronstadt"
+   },
+   "Q157688": {
+    "alias": [
+     "Lomonosov"
+    ],
+    "coord": [
+     59.91667,
+     29.76667
+    ],
+    "label": "Lomonósov"
+   },
+   "Q1636756": {
+    "alias": [],
+    "coord": [
+     59.85694,
+     30.33083
+    ],
+    "label": "iglesia de Chesme"
+   },
+   "Q1637128": {
+    "alias": [
+     "Catedral de San Nicolas de los Marinos"
+    ],
+    "coord": [
+     59.92222,
+     30.30028
+    ],
+    "label": "Catedral de San Nicolás de los Marinos"
+   },
+   "Q168713": {
+    "alias": [
+     "Aurora"
+    ],
+    "coord": [
+     59.95566,
+     30.33746
+    ],
+    "label": "Crucero Aurora"
+   },
+   "Q177888": {
+    "alias": [
+     "Pavlovsk"
+    ],
+    "coord": [
+     59.68333,
+     30.43333
+    ],
+    "label": "Pávlovsk"
+   },
+   "Q178310": {
+    "alias": [],
+    "coord": [
+     59.88333,
+     29.9
+    ],
+    "label": "Peterhof"
+   },
+   "Q178416": {
+    "alias": [],
+    "coord": [
+     59.92598,
+     30.29826
+    ],
+    "label": "Conservatorio de San Petersburgo"
+   },
+   "Q182147": {
+    "alias": [],
+    "coord": [
+     59.93983,
+     30.31456
+    ],
+    "label": "Palacio de Invierno"
+   },
+   "Q194084": {
+    "alias": [],
+    "coord": [
+     60.1,
+     29.96667
+    ],
+    "label": "Sestroretsk"
+   },
+   "Q2000542": {
+    "alias": [
+     "Castillo de los Ingenieros"
+    ],
+    "coord": [
+     59.94042,
+     30.33764
+    ],
+    "label": "Castillo Mijailovsky"
+   },
+   "Q2016654": {
+    "alias": [],
+    "coord": [
+     59.86733,
+     30.26135
+    ],
+    "label": "Q2016654"
+   },
+   "Q207028": {
+    "alias": [
+     "Opera del Kirov",
+     "Ópera del Kirov",
+     "Opera del Mariinski",
+     "Ópera del Mariinski",
+     "Teatro Kirov",
+     "Teatro Kírov",
+     "Teatro Mariinsky"
+    ],
+    "coord": [
+     59.92556,
+     30.29611
+    ],
+    "label": "Teatro Mariinski"
+   },
+   "Q2097034": {
+    "alias": [],
+    "coord": [
+     59.99649,
+     30.42213
+    ],
+    "label": "Cementerio Memorial Piskaryovskoye"
+   },
+   "Q211043": {
+    "alias": [
+     "Museo Ruso"
+    ],
+    "coord": [
+     59.93868,
+     30.33239
+    ],
+    "label": "Museo Estatal Ruso"
+   },
+   "Q215208": {
+    "alias": [
+     "Iglesia de la Resurrección de Cristo",
+     "Iglesia de la Resurreccion de Cristo",
+     "Iglesia del Salvador de la Sangre Derramada"
+    ],
+    "coord": [
+     59.94,
+     30.32861
+    ],
+    "label": "iglesia del Salvador sobre la sangre derramada"
+   },
+   "Q215423": {
+    "alias": [],
+    "coord": [
+     59.93405,
+     30.30595
+    ],
+    "label": "Catedral de San Isaac"
+   },
+   "Q2249009": {
+    "alias": [
+     "Soviet de Petrogrado"
+    ],
+    "coord": null,
+    "label": "Sóviet de Petrogrado"
+   },
+   "Q2272835": {
+    "alias": [
+     "Cementerio de Tijvin",
+     "Necrópolis de los Maestros del Arte"
+    ],
+    "coord": [
+     59.92278,
+     30.38611
+    ],
+    "label": "Cementerio Tíjvinskoie"
+   },
+   "Q2330130": {
+    "alias": [
+     "Convento Smolni"
+    ],
+    "coord": [
+     59.94861,
+     30.395
+    ],
+    "label": "Convento Smolny"
+   },
+   "Q250225": {
+    "alias": [],
+    "coord": [
+     59.95,
+     30.31667
+    ],
+    "label": "Metro de San Petersburgo"
+   },
+   "Q252510": {
+    "alias": [
+     "Kuokkala"
+    ],
+    "coord": [
+     60.16792,
+     29.86098
+    ],
+    "label": "Répino"
+   },
+   "Q258138": {
+    "alias": [],
+    "coord": [
+     59.85361,
+     30.05972
+    ],
+    "label": "Strelna"
+   },
+   "Q267566": {
+    "alias": [],
+    "coord": [
+     59.9335,
+     30.33561
+    ],
+    "label": "Biblioteca Nacional Rusa"
+   },
+   "Q27600": {
+    "alias": [],
+    "coord": [
+     59.93861,
+     30.25639
+    ],
+    "label": "Isla Vasileostrovsky"
+   },
+   "Q27621": {
+    "alias": [
+     "Universidad de Leningrado",
+     "Universidad de San Petersburgo",
+     "Universidad Estatal de Leningrado"
+    ],
+    "coord": [
+     59.94194,
+     30.29889
+    ],
+    "label": "Universidad Estatal de San Petersburgo"
+   },
+   "Q27622": {
+    "alias": [
+     "Petrovsky Stadium"
+    ],
+    "coord": [
+     59.95194,
+     30.28639
+    ],
+    "label": "Estadio Petrovsky"
+   },
+   "Q27632": {
+    "alias": [],
+    "coord": [
+     60.00639,
+     29.74833
+    ],
+    "label": "Q27632"
+   },
+   "Q281900": {
+    "alias": [],
+    "coord": [
+     59.95521,
+     30.32397
+    ],
+    "label": "Mezquita de San Petersburgo"
+   },
+   "Q283120": {
+    "alias": [
+     "Palacio de Marmol"
+    ],
+    "coord": [
+     59.94518,
+     30.3268
+    ],
+    "label": "Palacio de Mármol"
+   },
+   "Q2991838": {
+    "alias": [],
+    "coord": [
+     59.92939,
+     30.29892
+    ],
+    "label": "Palacio Moika"
+   },
+   "Q2995249": {
+    "alias": [],
+    "coord": [
+     59.936,
+     30.303
+    ],
+    "label": "Plaza del Senado"
+   },
+   "Q359185": {
+    "alias": [],
+    "coord": [
+     59.93746,
+     30.30855
+    ],
+    "label": "Almirantazgo de San Petersburgo"
+   },
+   "Q382500": {
+    "alias": [
+     "Avenida Nevsky",
+     "Nevskij Prospekt",
+     "Nevski Prospekt",
+     "Nevsky prospekt",
+     "Perspectiva Nevski",
+     "Perspectiva Nevsky"
+    ],
+    "coord": [
+     59.93667,
+     30.315
+    ],
+    "label": "Avenida Nevski"
+   },
+   "Q38646": {
+    "alias": [],
+    "coord": [
+     59.95,
+     30.31667
+    ],
+    "label": "Fortaleza de San Pedro y San Pablo"
+   },
+   "Q404571": {
+    "alias": [
+     "Catedral de Kazan",
+     "Catedral de Nuestra Señora de Kazán",
+     "Catedral de Kazan de San Petersburgo",
+     "Catedral de Kazán de San Petersburgo"
+    ],
+    "coord": [
+     59.93423,
+     30.32459
+    ],
+    "label": "Catedral de Kazán"
+   },
+   "Q4178843": {
+    "alias": [],
+    "coord": null,
+    "label": "Ferrocarril Moscú-San Petersburgo"
+   },
+   "Q4255374": {
+    "alias": [],
+    "coord": [
+     59.98703,
+     30.17814
+    ],
+    "label": "Lakhta Center"
+   },
+   "Q465283": {
+    "alias": [
+     "Aviacion Naval Rusa",
+     "Armada de la Federacion Rusa",
+     "Armada de la Federación Rusa",
+     "Armada Imperial Rusa",
+     "Armada rusa",
+     "Aviación Naval Rusa",
+     "Marina Rusa"
+    ],
+    "coord": null,
+    "label": "Armada de Rusia"
+   },
+   "Q46850": {
+    "alias": [
+     "Selenogorsk",
+     "Terijoki"
+    ],
+    "coord": [
+     60.2,
+     29.7
+    ],
+    "label": "Zelenogorsk"
+   },
+   "Q486316": {
+    "alias": [
+     "Pueblo yacuto",
+     "Pueblo yakuto",
+     "Sakhatos",
+     "Yacutio",
+     "Yacutios",
+     "Yacuto",
+     "Yacutos",
+     "Yakuta",
+     "Yakute",
+     "Yakutios",
+     "Yakuto"
+    ],
+    "coord": null,
+    "label": "yakutos"
+   },
+   "Q50844": {
+    "alias": [],
+    "coord": [
+     59.80442,
+     30.60344
+    ],
+    "label": "Izhora"
+   },
+   "Q519861": {
+    "alias": [],
+    "coord": null,
+    "label": "línea Kírovsko-Výborgskaya"
+   },
+   "Q548259": {
+    "alias": [
+     "Estacion Finlyandsky"
+    ],
+    "coord": [
+     59.95574,
+     30.35657
+    ],
+    "label": "Estación Finlyandsky"
+   },
+   "Q590237": {
+    "alias": [],
+    "coord": [
+     59.94792,
+     30.33636
+    ],
+    "label": "Fontanka"
+   },
+   "Q590269": {
+    "alias": [
+     "Rio Moika"
+    ],
+    "coord": [
+     59.94183,
+     30.33781
+    ],
+    "label": "Río Moika"
+   },
+   "Q616578": {
+    "alias": [
+     "Centro historico de San Petersburgo"
+    ],
+    "coord": [
+     59.93889,
+     30.31556
+    ],
+    "label": "Centro Histórico de San Petersburgo"
+   },
+   "Q628254": {
+    "alias": [],
+    "coord": [
+     59.9375,
+     30.29
+    ],
+    "label": "Academia Imperial de Artes"
+   },
+   "Q645": {
+    "alias": [
+     "Neva"
+    ],
+    "coord": [
+     59.9567,
+     31.0456
+    ],
+    "label": "Nevá"
+   },
+   "Q650555": {
+    "alias": [
+     "Kino",
+     "Gruppa Kino"
+    ],
+    "coord": null,
+    "label": "Kinó"
+   },
+   "Q672444": {
+    "alias": [],
+    "coord": [
+     59.9364,
+     30.3022
+    ],
+    "label": "Caballero de Bronce"
+   },
+   "Q676093": {
+    "alias": [
+     "Palacio Tauride"
+    ],
+    "coord": [
+     59.94778,
+     30.37583
+    ],
+    "label": "Palacio Táuride"
+   },
+   "Q677447": {
+    "alias": [],
+    "coord": [
+     60.139,
+     31.0551
+    ],
+    "label": "Camino de la Vida"
+   },
+   "Q690122": {
+    "alias": [
+     "Aeropuerto de pulkovo",
+     "Aeropuerto de Púlkovo",
+     "Aeropuerto de San Petersburgo",
+     "Aeropuerto Internacional de Pulkovo",
+     "Aeropuerto Internacional Pulkovo",
+     "Aeropuerto Pulkovo"
+    ],
+    "coord": [
+     59.80028,
+     30.2625
+    ],
+    "label": "Aeropuerto Internacional Púlkovo"
+   },
+   "Q722970": {
+    "alias": [
+     "Estadio Zenit",
+     "Gazprom Arena",
+     "Gazprom-Arena"
+    ],
+    "coord": [
+     59.97295,
+     30.22053
+    ],
+    "label": "Estadio Krestovski"
+   },
+   "Q726762": {
+    "alias": [
+     "Sociedad Geografica Rusa"
+    ],
+    "coord": null,
+    "label": "Sociedad Geográfica Rusa"
+   },
+   "Q736587": {
+    "alias": [
+     "Catedral de San Pedro y San Pablo"
+    ],
+    "coord": [
+     59.95028,
+     30.31667
+    ],
+    "label": "Catedral de San Pedro y San Pablo de San Petersburgo"
+   },
+   "Q762242": {
+    "alias": [],
+    "coord": [
+     59.9165,
+     30.306
+    ],
+    "label": "Catedral de la Santa Trinidad de San Petersburgo"
+   },
+   "Q7947": {
+    "alias": [],
+    "coord": [
+     59.71667,
+     30.41667
+    ],
+    "label": "Pushkin"
+   },
+   "Q819457": {
+    "alias": [
+     "Kotlin",
+     "Isla de Kotline",
+     "Isla Kotlin"
+    ],
+    "coord": [
+     60.0125,
+     29.73361
+    ],
+    "label": "Isla de Kotlin"
+   },
+   "Q845924": {
+    "alias": [],
+    "coord": [
+     59.77167,
+     30.32611
+    ],
+    "label": "Observatorio de Pulkovo"
+   },
+   "Q907366": {
+    "alias": [
+     "Columna Alejandrina",
+     "Columna de Alexander"
+    ],
+    "coord": [
+     59.93917,
+     30.31583
+    ],
+    "label": "Columna de Alejandro"
+   },
+   "Q946428": {
+    "alias": [],
+    "coord": [
+     59.92108,
+     30.38852
+    ],
+    "label": "Monasterio de Alejandro Nevski"
+   }
+  },
   "Q6905368": {
    "Q81033": {
     "alias": [],
@@ -81898,6 +83902,7 @@
     "label": "Q81307"
    }
   },
+  "Q7342": {},
   "Q8356": {
    "Q151816": {
     "alias": [
@@ -83470,6 +85475,153 @@
     ],
     "coord": null,
     "label": "Athletic Club"
+   }
+  },
+  "Q87": {
+   "Q1145180": {
+    "alias": [
+     "Canope",
+     "Cánope"
+    ],
+    "coord": [
+     31.3,
+     30.08333
+    ],
+    "label": "Canopo"
+   },
+   "Q1194015": {
+    "alias": [
+     "Aeropuerto Borg El Arab",
+     "Aeropuerto de Alejandria",
+     "Aeropuerto de Alejandría"
+    ],
+    "coord": [
+     30.93006,
+     29.69919
+    ],
+    "label": "Aeropuerto de Borg El Arab"
+   },
+   "Q1323845": {
+    "alias": [],
+    "coord": [
+     31.20561,
+     29.88225
+    ],
+    "label": "Mezquita de Abu al-Abbas al-Mursi"
+   },
+   "Q139773": {
+    "alias": [],
+    "coord": [
+     31.31667,
+     30.06667
+    ],
+    "label": "Abukir"
+   },
+   "Q1424632": {
+    "alias": [
+     "Universidad de Alejandria"
+    ],
+    "coord": [
+     31.20194,
+     29.90528
+    ],
+    "label": "Universidad de Alejandría"
+   },
+   "Q1607758": {
+    "alias": [],
+    "coord": [
+     31.30417,
+     30.10056
+    ],
+    "label": "Heracleion"
+   },
+   "Q2082231": {
+    "alias": [],
+    "coord": [
+     31.1575,
+     29.90444
+    ],
+    "label": "Lago Mariout"
+   },
+   "Q269633": {
+    "alias": [
+     "Aeropuerto Internacional de Alejandria"
+    ],
+    "coord": [
+     31.18389,
+     29.94889
+    ],
+    "label": "Aeropuerto Internacional de Alejandría"
+   },
+   "Q29297504": {
+    "alias": [],
+    "coord": [
+     30.79284,
+     31.00539
+    ],
+    "label": "atentados del Domingo de Ramos de Egipto de 2017"
+   },
+   "Q43244": {
+    "alias": [
+     "El faro de Alejandria",
+     "El faro de Alejandría",
+     "Faro de Alejandria"
+    ],
+    "coord": [
+     31.21417,
+     29.885
+    ],
+    "label": "Faro de Alejandría"
+   },
+   "Q435": {
+    "alias": [
+     "Biblioteca alejandrina",
+     "Biblioteca de Alejandria",
+     "Gran Biblioteca de Alejandría"
+    ],
+    "coord": [
+     31.20889,
+     29.90917
+    ],
+    "label": "Biblioteca de Alejandría"
+   },
+   "Q501851": {
+    "alias": [],
+    "coord": [
+     31.20889,
+     29.90917
+    ],
+    "label": "Bibliotheca Alexandrina"
+   },
+   "Q521646": {
+    "alias": [
+     "Serapeum de Alejandria"
+    ],
+    "coord": [
+     31.18194,
+     29.89694
+    ],
+    "label": "Serapeum de Alejandría"
+   },
+   "Q557578": {
+    "alias": [
+     "Borg El Arab Stadium",
+     "Estadio de Borg el Arab",
+     "Stade Borg Al Arab"
+    ],
+    "coord": [
+     30.9994,
+     29.7293
+    ],
+    "label": "Estadio Borg El Arab"
+   },
+   "Q9278": {
+    "alias": [],
+    "coord": [
+     30.84105,
+     29.66349
+    ],
+    "label": "Abu Mena"
    }
   },
   "Q8717": {
@@ -86626,6 +88778,7 @@
     "label": "Torneo de Roland Garros 2021"
    }
   },
+  "Q9005": {},
   "Q9580": {
    "Q744420": {
     "alias": [
@@ -86942,6 +89095,7 @@
   "Q10282": {},
   "Q10305": {},
   "Q10313": {},
+  "Q10400": {},
   "Q1055": {},
   "Q10686": {},
   "Q1085": {
@@ -87198,6 +89352,7 @@
     "label": "Sinagoga Española (Praga)"
    }
   },
+  "Q1156": {},
   "Q11959": {},
   "Q11974": {},
   "Q12155": {},
@@ -87210,11 +89365,66 @@
   "Q12303": {},
   "Q12411": {},
   "Q12439": {},
+  "Q126148": {},
   "Q1297": {},
   "Q1335": {},
   "Q13367": {},
   "Q13373": {},
   "Q1345": {},
+  "Q1348": {
+   "Q1356352": {
+    "alias": [],
+    "coord": [
+     22.5449,
+     88.3425
+    ],
+    "label": "Victoria Memorial"
+   },
+   "Q1364900": {
+    "alias": [
+     "Calcutta Museum"
+    ],
+    "coord": [
+     22.55806,
+     88.35083
+    ],
+    "label": "Museo de la India (Calcuta)"
+   },
+   "Q2035004": {
+    "alias": [],
+    "coord": [
+     22.56444,
+     88.34333
+    ],
+    "label": "Eden Gardens"
+   },
+   "Q2341786": {
+    "alias": [],
+    "coord": [
+     22.52649,
+     88.33237
+    ],
+    "label": "Alipore"
+   },
+   "Q619913": {
+    "alias": [
+     "Biblioteca Nacional de India"
+    ],
+    "coord": [
+     22.53321,
+     88.33332
+    ],
+    "label": "Biblioteca nacional de la India"
+   },
+   "Q739641": {
+    "alias": [],
+    "coord": [
+     22.58527,
+     88.34694
+    ],
+    "label": "puente de Howrah"
+   }
+  },
   "Q138518": {},
   "Q14314": {
    "Q14246267": {
@@ -88282,8 +90492,10 @@
     "label": "Vienna International Centre"
    }
   },
+  "Q1748": {},
   "Q1754": {},
   "Q1761": {},
+  "Q1764": {},
   "Q1773": {},
   "Q1781": {
    "Q265058": {
@@ -88325,10 +90537,13 @@
   "Q2044": {},
   "Q220": {},
   "Q2256": {},
+  "Q226013": {},
   "Q23154": {},
   "Q233129": {},
   "Q23337": {},
   "Q23436": {},
+  "Q23556": {},
+  "Q23768": {},
   "Q239": {},
   "Q244324": {},
   "Q24639": {},
@@ -88351,6 +90566,46 @@
      14.29083
     ],
     "label": "Aeropuerto de Nápoles-Capodichino"
+   }
+  },
+  "Q270": {
+   "Q179693": {
+    "alias": [
+     "Estadio Nacional",
+     "Estadio Nacional de Varsovia",
+     "Stadion Narodowy"
+    ],
+    "coord": [
+     52.23944,
+     21.04556
+    ],
+    "label": "Estadio Nacional de Polonia"
+   },
+   "Q465071": {
+    "alias": [
+     "Aeropuerto de Varsovia",
+     "Aeropuerto de Varsovia Frederic Chopin",
+     "Aeropuerto de Varsovia Frédéric Chopin",
+     "Aeropuerto de Varsovia-Frederic Chopin",
+     "Aeropuerto de Varsovia-Fredéric Chopin",
+     "Aeropuerto Frederic Chopin",
+     "Aeropuerto Internacional de Okecie",
+     "Aeropuerto Internacional de Okęcie",
+     "Aeropuerto Internacional de Varsovia Frederic Chopin",
+     "Aeropuerto Internacional de Varsovia Fredéric Chopin",
+     "Aeropuerto Internacional de Varsovia Frédéric Chopin",
+     "Aeropuerto Internacional de Varsovia-Frederic Chopin",
+     "Aeropuerto Internacional de Varsovia-Fredéric Chopin",
+     "Aeropuerto Internacional de Varsovia-Frédéric Chopin",
+     "Aeropuerto Internacional Okęcie",
+     "Varsovia-Frédéric Chopin",
+     "WAW"
+    ],
+    "coord": [
+     52.16583,
+     20.96722
+    ],
+    "label": "Aeropuerto de Varsovia-Frédéric Chopin"
    }
   },
   "Q2749": {},
@@ -88470,17 +90725,179 @@
   "Q2868": {},
   "Q2887": {},
   "Q329984": {},
+  "Q334": {
+   "Q1318670": {
+    "alias": [],
+    "coord": [
+     1.28361,
+     103.84417
+    ],
+    "label": "Chinatown"
+   },
+   "Q1454776": {
+    "alias": [
+     "Rio Singapur"
+    ],
+    "coord": [
+     1.28833,
+     103.85361
+    ],
+    "label": "Río Singapur"
+   },
+   "Q1538837": {
+    "alias": [
+     "Raffles Hotel"
+    ],
+    "coord": [
+     1.29489,
+     103.85448
+    ],
+    "label": "Hotel Raffles"
+   },
+   "Q2681107": {
+    "alias": [],
+    "coord": [
+     1.28762,
+     103.861
+    ],
+    "label": "Helix Bridge"
+   },
+   "Q2735712": {
+    "alias": [],
+    "coord": [
+     1.30508,
+     103.83191
+    ],
+    "label": "Orchard Road"
+   },
+   "Q3046409": {
+    "alias": [
+     "Jardin Botanico de Singapur",
+     "Jardin Botánico de Singapur",
+     "Jardín Botanico de Singapur"
+    ],
+    "coord": [
+     1.3151,
+     103.8162
+    ],
+    "label": "Jardín Botánico de Singapur"
+   },
+   "Q32159": {
+    "alias": [],
+    "coord": [
+     1.35917,
+     103.98944
+    ],
+    "label": "Aeropuerto Internacional de Singapur"
+   },
+   "Q4201688": {
+    "alias": [],
+    "coord": [
+     1.30441,
+     103.87426
+    ],
+    "label": "Nuevo estadio nacional de Singapur"
+   },
+   "Q548679": {
+    "alias": [],
+    "coord": [
+     1.2825,
+     103.86
+    ],
+    "label": "Marina Bay Sands"
+   },
+   "Q630135": {
+    "alias": [
+     "Jardines de la Bahia"
+    ],
+    "coord": [
+     1.28332,
+     103.86527
+    ],
+    "label": "Jardines de la Bahía"
+   },
+   "Q720209": {
+    "alias": [],
+    "coord": [
+     1.35468,
+     103.77638
+    ],
+    "label": "Bukit Timah"
+   },
+   "Q870844": {
+    "alias": [
+     "Isla Sentosa"
+    ],
+    "coord": [
+     1.248,
+     103.83
+    ],
+    "label": "Sentosa"
+   }
+  },
   "Q33486": {},
+  "Q33959": {},
   "Q340": {},
   "Q34217": {},
   "Q34404": {},
   "Q34600": {},
   "Q350": {},
+  "Q35765": {
+   "Q1375103": {
+    "alias": [
+     "Universal Studios Japon",
+     "Universal Studios Japón"
+    ],
+    "coord": [
+     34.6647,
+     135.433
+    ],
+    "label": "Universal Studios Japan"
+   },
+   "Q16318627": {
+    "alias": [
+     "Abenobashi Terminal Building Tower"
+    ],
+    "coord": [
+     34.64595,
+     135.51427
+    ],
+    "label": "Abeno Harukas"
+   },
+   "Q321242": {
+    "alias": [
+     "Castillo de Osaka"
+    ],
+    "coord": [
+     34.68722,
+     135.52583
+    ],
+    "label": "Castillo Osaka"
+   },
+   "Q339859": {
+    "alias": [],
+    "coord": [
+     34.6539,
+     135.51645
+    ],
+    "label": "Shitennō-ji"
+   },
+   "Q494832": {
+    "alias": [],
+    "coord": [
+     34.61389,
+     135.51833
+    ],
+    "label": "Estadio Nagai"
+   }
+  },
   "Q36091": {},
   "Q36312": {},
+  "Q36471": {},
   "Q37320": {},
   "Q37836": {},
   "Q38022": {},
+  "Q3820": {},
   "Q38283": {
    "Q116601": {
     "alias": [],
@@ -88517,6 +90934,8 @@
   "Q43196": {},
   "Q456": {},
   "Q47265": {},
+  "Q47492": {},
+  "Q47716": {},
   "Q48278": {},
   "Q484678": {},
   "Q485186": {},
@@ -88529,12 +90948,15 @@
   "Q49218": {},
   "Q494693": {},
   "Q495": {},
+  "Q5083": {},
   "Q5092": {},
   "Q51103": {},
   "Q523240": {},
   "Q52535": {},
+  "Q5690": {},
   "Q5818": {},
   "Q5836": {},
+  "Q5838": {},
   "Q585": {},
   "Q597": {},
   "Q60": {
@@ -88583,6 +91005,7 @@
   },
   "Q61": {},
   "Q6106": {},
+  "Q619138": {},
   "Q62": {},
   "Q6346": {},
   "Q64": {},
@@ -89557,10 +91980,113 @@
    }
   },
   "Q65": {},
+  "Q656": {
+   "Q1258473": {
+    "alias": [],
+    "coord": [
+     59.88629,
+     29.90972
+    ],
+    "label": "Palacio Peterhof"
+   },
+   "Q1519034": {
+    "alias": [],
+    "coord": [
+     59.72111,
+     30.39278
+    ],
+    "label": "Palacio de Alejandro"
+   },
+   "Q157012": {
+    "alias": [
+     "Camara de ambar",
+     "Camara de ámbar",
+     "Cámara de Ambar",
+     "La Camara de Ambar",
+     "La Camara de Ámbar",
+     "La Cámara de Ambar",
+     "La Cámara de Ámbar"
+    ],
+    "coord": [
+     59.71583,
+     30.39556
+    ],
+    "label": "Cámara de Ámbar"
+   },
+   "Q1621200": {
+    "alias": [
+     "Tsarske Selo",
+     "Tsarskoe Selo",
+     "Tsarskoie Selo",
+     "Tsarskoïe Selo",
+     "Tsarskoye Selo",
+     "Tsarskoye Seló",
+     "Tsárskoye Selo"
+    ],
+    "coord": [
+     59.72333,
+     30.41583
+    ],
+    "label": "Tsárskoye Seló"
+   },
+   "Q2321997": {
+    "alias": [],
+    "coord": [
+     59.99167,
+     29.77778
+    ],
+    "label": "Catedral Naval de Kronstadt"
+   },
+   "Q2854543": {
+    "alias": [],
+    "coord": [
+     59.716,
+     30.39556
+    ],
+    "label": "Palacio de Catalina"
+   },
+   "Q359185": {
+    "alias": [],
+    "coord": [
+     59.93746,
+     30.30855
+    ],
+    "label": "Almirantazgo de San Petersburgo"
+   },
+   "Q521799": {
+    "alias": [],
+    "coord": [
+     59.8075,
+     30.60417
+    ],
+    "label": "Batalla del Neva"
+   },
+   "Q728971": {
+    "alias": [],
+    "coord": [
+     59.94639,
+     30.39639
+    ],
+    "label": "Instituto Smolny"
+   },
+   "Q819457": {
+    "alias": [
+     "Kotlin",
+     "Isla de Kotline",
+     "Isla Kotlin"
+    ],
+    "coord": [
+     60.0125,
+     29.73361
+    ],
+    "label": "Isla de Kotlin"
+   }
+  },
   "Q6905368": {},
   "Q71": {},
   "Q72": {},
   "Q727": {},
+  "Q7342": {},
   "Q8356": {},
   "Q84": {
    "Q83609": {
@@ -89717,6 +92243,7 @@
    }
   },
   "Q8692": {},
+  "Q87": {},
   "Q8717": {},
   "Q8745": {},
   "Q8757": {},
@@ -90634,6 +93161,7 @@
     "label": "Estación de Concorde"
    }
   },
+  "Q9005": {},
   "Q9580": {},
   "Q9899": {}
  },
@@ -208606,6 +211134,7 @@
   "East End": false,
   "East River": false,
   "Eixample de Barcelona": false,
+  "El Prado": false,
   "F.C. Barcelona": false,
   "Fiestas de San Fermín": false,
   "Gran Vía de Madrid": false,
@@ -208623,6 +211152,7 @@
   "Museo Arqueológico Nacional de Madrid": false,
   "Museo Guggenheim de Bilbao": false,
   "Museo Nacional del Prado": false,
+  "Museo Ruso": false,
   "Museo del Palacio de Bellas Artes": false,
   "New York Public Library": false,
   "Pabellón Dorado": false,
@@ -208802,6 +211332,7 @@
   "Q1123493": true,
   "Q1123879": false,
   "Q11259": false,
+  "Q1126357": true,
   "Q11277": true,
   "Q1131807": true,
   "Q1139081": true,
@@ -208823,12 +211354,15 @@
   "Q139103": false,
   "Q1424095": true,
   "Q1473677": false,
+  "Q1478843": true,
   "Q151030": false,
   "Q1511813": false,
+  "Q1517884": true,
   "Q152087": false,
   "Q153006": false,
   "Q153265": false,
   "Q1556": false,
+  "Q157012": false,
   "Q159848": true,
   "Q160112": false,
   "Q160409": true,
@@ -208845,6 +211379,7 @@
   "Q179199": true,
   "Q179839": false,
   "Q180212": true,
+  "Q182147": true,
   "Q187840": true,
   "Q18871": true,
   "Q19024": false,
@@ -208859,6 +211394,7 @@
   "Q209344": false,
   "Q209626": true,
   "Q209937": true,
+  "Q211043": true,
   "Q211250": true,
   "Q211252": true,
   "Q212862": false,
@@ -208872,6 +211408,7 @@
   "Q219615": false,
   "Q219694": false,
   "Q220032": false,
+  "Q221718": false,
   "Q223429": false,
   "Q231606": true,
   "Q2419290": true,
@@ -208891,15 +211428,18 @@
   "Q33200": true,
   "Q335746": false,
   "Q34433": false,
+  "Q35525": true,
   "Q383568": false,
   "Q392904": false,
   "Q427163": true,
+  "Q435": true,
   "Q455587": false,
   "Q4614": false,
   "Q463400": true,
   "Q467025": false,
   "Q47476": true,
   "Q477051": false,
+  "Q478926": true,
   "Q48435": true,
   "Q49088": false,
   "Q49110": false,

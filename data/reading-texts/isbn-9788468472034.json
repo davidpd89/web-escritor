@@ -1,23 +1,30 @@
 {
   "id": "isbn-9788468472034",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La persecución de Luffy tras agredir a un dragón celestial marca el tomo 52 de One Piece. Interesa a quienes siguen las consecuencias de las decisiones de la tripulación. La llegada del almirante Kizaru eleva el peligro y extiende el conflicto a otros piratas presentes en la isla.",
+      "texto": "Haber agredido a un dragón celestial pone en apuros a la banda, para lectores desde los 9 años. Cada vez más acorralados, ven llegar al almirante Kizaru, el Mono Amarillo, y la isla se convierte en trampa mortal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La trampa mortal de la isla ocupa 208 páginas desde los 9 años. Otros piratas involucrados sin haber hecho nada amplían el cerco dentro de la historia de piratas que buscan el tesoro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 062 muestra a la tripulación reunida y emprendiendo una travesía hacia el Nuevo Mundo. Roger y Rayleigh presenta una situación anterior de persecución y amenaza inmediata, desencadenada por la agresión a un dragón celestial. Ambos pertenecen a la misma continuidad, pero uno se centra en escapar de sus perseguidores y el otro en avanzar hacia un nuevo destino.",
+      "texto": "One Piece nº 062 reúne a la banda tras dos años separada rumbo al Nuevo Mundo por la isla de los hombres pez. Aquí todavía están acorralados tras agredir a un dragón celestial, con Kizaru llegando.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788468476391"
@@ -27,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8f087c419ce0db0d",
-  "origen": "copilot-web"
+  "fuente_hash": "9dc3bd7d48fdf7da",
+  "origen": "meta-web"
 }
