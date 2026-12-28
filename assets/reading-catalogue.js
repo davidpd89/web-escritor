@@ -2243,6 +2243,12 @@ const readingOffers = (() => {
     // Los pasos de la cascada (pushState con otro hash) tampoco lo lanzan en todos los motores: se compara también el hash.
     window.addEventListener('popstate', () => { clearTimeout(typing); typedPending = false; editing = null; if (location.pathname !== lastPath || location.hash !== restoredHash) restore(true); });
 
+    // Un enlace de filtro dentro de una tarjeta («Relato» → #genero=relato) enseña el principio de sus resultados.
+    root.addEventListener('click', event => {
+      const a = event.target.closest?.('a[href*="#"]');
+      if (a?.hash.includes('=') && a.pathname === location.pathname && !event.defaultPrevented && !event.ctrlKey && !event.metaKey && !event.shiftKey) setTimeout(showResultsTop, 0);
+    });
+
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-format-view]');
       if (!a || !formatRoutes[''] || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

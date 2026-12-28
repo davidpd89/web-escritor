@@ -45,7 +45,7 @@ class AuthorFiltersDeterminismTests(unittest.TestCase):
         self.assertIn('<span>Planeta</span>', html)
         self.assertNotIn('GRUPO ANAYA', html)
         self.assertNotIn('PLANETA', html)
-        self.assertEqual(html.count('id="editorial=editorial-grupo-anaya"'), 1)
+        self.assertEqual(html.count('id="casilla-editorial=editorial-grupo-anaya"'), 1)
 
 
 if __name__ == '__main__':
