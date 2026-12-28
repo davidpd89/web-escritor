@@ -302,9 +302,10 @@ def test_workflow_en_sombra_no_puede_escribir():
     # GitHub descarta los cron: la pasada también arranca por push a main y al terminar la puerta obligatoria.
     on = wf.split('\npermissions:')[0]
     assert re.search(r"^  push:\s*\n\s+branches: \[main\]", on, re.M)
-    # Sin workflow_run (tests/test-workflow-run-solo-main.py lo veta sin `branches: [main]`): la puerta lo lanza por dispatch.
+    # workflow_run, solo para la carga de libros en main (pausar y reanudar); la puerta de una PR lo lanza por dispatch.
     sin_comentarios = '\n'.join(l for l in on.splitlines() if not l.lstrip().startswith('#'))
-    assert 'workflow_run' not in sin_comentarios
+    assert re.search(r"^  workflow_run:\n    workflows: \['Reading catalogue intake'\]\n"
+                     r"    types: \[in_progress, completed\]\n    branches: \[main\]$", sin_comentarios, re.M)
     assert re.search(r"^  workflow_dispatch:", sin_comentarios, re.M)
     # Con esos disparadores, el token sigue siendo de solo lectura (permisos globales y ningún job los amplía).
     assert not re.search(r'(contents|pull-requests|actions|issues|checks): write', wf.split('\njobs:')[0])
@@ -403,3 +404,37 @@ def test_regenerar_deja_la_marca_de_la_cabeza_en_la_pr(monkeypatch):
     assert mc.ejecutar({'accion': 'regenerar', 'pr': 7, 'sha': 'abc'}) == 'ok'
     assert any('workflow' in a for a in llamadas)
     assert any(mc.MARCA_REGENERADA.format(sha='abc') in ' '.join(map(str, a)) for a in llamadas)
+
+
+AUTO = {'enabledAt': '2026-12-28T00:00:00Z'}
+
+
+def pausa(cargando, ficheros=('data/atlas/ciudades.json',), **k):
+    a = mc.decidir_pausa(pr(1, **{'labels': [], **k}), cargando, lambda: ficheros)
+    return a and a['accion']
+
+
+def test_con_carga_se_pausa_solo_lo_que_toca_sus_datos():
+    assert pausa(True, autoMergeRequest=AUTO) == 'pausar'
+    assert pausa(True, ficheros=('scripts/a.py', 'tests/b.py'), autoMergeRequest=AUTO) is None
+    assert pausa(True, ficheros=None, autoMergeRequest=AUTO) == 'pausar'  # sin saber qué toca, espera
+    assert pausa(True) is None  # sin auto-merge no se va a fusionar sola
+    assert pausa(True, autoMergeRequest=AUTO, headRefName='automation/reading-catalogue-2026-12-28-1') is None
+
+
+def test_al_acabar_la_carga_se_devuelve_el_auto_merge_solo_a_las_pausadas():
+    etiqueta = [{'name': mc.PAUSADA}]
+    assert pausa(False, labels=etiqueta) == 'reanudar'
+    assert pausa(False) is None
+    assert pausa(False, labels=etiqueta + [{'name': mc.EXCLUIDA}]) is None
+
+
+def test_pausar_etiqueta_antes_de_quitar_el_auto_merge(monkeypatch):
+    llamadas = []
+
+    def gh(*args, check=True):
+        llamadas.append(args)
+        return subprocess.CompletedProcess(args, 1 if '--add-label' in args else 0, '', 'no')
+    monkeypatch.setattr(mc.cola, 'gh', gh)
+    assert mc.ejecutar({'accion': 'pausar', 'pr': 7, 'sha': 'abc'}).startswith('falló')
+    assert not any('--disable-auto' in a for a in llamadas)

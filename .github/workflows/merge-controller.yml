@@ -23,6 +23,11 @@ on:
     - cron: '*/10 * * * *'
   push:
     branches: [main]
+  # Al empezar una carga se pausan las PR que tocan sus datos y al acabar se les devuelve el auto-merge (28/12).
+  workflow_run:
+    workflows: ['Reading catalogue intake']
+    types: [in_progress, completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

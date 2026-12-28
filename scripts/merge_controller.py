@@ -14,6 +14,10 @@ Huérfanas (19/12, #2516): PR de datos del bot (automation/reading-*) abiertas m
 etiqueta. Nadie las iba a fusionar: en verde se les pone el auto-merge, en rojo se regeneran una vez por cabeza y,
 si siguen en rojo, se avisa con un comentario una vez por cabeza.
 
+Pausa por carga (28/12, #3331: el atlas entró con auto-merge en mitad de la carga, le movió los datos y sus 6.000
+libros no se publicaron): con una carga en curso, a las PR que tocan los mismos datos se les quita el auto-merge y se
+les pone `espera-carga`; al acabar se les devuelve. Las de código siguen fusionándose: la carga no choca con ellas.
+
 Candidatas: PR no borrador con la etiqueta `ready-to-merge`. En modo sombra cuentan también las que tienen el
 auto-merge nativo puesto, para comparar la decisión del controlador con lo que hace GitHub mientras conviven.
 
@@ -44,6 +48,11 @@ ETIQUETA = 'ready-to-merge'
 EXCLUIDA = 'no-fusionar'  # veto manual: gana siempre sobre ready-to-merge y sobre el auto-merge en sombra
 ESPERADO = ROOT / 'config' / 'ruleset-esperado.json'
 PREFIJO_NOCTURNA = 'automation/reading-catalogue-'
+PAUSADA = 'espera-carga'
+CARGA = 'reading-catalogue-sync.yml'
+# Lo que una carga reescribe y versiona: dos ramas que lo tocan acaban en conflicto.
+DATOS_CARGA = ('data/', 'recomendaciones/', 'editoriales/', 'assets/reading-', 'assets/pinterest/', 'pagefind/',
+               'sitemap')
 
 _spec = importlib.util.spec_from_file_location('cola_fusiones', ROOT / 'scripts' / 'cola_fusiones.py')
 cola = importlib.util.module_from_spec(_spec)
@@ -254,6 +263,24 @@ def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool, ahora:
     return acciones
 
 
+def decidir_pausa(pr: dict, cargando: bool, ficheros) -> dict | None:
+    """'pausar', 'reanudar' o None. `ficheros()`: rutas de la PR, solo se piden si hacen falta; None = no se sabe, y
+    entonces se pausa (perder una carga cuesta tres horas; esperar, nada)."""
+    etiquetas = {l.get('name') for l in pr.get('labels') or []}
+    n, sha = pr['number'], pr.get('headRefOid')
+    if not cargando:
+        if PAUSADA in etiquetas and EXCLUIDA not in etiquetas:
+            return {'accion': 'reanudar', 'pr': n, 'sha': sha, 'motivo': 'la carga acabó: vuelve su auto-merge'}
+        return None
+    if not pr.get('autoMergeRequest') or (pr.get('headRefName') or '').startswith(PREFIJO_NOCTURNA):
+        return None
+    rutas = ficheros()
+    choca = next((r for r in rutas if r.startswith(DATOS_CARGA)), None) if rutas is not None else 'ficheros sin leer'
+    if not choca:
+        return None
+    return {'accion': 'pausar', 'pr': n, 'sha': sha, 'motivo': f'carga en curso y toca sus datos ({choca})'}
+
+
 # ---------------------------------------------------------------- GitHub
 
 CAMPOS = 'number,title,isDraft,state,labels,createdAt,headRefName,headRefOid,mergeStateStatus,autoMergeRequest,' \
@@ -274,6 +301,21 @@ def leer_prs() -> list[dict]:
                             check=False).stdout.strip()
             pr['behind'] = int(atras) if atras.isdigit() else None
     return prs
+
+
+def hay_carga() -> bool:
+    return bool(gh_listas.lista(lambda *a: cola.gh(*a).stdout, 'run', 'list', '--repo', REPO, '--workflow', CARGA,
+                                '--status', 'in_progress', '--json', 'databaseId', tope=100))
+
+
+def leer_ficheros(n: int) -> list[str] | None:
+    r = cola.gh('api', '--paginate', f'repos/{REPO}/pulls/{n}/files?per_page=100', '-q', '.[].filename', check=False)
+    return r.stdout.splitlines() if r.returncode == 0 else None
+
+
+def acciones_pausa(prs: list[dict]) -> list[dict]:
+    cargando = hay_carga()
+    return [a for p in prs if (a := decidir_pausa(p, cargando, lambda n=p['number']: leer_ficheros(n)))]
 
 
 def acciones_huerfanas(prs: list[dict], requeridos: set[str], ahora: dt.datetime) -> list[dict]:
@@ -326,6 +368,20 @@ def ejecutar(a: dict) -> str:
             return f'aplazada: main avanzó desde la lectura (atrás {atras or "?"})'
         r = cola.gh('pr', 'merge', n, '--repo', REPO, '--squash', '--match-head-commit', a['sha'], check=False)
         return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+    if a['accion'] == 'pausar':
+        # Primero la etiqueta: si se quitara el auto-merge sin ella, nadie sabría devolvérselo.
+        cola.gh('label', 'create', PAUSADA, '--repo', REPO, '--force', '--color', 'FBCA04', '--description',
+                'Vuelve a fusionarse sola cuando acabe la carga de libros', check=False)
+        r = cola.gh('pr', 'edit', n, '--repo', REPO, '--add-label', PAUSADA, check=False)
+        if r.returncode == 0:
+            r = cola.gh('pr', 'merge', n, '--repo', REPO, '--disable-auto', check=False)
+        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+    if a['accion'] == 'reanudar':
+        r = cola.gh('pr', 'merge', n, '--repo', REPO, '--auto', '--squash', '--match-head-commit', a['sha'],
+                    check=False)
+        if r.returncode == 0:
+            r = cola.gh('pr', 'edit', n, '--repo', REPO, '--remove-label', PAUSADA, check=False)
+        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
     if a['accion'] == 'adoptar':
         r = cola.gh('pr', 'merge', n, '--repo', REPO, '--auto', '--squash', '--match-head-commit', a['sha'],
                     check=False)
@@ -362,7 +418,11 @@ def main() -> int:
         prs, ruleset = leer_prs(), leer_ruleset()
         acciones = decidir(prs, ruleset, leer_esperado(), sombra)
         if acciones[0]['accion'] != 'detenido':
-            acciones += acciones_huerfanas(prs, ruleset['checks'], dt.datetime.now(dt.timezone.utc))
+            pausas = acciones_pausa(prs)
+            tocadas = {a['pr'] for a in pausas} | {p['number'] for p in prs if PAUSADA in {
+                l.get('name') for l in p.get('labels') or []}}  # una pausada no es huérfana
+            acciones += pausas + acciones_huerfanas([p for p in prs if p['number'] not in tocadas], ruleset['checks'],
+                                                    dt.datetime.now(dt.timezone.utc))
     except (RuntimeError, ValueError, KeyError) as err:  # la API falló: nunca se decide con datos a medias
         acciones = [{'accion': 'error', 'motivo': str(err)[:300]}]
     ahora = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
