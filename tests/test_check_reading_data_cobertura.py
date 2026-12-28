@@ -27,6 +27,7 @@ CODIGO = {
     # Libros sintéticos a y n1: comprueba la sonda de la bisección con las páginas ignoradas por git.
     'test_biseccion_carga.SondaConPaginasTest.test_con_las_paginas_ignoradas_por_git_se_prueba_que_el_contrato_ya_fallaba_en_main',
     # Libros sintéticos con la forma de una ficha real (solo copian su estructura): contrato de las páginas de saga.
+    'test_paginas_saga.PaginasSagaTest.test_la_ficha_dice_que_libro_va_despues',
     'test_paginas_saga.PaginasSagaTest.test_fewer_than_three_entries_has_no_page_link_or_sitemap',
     'test_paginas_saga.PaginasSagaTest.test_every_edition_links_to_its_saga',
     'test_paginas_saga.PaginasSagaTest.test_revision_25_12_hueco_por_titulo_subserie_pack_y_grafia',
