@@ -163,9 +163,12 @@ class AuditParser(HTMLParser):
                     f"{self.source}:{line}: <label for={target!r}> references missing id"
                 )
 
+        catalogue = any('data-reading-catalogue' in n.attrs for n in self.nodes)
         for target, line in self.fragments:
-            # «#estado=todos» es un filtro del catálogo, no un ancla: lo lee el JS.
-            if target and '=' not in target and target not in id_set:
+            # «#estado=todos» es un filtro, no un ancla: lo lee el JS del catálogo, y solo en las páginas que lo llevan.
+            if catalogue and '=' in target:
+                continue
+            if target and target not in id_set:
                 errors.append(
                     f"{self.source}:{line}: same-page fragment #{target} has no matching id"
                 )

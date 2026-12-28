@@ -101,7 +101,7 @@ for rel in html_files:
         if href.startswith("#"):
             same_page_checked += 1
             frag = href[1:]
-            if frag == "" or STATE_FRAGMENT_RE.match(frag):
+            if frag == "" or ("data-reading-catalogue" in text and STATE_FRAGMENT_RE.match(frag)):
                 continue
             if frag not in page_ids:
                 failures.append(f"{rel}: href=\"#{frag}\" has no matching id/name on the same page")

@@ -208,13 +208,23 @@ def completar_familia(books):
 def revision_al_dia(books):
     """La revisión de un libro nunca es anterior al precio más nuevo que tiene, venga de donde venga (28/12: 26 libros
     recibieron el de su edición hermana y el contrato de fechas dejó main en rojo). Repasa todos: cura también lo guardado."""
-    n=0
-    for b in books:
-        ultima=max((o.get('fecha_verificacion','') for o in b.get('formatos_compra') or [] if o.get('precio_centimos')),default='')
-        if b.get('precios_amazon_revision') and b['precios_amazon_revision']<ultima:
-            b['precios_amazon_revision']=ultima
-            n+=1
-    return n
+    return sum(subir_revision(b) for b in books)
+
+
+def _dia(valor):
+    try:
+        return date.fromisoformat(valor)
+    except (TypeError,ValueError):  # una fecha nula o rota no para el lote: la validación aparta ese libro
+        return None
+
+
+def subir_revision(b):
+    revision=_dia(b.get('precios_amazon_revision'))
+    dias=[d for o in b.get('formatos_compra') or [] if isinstance(o,dict) and o.get('precio_centimos') and (d:=_dia(o.get('fecha_verificacion')))]
+    if not revision or not dias or max(dias)<=revision:
+        return 0
+    b['precios_amazon_revision']=max(dias).isoformat()
+    return 1
 
 
 def verified_formats(book):
