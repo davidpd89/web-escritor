@@ -89,6 +89,26 @@ class TextosDePantalla(unittest.TestCase):
             otra = {**self.obra, 'adaptaciones': [*self.obra['adaptaciones'], {'id': 'Q5', 'titulo': 'Loba Negra'}]}
             self.assertEqual(st.pendientes([otra], {}, out), [otra])
 
+    def test_la_frase_que_habla_del_encargo_se_quita_antes_de_guardar(self):
+        ficha, errores = st.validate(self.obra, respuesta(diferencias=FRASE * 6 + 'El JSON de referencia recoge por error el año 2002.'))
+        self.assertEqual(errores, [])
+        self.assertNotIn('JSON', ficha['diferencias'])
+
+    def test_una_guardada_que_ya_no_pasa_el_control_se_vuelve_a_pedir(self):
+        """29/12: «El acontecimiento» se publicó sin una tilde en la presentación; con la regla nueva la cola la recupera sola."""
+        with tempfile.TemporaryDirectory() as tmp:
+            out, ficha = Path(tmp), Path(tmp) / 'q1.json'
+            comun = {'fuente_hash': st.source_hash(self.obra), 'fecha_revision': st.datetime.now(st.ZoneInfo('Europe/Madrid')).isoformat()}
+            ficha.write_text(json.dumps(respuesta(**comun)), encoding='utf-8')
+            self.assertEqual(st.pendientes([self.obra], {}, out), [])
+            mala = respuesta(**{**comun, 'fecha_revision': st.datetime.now(st.ZoneInfo('Europe/Madrid')).isoformat()})
+            mala['intro'] = ('Reina Roja es la novela de Juan Gomez-Jurado en la que se basa la serie, y tambien la pelicula posterior. La '
+                             'adaptacion situa en Madrid la investigacion de Antonia Scott y reune en siete episodios la trama del libro. '
+                             'Se estreno en 2024 con Vicky Luengo y Hovik Keuchkerian.')
+            ficha.write_text(json.dumps(mala), encoding='utf-8')
+            self.assertEqual(st.pendientes([self.obra], {}, out), [self.obra])
+            self.assertEqual(st.pendientes([self.obra], {'q1': {'hash': comun['fuente_hash'], 'intentos': st.MAX_ATTEMPTS}}, out), [])
+
     def test_el_ciclo_da_la_mitad_de_los_turnos_a_los_autores(self):
         rt = st.rt
         self.assertEqual([rt.tipo_de_turno(n) for n in range(1, 8)],

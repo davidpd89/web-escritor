@@ -356,7 +356,8 @@ INTERNAL_LEFT = re.compile(
 
 
 # Palabras que en español llevan tilde siempre y que no existen en otra lengua que se cite aquí.
-ALWAYS_ACCENTED = re.compile(r"\b(?:\w{3,}cion|tambien|segun|despues|ademas|nacio|espanol\w*|espana)\b", re.IGNORECASE)
+ALWAYS_ACCENTED = re.compile(r"\b(?:\w{3,}cion|tambien|segun|despues|ademas|nacio|espanol\w*|espana|peliculas?|"
+                             r"\w{4,}grafic[oa]s?|unicamente|busqueda|frances|ingles)\b", re.IGNORECASE)
 ACCENTED_CHAR = re.compile(r"[áéíóúñ]", re.IGNORECASE)
 
 
@@ -367,7 +368,14 @@ def unaccented_prose(text: str) -> bool:
     lista, así que quedaban a medias y publicadas: un texto así se vuelve a pedir, no se repara."""
     accents = len(ACCENTED_CHAR.findall(text))
     # En español hay unas 20 letras con tilde o eñe por cada 1.000: ninguna en 600 no es casualidad.
-    return max(2, accents) < len(ALWAYS_ACCENTED.findall(text)) or (not accents and len(text) > 600)
+    # 29/12: los campos de una película son más cortos (300-400) y uno así se publicó; ahí hace falta además una de la lista.
+    faltas = len(ALWAYS_ACCENTED.findall(text))
+    return max(2, accents) < faltas or (not accents and (len(text) > 600 or (faltas > 0 and len(text) > 250)))
+
+
+def algun_campo_sin_tildes(*textos: str | None) -> bool:
+    """Un campo sin tildes junto a otro bien escrito: el conjunto parece correcto y la ficha no se volvía a pedir (29/12)."""
+    return any(unaccented_prose(t) for t in textos if t)
 
 
 def clean_generated(text: str) -> str | None:
