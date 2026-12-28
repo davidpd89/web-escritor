@@ -1602,8 +1602,9 @@ const readingOffers = (() => {
   const viewField = () => fields.find(f => f.dataset.filter === 'estado');
   let facetJob = 0, restoredHash = null, lastPath = location.pathname, textWait = 0, restWait = false;
   const saveUrl = (v, push) => { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (push && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; };
-  // «Preparando la búsqueda…» solo si de verdad hay que esperar: con el índice ya bajado son décimas y el texto parpadeaba.
-  const sayWaiting = wait => setTimeout(() => { if (wait === textWait) root.querySelector('[data-catalogue-count]').textContent = 'Preparando la búsqueda en todo el catálogo…'; }, 400);
+  // «Buscando…» solo si de verdad hay que esperar: con el índice ya bajado son décimas y el texto parpadeaba. Corto a propósito:
+  // la frase larga no cabía junto a los botones y la cabecera entera bajaba y volvía a subir.
+  const sayWaiting = wait => setTimeout(() => { if (wait === textWait) root.querySelector('[data-catalogue-count]').textContent = 'Buscando…'; }, 400);
   // Sin «Sagas» se quita también el «Incluir próximamente» que puso ella. Si después se apaga o se cambia a mano, ya no es
   // suyo: quitarlo, volver a ponerlo y desmarcar «Sagas» lo apagaba igual (QA de #3216, 26/12).
   const sagaLeft = () => { if (sagaView && viewField()?.value !== 'todos') sagaView = false; if (sagaView && !boxesOf('saga').some(b => b.checked)) { sagaView = false; viewField().value = ''; } };
@@ -2150,7 +2151,7 @@ const readingOffers = (() => {
       window.addEventListener('hashchange', go);
     });
     const count = root.querySelector('[data-catalogue-count]');
-    const saying = setTimeout(() => { if (count) count.textContent = 'Preparando la búsqueda en todo el catálogo…'; }, 400);
+    const saying = setTimeout(() => { if (count) count.textContent = 'Buscando…'; }, 400);
     // Con red móvil lenta el índice tarda ~10 s: sin aviso la lista vieja seguía y el filtro parecía no funcionar.
     // Se atenúa y se marca ocupada mientras llega (una precarga en reposo empeoraba el 18/12, con 4 MB; con el índice partido, no).
     setBusy('indice', true);
