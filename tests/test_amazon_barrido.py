@@ -219,6 +219,22 @@ class Rotacion(unittest.TestCase):
                              ['tarjetas-20261223-020000.jsonl', 'tarjetas-20261223-030000.jsonl'])
 
 
+class GuardarEstado(unittest.TestCase):
+    """28/12 09:26: «Acceso denegado» al reemplazar estado.json mató el hilo del barrido (3 h parado)."""
+
+    def test_un_estado_ocupado_no_para_el_barrido(self):
+        import meta_control
+        with tempfile.TemporaryDirectory() as d:
+            ruta = Path(d) / 'estado.json'
+            self.assertTrue(ab.guardar_estado(ruta, {'a': 1}))
+            with patch.object(meta_control.os, 'replace', side_effect=PermissionError(13, 'Acceso denegado')), \
+                 patch.object(meta_control.time, 'sleep'):
+                self.assertFalse(ab.guardar_estado(ruta, {'a': 2}))
+            self.assertEqual(ab.leer_estado(ruta), {'a': 1})
+            self.assertTrue(ab.guardar_estado(ruta, {'a': 3}))
+            self.assertEqual(ab.leer_estado(ruta), {'a': 3})
+
+
 class Pulso(unittest.TestCase):
     def test_linea_de_avance_casa_con_el_patron_del_pulso(self):
         import re
