@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, quien quiere el origen de Pippa tiene aquí una historia breve de 144 páginas. Una fiesta temática de los años 20 convierte Little Kilton en isla y plantea un misterioso asesinato de juego.",
+      "texto": "Desde los 14 años, Muerte en la isla permite conocer los primeros pasos detectivescos de Pippa. Interesa a quienes siguen Asesinato para principiantes y quieren explorar cómo surge su interés por resolver crímenes. Una fiesta ambientada en los años 20 transforma Little Kilton en el escenario imaginario de un asesinato.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Pippa no está de humor para disfrazarse en un relato indicado a partir de 14 años. El asesinato es ficticio, el de Reginald Remy, pero el mundo imaginario de intriga y mentiras despierta otro caso en su mente.",
+      "texto": "A partir de los 14 años, la historia utiliza un asesinato simulado como parte de una fiesta temática. Pippa debe reconstruir lo ocurrido mediante pistas y sospechas sobre los participantes. Las referencias a crímenes y engaños pertenecen inicialmente a un juego, aunque la protagonista también mantiene presente otra investigación.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,26 +22,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Al comenzar el juego, Pip se fascina por hacer de detective pista por pista para descubrir al culpable. La identidad del responsable ficticio convive con el caso real que ya tiene en mente, como origen de su investigación.",
+      "texto": "La fiesta organizada por un amigo de Pippa recrea una investigación criminal en una isla ficticia. Los participantes adoptan una ambientación de los años 20 y deben descubrir quién ha matado al personaje Reginald Remy. El juego permite observar el método deductivo de Pippa antes de los acontecimientos principales de Asesinato para principiantes.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asesinato para principiantes. Edición especial pregunta quién mató a Andie Bell y convierte el caso en proyecto de curso. Muerte en la isla se queda antes, en una fiesta de los años 20 con Reginald Remy como víctima ficticia.",
+      "texto": "Asesinato para principiantes desarrolla una investigación sobre la muerte de Andie Bell, mientras Muerte en la isla comienza con un crimen representado durante una fiesta. Ambos relatos siguen el interés de Pippa por reconstruir hechos mediante indicios. Desaparición para expertos lleva esa actividad a un caso real en el que Jamie Reynolds permanece desaparecido.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408292630"
+        "isbn-9788408282594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "18b162748aa2852f",
-  "origen": "meta-web"
+  "fuente_hash": "eeb35e18b8eed478",
+  "origen": "copilot-web"
 }

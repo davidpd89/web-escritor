@@ -4,20 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quinto tomo de La Rueda del Tiempo, apto desde los 14 años para quienes sostengan tramas corales de 960 páginas en tapa blanda. Editorial Planeta publica esta entrega de Robert Jordan con traducción de Mila López.",
+      "texto": "Cielo en Llamas ocupa el quinto lugar de los 14 volúmenes de La Rueda del Tiempo. Conviene haber seguido las entregas anteriores para comprender la posición de Rand entre los Aiel y las rivalidades que condicionan sus posibilidades de reunir a los clanes.",
       "evidencias": [
+        "titulo",
         "saga_amazon",
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "traduccion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años exige atención a traiciones políticas, capturas y tensiones bélicas prolongadas en varios escenarios. El peso recae en la manipulación institucional más que en el gore aislado.",
+      "texto": "A partir de los 14 años, la lectura exige cierta familiaridad con las historias de fantasía política y sus numerosos intereses enfrentados. Las traiciones y los planes para capturar al Dragón Renacido introducen situaciones de amenaza, manipulación y pérdida de libertad.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -25,17 +21,19 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las fracturas entre los clanes Aiel en Rhuidean conviven con conspiraciones en Caemlyn y el acoso de Elaida sobre el Dragón Renacido. El conflicto cruza alianzas frágiles ante el horizonte del Tarmon Gaidon.",
+      "texto": "Las disputas de la Torre Blanca y los acontecimientos de la corte de Caemlyn amplían el conflicto más allá de Rand. Las decisiones de Morgase y Elaida dan peso a las maniobras institucionales y a las distintas interpretaciones de quién debe ejercer el poder.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La Rueda del Tiempo. El Ojo del Mundo, abandona el viaje de iniciación en aldea para desplegar un tablero de facciones y tronos. Conserva la épica del ciclo, pero exige haber asimilado cuatro entregas previas.",
+      "texto": "El Ojo del Mundo constituye el comienzo de la misma saga de fantasía épica. Cielo en Llamas corresponde a una etapa posterior en la que las rivalidades entre clanes y las conspiraciones cortesanas adquieren importancia dentro de una historia que ya requiere conocer su universo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788445011973"
@@ -45,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "13e5785868ebef23",
-  "origen": "gemini-web"
+  "fuente_hash": "7ac4c17cc0096490",
+  "origen": "chatgpt-web"
 }

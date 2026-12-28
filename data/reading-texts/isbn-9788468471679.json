@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788468471679",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El encuentro con Chopper introduce a un reno parlante en el tomo 16 de One Piece. Interesa a quienes siguen la visita de Luffy y Nami a la isla nevada de Tambor. La doctora Kureha y el pasado del nuevo personaje desplazan la atención hacia una historia personal dentro de la aventura.",
+      "texto": "A partir de los 9 años, es el tomo 16 de One Piece y pide venir siguiendo a Luffy. En Tambor, la isla nevada, aparece Toni Toni Chopper, un reno de nariz azul que habla y camina erguido.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial",
-        "saga_amazon"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 192 páginas de manga, un lector de 9 años lo termina en pocas sentadas si ya conoce la serie. Al ser el volumen 16, la llegada a Tambor y el encuentro con la Doctora Kureha se entienden mejor en orden.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 017 continúa la etapa de Tambor con Chopper participando en la lucha contra Chessmarimo y Wapol. Voluntad heredada se centra en su presentación y en el misterio de su pasado. One Piece nº 010 también aporta información personal sobre una integrante de la tripulación, Nami, mediante el relato de su hermana Nojiko.",
+      "texto": "One Piece nº 017 continúa en Tambor, con Chopper ya junto a la banda contra Chessmarimo y el Rey Wapol. Este tomo 16 se detiene antes, en descubrir quién es Chopper y por qué su historia importa tanto.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788468471686",
-        "isbn-9788468471617"
+        "isbn-9788468471686"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "71c2f0fbdb3f8608",
-  "origen": "copilot-web"
+  "fuente_hash": "ae1a5c8a91ee87da",
+  "origen": "meta-web"
 }

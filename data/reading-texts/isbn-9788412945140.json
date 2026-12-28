@@ -1,45 +1,36 @@
 {
   "id": "isbn-9788412945140",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan de Salas reúne El siglo: 37 en un volumen clasificado en poesía y también en relatos por la editorial. Esa doble adscripción marca una lectura entre piezas breves, no una novela continua.",
+      "texto": "A los lectores de poesía con humor histórico les espera una ruta por la España de Isabel II. Juan de Salas recorre las guerras carlistas y el ruido de sables como una miniserie de episodios nacionales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El siglo: 37, de Juan de Salas, tiene 160 páginas en tapa blanda y en castellano. Ultramarinos Editorial lo publicó el 2025-09-24; entre los formatos disponibles figura esa edición impresa, clasificada en poesía.",
+      "modulo": "encaje_documentado",
+      "texto": "El poemario mira el siglo XIX para iluminar también la España del euro en la que nació su autor en 1999. Furor y comedia convierten esa visita guiada en un retrato de los corazones actuales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crush: 28, de Richard Siken, comparte la numeración visible en el título con El siglo: 37, aunque cambia el referente, de un siglo a Crush. Goigs posthumans · Gozos posthumanos: 36, de Anna Pantinat, añade un título bilingüe y el adjetivo posthumanos.",
+      "texto": "Campos de Castilla llega ilustrado por David de las Heras a partir de la obra de Antonio Machado. El siglo es poesía nueva de Juan de Salas, con la España decimonónica como escenario cómico.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412945157",
-        "isbn-9788412945164"
+        "isbn-9788419466761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "490bf94c13629fe3",
+  "encargo": 2,
+  "fuente_hash": "297252222779e6f5",
   "origen": "meta-web"
 }

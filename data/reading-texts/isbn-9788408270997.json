@@ -4,17 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 10 años, chicos y chicas curiosos por la informática encuentran en 352 páginas una travesía dentro de Exya. Marta R. Costa-jussà y M.J. Bausá siguen a Jan y Laura entre datos y algoritmos.",
+      "texto": "Desde los 10 años, se recomienda a lectores curiosos por la informática, las matemáticas y las aventuras fantásticas. La exploración de un entorno virtual convierte conceptos como los algoritmos, los vectores y los datos en elementos comprensibles dentro de una historia de ficción.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde 10 años encaja por su tono didáctico y aventurero, con la amenaza de un villano que pretende controlar la red como principal tensión. La jerga técnica de vectores y píxeles exige paciencia inicial.",
+      "texto": "La lectura está recomendada a partir de los 10 años. La aventura contiene situaciones de peligro, amenazas contra los habitantes de un universo virtual y preguntas sobre las consecuencias de perder el control de una tecnología avanzada, dentro de un planteamiento narrativo juvenil.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -22,22 +20,20 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un experimento activado por error arrastra a los protagonistas a La Facultad junto a Mat y Wav, ocupando el nº 13 en Libros sobre ordenadores para jóvenes el 26 de diciembre de 2026. Combina misterio tecnológico y glosario ilustrado.",
+      "texto": "Un experimento introduce accidentalmente a dos adolescentes en el interior de un sistema de inteligencia artificial. Allí deben comprender el funcionamiento de sus habitantes y afrontar una amenaza externa, mientras la aventura explica conceptos tecnológicos mediante personajes, situaciones y conflictos imaginarios.",
       "evidencias": [
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Acero y magia 2 - El paladín del reino, cambia la espada y el reino por un entorno virtual de programación. Tampoco replica el tono de guerra mítica de La fuente de la creación.",
+      "texto": "Acero y magia 2 - El paladín del reino comparte la aventura juvenil, la amistad y los peligros de un entorno fantástico. El sueño de Mia sustituye la magia épica por fenómenos vinculados a la informática e incorpora una finalidad divulgativa centrada en la inteligencia artificial.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387517229",
-        "isbn-9788412980882"
+        "isbn-9791387517229"
       ]
     }
   ],
@@ -45,5 +41,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8768c0a7aa946456",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

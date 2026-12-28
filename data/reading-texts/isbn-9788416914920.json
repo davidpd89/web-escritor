@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 7 años, quien se pierde entre amigos y enemigos encuentra 40 personajes ordenados. Aparecen los círculos de Spider-Man, de los Guardianes de la Galaxia y de los Vengadores en una misma guía.",
+      "texto": "Desde los 7 años, los seguidores de Marvel pueden consultar una guía dedicada a 40 personajes de sus historias. El libro reúne información sobre aliados y enemigos de Spider-Man, los Guardianes de la Galaxia y los Vengadores. Su organización como repertorio de personajes permite conocer distintas figuras del mismo universo.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Sus 144 páginas dan para consultar por equipos desde los 7 años, sin seguir una trama única. La selección de 40 personajes, entre Spider-Man, los Guardianes de la Galaxia y los Vengadores, hace la guía manejable.",
+      "texto": "Los 7 años son la edad recomendada para esta guía de Marvel, publicada en tapa dura y con 144 páginas. El contenido presenta 40 personajes relacionados con Spider-Man, los Guardianes de la Galaxia y los Vengadores. Su formato es el de una obra de consulta sobre héroes y villanos.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Thor. Diosa del trueno cuenta cómo Jane Foster llegó a empuñar Mjolnir. Marvel. Quién es quién amplía el foco a 40 personajes, mientras Black Panther. Protectores de Wakanda se concentra en Shuri y T’Challa.",
+      "texto": "Los Vengadores. Enciclopedia de personajes amplía la consulta a más de 200 héroes y villanos, mientras Marvel. Quién es quién selecciona 40 figuras de distintos equipos. Marvel Studios. Detrás de las cámaras se centra en la creación de las películas y no en presentar individualmente a sus protagonistas. Las dos guías de personajes ofrecen distintos niveles de amplitud.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418610165",
-        "isbn-9788418610233"
+        "isbn-9788416914975",
+        "isbn-9788416914661"
       ]
     }
   ],
@@ -36,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "79b8fb13ee29e566",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

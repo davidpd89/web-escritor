@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores infantiles a partir de 7 años que disfrutan con las aventuras fantásticas encontrarán el comienzo de una serie protagonizada por un niño que pasa las vacaciones con sus abuelos. La historia combina humor, criaturas extraordinarias, inventos y descubrimientos en un entorno alejado de su vida habitual.",
+      "texto": "Desde los 7 años, El misterio de Punta Escondida inicia Rexcatadores con unas vacaciones llenas de inventos y criaturas fantásticas. Interesa a niños que disfrutan de aventuras humorísticas protagonizadas por amigos. Max descubre que sus abuelos esconden tartas mágicas, un laboratorio y a Rex, un enorme habitante del desván.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
@@ -13,29 +13,37 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La narración acompaña al protagonista durante sus vacaciones y presenta progresivamente los secretos de la casa familiar. Las tartas mágicas, el laboratorio de inventos y el descubrimiento de una criatura extraordinaria introducen los elementos fantásticos que impulsan la aventura.",
+      "texto": "La aventura comienza con Max caminando por la costa de Punta Escondida mientras alguien lo sigue entre los árboles. La narración permite acompañar sus descubrimientos sobre la casa de los abuelos y sus habitantes extraordinarios. El misterio se desarrolla mediante situaciones de humor y encuentros que transforman sus vacaciones.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años, El misterio de Punta Escondida ofrece 144 páginas de aventuras infantiles con humor y fantasía. La historia comienza durante las vacaciones de verano de Max, cuando descubre los inventos de sus abuelos, las tartas mágicas y a Rex, una criatura que vive en el desván. El libro abre una serie de cuatro entregas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black 2 - El amuleto perdido también pertenece a una serie infantil de aventuras de los mismos autores, aunque desarrolla un universo diferente. El misterio de Punta Escondida presenta a un protagonista que descubre un entorno familiar extraordinario durante sus vacaciones, con inventos, elementos mágicos y una criatura fantástica.",
+      "texto": "Amanda Black 1 - Una herencia peligrosa también inicia una serie infantil de aventuras, pero desarrolla los misterios de una heredera. El misterio de Punta Escondida introduce a Max, sus abuelos y un entorno de magia doméstica. Amanda Black 2 - El amuleto perdido continúa otra colección donde los objetos misteriosos tienen importancia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418054327"
+        "isbn-9788418054327",
+        "isbn-9788417921378"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: formato: «versión Kindle ofrecen» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e8a03a6babb36d99",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

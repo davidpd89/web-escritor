@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "778 páginas en tapa dura de Editorial Espasa hacen de Obra selecta de Federico García Lorca (AUSTRAL EDICIONES ESPECIALES) una lectura de conjunto, no de un solo título. La editorial lo incluye en arte y diseño y poesía, con fecha del 1 de enero de 1999.",
+      "texto": "Los lectores que quieren a Federico García Lorca en un solo volumen tienen aquí 778 páginas de obras emblemáticas. La selección va de Libro de poemas y Romancero gitano a La casa de Bernarda Alba. También incluye Poeta en Nueva York.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mariana Pineda, Poema del cante jondo y Llanto por Ignacio Sánchez Mejías conviven con Diván del Tamarit. Bodas de Sangre cierra una selección pensada para el 75 aniversario de su muerte. Poesía y teatro se leen en continuidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra completa: 997 (Básica de Bolsillo) se anuncia como completa y en Básica de Bolsillo, frente a la selección de AUSTRAL EDICIONES ESPECIALES. Bodas de sangre: 231 (Letras Hispánicas), por su parte, aísla un único título de Federico García Lorca en Letras Hispánicas.",
+      "texto": "Bodas de sangre aísla la primera tragedia de la trilogía dramática de la tierra española, terminada en 1932. Yerma se centra en su protagonista sin hijo, mientras que esta selección abarca poemarios y dramas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788476004135",
-        "isbn-9788437605609"
+        "isbn-9788420671772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4c3dd54381894a6",
+  "encargo": 2,
+  "fuente_hash": "4629778e67aed883",
   "origen": "meta-web"
 }

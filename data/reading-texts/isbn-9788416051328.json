@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788416051328",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 6 años, One Piece Guía nº 04 interesa a lectores que buscan materiales complementarios sobre la serie. Es la cuarta entrega de una colección de cinco libros de referencia. Reúne episodios secretos, revelaciones, bocetos y situaciones humorísticas que amplían la información del manga.",
+      "texto": "Episodios secretos, revelaciones y bocetos convienen a quien colecciona el universo One Piece desde los 6 años. Esta enciclopedia Green compila también animaladas, con sobrecubierta metalizada y páginas a color.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los bocetos y episodios secretos se consultan en 394 páginas desde los 6 años, la guía más extensa de este lote. Su sobrecubierta especial a todo color y sus páginas en color la hacen objeto de consulta y colección.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece Guía nº 04 comparte con One Piece Guía nº 03 el propósito de ampliar el conocimiento del universo pirata. Green reúne bocetos y episodios secretos; Yellow organiza datos de personajes, aventuras y elementos del mundo narrativo. Ambas funcionan como obras de consulta, aunque seleccionan materiales diferentes.",
+      "texto": "One Piece Guía nº 01 Red es la primera guía de personajes de la serie. Green, la cuarta, se centra en cambio en episodios secretos, revelaciones, animaladas y bocetos del manga.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788415480709"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "317ce347775abbe0",
-  "origen": "copilot-web"
+  "fuente_hash": "f579ba3c54aec62e",
+  "origen": "meta-web"
 }

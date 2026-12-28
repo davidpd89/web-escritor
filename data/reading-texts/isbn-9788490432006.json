@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, el tercer volumen corresponde a quien sigue la separación de Úrsula, Lucas, Martin y Rowling. Rowling se infiltra entre los Escorpiones en Finlandia mientras Lucas ha desaparecido de la academia.",
+      "texto": "Jóvenes a partir de 12 años habituados a las tramas de espías encuentran aquí el tercer Secret Academy. Úrsula vuelve al centro sin Lucas mientras Rowling afronta pruebas de los Escorpiones en Finlandia.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
@@ -13,22 +13,23 @@
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los ritos de iniciación de los Escorpiones forman parte de una aventura indicada desde los 12 años. La infiltración como agente doble y el plan del doctor Kubrick en Nueva York añaden engaño y riesgo continuado.",
+      "texto": "Recomendado desde 12 años, desplaza la acción hacia desapariciones, ritos de iniciación y doble agente. El componente de amenaza encubierta exige algo más de margen que un misterio escolar.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Úrsula vuelve esperando reencontrarse con Lucas y encuentra al grupo disperso en tres frentes. Esa separación obliga a seguir a la vez la desaparición, la infiltración de Rowling y la conspiración de Kubrick.",
-      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Reparte el relato en frentes paralelos entre un plan del doctor Kubrick en Nueva York y el pasado de Rowling. Funciona mejor para quien ya conoce el grupo de alumnos y acepta hilos abiertos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La joya de Alejandro Magno, segunda entrega, concentra la primera misión en Turquía y en un objeto de meteora. El secreto de Meteora, cuarta, amplía después la persecución a chicos de todo el mundo.",
+      "texto": "Se emparenta con La joya de Alejandro Magno y El secreto de Meteora por el reparto de la academia y el ritmo de misión. Cambia la búsqueda de reliquias por el riesgo de infiltración.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9a3b230db745cbaa",
-  "origen": "meta-web"
+  "fuente_hash": "40d313ded576bf41",
+  "origen": "gemini-web"
 }

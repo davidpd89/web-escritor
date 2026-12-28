@@ -1,18 +1,29 @@
 {
   "id": "isbn-9788468471532",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda del mapa de la Gran Ruta Marina enfrenta a Luffy y Zoro con Buggy en el tomo 2 de One Piece. Interesa a quienes quieren seguir la formación inicial de la tripulación. La alianza con Nami introduce a una ladrona de tesoros en una aventura centrada en conseguir información para navegar.",
+      "texto": "A partir de 9 años, el segundo tomo presenta a Rolonoa Zoro y a Nami junto a Monkey D. Luffy contra Buggy. Zoro es el primer reclutado, con sus tres espadas, y Nami se alía como ladrona de tesoros para robar el mapa de la Gran Ruta Marina.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "saga_amazon"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 9 años señalados, sus 192 páginas en tapa blanda y Kindle recogen el reclutamiento de Zoro y la alianza con Nami. La brevedad del tomo concentra la pelea contra Buggy y sus hombres por el mapa de la Gran Ruta Marina, sin exigir tomos posteriores para entenderla.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 033 también enfrenta a Luffy con otra banda pirata, pero utiliza una competición de habilidades que puede costarle compañeros. Lucha contra la banda de buggy desarrolla un combate por el mapa de navegación. One Piece nº 009 presenta una etapa posterior, cuando la tripulación afronta el dominio de Arlong sobre una isla.",
+      "texto": "One Piece nº 009 Lágrimas ya lleva la banda formada hasta los hombres-pez, sin la presentación de Nami. One Piece nº 033 ¡¡La lucha contra Davy!! cambia a Buggy por la banda Foxy y la reparación del barco.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "26a37a4f47eb33b3",
-  "origen": "copilot-web"
+  "fuente_hash": "bbd43c6515bab2a8",
+  "origen": "meta-web"
 }

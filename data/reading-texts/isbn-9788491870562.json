@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo de la trilogía, para quien viene de la elección de Tris y quiere el conflicto entre las facciones en 464 páginas. Su día de iniciación acaba en un gran problema y las ideologías se enfrentan en tiempos de guerra.",
+      "texto": "Desde los 14 años, para quien sigue la trilogía en su segundo volumen. La iniciación de Tris termina en problema con disturbios entre facciones. Ideologías enfrentadas y secretos afloran en tiempos de guerra.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se indica a partir de 14 años para 464 páginas de conflicto entre facciones. Sacrificio, pérdida, carga y batalla encadenan las consecuencias. Cada decisión pesa más cuando se eligen líderes en guerra.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Se recomienda desde los 14 años, con disturbios en las facciones, sacrificio, pérdida, carga y batalla. Los secretos afloran, se eligen líderes y cada decisión de Tris tiene consecuencias mayores en plena guerra.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "La lectura pasa de elegir una facción a sostenerla cuando el sistema se rompe por los disturbios. Los líderes, las ideologías enfrentadas y los secretos convierten la iniciación de Tris en un problema político y personal.",
+      "texto": "La elección inicial se vuelve sacrificio y puede destruir a quien la hizo. El día que debía celebrar la facción elegida abre el problema. La lectura es de escalada política entre facciones, no de iniciación.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Divergente delimita amigos y lealtades con la primera elección de Beatrice en Chicago. Cuatro mira esos momentos desde Tobias en relatos, sin avanzar la guerra de Tris.",
+      "texto": "Divergente delimita amigos y lealtades con la elección de Beatrice entre facciones. Insurgente muestra esa elección convertida en sacrificio y disturbios. Cambia la ceremonia de los dieciséis años por la guerra de ideologías.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0259c9b7aded6af5",
+  "fuente_hash": "77a335e8b86c00f5",
   "origen": "meta-web"
 }

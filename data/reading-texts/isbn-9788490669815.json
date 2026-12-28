@@ -3,31 +3,36 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Antigua sangre sigue a Charlie Parker tras una serie de muertes rituales relacionadas con fuerzas sobrenaturales. Interesa a lectores de thriller oscuro que buscan investigaciones extensas con elementos de ocultismo. Los crímenes cometidos en Inglaterra conducen al detective y sus compañeros hacia una organización que busca un libro singular.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Un cadáver en un páramo del noreste de Inglaterra, una niña en un montículo sajón y una calavera en un priorato forman sacrificios e invocaciones. Algo en la oscuridad ha oído esa llamada y Parker busca un libro muy especial.",
+      "texto": "Los restos de varias víctimas aparecen en lugares vinculados al pasado religioso y medieval de Inglaterra. Las circunstancias apuntan a sacrificios destinados a convocar una presencia desconocida. Parker, acompañado por Louis, Angel y Johnstone, sigue las conexiones entre los responsables y un libro cuya búsqueda amenaza con extender el peligro.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los mensajeros de la oscuridad acotan el caso a Colleen Clark y a su hijo desaparecido en Portland. En lo más profundo del sur vuelve a Arkansas en 1997, frente a la escala internacional de estos sacrificios.",
+      "texto": "La mujer del bosque también incorpora la presencia de los muertos a las investigaciones de Charlie Parker. En lo más profundo del sur parte del asesinato de tres jóvenes negras. Antigua sangre desarrolla una amenaza más vinculada al ocultismo, mediante sacrificios rituales y la búsqueda de un libro relacionado con fuerzas oscuras.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411071420",
-        "isbn-9788411076401"
+        "isbn-9788490668535"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: abre con el número de páginas: empieza por lo que cuenta o enseña el libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b56d46328c628119",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

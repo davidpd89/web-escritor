@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectoras de suspense romántico con protagonista acorralada por el dinero y una trampa laboral. Sara, de 20 años, deja la universidad tras morir su padre y busca empleo para evitar perder el hogar familiar.",
+      "texto": "Resulta cercano a quienes buscan dramas sociales teñidos de desconfianza. Sara deja la universidad tras la muerte de su padre y acepta un empleo para evitar perder la casa familiar.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Aunque se indica desde los 12 años, hay muerte del padre por problemas económicos, madre enferma y una orden judicial sobre la casa. Sara vive con hermanos de 14 y 9 años, y su inexperiencia la lleva a una trampa.",
+      "texto": "Doce años aparecen como referencia de edad, pese a un conflicto adulto de ruina y posible engaño. El duelo repentino, la enfermedad materna y el riesgo de desahucio pueden resultar duros.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,26 +21,29 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El conflicto es de supervivencia familiar: inexperiencia, empleo urgente y un hombre que parece ayudarla. La duda que sostiene la lectura es si puede confiar en él o no tiene otra opción.",
+      "texto": "Plantea un giro de supervivencia donde la necesidad empuja a aceptar ayudas dudosas. El núcleo dramático nace de sostener a dos hermanos menores mientras se estrecha el margen legal sobre la vivienda.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La manguera que nos unió es comedia en una farmacia, frente a la presión económica y la trampa de aquí. El Tormento de Álex pone el secreto en un hombre atormentado por una mala decisión.",
+      "texto": "Comparte la urgencia por las consecuencias de una mala decisión con El Tormento de Álex, pero aquí el motor es la deuda familiar y no un tropiezo individual. Frente a Con S de Secretos, sustituye el desencanto doméstico por una amenaza de desalojo.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788416942138",
-        "isbn-9788418726637"
+        "isbn-9788412961621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0557f4950d66e336",
-  "origen": "meta-web"
+  "fuente_hash": "294254160b3830a8",
+  "origen": "gemini-web"
 }

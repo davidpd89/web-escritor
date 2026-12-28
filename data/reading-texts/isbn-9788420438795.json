@@ -4,20 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer volumen de Inspectora Camino Vargas, dirigido a lectores adultos desde los 18 años que busquen un debut negro exigente en 432 páginas de tapa blanda. Alfaguara edita este arranque de Susana Martín Gijón.",
+      "texto": "Progenie inicia la serie Inspectora Camino Vargas y presenta a su protagonista al frente de Homicidios. Interesa a lectores de novelas policiales donde la responsabilidad profesional y la ausencia de un mentor condicionan las decisiones de quien dirige la investigación.",
       "evidencias": [
+        "titulo",
         "saga_amazon",
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 18 años aborda atropellos violentos, maltrato psicológico y el hallazgo de una víctima embarazada con un detalle perturbador. El tratamiento es duro y exige tolerancia al crimen explícito.",
+      "texto": "La recomendación de lectura comienza a los 18 años por el carácter adulto de los conflictos criminales. El asesinato de una mujer embarazada, las referencias al maltrato psicológico y la aparición de nuevas víctimas pueden resultar especialmente perturbadores.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -25,26 +21,29 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Al frente accidental de Homicidios durante una ola de calor, Camino Vargas enfrenta un caso mediático que escala tras la autopsia. La pista inicial hacia una expareja se desborda en una cadena de crímenes.",
+      "texto": "El chupete encontrado en la víctima introduce una pista cuyo significado supera las primeras hipótesis policiales. La filtración de ese detalle a los medios añade presión pública a una investigación que debe revisar sus sospechas conforme aparecen nuevas pruebas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Especie, presenta el bautismo de fuego de Camino Vargas tras la baja de Arenas sin el recorrido compartido de la brigada. Con La Babilonia, 1580 cambia la Sevilla contemporánea y mediática por el entramado histórico.",
+      "texto": "Especie y Planeta permiten continuar la historia de Camino Vargas tras Progenie. Esta primera novela establece su posición al frente de la brigada y plantea una investigación vinculada al embarazo de una víctima; las siguientes mantienen a la inspectora como figura central de la serie.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420470443"
+        "isbn-9788420461007",
+        "isbn-9788420454849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "109618e0d7a29353",
-  "origen": "gemini-web"
+  "fuente_hash": "cfc737bbdb0216f7",
+  "origen": "chatgpt-web"
 }

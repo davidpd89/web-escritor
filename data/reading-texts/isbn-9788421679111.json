@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788421679111",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños que ya leen cómics pueden seguir a Astérix y a Obélix hasta Caledonia, la Escocia romana. Es el álbum número 35, con varios clanes enteros entre los personajes nuevos.",
+      "texto": "Aficionados a la serie Astérix de 0 a 12 años tienen en este trigésimo quinto álbum una incursión en Caledonia. La visita a la Escocia romana incorpora clanes enteros como contrapunto coral.",
       "evidencias": [
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El rango indicado de 0 a 12 años convive con una extensión de 48 páginas fácil de hojear en tapa dura o Kindle. Funciona mejor con lectura compartida en los tramos más tempranos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix el galo es el primer álbum de la serie y presenta su mundo desde el inicio. Astérix y los pictos es el número 35 y ya viaja a Caledonia con clanes nuevos.",
+      "texto": "Guarda parentesco con Astérix en Bretaña por el desplazamiento a tierras norteñas, pero amplía el reparto con facciones locales. Frente a El secreto de la poción mágica, se apoya en el álbum tradicional más que en el cine.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469602485"
+        "isbn-9788469602553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7b1d34a8dba8fce5",
-  "origen": "meta-web"
+  "fuente_hash": "182d00de1f25411a",
+  "origen": "gemini-web"
 }

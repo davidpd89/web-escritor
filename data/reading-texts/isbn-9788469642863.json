@@ -1,58 +1,50 @@
 {
   "id": "isbn-9788469642863",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 10 años, el primer Astérix interesa a niños que quieren conocer el comienzo de las aventuras del personaje. Esta edición recupera el álbum con el que Goscinny y Uderzo iniciaron la colección. Los documentos originales y las páginas adicionales permiten conocer aspectos de su creación.",
+      "texto": "Puerta de entrada a Astérix desde los 10 años para quien desea empezar por el álbum fundacional con contexto. René Goscinny y Albert Uderzo fijan aquí el tono de la colección.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "otros_papeles"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Astérix el galo está recomendado a partir de los 10 años y tiene 64 páginas. La publicación combina una aventura gráfica con materiales históricos sobre la elaboración del cómic. Su lectura permite acercarse al origen de la serie mediante un álbum breve acompañado de información editorial.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
+        "saga_amazon",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Astérix el galo ocupa el comienzo de la colección creada por René Goscinny y Albert Uderzo. La publicación permite leer la primera aventura del personaje y consultar documentos relacionados con su origen. Su principal interés reside en conocer el punto de partida de la serie y las circunstancias de creación del álbum.",
+      "modulo": "esta_edicion",
+      "texto": "Edición especial limitada de 2024 en tapa dura, provista de páginas extra y documentos de época. Su rasgo propio es el respaldo documental sobre el nacimiento de la serie.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "otros_papeles"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Astérix el galo se recupera en una edición especial limitada que incorpora páginas de información y documentos originales. Estos materiales explican aspectos de la creación del álbum fundacional. Las ilustraciones corresponden a Albert Uderzo, cuya colaboración con René Goscinny dio origen a la colección.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 64 páginas en tapa dura encajan bien a partir de 10 años como lectura breve y relectura ocasional. El formato Kindle resulta menos vistoso para revisar los materiales añadidos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "otros_papeles",
-        "autores"
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los Juegos Olímpicos comparte con Astérix el galo los personajes y el formato de historieta de la colección. El primero se vincula a una aventura deportiva y a la conmemoración de París 2024, mientras Astérix el galo permite conocer el comienzo de la serie. Ambas ediciones incorporan materiales documentales sobre su creación.",
+      "texto": "Frente a Astérix en Helvecia, ofrece el planteamiento inicial de la aldea antes de abrir rutas más lejanas. Con El combate de los jefes comparte el marco de edición limitada, pero prioriza el origen sobre el duelo de caudillos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469642962"
+        "isbn-9788469644744",
+        "isbn-9788469644706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "95cfc94f2384a39d",
-  "origen": "copilot-web"
+  "fuente_hash": "21ace377f5ea45b3",
+  "origen": "gemini-web"
 }

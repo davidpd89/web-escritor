@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Visión 1. Visiones Del Futuro se orienta a lectores de cómic interesados en historias relacionadas con visiones del futuro. Gabriel Hernandez Walta y Tom King firman esta obra, cuyo título identifica una entrega numerada y sitúa la anticipación de acontecimientos como referencia temática.",
+      "texto": "La Visión interesa a lectores de cómic de superhéroes que buscan conflictos familiares y preguntas sobre la identidad. El protagonista forma una familia con seres semejantes a él y trata de integrarse en la sociedad. La historia utiliza esa convivencia para examinar qué significa comportarse como una persona.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Visión 1. Visiones Del Futuro tiene 144 páginas en tapa blanda, en una edición de Panini España. El volumen de Gabriel Hernandez Walta y Tom King está publicado en castellano y corresponde a junio de 2016.",
+      "modulo": "encaje_documentado",
+      "texto": "La Visión desea experimentar una vida humana y considera que formar una familia puede acercarlo a ese objetivo. Su pareja y sus hijos comparten características y poderes que los distinguen de quienes los rodean. El conflicto nace de intentar llevar una existencia cotidiana sin dejar de ser diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mr. miracle también utiliza personajes de superhéroes para explorar conflictos personales, mientras La Visión sitúa el problema en la convivencia familiar. Supergirl. Mujer del mañana desarrolla una aventura centrada en una heroína. El primer volumen de La Visión se concentra en una familia artificial que intenta integrarse socialmente.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370135560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d5e1f494169aca4",
+  "encargo": 2,
+  "fuente_hash": "22667ac8a31b1c10",
   "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 7 años, interesa a lectores que quieran disfrutar de un cuento fantástico y practicar la lectura mediante actividades educativas. La historia combina el descubrimiento de un castillo encantado y la convivencia con un personaje aparentemente monstruoso con juegos de lenguaje y ejercicios relacionados con el relato.",
+      "texto": "Lectores intrépidos desde los 7 años encuentran aquí la historia completa de Bella y la Bestia. Bella sueña con aventuras lejos de su pueblo y acaba viviendo con un monstruo huraño en un castillo encantado.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,28 +12,36 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro propone leer primero la historia ilustrada y completar después los juegos y actividades educativas incluidos. Estos ejercicios trabajan aspectos relacionados con la comprensión de la lectura y el lenguaje. Las ilustraciones a toda página y a todo color acompañan el relato de principio a fin.",
+      "texto": "Leer la historia, completar los juegos y aprender divirtiéndose ordena su uso en casa o en clase. Incluye actividades educativas sobre la lectura y juegos de lenguaje tras las ilustraciones a toda página y a todo color.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Recomendado a partir de 7 años, contiene 72 páginas con la historia ilustrada de La Bella y la Bestia y actividades educativas. Incluye juegos de lenguaje y propuestas relacionadas con la lectura. Está disponible en tapa dura y tapa blanda.",
+      "texto": "Sus 72 páginas en tapa dura o blanda encajan desde los 7 años, con ilustraciones a toda página. La maldición que pesa sobre la Bestia y la belleza interior sostienen una lectura con actividades.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frozen cuenta la historia de Elsa y Ana con actividades educativas en el interior. La Bella y la Bestia cambia las princesas por un castillo encantado, un monstruo huraño y una maldición por deshacer.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416548156"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "650dc1d4791c4bbe",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

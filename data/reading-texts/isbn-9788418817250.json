@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 4 a 8 años, para niños que aprenden las letras en mayúscula con texto rimado y de forma visual. Mar Benegas recorre el abecedario de la A a la Z en el carnaval de las letras para descubrir palabras nuevas.",
+      "texto": "Pensado de 4 a 8 años para primeros lectores que inician el alfabeto con apoyo rítmico y visual en el aprendizaje temprano. Mar Benegas y Elisa Bernat organizan el recorrido de la A a la Z en Penguin Kids, con letra mayúscula.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Sus 64 páginas en tapa dura dan para una letra tras otra sin convertirlo en cuento largo. La franja de 4 a 8 años encaja con leerlo a ratos, rimando y mirando cada letra.",
+      "texto": "Indicado entre 4 y 8 años, reúne 64 páginas en tapa dura con letra mayúscula y alternativa en Kindle para pequebibliotecas. La brevedad de cada estrofa favorece la lectura compartida sin exigir autonomía lectora.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pita la dinosauria pasa del abecedario a una historia en mayúscula para elegir el rumbo, desde los 5 años. La suerte del dragón también es aventura de detectives, no rimas por cada letra.",
+      "texto": "A diferencia de Aprender a leer con... Los Detectives Zoopencos 10. Pita la dinosauria, que propone ficción interactiva, aquí manda el catálogo alfabético. Con La suerte del dragón comparte el enfoque lúdico de la autora.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408312864",
-        "isbn-9788408300304"
+        "isbn-9788408312864"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "35a7286ab6360dd2",
-  "origen": "meta-web"
+  "fuente_hash": "498dfbaf22fdd79b",
+  "origen": "gemini-web"
 }

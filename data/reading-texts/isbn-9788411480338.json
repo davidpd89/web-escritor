@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biografía novelada de largo aliento, indicada para lectores que buscan una crónica mediterránea atravesada por fronteras y rupturas. Encaja con quien disfruta de relatos de testigo en épocas de transición. Alianza Editorial publica esta edición de 496 páginas.",
+      "texto": "Dirigido a lectores de biografía novelada interesados en el Mediterráneo del siglo XVI. Amin Maalouf traza el tránsito de un viajero entre Granada, el dominio de Solimán el Magnífico y el conflicto con el Papa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La caída de Granada, el poder otomano de Solimán el Magnífico y la fractura cristiana sirven de telón a un itinerario sin patria. El conflicto nace de intentar sostener una voz propia entre mundos en guerra.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Presentación en tapa dura dentro del catálogo de Alianza Editorial, con la traducción de María Teresa Gallego Urrutia y María Isabel Reverte Cejudo. Conserva el pulso narrativo de la obra de Amin Maalouf en un formato de biblioteca.",
+      "modulo": "encaje_documentado",
+      "texto": "Entrelaza guerras religiosas, desplazamientos forzados y memoria personal en primera persona tras la caída de Granada y la división de la Reforma. Sus 496 páginas sostienen una crónica panorámica sin perder el hilo íntimo.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Reúne la traducción de María Teresa Gallego Urrutia y María Isabel Reverte Cejudo en tapa dura de Alianza Editorial. Responde a un formato de biblioteca clásico.",
+      "evidencias": [
         "traduccion",
-        "autores"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En su entorno próximo figura Los desorientados, aunque allí el desplazamiento es un retorno contemporáneo tras el exilio y no una crónica imperial. Frente a Identidades asesinas, dramatiza la fractura cultural en primera persona en vez de disecarla en ensayo.",
+      "texto": "A diferencia de Los desorientados, anclada en el regreso contemporáneo tras una guerra, aquí el viaje atraviesa imperios. Con Identidades asesinas comparte la reflexión sobre pertenencia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "94062cb378dc13a7",
+  "fuente_hash": "3368a5952d4b8493",
   "origen": "gemini-web"
 }

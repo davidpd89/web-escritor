@@ -3,8 +3,17 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Interesa a las lectoras a partir de 14 años que continúan la trilogía de Belly en su segundo volumen. Este verano no podrá ir a Cousins Beach tras la enfermedad de la madre de Conrad y Jeremiah.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 14 años acompañan una enfermedad familiar que deshace lo que el verano significaba. El duelo anticipado y el cambio de Conrad pesan más que el romance de la casa de la playa.",
+      "texto": "La edad indicada parte de los 14 años para un romance juvenil marcado por la enfermedad. La madre de los chicos vuelve a enfermar, Conrad cambia y Belly desea que el verano acabe.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,28 +21,24 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La ausencia de Cousins Beach convierte el deseo de volver en motor de la historia. Una llamada inesperada convence a Belly de que aún podría ser como antes, y solo en ese lugar.",
+      "texto": "Año tras año Belly esperaba reencontrarse con Conrad y Jeremiah en la casa de la playa. Una llamada inesperada la convence de que todo podría volver a ser como antes en Cousins Beach.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El verano en que me enamoré presenta la casa de la playa y el deseo de Belly de ser mirada por Conrad y Jeremiah. Siempre nos quedará el verano la coloca ya con Jeremiah y obliga a Conrad a hablar o callar.",
+      "texto": "El verano en que me enamoré abre la serie de tres novelas que Prime Video llevó a la pantalla. No hay verano sin ti rompe la costumbre, porque Belly cree que este año no podrá ir a la casa de la playa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408274322",
-        "isbn-9788408304197"
+        "isbn-9788408274322"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "444df2474df6b18a",
