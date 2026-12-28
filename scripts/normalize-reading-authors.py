@@ -335,7 +335,8 @@ def main():
             return 1
         print(f'Autores normalizados: {len(catalogue["libros"])} libros')
         return 0
-    if saneadas := sanear_bajas(authors):
+    # Con cambios las sanea record_retirements, después del alta: antes, una heredera cuya ficha nace en esta pasada se perdía.
+    if not changed and not renombradas and (saneadas := sanear_bajas(authors)):
         print(f'Bajas de autor puestas al día con las fichas que hay: {saneadas}')
     sin_id = quitar_id_compartido(authors['autores'], catalogue['libros'])
     if sin_id:

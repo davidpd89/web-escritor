@@ -86,7 +86,7 @@ def refresh(*, publish=False):
         return
     data = 'data/atlas/catalogue.json'
     command(sys.executable, 'scripts/build-atlas-pages.py', '--data', data, '--root', '.')
-    command('git', 'add', '--', *DATOS, 'atlas-literario')
+    git_estado.preparar(ROOT, [*DATOS, 'atlas-literario'])
     for script in ('build-site-shell.py', 'build-sitemap.py', 'build-pagefind-index.py'):
         command(sys.executable, 'scripts/' + script)
     for check in (['scripts/build-atlas-pages.py', '--data', data, '--root', '.', '--check'],

@@ -118,7 +118,8 @@ class PuertaDePR(unittest.TestCase):
             ruta = Path(tmp) / 'p.json'
             ruta.write_text(json.dumps({'pendientes': [{'libro': 'a', 'regla': 'tilde'}]}), encoding='utf-8')
             entorno = {k: v for k, v in os.environ.items() if k not in (gravedad.SIN_TOLERAR, 'CONTRATO_LIBROS')}
-            with patch.object(contrato_libros, 'PENDIENTES', ruta), patch.dict(os.environ, entorno, clear=True):
+            with patch.object(contrato_libros, 'PENDIENTES', ruta), patch.object(contrato_libros, 'RECOGIDOS', None), \
+                    patch.dict(os.environ, entorno, clear=True):
                 contrato_libros.incumplen('tilde', {'a': 'mal'})
                 for libros, regla in (({'a': 'mal', 'b': 'mal'}, 'tilde'), ({'a': 'mal'}, 'otra')):
                     with self.assertRaises(AssertionError):

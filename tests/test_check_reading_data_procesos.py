@@ -46,6 +46,17 @@ SCRIPT_MAL = '''assert 1 + 1 == 3, "regla sintética rota"
 SALE = '''import sys
 sys.exit(1)
 '''
+VARIAS = '''import unittest
+from contrato_libros import incumplen
+class T(unittest.TestCase):
+    def test_varias(self):
+        incumplen("regla uno", {"isbn-9780000000001": "mal"})
+        with self.subTest("dentro"):
+            incumplen("regla dos", {"isbn-9780000000002": "mal"})
+        self.assertEqual(1, 2, "consecuencia")
+    def test_z_otra(self):
+        self.assertEqual(1, 2)
+'''
 FIXTURE = '''import unittest
 from contrato_libros import incumplen
 class T(unittest.TestCase):
@@ -66,7 +77,8 @@ class ProcesosTest(unittest.TestCase):
         shutil.copy(ROOT / 'scripts/check-reading-data.py', self.root / 'scripts/check-reading-data.py')
         shutil.copy(ROOT / 'tests/contrato_libros.py', self.root / 'tests/contrato_libros.py')
         for name, body in (('test_bien', BIEN), ('test_libros', LIBROS), ('test_colgado', COLGADO), ('test_vacio', VACIO),
-                           ('test_script', SCRIPT), ('test_script_mal', SCRIPT_MAL), ('test_sale', SALE), ('test_fixture', FIXTURE)):
+                           ('test_script', SCRIPT), ('test_script_mal', SCRIPT_MAL), ('test_sale', SALE), ('test_fixture', FIXTURE),
+                           ('test_varias', VARIAS)):
             (self.root / 'tests' / f'{name}.py').write_text(body, encoding='utf-8')
 
     def test_un_modulo_por_proceso_en_el_orden_de_la_lista(self):
@@ -81,6 +93,14 @@ class ProcesosTest(unittest.TestCase):
         self.assertEqual(por_test['test_libros']['libros'], {'isbn-9780000000001': 'mal'})
         self.assertEqual(por_test['test_libros']['regla'], 'regla sintética')
         self.assertNotIn('libros', por_test['test_sin_libros'])
+
+    def test_una_prueba_declara_todas_las_reglas_que_incumple(self):
+        # Codex #3351: con la primera sola, los libros de las demás reglas no quedaban marcados
+        corridos, fallos = puerta.run_units(['test_varias'], workers=1, root=self.root)
+        self.assertEqual([(f['test'].rsplit('.', 1)[-1], f.get('regla'), f.get('libros')) for f in fallos],
+                         [('test_varias', 'regla uno', {'isbn-9780000000001': 'mal'}),
+                          ('test_varias', 'regla dos', {'isbn-9780000000002': 'mal'}),
+                          ('test_z_otra', None, None)])
 
     def test_un_modulo_que_no_carga_es_un_fallo_sin_libros(self):
         corridos, fallos = puerta.run_units(['test_no_existe', 'test_bien'], workers=2, root=self.root)

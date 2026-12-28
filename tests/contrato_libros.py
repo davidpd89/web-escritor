@@ -12,6 +12,11 @@ import json
 import os
 from pathlib import Path
 
+# Lista mientras corre una prueba bajo check-reading-data.py: `incumplen` apunta ahí y la prueba sigue, para que se vean de
+# una vez todas las reglas que incumple. Con la primera sola, las demás no quedaban marcadas y salían en la carga siguiente
+# de una en una (Codex, #3351). None: falla en el acto.
+RECOGIDOS = None
+
 PENDIENTES = Path(__file__).resolve().parents[1] / 'data/reading-pendientes.json'
 
 
@@ -35,6 +40,9 @@ def incumplen(regla, libros):
         libros = {k: v for k, v in libros.items() if (str(k), regla) not in marcados}
     if libros:
         error = Incumplen(regla, libros)
+        if RECOGIDOS is not None:
+            RECOGIDOS.append(error)
+            return
         destino = os.environ.get('CONTRATO_LIBROS_FICHERO')
         if destino:
             with open(destino, 'w', encoding='utf-8') as fh:

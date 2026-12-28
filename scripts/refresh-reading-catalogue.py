@@ -2146,7 +2146,11 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         # Lo generado no se sube: el despliegue lo vuelve a montar desde los datos. No se pierden horas de carga por esto.
         print(f'::warning title=Montaje no repetible::{exc}'[:600], flush=True)
         avisar_issue('Carga: repetir el montaje no da lo mismo', f'{exc}'[:600])
-    marcar_pendientes(quarantined)
+    try:
+        marcar_pendientes(quarantined)
+    except Exception as exc:  # noqa: BLE001 -- apuntar lo leve no puede costar la carga; la siguiente lo vuelve a contar
+        print(f'::warning title=Pendientes sin apuntar::{type(exc).__name__}: {exc}'[:600], flush=True)
+        avisar_issue('Carga: no se apuntan los pendientes', f'{type(exc).__name__}: {exc}'[:600])
     quarantine_alert(report, quarantined)
     paths = git_estado.rutas(ROOT)
     if not paths:
@@ -2167,6 +2171,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         avisar_issue('Carga: escribe ficheros sin permiso para publicarse',
                      'No se han subido: ' + ', '.join(f'`{p}`' for p in outside[:40]))
         paths = [p for p in paths if publisher.allowed_path(p)]
+        git_estado.soltar(ROOT, outside)
     git_estado.preparar(ROOT, paths)
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     branch = publisher.publication.fresh_branch('automation/reading-catalogue-' + day + '-', cwd=ROOT)
