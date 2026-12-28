@@ -20,6 +20,7 @@ Uso: python scripts/rebase-regenerando.py [--onto origin/main] [--sin-fetch] [--
 from __future__ import annotations
 
 import argparse
+import collections
 import json
 import os
 import re
@@ -40,6 +41,7 @@ from ci import proceso  # noqa: E402  (git de red con plazo y árbol entero)
 import git_estado  # noqa: E402
 import materializar_generados as materializar  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from reading_catalogue_publishers import publisher_key  # noqa: E402
 
 generado = materializar.regenerable
 
@@ -212,10 +214,12 @@ def es_trozo_de_libros(ruta: str) -> bool:
     return re.fullmatch(re.escape(f'{catalogue_store.SHARDS}/{catalogue_store.BOOKS}') + r'/\d+\.json', ruta) is not None
 
 
-def _unir_lista(base, main, rama):
+def _unir_lista(base, main, rama, por=None):
     """Tres bandas de una lista: la de main, sin lo que quitó la rama y con lo que añadió. De las filas con
     `formato` (dónde se compra) solo cabe una por formato: vale la lectura más reciente, aunque cambie el enlace."""
     def clave(x):
+        if isinstance(x, dict) and por and por in x:
+            return x[por]
         return x['formato'] if isinstance(x, dict) and 'formato' in x else json.dumps(x, sort_keys=True, ensure_ascii=False)
 
     b, m, r = ({clave(x): x for x in lado or []} for lado in (base, main, rama))
@@ -309,6 +313,103 @@ def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | N
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
 
 
+# Listas de fichas dentro de un JSON: ruta -> (clave de la lista, campo que identifica cada ficha). 28/12 (#3376, run
+# 52365196293): el barrido de precios tardó cuatro horas, mientras entró la tanda de datos de Amazon (#3371) y
+# regenerar-pr abortaba con «Conflictos que no son generados: data/reading-authors.json» teniendo cada lado autores
+# distintos.
+FICHAS_EN_LISTA = {
+    'data/reading-authors.json': ('autores', 'slug'),
+    'data/reading-publishers.json': ('editoriales', 'slug'),
+    'data/reading-author-retirements.json': ('retiradas', 'url'),
+}
+
+
+# Campos de un autor que solo valen juntos: mezclar los de dos lecturas da una ficha que el catálogo rechaza (el libro
+# más popular es el primero de `amazon_libros`; un país sin su QID) o la vida de otra persona.
+_PAREJAS = ('nacimiento', 'fallecimiento'), ('pais', 'pais_wikidata')
+_BIOGRAFIA = 'biografia_breve', 'biografia_fuente_url', 'biografia_fuente_nombre', 'biografia_fecha_revision'
+_IDENTIDAD = ('wikidata', 'wikidata_descripcion', 'identificadores', 'foto', 'lugar_nacimiento', *_PAREJAS[0],
+              *_PAREJAS[1], *_BIOGRAFIA)
+
+
+def _bloques(antes: dict, main: dict, rama: dict) -> list[list[str]]:
+    """Campos de la ficha agrupados por lo que se decide junto: la lectura de Amazon entera; la identidad entera si los
+    lados no hablan de la misma persona de Wikidata y, si es la misma, cada pareja y la biografía."""
+    campos = sorted(antes.keys() | main.keys() | rama.keys())
+    grupos = [[x for x in campos if x.startswith('amazon_')],
+              *([_IDENTIDAD] if main.get('wikidata') != rama.get('wikidata') else [*_PAREJAS, _BIOGRAFIA])]
+    juntos = [[x for x in campos if x in grupo] for grupo in grupos]
+    sueltos = set(campos).difference(*juntos)
+    return [grupo for grupo in juntos if grupo] + [[x] for x in campos if x in sueltos]
+
+
+def unir_fichas(ruta: str, base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Autores, sellos y perfiles retirados tocados por los dos lados: ficha a ficha y campo a campo.
+
+    Lo que cambió un solo lado se toma de él. Si chocan, vale main; las listas se unen (las fuentes, una por enlace), la
+    fecha de verificación es la más reciente y lo que solo vale junto (`_bloques`) sale entero de un lado. Una ficha retirada en un
+    lado no vuelve aunque el otro la tocara: su página ya redirige a otra. None si no tiene esa forma."""
+    lista, clave = FICHAS_EN_LISTA[ruta]
+    if base is None or main is None or rama is None:
+        return None
+    try:
+        lados = [json.loads(x) for x in (base, main, rama)]
+    except ValueError:
+        return None
+    if not all(isinstance(x, dict) for x in lados) or (out := _unir_registros([x.get(lista) for x in lados], clave)) is None:
+        return None
+    salida = {**lados[1], lista: out}
+    if lista == 'editoriales':
+        if _sellos_repetidos(out) - _sellos_repetidos(lados[1][lista]) - _sellos_repetidos(lados[2][lista]):
+            return None  # el mismo sello dado de alta con dos grafías: unirlas toca también sus libros
+        if any('retiradas' in x for x in lados):  # las direcciones viejas de los sellos unidos
+            if (bajas := _unir_registros([x.get('retiradas', []) for x in lados], 'url')) is None:
+                return None
+            salida['retiradas'] = bajas
+    escribir = next((e for e in _escritores() if e(lados[1]) == main.replace('\r\n', '\n')), catalogue_store.dumps)
+    texto = escribir(salida)
+    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+
+
+def _sellos_repetidos(sellos: list[dict]) -> set[str]:
+    """Claves de sello que comparten dos fichas («Editorial Prueba» y «Prueba Ediciones»): el build las rechaza."""
+    cuenta = collections.Counter(publisher_key(x.get('nombre') or '') for x in sellos)
+    return {k for k, n in cuenta.items() if k and n > 1}
+
+
+def _unir_registros(lados: list, clave: str) -> list[dict] | None:
+    """Tres bandas (base, main, rama) de una lista de registros con `clave` única. None si alguno no tiene esa forma."""
+    if not all(isinstance(x, list) and all(isinstance(f, dict) and f.get(clave) for f in x) for x in lados):
+        return None
+    b, m, r = ({f[clave]: f for f in x} for x in lados)
+    if any(len(x) != len(lado) for x, lado in zip((b, m, r), lados)):
+        return None  # una clave repetida perdería una ficha
+    out = []
+    for i in [*m, *(k for k in r if k not in m)]:
+        if i not in m or i not in r:
+            if i not in b:
+                out.append(m.get(i) or r[i])
+            continue
+        antes, ficha = b.get(i, {}), dict(m[i])
+        for bloque in _bloques(antes, m[i], r[i]):
+            vb, vm, vr = ([x.get(campo, NO_ESTA) for campo in bloque] for x in (antes, m[i], r[i]))
+            if vr == vb or vr == vm:
+                continue
+            nuevo = vm
+            if vm == vb:
+                nuevo = vr
+            elif 'amazon_leido' in bloque:
+                nuevo = vr if str(r[i].get('amazon_leido', '')) > str(m[i].get('amazon_leido', '')) else vm
+            elif len(bloque) == 1 and isinstance(vm[0], list) and isinstance(vr[0], list):
+                nuevo = [_unir_lista(vb[0] if isinstance(vb[0], list) else [], vm[0], vr[0], por='url')]
+            elif bloque == ['fecha_verificacion'] and isinstance(vm[0], str) and isinstance(vr[0], str):
+                nuevo = [max(vm[0], vr[0])]
+            ficha.update(zip(bloque, nuevo))
+        ficha = {campo: v for campo, v in ficha.items() if v is not NO_ESTA}
+        out.append(ficha)
+    return out
+
+
 def _escritores():
     """Escritores JSON candidatos, el canónico de main (`catalogue_store.dumps`, #2375) primero."""
     yield catalogue_store.dumps
@@ -367,6 +468,8 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
             como = 'relaciones unidas como conjunto (altas de los dos lados, bajas de cada uno)'
         elif es_trozo_de_libros(ruta) and (texto := unir_libros(*lados)) is not None:
             como = 'libros unidos campo a campo'
+        elif ruta in FICHAS_EN_LISTA and (texto := unir_fichas(ruta, *lados)) is not None:
+            como = 'fichas unidas campo a campo'
         elif ruta == LUGARES and (texto := unir_lugares(*lados)) is not None:
             como = 'lugares unidos por libro (los que cambió la rama, de la rama)'
         elif (de_textos and (ruta == OPINIONES or ruta.startswith(FICHAS_DE_TEXTO))
