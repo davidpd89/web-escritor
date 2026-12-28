@@ -121,7 +121,7 @@ TRACKED_ASSETS = {
     "v1-legal.css": "2",
     "noveris.css": "1",
     "v1-cuaderno-topics.css": "1",
-    "v1-atlas.css": "7",
+    "v1-atlas.css": "8",
     "atlas-base.css": "2",
     "atlas-catalogue.js": "3",
     "v1-community.css": "4",
