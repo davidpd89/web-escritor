@@ -482,6 +482,37 @@ class UnirLugaresTest(unittest.TestCase):
         self.assertEqual(rr.LUGARES, 'data/atlas/libros-lugares.json')
 
 
+class UnirVeredictosTest(unittest.TestCase):
+    """28/12 (#3384, run 52382728649): veredictos y recuentos del atlas en conflicto paraban la tanda de textos."""
+
+    @staticmethod
+    def js(d):
+        return '{\n' + ',\n'.join(f' {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}' for k, v in sorted(d.items())) + '\n}\n'
+
+    def test_altas_de_los_dos_y_si_chocan_main(self):
+        b = {'isbn-1': {'h': 'a'}, 'isbn-2': {'h': 'a'}}
+        m = {'isbn-1': {'h': 'm'}, 'isbn-2': {'h': 'a'}, 'isbn-3': {'h': 'm'}}
+        r = {'isbn-1': {'h': 'r'}, 'isbn-2': {'h': 'r'}, 'isbn-4': {'gen': ['ensayo'], 'h': 'r'}}
+        texto = rr.unir_veredictos(self.js(b), self.js(m), self.js(r))
+        self.assertEqual(texto, self.js({'isbn-1': {'h': 'm'}, 'isbn-2': {'h': 'r'}, 'isbn-3': {'h': 'm'},
+                                         'isbn-4': {'gen': ['ensayo'], 'h': 'r'}}))
+        self.assertIsNone(rr.unir_veredictos('{}', '[]', '{}'))
+
+    def test_el_fichero_de_verdad_no_cambia_de_formato(self):
+        texto = (rr.ROOT / rr.VEREDICTOS).read_text(encoding='utf-8')
+        self.assertEqual(rr.unir_veredictos(texto, texto, texto), texto)
+
+    def test_los_recuentos_del_atlas_en_conflicto_se_toman_de_main(self):
+        lados = {1: '{"b": 1}\n', 2: '{"m": 1}\n', 3: '{"r": 1}\n'}
+        escritos = {}
+        with patch.object(rr, 'etapa', lambda ruta, n: lados[n]), patch.object(rr, 'rama_actual', lambda: 'x'), \
+                patch.object(rr, 'git', lambda *a, **k: None), \
+                patch.object(Path, 'write_text', lambda self, t, **k: escritos.__setitem__(self.name, t)):
+            quedan = rr.resolver_versiones(sorted(rr.RECUENTOS_ATLAS))
+        self.assertEqual(quedan, [])
+        self.assertEqual(set(escritos.values()), {lados[2]})
+
+
 class ConflictoSoloFormatoTest(_RepoGit):
     """18/12 (#2450, run 50218510449): main solo pasó libro-categorias.json a forma canónica (#2375) y la PR de
     datos, con contenido nuevo en el formato viejo, abortaba con «Conflictos que no son generados»."""
