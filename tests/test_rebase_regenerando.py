@@ -361,11 +361,43 @@ class UnirLibrosTest(unittest.TestCase):
         self.assertEqual(self.unir(b, b, [{'id': 'a'}]), [{'id': 'a'}])
         self.assertEqual(self.unir(b, [{'id': 'a'}], [{'id': 'a'}, {'id': 'z', 'n': 2}]), [{'id': 'a'}, {'id': 'z', 'n': 2}])
 
+    def test_la_revision_de_precios_no_queda_antes_que_un_precio(self):
+        # 28/12 (#3337): la oferta del 27 venía de la rama, la revisión chocaba y quedaba la de main (26): main rojo.
+        def oferta(formato, dia):
+            return {'formato': formato, 'url': formato, 'fecha_verificacion': f'2026-12-{dia}', 'precio_centimos': 100}
+        b = [{'id': 'a', 'precios_amazon_revision': '2026-12-20', 'formatos_compra': [oferta('ebook', 20)]}]
+        m = [{'id': 'a', 'precios_amazon_revision': '2026-12-26', 'formatos_compra': [oferta('ebook', 26)]}]
+        r = [{'id': 'a', 'precios_amazon_revision': '2026-12-27',
+              'formatos_compra': [oferta('ebook', 20), oferta('tapa-blanda', 27)]}]
+        salida = self.unir(b, m, r)[0]
+        self.assertEqual(salida['precios_amazon_revision'], '2026-12-27')
+        from reparar_en_origen import precio_incumple
+        from datetime import date
+        self.assertEqual([precio_incumple(salida, o, date(2026, 12, 28)) for o in salida['formatos_compra']], [None, None])
+
     def test_lo_que_no_es_un_trozo_de_libros_no_se_une(self):
         self.assertTrue(rr.es_trozo_de_libros('data/reading-catalogue/libros/07.json'))
         self.assertFalse(rr.es_trozo_de_libros('data/reading-catalogue/meta.json'))
         self.assertIsNone(rr.unir_libros('[]', '{}', '[]'))
         self.assertIsNone(rr.unir_libros(None, '[]', '[]'))
+
+
+class UnirLugaresTest(unittest.TestCase):
+    """28/12 (#3340, run 52245373558): la tanda de textos y el atlas añadieron libros distintos a libros-lugares.json."""
+
+    def unir(self, b, m, r):
+        return json.loads(rr.unir_lugares(*(json.dumps({'version': 1, 'libros': x}) for x in (b, m, r))))['libros']
+
+    def test_altas_de_los_dos_y_la_rama_gana_en_lo_suyo(self):
+        b = {'a': 1, 'q': 1, 'z': 1}
+        m = {'a': 2, 'q': 1, 'z': 1, 'm': 1}
+        r = {'a': 3, 'z': 1, 'r': 1}
+        self.assertEqual(self.unir(b, m, r), {'a': 3, 'm': 1, 'r': 1, 'z': 1})
+
+    def test_lo_que_no_tiene_esa_forma_lo_decide_una_persona(self):
+        self.assertIsNone(rr.unir_lugares('{}', '[]', '{}'))
+        self.assertIsNone(rr.unir_lugares('{}', None, '{}'))
+        self.assertEqual(rr.LUGARES, 'data/atlas/libros-lugares.json')
 
 
 class ConflictoSoloFormatoTest(_RepoGit):

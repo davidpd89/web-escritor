@@ -198,7 +198,7 @@ def tomos_de_pack(titulo, saga, entregas):
     marcado, vistos = plano, []
     for n, t in sorted(entregas, key=lambda x: -len(x[1])):
         t = ' '.join(_plain(t).split())
-        if len(t) >= 4 and (nuevo := re.sub(r'(?<![a-z0-9])' + re.escape(t) + r'(?![a-z0-9])', f' §{n}§ ', marcado)) != marcado:
+        if len(t) >= 4 and (nuevo := re.sub(r'(?<![a-z0-9])' + re.escape(t) + r'(?![a-z0-9])', lambda _m, n=n: f' §{n}§ ', marcado)) != marcado:
             marcado = nuevo
             vistos.append(n)
     if len(vistos) > 1:

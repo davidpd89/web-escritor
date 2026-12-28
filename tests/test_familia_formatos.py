@@ -33,6 +33,17 @@ def test_la_otra_edicion_recibe_los_formatos_con_precio():
     assert completar_familia([b, d]) == 0
 
 
+def test_la_revision_de_precios_sube_con_el_precio_copiado():
+    # 28/12: seis libros con la revisión del 26 recibieron ofertas del 27 y main se quedó rojo en la cronología.
+    from datetime import date
+    from reparar_en_origen import precio_incumple
+    b, d = copy.deepcopy([BOLSILLO, DURA])
+    d['precios_amazon_revision'] = '2026-12-26'
+    assert completar_familia([b, d]) == 2
+    assert d['precios_amazon_revision'] == '2026-12-27'
+    assert all(precio_incumple(d, o, date(2026, 12, 28)) is None for o in d['formatos_compra'])
+
+
 def test_no_se_mezclan_idiomas_ni_ajenos_ni_borradores():
     for cambio in ({'idioma': 'ca'}, {'estado': 'borrador'}, {'asin_ajenos': ['B0G2T3FCD8', '8466391177']},
                    {'formatos_solo_terceros': {'formatos': ['ebook', 'bolsillo']}}):

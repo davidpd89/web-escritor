@@ -623,7 +623,7 @@ def repair_familia_formatos(books, root, today):
 
 
 REPAIRS = (repair_catalogue_publishers, repair_retire_otra_lengua, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
-           repair_retire_vetados, repair_autopublicado, repair_reunir_ediciones, repair_familia_formatos)
+           repair_retire_vetados, repair_autopublicado, repair_familia_formatos, repair_reunir_ediciones)
 
 
 def retired_pages(data, root):
