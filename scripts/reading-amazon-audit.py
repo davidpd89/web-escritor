@@ -1293,6 +1293,28 @@ def validar_antes_de_pr(tree, catalogo_main, autores_main):
     return avisos
 
 
+def contratos_antes_de_pr(tree, catalogo_main):
+    """Avisos de los libros que esta publicación cambia y que un contrato de datos rechaza: vuelven a su versión de main (o no
+    entran) y el resto sale. Los mismos contratos que la carga, en este equipo y antes de enviar (28/12)."""
+    ruta = tree / 'data/reading-catalogue.json'
+    if not catalogue_store.exists(ruta) or not catalogo_main:
+        return []
+    import contratos_en_casa
+    import reading_quarantine
+    data = catalogue_store.load(ruta)
+    antes = {b['id']: b for b in catalogo_main.get('libros', [])}
+    cambiados = {b['id'] for b in data['libros'] if b != antes.get(b['id'])}
+    mal = {i: motivo for i, motivo in contratos_en_casa.libros_que_fallan(tree).items() if i in cambiados}
+    if not mal:
+        return []
+    limpio, _ = reading_quarantine.isolate(data, tree, catalogo_main, por_libro=mal)
+    catalogue_store.save(ruta, limpio)
+    avisos = [f'libro {i}: {motivo}; vuelve a su versión de main o sale' for i, motivo in mal.items()]
+    for aviso in avisos:
+        print(f'::warning::Apartado por un contrato de datos: {aviso}', flush=True)
+    return avisos
+
+
 PREFIJO_PR = 'automation/reading-catalogue-amazon-'
 
 
@@ -1346,11 +1368,11 @@ def publish():
     subprocess.run([sys.executable, str(tree / 'scripts/normalize-reading-authors.py')], cwd=tree, check=True)
     # El validador del builder antes de abrir la PR (26/12, #3148): un registro que lo rompe se aparta con aviso y el
     # resto sale, en vez de tumbar la construcción en Actions y dejar la PR huérfana.
-    apartados = validar_antes_de_pr(tree, catalogo_main, autores_main)
+    apartados = validar_antes_de_pr(tree, catalogo_main, autores_main) + contratos_antes_de_pr(tree, catalogo_main)
     del catalogo_main
     # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
     # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía
-    # sin PR a las 00:30. Los contratos de datos corren en la CI de la PR, tras regenerar.
+    # sin PR a las 00:30. Los contratos que leen páginas corren en la CI de la PR, tras regenerar.
     paths = git_estado.rutas(tree)
     if not paths:
         print('La auditoría ya está en main')

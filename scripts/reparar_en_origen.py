@@ -35,6 +35,7 @@ from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import amazon_rutas_catalogo  # noqa: E402
+import mojibake  # noqa: E402
 import orden_sagas  # noqa: E402
 import reading_normalizar  # noqa: E402
 from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, price_outliers  # noqa: E402
@@ -42,7 +43,7 @@ import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import (MOJIBAKE_TROZO, articulo_delante, basura_de_fuente, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
+from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
                             sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
                             sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
                             sin_traduccion_inglesa, traduccion_inglesa, campana_en_titulo, sin_campana_en_titulo,
@@ -277,32 +278,24 @@ def _repara_con(funcion):
     return lambda book, ctx: funcion(book)
 
 
-MOJIBAKE = re.compile('�|Ã[\u0080-¿]|â€')
-
-
-def detecta_mojibake(book):
-    # sinopsis_completa entra el 26/12: cinco de Amazon salieron rotas a main porque nadie la miraba al publicar.
-    for clave in ('titulo', 'descripcion_breve', 'sinopsis_breve', 'sinopsis_completa'):
-        texto = book.get(clave)
-        if isinstance(texto, str) and (MOJIBAKE.search(texto) or MOJIBAKE_TROZO.search(texto)):
-            return f'mojibake en {clave}'
-    if any(isinstance(a, str) and MOJIBAKE.search(a) for a in book.get('autores') or ()):
-        return 'mojibake en autores'
-    # 28/12: un traductor, «David León», llegó con la tilde rota y apartó su libro: solo se miraban los textos.
-    return next((f'mojibake en {clave}' for clave in PERSONAS_DEL_LIBRO if _personas_legibles(book.get(clave)) != book.get(clave)), None)
-
-
 PERSONAS_DEL_LIBRO = ('traductores', 'ilustradores', 'narradores')
 
 
-def _personas_legibles(nombres):
-    return [fix_mojibake(n) for n in nombres] if isinstance(nombres, list) else nombres
+def detecta_mojibake(book):
+    """La primera clave con un texto roto, con el mismo detector y sobre los mismos textos que su contrato
+    (tests/test_reading_text_encoding.py). 26/12 y 28/12: una sinopsis y un traductor rotos apartaron sus libros porque
+    aquí se miraba una lista de campos y allí todos."""
+    return next((f'mojibake en {clave}' for clave, texto in mojibake.textos(book) if next(mojibake.mojibake_hits(texto), None)), None)
 
 
 def repara_mojibake(book, ctx):
     hechos = reading_normalizar.normalizar_titulo(book) + reading_normalizar.normalizar_sinopsis(book)
-    for clave in PERSONAS_DEL_LIBRO:
-        if (bien := _personas_legibles(book.get(clave))) != book.get(clave):
+    for clave, valor in list(book.items()):
+        bien = mojibake.rehacer(valor, fix_mojibake)
+        if clave in PERSONAS_DEL_LIBRO and isinstance(bien, list):
+            # Con una letra perdida («Le�n») no se sabe el nombre: mejor sin esa persona que sin el libro.
+            bien = [n for n in bien if not (isinstance(n, str) and next(mojibake.mojibake_hits(n), None))]
+        if bien != valor:
             book[clave] = bien
             hechos += 1
     return hechos

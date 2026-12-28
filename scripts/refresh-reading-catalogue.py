@@ -1668,12 +1668,13 @@ class PaginasDeSonda:
         self.reconstruir()
 
 
-def bisect_unattributed(unattributed, reconstruir=None):
+def bisect_unattributed(unattributed, reconstruir=None, con_paginas=True):
     """{id: motivo} de los libros de esta carga sin los que pasan los contratos que fallan sin nombrar ninguno
     (scripts/biseccion_carga.py); {} si ni retirándolos todos pasan o no queda plazo. Cada sonda reescribe el
     catálogo y repite esos contratos; si ni retirando todos los candidatos del catálogo pasan, el contrato lee las
     páginas generadas y la búsqueda se repite reconstruyéndolas en cada sonda (PaginasDeSonda). Catálogo y páginas
-    vuelven siempre a como estaban."""
+    vuelven siempre a como estaban. `con_paginas=False`: antes de construir; cada sonda son segundos y no hay páginas que
+    rehacer."""
     bis = biseccion_carga
     ids = bis.ids_solo(unattributed)
     path = ROOT / reading_quarantine.CATALOGUE
@@ -1686,7 +1687,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
     hasta = os.environ.get('PUBLICAR_HASTA', '').strip()
     hasta = int(hasta) - CICLO_CI_PR if hasta.isdigit() else None  # la PR, su CI y la publicación tras abrirla
     sondas = []
-    paginas = PaginasDeSonda(reconstruir or (lambda: materializar.construir(ROOT)))
+    paginas = PaginasDeSonda(reconstruir or (lambda: materializar.construir(ROOT, indexan=SIN_BUSCADOR)))
     modo = {'paginas': False}
 
     def falla(quitar):
@@ -1697,7 +1698,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
         try:
             if modo['paginas']:
                 paginas.preparar()
-            got = data_contract_failures('--solo', ','.join(ids))
+            got = data_contract_failures(*([] if con_paginas else ['--sin-paginas']), '--solo', ','.join(ids))
         except subprocess.CalledProcessError as exc:  # un builder falló con el catálogo de la sonda
             raise bis.SinResolver(f'bisección abandonada: no se pudieron reconstruir las páginas ({exc})') from exc
         except RuntimeError as exc:  # la puerta no cargó: ni pasa ni falla
@@ -1713,7 +1714,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
     print(f'Bisección: {len(cands)} libros de la carga contra {len(ids)} contratos sin libro', flush=True)
     try:
         found = bis.culpables(cands, falla, hasta=hasta, reloj=time.time)
-        if found is None and cands and falla(cands):
+        if found is None and con_paginas and cands and falla(cands):
             # Ni sin ningún alta pasa con solo el catálogo: si el contrato lee páginas, con ellas reconstruidas sí.
             modo['paginas'] = True
             print('Bisección: el contrato lee las páginas generadas; se reconstruyen en cada sonda', flush=True)
@@ -1760,9 +1761,10 @@ def altas_citadas(named, flagged):
     return {i: motivo for i, motivo in citas.items() if i in nuevas}
 
 
-# Páginas derivadas (continuaciones del catálogo, autores, sellos) que el builder rechaza si se quedan sin datos.
-DERIVADAS = tuple('recomendaciones/' + c + '/*/index.html' for c in (
-    'pagina', 'autores', 'autores/pagina', 'editoriales', 'editoriales/pagina', 'editoriales/*/pagina', 'autores/*/pagina'))
+# El buscador no se versiona ni lo mira ningún contrato de datos: lo construyen la PR y el despliegue. Montarlo aquí eran
+# 13 minutos por vuelta, y con 40.236 libros el runner se quedó sin responder en el segundo (28/12, 52194225492).
+SIN_BUSCADOR = tuple(b for b in materializar.INDEXAN if b[0] != materializar.BUSCADOR)
+APLAZADOS = ROOT / '.local/contratos-aplazados.json'  # los que en la pasada previa pidieron páginas
 
 
 def drop_orphan_pages(quarantined):
@@ -1774,7 +1776,9 @@ def drop_orphan_pages(quarantined):
     live = {b['slug'] for b in catalogue_store.load(ROOT / reading_quarantine.CATALOGUE)['libros']}
     apartadas = {h['libro'].get('slug') for h in quarantined} - live - {None, ''}
     paginas = {f'recomendaciones/libros/{slug}/index.html' for slug in apartadas}
-    paginas.update(path.relative_to(ROOT).as_posix() for patron in DERIVADAS for path in ROOT.glob(patron))
+    # Todas las demás, no una lista de carpetas: el 27/12 una de «parecidos» que nadie borraba tumbó 5.927 altas (52105111456).
+    paginas.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'recomendaciones').rglob('index.html')
+                   if not path.relative_to(ROOT).as_posix().startswith('recomendaciones/libros/'))
 
     def rutas(*orden):
         salida = subprocess.run(['git', *orden, '--', 'recomendaciones'], cwd=ROOT, check=True, capture_output=True).stdout
@@ -1831,22 +1835,44 @@ def huella_catalogo():
 
 
 def contratos_antes_de_construir(quarantined):
-    """Contratos que solo leen datos (check-reading-data.py --sin-paginas), antes de pintar 29.607 páginas: los libros
-    que nombran se apartan ya aquí, sin gastar una vuelta de montaje (24/12, run 51485895680: el título «A» se vio tras
-    ~20 min de páginas, buscador y contratos). Devuelve (cuarentena, huella del catálogo si pasaron todos, o None).
-    Lo que no nombra libros, o vuelve a nombrar los mismos, lo decide la pasada completa tras construir."""
-    flagged = {}
+    """Todos los contratos que no necesitan páginas (check-reading-data.py --sin-paginas), antes de pintar 40.000: un libro
+    que falla se aparta aquí en minutos y los demás siguen. Devuelve (cuarentena, huella del catálogo con el que pasaron).
+
+    Lo que no nombra libros, o vuelve a nombrar los mismos, se busca por bisección solo con datos: o sale el culpable, o
+    se demuestra que ya fallaba sin la carga y no cuenta. Si ni así, se para ya, no tres horas después."""
+    flagged, repetir = {}, []
+    APLAZADOS.parent.mkdir(parents=True, exist_ok=True)
     while True:
         inicio = time.monotonic()
-        failures = data_contract_failures('--sin-paginas')
+        # Tras apartar, primero solo lo que falló (segundos); si pasa, todos, porque el catálogo ha cambiado.
+        failures = data_contract_failures('--sin-paginas', '--solo', ','.join(repetir)) if repetir else []
+        if not failures:
+            failures = data_contract_failures('--sin-paginas', '--aplazados', str(APLAZADOS))
         print(f'Contratos de datos antes de construir: {len(failures)} fallos en {time.monotonic() - inicio:.0f} s', flush=True)
         if not failures:
             return quarantined, huella_catalogo()
-        named, _ = reading_quarantine.split_flagged(failures, catalogue_store.load(ROOT / reading_quarantine.CATALOGUE))
-        if not named or set(named) <= set(flagged):
-            return quarantined, None
-        flagged.update(named)
-        quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
+        repetir = biseccion_carga.ids_solo(failures)
+        named, sin_libro = reading_quarantine.split_flagged(failures, catalogue_store.load(ROOT / reading_quarantine.CATALOGUE))
+        if named:
+            antes, repetidos = entradas(quarantined, named), set(named) <= set(flagged)
+            flagged.update(named)
+            quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
+            if repetidos and entradas(quarantined, named) == antes:
+                named, sin_libro = altas_citadas(named, flagged), failures
+                if named:
+                    flagged.update(named)
+                    quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
+        if not named:
+            named = {i: why for i, why in bisect_unattributed(sin_libro, con_paginas=False).items() if i not in flagged}
+            if named:
+                flagged.update(named)
+                quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
+            elif sin_ajenos(sin_libro):
+                raise ReglaRota('regla: contratos sin resolver', 'check-reading-data falló antes de construir y no se resuelve apartando '
+                                'libros: ' + '; '.join(f['test'] for f in sin_libro)[:600])
+            else:
+                repetir = []
+                continue
         print(f'::warning::{len(named)} libros apartados antes de construir: '
               + '; '.join(f'{i}: {why}' for i, why in list(named.items())[:10])[:600], flush=True)
 
@@ -1959,6 +1985,8 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
     # versión publicada, y esa segunda ronda es la que la cuarentena por fin puede apartar de verdad (isolate()
     # la retira). Solo para si, además de repetirse, la cuarentena no mueve nada (como hacía antes de verificar).
     vuelta = 0.0
+    # construir_paginas acaba de pintar el catálogo: la primera vuelta no lo repite (15 min y ningún archivo cambiado, 28/12).
+    crean = materializar.CREAN_RUTAS[1:]
     repetir = []  # contratos de datos que fallaron en la vuelta anterior
     ajenos = set()  # tests de código que siguen fallando igual tras apartar los libros que nombran: no son un dato
 
@@ -1968,8 +1996,9 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         exigir_tiempo(guardado, vuelta)  # también en la primera: construir las páginas y los feeds ya gastó tiempo
         inicio = time.monotonic()
         # Misma cadena que rebase-regenerando y merge-main (scripts/materializar_generados.py).
-        anotar('Páginas y buscador')
-        materializar.construir(ROOT, antes_de_indexar=registrar)
+        anotar('Páginas')
+        materializar.construir(ROOT, antes_de_indexar=registrar, crean=crean, indexan=materializar.INDEXAN if amplia else SIN_BUSCADOR)
+        crean = materializar.CREAN_RUTAS
         calentar_paginas()
         anotar('Contratos')
         # Solo los contratos de datos: el código ya lo probó la batería completa del Required merge gate en main.
@@ -1987,7 +2016,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         else:
             failures, stage = (data_contract_failures('--solo', ','.join(repetir)) if repetir else []), 'datos'
             if not failures:
-                failures = data_contract_failures(*(['--con-paginas'] if previos and huella_catalogo() == previos else []))
+                failures = data_contract_failures(*(['--con-paginas', str(APLAZADOS)] if previos and huella_catalogo() == previos else []))
             previos = None
             repetir = [f['test'] for f in failures]
             datos_en_verde = not failures
@@ -2064,7 +2093,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
         guardar_apartados(checkpoint)
     # La comprobación de lo generado (cada builder con --check: ~9 min por vuelta en el run 51485895680) solo mira que
     # repetir el montaje dé lo mismo y no nombra libros: una vez, sobre lo que se publica, no en cada vuelta.
-    materializar.comprobar(ROOT, assets=False)
+    materializar.comprobar(ROOT, assets=False, sin=() if amplia else (materializar.BUSCADOR, materializar.CREAN_RUTAS[0][0]))
     quarantine_alert(report, quarantined)
     command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)

@@ -7,6 +7,7 @@ import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml 
 from urllib.parse import urlsplit
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from campos_ficha_amazon import PERSONAS_CON_FUENTE, personas_con_fuente  # noqa: E402
+from contrato_libros import incumplen  # noqa: E402
 import jsonld_reglas  # noqa: E402  (reglas compartidas con scripts/auditar_jsonld_produccion.py)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -182,6 +183,7 @@ class TestJsonLd(unittest.TestCase):
         urls = sitemap_urls.locs(ROOT)
         checked = 0
         fallos: dict[str, list[str]] = {}
+        de_libros: dict[str, str] = {}  # 27/12: sin nombrar libros, un dato mal puesto tumbó la carga entera (5.256 altas)
         for url in urls:
             path = urlsplit(url).path
             file = ROOT / (path.lstrip('/') + 'index.html' if path.endswith('/') else path.lstrip('/'))
@@ -194,6 +196,8 @@ class TestJsonLd(unittest.TestCase):
             for codigo, detalle in (jsonld_reglas.errores_pagina(parser.blocks)
                                     + jsonld_reglas.paridad(html, jsonld_reglas.libros(parser.blocks, url))):
                 fallos.setdefault(codigo, []).append(f'{path} {detalle}')
+                if path.startswith('/recomendaciones/libros/') and (libro := libro_de(path)):
+                    de_libros.setdefault(libro['id'], f'JSON-LD {codigo}: {detalle}')
             for number, block in enumerate(parser.blocks, 1):
                 with self.subTest(url=url, block=number):
                     value = json.loads(block)
@@ -208,6 +212,9 @@ class TestJsonLd(unittest.TestCase):
                     checked += 1
         self.assertGreater(checked, 0, 'Ningún JSON-LD publicado fue analizado')
         resumen = '\n'.join(f'{c}: {len(v)} (p. ej. {"; ".join(v[:3])})' for c, v in sorted(fallos.items(), key=lambda kv: -len(kv[1])))
+        if de_libros:
+            print(resumen)
+        incumplen('JSON-LD publicado válido', de_libros)
         self.assertEqual(fallos, {}, 'JSON-LD publicado con errores (ver scripts/jsonld_reglas.py):\n' + resumen)
 
 if __name__ == '__main__':

@@ -15,25 +15,19 @@ import reading_catalogue_store as catalogue_store  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tests'))
 from contrato_libros import incumplen  # noqa: E402
-
-_spec = importlib.util.spec_from_file_location('check_public_text_encoding', ROOT / 'scripts/check-public-text-encoding.py')
-encoding = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(encoding)
+import mojibake  # noqa: E402
 
 
-def strings(value):
-    if isinstance(value, str):
-        yield value
-    elif isinstance(value, dict):
-        for item in value.values():
-            yield from strings(item)
-    elif isinstance(value, (list, tuple)):
-        for item in value:
-            yield from strings(item)
+def puerta_publica():
+    """Se carga en la prueba que la usa: al importarse lee el registro de páginas, que antes de construir no vale."""
+    spec = importlib.util.spec_from_file_location('check_public_text_encoding', ROOT / 'scripts/check-public-text-encoding.py')
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+    return modulo
 
 
 def suspicious(book):
-    return {token for text in strings(book) for token, _at in encoding.mojibake_hits(text)}
+    return {token for _clave, text in mojibake.textos(book) for token, _at in mojibake.mojibake_hits(text)}
 
 
 class ReadingTextEncodingTest(unittest.TestCase):
@@ -68,6 +62,20 @@ class ReadingTextEncodingTest(unittest.TestCase):
         self.assertEqual(libro['traductores'], ['David León'])
         self.assertIsNone(reparar_en_origen.detecta_mojibake(libro))
 
+    def test_se_repara_todo_lo_que_el_contrato_mira(self):
+        """28/12: el reparador miraba unos campos y el contrato todos; un campo nuevo roto apartaba su libro."""
+        import reparar_en_origen
+        roto = 'Edici' + chr(0xC3) + chr(0xB3) + 'n'
+        libro = {'titulo': 'Un libro', 'autores': ['Ana Gil'], 'edicion': roto, 'saga': {'nombre': roto},
+                 'premios': [{'nombre': roto}], 'narradores': ['Eva', 'Le' + chr(0xFFFD) + 'n']}
+        self.assertTrue(suspicious(libro))
+        self.assertTrue(reparar_en_origen.detecta_mojibake(libro))
+        reparar_en_origen.repara_mojibake(libro, None)
+        self.assertEqual((libro['edicion'], libro['saga'], libro['premios']), ('Edición', {'nombre': 'Edición'}, [{'nombre': 'Edición'}]))
+        self.assertEqual(libro['narradores'], ['Eva'], 'una letra perdida no se inventa: esa persona no se muestra')
+        self.assertFalse(suspicious(libro))
+        self.assertIsNone(reparar_en_origen.detecta_mojibake(libro))
+
     def test_sanskrit_and_uppercase_letters_are_not_mojibake(self):
         # Transliteración del sánscrito y mayúsculas portuguesas: letras reales, no codificación rota.
         for texto in ('El origen de los Âsanas', 'Mândûkyakârikâ', 'SÃO PAULO', 'Âtman'):
@@ -77,6 +85,7 @@ class ReadingTextEncodingTest(unittest.TestCase):
         """Codex P2 (#2575): «MarÃ­a» o «niÃ±o» en una página pública tumban la puerta, no solo «â€»."""
         import tempfile
         from unittest import mock
+        encoding = puerta_publica()
         with tempfile.TemporaryDirectory() as tmp:
             page = Path(tmp) / 'index.html'
             page.write_text('<!doctype html><meta charset="utf-8"><p>MarÃ­a y el niÃ±o</p>', encoding='utf-8')

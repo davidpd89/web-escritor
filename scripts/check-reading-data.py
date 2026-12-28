@@ -12,6 +12,9 @@ valida cada libro al construir; esto cubre lo que se ve entre páginas.
     python scripts/check-reading-data.py --solo a.B.c,tests/test-x.py --fallos f.json   # solo esos contratos
     python scripts/check-reading-data.py --amplia --fallos f.json   # los tests de código que leen datos reales
                                                                     # y las comprobaciones del artefacto
+    python scripts/check-reading-data.py --sin-paginas --aplazados a.json   # antes de construir: todo lo que no
+                                                                    # toca páginas; en a.json, lo que sí
+    python scripts/check-reading-data.py --con-paginas a.json   # tras construir: solo lo aplazado
 """
 import importlib.util
 import json
@@ -137,17 +140,23 @@ def procesos(por_defecto, libre_mb=None):
     return max(1, min(por_defecto, int((libre_mb - MB_RESERVA) // MB_POR_PROCESO)))
 
 
-def run_scripts(root=ROOT, names=None, workers=None):
-    """Corre los contratos en script de 4 en 4; devuelve [{test, texto}] de los que fallan (vacío si pasan)."""
+def run_scripts(root=ROOT, names=None, workers=None, aplazados=None):
+    """Corre los contratos en script de 4 en 4; devuelve [{test, texto}] de los que fallan (vacío si pasan). Con
+    `aplazados` (una lista), corren con la guardia de páginas y ahí quedan los que las necesitan."""
     def one(name):
         with tempfile.TemporaryDirectory() as tmp:
-            fichero = Path(tmp) / 'libros.json'
+            fichero, marca = Path(tmp) / 'libros.json', Path(tmp) / 'aplazado'
+            guion = str(root / 'tests' / name)
+            orden = [guion] if aplazados is None else [str(ROOT / 'scripts/guardia_paginas.py'), str(marca), guion]
             env = entorno_de_prueba(CONTRATO_LIBROS_FICHERO=str(fichero))
             try:
-                done = subprocess.run([sys.executable, str(root / 'tests' / name)], cwd=root, capture_output=True,
+                done = subprocess.run([sys.executable, *orden], cwd=root, capture_output=True,
                                       text=True, encoding='utf-8', errors='replace', timeout=SCRIPT_LIMITE, env=env)
             except subprocess.TimeoutExpired:
                 return {'test': 'tests/' + name, 'tipo': TIEMPO, 'texto': f'sin terminar en {SCRIPT_LIMITE} s'}
+            if marca.is_file():
+                aplazados.append('tests/' + name)
+                return None
             if done.returncode == 0:
                 return None
             libros = json.loads(fichero.read_text(encoding='utf-8')) if fichero.is_file() else {}
@@ -217,43 +226,34 @@ def contracts():
     return list(DATA_CONTRACTS) + sorted(found - set(DATA_CONTRACTS))
 
 
-# 24/12 (run 51485895680): un título «A» (test_amazon_published_copy_smoke, que solo lee data/) se vio tras construir
-# 29.607 páginas y el buscador, y costó una vuelta entera de montaje (~30 min). Los contratos que no leen nada generado
-# corren antes de construir (`--sin-paginas`) y la carga aparta ya ahí los libros que nombran; tras construir, la primera
-# pasada corre solo el resto (`--con-paginas`) si el catálogo no cambió entre medias. Ningún contrato deja de correr.
-# Es solo-datos el módulo cuyo texto (y el de los módulos de tests/ que importa) no nombra nada que salga del montaje.
-RASTROS_DE_PAGINAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio', 'page-order', 'sitemap', 'pagefind', 'llms',
-                      'content-registry', 'reading-market', 'assets/', '.html', 'build-', 'build_', 'materializar',
-                      'render', 'generated', 'GENERATED', 'site-shell', 'feeds', 'subprocess')
-IMPORT_LOCAL = re.compile(r'^\s*(?:from|import)\s+([A-Za-z_][A-Za-z0-9_]*)', re.M)
-
-
-def solo_datos(name, root=None):
-    root = root or ROOT
-    pendientes, vistos = [name.split('.')[0]], set()
-    while pendientes:
-        modulo = pendientes.pop()
-        if modulo in vistos:
-            continue
-        vistos.add(modulo)
-        fichero = root / 'tests' / f'{modulo}.py'
-        if not fichero.is_file():
-            continue  # de scripts/ o de la biblioteca: su lectura de páginas la delata el propio test (build-, render…)
-        texto = fichero.read_text(encoding='utf-8', errors='ignore')
-        if any(r in texto for r in RASTROS_DE_PAGINAS):
-            return False
-        pendientes += IMPORT_LOCAL.findall(texto)
-    return True
+# 24/12 (run 51485895680): un título «A» se vio tras construir 29.607 páginas y el buscador, y costó una vuelta entera de
+# montaje. Antes de construir (`--sin-paginas`) corren todos los contratos con la guardia de scripts/guardia_paginas.py:
+# el que necesita algo generado se aplaza, prueba a prueba, y tras construir corre solo eso (`--con-paginas a.json`) si el
+# catálogo no cambió entre medias. Ningún contrato deja de correr.
 
 
 class Resultado(unittest.TextTestResult):
     """Guarda los libros que declara cada contrato con `contrato_libros.incumplen` (R4-2b), por objeto de test:
     dos subTests con los mismos parámetros comparten `test.id()` y uno pisaría los libros del otro."""
 
+    guardia = None  # la de guardia_paginas en la pasada previa: decide qué pruebas se aplazan
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.libros = {}
         self.tipos = {}
+        self.aplazados = []
+        self.clases = set()  # su setUpClass ya tocó páginas: ninguna de sus pruebas vale todavía
+
+    def startTest(self, test):
+        if self.guardia and self.guardia.recoger():
+            self.clases.add(type(test))
+        super().startTest(test)
+
+    def stopTest(self, test):
+        if self.guardia and (self.guardia.recoger() or type(test) in self.clases):
+            self.aplazados.append(test.id())
+        super().stopTest(test)
 
     def _guardar(self, test, err):
         from contrato_libros import Incumplen
@@ -270,6 +270,8 @@ class Resultado(unittest.TextTestResult):
 
     def addError(self, test, err):  # también un `incumplen` desde setUpClass
         self._guardar(test, err)
+        if self.guardia and not isinstance(test, unittest.TestCase):
+            self.guardia.recoger()  # el setUpClass cortado es de su clase (aplazar_huecos), no de la prueba que venga detrás
         super().addError(test, err)
 
     def addSubTest(self, test, subtest, err):
@@ -278,9 +280,29 @@ class Resultado(unittest.TextTestResult):
 
 
 def fallos(result):
-    """[{test, texto}] y, si el contrato los declaró, {regla, libros: {id: motivo}}."""
+    """[{test, texto}] y, si el contrato los declaró, {regla, libros: {id: motivo}}. Los de una prueba aplazada no
+    cuentan: se cortó a medias y se repite con las páginas."""
+    fuera = set(result.aplazados)
     return [{'test': test.id(), 'tipo': result.tipos.get(id(test), FALLO), 'texto': text, **result.libros.get(id(test), {})}
-            for test, text in result.failures + result.errors]
+            for test, text in result.failures + result.errors
+            if getattr(test, 'test_case', test).id() not in fuera]
+
+
+HUECO = re.compile(r'^(?:setUpClass|setUpModule|tearDownClass|tearDownModule) \((.+)\)$')
+
+
+def aplazar_huecos(result, guardia):
+    """setUpClass o setUpModule que se cortó: unittest no llega a correr sus pruebas y lo apunta con el nombre de la clase o
+    del módulo. Se aplaza eso entero."""
+    guardia.recoger()
+    quedan = []
+    for test, texto in result.errors:
+        hueco = HUECO.match(test.id())
+        if hueco and 'NecesitaPaginas' in texto:
+            result.aplazados.append(hueco[1])
+        else:
+            quedan.append((test, texto))
+    result.errors[:] = quedan
 
 
 def orden_de_lentos(root=None):
@@ -316,11 +338,13 @@ def eco(text):
     print(text.encode(enc, errors='replace').decode(enc), flush=True)
 
 
-def run_units(names, workers=None, root=None):
+def run_units(names, workers=None, root=None, aplazados=None):
     """Corre los contratos unittest en subprocesos, un módulo por proceso (28/11: en un solo proceso tardaban
     17-18 min por pasada y la carga repite la puerta en cada vuelta de cuarentena). Devuelve (corridos, fallos).
-    Un proceso que muere sin dejar su JSON es un fallo sin libros: la carga lo trata como error de código."""
+    Un proceso que muere sin dejar su JSON es un fallo sin libros: la carga lo trata como error de código. Con
+    `aplazados` (una lista) corren con la guardia de páginas y ahí quedan los que las necesitan."""
     root = root or ROOT
+    modo = '--grupo' if aplazados is None else '--grupo-sin-paginas'
 
     # el hijo ve los mismos módulos que este proceso (rutas añadidas en ejecución incluidas): un contrato que aquí
     # carga no puede fallar allí por no encontrarse
@@ -329,7 +353,7 @@ def run_units(names, workers=None, root=None):
     def one(group):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / 'grupo.json'
-            cmd = [sys.executable, str(root / 'scripts' / 'check-reading-data.py'), '--grupo', str(out), *group]
+            cmd = [sys.executable, str(root / 'scripts' / 'check-reading-data.py'), modo, str(out), *group]
             try:
                 done = subprocess.run(cmd, cwd=root, capture_output=True, text=True, encoding='utf-8',
                                       errors='replace', timeout=GRUPO_LIMITE,
@@ -342,6 +366,8 @@ def run_units(names, workers=None, root=None):
             if done.returncode and not data['fallos']:  # p. ej. un expectedFailure que pasa: no es «verde»
                 data['fallos'] = [{'test': group[0], 'tipo': FALLO, 'texto': f'salida {done.returncode} sin fallos listados: '
                                                               + done.stderr[-2000:]}]
+            if aplazados is not None:
+                aplazados.extend(data['aplazados'])
             return data['corridos'], data['fallos'], (done.stderr if data['fallos'] else '')
     corridos, todos = 0, []
     workers = workers or procesos(max(2, os.cpu_count() or 2))
@@ -381,15 +407,31 @@ def load(names):
     return suite, broken
 
 
-def run_group(out, names):
-    """Modo hijo: corre `names` en este proceso y deja {corridos, fallos} en `out`."""
+def run_group(out, names, sin_paginas=False):
+    """Modo hijo: corre `names` en este proceso y deja {corridos, fallos, aplazados} en `out`."""
+    guardia, al_cargar = None, []
+    if sin_paginas:
+        import guardia_paginas
+        guardia = guardia_paginas.instalar(ROOT)
+        # Uno que se corta al importarse (o que ya leyó páginas al hacerlo) se aplaza entero, sin contarlo como fallo.
+        cargan = []
+        for name in names:
+            load([name])
+            (al_cargar if guardia.recoger() else cargan).append(name)
+        names = cargan
     suite, broken = load(names)
-    result = unittest.TextTestRunner(verbosity=1, resultclass=Resultado).run(suite)
+    clase = type('ResultadoGuardado', (Resultado,), {'guardia': guardia})
+    result = unittest.TextTestRunner(verbosity=1, resultclass=clase).run(suite)
+    if guardia:
+        aplazar_huecos(result, guardia)
+    result.aplazados += al_cargar
     found = broken + fallos(result)
-    if not result.testsRun and not found and not solo_scripts(names):  # una selección que no corre nada no es «pasa» (la bisección
+    if names and not result.testsRun and not found and not result.aplazados and not solo_scripts(names):  # una selección que no corre nada no es «pasa» (la bisección
         found = [{'test': names[0], 'tipo': FALLO, 'texto': f'ningún test corrido para {", ".join(names)[:300]}'}]  # la tomaría por arreglo)
-    Path(out).write_text(json.dumps({'corridos': result.testsRun, 'fallos': found}, ensure_ascii=False),
-                         encoding='utf-8')
+    Path(out).write_text(json.dumps({'corridos': result.testsRun, 'fallos': found, 'aplazados': result.aplazados},
+                                    ensure_ascii=False), encoding='utf-8')
+    if guardia:
+        return 1 if found else 0
     return 0 if result.wasSuccessful() and not found else 1
 
 
@@ -399,13 +441,12 @@ def elegidos(argv):
     comprobadores del artefacto); None en scripts = todos los que lean el catálogo."""
     if '--amplia' in argv:
         return amplia(), [], comprobaciones_del_artefacto()
-    if '--sin-paginas' in argv:  # antes de construir: solo los que leen datos
-        return [c for c in contracts() if solo_datos(c)], [], []
-    if '--con-paginas' in argv:  # tras construir, si los de solo datos ya pasaron con este mismo catálogo
-        return [c for c in contracts() if not solo_datos(c)], None, []
-    if '--solo' not in argv:
+    if '--con-paginas' in argv:  # tras construir, si lo demás ya pasó con este mismo catálogo
+        names = json.loads(Path(argv[argv.index('--con-paginas') + 1]).read_text(encoding='utf-8'))
+    elif '--solo' in argv:
+        names = [n for n in argv[argv.index('--solo') + 1].split(',') if n]
+    else:
         return contracts(), None, []
-    names = [n for n in argv[argv.index('--solo') + 1].split(',') if n]
     return ([n for n in names if not n.startswith(('tests/', ARTEFACTO_PREFIJO))],
             [n[len('tests/'):] for n in names if n.startswith('tests/')],
             [n for n in names if n.startswith(ARTEFACTO_PREFIJO)])
@@ -414,20 +455,21 @@ def elegidos(argv):
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     sys.path.insert(0, str(ROOT / 'tests'))
-    if argv[:1] == ['--grupo']:
-        return run_group(argv[1], argv[2:])
+    if argv[:1] in (['--grupo'], ['--grupo-sin-paginas']):
+        return run_group(argv[1], argv[2:], sin_paginas=argv[0] == '--grupo-sin-paginas')
+    aplazados = [] if '--sin-paginas' in argv else None  # antes de construir: lo que necesite páginas se aplaza
     units, scripts_solo, artefacto = elegidos(argv)
     # Cada página se trocea una vez para todos los contratos (scripts/html_eventos.py), como en run-python-contracts.sh.
     # 27/12: aquí faltaba y la pasada de main se fue a 45 min, con dos contratos sin acabar en 900 s.
     if os.environ.get('RUNNER_TEMP'):
         os.environ.setdefault('HTML_EVENTOS_DIR', str(Path(os.environ['RUNNER_TEMP']) / 'html-eventos'))
     start = time.monotonic()
-    corridos, unit_fallos = run_units(units) if units else (0, [])
+    corridos, unit_fallos = run_units(units, aplazados=aplazados) if units else (0, [])
     for f in unit_fallos:
         eco(f"FALLA {f['test']}:\n{f['texto'][-1500:]}")
     print(f'datos del catálogo: {corridos} contratos en {time.monotonic() - start:.0f}s' + mas_lentas())
     start = time.monotonic()
-    scripts = run_scripts(names=scripts_solo) if scripts_solo is None or scripts_solo else []
+    scripts = run_scripts(names=scripts_solo, aplazados=aplazados) if scripts_solo is None or scripts_solo else []
     for f in scripts:
         # Un script que no termina a tiempo no es un fallo determinista: sin «FALLA» la puerta sí lo reintenta.
         marca = 'TIEMPO' if f.get('tipo') == TIEMPO else 'FALLA'
@@ -440,6 +482,10 @@ def main(argv=None):
     if artefacto:
         print(f'artefacto: {len(artefacto)} comprobaciones en {time.monotonic() - start:.0f}s' + mas_lentas())
     todos = unit_fallos + scripts + comprobados
+    if aplazados is not None:
+        print(f'aplazados hasta tener las páginas: {len(aplazados)}')
+        if '--aplazados' in argv:
+            Path(argv[argv.index('--aplazados') + 1]).write_text(json.dumps(sorted(set(aplazados)), indent=1), encoding='utf-8')
     if '--fallos' in argv:
         path = Path(argv[argv.index('--fallos') + 1])
         path.write_text(json.dumps(todos, ensure_ascii=False, indent=1), encoding='utf-8')

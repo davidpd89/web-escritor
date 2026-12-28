@@ -53,6 +53,7 @@ class PaginasDerivadasHuerfanasTest(unittest.TestCase):
             git('commit', '-qm', 'base')
             put('recomendaciones/pagina/3/index.html')
             put('recomendaciones/autores/nuevo/index.html')
+            put('recomendaciones/parecidos/apartado/index.html')  # 27/12: esta carpeta no estaba en la lista y tumbó una carga
             put('recomendaciones/libros/apartado/index.html')
             put('recomendaciones/libros/vivo/index.html')
             git('add', '-A')
@@ -69,6 +70,7 @@ class PaginasDerivadasHuerfanasTest(unittest.TestCase):
             self.assertLessEqual(len(ordenes), 3, 'git se consulta una vez por todas, no por página')
             self.assertFalse(list((root / 'recomendaciones/autores').glob('*/index.html')))
             self.assertFalse((root / 'recomendaciones/libros/apartado/index.html').exists())
+            self.assertFalse((root / 'recomendaciones/parecidos/apartado/index.html').exists())
             self.assertTrue((root / 'recomendaciones/libros/vivo/index.html').exists())
             indice = de_verdad(['git', 'ls-files'], cwd=root, capture_output=True, text=True, check=True).stdout.split()
             self.assertEqual(indice, ['data/reading-catalogue.json', 'recomendaciones/libros/vivo/index.html',

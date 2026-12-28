@@ -51,6 +51,7 @@ class MontajeLimite(unittest.TestCase):
              patch.object(refresh, 'save_checkpoint', guardar or MagicMock()), \
              patch.object(refresh.publisher, 'close_proposal') as close, \
              patch.object(refresh, 'data_contract_failures', return_value=[{'test': 't'}]), \
+             patch.object(refresh, 'contratos_antes_de_construir', side_effect=lambda q: (q, None)), \
              patch.object(refresh.materializar, 'construir', construir), \
              patch.object(refresh.materializar, 'comprobar'):
             with self.assertRaises((refresh.MontajeAplazado, FinDePrueba)) as caught:

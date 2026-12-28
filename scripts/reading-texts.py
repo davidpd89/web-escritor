@@ -2619,9 +2619,9 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     # Solo datos: las páginas (catálogo, editoriales, orden, índices) las regenera regenerar-pr.yml en Actions tras abrir
     # la PR (~10 min frente a 30-60 en este PC, que además se colgaba en build-site-shell). Los veredictos ya rederivan el
     # catálogo al publicarse; los builders solo escriben HTML e índices.
-    # Sin check-reading-data aquí: muchos de sus contratos comparan los datos con las páginas (dateModified, JSON-LD,
-    # afines) y las páginas aún no están regeneradas; un veredicto que cambia categorías paraba la publicación antes de
-    # abrir la PR (Codex/CodeRabbit, #1848). Los contratos corren en la CI de la PR, tras regenerar-pr.yml.
+    # Los contratos que no leen páginas corren ya aquí (28/12): el texto de un libro que alguno rechaza no sale y los demás sí.
+    # Los que comparan con las páginas, aún sin regenerar, no pueden parar la publicación (#1848): van en la CI de la PR.
+    retirar_textos_rechazados(tree)
     paths = git_estado.rutas(tree)
     if not paths:
         print('Los textos ya están en main')
@@ -2660,6 +2660,24 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     regenerar_en_actions(publisher.publication.gh, numero_pr(url), rederivar=bool(verdicts_count))
     publisher.run(branch)
     return True
+
+
+def retirar_textos_rechazados(tree):
+    """Ids cuyo texto nuevo rechaza un contrato de datos: su fichero vuelve a como está en main (o se quita si es nuevo)."""
+    import contratos_en_casa
+    cambiados = {Path(p).stem: p for p in git_estado.rutas(tree) if p.startswith('data/reading-texts/')}
+    if not cambiados:
+        return []
+    mal = {i: motivo for i, motivo in contratos_en_casa.libros_que_fallan(tree).items() if i in cambiados}
+    for i, motivo in mal.items():
+        ruta = cambiados[i]
+        previo = subprocess.run(['git', 'show', f'HEAD:{ruta}'], cwd=tree, capture_output=True)  # skipcq: BAN-B607
+        if previo.returncode:
+            (Path(tree) / ruta).unlink(missing_ok=True)
+        else:
+            (Path(tree) / ruta).write_bytes(previo.stdout)
+        print(f'::warning::Texto retirado por un contrato de datos: {i}: {motivo}', flush=True)
+    return sorted(mal)
 
 
 def recuperar_interrumpida(publisher):

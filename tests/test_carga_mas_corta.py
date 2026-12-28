@@ -155,28 +155,15 @@ class ContratosAntesDeConstruir(unittest.TestCase):
     def setUpClass(cls):
         cls.check = cargar('check_reading_data_corta', 'scripts/check-reading-data.py')
 
-    def test_el_titulo_vacio_del_24_12_se_ve_antes_de_construir(self):
-        self.assertTrue(self.check.solo_datos('test_amazon_published_copy_smoke'))
-
-    def test_lo_que_lee_paginas_va_despues(self):
-        self.assertFalse(self.check.solo_datos('test_reading_open_graph_book'))
-        with tempfile.TemporaryDirectory() as tmp:
-            (Path(tmp) / 'tests').mkdir()
-            (Path(tmp) / 'tests/test_a.py').write_text('import ayuda_b\n', encoding='utf-8')
-            (Path(tmp) / 'tests/ayuda_b.py').write_text("P = 'recomendaciones/libros'\n", encoding='utf-8')
-            (Path(tmp) / 'tests/test_c.py').write_text("import json\nC = 'data/reading-catalogue.json'\n", encoding='utf-8')
-            self.assertFalse(self.check.solo_datos('test_a', root=Path(tmp)), 'lo delata el módulo que importa')
-            self.assertTrue(self.check.solo_datos('test_c.X.test_y', root=Path(tmp)))
-
-    def test_ningun_contrato_se_queda_fuera(self):
+    def test_antes_de_construir_corren_todos_y_despues_lo_aplazado(self):
         todos = self.check.contracts()
-        antes, _, _ = self.check.elegidos(['--sin-paginas'])
-        despues, scripts, artefacto = self.check.elegidos(['--con-paginas'])
-        self.assertEqual(sorted(antes + despues), sorted(todos))
-        self.assertFalse(set(antes) & set(despues))
-        self.assertIsNone(scripts, 'tras construir, los contratos en script corren todos')
-        self.assertEqual(artefacto, [])
-        self.assertTrue(antes, 'hay contratos que pueden correr antes de construir')
+        antes, scripts, _ = self.check.elegidos(['--sin-paginas'])
+        self.assertEqual(antes, todos)
+        self.assertIsNone(scripts, 'también los contratos en script')
+        with tempfile.TemporaryDirectory() as tmp:
+            lista = Path(tmp) / 'a.json'
+            lista.write_text(json.dumps(['test_x.C.test_a', 'tests/test-y.py']), encoding='utf-8')
+            self.assertEqual(self.check.elegidos(['--con-paginas', str(lista)]), (['test_x.C.test_a'], ['test-y.py'], []))
 
 
 class Montaje(unittest.TestCase):
@@ -193,14 +180,24 @@ class Montaje(unittest.TestCase):
         montar = self.cuerpo('assemble')
         self.assertLess(montar.index('contratos_antes_de_construir(quarantined)'),
                         montar.index('quarantined = construir_paginas(quarantined)'))
-        self.assertIn("['--con-paginas'] if previos and huella_catalogo() == previos else []", montar)
+        self.assertIn("['--con-paginas', str(APLAZADOS)] if previos and huella_catalogo() == previos else []", montar)
 
     def test_la_comprobacion_de_lo_generado_va_una_vez_tras_las_vueltas(self):
         montar = self.cuerpo('assemble')
         bucle = montar[montar.index('    while True:'):montar.index('    quarantine_alert(report, quarantined)')]
-        self.assertEqual(montar.count('materializar.comprobar(ROOT, assets=False)'), 1)
+        self.assertEqual(montar.count('materializar.comprobar(ROOT, assets=False'), 1)
         self.assertNotIn('materializar.comprobar(', bucle.split('\n    materializar.comprobar(')[0])
         self.assertIn('materializar.construir(ROOT', bucle)
+
+    def test_ni_el_buscador_ni_un_segundo_pintado(self):
+        """28/12: 13 min de buscador por vuelta que nadie leía, y el catálogo pintado dos veces seguidas."""
+        self.assertNotIn('build-pagefind-index.py', [b[0] for b in self.refresh.SIN_BUSCADOR])
+        self.assertEqual(len(self.refresh.SIN_BUSCADOR), len(self.refresh.materializar.INDEXAN) - 1)
+        self.assertEqual(self.refresh.materializar.CREAN_RUTAS[0], ('build-reading-catalogue.py',))
+        montar = self.cuerpo('assemble')
+        self.assertLess(montar.index('crean = materializar.CREAN_RUTAS[1:]'), montar.index('    while True:'))
+        self.assertIn('crean = materializar.CREAN_RUTAS\n', montar[montar.index('    while True:'):],
+                      'tras apartar libros sí se vuelve a pintar')
 
     def test_tras_apartar_primero_solo_lo_que_fallo_y_luego_la_entera(self):
         bucle = self.cuerpo('assemble')
@@ -211,25 +208,52 @@ class Montaje(unittest.TestCase):
         self.assertIn("repetir = [f['test'] for f in failures]", bucle)
         self.assertLess(bucle.index("repetir = [f['test'] for f in failures]"), bucle.index('de_codigo(None)'))
 
-    def test_aparta_antes_de_construir_lo_que_nombran(self):
-        refresh = self.refresh
-        tandas = iter([[{'test': 't', 'regla': 'r', 'libros': {'isbn-1': 'título vacío'}}], []])
-        aplicados = []
-        with patch.object(refresh, 'data_contract_failures', lambda *a: next(tandas)), \
-                patch.object(refresh.reading_quarantine, 'split_flagged', lambda f, c: ({'isbn-1': 'título vacío'}, [])), \
-                patch.object(refresh.catalogue_store, 'load', lambda p: {}), \
-                patch.object(refresh.reading_quarantine, 'apply', lambda root, flagged: aplicados.append(dict(flagged)) or ['q']), \
-                patch.object(refresh, 'huella_catalogo', lambda: 'h1'), redirect_stdout(io.StringIO()):
-            cuarentena, huella = refresh.contratos_antes_de_construir([])
-        self.assertEqual(aplicados, [{'isbn-1': 'título vacío'}])
-        self.assertEqual((cuarentena, huella), (['q'], 'h1'))
+    def previa(self, tandas, nombran, biseccion=None, ajenos=()):
+        """contratos_antes_de_construir con fallos de mentira: (resultado, lo apartado en cada paso, órdenes a la puerta)."""
+        refresh, tandas, aplicados, ordenes = self.refresh, iter(tandas), [], []
 
-    def test_sin_libro_nombrado_decide_la_pasada_completa(self):
-        refresh = self.refresh
-        with patch.object(refresh, 'data_contract_failures', lambda *a: [{'test': 't', 'texto': 'x'}]), \
-                patch.object(refresh.reading_quarantine, 'split_flagged', lambda f, c: ({}, f)), \
-                patch.object(refresh.catalogue_store, 'load', lambda p: {}), redirect_stdout(io.StringIO()):
-            self.assertEqual(refresh.contratos_antes_de_construir(['q']), (['q'], None))
+        def puerta(*args):
+            ordenes.append(args)
+            return next(tandas)
+
+        def apartar(root, flagged):
+            aplicados.append(dict(flagged))
+            return [{'libro': {'id': i}, 'motivo': m} for i, m in flagged.items()]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(refresh, 'data_contract_failures', puerta), \
+                patch.object(refresh, 'APLAZADOS', Path(tmp) / 'x/a.json'), \
+                patch.object(refresh.reading_quarantine, 'split_flagged',
+                             lambda f, c: ({i: 'mal' for x in f for i in nombran.get(x['test'], ())},
+                                           [x for x in f if x['test'] not in nombran])), \
+                patch.object(refresh, 'altas_citadas', lambda *a: {}), \
+                patch.object(refresh, 'bisect_unattributed', lambda f, con_paginas: dict(biseccion or {})), \
+                patch.object(refresh, 'AJENOS', set(ajenos)), \
+                patch.object(refresh.catalogue_store, 'load', lambda p: {}), \
+                patch.object(refresh.reading_quarantine, 'apply', apartar), \
+                patch.object(refresh, 'huella_catalogo', lambda: 'h1'), redirect_stdout(io.StringIO()):
+            return refresh.contratos_antes_de_construir([]), aplicados, ordenes
+
+    def test_aparta_antes_de_construir_lo_que_nombran(self):
+        mal = [{'test': 'm.C.t', 'texto': 'x'}]
+        (cuarentena, huella), aplicados, ordenes = self.previa([mal, [], []], {'m.C.t': ['isbn-1']})
+        self.assertEqual(aplicados, [{'isbn-1': 'mal'}])
+        self.assertEqual(([q['libro']['id'] for q in cuarentena], huella), (['isbn-1'], 'h1'))
+        # entera; tras apartar, primero lo que falló; y entera otra vez, porque el catálogo cambió
+        self.assertEqual([('--solo' in o, '--aplazados' in o) for o in ordenes], [(False, True), (True, False), (False, True)])
+
+    def test_sin_libro_nombrado_se_busca_el_culpable_solo_con_datos(self):
+        mal = [{'test': 'm.C.t', 'texto': 'x'}]
+        (_, huella), aplicados, _ = self.previa([mal, [], []], {}, biseccion={'isbn-2': 'bisección'})
+        self.assertEqual((aplicados, huella), ([{'isbn-2': 'bisección'}], 'h1'))
+
+    def test_si_apartarlo_no_lo_arregla_se_para_ya_y_no_tres_horas_despues(self):
+        mal = [{'test': 'm.C.t', 'texto': 'x'}]
+        with self.assertRaises(self.refresh.ReglaRota):
+            self.previa([mal, mal, mal], {'m.C.t': ['isbn-1']})
+
+    def test_lo_que_ya_fallaba_en_main_no_para_la_carga(self):
+        mal = [{'test': 'm.C.t', 'texto': 'x'}]
+        (_, huella), aplicados, _ = self.previa([mal, []], {}, ajenos={'m.C.t'})
+        self.assertEqual((aplicados, huella), ([], 'h1'))
 
 
 class RepasosDespuesDePublicar(unittest.TestCase):
