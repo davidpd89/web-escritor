@@ -367,6 +367,9 @@ def build(out_dir: Path, root: Path = ROOT) -> tuple[int, int]:
         raise SystemExit(f"::error title=Minificar assets::{exc}") from None
     if m:
         print(f"Minificar assets (esbuild {m['esbuild']}): {m['ficheros']} ficheros, {m['antes']} -> {m['despues']} bytes")
+    # Las letras de `v1-fonts.css` (`font-display: optional`) solo se ven en la primera visita si llegan con la página.
+    import precarga_letras
+    print(f"Precarga de letras: {precarga_letras.aplicar(out_dir)} páginas")
     # ADR 0006 fase 2: `?v=` = huella del contenido del asset en el dist. Como el `?v=` del repo ya no se sube al
     # cambiar un asset, un fallo aquí dejaría al visitante con la caché vieja: es error, no aviso. HUELLA_ASSETS=0
     # lo apaga a propósito (solo diagnóstico).

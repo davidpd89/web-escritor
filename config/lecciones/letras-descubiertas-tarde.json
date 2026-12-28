@@ -1,0 +1,10 @@
+{
+  "id": "letras-descubiertas-tarde",
+  "clase": "arreglo aplicado plantilla a plantilla",
+  "invariante": "Toda página publicada que enlaza v1-fonts.css recibe la precarga de Manrope e Instrument Serif (font-display: optional: si no llegan con la página, la primera visita se queda en Arial/Georgia). Se arregló en el catálogo y en el atlas por separado y la portada y otras 140 páginas seguían mal: ahora lo pone el montaje una sola vez.",
+  "control": [
+    "scripts/precarga_letras.py",
+    "tests/test_precarga_letras.py"
+  ],
+  "estado": "automatica"
+}
