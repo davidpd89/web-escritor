@@ -212,10 +212,12 @@ def es_trozo_de_libros(ruta: str) -> bool:
     return re.fullmatch(re.escape(f'{catalogue_store.SHARDS}/{catalogue_store.BOOKS}') + r'/\d+\.json', ruta) is not None
 
 
-def _unir_lista(base, main, rama):
+def _unir_lista(base, main, rama, por=None):
     """Tres bandas de una lista: la de main, sin lo que quitó la rama y con lo que añadió. De las filas con
     `formato` (dónde se compra) solo cabe una por formato: vale la lectura más reciente, aunque cambie el enlace."""
     def clave(x):
+        if isinstance(x, dict) and por and por in x:
+            return x[por]
         return x['formato'] if isinstance(x, dict) and 'formato' in x else json.dumps(x, sort_keys=True, ensure_ascii=False)
 
     b, m, r = ({clave(x): x for x in lado or []} for lado in (base, main, rama))
@@ -309,6 +311,62 @@ def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | N
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
 
 
+# Listas de fichas dentro de un JSON: ruta -> (clave de la lista, campo que identifica cada ficha). 28/12 (#3376, run
+# 52365196293): el barrido de precios tardó cuatro horas, mientras entró la tanda de datos de Amazon (#3371) y
+# regenerar-pr abortaba con «Conflictos que no son generados: data/reading-authors.json» teniendo cada lado autores
+# distintos.
+FICHAS_EN_LISTA = {
+    'data/reading-authors.json': ('autores', 'slug'),
+    'data/reading-publishers.json': ('editoriales', 'slug'),
+    'data/reading-author-retirements.json': ('retiradas', 'url'),
+}
+
+
+def unir_fichas(ruta: str, base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Autores, sellos y perfiles retirados tocados por los dos lados: ficha a ficha y campo a campo.
+
+    Lo que cambió un solo lado se toma de él. Si chocan, vale main; las listas se unen (las fuentes, una por enlace) y
+    la fecha de verificación es la más reciente. Una ficha retirada en un lado no vuelve aunque el otro la tocara: su
+    página ya redirige a otra. None si no tiene esa forma."""
+    lista, clave = FICHAS_EN_LISTA[ruta]
+    if base is None or main is None or rama is None:
+        return None
+    try:
+        lados = [json.loads(x) for x in (base, main, rama)]
+    except ValueError:
+        return None
+    if not all(isinstance(x, dict) and isinstance(x.get(lista), list)
+               and all(isinstance(f, dict) and f.get(clave) for f in x[lista]) for x in lados):
+        return None
+    b, m, r = ({f[clave]: f for f in x[lista]} for x in lados)
+    if any(len(x) != len(lado[lista]) for x, lado in zip((b, m, r), lados)):
+        return None  # una clave repetida perdería una ficha
+    out = []
+    for i in [*m, *(k for k in r if k not in m)]:
+        if i not in m or i not in r:
+            if i not in b:
+                out.append(m.get(i) or r[i])
+            continue
+        antes, ficha = b.get(i, {}), dict(m[i])
+        for campo in antes.keys() | m[i].keys() | r[i].keys():
+            vb, vm, vr = (x.get(campo, NO_ESTA) for x in (antes, m[i], r[i]))
+            if vr == vb or vr == vm:
+                continue
+            if vm == vb:
+                ficha[campo] = vr
+            elif isinstance(vm, list) and isinstance(vr, list):
+                ficha[campo] = _unir_lista(vb if isinstance(vb, list) else [], vm, vr, por='url')
+            elif campo == 'fecha_verificacion' and isinstance(vm, str) and isinstance(vr, str):
+                ficha[campo] = max(vm, vr)
+            if ficha.get(campo) is NO_ESTA:
+                ficha.pop(campo)
+        out.append(ficha)
+    salida = {**lados[1], lista: out}
+    escribir = next((e for e in _escritores() if e(lados[1]) == main.replace('\r\n', '\n')), catalogue_store.dumps)
+    texto = escribir(salida)
+    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+
+
 def _escritores():
     """Escritores JSON candidatos, el canónico de main (`catalogue_store.dumps`, #2375) primero."""
     yield catalogue_store.dumps
@@ -367,6 +425,8 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
             como = 'relaciones unidas como conjunto (altas de los dos lados, bajas de cada uno)'
         elif es_trozo_de_libros(ruta) and (texto := unir_libros(*lados)) is not None:
             como = 'libros unidos campo a campo'
+        elif ruta in FICHAS_EN_LISTA and (texto := unir_fichas(ruta, *lados)) is not None:
+            como = 'fichas unidas campo a campo'
         elif ruta == LUGARES and (texto := unir_lugares(*lados)) is not None:
             como = 'lugares unidos por libro (los que cambió la rama, de la rama)'
         elif (de_textos and (ruta == OPINIONES or ruta.startswith(FICHAS_DE_TEXTO))
