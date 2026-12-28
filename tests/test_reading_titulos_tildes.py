@@ -5,6 +5,7 @@ no lleva diccionario: usa la sinopsis de la ficha y lo que escribe el resto del 
 """
 import copy
 import sys
+import unicodedata
 import unittest
 from pathlib import Path
 
@@ -75,6 +76,17 @@ class TituloSinTilde(unittest.TestCase):
 
     def test_la_e_espanola_no_es_otro_idioma(self):
         self.assertEqual(_corrige('Vision e historia', 'Una visión.'), 'Visión e historia')
+
+    def test_los_acentos_sueltos_del_titulo_no_confirman_una_tilde(self):
+        titulo = unicodedata.normalize('NFD', 'The Vision Guidé: jubilacion')
+        self.assertEqual(_corrige(titulo, 'Una visión.', fondo='La jubilación y una visión.', veces=60), titulo)
+
+    def test_la_descripcion_que_abre_con_el_titulo_cambia_con_el(self):
+        libros = [{'id': f'x{i}', 'titulo': f'Libro {i}', 'sinopsis_completa': f'{FONDO} {i}'} for i in range(9)]
+        libros.append({'id': 'x', 'titulo': 'Guia de campo', 'sinopsis_completa': 'Una guía de campo',
+                       'descripcion_breve': 'Guia de campo, de Ana. Edición en castellano.'})
+        origen.reparar_de_lote(libros)
+        self.assertEqual(libros[-1]['descripcion_breve'], 'Guía de campo, de Ana. Edición en castellano.')
 
     def test_la_ene_no_es_una_tilde(self):
         self.assertEqual(_corrige('Mana', 'La maña.', fondo='La maña'), 'Mana')

@@ -99,7 +99,8 @@ def titulos_sin_tilde(libros):
     for i, candidatas in pendientes.items():
         titulo = libros[i]['titulo']
         confirmadas = {a: b for a, b in candidatas.items() if segura(a, b, MIN_FICHAS, MAX_SIN_TILDE)}
-        if confirmadas and _corrige(titulo, confirmadas) != titulo:
+        # Se compara en NFC: que el título venga con los acentos sueltos no confirma ninguna tilde.
+        if confirmadas and _corrige(titulo, confirmadas) != unicodedata.normalize('NFC', titulo):
             # La palabra que el título ya escribe con tilde en otro tramo tampoco se completa (edición bilingüe).
             # Ni la que su propia sinopsis escribe sin ella: ahí es otra palabra («lo que publico»).
             puestas = _palabras(titulo)
@@ -113,5 +114,9 @@ def repara_titulos_sin_tilde(libros):
     """Pone la tilde en su sitio. Devuelve los libros cambiados."""
     cambios = titulos_sin_tilde(libros)
     for i, titulo in cambios.items():
-        libros[i]['titulo'] = titulo
+        libro, viejo = libros[i], libros[i]['titulo']
+        breve = libro.get('descripcion_breve')
+        if isinstance(breve, str) and breve.startswith(viejo):  # la descripción empieza por el título
+            libro['descripcion_breve'] = titulo + breve[len(viejo):]
+        libro['titulo'] = titulo
     return len(cambios)
