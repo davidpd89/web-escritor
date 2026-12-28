@@ -26,7 +26,7 @@ AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from amazon_autores import quitar_id_compartido  # noqa: E402
-from reading_intake_core import _name_words, author_index, canonical_authors, display_author, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import _name_words, _persona_unica, author_index, canonical_authors, display_author, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
 from reading_normalizar import firma_limpia  # noqa: E402
@@ -128,7 +128,8 @@ def mismo_identificador(authors, cuenta, firmas=()):
     24/12: 15 personas tenían dos fichas con el mismo identificador. El identificador solo no basta: «Kishimoto» (una
     comedia romántica) llevaba el de Masashi Kishimoto. Se pide además que los nombres casen
     (`misma_persona`) y que no firmen juntos ningún libro (`firmas`: los autores de cada uno); lo demás lo avisa el
-    control y se decide en `AUTORES_UNIFICADOS`. Gana la de más libros."""
+    control y se decide en `AUTORES_UNIFICADOS`. Gana la elegida allí y, si no, la de más libros: el 28/12 «Marta del
+    Riego Anta» acabó como «Marta del Riego», al revés de lo decidido, y el contrato apartó el libro."""
     mapping, avisos = {}, []
     for campo in ('wikidata', 'amazon_autor_id'):
         grupos = collections.defaultdict(list)
@@ -151,7 +152,8 @@ def mismo_identificador(authors, cuenta, firmas=()):
                 if len(fichas) < 2:
                     continue
             if misma_persona(palabras) and not any(len(nombres & set(f)) > 1 for f in firmas):
-                best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', -cuenta[a['nombre']], a['nombre']))
+                best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', _persona_unica(a['nombre']) != a['nombre'],
+                                                -cuenta[a['nombre']], a['nombre']))
                 mapping.update({a['nombre']: best['nombre'] for a in fichas
                                 if a is not best and a.get('tipo') == 'bibliografico'})
             else:

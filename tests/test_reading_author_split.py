@@ -147,6 +147,10 @@ class AuthorVariantsTest(unittest.TestCase):
         dos = {"Ana Gil": 1, "Ana Gil Sanz": 1}
         self.assertEqual(module.mismo_identificador(pareja, dos, [["Ana Gil", "Ana Gil Sanz"]])[0], {}, "firman juntas un libro")
         self.assertEqual(len(module.mismo_identificador(pareja, dos)[0]), 1)
+        # 28/12: la grafía de AUTORES_UNIFICADOS gana aunque la otra tenga más libros.
+        riego = {"autores": [ficha("Marta del Riego", "Q8"), ficha("Marta del Riego Anta", "Q8")]}
+        self.assertEqual(module.mismo_identificador(riego, {"Marta del Riego": 5, "Marta del Riego Anta": 1})[0],
+                         {"Marta del Riego": "Marta del Riego Anta"})
 
     def test_direccion_de_una_ficha_nueva_con_letras_especiales(self):
         from reading_intake_pipeline import _new_author_slug

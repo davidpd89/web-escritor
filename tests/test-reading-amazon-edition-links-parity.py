@@ -38,14 +38,17 @@ for book in catalogue['libros']:
     parser.feed(path.read_text(encoding='utf-8'))
     hrefs = {a.get('href') for a in parser.anchors}
     solo_terceros = (book.get('formatos_solo_terceros') or {}).get('formatos') or ()
+    papel_con_precio = any(o.get('precio_centimos') for o in options
+                           if o.get('formato') in ('tapa-dura', 'tapa-blanda', 'bolsillo') and o.get('formato') not in solo_terceros)
     for option in options:
         if option.get('formato') in solo_terceros:  # la web no enlaza a lo que solo venden terceros (#2822)
             continue
         # Igual que purchase_formats: un formato hermano sin precio de la API se busca en Amazon, no se enlaza.
         if not option.get('precio_centimos') and option.get('formato') != book.get('formato_edicion'):
             continue
-        # El bolsillo solo se enseña con precio (format_box): sin él no hay fila, aunque sea la propia edición.
-        if option.get('formato') == 'bolsillo' and not option.get('precio_centimos'):
+        # El bolsillo solo se enseña con precio, y una tapa sin él solo si ninguna lo tiene (format_box, 27/12).
+        if not option.get('precio_centimos') and (option.get('formato') == 'bolsillo' or (
+                option.get('formato') in ('tapa-dura', 'tapa-blanda') and papel_con_precio)):
             continue
         checked += 1
         expected = option['url']
