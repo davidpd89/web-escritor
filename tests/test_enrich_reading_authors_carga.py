@@ -129,6 +129,21 @@ class Homonimos(unittest.TestCase):
         self.assertNotIn('wikidata', autor)
         self.assertEqual(report['eva']['descartados'], ['Q7'])
 
+    def test_el_texto_propio_decide_cual_es_el_homonimo(self):
+        """28/12: Juan Arnau (filósofo, 1968) perdía su Q-id porque Amazon presenta al de los clubes, de 1956."""
+        amazon = 'Eva Nueva (Fraga, 1956) dirige una sala.'
+        base = {'slug': 'eva', 'nombre': 'Eva Nueva', 'tipo': 'bibliografico', 'wikidata': 'Q7', 'amazon_biografia': amazon}
+        casos = [('1968', None, 'Eva Nueva (Valencia, 1968) es filósofa.', 0),
+                 ('1968', None, 'Eva Nueva es una autora de ensayo.', 1),
+                 ('1617', '1682', 'Eva Nueva (1617-1682) fue una religiosa.', 1)]
+        for nace, muere, intro, sueltos in casos:
+            with self.subTest(intro), tempfile.TemporaryDirectory() as tmp:
+                carpeta = Path(tmp) / 'data/reading-author-texts'
+                carpeta.mkdir(parents=True)
+                (carpeta / 'eva.json').write_text(json.dumps({'intro': intro}), encoding='utf-8')
+                autor = {**base, 'nacimiento': nace, 'fallecimiento': muere}
+                self.assertEqual(enrich.soltar_homonimos({'autores': [autor]}, {}, Path(tmp), HOY), sueltos)
+
     def test_un_qid_descartado_que_vuelve_se_suelta(self):
         """26/12: la carga #3054 (rama anterior a #2983) devolvió Q583076 a juan-martinez, ya descartado como homónimo."""
         with tempfile.TemporaryDirectory() as tmp:

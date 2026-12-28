@@ -266,6 +266,25 @@ def _raices(text: str) -> set[str]:
     return {w[:6] for w in re.findall(r'[a-z]{6,}', norm(text or ''))}
 
 
+def anios_de_nacimiento(text: str) -> list[int]:
+    """Los años de nacimiento que da el texto propio de una ficha."""
+    found = list(_NACIDO.finditer(text)) or list(_NACIDO_ENTRE_PARENTESIS.finditer(text[:200]))
+    return [int(next(g for g in m.groups() if g)) for m in found]
+
+
+def confirma_identidad(author: dict, text: str) -> bool:
+    """El texto propio da el nacimiento del elemento enlazado: si la biografía de Amazon dice otro, el homónimo es el de
+    Amazon (28/12: el filósofo Juan Arnau, de 1968, perdía su identidad por el Juan Arnau de los clubes, de 1956).
+
+    No basta si el enlazado murió antes de que naciera el de Amazon: ese texto se escribió con la identidad equivocada
+    delante (Dalai Lama contaba la vida del quinto, 1617-1682, y sus libros son del actual, de 1935)."""
+    enlazado, muerte = ((author.get(k) or '')[:4] for k in ('nacimiento', 'fallecimiento'))
+    en_amazon = nacido_segun_amazon(author['nombre'], author.get('amazon_biografia') or '')
+    if en_amazon and muerte.isdigit() and int(muerte) < en_amazon:
+        return False
+    return enlazado.isdigit() and any(abs(a - int(enlazado)) <= MARGEN_NACIMIENTO for a in anios_de_nacimiento(text or ''))
+
+
 def es_homonimo(author: dict, text: str) -> bool:
     """La ficha propia (escrita leyendo sus libros) habla de otra persona que el elemento de Wikidata enlazado.
 
@@ -279,8 +298,7 @@ def es_homonimo(author: dict, text: str) -> bool:
     # Todas las menciones, no la primera: «nacida en Madrid y vinculada a Almería desde 1981» no es su nacimiento si la
     # biografía dice luego «nació en Madrid el 23 de octubre de 1945» (26/12: Ana María Romero Yebra perdía su Q-id).
     # Basta una mención que cuadre con el enlazado para que sea la misma persona.
-    found = list(_NACIDO.finditer(text)) or list(_NACIDO_ENTRE_PARENTESIS.finditer(text[:200]))
-    anios = [int(next(g for g in m.groups() if g)) for m in found]
+    anios = anios_de_nacimiento(text)
     if anios and enlazado.isdigit() and all(abs(a - int(enlazado)) > MARGEN_NACIMIENTO for a in anios):
         return True
     aviso = _NO_CONFUNDIR.search(text)
@@ -372,7 +390,8 @@ def soltar_homonimos(payload: dict, report: dict, root: Path, today: dt.date) ->
         if author.get('tipo') != 'bibliografico' or not author.get('wikidata'):
             continue
         own = json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
-        if es_homonimo(author, f"{own.get('intro') or ''} {own.get('biografia') or ''}") or contradice_amazon(author):
+        texto = f"{own.get('intro') or ''} {own.get('biografia') or ''}"
+        if es_homonimo(author, texto) or (contradice_amazon(author) and not confirma_identidad(author, texto)):
             soltar_identidad(author, report, today)
             sueltos += 1
     return sueltos

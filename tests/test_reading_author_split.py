@@ -402,6 +402,28 @@ class AuthorSplitTest(unittest.TestCase):
                              {url("a"): [url("viva")], url("b"): [url("viva")], url("c"): [url("viva")], url("d"): []})
             self.assertEqual(module.sanear_bajas(autores), [], "la segunda vez no hay nada que cambiar")
 
+    def test_el_texto_de_una_ficha_retirada_pasa_a_su_heredera(self):
+        import importlib.util
+        import tempfile
+        spec = importlib.util.spec_from_file_location("normalize_authors_textos", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        url = module.AUTHOR_URL.format
+        with tempfile.TemporaryDirectory() as tmp:
+            textos = Path(tmp) / "data/reading-author-texts"
+            textos.mkdir(parents=True)
+            for slug in ("sola", "con-texto", "nueva-2", "pareja"):
+                module.write(textos / f"{slug}.json", {"slug": slug, "intro": slug})
+            bajas = {"sola": ["nueva"], "con-texto": ["nueva-2"], "pareja": ["nueva", "nueva-2"]}
+            module.write(Path(tmp) / "data/reading-author-retirements.json",
+                         {"retiradas": [{"url": url(v), "sustituidaPor": [url(h) for h in hs]} for v, hs in bajas.items()]})
+            autores = {"autores": [{"nombre": s, "slug": s} for s in ("nueva", "nueva-2")]}
+            self.assertEqual(module.trasladar_textos(autores, Path(tmp)), {"sola": "nueva"})
+            self.assertEqual(module.read(textos / "nueva.json"), {"slug": "nueva", "intro": "sola"})
+            self.assertEqual(module.read(textos / "nueva-2.json")["intro"], "nueva-2")
+            self.assertFalse((textos / "sola.json").exists())
+            self.assertEqual(module.trasladar_textos(autores, Path(tmp)), {})
+
     def test_una_ficha_que_vuelve_deja_de_ser_baja(self):
         import importlib.util
         import tempfile

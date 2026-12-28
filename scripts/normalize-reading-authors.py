@@ -81,6 +81,30 @@ def sanear_bajas(authors, check=False):
     return cambian
 
 
+def trasladar_textos(authors, root=ROOT):
+    """El texto propio de una ficha retirada pasa a su heredera si es una sola y no tiene el suyo. Devuelve {vieja: nueva}.
+
+    El build busca el texto por la dirección de la ficha: al unir dos grafías, la que se quedaba salía sin biografía, sin
+    recomendaciones y sin preguntas aunque ya estuvieran escritas (28/12: Carlos Blanco, Cabeza de Vaca y Sergio Mira)."""
+    carpeta, registro = root / 'data/reading-author-texts', root / RETIREMENTS.relative_to(ROOT)
+    if not registro.exists():
+        return {}
+    vivas = {a['slug']: a['nombre'] for a in authors['autores']}
+    movidos = {}
+    for baja in read(registro)['retiradas']:
+        vieja, herederas = baja['url'].strip('/').split('/')[-1], baja['sustituidaPor']
+        if len(herederas) != 1 or vieja in vivas:
+            continue
+        nueva = herederas[0].strip('/').split('/')[-1]
+        origen, destino = carpeta / f'{vieja}.json', carpeta / f'{nueva}.json'
+        if nueva not in vivas or not origen.is_file() or destino.exists():
+            continue
+        write_if_changed(destino, {**read(origen), 'slug': nueva})
+        origen.unlink()
+        movidos[vieja] = nueva
+    return movidos
+
+
 def record_retirements(retired, changed, authors, today):
     slugs = {a['nombre']: a['slug'] for a in authors['autores']}
     vivas = {AUTHOR_URL.format(slug) for slug in slugs.values()}
@@ -345,7 +369,7 @@ def corregir_grafia_de_fichas(catalogue, authors):
     return changed, nuevo
 
 
-def main():
+def normalizar():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
@@ -413,6 +437,14 @@ def main():
     print(f'{len(changed)} libros normalizados; fichas retiradas: {[a["nombre"] for a in retired]}; '
           f'páginas borradas: {removed}')
     return 0
+
+
+def main():
+    codigo = normalizar()
+    if '--check' not in sys.argv[1:] and codigo == 0:  # lo último: con las fichas y las bajas ya guardadas
+        for vieja, nueva in trasladar_textos(read(ROOT / 'data/reading-authors.json')).items():
+            print(f'Texto propio de {vieja}: pasa a {nueva}')
+    return codigo
 
 
 if __name__ == '__main__':
