@@ -93,6 +93,19 @@ class Repo(unittest.TestCase):
             self.assertEqual(visto, esperado, forma)
         self.assertNotIn(b'notas/', arbol_publicado.check_output(['git', 'ls-files'], cwd=self.dir))
 
+    def test_una_pagina_retirada_por_el_montaje_ya_no_se_lista(self):
+        """28/12: el atlas retiró Bruselas y el paso siguiente la abría: FileNotFoundError y la PR de textos, parada."""
+        (self.dir / 'libros/index.html').unlink()
+        self.assertIn(b'libros/index.html', _git(self.dir, 'ls-files').stdout)
+        for patrones in ((), ('*.html',), ('libros',)):
+            self.assertNotIn('libros/index.html', arbol_publicado.listar(self.dir, *patrones))
+        self.assertIn('index.html', arbol_publicado.listar(self.dir, '*.html'))
+
+    def test_un_checkout_parcial_no_cuenta_como_borrado(self):
+        _git(self.dir, 'update-index', '--skip-worktree', 'libros/index.html')
+        (self.dir / 'libros/index.html').unlink()
+        self.assertIn('libros/index.html', arbol_publicado.listar(self.dir, '*.html'))
+
     def test_imita_los_tipos_de_subprocess(self):
         r = arbol_publicado.run(['git', 'ls-files', '*.html'], cwd=self.dir, capture_output=True, text=True)
         self.assertIsInstance(r.stdout, str)

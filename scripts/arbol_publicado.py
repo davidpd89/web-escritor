@@ -136,6 +136,10 @@ def listar(root: Path, *patrones: str) -> list[str]:
     salida = subprocess.run(['git', 'ls-files', '-z', '--', *patrones], cwd=root, capture_output=True, check=True)   # argv-acotado: patrones, no rutas
     versionado = {p for p in salida.stdout.decode('utf-8', 'surrogateescape').split('\0') if p}
     extra = {p for p in generados_en_disco(root) if not patrones or any(_coincide(p, x) for x in patrones)}
+    # Lo que un paso anterior del montaje ha retirado del disco (una ciudad del atlas que se queda sin libros) ya no es
+    # publicado. `-d` lo pregunta a git en vez de mirar el disco: un checkout parcial no cuenta como borrado.
+    fuera = subprocess.run(['git', 'ls-files', '-z', '-d', '--', *patrones], cwd=root, capture_output=True, check=True)   # argv-acotado: patrones, no rutas
+    versionado -= set(fuera.stdout.decode('utf-8', 'surrogateescape').split(chr(0)))
     return sorted(versionado | extra, key=lambda p: p.encode('utf-8', 'surrogateescape'))
 
 
