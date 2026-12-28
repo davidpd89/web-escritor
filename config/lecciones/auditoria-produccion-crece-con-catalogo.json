@@ -1,7 +1,7 @@
 {
   "id": "auditoria-produccion-crece-con-catalogo",
   "clase": "ci",
-  "invariante": "Una auditoría de producción que recorre todas las páginas públicas no corre entera tras cada despliegue: con 24.000 fichas, production-parity no terminó ni una vez en 150 runs (45 min). Tras el despliegue, muestra (páginas fijas + fichas que rotan con el SHA); el sitio entero, en el cron nocturno (08/12).",
+  "invariante": "Una auditoría de producción que recorre todas las páginas públicas no corre entera tras cada despliegue: con 24.000 fichas, production-parity no terminó ni una vez en 150 runs (45 min). Tras el despliegue, muestra (páginas fijas + fichas que rotan con el SHA); de noche, una tanda que rota cada día y cubre el sitio entero en N noches (28/12: con 67.171 páginas agotaba 170 min y dejaba diez auditorías sin correr); una auditoría que falla no corta las demás.",
   "control": [
     "qa/lib/audit-scope.mjs",
     "tests/test_auditoria_ambito.py"

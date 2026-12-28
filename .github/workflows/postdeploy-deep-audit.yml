@@ -329,11 +329,13 @@ jobs:
     # ADR 0004: tras el despliegue se valida la versión viva con una muestra (qa/lib/audit-scope.mjs: páginas
     # fijas + 1500 fichas que rotan con el SHA); el sitio entero (~24.000 páginas, integrity y semantic parity
     # 20-35 min cada una) solo en el cron nocturno y a mano. Con 45 min para todo, el job no terminó en 150 runs.
+    # 28/12: con 67.171 páginas la noche tampoco bastaba (170 min en la primera auditoría y diez sin correr): va por
+    # tandas que rotan cada día, cada auditoría tiene su plazo y que una falle no deja sin correr las demás.
     timeout-minutes: ${{ github.event_name == 'workflow_run' && 45 || 170 }}
     env:
       SITE_BASE_URL: https://davidportodiaz.com
       EXPECTED_RELEASE_SHA: ${{ needs.ventana.outputs.sha || github.sha }}
-      AUDIT_SCOPE: ${{ github.event_name == 'workflow_run' && 'muestra' || 'completo' }}
+      AUDIT_SCOPE: ${{ github.event_name == 'workflow_run' && 'muestra' || 'tanda' }}
     steps:
       - name: Checkout audited release
         uses: actions/checkout@v7
@@ -367,47 +369,74 @@ jobs:
       # El despliegue minifica los JS/CSS antes de calcular su huella (t24, #3005): con los originales, cada `?v=` de
       # producción parecía distinto y la auditoría caía en su primera página (26/12, run 51957954645).
       - name: Minificar los JS/CSS como el despliegue
+        id: listo
         run: |
           python scripts/minificar_assets.py --copia "$RUNNER_TEMP/minificado"
           cp -a "$RUNNER_TEMP/minificado/." .
 
       - name: Audit exact production parity and real-clock freshness
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-professional-resources-audit.mjs
 
       - name: Audit whole-site production integrity
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-global-integrity-audit.mjs
 
       - name: Audit deployed semantic metadata parity
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-semantic-parity.mjs
 
       - name: Audit live internal URLs referenced by JSON-LD
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-jsonld-link-integrity.mjs
 
       - name: Audit production URL normalization
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-url-normalization.mjs
 
       - name: Audit index.html aliases against canonical metadata
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-url-alias-canonical.mjs
 
       - name: Audit production static asset parity
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-asset-parity.mjs
 
       - name: Audit production raw formats and MIME types
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-format-contract.mjs
 
       - name: Audit production HTTP semantics and media ranges
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-http-semantics.mjs
 
       - name: Audit deployed RSS, editorial sitemap and event calendars
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-public-artifacts.mjs
 
       - name: Audit production metadata and non-HTML artifacts
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/production-metadata-artifacts-audit.mjs
 
       - name: Observe production security headers
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/live-security-headers.mjs
 
       - name: Observe production compression negotiation
+        if: ${{ !cancelled() && steps.listo.outcome == 'success' }}
+        timeout-minutes: 30
         run: node qa/live-compression-origin.mjs
 
       - name: Upload production evidence

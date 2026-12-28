@@ -115,10 +115,11 @@ const prodLocs=(await parseSitemap(prodSitemap.body,async loc=>{
   return r.body;
 })).map(canonicalUrl);
 assert.deepEqual(prodLocs,localLocs,'production sitemap differs from repository sitemap');
-assert.equal(new Set(prodLocs).size,prodLocs.length,'duplicate production sitemap URLs');
+const enSitemap=new Set(prodLocs);  // con `includes` eran 67.000 × 67.000 comparaciones
+assert.equal(enSitemap.size,prodLocs.length,'duplicate production sitemap URLs');
 
 for(const x of entries.filter(x=>x.status==='public'&&x.sitemap)){
-  assert.ok(prodLocs.includes(new URL(x.url,ORIGIN).href),'production sitemap missing '+x.url);
+  assert.ok(enSitemap.has(new URL(x.url,ORIGIN).href),'production sitemap missing '+x.url);
 }
 
 const infra=[];
