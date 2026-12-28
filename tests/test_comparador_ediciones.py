@@ -178,6 +178,15 @@ class ComparadorEdicionesTest(unittest.TestCase):
             self.assertNotIn(f'<th scope="row">{row}</th>', table)  # fila sin datos en ninguna columna: fuera
         self.assertNotIn('La más económica', table)
 
+    def test_bolsillo_que_la_editorial_llama_tapa_blanda(self):
+        """28/12, «El palacio del agua»: la tabla decía «Precio —» debajo de un botón de 11,35 €."""
+        b = edition(1, 'tapa-blanda', price=1135)
+        b['formatos_compra'][0]['formato'] = 'bolsillo'
+        self.assertEqual(builder.edition_price(b, '2026-12-20')['precio_centimos'], 1135)
+        # Una tapa dura no toma el precio del bolsillo que agrupa la ficha.
+        b['formato_edicion'] = 'tapa-dura'
+        self.assertIsNone(builder.edition_price(b, '2026-12-20'))
+
     def test_celda_sin_dato_y_insignias(self):
         eds = [edition(1, fmt='tapa-dura', year=2025, price=2900, sufijo=' (edición especial conmemorativa)'),
                edition(2, year=2020, price=890, pages=None), edition(3, year=2016, price=1200)]
