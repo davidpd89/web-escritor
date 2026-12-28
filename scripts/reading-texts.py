@@ -2909,7 +2909,7 @@ def relevo_ocupado(carpeta):
     equipo sin memoria el latido se retrasó más que eso y dos preparadores hicieron a la vez el mismo cálculo (27/12)."""
     lock = Path(carpeta) / RELEVO_LOCK
     try:
-        return time.time() - lock.stat().st_mtime < RELEVO_LOCK_STALE_S or _es_preparador(lock.read_text())
+        return time.time() - lock.stat().st_mtime < RELEVO_LOCK_STALE_S or _es_preparador(lock.read_text())  # NOSONAR: la carpeta es --out, la pone nuestro lanzador
     except OSError:
         return False
 
@@ -2925,7 +2925,7 @@ def _es_preparador(pid):
 def _soltar_cerrojo_relevo(lock):
     """Solo el propio: el primero en acabar borraba el del segundo y daba paso a un tercero (27/12)."""
     try:
-        if lock.read_text() == str(os.getpid()):
+        if lock.read_text() == str(os.getpid()):  # NOSONAR: la carpeta es --out, la pone nuestro lanzador
             lock.unlink()
     except OSError:
         pass
