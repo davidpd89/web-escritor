@@ -20,6 +20,7 @@ Uso: python scripts/rebase-regenerando.py [--onto origin/main] [--sin-fetch] [--
 from __future__ import annotations
 
 import argparse
+import collections
 import json
 import os
 import re
@@ -40,6 +41,7 @@ from ci import proceso  # noqa: E402  (git de red con plazo y árbol entero)
 import git_estado  # noqa: E402
 import materializar_generados as materializar  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from reading_catalogue_publishers import publisher_key  # noqa: E402
 
 generado = materializar.regenerable
 
@@ -345,8 +347,8 @@ def unir_fichas(ruta: str, base: str | None, main: str | None, rama: str | None)
     """Autores, sellos y perfiles retirados tocados por los dos lados: ficha a ficha y campo a campo.
 
     Lo que cambió un solo lado se toma de él. Si chocan, vale main; las listas se unen (las fuentes, una por enlace), la
-    fecha de verificación es la más reciente y lo que solo vale junto (`_bloques`) sale entero de un lado. Una ficha retirada en un lado no vuelve aunque el otro la tocara: su
-    página ya redirige a otra. None si no tiene esa forma."""
+    fecha de verificación es la más reciente y lo que solo vale junto (`_bloques`) sale entero de un lado. Una ficha retirada en un
+    lado no vuelve aunque el otro la tocara: su página ya redirige a otra. None si no tiene esa forma."""
     lista, clave = FICHAS_EN_LISTA[ruta]
     if base is None or main is None or rama is None:
         return None
@@ -354,11 +356,33 @@ def unir_fichas(ruta: str, base: str | None, main: str | None, rama: str | None)
         lados = [json.loads(x) for x in (base, main, rama)]
     except ValueError:
         return None
-    if not all(isinstance(x, dict) and isinstance(x.get(lista), list)
-               and all(isinstance(f, dict) and f.get(clave) for f in x[lista]) for x in lados):
+    if not all(isinstance(x, dict) for x in lados) or (out := _unir_registros([x.get(lista) for x in lados], clave)) is None:
         return None
-    b, m, r = ({f[clave]: f for f in x[lista]} for x in lados)
-    if any(len(x) != len(lado[lista]) for x, lado in zip((b, m, r), lados)):
+    salida = {**lados[1], lista: out}
+    if lista == 'editoriales':
+        if _sellos_repetidos(out) - _sellos_repetidos(lados[1][lista]) - _sellos_repetidos(lados[2][lista]):
+            return None  # el mismo sello dado de alta con dos grafías: unirlas toca también sus libros
+        if any('retiradas' in x for x in lados):  # las direcciones viejas de los sellos unidos
+            if (bajas := _unir_registros([x.get('retiradas', []) for x in lados], 'url')) is None:
+                return None
+            salida['retiradas'] = bajas
+    escribir = next((e for e in _escritores() if e(lados[1]) == main.replace('\r\n', '\n')), catalogue_store.dumps)
+    texto = escribir(salida)
+    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+
+
+def _sellos_repetidos(sellos: list[dict]) -> set[str]:
+    """Claves de sello que comparten dos fichas («Editorial Prueba» y «Prueba Ediciones»): el build las rechaza."""
+    cuenta = collections.Counter(publisher_key(x.get('nombre') or '') for x in sellos)
+    return {k for k, n in cuenta.items() if k and n > 1}
+
+
+def _unir_registros(lados: list, clave: str) -> list[dict] | None:
+    """Tres bandas (base, main, rama) de una lista de registros con `clave` única. None si alguno no tiene esa forma."""
+    if not all(isinstance(x, list) and all(isinstance(f, dict) and f.get(clave) for f in x) for x in lados):
+        return None
+    b, m, r = ({f[clave]: f for f in x} for x in lados)
+    if any(len(x) != len(lado) for x, lado in zip((b, m, r), lados)):
         return None  # una clave repetida perdería una ficha
     out = []
     for i in [*m, *(k for k in r if k not in m)]:
@@ -383,12 +407,7 @@ def unir_fichas(ruta: str, base: str | None, main: str | None, rama: str | None)
             ficha.update(zip(bloque, nuevo))
         ficha = {campo: v for campo, v in ficha.items() if v is not NO_ESTA}
         out.append(ficha)
-    salida = {**lados[1], lista: out}
-    if lista != 'retiradas' and any('retiradas' in x for x in lados):  # las direcciones viejas de los sellos unidos
-        salida['retiradas'] = _unir_lista(*(x.get('retiradas') for x in lados), por='url')
-    escribir = next((e for e in _escritores() if e(lados[1]) == main.replace('\r\n', '\n')), catalogue_store.dumps)
-    texto = escribir(salida)
-    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+    return out
 
 
 def _escritores():

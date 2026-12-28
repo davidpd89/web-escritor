@@ -436,6 +436,22 @@ class UnirFichasTest(unittest.TestCase):
         self.assertEqual([x['url'] for x in salida['retiradas']], ['/v/', '/m/', '/r/'])
         self.assertEqual(salida['editoriales'], [{'slug': 'a', 'grupo': 'G'}])
 
+    def test_un_sello_que_se_une_a_otro_arrastra_las_bajas_que_apuntaban_a_el(self):
+        def js(destino, *sellos):
+            return rr.catalogue_store.dumps({'editoriales': [{'slug': s, 'nombre': s} for s in sellos], 'schema_version': 1,
+                                             'retiradas': [{'url': '/a/', 'sustituidaPor': [destino]}]})
+        salida = json.loads(rr.unir_fichas('data/reading-publishers.json', js('/b/', 'b', 'c'), js('/b/', 'b', 'c', 'm'),
+                                           js('/c/', 'c')))
+        self.assertEqual(salida['retiradas'], [{'url': '/a/', 'sustituidaPor': ['/c/']}])
+        self.assertEqual([x['slug'] for x in salida['editoriales']], ['c', 'm'])
+
+    def test_el_mismo_sello_con_dos_grafias_lo_decide_una_persona(self):
+        def js(*sellos):
+            return rr.catalogue_store.dumps({'editoriales': [{'slug': s, 'nombre': n} for s, n in sellos], 'schema_version': 1})
+        ruta, una, otra = 'data/reading-publishers.json', ('editorial-prueba', 'Editorial Prueba'), ('prueba-ediciones', 'Prueba Ediciones')
+        self.assertIsNone(rr.unir_fichas(ruta, js(), js(una), js(otra)))
+        self.assertIsNotNone(rr.unir_fichas(ruta, js(), js(una), js(('otro', 'Otro Sello'))))
+
     def test_lo_que_no_tiene_esa_forma_lo_decide_una_persona(self):
         self.assertIsNone(rr.unir_fichas(self.RUTA, None, self.js(), self.js()))
         self.assertIsNone(rr.unir_fichas(self.RUTA, '{}', self.js(), self.js()))
