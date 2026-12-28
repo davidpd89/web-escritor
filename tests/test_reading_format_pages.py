@@ -1,5 +1,5 @@
-"""Vistas por formato (/recomendaciones/kindle/ y /recomendaciones/audiolibros/, 20/12): son el catálogo con el filtro
-«Formato» marcado y URL propia, no una lista aparte. Mismas tarjetas que el catálogo, solo libros de ese formato, botones
+"""Vistas del catálogo (Kindle y Audiolibros, 20/12; Películas y Música, 28/12): son el catálogo con una casilla
+marcada y URL propia, no una lista aparte. Mismas tarjetas que el catálogo, solo los libros de esa casilla, botones
 de la barra que filtran igual que la casilla, y una cabecera con la prueba gratis y la compra directa; cada enlace a
 Amazon lleva el tag de afiliado y rel sponsored."""
 import importlib.util
@@ -19,6 +19,18 @@ spec.loader.exec_module(builder)
 AMAZON_TAG = re.compile(r'<a [^>]*href="https://www\.amazon\.es/[^"]*"[^>]*>')
 
 BUSQUEDA_GENERICA = re.compile(r'amazon\.es/s\?(?!k=97[89]\d{10}(?:&|"))')
+
+class CeldasTest(unittest.TestCase):
+    def test_el_ahorro_frente_al_papel_se_ve_y_no_exagera(self):
+        """LETIZIA (28/12, David): 11,39 € en Kindle frente a 22,70 € en papel y la tarjeta no lo decía."""
+        def libro(ebook):
+            return {'id': 'x', 'titulo': 'Libro de prueba', 'formatos_compra': [
+                {'formato': 'tapa_dura', 'precio_centimos': 2270, 'fecha_verificacion': '2026-12-27', 'url': 'https://www.amazon.es/dp/8467084103?tag=davidporto-21'},
+                {'formato': 'ebook', 'precio_centimos': ebook, 'fecha_verificacion': '2026-12-27', 'url': 'https://www.amazon.es/dp/B0BBBBBBBB?tag=davidporto-21'}]}
+        texto = lambda b: re.sub(r'<[^>]+>', '', builder.format_box(b, compact=True, anchor='2026-12-28'))  # noqa: E731
+        self.assertRegex(texto(libro(1139)), r'-50\s?% que en papel')
+        self.assertNotIn('que en papel', texto(libro(2200)))  # un 3 % no es una rebaja que anunciar
+
 
 class FormatPagesTest(unittest.TestCase):
     @classmethod
@@ -46,20 +58,42 @@ class FormatPagesTest(unittest.TestCase):
             # Mismo índice y versión que el catálogo: el JS hidrata con los mismos datos y filtra igual.
             self.assertIn(f'data-catalogue-version="{self.ctx["version"]}"', root)
             self.assertIn(f'data-catalogue-total="{len(self.ctx["books"])}"', root)
-            # La casilla del formato llega marcada; las demás no.
-            self.assertIn(f'id="formato={f}" name="formato" value="{f}" data-facet="formato" checked>', html)
-            self.assertEqual(html.count('data-facet="formato" checked'), 1)
-            # Solo libros de ese formato, en el orden del catálogo y con las mismas tarjetas.
+            # La casilla de la vista llega marcada; las demás, de cualquier filtro, no.
+            faceta, valor = builder.view_facet(f)
+            self.assertIn(f'id="{faceta}={valor}" name="{faceta}" value="{valor}" data-facet="{faceta}" checked>', html)
+            self.assertEqual(len(re.findall(r'data-facet="[^"]*" checked', html)), 1)
+            # Solo libros de esa casilla, en el orden del catálogo y con las mismas tarjetas.
             ids = re.findall(r'<li class="catalogue-card" [^>]*data-book-id="([^"]+)"', html)
-            expected = [b['id'] for b in self.ctx['books'] if f in builder.book_formats(b)][:builder.CATALOGUE_PAGE_SIZE]
+            expected = [b['id'] for b in builder.format_page_books(self.ctx['books'], f)][:builder.CATALOGUE_PAGE_SIZE]
             self.assertEqual(ids, expected)
-            for formats in re.findall(r'<li class="catalogue-card" [^>]*data-formats="([^"]*)"', html):
+            for formats in re.findall(r'<li class="catalogue-card" [^>]*data-formats="([^"]*)"', html) if faceta == 'formato' else []:
                 self.assertIn(f, formats.split())
             self.assertNotIn('data-catalogue-static-pagination', html)
             nodes = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)]
             self.assertEqual(nodes[0]['@id'], builder.SITE + meta['url'])
             crumbs = next(n for n in nodes if n.get('@type') == 'BreadcrumbList')
             self.assertEqual(crumbs['itemListElement'][-1]['name'], meta['name'])
+
+    def test_la_tarjeta_sale_ya_con_el_boton_de_su_vista(self):
+        """28/12: la página decía «Comprar en Amazon» y llevaba al papel hasta que arrancaba el JS (2-5 s en un móvil)."""
+        for f, meta in builder.FORMAT_PAGES.items():
+            tarjetas = re.findall(r'<li class="catalogue-card" .*?class="catalogue-buy-link catalogue-card__buy".*?</a>', self.pages[f], re.S)
+            self.assertTrue(tarjetas, f)
+            for t in tarjetas:
+                boton = re.search(r'<a class="catalogue-buy-link catalogue-card__buy" href="([^"]*)" data-base-href="([^"]*)" data-base-label="(Comprar en Amazon: [^"]*)" data-base-text="Comprar en Amazon"[^>]*aria-label="([^"]*)"[^>]*>([^<]*) <', t)
+                self.assertTrue(boton, f'{f}: {t[-400:]}')
+                self.assertEqual(boton[5], meta['boton'])
+                self.assertTrue(boton[4].startswith(meta['boton'] + ': '), boton[4])
+                self.assertIn('tag=davidporto-21', boton[1])
+                self.assertEqual(re.search(r'<h3><a href="([^"]*)" data-base-href=', t)[1], boton[1])  # el título, al mismo sitio
+        self.assertNotIn('data-base-href', self.hub)
+        self.assertEqual({k: v.get('boton') for k, v in json.loads(builder.format_routes()).items() if k},
+                         {f: m['boton'] for f, m in builder.FORMAT_PAGES.items()})  # el JS usa el mismo texto
+
+    def test_peliculas_y_musica_solo_ofrecen_lo_que_se_puede_ver_u_oir(self):
+        for f in (k for k in builder.FORMAT_PAGES if ':' in k):
+            for t in re.findall(r'<li class="catalogue-card" .*?class="catalogue-buy-link', self.pages[f], re.S):
+                self.assertRegex(t, rf'data-cell-view="{f}"[^>]*><a [^>]*data-ver-href="https://www\.amazon\.es/dp/[A-Z0-9]{{10}}\?tag=davidporto-21" data-obra="[^"]+"')
 
     def test_routes_buttons_and_intro_are_shared_by_hub_and_views(self):
         for html, current in [(self.hub, None)] + [(self.pages[f], f) for f in builder.FORMAT_PAGES]:
@@ -72,7 +106,7 @@ class FormatPagesTest(unittest.TestCase):
                 # El botón pulsado sale de la vista (vuelve al catálogo completo); el otro entra en su formato.
                 target = '/recomendaciones/' if f == current else meta['url']
                 self.assertIn(f'href="{target}" role="button" aria-pressed="{"true" if f == current else "false"}" data-format-view="{f}"', bar)
-                intro = re.search(rf'<div class="catalogue-aviso catalogue-aviso--(?:ku|audible)" data-format-intro="{f}"( hidden)?>', html)
+                intro = re.search(rf'<div class="catalogue-aviso catalogue-aviso--[a-z]+" data-format-intro="{f}"( hidden)?>', html)
                 self.assertEqual(bool(intro[1]), f != current)
             for gone in ('>Ya publicados<', '>Novedades<', '>Próximamente<', '>Todos<'):
                 self.assertNotIn(gone, bar)

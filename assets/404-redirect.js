@@ -26,7 +26,9 @@
     generos: "recomendaciones/generos/", // retirada el 24/12: el servidor la redirige a su categoría (config/generos-retirados.json)
     categorias: "recomendaciones/categorias/",
     autores: "recomendaciones/autores/",
-    audiolibros: "recomendaciones/audiolibros/"
+    audiolibros: "recomendaciones/audiolibros/",
+    peliculas: "recomendaciones/peliculas/",
+    musica: "recomendaciones/musica/"
   };
   // También bajo /recomendaciones/ ("/recomendaciones/novedades/", QA web entera 24/12), pero solo si el destino es
   // otra ruta: "/recomendaciones/generos/no-existe/" ya es su propio destino y se queda en 404 (sin bucle).

@@ -19,7 +19,7 @@ const DISPOSITIVO = (process.argv.find(a => a.startsWith('--dispositivo=')) || '
 if (DISPOSITIVO && !['escritorio', 'movil'].includes(DISPOSITIVO)) throw new Error(`--dispositivo=${DISPOSITIVO}: escritorio o movil`);
 const T0 = Date.now();
 const seg = () => Math.round((Date.now() - T0) / 1000);
-const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/'];
+const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/', '/recomendaciones/peliculas/', '/recomendaciones/musica/'];
 let fails = 0;
 const ok = (cond, msg, extra = '') => { if (!cond) fails++; console.log((cond ? '  OK  ' : '  MAL ') + msg + (extra ? '  ' + extra : '')); };
 const num = t => Number(String(t || '').replace(/[^\d]/g, '')) || 0;
@@ -209,17 +209,17 @@ for (const mobile of [false, true]) {
         if (await view.count() && await view.isVisible()) { await tap(page, view); await ready(page); }
       }
       const c = await snap(page);
-      ok(c.count === base0 && !c.checked && !/kindle|audiolibros/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`);
+      ok(c.count === base0 && !c.checked && !/kindle|audiolibros|peliculas|musica/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`);
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
     }
   }
 
   if (!ONLY || ONLY === 'botones') {
-    // 3) Botón Kindle/Audiolibros = casilla, y combinado con género da lo mismo por los dos caminos.
-    for (const [f, btn] of [['ebook', 'ebook'], ['audiolibro', 'audiolibro']]) {
+    // 3) Botón de vista (Kindle, Audiolibros, Películas, Música) = casilla, y combinado con género da lo mismo por los dos caminos.
+    for (const [faceta, f, btn] of [['formato', 'ebook', 'ebook'], ['formato', 'audiolibro', 'audiolibro'], ['pantalla', 'en-prime-video', 'pantalla:en-prime-video'], ['pantalla', 'con-banda-sonora', 'pantalla:con-banda-sonora']]) {
       let { browser, page } = await open(mobile, '/recomendaciones/');
-      await box(page, mobile, 'formato', f); await box(page, mobile, TYPE, 'misterio-y-thriller'); const a = await snap(page); await browser.close();
+      await box(page, mobile, faceta, f); await box(page, mobile, TYPE, 'misterio-y-thriller'); const a = await snap(page); await browser.close();
       ({ browser, page } = await open(mobile, '/recomendaciones/'));
       await tap(page, page.locator(`[data-format-view="${btn}"]`).first()); await ready(page);
       await box(page, mobile, TYPE, 'misterio-y-thriller'); const b = await snap(page);
@@ -227,7 +227,7 @@ for (const mobile of [false, true]) {
       ok(a.count === b.count, `${f}+thriller: mismo recuento por casilla y por botón`);
       ok(a.ids === b.ids, `${f}+thriller: mismas tarjetas`);
       await tap(page, page.locator(`[data-format-view="${btn}"]`).first()); await ready(page);
-      const c = await snap(page); ok(!c.checked.includes('formato='), `${f}: volver a pulsar el botón quita el formato`, `${c.path} [${c.checked}]`);
+      const c = await snap(page); ok(!c.checked.includes(faceta + '='), `${f}: volver a pulsar el botón quita la vista`, `${c.path} [${c.checked}]`);
       await box(page, mobile, TYPE, 'misterio-y-thriller'); const d = await snap(page);
       ok(!d.checked, 'quitar el género deja el catálogo sin filtros', `${d.count} [${d.checked}]`);
       await browser.close();

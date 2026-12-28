@@ -100,7 +100,7 @@ CONTENT_GLOBS = (
     'recomendaciones/categorias/*/*/index.html',
     'recomendaciones/novedades.xml',
     'recomendaciones/novedades-de-la-semana/index.html',
-    'recomendaciones/kindle/index.html',
+    'recomendaciones/kindle/index.html', 'recomendaciones/peliculas/index.html', 'recomendaciones/musica/index.html',
     'recomendaciones/audiolibros/index.html', 'recomendaciones/audiolibros/*/index.html',
     'recomendaciones/proximos-lanzamientos.ics',
     'recomendaciones/llms.txt',
