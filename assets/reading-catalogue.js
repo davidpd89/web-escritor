@@ -265,7 +265,13 @@ const readingOffers = (() => {
 
   // Con filtros en la dirección (recargar, volver atrás, un enlace compartido) la lista del HTML no es la pedida: se atenúa
   // desde ya. Se veía el catálogo entero como si fuera el resultado durante todo el arranque (26/12).
-  const asked = continuation.length > 0 && [...new URLSearchParams(location.hash.slice(1)).values()].some(Boolean);
+  // Los filtros también llegan en ?q= (el buscador de la cabecera, Google): solo cuentan los nombres de filtro, no un utm_source (28/12).
+  const askedFor = new URLSearchParams(location.hash.slice(1));
+  if (location.search) {
+    const names = new Set([...root.querySelectorAll('[data-filter], [data-facet]')].map(f => f.dataset.filter || f.dataset.facet));
+    for (const [k, value] of new URLSearchParams(location.search)) if (names.has(k)) askedFor.append(k, value);
+  }
+  const asked = continuation.length > 0 && [...askedFor.values()].some(Boolean);
   if (asked) root.classList.add('catalogue-is-loading');
 
   const MARK = '<li class="catalogue-card" data-catalogue-book';
@@ -350,10 +356,11 @@ const readingOffers = (() => {
   };
   // El índice se baja y se lee en reposo, con la página ya cargada (26/12)
   let early = null;
-  const VIEW_PATH = '/recomendaciones/indice-catalogo-vista.json', REST_PATH = '/recomendaciones/indice-catalogo-resto.json';
+  const VIEW_PATH = '/recomendaciones/indice-catalogo-vista.json', REST_PATH = '/recomendaciones/indice-catalogo-resto.json', TEXTS_PATH = '/recomendaciones/indice-textos.json';
   const isView = data => Array.isArray(data.rest) && data.rest.length && data.rest.every(col => /^[a-z][a-z-]*$/.test(col) && !data.cols.includes(col));
   const isCurrent = data => data.version === root.dataset.catalogueVersion && data.rows.length === Number(root.dataset.catalogueTotal);
-  if (asked && root.dataset.catalogueIndex) try { for (const path of [VIEW_PATH, REST_PATH]) fetchIndex(path, true); } catch {   }
+  // Con texto en el enlace, el de los textos va a la vez: pedido tras leer el índice sumaba segundo y medio (28/12).
+  if (asked && root.dataset.catalogueIndex) try { for (const path of [VIEW_PATH, REST_PATH, ...(askedFor.get('q')?.trim() ? [TEXTS_PATH] : [])]) fetchIndex(path, true); } catch {   }
   const warmIndex = () => {
     try { for (const path of [VIEW_PATH, REST_PATH]) fetchIndex(path, true); } catch { return; }
     if (early || navigator.deviceMemory < 2) return;
@@ -388,7 +395,7 @@ const readingOffers = (() => {
   // primer filtro. Se piden tras el primer resultado, al entrar en el buscador o si el enlace ya trae texto.
   let textsMissing = false, textsJob = null;
   const readTexts = () => textsJob || (textsJob = (async () => {
-    const data = decodeIndex(HUB ? await hubFetch('-textos').catch(() => hubFetch('-textos')) : await (await fetchIndex('/recomendaciones/indice-textos.json').catch(() => fetchIndex('/recomendaciones/indice-textos.json'))).json());
+    const data = decodeIndex(HUB ? await hubFetch('-textos').catch(() => hubFetch('-textos')) : await (await fetchIndex(TEXTS_PATH).catch(() => fetchIndex(TEXTS_PATH))).json());
     if (!data || !Array.isArray(data.rows) || !data.cols.every(col => (HUB ? ['search'] : ['title', 'author', 'publisher']).includes(col))) throw new Error('Invalid catalogue texts');
     if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
     return data;
@@ -795,7 +802,7 @@ const readingOffers = (() => {
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   let market = { offers: [], ratings: [], sales_ranks: [] };
   let currentPage = 1;
-  let pushNext = false;
+  let pushNext = false, editing = null;
   // El mismo tamaño que pinta el servidor: con 24 fijo, al hidratar la página se recortaba (48 a 24) mientras se bajaba.
   const pageSize = Number(root.dataset.cataloguePageSize) || Math.max(24, cards.length);
   let offersIndex = new Map(), ratingsIndex = new Map(), ranksIndex = new Map();
@@ -1129,7 +1136,9 @@ const readingOffers = (() => {
     clearFrom(k); box.checked = true; cascadeOpen = false; cascadeFocus = 'children';
     box.dispatchEvent(new Event('change', {bubbles: true}));
   };
-  const applyRoute = () => { currentPage = 1; if (!hydrated) { touched = true; previewState(); return; } pushNext = true; apply(); pushNext = false; };
+  // Cada filtro deja su paso en el historial: «Atrás» lo deshace en vez de salir de la página.
+  const applyStep = () => { currentPage = 1; editing = null; pushNext = true; apply(); pushNext = false; };
+  const applyRoute = () => { currentPage = 1; if (!hydrated) { touched = true; previewState(); return; } applyStep(); };
   const dropRoute = k => { clearFrom(k); cascadeOpen = false; cascadeFocus = 'chips'; applyRoute(); };
   // Quitar Poesía o Teatro (hermanos dentro de Novela) vuelve a Novela, no a todo el catálogo (David, 22/12).
   const dropToGroup = main => {
@@ -1589,6 +1598,7 @@ const readingOffers = (() => {
     fitGrandRow();
   }
   let sagaView = false;
+  let typing = 0, typedPending = false;  // lo tecleado que aún no se ha filtrado; «Atrás» lo descarta
   const viewField = () => fields.find(f => f.dataset.filter === 'estado');
   let facetJob = 0, restoredHash = null, lastPath = location.pathname, textWait = 0, restWait = false;
   const saveUrl = (v, push) => { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (push && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; };
@@ -1810,7 +1820,7 @@ const readingOffers = (() => {
       button.type = 'button'; button.className = 'catalogue-chip';
       button.textContent = 'Quitar ' + (item.text.startsWith('«') ? item.text : '«' + item.text + '»') + ' · ' + noun(n);
       button.addEventListener('click', () => {
-        item.clear(); currentPage = 1; apply();
+        item.clear(); applyStep();
         const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
         if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'nearest'}); }
       });
@@ -1835,7 +1845,7 @@ const readingOffers = (() => {
       const label = document.createElement('span'); label.textContent = item.text;
       const x = document.createElement('span'); x.setAttribute('aria-hidden', 'true'); x.className = 'catalogue-chip__x'; x.textContent = '×';
       chip.append(label, x);
-      chip.addEventListener('click', () => { item.clear(); currentPage = 1; apply(); (root.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]')).focus({preventScroll: true}); });
+      chip.addEventListener('click', () => { item.clear(); applyStep(); (root.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]')).focus({preventScroll: true}); });
       li.append(chip); list.append(li);
     }
     const all = document.createElement('button'); all.type = 'button'; all.className = 'catalogue-clear-link'; all.textContent = 'Eliminar todos';
@@ -1846,17 +1856,18 @@ const readingOffers = (() => {
   function clearAll() {
     for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
     for (const box of boxes) box.checked = false;
-    currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false;
+    applyStep();
     const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
     if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); }
   }
   const pageFromHash = raw => /^\d+$/.test(raw || '') ? Math.max(1, Math.min(100000, Number(raw))) : 1;
-  function restore() { loadState(); apply(false); }
-  function loadState() {
+  function restore(back) { loadState(back); apply(false); }
+  // «back»: al volver atrás se repone todo, también la fecha que tiene el foco (un repaso normal no la pisa mientras se escribe).
+  function loadState(back) {
     restoredHash = location.hash;
     const params = new URLSearchParams(location.hash.slice(1));
     currentPage = pageFromHash(params.get('pagina'));
-    for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); setField(f, f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v); }
+    for (const f of fields) { if (!back && f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); setField(f, f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v); }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
     // La ruta de la vista (/recomendaciones/kindle/) es su formato: la URL no lo repite en el hash.
     const pathKey = formatRoutes[''] ? modeOfPath(location.pathname) : '', [pathFacet, pathValue] = pathKey.includes(':') ? pathKey.split(':') : ['formato', pathKey];
@@ -1916,7 +1927,7 @@ const readingOffers = (() => {
       button.addEventListener('click', event => {
         if (disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        currentPage = page; pushNext = true; apply(); pushNext = false;
+        currentPage = page; editing = null; pushNext = true; apply(); pushNext = false;
         const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
         heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'});
       });
@@ -1943,7 +1954,7 @@ const readingOffers = (() => {
     jump.addEventListener('submit', event => {
       event.preventDefault();
       const raw = input.value.trim();
-      currentPage = /^\d+$/.test(raw) ? Math.max(1, Math.min(pages, Number(raw))) : currentPage; pushNext = true; apply(); pushNext = false;
+      currentPage = /^\d+$/.test(raw) ? Math.max(1, Math.min(pages, Number(raw))) : currentPage; editing = null; pushNext = true; apply(); pushNext = false;
       const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
       heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'});
     });
@@ -1983,7 +1994,7 @@ const readingOffers = (() => {
     const showResults = () => {
       for (const field of fields) setField(field, criteria[field.dataset.filter] || (field.dataset.filter === 'orden' ? 'editorial' : ''));
       for (const box of boxes) box.checked = pick(criteria[box.dataset.facet]).includes(box.value);
-      currentPage = 1; apply(); done = true; render();
+      applyStep(); done = true; render();
       const result = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); result.tabIndex = -1; result.focus({preventScroll: true}); result.scrollIntoView({block: 'start'});
     };
     function render() {
@@ -2173,7 +2184,9 @@ const readingOffers = (() => {
     syncDates = () => linkDates(false);
     // Texto: la primera pulsación filtra al momento; dentro de una ráfaga (<180 ms entre letras) se espera a que se deje
     // de teclear. Filtrar en cada letra repintaba la rejilla varias veces por palabra.
-    let typing = 0, lastTyped = -Infinity, warmWait = false;
+    let lastTyped = -Infinity, warmWait = false;
+    // Escribir en una misma casilla cuenta como un solo paso del historial.
+    const typed = f => f.tagName === 'INPUT' && !['date', 'checkbox'].includes(f.type);
     fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
       if (partialDate(f)) return;
       // Ordenar por el precio de un formato marca ese formato: la lista queda en él, con su vista y su URL.
@@ -2184,10 +2197,13 @@ const readingOffers = (() => {
       const run = () => {
         typing = 0;
         // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
-        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(ok => { warmWait = false; if (ok !== false) run(); }); } return; }
-        linkDates(document.activeElement !== f); currentPage = 1; apply();
+        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(ok => { warmWait = false; if (ok !== false && typedPending) run(); }); } return; }
+        typedPending = false;
+        linkDates(document.activeElement !== f); currentPage = 1; const url = location.href, going = typed(f) && editing === f; pushNext = !going; apply(); pushNext = false;
+        // Si no ha dejado paso (un espacio suelto), el siguiente cambio aún tiene que dejarlo.
+        editing = going || (typed(f) && location.href !== url) ? f : null;
       };
-      clearTimeout(typing);
+      clearTimeout(typing); typedPending = true;
       if (f.dataset.filter === 'q' && f.value) {
         const now = performance.now(), burst = now - lastTyped < 180;
         lastTyped = now;
@@ -2195,12 +2211,18 @@ const readingOffers = (() => {
       }
       run();
     }));
+    // «Desde 20 € hasta 15 €» se entiende como de 15 a 20: al salir de la casilla se ponen en orden.
+    const prices = ['precio_min', 'precio_max'].map(k => form.querySelector(`[data-filter="${k}"]`));
+    prices.forEach(f => f?.addEventListener('change', () => {
+      const [low, high] = prices.map(x => x?.value);
+      if (!low || !high || Number(low) <= Number(high)) return;
+      setField(prices[0], high); setField(prices[1], low); currentPage = 1; apply();
+    }));
     [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
     boxes.forEach(b => b.addEventListener('change', () => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
-      // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
-      const before = lastPath;
-      currentPage = 1; pushNext = ROUTE_KEYS.includes(b.dataset.facet) || (['formato', 'pantalla'].includes(b.dataset.facet) && formatRoutes[''] && routeOf(values()) !== before); apply(); pushNext = false;
+      // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL).
+      applyStep();
 
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
       // Al marcar una opción se despliega el siguiente bloque de filtros.
@@ -2213,13 +2235,13 @@ const readingOffers = (() => {
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
     // Estado vacío (fila 005, 24/12): la única acción es quitar los filtros; ya no enlaza al cuaderno.
     root.querySelector('[data-catalogue-clear-all]')?.addEventListener('click', clearAll);
-    form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
+    form.addEventListener('submit', event => { event.preventDefault(); applyStep(); });
     // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
-    form.addEventListener('reset', () => { setTimeout(() => { currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false; }, 0); });
+    form.addEventListener('reset', () => { setTimeout(() => { applyStep(); }, 0); });
     window.addEventListener('hashchange', () => { if (location.hash !== restoredHash) restore(); });
     // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
     // Los pasos de la cascada (pushState con otro hash) tampoco lo lanzan en todos los motores: se compara también el hash.
-    window.addEventListener('popstate', () => { if (location.pathname !== lastPath || location.hash !== restoredHash) restore(); });
+    window.addEventListener('popstate', () => { clearTimeout(typing); typedPending = false; editing = null; if (location.pathname !== lastPath || location.hash !== restoredHash) restore(true); });
 
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-format-view]');
@@ -2231,7 +2253,7 @@ const readingOffers = (() => {
       for (const b of boxes) if (['formato', 'pantalla'].includes(b.dataset.facet)) b.checked = next[b.dataset.facet].includes(b.value);
       for (const field of fields) if (/^precio_/.test(field.dataset.filter)) setField(field, next[field.dataset.filter] || '');
       if (sortField && next.orden) sortField.value = next.orden;
-      fitMode(); currentPage = 1; pushNext = true; apply(); pushNext = false;
+      fitMode(); applyStep();
       a.focus({preventScroll: true});
     });
 
@@ -2242,7 +2264,7 @@ const readingOffers = (() => {
       event.preventDefault(); if (a.getAttribute('aria-current') === 'true') return;
       select.value = view === 'publicados' && !root.querySelector('[data-filter="q"]')?.value.trim() ? '' : view;
       if (view === 'novedades' && orden) orden.value = 'editorial';
-      currentPage = 1; pushNext = true; apply(); pushNext = false;
+      applyStep();
     });
 
     let renderedDay = today();
@@ -2251,7 +2273,11 @@ const readingOffers = (() => {
     // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
     // Con texto escrito (o en el enlace) se prepara antes el texto de búsqueda a trozos (warmSearch).
     if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) await warmSearch();
-    if (touched) { const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeOf(values()) !== before; apply(); pushNext = false; } else restore();
+    if (touched) {
+      fitMode(); applyStep();
+      // Quien empezó a escribir antes de cargar sigue en el mismo paso.
+      editing = fields.find(f => f === document.activeElement && typed(f) && f.value.trim()) || null;
+    } else restore();
   }
   setBusy('indice', false);
   setupQuiz();
