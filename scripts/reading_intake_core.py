@@ -195,6 +195,7 @@ AUTORES_UNIFICADOS = {
     'Iñigo Saldise Alda': ('I-igo Saldise Alda',),
     'Liudmyla Pytel': ('Pytel',),
     'Marco Aurelio': ('Marcus Aurelius',),
+    'Marc S. Sabatine': ('Marc S. Sabatine MD MPH',),
     'Alana S. Portero': ('Alana Portero',),
     'Alba Quintas Garciandia': ('Alba Quintas',),
     'Alejandro Páez Varela': ('Alejandro Pez Varela',),
