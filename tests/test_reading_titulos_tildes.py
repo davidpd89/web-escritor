@@ -65,6 +65,14 @@ class TituloSinTilde(unittest.TestCase):
         self.assertEqual(_corrige('Guia de lo que les pasa', 'Una guía.'), 'Guía de lo que les pasa')
         self.assertEqual(_corrige('Guia que os ayuda', 'Una guía.'), 'Guía que os ayuda')
 
+    def test_enlaces_que_tambien_son_espanoles_no_marcan_otro_idioma(self):
+        self.assertEqual(_corrige('Guia de armonia en do mayor', 'Una guía.'), 'Guía de armonia en do mayor')
+        self.assertEqual(_corrige('La guia que nos une', 'Una guía.'), 'La guía que nos une')
+
+    def test_lo_que_su_sinopsis_escribe_sin_tilde_no_se_completa(self):
+        self.assertEqual(_corrige('Guia: lo que publico', 'Esta guía recoge lo que publico.',
+                                  fondo='La guía del público', veces=60), 'Guía: lo que publico')
+
     def test_la_e_espanola_no_es_otro_idioma(self):
         self.assertEqual(_corrige('Vision e historia', 'Una visión.'), 'Visión e historia')
 

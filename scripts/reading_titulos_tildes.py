@@ -26,8 +26,8 @@ PALABRA = re.compile(r'[^\W\d_]+')
 TRAMO = re.compile(r'[^:/()\[\].]+')
 # Palabras de enlace que no existen en español: delatan el idioma del tramo. «les» y «os» no valen: son pronombres
 # («en que se les da…»).
-EXTRANJERAS = frozenset('the of and for with from your my an at on by to in du des et une aux avec pour der und von il '
-                        'do das em um uma ao'.split())
+EXTRANJERAS = frozenset('the of and for with from your my an at on by to in du et aux avec pour der und von il '
+                        'em um uma ao'.split())
 
 
 @functools.lru_cache(maxsize=200_000)
@@ -101,8 +101,11 @@ def titulos_sin_tilde(libros):
         confirmadas = {a: b for a, b in candidatas.items() if segura(a, b, MIN_FICHAS, MAX_SIN_TILDE)}
         if confirmadas and _corrige(titulo, confirmadas) != titulo:
             # La palabra que el título ya escribe con tilde en otro tramo tampoco se completa (edición bilingüe).
+            # Ni la que su propia sinopsis escribe sin ella: ahí es otra palabra («lo que publico»).
             puestas = _palabras(titulo)
-            cambios[i] = _corrige(titulo, {a: b for a, b in inequivocas.items() if b not in puestas} | confirmadas)
+            llanas_propias = _palabras(libros[i].get('sinopsis_completa'))
+            completas = {a: b for a, b in inequivocas.items() if b not in puestas and a not in llanas_propias}
+            cambios[i] = _corrige(titulo, completas | confirmadas)
     return cambios
 
 
