@@ -60,6 +60,54 @@ def test_el_nombre_de_quien_sale_en_pantalla_no_es_una_falta(monkeypatch):
     assert faltas('Con Frances de la Tour, en frances.') == ['frances']
 
 
+def test_el_titulo_de_una_banda_sonora_no_es_una_falta(monkeypatch):
+    """Run 52343182256 (28/12): 199 «version» en «… (English Version), en Amazon; otra pestaña» de las tarjetas."""
+    disco = 'Alice In Wonderland Original Soundtrack (English Version)'
+    monkeypatch.setattr(tildes, 'screen_names', lambda: {'version': (disco,), 'english': (disco,)})
+    assert faltas(f'({disco}, en Amazon; otra pestaña)') == []
+    assert faltas(f'({disco}, otra version en Amazon)') == ['version']
+
+
+def test_un_personaje_que_el_documento_ya_ha_nombrado_no_es_una_falta():
+    """Conversaciones entre amigos (Frances), texto de pantalla del 28/12: «Frances y Bobbi» la nombra, y entonces «la voz
+    interior de Frances» también es ella; «traducida del Ingles» sigue siendo una falta."""
+    nombres = tildes.names_in(['La novela sigue a Frances y Bobbi en Dublín.', 'Traducida del Ingles y del Frances.'])
+    assert nombres == {'frances'}
+    assert tildes.named('El libro aporta la voz interior de Frances.', 'frances', nombres)
+    assert not tildes.named('La voz de Frances, traducida del frances.', 'frances', nombres)
+    assert not tildes.named('Traducida del Ingles.', 'ingles', nombres)
+    assert tildes.names_in(['Un curso de Ingles y Frances.']) == set()
+
+
+def texto_pantalla(**campos):
+    return {'slug': 'q1', 'identificado': True, 'intro': 'La película se estrenó en 2020.', 'diferencias': 'Cambia el final.',
+            'leer_o_ver': 'Conviene leer el libro antes.', 'musica': '', 'piezas': [], 'faq': [], 'fuentes': [], **campos}
+
+
+def test_el_texto_de_pantalla_se_publica_con_sus_tildes(monkeypatch):
+    monkeypatch.setattr(tildes, 'screen_names', lambda: {'version': ('(Epic Version)',)})
+    t = m.publishable_screen_text(texto_pantalla(
+        leer_o_ver='Conviene ver la serie despues.', musica='Suena Barou Theme (Epic Version) en la version doblada.',
+        fuentes=[{'titulo': 'Captain Tsubasa - Wikipedia en ingles', 'url': 'https://en.wikipedia.org/wiki/Captain_Tsubasa'}]))
+    assert t['leer_o_ver'] == 'Conviene ver la serie después.'
+    assert t['musica'] == 'Suena Barou Theme (Epic Version) en la versión doblada.'
+    assert t['fuentes'][0]['titulo'] == 'Captain Tsubasa - Wikipedia en inglés'
+    t = m.publishable_screen_text(texto_pantalla(intro='Sigue a Frances y Bobbi.', diferencias='Pierde la voz de Frances.'))
+    assert t['diferencias'] == 'Pierde la voz de Frances.'
+
+
+def test_el_texto_de_pantalla_entero_sin_tildes_no_se_publica():
+    sin = 'La pelicula adapta la novela y despues cambia el final; tambien la cancion. ' * 12
+    assert m.publishable_screen_text(texto_pantalla(diferencias=sin)) is None
+
+
+def test_las_bandas_sonoras_del_dato_estan_en_la_lista():
+    discos = {d['titulo'] for o in json.loads((RAIZ / 'data/reading-pantalla.json').read_text(encoding='utf-8'))['obras'].values()
+              for d in o.get('musica') or () if tildes.WORD_RE.search(d.get('titulo') or '')}
+    titulos = {n for nombres in tildes.screen_names().values() for n in nombres}
+    assert discos and discos <= titulos
+
+
 def test_los_nombres_salen_del_dato():
     assert all(palabra in nombre.lower() for palabra, nombres in tildes.screen_names().items() for nombre in nombres)
 

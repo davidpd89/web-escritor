@@ -7,7 +7,8 @@ no el código de salida:
 
 - `tarea`: tarea programada de Windows con último resultado distinto de 0, o sin correr en `max_horas`.
 - `log`: el número de líneas de progreso (`patron`) no crece en `max_horas`, o el registro no se escribe.
-- `local`: JSON de `estado_local` (publicaciones locales) en marcha demasiado tiempo, fallido o viejo.
+- `local`: JSON de `estado_local` (publicaciones locales) en marcha demasiado tiempo, fallido sin reintento en `max_fallida_h`
+  (12) horas, o viejo.
 - `workflow`: workflow de Actions sin un run con éxito en `max_horas` (o, con `desde_hora`, sin éxito hoy en Madrid
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 - `main_rojo`: el último veredicto de algún workflow en main es un fallo (cancelados y saltados no cuentan; `ignorar`
@@ -213,8 +214,13 @@ def chequear_local(c, t, carpeta=None):
     inicio = _fecha(d.get('createdAt'))
     if d.get('status') == 'in_progress' and inicio and horas(inicio, t) > c.get('max_en_marcha', 6):
         return False, f'en marcha desde hace {horas(inicio, t):.0f} h (colgada)'
+    # Una publicación fallida deja su PR abierta y la siguiente la adopta: del 24 al 28/12 avisó 8 veces de fallos de
+    # GitHub (GraphQL 5xx, gh caído, CI agotada) que la pasada siguiente arregló sola. Solo se avisa si nadie la ha
+    # reintentado en `max_fallida_h` horas (la siguiente pasada pone el estado en marcha).
     if d.get('conclusion') == 'failure':
-        return False, 'última publicación fallida'
+        if inicio and horas(inicio, t) <= c.get('max_fallida_h', 12):
+            return True, 'última publicación fallida; la reintenta la siguiente pasada'
+        return False, 'última publicación fallida y sin reintento'
     if inicio and horas(inicio, t) > c.get('max_horas', 30):
         return False, f'sin publicar desde hace {horas(inicio, t):.0f} h'
     return True, d.get('conclusion') or d.get('status') or '?'

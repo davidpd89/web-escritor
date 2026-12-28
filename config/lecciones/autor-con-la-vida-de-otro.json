@@ -1,0 +1,12 @@
+{
+  "id": "autor-con-la-vida-de-otro",
+  "clase": "catalogo",
+  "invariante": "Una ficha de autor no conserva el elemento de Wikidata si la biografía de Amazon presenta a alguien nacido en otro año o a un sello editorial; y dos firmas de la misma persona con el mismo identificador se unen solas. Las dos reglas corren en cada carga (enrich-reading-authors.contradice_amazon y normalize-reading-authors.misma_firma).",
+  "control": [
+    "scripts/enrich-reading-authors.py",
+    "scripts/normalize-reading-authors.py",
+    "tests/test_enrich_reading_authors_carga.py",
+    "tests/test_reading_author_split.py"
+  ],
+  "estado": "automatica"
+}
