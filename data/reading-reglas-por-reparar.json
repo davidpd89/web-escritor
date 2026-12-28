@@ -8,10 +8,10 @@
       "desde": "2026-12-26"
     },
     {
-      "regla": "texto sin mojibake",
-      "ejemplo": "isbn-9788411322966: isbn-9788411322966: contrato de datos texto sin mojibake: texto con señales de codificación rota: '\\xc3\\xb3'",
-      "veces": 1,
-      "desde": "2026-12-27"
+      "regla": "py",
+      "ejemplo": "isbn-9781944586591: contrato de datos py: AssertionError: recomendaciones/libros/la-evangelizacion-como-toda-la-iglesia-habla-de-jesus-edificando-iglesias-s-9781944586591/index.html: compra esperada 'https://www.amazon.e",
+      "veces": 9,
+      "desde": "2026-12-28"
     }
   ]
 }
