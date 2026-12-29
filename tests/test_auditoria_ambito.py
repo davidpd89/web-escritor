@@ -44,7 +44,7 @@ class AuditoriaAmbitoTest(unittest.TestCase):
         job = wf['jobs']['production-parity']
         self.assertEqual(job['env']['AUDIT_SCOPE'],
                          "${{ github.event_name == 'workflow_run' && 'muestra' || 'tanda' }}")
-        self.assertIn("workflow_run' && 45", str(job['timeout-minutes']))
+        self.assertIn("workflow_run' && 50", str(job['timeout-minutes']))
 
     def test_una_auditoria_que_falla_o_no_acaba_no_deja_sin_correr_las_demas(self):
         """28/12: la primera agotó los 170 min del job y diez comprobaciones no llegaron a correr."""

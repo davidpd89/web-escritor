@@ -17,9 +17,12 @@ concurrency:
 jobs:
   audit:
     name: Small UI source findings (advisory)
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     runs-on: ubuntu-latest
-    # PR: solo lo cambiado, segundos. Semanal: materializa y audita ~24 000 páginas.
-    timeout-minutes: ${{ github.event_name == 'pull_request' && 5 || 45 }}
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
         with:
@@ -34,12 +37,12 @@ jobs:
           python-version: '3.12'
       - name: Validate the audit with independent fixtures
         run: python tests/test-small-ui-audit.py
-      # En la PR solo lo cambiado (segundos). Fuera de la PR el script genera solo el árbol publicado
-      # (arbol_publicado, ~8 min) y lo audita entero; antes la PR también lo generaba y el job de 5 min
-      # se cancelaba siempre (08/12).
       - name: Install shared Python dependencies
         if: github.event_name != 'pull_request'
         run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
+      # Sin la acción, el script construía el sitio sin caché (19-43 min el job, 29/12).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
       - name: Audit tracked HTML and JSON sources
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || '' }}  # vacío fuera de la PR: auditoría completa

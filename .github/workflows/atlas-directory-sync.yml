@@ -25,12 +25,13 @@ jobs:
   sync:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 110
     steps:
       # El publicador recorta todas sus esperas a este límite (limite_del_job): mejor soltar con informe que
       # dejar que GitHub cancele el job a mitad de una espera. Minutos = timeout-minutes - 10.
       - name: Límite del job para el publicador
-        run: echo "PUBLICAR_HASTA=$(( $(date +%s) + 80 * 60 ))" >> "$GITHUB_ENV"
+        run: echo "PUBLICAR_HASTA=$(( $(date +%s) + 100 * 60 ))" >> "$GITHUB_ENV"
       - uses: actions/checkout@v7
         with:
           filter: blob:none

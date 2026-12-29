@@ -89,7 +89,8 @@ class PostdeployTrozos(unittest.TestCase):
         self.assertLessEqual(len(self.trozos), 4, 'hay 20 jobs simultáneos para todo')
         self.assertIs(self.job['strategy']['fail-fast'], False)
         # El límite no es la solución: cada trozo debe caber de sobra.
-        self.assertLessEqual(int(self.job['timeout-minutes']), 60)
+        # 29/12: 90 = esperar la caché y construir en frío (74) + ~15 propios (test_timeout_cubre_espera_cache.py).
+        self.assertLessEqual(int(self.job['timeout-minutes']), 90)
 
     def test_cada_trozo_tiene_su_grupo_de_concurrencia(self):
         # Con un grupo común y queue: max los cuatro trozos irían en fila y volverían a sumar más de 60 min.

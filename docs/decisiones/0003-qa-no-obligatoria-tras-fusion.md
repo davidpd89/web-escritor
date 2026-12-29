@@ -106,6 +106,16 @@ mezclar varias piezas en un mismo cambio.
   cola de las PR sigue larga, se baja a 2 carriles. Propuesta de GPT (08/12, High con búsqueda web): una matriz
   única de QA de main con `max-parallel: 4`. Los carriles dan el mismo tope sin reescribir 41 workflows y
   conservan sus filtros `paths`.
+- **Plazos (29/12): el timeout de cada job cubre la espera entera, construir en frío y su trabajo.** El sitio tarda
+  ya 18-33 min en construirse y casi todos los QA tenían 15-50 min: se cancelaban esperando la caché o
+  construyendo (runs 52481553647, 52467879939, 52467879881, 52470895616 y 52521431210). Mínimo: 39 min de espera +
+  35 de construcción + lo propio, o sea unos 90; sin espera, 50. `PLAZO_S` pasa de 25 a 35 min: con 25 vencía
+  antes de que acabara el constructor y el job repetía la construcción. Quien lista el árbol publicado tiene que
+  usar la acción `materializar` (Section context, Small UI y Third party lo construían sin caché).
+  `tests/test_timeout_cubre_espera_cache.py` lo exige también a los flujos nuevos. Descartado arrancar con
+  `workflow_run` tras «Generados en main» (pierde los filtros `paths` y no cubre un productor cancelado) y un job
+  de espera aparte (ocupa otro runner y no cubre la construcción en frío). Coste: un cuelgue real se corta más
+  tarde; con normalidad no se gastan más minutos, porque el timeout es solo un techo.
 - **Fase 2.** Productor único de los generados (artifact) + shards de lo obligatorio + gate `always()`, en
   cuarentena junto a lo actual hasta demostrar paridad.
 

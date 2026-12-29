@@ -81,7 +81,8 @@ class WorkflowTest(unittest.TestCase):
         for prohibido in ('publish-radar-refresh.py', 'gh run watch', 'gh pr checks', 'sleep ', 'PUBLICAR_HASTA',
                           'workflow run deploy-pages', '--admin'):
             self.assertNotIn(prohibido, self.texto)
-        self.assertLessEqual(self.wf['jobs']['refresh']['timeout-minutes'], 30)
+        # 29/12: con 30 se cortaba construyendo el sitio en frío (run 52485264092).
+        self.assertLessEqual(self.wf['jobs']['refresh']['timeout-minutes'], 50)
 
     def test_la_concurrencia_cancela_la_ejecucion_anterior(self):
         self.assertEqual(self.wf['concurrency'], {'group': 'refresh-radar-clock', 'cancel-in-progress': True})
