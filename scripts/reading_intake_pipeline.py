@@ -1013,11 +1013,12 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
     if apply and (new_books or updated_books or stats['author_profiles_updated'] or stats['synopses_completed']
                   or stats.get('synopses_ttl') or stats.get('synopses_google')):
         write_if_changed(root / 'data/reading-publishers.json', catalogue_publishers)
-        for relative, content in assets.items():
-            target = root / relative.lstrip('/')
-            if target.exists() and target.read_bytes() != content:
-                raise SourceError('La cubierta existente está fijada; no se sobrescribe')
-            cover_store.put(root, relative, content)
+        with cover_store.lote(root):
+            for relative, content in assets.items():
+                target = root / relative.lstrip('/')
+                if target.exists() and target.read_bytes() != content:
+                    raise SourceError('La cubierta existente está fijada; no se sobrescribe')
+                cover_store.put(root, relative, content)
         if config.get('generate_audio'):
             from reading_audio import narrate
             for book in new_books:

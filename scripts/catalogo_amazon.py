@@ -2230,10 +2230,11 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
             book.update(before)
             failures.append({'isbn13': book.get('isbn13'), 'fase': 'enlazar', 'motivo': f'{type(exc).__name__}: {exc}'[:200]})
     repairs = reparar_local(catalogue, root, resolve=publisher_for, skip=set(added))
-    for book_id, (path, image, small, _) in added.items():
-        for relative, content in ((path, image), (path.replace('.webp', '-320.webp'), small)):
-            if not (root / relative.lstrip('/')).exists() and not cover_store.is_stored(relative, root):
-                cover_store.put(root, relative, content)
+    with cover_store.lote(root):
+        for path, image, small, _ in added.values():
+            for relative, content in ((path, image), (path.replace('.webp', '-320.webp'), small)):
+                if not (root / relative.lstrip('/')).exists() and not cover_store.is_stored(relative, root):
+                    cover_store.put(root, relative, content)
 
     def drop(book_id, reason):
         if book_id not in added:  # ya apartado: nunca toca libros publicados

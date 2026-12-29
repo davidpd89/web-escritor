@@ -34,6 +34,7 @@ import amazon_listados_aplicar  # noqa: E402
 import orden_sagas  # noqa: E402
 import portada_provisional  # noqa: E402
 from reading_titles import tidy_title  # noqa: E402
+import reading_cover_store as cover_store  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, drop_foreign_asins, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, contradice_castellano, idioma_de  # noqa: E402
@@ -1187,17 +1188,18 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         stats['ficha_fields']['saga_autor'] = desde_autores
     pending = [(book, record) for book, record in published
                if cover_kind(book) == 'generada' and record.get('portada_amazon') and book.get('portada_local')]
-    for book, record in sorted(pending, key=lambda pair: days_from(pair[0], today)):
-        if stats['covers_replaced'] >= covers:
-            break
-        try:
-            image, small, size = convert(fetch_bytes(record['portada_amazon']))
-        except Exception:  # marcador, imagen pequeña o proporción rara: se queda la tipográfica
-            continue
-        if replace_cover(book, tree, image, small, size, record['portada_amazon'], record['fecha']):
-            stats['covers_replaced'] += 1
-    # Portada propia de Kindle y de audiolibro (David, 21/12): después de la general, que decide si el libro tiene imagen.
-    stats['format_covers_added'] = portadas_de_formato(published, tree, fetch_bytes, convert)
+    with cover_store.lote(tree):
+        for book, record in sorted(pending, key=lambda pair: days_from(pair[0], today)):
+            if stats['covers_replaced'] >= covers:
+                break
+            try:
+                image, small, size = convert(fetch_bytes(record['portada_amazon']))
+            except Exception:  # marcador, imagen pequeña o proporción rara: se queda la tipográfica
+                continue
+            if replace_cover(book, tree, image, small, size, record['portada_amazon'], record['fecha']):
+                stats['covers_replaced'] += 1
+        # Portada propia de Kindle y de audiolibro (David, 21/12): después de la general, que decide si hay imagen.
+        stats['format_covers_added'] = portadas_de_formato(published, tree, fetch_bytes, convert)
     stats['ratings'] = apply_ratings(tree, published, tag)
     stats['author_ids_added'] = 0
     authors_path = tree / 'data/reading-authors.json'

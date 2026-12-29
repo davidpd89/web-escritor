@@ -1409,18 +1409,20 @@ def barrido_amazon(config, market=None, reserva=None, solo_portadas=False):
         if amazon_config.get('cover_recheck_requests',600):
             # Portadas aparte del barrido de precios: cada noche se repasan todas las tipográficas.
             from reading_amazon_market import recheck_generated_covers
-            cover_stats=recheck_generated_covers(books,ROOT,provider,fetch_amazon_image,cover_bytes,now,fetch_json=fetch_cover_json,
-                                                 max_requests=int(amazon_config.get('cover_recheck_requests',600)),
-                                                 deadline=plazo,stop=CEDER['si'])
+            with cover_store.lote(ROOT):
+                cover_stats=recheck_generated_covers(books,ROOT,provider,fetch_amazon_image,cover_bytes,now,fetch_json=fetch_cover_json,
+                                                     max_requests=int(amazon_config.get('cover_recheck_requests',600)),
+                                                     deadline=plazo,stop=CEDER['si'])
             print('Portadas (repaso): '+json.dumps(cover_stats,ensure_ascii=True),flush=True)
         if solo_portadas:
             return catalogue_store.save(ROOT/'data/reading-catalogue.json',books)
         # Nightly sweep: prices are written into formatos_compra and the pages are
         # rebuilt below; prices stay published until a newer one replaces them. The same answer
         # brings the edition's cover: a book still on its typographic cover gets the real one.
-        market,price_stats=refresh_offers(books,market,provider,tag,
-                                         now,sweep_days=int(amazon_config.get('sweep_days',7)),deadline=plazo,stop=CEDER['si'],
-                                         cover=lambda book,url:swap_cover(book,ROOT,url,fetch_amazon_image,cover_bytes,now.date().isoformat()))
+        with cover_store.lote(ROOT):
+            market,price_stats=refresh_offers(books,market,provider,tag,
+                                             now,sweep_days=int(amazon_config.get('sweep_days',7)),deadline=plazo,stop=CEDER['si'],
+                                             cover=lambda book,url:swap_cover(book,ROOT,url,fetch_amazon_image,cover_bytes,now.date().isoformat()))
         MARKET_STATUS['precios']=price_stats.get('status')
         write_if_changed(ROOT/'.ci/reading-intake/prices-report.json',price_stats)
         print('Precios Amazon: '+json.dumps(price_stats,ensure_ascii=True),flush=True)
