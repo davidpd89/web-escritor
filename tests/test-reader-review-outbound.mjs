@@ -111,7 +111,7 @@ test('listener real emite un solo evento por clic saliente de opiniones', () => 
       href: url,
       dataset: { readerReview: provider, book },
       closest(sel) { return sel === '#buy-dialog' ? (modal ? {} : null) : null; },
-      matches() { return follow; }
+      matches(sel) { return follow && sel.includes('amazon-author-follow-link'); }
     };
     clickHandler({ target: { closest() { return link; } } });
     return emitted.slice();
