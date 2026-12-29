@@ -3,6 +3,7 @@ import importlib.util
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import oficios_libro as of  # noqa: E402
@@ -83,6 +84,16 @@ class ObrasDeOficio(unittest.TestCase):
                      ('La Pirámide Roja (Los Kane 1)', 'La Pirámide Roja (Los Kane [cómic] 1): Novela gráfica'),
                      ('Gruñón - Gruñón', 'Gruñón - Gruñón recién exprimido')):
             self.assertEqual(self.claves(a, b), 2, a)
+
+    def test_dos_autores_con_el_mismo_titulo_son_dos_obras(self):
+        libros = [libro(1, titulo='Poesía completa', autores=['Ana Ruiz']), libro(2, titulo='Poesía completa', autores=['Luis Gil'])]
+        self.assertEqual(len(self.b.obras_de_oficio(libros)), 2)
+
+    def test_la_obra_va_en_el_puesto_de_su_edicion_mas_vendida(self):
+        orden = 'Harry Potter y la Orden del Fénix'
+        libros = [libro(1, titulo=orden + ' – Gryffindor (HP 5)'), libro(2, titulo='Dos'), libro(3, titulo=orden + ' – Ravenclaw (HP 5)')]
+        with patch.object(self.b, 'best_selling', side_effect=lambda bs: bs[0]):
+            self.assertEqual([b['id'] for b in self.b.obras_de_oficio(libros)], [libros[0]['id'], libros[1]['id']])
 
     def test_quien_tiene_pagina_la_conserva_aunque_cuente_menos(self):
         libros = [libro(i, titulo=t, traductores=['Ana Ruiz']) for i, t in enumerate(('Uno (A): x', 'Uno (A): y', 'Dos'))]

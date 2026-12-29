@@ -2754,8 +2754,8 @@ def best_selling(bs):
     return min(enumerate(bs), key=lambda t: (rank(t[1]), -ratings.get(t[1]['id'], (0, 0))[1], t[0]))[1] if bs else None
 
 
-def best_selling_works(bs, n):
-    """Los `n` libros que mejor se venden, con la misma regla que best_selling y una sola edición por obra; los de
+def best_selling_works(bs, n, obra=lambda b: edition_key(b['titulo'])):
+    """Los `n` libros que mejor se venden, con la misma regla que best_selling y una sola edición por `obra`; los de
     portada tipográfica nuestra solo si no hay bastantes con portada de verdad."""
     left, chosen, seen = list(bs), [], set()
     for real in (True, False):
@@ -2763,8 +2763,8 @@ def best_selling_works(bs, n):
         while pool and len(chosen) < n:
             b = best_selling(pool)
             pool.remove(b)
-            if edition_key(b['titulo']) not in seen:
-                seen.add(edition_key(b['titulo']))
+            if obra(b) not in seen:
+                seen.add(obra(b))
                 chosen.append(b)
     return chosen
 
@@ -7930,7 +7930,7 @@ def clave_de_oficio(b):
 
 def obras_de_oficio(libros):
     """Un libro por obra, de más a menos vendida: lo que lista la página de la persona y lo que cuenta el índice."""
-    return list({clave_de_oficio(b): b for b in reversed(best_selling_works(libros, len(libros)))}.values())[::-1]
+    return best_selling_works(libros, len(libros), clave_de_oficio)
 
 
 def render_oficio(p, data, template, autores):
