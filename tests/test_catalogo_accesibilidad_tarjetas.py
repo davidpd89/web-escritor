@@ -55,6 +55,11 @@ class FormatosSinLandmarkRepetido(unittest.TestCase):
         nombre = lambda h: h.split('aria-label="', 1)[1].split('"', 1)[0]
         self.assertNotEqual(nombre(a), nombre(b))
 
+    def test_la_fila_de_la_prueba_no_parte_el_nombre_letra_a_letra(self):
+        # 29/12: con «Gratis con la prueba» en una sola línea, «Kindle+» quedaba en 16 px y salía «Ki/nd/le».
+        css = (Path(__file__).resolve().parents[1] / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
+        self.assertIn('.catalogue-formats--card .catalogue-format.is-trial{grid-template-columns:max-content minmax(0,1fr);}', css)
+
 
 if __name__ == '__main__':
     unittest.main()
