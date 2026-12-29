@@ -334,11 +334,8 @@ class GuardiaTest(unittest.TestCase):
         # Un fallo antes de la carga (carga=skipped) cuenta como el job: fallida, con tope de reintentos.
         self.assertIn('then RESULTADO="$JOB"; fi', wf)
         self.assertIn("if: inputs.dry_run || steps.libro.outputs.cargar == 'true'", wf)
-        self.assertIn('despachar_carga.sh cadena', wf)
-        self.assertIn('despachar_carga.sh reintento', wf)
-        # El cierre va antes que el reintento: el reintento cuenta la fallida que acaba de pasar.
-        self.assertLess(wf.index('name: Close the night turn'), wf.index('name: Retry a failed night batch'))
-        self.assertLess(wf.index('name: Close the night turn'), wf.index('name: Chain the next night batch'))
+        # Una sola carga por noche (David, 29/12): la propia carga no lanza otra; solo los relojes de respaldo.
+        self.assertNotIn('despachar_carga.sh', wf)
         # El reloj descarga lo que necesita para leer el libro.
         for script in ('scripts/ci_intake_backup.py', 'scripts/noche.py', 'scripts/catalogo_estado.py'):
             self.assertIn(f'            {script}\n', wf)
