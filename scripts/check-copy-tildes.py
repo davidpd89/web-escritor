@@ -356,8 +356,9 @@ INTERNAL_LEFT = re.compile(
 
 
 # Palabras que en español llevan tilde siempre y que no existen en otra lengua que se cite aquí.
+# «frances» e «ingles», solo en minúscula: Frances e Ingles son nombres de persona.
 ALWAYS_ACCENTED = re.compile(r"\b(?:\w{3,}cion|tambien|segun|despues|ademas|nacio|espanol\w*|espana|peliculas?|"
-                             r"\w{4,}grafic[oa]s?|unicamente|busqueda|frances|ingles)\b", re.IGNORECASE)
+                             r"\w{4,}grafic[oa]s?|unicamente|busqueda|(?-i:frances|ingles))\b", re.IGNORECASE)
 ACCENTED_CHAR = re.compile(r"[áéíóúñ]", re.IGNORECASE)
 
 

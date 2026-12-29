@@ -50,6 +50,7 @@ class SobreElAutorTests(unittest.TestCase):
         self.assertFalse(tildes.algun_campo_sin_tildes(bueno, None, ''))
         # Sin tildes porque no le tocan: no hay ninguna palabra de la lista.
         self.assertFalse(tildes.unaccented_prose('Una mujer llega a la casa de su madre y encuentra las cartas de su hermana. ' * 5))
+        self.assertFalse(tildes.unaccented_prose('Frances Hodgson Burnett escribe para lectores de todas las edades y vive en Nueva York. ' * 4))
 
 
 class FuentesDeEditorialTests(unittest.TestCase):

@@ -108,6 +108,9 @@ class TextosDePantalla(unittest.TestCase):
             ficha.write_text(json.dumps(mala), encoding='utf-8')
             self.assertEqual(st.pendientes([self.obra], {}, out), [self.obra])
             self.assertEqual(st.pendientes([self.obra], {'q1': {'hash': comun['fuente_hash'], 'intentos': st.MAX_ATTEMPTS}}, out), [])
+            # Reescrita el mismo día con la misma fecha: el suspenso guardado no puede tapar la corrección.
+            ficha.write_text(json.dumps({**mala, 'intro': respuesta()['intro']}), encoding='utf-8')
+            self.assertEqual(st.pendientes([self.obra], {}, out), [])
 
     def test_el_ciclo_da_la_mitad_de_los_turnos_a_los_autores(self):
         rt = st.rt

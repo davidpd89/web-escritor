@@ -82,7 +82,8 @@ _CONTROLADAS = {}
 
 def _pasa_el_control(p, saved, h):
     """`validate` cuesta 25 ms y la cola se mira en cada turno: cada ficha guardada se comprueba una vez por proceso."""
-    clave = p['slug'], h, saved['fecha_revision']
+    # La clave lleva el texto entero: la fecha solo dice el día, y una ficha corregida esa misma tarde seguiría suspensa.
+    clave = p['slug'], h, json.dumps(saved, sort_keys=True, ensure_ascii=False)
     if clave not in _CONTROLADAS:
         _CONTROLADAS[clave] = not validate(p, saved)[1]
     return _CONTROLADAS[clave]
