@@ -43,6 +43,13 @@ class ReunirEdiciones(unittest.TestCase):
                   libro('isbn-d', '9788400000004', estado='borrador')]
         self.assertEqual(q.repair_reunir_ediciones(libros, ROOT, 'x'), 0)
 
+    def test_la_misma_persona_con_otra_grafia_es_la_misma_obra(self):
+        # 29/12: con «Drácula» de «Bram Stoker» publicado, el de «Bram Stocker» no se podía corregir y seguía aparte.
+        libros = [libro('isbn-a', '9791399090185', titulo='Drácula', autores=('Bram Stocker',), precios=3),
+                  libro('isbn-b', '9788408326816', titulo='Drácula', autores=('Bram Stoker',))]
+        self.assertEqual(q.repair_reunir_ediciones(libros, ROOT, 'x'), 1)
+        self.assertEqual([b['estado'] for b in libros], ['borrador', 'publicado'])
+
     def test_la_copia_apartada_del_mismo_libro_no_cuenta_como_otra_edicion(self):
         # apply() pasa catálogo + apartados: el mismo id dos veces es un libro, no dos ediciones.
         libros = [libro('isbn-a', '9788400000001'), libro('isbn-a', '9788400000001')]
