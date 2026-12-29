@@ -39,6 +39,7 @@ import datetime as dt
 import importlib.util
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -48,6 +49,9 @@ ETIQUETA = 'ready-to-merge'
 EXCLUIDA = 'no-fusionar'  # veto manual: gana siempre sobre ready-to-merge y sobre el auto-merge en sombra
 ESPERADO = ROOT / 'config' / 'ruleset-esperado.json'
 PREFIJO_NOCTURNA = 'automation/reading-catalogue-'
+# La PR de la propia carga lleva la fecha tras el prefijo; `-textos-`, `-resenas-` y `-amazon-` son otras tandas que
+# tocan los mismos datos y sí esperan (la #3401, de textos, entró en plena carga y dejó la #3403 en conflicto).
+RAMA_DE_LA_CARGA = re.compile(PREFIJO_NOCTURNA + '[0-9]{4}-[0-9]{2}-[0-9]{2}-')
 PAUSADA = 'espera-carga'
 CARGA = 'reading-catalogue-sync.yml'
 # Lo que una carga reescribe y versiona: dos ramas que lo tocan acaban en conflicto.
@@ -263,22 +267,40 @@ def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool, ahora:
     return acciones
 
 
+def choque_con_carga(pr: dict, ficheros) -> str | None:
+    """Por qué esta PR no puede entrar con una carga en marcha, o None. Única regla para las tres vías de fusión
+    (auto-merge, adopción de huérfanas y etiqueta). `ficheros()` = rutas, solo si hacen falta; None = no se sabe, y
+    entonces choca (perder una carga cuesta tres horas; esperar, nada)."""
+    if RAMA_DE_LA_CARGA.match(pr.get('headRefName') or ''):
+        return None
+    rutas = ficheros()
+    choca = next((r for r in rutas if r.startswith(DATOS_CARGA)), None) if rutas is not None else 'ficheros sin leer'
+    return f'carga en curso y toca sus datos ({choca})' if choca else None
+
+
+def frenar_por_carga(acciones: list[dict], prs: list[dict], cargando: bool, ficheros) -> list[dict]:
+    """`fusionar` y `adoptar` pasan a `esperar` si la PR choca con la carga en marcha. `ficheros(n)` = sus rutas."""
+    if not cargando:
+        return acciones
+    por_numero = {p['number']: p for p in prs}
+    salida = []
+    for a in acciones:
+        motivo = a['accion'] in ('fusionar', 'adoptar') and choque_con_carga(
+            por_numero[a['pr']], lambda n=a['pr']: ficheros(n))
+        salida.append({**a, 'accion': 'esperar', 'motivo': motivo} if motivo else a)
+    return salida
+
+
 def decidir_pausa(pr: dict, cargando: bool, ficheros) -> dict | None:
-    """'pausar', 'reanudar' o None. `ficheros()`: rutas de la PR, solo se piden si hacen falta; None = no se sabe, y
-    entonces se pausa (perder una carga cuesta tres horas; esperar, nada)."""
+    """'pausar', 'reanudar' o None. `ficheros()`: rutas de la PR (ver choque_con_carga)."""
     etiquetas = {l.get('name') for l in pr.get('labels') or []}
     n, sha = pr['number'], pr.get('headRefOid')
     if not cargando:
         if PAUSADA in etiquetas and EXCLUIDA not in etiquetas:
             return {'accion': 'reanudar', 'pr': n, 'sha': sha, 'motivo': 'la carga acabó: vuelve su auto-merge'}
         return None
-    if not pr.get('autoMergeRequest') or (pr.get('headRefName') or '').startswith(PREFIJO_NOCTURNA):
-        return None
-    rutas = ficheros()
-    choca = next((r for r in rutas if r.startswith(DATOS_CARGA)), None) if rutas is not None else 'ficheros sin leer'
-    if not choca:
-        return None
-    return {'accion': 'pausar', 'pr': n, 'sha': sha, 'motivo': f'carga en curso y toca sus datos ({choca})'}
+    motivo = choque_con_carga(pr, ficheros) if pr.get('autoMergeRequest') else None
+    return {'accion': 'pausar', 'pr': n, 'sha': sha, 'motivo': motivo} if motivo else None
 
 
 # ---------------------------------------------------------------- GitHub
@@ -313,8 +335,7 @@ def leer_ficheros(n: int) -> list[str] | None:
     return r.stdout.splitlines() if r.returncode == 0 else None
 
 
-def acciones_pausa(prs: list[dict]) -> list[dict]:
-    cargando = hay_carga()
+def acciones_pausa(prs: list[dict], cargando: bool) -> list[dict]:
     return [a for p in prs if (a := decidir_pausa(p, cargando, lambda n=p['number']: leer_ficheros(n)))]
 
 
@@ -418,11 +439,13 @@ def main() -> int:
         prs, ruleset = leer_prs(), leer_ruleset()
         acciones = decidir(prs, ruleset, leer_esperado(), sombra)
         if acciones[0]['accion'] != 'detenido':
-            pausas = acciones_pausa(prs)
+            cargando = hay_carga()
+            pausas = acciones_pausa(prs, cargando)
             tocadas = {a['pr'] for a in pausas} | {p['number'] for p in prs if PAUSADA in {
                 l.get('name') for l in p.get('labels') or []}}  # una pausada no es huérfana
             acciones += pausas + acciones_huerfanas([p for p in prs if p['number'] not in tocadas], ruleset['checks'],
                                                     dt.datetime.now(dt.timezone.utc))
+            acciones = frenar_por_carga(acciones, prs, cargando, leer_ficheros)
     except (RuntimeError, ValueError, KeyError) as err:  # la API falló: nunca se decide con datos a medias
         acciones = [{'accion': 'error', 'motivo': str(err)[:300]}]
     ahora = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')

@@ -1,0 +1,10 @@
+{
+  "id": "textos-esperan-carga",
+  "clase": "integración",
+  "invariante": "Con una carga de libros en marcha, el controlador no fusiona, adopta ni deja con auto-merge ninguna PR que toque sus datos, sea cual sea la vía; solo se libra la PR de la propia carga, reconocida por la fecha de su rama y no por el prefijo que comparte con las tandas de textos.",
+  "control": [
+    "scripts/merge_controller.py",
+    "tests/test_merge_controller.py"
+  ],
+  "estado": "automatica"
+}

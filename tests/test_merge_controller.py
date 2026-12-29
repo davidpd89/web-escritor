@@ -438,3 +438,43 @@ def test_pausar_etiqueta_antes_de_quitar_el_auto_merge(monkeypatch):
     monkeypatch.setattr(mc.cola, 'gh', gh)
     assert mc.ejecutar({'accion': 'pausar', 'pr': 7, 'sha': 'abc'}).startswith('falló')
     assert not any('--disable-auto' in a for a in llamadas)
+
+
+TEXTOS = 'automation/reading-catalogue-textos-2026-12-29-025618'
+DATOS = ('data/reading-texts/00.json',)
+
+
+def test_las_tandas_de_textos_no_pasan_por_carga():
+    # La #3401 entró en plena carga y dejó la #3403 en conflicto: comparte el prefijo, no es la carga.
+    assert pausa(True, DATOS, autoMergeRequest=AUTO, headRefName=TEXTOS) == 'pausar'
+
+
+def frena(accion, cargando=True, ficheros=DATOS, rama=TEXTOS):
+    p = pr(1, headRefName=rama)
+    a = {'accion': accion, 'pr': 1, 'sha': 'sha1', 'motivo': 'en verde'}
+    return mc.frenar_por_carga([a], [p], cargando, lambda n: ficheros)[0]['accion']
+
+
+def test_con_carga_ni_se_adopta_ni_se_fusiona_lo_que_toca_sus_datos():
+    for accion in ('adoptar', 'fusionar'):
+        assert frena(accion) == 'esperar'
+        assert frena(accion, ficheros=None) == 'esperar'
+        assert frena(accion, cargando=False) == accion
+        assert frena(accion, ficheros=('scripts/a.py',)) == accion
+        assert frena(accion, rama='automation/reading-catalogue-2026-12-29-1') == accion
+    assert frena('regenerar') == 'regenerar'
+
+
+def test_main_frena_la_adopcion_con_una_carga_en_marcha(monkeypatch, capsys):
+    p = huerfana()
+    monkeypatch.setattr(mc, 'leer_prs', lambda: [p])
+    monkeypatch.setattr(mc, 'leer_ruleset', lambda: {'checks': REQ, 'strict': False})
+    monkeypatch.setattr(mc, 'leer_esperado', lambda: {'checks': REQ, 'strict': False})
+    monkeypatch.setattr(mc, 'hay_carga', lambda: True)
+    monkeypatch.setattr(mc, 'leer_ficheros', lambda n: list(DATOS))
+    monkeypatch.setattr(mc, 'acciones_huerfanas', lambda prs, *a: [
+        {'accion': 'adoptar', 'pr': x['number'], 'sha': 'sha1', 'motivo': 'huérfana en verde'} for x in prs])
+    monkeypatch.setattr(mc.sys, 'argv', ['merge_controller.py'])
+    mc.main()
+    salida = capsys.readouterr().out
+    assert 'carga en curso' in salida and '"adoptar"' not in salida
