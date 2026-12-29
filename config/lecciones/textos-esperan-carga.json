@@ -1,0 +1,12 @@
+{
+  "id": "textos-esperan-carga",
+  "clase": "integración",
+  "invariante": "Con una carga de libros en marcha, ni el controlador ni el publicador de lectura fusionan una PR que toque sus datos: el controlador no la adopta ni le deja auto-merge, y el publicador espera a que la carga acabe o deja la PR abierta; solo se libra la PR de la propia carga, reconocida por la fecha de su rama y no por el prefijo que comparte con las tandas de textos.",
+  "control": [
+    "scripts/merge_controller.py",
+    "tests/test_merge_controller.py",
+    "scripts/publish-reading-refresh.py",
+    "tests/test_publicar_limite_job.py"
+  ],
+  "estado": "automatica"
+}

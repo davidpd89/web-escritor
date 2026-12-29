@@ -27,7 +27,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_cover_store as store  # noqa: E402
 
-AVISO_KB = 800 * 1024   # quedan ~100 MB (~4.000 portadas a ~24 KB): tiempo de abrir otro
+AVISO_KB = 800 * 1024   # quedan ~100 MB (~1.900 portadas a ~53 KB, medido el 29/12): tiempo de abrir otro
 LLENO_KB = 900 * 1024   # Pages publica hasta 1 GB por sitio; por encima no se escribe más ahí
 LOCAL = 'assets/reading-covers'
 OWNER = 'davidpd89'
@@ -150,7 +150,7 @@ def nuevo(n: int, *, repo: str = f'{OWNER}/web-escritor', run=subprocess.run) ->
     return f'https://{OWNER}.github.io/{name}'
 
 
-PREPARAR_KB = 700 * 1024  # `auto` abre el siguiente aquí: ~8 noches de margen antes del aviso de la carga
+PREPARAR_KB = 700 * 1024  # `auto` abre el siguiente aquí: queda sitio para una carga entera (4.000 altas = ~210 MB)
 
 
 def numero(name: str) -> int:
@@ -160,11 +160,11 @@ def numero(name: str) -> int:
 
 
 def auto(*, repo: str = f'{OWNER}/web-escritor', run=subprocess.run, umbral: int = PREPARAR_KB) -> str:
-    """Lo ejecuta una tarea diaria con el gh del dueño (una App no puede crear repos en una cuenta personal).
+    """Lo ejecuta una tarea cada 2 horas con el gh del dueño (una App no puede crear repos en una cuenta personal).
     Si el almacén activo pasa del umbral, abre el siguiente; si no, no toca nada. Devuelve qué hizo."""
     out = lambda *a: run(['gh', *a], check=True, text=True, capture_output=True).stdout.strip()
     # Lista estructurada, no el texto del error (Codex #1634): una lista leída sin la variable es «el primero»;
-    # una consulta fallida (red, 5xx, permisos) lanza y no toca la configuración hasta el día siguiente.
+    # una consulta fallida (red, 5xx, permisos) lanza y no toca la configuración hasta la pasada siguiente.
     variables = json.loads(out('variable', 'list', '--repo', repo, '--json', 'name,value') or '[]')
     active = next((v.get('value') for v in variables if v.get('name') == 'READING_COVERS_STORE_REPO'), '') or 'web-escritor-portadas'
     kb = out('api', f'repos/{OWNER}/{active}', '-q', '.size')

@@ -170,7 +170,7 @@
     // directorio antiguo (/editoriales/) sigue marcándolo.
     const familyAliases = {
       '/recomendaciones/editoriales/': ['/editoriales/'],
-      '/recomendaciones/autores/': ['traductores', 'ilustradores', 'narradores', 'actores', 'directores', 'musicos'].map((x) => `/recomendaciones/${x}/`)
+      '/recomendaciones/autores/': ['traductores', 'ilustradores', 'narradores', 'actores', 'directores', 'musicos', 'premios'].map((x) => `/recomendaciones/${x}/`)
     };
     const scored = context.links.map(([href, label]) => {
       const linkPath = normalise(href);

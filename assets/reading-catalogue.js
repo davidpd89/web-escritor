@@ -1512,7 +1512,7 @@ const readingOffers = (() => {
       let finder = group.querySelector('[data-facet-search]');
       if (!finder && own.length > FACET_SEARCH_FROM) {
         finder = document.createElement('input'); finder.type = 'search'; finder.className = 'catalogue-facet__search'; finder.dataset.facetSearch = '';
-        const name = group.querySelector('summary').firstChild.textContent.trim();
+        const name = k === 'idioma' ? 'Idioma' : group.querySelector('summary').firstChild.textContent.trim();
         finder.placeholder = 'Buscar en ' + name.toLocaleLowerCase('es') + '…'; finder.setAttribute('aria-label', 'Buscar opciones de ' + name.toLocaleLowerCase('es'));
         finder.addEventListener('input', () => renderFacets(values()));
         finder.addEventListener('keydown', e => { if (e.key === 'Enter') e.preventDefault(); });

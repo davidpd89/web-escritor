@@ -68,6 +68,15 @@ class AuthorVariantsTest(unittest.TestCase):
                                    "Darío Rubén": "Rubén Darío"})
         again = [[mapping.get(n, n) for n in s] for s in sigs]
         self.assertEqual(unify_spellings(again, records=["Banfi Cristina", "Darío Rubén"]), {})
+
+    def test_la_ficha_con_wikidata_decide_el_orden(self):
+        """Carga 52389319657 (29/12): «William James» pasaba a «James William» porque «James» abre más firmas."""
+        others = [[f"James Apellido{chr(65 + i)}"] for i in range(9)]
+        sigs = others + [["William James"], ["James William"]]
+        fichas = ["William James", "James William"]
+        self.assertEqual(unify_spellings(sigs, records=fichas), {"William James": "James William"})
+        self.assertEqual(unify_spellings(sigs, records=fichas, known=["William James"]),
+                         {"James William": "William James"})
         # Una ficha escrita a mano manda; un cambio de orden que no es rotación, nombres repetidos y entidades no se tocan.
         self.assertEqual(unify_spellings(others + [["Banfi Cristina"], ["Cristina Banfi"]], pinned=["Banfi Cristina"]),
                          {"Cristina Banfi": "Banfi Cristina"})

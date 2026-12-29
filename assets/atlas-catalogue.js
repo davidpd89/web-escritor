@@ -19,6 +19,7 @@
   var toggleCount = root.querySelector('[data-catalogue-refine-count]');
   var PAGE = 24;
   var limit = PAGE;
+  var leida = '';
   if (!form || !cards.length) return;
   var fieldset = form.querySelector('fieldset');
   var search = root.querySelector('[data-filter="q"]');
@@ -61,7 +62,8 @@
       return state[key].some(function (v) { return values.indexOf(v) !== -1; });
     });
   }
-  function apply() {
+  // paso: 'push' = una elección (atrás la deshace), 'no' = viene del historial; si falta, se corrige la dirección actual.
+  function apply(paso) {
     var state = selected();
     var query = norm(search ? search.value.trim() : '');
     var shown = 0;
@@ -101,23 +103,28 @@
     if (empty) empty.hidden = shown !== 0;
     var dirty = Boolean(query) || KEYS.some(function (key) { return state[key].length; });
     if (reset) reset.disabled = !dirty;
-    writeUrl(state, search ? search.value.trim() : '');
+    if (paso !== 'no') writeUrl(state, search ? search.value.trim() : '', paso);
+    leida = location.search;
   }
-  function writeUrl(state, q) {
+  function writeUrl(state, q, paso) {
     try {
       var params = new URLSearchParams();
       if (q) params.set('q', q);
       if (sort && sort.value && sort.value !== sort.options[0].value) params.set('orden', sort.value);
       KEYS.forEach(function (key) { state[key].forEach(function (v) { params.append(key, v); }); });
       var qs = params.toString();
-      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+      var url = location.pathname + (qs ? '?' + qs : '') + location.hash;
+      if (url === location.pathname + location.search + location.hash) return;
+      history[paso === 'push' ? 'pushState' : 'replaceState'](null, '', url);
     } catch (e) { /* sin historial: los filtros siguen funcionando */ }
   }
   function readUrl() {
     try {
       var params = new URLSearchParams(location.search);
-      if (search && params.get('q')) search.value = params.get('q').slice(0, 200);
-      if (sort && params.get('orden')) {
+      if (search) search.value = (params.get('q') || '').slice(0, 200);
+      Array.prototype.forEach.call(form.querySelectorAll('input[data-facet]'), function (i) { i.checked = false; });
+      if (sort) {
+        sort.selectedIndex = 0;
         var wanted = params.get('orden');
         if (Array.prototype.some.call(sort.options, function (o) { return o.value === wanted; })) sort.value = wanted;
       }
@@ -130,12 +137,24 @@
     } catch (e) { /* URL ilegible: se ignora */ }
   }
 
-  function filtered() { limit = PAGE; apply(); }
+  // Marcar una casilla o cambiar el orden es un paso del historial; teclear en el buscador, no.
+  function filtered(event) {
+    var el = event && event.target;
+    limit = PAGE;
+    apply(el && (el === sort || el === form || el.type === 'checkbox') ? 'push' : '');
+  }
+  window.addEventListener('popstate', function () {
+    if (location.search === leida) return;
+    limit = PAGE;
+    readUrl();
+    order();
+    apply('no');
+  });
   form.addEventListener('input', filtered);
   form.addEventListener('change', filtered);
   // El buscador del panel común vive fuera del <form> (atributo form=): sus eventos no llegan al formulario.
   if (search && !form.contains(search)) search.addEventListener('input', filtered);
-  if (sort) sort.addEventListener('change', function () { order(); filtered(); });
+  if (sort) sort.addEventListener('change', function (event) { order(); filtered(event); });
   // Al revelar una tanda, el foco pasa al enlace de la primera entrada nueva.
   function showMore() {
     var before = cards.filter(function (card) { return !card.hidden; });
@@ -149,10 +168,10 @@
   }
   if (more) more.addEventListener('click', showMore);
   form.addEventListener('submit', function (event) { event.preventDefault(); filtered(); closePanel(); });
-  form.addEventListener('reset', function () {
+  form.addEventListener('reset', function (event) {
     window.setTimeout(function () {
       if (search && !form.contains(search)) search.value = '';
-      filtered();
+      filtered(event);
       var active = document.activeElement;
       if (search && (!active || active === document.body || active === reset)) search.focus();
     }, 0);

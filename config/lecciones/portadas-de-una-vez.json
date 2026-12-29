@@ -1,0 +1,10 @@
+{
+  "id": "portadas-de-una-vez",
+  "clase": "Un índice grande se reescribe entero por cada elemento de un bucle, y la carga tarda más cuanto más crece el catálogo hasta quedarse sin tiempo de publicar",
+  "invariante": "Todo bucle que guarda portadas abre `reading_cover_store.lote(root)`: el manifiesto se lee y se escribe una vez por pasada, también si falla a medias (29/12: 4.242 libros a 1,6 s cada uno, la carga acabó en verde sin publicar)",
+  "control": [
+    "scripts/reading_cover_store.py",
+    "tests/test_reading_cover_store.py"
+  ],
+  "estado": "automatica"
+}

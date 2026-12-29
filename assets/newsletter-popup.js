@@ -249,10 +249,18 @@
     return Boolean(active.closest(CATALOGUE_CONTROLS));
   }
 
+  // La guía baja la página ella sola hasta el pie: ese desplazamiento no es de quien lee, y en esa visita no abre el aviso.
+  let usedGuide = false;
+  function guideIsOpen() {
+    return document.documentElement.hasAttribute("data-guia-abierta");
+  }
+
   function showPopup() {
     if (shown || dialog?.open) return false;
     // No apilar un segundo modal sobre Explorar, compra u otro <dialog> nativo.
     if (document.querySelector("dialog[open]")) return false;
+    // Ni sobre la guía de la página: entre las dos no quedaba ningún botón que respondiera (29/12).
+    if (guideIsOpen()) return false;
 
     // No robar el foco a quien está escribiendo o usando filtros, buscador o paginación (el modal salía al llegar al
     // final del listado y se llevaba el teclado). Los triggers siguen armados: volverá a intentarlo en el siguiente scroll.
@@ -282,7 +290,8 @@
   }
 
   function onScroll() {
-    if (usedCatalogue) return;
+    if (guideIsOpen()) usedGuide = true;
+    if (usedCatalogue || usedGuide) return;
     const ratio = window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
     if (ratio >= 0.7 && showPopup()) window.removeEventListener("scroll", onScroll);
   }

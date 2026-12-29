@@ -23,6 +23,7 @@ import os
 import re
 import subprocess
 import sys
+from contextlib import contextmanager
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -42,7 +43,10 @@ IMG_SRC = re.compile(r"(img-src[^;\"]*?)(?=;|\"|$)")
 _LEIDOS: dict = {}  # ruta del manifiesto -> (firma del fichero, manifiesto validado, nombres)
 
 
-def _leer(root: Path = ROOT) -> tuple[dict, frozenset]:
+_LOTES: dict = {}  # ruta del manifiesto -> {data, nombres, cambiado} mientras hay un `lote` abierto
+
+
+def _leer(root: Path = ROOT) -> tuple[dict, frozenset | set]:
     """Manifiesto validado y sus nombres, leído una vez por versión del fichero (ruta, mtime_ns, tamaño, inodo).
 
     La validación del catálogo lo consulta una vez por libro y la cuarentena repite la validación por cada libro que
@@ -50,6 +54,9 @@ def _leer(root: Path = ROOT) -> tuple[dict, frozenset]:
     la revisión GPT, 25/11). Cualquier escritura cambia la firma y se vuelve a leer. Solo para consultas: quien vaya a
     cambiarlo usa load(), que devuelve una copia."""
     path = root / MANIFEST
+    abierto = _LOTES.get(str(path))
+    if abierto:
+        return abierto['data'], abierto['nombres']
     try:
         st = path.stat()
     except OSError:
@@ -61,6 +68,28 @@ def _leer(root: Path = ROOT) -> tuple[dict, frozenset]:
     data = _validar(json.loads(path.read_text(encoding='utf-8')))
     _LEIDOS[clave] = (firma, data, frozenset(data['archivos']))
     return data, _LEIDOS[clave][2]
+
+
+@contextmanager
+def lote(root: Path = ROOT):
+    """Agrupa muchas portadas en una sola escritura del manifiesto, al salir (también si algo falla dentro).
+
+    Cada `put` suelto relee, ordena, valida y reescribe el manifiesto entero. Con 90.000 portadas (17 MB) eso eran
+    ~1,7 s por libro nuevo: 4.242 altas tardaron 7.452 s y la carga se quedó sin tiempo para montar la web (29/12).
+    Dentro del lote las consultas (`is_stored`, `names`, `load`…) ya ven lo dado de alta. Se puede anidar: escribe el
+    de fuera. Todo bucle que llame a `put` va dentro de uno."""
+    clave = str(root / MANIFEST)
+    if clave in _LOTES:
+        yield
+        return
+    data = load(root)
+    abierto = _LOTES[clave] = {'data': data, 'nombres': set(data['archivos']), 'cambiado': False}
+    try:
+        yield
+    finally:
+        del _LOTES[clave]
+        if abierto['cambiado']:
+            write_manifest(root, abierto['data'])
 
 
 def _vacio() -> dict:
@@ -310,12 +339,13 @@ def local_file(path: str, root: Path = ROOT) -> Path | None:
 
 
 def register(root: Path, name: str, sha256: str) -> None:
-    path = root / MANIFEST
-    data = load(root)
+    abierto = _LOTES.get(str(root / MANIFEST))
+    data = abierto['data'] if abierto else load(root)
     if data['sha256'].get(name) == sha256:
         return
+    nuevo = name not in _leer(root)[1]
     active = active_url(root)
-    if name not in data['archivos'] and active and active != data['base_url']:
+    if nuevo and active and active != data['base_url']:
         if not data['base_url']:
             data['base_url'] = active
         else:
@@ -324,14 +354,23 @@ def register(root: Path, name: str, sha256: str) -> None:
             data['almacen'][name] = data['almacenes'].index(active) + 1
     elif not data['base_url']:
         data['base_url'] = active
-    data['archivos'] = sorted({*data['archivos'], name})
+    if nuevo:
+        data['archivos'].append(name)
     data['sha256'][name] = sha256
-    write_manifest(root, data)
+    if abierto:
+        abierto['nombres'].add(name)
+        abierto['cambiado'] = True
+    else:
+        write_manifest(root, data)
 
 
 def write_manifest(root: Path, data: dict) -> None:
     """Escribe el manifiesto validado; los campos de varios almacenes solo aparecen cuando hay más de uno."""
     data = _validar(data)
+    abierto = _LOTES.get(str(root / MANIFEST))
+    if abierto:
+        abierto.update(data=data, nombres=set(data['archivos']), cambiado=True)
+        return
     if not data['almacenes']:
         data.pop('almacenes'), data.pop('almacen')
     path = root / MANIFEST
@@ -342,7 +381,7 @@ def write_manifest(root: Path, data: dict) -> None:
 def goes_to_store(root: Path, path: str) -> bool:
     """¿`put` escribiría esta ruta en el almacén? Sí con el almacén activo si la portada es nueva o ya está allí."""
     name = _name(path)
-    return bool(store_dir() and name and (name in names(root) or not (root / path.lstrip('/')).exists()))
+    return bool(store_dir() and name and (name in _leer(root)[1] or not (root / path.lstrip('/')).exists()))
 
 
 def put(root: Path, path: str, content: bytes) -> Path:
@@ -359,7 +398,7 @@ def put(root: Path, path: str, content: bytes) -> Path:
     target = root / path.lstrip('/')
     directory, name = store_dir(), _name(path) or ''  # '' = ruta que no es del almacén (siempre texto, nunca None)
     value = digest(content)
-    known = load(root)['sha256'].get(name) if name else None
+    known = _leer(root)[0]['sha256'].get(name) if name else None
     if name and known and known != value:
         # Con o sin copia local del almacén (1/12: el almacén no abrió, la carga escribió en el repo otra portada para
         # un nombre ya registrado y la validación paró las 900 altas por un solo libro, isbn-9788410423084).

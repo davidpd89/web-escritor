@@ -320,16 +320,29 @@
   };
   if (typeof corte.addEventListener === 'function') corte.addEventListener('change', alCruzarCorte);
 
+  // Guía y ventana modal nunca a la vez: Driver.js quita los clics a todo lo que no es su globo y un <dialog> modal
+  // deja inerte el globo, así que no respondía ningún botón y en el móvil no hay Escape (29/12). La marca avisa a las
+  // ventanas que se abren solas (newsletter-popup.js); si aun así se abre una, la guía se quita sola.
+  const hayModal = () => Boolean(document.querySelector('dialog:modal'));
+  const vigiaModal = new MutationObserver(() => { if (activa && hayModal()) activa.destroy(); });
+  const marcarAbierta = (abierta) => {
+    document.documentElement.toggleAttribute('data-guia-abierta', abierta);
+    if (abierta) vigiaModal.observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['open'] });
+    else vigiaModal.disconnect();
+  };
+
   async function empezar() {
-    if (activa || abriendo || pasosVisibles().length < 2) return;
+    if (activa || abriendo || hayModal() || pasosVisibles().length < 2) return;
     // El foco se toma antes de quitar el aviso: si estaba en él, se perdería al quitarlo.
     const foco = document.activeElement;
     cerrarAviso();
     abriendo = true;
+    marcarAbierta(true);
     try {
       await abrir(foco instanceof HTMLElement && foco.isConnected ? foco : null);
     } finally {
       abriendo = false;
+      if (!activa) marcarAbierta(false);
     }
   }
 
@@ -344,7 +357,7 @@
     }
     // Los pasos se resuelven ahora, no antes de la descarga: la pantalla puede haber cruzado el corte.
     const pasos = pasosVisibles();
-    if (pasos.length < 2) return;
+    if (pasos.length < 2 || hayModal()) return;
     const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let completa = false;
     cierrePorCorte = false;
@@ -380,12 +393,13 @@
       },
       onDestroyed: () => {
         activa = null;
+        marcarAbierta(false);
         if (leer().todo === 'no') boton?.remove();
         else if (completa && !cierrePorCorte) guardar({ [zona.id]: 'visto' });
         else aplazarEnSesion();
         // main no siempre es enfocable: si el foco anterior ya no está, vuelve al botón de la guía.
         const destino = previo && previo.isConnected && visible(previo) ? previo : boton;
-        destino?.focus?.({ preventScroll: true });
+        if (!hayModal()) destino?.focus?.({ preventScroll: true }); // con una ventana modal abierta el foco es suyo
       },
     });
     try {
@@ -398,7 +412,7 @@
   }
 
   // Se comprueba antes y después de esperar el CSS: en ese rato pueden abrir la guía o cambiar la pantalla.
-  const puedeOfrecer = () => !aviso && !activa && !abriendo && !noOfrecer() && pasosVisibles().length >= 2;
+  const puedeOfrecer = () => !aviso && !activa && !abriendo && !hayModal() && !noOfrecer() && pasosVisibles().length >= 2;
   // Nunca aparece mientras se usa la página: salía bajo el cursor entre pointerdown y pointerup y el clic de una
   // casilla de filtros acababa en <body> (la casilla no se marcaba, 20/12). Espera a 2,5 s sin tocar ni desplazar.
   let ultimoUso = 0;

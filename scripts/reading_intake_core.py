@@ -463,11 +463,12 @@ def _spelling_rank(name: str, books: int, has_record: bool, pinned: bool = False
     return (not pinned, -books, not has_record, shouted, -accents, capital_particles, camel, initials, -marks, name)
 
 
-def unify_spellings(signatures, records=(), pinned=()) -> dict:
+def unify_spellings(signatures, records=(), pinned=(), known=()) -> dict:
     """Firma → grafía única para las firmas que solo difieren en tildes, mayúsculas, guiones, puntos o espacios
     («Andres Guinaldo»/«Andrés Guinaldo», «Santa Teresa De Jesus»/«Santa Teresa de Jesús»). La clave es la de
     `split_authors` (`_fold`). `signatures` es una lista de listas de autores (una por libro) y `records` los nombres
-    de ficha (`pinned`: las de fichas escritas a mano, que mandan). Gana la grafía con más libros, luego la que ya tiene ficha, la más acentuada y la mejor escrita; así
+    de ficha (`pinned`: las de fichas escritas a mano, que mandan; `known`: las identificadas en Wikidata, que deciden
+    qué va delante, nombre o apellido). Gana la grafía con más libros, luego la que ya tiene ficha, la más acentuada y la mejor escrita; así
     las variantes de 1 libro dejan de quedar sin ficha (la ficha pide 2) y no hay dos fichas de la misma persona.
     Devuelve solo las firmas que cambian. Idempotente."""
     counts: dict[str, int] = {}
@@ -484,7 +485,7 @@ def unify_spellings(signatures, records=(), pinned=()) -> dict:
         if len(names) > 1:
             best = min(names, key=lambda n: _spelling_rank(n, counts.get(n, 0), n in recorded, n in pinned))
             mapping.update({n: best for n in names if n != best and n in counts})
-    _unify_rotations(mapping, counts, recorded, set(pinned))
+    _unify_rotations(mapping, counts, recorded, set(pinned), set(known))
     _unify_entities(mapping, counts, recorded, set(pinned))
     return mapping
 
@@ -552,9 +553,10 @@ def rotation_key(name) -> str:
     return min(" ".join(words[i:] + words[:i]) for i in range(len(words)))
 
 
-def _unify_rotations(mapping: dict, counts: dict, recorded: set, pinned: set) -> None:
+def _unify_rotations(mapping: dict, counts: dict, recorded: set, pinned: set, known: set = frozenset()) -> None:
     """Completa `mapping` con las grafías que son rotación de otra (`rotation_key`). Decide el orden: manda la ficha
-    escrita a mano; si no, la que empieza por un nombre de pila según el propio catálogo (cuántas firmas empiezan y
+    escrita a mano; después la identificada en Wikidata («William James», el filósofo, no pasa a «James William» porque
+    «James» abra más firmas); si no, la que empieza por un nombre de pila según el propio catálogo (cuántas firmas empiezan y
     cuántas acaban por esa palabra: «Cristina» abre 120 firmas, «Banfi» una); en empate, `_spelling_rank`."""
     names = counts.keys() | recorded
     first: dict[str, int] = {}
@@ -585,7 +587,7 @@ def _unify_rotations(mapping: dict, counts: dict, recorded: set, pinned: set) ->
     for group in groups.values():
         if len({_fold(n) for n in group}) < 2:
             continue
-        best = min(group, key=lambda n: (n not in pinned, -given_first(n),
+        best = min(group, key=lambda n: (n not in pinned, n not in known, -given_first(n),
                                          *_spelling_rank(n, books.get(n, 0), n in recorded, n in pinned)))
         losers = {n for n in group if _fold(n) != _fold(best)}
         mapping.update({n: best for n in counts if n != best and (n in losers or mapping.get(n) in losers)})

@@ -54,3 +54,10 @@ def test_fuente_publica_ausente_es_error(tmp_path):
     r = correr(tmp_path, {'a.html': articulo('2026-06-10', '2026-06-11')}, ['a.html', 'recomendaciones/x.html'])
     assert r.returncode == 1 and '1 public HTML source(s) missing' in r.stdout, r.stdout
     assert 'recomendaciones/x.html' in r.stdout
+
+
+def test_el_catalogo_no_declara_paginas_de_perfil():
+    """ProfilePage es para personas del propio sitio y exige hora: con solo fecha, las 2.778 páginas de actores, traductores…
+    dejaron main en rojo (28/12). Las del catálogo son CollectionPage, como las de autor."""
+    constructor = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+    assert 'ProfilePage' not in constructor

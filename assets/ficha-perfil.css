@@ -66,8 +66,10 @@ html.v1 .bk-perfil .bk-fila .catalogue-grid:focus-visible{outline:2px solid var(
 
 /* Sello: autores con más libros y géneros que publica, con su recuento. */
 html.v1 .bk-perfil .bk-ranking{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(15rem,100%),1fr));gap:.25rem 1.5rem;font:400 .92rem/1.5 var(--font-ui);}
-html.v1 .bk-perfil .bk-ranking li{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;min-height:32px;border-bottom:1px solid var(--bk-linea);}
+html.v1 .bk-perfil .bk-ranking li{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;align-content:flex-start;gap:0 .6rem;min-height:32px;border-bottom:1px solid var(--bk-linea);}
 html.v1 .bk-perfil :is(.bk-ranking,.catalogue-tags) small{flex:none;margin-left:.35rem;color:var(--bk-gris);font-size:.78rem;font-weight:400;}
+/* Lo que no cabe al lado baja de línea; antes el título se partía palabra por palabra («El / alcalde / de / Zalamea»). */
+html.v1 .bk-perfil .bk-ranking li>small{flex:0 1 auto;margin-left:0;}
 html.v1 .bk-perfil .bk-bloque>p+h3{margin-top:1.2rem;}
 
 /* Páginas 2 y siguientes: solo el título y la vuelta a la ficha. */

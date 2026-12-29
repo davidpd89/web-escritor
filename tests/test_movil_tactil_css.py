@@ -25,3 +25,19 @@ def test_record_remove_no_pierde_su_min_width_contra_la_regla_de_los_hijos_de_re
     heredado = css('objeto-heredado.css')
     assert re.search(r'html\.v1 \.record-row>\.record-remove\{[^}]*min-width:2\.75rem', heredado)
     assert not re.search(r'(^|\n)html\.v1 \.record-remove\{[^}]*min-width', heredado)
+
+
+# Cajas que tapan la página (modales, desplegables y el chat flotante): ahí sí se quiere retener la rueda.
+SOBRE_LA_PAGINA = ('dialog:modal', '.catalogue-refine', '.section-context__panel', '.assistant-embed')
+
+
+def test_ninguna_caja_de_la_pagina_retiene_la_rueda():
+    """`overscroll-behavior: contain` en vertical retiene la rueda aunque la caja no tenga nada que desplazar: con el
+    ratón encima, la página no baja (/asistente/, 29/12). Los carruseles usan la variante horizontal."""
+    malos = []
+    for hoja in sorted((ROOT / 'assets').glob('*.css')):
+        texto = re.sub(r'/\*.*?\*/', '', hoja.read_text(encoding='utf-8'), flags=re.S)
+        for regla, cuerpo in re.findall(r'([^{}]+)\{([^{}]*)\}', texto):
+            if re.search(r'overscroll-behavior(-y|-block)?:\s*(contain|none)', cuerpo) and not any(s in regla for s in SOBRE_LA_PAGINA):
+                malos.append(f'{hoja.name}: {regla.strip()}')
+    assert not malos, malos

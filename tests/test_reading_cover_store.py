@@ -3,6 +3,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -386,6 +387,65 @@ class VariosAlmacenesTest(unittest.TestCase):
         store.register(self.root, 'c.webp', store.digest(b'c'))
         raw = json.loads((self.root / store.MANIFEST).read_text(encoding='utf-8'))
         self.assertEqual(set(raw), {'base_url', 'archivos', 'sha256'})
+
+
+class LoteTest(unittest.TestCase):
+    """29/12: 4.242 altas reescribieron 8.484 veces un manifiesto de 17 MB (7.452 s) y la carga no llegó a montar la web."""
+
+    PORTADAS = [(f'/assets/reading-covers/isbn-978000000{n:04d}{mini}.webp', f'{n}{mini}'.encode())
+                for n in range(30) for mini in ('', '-320')]
+
+    def arbol(self, base):
+        d, root = tree(['base.webp'])
+        self.addCleanup(d.cleanup)
+        almacen = tempfile.TemporaryDirectory()
+        self.addCleanup(almacen.cleanup)
+        entorno = mock.patch.dict('os.environ', {store.STORE_DIR_ENV: almacen.name, store.STORE_URL_ENV: base})
+        entorno.start()
+        self.addCleanup(entorno.stop)
+        return root
+
+    def test_un_lote_escribe_una_vez_y_deja_lo_mismo_que_de_una_en_una(self):
+        for base in (BASE, BASE + '-2'):
+            with self.subTest(base=base):
+                suelto, junto = self.arbol(base), self.arbol(base)
+                for path, content in self.PORTADAS:
+                    store.put(suelto, path, content)
+                with mock.patch.object(Path, 'write_text', autospec=True, side_effect=Path.write_text) as escribe:
+                    with store.lote(junto):
+                        for path, content in self.PORTADAS:
+                            self.assertFalse(store.is_stored(path, junto))
+                            store.put(junto, path, content)
+                            self.assertTrue(store.is_stored(path, junto))
+                    self.assertEqual(escribe.call_count, 1)
+                self.assertEqual((suelto / store.MANIFEST).read_bytes(), (junto / store.MANIFEST).read_bytes())
+
+    def test_un_nombre_con_otros_bytes_sale_del_manifiesto_tambien_dentro_del_lote(self):
+        root = self.arbol(BASE)
+        path, content = self.PORTADAS[0]
+        with store.lote(root):
+            store.put(root, path, content)
+            store.put(root, path, b'otra')
+            self.assertFalse(store.is_stored(path, root))
+            store.put(root, self.PORTADAS[2][0], b'sigue')
+        self.assertEqual(store.names(root), {'base.webp', self.PORTADAS[2][0].rsplit('/', 1)[-1]})
+        self.assertEqual((root / path.lstrip('/')).read_bytes(), b'otra')
+
+    def test_si_algo_falla_dentro_lo_ya_guardado_queda_dado_de_alta(self):
+        root = self.arbol(BASE)
+        path, content = self.PORTADAS[0]
+        with self.assertRaises(RuntimeError), store.lote(root), store.lote(root):
+            store.put(root, path, content)
+            raise RuntimeError('corte')
+        self.assertTrue(store.is_stored(path, root))
+        self.assertEqual(store._LOTES, {})
+
+    def test_un_lote_sin_portadas_no_toca_el_manifiesto(self):
+        root = self.arbol(BASE)
+        antes = (root / store.MANIFEST).read_bytes()
+        with store.lote(root):
+            pass
+        self.assertEqual((root / store.MANIFEST).read_bytes(), antes)
 
 
 if __name__ == '__main__':

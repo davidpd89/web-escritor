@@ -268,6 +268,18 @@ class RecoveryTests(unittest.TestCase):
    self.assertEqual(result['luis']['biografia_breve'],'de main')
    self.assertEqual(json.loads((repo.work/wiki).read_text(encoding='utf-8')),{'ana':{'busqueda':2},'luis':{'fallida':True}})
    self.assertIn('https://ana.example',(repo.work/links).read_text(encoding='utf-8'))
+ def test_awards_read_on_both_sides_survive_a_conflicting_main(self):
+  """Codex #3402: el mapa va dentro de «autores»; fusionado por fuera, los premios del origen se perdían enteros."""
+  premios='data/reading-premios.json'
+  def doc(**rows):return json.dumps({'autores':{s:{'qid':'Q1','premios':[{'premio':'Q2','anio':a,'obra':None,'refs':0}]} for s,a in rows.items()}})
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-datos-2026-12-29-premios'
+   repo.main_moves({premios:doc(ana='1990')});repo.git('fetch','-q','origin');repo.git('switch','-q','-c',branch,'origin/main')
+   repo.write({premios:doc(ana='1991',luis='2000')});repo.commit('source')
+   repo.git('push','-q','origin',branch);repo.git('switch','-q','--detach','origin/main')
+   repo.main_moves({CATALOGUE:books('a','b','c','d','e','f','main-book'),premios:doc(ana='1990',eva='2010')})
+   self.assertEqual(refresh.carry(branch,root=repo.work),[])
+   self.assertEqual(json.loads((repo.work/premios).read_text(encoding='utf-8')),json.loads(doc(ana='1991',luis='2000',eva='2010')))
  def test_existing_book_updates_survive_a_conflicting_main(self):
   """#1312 (CodeRabbit): con choque, solo se trasladaban altas y los cambios de libros existentes se perdían."""
   with tempfile.TemporaryDirectory() as tmp:

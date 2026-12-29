@@ -18,8 +18,9 @@ if spec is None or spec.loader is None:
 publication = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(publication)
 proceso = publication.proceso
+import merge_controller  # noqa: E402 - la misma regla que el controlador: qué rama es la de la carga
 
-EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-classification-gpt.json', 'data/reading-classification-verdicts.json', 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-covers-store.json', 'data/reading-author-links.json', 'data/reading-amazon-audit.json', 'data/reading-pinterest-state.json', 'data/reading-quarantine.json', 'data/reading-works.json', 'data/reading-audiolibros.json',
+EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-classification-gpt.json', 'data/reading-classification-verdicts.json', 'data/reading-authors.json', 'data/reading-premios.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-covers-store.json', 'data/reading-author-links.json', 'data/reading-amazon-audit.json', 'data/reading-pinterest-state.json', 'data/reading-quarantine.json', 'data/reading-works.json', 'data/reading-audiolibros.json',
          # reparar_en_origen.REGISTRO: la carga lo escribe al apartar un libro por una regla sin reparador (#2263).
          'data/reading-reglas-por-reparar.json',
          'data/reading-pendientes.json',  # lo leve de cada libro publicado (scripts/gravedad_contratos.py)
@@ -38,7 +39,7 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
 def allowed_path(path):
     return path in EXACT or bool(re.fullmatch(
         r'(?:data/reading-catalogue/(?:meta|libro-categorias|libros/[0-9]{2})\.json|'
-        r'recomendaciones/(?:libros|autores|editoriales|sagas|parecidos|en-pantalla|traductores|ilustradores|narradores|actores|directores|musicos|proximos-lanzamientos|audiolibros)/(?:[a-z0-9-]+/)?index\.html|'
+        r'recomendaciones/(?:libros|autores|editoriales|sagas|parecidos|en-pantalla|traductores|ilustradores|narradores|actores|directores|musicos|premios|proximos-lanzamientos|audiolibros)/(?:[a-z0-9-]+/)?index\.html|'
         r'recomendaciones/(?:autores/|editoriales/|(?:autores|editoriales)/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
         r'recomendaciones/categorias/(?:[a-z0-9-]+/){0,2}index\.html|'
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'
@@ -348,6 +349,12 @@ def esperar_cabeza_nueva(branch, vieja, espera=120, pausa=5):
             raise RuntimeError(f'update-branch no movió {branch} de {vieja[:12]} en {espera} s')
         time.sleep(pausa)
 
+
+def cede_a_la_carga(branch):
+    """Las tandas de textos, reseñas y Amazon tocan los datos que la carga reescribe; su propia PR no se espera."""
+    return () if merge_controller.RAMA_DE_LA_CARGA.match(branch) else (merge_controller.CARGA,)
+
+
 def run(branch, timeout=None):
     timeout = plazo_ci() if timeout is None else timeout
     if not re.fullmatch(r'automation/reading-catalogue-[a-zA-Z0-9-]+', branch):
@@ -362,6 +369,7 @@ def run(branch, timeout=None):
         esperar_cabeza_nueva(branch, pr['headRefOid'])
     try:
         publication.publish_generated(branch, allowed_path, publication.WORKFLOWS, timeout=timeout, deploy_before=True,
+                                      ceder_a=cede_a_la_carga(branch), ceder_datos=bool(cede_a_la_carga(branch)),
                                       tras_fusion=TRAS_FUSION)
     except publication.StaleMerge:
         raise

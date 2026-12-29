@@ -67,9 +67,10 @@ def _escrito(nombres):
     return nombre or ' '.join(x if x in PARTICULAS else x.capitalize() for x in nombres.most_common(1)[0][0].lower().split())
 
 
-def personas(books, oficio, obra):
+def personas(books, oficio, obra, cuenta=None):
     """[{nombre, slug, url, libros, obras}] de un oficio con MIN_OBRAS o más, primero quien tiene más. `obra(libro)` es la clave
-    de la obra: diez ediciones del mismo libro son una traducción."""
+    de la obra: diez ediciones del mismo libro son una traducción. `cuenta(libros)`, si se da, dice cuántas obras
+    son (las mismas que enseña su página); quién tiene página lo sigue decidiendo `obra`, para no retirar páginas publicadas."""
     datos, por_llave = OFICIOS[oficio], {}
     for b in books:
         for nombre in nombres_de(b, datos['campo']):
@@ -90,7 +91,7 @@ def personas(books, oficio, obra):
         obras = {obra(b) for b in p['libros'].values()}
         if len(obras) >= MIN_OBRAS and slug != 'pagina':
             salida.append({'nombre': _escrito(p['nombres']), 'slug': slug, 'url': datos['base'] + slug + '/', 'oficio': oficio,
-                           'libros': list(p['libros'].values()), 'obras': len(obras), 'formas': {*p['nombres'], *p.get('formas', ())}})
+                           'libros': list(p['libros'].values()), 'obras': cuenta(list(p['libros'].values())) if cuenta else len(obras), 'formas': {*p['nombres'], *p.get('formas', ())}})
     return sorted(salida, key=lambda p: (-p['obras'], p['slug']))
 
 

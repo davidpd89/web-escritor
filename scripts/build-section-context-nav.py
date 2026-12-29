@@ -229,7 +229,7 @@ def find_context(current_path: str) -> Context | None:
 # sigue marcándolo.
 FAMILY_ALIASES = {
     "/recomendaciones/editoriales/": ("/editoriales/",),
-    "/recomendaciones/autores/": tuple(f"/recomendaciones/{x}/" for x in ("traductores", "ilustradores", "narradores", "actores", "directores", "musicos")),
+    "/recomendaciones/autores/": tuple(f"/recomendaciones/{x}/" for x in ("traductores", "ilustradores", "narradores", "actores", "directores", "musicos", "premios")),
 }
 
 

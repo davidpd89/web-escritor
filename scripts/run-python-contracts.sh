@@ -35,7 +35,7 @@ rm -rf "$logs"; mkdir -p "$logs"
 # Sin red (05/12): tests/sin_red/sitecustomize.py corta toda conexión fuera de la máquina; un contrato que dependa de un
 # servidor externo fallaba según el día y la carga lo tomaba por código roto. Quien lo intente queda en $logs/red.
 # CONTRATOS_SIN_RED=0 lo desactiva para diagnosticar en local.
-export CONTRATOS_SIN_RED="${CONTRATOS_SIN_RED:-1}" CONTRATOS_RED_LOG="$logs/red"
+export CONTRATOS_SIN_RED="${CONTRATOS_SIN_RED:-1}" CONTRATOS_RED_LOG="$logs/red" CONTRATOS_DATOS_LOG="$logs/datos"
 export PYTHONPATH="$PWD/tests/sin_red${PYTHONPATH:+:$PYTHONPATH}"
 # Los datos versionados (data/) no los puede tocar ningún test: corren en paralelo y uno que escriba el catálogo real
 # rompe a todos los demás con errores sin relación (04/12, #1795: assemble con read_json falseado reescribía
@@ -100,6 +100,7 @@ datos_despues=$(git status --porcelain=v1 -uno -- data 2>/dev/null)
 if [ "$datos_antes" != "$datos_despues" ]; then
   echo "::error::Un test ($modo) escribió en los datos versionados del repo; debe usar un directorio temporal:"
   diff <(echo "$datos_antes") <(echo "$datos_despues") | sed -n '/^>/p'
+  if [[ -s "$logs/datos" ]]; then echo 'Quién escribió en data/ (fichero, contrato):'; sort -u "$logs/datos"; fi
   exit 1
 fi
 
