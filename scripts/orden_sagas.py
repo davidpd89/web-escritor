@@ -6,6 +6,7 @@ texto propio del autor, de la serie de Amazon y del número del título («(La a
 """
 from __future__ import annotations
 
+import functools
 import importlib.util
 import json
 import re
@@ -51,6 +52,7 @@ def _plain(texto):
     return unicodedata.normalize('NFKD', texto).encode('ascii', 'ignore').decode().casefold()
 
 
+@functools.lru_cache(maxsize=1 << 17)
 def nombre_serie(texto):
     """Clave de una serie: sin tildes, rótulos («Serie…», «Libro») ni artículo inicial. '' si no queda un nombre."""
     t = re.sub(r'[^a-z0-9]+', ' ', _plain(texto)).strip()
@@ -131,6 +133,7 @@ def nombre_saga(amazon, textos=()):
     return t[:1].upper() + t[1:]
 
 
+@functools.lru_cache(maxsize=1 << 17)
 def _dice(titulo):
     """(clave de la serie, número, nombre como está escrito) que dice el título, o None."""
     for patron in (PARENTESIS, TOMO):
@@ -308,6 +311,63 @@ def numero_explicito(libro, sub=None):
     return _amazon(libro) or del_titulo(libro['titulo'])
 
 
+CUENTA_SAGA = {'bilogia': 2, 'dilogia': 2, 'duologia': 2, 'trilogia': 3, 'tetralogia': 4}
+ABRE_SAGA = re.compile(r'\b(?:primer[ao]? (?:entrega|novela|libro|tomo|volumen|titulo|parte)|abre|inicia|inaugura|da inicio|comienza|arranca|empieza)\b')
+SOLO_CATALOGO = re.compile(r'\b(?:disponible|catalogo|recientes?)\b')
+
+
+def _declarado(titulo, clave, explicitos, edition_key):
+    """El número de este título en la serie `clave`: el que declara el catálogo o el que lleva escrito; None si ninguno."""
+    n = explicitos.get((edition_key(titulo), clave))
+    if n is None and (dicho := del_titulo(titulo)) and dicho[0] == clave:
+        n = dicho[1]
+    return n
+
+
+def _desde_el_principio(saga, texto, edition_key):
+    """¿Algo confirma que la lista empieza en el primer libro? Que se llame trilogía y sean tres, o que el texto diga que
+    su primer título abre la serie."""
+    dichas = re.findall('|'.join(CUENTA_SAGA), _plain(saga['nombre']))
+    if any(CUENTA_SAGA[x] == len(saga['libros']) for x in dichas):
+        return True
+    primero = edition_key(saga['libros'][0])
+    motivos = [_plain(x.get('motivo') or '') for x in (texto or {}).get('por_donde_empezar') or []
+               if edition_key(x.get('titulo') or '') == primero]
+    return any(ABRE_SAGA.search(m) and not SOLO_CATALOGO.search(m) for m in motivos)
+
+
+def numeros_de_lista(saga, edition_key, explicitos=None, catalogo=(), texto=None):
+    """Número real en la saga de cada título de una lista del texto de autor, o None donde no se sabe.
+
+    La posición en la lista no es el número: «Witch Watch» tenía apuntados solo los tomos 21 y 22 de nuestro catálogo y la
+    web decía que eran el primero y el segundo (29/12/2026; 182 fichas y 126 autores con el mismo fallo). Manda lo
+    declarado; lo demás se deduce solo si la cuenta cuadra con lo declarado a su alrededor. Sin nada declarado, la
+    posición vale salvo que la lista sea un trozo: todos sus títulos son de nuestro catálogo y nada dice que empiece
+    por el primero.
+    `explicitos`: {(clave de edición, clave de serie): número}; `catalogo`: claves de edición de los libros del autor."""
+    libros, clave = saga['libros'], nombre_serie(saga['nombre'])
+    dados = [_declarado(x, clave, explicitos or {}, edition_key) for x in libros]
+    fijos = [i for i, n in enumerate(dados) if n is not None]
+    if not fijos:
+        trozo = all(edition_key(x) in catalogo for x in libros) and not _desde_el_principio(saga, texto, edition_key)
+        return [None if trozo else i + 1 for i in range(len(libros))]
+    salida = list(dados)
+    for i, n in enumerate(dados):
+        if n is not None:
+            continue
+        antes = max((j for j in fijos if j < i), default=None)
+        despues = min((j for j in fijos if j > i), default=None)
+        if antes is None:
+            vale = dados[despues] == despues + 1
+        elif despues is None:
+            vale = dados[antes] == antes + 1
+        else:
+            vale = dados[despues] - dados[antes] == despues - antes
+        if vale:
+            salida[i] = i + 1 if antes is None else dados[antes] + i - antes
+    return salida
+
+
 def _claves_del_texto(saga, nombre, explicitos, edition_key):
     """Clave de orden de cada título de la saga del texto del autor: (número, 0) si alguna edición lo declara y, si no,
     (número del anterior numerado, posición tras él). La lista del texto incluye precuelas y novelas cortas («La boda
@@ -315,7 +375,7 @@ def _claves_del_texto(saga, nombre, explicitos, edition_key):
     chocaba con otro 4 que sí lo es."""
     ultimo, tras, claves = 0, 0, []
     for x in saga['libros']:
-        n = explicitos.get((edition_key(x), nombre))
+        n = _declarado(x, nombre, explicitos, edition_key)
         if n is None:
             tras += 1
             claves.append((ultimo, tras))
@@ -342,13 +402,14 @@ def con_nombre(libros, autores, textos, b=None):
     slug_de = {}
     for a in autores:
         slug_de.setdefault(a['nombre'], a.get('slug'))
-    candidatos, explicitos, sub = [], {}, subseries(libros)
+    candidatos, explicitos, sub, catalogo_de, numero_de = [], {}, subseries(libros), {}, {}
     for libro in libros:
         if (libro.get('estado') != 'publicado' or not libro.get('autores') or libro['autores'][0] in b.COLLECTIVE_AUTHORS
                 or es_pack(libro['titulo'])):
             continue
         autor, obra, dicho = libro['autores'][0], b.edition_key(libro['titulo']), numero_explicito(libro, sub)
         candidatos.append((autor, obra, dicho, libro))
+        catalogo_de.setdefault(autor, set()).add(obra)
         if dicho:
             explicitos.setdefault(autor, {}).setdefault((obra, dicho[0]), dicho[1])
     grupos, sueltos, claves_texto, nombres = {}, {}, {}, {}
@@ -358,6 +419,9 @@ def con_nombre(libros, autores, textos, b=None):
             if any(b.edition_key(x) == obra for x in s['libros']) and (nombre := nombre_serie(s['nombre'])):
                 if (autor, i) not in claves_texto:
                     claves_texto[autor, i] = _claves_del_texto(s, nombre, explicitos.get(autor, {}), b.edition_key)
+                    dados = numeros_de_lista(s, b.edition_key, explicitos.get(autor, {}), catalogo_de[autor], textos[slug_de[autor]])
+                    for k, n in zip(claves_texto[autor, i], dados):
+                        numero_de.setdefault((autor, nombre), {}).setdefault(k, n)
                 dicho = nombre, claves_texto[autor, i][b.saga_position(s, libro['titulo'])]
                 del_texto = s['nombre']
                 break
@@ -384,11 +448,10 @@ def con_nombre(libros, autores, textos, b=None):
         if len(entregas) >= 2:
             votos = nombres.get(clave) or {}
             orden = sorted(entregas)
-            # Lo que solo está en la lista del autor, (0, k), es el libro k si nadie declara número o si la cuenta cuadra
-            # con el primero que lo declara; si no (precuelas, huecos), sin número. (0, 0) es el que abre la serie.
-            declarado = next((k[0] for k in orden if k[0]), None)
-            cuadra = declarado is None or max((k[1] for k in orden if not k[0]), default=0) == declarado - 1
-            numeros = [(k[0] if not k[1] else None) if k[0] else (k[1] or 1) if cuadra or not k[1] else None for k in orden]
+            # Lo que solo está en la lista del autor lleva el número que esa lista permite saber (numeros_de_lista) o
+            # ninguno; (0, 0) es el que abre la serie.
+            dados = numero_de.get(clave, {})
+            numeros = [(k[0] or 1) if not k[1] else dados.get(k) for k in orden]
             salida.append((max(votos, key=lambda n: (votos[n], n)) if votos else clave[1].capitalize(),
                            [(n, sorted(entregas[k], key=lambda x: (x.get('fecha_publicacion') or '9999', x['slug'])))
                             for n, k in zip(numeros, orden)]))

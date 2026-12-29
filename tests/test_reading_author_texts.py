@@ -446,7 +446,7 @@ class NumeroDeColeccionTest(unittest.TestCase):
         books = [{'titulo': 'Nueva York: 6 (La Línea del Horizonte Ediciones)', 'editorial': 'La Línea del Horizonte'},
                  {'titulo': 'El libro moebius (edición cantos tintados)', 'editorial': 'Alfaguara'}]
         with mock.patch.object(rat, 'author_books', return_value=books),                 mock.patch.object(builder, 'similar_authors', return_value=[]):
-            p = rat.payload({'slug': 'catherine-lacey', 'nombre': 'Catherine Lacey'}, {}, books, [])
+            p = rat.payload({'slug': 'catherine-lacey', 'nombre': 'Catherine Lacey'}, {'libros': []}, books, [])
         self.assertEqual([x['titulo'] for x in p['libros_en_la_web']], ['Nueva York', 'El libro moebius'])
 
     def test_validate_quita_el_numero_suelto(self):
