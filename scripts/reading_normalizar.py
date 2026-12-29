@@ -337,8 +337,16 @@ def normalizar_textos_de_ficha(book):
     return cambios
 
 
+def normalizar_voz(book):
+    """Sin audiolibro enlazado, la ficha no dice quién lo narra ni cuánto dura. 29/12/2026: «La compañera», en español,
+    ya no ofrecía la grabación inglesa y seguía diciendo «Lo narra Alyson Krawchuk y dura 8 h 12 min» (19 fichas)."""
+    if any(isinstance(o, dict) and o.get('formato') == 'audiolibro' for o in book.get('formatos_compra') or []):
+        return 0
+    return sum(book.pop(campo, None) is not None for campo in ('narradores', 'duracion_audiolibro_min'))
+
+
 FUNCIONES = (normalizar_autores, normalizar_titulo, normalizar_isbn, normalizar_fechas, normalizar_urls,
-             normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha)
+             normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha, normalizar_voz)
 
 
 SUSTITUCION = '�'
