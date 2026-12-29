@@ -7860,7 +7860,7 @@ def render_pantalla_indice(paginas, data, template):
     orden = sorted(paginas, key=lambda g: obras_pantalla.plano(g['nombre']))
     summary = f'{miles(n)} obras con película o serie: qué cambia respecto al libro, qué leer antes y su banda sonora.'
     items = ''.join('<li><a href="' + g['url'] + '">' + esc(g['nombre']) + '</a> <small>' + esc(', '.join(a for a in g['libros'][0][1]['autores'][:1] if a not in COLLECTIVE_AUTHORS))
-                    + ' · ' + esc(', '.join(str(p['anio']) for p in sorted(g['piezas'], key=lambda p: p['anio'])[-3:])) + '</small></li>' for g in orden)
+                    + ' · ' + esc(', '.join(str(a) for a in sorted({p['anio'] for p in g['piezas']})[-3:])) + '</small></li>' for g in orden)
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
             + '<header class="bk-continuacion"><h1>Del libro a la pantalla</h1><p>' + esc(summary) + ' <a class="text-action" href="/recomendaciones/#pantalla=' + extras_amazon.EN_PANTALLA
             + '">Ver todos los libros con película o serie</a></p></header>' + ficha_seccion('pantalla-obras', 'Obras de la A a la Z', '<ul class="bk-ranking">' + items + '</ul>') + '</main>')
