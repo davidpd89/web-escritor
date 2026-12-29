@@ -1,0 +1,12 @@
+{
+  "id": "puesto-en-catalogo-no-es-numero-de-saga",
+  "clase": "catalogo",
+  "invariante": "El puesto de un libro en nuestro catálogo no se publica como su número en la saga, ni el primer tomo que tenemos como principio de la saga. El número sale de lo que declaran Amazon o el título; si no consta, no se dice. El texto del autor se contrasta al redactarlo (reading-author-texts.validate y weak_parts) y cada vez que se construye la web (coherencia_sagas.normaliza).",
+  "control": [
+    "scripts/coherencia_sagas.py",
+    "scripts/orden_sagas.py",
+    "tests/test_coherencia_sagas.py",
+    "tests/test_orden_sagas.py"
+  ],
+  "estado": "automatica"
+}

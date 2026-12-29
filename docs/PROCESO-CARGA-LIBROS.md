@@ -80,7 +80,7 @@ Entran los libros del listado que no están en la web, en el orden de arriba.
 | Peso y medidas | «Ficha técnica» |
 | Categorías | Género, subgénero y público |
 | Puestos en más vendidos | «Ficha técnica»; el mejor, si está entre los 50 primeros, también en la cabecera |
-| Saga y número (también si Amazon la pone como «Parte de») | Orden de lectura y «Siguiente». Si el título nombra la misma serie con otro número, manda el del título. Hay página de saga con 3 tomos, contando los que solo numera el título |
+| Saga y número (también si Amazon la pone como «Parte de») | Orden de lectura y «Siguiente». Si el título nombra la misma serie con otro número, manda el del título. Hay página de saga con 3 tomos, contando los que solo numera el título. El puesto en nuestra lista nunca se usa como número: si falta el libro 1, la ficha y el autor lo dicen, y al entrar se enlaza solo (`scripts/coherencia_sagas.py`, ADR 0014) |
 | Edad de lectura | Infantil y juvenil |
 | Precio y disponibilidad de cada formato | Botones de compra. Lo que solo venden terceros no se enlaza |
 | Comprados juntos y «también compraron» | Los primeros de «También te puede interesar» |
