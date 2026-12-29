@@ -31,8 +31,9 @@ TIPOS = {
 }
 CAMPOS = {'tipo', 'url', 'ambito', 'fuente_url', 'fecha_verificacion'}
 
-ENLACE = re.compile(r'<a\b([^>]*)>(.*?)</a>', re.S | re.I)
-ATRIBUTO = re.compile(r'([a-zA-Z-]+)\s*=\s*"([^"]*)"')
+# Un enlace sin cerrar termina donde empieza el siguiente: con una página rota la lectura sigue siendo lineal.
+ENLACE = re.compile(r'<a\b([^<>]*)>((?:(?!</?a\b).)*)</a>', re.S | re.I)
+ATRIBUTO = re.compile(r'(?<![a-zA-Z-])([a-zA-Z-]+)\s*=\s*"([^"]*)"')
 GUIA = re.compile(r'\bguia (?:de |para la )?(?:lectura|didactica|docente)\b|\bpropuesta didactica\b')
 
 
@@ -98,7 +99,7 @@ def lista(hallados, fecha):
 # --- Lectura de la ficha editorial ---------------------------------------------------------------------------------
 
 def _texto(fragmento):
-    return normalize_text(html.unescape(re.sub(r'<[^>]+>', ' ', fragmento)))
+    return normalize_text(html.unescape(re.sub(r'<[^<>]+>', ' ', fragmento)))
 
 
 def _atributos(crudo):
@@ -116,7 +117,7 @@ def _enlaces(pagina, base):
 
 
 def _canonica(pagina, dominio):
-    urls = {a.get('href', '') for a in map(_atributos, re.findall(r'<link\b([^>]*)>', pagina, re.I)) if a.get('rel') == 'canonical'}
+    urls = {a.get('href', '') for a in map(_atributos, re.findall(r'<link\b([^<>]*)>', pagina, re.I)) if a.get('rel') == 'canonical'}
     url = urls.pop() if len(urls) == 1 else ''
     partes = _https(url)
     return url if partes and partes.hostname == dominio else ''
@@ -137,9 +138,12 @@ def isbn_de_planeta(pagina):
     """El ISBN de la ficha técnica (no el de los libros recomendados de la misma página); '' si no lo declara."""
     # Leído aquí y no con reading_planeta_source: el constructor importa este módulo y arrastraría los lectores de la carga.
     tabla = pagina.partition('fichaTecnicaTablesWrapper')[2][:20000].split('</section>')[0]
-    for rotulo, valor in re.findall(r'<th[^>]*>(.*?)</th>\s*<td[^>]*>(.*?)</td>', tabla, re.S):
-        if _texto(rotulo) == 'isbn':
-            return isbn13(_texto(valor)) or ''
+    # Por trozos y no con una expresión regular: con una tabla mal cerrada, la expresión tardaba minutos.
+    for celda in tabla.split('<th')[1:]:
+        rotulo, _, resto = celda.partition('</th>')
+        resto = resto.lstrip()
+        if resto.startswith('<td') and _texto(rotulo.partition('>')[2]) == 'isbn':
+            return isbn13(_texto(resto.partition('>')[2].partition('</td>')[0])) or ''
     return ''
 
 

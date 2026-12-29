@@ -136,8 +136,11 @@ def indice_penguin(leer=leer_texto, dormir=time.sleep):
         xml = leer(f'https://{PENGUIN}/es/sitemap-products-1-es-{n}.xml')
         if not xml:
             break
-        for url, isbn in re.findall(r'<loc>\s*(https://[^<\s]+/\d+-libro-[^<\s]*?-(97[89]\d{10}))\s*</loc>', xml):
-            por_isbn.setdefault(isbn, url)
+        for trozo in xml.split('<loc>')[1:]:
+            url = trozo.partition('</loc>')[0].strip()
+            isbn = url[-13:]
+            if url.startswith('https://') and re.search(r'/[0-9]+-libro-', url) and re.fullmatch(r'-97[89]\d{10}', url[-14:]):
+                por_isbn.setdefault(isbn, url)
         dormir(1)
     return lambda libro: [por_isbn[libro['isbn13']]] if libro['isbn13'] in por_isbn else [], len(por_isbn)
 

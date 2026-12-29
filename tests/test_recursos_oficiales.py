@@ -1,6 +1,7 @@
 """Recursos oficiales: solo lo que enlaza la ficha editorial de ESE ISBN, con su ámbito, y sin perderlo por un fallo."""
 import json
 import sys
+import time
 import unittest
 from datetime import date
 from pathlib import Path
@@ -98,6 +99,30 @@ class FichaEditorial(unittest.TestCase):
         self.assertEqual([(x['tipo'], x['ambito']) for x in lista], [('ficha_editorial', 'edicion'), ('avance_obra', 'obra')])
         self.assertEqual(r.errores(lista), [])
         self.assertEqual({x['fuente_url'] for x in lista}, {MW})
+
+
+class PaginaRota(unittest.TestCase):
+    def test_una_pagina_mal_cerrada_no_atasca_la_noche(self):
+        # Las expresiones de antes tardaban minutos con 20 KB de celdas sin cerrar.
+        inicio = time.perf_counter()
+        for trozo in ('<a>', '<a ', '<a href="x">', '<', '<link '):
+            self.assertEqual(list(r._enlaces(trozo * 20000, PEN)), [])
+            self.assertEqual(r._canonica(trozo * 20000, r.PENGUIN), '')
+        for trozo in ('<th>', '<th></th><td>', '<th></th>', '<th'):
+            self.assertEqual(r.isbn_de_planeta('fichaTecnicaTablesWrapper' + trozo * 20000), '')
+        for mapa in ('<loc>https://a' + '/1-libro-' * 20000, '<loc>' * 20000):
+            self.assertEqual(almacen_r.indice_penguin(leer=lambda _: mapa, dormir=lambda _: None)[1], 0)
+        self.assertLess(time.perf_counter() - inicio, 10)
+
+    def test_el_mapa_de_penguin_no_ofrece_el_ebook(self):
+        mapa = ''.join(f'<url><loc>https://{r.PENGUIN}/es/x/{ruta}</loc></url>' for ruta in (
+            '1-libro-uno-9788401028168', '2-ebook-nuevo-libro-dos-9788403522213', '3-ebook-tres-9788403523210'))
+        buscar, total = almacen_r.indice_penguin(leer=lambda u: mapa if u.endswith('-1.xml') else None, dormir=lambda _: None)
+        self.assertEqual((total, buscar({'isbn13': '9788401028168'})), (1, [f'https://{r.PENGUIN}/es/x/1-libro-uno-9788401028168']))
+
+    def test_un_enlace_sin_cerrar_no_se_come_el_siguiente(self):
+        self.assertEqual([u for _, u, _ in r._enlaces('<a href="/roto">x <a href="/bueno">y</a>', 'https://' + r.PLANETA)],
+                         ['https://' + r.PLANETA + '/bueno'])
 
 
 class Contrato(unittest.TestCase):
