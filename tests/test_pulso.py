@@ -639,6 +639,10 @@ class ConstruccionCortada(unittest.TestCase):
             raise AssertionError(args)
         return gh
 
+    def test_timed_out_tambien_es_un_corte(self):
+        runs = [(1, 'a', 1, 'completed', 'timed_out')]
+        self.assertFalse(pulso.chequear_construccion(self.C, False, self.gh(runs, conclusion='timed_out'))[0])
+
     def test_relanza_la_cortada_por_tiempo(self):
         bien, texto = pulso.chequear_construccion(self.C, True, self.gh([self.CORTADA]))
         self.assertTrue(bien)

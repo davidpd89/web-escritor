@@ -546,6 +546,9 @@ def chequear_despliegue(c, t, previo, actuar=True, gh=None):
     return True, texto, {**previo, 'relanzado': t.isoformat(), 'sha': sha}
 
 
+CORTADO = ('cancelled', 'timed_out')  # lo que GitHub pone, según el caso, a un job que agota su tope
+
+
 def construcciones_cortadas(repo, minutos, gh=None):
     """[(PR, id del run)] cuya construcción de generados murió por su tope de tiempo en el primer intento.
 
@@ -562,10 +565,10 @@ def construcciones_cortadas(repo, minutos, gh=None):
         if sha not in prs or sha in vistas:
             continue
         vistas.add(sha)
-        if r['status'] != 'completed' or r['conclusion'] not in ('cancelled', 'failure') or r['attempt'] != 1:
+        if r['status'] != 'completed' or r['conclusion'] not in (*CORTADO, 'failure') or r['attempt'] != 1:
             continue
         for j in json.loads(gh('run', 'view', str(r['databaseId']), '-R', repo, '--json', 'jobs'))['jobs']:
-            if j['name'] != JOB_CONSTRUIR or j['conclusion'] != 'cancelled':
+            if j['name'] != JOB_CONSTRUIR or j['conclusion'] not in CORTADO:
                 continue
             if horas(_fecha(j['startedAt']), _fecha(j['completedAt'])) * 60 >= minutos:
                 cortadas.append((prs[sha], r['databaseId']))
