@@ -4,7 +4,8 @@
 Cinco hechos distintos que no se suman ni se convierten en una puntuación:
 - rastreo: peticiones de bots (Cloudflare, `verifiedBotCategory`). Un rastreo no es una cita.
 - indexación: muestra de URL Inspection (gsc_rendimiento.py).
-- aparición y cita: impresiones en Google y en sus funciones de IA (Search Console), citas en Copilot (CSV de Bing).
+- aparición y cita: impresiones en Google y en sus funciones de IA (Search Console) y en Bing (API de
+  Webmaster Tools); citas en Copilot (CSV de Bing, los descarga bing_web.py).
 - visita: páginas vistas con referente de un asistente (GoatCounter).
 - recomendación: que el asistente aconseje un libro del autor. Ninguna fuente lo mide: no se estima.
 
@@ -16,10 +17,10 @@ fuente conserve el dato (Cloudflare, 31 días; Search Console, 16 meses).
 El histórico es `visibilidad.json` en la rama `catalogo-estado`. El repo es público: solo agregados y rutas, nunca
 consultas. Solo biblioteca estándar.
 
-  python scripts/visibilidad.py recoger --fuentes gsc,cloudflare,goatcounter [--semanas 4]
+  python scripts/visibilidad.py recoger --fuentes gsc,cloudflare,goatcounter,bing [--semanas 4]
   python scripts/visibilidad.py recoger --fuentes goatcounter --rehacer   # vuelve a medir lo ya guardado
   python scripts/visibilidad.py recoger --fuentes gsc --parcial p.json   # y después: fundir p.json
-  python scripts/visibilidad.py importar-bing citas.csv --desde 2026-10-01 --hasta 2026-12-28
+  python scripts/visibilidad.py importar-bing por-dia.csv por-pagina.csv   # a mano, si bing_web.py falla
   python scripts/visibilidad.py informe [--salida informe.md]
 Con --archivo FICHERO se trabaja sobre un JSON local en vez de la rama (pruebas).
 """
@@ -28,10 +29,12 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import functools
 import http.client
 import io
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -49,10 +52,11 @@ FICHERO = 'visibilidad.json'
 ZONA = 'davidportodiaz.com'
 GRAPHQL = 'https://api.cloudflare.com/client/v4/graphql'
 MADRID = ZoneInfo('Europe/Madrid')   # zona horaria configurada en GoatCounter
+BING = 'https://ssl.bing.com/webmaster/api.svc/json/'
 GOAT = 'https://davidportodiaz.goatcounter.com/api/v0/'
 IA_DESDE = dt.date(2026, 5, 18)      # primer día con datos del alcance generativeAi
 CF_DIAS = 30                         # Cloudflare conserva 31 días en el plan gratuito
-RETRASO = {'gsc': 3, 'cloudflare': 1, 'goatcounter': 1}
+RETRASO = {'gsc': 3, 'cloudflare': 1, 'goatcounter': 1, 'bing': 2, 'copilot': 2}
 TOPE_PAGINAS = 15
 COBERTURA_MINIMA = 0.9               # con menos, una caída por tipo puede ser de filas que Google no devolvió
 
@@ -86,10 +90,11 @@ def semanas_cerradas(hoy, n, retraso):
 
 # --- red ---------------------------------------------------------------------------------------------------------
 
-def pedir(url, token, cuerpo=None, intentos=4, dormir=time.sleep):
+def pedir(url, token=None, cuerpo=None, intentos=4, dormir=time.sleep):
     datos = json.dumps(cuerpo).encode() if cuerpo is not None else None
     req = urllib.request.Request(url, data=datos, headers={
-        'Authorization': f'Bearer {token}', 'Content-Type': 'application/json', 'User-Agent': 'visibilidad/1.0'})
+        'Content-Type': 'application/json', 'User-Agent': 'visibilidad/1.0',
+        **({'Authorization': f'Bearer {token}'} if token else {})})
     for intento in range(1, intentos + 1):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:  # noqa: S310  # skipcq: BAN-B310 - URL https fijas
@@ -301,7 +306,45 @@ def leer_goatcounter(a, b, pedir_=pedir, dormir=time.sleep):
     return out
 
 
-# --- Bing: importación manual ------------------------------------------------------------------------------------
+# --- Bing --------------------------------------------------------------------------------------------------------
+
+def _dia_bing(texto):
+    """Día de `/Date(ms)/` o `/Date(ms-0700)/`. La API da las 00:00 UTC de cada día (comprobado el 29/12/2026)."""
+    ms = int(re.match(r'/Date\((-?\d+)', texto)[1])
+    return dt.datetime.fromtimestamp(ms / 1000, dt.timezone.utc).date()
+
+
+@functools.lru_cache(maxsize=None)
+def _api_bing(metodo, pedir_):
+    """{día: fila}. Cada método devuelve todo su histórico: una sola petición por ejecución."""
+    clave = os.environ.get('BING_WEBMASTER_API_KEY')
+    if not clave:
+        import pulso
+        clave = pulso._env_local('BING_WEBMASTER_API_KEY')
+    if not clave:
+        raise SinDatos('sin BING_WEBMASTER_API_KEY')
+    # La clave va en la URL porque la API no admite otra forma; `pedir` solo nombra el host en sus errores.
+    r = pedir_(f'{BING}{metodo}?' + urllib.parse.urlencode({'apikey': clave, 'siteUrl': f'{gsc.ORIGEN}/'}))
+    return {_dia_bing(f['Date']): f for f in r.get('d') or []}
+
+
+def leer_bing(a, b, pedir_=pedir):
+    dias = [a + dt.timedelta(days=i) for i in range((b - a).days + 1)]
+    trafico = _api_bing('GetRankAndTrafficStats', pedir_)
+    if any(d not in trafico for d in dias):
+        raise SinDatos('Bing no tiene los siete días de la semana')
+    out = {'impresiones': sum(int(trafico[d]['Impressions']) for d in dias),
+           'clics': sum(int(trafico[d]['Clicks']) for d in dias)}
+    rastreo = _api_bing('GetCrawlStats', pedir_)
+    if b in rastreo:
+        out['indexadas'] = int(rastreo[b]['InIndex'])
+    if all(d in rastreo for d in dias):  # Bing se salta días de rastreo: una suma con huecos no sería comparable
+        out |= {
+            nombre: sum(int(rastreo[d][campo]) for d in dias)
+            for nombre, campo in (('rastreadas', 'CrawledPages'), ('error_4xx', 'Code4xx'), ('error_5xx', 'Code5xx'))}
+    return out
+
+
 
 COL_CITAS = ('citations', 'total citations', 'citas', 'citation count')
 COL_PAGINA = ('page', 'url', 'pages', 'página', 'cited page')
@@ -340,7 +383,31 @@ def leer_csv_bing(texto):
     total = sum(_entero(f[citas]) for f in filas)
     if col(COL_CONSULTA):
         return {'consultas': {'citas': total, 'distintas': len(filas)}}
-    return {'diario': {'citas': total, 'dias': len(filas)}}
+    try:  # «9/29/2026 12:00:00 AM», visto en la exportación real del 29/12/2026
+        dias = {dt.datetime.strptime(f[col(COL_FECHA)].split()[0], '%m/%d/%Y').date(): _entero(f[citas]) for f in filas}
+    except (ValueError, IndexError) as e:
+        raise SinDatos('fecha no reconocida en el CSV de Bing') from e
+    if (max(dias) - min(dias)).days + 1 != len(filas):  # un hueco no es un cero, y delata un día y mes cambiados
+        raise SinDatos('el CSV diario de Bing no trae días seguidos')
+    return {'dias': dias}
+
+
+def importar_bing(textos, hoy):
+    """Lo que hay que guardar de los CSV de AI Performance: citas de cada semana completa y reparto por página del
+    periodo que cubre el CSV diario."""
+    partes = {}
+    for texto in textos:
+        partes.update(leer_csv_bing(texto))
+    dias = partes.pop('dias', None)
+    if not dias:
+        raise SinDatos('falta el CSV por día: sin él no se sabe qué periodo cubren los demás')
+    partes['diario'] = {'citas': sum(dias.values())}
+    nuevo = {'semanas': {}, 'bing_ia': {f'{min(dias)}/{max(dias)}': partes}}
+    for a, b in semanas_cerradas(max(dias), len(dias) // 7, 0):
+        if a >= min(dias):
+            citas = sum(dias[a + dt.timedelta(days=i)] for i in range(7))
+            nuevo['semanas'][a.isoformat()] = {'copilot': {'citas': citas, 'capturado': hoy.isoformat()}}
+    return nuevo
 
 
 # --- almacén -----------------------------------------------------------------------------------------------------
@@ -381,7 +448,7 @@ def guardar(nuevo, archivo=None):
 
 # --- recogida ----------------------------------------------------------------------------------------------------
 
-LECTORES = {'gsc': leer_gsc, 'cloudflare': leer_cloudflare, 'goatcounter': leer_goatcounter}
+LECTORES = {'gsc': leer_gsc, 'cloudflare': leer_cloudflare, 'goatcounter': leer_goatcounter, 'bing': leer_bing}
 
 
 def recoger(historico, fuentes, n, hoy, lectores=None, rehacer=False):
@@ -625,18 +692,41 @@ def _informe_visitas(h):
 
 
 def _informe_bing(h):
-    out = ['## Citas en Copilot (Bing AI Performance)', '']
+    out = []
+    s = _ultima(h, 'bing')
+    if s:
+        d = h['semanas'][s]['bing']
+        out += [f'## Bing: aparición, clics e índice ({_rango(s)})', '']
+        filas = []
+        for campo in ('impresiones', 'clics', 'indexadas', 'rastreadas'):
+            prev = _anteriores(h, s, 'bing', campo)
+            filas.append([{'indexadas': 'páginas en el índice (último día)', 'rastreadas': 'páginas rastreadas'}.get(campo, campo),
+                          _n(d.get(campo)), _cambio(d.get(campo), prev[0]), _cambio(d.get(campo), _media(prev))])
+        out += _tabla(['Indicador', 'Semana', 'Frente a la anterior', 'Frente a la media de 4'], filas)
+        if d.get('error_4xx') is not None:
+            out += [f'Al rastrear, Bing recibió {_n(d["error_4xx"])} respuestas 4xx y {_n(d["error_5xx"])} 5xx.', '']
+    else:
+        out += ['## Bing', '', 'Sin datos todavía.', '']
+    out += ['## Citas en Copilot (Bing AI Performance)', '']
+    s = _ultima(h, 'copilot')
+    if s:
+        semanas = [(s, _get(h['semanas'], s, 'copilot', 'citas'))]
+        for i, n in enumerate(_anteriores(h, s, 'copilot', 'citas', n=5), 1):
+            semanas.append(((dt.date.fromisoformat(s) - dt.timedelta(days=7 * i)).isoformat(), n))
+        out += _tabla(['Semana', 'Citas', 'Frente a la anterior'],
+                      [[_rango(a), _n(n), _cambio(n, semanas[i + 1][1])] for i, (a, n) in enumerate(semanas[:-1])])
     if not h['bing_ia']:
-        return out + ['Sin importar. Bing no documenta una API para este informe: se exporta a mano y se carga con '
-                      '`visibilidad.py importar-bing`.', '']
+        return out + ([] if s else ['Sin datos todavía.', ''])
     periodo = max(h['bing_ia'], key=lambda p: p.split('/')[1])
-    for parte, d in sorted(h['bing_ia'][periodo].items()):
-        detalle = f', {d["distintas"]} {parte} distintas' if 'distintas' in d else ''
-        out.append(f'- Exportación por {parte}: {_n(d["citas"])} citas{detalle}.')
-        if d.get('tipos'):
-            out.append('  Por tipo: ' + ', '.join(
-                f'{NOMBRES.get(t, t)} {_n(n)}' for t, n in sorted(d['tipos'].items(), key=lambda x: -x[1])) + '.')
-    return out + ['', f'Periodo {periodo.replace("/", " a ")}. Son citas mostradas, no visitas.', '']
+    a, b = (dt.date.fromisoformat(x) for x in periodo.split('/'))
+    paginas = h['bing_ia'][periodo].get('paginas')
+    if paginas:
+        out += [f'Del {a:%d/%m/%Y} al {b:%d/%m/%Y}: {_n(h["bing_ia"][periodo]["diario"]["citas"])} citas. Bing '
+                f'atribuye {_n(paginas["citas"])} a {_n(paginas["distintas"])} páginas. Por tipo: ' + ', '.join(
+                    f'{NOMBRES.get(t, t)} {_n(n)}' for t, n in sorted(paginas['tipos'].items(), key=lambda x: -x[1])) + '.',
+                '', '<details><summary>Páginas más citadas</summary>', '',
+                *_tabla(['Página', 'Citas'], [[p, _n(n)] for p, n in paginas['top']]), '</details>', '']
+    return out + ['Son citas mostradas, no visitas.', '']
 
 
 def informe(h, hoy):
@@ -674,7 +764,7 @@ def main(argv=None):
     ap.add_argument('--archivo', type=Path)
     sub = ap.add_subparsers(dest='orden', required=True)
     r = sub.add_parser('recoger')
-    r.add_argument('--fuentes', default='gsc,cloudflare,goatcounter')
+    r.add_argument('--fuentes', default=','.join(LECTORES))
     r.add_argument('--semanas', type=int, default=4)
     r.add_argument('--rehacer', action='store_true', help='vuelve a medir y sustituye las semanas ya guardadas')
     r.add_argument('--parcial', type=Path, help='deja lo nuevo en este fichero en vez de guardarlo (job sin escritura)')
@@ -683,8 +773,6 @@ def main(argv=None):
     g.add_argument('parcial', type=Path)
     i = sub.add_parser('importar-bing')
     i.add_argument('csv', type=Path, nargs='+')
-    i.add_argument('--desde', required=True, type=dt.date.fromisoformat)
-    i.add_argument('--hasta', required=True, type=dt.date.fromisoformat)
     f = sub.add_parser('informe')
     f.add_argument('--salida', type=Path)
     args = ap.parse_args(argv)
@@ -705,15 +793,13 @@ def main(argv=None):
             guardar(nuevo, archivo)
         return 0
     if args.orden == 'importar-bing':
-        partes = {}
         try:
-            for ruta in args.csv:
-                partes.update(leer_csv_bing(ruta.read_text(encoding='utf-8-sig')))
+            nuevo = importar_bing([ruta.read_text(encoding='utf-8-sig') for ruta in args.csv], hoy)
         except SinDatos as e:
             print(e, file=sys.stderr)
             return 1
-        guardar({'bing_ia': {f'{args.desde}/{args.hasta}': partes}}, archivo)
-        print('Importado:', ', '.join(f'{k} {v["citas"]} citas' for k, v in partes.items()))
+        guardar(nuevo, archivo)
+        print(f'Importadas {len(nuevo["semanas"])} semanas de citas')
         return 0
     fuentes = [x for x in args.fuentes.split(',') if x]
     if set(fuentes) - set(LECTORES):

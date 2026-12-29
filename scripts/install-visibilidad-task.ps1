@@ -1,4 +1,5 @@
-# Registra la tarea de Windows que recoge las visitas (GoatCounter) y el rastreo de bots (Cloudflare) de cada semana.
+# Registra la tarea de Windows que recoge las visitas (GoatCounter), el rastreo de bots (Cloudflare),
+# la busqueda en Bing (API) y las citas de Copilot (bing_web.py, con el Edge 9221) de cada semana.
 # Va en este equipo porque sus credenciales viven en .env.local y en la sesion de wrangler, no en GitHub. Cada pasada
 # rellena solo las semanas que falten, asi que un equipo apagado unos dias no pierde datos (Cloudflare guarda 31 dias).
 # Los scripts se rehacen desde origin/main en cada pasada, como en install-covers-store-task.ps1.
@@ -28,7 +29,11 @@ $lineas = @(
     'git archive --format=tar -o "%B%scripts.tar" origin/main scripts && "%SystemRoot%\System32\tar.exe" -xf "%B%scripts.tar" -C "%B%."',
     'del /q "%B%scripts.tar" 2>nul',
     'cd /d "%B%"',
-    "`"$python`" `"%B%scripts\visibilidad.py`" recoger --fuentes goatcounter,cloudflare"
+    "`"$python`" `"%B%scripts\visibilidad.py`" recoger --fuentes goatcounter,cloudflare,bing",
+    'set "R=%errorlevel%"',
+    "`"$python`" `"%B%scripts\bing_web.py`"",
+    'if errorlevel 1 set "R=1"',
+    'exit /b %R%'
 )
 Set-Content -LiteralPath $ejecutar -Value $lineas -Encoding ASCII
 # wscript con ventana 0: cmd.exe lanzado por la tarea abriria una consola en pantalla.
@@ -37,7 +42,7 @@ Set-Content -LiteralPath $oculto -Value "WScript.Quit CreateObject(`"WScript.She
 $action = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "`"$oculto`""
 $trigger = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) -RepetitionInterval (New-TimeSpan -Hours 12)
 $settings = New-ScheduledTaskSettingsSet -Priority 5 -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
-    -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 10)
+    -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 20)
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Settings $settings -Force `
-    -Description 'Visitas desde buscadores e IA y rastreo de bots por semana. Ver scripts/visibilidad.py' | Out-Null
+    -Description 'Visitas, rastreo de bots, Bing y citas de Copilot por semana. Ver scripts/visibilidad.py' | Out-Null
 Write-Output "Tarea $taskName registrada (cada 12 horas). Log: $log"

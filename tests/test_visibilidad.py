@@ -28,6 +28,16 @@ def _gsc(impresiones, clics=10):
     return {'web': bloque, 'ia': json.loads(json.dumps(bloque))}
 
 
+PAGINAS = '"Page","Citations"\n"https://davidportodiaz.com/editoriales/sm","18"\n'
+
+
+def _csv_dias(desde, n):
+    """Formato real de la exportación del 29/12/2026: una cita por día."""
+    dias = [desde + dt.timedelta(days=i) for i in range(n)]
+    return '\ufeff"Date","Citations","Cited Pages"\n' + ''.join(
+        f'"{d.month}/{d.day}/{d.year} 12:00:00 AM","1","1"\n' for d in dias)
+
+
 class Semanas(unittest.TestCase):
     def test_sabado_a_viernes_cerradas_y_sin_solape(self):
         s = v.semanas_cerradas(LUNES, 3, 3)
@@ -165,6 +175,56 @@ class Fuentes(unittest.TestCase):
         consultas = v.leer_csv_bing('Grounding Query;Citations\nlibro secreto;3\n')
         self.assertEqual(consultas, {'consultas': {'citas': 3, 'distintas': 1}})
 
+    def test_citas_de_copilot_por_semanas_completas(self):
+        nuevo = v.importar_bing([_csv_dias(dt.date(2026, 12, 10), 18), PAGINAS], LUNES)
+        self.assertEqual({s: f['copilot']['citas'] for s, f in nuevo['semanas'].items()},
+                         {'2026-12-19': 7, '2026-12-12': 7})
+        self.assertEqual(list(nuevo['bing_ia']), ['2026-12-10/2026-12-27'])
+        texto = v.informe({**v._vacio(), **nuevo}, LUNES)
+        self.assertIn('| 19/12/2026 a 25/12/2026 | 7 |', texto)
+        self.assertIn('18 citas. Bing atribuye 18 a 1 páginas. Por tipo: editorial 18', texto)
+        self.assertNotIn('**copilot**', texto)
+
+    def test_csv_diario_con_hueco_o_sin_periodo_se_rechaza(self):
+        filas = _csv_dias(dt.date(2026, 12, 10), 18).splitlines()
+        for textos in (['\n'.join(filas[:5] + filas[6:])], [PAGINAS], [filas[0] + '\n"29/12/2026","1","1"']):
+            with self.subTest(textos=textos), self.assertRaises(v.SinDatos):
+                v.importar_bing(textos, LUNES)
+
+    def _bing(self, dias, a=dt.date(2026, 12, 19)):
+        pedidas = []
+
+        def pedir(url, *_):
+            pedidas.append(url)
+            return {'d': [{'Date': f'/Date({int(dt.datetime(2026, 12, d, tzinfo=dt.timezone.utc).timestamp()) * 1000})/',
+                           'Impressions': 10, 'Clicks': 1, 'InIndex': d, 'CrawledPages': 2, 'Code4xx': 1, 'Code5xx': 0}
+                          for d in dias]}
+        with mock.patch.dict('os.environ', {'BING_WEBMASTER_API_KEY': 'k'}):
+            return [v.leer_bing(a, a + dt.timedelta(days=6), pedir) for _ in range(2)][0], pedidas
+
+    def test_bing_suma_la_semana_y_pide_cada_metodo_una_vez(self):
+        dato, pedidas = self._bing(range(10, 29))
+        self.assertEqual(dato, {'impresiones': 70, 'clics': 7, 'indexadas': 25, 'rastreadas': 14, 'error_4xx': 7,
+                                'error_5xx': 0})
+        self.assertEqual(len(pedidas), 2)
+        sin_un_dia = {'d': [{'Date': f'/Date({int(dt.datetime(2026, 12, 25, tzinfo=dt.timezone.utc).timestamp())}000-0700)/',
+                             'InIndex': 9}]}
+        completo = {'d': [{'Date': f'/Date({int(dt.datetime(2026, 12, d, tzinfo=dt.timezone.utc).timestamp())}000)/',
+                           'Impressions': 1, 'Clicks': 0} for d in range(19, 26)]}
+        with mock.patch.dict('os.environ', {'BING_WEBMASTER_API_KEY': 'k'}):
+            self.assertEqual(v.leer_bing(dt.date(2026, 12, 19), dt.date(2026, 12, 25),
+                                         lambda url: sin_un_dia if 'Crawl' in url else completo),
+                             {'impresiones': 7, 'clics': 0, 'indexadas': 9})
+        with self.assertRaises(v.SinDatos):
+            self._bing(range(10, 25))
+
+    def test_la_clave_de_bing_no_sale_en_los_errores(self):
+        for fallo in (urllib.error.HTTPError('https://x/?apikey=SECRETO', 400, 'SECRETO', {}, None),
+                      urllib.error.URLError('SECRETO')):
+            with mock.patch('urllib.request.urlopen', side_effect=fallo), self.assertRaises(v.SinDatos) as e:
+                v.pedir('https://ssl.bing.com/x?apikey=SECRETO', dormir=lambda s: None)
+            self.assertNotIn('SECRETO', str(e.exception))
+
     def test_csv_desconocido_se_rechaza(self):
         for texto in ('Cosa,Valor\na,1\n', ''):
             with self.assertRaises(v.SinDatos):
@@ -223,7 +283,7 @@ class Automatizacion(unittest.TestCase):
     def test_la_tarea_local_rehace_scripts_y_apunta_al_git_comun(self):
         ps1 = (ROOT / 'scripts/install-visibilidad-task.ps1').read_text(encoding='utf-8')
         self.assertIn('archive --format=tar', ps1)
-        for nombre in ('GIT_DIR=', 'AUTOREPAIR_REPO=', 'goatcounter,cloudflare'):
+        for nombre in ('GIT_DIR=', 'AUTOREPAIR_REPO=', 'goatcounter,cloudflare,bing', 'bing_web.py'):
             self.assertIn(nombre, ps1)
 
     def test_quien_escribe_en_el_repo_no_ve_la_credencial_de_google(self):
