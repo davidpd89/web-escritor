@@ -39,6 +39,19 @@ class TituloSinTilde(unittest.TestCase):
         for sinopsis in ('Un libro.', '', None, 'La guia y la guía.'):
             self.assertEqual(_corrige('Guia de campo', sinopsis), 'Guia de campo')
 
+    def test_el_nombre_de_la_coleccion_tambien(self):
+        def saga(nombre):
+            libros = [{'titulo': f'Libro {i}', 'sinopsis_completa': 'La edición clásica y la visión de los héroes.'}
+                      for i in range(60)] + [{'titulo': 'X', 'saga_amazon': {'nombre': nombre, 'numero': 1}}]
+            primera, segunda = tildes.repara_sagas_sin_tilde(libros), tildes.repara_sagas_sin_tilde(libros)
+            self.assertEqual(segunda, 0)
+            self.assertEqual(libros[-1]['saga_amazon']['numero'], 1)
+            return primera, libros[-1]['saga_amazon']['nombre']
+        self.assertEqual(saga('BIBLIOTECA CLASICA DE SIGLO VEINTIUNO'), (1, 'BIBLIOTECA CLÁSICA DE SIGLO VEINTIUNO'))
+        self.assertEqual(saga('La edicion clasica'), (1, 'La edición clásica'))
+        for ajena in ('Dragon Ball Heroes', 'Uranian Vision Collection', 'THE VISION'):
+            self.assertEqual(saga(ajena), (0, ajena))
+
     def test_dos_palabras_validas_no_se_confunden(self):
         extra = ['Haz como quieras, esta vez con Dragon Ball'] * 20
         self.assertEqual(_corrige('Como esta el Dragon', '¿Cómo está el dragón?', extra=extra), 'Como esta el Dragon')
