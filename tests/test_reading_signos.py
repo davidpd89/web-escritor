@@ -23,11 +23,20 @@ ROTOS = {
     'You´re, We´ve, He´ll': "You're, We've, He'll",
     'Can\u0303o´n': 'Cañón',
     'pasara´ádesatará': 'pasará desatará',
+    # La letra con tilde perdida, con textos reales del catálogo.
+    'Un cat logo con la recopilaci n de sus obras': 'Un catálogo con la recopilación de sus obras',
+    'compa ero po tico durante a os, con autonom a, protecci n y a n m s': 'compañero poético durante años, con autonomía, protección y aún más',
+    'La Poes a (Colecci N La Cr Tica Literaria por el C Lebre Cr Tico)': 'La Poesía (Colección La Crítica Literaria por el Célebre Crítico)',
+    'una campa a contra el estr s y la depresi n': 'una campaña contra el estrés y la depresión',
+    'El cat  logo ilustrado': 'El catálogo ilustrado',
+    'CAT LOGO DEL C LEBRE': 'CATÁLOGO DEL CÉLEBRE',
 }
 SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
          'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
          'Ihya `ulum ad-din', '`El discurso´ de', 'al-Ghabra`a', 'Kobayashi´s', 'Expo´29',
-         'EVOLUCIO´N', 'UN DI´A')
+         'EVOLUCIO´N', 'UN DI´A',
+         'volver a casa, dar a luz y tiran a matar', 'L O A O', 'Pe a pa', 'Marca m s en la talla', 'Plan a o plan b',
+         'el miedo campa a sus anchas', 'animar a tu peque a comer de todo')
 
 
 class SignosDeFuenteTest(unittest.TestCase):

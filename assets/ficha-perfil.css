@@ -26,6 +26,7 @@ html.v1 .bk-perfil .bk-texto p{font-size:.97rem;line-height:1.6;}
 html.v1 .bk-perfil .bk-texto .catalogue-source{margin-top:.5rem;color:var(--bk-gris);font-size:.82rem;}
 
 /* Caja de la derecha: último y próximo libro, Amazon y «Empieza aquí». */
+html.v1 .bk-perfil .bk-compra>a.catalogue-buy-link:first-child{margin-top:0;}
 html.v1 .bk-perfil .bk-compra .catalogue-milestones{margin:0;font-size:.88rem;}
 html.v1 .bk-perfil .bk-compra .catalogue-start-card{flex-wrap:nowrap;gap:.8rem;max-width:none;margin:1rem 0 0;padding:1rem 0 0;border:0;border-top:1px solid var(--bk-linea);border-radius:0;}
 html.v1 .bk-perfil .bk-compra .catalogue-start-card__cover,html.v1 .bk-perfil .bk-compra .catalogue-start-card__img{width:64px;}
