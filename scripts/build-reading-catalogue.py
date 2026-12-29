@@ -57,6 +57,7 @@ import obras_pantalla
 import oficios_libro
 import premios_libros
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url, precio_socio  # noqa: F401
+import coherencia_sagas  # el texto de autor, sin contradecir los números reales de sus sagas
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from editoriales_wikidata import datos_publicos, web_oficial, wikidata_url  # noqa: E402
@@ -1519,19 +1520,31 @@ def format_examples(b, anchor):
     return {'workExample': nodes} if len(nodes) >= 2 else {}
 
 
-def saga_schema(b, saga, canonical, coleccion=False):
+def saga_schema(b, saga, canonical, coleccion=False, numero=None):
     """isPartOf (BookSeries) y position del Book (H-120): la saga del texto propio del autor y, si no, la de Amazon.
 
-    La posición sale del orden de lectura de la saga propia (la misma que el ItemList #orden-saga) o del número de la
-    serie de Amazon; sin número no se inventa."""
+    La posición es el número real en la saga (`numero`, de `numero_en_saga`) o el de la serie de Amazon, nunca el puesto
+    en una lista; sin número no se inventa."""
     if saga:
-        i = saga_position(saga, b['titulo'])
         return {'isPartOf': {'@type': 'BookSeries', '@id': canonical + '#saga', 'name': saga['nombre']},
-                **({'position': i + 1} if i is not None else {})}
+                **({'position': numero} if numero else {})}
     if b.get('saga_amazon') and not coleccion:  # «Andanzas» no es una BookSeries
         return {'isPartOf': {'@type': 'BookSeries', '@id': canonical + '#saga', 'name': amazon_saga_name(b)},
                 **({'position': b['saga_amazon']['numero']} if b['saga_amazon'].get('numero') else {})}
     return {}
+
+
+def saga_order_schema(b, saga, canonical):
+    """[ItemList #orden-saga] de la ficha: los títulos conocidos de la saga con su número real. Sin el número de todos no se
+    publica orden; y no se dice cuántos libros tiene la saga, porque la lista puede no traerlos todos."""
+    numeros = saga_numeros(saga) if saga else []
+    if not numeros or None in numeros:
+        return []
+    mio = saga_position(saga, b['titulo'])
+    return [{'@type': 'ItemList', '@id': canonical + '#orden-saga', 'name': 'Orden de lectura de ' + saga['nombre'],
+             'itemListElement': [{'@type': 'ListItem', 'position': n, 'name': x,
+                                  'item': {'@id': canonical + '#book'} if i == mio else {'@type': 'Book', 'name': x}}
+                                 for i, (n, x) in enumerate(zip(numeros, saga['libros']))]}]
 
 
 def edition_compare(b, anchor):
@@ -3003,10 +3016,14 @@ def saga_faq(b, data):
     if saga_completa(entregas):
         return (f'¿Cuántos libros son y en qué orden se lee la saga «{nombre}»?',
                 answer[:-1] + f', que en este catálogo tiene {len(entregas)}. ' + orden_de_lectura(entregas, hoy, mio, b))
+    # Con un hueco en medio, el vecino es el de este catálogo, no el de la saga: del 8 al 10 falta el 9 (29/12)
+    def seguidos(i):
+        a, b_ = str(entregas[i][0]), str(entregas[i + 1][0])
+        return a.isdigit() and b_.isdigit() and int(b_) == int(a) + 1
     if mio and entregas[mio - 1][0]:
-        answer += f' Antes va {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
+        answer += (' Antes va' if seguidos(mio - 1) else ' El anterior que tenemos en este catálogo es') + f' {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
     if mio + 1 < len(entregas) and entregas[mio + 1][0]:
-        answer += f' Después, {titulo(mio + 1)} (libro {entregas[mio + 1][0]}).'
+        answer += (' Después,' if seguidos(mio) else ' El siguiente que tenemos en este catálogo es') + f' {titulo(mio + 1)} (libro {entregas[mio + 1][0]}).'
     return f'¿Qué número de la saga «{nombre}» es {faq_title(b)}?', answer
 
 
@@ -4878,11 +4895,12 @@ def isbn_facts_block(data, b, _pilot=False):
     if others:
         facts.append('<p>' + esc(display_title(b['titulo'])) + ' también se publica en: ' + '; '.join(
             '<a href="' + url(x) + '">' + esc((x.get('edicion') or 'otra edición') + (f" ({x['anio_publicacion']})" if x.get('anio_publicacion') else '')) + '</a>' for x in others) + '.</p>')
-    saga = book_saga(b, author_records())
+    saga = book_saga(b, author_records(), data)
     if saga:
-        place = saga_position(saga, b['titulo'])
-        if place is not None:
-            facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {place + 1} de {len(saga['libros'])} de la saga «{esc(saga['nombre'])}».</p>")
+        if numero := numero_en_saga(data, b, saga):
+            facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {numero} de la saga «{esc(saga['nombre'])}».</p>")
+        else:
+            facts.append(f"<p>{esc(display_title(b['titulo']))} forma parte de la saga «{esc(saga['nombre'])}».</p>")
     elif (amz := b.get('saga_amazon')) and amazon_coleccion(data, b):
         facts.append(f"<p>{esc(display_title(b['titulo']))} forma parte de la colección «{esc(amazon_saga_name(b))}».</p>")
     elif amz and amz.get('numero'):
@@ -5116,8 +5134,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+'</main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
-    saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':nombre_de_lugar(a['pais'])}} if a.get('pais') and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b)),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    saga=book_saga(b,authors,data)
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':nombre_de_lugar(a['pais'])}} if a.get('pais') and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
     if (series_page := saga_page_of(data, b)) and not saga and b.get('saga_amazon') and schema['@graph'][0].get('isPartOf', {}).get('name') == amazon_saga_name(b):
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
@@ -5777,11 +5795,13 @@ def audit_ratings(root=None):
 TITLE_VOLUME = re.compile(r'(?:^|\s)(\d{1,2})(?=\)|:|$)')  # «Para Dafne 2», «Solo un beso más (CAR HOCKEY 2)»
 
 
-def saga_rank(b, authors):
+def saga_rank(b, authors, data=None):
     """Posición conocida de esta obra en su saga (0 = la primera) o None si no consta en ninguna saga. Sin saga en
-    los datos, un número de tomo al final del título o del paréntesis («… 2)») cuenta como esa posición."""
-    if (own := book_saga(b, authors)) is not None and (pos := saga_position(own, b['titulo'])) is not None:
-        return pos
+    los datos, un número de tomo al final del título o del paréntesis («… 2)») cuenta como esa posición. Si está en una
+    saga de la que solo se conoce un trozo, no es la primera: no consta que lo sea."""
+    if (own := book_saga(b, authors, data)) is not None and (pos := saga_position(own, b['titulo'])) is not None:
+        n = numero_en_saga(data, b, own) if data else pos + 1
+        return n - 1 if n else max(pos, 1)
     s = b.get('saga_amazon')
     if isinstance(s, dict) and type(s.get('numero')) is int and s['numero'] > 0:
         return s['numero'] - 1
@@ -5793,21 +5813,24 @@ def _start_saga_item(data, b, authors):
     """(título enlazado o no, motivo) del primer libro de la saga de esta ficha, o None si no hay orden fiable.
 
     Primero la saga del texto propio del autor (la del JSON-LD #orden-saga) y, si no, la serie de Amazon con página
-    propia, solo cuando la entrega número 1 está en el catálogo. Si Amazon numera esta entrega con otra posición que la
-    saga propia, no se dice nada; y el primer título de la saga propia solo se nombra si está en el catálogo o si Amazon
-    confirma la posición de esta ficha."""
-    own = book_saga(b, authors)
+    propia. El primero es el que lleva el número 1, no el primero que tenemos; si no está en el catálogo se dice. Si Amazon
+    numera esta entrega de otra forma que la saga propia, no se dice nada; y el primer título de la saga propia solo se
+    nombra si está en el catálogo o si Amazon confirma la posición de esta ficha."""
+    own = book_saga(b, authors, data)
     numbered = b.get('saga_amazon') if isinstance(b.get('saga_amazon'), dict) and type(b['saga_amazon'].get('numero')) is int else None
     if own and len(own['libros']) >= 2 and (pos := saga_position(own, b['titulo'])) is not None:
-        if numbered and numbered['numero'] != pos + 1:
+        numero = numero_en_saga(data, b, own)
+        if not numero or (numbered and numbered['numero'] != numero):
             return None
         name = own['nombre']
-        if pos == 0:
-            others = {edition_key(x) for x in own['libros'][1:]} - {edition_key(b['titulo'])}
+        if numero == 1:
+            others = {edition_key(x) for i, x in enumerate(own['libros']) if i != pos} - {edition_key(b['titulo'])}
             if not numbered and not any(edition_key(x['titulo']) in others for x in same_author_books(data, b)):
                 return None
             return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', 'Es el primer libro de la saga «' + name + '»: puedes empezar por aquí.'
-        first = own['libros'][0]
+        first = next((x for x, n in zip(own['libros'], saga_numeros(own)) if n == 1), None)
+        if first is None:  # un título anterior sin número podría ser el primero
+            return None if None in saga_numeros(own)[:pos] else _start_missing_first(data, b, name, numero, authors)
         key = edition_key(first)
         anchor = ancla_publicados(data)
         hits = sorted((x for x in same_author_books(data, b) if edition_key(x['titulo']) == key),
@@ -5815,7 +5838,7 @@ def _start_saga_item(data, b, authors):
         if not hits and not numbered:
             return None
         shown = ('<a href="' + url(hits[0]) + '">' + esc(display_title(hits[0]['titulo'])) + '</a>') if hits else esc(first)
-        return '<strong>' + shown + '</strong>', 'Es el primer libro de la saga «' + name + '»; este es el ' + str(pos + 1) + '.º en el orden de lectura.'
+        return '<strong>' + shown + '</strong>', 'Es el primer libro de la saga «' + name + '»; este es el ' + str(numero) + '.º en el orden de lectura.'
     page = saga_page_of(data, b)
     if page and page['entregas'][0]['numero'] == 1:
         entry = page['entregas'][0]
@@ -5825,7 +5848,36 @@ def _start_saga_item(data, b, authors):
         first = entry['libro']
         return ('<strong><a href="' + url(first) + '">' + esc(display_title(first['titulo'])) + '</a></strong>',
                 'Es el libro 1 de la saga «' + name + '»; este es el libro ' + str(saga_number_of(page, b)) + '.')
+    if page:
+        return _start_missing_first(data, b, page['nombre'], saga_number_of(page, b), authors)
+    if numbered and not amazon_coleccion(data, b):
+        return _start_missing_first(data, b, amazon_saga_name(b), numbered['numero'], authors)
     return None
+
+
+def _start_missing_first(data, b, name, numero, authors):
+    """Entrada de «Por dónde empezar» de un tomo del que consta el número pero cuya lista no trae el libro 1. Si el 1 ya
+    tiene ficha (entró después de escribirse el texto del autor) se enlaza; si no, se dice, con su título solo si consta
+    en la lista contrastada del autor. None si el 1 solo está en otro idioma o si ese tipo de libro no se lee en orden."""
+    if numero < 2 or not b.get('autores'):
+        return None
+    clave = orden_sagas.nombre_serie(name)
+    obras = author_obras(data, {'nombre': b['autores'][0]})
+    if not obras.con_orden(b['titulo'], clave) or coherencia_sagas.contradice(b['titulo'], name, numero):
+        return None
+    a = _author_by_name(authors).get(b['autores'][0])
+    conocido = coherencia_sagas.primero_conocido(clave, name, (author_own(data, a) if a else None) or {}, obras)
+    if titulo := coherencia_sagas.primera_obra(name, obras) or (conocido[0] if conocido and conocido[1] else None):
+        key, anchor = edition_key(titulo), ancla_publicados(data)
+        hits = sorted((x for x in same_author_books(data, b) if edition_key(x['titulo']) == key and x.get('idioma') == b.get('idioma')),
+                      key=lambda x: (not is_released(x, anchor), x['id']))
+        return ('<strong><a href="' + url(hits[0]) + '">' + esc(display_title(hits[0]['titulo'])) + '</a></strong>',
+                'Es el libro 1 de la saga «' + name + '»; este es el libro ' + str(numero) + '.') if hits else None
+    if conocido:
+        return ('<strong>' + esc(display_title(conocido[0])) + '</strong>', 'Es el libro 1 de la saga «' + name + '», aunque '
+                'todavía no tiene ficha en este catálogo; este es el libro ' + str(numero) + '.')
+    return ('<strong>' + esc('Libro 1 de la saga «' + name + '»') + '</strong>',
+            'El orden de lectura empieza por él, pero todavía no tiene ficha en este catálogo; este es el libro ' + str(numero) + '.')
 
 
 def _start_author_item(data, b, authors):
@@ -5844,7 +5896,7 @@ def _start_author_item(data, b, authors):
     scored = []
     for key, editions in works.items():
         rated = [(ratings[e['id']], e) for e in editions if e['id'] in ratings and ratings[e['id']][1] >= START_MIN_VOTES]
-        if not rated or any((r := saga_rank(e, authors)) is not None and r > 0 for e in editions):
+        if not rated or any((r := saga_rank(e, authors, data)) is not None and r > 0 for e in editions):
             continue
         (score, count), best = max(rated, key=lambda t: (t[0][1], t[1]['idioma'] == 'es', t[1]['id']))
         scored.append((round(score, 1), count, key, best))
@@ -6218,11 +6270,51 @@ def _author_by_name(authors):
     return by_name
 
 
-def book_saga(b, authors):
-    """Saga del texto propio del primer autor que incluye esta obra (misma obra en otra edición cuenta), o None."""
+def author_obras(data, a):
+    """Lo que el catálogo declara de los libros de este autor (número, serie y grupo): `coherencia_sagas.Obras`."""
+    def por_autor():
+        out = {}
+        for x in published_books(data):
+            for nombre in dict.fromkeys(x.get('autores') or []):
+                out.setdefault(nombre, []).append(x)
+        return out
+
+    def obras():
+        colecciones = cached(data, 'colecciones', lambda: orden_sagas.colecciones(published_books(data)))
+        return coherencia_sagas.Obras(cached(data, 'libros-de-autor', por_autor).get(a['nombre'], []), edition_key, colecciones,
+                                      lambda x: book_group(categories(data, x), x))
+    return cached(data, ('obras-de-autor', a['nombre']), obras)
+
+
+def author_own(data, a):
+    """El texto propio de este autor como se publica: contrastado con los números reales de sus sagas, o None. La IA que lo
+    escribió solo vio los libros del catálogo y daba por principio de la saga el primero que teníamos (29/12/2026)."""
+    t = AUTHOR_TEXTS.get(a.get('slug'))
+    return cached(data, ('texto-de-autor', a['slug']), lambda: coherencia_sagas.normaliza(t, author_obras(data, a))) if t else None
+
+
+def saga_numeros(saga):
+    """Número real de cada título de la saga (None donde no se sabe). Una saga sin contrastar no los trae: ninguno."""
+    return saga.get('numeros') or [None] * len(saga['libros'])
+
+
+def numero_en_saga(data, b, saga):
+    """Número real de este libro en la saga de su autor, o None si no consta: el de la lista contrastada o, si calla, el que
+    declara Amazon para esa misma serie."""
+    pos = saga_position(saga, b['titulo'])
+    if pos is not None and (n := saga_numeros(saga)[pos]):
+        return n
+    amazon = orden_sagas._amazon(b)
+    return amazon[1] if amazon and amazon[0] == orden_sagas.nombre_serie(saga['nombre']) and not amazon_coleccion(data, b) else None
+
+
+def book_saga(b, authors, data=None):
+    """Saga del texto propio del primer autor que incluye esta obra (misma obra en otra edición cuenta), o None. Con
+    `data`, contrastada con el catálogo y con sus `numeros`."""
     a = _author_by_name(authors).get(b['autores'][0]) if b.get('autores') else None
     key = edition_key(b['titulo'])
-    for s in (AUTHOR_TEXTS.get(a.get('slug')) or {}).get('sagas', []) if a else []:
+    own = (author_own(data, a) if data else AUTHOR_TEXTS.get(a.get('slug'))) if a else None
+    for s in (own or {}).get('sagas') or []:
         if any(edition_key(x) == key for x in s['libros']):
             return s
     return None
@@ -6267,7 +6359,8 @@ def author_text_parts(a, t, selected, related_by_name, shelves='', start_shown=F
                 or any(edition_key(x) not in by_key for x in s['libros'])]
     if en_texto:
         parts['sagas'] = ('sagas', 'Sagas de ' + name + ' y orden de lectura',
-                          ''.join('<h3>' + esc(s['nombre']) + '</h3><ol class="catalogue-author-works">' + ''.join('<li>' + link(x) + '</li>' for x in s['libros']) + '</ol>' for s in en_texto))
+                          ''.join('<h3>' + esc(s['nombre']) + '</h3><ol class="catalogue-author-works">' + ''.join('<li>' + (f'<span class="catalogue-author-works__year">Libro {n}</span> ' if n else '') + link(x) + '</li>' for n, x in zip(saga_numeros(s), s['libros']))
+                                  + '</ol>' + saga_gaps_note(s) for s in en_texto))
     paragraphs = [p.strip() for p in t['biografia'].split('\n\n') if p.strip()]
     parts['biografia'] = ('biografia', 'Biografía de ' + name, ''.join('<p>' + esc(p) + '</p>' for p in paragraphs)
                           + '<p class="catalogue-source">Fuentes: ' + ' · '.join(('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f.get('titulo') or f['url']) + NEW_TAB + '</a>')
@@ -6280,6 +6373,17 @@ def author_text_parts(a, t, selected, related_by_name, shelves='', start_shown=F
     return parts
 
 
+def saga_gaps_note(saga):
+    """Qué números le faltan a la lista de esta saga, del 1 al último que trae; '' si va entera o no se sabe."""
+    faltan = coherencia_sagas.faltan(saga_numeros(saga))
+    if not faltan:
+        return ''
+    if len(faltan) == 1:
+        return f'<p>Falta en esta lista el libro {faltan[0]}.</p>'
+    seguidos = len(faltan) > 2 and faltan[-1] - faltan[0] == len(faltan) - 1
+    return '<p>Faltan en esta lista los libros ' + (f'{faltan[0]} a {faltan[-1]}' if seguidos else _spanish_list(faltan)) + '.</p>'
+
+
 def start_reason(motivo, rest=False):
     """Primera frase del motivo de «Por dónde empezar» (la de la cabecera); con `rest`, lo que queda detrás, o '' si no hay más."""
     first, *others = re.split(r'(?<=[.!?])\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', motivo.strip(), maxsplit=1)
@@ -6290,7 +6394,7 @@ def author_start_card(own, selected, anchor):
     """«Empieza aquí» en la cabecera del autor (diseño aprobado por David, 26/12): portada, motivo y compra del primer libro
     recomendado, con el resto a un toque. Solo si ese libro está en el catálogo, ya ha salido y se puede comprar."""
     first = next(iter((own or {}).get('por_donde_empezar') or []), None)
-    if not first:
+    if not first or first.get('sin_ficha') or first.get('sin_primero'):
         return ''
     key = edition_key(first['titulo'])
     editions = [x for x in selected if edition_key(x['titulo']) == key and is_released(x, anchor) and amazon_destination(x)]
@@ -6409,7 +6513,7 @@ def author_seo(a, selected, own, genres, has_bio, person_like, sagas=()):
                             ([names[0] + ', ' + names[1] + ' y más'] if len(names) > 2 else []) + ([_join_titles(names[:2])] if len(names) > 1 else [])
                             + ([names[0] + ' y más'] if len(names) > 1 else []) + names[:1]) if len(o) <= 60]
     if own:
-        starts = [_short_title(x['titulo']) for x in own.get('por_donde_empezar', [])]
+        starts = [_short_title(x['titulo']) for x in own.get('por_donde_empezar', []) if not x.get('sin_ficha')]
         starts = [s for s in starts if s][:3]
         saga = own['sagas'][0]['nombre'] if own.get('sagas') else ''
         rest = (' Sagas como ' + saga + ', biografía' if saga else ' Biografía') + ' y novedades en España.'
@@ -6538,7 +6642,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     has_bio=bool(a.get('biografia_breve')) or a.get('tipo') != 'bibliografico'
     genre_names=[g['nombre'].lower() for g in genres[:2]]
     genre_line=author_lead(a,genre_names,person_like,summary)
-    own=AUTHOR_TEXTS.get(a.get('slug')) if person_like else None
+    own=author_own(data,a) if person_like else None
     bio=a.get('biografia_breve') or (a['descripcion'] if a.get('tipo') != 'bibliografico' else genre_line)
     if own:
         bio=own['intro']
@@ -7282,7 +7386,7 @@ def siguiente_pregunta(b, data):
     return detail_question(f'¿Qué libro va después de {faq_title(b)}?',
                            '<p><a href="' + url(libro) + '">' + esc(faq_title(libro)) + '</a>, el libro ' + str(x['numero'])
                            + ' de la saga «' + esc(page['nombre']) + '»' + (', que sale el ' + esc(publication_date_label(libro)) if nuevo else '')
-                           + '. Aquí está el <a href="' + saga_url(page) + '">orden de lectura completo</a>.</p>')
+                           + '. Aquí está el <a href="' + saga_url(page) + '">orden de lectura' + ('' if saga_missing_numbers(page) else ' completo') + '</a>.</p>')
 
 
 def saga_link(data, b):
@@ -7450,7 +7554,7 @@ def render_saga(saga, data, template):
     cabecera = ('<h1>' + esc(heading) + '</h1><div class="bk-firma">' + ('<p class="bk-grupo">' + author_html + '</p>' if author_html else '')
                 + '<p class="catalogue-author-count"><a href="#saga-libros">' + str(count) + ' libros en el catálogo</a></p></div>'
                 + ('<ul class="catalogue-tags catalogue-tags--compact">' + chips + '</ul>' if chips else ''))
-    buy = '<div class="bk-compra" data-barra="' + esc('Saga ' + name) + '"><a class="catalogue-buy-link" href="' + url(shown[0]) + '">Empezar por ' + esc('«' + corto(shown[0]) + '»') + '</a></div>'
+    buy = '<div class="bk-compra" data-barra="' + esc('Saga ' + name) + '"><a class="catalogue-buy-link" href="' + url(shown[0]) + '">' + ('Empezar por ' if first['numero'] == 1 else 'Ver ') + esc('«' + corto(shown[0]) + '»') + '</a></div>'
     crumbs = '<li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="/recomendaciones/sagas/">Sagas</a></li><li aria-current="page">' + esc(name) + '</li>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
             + ficha_cabecera(cover, cabecera, buy, '<p>' + esc(summary) + '</p>' + facts)
