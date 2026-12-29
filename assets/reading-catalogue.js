@@ -318,14 +318,58 @@ const readingOffers = (() => {
     if (!panel()?.open) { location.reload(); return; }
     document.addEventListener('close', function again() { if (!panel()?.open) { document.removeEventListener('close', again, true); location.reload(); } }, true);
   };
-  // La web cambió mientras se leía: se recarga una vez; true = recargando.
-  const stale = version => {
+  // Último recurso si no se consigue la versión nueva sin recargar: una sola recarga; true = recargando.
+  const reloadOnce = version => {
     const target = String(version);
     let retry = false;
     try { retry = sessionStorage.getItem('catalogue-reload') !== target; sessionStorage.setItem('catalogue-reload', target); } catch {   }
-        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (touched || !location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } reloadWhenPanelClosed(); return true; }
+    if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (touched || !location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } reloadWhenPanelClosed(); return true; }
     throw new Error('Catalogue changed');
   };
+  // <version-nueva> La web se publica varias veces al día y una página ya abierta (o el HTML a medio propagar) se encuentra
+  // datos de otra versión. Antes se recargaba con el filtro recién pulsado: la lista se iba, volvía sin filtrar y otra vez a
+  // empezar (David, 29/12). Ahora se baja el HTML nuevo por detrás y se cambian los datos sin tocar la página ni lo marcado.
+  const pause = ms => new Promise(done => setTimeout(done, ms));
+  const PAGE = location.pathname; // la del documento abierto: «Kindle» o «Audiolibros» cambian luego la dirección
+  let seed = null, syncing = null, syncs = 0;
+  const adoptVersion = async () => {
+    const response = await fetch(PAGE, { cache: 'no-cache', signal: AbortSignal.timeout(20000) });
+    if (!response.ok) return false;
+    const next = new DOMParser().parseFromString(await response.text(), 'text/html').querySelector('[data-reading-catalogue]');
+    const version = next?.dataset.catalogueVersion;
+    if (!version || version === root.dataset.catalogueVersion || next.dataset.catalogueHub !== root.dataset.catalogueHub) return false;
+    const routes = JSON.parse(next.querySelector('script[data-catalogue-routes]')?.textContent || 'null');
+    if (routeData && !(routes?.names && Array.isArray(routes.routes))) return false;
+    Object.assign(root.dataset, next.dataset);
+    seed = [...next.querySelectorAll('[data-catalogue-book]')].map(el => cardFromElement(document.importNode(el, true)));
+    if (routeData) adoptRoutes(routes);
+    early = restCols = restJob = restAdd = textsJob = shardOf = null;
+    shardCache.clear(); pageCache.clear();
+    return true;
+  };
+  // Lee datos y, si son de otra versión que la página, se pone al día y vuelve a leer; unos segundos de margen porque el HTML
+  // y los datos no llegan a la vez a todos los servidores de Cloudflare.
+  const readCurrent = async read => {
+    let data = await read();
+    for (let n = 0; data && data.version !== root.dataset.catalogueVersion && n < 4; n++) {
+      if (n) await pause(n * 500);
+      await adoptVersion().catch(() => false);
+      if (data.version !== root.dataset.catalogueVersion) data = await read();
+    }
+    return data;
+  };
+  // Con el catálogo ya en marcha: se prepara la versión nueva y se repinta lo que esté marcado en ese momento.
+  const resync = version => syncing || (syncing = (async () => {
+    if (++syncs > 3) throw new Error('Catalogue changed');
+    if (syncs > 1) await pause(syncs * 1000);
+    early = null;
+    if (!await hydrate()) throw new Error('Catalogue changed');
+    indexCards(fullCards); pruneOffers(); adoptMarket(); renderNovelty(); renderMarket();
+  })().catch(() => { try { reloadOnce(version); } catch {   } }).finally(() => { syncing = null; setBusy('version', false); if (ready) apply(false); }));
+  // Datos de otra versión al pedir algo suelto (textos, resto del índice, tarjetas). Antes de hidratar no hay nada que
+  // hacer: hydrate ya se pone al día por su cuenta.
+  const stale = version => { if (hydrated) resync(version); throw new Error('Catalogue changed'); };
+  // </version-nueva>
   // Formato 2 (23/12, encode_catalogue_index): por columnas, con diccionario en las repetidas y book-id 0 = «isbn-» + ISBN.
   // Se deshace aquí a las filas de texto del formato 1, así el resto del script no cambia.
   const decodeIndex = data => {
@@ -400,7 +444,7 @@ const readingOffers = (() => {
   const readTexts = () => textsJob || (textsJob = (async () => {
     const data = decodeIndex(HUB ? await hubFetch('-textos').catch(() => hubFetch('-textos')) : await (await fetchIndex(TEXTS_PATH).catch(() => fetchIndex(TEXTS_PATH))).json());
     if (!data || !Array.isArray(data.rows) || !data.cols.every(col => (HUB ? ['search'] : ['title', 'author', 'publisher']).includes(col))) throw new Error('Invalid catalogue texts');
-    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
+    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) stale(data.version);
     return data;
   })().catch(error => { textsJob = null; throw error; }));
   const addTexts = async () => {
@@ -418,9 +462,10 @@ const readingOffers = (() => {
   let restCols = null, restJob = null, restAdd = null;
   const readRest = () => restJob || (restJob = (async () => {
     const ahead = await (await early)?.rest;
-    const data = ahead || decodeIndex(await (await fetchIndex(REST_PATH).catch(() => fetchIndex(REST_PATH))).json());
+    let data = ahead || decodeIndex(await (await fetchIndex(REST_PATH).catch(() => fetchIndex(REST_PATH))).json());
+    if (data && data.version !== root.dataset.catalogueVersion) data = decodeIndex(await (await fetchIndex(REST_PATH)).json());
     if (!data || !Array.isArray(data.rows) || data.cols.join(' ') !== restCols.join(' ')) throw new Error('Invalid catalogue rest');
-    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
+    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) stale(data.version);
     return data;
   })().catch(error => { restJob = null; throw error; }));
   const addRest = () => !restCols ? Promise.resolve() : restAdd || (restAdd = (async () => {
@@ -475,7 +520,7 @@ const readingOffers = (() => {
     let job = pageCache.get(page);
     if (!job) {
       job = readPage({href: formatPage && page === 1 ? BASE : `${BASE.slice(0, -1)}/pagina/${page}/`}).then(result => {
-        if (result.version !== root.dataset.catalogueVersion) { stale(result.version); throw new Error('Catalogue changed'); }
+        if (result.version !== root.dataset.catalogueVersion) stale(result.version);
         return new Map(result.cards.map(({attrs, html}) => [attrs.find(([name]) => name === 'data-book-id')?.[1], html]));
       });
       job.catch(() => pageCache.delete(page));
@@ -505,7 +550,7 @@ const readingOffers = (() => {
     if (!job) {
       job = fetch('/recomendaciones/tarjetas/' + (HUB ? HUB + '-' : '') + id + '.json?v=' + encodeURIComponent(root.dataset.catalogueVersion), { priority, signal: AbortSignal.timeout(20000) })
         .then(r => { if (!r.ok) throw new Error('Cards unavailable'); return r.json(); })
-        .then(data => { if (data?.version !== root.dataset.catalogueVersion) throw new Error('Catalogue changed'); return new Map(Object.entries(data.tarjetas)); });
+        .then(data => { if (data?.version !== root.dataset.catalogueVersion) stale(data?.version); return new Map(Object.entries(data.tarjetas)); });
       job.catch(() => shardCache.delete(id));
       shardCache.set(id, job);
     }
@@ -529,15 +574,19 @@ const readingOffers = (() => {
       let parts = null, data = null, ahead = null;
       if (root.dataset.catalogueIndex) {
         // Sin la vista (o con una que no se entiende) se lee el índice entero, como antes.
-        ahead = await early;
-        try { data = ahead ? ahead.data : await readIndex(beforeParse, VIEW_PATH); if (!isView(data)) data = null; } catch { data = null; }
-        if (!data) { try { data = await readIndex(beforeParse); } catch { data = null; } }
+        const read = async () => {
+          let out = null; ahead = await early;
+          try { out = ahead ? ahead.data : await readIndex(beforeParse, VIEW_PATH); if (!isView(out)) out = null; } catch { out = null; }
+          if (!out) { try { out = await readIndex(beforeParse); } catch { out = null; } }
+          return out;
+        };
+        data = await readCurrent(read);
       }
-      // La web se actualizó con la pestaña abierta: se recarga una vez con lo ya elegido. Antes se leían las casi 500
-      // páginas del catálogo para acabar recargando igual (26/12). Si ya se recargó, se lee de las páginas.
-      if (data && data.version !== root.dataset.catalogueVersion) { try { if (stale(data.version)) return false; } catch {   } }
+      // Sin forma de ponerse al día se recarga una vez con lo ya elegido; si ya se recargó, se lee de las páginas.
+      if (data && data.version !== root.dataset.catalogueVersion) { try { if (reloadOnce(data.version)) return false; } catch {   } }
+      const original = () => seed || cards;
       // Un índice de otra versión o total no se usa: se lee de las páginas.
-      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || (!formatPage && cards.length !== Math.min(data.page_size, data.rows.length)))) data = null;
+      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || (!formatPage && original().length !== Math.min(data.page_size, data.rows.length)))) data = null;
       if (data) {
         await yieldTask();
         parts = ahead ? ahead.parts : await cardsFromIndex(data, formatPage ? 0 : data.page_size);
@@ -548,8 +597,8 @@ const readingOffers = (() => {
         // Con texto buscado los textos se piden a la vez que el índice.
         if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) readTexts().catch(() => {});
         try {
-          const hub = decodeIndex(await hubFetch(''));
-          if (hub?.schema_version !== 1 || !Array.isArray(hub.rows) || hub.version !== root.dataset.catalogueVersion || hub.rows.length !== Number(root.dataset.catalogueTotal) || cards.length !== Math.min(hub.page_size, hub.rows.length) || !hub.cols.includes('book-id') || !hub.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid hub index');
+          const hub = await readCurrent(async () => decodeIndex(await hubFetch('')));
+          if (hub?.schema_version !== 1 || !Array.isArray(hub.rows) || hub.version !== root.dataset.catalogueVersion || hub.rows.length !== Number(root.dataset.catalogueTotal) || original().length !== Math.min(hub.page_size, hub.rows.length) || !hub.cols.includes('book-id') || !hub.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid hub index');
           await yieldTask();
           parts = await cardsFromIndex(hub, hub.page_size);
           textsMissing = true;
@@ -558,7 +607,7 @@ const readingOffers = (() => {
       if (!data && !parts) {
         const pages = await Promise.all(continuation.map(link => readPage(link)));
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
-        if (other && stale(other.version)) return false;
+        if (other && reloadOnce(other.version)) return false;
         parts = pages.flatMap(page => page.cards).map(({attrs, html}) => {
           const dataset = {};
           for (const [name, value] of attrs) if (name.startsWith('data-')) dataset[camel(name.slice(5))] = value;
@@ -568,20 +617,21 @@ const readingOffers = (() => {
         });
       }
       try { sessionStorage.removeItem('catalogue-reload'); } catch {   }
-      const original = cards;
+      const first = original();
       if (formatPage) {
         // Vista de formato: el catálogo entero llega leído; las tarjetas ya pintadas sustituyen a las suyas.
-        const shown = new Map(original.map(card => [card.dataset.bookId, card]));
+        const shown = new Map(first.map(card => [card.dataset.bookId, card]));
         parts = parts.map(card => shown.get(card.dataset.bookId) || card);
         const ids = new Set(parts.map(card => card.dataset.bookId));
-        if (ids.has(undefined) || ids.size !== parts.length || ids.size !== Number(root.dataset.catalogueTotal) || original.some(card => !ids.has(card.dataset.bookId))) throw new Error('Incomplete catalogue');
+        if (ids.has(undefined) || ids.size !== parts.length || ids.size !== Number(root.dataset.catalogueTotal) || first.some(card => !ids.has(card.dataset.bookId))) throw new Error('Incomplete catalogue');
         fullCards = parts;
       } else {
-        const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
-        if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
-        fullCards = [...original, ...parts];
+        const ids = new Set([...first, ...parts].map(card => card.dataset.bookId));
+        if (ids.has(undefined) || ids.size !== first.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
+        fullCards = [...first, ...parts];
       }
-      cards.slice(pageSize).forEach(card => { card.el.hidden = true; });
+      seed = null;
+      first.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
       staticFallback = true;
@@ -671,7 +721,7 @@ const readingOffers = (() => {
   const warmSearch = () => searchWarm || (searchWarm = (async (epoch, list) => {
     try { await addTexts(); } catch {
       searchWarm = null;
-      const count = root.querySelector('[data-catalogue-count]'); if (count) count.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.';
+      const count = root.querySelector('[data-catalogue-count]'); if (count && !syncing) count.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.';
       return false;
     }
     if (await inSlices(list, compactOf, () => epoch !== cardsEpoch) && epoch === cardsEpoch) searchWarmed = true;
@@ -730,6 +780,12 @@ const readingOffers = (() => {
     const order = [...ROUTE_NAMES[up].keys()];
     return new Map([...of].map(([x, ys]) => [x, order.filter(y => ys.has(y))]));
   })());
+  const adoptRoutes = next => {
+    routeData.names = next.names; routeData.routes = next.routes; routeData.orden = next.orden;
+    routeTable.length = 0; for (const r of catalogueRules.routeTable(next)) routeTable.push(r);
+    for (const k of ROUTE_KEYS) { delete routeParents[k]; for (const [value, name] of next.names[k] || []) ROUTE_NAMES[k].set(value, name); }
+    indexRoutes();
+  };
   // Tipo, Género y Subgénero no se crean al cargar (26/12)
   const routeLists = new Map(routeData && form ? ROUTE_KEYS.map(k => [k, form.querySelector('[data-facet-group="' + k + '"] .catalogue-facet__options')])
     .filter(([k, list]) => list && !list.children.length && Array.isArray(routeData.names[k]) && routeData.names[k].some(([value, name]) => typeof value === 'string' && typeof name === 'string')) : []);
@@ -1278,7 +1334,7 @@ const readingOffers = (() => {
 
   const ratingOk = (card, v) => { if (!v.valoracion) return true; const r = ratingFor(card.dataset.bookId)?.puntuacion; return r != null && (v.valoracion === 'menos-3' ? r < 3 : r >= Number(v.valoracion)); };
 
-  const formatPrices = card => catalogueRules.formatPrices(card.dataset);
+  const formatPrices = card => { const m = memoFor(card), raw = card.dataset.formatPrices; if (!m.prices || m.pricesRaw !== raw) { m.pricesRaw = raw; m.prices = catalogueRules.formatPrices(card.dataset); } return m.prices; };
 
   const priceFormats = v => v.precio_formato ? [v.precio_formato] : pick(v.formato);
   const priceOf = (card, formats) => { const prices = [...formatPrices(card)].filter(([f]) => !formats.length || formats.includes(f)).map(([, c]) => c); return prices.length ? Math.min(...prices) : null; };
@@ -1374,7 +1430,6 @@ const readingOffers = (() => {
   // grupo. Así las opciones dependen unas de otras en los dos sentidos (Cocina → sus géneros; Acampada → sus tipos).
   const cardRoutes = card => { const m = memoFor(card); return m.routes || (m.routes = catalogueRules.routesOf(card.dataset, routeTable)); };
   const routesMatch = (card, v) => catalogueRules.routesMatch(cardRoutes(card), v, ROUTE_FACETS);
-  const routeValues = (card, v, k) => catalogueRules.routeValues(cardRoutes(card), v, ROUTE_FACETS, k);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -1383,10 +1438,6 @@ const readingOffers = (() => {
     if (k === 'formato') { const formats = cardFormats(card); return chosen.some(x => formats.has(x)); }
     const cats = cardCategories(card); return chosen.some(x => cats.includes(x));
   };
-  function matches(card, v) {
-    return baseMatch(card, v) && FACETS.every(k => facetMatch(card, v, k));
-  }
-
   function facetValues(card, k) {
     if (k === 'formato') return cardFormats(card);
     if (ROUTE_FACETS.includes(k)) { const m = memoFor(card), key = 'route_' + k; return m[key] || (m[key] = new Set(cardRoutes(card).flatMap(r => r[k]))); }
@@ -1394,37 +1445,118 @@ const readingOffers = (() => {
     return m[key] || (m[key] = new Set(k === 'grupo' ? cardGroups(card) : cardCategories(card)));
   }
   let dateLimits = {low: '', high: ''}, syncDates = () => {};
+  // <motor-filtros> Un toque en un filtro recorría los 44.000 libros haciendo para cada uno listas y conjuntos nuevos (29/12):
+  // ~1,1 s de recuentos en PC y ~5 s en móvil. Aquí se calcula UNA vez lo que no cambia de un libro a otro (qué rutas de
+  // Amazon cumplen lo marcado) o de un toque a otro (texto, estado, fechas y precio; qué opciones existen; el orden).
+  // La paridad con la cuenta libro a libro la comprueba tests/test-motor-filtros.mjs.
+  // Lo que invalida lo guardado: la lista de libros, el mercado, el día y la llegada del resto del índice.
+  const dataKey = () => cardsEpoch + '|' + marketEpoch + '|' + today() + '|' + (restCols ? 'vista' : 'entero');
+  const remember = (memo, key, make, size) => { let value = memo.get(key); if (value === undefined) { value = make(); if (memo.size >= size) memo.delete(memo.keys().next().value); } else memo.delete(key); memo.set(key, value); return value; };
+  const baseMemo = new Map(), orderMemo = new Map();
+  let totalsMemo = null;
+  // Lo que no son casillas (texto, estado, páginas, fechas, precio, nota): 1 no cumple, 2 cumple, 0 sin mirar todavía.
+  const baseOf = v => {
+    const only = {...v, orden: ''}, byFormat = v.descuento || v.precio_min || v.precio_max;
+    for (const k of FACETS) if (k !== 'formato' || !byFormat) only[k] = '';
+    const known = remember(baseMemo, JSON.stringify(only) + '|' + (v.q && v.q === fuzzyQuery ? 'parecidos' + fuzzyStart : '') + '|' + dataKey(), () => new Uint8Array(cards.length), 12);
+    return card => (known[card.order] || (known[card.order] = baseMatch(card, v) ? 2 : 1)) === 2;
+  };
+  // Cada valor de las rutas tiene un número (sin contar dos veces el mismo valor dentro de una ruta).
+  const routeIds = new Map(), routeNames = [];
+  let routeVals = [];
+  const indexRoutes = () => { routeVals = routeTable.map((r, n) => { r.n = n; return ROUTE_FACETS.map(k => [...new Set(r[k])].map(x => { const key = k + '|' + x; let id = routeIds.get(key); if (id === undefined) { routeIds.set(key, id = routeNames.length); routeNames.push([k, x]); } return id; })); }); };
+  indexRoutes();
+  // De cada ruta, qué falla con lo marcado (un bit por nivel): 0 cumple entera; un solo bit, solo le falta ese nivel.
+  const routeState = v => {
+    const chosen = ROUTE_FACETS.map(k => new Set(pick(v[k])));
+    const failed = chosen.some(c => c.size) ? Uint8Array.from(routeTable, r => ROUTE_FACETS.reduce((bits, k, i) => bits | (chosen[i].size && !r[k].some(x => chosen[i].has(x)) ? 1 << i : 0), 0)) : null;
+    return {failed, fine: card => !failed || cardRoutes(card).some(r => !failed[r.n])};
+  };
+  // Recuento de las opciones de las rutas: cada libro suma una vez por valor aunque lo tenga en varias rutas.
+  const routeTally = ({failed}) => {
+    const counts = new Uint32Array(routeNames.length), seen = new Uint32Array(routeNames.length);
+    let turn = 0;
+    const bump = list => { for (const id of list) if (seen[id] !== turn) { seen[id] = turn; counts[id]++; } };
+    return {
+      add: card => {
+        turn++;
+        for (const r of cardRoutes(card)) {
+          const bits = failed ? failed[r.n] : 0, lists = routeVals[r.n];
+          if (!bits) lists.forEach(bump); else if (!(bits & (bits - 1))) bump(lists[31 - Math.clz32(bits)]);
+        }
+      },
+      into: countsBy => { counts.forEach((n, id) => { if (n) countsBy.get(routeNames[id][0]).set(routeNames[id][1], n); }); return countsBy; },
+    };
+  };
+  // El filtro de `v`, preparado para recorrer con él toda la lista.
+  const matcher = v => {
+    const plain = FACETS.filter(k => !ROUTE_FACETS.includes(k) && pick(v[k]).length), routes = routeState(v), base = baseOf(v);
+    return card => routes.fine(card) && plain.every(k => facetMatch(card, v, k)) && base(card);
+  };
+  // Ordena `hits`. El orden de toda la lista se guarda, así que filtrar dentro de él ya no ordena nada.
+  const inOrder = (hits, v, compare) => {
+    const key = [v.orden, v.estado, Boolean(v.valoracion), Boolean(v.saga?.length), dataKey()].join('|');
+    if (!orderMemo.has(key) && hits.length * 3 < cards.length) return hits.sort(compare);
+    const all = remember(orderMemo, key, () => [...cards].sort(compare), 4), inside = new Uint8Array(cards.length);
+    for (const card of hits) inside[card.order] = 1;
+    return all.filter(card => inside[card.order]);
+  };
+  // Las opciones que existen (con cualquier filtro): solo se miran la primera vez que se recorre la lista entera.
+  const totalsTally = () => {
+    const key = dataKey();
+    if (totalsMemo?.key === key) return {add: null, done: () => totalsMemo};
+    const plain = FACETS.filter(k => !ROUTE_FACETS.includes(k)), totalsBy = new Map(FACETS.map(k => [k, new Set()])), used = new Uint8Array(routeTable.length);
+    let anyRange = false, n = 0;
+    return {
+      add: card => {
+        n++; if (!anyRange && rangeOf(card)) anyRange = true;
+        for (const r of cardRoutes(card)) used[r.n] = 1;
+        for (const k of plain) { const all = totalsBy.get(k); for (const x of facetValues(card, k)) all.add(x); }
+      },
+      done: () => {
+        used.forEach((on, i) => { if (on) for (const list of routeVals[i]) for (const id of list) totalsBy.get(routeNames[id][0]).add(routeNames[id][1]); });
+        const totals = {key, totalsBy, anyRange};
+        if (n === cards.length && key === dataKey()) totalsMemo = totals;
+        return totals;
+      },
+    };
+  };
   // Recuentos del panel en dos pasos (23/12, primer toque en móvil)
   const facetSources = () => ({pagesField: form.querySelector('select[data-filter="paginas"]'), priceField: form.querySelector('[data-filter="precio_min"]'), dateField: form.querySelector('[data-filter="desde"]')});
   function facetTally(v) {
-    const totalsBy = new Map(FACETS.map(k => [k, new Set()])), countsBy = new Map(FACETS.map(k => [k, new Map()]));
-
-    const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), others = FACETS.filter(k => k !== 'formato');
+    const countsBy = new Map(FACETS.map(k => [k, new Map()])), totals = totalsTally();
+    const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), plain = FACETS.filter(k => k !== 'formato' && !ROUTE_FACETS.includes(k)), marked = plain.filter(k => pick(v[k]).length);
     const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
-    const {pagesField, priceField, dateField} = facetSources(), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
-    let anyRange = false;
-    const priceV = v.precio_min || v.precio_max ? {...v, precio_min: '', precio_max: ''} : v, dateV = v.desde || v.hasta ? {...v, desde: '', hasta: ''} : v, priceFmts = priceFormats(v);
+    const {pagesField, priceField, dateField} = facetSources(), pageCounts = new Map(), priceFmts = priceFormats(v), hasFormat = FACETS.includes('formato');
+    // Sin filtro de páginas, precio o fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
+    // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
+    const base = baseOf(v), pageBase = v.paginas ? baseOf({...v, paginas: ''}) : base, priceBase = v.precio_min || v.precio_max ? baseOf({...v, precio_min: '', precio_max: ''}) : base, dateBase = v.desde || v.hasta ? baseOf({...v, desde: '', hasta: ''}) : base;
+    const routes = routeState(v), routeCounts = routeTally(routes);
     let lowPrice = Infinity, highPrice = -Infinity, lowDate = '', highDate = '';
     const add = card => {
-      if (pagesField && rangeOf(card)) anyRange = true;
-      // Sin filtro de precio o de fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
-      // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
-      let base; const inBase = () => (base === undefined ? (base = baseMatch(card, v)) : base);
-      for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
-      // Las de Amazon cuentan juntas: «falla» la ruta entera ('') y cada opción se cuenta con las demás de su ruta.
-      const failingPlain = others.filter(k => !ROUTE_FACETS.includes(k) && !facetMatch(card, v, k)), routeFine = routesMatch(card, v);
-      const failing = routeFine ? failingPlain : [...failingPlain, ''];
-      if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
-      if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
-      if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v ? inBase() : baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
-      if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v ? inBase() : baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
-      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !inBase()) return;
-      if (!failingPlain.length) for (const k of ROUTE_FACETS) for (const x of routeValues(card, v, k)) bump(k, x);
+      if (totals.add) totals.add(card);
+      let failing = '', failed = 0;
+      for (const k of marked) if (!facetMatch(card, v, k)) { failing = k; failed++; }
+      if (failed > 1) return;
+      // Las de Amazon cuentan juntas: falla la ruta entera y cada opción se cuenta con las demás de su ruta.
+      const routeFine = routes.fine(card), formatOk = facetMatch(card, v, 'formato');
+      if (!failed && routeFine) {
+        if (hasFormat) { if (perFormat) { for (const x of facetValues(card, 'formato')) if (baseMatch(card, {...v, formato: [x]})) bump('formato', x); } else if (base(card)) for (const x of facetValues(card, 'formato')) bump('formato', x); }
+        if (formatOk) {
+          if (pagesField && pageBase(card)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
+          if (priceField && priceBase(card)) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
+          if (dateField && dateBase(card)) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
+        }
+      }
+      if (!formatOk || !base(card)) return;
+      if (!failed) routeCounts.add(card);
       if (!routeFine) return;
-      for (const k of failingPlain.length ? failingPlain : others.filter(k => !ROUTE_FACETS.includes(k))) for (const x of facetValues(card, k)) bump(k, x);
+      if (failed) for (const x of facetValues(card, failing)) bump(failing, x);
+      else for (const k of plain) for (const x of facetValues(card, k)) bump(k, x);
     };
-    return {add, done: () => ({totalsBy, countsBy, pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate})};
+    return {add, done: () => { const {totalsBy, anyRange} = totals.done(); return {totalsBy, countsBy: routeCounts.into(countsBy), pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate}; }};
   }
+  // </motor-filtros>
   // La clave es todo lo que cambia los recuentos: el estado, las tarjetas, el mercado y el día (novedades, próximos).
   let facetCache = null;
   // El orden no cambia ningún recuento: con él en la clave, «Ordenar» volvía a contar los 26.000 libros y repintaba el
@@ -1618,6 +1750,8 @@ const readingOffers = (() => {
   function apply(save = true) {
     sagaLeft();
     const v = values(), wait = ++textWait;
+    // Llegando la versión nueva: lo marcado queda en la dirección y se filtra con ella (resync llama a apply al acabar).
+    if (syncing) { if (save) saveUrl(v, pushNext); paintJob++; facetJob++; setBusy('version', true); syncShowOnly(); previewCascade(v); return; }
     if (v.q && textsMissing) {
       const push = pushNext;
       sayWaiting(wait);
@@ -1632,7 +1766,7 @@ const readingOffers = (() => {
       sayWaiting(wait);
       restWait = true; paintJob++; facetJob++; root.dataset.facetsPending = 'true'; setBusy('resto', true); setBusy('tarjetas', false); syncShowOnly(); previewCascade(v);
       addRest().then(() => { if (wait !== textWait) return; restWait = false; apply(save); setBusy('resto', false); markReady(); }, () => {
-        if (wait !== textWait) return; textWait++; restWait = false; setBusy('resto', false); delete root.dataset.cataloguePainting; delete root.dataset.facetsPending; markReady();
+        if (wait !== textWait || syncing) return; textWait++; restWait = false; setBusy('resto', false); delete root.dataset.cataloguePainting; delete root.dataset.facetsPending; markReady();
         root.querySelector('[data-catalogue-count]').textContent = 'No se pudo preparar la búsqueda completa. Vuelve a intentarlo.';
       });
       return;
@@ -1668,10 +1802,10 @@ const readingOffers = (() => {
     };
 
     fuzzyQuery = null;
-    let hits = cards.filter(card => matches(card, v));
+    let hits = cards.filter(matcher(v));
     const similar = ok => {
       fuzzyQuery = v.q;
-      for (fuzzyStart of [false, true]) { const near = cards.filter(card => matches(card, v)); if (ok(near)) return near; }
+      for (fuzzyStart of [false, true]) { const near = cards.filter(matcher(v)); if (ok(near)) return near; }
       return fuzzyQuery = null;
     };
     const fuzzyWorth = v.q && queryOf(v).some(([term]) => term.length >= 4);
@@ -1686,9 +1820,10 @@ const readingOffers = (() => {
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
     const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
     const score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords, fuzzyQuery === v.q)])) : null;
-    const grid = root.querySelector('.catalogue-grid'), found = hits.sort((a, b) => (score ? score.get(b) - score.get(a) : 0) || compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
+    const grid = root.querySelector('.catalogue-grid'), found = inOrder(hits, v, (a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
+    if (score) found.sort((a, b) => score.get(b) - score.get(a));
 
-    if (cascade && !restCols && kidsRoute !== shownRoute) renderCascade(false, k => { const n = new Map(); for (const card of hits) for (const x of routeValues(card, v, k)) n.set(x, (n.get(x) || 0) + 1); return n; });
+    if (cascade && !restCols && kidsRoute !== shownRoute) renderCascade(false, k => { const t = routeTally(routeState(v)); hits.forEach(t.add); return t.into(new Map(ROUTE_FACETS.map(x => [x, new Map()]))).get(k); });
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
     requestAnimationFrame(() => setTimeout(() => { if (job === facetJob) renderFacetsLater(values(), job).then(async done => { await paintDone; if (done && job === facetJob) delete root.dataset.facetsPending; }, () => { if (job === facetJob) delete root.dataset.facetsPending; }); }, 0));
@@ -1797,15 +1932,15 @@ const readingOffers = (() => {
     holder.hidden = true;
     const active = visible ? [] : activeFilters(v);
     if (!active.length) return;
-    const counts = active.map(() => 0), states = active.map(item => item.without(v));
+    const counts = active.map(() => 0), fits = active.map(item => matcher(item.without(v)));
 
-    let at = 0; const batch = Math.max(1, Math.floor(200 / states.length));
+    let at = 0; const batch = Math.max(1, Math.floor(200 / fits.length));
     const step = () => {
       if (token !== relaxToken) return;
       const until = performance.now() + 10;
       while (at < cards.length && performance.now() < until) {
         const end = Math.min(cards.length, at + batch);
-        for (; at < end; at++) for (let i = 0; i < states.length; i++) if (matches(cards[at], states[i])) counts[i]++;
+        for (; at < end; at++) for (let i = 0; i < fits.length; i++) if (fits[i](cards[at])) counts[i]++;
       }
       if (at < cards.length) setTimeout(step, 0);
       else fillRelax(holder, active.map((item, i) => ({item, n: counts[i]})));
@@ -1991,8 +2126,8 @@ const readingOffers = (() => {
     ];
 
     const usable = step => {
-      const left = cards.filter(card => matches(card, criteria)).length;
-      return step.options().filter(o => { const n = cards.filter(card => matches(card, {...criteria, ...o.values})).length; return n > 0 && n < left; });
+      const left = cards.filter(matcher(criteria)).length;
+      return step.options().filter(o => { const n = cards.filter(matcher({...criteria, ...o.values})).length; return n > 0 && n < left; });
     };
     const button = (label, action) => {
       const element = document.createElement('button'); element.type = 'button'; element.textContent = label;
@@ -2007,7 +2142,7 @@ const readingOffers = (() => {
     };
     function render() {
       panel.replaceChildren();
-      const count = cards.filter(card => matches(card, criteria)).length;
+      const count = cards.filter(matcher(criteria)).length;
 
       if (count <= 3) index = steps.length;
       while (index < steps.length && !usable(steps[index]).length) index++;
@@ -2016,7 +2151,7 @@ const readingOffers = (() => {
       const choices = document.createElement('div'); choices.className = 'catalogue-quiz__choices';
       if (done) {
 
-        status.textContent = 'Resultados del test aplicados · ' + noun(cards.filter(card => matches(card, values())).length);
+        status.textContent = 'Resultados del test aplicados · ' + noun(cards.filter(matcher(values())).length);
         heading.textContent = 'Estos son tus ' + NOUN[1];
         choices.append(button('Restablecer filtros', () => { form.reset(); reset(); }));
       } else if (index < steps.length) {
