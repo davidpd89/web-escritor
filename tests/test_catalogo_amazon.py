@@ -924,6 +924,16 @@ class SemillasAutores(unittest.TestCase):
                  'c': {'primera': '2026-12-13'}, 'd': {'primera': '2026-12-12', 'escalon': 1}}
         self.assertEqual(ca.seed_order(queue, list(queue), '2026-12-13'), ['b', 'a', 'd', 'c'])
 
+    def test_old_dated_seeds_wait_behind_best_sellers_and_authors(self):
+        queue = {'futuro': {'fecha': '2027-02-01'}, 'reciente': {'fecha': '2026-12-01'},
+                 'antiguo': {'fecha': '2015-03-01'}, 'menos-antiguo': {'fecha': '2024-03-01'},
+                 'vendido': {'escalon': -1}, 'autor': {'escalon': 0},
+                 'vendido-antiguo': {'fecha': '2010-01-01', 'escalon': -1, 'primera': '2026-12-01'},
+                 'sin-nada': {'primera': '2026-12-13'}}
+        orden = ca.seed_order(queue, list(queue), '2026-12-13')
+        self.assertEqual(orden, ['reciente', 'futuro', 'vendido-antiguo', 'vendido', 'autor', 'menos-antiguo', 'antiguo',
+                                 'sin-nada'])
+
     def test_author_seeds_store_their_tier(self):
         books = [{'fecha_publicacion': '2026-12-20', 'autores': ['Ana Ruiz']}]
         first = ca.autores_de_novedades(books, self.AUTHORS, '2026-12-13')

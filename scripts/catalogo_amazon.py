@@ -654,22 +654,31 @@ def dia_valido(value):
 
 
 def seed_order(queue, isbns, day):
-    """Primero las que tienen fecha, de la más cercana a hoy a la más lejana (en empate, la futura: es la que
-    aún se puede anunciar); después las del sitemap, las altas más recientes primero."""
+    """Orden de entrada (David, 29/12): presente y futuro, de la fecha más cercana a hoy a la más lejana (en empate, la
+    futura: aún se puede anunciar); luego por escalón guardado al encolar (-1 más vendidos, 0 autor de novedades,
+    1 autor con ficha); luego lo antiguo con fecha, y al final lo demás, las altas más recientes primero.
+    «Antiguo» es anterior a la ventana de novedades (FRESH_BACK): antes cualquier fecha, aunque fuera de hace años,
+    pasaba delante de los más vendidos."""
     today = date.fromisoformat(day)
-    dated, undated = [], []
+    current, old, undated = [], [], []
     for isbn in isbns:
+        row = queue[isbn]
         try:
-            gap = (date.fromisoformat(queue[isbn]['fecha']) - today).days
+            gap = (date.fromisoformat(row['fecha']) - today).days
         except (KeyError, TypeError, ValueError):
-            undated.append((queue[isbn].get('primera', ''), isbn))
-            continue
-        dated.append((abs(gap), gap < 0, isbn))
-    # Sin fecha: primero por escalón guardado al encolar (0 autor de novedades, 1 autor con ficha; las demás, sin escalón,
-    # detrás), así el orden no depende de qué noche entró; dentro del escalón, las altas más recientes primero.
-    recent = sorted(undated, reverse=True)
-    recent.sort(key=lambda row: queue[row[1]].get('escalon', 9))
-    return [isbn for *_, isbn in sorted(dated)] + [isbn for _, isbn in recent]
+            gap = None
+        if gap is not None and gap >= -FRESH_BACK:
+            current.append((abs(gap), gap < 0, isbn))
+        elif gap is not None and 'escalon' not in row:
+            old.append((-gap, isbn))
+        else:
+            undated.append((row.get('primera', ''), isbn))
+    # El orden por escalón no depende de qué noche entró; dentro del escalón, las altas más recientes primero.
+    famous = sorted(undated, reverse=True)
+    famous.sort(key=lambda entry: queue[entry[1]].get('escalon', 9))
+    ranked = [isbn for _, isbn in famous if 'escalon' in queue[isbn]]
+    rest = [isbn for _, isbn in famous if 'escalon' not in queue[isbn]]
+    return [isbn for *_, isbn in sorted(current)] + ranked + [isbn for _, isbn in sorted(old)] + rest
 
 
 ILEGIBLE = object()   # marca de una línea JSONL que no se pudo decodificar ni leer
