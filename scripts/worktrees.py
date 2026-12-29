@@ -331,6 +331,14 @@ def restos_pendientes() -> list[Path]:
     return [Path(x) for x in RESTOS.read_text(encoding='utf-8').splitlines() if x.strip()]
 
 
+def anotar_resto(path: Path) -> None:
+    """Se apunta ANTES de `worktree remove`: si lo cortan a medias queda sin .git, fuera de `worktree list`, y
+    solo esta lista permite borrarlo después (29/12: una carpeta a medias tras cortar la limpieza colgada)."""
+    RESTOS.parent.mkdir(parents=True, exist_ok=True)
+    with RESTOS.open('a', encoding='utf-8') as f:
+        f.write(f'{path}\n')
+
+
 def limpiar_restos(nuevos: list[Path], borrar: bool, procesos: str | None) -> None:
     """Restos que dejó un `worktree remove`: solo si siguen sin .git y nadie los usa."""
     quedan = []
@@ -378,6 +386,7 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
                 if borrar and respaldar(path, repo, cambios):
                     if a_medias:
                         git('worktree', 'unlock', str(path), cwd=repo, check=False)
+                    anotar_resto(path)
                     git('worktree', 'remove', '--force', '--force', str(path), cwd=repo, check=False)
                     if path.exists():
                         restos.append(path)
@@ -405,6 +414,7 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
                     else ' (sin PR, ya en main)' if apto and huerfana else '')
             print(f"{'fuera ' if apto else 'queda '} {path.name:24} {rama:42} {estado}{nota}")
             if apto and borrar:
+                anotar_resto(path)
                 r = git('worktree', 'remove', '--force', str(path), cwd=repo, check=False)
                 if r.returncode and (path / '.git').exists():
                     print('   no se pudo quitar:', r.stderr.strip()[:200])
