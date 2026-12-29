@@ -24,6 +24,7 @@ import sys
 import time
 import xml.etree.ElementTree as ET  # skipcq: BAN-B405 - solo lee sitemap-*.xml generados por el propio repo
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import quote
@@ -65,11 +66,12 @@ def llamar(metodo, url, token, cuerpo=None, dormir=time.sleep, reintentos=8):
             with urlopen(req, timeout=60) as resp:  # noqa: S310  # skipcq: BAN-B310 - URL fija https de googleapis
                 texto = resp.read()
             return json.loads(texto) if texto.strip() else {}
-        except HTTPError as e:
-            if e.code != 429 or intento == reintentos:
+        except OSError as e:  # HTTPError incluido; sin código = corte de red, que no debe tirar las ~270 inspecciones
+            codigo = getattr(e, 'code', None)
+            if intento == reintentos or (codigo is not None and codigo != 429 and codigo < 500):
                 raise
             espera = _espera_429(e, intento)
-            _avance(f'429: espero {espera:.0f} s (Retry-After)')
+            _avance(f'{codigo or type(e).__name__}: espero {espera:.0f} s')
             dormir(espera)
     raise AssertionError('inalcanzable')
 
@@ -197,6 +199,18 @@ def inspeccionar(token, url):
             'en_sitemap': len(idx.get('sitemap') or [])}
 
 
+def inspeccionar_todas(token, urls, a_la_vez=8):
+    """Las inspecciones en el orden de `urls`. Google tarda unos 6 s en cada una: de una en una, 270 eran 29 min de los
+    45 del job (29/12/2026). Con 8 a la vez salen unas 80 por minuto, lejos de las 600 de la cuota."""
+    out = []
+    with ThreadPoolExecutor(a_la_vez) as hilos:
+        for i in hilos.map(lambda u: inspeccionar(token, u), urls):
+            out.append(i)
+            if len(out) % 20 == 0 or len(out) == len(urls):
+                _avance(f'inspeccionadas {len(out)}/{len(urls)}')
+    return out
+
+
 # Tandas de fichas por días desde su alta. El fondo entra por miles: si Google deja de indexar lo nuevo se ve aquí, y no en
 # la muestra del sitemap entero, donde lo antiguo lo tapa (26/12/2026).
 TANDAS = ((8, 14), (15, 28), (29, 60))
@@ -320,12 +334,8 @@ def main(argv=None):
             altas = json.loads(args.altas.read_text(encoding='utf-8')).get('items') or {}
             tandas = tandas_de_altas(altas, todas_las_urls, hoy, args.por_tanda, hoy.isocalendar()[:2])
         urls_nuevas = [u for grupo in tandas.values() for u in grupo if u not in urls]
-        inspecciones = []
-        for n, u in enumerate(urls, 1):
-            inspecciones.append(inspeccionar(token, u))
-            if n % 20 == 0 or n == len(urls):
-                _avance(f'inspeccionadas {n}/{len(urls)}')
-        nuevas = [inspeccionar(token, u) for u in urls_nuevas]
+        todas_inspeccionadas = inspeccionar_todas(token, urls + urls_nuevas)
+        inspecciones, nuevas = todas_inspeccionadas[:len(urls)], todas_inspeccionadas[len(urls):]
     except HTTPError as e:
         print(f'Search Console respondió {e.code}: {e.read()[:300].decode("utf-8", "replace")}', file=sys.stderr)
         return 1

@@ -3,6 +3,7 @@ import importlib.util
 import io
 import json
 import tempfile
+import threading
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -98,6 +99,23 @@ class GscRendimientoTest(unittest.TestCase):
         with mock.patch.object(gsc, 'urlopen', prohibido), self.assertRaises(HTTPError):
             gsc.llamar('GET', gsc.API, 't', dormir=esperas.append)
         self.assertEqual(len(esperas), 2)
+
+    def test_un_corte_de_red_o_un_503_se_reintenta(self):
+        fallos = [TimeoutError('corte'), HTTPError(gsc.API, 503, 'no', {}, io.BytesIO(b'')), io.BytesIO(b'{"ok": 1}')]
+        esperas = []
+        with mock.patch.object(gsc, 'urlopen', side_effect=fallos):
+            self.assertEqual(gsc.llamar('GET', gsc.API, 't', dormir=esperas.append), {'ok': 1})
+        self.assertEqual(esperas, [1.0, 2.0])
+
+    def test_inspecciona_varias_a_la_vez_y_conserva_el_orden(self):
+        juntas = threading.Barrier(4, timeout=10)  # si fueran de una en una, la barrera vencería
+
+        def lenta(token, url):
+            juntas.wait()
+            return url
+        urls = [str(n) for n in range(8)]
+        with mock.patch.object(gsc, 'inspeccionar', lenta):
+            self.assertEqual(gsc.inspeccionar_todas('t', urls, a_la_vez=4), urls)
 
     def test_por_tipo_cuenta_estados_y_canonicas_distintas(self):
         o = gsc.ORIGEN
