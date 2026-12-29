@@ -551,6 +551,7 @@ class UnSoloEdge(unittest.TestCase):
         self.assertEqual({k: visto[k] for k in ('pestanas', 'puerto', 'perfil', 'cerrar_edge')},
                          {'pestanas': 4, 'puerto': 9275, 'perfil': Path('perfil-lector'),
                           'cerrar_edge': False})
+        self.assertAlmostEqual(visto['horas'], 23.5, places=2)  # recibe las que quedan: unas milésimas menos
 
 
 class FichaDeOtraObra(unittest.TestCase):

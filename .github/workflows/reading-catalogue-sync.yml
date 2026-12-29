@@ -304,7 +304,9 @@ jobs:
               if [ "$rc" -eq 0 ]; then break; fi
               if [ "$rc" -ne 75 ] || [ "$attempt" -eq 2 ]; then exit "$rc"; fi
               git fetch --quiet origin main
-              git switch --quiet --detach origin/main
+              # Con lo regenerado sin confirmar (atlas, convocatorias) un `switch` a secas aborta y el segundo intento
+              # no llega a empezar (29/12, run 52416073385): se suelta la rama sin tocar el árbol y el `reset` lo pisa todo.
+              git switch --quiet --detach
               git reset --quiet --hard origin/main
               git clean --quiet -fd
             done

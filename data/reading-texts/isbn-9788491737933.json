@@ -1,47 +1,44 @@
 {
   "id": "isbn-9788491737933",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El duodécimo volumen de Dr. Slump se orienta a lectores desde los 9 años aficionados a las comedias familiares. Los equívocos de Midori respecto a sus cambios físicos permiten explorar una vertiente doméstica de la colección mediante reacciones y soluciones deliberadamente exageradas.",
+      "texto": "Duodécimo volumen para los aficionados desde nueve años a la comedia de equívocos: Akira Toriyama construye en doscientas cuarenta páginas una carrera sin efecto y un giro familiar. Traducción de Jesús Pece.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Aunque está recomendado desde los 9 años, este tomo aborda la preocupación por el peso corporal y el miedo a padecer una enfermedad. El ejercicio extremo realizado por Midori forma parte de una exageración cómica que desemboca en el descubrimiento de su embarazo.",
+      "modulo": "edad_y_formato",
+      "texto": "Las doscientas cuarenta páginas en tapa blanda o Kindle encajan en la franja desde nueve años con un humor comprensible sin tecnicismos. Su trama ligera se lee con facilidad.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Los cambios físicos de Midori desencadenan una interpretación equivocada de su estado y una iniciativa deportiva desmesurada. La persistencia del problema conduce a una consulta médica cuya respuesta transforma la preocupación inicial en una noticia que afecta a todo su entorno familiar.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dr. Slump nº 06/15 comparte el protagonismo de Midori y las situaciones extraordinarias relacionadas con su bienestar físico. En aquella entrega el peligro procede de la picadura de un mosquito, mientras el tomo 12 construye el enredo alrededor de unos cambios corporales malinterpretados.",
+      "texto": "Prepara el conflicto doméstico de Dr. Slump nº 13/15, pero aquí el detonante es un malentendido médico antes que una ruptura violenta. Frente a Dr. Slump nº 09/15, desplaza el foco hacia el matrimonio de Midori y Senbei.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491737872"
+        "isbn-9788491737940",
+        "isbn-9788491737902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "52ee32c3ccd291bc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3d1fdc7effac0254",
+  "origen": "gemini-web"
 }

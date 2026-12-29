@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una edición en manga vinculada a Fiódor Dostoievski, pensada para quienes quieren abordar el choque entre tres hermanos a través de la viñeta. Traslada a una secuencia gráfica las posturas vitales de su obra.",
+      "texto": "Los lectores juveniles desde los doce años pueden acercarse a Los hermanos Karamázov mediante el lenguaje del manga. La historia presenta a tres hermanos con maneras diferentes de entender la existencia. Su formato gráfico permite conocer los conflictos filosóficos de Fiódor Dostoievski a través de las imágenes y los diálogos.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los tres hermanos Karamázov representan distintas posiciones ante la existencia y permiten examinar sus desacuerdos. El relato utiliza los recursos narrativos del manga para presentar los conflictos de la obra de Fiódor Dostoievski. La tensión surge de las diferencias entre sus protagonistas y sus formas de interpretar el mundo.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon",
@@ -12,30 +21,22 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Condensa debates morales y disputas familiares en un formato de 400 páginas con traducción de Maite Madinabeita y diseño de la otra h. La lectura avanza por el contraste visual de caracteres.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "traduccion",
-        "otros_papeles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Crimen y castigo, centrada en el delito y la conciencia de un estudiante, aquí el conflicto se reparte entre hermanos. Frente a Memorias del subsuelo, cambia el monólogo por el diálogo dibujado.",
+      "texto": "Los hermanos Karamázov comparte con Memorias del subsuelo el interés por las contradicciones del pensamiento humano. En este manga, las diferencias filosóficas aparecen mediante las posiciones enfrentadas de tres hermanos. Memorias del subsuelo desarrolla sus preocupaciones sobre la condición humana mediante una narración literaria.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788491072904",
-        "isbn-9788430628742"
+        "isbn-9788430628742",
+        "isbn-9788437606385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fda06f4dd16e3d12",
-  "origen": "gemini-web"
+  "fuente_hash": "f0f13e80f2cf6768",
+  "origen": "copilot-web"
 }

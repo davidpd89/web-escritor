@@ -1,0 +1,32 @@
+{
+  "id": "isbn-9788441000520",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Quienes necesiten un ejemplar breve de 91 páginas de este clásico de José de Espronceda tienen aquí una opción en rústica. Sirve para repasar el poema sin aparato crítico extenso.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El estudiante de Salamanca reúne el mismo poema en el catálogo de Linkgua Ediciones, con una paginación apenas distinta. Ni el tío ni el sobrino ofrece una comedia en prosa o verso en lugar del poema narrativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788490077191",
+        "isbn-9788499536453"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "encargo": 2,
+  "fuente_hash": "efe98f9b817c2a65",
+  "origen": "gemini-web"
+}

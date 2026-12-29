@@ -186,6 +186,16 @@ class NombreDeAmazon(unittest.TestCase):
         self.assertEqual(orden_sagas.nombre_saga('LA FAMILIA COLE', orden_sagas.textos_de(libro)), 'La familia Cole')
         self.assertEqual(orden_sagas.nombre_saga('ROMANO GUARDINI', orden_sagas.textos_de(libro)), 'Romano Guardini')
 
+    def test_toma_las_tildes_del_titulo_aunque_lo_grite(self):
+        """28/12: pedagogia-del-oprimido-1-biblioteca-clasica-siglo-xxi-9788432320781 salió con «Biblioteca clasica de
+        siglo veintiuno» y check-copy-tildes.py tumbó content-index-check en main."""
+        libro = {'titulo': 'Pedagogía del oprimido: 1 (BIBLIOTECA CLÁSICA SIGLO XXI)', 'autores': ['Paulo Freire'],
+                 'sinopsis_completa': 'Es «la pedagogía del oprimido».'}
+        self.assertEqual(orden_sagas.nombre_saga('BIBLIOTECA CLASICA DE SIGLO VEINTIUNO', orden_sagas.textos_de(libro)),
+                         'Biblioteca clásica de siglo veintiuno')
+        self.assertEqual(orden_sagas.nombre_saga('LA BENDICION DEL OFICIAL', ['LA BENDICIÓN DEL OFICIAL']),
+                         'La bendición del oficial')
+
 
 class Colecciones(unittest.TestCase):
     """«Te receto un gato» no es el libro 1 de la saga «Planeta Internacional»: es la colección de su editorial."""

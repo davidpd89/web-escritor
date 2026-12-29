@@ -9,7 +9,7 @@ html,body.assistant-embed{height:100%;min-height:0;background:var(--surface-page
 body.assistant-embed{--assistant-blue:var(--color-accent);--assistant-blue-deep:var(--color-accent);--assistant-gold:#b8860b;--assistant-pale:#eefaff}
 body.assistant-embed{margin:0;overflow:hidden}
 .assistant-embed .assistant-chat{height:100%;min-height:0;max-height:none;border:0;border-radius:0;box-shadow:none}
-.assistant-embed .assistant-chat__log{padding:0 .9rem}
+.assistant-embed .assistant-chat__log{padding:0 .9rem;overscroll-behavior:contain}
 .assistant-embed .assistant-message__bubble{padding-block:.95rem 1.05rem}
 .assistant-embed .assistant-message__bubble p{font-size:.96rem;line-height:1.5}
 .assistant-embed .assistant-message--user{padding-block:.75rem}

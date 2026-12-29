@@ -75,6 +75,34 @@ class ContratosSinRedTest(unittest.TestCase):
         # Las dos formas (guion y subrayado) lanzan python con CONTRATO_ACTUAL, con o sin supervisor (timeout) delante.
         self.assertEqual(len(re.findall(r'CONTRATO_ACTUAL="\$f" [^\n]*\bpython\b', texto)), 2)
 
+    def test_apunta_quien_escribe_en_data_y_solo_eso(self):
+        # La carpeta no existe: se intenta escribir en data/ sin llegar a tocar nada.
+        sonda = """
+import os, pathlib, sys, tempfile
+raiz = pathlib.Path(sys.argv[1])
+for escribe in (lambda: open(raiz / 'data/no-existe/a.json', 'w'), lambda: os.replace(__file__, raiz / 'data/no-existe/b.json'),
+                lambda: os.remove(raiz / 'data/no-existe/c.json')):
+    try:
+        escribe()
+    except OSError:
+        pass
+(raiz / 'data/reading-authors.json').open('rb').close()
+with tempfile.TemporaryDirectory() as tmp:
+    (pathlib.Path(tmp) / 'reading-authors.json').write_text('{}')
+"""
+        with tempfile.TemporaryDirectory() as tmp:
+            guion, log = Path(tmp) / 'sonda.py', Path(tmp) / 'datos'
+            guion.write_text(sonda, encoding='utf-8')
+            env = dict(os.environ, PYTHONPATH=str(SIN_RED), CONTRATOS_SIN_RED='1', CONTRATOS_DATOS_LOG=str(log),
+                       CONTRATO_ACTUAL='tests/test_x.py')
+            hecho = subprocess.run([sys.executable, str(guion), str(ROOT)], env=env, capture_output=True, text=True,
+                                   timeout=60, check=False)
+            self.assertEqual(hecho.returncode, 0, hecho.stderr)
+            self.assertEqual(log.read_text(encoding='utf-8').splitlines(),
+                             [f'data/no-existe/{letra}.json\ttests/test_x.py' for letra in 'abc'])
+        texto = (ROOT / 'scripts' / 'run-python-contracts.sh').read_text(encoding='utf-8')
+        self.assertIn('CONTRATOS_DATOS_LOG="$logs/datos"', texto)
+
 
 if __name__ == '__main__':
     unittest.main()

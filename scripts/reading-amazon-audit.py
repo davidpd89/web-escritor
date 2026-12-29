@@ -35,6 +35,7 @@ import orden_sagas  # noqa: E402
 import portada_provisional  # noqa: E402
 import reading_normalizar  # noqa: E402
 from reading_titles import tidy_title  # noqa: E402
+import reading_cover_store as cover_store  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, drop_foreign_asins, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, contradice_castellano, idioma_de  # noqa: E402
@@ -1196,17 +1197,18 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         stats['ficha_fields']['saga_autor'] = desde_autores
     pending = [(book, record) for book, record in published
                if cover_kind(book) == 'generada' and record.get('portada_amazon') and book.get('portada_local')]
-    for book, record in sorted(pending, key=lambda pair: days_from(pair[0], today)):
-        if stats['covers_replaced'] >= covers:
-            break
-        try:
-            image, small, size = convert(fetch_bytes(record['portada_amazon']))
-        except Exception:  # marcador, imagen pequeña o proporción rara: se queda la tipográfica
-            continue
-        if replace_cover(book, tree, image, small, size, record['portada_amazon'], record['fecha']):
-            stats['covers_replaced'] += 1
-    # Portada propia de Kindle y de audiolibro (David, 21/12): después de la general, que decide si el libro tiene imagen.
-    stats['format_covers_added'] = portadas_de_formato(published, tree, fetch_bytes, convert)
+    with cover_store.lote(tree):
+        for book, record in sorted(pending, key=lambda pair: days_from(pair[0], today)):
+            if stats['covers_replaced'] >= covers:
+                break
+            try:
+                image, small, size = convert(fetch_bytes(record['portada_amazon']))
+            except Exception:  # marcador, imagen pequeña o proporción rara: se queda la tipográfica
+                continue
+            if replace_cover(book, tree, image, small, size, record['portada_amazon'], record['fecha']):
+                stats['covers_replaced'] += 1
+        # Portada propia de Kindle y de audiolibro (David, 21/12): después de la general, que decide si hay imagen.
+        stats['format_covers_added'] = portadas_de_formato(published, tree, fetch_bytes, convert)
     stats['ratings'] = apply_ratings(tree, published, tag)
     stats['author_ids_added'] = 0
     authors_path = tree / 'data/reading-authors.json'
@@ -1442,6 +1444,9 @@ def retomar_huerfana(gh, publisher, textos):
             publisher.run(pr['headRefName'])
             return True
         except Exception as exc:  # noqa: BLE001 - sea cual sea el fallo, la huérfana no debe bloquear cada pasada
+            if type(exc).__name__ == 'PrAbierta':  # la CI o la carga no acabaron a tiempo: la PR vale y no se cierra
+                print(f'La PR #{pr["number"]} sigue abierta: {exc}', flush=True)
+                return True
             print(f'::warning::La PR #{pr["number"]} no se pudo retomar ({type(exc).__name__}: {exc}): sale una nueva', flush=True)
             gh('pr', 'close', str(pr['number']), '--comment',
                f'No se pudo retomar ({type(exc).__name__}); la sustituye una publicación nueva validada antes de abrir su PR.')
@@ -1526,6 +1531,9 @@ def publicar_con_reintentos(publicar=None, intentos=3):
         try:
             return publicar()
         except Exception as exc:  # noqa: BLE001 - StaleMerge vive en publish-radar-refresh.py, cargado dentro
+            if type(exc).__name__ == 'PrAbierta':  # la carga sigue en marcha: se fusiona cuando acabe
+                print(f'Publicación aplazada: {exc}', flush=True)
+                return False
             if type(exc).__name__ != 'StaleMerge' or intento == intentos:
                 raise
             print(f'::warning::{exc} (intento {intento + 1} de {intentos})', flush=True)
@@ -1540,8 +1548,8 @@ def barrer_vigilado(barrer, parar, horas=None, espera=60, reloj=time.monotonic, 
     es para la siguiente que no conozcamos."""
     import traceback
     fin = reloj() + horas * 3600 if horas else None
+    quedan = horas or None  # 29/12: la primera vez, las horas pedidas tal cual (restar el reloj daba 23,4999… en Linux)
     while not parar.is_set():
-        quedan = None if fin is None else (fin - reloj()) / 3600
         if quedan is not None and quedan <= 0:
             return
         try:
@@ -1551,6 +1559,7 @@ def barrer_vigilado(barrer, parar, horas=None, espera=60, reloj=time.monotonic, 
             print('Barrido caído; se relanza en ' + str(espera) + ' s:\n' + traceback.format_exc(), flush=True)
             if parar.wait(espera):
                 return
+        quedan = None if fin is None else (fin - reloj()) / 3600
 
 
 def arrancar_barrido(args, amazon_edge):

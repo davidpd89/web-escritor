@@ -83,11 +83,14 @@ def main() -> int:
     os.environ[store.STORE_DIR_ENV] = str(args.almacen)
     os.environ[store.STORE_URL_ENV] = args.url.rstrip('/')
     cambios, tocados = [], set()
+    with store.lote(ROOT):
+        for _, libro, imagen, mini in lote:
+            nueva = store.fresh_name(libro['portada_local'], imagen)
+            store.put(ROOT, nueva, imagen)
+            store.put(ROOT, nueva.replace('.webp', '-320.webp'), mini)
     for fichero, libro, imagen, mini in lote:
         antes = libro['portada_local']
         nueva = store.fresh_name(antes, imagen)
-        store.put(ROOT, nueva, imagen)
-        store.put(ROOT, nueva.replace('.webp', '-320.webp'), mini)
         libro['portada_local'] = nueva
         libro['portada_ancho'], libro['portada_alto'] = pp.ANCHO, pp.ALTO
         tocados.add(fichero)

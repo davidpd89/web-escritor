@@ -198,6 +198,19 @@ def inject_registry_public_url(text: str, entry: dict | None) -> str:
     return re.sub(r"</head\s*>", lambda _m: tag + "\n</head>", text, count=1, flags=re.I)
 
 
+# Pagefind junta el texto de dos bloques seguidos si entre sus etiquetas no hay espacio, y las tarjetas salen del
+# generador sin él: el asistente enseñaba «33,46 € PróximamentePor la libre» y «Próximamentepor» no se podía buscar.
+_ENTRE_BLOQUES = re.compile(r"(</(?:li|p|div|h[1-6]|dt|dd|td|th|figcaption|section|article|summary)\s*>"
+                            r"|<br\s*/?>|<(?:span|a)\b[^>]*\bclass=\"[^\"]*(?:badge|cover)[^\"]*\"[^>]*>[^<]*</(?:span|a)\s*>)(?=\S)", re.I)
+
+
+def separate_blocks(text: str) -> str:
+    """Un espacio tras cada bloque, solo en la copia que lee Pagefind (scripts y estilos no se tocan)."""
+    parts = re.split(r"(<(script|style|pre|textarea)\b.*?</\2\s*>)", text, flags=re.I | re.S)
+    return "".join(_ENTRE_BLOQUES.sub(r"\1 ", part) if i % 3 == 0 else part
+                   for i, part in enumerate(parts) if i % 3 != 2)
+
+
 def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
     if src_dir.exists():
         shutil.rmtree(src_dir)
@@ -208,8 +221,8 @@ def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
         dst.parent.mkdir(parents=True, exist_ok=True)
         source = (root / rel).read_text(encoding="utf-8", errors="ignore")
         dst.write_text(
-            inject_registry_public_url(
-                inject_registry_search_title(source, by_source.get(rel)), by_source.get(rel)),
+            separate_blocks(inject_registry_public_url(
+                inject_registry_search_title(source, by_source.get(rel)), by_source.get(rel))),
             encoding="utf-8", newline="\n",
         )
 

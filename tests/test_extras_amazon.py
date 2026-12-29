@@ -149,6 +149,29 @@ class Cruce(unittest.TestCase):
         with mock.patch.object(pantalla, 'entidades', lambda ids, props: obras if 'claims' in props else {}):
             self.assertEqual({f['f'] for f in pantalla.detalles_api(obras)['adultos']}, {'F1', 'F2', 'F3'})
 
+    def test_titulo_original_el_del_pais_no_el_ingles(self):
+        """29/12: 359 películas de fuera enseñaban su nombre en inglés: «La chica de nieve», «The Snow Girl»."""
+        def con(pais, *titulos):
+            return {'claims': {'P495': [{'mainsnak': {'datavalue': {'value': {'id': pais}}}}],
+                               'P1476': [{'mainsnak': {'datavalue': {'value': {'text': t, 'language': i}}}} for t, i in titulos]}}
+        obras = {'F1': con('Q142', ('Au revoir là-haut', 'fr')), 'F2': con('Q29', ('Alhambrako giltza', 'eu'), ('El embrujo del sur', 'es')),
+                 'F3': con('Q183', ('El diario de Ana Frank', 'es'), ('Das Tagebuch der Anne Frank', 'de')), 'F4': con('Q142')}
+        with mock.patch.object(pantalla, 'entidades', lambda ids, props: obras if 'claims' in props else {}):
+            leidos = pantalla.leer_detalles({k: {'filas': v} for k, v in pantalla.detalles_api(obras).items()})
+        self.assertEqual({k: v['original'] for k, v in leidos.items()},
+                         {'F1': 'Au revoir là-haut', 'F2': 'El embrujo del sur', 'F3': 'Das Tagebuch der Anne Frank'})
+
+    def test_titulo_original_solo_si_se_sabe(self):
+        def original(titulo, ingles, **detalles):
+            obra = {'nombre': 'X', 'propios': set(), 'titulos': set(), 'piezas': {'A': pieza((titulo, ingles), [2000])}}
+            return pantalla.ficha_obra(obra, {'A': detalles}, {})['piezas'][0].get('original')
+        self.assertEqual(original('Nos vemos allá arriba', 'See You Up There', pais=['Francia'], original='Au revoir là-haut'), 'Au revoir là-haut')
+        self.assertEqual(original('Mujercitas', 'Little Women', pais=['Estados Unidos']), 'Little Women')
+        self.assertEqual(original('Lo bello y lo triste', '', pais=['Japón'], original='美しさと哀しみと'), '美しさと哀しみと')
+        self.assertIsNone(original('La chica de nieve', 'The Snow Girl', pais=['España'], original='La chica de nieve'))
+        self.assertIsNone(original('La ascensión', 'The Ascent', pais=['Unión Soviética']))
+        self.assertIsNone(original('La ascensión', 'The Ascent'))
+
     def test_ni_sin_estrenar_ni_sin_articulo(self):
         for tabla in ({'estrenos': [{'f': 'F1', 'l': '2999-01-01'}]}, {'fama': []}):
             self.assertEqual(self.obras(**tabla)['Q1']['piezas'], {}, tabla)
@@ -189,6 +212,15 @@ class EnAmazon(unittest.TestCase):
         self.assertFalse(pantalla.casa_musica({'titulo': 'Dracula Untold (Original Motion Picture Soundtrack)'}, p))
         for otra in ('Dracula (From "Flashdance" Soundtrack)', "Dracula (From '100 Dinge' Soundtrack)", 'Dracula (Original Theater Soundtrack)'):
             self.assertFalse(pantalla.casa_musica({'titulo': otra}, p), otra)
+
+    def test_el_disco_de_una_serie_no_es_de_la_pelicula(self):
+        nombres = ('El proceso', 'The Trial')
+        for titulo in ('The Trial (Original Television Soundtrack)', 'The Trial: Music From The HBO Original Series', 'The Trial (Season 2)'):
+            self.assertFalse(pantalla.casa_musica({'titulo': titulo}, pieza(nombres, [1962], 'Película')), titulo)
+            self.assertTrue(pantalla.casa_musica({'titulo': titulo}, pieza(nombres, [2023], 'Serie')), titulo)
+        # Amazon rotula así muchas series: no se descarta.
+        self.assertTrue(pantalla.casa_musica({'titulo': 'The Trial (Motion Picture Soundtrack)'}, pieza(nombres, [2019], 'Serie')))
+        self.assertTrue(pantalla.casa_musica({'titulo': 'The Trial (Soundtrack from the Netflix Film)'}, pieza(nombres, [1962], 'Película')))
 
     def test_primero_la_que_se_llama_como_el_libro(self):
         obra = {'nombre': 'Don Quijote', 'propios': {'don quijote de la mancha'}, 'titulos': {'don quijote de la mancha'},

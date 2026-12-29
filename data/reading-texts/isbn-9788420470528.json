@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abril rojo es el punto de entrada para lectores interesados en la serie Félix Chalcatana. Constituye la primera de sus dos entregas y parte de una investigación criminal cuyas consecuencias adquieren una dimensión amenazadora.",
+      "texto": "Primer volumen de Félix Chalcatana para quienes buscan una novela negra de 344 páginas con trasfondo turbio. Santiago Roncagliolo abre el ciclo con una pesquisa que escala hacia zonas extremas.",
       "evidencias": [
-        "titulo",
         "saga_amazon",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La investigación de un delito funciona como origen de una experiencia progresivamente perturbadora. El planteamiento sitúa el interés narrativo en aquello que puede llegar a descubrirse al indagar en el crimen y en las consecuencias de ese conocimiento.",
+      "texto": "Investigar un homicidio funciona aquí como detonante de un descenso moral y no como simple rompecabezas policial. La brevedad del planteamiento concentra la tensión en su atmósfera.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pastor y los lobos comparte con Abril rojo una estructura de indagación asociada al suspense. La investigación sobre las luchas internas de la Iglesia católica tiene una orientación documental, mientras que Abril rojo parte de un crimen como motor de la ficción.",
+      "texto": "Comparte el pulso de thriller con La noche de los alfileres, pero inaugura el recorrido de Félix Chalcatana en lugar de volver a la Lima de los noventa. A diferencia de Óscar y las mujeres, abandona el humor de guionista por una indagación sombría.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788432251351"
+        "isbn-9788420419398",
+        "isbn-9788420413594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "68687d23a5ee5ab7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "17bbe8bf8d825597",
+  "origen": "gemini-web"
 }

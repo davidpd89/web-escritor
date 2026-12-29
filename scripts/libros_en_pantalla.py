@@ -139,9 +139,13 @@ CONSULTAS = {
 # Los detalles, por la API de entidades de Wikidata: 50 por petición y sin el cupo de QLever, que el 27/12 los tuvo horas parados.
 API = 'https://www.wikidata.org/w/api.php'
 PERSONAS = {'direccion': 'P57', 'creacion': 'P170', 'musica': 'P86', 'reparto': 'P161', 'pais': 'P495'}
-PROPIEDADES = {*PERSONAS.values(), 'P2047', 'P136'}
-DETALLE_VERSION = 6  # al sumar una propiedad: las fichas guardadas sin ella se vuelven a pedir
-DETALLES = ('titulo_es', 'titulo_en', *PERSONAS, 'minutos', 'adultos')
+PROPIEDADES = {*PERSONAS.values(), 'P2047', 'P136', 'P1476'}
+DETALLE_VERSION = 7  # al sumar una propiedad: las fichas guardadas sin ella se vuelven a pedir
+DETALLES = ('titulo_es', 'titulo_en', *PERSONAS, 'minutos', 'adultos', 'original')
+# España, México, Argentina, Chile, Colombia, Perú, Uruguay, Venezuela y Cuba
+DE_HABLA_HISPANA = {'Q29', 'Q96', 'Q414', 'Q298', 'Q739', 'Q419', 'Q77', 'Q717', 'Q241'}
+# El nombre en inglés de Wikidata solo es el título original si la película es de uno de estos países.
+DE_HABLA_INGLESA = {'Estados Unidos', 'Reino Unido', 'Canadá', 'Australia', 'Irlanda', 'Nueva Zelanda'}
 # Parodias porno: Wikidata las da por adaptaciones y el 28/12 dos salían en la obra de Batman. Por género y, si no lo dice, por título.
 GENEROS_ADULTOS = {'Q185529', 'Q16254232', 'Q128145358'}  # cine porno, parodia porno y porno gay
 NO_ADULTAS = {'Q3210561'}  # «La novia ensangrentada», de Vicente Aranda: terror de 1972 que Wikidata da también por porno
@@ -257,6 +261,11 @@ def detalles_api(piezas):
         for valor, _notas in _valores(e, 'P2047'):
             if factor := MINUTOS.get(valor.get('unit', '').rsplit('/', 1)[-1]):
                 filas['minutos'].append({'f': f, 'l': str(float(valor['amount']) * factor)})
+        # Con varios (el de cada país donde se estrenó), el español solo es el original si la película es de un país que lo habla.
+        propios = [valor for valor, _notas in _valores(e, 'P1476') if valor.get('text')]
+        hispana = any(valor['id'] in DE_HABLA_HISPANA for valor, _notas in _valores(e, 'P495'))
+        if propio := next((x for x in propios if (x.get('language') == 'es') == hispana), None) or next(iter(propios), None):
+            filas['original'].append({'f': f, 'l': propio['text']})
         if f not in NO_ADULTAS and any(valor['id'] in GENEROS_ADULTOS for valor, _notas in _valores(e, 'P136')):
             filas['adultos'].append({'f': f, 'l': 'sí'})
     gente = entidades(quien, 'labels|descriptions|sitelinks')
@@ -457,10 +466,14 @@ def casa_video(hallado, pieza, titulos_obra=()):
 
 # Canción suelta de otra película («Maniac (From "Flashdance" Soundtrack)» en un cuento de Poe) o música de teatro, corto o videojuego.
 NO_ES_BANDA = re.compile(r'''\(from\s+["'“”‘’«]|\b(?:theat(?:er|re)|short film|game soundtrack)\b''', re.I)
+# El disco de la serie «Vinyl», de HBO, no es de la película que se llama igual. Al revés no vale: Amazon rotula «Motion Picture» muchas series.
+DE_TELEVISION = re.compile(r'^(?!.*(?:film|movie|motion picture)).*\b(?:television|tv|hbo|netflix|prime original|season \d+)\b', re.I)
 
 
 def casa_musica(hallado, pieza):
     if NO_ES_BANDA.search(hallado['titulo']):
+        return False
+    if DE_TELEVISION.search(hallado['titulo']) and pieza['tipo'] not in SERIES | {'Telefilme', 'Documental'}:
         return False
     antes = re.split(r'[(\[:]|\s[-–]\s|original|soundtrack|banda sonora|music from', hallado['titulo'], maxsplit=1, flags=re.I)[0]
     return norm(antes) in {norm(t) for t in pieza['titulos'].values()} - {''}
@@ -549,6 +562,17 @@ class Pantalla:
 
 # --- Salida ---------------------------------------------------------------------------------------------------------
 
+def titulo_original(p, pieza):
+    """El de estreno en su país, o '' si no se sabe o es el mismo. El 29/12, 359 películas francesas, suecas o españolas
+    enseñaban como original su nombre en inglés: «La chica de nieve», «The Snow Girl»."""
+    original = pieza.get('original')
+    if not original and DE_HABLA_INGLESA & set(pieza.get('pais') or ()):
+        original = p['titulos'].get('en')
+    if not original or original.casefold() == pieza['titulo'].casefold():
+        return ''
+    return '' if norm(original) and norm(original) == norm(pieza['titulo']) else original
+
+
 def ficha_obra(obra, detalles, cache):
     """{'piezas': [...], 'musica': [...]}: las adaptaciones elegidas, con su enlace si está en Prime Video."""
     titulos = sorted({norm(t) for p in obra['piezas'].values() for t in p['titulos'].values()} | obra.get('libro', set()))
@@ -571,8 +595,9 @@ def ficha_obra(obra, detalles, cache):
         if en_amazon and not en_amazon.isupper() and (norm(en_amazon) in obra['titulos'] or norm(titulo) == norm(p['titulos'].get('en'))):
             titulo = en_amazon
         pieza = {'id': k, 'titulo': titulo, 'anio': min(p['anios']), 'tipo': p['tipo'], **(detalles.get(k) or {})}
-        original = p['titulos'].get('en')
-        if original and norm(original) != norm(titulo):
+        original = titulo_original(p, pieza)
+        pieza.pop('original', None)
+        if original:
             pieza['original'] = original
         if visto:
             pieza.update(asin=visto['asin'], prime=visto['prime'], visto=visto['visto'])
@@ -608,6 +633,8 @@ def leer_detalles(guardado):
             continue
         if 20 <= minutos <= 400:
             salida[f['f']]['minutos'] = max(minutos, salida[f['f']].get('minutos', 0))
+    for f in (guardado.get('original') or {}).get('filas') or ():
+        salida[f['f']]['original'] = f['l']
     return dict(salida)
 
 

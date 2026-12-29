@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El comienzo de Nana interesa a lectores de manga romántico centrado en las decisiones personales de sus protagonistas. Las dos jóvenes que comparten nombre permiten desarrollar historias sentimentales diferenciadas, vinculadas a la búsqueda de un camino propio.",
+      "texto": "El primer volumen de Nana presenta a dos jóvenes con el mismo nombre y experiencias sentimentales diferentes. Interesa a lectores de manga romántico desde los doce años. Esta presentación incorpora un llavero y permite comenzar la historia de Ai Yazawa desde su inicio.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación de edad comienza a los 12 años. La premisa introduce cuestiones relacionadas con el enamoramiento, la búsqueda de independencia y las decisiones que afectan a la felicidad personal, dentro de una historia protagonizada por dos jóvenes.",
+      "texto": "Las relaciones amorosas y las decisiones personales de las dos protagonistas constituyen el centro del relato. La lectura está recomendada desde los doce años. Los conflictos sentimentales y las dudas sobre el futuro pueden generar identificación emocional en lectores adolescentes.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,27 +22,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La presencia de dos protagonistas llamadas Nana establece una estructura basada en experiencias sentimentales diferentes. El conflicto inicial relaciona las aspiraciones amorosas con la voluntad de tomar decisiones propias y construir una trayectoria vital independiente.",
+      "texto": "Dos jóvenes llamadas Nana emprenden trayectorias personales relacionadas con el amor y sus aspiraciones. Una de ellas decide construir su propio camino. La narración utiliza el contraste entre ambas experiencias para desarrollar cuestiones de identidad y autonomía.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 02/07: 2 (Manga Shojo) continúa las experiencias amorosas de las dos protagonistas y desarrolla el descubrimiento de una relación secreta. El primer volumen establece sus respectivas historias personales, mientras que la segunda entrega introduce nuevas complicaciones sentimentales.",
+      "texto": "Nana nº 01/07 + llavero y Nana nº 01/07 presentan el mismo comienzo de la historia de Ai Yazawa. Ambas permiten conocer a las dos jóvenes que comparten nombre y sus diferentes experiencias amorosas. Esta presentación añade un llavero, mientras que la otra corresponde al primer volumen sin ese complemento.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411619011"
+        "isbn-9788411618250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d0042153b7e2bfb5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3d591bf73d8ac521",
+  "origen": "copilot-web"
 }

@@ -28,6 +28,8 @@ TRAMO = re.compile(r'[^:/()\[\].]+')
 # («en que se les da…»).
 EXTRANJERAS = frozenset('the of and for with from your my an at on by to in du et aux avec pour der und von il '
                         'em um uma ao'.split())
+# Lo que delata que el nombre de una colección está en español (en él no hay sinopsis que lo confirme).
+ESPANOLAS = frozenset('el la los las del que un una y mis sus tus para por'.split())
 
 
 @functools.lru_cache(maxsize=200_000)
@@ -120,3 +122,37 @@ def repara_titulos_sin_tilde(libros):
             libro['descripcion_breve'] = titulo + breve[len(viejo):]
         libro['titulo'] = titulo
     return len(cambios)
+
+
+def _saga(libro):
+    saga = libro.get('saga_amazon')
+    nombre = saga.get('nombre') if isinstance(saga, dict) else None
+    return nombre if isinstance(nombre, str) else ''
+
+
+def repara_sagas_sin_tilde(libros):
+    """«BIBLIOTECA CLASICA DE SIGLO VEINTIUNO» -> «BIBLIOTECA CLÁSICA…». Devuelve los libros cambiados.
+
+    La frase de la ficha copia el nombre de la colección tal como lo escribe la tienda, a menudo en mayúsculas sin
+    acentos. Solo las palabras INEQUIVOCAS y solo si el nombre va todo en mayúsculas o lleva una palabra de enlace
+    española: «Dragon Ball Heroes» y «Vision Collection» se quedan como están."""
+    nombres = {n for b in libros if (n := _saga(b)) and (n.isupper() or _palabras(n) & ESPANOLAS)}
+    llanas = {p for n in nombres for p in _palabras(n) if len(p) >= MIN_LETRAS and sin_agudo(p) == p}
+    if not llanas:
+        return 0
+    fichas, formas = Counter(), {}
+    for libro in libros:
+        for palabra in _palabras(libro.get('sinopsis_completa')):
+            if (llana := sin_agudo(palabra)) in llanas:
+                fichas[palabra] += 1
+                if llana != palabra:
+                    formas.setdefault(llana, set()).add(palabra)
+    minimo, maximo = INEQUIVOCA
+    seguras = {llana: con for llana, varias in formas.items() if len(varias) == 1
+               and fichas[con := next(iter(varias))] >= minimo and fichas[llana] <= fichas[con] * maximo}
+    cambios = 0
+    for libro in libros:
+        if (nombre := _saga(libro)) in nombres and (nuevo := _corrige(nombre, seguras)) != unicodedata.normalize('NFC', nombre):
+            libro['saga_amazon'] = {**libro['saga_amazon'], 'nombre': nuevo}
+            cambios += 1
+    return cambios

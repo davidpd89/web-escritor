@@ -140,6 +140,11 @@
    "cada_min": 60
   },
   {
+   "nombre": "construcción cortada por tiempo",
+   "_motivo": "29/12: «Construir generados» se quedó sin máquina en #3391, #3401 y #3403 y la PR quedó en rojo hasta relanzarla a mano. Si el job murió tras estos minutos (su tope es 40) en el primer intento y la PR sigue en esa cabeza, se relanza una vez.",
+   "relanzar_construccion": 38
+  },
+  {
    "nombre": "precios amazon",
    "workflow": "reading-prices-sync.yml",
    "max_horas": 30

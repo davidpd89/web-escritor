@@ -3,38 +3,31 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "El comportamiento de los búhos interesa a lectores de zoología, observación de aves y etología. Jennifer Ackerman examina su anatomía, inteligencia, relaciones de pareja y formas de criar. La investigación también explica cómo estas rapaces llegaron a representar sabiduría o muerte en distintas tradiciones culturales.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "La mirada frontal y la capacidad de girar la cabeza de los búhos sirven para examinar las particularidades de su anatomía. Jennifer Ackerman estudia también su inteligencia, sus relaciones de pareja y la crianza de las crías. La investigación conecta estos comportamientos con las representaciones culturales que asocian a estas aves con la sabiduría y la muerte.",
+      "texto": "Símbolos atenienses de sabiduría y presagios fantasmales de la muerte conviven en su imaginario. Su mirada penetrante y sus cabezas giratorias tienen peculiaridades evolutivas propias. Relaciones románticas y estilos de crianza completan su comportamiento.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al gato lo que es del gato también utiliza el comportamiento animal para mejorar la comprensión de una especie cercana a las personas, pero se centra en felinos domésticos. Del gesto a la palabra examina la comunicación entre seres vivos desde la etología. La sabiduría de los búhos combina el estudio científico de una rapaz con su simbolismo cultural.",
+      "texto": "Al gato lo que es del gato explica lo que dice, siente y necesita el amigo felino. La especie elegida recorre la larga marcha de la evolución humana. La sabiduría de los búhos se centra en su etología y su anatomía.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408310471",
-        "isbn-9788497840439"
+        "isbn-9788423363490"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "981e196e106c9a7e",
-  "origen": "copilot-web"
+  "fuente_hash": "a4adcddf9a85d0c3",
+  "origen": "meta-web"
 }

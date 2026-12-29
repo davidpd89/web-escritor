@@ -1,42 +1,36 @@
 {
   "id": "isbn-9788416889877",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los nueve años, está dirigido a seguidores de Bola de Drac que leen la colección en catalán. El número 215 retoma las aventuras de Goku y sus compañeros después del enfrentamiento con Bû, introduciendo una nueva figura de poder extraordinario.",
+      "texto": "Entrega 215 de Bola de Drac Sèrie vermella para lectores en catalán que siguen el pulso de la serie tras Bû. La llegada de una entidad divina reabre el conflicto justo después de la tregua.",
       "evidencias": [
-        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación desde los nueve años permite situarlo entre las lecturas infantiles de acción fantástica. Los antecedentes de la historia incluyen combates contra criaturas sobrenaturales, un elemento que conviene tener presente cuando el lector es especialmente sensible a los enfrentamientos violentos.",
+      "modulo": "edad_y_formato",
+      "texto": "Situado a partir de 9 años, su formato de 40 páginas en tapa blanda funciona como grapa breve de continuación. La versión de Daruma Serveis Lingüistics S.L. se lee de una sentada.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La historia recupera a sus protagonistas tras varios meses de relativa distancia respecto al combate anterior. La aparición de una divinidad extraordinariamente poderosa introduce un nuevo desafío y mantiene la continuidad de una aventura organizada alrededor de amenazas sobrenaturales.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bola de Drac Sèrie Vermella n. 213 comparte la presencia de divinidades poderosas y presenta un duelo entre Lord Beerus y Goku. El número 215 sitúa su punto de partida después del enfrentamiento con Bû, recuperando la llegada de una figura divina como elemento central de la aventura.",
+      "texto": "En relación con Bola de Drac Sèrie Vermella n. 214 y Bola de Drac Sèrie Vermella n. 213, este número desplaza el foco de los duelos previos hacia la irrupción de un dios tras la batalla contra Bû. Mantiene el idioma catalán, la extensión de grapa y la autoría de Akira Toriyama.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "saga_amazon"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788416889822",
         "isbn-9788416889785"
       ]
     }
@@ -44,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a6e420e0c6f2b7d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7a8c32a897145c56",
+  "origen": "gemini-web"
 }

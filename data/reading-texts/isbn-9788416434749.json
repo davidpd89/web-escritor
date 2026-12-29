@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788416434749",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a niños y niñas de 2 a 5 años que disfrutan los líos en la cocina: la jirafa Marcelina no sabe cocinar. Quiere hacer una gran cena para su sobrina y sus amigos le aconsejan cosas disparatadas.",
+      "texto": "Para niños de 2 a 5 años, la jirafa Marcelina quiere preparar una gran cena para su sobrina sin saber cocinar. Gracia Iglesias convierte los consejos disparatados de sus amigos en una fiesta alocada.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 24 páginas en tapa dura encajan con una lectura breve para niños de 2 a 5 años sobre la cena de Marcelina. El cuento de la jirafa y los consejos de sus amigos también está en Kindle.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuento Felipe tiene gripe convierte los remedios locos de los amigos en el chiste central. El cuento La muela de Manuela sigue el consejo del ratón Pérez, mientras que Marcelina convierte su cena en fiesta alocada.",
+      "texto": "¿Pero qué le pasa a blasa? reúne a Felipe, Marcelina y el resto de la pandilla ante el comportamiento extraño de Blasa. Marcelina en la cocina la pone a ella en el centro, entre mil consejos y una cena por arreglar.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416434169",
-        "isbn-9791388030239"
+        "isbn-9788418609824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "079c313bd904f2eb",
+  "fuente_hash": "edeccc860702240a",
   "origen": "meta-web"
 }

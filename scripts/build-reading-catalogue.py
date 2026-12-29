@@ -31,6 +31,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
+from reading_grupo_sello import grupo_en_texto
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publisher_key
 from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
@@ -2367,7 +2368,13 @@ def all_publisher_records(root=ROOT):
     """Sellos del catálogo y del directorio en una sola lista. Ante un slug repetido manda el del catálogo."""
     own = publisher_records(root)
     taken = {p['slug'] for p in own}
-    return own + [p for p in directory_publisher_records(root) if p['slug'] not in taken]
+    return [con_grupo_del_texto(p) for p in own + [p for p in directory_publisher_records(root) if p['slug'] not in taken]]
+
+
+def con_grupo_del_texto(p):
+    """El registro con el grupo que nombra su presentación, solo si el catálogo no lo conoce (copia: no toca la caché)."""
+    grupo = publisher_is_independent(p) and grupo_en_texto(p['nombre'], (PUBLISHER_TEXTS.get(p['slug']) or {}).get('intro'))
+    return {**p, 'grupo': grupo} if grupo else p
 
 
 def book_publisher_slug(b):
@@ -2754,8 +2761,8 @@ def best_selling(bs):
     return min(enumerate(bs), key=lambda t: (rank(t[1]), -ratings.get(t[1]['id'], (0, 0))[1], t[0]))[1] if bs else None
 
 
-def best_selling_works(bs, n):
-    """Los `n` libros que mejor se venden, con la misma regla que best_selling y una sola edición por obra; los de
+def best_selling_works(bs, n, obra=lambda b: edition_key(b['titulo'])):
+    """Los `n` libros que mejor se venden, con la misma regla que best_selling y una sola edición por `obra`; los de
     portada tipográfica nuestra solo si no hay bastantes con portada de verdad."""
     left, chosen, seen = list(bs), [], set()
     for real in (True, False):
@@ -2763,8 +2770,8 @@ def best_selling_works(bs, n):
         while pool and len(chosen) < n:
             b = best_selling(pool)
             pool.remove(b)
-            if edition_key(b['titulo']) not in seen:
-                seen.add(edition_key(b['titulo']))
+            if obra(b) not in seen:
+                seen.add(obra(b))
                 chosen.append(b)
     return chosen
 
@@ -5924,9 +5931,9 @@ def author_faq(a, selected, genres, anchor, own=None):
     released = [b for b in selected if (b.get('fecha_publicacion') or '') <= anchor]
     upcoming = sorted((b for b in selected if (b.get('fecha_publicacion') or '') > anchor), key=lambda b: b['fecha_publicacion'])
     if upcoming:
-        b = upcoming[0]
-        question = f'¿Hay nuevas ediciones de {name}?' if a.get('fallecimiento') else f'¿Qué libros de {name} se publican próximamente?'
-        out.append((question, f'La próxima edición en España es «{b["titulo"]}», con salida prevista ' + _on_date(life_date_label(b['fecha_publicacion'])) + (f' en {b["editorial"].rstrip(".")}' if b.get('editorial') else '') + '.'))
+        b, reedicion = proximo(released, upcoming, {name} if a.get('fallecimiento') else frozenset())
+        question = f'¿Hay nuevas ediciones de {name}?' if reedicion else f'¿Qué libros de {name} se publican próximamente?'
+        out.append((question, f'{"La próxima reedición" if reedicion else "Su próximo libro"} en España es «{b["titulo"]}», con salida prevista ' + _on_date(life_date_label(b['fecha_publicacion'])) + (f' en {b["editorial"].rstrip(".")}' if b.get('editorial') else '') + '.'))
     if released:
         b = released[0]
         when = publication_date_label(b)
@@ -6685,6 +6692,31 @@ def ultima_obra(past, own):
     return nueva, 'Última publicación'
 
 
+def obra_de_edicion(b):
+    """La obra de una edición: título sin formato ni añadidos y primer autor (tapa dura y bolsillo son la misma)."""
+    return edition_key(b['titulo']), tuple(sorted(b.get('autores') or [])[:1])
+
+
+@functools.lru_cache(maxsize=1)
+def autores_muertos():
+    return frozenset(a['nombre'] for a in author_records() if a.get('fallecimiento'))
+
+
+def es_reedicion(b, en_la_calle, muertos=frozenset()):
+    """Una edición por salir de una obra que ya se podía leer: la obra ya estaba en la calle, lo dice el título, ya tiene
+    opiniones o su autor murió. La misma regla para los próximos lanzamientos y para lo próximo de un autor o un sello."""
+    votos = (audit_ratings().get(b['id']) or (0, 0))[1]  # con opiniones antes de salir, la obra ya estaba en la calle
+    return bool(obra_de_edicion(b) in en_la_calle or votos >= 10 or LAUNCH_REISSUE.search(b['titulo'])
+                or (muertos or autores_muertos()).intersection((b.get('autores') or [])[:1]))
+
+
+def proximo(past, future, muertos=frozenset()):
+    """(libro, si es una reedición) de lo que viene: antes un libro nuevo que una reedición, aunque la reedición salga primero."""
+    en_la_calle = {obra_de_edicion(b) for b in past}
+    nuevo = next((b for b in future if not es_reedicion(b, en_la_calle, muertos)), None)
+    return (nuevo, False) if nuevo else (future[0], True) if future else (None, False)
+
+
 def release_milestones(selected, anchor, own=None):
     """«Último libro» (publicado, fecha <= hoy en Madrid) y «Próximo» (el más cercano después de hoy) de una
     lista de libros: cabecera común de autor y sello. Una fecha parcial (año o año-mes) solo cuenta si cae
@@ -6707,10 +6739,10 @@ def release_milestones(selected, anchor, own=None):
     past = sorted(((k, b) for (k, s), b in dated if s > 0), key=lambda x: (x[0], x[1]['titulo']), reverse=True)
     future = sorted(((k, b) for (k, s), b in dated if s < 0), key=lambda x: (x[0], x[1]['titulo']))
     rows = []
-    for label, pick in (('Última publicación', past), ('Próximo', future)):
-        if pick:
-            b = pick[0][1]
-            if pick is past and own:
+    viene, reedicion = proximo([b for _, b in past], [b for _, b in future])
+    for label, b in (('Última publicación', past[0][1] if past else None), ('Próxima reedición' if reedicion else 'Próximo libro', viene)):
+        if b:
+            if b is not viene and own:
                 b, label = ultima_obra(past, own)
             day = publication_date_label(b)
             rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(display_title(b['titulo'])) + '</a>'
@@ -7835,7 +7867,7 @@ def render_pantalla_indice(paginas, data, template):
     orden = sorted(paginas, key=lambda g: obras_pantalla.plano(g['nombre']))
     summary = f'{miles(n)} obras con película o serie: qué cambia respecto al libro, qué leer antes y su banda sonora.'
     items = ''.join('<li><a href="' + g['url'] + '">' + esc(g['nombre']) + '</a> <small>' + esc(', '.join(a for a in g['libros'][0][1]['autores'][:1] if a not in COLLECTIVE_AUTHORS))
-                    + ' · ' + esc(', '.join(str(p['anio']) for p in sorted(g['piezas'], key=lambda p: p['anio'])[-3:])) + '</small></li>' for g in orden)
+                    + ' · ' + esc(', '.join(str(a) for a in sorted({p['anio'] for p in g['piezas']})[-3:])) + '</small></li>' for g in orden)
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
             + '<header class="bk-continuacion"><h1>Del libro a la pantalla</h1><p>' + esc(summary) + ' <a class="text-action" href="/recomendaciones/#pantalla=' + extras_amazon.EN_PANTALLA
             + '">Ver todos los libros con película o serie</a></p></header>' + ficha_seccion('pantalla-obras', 'Obras de la A a la Z', '<ul class="bk-ranking">' + items + '</ul>') + '</main>')
@@ -7864,7 +7896,7 @@ OFICIO_TARJETAS = 24  # tarjetas a la vista en la página de quien traduce, ilus
 
 def oficios(data):
     """{oficio: [persona]} de oficios_libro con página propia."""
-    return cached(data, 'oficios', lambda: {o: oficios_libro.personas(published_books(data), o, lambda b: (edition_key(b['titulo']), (b['autores'] or [''])[0]))
+    return cached(data, 'oficios', lambda: {o: oficios_libro.personas(published_books(data), o, lambda b: (edition_key(b['titulo']), (b['autores'] or [''])[0]), lambda libros: len(obras_de_oficio(libros)))
                                             for o in oficios_libro.OFICIOS})
 
 
@@ -7882,13 +7914,39 @@ def oficio_verbo(p):
     return 'ha ilustrado' if p['oficio'] == 'ilustradores' else 'pone voz a'
 
 
+DE_OFICIO_APARTE = re.compile(r'\b(?:tomo|vol|volumen|parte|estuche|contiene|comic|novela grafica|adaptacion)\b')
+
+
+def clave_de_oficio(b):
+    """Obra de un libro para contar las de quien traduce, ilustra o narra. Amazon mete la edición dentro del título: «Harry
+    Potter y la Orden del Fénix – Ravenclaw (…)» y «(…) (edición con marcapáginas)» son la misma obra. Vale el título hasta
+    el primer paréntesis, sin la palabra suelta tras el guion; un tomo («(II)», «nº 07/14») sigue siendo otra obra."""
+    titulo = b['titulo']
+    corto, _, resto = titulo.partition(' (')
+    while resto != (menos := re.sub(r'[(\[][^()\[\]]*[)\]]', ' ', resto)):
+        resto = menos
+    fuera = resto.partition(')')[2]
+    if not corto.strip() or re.match(r'[IVX]+\)', resto) or re.search(r'\d', fuera) or DE_OFICIO_APARTE.search(_plain(titulo)):
+        corto = titulo
+    elif re.fullmatch(r'\S+(?: \S+){2,} [-–] [^\W\d]+', corto):
+        corto = re.split(r' [-–] ', corto)[0]
+    # El estuche que solo lo dice entre paréntesis («Dune (estuche con: …)») perdería esa marca en 'edition_key'.
+    otra = sorted(set(DE_OFICIO_APARTE.findall(_plain(titulo))) - {'tomo', 'vol', 'volumen', 'parte'})
+    return edition_key(corto), adaptation_kind(titulo), tuple(otra), (b['autores'] or [''])[0]
+
+
+def obras_de_oficio(libros):
+    """Un libro por obra, de más a menos vendida: lo que lista la página de la persona y lo que cuenta el índice."""
+    return best_selling_works(libros, len(libros), clave_de_oficio)
+
+
 def render_oficio(p, data, template, autores):
     """Página de quien traduce, ilustra o narra: a qué autores, qué géneros y todos sus libros. Solo cuenta lo que dicen las
     fichas; el nombre puede ser de dos personas y por eso se habla de «los libros que llevan su nombre»."""
     o, nombre, anchor = oficios_libro.OFICIOS[p['oficio']], esc(p['nombre']), data_anchor(published_books(data))
     canonical, verbo = SITE + p['url'], oficio_verbo(p)
     libros = p['libros']
-    obras = list({(edition_key(b['titulo']), (b['autores'] or [''])[0]): b for b in reversed(best_selling_works(libros, len(libros)))}.values())[::-1]
+    obras = obras_de_oficio(libros)
     mejores = obras[:3]
     por_autor = Counter(a for b in obras for a in b['autores'] if a not in COLLECTIVE_AUTHORS)
     generos = author_genres(data, libros)[:3]
@@ -7936,7 +7994,7 @@ def render_oficio(p, data, template, autores):
     title = title_that_fits([f'{p["nombre"]}, {rol}: {len(obras)} libros y autores', f'{p["nombre"]}: {rol} y libros', f'{p["nombre"]}: {rol}', p['nombre']])
     persona = persona_jsonld(p, data, autores, o['uno'])
     schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
         persona,
         {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': len(obras), 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(obras[:OFICIO_TARJETAS])]}, _breadcrumb_schema(trail)]}
@@ -8093,7 +8151,7 @@ def render_persona_pantalla(p, data, template, autores):
     propiedad = {'actores': 'actor', 'directores': 'director', 'musicos': 'musicBy'}[p['oficio']]
     persona = persona_jsonld(p, data, autores, o['schema'])
     schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
         persona,
         *({'@type': 'TVSeries' if x['tipo'] in extras_amazon.SERIES else 'Movie', '@id': canonical + '#' + x['id'], 'name': x['titulo'], 'dateCreated': str(x['anio']),
            'sameAs': 'https://www.wikidata.org/wiki/' + x['id'], 'isBasedOn': {'@type': 'Book', 'name': g['nombre']},
@@ -8574,18 +8632,16 @@ def launch_books(data, books, genre, anchor):
     """(nuevos, sagas que siguen, reediciones) del género con día de salida por delante. Reedición: la misma obra o entrega ya
     estaba en la calle, lo dice el título, ya tiene opiniones o su autor murió; un título repetido entre los que vienen (tapa dura y bolsillo) sale una vez."""
     limite = (date.fromisoformat(anchor) + timedelta(days=7 * genre.get('semanas', LAUNCH_WEEKS))).isoformat()
-    obra = lambda b: (edition_key(b['titulo']), tuple(sorted(b['autores'])[:1]))  # noqa: E731
+    obra = obra_de_edicion
     fuera = {obra(b) for b in books if (b.get('fecha_publicacion') or '9') <= anchor}
-    muertos = {a['nombre'] for a in author_records() if a.get('fallecimiento')}
-    nuevos, sagas, reediciones, vistos, opiniones = [], [], [], set(), audit_ratings()
+    nuevos, sagas, reediciones, vistos = [], [], [], set()
     for b in sorted(books, key=lambda b: (b.get('fecha_publicacion') or '', b['titulo'].casefold(), b['id'])):
         fecha = b.get('fecha_publicacion') or ''
         if not (len(fecha) == 10 and anchor < fecha <= limite) or genre['ruta'] not in {c['ruta'] for c in amazon_genres(b)} or obra(b) in vistos:
             continue
         vistos.add(obra(b))
         saga = saga_of(data, b)
-        votos = (opiniones.get(b['id']) or (0, 0))[1]  # con opiniones antes de salir, la obra ya estaba en la calle
-        if (obra(b) in fuera or votos >= 10 or LAUNCH_REISSUE.search(b['titulo']) or muertos.intersection(b['autores'][:1])
+        if (es_reedicion(b, fuera)
                 or saga and any(x['fecha_publicacion'] <= anchor for x in saga[1][saga[2]][1] if x.get('fecha_publicacion'))):
             reediciones.append(b)
         elif saga and saga[1][saga[2]][0] and saga[2]:
@@ -9017,9 +9073,10 @@ def entity_stats(bs, data, index, anchor):
     released = [(hi, b) for (lo, hi), b in spans if lo <= anchor]
     latest = max(released, key=lambda t: t[0]) if released else None
     coming = [b for (lo, _hi), b in spans if lo > anchor]
+    viene, reedicion = proximo([b for _, b in released], coming)
     return {'books': _newest_first(bs), 'groups': sorted({book_group(cats[b['id']], b) for b in bs}), 'categories': [cid for _kind, cid in pairs], 'pairs': pairs,
             'genres': [g for g, _ in genres], 'dates': dates, 'latest': latest[0] if latest else '', 'upcoming': [publication_bounds(b)[0] for b in coming],
-            'latest_label': fecha_corta(latest[1]) if latest else '', 'upcoming_label': fecha_corta(coming[0]) if coming else '',
+            'latest_label': fecha_corta(latest[1]) if latest else '', 'upcoming_label': (('Próxima reedición' if reedicion else 'Próximo libro') + ' · ' + fecha_corta(viene)) if viene else '',
             'score': author_score(dates, anchor, len(bs))}
 
 
@@ -9115,7 +9172,7 @@ def hub_card(r, entity, base, cover, search, ficha, amazon_url, lines, extra_att
              f' data-sort-name="{esc(name.casefold())}" data-score="{r["score"]}" data-search="{esc(search)}" data-books="{len(bs)}"'
              + (f' data-dates="{" ".join(r["dates"])}"' if r['dates'] else '') + (f' data-published="{r["latest"]}"' if r['latest'] else '') + extra_attrs)
     amazon = f'href="{esc(amazon_url)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
-    when = ('Próximo libro · ' + r['upcoming_label']) if r['upcoming'] else ('Último libro · ' + r['latest_label']) if r['latest'] else ''
+    when = r['upcoming_label'] if r['upcoming'] else ('Último libro · ' + r['latest_label']) if r['latest'] else ''
     genres = r['genres'][:2] if len(r['genres']) <= 2 else []
     chips = ''.join(f'<li><a href="{base}#genero={esc(c["id"])}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>' for c in genres) or ('<li><span>Varios géneros</span></li>' if r['genres'] else '')
     if genres:

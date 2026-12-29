@@ -1,48 +1,44 @@
 {
   "id": "isbn-9788491737889",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El séptimo tomo de Dr. Slump interesa a lectores desde los 9 años que disfrutan de las comedias de enredo. La atención se desplaza hacia la vida sentimental de Senbei y las consecuencias inesperadas de sus decisiones, con situaciones donde el ingenio sustituye a la fuerza.",
+      "texto": "Séptimo volumen para los aficionados desde nueve años al humor de malentendidos: Akira Toriyama reúne en doscientas cuarenta páginas la boda y el viaje accidentado de Senbei. Traduce Jesús Pece.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 9 años, este volumen introduce cuestiones sentimentales mediante situaciones exageradas y cómicas. La insistencia de Senbei por conseguir un beso y los peligros durante su viaje de novios pueden propiciar conversaciones sobre los límites personales y las relaciones afectivas.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus doscientas cuarenta páginas en tapa blanda o Kindle encajan en la franja desde nueve años con un tono de farsa cotidiana. Se disfruta sin conocer a fondo el canon previo.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Un malentendido precipita el matrimonio de Senbei y la señorita Yamabuki, pero el viaje posterior se complica. La ausencia de Arale obliga al doctor a resolver por sus propios medios los problemas que surgen, combinando la comedia sentimental con situaciones de rescate.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dr. Slump nº 03/15 y Dr. Slump nº 11/15 permiten recorrer otros momentos de las situaciones insólitas de Villa Pingüino. Dentro de ese entorno compartido, el séptimo volumen presenta una variante centrada en los malentendidos amorosos y las complicaciones de una luna de miel.",
+      "texto": "Mantiene el tono satírico de Dr. Slump nº 08/15, pero centra el volumen en la vida conyugal de Senbei en vez de en visitas vecinales. Respecto a Dr. Slump nº 13/15, muestra el arranque de la relación antes de la crisis mayor.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491737926",
-        "isbn-9788491737841"
+        "isbn-9788491737940",
+        "isbn-9788491737896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "463cbacdb75c3b36",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b55349f67df56538",
+  "origen": "gemini-web"
 }

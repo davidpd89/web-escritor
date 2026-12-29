@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -197,6 +198,14 @@ class WorkflowAlmacenTest(unittest.TestCase):
 
 
 class TareaLocalTest(unittest.TestCase):
+    def test_la_tarea_mira_mas_de_una_vez_por_carga_y_el_umbral_deja_sitio_para_una_entera(self):
+        """29/12: una pasada al día; el almacén 4 ganó 470 MB entre dos y la carga encontró «lleno»."""
+        ps1 = (ROOT / 'scripts/install-covers-store-task.ps1').read_text(encoding='utf-8')
+        horas = re.search(r'-RepetitionInterval \(New-TimeSpan -Hours (\d+)\)', ps1)
+        self.assertTrue(horas and int(horas[1]) <= 2, 'una carga dura unas 3 horas')
+        carga_kb = 4000 * 50  # altas por carga * KB por portada (medido)
+        self.assertLessEqual(almacen.PREPARAR_KB + carga_kb, almacen.LLENO_KB + 5000)
+
     def test_la_tarea_rehace_la_carpeta_scripts_entera_y_no_una_lista_de_ficheros(self):
         """25/12: copiaba solo almacen_portadas.py y reading_cover_store.py; al importar este ci.proceso, la tarea
         murió con «No module named 'ci'» y el almacén pasó de 700 MB sin abrir el siguiente."""

@@ -1,40 +1,38 @@
 {
   "id": "isbn-9788413418650",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El desgaste de los combatientes distingue el tomo 17 para aficionados a Dragon Ball desde los 9 años. Su planteamiento interesa a quienes disfrutan de historias donde la victoria depende de resistir situaciones límite y donde superar un peligro no garantiza el final de los problemas.",
+      "texto": "Decimoséptimo volumen para los seguidores desde nueve años que buscan el desgaste tras una batalla destructiva: Akira Toriyama reúne en doscientas treinta y seis páginas el choque con Vegeta tras arrasar la Capital del Este. Traduce Daruma Serveis Lingüistics S.L.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La devastación de una ciudad y el agotamiento extremo de los guerreros aportan gravedad a los enfrentamientos. Aunque la recomendación comienza a los 9 años, estos elementos pueden resultar intensos para niños sensibles a las escenas de destrucción y peligro colectivo.",
+      "modulo": "edad_y_formato",
+      "texto": "Las doscientas treinta y seis páginas en tapa blanda o Kindle encajan en la edad indicada con un pulso de agotamiento y advertencia. Funciona como cierre de arco para quienes siguen el desgaste de los luchadores.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La batalla contra los saiyanos alcanza un momento crítico cuando los luchadores apenas conservan fuerzas. La posibilidad de derrotar a Vegeta convive con las preocupaciones de Kaio, que introducen incertidumbre sobre la existencia de peligros más allá del enfrentamiento inmediato.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Super nº 16 prolonga mediante una secuela el universo de aventuras al que pertenece esta entrega. El tomo 17 de Dragon Ball Ultimate forma parte del recorrido original y se concentra en las consecuencias de una batalla que ha llevado a los guerreros al agotamiento.",
+      "texto": "Dialoga con Dragon Ball Ultimate nº 22/34 por el peso de los enfrentamientos decisivos, pero ancla la tensión en la resaca de una ciudad arrasada. A diferencia de Dragon Ball Super nº 16, pertenece a la etapa inicial de la franquicia.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788413418704",
         "isbn-9788491746447"
       ]
     }
@@ -42,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "500c8b4dfd11b208",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56c1474c275be8bb",
+  "origen": "gemini-web"
 }

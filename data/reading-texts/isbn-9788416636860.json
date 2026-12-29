@@ -1,43 +1,49 @@
 {
   "id": "isbn-9788416636860",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La segunda entrega de Bu está indicada para aficionados desde los 9 años que quieran continuar este arco de Dragon Ball. Su contexto combina las consecuencias de antiguas aventuras heroicas con el humor derivado de la fama pública de personajes cuyo prestigio resulta inmerecido.",
+      "texto": "Segunda entrega de la saga del Monstruo Bû en color para quien disfruta de la sátira tras una gran victoria. La vida en Satán City expone el contraste entre los héroes reales y la celebridad impostada.",
       "evidencias": [
-        "edad_recomendada",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El tomo reúne 232 páginas de manga en color y cuenta con una recomendación editorial desde los 9 años. Su posición dentro de una secuencia de seis entregas permite organizar la lectura por volúmenes y mantener el seguimiento de una aventura de mayor extensión.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Marcado a partir de 9 años, el humor descansa en la burla hacia la credulidad colectiva y el cinismo de los vecinos. Daruma Serveis Lingüistics S.L. traduce con naturalidad un arranque más irónico que sombrío.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "titulo",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Construye su premisa sobre las consecuencias sociales de la paz tras Cell, situando el conflicto en la memoria tergiversada del triunfo. El tono alterna comedia costumbrista y anticipación de un nuevo giro.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Color Cell nº 05/06 comparte el tratamiento cromático y pertenece al arco que precede al de Bu. Dragon Ball Super nº 18 ofrece otra etapa de las aventuras marciales, con un enfrentamiento contra Granola que contrasta con el contexto posterior a Cell de este volumen.",
+      "texto": "A diferencia de Dragon Ball Super, aquí pesa más la comedia urbana de Satán City que la escala inmediata de un nuevo arco de combate. Conserva la continuidad de Akira Toriyama y el formato a color.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788416543311",
-        "isbn-9788491746461"
+        "isbn-9788491460008",
+        "isbn-9788413416700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a4c18fcfc46b5bf4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4fb126c787ea69d",
+  "origen": "gemini-web"
 }

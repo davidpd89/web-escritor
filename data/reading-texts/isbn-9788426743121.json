@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los desarrolladores web que trabajan con React o Vue, PHP y MySQL encontrarán aquí un proyecto de agente de IA. Eric Sarrion explica cómo sustituir parte de la navegación por formularios por órdenes en lenguaje natural. El recorrido enseña a conectar un modelo de IA con operaciones sobre datos y a conservar el contexto de las conversaciones.",
+      "texto": "Programadores que trabajan con Vue o React, PHP y MySQL y quieren que su web entienda lenguaje natural. Eric Sarrion parte de una aplicación sencilla y la transforma capítulo a capítulo en un agente de IA. Al final, el usuario puede pedir buscar, añadir, modificar o recuperar datos sin pasar por menús y formularios.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,27 +12,26 @@
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "De una aplicación web a un agente de IA desarrolla un proyecto progresivo con Vue o React, PHP y MySQL. Cada capítulo incorpora componentes para interpretar peticiones, seleccionar herramientas y consultar o modificar registros. También explica cómo mantener memoria conversacional y aplicar controles sobre las operaciones, sin depender de frameworks de agentes que oculten su funcionamiento.",
+      "texto": "ChatGPT y Claude sirven de referencia para pedir buscar, crear o borrar datos sin menús ni formularios. El recorrido construye herramientas, memoria de conversación y controles sobre la base de datos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ADG_A_0649_01. Mantenimiento básico de equipos, aplicaciones y red comparte con De una aplicación web a un agente de IA la orientación práctica hacia sistemas informáticos. El manual de Elsa Rubio Duce se centra en comprobar y mantener equipos y aplicaciones. Eric Sarrion aborda una tarea de desarrollo distinta: integrar modelos de IA con bases de datos y herramientas de una aplicación web.",
+      "texto": "ChatGPT para tu clínica dental aplica la IA a proteger datos de pacientes, sin programar la arquitectura. Aquí, en cambio, se monta el agente con Vue o React, PHP y MySQL desde una web clásica.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370274542"
+        "isbn-9788409928231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "109888f5973a3ca1",
-  "origen": "copilot-web"
+  "fuente_hash": "32217aa31ac66761",
+  "origen": "meta-web"
 }

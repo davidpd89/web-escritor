@@ -33,5 +33,36 @@ class GrupoDelDirectorio(unittest.TestCase):
         self.assertTrue(builder.publisher_is_independent(rows['sin-grupo']))
 
 
+class GrupoDelTexto(unittest.TestCase):
+    """28/12: la ficha de Harlequin decía «Sello independiente» sobre un texto que decía «forma parte de HarperCollins»."""
+
+    def grupo(self, nombre, intro, dato=None):
+        builder.PUBLISHER_TEXTS['x'] = {'intro': intro}
+        self.addCleanup(builder.PUBLISHER_TEXTS.clear)
+        return builder.con_grupo_del_texto({'slug': 'x', 'nombre': nombre, 'grupo': dato or nombre})['grupo']
+
+    def test_lo_toma_de_la_presentacion(self):
+        for nombre, intro, grupo in (
+                ('Harlequin Ibérica', 'Harlequin Ibérica es un sello de novela romántica que forma parte de HarperCollins Ibérica.', 'HarperCollins'),
+                ('Plick Books', 'Plick Books es un sello integrado en el Grupo Anaya, perteneciente a Hachette Livre.', 'Grupo Anaya'),
+                ('Salvat', 'Salvat es un sello integrado en el grupo francés Hachette Livre.', 'Hachette Livre'),
+                ('Origen', 'Origen es un sello editorial de Penguin Random House Grupo Editorial.', 'Penguin Random House Grupo Editorial')):
+            with self.subTest(nombre):
+                self.assertEqual(self.grupo(nombre, intro), grupo)
+
+    def test_no_lo_inventa(self):
+        for nombre, intro in (
+                ('Acantilado', 'Acantilado es una editorial independiente que no pertenece a Grupo Planeta.'),
+                ('Libre', 'Libre es un sello que hasta 2010 estuvo integrado en Grupo Planeta. Es independiente.'),
+                ('Rival', 'Rival es un sello de cuentos. Compite con Penguin Random House.'),
+                ('HarperCollins', 'HarperCollins es el sello generalista de HarperCollins Publishers.'),
+                ('Sin texto', '')):
+            with self.subTest(nombre):
+                self.assertEqual(self.grupo(nombre, intro), nombre)
+
+    def test_manda_el_dato_del_catalogo(self):
+        self.assertEqual(self.grupo('DK', 'DK es un sello integrado en Penguin Random House.', 'Grupo Real'), 'Grupo Real')
+
+
 if __name__ == '__main__':
     unittest.main()

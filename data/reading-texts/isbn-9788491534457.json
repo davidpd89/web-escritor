@@ -1,38 +1,49 @@
 {
   "id": "isbn-9788491534457",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wano y la verdad sobre las frutas Smile centran este tomo para lectores de Luffy desde los 9 años. Mientras tanto, él sigue atrapado en el campo de trabajo con un ejército en contra.",
+      "texto": "Seguidores de One Piece de 9 a 12 años tienen en el tomo 94 la continuación de Luffy en el reino samurái de Wano. Él sigue atrapado en un campo de trabajo mientras sus amigos descubren la verdad sobre las frutas Smile.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El campo de trabajo de Luffy se desarrolla en 208 páginas desde los 9 años. Como manga shonen de una serie larga, pide conocer Wano y el sentido de las frutas Smile.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Wano y las frutas Smile acompañan una recomendación desde los 9 años, en el tramo de 9 a 12. El encierro de Luffy, con un ejército intentando matarlo, aporta la parte más dura para lectores sensibles a la persecución y la violencia.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las frutas Smile dan al tomo un descubrimiento que refuerza la misión del grupo en Wano. El relato alterna lo disparatado de sus aventuras con la situación de Luffy prisionero, así que el avance depende tanto de saber como de resistir.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece con Cocodrilo traslada el peligro al rey que descubre al causante de las desgracias de su región. Este tomo se queda en Wano, con las frutas Smile y Luffy prisionero en el campo de trabajo.",
+      "texto": "One Piece nº 095 sigue inmediatamente a este volumen y pasa a la alianza de Kaido. One Piece nº 039, en cambio, vuelve a Robin y al CP9, un conflicto anterior que sirve para comparar etapas sin sustituir el orden de Wano.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788468471907",
+        "isbn-9788491534464"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "56b121fdf0acac4f",
+  "fuente_hash": "dd19713455c5dff6",
   "origen": "meta-web"
 }

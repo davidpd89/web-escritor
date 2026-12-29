@@ -1,48 +1,45 @@
 {
   "id": "isbn-9788468475691",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, el segundo volumen de Detective Conan interesa a lectores de manga detectivesco con identidades secretas. Shinichi presencia un crimen y es obligado a beber una sustancia que lo transforma en niño. Bajo el nombre de Conan Edogawa, comienza a resolver investigaciones mientras oculta su verdadera identidad para protegerse de los hombres de negro.",
+      "texto": "Segundo volumen de la serie para los lectores desde nueve años que buscan detectives encubiertos: Gosho Aoyama despliega en trescientas sesenta páginas la doble vida de Shinichi como Conan Edogawa, con traducción de Jesús Pece.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "El segundo volumen de Detective Conan está recomendado a partir de los 9 años y contiene un crimen presenciado por Shinichi. El protagonista sufre una agresión y es obligado a ingerir una sustancia que altera su cuerpo. La amenaza de una organización criminal y el peligro de que descubran su identidad introducen situaciones de violencia y coacción.",
+      "modulo": "edad_y_formato",
+      "texto": "Las trescientas sesenta páginas en tapa blanda o Kindle dan un tomo robusto para la franja desde nueve años. Su planteamiento inicial sirve como puerta de entrada al caso a caso.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Shinichi descubre una actividad criminal de unos hombres vestidos de negro y es atacado cuando intentan silenciarlo. La sustancia que le administran altera su cuerpo y lo convierte en un niño. Para protegerse adopta el nombre de Conan Edogawa y utiliza su inteligencia para resolver casos sin revelar su identidad.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detective Conan nº 03 continúa la investigación sobre el veneno que provocó la transformación de Shinichi. El segundo volumen de Detective Conan explica cómo el joven adopta la identidad de Conan Edogawa después de ser atacado por los hombres de negro. La entrega siguiente introduce a dos adultos sospechosos de pertenecer a esa organización.",
+      "texto": "Se emparenta con Detective Conan nº 22 en el reparto y la intriga criminal, pero aquí pesa más el establecimiento del disfraz frente a Kogoro Mouri. Respecto a Detective Conan nº 04, arranca desde el secreto antes que desde una investigación insular.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468477015"
+        "isbn-9788491531142",
+        "isbn-9788468477022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e614d4ff9275320e",
-  "origen": "copilot-web"
+  "fuente_hash": "311a070046c4de82",
+  "origen": "gemini-web"
 }

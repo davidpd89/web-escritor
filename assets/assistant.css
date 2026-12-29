@@ -53,7 +53,7 @@ html.v1 .assistant-shell .tool-hero h1{
 .assistant-panel,.assistant-chat{border:0;border-radius:var(--radius-none,0);background:var(--surface-page,#fff);box-shadow:none}
 .assistant-panel{padding:0;overflow:hidden}
 .assistant-chat{display:flex;flex-direction:column;min-height:560px;max-height:720px;overflow:hidden}
-.assistant-chat__log{flex:1;min-height:0;overflow-y:auto;padding:0 1.4rem;scrollbar-gutter:stable;overscroll-behavior:contain;background:var(--surface-page,#fff)}
+.assistant-chat__log{flex:1;min-height:0;overflow-y:auto;padding:0 1.4rem;scrollbar-gutter:stable;background:var(--surface-page,#fff)}
 
 .assistant-message{display:flex;margin:0;border-bottom:1px solid color-mix(in srgb,var(--dp-ink,#171412) 16%,transparent)}
 .assistant-message--assistant{display:block}
