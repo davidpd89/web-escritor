@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fragilidad humana interesa aquí a lectores de ensayos breves con sensibilidad literaria y espiritual. José Manuel Gutierrez toma la imagen de una hoguera doméstica como punto de partida para relacionar las experiencias ordinarias con las aportaciones de distintos creadores.",
+      "texto": "Resulta cercano para quien prefiere un ensayo breve y meditativo sobre la fragilidad antes que un tratado académico. José Manuel Gutierrez toma la lumbre de las cocinas de montaña como hilo para pensar la condición humana. Conviene si buscas una lectura pausada que cruce ética cotidiana y memoria.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La belleza aparece como una posibilidad de renovación frente a las catástrofes y el pesimismo. Las referencias a la Comunidad del Anillo de Tolkien y al Balrog permiten incorporar una reflexión sobre la soberbia humana dentro de un discurso centrado en la esperanza.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Diamantes de oro presenta las dificultades de dos investigadores ante los cambios técnicos de su profesión. Ambos libros exploran la vulnerabilidad humana desde perspectivas distintas: la ficción protagonizada por investigadores y la reflexión humanística sobre la fragilidad, la belleza y la esperanza.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Entrelaza escenas de hogar y referencias literarias —con la imagen de Tolkien y el Balrog— para defender la belleza y la esperanza frente al pesimismo. Su edición en El Gallo de Oro Ediciones reúne 100 páginas en tapa blanda de prosa contenida. El texto privilegia el matiz simbólico y el refugio moral sobre el argumento sistemático.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Vulnerabilidad, virtud y cuidado la centralidad de lo frágil, pero cambia el tratado moral por una estampa de hogar. Frente a El perdón, prioriza el refugio poético sobre el análisis del agravio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780244358761"
+        "isbn-9788431340933",
+        "isbn-9788410943896"
       ]
     }
   ],
@@ -33,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ffd57863e696c614",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

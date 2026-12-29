@@ -1,24 +1,24 @@
 {
   "id": "isbn-9791388334436",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El aprendizaje con Python interesa a la persona que quiere analizar sus datos y construir sus propios modelos. Los autores Emilio Soria Olivas, Juan Gómez Sanchis y Nagore Landa Gundín parten de las bases del álgebra lineal, la probabilidad y la estadística antes de llegar a las técnicas del aprendizaje automático.",
+      "texto": "Python sirve de herramienta para estudiantes y profesionales que quieran aprender ciencia de datos desde sus fundamentos. El manual desarrolla álgebra lineal, probabilidad y estadística antes de introducir modelos de aprendizaje automático. Los laboratorios permiten comprobar los conceptos mediante programas ejecutables.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los laboratorios ejecutables marcan el enfoque frente a la teoría sola. Visualización, clustering, reducción de dimensionalidad y anomalías se practican con NumPy, SciPy, Matplotlib, scikit-learn y PyTorch.",
+      "modulo": "contenido_y_uso",
+      "texto": "NumPy, SciPy, Matplotlib, scikit-learn y PyTorch se utilizan en ejemplos de programación y análisis. Los ejercicios cubren visualización, clasificación, agrupamiento de datos, reducción de dimensiones y detección de anomalías. El material descargable permite reproducir los laboratorios y modificar el código para realizar pruebas propias.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "IA en la práctica clínica aplica la inteligencia artificial a la consulta y la gestión sanitaria. Ciencia de Datos se queda en fundamentos y modelización con Python, sin un sector concreto de aplicación.",
+      "texto": "IA en la práctica clínica también trata herramientas de inteligencia artificial y su aplicación profesional. Ciencia de Datos desarrolla primero las bases matemáticas y los algoritmos generales, con laboratorios en Python. El manual clínico sitúa esas herramientas en la atención sanitaria y en las decisiones de sus profesionales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,6 +31,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "493aabf36a2eea1f",
-  "origen": "meta-web"
+  "fuente_hash": "6d9df43a22ce6862",
+  "origen": "copilot-web"
 }

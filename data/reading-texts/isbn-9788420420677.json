@@ -1,36 +1,41 @@
 {
   "id": "isbn-9788420420677",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuada para estudiantes de literatura y lectores que quieran conocer tanto al poeta como al cronista Rubén Darío. Reúne obras completas de ambas facetas y materiales críticos destinados a contextualizar su producción literaria y facilitar un estudio más detenido.",
+      "texto": "Antología conmemorativa con aparato crítico, indicada para quienes desean reunir en un solo tomo la poesía mayor y las crónicas de Rubén Darío. Sus 640 páginas combinan creación y estudio.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Articula Prosas profanas y Cantos de vida y esperanza con las crónicas europeas de Tierras solares. La propuesta equilibra lectura literaria con consulta de glosario, índices y bibliografía.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La Real Academia Española y la Asociación de Academias de la Lengua Española prepararon el volumen para conmemorar los cien años de la muerte del escritor. Incluye estudios especializados, glosario, bibliografía seleccionada e índice onomástico, además de las obras literarias.",
+      "texto": "La RAE y la ASALE publican esta edición conmemorativa en tapa dura y Kindle por el centenario del autor y el VII Congreso de la Lengua Española. Incorpora estudios complementarios de críticos y académicos.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La presencia de Tierras solares amplía el recorrido por la estética modernista hacia la observación periodística de la realidad europea. Sus crónicas de viaje permiten conocer una faceta del escritor diferente de la representada por sus composiciones poéticas.",
-      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cantos de vida y esperanza ofrece por separado uno de los poemarios incluidos íntegramente en este volumen conmemorativo. Rubén Darío, del símbolo a la realidad amplía el recorrido con otras composiciones, crónicas periodísticas y aportaciones de especialistas en su obra.",
+      "texto": "Cantos de vida y esperanza aísla uno de los poemarios nucleares, mientras esta antología suma Prosas profanas y las crónicas de viaje. Antología, poesias; precedida de la historia de mis libros ofrece una selección más acotada sin el corpus periodístico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9781021259479",
         "isbn-9788491050148"
       ]
     }
@@ -38,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d1bc250f8e7aa65b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "03c0e809d3cb0e8f",
+  "origen": "gemini-web"
 }

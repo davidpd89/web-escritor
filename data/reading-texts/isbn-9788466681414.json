@@ -4,18 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Indicado para lectores habituales de Doctora Kay Scarpetta que sigan el vigesimoquinto caso de la forense. Une el hallazgo de un cuerpo mutilado en Virginia con una alerta de seguridad nacional y una autopsia telemática. Es una lectura exigente en ritmo y en continuidad de personaje.",
+      "texto": "Conviene a los lectores de Patricia Cornwell que llegan al volumen 25 de la doctora Kay Scarpetta. Kay lleva menos de un mes en su nuevo trabajo en Virginia cuando aparece una mujer mutilada junto a una vía de tren.",
       "evidencias": [
-        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las pistas llevan a Kay hasta su propio vecindario, muy cerca del Pentágono, con la sospecha de un asesino en serie. A la vez debe supervisar una autopsia telemática en gravedad cero tras una catástrofe en un laboratorio espacial.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a El libro de los muertos, este tomo cambia el laboratorio de Charleston por el destino en Virginia y añade un conflicto de alcance geopolítico. Comparte la voz de la forense traducida por Eduardo Iriarte Goñi, pero con mayor peso de intriga institucional.",
+      "texto": "Furia continúa la serie como volumen 26 con un nuevo caso para la doctora Kay Scarpetta. El libro de los muertos la instala en Charleston con su laboratorio, frente a su nuevo trabajo en Virginia en este volumen.",
       "evidencias": [
         "afines_catalogo",
-        "traduccion",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -24,12 +31,9 @@
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: «Quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "55cc8288bdd843d5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

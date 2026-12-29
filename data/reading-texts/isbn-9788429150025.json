@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es el primer tomo de Calculus para los estudiantes universitarios que necesitan una base sólida en análisis y álgebra lineal. En su obra, T. M. Apostol exige el hábito de la demostración desde los primeros cursos.",
+      "texto": "El primer tomo de Calculus corresponde al alumnado de los primeros cursos que requiere una base matemática sólida. Tom M. Apostol trata las funciones de una variable y una introducción al álgebra lineal en 840 páginas.",
       "evidencias": [
-        "saga_amazon",
         "sinopsis_editorial",
-        "autores"
+        "saga_amazon",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La traducción de Francisco Lines Escardo y Enrique/Velez Cantarel sostiene un desarrollo deductivo y riguroso. No busca atajos intuitivos: encadena teoremas y práctica para asentar la arquitectura del cálculo.",
+      "texto": "Las funciones de una variable se exponen con ponderación y rigor lógico, junto a la introducción al álgebra lineal. El planteamiento busca iniciar al estudiante en el espíritu y la práctica de la matemática básica.",
       "evidencias": [
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El Cálculo, fuera del camino trillado comparte el interés por las ideas del cálculo de una variable, pero este tomo exige rigor de asignatura y 840 páginas. Frente a Compendio Esencial de Química Farmacéutica, de aplicación sectorial, aquí manda la prueba matemática.",
+      "texto": "Análisis matemático ofrece otro texto básico de Tom M. Apostol, de estilo preciso y riguroso y programa equilibrado. Este primer tomo de Calculus ordena en cambio el arranque del curso, con funciones de una variable y álgebra lineal introductoria.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo",
+        "titulo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9783032351883",
-        "isbn-9788429173215"
+        "isbn-9788429150032",
+        "isbn-9788429150049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d976ab839f3006ac",
-  "origen": "gemini-web"
+  "fuente_hash": "9ecb0e2349cac3a0",
+  "origen": "meta-web"
 }

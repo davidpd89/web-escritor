@@ -1,48 +1,55 @@
 {
   "id": "isbn-9788491461791",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, el segundo volumen de Phantom Bullet interesa a lectores que siguen las aventuras virtuales de Kirito. La investigación de unas muertes relacionadas con Gun Gale Online lo lleva a colaborar con Sinon, una francotiradora marcada por su pasado. Los combates y el misterio avanzan dentro de un videojuego de armas.",
+      "texto": "El segundo tomo de Phantom Bullet está recomendado desde los 9 años a lectores que sigan las aventuras de Kirito en mundos virtuales. La investigación de unas muertes relacionadas con un videojuego lo lleva a colaborar con Sinon, una francotiradora que intenta superar una experiencia traumática.",
       "evidencias": [
-        "edad_recomendada",
         "titulo",
-        "sinopsis_editorial",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 9 años, Phantom Bullet presenta enfrentamientos con armas de fuego y muertes aparentemente vinculadas a un videojuego. Sinon intenta superar un trauma anterior mediante su habilidad como francotiradora. La violencia virtual y las referencias a fallecimientos reales introducen una tensión que puede inquietar a lectores sensibles.",
-      "evidencias": [
         "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Kirito entra en Gun Gale Online para investigar a Death Gun, un jugador relacionado con fallecimientos ocurridos después de disparos virtuales. Allí conoce a Sinon, que busca mejorar sus habilidades para afrontar un trauma personal. La historia combina investigación y combates mientras Kirito oculta su identidad haciéndose pasar por una chica.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee como la segunda entrega de una adaptación al manga, siguiendo las viñetas y los diálogos de la investigación de Kirito en Gun Gale Online. Conviene conocer el primer volumen de Phantom Bullet para comprender el origen del caso y la situación de sus protagonistas. No es un libro de actividades ni contiene instrucciones para jugar.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación comienza a los 9 años. El volumen tiene 178 páginas y está disponible en tapa blanda y Kindle. Combina combates con armas, referencias a muertes misteriosas y el trauma de una protagonista. Su condición de segundo tomo favorece la lectura continuada de la serie frente al acceso aislado a esta entrega.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sword Art Online Fairy Dance nº 03/03 comparte el universo de Kirito, pero cierra una etapa anterior relacionada con su regreso al mundo real. Phantom Bullet continúa con una investigación dentro de Gun Gale Online y combates con armas de fuego. Sword Art Online nº 03 Fairy Dance nº 01/02 presenta otra aventura del personaje en formato de novela.",
+      "texto": "Sword Art Online nº 03 Fairy Dance nº 01 inicia otra aventura de Kirito en un entorno virtual, pero utiliza el formato de novela. Sword Art Online nº 02 Aincrad nº 02 también presenta un videojuego peligroso del que resulta difícil escapar. Phantom Bullet nº 02 traslada esa amenaza a una investigación sobre disparos virtuales y muertes reales, narrada en viñetas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788416816484"
+        "isbn-9788491461913",
+        "isbn-9788416543519"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "285569d3c599a634",
+  "fuente_hash": "eb8897c917f39ad5",
   "origen": "copilot-web"
 }

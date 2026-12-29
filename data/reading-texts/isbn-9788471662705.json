@@ -1,38 +1,41 @@
 {
   "id": "isbn-9788471662705",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El drama de Zalamea de la Serena conviene a los lectores del honor frente a las tropas de la guerra de Portugal. En sus 304 páginas, don Álvaro de Ataide se aloja en la casa del labrador rico Pedro Crespo y ultraja a Isabel.",
+      "texto": "Los lectores interesados en los conflictos de honor y justicia del teatro clásico encontrarán en este volumen dos obras de Calderón. El alcalde de Zalamea muestra cómo el abuso de un capitán contra una joven campesina enfrenta la autoridad militar con la justicia local. La vida es sueño completa una edición conjunta de 304 páginas.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El rechazo de Isabel por villana tras la oferta de los bienes afrenta el honor de la familia de Pedro Crespo. Elegido alcalde, prende y juzga a Ataide sin jurisdicción sobre el militar y Felipe II ratifica su decisión.",
+      "modulo": "encaje_documentado",
+      "texto": "El alcalde de Zalamea plantea un enfrentamiento entre el poder militar y la justicia local después de que un capitán secuestre y ultraje a Isabel, hija de Pedro Crespo. El rechazo del matrimonio reparador agrava la afrenta familiar. Convertido en alcalde, Crespo decide juzgar al responsable pese a las limitaciones de su jurisdicción, y el rey termina ratificando su sentencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor, Honor y Poder es la primera comedia atribuida con certeza a Pedro Calderón de la Barca. La alcalde De Zalamea, El-Vida Es Sueño se centra en cambio en Isabel ultrajada y en el garrote a Ataide.",
+      "texto": "El alcalde de Zalamea ofrece otra edición del drama sobre el paso de las tropas por la localidad y el conflicto que desencadena su presencia. El gran teatro del mundo comparte con este volumen la condición de obra reconocida de Calderón, aunque el catálogo no proporciona detalles suficientes para comparar sus argumentos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498163957"
+        "isbn-9788467840094",
+        "isbn-9788411266987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fc8d68ac2fa5eb00",
-  "origen": "meta-web"
+  "fuente_hash": "c15e48ef015c252f",
+  "origen": "copilot-web"
 }

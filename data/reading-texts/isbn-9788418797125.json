@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 9 años, interesa especialmente a seguidores de Harry Potter que disfrutan de las ilustraciones de Jim Kay. La selección de citas, dibujos y bocetos inéditos propone un reencuentro con los personajes de la serie siguiendo el calendario anual.",
+      "texto": "Los lectores desde los 9 años que ya conocen a Harry Potter tienen los dibujos de Jim Kay para todo el año. Sus personajes favoritos reaparecen con pintura, lápiz y píxeles en un año mágico en Hogwarts.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,22 +12,23 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada comienza a los 9 años. A lo largo de 240 páginas, el libro reúne 366 citas de la serie Harry Potter, dibujos de Jim Kay y bocetos inéditos, con referencias a cumpleaños, estaciones y fechas señaladas.",
+      "texto": "Sus 240 páginas en tapa dura se consultan a diario desde los 9 años, con una cita para cada uno de los 366 días y dibujos de Jim Kay en pintura, lápiz y píxeles. Las estaciones, los cumpleaños y las fechas señaladas ordenan el reencuentro con sus personajes favoritos en Hogwarts, entre dibujos icónicos y esbozos inéditos.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pocket Potters - Hagrid y Pocket Potters - Ron Weasley recuperan personajes del mismo universo mediante miniguías coleccionables destinadas a mayores de 7 años. Un año mágico propone un recorrido más amplio por la serie mediante ilustraciones y fragmentos literarios distribuidos a lo largo del calendario.",
+      "texto": "Pocket Potters - Hagrid es una miniguía coleccionable sobre un personaje para lectores de más de 7 años. El mundo mágico de Harry Potter amplía y complementa las novelas, sin las 366 citas diarias de Jim Kay.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419275448",
         "isbn-9788419868862",
         "isbn-9788419868435",
         "isbn-9788419868855"
@@ -38,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "75445235a65f3e2b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

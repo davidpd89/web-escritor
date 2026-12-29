@@ -4,35 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados al automovilismo asturiano son el público más próximo a este volumen de Nicoás Canel Iglesias. Sus 620 páginas apuntan a una publicación extensa sobre competiciones regionales. Su asunto deportivo lo diferencia de Bájame una Estrella, centrado en las experiencias y los viajes personales de Miriam García Pascual.",
+      "texto": "Aficionados al motor en Asturias encuentran aquí un volumen de 620 páginas, aunque su texto descriptivo remite a la estancia de García Lorca en Columbia. La crónica de 1929-1930 sobre el crac bursátil y los diarios neoyorquinos choca con el asunto automovilístico del título.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los campeonatos de Asturias sitúan el interés de esta publicación en el automovilismo regional. Por su extensión y su clasificación deportiva, puede leerse como un volumen especializado. El contraste con los diarios de viaje que inspiran Bájame una Estrella permite distinguir su materia de la narración de experiencias personales.",
+      "texto": "El desajuste entre el encabezado de Nicoás Canel Iglesias y el relato sobre Nueva York marca la lectura de principio a fin. Quien espere un recorrido por campeonatos encontrará en cambio una evocación poética de la quiebra de bolsa.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "genero_amazon",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bájame una Estrella recoge viajes y vivencias que Miriam García Pascual anotaba en su diario. En 50 Campeonatos de Asturias de automovilismo, el asunto es la competición deportiva de una región concreta. Ambos se vinculan con actividades y experiencias situadas en lugares reconocibles, aunque sus materias y sus enfoques son distintos.",
+      "texto": "Lejos de Air. La historia de Michael Jordan, centrado en una trayectoria deportiva concreta, este ejemplar mezcla un título de motor con un texto sobre el poeta en Nueva York. Tampoco encaja con 365 curiosidades asombrosas sobre los mundiales de fútbol en su enfoque divulgativo de torneos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788487746024"
+        "isbn-9788418128578",
+        "isbn-9788427256224"
       ]
     }
   ],
@@ -40,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "eba359c384485a1c",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

@@ -1,39 +1,35 @@
 {
   "id": "isbn-9788469601440",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de cómics de piratas desde los 10 años tienen en Todo Juan Pistola cinco álbumes de aventuras marítimas. La recopilación interesa también a quienes estudian el trabajo de Goscinny y Uderzo anterior a Astérix. Incluye doscientas planchas, documentos de creación y una primera versión inédita del personaje.",
+      "texto": "Integral de cinco álbumes de piratas, pensado para quienes disfrutan del humor temprano de René Goscinny y Albert Uderzo antes de Astérix. Editorial Bruño reúne 240 páginas con traducción de Isabel Soto.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "otros_papeles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El capitán Juan Pistola y su mascota Jazmín recorren los mares con la tripulación de El Bravo. Las cinco aventuras incluyen episodios de espionaje, viajes a América y encuentros con personajes relacionados con la piratería. El volumen incorpora además las veintitrés planchas de Juan Pistola y el sabio loco, publicadas aquí por primera vez como álbum.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "otros_papeles",
+        "editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todo Benjamín y Benjamina también reúne historietas de René Goscinny construidas alrededor de situaciones imaginativas. Sus conflictos incluyen una plancha voladora y enfrentamientos entre pueblos, mientras que Todo Juan Pistola desarrolla aventuras de corsarios. Este último añade documentos de trabajo y material gráfico inédito de sus creadores.",
+      "texto": "El regalo del César. La Gran Colección traslada el gag al campamento romano, mientras este tomo navega con el capitán Juan Pistola y su tripulación en El Bravo. Lucky luke 3 - en canadá cambia el corsario por el western cómico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469624524"
+        "isbn-9788469667484",
+        "isbn-9791399214017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "aa37e43c5c639bcd",
-  "origen": "copilot-web"
+  "fuente_hash": "62b0ded34b76a1e6",
+  "origen": "gemini-web"
 }

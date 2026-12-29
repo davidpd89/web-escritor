@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, los jóvenes que practican inglés tienen una adaptación de Drácula en español y en inglés. Interesa a quien quiere acercarse a Bram Stoker sin afrontar aún la novela íntegra de 1897.",
+      "texto": "Desde los 12 años, los lectores que quieran descubrir un clásico del terror y practicar dos idiomas encontrarán una adaptación bilingüe de Drácula. El texto presenta el mito del vampiro mediante una historia que combina el miedo a la muerte, la búsqueda de inmortalidad y la atracción del personaje sobrenatural.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 12 años, el vampiro combina miedo a la muerte, afán de inmortalidad y deseo amoroso. La adaptación bilingüe suaviza la extensión, pero mantiene la atracción irresistible de Drácula.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Stoker recreó el mito del vampiro desde el folklore y otras obras literarias hasta convertirlo en clásico. Esta versión permite leerlo en dos idiomas y comparar cómo suena en cada uno.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "afines_catalogo"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 12 años. La obra incorpora elementos de terror relacionados con vampiros, muerte e inmortalidad. Su presentación adaptada reduce la extensión respecto a la novela original y permite trabajar la comprensión en español e inglés. Los lectores sensibles a las historias de miedo pueden necesitar acompañamiento.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia recrea el mito del vampiro mediante un personaje que une amenaza, fascinación y deseo de inmortalidad. La adaptación conserva el interés por los temores asociados a la muerte y por la atracción de lo sobrenatural. Su presentación bilingüe añade una finalidad de aprendizaje lingüístico a la lectura literaria.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La guarida del gusano blanco forma parte de la colección Maestros del Fantástico de Bram Stoker. Esta adaptación bilingüe de Drácula, en cambio, acerca el vampiro a jóvenes que practican español e inglés.",
+      "texto": "Drácula de la colección Alfaguara Clásicos ofrece la novela íntegra e ilustrada, mientras esta edición presenta una adaptación breve en español e inglés. Drácula de Platino Clásicos Ilustrados también recupera al personaje mediante una presentación visual. El volumen bilingüe se distingue por combinar lectura de terror y práctica de idiomas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
-      "enlaces": [
-        "isbn-9788413938530"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2e464ddba55b1cff",
-  "origen": "meta-web"
+  "fuente_hash": "d27b952f5fed303b",
+  "origen": "copilot-web"
 }

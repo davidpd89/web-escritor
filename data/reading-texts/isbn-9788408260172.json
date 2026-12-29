@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A los lectores de 16 años en adelante interesados en la identidad personal les propone una narración de carácter simbólico. Las referencias a las estrellas, los cuentos y los objetos personales acompañan una historia de crecimiento marcada por la inestabilidad doméstica y el deseo de libertad.",
+      "texto": "Desde los 16 años, los lectores que busquen una narración íntima sobre identidad y aceptación personal encontrarán una historia marcada por los cambios de hogar, las dificultades familiares y el descubrimiento afectivo. Su lenguaje simbólico convierte las estrellas, los viajes y los encuentros sentimentales en imágenes de una búsqueda de libertad.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La lectura está indicada desde los 16 años y aborda experiencias relacionadas con la dificultad de aceptarse y expresarse libremente. La inestabilidad familiar, el rechazo hacia el entorno escolar y los temores asociados a mostrarse ante los demás constituyen sus principales cuestiones sensibles.",
+      "texto": "La recomendación comienza a los 16 años. La narración aborda el rechazo escolar, la inestabilidad doméstica, las relaciones sentimentales y las dificultades para expresar la propia identidad. Estos conflictos pueden conectar con experiencias personales delicadas, aunque el enfoque se orienta hacia la aceptación y la posibilidad de construir una vida más libre.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,31 +21,30 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las estrellas pintadas en sucesivas habitaciones representan una forma de conservar la identidad frente a los cambios de hogar. El relato transforma las dificultades familiares y escolares en un recorrido simbólico hacia la aceptación personal, utilizando imágenes procedentes de los cuentos y las constelaciones.",
+      "texto": "El protagonista crece entre mudanzas y vínculos familiares poco convencionales, circunstancias que condicionan su relación con el entorno. El rechazo al colegio y las experiencias amorosas impulsan una búsqueda de identidad narrada mediante imágenes poéticas. La tensión principal enfrenta el deseo de mostrarse tal como es con el miedo a las consecuencias.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Jorge García distinguen esta presentación de El Chico de las Estrellas publicada por Crossbooks. El volumen consta de 224 páginas en tapa dura y añade un componente visual a una narración que utiliza las estrellas y otros elementos simbólicos para expresar experiencias personales.",
+      "texto": "Esta presentación incorpora ilustraciones de Jorge García y se ofrece en tapa dura. El componente visual acompaña una narración que utiliza estrellas y otros símbolos para expresar la identidad del protagonista. La edición permite acercarse al texto mediante una combinación de relato e imagen que la distingue de una presentación exclusivamente escrita.",
       "evidencias": [
         "titulo",
         "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El año que me comí la Gran Manzana comparte la búsqueda de aceptación personal mediante un recorrido de transformación. Allí se plantea un desplazamiento al otro lado del océano, mientras que El Chico de las Estrellas desarrolla ese aprendizaje mediante los cambios de hogar y una imaginería simbólica.",
+      "texto": "El año que me comí la Gran Manzana también vincula el desplazamiento personal con el aprendizaje de quererse. Heartstopper 3. Un paso adelante comparte el interés por el crecimiento afectivo y las dificultades de hacerse mayor. El Chico de las Estrellas adopta una expresión más simbólica para abordar la identidad y el temor a mostrarse ante los demás.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427247949"
+        "isbn-9788427247949",
+        "isbn-9788408234500"
       ]
     }
   ],
@@ -52,5 +52,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "23e2570666f1c579",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

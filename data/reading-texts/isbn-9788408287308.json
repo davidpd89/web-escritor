@@ -1,38 +1,41 @@
 {
   "id": "isbn-9788408287308",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación entre la química corporal y las emociones es el punto de partida para lectores interesados en el bienestar personal. El libro propone comprender seis sustancias del organismo y explorar su posible influencia sobre la creatividad, las relaciones afectivas y el estado de ánimo.",
+      "texto": "Volumen de 264 páginas para lectores que prefieren ejercicios puntuales sobre su química interna antes que teorías extensas. David JP Phillips edita en Editorial Planeta su recorrido por seis hormonas, traducido por Vítora Guevara.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Explica cómo inciden estas seis hormonas en su ánimo, su creatividad y su respuesta al desgaste, con técnicas de aplicación inmediata. Funciona como manual de consulta para revisar su equilibrio cotidiano.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El cortisol, las endorfinas y la testosterona forman parte del recorrido junto con otras tres sustancias vinculadas al funcionamiento emocional. Phillips desarrolla un enfoque práctico que relaciona la actividad química del organismo con situaciones habituales de la vida personal.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Psicodiabetes aborda la relación entre las experiencias emocionales y el funcionamiento del cuerpo desde el contexto específico de la diabetes. Las seis hormonas que van a revolucionar tu vida amplía esa relación hacia cuestiones generales de motivación, disfrute y conexión con otras personas.",
+      "texto": "Dialoga con Mente fit en la voluntad de entrenar su respuesta emocional, pero privilegia la palanca hormonal sobre la meditación. A diferencia de Los hábitos de un cerebro feliz, concentra su promesa en un catálogo cerrado de seis moléculas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789689746652"
+        "isbn-9788491111481",
+        "isbn-9788413445847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dafc308d75511b52",
-  "origen": "chatgpt-web"
+  "fuente_hash": "991bccb838569cbb",
+  "origen": "gemini-web"
 }

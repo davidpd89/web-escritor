@@ -1,29 +1,38 @@
 {
   "id": "isbn-9786073941303",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores que buscan reflexionar sobre cómo acompañar a personas que atraviesan enfermedades o circunstancias adversas sin recurrir a mensajes de optimismo obligatorio. La conversación entre los dos autores aborda la vulnerabilidad, el miedo y la muerte desde una experiencia personal de enfermedad, con una propuesta centrada en la resiliencia y el pensamiento crítico.",
+      "texto": "Acompaña a quien rechaza los eslóganes de autoayuda ante una crisis grave y prefiere un diálogo franco. David Pastor Vico y Jorge Cantero conversan a partir del melanoma agresivo diagnosticado en 2022.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuestiona el consuelo automático frente al cáncer, el miedo y la muerte, defendiendo el pensamiento crítico sin eufemismos. Sus 424 páginas sostienen una reflexión compartida sobre la fragilidad y el sentido.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La ternura en llamas: Por una metafísica de los vínculos reflexiona sobre la confianza y las relaciones humanas como respuesta al aislamiento. No Me Digas que Todo Va a Estar Bien también se interesa por los vínculos y el acompañamiento, pero los aborda desde la experiencia de la enfermedad y la necesidad de evitar una positividad que impida reconocer el sufrimiento real.",
+      "texto": "Se acerca a Vulnerabilidad, virtud y cuidado en su defensa de lo frágil, pero lo ancla en un testimonio de enfermedad y charla entre amigos. Con JOMO coincide en poner en duda mandatos de felicidad, aunque aquí pesa más la travesía clínica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788434441248"
+        "isbn-9788431340933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d5bc31b27849a238",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e9f7aae5c504dff2",
+  "origen": "gemini-web"
 }

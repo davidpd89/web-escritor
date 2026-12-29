@@ -65,8 +65,12 @@ MANIFEST_NAME = "eligible-manifest.json"
 # el JS la muestra, y pegada a la fecha sin espacio), el enlace «Añadir al calendario» y el « (otra pestaña)»
 # solo para lectores de pantalla que sigue a cada enlace externo. Nadie busca esos textos.
 RUIDO_EXTRACTOS = ("a.skip-link", "[data-release-label]", "a.catalogue-calendar", "a .sr-only")
+# 29/12: el indexador llegaba a 14,1 GiB de 16 (56.132 páginas) y en una ficha el 34 % de las palabras eran de OTROS
+# libros («También te puede interesar»). Se indexa lo propio de cada página; lo que repite datos de otras, fuera.
+AJENO_A_LA_PAGINA = (".catalogue-related", ".catalogue-community__panel", ".catalogue-formats")
 EXCLUDE_SELECTORS = ", ".join(
-    ("header.site-header", "dialog.explore-dialog", "footer.site-footer", "ul.catalogue-author-books", *RUIDO_EXTRACTOS)
+    ("header.site-header", "dialog.explore-dialog", "footer.site-footer", "ul.catalogue-author-books", *AJENO_A_LA_PAGINA,
+     *RUIDO_EXTRACTOS)
 )
 
 class RobotsMetaParser(HTMLParser):
