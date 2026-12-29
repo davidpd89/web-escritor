@@ -1362,8 +1362,12 @@ const readingOffers = (() => {
   }));
   // Fila de grupos en 2 líneas como mucho (fila 004, 24/12): esconde por el final los chips que no caben para que
   // «Ver todas» (el último) quede siempre a la vista. El CSS ya recorta a 2 líneas, así que esconder no mueve nada (CLS 0).
+  // Medir obliga a recolocar la página entera: solo se repite si cambian el ancho o la letra. Hacerlo en cada toque costaba
+  // más que filtrar (330-540 ms con CPU 4x, 29/12).
+  let fitted = false;
   function fitGrandRow() {
-    if (!grandRow || grandRow.hidden) return;
+    if (fitted || !grandRow || grandRow.hidden) return;
+    fitted = true;
     const all = grandRow.querySelector('.catalogue-show-only__all');
     const chips = [...grandRow.querySelectorAll('label.catalogue-show-only__item')];
     chips.forEach(c => { c.hidden = false; });
@@ -1371,7 +1375,7 @@ const readingOffers = (() => {
     for (let i = chips.length - 1; i > 0 && rows() > 2; i--) chips[i].hidden = true;
   }
   let fitQueued = false;
-  const queueFit = () => { if (fitQueued) return; fitQueued = true; requestAnimationFrame(() => { fitQueued = false; fitGrandRow(); }); };
+  const queueFit = () => { if (fitQueued) return; fitQueued = true; requestAnimationFrame(() => { fitQueued = fitted = false; fitGrandRow(); }); };
   window.addEventListener('resize', queueFit);
   document.fonts?.ready.then(queueFit);
   fitGrandRow();
