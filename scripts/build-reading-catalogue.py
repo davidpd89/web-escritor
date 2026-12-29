@@ -1311,11 +1311,21 @@ def edition_date(e):
     return str(e.get('fecha_publicacion') or e.get('fecha_publicacion_parcial') or e.get('anio_publicacion') or '')
 
 
+PAPERBACKS = ('tapa-blanda', 'bolsillo')
+
+
 def edition_price(e, anchor):
     """Oferta vigente del formato de la propia edición (no la de otro formato que agrupe la ficha), o None."""
     own = e.get('formato_edicion')
-    return next((o for o in purchase_formats(e) if o.get('formato') == own and o.get('precio_centimos')
-                 and offer_is_current(o, anchor)), None)
+    found = next((o for o in purchase_formats(e) if o.get('formato') == own and o.get('precio_centimos')
+                  and offer_is_current(o, anchor)), None)
+    if found or own not in PAPERBACKS:
+        return found
+    # La editorial llama «tapa blanda» a lo que Amazon vende como «bolsillo» (más de 500 libros el 28/12): es el mismo
+    # ejemplar, y la tabla decía «Precio —» debajo de un botón con su precio. Vale el del botón si es rústica y es este
+    # mismo ISBN: en 17 libros el botón lleva a otra edición, y su precio no es el de esta.
+    offer = main_offer(e, anchor)
+    return offer if offer and offer['formato'] in PAPERBACKS and own_isbn(e, offer['url']) else None
 
 
 def edition_format(e):
@@ -2622,14 +2632,19 @@ def amazon_destination(b):
     same = next((o['url'] for o in usable if own and amazon_asin(o['url']) and amazon_asin(o['url']) == amazon_asin(own)), None)
     # Delante de todo, la oferta con el ISBN de esta ficha: el bolsillo de «El palacio del agua» consta como tapa blanda y su
     # botón vendía la tapa dura, 21,75 € en vez de 11,35 € (28/12; 666 ediciones de bolsillo).
-    isbn = b.get('isbn13') or ''
-    propia = next((o['url'] for o in usable if isbn[:3] == '978' and (amazon_asin(o['url']) or '')[:9] == isbn[3:12]), None)
+    propia = next((o['url'] for o in usable if own_isbn(b, o['url'])), None)
     return amazon_es(propia or same or own or edition or b.get('amazon_busqueda_isbn'))
 
 
 def amazon_asin(link):
     match = re.search(r'amazon\.es/(?:[^?#]*/)?(?:dp|gp/product)/([A-Z0-9]{10})', link or '')
     return match[1] if match else None
+
+
+def own_isbn(b, link):
+    """El enlace lleva a la ficha de este mismo ISBN: el ASIN de un libro impreso es su ISBN-10."""
+    isbn = b.get('isbn13') or ''
+    return isbn[:3] == '978' and (amazon_asin(link) or '')[:9] == isbn[3:12]
 
 
 def amazon_action_label(b):
