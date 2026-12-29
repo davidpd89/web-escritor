@@ -198,7 +198,9 @@ class Informe(unittest.TestCase):
         h = {'semanas': {s: {'gsc': _gsc(1000)} for s in semanas}, 'bing_ia': {}}
         web = h['semanas']['2026-12-19']['gsc']['web']
         web['tipos'] = {}
-        self.assertIn('**libro**: 0 impresiones en Google', v.avisos(h)[0])
+        web['cobertura']['impresiones'] = 0.95
+        self.assertIn('**libro**: sin filas en Google', v.avisos(h)[0])
+        self.assertNotIn(': 0 impresiones', v.avisos(h)[0])
         web['cobertura']['impresiones'] = 0.4
         self.assertIn('no se comparan', v.avisos(h)[0])
 

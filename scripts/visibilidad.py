@@ -498,9 +498,15 @@ def avisos(historico):
             anterior = (dt.date.fromisoformat(s) - dt.timedelta(days=7)).isoformat()
             tipos = set(d['tipos']) | set(_get(historico['semanas'], anterior, 'gsc', bloque, 'tipos') or {})
             for tipo in sorted(tipos):
-                ahora = _get(d, 'tipos', tipo, 'impresiones') or 0  # sin filas: el tipo ha desaparecido
+                ahora = _get(d, 'tipos', tipo, 'impresiones')
                 previas = _anteriores(historico, s, 'gsc', bloque, 'tipos', tipo, 'impresiones')
-                if None not in previas and min(previas) >= 200 and ahora < 0.7 * min(previas):
+                if None in previas or min(previas) < 200:
+                    continue
+                if ahora is None:  # sin filas no es cero: con cobertura parcial pueden ser las que Google no devolvió
+                    out.append(f'**{NOMBRES.get(tipo, tipo)}**: sin filas en {donde}; la peor de las 4 semanas '
+                               f'anteriores tuvo {_n(min(previas))} impresiones. Google puede no devolver todas: '
+                               'confirmar en Search Console si ha desaparecido.')
+                elif ahora < 0.7 * min(previas):
                     out.append(f'**{NOMBRES.get(tipo, tipo)}**: {_n(ahora)} impresiones en {donde}, más de '
                                f'un 30 % por debajo de la peor de las 4 semanas anteriores ({_n(min(previas))}).')
     for tipo, f in sorted((_get(historico['semanas'], s, 'sitio', 'indexacion') or {}).items()) if s else ():
