@@ -154,6 +154,21 @@ class TextoDeAutor(Base):
         self.assertEqual(coherencia_sagas.normaliza(una, obras), una)
 
 
+class PreguntaDeLaFicha(unittest.TestCase):
+    def pregunta(self, numeros, mio):
+        tomos = [ficha(n, f'Obra {n}') for n in numeros]
+        with mock.patch.object(builder, 'saga_of', lambda d, b: ('Serie', [(n, [x]) for n, x in zip(numeros, tomos)], mio)):
+            return builder.saga_faq(tomos[mio], {'libros': tomos})[1]
+
+    def test_el_vecino_del_catalogo_no_es_el_de_la_saga_si_falta_uno_en_medio(self):
+        self.assertEqual(self.pregunta([8, 10, 12], 1), 'Obra 10 es el libro 10 de la saga «Serie». El anterior que tenemos en este catálogo es '
+                         'Obra 8 (libro 8). El siguiente que tenemos en este catálogo es Obra 12 (libro 12).')
+
+    def test_si_son_seguidos_se_dice_antes_y_despues(self):
+        self.assertEqual(self.pregunta([8, 9, 10], 1),
+                         'Obra 9 es el libro 9 de la saga «Serie». Antes va Obra 8 (libro 8). Después, Obra 10 (libro 10).')
+
+
 class Redaccion(Base):
     def encargo(self, *libros):
         with mock.patch.object(builder, 'similar_authors', lambda *a, **k: []):

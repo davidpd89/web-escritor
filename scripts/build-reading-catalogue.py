@@ -3009,10 +3009,14 @@ def saga_faq(b, data):
     if saga_completa(entregas):
         return (f'¿Cuántos libros son y en qué orden se lee la saga «{nombre}»?',
                 answer[:-1] + f', que en este catálogo tiene {len(entregas)}. ' + orden_de_lectura(entregas, hoy, mio, b))
+    # Con un hueco en medio, el vecino es el de este catálogo, no el de la saga: del 8 al 10 falta el 9 (29/12)
+    def seguidos(i):
+        a, b_ = str(entregas[i][0]), str(entregas[i + 1][0])
+        return a.isdigit() and b_.isdigit() and int(b_) == int(a) + 1
     if mio and entregas[mio - 1][0]:
-        answer += f' Antes va {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
+        answer += (' Antes va' if seguidos(mio - 1) else ' El anterior que tenemos en este catálogo es') + f' {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
     if mio + 1 < len(entregas) and entregas[mio + 1][0]:
-        answer += f' Después, {titulo(mio + 1)} (libro {entregas[mio + 1][0]}).'
+        answer += (' Después,' if seguidos(mio) else ' El siguiente que tenemos en este catálogo es') + f' {titulo(mio + 1)} (libro {entregas[mio + 1][0]}).'
     return f'¿Qué número de la saga «{nombre}» es {faq_title(b)}?', answer
 
 
