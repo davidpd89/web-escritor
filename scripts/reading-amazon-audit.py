@@ -263,6 +263,7 @@ def retirar_heredado(book, record):
     va lo que tiene esa ficha como fuente o su mismo valor: lo que puso la editorial se queda, y el hueco vuelve a la cola."""
     if not record.get('asin') or not ficha_de_otra_obra(book, record):
         return []
+    suyos = con_personas_normalizadas(book)  # el libro guardado puede no haber pasado aún por la carga
     ficha, fuera = con_personas_normalizadas(record.get('ficha') or {}), []
     suya = f"/dp/{record['asin']}"
 
@@ -280,7 +281,7 @@ def retirar_heredado(book, record):
     if book.get('saga_amazon') and book['saga_amazon'] == orden_sagas.saga_corregida(book.get('titulo') or '', saga_ficha(ficha.get('saga'))):
         quitar('saga', 'saga_amazon')
     for campo in ('traductores', 'ilustradores', 'otros_papeles'):
-        if book.get(campo) and book[campo] == ficha.get(campo):
+        if suyos.get(campo) and suyos[campo] == ficha.get(campo):
             quitar(campo, campo, campo + '_fuente')
     return fuera
 

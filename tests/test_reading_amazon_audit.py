@@ -547,8 +547,9 @@ class UnSoloEdge(unittest.TestCase):
             hilo.join(5)
         self.assertFalse(hilo.is_alive())
         lector.abrir.assert_called_once()
-        self.assertEqual({k: visto[k] for k in ('pestanas', 'puerto', 'horas', 'perfil', 'cerrar_edge')},
-                         {'pestanas': 4, 'puerto': 9275, 'horas': 23.5, 'perfil': Path('perfil-lector'),
+        self.assertAlmostEqual(visto['horas'], 23.5, places=2)  # las que quedan: se restan las ya gastadas
+        self.assertEqual({k: visto[k] for k in ('pestanas', 'puerto', 'perfil', 'cerrar_edge')},
+                         {'pestanas': 4, 'puerto': 9275, 'perfil': Path('perfil-lector'),
                           'cerrar_edge': False})
 
 
@@ -589,6 +590,12 @@ class FichaDeOtraObra(unittest.TestCase):
         self.assertEqual(audit.retirar_heredado(heredado, ajena), ['sinopsis', 'edad', 'pvp', 'ilustradores'])
         self.assertEqual(heredado, self.MONTECRISTO)
         self.assertEqual(audit.retirar_heredado(heredado, ajena), [])
+        # El libro guardado antes de la regla de los apóstrofos también se compara con su nombre ya corregido.
+        suelto = self.leido(isbn13='9798146203546', paginas=56, ilustradores=['Alejandro O´Keeffe'])
+        viejo = dict(self.MONTECRISTO, ilustradores=['Alejandro O´Keeffe'],
+                     ilustradores_fuente={'origen': 'amazon_ficha_firma', 'url': url})
+        self.assertEqual(audit.retirar_heredado(viejo, suelto), ['ilustradores'])
+        self.assertEqual(viejo, self.MONTECRISTO)
         # Lo que puso otra fuente, o la ficha del propio libro, no se toca.
         propio = dict(self.MONTECRISTO, sinopsis_breve='a', sinopsis_completa='b', pvp_centimos=2000,
                       sinopsis_fuente_url='https://www.edimat.es/montecristo', ilustradores=['Otra persona'])
