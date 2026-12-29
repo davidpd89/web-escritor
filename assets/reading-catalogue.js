@@ -1278,7 +1278,7 @@ const readingOffers = (() => {
 
   const ratingOk = (card, v) => { if (!v.valoracion) return true; const r = ratingFor(card.dataset.bookId)?.puntuacion; return r != null && (v.valoracion === 'menos-3' ? r < 3 : r >= Number(v.valoracion)); };
 
-  const formatPrices = card => catalogueRules.formatPrices(card.dataset);
+  const formatPrices = card => { const m = memoFor(card), raw = card.dataset.formatPrices; if (!m.prices || m.pricesRaw !== raw) { m.pricesRaw = raw; m.prices = catalogueRules.formatPrices(card.dataset); } return m.prices; };
 
   const priceFormats = v => v.precio_formato ? [v.precio_formato] : pick(v.formato);
   const priceOf = (card, formats) => { const prices = [...formatPrices(card)].filter(([f]) => !formats.length || formats.includes(f)).map(([, c]) => c); return prices.length ? Math.min(...prices) : null; };
@@ -1374,7 +1374,6 @@ const readingOffers = (() => {
   // grupo. Así las opciones dependen unas de otras en los dos sentidos (Cocina → sus géneros; Acampada → sus tipos).
   const cardRoutes = card => { const m = memoFor(card); return m.routes || (m.routes = catalogueRules.routesOf(card.dataset, routeTable)); };
   const routesMatch = (card, v) => catalogueRules.routesMatch(cardRoutes(card), v, ROUTE_FACETS);
-  const routeValues = (card, v, k) => catalogueRules.routeValues(cardRoutes(card), v, ROUTE_FACETS, k);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -1383,10 +1382,6 @@ const readingOffers = (() => {
     if (k === 'formato') { const formats = cardFormats(card); return chosen.some(x => formats.has(x)); }
     const cats = cardCategories(card); return chosen.some(x => cats.includes(x));
   };
-  function matches(card, v) {
-    return baseMatch(card, v) && FACETS.every(k => facetMatch(card, v, k));
-  }
-
   function facetValues(card, k) {
     if (k === 'formato') return cardFormats(card);
     if (ROUTE_FACETS.includes(k)) { const m = memoFor(card), key = 'route_' + k; return m[key] || (m[key] = new Set(cardRoutes(card).flatMap(r => r[k]))); }
@@ -1394,37 +1389,116 @@ const readingOffers = (() => {
     return m[key] || (m[key] = new Set(k === 'grupo' ? cardGroups(card) : cardCategories(card)));
   }
   let dateLimits = {low: '', high: ''}, syncDates = () => {};
+  // <motor-filtros> Un toque en un filtro recorría los 44.000 libros haciendo para cada uno listas y conjuntos nuevos (29/12):
+  // ~1,1 s de recuentos en PC y ~5 s en móvil. Aquí se calcula UNA vez lo que no cambia de un libro a otro (qué rutas de
+  // Amazon cumplen lo marcado) o de un toque a otro (texto, estado, fechas y precio; qué opciones existen; el orden).
+  // La paridad con la cuenta libro a libro la comprueba tests/test-motor-filtros.mjs.
+  // Lo que invalida lo guardado: la lista de libros, el mercado, el día y la llegada del resto del índice.
+  const dataKey = () => cardsEpoch + '|' + marketEpoch + '|' + today() + '|' + (restCols ? 'vista' : 'entero');
+  const remember = (memo, key, make, size) => { let value = memo.get(key); if (value === undefined) { value = make(); if (memo.size >= size) memo.delete(memo.keys().next().value); } else memo.delete(key); memo.set(key, value); return value; };
+  const baseMemo = new Map(), orderMemo = new Map();
+  let totalsMemo = null;
+  // Lo que no son casillas (texto, estado, páginas, fechas, precio, nota): 1 no cumple, 2 cumple, 0 sin mirar todavía.
+  const baseOf = v => {
+    const only = {...v, orden: ''}, byFormat = v.descuento || v.precio_min || v.precio_max;
+    for (const k of FACETS) if (k !== 'formato' || !byFormat) only[k] = '';
+    const known = remember(baseMemo, JSON.stringify(only) + '|' + (v.q && v.q === fuzzyQuery ? 'parecidos' + fuzzyStart : '') + '|' + dataKey(), () => new Uint8Array(cards.length), 12);
+    return card => (known[card.order] || (known[card.order] = baseMatch(card, v) ? 2 : 1)) === 2;
+  };
+  // Cada valor de las rutas tiene un número (sin contar dos veces el mismo valor dentro de una ruta).
+  const routeIds = new Map(), routeNames = [];
+  const routeVals = routeTable.map((r, n) => { r.n = n; return ROUTE_FACETS.map(k => [...new Set(r[k])].map(x => { const key = k + '|' + x; let id = routeIds.get(key); if (id === undefined) { routeIds.set(key, id = routeNames.length); routeNames.push([k, x]); } return id; })); });
+  // De cada ruta, qué falla con lo marcado (un bit por nivel): 0 cumple entera; un solo bit, solo le falta ese nivel.
+  const routeState = v => {
+    const chosen = ROUTE_FACETS.map(k => new Set(pick(v[k])));
+    const failed = chosen.some(c => c.size) ? Uint8Array.from(routeTable, r => ROUTE_FACETS.reduce((bits, k, i) => bits | (chosen[i].size && !r[k].some(x => chosen[i].has(x)) ? 1 << i : 0), 0)) : null;
+    return {failed, fine: card => !failed || cardRoutes(card).some(r => !failed[r.n])};
+  };
+  // Recuento de las opciones de las rutas: cada libro suma una vez por valor aunque lo tenga en varias rutas.
+  const routeTally = ({failed}) => {
+    const counts = new Uint32Array(routeNames.length), seen = new Uint32Array(routeNames.length);
+    let turn = 0;
+    const bump = list => { for (const id of list) if (seen[id] !== turn) { seen[id] = turn; counts[id]++; } };
+    return {
+      add: card => {
+        turn++;
+        for (const r of cardRoutes(card)) {
+          const bits = failed ? failed[r.n] : 0, lists = routeVals[r.n];
+          if (!bits) lists.forEach(bump); else if (!(bits & (bits - 1))) bump(lists[31 - Math.clz32(bits)]);
+        }
+      },
+      into: countsBy => { counts.forEach((n, id) => { if (n) countsBy.get(routeNames[id][0]).set(routeNames[id][1], n); }); return countsBy; },
+    };
+  };
+  // El filtro de `v`, preparado para recorrer con él toda la lista.
+  const matcher = v => {
+    const plain = FACETS.filter(k => !ROUTE_FACETS.includes(k) && pick(v[k]).length), routes = routeState(v), base = baseOf(v);
+    return card => routes.fine(card) && plain.every(k => facetMatch(card, v, k)) && base(card);
+  };
+  // Ordena `hits`. El orden de toda la lista se guarda, así que filtrar dentro de él ya no ordena nada.
+  const inOrder = (hits, v, compare) => {
+    const key = [v.orden, v.estado, Boolean(v.valoracion), Boolean(v.saga?.length), dataKey()].join('|');
+    if (!orderMemo.has(key) && hits.length * 3 < cards.length) return hits.sort(compare);
+    const all = remember(orderMemo, key, () => [...cards].sort(compare), 4), inside = new Uint8Array(cards.length);
+    for (const card of hits) inside[card.order] = 1;
+    return all.filter(card => inside[card.order]);
+  };
+  // Las opciones que existen (con cualquier filtro): solo se miran la primera vez que se recorre la lista entera.
+  const totalsTally = () => {
+    const key = dataKey();
+    if (totalsMemo?.key === key) return {add: null, done: () => totalsMemo};
+    const plain = FACETS.filter(k => !ROUTE_FACETS.includes(k)), totalsBy = new Map(FACETS.map(k => [k, new Set()])), used = new Uint8Array(routeTable.length);
+    let anyRange = false, n = 0;
+    return {
+      add: card => {
+        n++; if (!anyRange && rangeOf(card)) anyRange = true;
+        for (const r of cardRoutes(card)) used[r.n] = 1;
+        for (const k of plain) { const all = totalsBy.get(k); for (const x of facetValues(card, k)) all.add(x); }
+      },
+      done: () => {
+        used.forEach((on, i) => { if (on) for (const list of routeVals[i]) for (const id of list) totalsBy.get(routeNames[id][0]).add(routeNames[id][1]); });
+        const totals = {key, totalsBy, anyRange};
+        if (n === cards.length && key === dataKey()) totalsMemo = totals;
+        return totals;
+      },
+    };
+  };
   // Recuentos del panel en dos pasos (23/12, primer toque en móvil)
   const facetSources = () => ({pagesField: form.querySelector('select[data-filter="paginas"]'), priceField: form.querySelector('[data-filter="precio_min"]'), dateField: form.querySelector('[data-filter="desde"]')});
   function facetTally(v) {
-    const totalsBy = new Map(FACETS.map(k => [k, new Set()])), countsBy = new Map(FACETS.map(k => [k, new Map()]));
-
-    const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), others = FACETS.filter(k => k !== 'formato');
+    const countsBy = new Map(FACETS.map(k => [k, new Map()])), totals = totalsTally();
+    const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), plain = FACETS.filter(k => k !== 'formato' && !ROUTE_FACETS.includes(k)), marked = plain.filter(k => pick(v[k]).length);
     const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
-    const {pagesField, priceField, dateField} = facetSources(), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
-    let anyRange = false;
-    const priceV = v.precio_min || v.precio_max ? {...v, precio_min: '', precio_max: ''} : v, dateV = v.desde || v.hasta ? {...v, desde: '', hasta: ''} : v, priceFmts = priceFormats(v);
+    const {pagesField, priceField, dateField} = facetSources(), pageCounts = new Map(), priceFmts = priceFormats(v), hasFormat = FACETS.includes('formato');
+    // Sin filtro de páginas, precio o fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
+    // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
+    const base = baseOf(v), pageBase = v.paginas ? baseOf({...v, paginas: ''}) : base, priceBase = v.precio_min || v.precio_max ? baseOf({...v, precio_min: '', precio_max: ''}) : base, dateBase = v.desde || v.hasta ? baseOf({...v, desde: '', hasta: ''}) : base;
+    const routes = routeState(v), routeCounts = routeTally(routes);
     let lowPrice = Infinity, highPrice = -Infinity, lowDate = '', highDate = '';
     const add = card => {
-      if (pagesField && rangeOf(card)) anyRange = true;
-      // Sin filtro de precio o de fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
-      // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
-      let base; const inBase = () => (base === undefined ? (base = baseMatch(card, v)) : base);
-      for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
-      // Las de Amazon cuentan juntas: «falla» la ruta entera ('') y cada opción se cuenta con las demás de su ruta.
-      const failingPlain = others.filter(k => !ROUTE_FACETS.includes(k) && !facetMatch(card, v, k)), routeFine = routesMatch(card, v);
-      const failing = routeFine ? failingPlain : [...failingPlain, ''];
-      if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
-      if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
-      if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v ? inBase() : baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
-      if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v ? inBase() : baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
-      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !inBase()) return;
-      if (!failingPlain.length) for (const k of ROUTE_FACETS) for (const x of routeValues(card, v, k)) bump(k, x);
+      if (totals.add) totals.add(card);
+      let failing = '', failed = 0;
+      for (const k of marked) if (!facetMatch(card, v, k)) { failing = k; failed++; }
+      if (failed > 1) return;
+      // Las de Amazon cuentan juntas: falla la ruta entera y cada opción se cuenta con las demás de su ruta.
+      const routeFine = routes.fine(card), formatOk = facetMatch(card, v, 'formato');
+      if (!failed && routeFine) {
+        if (hasFormat) { if (perFormat) { for (const x of facetValues(card, 'formato')) if (baseMatch(card, {...v, formato: [x]})) bump('formato', x); } else if (base(card)) for (const x of facetValues(card, 'formato')) bump('formato', x); }
+        if (formatOk) {
+          if (pagesField && pageBase(card)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
+          if (priceField && priceBase(card)) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
+          if (dateField && dateBase(card)) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
+        }
+      }
+      if (!formatOk || !base(card)) return;
+      if (!failed) routeCounts.add(card);
       if (!routeFine) return;
-      for (const k of failingPlain.length ? failingPlain : others.filter(k => !ROUTE_FACETS.includes(k))) for (const x of facetValues(card, k)) bump(k, x);
+      if (failed) for (const x of facetValues(card, failing)) bump(failing, x);
+      else for (const k of plain) for (const x of facetValues(card, k)) bump(k, x);
     };
-    return {add, done: () => ({totalsBy, countsBy, pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate})};
+    return {add, done: () => { const {totalsBy, anyRange} = totals.done(); return {totalsBy, countsBy: routeCounts.into(countsBy), pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate}; }};
   }
+  // </motor-filtros>
   // La clave es todo lo que cambia los recuentos: el estado, las tarjetas, el mercado y el día (novedades, próximos).
   let facetCache = null;
   // El orden no cambia ningún recuento: con él en la clave, «Ordenar» volvía a contar los 26.000 libros y repintaba el
@@ -1668,10 +1742,10 @@ const readingOffers = (() => {
     };
 
     fuzzyQuery = null;
-    let hits = cards.filter(card => matches(card, v));
+    let hits = cards.filter(matcher(v));
     const similar = ok => {
       fuzzyQuery = v.q;
-      for (fuzzyStart of [false, true]) { const near = cards.filter(card => matches(card, v)); if (ok(near)) return near; }
+      for (fuzzyStart of [false, true]) { const near = cards.filter(matcher(v)); if (ok(near)) return near; }
       return fuzzyQuery = null;
     };
     const fuzzyWorth = v.q && queryOf(v).some(([term]) => term.length >= 4);
@@ -1686,9 +1760,10 @@ const readingOffers = (() => {
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
     const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
     const score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords, fuzzyQuery === v.q)])) : null;
-    const grid = root.querySelector('.catalogue-grid'), found = hits.sort((a, b) => (score ? score.get(b) - score.get(a) : 0) || compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
+    const grid = root.querySelector('.catalogue-grid'), found = inOrder(hits, v, (a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
+    if (score) found.sort((a, b) => score.get(b) - score.get(a));
 
-    if (cascade && !restCols && kidsRoute !== shownRoute) renderCascade(false, k => { const n = new Map(); for (const card of hits) for (const x of routeValues(card, v, k)) n.set(x, (n.get(x) || 0) + 1); return n; });
+    if (cascade && !restCols && kidsRoute !== shownRoute) renderCascade(false, k => { const t = routeTally(routeState(v)); hits.forEach(t.add); return t.into(new Map(ROUTE_FACETS.map(x => [x, new Map()]))).get(k); });
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
     requestAnimationFrame(() => setTimeout(() => { if (job === facetJob) renderFacetsLater(values(), job).then(async done => { await paintDone; if (done && job === facetJob) delete root.dataset.facetsPending; }, () => { if (job === facetJob) delete root.dataset.facetsPending; }); }, 0));
@@ -1797,15 +1872,15 @@ const readingOffers = (() => {
     holder.hidden = true;
     const active = visible ? [] : activeFilters(v);
     if (!active.length) return;
-    const counts = active.map(() => 0), states = active.map(item => item.without(v));
+    const counts = active.map(() => 0), fits = active.map(item => matcher(item.without(v)));
 
-    let at = 0; const batch = Math.max(1, Math.floor(200 / states.length));
+    let at = 0; const batch = Math.max(1, Math.floor(200 / fits.length));
     const step = () => {
       if (token !== relaxToken) return;
       const until = performance.now() + 10;
       while (at < cards.length && performance.now() < until) {
         const end = Math.min(cards.length, at + batch);
-        for (; at < end; at++) for (let i = 0; i < states.length; i++) if (matches(cards[at], states[i])) counts[i]++;
+        for (; at < end; at++) for (let i = 0; i < fits.length; i++) if (fits[i](cards[at])) counts[i]++;
       }
       if (at < cards.length) setTimeout(step, 0);
       else fillRelax(holder, active.map((item, i) => ({item, n: counts[i]})));
@@ -1991,8 +2066,8 @@ const readingOffers = (() => {
     ];
 
     const usable = step => {
-      const left = cards.filter(card => matches(card, criteria)).length;
-      return step.options().filter(o => { const n = cards.filter(card => matches(card, {...criteria, ...o.values})).length; return n > 0 && n < left; });
+      const left = cards.filter(matcher(criteria)).length;
+      return step.options().filter(o => { const n = cards.filter(matcher({...criteria, ...o.values})).length; return n > 0 && n < left; });
     };
     const button = (label, action) => {
       const element = document.createElement('button'); element.type = 'button'; element.textContent = label;
@@ -2007,7 +2082,7 @@ const readingOffers = (() => {
     };
     function render() {
       panel.replaceChildren();
-      const count = cards.filter(card => matches(card, criteria)).length;
+      const count = cards.filter(matcher(criteria)).length;
 
       if (count <= 3) index = steps.length;
       while (index < steps.length && !usable(steps[index]).length) index++;
@@ -2016,7 +2091,7 @@ const readingOffers = (() => {
       const choices = document.createElement('div'); choices.className = 'catalogue-quiz__choices';
       if (done) {
 
-        status.textContent = 'Resultados del test aplicados · ' + noun(cards.filter(card => matches(card, values())).length);
+        status.textContent = 'Resultados del test aplicados · ' + noun(cards.filter(matcher(values())).length);
         heading.textContent = 'Estos son tus ' + NOUN[1];
         choices.append(button('Restablecer filtros', () => { form.reset(); reset(); }));
       } else if (index < steps.length) {
