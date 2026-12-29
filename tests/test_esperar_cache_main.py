@@ -122,7 +122,7 @@ class EsperaPorEstado(unittest.TestCase):
         self.assertGreater(espera, 11 * 60)
 
     def test_constructor_en_marcha_demasiado_tiempo(self):
-        api = Api([cache()], [runs('in_progress')], [constructor('in_progress', self.iso(self.ARRANQUE - 20 * 60))])
+        api = Api([cache()], [runs('in_progress')], [constructor('in_progress', self.iso(self.ARRANQUE - ecm.PLAZO_S + 5 * 60))])
         motivo, espera = self.correr(api, self.ARRANQUE)
         self.assertEqual(motivo, 'plazo')
         self.assertLessEqual(espera, 5 * 60 + 20)
@@ -182,7 +182,7 @@ class EsperaSinRunner(unittest.TestCase):
 
 # Los que dan checks obligatorios (shards) o vigilan main siguen sin tope: esperan en el environment.
 CON_ESPERA = {'content-index-check.yml', 'lighthouse-ci.yml', 'main-contratos.yml', 'pa11y-baseline.yml',
-              'sitewide-reflow-qa.yml'}
+              'section-context-parity-qa.yml', 'sitewide-reflow-qa.yml'}
 # La carga espera su resultado: no puede hacer cola detrás de otras pruebas. Una a la vez por el grupo del workflow.
 SIN_CARRIL = {'contratos-catalogo.yml'}
 CARRILES = 4

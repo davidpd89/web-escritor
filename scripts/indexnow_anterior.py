@@ -2,7 +2,7 @@
 
 El job `indexnow` de deploy-pages.yml reconstruía la web de BEFORE_SHA (worktree + materializar + build-public-dist):
 13-23 min por despliegue, ~300 min de runner al día (.ci/optimizar-actions-2026-12-23.md). El último despliegue en
-verde ya dejó lo que se publicó: `github-pages` (artifact.tar) y `indexnow-registro-despues` (el registro
+verde ya dejó lo que se publicó: `sitio-publicado` (sitio.tar.zst) y `indexnow-registro-despues` (el registro
 regenerado). Descargarlos tarda segundos y además compara con lo publicado de verdad: con los despliegues
 coalescidos (un activo y un pendiente), BEFORE_SHA solía ser un commit cuyo despliegue se canceló y sus cambios no se
 avisaban nunca.
@@ -20,7 +20,6 @@ import json
 import os
 import subprocess
 import sys
-import tarfile
 import tempfile
 from pathlib import Path
 
@@ -28,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gh_listas  # noqa: E402
 
 WORKFLOW = 'deploy-pages.yml'
-ARTEFACTOS = ('github-pages', 'indexnow-registro-despues')
+ARTEFACTOS = ('sitio-publicado', 'indexnow-registro-despues')
 DESTINO = Path(tempfile.gettempdir()) / 'indexnow-anterior'
 
 
@@ -67,13 +66,15 @@ def _salida(**valores: str) -> None:
 
 
 def descargar(run_id: int, destino: Path) -> None:
-    for nombre, sub in (('github-pages', 'tar'), ('indexnow-registro-despues', 'registro')):
+    for nombre, sub in (('sitio-publicado', 'tar'), ('indexnow-registro-despues', 'registro')):
         subprocess.run(['gh', 'run', 'download', str(int(run_id)), '-n', nombre, '-D', str(destino / sub)],
                        check=True, timeout=600)
     dist = destino / 'dist'
     dist.mkdir(parents=True, exist_ok=True)
-    with tarfile.open(destino / 'tar' / 'artifact.tar') as tar:
-        tar.extractall(dist, filter='data')
+    paquete = destino / 'tar' / 'sitio.tar.zst'
+    # tar del sistema: tarfile no lee zstd antes de Python 3.14. El paquete lo generó este mismo workflow en main.
+    subprocess.run(['tar', '-I', 'zstd', '-xf', str(paquete), '-C', str(dist)], check=True, timeout=600)
+    paquete.unlink()
     if not (destino / 'registro' / 'content-registry.json').is_file():
         raise FileNotFoundError('indexnow-registro-despues sin content-registry.json')
 
@@ -92,7 +93,7 @@ def main() -> None:
             _salida(hay='false')
             return
         descargar(run['id'], DESTINO)
-    except (subprocess.SubprocessError, OSError, ValueError, KeyError, tarfile.TarError) as exc:
+    except (subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:
         print(f'::warning title=IndexNow sin artefacto anterior::{type(exc).__name__}: {exc}; se reconstruye.')
         _salida(hay='false')
         return

@@ -34,14 +34,18 @@ jobs:
         run: echo "matriz=$(python scripts/reparto_tests_intake.py matriz)" >> "$GITHUB_OUTPUT"
 
   offline-tests:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: plan
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.plan.outputs.matriz) }}
-    # Corte contra cuelgues, no presupuesto: cada trozo apunta a ~10 min (scripts/reparto_tests_intake.py). 45 deja
-    # margen dentro de la espera del publicador (scripts/publish-reading-refresh.py, 90 min).
-    timeout-minutes: 45
+    # Corte contra cuelgues, no presupuesto: cada trozo apunta a ~10 min (scripts/reparto_tests_intake.py): con la
+    # caché cabe dentro de la espera del publicador (scripts/publish-reading-refresh.py, 90 min).
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 95
     steps:
       - uses: actions/checkout@v7
         with:

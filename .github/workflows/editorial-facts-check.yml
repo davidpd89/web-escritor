@@ -49,7 +49,8 @@ jobs:
     concurrency:
       group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-editorial-facts', github.run_id) }}
       queue: max
-    timeout-minutes: 20
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v7
         with:

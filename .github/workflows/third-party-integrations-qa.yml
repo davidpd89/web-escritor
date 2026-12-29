@@ -36,7 +36,8 @@ jobs:
     concurrency:
       group: ${{ github.event_name == 'push' && 'qa-main-carril-4' || format('qa-{0}-third-party-integrations', github.run_id) }}
       queue: max
-    timeout-minutes: 20
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -52,12 +53,12 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run third-party integration unit tests
-        run: python tests/test-third-party-integrations.py
-
-      # arbol_publicado.listar materializa sin caché (~8 min) si falta lo generado: antes, la acción (con caché).
+      # Antes que las pruebas: también listan el árbol y sin la acción lo construían sin caché (17-20 min, 29/12).
       - name: Materializar generados
         uses: ./.github/actions/materializar
+
+      - name: Run third-party integration unit tests
+        run: python tests/test-third-party-integrations.py
 
       - name: Verify integration registry, evidence, privacy and CSP
         run: python scripts/check-third-party-integrations.py --check

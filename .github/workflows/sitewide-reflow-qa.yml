@@ -68,7 +68,8 @@ jobs:
       name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
       deployment: false
     # Auditoria completa: 38-45 min por shard el 06/11; 45 cancelaba shards sanos. El paso ya admitia 70.
-    timeout-minutes: 85
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 145
     strategy:
       fail-fast: false
       matrix:

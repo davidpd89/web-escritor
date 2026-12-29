@@ -71,10 +71,10 @@ jobs:
     environment:
       name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
       deployment: false
-    # Espera a la caché de la puerta (hasta 25 min con el constructor en marcha, scripts/esperar_cache_main.py)
+    # Espera a la caché de la puerta (hasta 35 min con el constructor en marcha, scripts/esperar_cache_main.py)
     # + construir si vence + medir (~7 min). Con 15 se cancelaba a mitad de la medición (#2039, #2040):
-    # tests/test_timeout_cubre_espera_cache.py exige plazo + 20.
-    timeout-minutes: 45
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
 
     steps:
       - name: Borrador sin CI pesada
