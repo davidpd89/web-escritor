@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 10 años, conviene a lectores jóvenes que quieran entrar en el preludio de El señor de los anillos en viñetas, con el trabajo de Chuck Dixon y David Wenzel. La traducción de Manuel Figueroa acompaña la salida de Bilbo Bolsón con Gandalf.",
+      "texto": "Conviene a lectores desde 10 años que quieren entrar en el preludio de El Señor de los Anillos en viñetas. Chuck Dixon y David Wenzel adaptan el viaje de Bilbo Bolsón junto a Gandalf y los enanos.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 136 páginas y la recomendación desde 10 años encajan en una lectura ágil en tapa dura o bolsillo. La traducción de Manuel Figueroa acompaña el viaje con elfos, dragones y anillo sin exigir una novela extensa.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La Comunidad del Anillo, ofrece el viaje iniciático y humorístico de la compañía antes de la gravedad bélica del anillo. En Estuche Tolkien la aventura se integra en un recorrido completo de cuatro títulos.",
+      "texto": "Frente a La Comunidad del Anillo, presentada como continuación épica en prosa ilustrada, este volumen sitúa al lector en el preludio con viñetas de Chuck Dixon y David Wenzel. Conserva el universo de Tolkien, pero cambia el tramo y el formato.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788445017319"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: «transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d9bb3ca1a7279694",

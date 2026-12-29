@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788479025502",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta útil para excursionistas, deportistas y personas que resuelven amarres domésticos sin jerga técnica. Peter Owen ordena esquemas paso a paso para elegir el remate adecuado en cada tarea.",
+      "texto": "Los nudos de uso cotidiano son el objeto de esta guía para quienes necesitan aprender a hacerlos correctamente. Peter Owen explica cómo elegir cada nudo según la tarea y reproduce su ejecución mediante dibujos secuenciales. Las aplicaciones abarcan el hogar, el trabajo y las actividades deportivas.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La elección del nudo adecuado para cada tarea organiza las explicaciones de Peter Owen. El autor combina instrucciones progresivas con ilustraciones que muestran cómo realizar las ataduras. Su enfoque evita el vocabulario especializado y relaciona cada procedimiento con problemas prácticos del trabajo, la casa y el deporte.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El manual de supervivencia del sas, de alcance enciclopédico para entornos extremos, esta guía se limita a ejecutar nudos cotidianos. Con El fútbol, regla a regla comparte el fin consultivo, pero cambia el reglamento por la destreza manual.",
+      "texto": "El fútbol, regla a regla también funciona como manual de consulta para resolver dudas concretas, aunque se ocupa del reglamento deportivo. Estuche La Ordenatriz comparte la orientación hacia las tareas cotidianas, pero se centra en la limpieza y la organización doméstica. La guía de Peter Owen enseña procedimientos de anudado mediante dibujos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791399249316",
-        "isbn-9788499106182"
+        "isbn-9788408294450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2a14d5fb34c003a4",
-  "origen": "gemini-web"
+  "fuente_hash": "3ec18937b17f2fb3",
+  "origen": "copilot-web"
 }

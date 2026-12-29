@@ -1,29 +1,31 @@
 {
   "id": "isbn-9788408302940",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para personas que buscan estrategias cotidianas para gestionar la motivación y las fluctuaciones emocionales. David JP Phillips organiza sus propuestas alrededor de seis sustancias producidas por el organismo y explica el papel que les atribuye en diferentes aspectos del bienestar.",
+      "texto": "Guía práctica de 272 páginas para quienes asocian su motivación, su calma o su vínculo social con ajustes químicos cotidianos. David JP Phillips reúne en Booket seis sustancias clave, con la traducción de Vítora Guevara.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "editorial",
+        "traduccion"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La conexión interpersonal, la capacidad de disfrutar y la estabilidad emocional constituyen algunos de los asuntos tratados. El autor vincula estas experiencias con sustancias como la oxitocina, la dopamina y la serotonina, desde una perspectiva orientada al desarrollo de hábitos personales.",
+      "modulo": "contenido_y_uso",
+      "texto": "Revisa seis mensajeros químicos —cortisol, dopamina, endorfinas, oxitocina, serotonina y testosterona— con pautas breves para modular su respuesta diaria. Sirve como consulta rápida para sostener su energía y su estabilidad emocional.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los hábitos de un cerebro feliz comparte la aproximación al bienestar mediante la química cerebral y las conductas habituales. Phillips organiza su exposición alrededor de seis sustancias concretas, relacionándolas con experiencias como la motivación, el vínculo afectivo y el equilibrio emocional.",
+      "texto": "Se acerca a Los hábitos de un cerebro feliz en su enfoque bioquímico de la conducta, pero acota el mapa a seis mensajeros concretos. Frente a La Zona, sustituye el estado de flujo cognitivo por un repertorio de rutinas hormonales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491111481"
@@ -33,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9d6aa37beab96872",
-  "origen": "chatgpt-web"
+  "fuente_hash": "256a805753ed6039",
+  "origen": "gemini-web"
 }

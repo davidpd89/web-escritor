@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los fantasmas de músicos, los vampiros y los niños demoníacos protagonizan relatos de terror para adultos. La colección permite leer historias independientes con diferentes amenazas sobrenaturales. También incorpora una reinterpretación detectivesca protagonizada por el Dr. Watson y Sherlock Holmes.",
+      "texto": "Primer tomo de Pesadillas y alucinaciones, estas 544 páginas interesan a aficionados al cuento largo de terror y fantasía. Stephen King agrupa variaciones sobre lo siniestro.",
+      "evidencias": [
+        "saga_amazon",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alterna venganzas, pueblos con músicos espectrales, vampiros protectores, infancias inquietantes y guiños detectivescos. El conflicto suele surgir cuando lo cotidiano cede ante una amenaza inexplicable.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La frontera entre los sueños y la realidad organiza una colección de situaciones inquietantes. Stephen King combina venganzas, apariciones y criaturas sobrenaturales con un episodio detectivesco relacionado con Sherlock Holmes. Cada relato plantea un conflicto distinto, sin exigir seguir una única historia.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La expedición comparte el formato de relatos y la construcción de atmósferas inquietantes. Pesadillas y alucinaciones I incorpora además vampiros, fantasmas y personajes demoníacos. Las cuatro estaciones II también explora situaciones extremas, aunque concentra su propuesta en dos historias de mayor extensión.",
+      "texto": "Con La expedición comparte el pulso breve y atmosférico de Stephen King, pero ofrece un abanico de premisas más disperso. Frente a Las cuatro estaciones II, privilegia la variedad de estampas sobre el relato largo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9b1ebe761713a3f5",
-  "origen": "copilot-web"
+  "fuente_hash": "8c1cb19fd543a26d",
+  "origen": "gemini-web"
 }

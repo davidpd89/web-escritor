@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores de ensayo crítico que sigan la colección Salto de Fondo y el pulso especulativo de Laurent de Sutter. La traducción de Luis Alfonso Palau articula una defensa del riesgo intelectual.",
+      "texto": "Cruces entre derecho romano, psicoanálisis y música sitúan este ensayo de Laurent de Sutter cerca de lectores de teoría política exigente. La traducción de Luis Alfonso Palau condensa el argumento en 120 páginas.",
       "evidencias": [
-        "saga_amazon",
         "sinopsis_editorial",
-        "traduccion"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El texto lee la obsesión por la seguridad como un dispositivo de control soberano que estrecha lo pensable. Mezcla música, derecho romano, psicoanálisis y teología para discutir la administración cotidiana del mundo.",
+      "texto": "El texto examina cómo el reclamo de seguridad fija fronteras entre lo pensable y lo impensable al servicio del poder. El enfoque es especulativo y disputador frente al miedo administrado.",
       "evidencias": [
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como Magia; Una metafísica del vínculo social, comparte la autoría de Laurent de Sutter y su tono especulativo sobre el derecho, pero aquí el eje es la gestión política del peligro. Frente a Libertad de pensamiento en la era del borrego feliz, se dirige a un lector más académico por su prosa disciplinar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425449710",
+        "isbn-9791388467035"
+      ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: no nombra ningún título de afines_catalogo",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "077c72912edf4ac4",

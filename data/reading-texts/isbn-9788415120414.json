@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788415120414",
-  "familia": "infantil",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los 10 y los 15 años, quien se hace preguntas embarazosas sobre su cuerpo encuentra respuestas de Peter Mayle. El libro habla de la etapa de los diez a los catorce años y de los grandes cambios físicos y mentales. Su propósito es que el lector entienda lo que le está pasando al transformarse de niño a adulto.",
+      "texto": "Es una guía ilustrada para los preadolescentes de 10 a 15 años que atraviesan sus primeros cambios físicos y mentales. Peter Mayle y Arthur Robins condensan el tránsito en 60 páginas de Ediciones Maeva.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La franja de 10 a 15 años coincide con la etapa de diez a catorce años que describe Peter Mayle. Sus 60 páginas en tapa dura concentran las preguntas embarazosas en un álbum breve.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Responde a las dudas incómodas de la entrada en la adolescencia, entre los diez y los catorce años, con un tono directo y sin solemnidad. Asume que no clausura cada inquietud, pero ordena el desconcierto físico y mental de este álbum ilustrado de 60 páginas.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edad_recomendada",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crecer, ¡mil preguntas! también trata la pubertad, aunque se dirige a niñas y menciona la regla y las emociones. Este volumen habla a chicos y chicas de los cambios físicos y mentales entre los diez y los catorce años.",
+      "texto": "Frente a Antropología del cerebro, centrada en el ensayo filosófico sobre la conciencia, este álbum baja al cuerpo y al patio de colegio. Con Algo nuevo en los cielos no comparte el relato histórico, sino la voluntad de explicar procesos complejos con claridad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781917442862"
+        "isbn-9788491993742",
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ecbb32ea09fbd4cd",
-  "origen": "meta-web"
+  "fuente_hash": "3aebd3f889e13ca9",
+  "origen": "gemini-web"
 }

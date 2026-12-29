@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Destinado a bebés de 0 a 2 años y a quien les lee en voz alta: trabaja el ritmo antes que el argumento. Antonio Rubio integra la colección De la cuna a la luna con pictogramas pensados para el oído y la vista.",
+      "texto": "De 0 a 2 años, Cinco introduce la poesía mediante imágenes reconocibles y un ritmo pensado para la primera infancia. Pertenece a la colección De la cuna a la luna, creada por Antonio Rubio. Las ilustraciones de Oscar Villán utilizan formas sencillas y colores que destacan sobre fondos claros.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se recorre señalando figuras sencillas sobre fondo claro y marcando pausas breves para favorecer la atención inicial. Las ilustraciones de Oscar Villán sostienen un juego de repetición visual más que una narración lineal.",
+      "texto": "Cinco está concebido para compartir la lectura en voz alta con niños pequeños. Los pictogramas poéticos permiten relacionar las imágenes con el ritmo de las palabras, mientras los dibujos de Oscar Villán facilitan la atención visual. La repetición oral y la observación de las ilustraciones forman parte de su propuesta.",
       "evidencias": [
         "sinopsis_editorial",
         "otros_papeles"
@@ -22,28 +22,32 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Sus 12 páginas en tapa dura responden a un tiempo de atención mínimo y a un manejo frecuente en el regazo. Encaja con la franja de 0 a 2 años indicada para el volumen, muy lejos de lecturas con trama.",
+      "texto": "Los primeros dos años de vida son la franja recomendada para Cinco, un libro de 12 páginas en tapa dura. Su brevedad y el predominio de imágenes sencillas responden a una propuesta de poesía pictográfica para la primera infancia. La colección De la cuna a la luna amplía su destinatario hasta los 3 años.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "edad_recomendada"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Frutas comparte el lenguaje visual y el oficio de Antonio Rubio, pero reduce la variedad temática a un ejercicio rítmico más acotado. Frente a Juego de letras, prescinde del abecedario completo para centrarse en la cadencia.",
+      "texto": "Miau pertenece también a De la cuna a la luna y utiliza la poesía para acompañar las primeras experiencias con el lenguaje. Su propuesta se identifica expresamente con las onomatopeyas y la recitación. Cinco comparte el ritmo oral y la relación entre palabra e imagen mediante los pictogramas creados por Antonio Rubio.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788484644712"
+        "isbn-9788493375997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a53fec45e86d59df",
-  "origen": "gemini-web"
+  "fuente_hash": "700a5632aaf18ad1",
+  "origen": "copilot-web"
 }

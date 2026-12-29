@@ -1,43 +1,51 @@
 {
   "id": "isbn-9788467828696",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 11 a 12 años, Oliver Twist acerca un clásico sobre la supervivencia y la injusticia social. Interesa a lectores infantiles de historias donde una persona vulnerable debe enfrentarse a quienes tienen más poder. La versión preparada por Lourdes Íñiguez Barrena cuenta con ilustraciones de Mónica Armiño.",
+      "texto": "De 11 a 12 años, acerca a Charles Dickens a quien aún no lee clásicos íntegros. Lourdes Íñiguez Barrena adapta Oliver Twist en 160 páginas, con ilustraciones de Mónica Armiño, para la colección Clásicos a Medida.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "otros_papeles"
+        "autores",
+        "otros_papeles",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La lucha de Oliver Twist por encontrar su lugar en la sociedad se presenta en un volumen de 160 páginas para lectores de 11 a 12 años. Las ilustraciones de Mónica Armiño acompañan el texto preparado por Lourdes Íñiguez Barrena. Su extensión ofrece una lectura breve del conflicto entre la vulnerabilidad y el poder.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 11 y los 12 años, el tema es la lucha del débil contra el fuerte por sobrevivir y hallar su sitio. Esa pelea entre bien y mal puede doler a lectoras y lectores sensibles a la injusticia social.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Su lectura sigue a un niño que lucha por sobrevivir y por encontrar su sitio en la sociedad frente a los más fuertes. El conflicto entre el débil y el fuerte, entre el bien y el mal, se mantiene en sus 160 páginas para lectoras y lectores de 11 a 12 años.",
       "evidencias": [
         "sinopsis_editorial",
-        "edad_recomendada",
         "numero_paginas",
-        "otros_papeles"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oliver Twist - Cucaña comparte el protagonista y el conflicto de un niño que sufre pobreza y termina relacionado con delincuentes. Esta adaptación de Oliver Twist concentra la historia en 160 páginas y destaca la lucha del vulnerable contra el poderoso. Cuento de Navidad también examina la desigualdad, pero mediante la transformación moral de Scrooge.",
+      "texto": "Cuento de Navidad es edición íntegra e ilustrada del cuento navideño dickensiano, sin adaptar. Oliver Twist - Cucaña cuenta también sus penalidades con una banda de ladrones; esta versión se ajusta a los 11 y 12 años.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788415497516",
-        "isbn-9788431681371"
+        "isbn-9788431681371",
+        "isbn-9788419507594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fedde15ff1c9a436",
-  "origen": "copilot-web"
+  "fuente_hash": "17e96154fb8c8453",
+  "origen": "meta-web"
 }

@@ -1,30 +1,35 @@
 {
   "id": "isbn-9788467734591",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 6 años, los niños que dibujan torres y murallas tienen aquí cómo se vivía en un castillo medieval. Interesa a quien pregunta por sus defensas, sus armas secretas y sus habitantes.",
+      "texto": "Desde los 6 años, los niños curiosos por la Edad Media pueden descubrir cómo funcionaban los castillos y quiénes vivían en ellos. El libro explica las defensas, las armas y la organización de estas fortalezas mediante imágenes y datos curiosos que facilitan una primera aproximación histórica.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La vida dentro de la fortaleza se explica junto a sus medios de defensa y a quiénes la habitaban. Las imágenes y las curiosidades acompañan los datos sobre armas secretas para pequeños lectores.",
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación comienza a los 6 años. Sus 48 páginas en tapa blanda reúnen explicaciones ilustradas sobre la vida y la defensa de los castillos medievales. La extensión breve y el apoyo visual permiten una lectura por temas, apropiada para niños que empiezan a interesarse por la historia.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1.100 preguntas, respuestas y curiosidades salta de Egipto a la Edad Media, los piratas y los guerreros. Los castillos medievales se queda en una sola fortaleza tipo, con su vida y sus defensas.",
+      "texto": "1.100 preguntas, respuestas y curiosidades también introduce asuntos históricos mediante datos breves, pero abarca épocas y materias muy diferentes. Enciclopedia infográfica Britannica utiliza recursos visuales para explicar numerosos conocimientos. Los castillos medievales concentra ese enfoque divulgativo en las fortalezas y la vida de sus habitantes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388439155",
         "isbn-9791370342135"
       ]
     }
@@ -32,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3748a8800bd13d64",
-  "origen": "meta-web"
+  "fuente_hash": "3d172d115ef7b506",
+  "origen": "copilot-web"
 }

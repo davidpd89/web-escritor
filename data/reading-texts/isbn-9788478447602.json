@@ -4,15 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, es una opción acertada para lectores jóvenes que disfrutan del humor verbal y de la lógica puesta del revés. Sigue el descenso fortuito de Alicia a un subsuelo regido por caprichos y contradicciones.",
+      "texto": "Desde los 12 años, conviene a lectores juveniles atraídos por las paradojas del lenguaje y los mundos invertidos. Lewis Carroll despliega 200 páginas disponibles en tapa dura y tapa blanda.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 12 años resulta adecuada por su tono lúdico y filosófico. El poder arbitrario de la Reina de Corazones y las amenazas verbales del entorno pueden desconcertar a quienes prefieren finales lineales.",
+      "texto": "La recomendación a partir de 12 años responde a un humor verbal exigente y a un poder despótico encarnado por la Reina de Corazones. Requiere tolerancia ante situaciones sin resolución lógica ni moralina.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,22 +24,21 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una excursión por juegos de palabras, giros de escala y reglas cambiantes donde avanzar rápido no garantiza llegar a parte alguna. El conflicto nace de sostener el juicio propio ante figuras imprevisibles.",
+      "texto": "Sitúa la caída fortuita a un subsuelo donde avanzar deprisa no garantiza llegar a ninguna parte. El conflicto surge de negociar normas cambiantes y caprichos de autoridad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Alicia en el País de las Maravillas de colección de lujo, aquí el volumen se presenta como edición escolar de bolsillo sin el paquete doble. Con Alicia a través del espejo comparte el ingenio de Lewis Carroll, pero con otro tablero.",
+      "texto": "Frente a Alicia en el País de las Maravillas, privilegia el enfoque de colección frente a la presentación de regalo. Con Alicia a través del espejo comparte la inversión de reglas, pero mantiene el descenso subterráneo inicial.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788414334775",
         "isbn-9788417430429",
-        "isbn-9791387788773",
         "isbn-9788412386103"
       ]
     }
@@ -43,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "318b8b53a64c9ed9",
+  "fuente_hash": "4a606f3f660608b1",
   "origen": "gemini-web"
 }

@@ -1,38 +1,35 @@
 {
   "id": "isbn-9791388490088",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a niños desde los 10 años que quieren arqueología y misterio en cómic. Amy, de trece años, deja Londres en 1920 para acompañar a su padre a unas ruinas mayas y buscar un cráneo de cristal.",
+      "texto": "Primer volumen de una aventura de cómic desde los 10 años para lectores atraídos por ruinas y enigmas. AUCHA lleva a Amy, de trece años, de Londres a la selva tras la pista de un cráneo de cristal.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Amy pasa de la alta sociedad a la selva en un cómic recomendado desde los 10 años. El calor, los mosquitos, los adultos que no la toman en serio y un secreto en una pirámide dan la parte dura.",
+      "modulo": "edad_y_formato",
+      "texto": "Álbum de 80 páginas en tapa dura —también en Kindle—, adecuado desde los 10 años por su mezcla de acción y contexto histórico. Suma un Diario de expedición sobre el mundo maya y una receta al final.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Tikal, el joven guía, pone a prueba a Amy desde el primer día de expedición. Su alianza sigue el rastro del cráneo mientras el Diario de expedición añade datos mayas y una receta de chocolate caliente.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de Cereza 5 - La lluvia de estrellas sigue a una niña que sueña con ser escritora. Amy sueña con ser arqueóloga y cambia el diario íntimo por selva, pirámide y expedición en 1920.",
+      "texto": "Comparte con Los diarios de Cereza 5 el protagonismo infantil con vocación creativa, pero sustituye el diario íntimo por una expedición de época. Frente a Brigada Felina 1, exige algo más de recorrido narrativo y ambientación histórica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788448873226",
         "isbn-9788420433899"
       ]
     }
@@ -40,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b34856b45dc8127d",
-  "origen": "meta-web"
+  "fuente_hash": "2175ed2f2a705b04",
+  "origen": "gemini-web"
 }
