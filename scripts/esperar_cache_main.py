@@ -33,7 +33,7 @@ from datetime import datetime
 
 PRODUCTOR = 'generados-main.yml'
 REF = 'refs/heads/main'
-PLAZO_S = 25 * 60        # desde que el constructor ARRANCA: tardaba 15 min el 15/12 y crece con el catálogo
+PLAZO_S = 35 * 60        # desde que el constructor ARRANCA: 18-32 min el 29/12; con 25 vencía y se construía otra vez
 PLAZO_COLA_S = 4 * 60    # constructor sin runner: esperar parado más que esto cuesta más que construir aquí
 CADA_S = 20
 CONSTRUCTOR = 'Construir'  # prefijo del job que guarda la caché («Construir generados», «Construir y guardar…»)

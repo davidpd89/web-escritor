@@ -78,7 +78,8 @@ jobs:
     concurrency:
       group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-static-regression-{1}', github.run_id, matrix.trozo) }}
       queue: max
-    timeout-minutes: 60
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -243,7 +244,8 @@ jobs:
     concurrency:
       group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-production-focus-contract', github.run_id) }}
       queue: max
-    timeout-minutes: 25
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 50
     env:
       SITE_BASE_URL: ${{ github.event_name == 'pull_request' && 'http://127.0.0.1:4173' || 'https://davidportodiaz.com' }}
     steps:
@@ -331,7 +333,7 @@ jobs:
     # 20-35 min cada una) solo en el cron nocturno y a mano. Con 45 min para todo, el job no terminó en 150 runs.
     # 28/12: con 67.171 páginas la noche tampoco bastaba (170 min en la primera auditoría y diez sin correr): va por
     # tandas que rotan cada día, cada auditoría tiene su plazo y que una falle no deja sin correr las demás.
-    timeout-minutes: ${{ github.event_name == 'workflow_run' && 45 || 170 }}
+    timeout-minutes: ${{ github.event_name == 'workflow_run' && 50 || 170 }}
     env:
       SITE_BASE_URL: https://davidportodiaz.com
       EXPECTED_RELEASE_SHA: ${{ needs.ventana.outputs.sha || github.sha }}

@@ -47,7 +47,8 @@ jobs:
       contents: read
     # Fuera de los carriles de QA de main: la carga mira este resultado antes de empezar. El 25/12 esperó más de una hora
     # detrás de pruebas lentas y ninguna ejecución terminó en ese rato. El tope lo pone el grupo del workflow (una a la vez).
-    timeout-minutes: 75
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 120
     steps:
       # 26/12: `git checkout` se quedaba colgado al pedir los ficheros que faltan (runs 51961497412, 51969031717 y
       # 51979858288); el reintento de actions/checkout solo cubre la primera descarga. Límite y segundo intento.

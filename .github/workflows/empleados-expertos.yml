@@ -32,8 +32,13 @@ env:
 
 jobs:
   experto:
+    permissions:
+      contents: read
+      issues: write
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
         with:

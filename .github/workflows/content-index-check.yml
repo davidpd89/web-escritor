@@ -346,7 +346,8 @@ jobs:
       contents: read
       actions: read
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 50
     outputs:
       hay: ${{ steps.esperar.outputs.hay }}
     defaults:

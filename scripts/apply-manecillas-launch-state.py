@@ -64,6 +64,8 @@ MARKERS = [
     (re.compile(r"\bTe avisar[eé] cuando Las manecillas del recuerdo est[eé] disponible\b", re.I), "avísame (newsletter)"),
     (re.compile(r'"statusBeforePublication"\s*:\s*"scheduled"', re.I), "editorial-facts.json: statusBeforePublication"),
 ]
+# Todo marcador contiene uno de estos textos: descarta de una pasada la página que no puede tener ninguno.
+POSIBLE = re.compile(r"manecillas del recuerdo|sale el 3 de|del lanzamiento|de lanzamiento|statusBeforePublication", re.I)
 
 
 def git_tracked_files() -> set[str]:
@@ -82,15 +84,17 @@ def resolve_today(raw: str | None) -> date:
 def find_markers() -> list[tuple[str, int, str]]:
     tracked = git_tracked_files()
     hits: list[tuple[str, int, str]] = []
-    for path in sorted(ROOT.rglob("*")):
-        if not path.is_file() or path.suffix.lower() not in SCAN_SUFFIXES:
+    # Con git, su lista: además del disco entero (node_modules, .git) no cabía en el plazo del job (29/12).
+    candidatos = [ROOT / rel for rel in tracked] if tracked else ROOT.rglob("*")
+    for path in sorted(candidatos):
+        if path.suffix.lower() not in SCAN_SUFFIXES or not path.is_file():
             continue
         rel = path.relative_to(ROOT).as_posix()
-        if tracked and rel not in tracked:
-            continue
         try:
             text = path.read_text(encoding="utf-8", errors="replace")
         except OSError:
+            continue
+        if not POSIBLE.search(text):
             continue
         lines = text.splitlines()
         for pattern, label in MARKERS:

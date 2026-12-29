@@ -301,7 +301,8 @@ jobs:
     # Sin esto heredaría el «skipped» de `dia` (omitido en push) a través de `build`.
     if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     continue-on-error: true
     permissions:
       contents: read

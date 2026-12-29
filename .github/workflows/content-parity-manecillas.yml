@@ -33,7 +33,8 @@ jobs:
     concurrency:
       group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-content-parity', github.run_id) }}
       queue: max
-    timeout-minutes: 22
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     env:
       QA_ORIGIN: http://127.0.0.1:4173
       QA_OUT: qa-artifacts/content-parity-manecillas
