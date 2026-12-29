@@ -7,6 +7,7 @@ check-reading-data antes de la PR y nombra TODOS los libros afectados, no solo e
 import importlib.util
 import json
 import unittest
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,15 +53,27 @@ class SheetImportReproducesCatalogue(unittest.TestCase):
         self.assertEqual(guardado['libros'][0]['autores'], ['Osvaldo Cibils'])
 
     def test_una_temporada_en_espera_no_es_un_fallo_y_lo_demas_si(self):
-        catalogue = {'categorias': [], 'libros': [{'id': 'isbn-1', 'titulo': 'Cuentos de Halloween'}], 'libro_categorias': []}
-        self.assertEqual(sheet.temporadas_en_espera(catalogue), ['isbn-1'])
-        self.assertEqual(sheet.temporadas_en_espera(catalogue), [])  # ya aplicada
+        catalogue = {'categorias': [], 'libros': [{'id': 'isbn-1', 'titulo': 'Cuentos de Halloween', 'estado': 'borrador'}], 'libro_categorias': []}
+        self.assertEqual(sheet.como_en_la_web(catalogue), ['isbn-1'])
+        self.assertEqual(sheet.como_en_la_web(catalogue), [])  # ya aplicada
         otro = json.loads(json.dumps(catalogue))
         otro['libros'][0]['titulo'] = 'Otro'
         otro['libro_categorias'].append({'libro_id': 'isbn-1', 'categoria_id': 'terror'})
         aviso = sheet.diferencia(catalogue, otro)
         self.assertIn('1 libros (isbn-1) en titulo', aviso)
         self.assertIn("faltan [('isbn-1', 'terror')]", aviso)
+
+    def test_una_regla_nueva_de_veredictos_no_es_un_fallo_y_un_tema_con_materia_se_queda(self):
+        """#3434: los temas de estante dejaron de valer en la ficción y main quedó en rojo hasta la próxima carga."""
+        import reading_taxonomy as taxonomy
+        categorias = [{'id': 'narrativa', 'tipo': 'genero'}, {'id': 'tema-ocio-y-tiempo-libre', 'tipo': 'tema'},
+                      {'id': 'tema-religion', 'tipo': 'tema'}]
+        guardado = {'categorias': categorias, 'libros': [{'id': 'isbn-1', 'titulo': 'T', 'estado': 'borrador'}],
+                    'libro_categorias': [{'libro_id': 'isbn-1', 'categoria_id': c['id']} for c in categorias]}
+        with mock.patch.object(taxonomy, 'load_verdicts', return_value={'isbn-1': {'gen': ['narrativa'], 'pub': 'a'}}):
+            self.assertEqual(sheet.como_en_la_web(guardado), ['isbn-1'])
+            self.assertEqual(sheet.como_en_la_web(guardado), [])  # ya aplicada
+        self.assertEqual([r['categoria_id'] for r in guardado['libro_categorias']], ['narrativa', 'tema-religion'])
 
 
 def sheet_book():
