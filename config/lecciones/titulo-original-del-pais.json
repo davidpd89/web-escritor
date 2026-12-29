@@ -1,0 +1,9 @@
+{
+  "id": "titulo-original-del-pais",
+  "clase": "datos",
+  "invariante": "Un dato que no se sabe no se rellena con otro parecido: el título original sale de su propia propiedad (P1476) y, sin ella, el nombre en inglés solo vale si la película es de un país de habla inglesa.",
+  "control": [
+    "tests/test_extras_amazon.py"
+  ],
+  "estado": "automatica"
+}
