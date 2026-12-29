@@ -1,0 +1,9 @@
+{
+  "id": "blank-externo-literal-sin-noreferrer",
+  "clase": "web",
+  "invariante": "Un enlace a otra pestaña hacia fuera del sitio lleva rel=noopener noreferrer también cuando se escribe literal en un generador; el contrato del HTML publicado solo lo ve en main tras construir el catálogo. Caso 29/12 (#3402): PREMIOS_FUENTE enlazó Wikidata con rel=noopener y dejó main rojo (run 52548983188, 74 páginas de premios).",
+  "control": [
+    "tests/test_enlaces_blank_literales.py"
+  ],
+  "estado": "automatica"
+}
