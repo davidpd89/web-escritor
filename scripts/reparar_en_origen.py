@@ -703,6 +703,8 @@ REGLAS_DE_LOTE = {
                               'tests/test_editorial_grafia_unica.py) y repara_grafia_de_editorial (una grafía por sello)',
     'titulo_sin_tilde': 'scripts/reading_titulos_tildes.py: titulos_sin_tilde (detector) y repara_titulos_sin_tilde (la '
                         'tilde que la sinopsis de la misma ficha sí escribe); control: tests/test_reading_titulos_tildes.py',
+    'saga_sin_tilde': 'scripts/reading_titulos_tildes.py: repara_sagas_sin_tilde (el nombre de la colección, con las '
+                      'palabras que el catálogo escribe siempre con tilde); control: tests/test_reading_titulos_tildes.py',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
 FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
@@ -782,6 +784,7 @@ def reparar_de_lote(libros):
     cuenta = {'sinopsis_repetida': repara_sinopsis_repetida(libros),       # la sinopsis frente a las de todo el catálogo
               'editorial_grafia_unica': repara_grafia_de_editorial(libros),  # un sello, una grafía
               'titulo_sin_tilde': reading_titulos_tildes.repara_titulos_sin_tilde(libros),  # «Guia» → «Guía»
+              'saga_sin_tilde': reading_titulos_tildes.repara_sagas_sin_tilde(libros),  # «CLASICA» → «CLÁSICA»
               'saga_numero_del_titulo': orden_sagas.corrige_numeros(libros)}  # el número impreso manda sobre el de Amazon
     return {regla: n for regla, n in cuenta.items() if n}
 
