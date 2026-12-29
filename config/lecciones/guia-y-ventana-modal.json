@@ -1,0 +1,9 @@
+{
+  "id": "guia-y-ventana-modal",
+  "clase": "web",
+  "invariante": "La guía de la página y una ventana modal nunca están abiertas a la vez: Driver.js quita los clics a todo lo que no es su globo y un <dialog> modal deja inerte el globo, así que no responde ningún botón y en el móvil no hay Escape (29/12, en /recomendaciones/kindle/ el paso del pie abría la ventana de Telegram y el boletín). guia-web.js marca <html data-guia-abierta> desde que empieza a abrirse, no arranca con un modal abierto y se retira si se abre uno; newsletter-popup.js respeta la marca y no cuenta el desplazamiento que hace la guía.",
+  "control": [
+    "tests/test-newsletter-popup-focus-guard.mjs"
+  ],
+  "estado": "automatica"
+}
