@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a seguidores de novela policíaca británica que busquen enigmas de barrio con pistas del pasado. Cara Hunter sitúa en Oxford el hallazgo de una mujer muda y un niño en un sótano, a lo largo de 416 páginas.",
+      "texto": "Quien sigue novelas policíacas británicas con un inspector recurrente encuentra a Adam Fawley en Oxford. Una mujer y un niño aparecen encerrados en un sótano sin identidad ni denuncias previas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El inspector Adam Fawley enlaza el encierro en una vivienda adinerada con una desaparición que quedó abierta. Duomo Ediciones publica el caso en tapa blanda, Kindle y audiolibro con tensión de investigación coral.",
+      "texto": "El propietario anciano niega conocer a las víctimas halladas casi sin vida en su casa. Fawley conecta ese encierro con una desaparición antigua que quedó abierta.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Secuestro en Oxford: (Serie Adam Fawley 4) (Los Imperdibles) también sigue al inspector Adam Fawley ante unas víctimas retenidas, con la primera de ellas capaz de escapar. En esta novela, en cambio, la mujer hallada en el sótano no habla y el niño que la acompaña sigue sin identificar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419834058"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: valoración: sostienen el ritmo",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a1df4048111c607d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

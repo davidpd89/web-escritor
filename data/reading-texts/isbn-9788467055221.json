@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiosos de Shakespeare que quieren leer Hamlet con apoyo crítico tienen aquí estudio y guía de lectura. La tragedia se sigue en Elsenor, entre corrupción, desconfianza y la venganza por la muerte del padre.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Cada personaje simula y el propio Hamlet cambia entre cortesía, reflexión, burla y posible locura. Las lagunas de la pieza mantienen la duda como motor, sin cerrar el sentido de la corte que lo presiona.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Ángel-Luis Pujante firma la traducción y un estudio previo sobre el carácter incierto de la tragedia. Clara Calvo aporta la guía de lectura, de modo que el volumen acompaña tanto el texto como su interpretación.",
+      "texto": "Interesa a quien quiere leer Hamlet despacio, con ayuda para sus lagunas e indefiniciones. Ángel-Luis Pujante traduce la obra y la precede con un estudio sobre su carácter incoherente e incierto. Clara Calvo añade una guía de lectura para seguir la duda y la simulación de cada personaje.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Sueño de noche de verano resuelve sus enredos amorosos con hadas y una flor encantada. Hamlet cambia el bosque por el castillo de Elsenor y la comedia por una corte hostil donde la venganza exige meditación.",
+      "modulo": "encaje_documentado",
+      "texto": "En el castillo de Elsenor, un ambiente de corrupción y desconfianza rodea la venganza por la muerte del padre de Hamlet. Él pasa de la cortesía y la reflexión a la pasión, la burla y la posible locura. La corte lo empuja a vencer su tensión interna mientras todos simulan.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Es la edición en tapa dura de Austral Singular, con 256 páginas y la traducción de Ángel-Luis Pujante. Su estudio previo sitúa el atractivo de la tragedia en su halo de misterio y en la meditación que exige. La guía de lectura de Clara Calvo ayuda a no perderse entre sus indefiniciones.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La obra Romeo y Julieta sitúa en Verona el matrimonio clandestino de sus dos jóvenes enamorados. La obra Sueño de noche de verano es la comedia popular de su autor. La obra Hamlet se lee en esta edición como la tragedia enigmática de su castillo y de su venganza.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491420217",
         "isbn-9788491058120"
       ]
     }
@@ -39,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d74e312bed659e55",
+  "fuente_hash": "0050ac5892ce1363",
   "origen": "meta-web"
 }

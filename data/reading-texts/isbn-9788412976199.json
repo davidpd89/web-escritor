@@ -4,46 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 15 años, encaja con lectores de poesía actual atentos a la memoria íntima y a la reconstrucción del hogar. Claudia Masin toma la figura de la Mujer Maravilla para examinar lazos familiares y de amistad. El 26 de diciembre de 2026 ocupa el nº 14917 en Libros juveniles.",
+      "texto": "Llega a lectores de poesía contemporánea atentos a los vínculos de cuidado y memoria. Claudia Masin presenta aquí su primera edición en castellano con versos que interrogan el daño y la reconstrucción.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
         "autores",
-        "mas_vendidos_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 15 años, el poema trabaja heridas afectivas y vínculos tensos, aunque abre espacio a la reparación. Quienes esperen épica literal de superhéroes no la hallarán en estas 78 páginas.",
+      "texto": "Pensado desde los 15 años, el poemario toca heridas familiares, fragilidad emocional y rupturas afectivas. No hay giro de trama brusco, pero sí una honestidad cruda sobre el dolor compartido.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone un poemario breve sobre cómo sostener el encuentro y la conversación tras el daño. El conflicto gira entre la huella de lo roto y la posibilidad de reconstruir afectos.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La poesía es el nuevo punk, panorámica de treinta años, este libro acota el recorrido en la intimidad doméstica. Con La materia sensible comparte la herida como materia lírica, pero aquí pesa más el vínculo compartido.",
+      "texto": "En diálogo con Curar y ser curados por su indagación en la herida, aunque aquí el tono se apoya más en la escena doméstica y de pareja. Frente a La materia sensible, su recorrido es más breve y dialogado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788412145809",
-        "isbn-9791387745462"
+        "isbn-9789874830272"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: empieza con una fórmula gastada («Propone una lectura»): abre con el dato propio de este libro",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "10573d4e0bff4e4f",
+  "fuente_hash": "8459d7c8432373ac",
   "origen": "gemini-web"
 }

@@ -3,11 +3,19 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "edad_y_formato",
-      "texto": "Las 192 páginas requieren acompañamiento lector para buena parte del público de 5 a 6 años al que se recomienda esta edición. Elizabeta Keci firma las ilustraciones y Lola Aldamunde la traducción. La extensión permite desarrollar el viaje de Dorothy hasta la Ciudad Esmeralda.",
+      "modulo": "para_quien",
+      "texto": "De 5 a 6 años, para peques que empiezan con un clásico ilustrado de viaje y regreso a casa. Dorothy es arrastrada por un ciclón desde Kansas hasta la tierra de Oz. Debe llegar a la Ciudad Esmeralda para pedir ayuda al Mago.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 5 y los 6 años, sus 192 páginas piden lectura acompañada o por capítulos, no una sentada breve. Es un clásico ilustrado, con ilustraciones de Elizabeta Keci y traducción de Lola Aldamunde. El viaje de Dorothy a la Ciudad Esmeralda da el hilo para parar y seguir.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "otros_papeles",
         "traduccion",
         "sinopsis_editorial"
@@ -15,26 +23,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El maravilloso Mago de Oz y El mago de Oz presentan la misma aventura de Dorothy desde Kansas hasta un mundo fantástico. Esta edición cuenta con ilustraciones de Elizabeta Keci; El mago de Oz en formato pop-up utiliza escenas tridimensionales para representar la historia.",
+      "texto": "El mago de Oz en álbumes ilustrados parte de Dorothy viviendo con sus tíos en una granja de Kansas. La edición con escenas pop up en 3D apuesta por el despliegue visual. Esta versión ilustrada suma 192 páginas para leer el viaje con más texto.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "otros_papeles"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788414010587",
         "isbn-9788428575096",
-        "isbn-9788420482378",
         "isbn-9791399155754"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "47189ba2e40ccd7e",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El volumen 25 de Kay Scarpetta interesa a quien sigue a la forense en su nuevo trabajo en Virginia. Patricia Cornwell la lleva a una vía de tren con el cadáver mutilado de una mujer.",
+      "texto": "Indicado para lectores habituales de Doctora Kay Scarpetta que sigan el vigesimoquinto caso de la forense. Une el hallazgo de un cuerpo mutilado en Virginia con una alerta de seguridad nacional y una autopsia telemática. Es una lectura exigente en ritmo y en continuidad de personaje.",
       "evidencias": [
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Las pistas conducen a su propio vecindario, muy cerca del Pentágono, con sospecha de asesino en serie. Una catástrofe en un laboratorio espacial la obliga a supervisar una autopsia telemática en gravedad cero.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "En El libro de los muertos, Scarpetta se instala en Charleston con su moderno laboratorio. En Autopsia, ya está en Virginia y su laboratorio se desplaza hasta una autopsia en gravedad cero.",
+      "texto": "Respecto a El libro de los muertos, este tomo cambia el laboratorio de Charleston por el destino en Virginia y añade un conflicto de alcance geopolítico. Comparte la voz de la forense traducida por Eduardo Iriarte Goñi, pero con mayor peso de intriga institucional.",
       "evidencias": [
         "afines_catalogo",
+        "traduccion",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -30,9 +24,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: «Quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fdcfe971e601ff84",
-  "origen": "meta-web"
+  "fuente_hash": "55cc8288bdd843d5",
+  "origen": "gemini-web"
 }

@@ -4,18 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los 12 y los 17 años, esta novela gráfica de 160 páginas acerca la distopía de Ray Bradbury a través del dibujo de Tim Hamilton. La premisa invierte el oficio de bombero en un régimen de control.",
+      "texto": "De 12 a 17 años, Fahrenheit 451 acerca la distopía de Ray Bradbury mediante una adaptación en viñetas. Interesa a jóvenes que quieran conocer una historia sobre censura y control del pensamiento a través del lenguaje gráfico. Tim Hamilton transforma el mundo de Montag en imágenes sin abandonar el conflicto entre obediencia y libertad.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "autores",
+        "sinopsis_editorial",
         "otros_papeles",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendada de 12 a 17 años, expone represión estatal, destrucción de textos y coerción psicológica bajo una apariencia de felicidad obligatoria. El impacto visual refuerza la dureza del entorno.",
+      "texto": "La adaptación gráfica está recomendada de 12 a 17 años y representa una sociedad donde leer está prohibido. Incluye incendios provocados para destruir libros y un sistema que impone la conformidad a sus habitantes. Su contenido puede inquietar por la represión y la pérdida de libertades, más que por una amenaza sobrenatural.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -23,27 +22,30 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El giro de Montag frente a su brigada articula una fábula sobre lectura y disidencia, con el nº 2 en Cómics y novelas gráficas juveniles de ciencia ficción y fantasía el 26 de diciembre de 2026.",
+      "texto": "Los bomberos de Montag tienen la misión de quemar los libros que encuentran, porque el poder considera peligrosa la lectura. La adaptación visual de Tim Hamilton traslada esa contradicción a una narración gráfica. El centro del conflicto es la relación entre conocimiento, pensamiento propio y felicidad impuesta por las autoridades.",
       "evidencias": [
         "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984. La novela gráfica comparte el traslado a viñetas de una distopía canónica, pero endurece el control vigilante sobre el lenguaje y la intimidad. Otras crónicas marcianas recupera cuentos del autor fuera del eje de censura.",
+      "texto": "1984. La novela gráfica comparte con Fahrenheit 451 el formato de adaptación visual de una distopía clásica. Ambas presentan sociedades represivas, aunque la obra de Ray Bradbury concentra su crítica en la prohibición de leer. La versión ilustrada por Tim Hamilton permite seguir ese conflicto mediante imágenes y secuencias narrativas.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466352062",
-        "isbn-9791399205572"
+        "isbn-9788411404273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "75d399d43e095a1c",
-  "origen": "gemini-web"
+  "fuente_hash": "0dc2bcfae7d9cdca",
+  "origen": "copilot-web"
 }

@@ -3,32 +3,35 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "El encargo de Tariq Khan en Mascate transforma un ascenso laboral en una red de secretos de Estado. Emma queda atrapada entre el deseo y las consecuencias políticas de cada decisión.",
+      "modulo": "para_quien",
+      "texto": "Quien mezcle romance, deseo y peligro en Mascate puede seguir a Emma en la primera novela de Jean Reno. Emma es la masajista estrella de un centro de talasoterapia en la Bretaña francesa y vive tranquila con su gato. Tariq Khan, hijo de un ministro de Omán, la contrata para formar al equipo de su complejo de lujo.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bretaña queda atrás cuando Emma acepta trabajar en el nuevo complejo de lujo de Tariq Khan en Mascate. Lo que empieza como una oportunidad profesional se convierte en encuentros prohibidos, intrigas y secretos de Estado. Cada decisión de Emma en la capital omaní puede costarle la vida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Lengua de dragones, que mezcla historia y fantasía con criaturas, aquí el riesgo es diplomático y sentimental. Donde el mar nos lleve comparte el viaje, pero sin el entramado de poder omaní.",
+      "texto": "Donde el mar nos lleve también parte de una llamada del destino que mueve a su protagonista. Emma bajo el cielo de Omán concreta ese giro en un contrato en Mascate y una intriga política.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401038310",
-        "isbn-9788419275769"
+        "isbn-9788401038310"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: empieza con una fórmula gastada («Encaja con quien»): abre con el dato propio de este libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "14383a9807a3f081",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

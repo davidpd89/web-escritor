@@ -3,18 +3,26 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "A quien le interese la cara desgraciada de la monarquía española le conviene esta biografía de José María Zavala. Sigue a Alfonso de Borbón y Battenberg, heredero hemofílico rechazado por su padre y por los monárquicos. Murió solo en Miami a los treinta y un años.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "Su padre Alfonso XIII lo rechazó en el exilio por casarse con la mujer que amaba y le despojó de su rango. Al proclamarse la República salió de palacio en camilla, rechazado también por los monárquicos.",
+      "texto": "La hemofilia que le transmitió su madre, la reina Victoria Eugenia, marca el rechazo que sufrió Alfonso. Su padre designó príncipe de Asturias a otro muchacho y, ya en el exilio, Alfonso XIII lo despojó de su rango por casarse con quien amaba. Al proclamarse la República salió de palacio en camilla.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bastardos y Borbones recorre a los hijos secretos de la dinastía, no la vida de un solo príncipe hemofílico. Infantas sigue a veinte mujeres borbónicas, de la primogénita de Felipe V a la sucesora de Felipe VI.",
+      "texto": "Bastardos y Borbones recorre los hijos secretos de reyes y príncipes borbónicos negados para evitar el escándalo. Infantas sigue a veinte mujeres de la dinastía que pudieron reinar. Aquí el foco es un solo heredero apartado por su enfermedad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788499893648",
@@ -22,10 +30,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9f97b8cebf317d40",

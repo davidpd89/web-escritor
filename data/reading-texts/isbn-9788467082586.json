@@ -3,29 +3,33 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Quien quiera saber qué se conoce de los Doce Apóstoles tiene aquí la investigación de José María Zavala sobre sus vidas. El libro sigue sus tumbas, sus casas y los restos atribuidos a Pedro, a Tomás o a Judas Tadeo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "El brazo amputado de Judas Tadeo y una falange de Tomás sirven para seguir el rastro de sus reliquias. La investigación busca el retrato humano de los elegidos, después de Últimas noticias de Jesús.",
+      "texto": "San Pedro, Tomás y Judas Tadeo aparecen ligados a los lugares donde hoy se veneran sus reliquias más conocidas. La investigación también se detiene en Santiago de Compostela para preguntar qué discípulo podría estar enterrado en su catedral.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigma Wojtyla se centra en Juan Pablo II, un solo pontífice contemporáneo frente a los Doce del siglo I. La madre cambia la investigación histórica por una historia de fe, maternidad y perdón.",
+      "texto": "El enigma Wojtyla retrata a un solo papa, Juan Pablo II, como figura central de su investigación. Los Doce reparte la mirada entre los doce discípulos de Jesús y pregunta por la tumba de Pedro, la falange de Tomás o el brazo de Judas Tadeo. El cambio es de un pontífice moderno a los orígenes apostólicos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466685368",
         "isbn-9788427047877"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "1c4c06f76f229304",

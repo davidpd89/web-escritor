@@ -3,18 +3,26 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Interesa a quien sigue a Benito Arias Montano ante el quinto centenario de su nacimiento en 2027. Carlos Sánchez reúne trabajos sobre su vida, su pensamiento y su legado en la Sierra de Aracena. La Peña aparece como su patria espiritual.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "La tolerancia, el diálogo y el amor a la naturaleza se leen desde la crispación y los desafíos medioambientales actuales. Vida, pensamiento y legado se revisan cinco siglos después de su nacimiento.",
+      "texto": "La tolerancia, el diálogo y el amor a la naturaleza son los valores que el volumen rescata de Arias Montano. Los pone frente a la crispación actual y los desafíos medioambientales. Su elección de vivir en la Sierra de Aracena ordena esa mirada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los hombres no son islas recorre clásicos de la literatura universal desde John Donne, no un solo humanista de Aracena. Entremeses muestra la visión burlesca de Cervantes en teatro breve, muy lejos del ensayo sobre Montano.",
+      "texto": "Los hombres no son islas relee clásicos universales para ayudarnos a vivir, desde John Donne. Entremeses muestra la visión burlesca de Miguel de Cervantes. Este libro se concentra en un solo humanista y en su huella en La Peña.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788437629889",
@@ -22,10 +30,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "929b6e8b8fecf80d",

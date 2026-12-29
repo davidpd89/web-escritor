@@ -3,18 +3,28 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Quienes ya siguieron Antes de que se enfríe el café encuentran aquí el segundo volumen de Toshikazu Kawaguchi. La traducción de Ana Isabel Sánchez Díez conserva el pulso pausado de cuatro visitas al pasado con límite de tiempo.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Cuatro historias giran en torno a arrepentimientos y a la posibilidad de perdonarse. El presente gana peso frente a lo que ya ocurrió, con un tono delicado y una atmósfera cuidada.",
+      "texto": "Sentarse en la mesa de Funikuri Funikura obliga a cada cliente a mirar de frente una deuda emocional antes de que el café pierda calor. El conflicto no gira en torno a cambiar la historia, sino a aceptar lo ocurrido con Kazu observando.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de que se enfríe el café abre la serie con una mesa, un café y una decisión. El primer café del día continúa después en Hakodate, donde Yayoi, Todoroki, Reiko y Reiji afrontan su pasado.",
+      "texto": "Con Antes de que se enfríe el café comparte el mismo escenario y la regla del reloj, pero aquí se amplía el abanico de duelos personales. Respecto a El primer café del día, actúa como puente intermedio antes del tercer giro de la serie.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466379335",
@@ -24,12 +34,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "5b6b9bd469aed1ae",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }
