@@ -1,0 +1,10 @@
+{
+  "id": "contratos-nombran-quien-escribe",
+  "clase": "tests",
+  "invariante": "Cuando un contrato escribe en data/ del repo, el rojo dice qué contrato fue: tests/sin_red apunta cada apertura para escribir, cambio de nombre o borrado en data/ con el contrato que la hace. El 28/12 main pasó horas en rojo diciendo solo que data/reading-authors.json había cambiado.",
+  "control": [
+    "tests/sin_red/sitecustomize.py",
+    "tests/test_contratos_sin_red.py"
+  ],
+  "estado": "automatica"
+}

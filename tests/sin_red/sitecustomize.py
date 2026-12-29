@@ -10,6 +10,7 @@ Unix siguen permitidos: los servidores de prueba de los tests viven ahí.
 import ipaddress
 import os
 import socket
+import sys
 
 ACTIVO = os.environ.get('CONTRATOS_SIN_RED') == '1'
 NOMBRES_LOCALES = {'localhost', 'localhost.localdomain', 'ip6-localhost', 'ip6-loopback', ''}
@@ -85,5 +86,54 @@ def instalar():
     socket.socket.connect_ex = connect_ex
 
 
+RAIZ = os.path.normcase(os.path.realpath(os.path.join(os.path.dirname(__file__), '..', '..')))
+DATOS = os.path.join(RAIZ, 'data') + os.sep
+
+
+def abre_para_escribir(modo, flags):
+    if isinstance(modo, str):
+        return any(c in modo for c in 'wax+')
+    return isinstance(flags, int) and bool(flags & (os.O_WRONLY | os.O_RDWR))
+
+
+def vigilar_datos(destino):
+    """Apunta qué contrato abre para escribir, mueve o borra algo en la carpeta data/ del repo.
+
+    El guion ya fallaba si data/ cambiaba, pero sin decir quién: con cientos de contratos en paralelo, un rojo de main
+    del 28/12 obligó a probarlos uno a uno. Solo apunta: decide el guion, que ve si el fichero acabó distinto."""
+    escribiendo = []
+
+    def mirar(evento, args):
+        if evento == 'open':
+            rutas = args[:1] if abre_para_escribir(args[1], args[2]) else ()
+        elif evento == 'os.rename':  # os.replace avisa con el mismo nombre
+            rutas = args[:2]
+        elif evento == 'os.remove':
+            rutas = args[:1]
+        else:
+            return
+        if escribiendo:
+            return
+        for ruta in rutas:
+            if not isinstance(ruta, (str, bytes, os.PathLike)):
+                continue  # un descriptor ya abierto
+            completa = os.path.normcase(os.path.realpath(os.fsdecode(ruta)))
+            if not completa.startswith(DATOS):
+                continue
+            escribiendo.append(1)
+            try:
+                with open(destino, 'a', encoding='utf-8') as fh:
+                    relativa = os.path.relpath(completa, RAIZ).replace(os.sep, '/')
+                    fh.write(f"{relativa}\t{os.environ.get('CONTRATO_ACTUAL', '?')}\n")
+            except OSError:
+                pass  # como anotar(): no debe cambiar lo que ve el test
+            finally:
+                escribiendo.clear()
+
+    sys.addaudithook(mirar)
+
+
 if ACTIVO:
     instalar()
+    if os.environ.get('CONTRATOS_DATOS_LOG'):
+        vigilar_datos(os.environ['CONTRATOS_DATOS_LOG'])
