@@ -33,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from gpt_modo import modo as gpt_modo  # noqa: E402
 from reading_titles import display_title  # noqa: E402
+import coherencia_sagas  # noqa: E402  (el número en la saga no es el puesto en nuestra lista)
 import demanda_google  # noqa: E402
 import texto_fuentes  # noqa: E402  (fuentes que no lo son y frases de lo que no se encontró)
 
@@ -186,6 +187,7 @@ def author_books(a, books):
 def payload(a, data, books, authors):
     """Lo que sabe la web del autor: sus ediciones en España y los candidatos a «parecidos» (mismo cálculo que la ficha)."""
     mine = author_books(a, books)
+    de_saga = catalogue.author_obras(data, a).numero_de
     seen, rows = set(), []
     for b in mine:
         k = catalogue.edition_key(b['titulo'])
@@ -198,7 +200,8 @@ def payload(a, data, books, authors):
         shown = display_title(b['titulo'])
         title = re.sub(r'\s*\([^)]*\)', '', shown).strip() or shown
         rows.append({k2: v for k2, v in (('titulo', title), ('editorial', b.get('editorial')),
-                                          ('edicion', (b.get('fecha_publicacion') or '')[:4] or None)) if v})
+                                          ('edicion', (b.get('fecha_publicacion') or '')[:4] or None)) if v}
+                    | dict(zip(('saga', 'numero_en_la_saga'), de_saga(b['titulo']) or ())))
     similar = catalogue.similar_authors(a, data, books, authors, limit=CANDIDATES)
     p = {'slug': a['slug'], 'nombre': a['nombre'], 'libros_en_la_web': rows[:MAX_BOOKS_IN_PROMPT],
          'candidatos_parecidos': [o['nombre'] for o in similar]}
@@ -365,6 +368,12 @@ def sin_numero_de_coleccion(text):
     return NUMERO_DE_COLECCION.sub('', text)
 
 
+def obras_de(p):
+    """Los libros del encargo con su saga y su número, para las comprobaciones de `coherencia_sagas`."""
+    return coherencia_sagas.Obras([{'titulo': x['titulo'], 'autores': [p['nombre']], 'saga_amazon': {'nombre': x['saga'], 'numero': x['numero_en_la_saga']}} if x.get('saga')
+                                   else {'titulo': x['titulo'], 'autores': [p['nombre']]} for x in p.get('libros_en_la_web', [])], catalogue.edition_key)
+
+
 def clean_text(value):
     """Sin marcado del chat ni nombres internos; lo que no se puede limpiar queda vacío y falla o se omite."""
     return rt.tildes.clean_generated(re.sub(r'[ \t]+', ' ', str(value or '').replace('\r', '')).strip()) or ''
@@ -424,6 +433,10 @@ def validate(p, t, year=None):
     out['sagas'] = [{'nombre': clean_text(s['nombre']), 'libros': [clean_text(b) for b in s['libros'] if clean_text(b)]}
                     for s in t.get('sagas') or [] if isinstance(s, dict) and clean_text(s.get('nombre')) and isinstance(s.get('libros'), list)
                     and len([b for b in s['libros'] if clean_text(b)]) >= 2][:8]
+    # Sin tomos sueltos como obras ni títulos repetidos. Los números no se guardan: cambian al entrar otro tomo y los pone la web.
+    obras = obras_de(p)
+    out['obras'] = coherencia_sagas.limpia_obras(out, obras)
+    out['sagas'] = [{'nombre': s['nombre'], 'libros': s['libros']} for s in coherencia_sagas.ordena_sagas(out, obras) if len(s['libros']) >= 2]
     allowed = {fold(n): n for n in p.get('candidatos_parecidos', [])}
     out['parecidos'] = [{'nombre': allowed[fold(x['nombre'])], 'motivo': clean_text(x['motivo'])} for x in t.get('parecidos') or []
                         if isinstance(x, dict) and fold(x.get('nombre')) in allowed and clean_text(x.get('motivo'))
@@ -477,6 +490,11 @@ def weak_parts(p, text):
     # Con un solo libro en la web puede no haber escrito otro: 46 de 358 fichas gastaban ahí sus dos mejoras (27/12).
     if len(start) < min(2, len(p.get('libros_en_la_web', []))) or min((words(x['motivo']) for x in start), default=0) < MIN_REASON + 2:
         weak.append('por_donde_empezar: de 2 a 3 obras, cada motivo de 15 a 40 palabras (qué la hace buena entrada)')
+    numeradas = {coherencia_sagas.orden_sagas.nombre_serie(x['saga']) for x in p.get('libros_en_la_web', []) if x.get('saga')}
+    for x, clave, nombre, n in coherencia_sagas.inicios_intermedios(text, obras_de(p)):
+        if clave in numeradas:
+            weak.append(f'por_donde_empezar: «{x["titulo"]}» es el libro {n} de la saga «{nombre}»; recomienda el primero, aunque no esté en nuestra '
+                        'lista, y pon la saga desde su libro 1 (si este se lee sin los anteriores, dilo en el motivo)')
     if len(text.get('obras', [])) < min(3, len(p.get('libros_en_la_web', []))):
         weak.append('obras: lista sus libros principales con el año de primera publicación (hay más en nuestra web)')
     if words(text.get('intro')) < MIN_INTRO:
