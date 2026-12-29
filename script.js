@@ -699,6 +699,9 @@ document.addEventListener("click", (event) => {
         _catalogueClickPosition(link) || false
       );
   if (category) _gcEvent(category, "Clic saliente de lector (no implica compra ni reseña)");
+  // «Ver ficha» de tarjetas y listas: se compara con los clics a Amazon de esa misma tarjeta.
+  if (link.matches("a.catalogue-card__ficha")) _gcEvent("ver-ficha-tarjeta", "Clic interno: Ver ficha en una tarjeta");
+  else if (link.matches("a.catalogue-list-ficha")) _gcEvent("ver-ficha-lista", "Clic interno: Ver ficha en una lista");
   // Author Follow: el clic no equivale a un seguidor verificado.
   if (link.matches("a.amazon-author-follow-link[href]")) {
     try {
