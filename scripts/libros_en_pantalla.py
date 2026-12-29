@@ -457,10 +457,14 @@ def casa_video(hallado, pieza, titulos_obra=()):
 
 # Canción suelta de otra película («Maniac (From "Flashdance" Soundtrack)» en un cuento de Poe) o música de teatro, corto o videojuego.
 NO_ES_BANDA = re.compile(r'''\(from\s+["'“”‘’«]|\b(?:theat(?:er|re)|short film|game soundtrack)\b''', re.I)
+# El disco de la serie «Vinyl», de HBO, no es de la película que se llama igual. Al revés no vale: Amazon rotula «Motion Picture» muchas series.
+DE_TELEVISION = re.compile(r'^(?!.*(?:film|movie|motion picture)).*\b(?:television|tv|hbo|netflix|prime original|season \d+)\b', re.I)
 
 
 def casa_musica(hallado, pieza):
     if NO_ES_BANDA.search(hallado['titulo']):
+        return False
+    if DE_TELEVISION.search(hallado['titulo']) and pieza['tipo'] not in SERIES | {'Telefilme', 'Documental'}:
         return False
     antes = re.split(r'[(\[:]|\s[-–]\s|original|soundtrack|banda sonora|music from', hallado['titulo'], maxsplit=1, flags=re.I)[0]
     return norm(antes) in {norm(t) for t in pieza['titulos'].values()} - {''}
