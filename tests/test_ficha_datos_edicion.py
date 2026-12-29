@@ -27,6 +27,18 @@ FULL = {'id': 'x', 'autores': ['Ana Autora'], 'editorial': 'Minotauro', 'fecha_p
         'coleccion': 'Biblioteca Tolkien'}
 
 
+PENGUIN = 'https://www.penguinlibros.com/es/x/1-libro-x-9788400000000'
+
+
+def recurso(tipo, ambito, url):
+    return {'tipo': tipo, 'url': url, 'ambito': ambito, 'fuente_url': PENGUIN, 'fecha_verificacion': '2026-12-29'}
+
+
+FICHA = recurso('ficha_editorial', 'edicion', PENGUIN)
+FRAGMENTO = recurso('fragmento', 'edicion', PENGUIN + '/fragmento')
+AVANCE = recurso('avance_obra', 'obra', 'https://preview.milkywayediciones.com/book/x/')
+
+
 def visible_text(page):
     """Texto que se ve en <main>: sin scripts, sin atributos y sin las etiquetas."""
     main = page[page.index('<main'):page.index('</main>')]
@@ -70,6 +82,20 @@ class FilasDatosEdicion(unittest.TestCase):
         self.assertIn('href="https://www.penguinlibros.com/es/x/fragmento"', link)
         self.assertIn('Empieza a leer', link)
         self.assertNotIn('Érase', link)
+
+    def test_el_avance_de_la_obra_se_dice_y_no_pasa_por_fragmento_del_libro(self):
+        link = m.sample_link({'recursos_oficiales': [AVANCE]})
+        self.assertIn('Leer un avance de la obra', link)
+        self.assertNotIn('Empieza a leer', link)
+        propio = m.sample_link({'recursos_oficiales': [AVANCE, FRAGMENTO]})
+        self.assertIn(f'href="{FRAGMENTO["url"]}"', propio)
+        self.assertIn('Empieza a leer', propio)
+
+    def test_la_ficha_editorial_acompana_a_la_fuente_en_same_as_sin_repetirse(self):
+        self.assertEqual(m.paginas_del_libro({}), [])
+        self.assertEqual(m.paginas_del_libro({'fuente_bibliografica_url': PENGUIN, 'recursos_oficiales': [FICHA]}), [PENGUIN])
+        self.assertEqual(m.paginas_del_libro({'fuente_bibliografica_url': 'https://otra.example/x', 'recursos_oficiales': [FICHA]}),
+                         ['https://otra.example/x', PENGUIN])
 
 
 class FichaRenderizada(unittest.TestCase):
@@ -185,6 +211,19 @@ class FichaRenderizada(unittest.TestCase):
         self.assertIn('nofollow', buy[3].split())
         self.assertEqual(htmllib.unescape(buy[1]), m.amazon_destination(self.original))
         self.assertIn('tag=davidporto-21', htmllib.unescape(buy[1]))
+
+    def test_recursos_oficiales_solo_si_los_tiene(self):
+        sin = visible_text(self.render(recursos_oficiales=[]))
+        for rotulo in ('Ficha de la editorial', 'Guía de lectura', 'Empieza a leer', 'Leer un avance'):
+            self.assertNotIn(rotulo, sin)
+        page = self.render(recursos_oficiales=[FICHA, FRAGMENTO])
+        self.assertIn('Ficha de la editorial', visible_text(page))
+        self.assertIn(f'href="{PENGUIN}"', page)
+        self.assertIn(f'href="{FRAGMENTO["url"]}"', page)
+        self.assertNotIn('Guía de lectura', visible_text(page))
+        libro = next(n for d in re.findall(r'<script type="application/ld[+]json"[^>]*>(.*?)</script>', page, re.S)
+                     for n in json.loads(d).get('@graph', []) if n.get('@type') == 'Book')
+        self.assertIn(PENGUIN, libro['sameAs'])
 
 
 if __name__ == '__main__':
