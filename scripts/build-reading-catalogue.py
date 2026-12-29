@@ -14,7 +14,7 @@ import importlib.util
 import json
 import heapq
 import math
-import zlib
+import tempfile
 import zlib
 import os
 import re
@@ -9867,33 +9867,41 @@ def fuente_enlazada(url_fuente, titulo):
 
 
 class Salidas(MutableMapping):
-    """{ruta: texto} con cada texto comprimido; se descomprime al leerlo.
+    """{ruta: texto} con cada texto comprimido en un fichero temporal; en memoria solo queda dónde está cada uno.
 
     29/12: con 44.488 libros las ~86.000 páginas guardadas como texto llevaban el build a 12,8 GiB en una máquina de
     16 GB, y la carga de 4.242 libros la dejó sin memoria a media construcción (sin registro). El catálogo solo crece:
     nada que junte todas las páginas puede guardarlas como texto suelto."""
 
     def __init__(self, inicial=()):
-        self._comprimidos = {}
+        self._donde = {}
+        self._fichero = tempfile.TemporaryFile()  # se borra solo al soltar el objeto
+        self._fin = 0
         self.update(inicial)
 
     def __setitem__(self, ruta, texto):
-        self._comprimidos[ruta] = zlib.compress(texto.encode('utf-8'), 1)
+        bloque = zlib.compress(texto.encode('utf-8'), 1)
+        self._fichero.seek(self._fin)
+        self._fichero.write(bloque)
+        self._donde[ruta] = (self._fin, len(bloque))
+        self._fin += len(bloque)
 
     def __getitem__(self, ruta):
-        return zlib.decompress(self._comprimidos[ruta]).decode('utf-8')
+        inicio, largo = self._donde[ruta]
+        self._fichero.seek(inicio)
+        return zlib.decompress(self._fichero.read(largo)).decode('utf-8')
 
     def __delitem__(self, ruta):
-        del self._comprimidos[ruta]
+        del self._donde[ruta]
 
     def __contains__(self, ruta):  # sin esto, `in` descomprimiría la página
-        return ruta in self._comprimidos
+        return ruta in self._donde
 
     def __iter__(self):
-        return iter(self._comprimidos)
+        return iter(self._donde)
 
     def __len__(self):
-        return len(self._comprimidos)
+        return len(self._donde)
 
 
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
