@@ -1,0 +1,9 @@
+{
+  "id": "construccion-cortada-se-relanza",
+  "clase": "ci",
+  "invariante": "Si «Construir generados» muere por su tope de tiempo en el primer intento y la PR sigue en esa cabeza, el pulso la relanza una vez: el 29/12 la máquina dejó de responder en #3391, #3401 y #3403 y se quedaron en rojo hasta relanzarlas a mano.",
+  "control": [
+    "tests/test_pulso.py"
+  ],
+  "estado": "automatica"
+}

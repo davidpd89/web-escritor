@@ -14,6 +14,7 @@ import fnmatch
 import os
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))   # importable con importlib desde tests/
@@ -110,10 +111,25 @@ def _stderr_propio():
     return sys.stderr
 
 
+def _medida(inicio: float) -> str:
+    """Duración del paso y, en Linux, la memoria máxima de los hijos hasta ahora.
+
+    El 29/12 la máquina de CI murió a media construcción en tres PR y un job cortado no deja registro: la única forma
+    de saber si va justa de memoria es apuntarlo en las construcciones que sí acaban."""
+    texto = f'{time.monotonic() - inicio:.0f} s'
+    try:
+        import resource
+    except ImportError:  # Windows
+        return texto
+    return f'{texto}, memoria máxima {resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss / 1024 ** 2:.1f} GiB'
+
+
 def _py(root: Path, script: str, *args: str) -> None:
+    inicio = time.monotonic()
     print('  ' + ' '.join((script, *args)), flush=True)
     sys.stderr.flush()
     subprocess.run([sys.executable, 'scripts/' + script, *args], cwd=root, check=True, stderr=_stderr_propio())
+    print(f'    {script}: {_medida(inicio)}', flush=True)
 
 
 def registrar_rutas_nuevas(root: Path = ROOT) -> list[str]:
