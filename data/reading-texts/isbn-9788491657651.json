@@ -3,31 +3,36 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El enfoque sitúa la penitencia como signo de conversión dentro del año de gracia del Jubileo 2025. Desde la teología litúrgica de Pere Tena, examina su peso específico entre las celebraciones características.",
+      "modulo": "para_quien",
+      "texto": "Pensado para lectores con formación teológica o pastoral interesados en el sacramento de la penitencia durante el Jubileo 2025. Sus 88 páginas examinan la liturgia jubilar a través del pensamiento de Pere Tena. Resulta más útil en seminarios o parroquias que como lectura devocional amplia.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El cuaderno aborda la penitencia como signo de conversión dentro de las celebraciones jubilares desde un ángulo doctrinal e histórico. Manuel Fernando Sedano, Joan Josep Moré y Aurelio García sostienen una lectura especializada, apoyada en la tradición litúrgica católica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obras pastorales de san José María Tomasi mira a un editor de fuentes litúrgicas antiguas. Formación litúrgica recoge el Congreso de Asís, mientras este cuaderno se concentra en penitencia y jubileo.",
+      "texto": "A diferencia de Formación litúrgica, centrada en el movimiento litúrgico general, este número acota el estudio a la penitencia en clave jubilar. Frente a La liturgia, reduce el alcance panorámico para concentrarse en la aportación de Pere Tena.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491657361",
         "isbn-9788491657897"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: empieza con una fórmula gastada («Se dirige a»): abre con el dato propio de este libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "00c269d7b4ac8d2b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

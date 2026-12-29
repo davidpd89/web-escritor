@@ -3,17 +3,28 @@
   "familia": "infantil",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Desde los 8 años, para lectores de cómic que ya conocen a Gato y Cuesco o quieren entrar por el segundo. Uno espera el desastre y el otro la sorpresa en cada episodio.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "edad_y_formato",
-      "texto": "Gato espera el desastre y Cuesco la sorpresa en 128 páginas para lectores desde los 8 años. La brevedad de las situaciones y el formato de cómic facilitan entrar aunque no se haya leído el primer volumen.",
+      "texto": "A partir de 8 años, las 128 páginas mantienen el cómic disparatado y surrealista que señala Dav Pilkey, autor de Policán. La serie Gato gafe continúa aquí con la misma pareja: uno protesta y sospecha, el otro ayuda sin enterarse de la discusión. La traducción es de Jaime Valero Martinez.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gato espacial, 2. El despertar de la siensia mezcla nave con forma de gato, villano rectangular y nabo viajero en el tiempo. Gato gafe, 2 se queda en tierra: protesta, sospecha y ayuda inoportuna entre dos amigos opuestos.",
+      "texto": "Gato espacial, 2. El despertar de la siensia añade una nave con forma de gato, un villano rectangular y un nabo que viaja en el tiempo. En este Gato gafe el caos es doméstico: Cuesco ayuda, Gato protesta y ninguno entiende al otro. El humor nace de su oposición, no de una aventura espacial.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -23,10 +34,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e3e9ba9ed08d9526",

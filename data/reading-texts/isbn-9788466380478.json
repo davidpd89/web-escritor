@@ -4,39 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes leyeron Las ocho montañas son los lectores de esta nueva novela de Paolo Cognetti. El autor de los Alpes italianos regresa con un libro que huele a naturaleza. Sus 168 páginas se leen en la traducción de César Palma Hunt.",
+      "texto": "Con 168 páginas de prosa breve, atrae a quienes buscan ficción de montaña y paisaje tras el universo de Paolo Cognetti. La traducción de César Palma Hunt acompaña esta vuelta a los Alpes italianos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La naturaleza de los Alpes italianos marca el regreso del autor tras su novela anterior. El lobo del título anuncia esa presencia animal en el paisaje. La brevedad de sus páginas concentra su propuesta rural.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Territorio comanche se sitúa en la guerra de Bosnia a principios de los años noventa. El loro de siete lenguas muestra la sabiduría de Jodorowsky sobre el Tarot en forma de novela.",
+      "texto": "Frente a Territorio comanche, cambia la crónica bélica por una inmersión silenciosa en el paisaje. Con El Café del Ángel se separa por su escala mínima y rural frente a la saga familiar urbana.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788483461792",
         "isbn-9788484502630"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: empieza con una fórmula gastada («Propone una lectura»): abre con el dato propio de este libro",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "136d8370d4c3a7a0",
-  "origen": "meta-web"
+  "fuente_hash": "dc72e798865e7af3",
+  "origen": "gemini-web"
 }

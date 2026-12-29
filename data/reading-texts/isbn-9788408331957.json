@@ -3,24 +3,34 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Quien quiere leer Jane Eyre en una edición limitada con cantos decorados tiene aquí la novela de Charlotte Brontë. Jane pasa de un internado estricto a trabajar como institutriz en Thornfield, donde se enamora de Edward Rochester. Un secreto grave la obliga a elegir entre sus sentimientos y su independencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Thornfield pone a Jane entre el deseo y los principios cuando descubre lo que Rochester oculta. La lectura sigue su búsqueda de un lugar propio frente a la soledad, las desigualdades sociales y lo esperado de las mujeres.",
+      "texto": "Thornfield pone a Jane entre el amor por Rochester y un secreto que choca con sus principios. Su búsqueda de independencia atraviesa la soledad y las normas impuestas a las mujeres.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Austral Editorial presenta Jane Eyre con cantos decorados, acabados metalizados y detalles florales. La traducción es de Alejandro Pareja Rodriguez y el volumen alcanza 672 páginas, pensado también como pieza de biblioteca.",
+      "texto": "Los acabados metalizados, los detalles florales y los cantos decorados distinguen esta edición limitada. Incluye traducción de Alejandro Pareja Rodriguez y suma 672 páginas en tapa blanda.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El profesor sigue a William Crimsworth, obligado a ganarse la vida sin ayuda. Jane Eyre comparte esa exigencia de autonomía, pero la traslada a una institutriz, a Thornfield y a un amor que pide igualdad.",
+      "texto": "El profesor también sigue a un joven sin recursos, William Crimsworth, obligado a ganarse la vida. Jane Eyre pone ese esfuerzo en una institutriz que además negocia amor e igualdad en Thornfield.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,10 +41,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "907e7a6f0bdb3fa4",

@@ -3,36 +3,35 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "Aislados a oscuras tras la marcha de Juan y Teresa, Arabela y Xandru enlazan relatos de cementerios y pactos mientras algo insiste en abrir la puerta. Angels Fortune Editions publica en tapa blanda y Kindle este terror sobrenatural de 80 páginas.",
+      "modulo": "para_quien",
+      "texto": "Quien busca terror breve en Bulnes, Asturias, en una noche de octubre de 1902, tiene una novela de 80 páginas. Juan y Teresa dejan solos a Arabela y Xandru para ir a una cena y una vela se apaga de repente. Para no dormirse, Arabela teje cuentos de resurrecciones, niñas malditas y pactos con la muerte.",
       "evidencias": [
         "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "genero_amazon"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Arabela cuenta sus relatos de cementerios, de niñas malditas y de pactos con la muerte para evitar que el sueño los venza. Al otro lado de la puerta cerrada, algo insiste en entrar en la casa y convierte sus cuentos en una amenaza real.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con Anda de día, que la noche es mía, concentra el miedo en una sola habitación asediada en vez de repartirlo en piezas sueltas. Con Cthulhu 34 comparte el gusto por lo sobrenatural, pero prioriza la culpa familiar sobre el horror cósmico.",
+      "texto": "Anda de día, que la noche es mía reúne historias sobre muerte y más allá en forma de relatos. La Vela encierra esos cuentos dentro de una noche de supervivencia infantil en Bulnes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412386684",
-        "isbn-9791387995454"
+        "isbn-9788412386684"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: empieza con una fórmula gastada («Encaja con lectores»): abre con el dato propio de este libro",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "192b8bec7e0e9901",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

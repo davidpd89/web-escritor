@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los nueve años, este estuche de J.K. Rowling resulta idóneo para lectores infantiles que quieren entrar de golpe en los tres primeros cursos de Hogwarts. La traducción de Alicia Dellepiane Rawson y Adolfo Muñoz García sostiene el arranque de la serie. Sirve para encadenar los tres primeros misterios sin cortes.",
+      "texto": "Desde los 9 años, para quien empieza Harry Potter y quiere seguir tres cursos seguidos en Hogwarts. El estuche reúne la piedra filosofal, la cámara secreta y el prisionero de Azkaban. Harry pasa de descubrir que es mago a enfrentarse a dementores.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "traduccion",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Reúne las tres primeras novelas en un cofre de bolsillo con las cubiertas ilustradas por Jonny Duddle. Conserva la traducción habitual de la serie en un formato pensado para regalo o viaje.",
+      "texto": "Penguin Bolsillo agrupa en estuche de bolsillo las tres primeras novelas, con portada ilustrada por Jonny Duddle. La traducción es de Alicia Dellepiane Rawson y Adolfo Muñoz García. El envío especial se presenta como Correo por Lechuza.",
       "evidencias": [
-        "titulo",
         "edicion",
+        "titulo",
         "traduccion"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 9 años encaja con Harry cumpliendo once años y entrando en Hogwarts en el primer volumen. Al ser tres novelas en bolsillo, la lectura crece curso a curso: ataques y petrificados en el segundo, Sirius Black en el tercero. Conviene avanzar en orden.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal en sus ediciones ilustradas o de cantos pintados permite quedarse solo con el primer curso y con acabados de colección. Este estuche prioriza la continuidad de los tres volúmenes iniciales.",
+      "texto": "Harry Potter y la piedra filosofal con ilustraciones de Xavier Bonet se dirige a lectores más jóvenes con solo el primer volumen. La edición con cantos pintados apuesta por acabados de lujo. Este estuche da continuidad inmediata hasta el prisionero de Azkaban.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,12 +42,9 @@
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: empieza con una fórmula gastada («La tapa blanda»): abre con el dato propio de este libro",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a620a696595bfb03",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

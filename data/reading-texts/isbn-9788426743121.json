@@ -3,15 +3,23 @@
   "familia": "practico",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Programadores que trabajan con Vue o React, PHP y MySQL y quieren que su web entienda lenguaje natural. Eric Sarrion parte de una aplicación sencilla y la transforma capítulo a capítulo en un agente de IA. Al final, el usuario puede pedir buscar, añadir, modificar o recuperar datos sin pasar por menús y formularios.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "contenido_y_uso",
-      "texto": "Buscar un contacto o modificar un dato sin menús ni formularios marca el objetivo práctico. Capítulo a capítulo se añaden interpretación de peticiones, herramientas para operar datos y memoria para mantener la conversación.",
+      "texto": "ChatGPT y Claude sirven de referencia para pedir buscar, crear o borrar datos sin menús ni formularios. El recorrido construye herramientas, memoria de conversación y controles sobre la base de datos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ChatGPT para tu clínica dental aplica la inteligencia artificial a un sector concreto y a la protección de datos. Este manual construye el agente desde una web propia, con PHP y MySQL, para que actúe sobre contactos e información.",
+      "texto": "ChatGPT para tu clínica dental aplica la IA a proteger datos de pacientes, sin programar la arquitectura. Aquí, en cambio, se monta el agente con Vue o React, PHP y MySQL desde una web clásica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -21,10 +29,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "32217aa31ac66761",

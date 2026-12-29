@@ -3,17 +3,27 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "edad_y_formato",
-      "texto": "Gato y Cuesco protagonizan 128 páginas de historias cortas para lectores desde los 8 años. El formato de cómic y los desacuerdos breves permiten leer un episodio suelto sin seguir una trama larga.",
+      "modulo": "para_quien",
+      "texto": "Desde los 8 años, para niños que se ríen con dúos opuestos en cómic. Gato, azul y enfadado, discute con Cuesco, naranja y optimista, en historias cortas.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 8 años, sus 128 páginas se reparten en historias cortas donde Gato y Cuesco nunca se ponen de acuerdo. Cada episodio cierra su propio desacuerdo, así que se puede leer a trozos sin seguir una trama larga. Es el primer volumen de Gato gafe, con traducción de Jaime Valero Martinez.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Equipo Unicuerno, 1. El ataque del kril sitúa la aventura en Playa Estropajo, con surf y fiestas. Gato gafe, 1. Soy yo se queda en discusiones cotidianas entre lógica pesimista y entusiasmo que empeora cada arreglo.",
+      "texto": "Equipo Unicuerno, 1. El ataque del kril sitúa su humor en Playa Estropajo, entre surf, sol y fiestas en el paseo marítimo. Gato gafe, 1. Soy yo se queda en lo cotidiano: Gato razona sobre limones y limonada mientras Cuesco la vacía sobre el teclado. Ambos usan episodios breves, pero aquí manda la discusión entre los dos protagonistas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -23,10 +33,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "965e4ed568ef8556",

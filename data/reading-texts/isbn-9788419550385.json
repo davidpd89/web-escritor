@@ -3,8 +3,16 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Lectoras y lectores adultos de diario íntimo con humor encontrarán a una narradora encerrada casi sesenta días con dos amigos. Registra comidas, gestos, música con N y encuentros sexuales con F. La escritura misma se vuelve parte del conflicto.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 18 años marcan el límite indicado para este diario de encierro. El sexo con F, el cuerpo y el deseo aparecen de forma directa, junto a arcadas ante el desayuno compartido.",
+      "texto": "La edad recomendada es a partir de 18 años, acorde con los encuentros sexuales que la narradora anota con F. También aparecen el cuerpo, el deseo y la lucha política durante el encierro. El tono hilarante convive con arcadas ante un desayuno antes compartido.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,17 +20,17 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Lo real se contrapone a la fabulación mientras ella se pregunta quién es cuando desea. La escritura misma se vuelve tema, con la identidad y la lucha política entrando y saliendo del piso.",
+      "texto": "Un piso cerrado reúne a la narradora con N, que toca el sitar, y con F, a quien antes veía solo los fines de semana. Su diario obsesivo contrapone lo real a la fabulación mientras el mundo conocido se desdibuja. Preguntarse quién es cuando desea sostiene la novela.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuarto de atrás también se pregunta por el misterio de la escritura, entre suspense, memorias y ficción. Cara de susto reflexiona sobre lo que queda a medio decir, sin el encierro de casi sesenta días.",
+      "texto": "El cuarto de atrás también mezcla suspense, memorias y misterio de la escritura en una noche lluviosa. Cara de susto reflexiona sobre lo que queda a medio decir. Aquí el diario nace de un encierro compartido y del sexo con F.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491298922",
@@ -30,10 +38,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c6099f463ce330fc",
