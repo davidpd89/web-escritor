@@ -111,6 +111,9 @@ def _stderr_propio():
     return sys.stderr
 
 
+AVISO_GIB = 10
+
+
 def _medida(inicio: float) -> str:
     """Duración del paso y, en Linux, la memoria máxima de los hijos hasta ahora.
 
@@ -121,7 +124,11 @@ def _medida(inicio: float) -> str:
         import resource
     except ImportError:  # Windows
         return texto
-    return f'{texto}, memoria máxima {resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss / 1024 ** 2:.1f} GiB'
+    gib = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss / 1024 ** 2
+    if gib > AVISO_GIB:  # anotación visible en la PR antes de que una carga deje la máquina sin memoria
+        print(f'::warning title=Construcción justa de memoria::{gib:.1f} GiB (aviso a partir de {AVISO_GIB}; '
+              'la máquina tiene 16)', flush=True)
+    return f'{texto}, memoria máxima {gib:.1f} GiB'
 
 
 def _py(root: Path, script: str, *args: str) -> None:

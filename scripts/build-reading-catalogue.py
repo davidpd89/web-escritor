@@ -23,6 +23,7 @@ import sys
 import types
 import time
 from collections import Counter
+from collections.abc import MutableMapping
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, quote, quote_plus, urlparse
@@ -9822,6 +9823,36 @@ def fuente_enlazada(url_fuente, titulo):
     return f'<a href="{esc(url_fuente)}" target="_blank" rel="{rel}">{esc(titulo)}{NEW_TAB}</a>'
 
 
+class Salidas(MutableMapping):
+    """{ruta: texto} con cada texto comprimido; se descomprime al leerlo.
+
+    29/12: con 44.488 libros las ~86.000 páginas guardadas como texto llevaban el build a 12,8 GiB en una máquina de
+    16 GB, y la carga de 4.242 libros la dejó sin memoria a media construcción (sin registro). El catálogo solo crece:
+    nada que junte todas las páginas puede guardarlas como texto suelto."""
+
+    def __init__(self, inicial=()):
+        self._comprimidos = {}
+        self.update(inicial)
+
+    def __setitem__(self, ruta, texto):
+        self._comprimidos[ruta] = zlib.compress(texto.encode('utf-8'), 1)
+
+    def __getitem__(self, ruta):
+        return zlib.decompress(self._comprimidos[ruta]).decode('utf-8')
+
+    def __delitem__(self, ruta):
+        del self._comprimidos[ruta]
+
+    def __contains__(self, ruta):  # sin esto, `in` descomprimiría la página
+        return ruta in self._comprimidos
+
+    def __iter__(self):
+        return iter(self._comprimidos)
+
+    def __len__(self):
+        return len(self._comprimidos)
+
+
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
     fases = _Fases('render_outputs')
@@ -9833,7 +9864,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
-    outputs = {'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs)}
+    outputs = Salidas({'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs)})
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     fases.marca('hubs y portada')
