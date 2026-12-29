@@ -7992,10 +7992,9 @@ def premios(data, autores=None, root=ROOT):
 
 
 def libro_premiado(obra, libros):
-    """La edición más vendida de la obra premiada entre `libros` (los de su autor), o None si no está."""
-    suyos = [b for b in libros if premios_libros.es_la_obra(obra, b)] if obra else []
-    sueltos = [b for b in suyos if not premios_libros.LOTE.search(b['titulo'])]
-    return best_selling_works(sueltos or suyos, 1)[0] if suyos else None
+    """La edición más vendida de la obra premiada entre `libros` (los de su autor), o None si no está. Un estuche no lo es."""
+    sueltos = [b for b in libros if not premios_libros.LOTE.search(b['titulo']) and premios_libros.es_la_obra(obra, b)] if obra else []
+    return best_selling_works(sueltos, 1)[0] if sueltos else None
 
 
 def premios_autor_html(filas):
@@ -9784,9 +9783,10 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         outputs[p['url'].lstrip('/') + 'index.html'] = render_premio(p, data, template)
     if premiados:
         outputs[premios_libros.BASE.lstrip('/') + 'index.html'] = render_premios_indice(premiados, data, template, root)
-    for stale in (root / premios_libros.BASE.strip('/')).glob('*/index.html'):
-        if stale.relative_to(root).as_posix() not in outputs:
-            outputs[stale.relative_to(root).as_posix()] = pagina_de_paso(premios_libros.BASE if premiados else '/recomendaciones/', 'Premios literarios', 'Ver la lista')
+    for pattern in ('index.html', '*/index.html'):  # también el índice, si ya no queda ninguno con página
+        for stale in (root / premios_libros.BASE.strip('/')).glob(pattern):
+            if stale.relative_to(root).as_posix() not in outputs:
+                outputs[stale.relative_to(root).as_posix()] = pagina_de_paso(premios_libros.BASE if premiados else '/recomendaciones/', 'Premios literarios', 'Ver la lista' if premiados else 'Ver los libros')
     fases.marca(f'oficios del libro y de la pantalla ({sum(map(len, gente.values()))})')
     categories_with_page = category_pages(data, books)
     for c in categories_with_page:

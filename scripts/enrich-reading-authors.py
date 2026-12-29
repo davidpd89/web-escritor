@@ -497,14 +497,17 @@ def item_claim(entity: dict, prop: str) -> str | None:
     return best['mainsnak']['datavalue']['value']['id']
 
 
-def place_labels(qids, limpia=None, maximo: int = 80) -> dict:
+def place_labels(qids, limpia=None, maximo: int = 80, sin_respuesta: set | None = None) -> dict:
     """Nombre en español de cada lugar (o el multilingüe): {QID: nombre}. Los que no lo tienen se quedan fuera.
-    Sirve también para títulos de obras, con su propia `limpia`."""
+    Sirve también para títulos de obras, con su propia `limpia`. En `sin_respuesta` se apuntan los que Wikidata no contestó
+    (un error de la API): no es que no tengan nombre, hay que volver a preguntar."""
     limpia = limpia or nombre_de_lugar
     out, qids = {}, sorted(set(qids))
     for i in range(0, len(qids), 50):
         data = get_json(WD, {'action': 'wbgetentities', 'ids': '|'.join(qids[i:i + 50]), 'props': 'labels',
                              'languages': PLACE_LANGS})
+        if sin_respuesta is not None and 'entities' not in data:
+            sin_respuesta.update(qids[i:i + 50])
         for qid, entity in data.get('entities', {}).items():
             labels = entity.get('labels') or {}
             name = limpia(re.sub(r'\s+', ' ', (labels.get('es') or labels.get('mul') or {}).get('value', '')).strip())
@@ -525,7 +528,8 @@ def fill_places_by_qid(payload: dict, report: dict, *, only=frozenset(), stop=la
     found = entities(sorted({a['wikidata'] for a in targets}))
     picks = {a['slug']: (item_claim(found.get(a['wikidata'], {}), 'P27'), item_claim(found.get(a['wikidata'], {}), 'P19'))
              for a in targets if a['wikidata'] in found}
-    names = place_labels(q for pair in picks.values() for q in pair if q) if picks else {}
+    sin_respuesta = set()
+    names = place_labels((q for pair in picks.values() for q in pair if q), sin_respuesta=sin_respuesta) if picks else {}
     filled = 0
     for author in targets:
         if author['slug'] not in picks:
@@ -540,7 +544,7 @@ def fill_places_by_qid(payload: dict, report: dict, *, only=frozenset(), stop=la
             gained = True
         filled += gained
         entry = report.get(author['slug'])
-        if entry and entry.get('qid') == author['wikidata']:
+        if entry and entry.get('qid') == author['wikidata'] and not sin_respuesta & {country, birthplace}:
             entry['lugar'] = LUGAR
     return filled
 
@@ -584,17 +588,24 @@ def fill_awards_by_qid(payload: dict, report: dict, premios: dict, conf: dict, *
     targets = [a for a in payload['autores'] if a.get('wikidata') and (a['slug'] in only if only else True)
                and (report.get(a['slug']) or {}).get('qid') == a['wikidata'] and toca(a['slug'])]
     targets.sort(key=lambda a: leido(a['slug']).partition(' ')[2])  # el que lleva más tiempo sin leer, primero
-    targets = targets[:PREMIOS_POR_PASADA]
-    if not targets or stop():
-        return cambios
-    buscados = premios_libros.qids(conf)
-    found = entities(sorted({a['wikidata'] for a in targets}))
-    filas = {a['slug']: premios_de(found[a['wikidata']], buscados) for a in targets if a['wikidata'] in found}
-    titulos = place_labels({f['obra'] for fs in filas.values() for f in fs if f['obra']}, str, 160)
-    for author in targets:
+    targets, buscados = targets[:PREMIOS_POR_PASADA], premios_libros.qids(conf)
+    for i in range(0, len(targets), 50):
+        if stop():  # se mira en cada lote: lo leído hasta aquí queda y lo demás va en la próxima pasada
+            break
+        cambios += _leer_premios(targets[i:i + 50], report, premios, buscados, f'{lista} {today.isoformat()}')
+    return cambios
+
+
+def _leer_premios(autores: list, report: dict, premios: dict, buscados: dict, huella: str) -> int:
+    """Un lote de fill_awards_by_qid: hasta 50 autores, una consulta por ellos y las de los títulos de sus obras."""
+    cambios, sin_respuesta = 0, set()
+    found = entities(sorted({a['wikidata'] for a in autores}))
+    filas = {a['slug']: premios_de(found[a['wikidata']], buscados) for a in autores if a['wikidata'] in found}
+    titulos = place_labels({f['obra'] for fs in filas.values() for f in fs if f['obra']}, str, 160, sin_respuesta)
+    for author in autores:
         slug = author['slug']
-        if slug not in filas:
-            continue  # sin respuesta para su QID: se reintenta en la próxima pasada
+        if slug not in filas or any(f['obra'] in sin_respuesta for f in filas[slug]):
+            continue  # Wikidata no contestó por el autor o por una de sus obras: queda lo que había y se reintenta
         nuevo = [{**f, 'obra': titulos.get(f['obra'])} for f in filas[slug]]
         nuevo.sort(key=lambda f: (f['premio'], f['anio'] or '', f['obra'] or ''))
         antes = premios.get(slug)
@@ -603,7 +614,7 @@ def fill_awards_by_qid(payload: dict, report: dict, premios: dict, conf: dict, *
         else:
             premios.pop(slug, None)
         cambios += premios.get(slug) != antes
-        report[slug]['premios'] = f'{lista} {today.isoformat()}'
+        report[slug]['premios'] = huella
     return cambios
 
 

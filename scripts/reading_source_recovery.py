@@ -286,10 +286,16 @@ def recover(root, source, base, latest, skipped=None):
                 now['autores'][i], touched = merged, True
         if touched:
             changed[authors_file] = now
-    for file in ('data/reading-authors-wikidata.json', 'data/reading-premios.json', 'data/reading-author-links.json'):
-        merged = merge3(document(root, base, file, {}), document(root, source, file, None), document(root, latest, file, {}))
+    # `dentro`: la clave que guarda el mapa por autor. Sin entrar en ella, dos lados que tocan a autores distintos chocan
+    # enteros y se pierden los premios del origen, aunque su informe diga que ya están leídos.
+    for file, dentro in (('data/reading-authors-wikidata.json', None), ('data/reading-premios.json', 'autores'),
+                         ('data/reading-author-links.json', None)):
+        antes, mio, suyo = document(root, base, file, {}), document(root, source, file, None), document(root, latest, file, {})
+        if dentro:
+            antes, mio, resto, suyo = antes.get(dentro), (mio or {}).get(dentro), suyo, suyo.get(dentro, {})
+        merged = merge3(antes, mio, suyo)
         if merged is not None:
-            changed[file] = merged
+            changed[file] = {**resto, dentro: merged} if dentro else merged
     market_file = 'assets/reading-market.json'
     market = document(root, latest, market_file, {'schema_version': 1, 'offers': [], 'ratings': []})
     old_market = document(root, source, market_file, {})

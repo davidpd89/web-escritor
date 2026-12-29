@@ -4,6 +4,7 @@ import importlib.util
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -60,6 +61,25 @@ class Palmares(unittest.TestCase):
         datos = {**gana(1, ('Q2', '1974', None, 0)), **gana(2, ('Q2', '1974', None, 0))}
         self.assertEqual(len(pl.palmares(CONF, datos, [autor(1), autor(2)])['nobel']), 2)
 
+    def test_una_fila_repetida_junta_la_obra_y_las_referencias(self):
+        for filas in ((('Q1', '2010', None, 3), ('Q1', '2010', 'A', 0)), (('Q1', '2010', 'A', 0), ('Q1', '2010', None, 3))):
+            [fila] = pl.palmares(CONF, gana(1, *filas), [autor(1)])['planeta']
+            self.assertEqual((fila['obra'], fila['refs']), ('A', 3))
+
+    def test_un_dato_roto_deja_fuera_su_fila_y_nada_mas(self):
+        buena = {'premio': 'Q2', 'anio': '1990', 'obra': None, 'refs': 0}
+        autores = {'bien': {'qid': 'Q1', 'premios': [buena]},
+                   'a-medias': {'qid': 'Q1', 'premios': [buena, {'premio': None}, 'x', {**buena, 'anio': '19'}, {**buena, 'obra': 3}]},
+                   'sin-qid': {'premios': [buena]}, 'vacio': {'qid': 'Q1', 'premios': []}, 'texto': 'x'}
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(pl.leer(tmp), {})
+            path = Path(tmp) / pl.DATOS
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({'autores': autores}), encoding='utf-8')
+            self.assertEqual(pl.leer(tmp), {s: {'qid': 'Q1', 'premios': [buena]} for s in ('bien', 'a-medias')})
+            path.write_text('{"autores": ', encoding='utf-8')
+            self.assertEqual(pl.leer(tmp), {})
+
     def test_excluido_a_mano(self):
         datos = {'colado': {'qid': 'Q9', 'premios': [{'premio': 'Q1', 'anio': '1999', 'obra': None, 'refs': 1}]}}
         self.assertFalse(pl.palmares(CONF, datos, [{'slug': 'colado', 'nombre': 'C', 'wikidata': 'Q9'}]).get('planeta'))
@@ -91,7 +111,11 @@ class ObraPremiada(unittest.TestCase):
           ('Los mares del Sur', 'Carvalho 3. Los mares del sur'),
           ('Las hijas de la criada', 'Las Hijas de la Criada. Premio Planeta 2023'),
           ('James (novela)', 'James (¿Qué nos contamos hoy?)')]
-    NO = [('El psicoanalista', 'El psicoanalista en la mira (El Psicoanalista 3)'),
+    SI += [('Patria', 'Patria. Edición especial con cantos tintados (Colección Especial)'),
+           ('El perfume', 'El perfume: Historia de un asesino'),
+           ('Armas, gérmenes y acero', 'Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años')]
+    NO = [('Binti', 'Binti: Fuego sagrado'), ('Terra Alta', 'Terra Alta: Independencia'), ('Dune', 'Dune. La Casa Harkonnen (Preludio a Dune 2)'),
+          ('El psicoanalista', 'El psicoanalista en la mira (El Psicoanalista 3)'),
           ('G.', 'Encuentros y despedidas: Sobre imágenes y personas'),
           ('Matar un ruiseñor', 'Matar un ruiseñor (la novela gráfica) (Random Cómics)'),
           ('Saga', 'Saga Integral nº 04: 4 (Ciencia ficción)'),
@@ -110,11 +134,12 @@ class ObraPremiada(unittest.TestCase):
         self.assertFalse(pl.es_la_obra('Terra Alta', libro(titulo, saga_amazon={'nombre': 'Terra Alta', 'numero': 2})))
         self.assertTrue(pl.es_la_obra('Terra Alta', libro(titulo, saga_amazon={'nombre': 'Terra Alta', 'numero': 1})))
 
-    def test_el_libro_suelto_antes_que_el_estuche(self):
+    def test_el_libro_suelto_y_nunca_el_estuche(self):
         pack = {'id': 'a', 'titulo': 'Pack El cuento de la criada | Los testamentos', 'autor': 'M'}
         suelto = {'id': 'b', 'titulo': 'Los testamentos', 'autor': 'M'}
         self.assertEqual(build.libro_premiado('Los Testamentos', [pack, suelto])['id'], 'b')
         self.assertIsNone(build.libro_premiado(None, [suelto]))
+        self.assertIsNone(build.libro_premiado('Los Testamentos', [pack]))
 
     def test_la_obra_que_dice_la_cubierta(self):
         def obra(premio, titulos, anio='2024'):
@@ -172,6 +197,24 @@ class Recolector(unittest.TestCase):
         self.pasada(payload, report, premios, {'Q500': {'claims': {'P166': [premio_wd('Q2', 1990)]}}})
         self.assertEqual((premios['autor-1']['qid'], premios['autor-1']['premios'][0]['anio']), ('Q500', '1990'))
 
+    def test_si_fallan_los_titulos_queda_la_obra_que_habia_y_se_reintenta(self):
+        payload, report = {'autores': [autor(1)]}, {'autor-1': {'qid': 'Q101'}}
+        premios = gana(1, ('Q1', '2010', 'La obra', 1))
+        respuesta = {'Q101': {'claims': {'P166': [premio_wd('Q1', 2010, 'Q50', 1)]}}}
+        with patch.object(enrich, 'entities', return_value=respuesta), patch.object(enrich, 'PAUSE', 0), \
+                patch.object(enrich, 'get_json', return_value={'error': {'code': 'internal_api_error'}}):
+            enrich.fill_awards_by_qid(payload, report, premios, CONF, today=HOY)
+        self.assertEqual(premios['autor-1']['premios'][0]['obra'], 'La obra')
+        self.assertNotIn('premios', report['autor-1'])
+
+    def test_al_acabarse_el_tiempo_para_entre_lotes_y_guarda_lo_leido(self):
+        gente = [autor(n) for n in range(120)]
+        report = {a['slug']: {'qid': a['wikidata']} for a in gente}
+        avisos = iter([False, True])
+        with patch.object(enrich, 'entities', side_effect=lambda ids: {q: {} for q in ids}) as pedido:
+            enrich.fill_awards_by_qid({'autores': gente}, report, {}, CONF, today=HOY, stop=lambda: next(avisos))
+        self.assertEqual((pedido.call_count, sum('premios' in r for r in report.values())), (1, 50))
+
     def test_quien_no_responde_se_reintenta(self):
         report = {'autor-1': {'qid': 'Q101'}}
         self.pasada({'autores': [autor(1)]}, report, {}, {})
@@ -196,13 +239,6 @@ class ListaPublicada(unittest.TestCase):
                 self.assertIn(premio['grupo'], grupos)
                 self.assertTrue(premio['que'].strip())
                 self.assertTrue(all(re.fullmatch(r'Q\d+', q) for q in premio['qids']))
-
-    def test_los_datos_solo_tienen_premios_con_forma_buena(self):
-        for slug, entrada in pl.leer(ROOT).items():
-            self.assertRegex(entrada['qid'], r'^Q\d+$', slug)
-            self.assertTrue(entrada['premios'], slug)
-            for fila in entrada['premios']:
-                self.assertEqual(set(fila), {'premio', 'anio', 'obra', 'refs'}, slug)
 
 
 class Paginas(unittest.TestCase):

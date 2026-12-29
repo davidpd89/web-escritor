@@ -31,9 +31,28 @@ def version(conf) -> str:
     return hashlib.sha256(' '.join(sorted(qids(conf))).encode()).hexdigest()[:8]
 
 
+def _fila_buena(fila) -> bool:
+    return (isinstance(fila, dict) and re.fullmatch(r'Q\d+', str(fila.get('premio'))) is not None
+            and (fila.get('anio') is None or re.fullmatch(r'\d{4}', str(fila['anio'])) is not None)
+            and isinstance(fila.get('obra'), (str, type(None))) and isinstance(fila.get('refs', 0), int))
+
+
 def leer(root) -> dict:
+    """{slug: {qid, premios}} sin lo que venga mal formado: un dato roto deja fuera esa fila, no tumba la carga ni la web."""
     path = Path(root) / DATOS
-    return json.loads(path.read_text(encoding='utf-8'))['autores'] if path.is_file() else {}
+    try:
+        autores = json.loads(path.read_text(encoding='utf-8'))['autores'] if path.is_file() else {}
+    except (ValueError, KeyError, TypeError):
+        return {}
+    salida = {}
+    for slug, entrada in (autores.items() if isinstance(autores, dict) else ()):
+        if not isinstance(entrada, dict) or not re.fullmatch(r'Q\d+', str(entrada.get('qid'))) or not isinstance(entrada.get('premios'), list):
+            continue
+        filas = [{'premio': f['premio'], 'anio': f.get('anio'), 'obra': f.get('obra'), 'refs': f.get('refs', 0)}
+                 for f in entrada['premios'] if _fila_buena(f)]
+        if filas:
+            salida[slug] = {'qid': entrada['qid'], 'premios': filas}
+    return salida
 
 
 def _llano(texto) -> str:
@@ -44,6 +63,8 @@ def _llano(texto) -> str:
 LOTE = re.compile(r'\b(?:estuche|pack|contiene|trilog[ií]a completa)\b', re.I)
 ADAPTACION = re.compile(r'novela gr[aá]fica|c[oó]mic\b', re.I)
 _PARENTESIS = re.compile(r'\([^()]*\)|\[[^\][]*\]')
+# Lo que puede seguir a un nombre corto sin ser otro libro: «Patria. Edición especial», «El perfume: Historia de un asesino».
+_DE_LA_EDICION = re.compile(r'\b(?:ed|edicion|ediciones|premio|serie|libro|novela|historia|prologo|tomo|volumen)\b|\d')
 _CORTES = re.compile(r'[:|/]|\.\s| [-–—] ')
 
 
@@ -54,14 +75,19 @@ def _trozos(titulo) -> list:
 
 def es_la_obra(obra, libro) -> bool:
     """¿Es `libro` una edición de `obra`? Un trozo entero del título (o varios seguidos) tiene que ser el nombre de la obra:
-    «El psicoanalista en la mira» no es «El psicoanalista». Ni su novela gráfica, ni el tomo 2 de una saga con ese nombre."""
+    «El psicoanalista en la mira» no es «El psicoanalista». Ni su novela gráfica, ni el tomo 2 de una saga con ese nombre, ni
+    un nombre corto seguido de otro título («Binti: Fuego sagrado»): así se llaman los tomos, y sin saga no se distinguen."""
     buscada = ' '.join(_trozos(obra))
     if not buscada or (ADAPTACION.search(libro['titulo']) and not ADAPTACION.search(obra)):
         return False
     saga = libro.get('saga_amazon') or {}
-    if _llano(saga.get('nombre') or '') == buscada and (saga.get('numero') or 1) != 1:
+    numero = saga.get('numero') if _llano(saga.get('nombre') or '') == buscada else None
+    if numero and numero != 1:
         return False
     trozos = _trozos(libro['titulo'])
+    resto = ' '.join(trozos[1:])
+    if not numero and len(buscada.split()) <= 2 and trozos[:1] == [buscada] and resto and buscada not in resto and not _DE_LA_EDICION.search(resto):
+        return False
     return any(' '.join(trozos[i:j]) == buscada for i in range(len(trozos)) for j in range(i + 1, len(trozos) + 1))
 
 
@@ -95,9 +121,9 @@ def _limpios(filas) -> list:
         if not fila.get('anio'):
             continue
         clave = (fila['premio'], fila['anio'])
-        if clave not in vistos or (fila.get('obra') and not vistos[clave].get('obra')):
-            obra = _PARENTESIS.sub('', fila.get('obra') or '').strip()  # «James (novela)»: la aclaración es de Wikidata
-            vistos[clave] = {**fila, 'obra': obra or None}
+        antes = vistos.get(clave) or {}
+        obra = _PARENTESIS.sub('', fila.get('obra') or '').strip()  # «James (novela)»: la aclaración es de Wikidata
+        vistos[clave] = {**fila, 'obra': antes.get('obra') or obra or None, 'refs': max(antes.get('refs', 0), fila.get('refs', 0))}
     return list(vistos.values())
 
 
