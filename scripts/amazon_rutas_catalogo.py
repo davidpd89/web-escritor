@@ -308,14 +308,17 @@ VAGUE_GENRES = ('universitarios', 'sociedad', 'edad-sin-indicar')
 VAGUE_SUBGENRES = ('desarrollo-y-cuestiones-personales-y-sociales', 'actividades-manualidades-y-juegos')
 
 
-def ordenar(valores):
+def ordenar(valores, principal=''):
     """Rutas de un libro ({grande, tipo, gen…}: listas de slugs) de la principal a la menos: el tipo y el género que más
-    se repiten, con los cajones detrás. Una sola regla para la web y para los canales de Telegram y Discord."""
+    se repiten, con los cajones detrás. Una sola regla para la web y para los canales de Telegram y Discord.
+    `principal` («comic-y-manga», «novela/historica»): la que va delante si coherencia_clasificacion lo ha decidido."""
+    nivel = 1 + principal.count('/')
     count = {}
     for v in valores:
         for key in ((v['grande'][0],), (v['grande'][0], *v['tipo'][:1])):
             count[key] = count.get(key, 0) + 1
-    return sorted(valores, key=lambda v: (v['tipo'][:1] in [[x] for x in VAGUE_GENRES], -count[(v['grande'][0],)],
+    return sorted(valores, key=lambda v: (bool(principal) and '/'.join((v['grande'][0], *v['tipo'][:1])[:nivel]) != principal,
+                                          v['tipo'][:1] in [[x] for x in VAGUE_GENRES], -count[(v['grande'][0],)],
                                           -count[(v['grande'][0], *v['tipo'][:1])], not v['gen'],
                                           v['gen'][:1] in [[x] for x in VAGUE_SUBGENRES]))
 

@@ -177,13 +177,30 @@ def seguir(s, url, base, maxsaltos=6):
     return cadena, r
 
 
-# Fichas a las que solo se llega desde otra ficha: si el recorrido se corta con cola pendiente, no alcanzarlas no
-# las hace huérfanas (24/12: 41 /parecidos/ enlazadas desde su ficha salían como huérfanas con 19.824 en cola).
-PROFUNDA = re.compile(r"/recomendaciones/(?:libros|autores|parecidos|editoriales)/[^/]+/$")
+# Huérfana = ninguna página la enlaza. Con el recorrido cortado (cola pendiente) eso solo se puede afirmar de una URL
+# cuyo árbol (primer tramo de la ruta) no tiene páginas pendientes: cualquiera de ellas podría enlazarla, y los
+# enlaces de plantilla (menú, pie) ya se vieron en las visitadas. Antes era una lista fija de secciones profundas
+# (libros|autores|parecidos|editoriales, 24/12): cada sección nueva del catálogo salía entera como huérfana
+# (29/12, #3429: 563 /en-pantalla/ y 33 /premios/ que enlazan las fichas de libro, con 34.593 en cola).
+def arbol(u):
+    tramos = [t for t in urlsplit(u).path.split("/") if t]
+    return tramos[0] if tramos else ""
 
 
-def ruta_profunda(u):
-    return bool(PROFUNDA.search(urlsplit(u).path))
+def huerfanas_sitemap(sitemap, alcanzadas, enlazadas, pendientes):
+    """(huérfanas, {árbol: n sin evaluar}). Una URL del sitemap no alcanzada ni enlazada es huérfana solo si su árbol
+    no tiene páginas pendientes en la cola; si las tiene, no se puede saber y se cuenta como sin evaluar."""
+    arboles_pendientes = {arbol(u) for u in pendientes}
+    huerfanas, sin_evaluar = [], {}
+    for u in sorted(sitemap):
+        if u in alcanzadas or u in enlazadas:
+            continue
+        a = arbol(u)
+        if a in arboles_pendientes:
+            sin_evaluar[a] = sin_evaluar.get(a, 0) + 1
+        else:
+            huerfanas.append(u)
+    return huerfanas, sin_evaluar
 
 
 def main():
@@ -301,13 +318,12 @@ def main():
                 cur = urljoin(cur, q.rel_next) if q is not None and q.rel_next else None
                 n += 1
     # 4) huérfanas del sitemap
+    huerfanas_sin_evaluar = {}
     try:
         sm = cargar_sitemap(s, base)
         alcanzadas = set(estado) | {c[-1] for c, _ in estado.values()}
-        sin_visitar = len(vistos) - len(estado)
-        for u in sorted(sm):
-            if u not in alcanzadas and u not in enlaces_a and (sin_visitar == 0 or not ruta_profunda(u)):
-                hallazgos.append({"clase": "huerfana_sitemap", "url": u})
+        huerfanas, huerfanas_sin_evaluar = huerfanas_sitemap(sm, alcanzadas, enlaces_a, set(vistos) - set(estado))
+        hallazgos.extend({"clase": "huerfana_sitemap", "url": u} for u in huerfanas)
     except Exception as e:  # noqa
         hallazgos.append({"clase": "error_sitemap", "detalle": str(e)})
 
@@ -316,9 +332,11 @@ def main():
         resumen[h["clase"]] = resumen.get(h["clase"], 0) + 1
     QA_ARTIFACTS.mkdir(exist_ok=True)
     (QA_ARTIFACTS / Path(a.out).name).write_text(json.dumps(
-        {"base": base, "visitadas": len(estado), "pendientes_cola": len(cola), "resumen": resumen, "hallazgos": hallazgos},
+        {"base": base, "visitadas": len(estado), "pendientes_cola": len(cola), "resumen": resumen,
+         "huerfanas_sin_evaluar": huerfanas_sin_evaluar, "hallazgos": hallazgos},
         ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps({"visitadas": len(estado), "cola": len(cola), "resumen": resumen}, ensure_ascii=False))
+    print(json.dumps({"visitadas": len(estado), "cola": len(cola), "resumen": resumen,
+                      "huerfanas_sin_evaluar": huerfanas_sin_evaluar}, ensure_ascii=False))
     return 1 if hallazgos else 0
 
 

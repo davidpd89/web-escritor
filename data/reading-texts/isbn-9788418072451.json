@@ -1,25 +1,27 @@
 {
   "id": "isbn-9788418072451",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para técnicos que revisan equipos conducidos de tipo B y C por encima de 24,4 kW o vitrocerámicas a gas de fuegos cubiertos. Sus 284 páginas proponen ejercicios centrados en la regulación vigente. El enfoque encaja con quien necesita medir soltura ante inspecciones.",
+      "texto": "El cuaderno de tests sobre los reglamentos y las ITCs está dirigido a los técnicos de mantenimiento industrial que trabajan con aparatos de gas. Javier Gejo García concentra sus 284 páginas en una edición de tapa blanda.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los reglamentos y las normas UNE de los aparatos a gas y las vitrocerámicas de fuego cubierto se abordan mediante baterías de tests. El contenido se centra en las inspecciones y en el cumplimiento de su marco vigente.",
+      "modulo": "contenido_y_uso",
+      "texto": "La obra recoge las preguntas y los ejercicios orientados a comprobar el dominio de las normas UNE y los requisitos de inspección. Sirve como un apoyo de repaso técnico para las instalaciones de tipo B y C.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El volumen comparte el formato de tests con La normativa en el mantenimiento industrial: Instalaciones de gas. Volumen II, aunque acota su repaso a los aparatos y a las potencias indicadas. Frente a La Normativa en el Mantenimiento Industrial: Sector Aeroespacial, el texto cambia de rama industrial.",
+      "texto": "La normativa en el mantenimiento industrial: Instalaciones de gas. Volumen I amplía el temario hacia el conjunto de la instalación, mientras este tomo acota los tests a aparatos. El Volumen II prolonga el mismo bloque regulatorio.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "98cc3aa36c18363a",
+  "fuente_hash": "06965b7fd6b6617c",
   "origen": "gemini-web"
 }

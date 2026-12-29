@@ -1,39 +1,40 @@
 {
   "id": "isbn-9788428339704",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El alumnado de 1.º de Bachillerato encontrará una introducción al lenguaje audiovisual orientada a desarrollar su criterio. José María Castillo Pomeda incorpora los cambios tecnológicos de los medios y las nuevas formas de narrar, pero sitúa la comprensión de los mensajes por encima del manejo de herramientas.",
+      "texto": "Primer tramo de Cultura audiovisual, pensado para el alumnado de 1.º de Bachillerato que necesita leer imágenes con criterio. José María Castillo Pomeda reúne 268 páginas en Ediciones Paraninfo.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La transformación de los medios de comunicación sirve para explicar cómo cambian las formas de producir y transmitir contenidos. El manual incorpora los nuevos formatos televisivos y las narrativas transmedia a una enseñanza centrada en interpretar críticamente lo que muestran las pantallas.",
+      "modulo": "encaje_documentado",
+      "texto": "El temario adapta la asignatura al desdoble vigente e incorpora formatos televisivos recientes y relatos transmedia. Su premisa prioriza la alfabetización crítica del espectador sobre el recetario técnico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cultura audiovisual II continúa el recorrido educativo por los medios y sus lenguajes, con especial atención a los códigos del cine, la televisión y la fotografía. Cultura audiovisual I establece la base de ese aprendizaje e introduce las transformaciones tecnológicas que afectan a la comunicación actual.",
+      "texto": "Cultura audiovisual II continúa el programa en el curso siguiente con los códigos de cine, televisión y fotografía, mientras este volumen sienta la base inicial. Hacer y deshacer. Con a de animación 21 estrecha el foco hacia el lenguaje animado.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788428339711"
+        "isbn-9788419755704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "be9fd0d4898de4fc",
-  "origen": "copilot-web"
+  "fuente_hash": "d4cdd264ce79f0f7",
+  "origen": "gemini-web"
 }

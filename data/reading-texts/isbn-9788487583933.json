@@ -1,42 +1,39 @@
 {
   "id": "isbn-9788487583933",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición vinculada a un montaje escénico de 96 páginas, pensada para lectores y espectadores que buscan el texto ligado a la representación del teatro Pavón. El Instituto Nacional de las Artes Escénicas y de la Música lo publica en tapa dura y tapa blanda.",
+      "texto": "Los lectores de teatro clásico y quienes investiguen sus representaciones contemporáneas encontrarán el texto de Amar después de la muerte en una edición vinculada a su puesta en escena. Fue publicada con motivo de una función de la Compañía Nacional de Teatro Clásico en el teatro Pavón, circunstancia que define su interés documental.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El volumen recoge la pieza de Pedro Calderón de la Barca como material de función más que como tratado filológico extenso. Su enfoque privilegia la disponibilidad directa del texto dramático.",
+      "modulo": "encaje_documentado",
+      "texto": "La documentación identifica la obra como un texto teatral de Calderón publicado para acompañar una representación. No describe su premisa ni el conflicto dramático, por lo que no permite caracterizar con seguridad su argumento. Su encaje documentado es el de una edición de teatro clásico relacionada con la actividad escénica.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a En la vida todo es verdad y todo mentira, ofrece el texto de función en vez de un cuaderno didáctico de sala. Con La devoción de la cruz comparte el horizonte dramático del autor, pero cambia el aparato crítico por la memoria de montaje.",
+      "texto": "La fiera, el rayo y la piedra ofrece otra vía de acercamiento al teatro de Calderón mediante una edición preparada por Aurora Egido. Amar después de la muerte se vincula directamente con la representación realizada por la Compañía Nacional de Teatro Clásico en el teatro Pavón. Su interés reside en acompañar la experiencia escénica con el texto de la obra.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788487075841",
-        "isbn-9788484898078"
+        "isbn-9788437608129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5c620ade1d9f2832",
-  "origen": "gemini-web"
+  "fuente_hash": "d5af8a14827feec6",
+  "origen": "copilot-web"
 }

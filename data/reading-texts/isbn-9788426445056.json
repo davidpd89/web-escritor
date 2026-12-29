@@ -1,47 +1,42 @@
 {
   "id": "isbn-9788426445056",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El quinto volumen de Mafalda está pensado para continuar una colección de humor gráfico con personajes recurrentes. Mafalda 5 forma parte de la serie numerada del 0 al 10. Sus tiras mantienen las preguntas incómodas de la protagonista sobre la sociedad y las respuestas que surgen de su relación con los amigos.",
+      "texto": "Quien lee a Mafalda entre los 7 y los 18 años se detiene en su volumen 5, en mitad de su serie. Su invitación a pensar, huir del prejuicio, amar y soñar con un mundo mejor sigue con sus amigos.",
       "evidencias": [
-        "saga_amazon",
+        "edad_recomendada",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Mafalda 5 tiene una recomendación de lectura de 7 a 18 años. Su contenido gira alrededor de las relaciones personales, los prejuicios y las contradicciones de la sociedad. El posible reto para los niños más pequeños está en comprender la ironía de Quino y las referencias al comportamiento adulto, más que en la complejidad de las escenas.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 96 páginas en tapa blanda o en Kindle sirven de los 7 a los 18 años por sus tiras breves. Su lugar quinto entre los volúmenes de 0 a 10 lo deja en el centro de su colección.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La mirada inconformista de Mafalda organiza una sucesión de situaciones humorísticas sobre la convivencia y las ideas aceptadas sin discusión. Felipe, Susanita, Manolito, Miguelito y Libertad intervienen como interlocutores de sus preguntas. Las tiras combinan escenas cotidianas con reflexiones sobre la justicia y las relaciones humanas.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Mafalda 1 y Mafalda 2 ofrecen el mismo tipo de humor gráfico que Mafalda 5, con personajes compartidos y preguntas sobre las costumbres sociales. La diferencia es el lugar que ocupan en la colección: las dos primeras entregas permiten seguir una secuencia anterior de tiras, mientras Mafalda 5 pertenece a una fase posterior.",
+      "texto": "El volumen Mafalda 2 abre su lectura temprana con Felipe, Susanita y Manolito. El tomo Mafalda 8 la lleva hacia su tramo final, mientras que este quinto conserva su dilema de los buenos y los malos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426445018",
-        "isbn-9788426445025"
+        "isbn-9788426445025",
+        "isbn-9788426445087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7397a7509b2aedde",
-  "origen": "copilot-web"
+  "fuente_hash": "6adba55f4deda7d7",
+  "origen": "meta-web"
 }

@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a aficionados al teatro clásico español: recupera una pieza de Agustín Moreto en reimpresión de archivo. El fragmento conservado sirve más para consulta filológica que para lectura seguida.",
+      "texto": "Quien estudia el teatro clásico tiene la comedia famosa de Agustín Moreto y Cabaña en reimpresión de Forgotten Books. Sus 24 páginas recogen un extracto de la obra rara y clásica, no una edición anotada moderna.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El catálogo de Forgotten Books ofrece esta comedia en 24 páginas con un extracto de lectura accidentada. Su atractivo depende del interés documental por el repertorio dramático antiguo.",
+      "texto": "El extracto conserva la grafía antigua de sus versos, con nombres como Cebnlio y Nicanor en el fragmento reproducido. La editorial se presenta como recuperadora de cientos de miles de libros raros y clásicos.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el sello de archivo con Entre Bobos Anda el Juego, aunque aquí el fragmento conservado muestra deterioro tipográfico. Con Famosa comedia de santa Teodora coincide en el teatro antiguo, pero este ejemplar queda reducido a un breve extracto.",
+      "texto": "El desdén con el desdén, también de Agustín Moreto y Cabaña, es comedia de enredo del Siglo de Oro con su trama completa. El lindo don Diego se publicó en 1662 y se reimprimió en 1676, con fecha precisa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780428926595",
-        "isbn-9788498974164"
+        "isbn-9791370843656",
+        "isbn-9788411262927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "99fdd89f8feac22c",
-  "origen": "gemini-web"
+  "fuente_hash": "7f1db5215ee60b80",
+  "origen": "meta-web"
 }

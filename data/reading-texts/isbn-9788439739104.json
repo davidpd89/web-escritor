@@ -1,39 +1,38 @@
 {
   "id": "isbn-9788439739104",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La radicalización de un hijo interesa aquí a lectores de narrativa familiar con conflictos políticos y morales. La historia está contada desde la perspectiva de un padre viudo que intenta comprender el distanciamiento de su hijo mayor y su acercamiento a grupos de extrema derecha.",
+      "texto": "Quien lee novelas breves sobre la extrema derecha tiene las 128 páginas de Laurent Petitmangin narradas por un padre viudo. Sus dos hijos comparten con él el fútbol, los recuerdos de su madre y el orgullo humilde de clase trabajadora.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El hijo mayor habla cada vez menos, se aleja de su padre y se codea con jóvenes de extrema derecha. El padre, sin herramientas para expresar cómo se siente, no sabe evitar que su chico se llene de odio.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El fútbol, los recuerdos de la madre fallecida y la identidad de clase trabajadora forman parte de los vínculos familiares amenazados. Laurent Petitmangin examina los límites del perdón paterno y las dificultades para expresar el afecto cuando las diferencias ideológicas transforman la convivencia.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Baterías, bombas y fronteras comparte con Lo que falta de noche la preocupación por la extrema derecha contemporánea. Sam Moore y Alex Roberts estudian su relación con la crisis climática, mientras Laurent Petitmangin examina las consecuencias íntimas de la radicalización dentro de una familia.",
+      "texto": "Nuestra parte de noche, de Mariana Enriquez, cruza la herencia, la paternidad, el horror y lo político en una escala mayor. El bosque, de Nell Leyshon, protege al pequeño Paweł en una Varsovia ocupada por el ejército alemán.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412710793"
+        "isbn-9788433998859",
+        "isbn-9788417517281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "09037332acb6c1c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa5f385c36d11ce7",
+  "origen": "meta-web"
 }

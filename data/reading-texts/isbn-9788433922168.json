@@ -1,28 +1,31 @@
 {
   "id": "isbn-9788433922168",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien lee fábulas oscuras sobre la infancia llegará a San Cristóbal, población tropical entre selva y río. Treinta y dos niños violentos de origen desconocido trastocan la ciudad durante año y medio.",
+      "texto": "Fábula de 192 páginas en forma de crónica retrospectiva para lectores atraídos por la ambigüedad moral y el desconcierto. Andrés Barba reúne en Editorial Anagrama testimonios y sospechas veinte años después.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Veinte años después, un protagonista redacta una crónica de hechos, pruebas y rumores sobre orden, violencia y civilización. Andrés Barba pregunta qué obliga a redefinir la idea de infancia.",
+      "modulo": "encaje_documentado",
+      "texto": "Treinta y dos menores de origen incierto irrumpen en San Cristóbal y alteran su convivencia durante año y medio. El conflicto obliga a repensar la autoridad y el límite entre infancia y barbarie.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Podría comer piedras se centra en Edward H. Gibson, un hombre que no sentía dolor físico, en historia individual y cruda. Aquí el enigma es colectivo: los niños que toman San Cristóbal hasta su muerte.",
+      "texto": "Dialoga con Podría comer piedras en la exploración radical de lo extraño en el cuerpo o la conducta, pero aquí el foco es colectivo y selvático. Su extensión contenida favorece una relectura atenta a las lagunas del narrador.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788433949271"
@@ -32,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cf6c532df62e0e55",
-  "origen": "meta-web"
+  "fuente_hash": "393251a51e2ec7af",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contando con los Amigos Sprout une números y amigos en Sprout Friends, Book 2, de Rebecca Wilson Schwengber. Sus 32 páginas infantiles en castellano permiten practicar el conteo dentro de la serie Sprout Friends.",
+      "texto": "Para niños de 3 a 7 años que aprenden los números, las formas y los colores en español. Rebecca Wilson Schwengber propone contar triángulos negros, círculos morados y octógonos rojos con los amigos Sprout.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 3 a 7 años y sus 32 páginas encajan con preguntas breves sobre cuántas figuras hay en cada página. Es el segundo volumen del programa educativo de Language Sprout, pensado para identificar antes que para leer solo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Tenemos Mascotas!: Sprout Friends, Book 3 sigue a este Book 2 y cambia el conteo por mascotas. La Sopa de Rebe: Sprout Friends, Book 4 mantiene a los Amigos Sprout con una sopa como centro.",
+      "texto": "¡Tenemos Mascotas! cambia las figuras por gatos, peces, conejos, tortugas y un dinosaurio morado. ¡Fruta! presenta a Marisol, una dinosauria hambrienta, mientras este volumen se queda en contar formas de distintos colores.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781633545120",
         "isbn-9781633545113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "665261a4f7b386f5",
+  "encargo": 2,
+  "fuente_hash": "dd96bfec6b6e0764",
   "origen": "meta-web"
 }

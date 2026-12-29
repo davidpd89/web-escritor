@@ -1,42 +1,35 @@
 {
   "id": "isbn-9788439722311",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes prefieren conservar en biblioteca un clásico con encuadernación firme hallan aquí la novela de Carlo Collodi. El recorrido de la marioneta mezcla fantasía, humor negro y sátira.",
+      "texto": "El Pinocho original de Carlo Collodi interesa a lectores de cuentos clásicos que admiten elementos crueles y satíricos. Las peripecias de la marioneta combinan la magia con la picaresca y el teatro callejero, mientras la historia examina la infancia perdida desde una perspectiva poco sentimental. La introducción de Jack Zipes aporta contexto literario.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Articula pruebas sucesivas y engaños en un relato que anticipa giros surrealistas y realismo mágico. Su lectura funciona tanto como aventura ágil como como alegoría amarga.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Random House edita en tapa dura este volumen de 176 páginas con traducción de Miquel Izquierdo y prólogo de Jack Zipes. Destaca por su presencia de estantería frente a tiradas escolares o de quiosco.",
+      "texto": "Las aventuras de Pinocho incorpora una introducción de Jack Zipes, especialista en narrativa fantástica popular. La traducción al castellano corresponde a Miquel Izquierdo. Esta presentación de Random House permite leer el relato de Collodi acompañado de una contextualización crítica sobre su tradición literaria.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Las aventuras de Pinocho: 9, aquí la edición se apoya en un formato de tapa dura con presentación crítica de Jack Zipes. Con Pinocho comparte la historia de origen, pero cambia el tono de álbum ilustrado por una edición de fondo.",
+      "texto": "Las aventuras de Pinocho, de Mi Primera Biblioteca, adapta la historia mediante textos e ilustraciones destinados a niños pequeños e incorpora actividades. Pinocho, de MinaLima, destaca su presentación ilustrada. Esta versión de Random House conserva el relato literario y añade el estudio introductorio de Jack Zipes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788498416220",
         "isbn-9788413618821",
+        "isbn-9788498416220",
         "isbn-9798874345143"
       ]
     }
@@ -44,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b6622dc5191aa43c",
-  "origen": "gemini-web"
+  "fuente_hash": "3ce68618ca05dff7",
+  "origen": "copilot-web"
 }

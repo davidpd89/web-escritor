@@ -4,16 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, resulta acertado para lectores que prefieren un justiciero infernal frente al superhéroe luminoso. Reúne los orígenes de Al Simmons en Spawn Integral, con guion de Todd McFarlane, Alan Moore y Frank Miller.",
+      "texto": "Abre Spawn Integral a lectores juveniles desde 14 años que buscan superhéroes oscuros. El volumen arranca con Al Simmons resucitado en Nueva York y reúne 344 páginas con guion y dibujo de Todd McFarlane, además de aportaciones de Alan Moore, Frank Miller y Greg Capullo.",
       "evidencias": [
-        "edad_recomendada",
         "saga_amazon",
+        "edad_recomendada",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años, el tono gótico, el asesinato por traición y los pactos con fuerzas malignas marcan un clima áspero. Las viñetas de Todd McFarlane y Greg Capullo privilegian el dramatismo urbano.",
+      "texto": "Marcado desde los 14 años, el relato gira en torno a un asesinato cometido por compañeros y a un regreso desde el infierno. La violencia de los bajos fondos y las fuerzas siniestras cargan el ambiente.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,16 +23,14 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina investigación del pasado oculto y combate sobrenatural en un tomo recopilatorio de 344 páginas en tapa dura. El conflicto gira en torno al coste de sus poderes mientras ampara a quienes viven en la calle.",
+      "texto": "Un exagente convertido en protector de marginados mezcla investigación personal con pactos sombríos. El conflicto nace de medir un poder recién adquirido frente a la vida que quedó atrás.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Spawn: Venganza comparte el universo urbano y el ajuste de cuentas de Al Simmons, aunque este integral ordena el arranque fundacional. Spawn Enemigo del estado plantea un episodio cerrado de mayor autonomía.",
+      "texto": "A diferencia de Spawn: Venganza, centrado en un episodio concreto de Al Simmons, este tomo sienta las bases de su mito. Con Spawn Enemigo del estado comparte tono urbano, pero aquí pesa más el origen del antihéroe.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "068be42f48261d99",
+  "fuente_hash": "eb9f8fadb33f6010",
   "origen": "gemini-web"
 }

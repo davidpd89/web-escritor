@@ -292,6 +292,9 @@ def forbidden_reason(rel_path: str) -> str | None:
         return "internal editorial contract"
     if rel_path == "press-kit/package-manifest.json":
         return "internal press-kit build manifest"
+    # 29/12: solo lo usan las comprobaciones del build; pesaba 20,4 MB de los 25 MiB que admite Workers por fichero.
+    if rel_path == "pagefind/eligible-manifest.json":
+        return "internal search index manifest"
     return None
 
 

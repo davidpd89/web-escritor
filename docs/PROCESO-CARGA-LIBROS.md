@@ -105,6 +105,8 @@ Entran los libros del listado que no están en la web, en el orden de arriba.
 
 **Categoría de Amazon → género de la web** (`to_record` en `scripts/catalogo_amazon.py`): se prueba de lo más concreto a lo más general y ningún libro con categoría de Amazon se queda sin género. Amazon repite muchas categorías con otro nombre («Libros de humor para niños» junto a «Infantil > Humor»): cuentan una sola vez. El manga shōnen, shōjo, seinen y josei no es infantil aunque Amazon lo ponga también ahí. Solo va a revisión lo que está únicamente en «Libros de texto». Medido el 26/12 con 3.000 fichas: de 147 sin género a 3.
 
+**Coherencia de la categoría** (`scripts/coherencia_clasificacion.py`, ADR 0013): al construir la web, la categoría de Amazon se contrasta con lo que ya se sabe del libro (veredicto, colección escrita en el título y segunda opinión, en ese orden). Si es incompatible, se corrige en todas las salidas a la vez; el dato de Amazon no se toca. No bloquea la carga: lo dudoso se publica y pasa al principio de la cola diaria de veredictos. Para ver qué se corrigió en un libro: `python scripts/coherencia_clasificacion.py --libro ID`.
+
 **Lo que la carga rechaza** vuelve a `pendientes.json` con su motivo («rechazado al aplicar: sin portada») y se reintenta solo.
 
 No se guarda: patrocinados, historial de navegación, entrega y garantías.

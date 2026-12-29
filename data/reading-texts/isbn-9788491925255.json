@@ -1,27 +1,25 @@
 {
   "id": "isbn-9788491925255",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sienta bien a aficionados a la comedia palatina que prefieren cortes y suplantaciones antes que el callejero madrileño. Pedro Calderón de la Barca arma aquí un cruce entre el príncipe Federico y el villano Benito.",
+      "texto": "A estudiantes e investigadores del teatro de Calderón les ofrece una comedia temprana acompañada de estudio textual y anotaciones. La intriga de identidades intercambiadas, rivalidades cortesanas y obstáculos amorosos permite examinar los mecanismos cómicos de una obra compuesta antes de 1627.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La comedia palatina desarrolla un conflicto amoroso mediante el intercambio de identidades entre un príncipe y un villano. Los celos, las enemistades y los secretos sostienen los equívocos que permiten superar las barreras al matrimonio. El volumen añade una lectura crítica de su estructura y de su recepción europea durante el siglo XVII.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra trabaja los celos, los secretos y las alianzas entre Nápoles y Belflor para que Federico y Margarita sorteen sus impedimentos. Fausta Antonucci acompaña la pieza con una introducción, su estudio textual y la edición crítica anotada.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "otros_papeles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La banda y la flor, ofrece una comedia palatina de etapa más temprana y con un intercambio de papeles muy marcado. Con Las manos blancas no ofenden comparte el juego de disfraces, pero altera el registro cortesano.",
+      "texto": "Las manos blancas no ofenden comparte el juego teatral con disfraces y enredos amorosos, mientras El alcaide de sí mismo sitúa el intercambio de identidades en el centro del conflicto. La banda y la flor también pertenece a la comedia palatina cómica, pero su documentación la sitúa en una etapa posterior de la producción calderoniana.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c3a6b9802d60f1c6",
-  "origen": "gemini-web"
+  "fuente_hash": "558a9e6bdbef2933",
+  "origen": "copilot-web"
 }

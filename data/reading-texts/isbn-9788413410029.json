@@ -1,47 +1,41 @@
 {
   "id": "isbn-9788413410029",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, seguidores de Dragon Ball Super leen aquí el anime cómic de la película con Broly. Tras el Torneo del Poder, Goku y Vegeta se enfrentan a Freezer y a un supersaiyano desconocido.",
+      "texto": "Los lectores desde los 9 años de Dragon Ball tienen el anime cómic de la película Dragon Ball Super Broly. Tras el Torneo del Poder, Goku y Vegeta se enfrentan a Freezer y a Broly, supersaiyano desconocido.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "360 páginas en tapa blanda adaptan la película como manga shonen para los 9 a 12 años. Goku, Vegeta y Broly, nacidos en la misma época, han seguido caminos diferentes hasta encontrarse.",
+      "evidencias": [
+        "numero_paginas",
         "edad_recomendada",
         "sinopsis_editorial",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 9 años, el contenido delicado es el combate entre Goku, Vegeta, Freezer y Broly tras un torneo de supervivencia. La habilidad latente de Broly eleva la amenaza para lectores sensibles a peleas intensas.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Goku, Vegeta y Broly nacieron en la misma época, pero siguieron caminos diferentes hasta este encuentro. Esa comparación de orígenes sostiene la pelea y explica por qué Broly no es un rival más.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Broly cuenta la misma película en novela, con Goku y Vegeta entrenando tras el Torneo del Poder. Este anime cómic la traslada a viñetas en 360 páginas, para seguirla imagen a imagen.",
+      "texto": "Dragon Ball Super nº 14, de Akira Toriyama y Toyotarô, continúa la serie en manga dibujado, no en anime cómic. Dragon Ball SD nº 08, con Naho Ohishi, da una versión divertida del mítico manga.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491739784"
+        "isbn-9788491746423",
+        "isbn-9788411401579"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "38729fbc0f462e3e",
+  "fuente_hash": "618abdd59c38b2bb",
   "origen": "meta-web"
 }

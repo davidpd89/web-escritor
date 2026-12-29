@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quinta entrega de The Crazy Haacks, apta para quienes buscan parodias de cuentos clásicos con guiños digitales. Colarse en el universo de Blancanieves altera el guion cuando aparece una madrastra con actitud de creadora de vídeos.",
+      "texto": "A partir de 7 años, seguidores de The Crazy Haacks entran en el quinto volumen de la serie. Esta vez los hermanos caen dentro del cuento de Blancanieves e intentan cambiar su historia.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "A partir de 7 años, las 192 páginas en tapa dura se leen en tandas cortas con ritmo de sketch. Cuenta asimismo con formato Kindle.",
+      "texto": "192 páginas en tapa dura sostienen una aventura completa para lectores de 7 años en adelante. El riesgo viene de la madrastra, que podría ser una youtuber malvada dentro del cuento.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a The Crazy Haacks y la cámara imposible, aquí el juego abandona el arranque de la serie para meterse en una relectura de cuento. Con The Crazy Haacks y la puerta del futuro comparte la comedia coral, pero prescinde del salto temporal.",
+      "texto": "The Crazy Haacks y la cámara imposible abre la serie con la primera aventura de los hermanos, útil para empezar por orden. The Crazy Haacks y el compás del universo es el noveno volumen, posterior a este espejo mágico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788490439425",
-        "isbn-9788417922771"
+        "isbn-9788418318504",
+        "isbn-9788490439425"
       ]
     }
   ],
@@ -37,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "7f9aa05230335c79",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

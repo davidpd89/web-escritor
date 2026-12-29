@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manga de Las penas del joven Werther interesa a lectores que desean acercarse visualmente al Romanticismo. La pasión de Werther por Carlota permite explorar el sufrimiento amoroso y el vacío existencial. Las viñetas presentan un conflicto emocional que cuestiona el predominio de la razón y muestra la incertidumbre del protagonista.",
+      "texto": "Sirve a lectores de cómic que buscan el desgarro de Werther y su amor por Carlota en formato de manga. Funciona como entrada visual a un clásico del Sturm und Drang centrado en el vacío existencial.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El amor desmedido de Werther por Carlota articula una reflexión sobre los sentimientos que desbordan el pensamiento racional. La historia pertenece a la sensibilidad del Sturm und Drang, antecedente del Romanticismo. El formato manga presenta mediante imágenes una experiencia marcada por el desamor y la incertidumbre existencial.",
+      "texto": "Traslada al cómic el choque entre impulso sentimental y razón propio del Sturm und Drang, con el vacío existencial como telón de fondo. El conflicto no reside en la intriga externa sino en la desproporción del deseo.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -21,20 +20,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las penas del joven Werther desarrolla el mismo conflicto en su forma de novela clásica, con mayor peso de la introspección psicológica. Fausto también cuestiona los límites de la razón humana, pero utiliza un pacto diabólico y una estructura teatral. Penas del joven Werther, Las presenta la tragedia sentimental mediante viñetas.",
+      "texto": "Se emparenta con Las penas del joven Werther por el mismo nudo afectivo, pero cambia el vehículo hacia la viñeta y el epílogo de Maite Madinabeita. Frente a Los años de aprendizaje de Wilhelm Meister, prioriza el arrebato trágico sobre el itinerario formativo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "otros_papeles",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467069075"
+        "isbn-9788467069075",
+        "isbn-9788437618654"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "88f84c879fc2886e",
-  "origen": "copilot-web"
+  "fuente_hash": "0a4a825a7b16079b",
+  "origen": "gemini-web"
 }

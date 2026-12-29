@@ -1,45 +1,50 @@
 {
   "id": "isbn-9788468478258",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volumen 21 de la serie para jóvenes aficionados al misterio policial que siguen los enigmas de Gosho Aoyama. Reúne amenazas contra el señor Fujieda, un crimen en un pase privado y el acecho de Vermouth.",
+      "texto": "A partir de los 9 años, encaja con quien sigue el manga de Gosho Aoyama. En este volumen, las madres de Ran y Shinichi investigan amenazas mientras Conan y Haibara afrontan la vigilancia de los Hombres de Negro y la aparición de Vermouth.",
       "evidencias": [
-        "autores",
         "edad_recomendada",
-        "saga_amazon",
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con 384 páginas y 468 gramos en rústica, este tomo ofrece un bloque largo para lectores desde 9 años. Su mancha compacta admite seguir pistas entre cámaras de vigilancia y persecuciones sin perder el hilo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Con 384 páginas y recomendación desde los 9 años, el volumen acumula asesinatos vistos por cámara, un crimen tras un pase de Yaiba el Enmascarado y persecuciones. La amenaza directa de Vermouth y el malestar de Haibara elevan la tensión en el tramo final.",
       "evidencias": [
         "edad_recomendada",
-        "formatos_disponibles",
-        "medidas_y_peso",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina casos cerrados con la amenaza de fondo de la organización criminal. Entre el encargo del señor Fujieda y el asesinato del positivador, la trama alterna deducción cotidiana con el riesgo de que descubran las tapaderas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hace pareja directa con Detective Conan nº 22 en continuidad de reparto y tensión frente a los Hombres de Negro. Este número 21 adelanta el choque entre Yukiko, Conan y Haibara tras el asesinato en casa de un técnico de cine.",
+      "texto": "A diferencia de Detective Conan nº 03: 3, centrado en la presentación del minidetective, este tomo aprieta el cerco sobre su identidad junto a Haibara. Mantiene el pulso de Detective Conan nº 07: 7, pero desplaza el duelo intelectual hacia la presión de Vermouth.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491531142",
-        "isbn-9791388103247"
+        "isbn-9788468477015",
+        "isbn-9788468477053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "772c14554b03456d",
+  "fuente_hash": "c56d0234a200827e",
   "origen": "gemini-web"
 }

@@ -3,15 +3,23 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Interesa a los lectores de la fantasía oscura que siguen La corona del oráculo en su segunda parte. En El Cabracho, Leo Vicar espera el cumplimiento de su condena por las blasfemias contra los trece mandamientos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Theron Leal, inquisidor y rematador real, investiga secretos incómodos de su propia fe. Cristina sobrevivió con medio cuerpo quemado y Eloisa murió al día siguiente. Un hábito puede convertirse en mortaja, descubre Afonso.",
+      "texto": "Afonso Viniste, escriba de la corte de Torreones, transcribe el relato de Leo Vicar contra los trece mandamientos. Theron Leal, inquisidor-procurador, investiga entretanto los secretos incómodos de su propia fe.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conan: Las Crónicas Nemedias II trae al cimerio espada en mano como ladrón y asesino. La caída del sol sacude Nueva Aurora con atentados que alertan a su corona. Hábito y mortaja encierra a Leo Vicar entre ejecuciones e inquisición.",
+      "texto": "Conan: Las Crónicas Nemedias II presenta a Conan el cimerio, espada en mano, como ladrón y saqueador. La caída del sol abre con atentados en Nueva Aurora, frente a las ejecuciones y la inquisición de Leo Vicar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -21,10 +29,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "db92c57913230b60",

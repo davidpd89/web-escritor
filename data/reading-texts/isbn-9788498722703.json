@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de ficción histórica extensa tienen en este volumen de bolsillo una edición de 576 páginas firmada por Thomas Keneally. El texto de cubierta se limita a advertir variaciones de presentación en el ejemplar recibido.",
+      "texto": "Busca a la lectora o al lector de novela histórica en bolsillo que sigue a Thomas Keneally en 576 páginas. Se lee junto a historias de una Europa en guerra, con una niña perdida y una madre que la busca.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
         "numero_paginas",
+        "afines_catalogo",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Esta entrada expone únicamente el aviso de variación de empaques entre tiradas para La lista de Schindler. El texto de cubierta se limita a indicar que el ejemplar recibido corresponde a uno de los diseños disponibles.",
+      "texto": "Su lectura se sitúa entre la ficción literaria y la novela, en la línea de Dile a Marie que la quiero. Aquella lucha desesperada de una madre en una Europa en guerra marca el vecindario de este título de Keneally.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "genero_amazon",
+        "afines_catalogo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a Dile a Marie que la quiero por el eco de una Europa en guerra que señala su catálogo, aunque el volumen de Keneally se presenta aquí sin desglose argumental. Respecto a He vencido al mundo, el contraste de catálogo pasa de la intriga de traición a una obra de largo aliento en bolsillo.",
+      "texto": "Dile a Marie que la quiero sigue a una niña perdida en una Europa en guerra y a su madre buscándola. He vencido al mundo es la segunda de la saga Jesús de Nazaret; aquí el nombre que ordena el libro es Schindler.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466341219",
@@ -37,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dbbef12ab8f3e68c",
-  "origen": "gemini-web"
+  "fuente_hash": "7672c44604dc9970",
+  "origen": "meta-web"
 }

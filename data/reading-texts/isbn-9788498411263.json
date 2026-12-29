@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mei, detective privada en Pekín, interesará a quien busque novela policiaca ligada a la historia china. Diane Wei Liang la pone tras un jade de la dinastía Han robado de un museo durante la Revolución Cultural.",
+      "texto": "Novela policiaca para quienes buscan investigación privada anclada en la transformación de China. Diane Wei Liang sigue a Mei al volante de su Mitsubishi rojo en Pekín tras el robo de un jade de la dinastía Han. Su caso conecta el presente comercial de la agencia con una herida familiar que exige cautela.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "edad_recomendada",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La investigación de Mei remueve la Revolución Cultural y un secreto familiar guardado durante años. Es lectura para adultos, con el pasado político y el riesgo de destruir lo que ella consideraba sagrado.",
+      "texto": "Recomendado a partir de 18 años, combina pesquisa contemporánea con las secuelas de la Revolución Cultural. El rastreo de una pieza sustraída de un museo empuja a la protagonista hacia secretos familiares capaces de fracturar su entorno. No se apoya en el sobresalto gratuito, sino en el coste personal de remover el pasado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El Mitsubishi rojo y el secretario varón dibujan a una Mei moderna en un Pekín en cambio cultural y económico. El caso del jade la obliga a bajar a la trastienda de la ciudad y a revisar su propia historia familiar.",
-      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Cruza agencia de detectives y memoria íntima en una Pekín en pleno giro económico. Cada pista sobre el jade obliga a Mei a revisar la historia de su familia y pone en riesgo lo que tenía por sagrado. En 228 páginas en tapa blanda o Kindle, privilegia el vínculo entre pasado y sospecha.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Buenos tiempos, de Victoria González Torralba, también mira a un pasado político, el de la España de los años 70, desde la novela negra. El ojo de jade traslada esa indagación a Pekín, con Mei y un jade sustraído en la Revolución Cultural.",
+      "texto": "Coincide con Buenos tiempos en el uso del caso policial para mirar una época cargada, pero traslada el foco de los años setenta españoles a la China reciente. Con El orfanato del lago cambia el registro: allí manda el misterio cerrado; aquí, la trama familiar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419419880"
+        "isbn-9788419419880",
+        "isbn-9791388015427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "860ba1d0476d5f4a",
-  "origen": "meta-web"
+  "fuente_hash": "d9d5023217ba69f4",
+  "origen": "gemini-web"
 }
