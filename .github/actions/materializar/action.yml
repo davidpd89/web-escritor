@@ -111,6 +111,17 @@ runs:
         key: ${{ steps.restore.outputs.cache-primary-key }}
     # --asegurar no hace nada mientras lo generado esté versionado (el checkout ya lo trae) y, tras el corte,
     # construye con la cadena única. Solo se guarda caché si de verdad construyó.
+    # 29/12: Pagefind llega a 14,1 GiB de 16 con 56.132 páginas (40.259 libros) y la carga de 4.242 dejaba la máquina
+    # sin memoria y sin registro. El intercambio en disco convierte el pico en lentitud. No sustituye a indexar menos.
+    - name: Margen de memoria (intercambio)
+      if: runner.os == 'Linux' && steps.restore.outputs.cache-hit != 'true' && steps.restore2.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        sudo fallocate -l 8G /mnt/swap-build && sudo chmod 600 /mnt/swap-build \
+          && sudo mkswap /mnt/swap-build >/dev/null && sudo swapon /mnt/swap-build \
+          || echo '::warning title=Sin intercambio extra::la construcción queda con la memoria de la máquina'
+        free -g
+        df -h / /mnt
     - id: build
       if: steps.restore.outputs.cache-hit != 'true' && steps.restore2.outputs.cache-hit != 'true'
       shell: bash
