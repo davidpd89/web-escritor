@@ -297,6 +297,20 @@ def pedidor(pausas=None, timeout=20, dormir=time.sleep, reloj=time.monotonic, ab
             return ('', '') if exc.code in (404, 410) else None
         except (OSError, ValueError):
             return None
+
+    def retirado(url):
+        """True solo si consta que el destino ya no está (404, 410 o enviado a la portada); en la duda, False."""
+        if not permitido(url):
+            return False
+        esperar(urlsplit(url).netloc)
+        try:
+            with abrir_url(Request(url, headers={'User-Agent': UA}, method='HEAD'), timeout=timeout) as r:  # skipcq: BAN-B310 - https
+                return urlsplit(r.geturl()).path in ('', '/')
+        except HTTPError as exc:
+            return exc.code in (404, 410)
+        except (OSError, ValueError):
+            return False
+    pedir.retirado = retirado
     return pedir
 
 

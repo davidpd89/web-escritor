@@ -23,6 +23,7 @@ from decimal import Decimal, InvalidOperation
 from reading_intake_core import clean_title, edition_date, isbn13, normalize_text, strip_shouting, decode_text_entities, tidy_prose
 from reading_taxonomy import keyword_list
 from reading_sinopsis_idioma import TRANSLATION_INLINE
+import recursos_oficiales
 
 AGENT = 'DavidPortoReadingCatalogue/1.0 (+https://davidportodiaz.com)'
 PRODUCT_PATH = re.compile(r'^/es/[^/?]+/\d+-libro-[^/?]+-(97[89]\d{10})/?$')
@@ -433,6 +434,7 @@ def penguin_edition(document, source):
             'numero_paginas': int(count) if count.isdigit() else None,
             'materias': [html.unescape(str(p.get('category_name', '')))],
             'edad_recomendada': features.get('target de edad', ''),
+            'recursos_oficiales': recursos_oficiales.en_ficha(document, source, expected),
             'portada_fuente_url': image, 'fuente_bibliografica_url': source,
             'fuentes_autores': author_sources, 'coleccion': features.get('coleccion', ''),
             'sinopsis_breve': editorial_excerpt(p.get('description')) or editorial_excerpt(p.get('description_short')),

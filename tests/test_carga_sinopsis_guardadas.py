@@ -14,7 +14,7 @@ TEXTO = ('Una mujer vuelve al pueblo de su infancia para vender la casa familiar
 
 
 class SinopsisGuardadas(unittest.TestCase):
-    def colocar(self, almacen):
+    def colocar(self, almacen, recursos=None):
         """(devuelto, catálogo guardado o None, restauraciones) con el almacén de sinopsis y el catálogo simulados."""
         guardado, restaurado = [], []
         libros = [{**libro('9788400000001', '2026-12-26'), 'id': 'nuevo'},
@@ -25,6 +25,8 @@ class SinopsisGuardadas(unittest.TestCase):
                             save=lambda p, d: guardado.append(d) or True), \
              patch.object(refresh.sinopsis_almacen, 'abrir', **({'return_value': almacen} if isinstance(almacen, dict)
                                                                 else {'side_effect': almacen})), \
+             patch.object(refresh.recursos_almacen, 'abrir', **({'side_effect': recursos} if isinstance(recursos, Exception)
+                                                                else {'return_value': recursos or {}})), \
              patch.object(refresh.git_estado, 'foto', return_value={}), \
              patch.object(refresh.git_estado, 'restaurar', side_effect=lambda *a: restaurado.append(1)):
             n = refresh.sinopsis_guardadas()
@@ -39,6 +41,17 @@ class SinopsisGuardadas(unittest.TestCase):
 
     def test_sin_ninguna_no_escribe(self):
         self.assertEqual(self.colocar({'9788400000001': '2027-01-24'}), (0, None, []))
+
+    def test_los_recursos_oficiales_van_en_el_mismo_viaje(self):
+        ficha = 'https://www.penguinlibros.com/es/x/1-libro-t-9788400000002'
+        n, libros, _ = self.colocar({}, {'9788400000002': {'ficha_editorial': ficha, 'mirado': '2026-12-29', 'hasta': '2027-04-01'}})
+        self.assertEqual((n, libros[1]['recursos_oficiales'][0]['url']), (1, ficha))
+        self.assertNotIn('recursos_oficiales', libros[0])
+
+    def test_unos_recursos_ilegibles_no_estorban_a_las_sinopsis(self):
+        ficha = {'url': 'https://www.todostuslibros.com/x', 'breve': TEXTO, 'completa': TEXTO}
+        n, _, restaurado = self.colocar({'9788400000001': ficha}, ValueError('JSON roto'))
+        self.assertEqual((n, restaurado), (1, []))
 
     def test_un_almacen_ilegible_no_para_la_carga(self):
         n, libros, restaurado = self.colocar(ValueError('JSON roto'))

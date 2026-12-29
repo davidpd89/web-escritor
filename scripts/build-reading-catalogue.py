@@ -294,6 +294,9 @@ BOOK_FIELDS.add('autopublicado')
 # Lo demás que trae la ficha de Amazon (también compraron, medidas, traductores, más vendidos…): docs/amazon-campos.md §8.
 from campos_ficha_amazon import CAMPOS_LIBRO_FICHA, campos_invalidos as campos_ficha_amazon_invalidos, personas_jsonld  # noqa: E402
 BOOK_FIELDS.update(CAMPOS_LIBRO_FICHA)
+# Ficha de la editorial, primer capítulo, avance de la obra y guía de lectura, solo enlazados (scripts/recursos_oficiales.py).
+import recursos_oficiales  # noqa: E402
+BOOK_FIELDS.add('recursos_oficiales')
 
 
 class ValidationError(ValueError):
@@ -575,6 +578,9 @@ def validate(data, root, actual):
         for key in ("portada_fuente_url", "fuente_bibliografica_url", "fuente_publicacion_url", "fuente_edad_url", "fragmento_url"):
             if b.get(key):
                 require(https(b[key]), f"{name}: {key} debe ser HTTPS")
+        if 'recursos_oficiales' in b:
+            fallos = recursos_oficiales.errores(b['recursos_oficiales'])
+            require(not fallos, f"{name}: recursos oficiales inválidos ({'; '.join(fallos)})")
         for key in ("fecha_verificacion", "portada_fecha_revision", "fecha_actualizacion"):
             day(b[key], name + "." + key)
         if "fecha_publicacion" in b:  # presente pero null/vacía también se rechaza aquí, no al renderizar
@@ -4980,8 +4986,15 @@ def technical_rows(data, b):
             ('Idioma', LANGUAGES.get(b.get('idioma'), b.get('idioma'))), ('ISBN', b.get('isbn13')), ('Edad recomendada', b.get('edad_recomendada')), ('Saga', en_saga),
             *((k, oficio_enlazado(data, b, {'Traducción': 'traductores', 'Narración del audiolibro': 'narradores'}[k])) if k in ('Traducción', 'Narración del audiolibro') else (k, castellano_enlazado(b, v) if k == 'Audiolibro en castellano' else acento_enlazado(b, v) if k == 'Voz del audiolibro' else v)
               for k, v in (*(r for r in edition_data_rows(b) if r[0] != 'Publicación'), *([('Ilustración', oficio_enlazado(data, b, 'ilustradores'))] if b.get('ilustradores') else []), *amazon_edition_rows(b))),
-            ('País del autor' if len(b['autores']) == 1 else 'País de la autoría', ', '.join(countries))]
+            ('País del autor' if len(b['autores']) == 1 else 'País de la autoría', ', '.join(countries)),
+            *((label, enlace_oficial(b, tipo)) for label, tipo in (('Ficha de la editorial', 'ficha_editorial'), ('Guía de lectura', 'guia_lectura')))]
     return [(k, v) for k, v in rows if v]
+
+
+def enlace_oficial(b, tipo):
+    """Enlace discreto a un recurso oficial, con la web de destino por rótulo; '' si el libro no lo tiene."""
+    r = recursos_oficiales.de_tipo(b, tipo)
+    return Marca(fuente_enlazada(r['url'], urlparse(r['fuente_url']).hostname.removeprefix('www.'))) if r else ''
 
 
 def data_strip(b):
@@ -4996,12 +5009,30 @@ def data_strip(b):
     return '<ul class="bk-datos">' + ''.join(f'<li data-dato="{key}"><span>{label}</span> <strong>{value}</strong></li>' for key, label, value in cells if value) + '</ul>'
 
 
+def paginas_del_libro(b):
+    """Las páginas de referencia de esta misma edición (JSON-LD `sameAs`): la fuente de sus datos y la ficha editorial."""
+    ficha = recursos_oficiales.de_tipo(b, 'ficha_editorial') or {}
+    return list(dict.fromkeys(u for u in (b.get('fuente_bibliografica_url'), ficha.get('url')) if (u or '').startswith('https://')))
+
+
+def entrevistas_del_libro(b):
+    """Entrevistas sobre este libro entre las fuentes ya documentadas de sus autores: sin red ni otra búsqueda."""
+    fichas = _author_by_name(author_records())
+    fuentes = [f for nombre in b['autores'] for f in (AUTHOR_TEXTS.get((fichas.get(nombre) or {}).get('slug')) or {}).get('fuentes') or []]
+    return [e for e in recursos_oficiales.entrevistas(b, fuentes) if third_party_links.alive(e['url'])]
+
+
 def sample_link(b):
-    """«Empieza a leer»: solo con enlace al fragmento oficial de la editorial (fragmento_url, https). Se enlaza; el texto
-    nunca se copia."""
-    href = b.get('fragmento_url') or ''
+    """«Empieza a leer»: solo con enlace al fragmento oficial de la editorial (`fragmento_url` puesto a mano o el recurso
+    oficial de esta edición). Si lo que hay es un avance de la obra (el primer tomo de la serie), se dice: no es de este
+    libro. Se enlaza; el texto nunca se copia."""
+    recurso = recursos_oficiales.de_tipo(b, 'fragmento', 'avance_obra') or {}
+    href = b.get('fragmento_url') or recurso.get('url') or ''
     if not href.startswith('https://'):
         return ''
+    if not b.get('fragmento_url') and recurso['tipo'] == 'avance_obra':
+        return ('<p class="catalogue-sample"><a class="text-action" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">'
+                'Leer un avance de la obra<span class="sr-only">: avance oficial de la editorial</span>' + NEW_TAB + '</a></p>')
     return ('<p class="catalogue-sample"><a class="text-action" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">'
             'Empieza a leer<span class="sr-only">: fragmento oficial de la editorial</span>' + NEW_TAB + '</a></p>')
 
@@ -5073,6 +5104,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     reviews=approved_reviews_for(b)
     extra=render_approved_reviews(reviews)
     external=[r for r in b.get('resenas', []) if not r['url'].startswith('https://www.goodreads.com/search?')]
+    external+=[e for e in entrevistas_del_libro(b) if e['url'] not in {r['url'] for r in external}]
     if external:
         extra+='<details class="catalogue-details"><summary>Opiniones y referencias externas ('+str(len(external))+')</summary><ul>'+''.join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">{esc(r["titulo"])}{NEW_TAB}</a></li>' for r in external)+'</ul></details>'
     destination=amazon_destination(b)
@@ -5121,7 +5153,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors,data)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':nombre_de_lugar(a['pais'])}} if a.get('pais') and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':nombre_de_lugar(a['pais'])}} if a.get('pais') and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
     if (series_page := saga_page_of(data, b)) and not saga and b.get('saga_amazon') and schema['@graph'][0].get('isPartOf', {}).get('name') == amazon_saga_name(b):
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
