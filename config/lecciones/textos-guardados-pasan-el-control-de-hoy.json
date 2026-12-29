@@ -1,0 +1,10 @@
+{
+  "id": "textos-guardados-pasan-el-control-de-hoy",
+  "clase": "regla nueva que no alcanza lo ya publicado",
+  "invariante": "Un texto ya guardado se vuelve a comprobar con las reglas vigentes y, si no las pasa, vuelve a la cola sin que nadie lo busque; las tildes se miran campo a campo.",
+  "control": [
+    "tests/test_reading_screen_texts.py",
+    "tests/test_copy_tildes_context.py"
+  ],
+  "estado": "automatica"
+}

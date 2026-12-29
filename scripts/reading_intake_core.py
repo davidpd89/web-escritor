@@ -195,6 +195,7 @@ AUTORES_UNIFICADOS = {
     'Iñigo Saldise Alda': ('I-igo Saldise Alda',),
     'Liudmyla Pytel': ('Pytel',),
     'Marco Aurelio': ('Marcus Aurelius',),
+    'Marc S. Sabatine': ('Marc S. Sabatine MD MPH',),
     'Alana S. Portero': ('Alana Portero',),
     'Alba Quintas Garciandia': ('Alba Quintas',),
     'Alejandro Páez Varela': ('Alejandro Pez Varela',),
@@ -275,7 +276,16 @@ AUTORES_UNIFICADOS = {
     'Michel Fiffe': ('Michael Fiffe',),
     'Miguel de Cervantes': ('Miguel de Cervantes Saavedra',),
     'Myriam M. Lejardi': ('Myriam L. Lejardi',),
-    'Nicolás Maquiavelo': ('Nicolau Maquiavel',),
+    'Nicolás Maquiavelo': ('Nicolau Maquiavel', 'Niccolò Machiavelli'),
+    # 28/12: el mismo Wikidata y el nombre en otra lengua; ninguna regla de grafía los casa.
+    'Plutarco': ('Plutarch',),
+    'Marco Tulio Cicerón': ('Cicerón', 'Marcus Tullius Cicero'),
+    'Ana Catalina Emmerick': ('Anna Katharina Emmerich',),
+    'Vasili Kandinsky': ('Wassily Kandinsky',),
+    'Sófocles': ('Sophocles',),
+    'San Agustín': ('San Agustin', 'Agustín de Hipona'),
+    'John Grisham': ('Grisham',),
+    'Nikolái Gógol': ('Nicolái Gógol',),
     'Osvaldo Torres Santiago': ('Osvalldo Torres Santiago',),
     'Pablo Nassarre': ('Pablo Nasarre',),
     'Paramahansa Yogananda': ('Paramhansa Yogananda',),
@@ -336,7 +346,7 @@ AUTORES_UNIFICADOS = {
 _AUTOR_UNIFICADO = {_fold(v): nombre for nombre, variantes in AUTORES_UNIFICADOS.items() for v in variantes}
 
 
-def _persona_unica(name: str) -> str:
+def persona_unica(name: str) -> str:
     """La grafía de `AUTORES_UNIFICADOS` si la firma es una de sus variantes; si no, la firma tal cual."""
     return _AUTOR_UNIFICADO.get(_fold(name), name)
 
@@ -432,7 +442,7 @@ def split_authors(names) -> list[str]:
         for piece in _AUTHOR_SEPARATOR.split(_drop_role(_LIFE_YEARS.sub(" ", _HANDLE.sub("", str(raw))))):
             for pair in _split_pair(clean_title(_drop_role(piece)), r"\s+(?:y|&|and|[eE](?=\s+[HhIiÍí]))\s+"):
                 for part in _split_pair(pair, r"\s*,\s+"):
-                    name = _persona_unica(_collective(
+                    name = persona_unica(_collective(
                         _drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/")))))))
                     if name and _fold(name) not in {_fold(n) for n in out}:
                         out.append(name)

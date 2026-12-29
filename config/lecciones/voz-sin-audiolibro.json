@@ -1,0 +1,12 @@
+{
+  "id": "voz-sin-audiolibro",
+  "clase": "catalogo",
+  "invariante": "Una ficha solo dice quién narra y cuánto dura el audiolibro si lo enlaza: la voz se va con la grabación que se retira (drop_foreign_asins), una grabación descartada no la devuelve (apply_ficha_completa) y normalizar_voz limpia en cada carga lo ya guardado.",
+  "control": [
+    "scripts/reading_amazon_market.py",
+    "scripts/reading_normalizar.py",
+    "tests/test_reading_amazon_ajenos_bolsillo.py",
+    "tests/test_reading_normalizar.py"
+  ],
+  "estado": "automatica"
+}

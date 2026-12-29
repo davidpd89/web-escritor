@@ -77,12 +77,26 @@ def source_hash(p):
     return hashlib.sha256(json.dumps(estable, sort_keys=True).encode()).hexdigest()[:16]
 
 
+_CONTROLADAS = {}
+
+
+def _pasa_el_control(p, saved, h):
+    """`validate` cuesta 25 ms y la cola se mira en cada turno: cada ficha guardada se comprueba una vez por proceso."""
+    # La clave lleva el texto entero: la fecha solo dice el día, y una ficha corregida esa misma tarde seguiría suspensa.
+    clave = p['slug'], h, json.dumps(saved, sort_keys=True, ensure_ascii=False)
+    if clave not in _CONTROLADAS:
+        _CONTROLADAS[clave] = not validate(p, saved)[1]
+    return _CONTROLADAS[clave]
+
+
 def pendientes(obras, state=None, out=OUT, today=None):
     state, filas = state or {}, []
     today = today or datetime.now(ZoneInfo('Europe/Madrid')).date()
     for p in obras:
         h, saved = source_hash(p), read_json(out / (p['slug'] + '.json'))
-        if saved and saved.get('fuente_hash') == h and (today - datetime.fromisoformat(saved['fecha_revision']).date()).days < REFRESH_DAYS:
+        # Uno guardado que ya no pasa el control (la regla es posterior) se vuelve a pedir: nadie tiene que buscarlo a mano.
+        if saved and saved.get('fuente_hash') == h and (today - datetime.fromisoformat(saved['fecha_revision']).date()).days < REFRESH_DAYS \
+                and _pasa_el_control(p, saved, h):
             continue
         entry = state.get(p['slug'], {})
         if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:

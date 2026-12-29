@@ -34,6 +34,7 @@ html.v1 .reading-catalogue .catalogue-clear-link{min-height:32px;padding:0;borde
 html.v1 .reading-catalogue .catalogue-clear-link:hover{text-decoration-color:currentColor;}
 html.v1 .reading-catalogue .catalogue-clear-link[hidden],html.v1 .catalogue-active[hidden]{display:none;}
 html.v1 .catalogue-active{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;}
+html.v1 .catalogue-active:empty,html.v1 .catalogue-results-head:has(.catalogue-active:empty:not([hidden])) .catalogue-count-line{min-height:2rem;}
 html.v1 .catalogue-active__list{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none;}
 html.v1 .reading-catalogue .catalogue-chip{display:inline-flex;align-items:center;gap:.4rem;max-width:100%;font:600 .8rem/1.3 var(--font-ui);cursor:pointer;text-align:left;}
 html.v1 .reading-catalogue .catalogue-chip span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:16rem;}
@@ -843,7 +844,7 @@ html.v1 .catalogue-card[data-card="libro"] h3 a{display:-webkit-box;min-width:0;
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
 /* Varios autores (card_author_links): una sola línea */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author:has(.catalogue-author__mas){display:flex;flex-wrap:wrap;align-items:flex-start;max-height:max(24px,calc(1.45em + .4rem));}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-author:has(.catalogue-author__mas)>a:first-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author>a:only-child,html.v1 .catalogue-card[data-card="libro"] .catalogue-author:has(.catalogue-author__mas)>a:first-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author__mas{white-space:pre;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{height:24px;align-items:center;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{font-weight:400;text-decoration:underline;text-decoration-color:rgba(23,20,18,.28);}

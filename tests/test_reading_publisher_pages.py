@@ -33,6 +33,18 @@ def libros(n, autores=1):
             for i in range(n)]
 
 
+class TituloCortoTest(unittest.TestCase):
+    def test_el_titulo_corto_no_deja_un_parentesis_abierto(self):
+        # 28/12: «…entre ellas «Harry Potter y el Misterio del Príncipe (Harry Potter»» en la ficha de su traductora.
+        for titulo, corto in (
+                ('Harry Potter y el Misterio del Príncipe (Harry Potter [edición ilustrada] 6): Edición de lujo', 'Harry Potter y el Misterio del Príncipe'),
+                ('Culpa mía (Campaña de verano edición limitada) (Culpables 1)', 'Culpa mía'),
+                ('Escritos de cine (pack con: Un oficio)', 'Escritos de cine'),
+                ('Dune (Las crónicas de Dune 1)', 'Dune')):
+            with self.subTest(titulo):
+                self.assertEqual(builder.short_titles(titulo)[-1], corto)
+
+
 class PublisherPagesTest(unittest.TestCase):
     def setUp(self):
         self.template = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')

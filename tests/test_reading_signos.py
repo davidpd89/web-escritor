@@ -15,9 +15,18 @@ ROTOS = {
     'vuelva a empezar».Todo sigue': 'vuelva a empezar». Todo sigue',
     'enáTambién esto pasaráádesatará': 'en También esto pasará desatará',
     'de Latinoamérica.áá«Cees': 'de Latinoamérica. «Cees',
+    # La letra con tilde perdida, con textos reales del catálogo.
+    'Un cat logo con la recopilaci n de sus obras': 'Un catálogo con la recopilación de sus obras',
+    'compa ero po tico durante a os, con autonom a, protecci n y a n m s': 'compañero poético durante años, con autonomía, protección y aún más',
+    'La Poes a (Colecci N La Cr Tica Literaria por el C Lebre Cr Tico)': 'La Poesía (Colección La Crítica Literaria por el Célebre Crítico)',
+    'una campa a contra el estr s y la depresi n': 'una campaña contra el estrés y la depresión',
+    'El cat  logo ilustrado': 'El catálogo ilustrado',
+    'CAT LOGO DEL C LEBRE': 'CATÁLOGO DEL CÉLEBRE',
 }
 SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
-         'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana')
+         'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
+         'volver a casa, dar a luz y tiran a matar', 'L O A O', 'Pe a pa', 'Marca m s en la talla', 'Plan a o plan b',
+         'el miedo campa a sus anchas', 'animar a tu peque a comer de todo')
 
 
 class SignosDeFuenteTest(unittest.TestCase):
@@ -38,6 +47,14 @@ class SignosDeFuenteTest(unittest.TestCase):
         self.assertEqual(libro['titulo'], 'Feria de monstruos. Cuando el circo')
         self.assertEqual(libro['sinopsis_completa'], 'Uno de tantos. Dos “casi” iguales.\nTercera línea.')
         self.assertEqual(reading_normalizar.normalizar([libro]), 0)
+
+
+    def test_letra_de_mac_en_un_nombre(self):
+        """28/12, isbn-9788493669577: el autor salía como «Nikoli Ggol»."""
+        from reading_normalizar import firma_limpia
+        self.assertEqual(firma_limpia('Nikol' + chr(0x87) + 'i G' + chr(0x97) + 'gol'), 'Nikolái Gógol')
+        self.assertEqual(firma_limpia('Ana Mu' + chr(0x96) + 'oz'), 'Ana Muñoz')
+        self.assertEqual(firma_limpia('Kevin O' + chr(0x92) + 'Neil'), firma_limpia('Kevin O’Neil'))
 
 
 if __name__ == '__main__':

@@ -101,9 +101,15 @@ def _apellido_gritado(nombre):
     return ' '.join(palabras[:i] + ['-'.join(t.capitalize() for t in w.split('-')) for w in cola])
 
 
+# Mac OS Roman leído como Latin-1. Solo en nombres y entre letras: «Nikol<87>i G<97>gol». En una frase, los mismos signos
+# son rayas y comillas de Windows, y de eso se ocupa `reading_signos`.
+LETRA_DE_MAC = re.compile('(?<=[^\\W\\d_])[\x87\x96\x97](?=[a-zà-ÿ])')
+LETRAS_DE_MAC = {'\x87': 'á', '\x96': 'ñ', '\x97': 'ó'}
+
+
 def firma_limpia(nombre):
     """Una firma sin lo que la fuente le pega y que no es parte del nombre. La usan el libro y su ficha de autor."""
-    nombre = clean_author(texto_plano(nombre))
+    nombre = clean_author(texto_plano(LETRA_DE_MAC.sub(lambda m: LETRAS_DE_MAC[m[0]], nombre)))
     if FIRMA_VARIOS.match(nombre):
         return 'Varios autores'
     for patron in (FIRMA_AUTO, FIRMA_CREDITO, FIRMA_FUNCION, FIRMA_NACIMIENTO):
@@ -331,8 +337,16 @@ def normalizar_textos_de_ficha(book):
     return cambios
 
 
+def normalizar_voz(book):
+    """Sin audiolibro enlazado, la ficha no dice quién lo narra ni cuánto dura. 29/12/2026: «La compañera», en español,
+    ya no ofrecía la grabación inglesa y seguía diciendo «Lo narra Alyson Krawchuk y dura 8 h 12 min» (19 fichas)."""
+    if any(isinstance(o, dict) and o.get('formato') == 'audiolibro' for o in book.get('formatos_compra') or []):
+        return 0
+    return sum(book.pop(campo, None) is not None for campo in ('narradores', 'duracion_audiolibro_min'))
+
+
 FUNCIONES = (normalizar_autores, normalizar_titulo, normalizar_isbn, normalizar_fechas, normalizar_urls,
-             normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha)
+             normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha, normalizar_voz)
 
 
 SUSTITUCION = '�'

@@ -188,6 +188,17 @@ class ConjuncionEnElNombre(unittest.TestCase):
         self.assertEqual(libro['autores'], ['Víctor López Seoane Y Pardo Montenegro'])
 
 
+class VozSinAudiolibro(unittest.TestCase):
+    def test_sin_audiolibro_no_hay_voz(self):
+        voz = {'narradores': ['Alyson Krawchuk'], 'duracion_audiolibro_min': 492}
+        libro = {**voz, 'formatos_compra': [{'formato': 'ebook', 'url': 'https://www.amazon.es/dp/B0CC3XS33P'}]}
+        self.assertEqual(n.normalizar_voz(libro), 2)
+        self.assertEqual(n.normalizar_voz(libro), 0)
+        self.assertNotIn('narradores', libro)
+        libro = {**voz, 'formatos_compra': [{'formato': 'audiolibro', 'url': 'https://www.amazon.es/dp/B0GXC55332'}]}
+        self.assertEqual(n.normalizar_voz(libro), 0)
+
+
 class FirmasPegadas(unittest.TestCase):
     """27/12: lo que Amazon pega a la firma («Auto Laura Cosci») creaba una ficha de autor aparte."""
 
