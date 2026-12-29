@@ -1,34 +1,41 @@
 {
   "id": "isbn-9788402429773",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, el mundial de baloncesto 2023 se recomienda a los lectores de la colección Olé! Alguien reduce el tamaño de los rivales para favorecer a su propio equipo. Mortadelo y Filemón, con toda su voluntad, solo complican más las cosas.",
+      "texto": "A partir de doce años, seguidores del humor disparatado encuentran aquí una misión de cuarenta y ocho páginas en el campeonato mundial. Francisco Ibáñez envía a Mortadelo y Filemón a investigar un sabotaje en la cancha.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El álbum 221 tiene 48 páginas y edad recomendada desde los 12 años. Contiene la última cubierta acabada de Francisco Ibáñez. Viene en tapa dura o tapa blanda.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los doce años por su humor físico y de slapstick, sin elementos de gravedad dramática. El único rasgo delicado es el encogimiento de jugadores como amenaza deportiva dentro de la farsa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
         "edad_recomendada",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encargo del Súper consiste en frenar a quien reduce de tamaño a los equipos rivales. Como suele ocurrir con los agentes de la T.I.A., sus intentos agravan el desconcierto general.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cambio climático | La vuelta al mundo | Mundial 2022 | Mundial de Baloncesto 2023 recopila esta aventura con tres más. Aquí se lee sola y con su cubierta especial. El cambio climático, en cambio, enfrenta a los agentes a efectos planetarios.",
+      "texto": "Repite el mismo caso deportivo que Mortadelo y Filemón. Mundial de baloncesto 2023, pero en formato individual de álbum corto. Frente a El cambio climático | La vuelta al mundo | Mundial 2022 | Mundial de Baloncesto 2023, prescinde del paquete recopilatorio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788402423955",
         "isbn-9788402428769"
       ]
     }
@@ -36,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "483dfffe53a14d70",
-  "origen": "meta-web"
+  "fuente_hash": "e59b7c1cf61a5cc5",
+  "origen": "gemini-web"
 }

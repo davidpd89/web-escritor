@@ -1,29 +1,36 @@
 {
   "id": "isbn-9781938918070",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en el folclore, la mitología y las prácticas esotéricas encontrarán un almanaque centrado en las plantas. La entrega de primavera de 2027 a primavera de 2028 combina el calendario lunar con rituales, leyendas y artículos culturales. Incluye cuestiones como la geomancia, los nodos lunares y el simbolismo de distintas hierbas.",
+      "texto": "El folclore, la mitología y la cultura atraen aquí tanto a lectores generales como a wiccanos. La publicación fundada en 1971 por Elizabeth Pepper funciona como referencia anual para el entusiasta místico.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Plantas: El Pulso de la Tierra Viva da tema a la Edición 45, de Primavera 2027 a Primavera 2028. Junto al calendario lunar aparecen geomancia, nodos lunares, tótems, magia de cocina con vainilla y secretos herbales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 minutos en el otro lado comparte el interés por experiencias espirituales y preguntas sobre la existencia. El Almanaque de Las Brujas desarrolla ese ámbito mediante folclore, astrología y prácticas rituales, mientras que el libro de Tessa Romero parte de un testimonio personal relacionado con la muerte. Sus enfoques son distintos.",
+      "texto": "Mitologia griega y romana se centra en el imaginario clásico y en recuperar ese legado. El Almanaque de Las Brujas mezcla leyendas con horóscopos, rituales, entrevistas y pronósticos, en un formato anual de consulta variada.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419820723"
+        "isbn-9788410943926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "95cd35975ed93741",
-  "origen": "copilot-web"
+  "fuente_hash": "a77902f33cb60d27",
+  "origen": "meta-web"
 }

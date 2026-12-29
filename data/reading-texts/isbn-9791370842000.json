@@ -1,37 +1,41 @@
 {
   "id": "isbn-9791370842000",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Venus, Cupido y Atropos interesan a quien disfruta la mitología clásica tratada como comedia del Siglo de Oro. Pedro Calderón de la Barca baja a los dioses del Olimpo a ambiciones, debilidades y conflictos muy humanos.",
+      "texto": "Comedia mitológica para quienes disfrutan del enredo divino: el texto examina pasiones humanas a través de deidades clásicas. Pedro Calderón de la Barca reúne en doscientas treinta páginas celos, deseos y advertencias del destino.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La pasión, el destino y la moralidad se examinan mediante maquinaciones divinas, no mediante discursos abstractos. Venus encarna el amor, Cupido el deseo y Atropos el destino humano, y sus choques permiten mirar el comportamiento de los mortales.",
+      "modulo": "encaje_documentado",
+      "texto": "Venus, Cupido y Atropos actúan como motores de una trama donde lo sobrenatural no evita las debilidades. El choque entre ambiciones olímpicas y límites morales sostiene el humor de la pieza.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Loa a El año santo de Roma comparte autor, pero pertenece al auto sacramental y a un asunto religioso romano. El dragoncillo también busca la risa calderoniana, aunque sin el panteón clásico ni las Moiras que aquí mueven la acción.",
+      "texto": "Comparte el ingenio escénico de El dragoncillo y de No hay burlas con el amor, aunque desplaza el foco hacia el panteón clásico. En lugar del chiste costumbrista o del cortejo más directo, la discusión gira en torno a la fatalidad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370843823",
-        "isbn-9788498164091"
+        "isbn-9788498164091",
+        "isbn-9791370842246",
+        "isbn-9788498163902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d8551d9b0bd12537",
-  "origen": "meta-web"
+  "fuente_hash": "84c056362077a5a2",
+  "origen": "gemini-web"
 }

@@ -1,47 +1,40 @@
 {
   "id": "isbn-9788420484624",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Divulgación cómica de 10 a 17 años para quienes se acercan a la física cuántica a través de gags y experimentos caseros. Ocupa 200 páginas en tapa dura con el sello de Big Van científicos sobre ruedas.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Pensada entre 10 y 17 años, no encierra escenas duras, pero su humor atropellado y coloquial puede cansar a quien busque rigor formal. Sirve mejor como chispa inicial que como temario.",
+      "texto": "De 10 a 17 años, los fenómenos de la física cuántica se explican mediante humor y experimentos domésticos. El libro interesa a lectores que quieran entender comportamientos extraños de las partículas sin comenzar por un tratado técnico. Utiliza ejemplos como electrones que atraviesan barreras y partículas relacionadas a distancia.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Usa paradojas como el teletransporte o la observación de partículas para construir chistes y actividades sencillas. La premisa apuesta por la sorpresa cotidiana frente a la demostración matemática.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El comportamiento de las partículas subatómicas se presenta mediante preguntas sobre teletransporte, probabilidades y observación científica. Las comparaciones humorísticas, incluido el gato zombi, acercan conceptos abstractos a situaciones reconocibles. También se proponen experimentos de bajo coste para explorar principios físicos desde casa.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cómo explicar genética con un dragón mutante, traslada el mismo formato de viñetas y bromas hacia la mecánica cuántica. Con Fangirl no guarda similitud de trama, más allá del imaginario de cultura friki.",
+      "texto": "Cómo explicar genética con un dragón mutante comparte el uso del humor para divulgar ciencia, pero se ocupa del ADN y la evolución. El universo cuántico profundiza en las propiedades de las partículas subatómicas. Cómo explicar física cuántica con un gato zombi introduce esos fenómenos mediante ejemplos y experimentos accesibles.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420485997"
+        "isbn-9788420485997",
+        "isbn-9788411078795",
+        "isbn-9788499923697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fce3577112faf846",
-  "origen": "gemini-web"
+  "fuente_hash": "52a3b53a855f4e01",
+  "origen": "copilot-web"
 }

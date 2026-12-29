@@ -1,39 +1,51 @@
 {
   "id": "isbn-9788416917976",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños desde los 3 años que prefieren mover personajes a escuchar un cuento tienen aquí figuritas con ventosa de Minnie. Las piezas dan vida a las historias y permiten crear aventuras propias.",
+      "texto": "A partir de 3 años, encaja con los pequeños que disfruten combinando la lectura con sus figuras adhesivas. La Editorial Planeta reúne las historias de Minnie con sus piezas de ventosa para recrear las escenas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La imaginación manda sobre la lectura seguida: completar actividades y colocar figuritas convierte cada página en escena. El enfoque es manipulativo y creativo, con personajes Disney favoritos como piezas de juego.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las figuritas con ventosa permiten pegar y despegar personajes sobre superficies lisas mientras se inventan variantes del relato. Facilita el juego compartido en mesas, azulejos o viajes cortos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Doce páginas en tapa dura responden a la recomendación desde 3 años con un formato resistente y breve. El soporte prioriza la manipulación de las piezas sobre una narración extensa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frozen. Crea, juega y aprende desarrolla la creatividad con actividades artísticas de Frozen. Minnie. Historias animadas se queda en 12 páginas y figuritas con ventosa para inventar aventuras sobre el libro.",
+      "texto": "En comparación con Frozen. Crea, juega y aprende, sustituye las propuestas gráficas de cuaderno por figuras tridimensionales de ventosa. Con Soy Luna. Crea, juega y aprende comparte el cruce de ocio y Disney, pero orienta la sesión hacia la dramatización.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788416548767"
+        "isbn-9788416548767",
+        "isbn-9788416548910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "40af75bf8f7b375c",
-  "origen": "meta-web"
+  "fuente_hash": "1d87ed456f6bcafd",
+  "origen": "gemini-web"
 }

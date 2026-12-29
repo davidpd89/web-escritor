@@ -3,22 +3,15 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Llama a quien quiere historias ocultas tras los muros del Vaticano con testimonios y documentos desconocidos. Sus episodios llegan desde Juan XII y la papisa Juana hasta el reinado de Francisco.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "Pregunta por el intento de envenenar a Juan Pablo II, por un Vaticano francés, por los papas incorruptos y por los antipapas y cismas. También examina la guerra de Napoleón Bonaparte contra Pío VII y si Francisco salvó a una Iglesia herida.",
+      "texto": "Los casos de Juan XII, de Napoleón Bonaparte contra Pío VII y de los papas muertos que permanecen incorruptos articulan el recorrido. Su enfoque se apoya en los testimonios y en los documentos desconocidos que el autor saca a relucir.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Doce también descubre misterios de figuras religiosas, aunque los suyos acompañaron a Jesús y no ocuparon el pontificado. Últimas noticias de Jesús investiga históricamente a Jesús, frente a estos pontífices y sus episodios insólitos.",
+      "texto": "Los Doce se concentra en los Apóstoles que acompañaron a Jesús, no en los pontífices de siglos posteriores. Últimas noticias de Jesús mira a Jesús de Nazaret y a sus orígenes, un periodo anterior al papado tratado aquí.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
@@ -30,9 +23,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a336c3a350aa5250",
+  "fuente_hash": "c2388961c8f686c8",
   "origen": "meta-web"
 }

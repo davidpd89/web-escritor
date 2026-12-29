@@ -3,47 +3,40 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Apropiada para quienes buscan un clásico decimonónico centrado en la autonomía moral de su protagonista. Charlotte Brontë sigue el tránsito de Jane Eyre desde el internado hasta la casa de Edward Rochester.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Combina novela de aprendizaje y secreto doméstico en una mansión aislada. El conflicto surge cuando el afecto hacia Rochester choca con la exigencia de conservar dignidad e igualdad.",
+      "texto": "Thornfield pone a Jane entre el deseo y los principios cuando descubre lo que Rochester oculta. La lectura sigue su búsqueda de un lugar propio frente a la soledad, las desigualdades sociales y lo esperado de las mujeres.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Traducción de Alejandro Pareja Rodriguez en un volumen de 672 páginas con acabados metalizados y cantos decorados. Austral Editorial la presenta en tapa blanda orientada a estantería de colección.",
+      "texto": "Austral Editorial presenta Jane Eyre con cantos decorados, acabados metalizados y detalles florales. La traducción es de Alejandro Pareja Rodriguez y el volumen alcanza 672 páginas, pensado también como pieza de biblioteca.",
       "evidencias": [
-        "traduccion",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a El profesor, desplaza el aprendizaje laboral masculino hacia el conflicto de clase e intimidad de una institutriz. Con Estuche Hermanas Brontë comparte el universo de la familia, pero aquí se lee como pieza única.",
+      "texto": "El profesor sigue a William Crimsworth, obligado a ganarse la vida sin ayuda. Jane Eyre comparte esa exigencia de autonomía, pero la traslada a una institutriz, a Thornfield y a un amor que pide igualdad.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058403",
+        "isbn-9791399083491",
         "isbn-9791370310493"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "35f515b2108a6a8e",
-  "origen": "gemini-web"
+  "fuente_hash": "907e7a6f0bdb3fa4",
+  "origen": "meta-web"
 }

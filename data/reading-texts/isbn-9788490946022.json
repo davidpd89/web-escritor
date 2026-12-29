@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Visión interesa a lectores de cómic de superhéroes que buscan conflictos familiares y preguntas sobre la identidad. El protagonista forma una familia con seres semejantes a él y trata de integrarse en la sociedad. La historia utiliza esa convivencia para examinar qué significa comportarse como una persona.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La Visión desea experimentar una vida humana y considera que formar una familia puede acercarlo a ese objetivo. Su pareja y sus hijos comparten características y poderes que los distinguen de quienes los rodean. El conflicto nace de intentar llevar una existencia cotidiana sin dejar de ser diferentes.",
+      "texto": "La Visión quiere ser humano y forma una familia para quien lee cómics de superhéroes domésticos. Ahora tiene una mujer y dos hijos que se parecen a él, tienen sus poderes y necesitan confundirse con los demás.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "The Vision v2, 1-6 reúne el arranque de la serie en 144 páginas. El conflicto nace de esa familia creada para parecerse a las demás: si comparten sus poderes, la pregunta es qué puede ir mal al intentar encajar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Mr. miracle también utiliza personajes de superhéroes para explorar conflictos personales, mientras La Visión sitúa el problema en la convivencia familiar. Supergirl. Mujer del mañana desarrolla una aventura centrada en una heroína. El primer volumen de La Visión se concentra en una familia artificial que intenta integrarse socialmente.",
+      "texto": "Mr. miracle reúne a Tom King y Mitch Gerads en otra obra de superhéroes centrada en su protagonista. DC black label strange adventures contiene los números 1-12, una extensión mayor que los seis de la Visión y su familia.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370134679",
         "isbn-9791370135560"
       ]
     }
@@ -34,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "22667ac8a31b1c10",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

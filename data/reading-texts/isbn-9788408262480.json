@@ -1,50 +1,39 @@
 {
   "id": "isbn-9788408262480",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Complemento de Crave, interesa a lectores de 14 años en adelante que busquen datos, extras y una entrevista de Tracy Wolff. Reúne biografías, tradiciones de Katmere y un capítulo desde el punto de vista de Hudson. La traducción corre a cargo de Pura Lisart e Isabella Monello.",
+      "texto": "A partir de los 14 años, seguidores de la Serie Crave pueden entrar en el instituto Katmere sin seguir una novela nueva. Tracy Wolff reúne biografías de Grace, los hermanos Vega, Macy, Eden, Remy y Byron.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendada a partir de 14 años, funciona como material de consulta y repaso sin el arco dramático lineal de una novela. Con 312 páginas, mezcla fichas, pruebas de corte y escenas inéditas. Quien busque un nuevo episodio argumental notará ese cambio de registro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tradiciones de Katmere, cortes a las que pertenecer y secretos de la serie se mezclan con tests. Un capítulo inédito desde el punto de vista de Hudson y una entrevista con la autora completan la guía.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La obra ordena la cronología interna del instituto, las cortes y el historial de los Vega, además de incorporar contenidos añadidos. Su lectura se apoya en el interés previo por los detalles del mundo. No exige avanzar por capítulos en orden estricto.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Hechizo, que desarrolla una novela de 800 páginas, aquí predomina el formato fragmentado de guía y consulta. Furia exige seguir el hilo narrativo continuo de la saga. Conviene como apoyo lateral y no como sustituto de las entregas principales.",
+      "texto": "Hechizo cuenta lo ocurrido a Grace y Hudson en los cuatro meses entre Anhelo y Furia. Katmere deja la trama principal y ofrece biografías, tradiciones y escenas inéditas del universo Crave.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408266914",
-        "isbn-9788408273844"
+        "isbn-9788408273844",
+        "isbn-9788408232995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ef7d535330ef0c3c",
-  "origen": "gemini-web"
+  "fuente_hash": "2de7ed372757e977",
+  "origen": "meta-web"
 }

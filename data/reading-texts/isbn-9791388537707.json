@@ -3,46 +3,32 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "De 6 a 9 años, atractivo para quienes disfrutan de encargos fantásticos entre bosques y nubes. Sandra H. Espinosa Vargas y Daniela Gómez Espinosa firman en 40 páginas la travesía de Martín y Clementina. Sale por Babidi-bú el 18 de enero de 2027 en tapa dura.",
+      "modulo": "edad_y_formato",
+      "texto": "Martín y Clementina sostienen un cuento breve de 40 páginas pensado para 6 a 9 años. La extensión permite leer la visita al hada del viento y el secreto del señor Sol de una sentada o en dos sesiones cortas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Encaja de 6 a 9 años en cartoné de 17 × 1 × 24 cm, 40 páginas y 309 g, con texto e ilustración de las mismas autoras. Su extensión breve sostiene una lectura compartida con cierre claro.",
-      "evidencias": [
-        "edad_recomendada",
-        "formatos_disponibles",
-        "medidas_y_peso",
-        "numero_paginas",
-        "otros_papeles",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Magic Animals 2 por la mezcla de criaturas y encargo, pero concentra el recorrido en una sola ascensión hacia el castillo del Sol. A diferencia de Emma Spark 1, prescinde del universo de cómics y clínica mágica.",
+      "texto": "Magic Animals 2. La invasión de las ranas gigantes también junta animales, magia y seres fantásticos para pequeños lectores. El pueblo de Pickut es más breve y cerrado: una misión de Martín hasta el Sol frente a una serie de invasiones y grupo infantil.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408271840",
-        "isbn-9788412978285"
+        "isbn-9788408271840"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8a553f78102fe495",
-  "origen": "gemini-web"
+  "fuente_hash": "bcf8de6212f7bb36",
+  "origen": "meta-web"
 }

@@ -1,38 +1,49 @@
 {
   "id": "isbn-9788491746430",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores a partir de 9 años que siguen las aventuras de Goku contra Moro. Goku lo acorrala tras completar el Ultrainstinto, pero Moro se hace también con ese poder divino.",
+      "texto": "Desde los nueve años, quienes siguen el pulso de la serie hallan en este decimoquinto tomo el duelo de Goku contra Moro. Akira Toriyama y Toyotarô firman ciento noventa y dos páginas traducidas por Daruma Serveis Lingüistics S.L.",
+      "evidencias": [
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Adecuado a partir de nueve años por su acción estilizada sin realismo sangriento, aunque incluye golpes extremos y la mención a una extremidad cercenada. El conflicto se resuelve en clave fantástica.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Son 192 páginas de manga en tapa blanda y Kindle, recomendadas desde los 9 años. Las capacidades de Merus, guardadas en la mano izquierda cercenada de Moro, sostienen el giro del tomo.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa gira en torno a la réplica del Ultrainstinto por parte de Moro a partir de las capacidades de Merus. Obliga a Goku a responder ante un rival que iguala su escala de poder.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Super también plantea nuevos retos para Goku y Vegeta en tomos posteriores de la secuela. Este se concentra en Moro copiando el Ultrainstinto de Goku gracias a lo almacenado de Merus.",
+      "texto": "Comparte continuidad con Dragon Ball Super nº 21, pero se concentra en el clímax de un antagonista concreto. Respecto a Dragon Ball Serie Roja nº 285, ofrece un episodio de enfrentamiento directo más que un tramo de transición.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788491745846",
+        "isbn-9788411401548"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9e8645b524cae42f",
-  "origen": "meta-web"
+  "fuente_hash": "94b403c5025d31c5",
+  "origen": "gemini-web"
 }

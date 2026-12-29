@@ -4,16 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quinto curso y volumen ilustrado: encaja a partir de 10 años para quien ya sigue a Harry y quiere verlo. Dolores Umbridge vigila Hogwarts para el Ministerio mientras un grupo de alumnos aprende magia defensiva a escondidas.",
+      "texto": "Quinto tomo ilustrado de la serie de J.K. Rowling, indicado para lectores desde diez años que quieren revisitar el curso más tenso de Hogwarts con acompañamiento visual. La traducción de Gemma Rovira Ortega mantiene el texto íntegro.",
       "evidencias": [
-        "edad_recomendada",
         "saga_amazon",
+        "edad_recomendada",
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La marca arranca a los 10 años, con guerra cercana y Voldemort irrumpiendo en sueños de Harry. La vigilancia de Umbridge y el Departamento de Misterios cargan el curso de secretos, subterfugios y amenaza sostenida.",
+      "texto": "Recomendado desde los diez años, endurece el clima respecto a entregas iniciales con sueños intrusivos, represión escolar y la sombra de una guerra abierta. La vigilancia de Dolores Umbridge añade un componente claustrofóbico.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,24 +23,26 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Hogar ancestral de Sirius Black y escuela intervenida reparten el conflicto entre Orden y Ministerio. No manda una prueba única: manda resistir, organizarse en el Ejército de Dumbledore y dominar magia para fuerzas oscuras.",
+      "texto": "Mientras el Ministerio de Magia interviene Hogwarts, Harry y el Ejército de Dumbledore preparan su defensa frente a las fuerzas oscuras. El conflicto entrelaza el acoso institucional con la obsesión por el Departamento de Misterios.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Jim Kay y Neil Packer firman el festín visual a color, con texto íntegro y marcapáginas de regalo. Tonks y Luna Lovegood aparecen entre escenas icónicas reproducidas en 576 páginas y 2620 g, para leer en mesa.",
+      "texto": "Esta tapa dura a todo color reúne las ilustraciones de Jim Kay y la aportación de Neil Packer, además de marcapáginas de regalo. Conserva la traducción de Gemma Rovira Ortega en quinientas setenta y seis páginas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
+        "edicion",
+        "otros_papeles",
+        "traduccion",
         "numero_paginas",
-        "medidas_y_peso"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego comparte ilustración de Jim Kay y paso previo, con torneo en Hogwarts. Harry Potter y el Misterio del Príncipe continúa después, ya ilustrado por Levi Pinfold.",
+      "texto": "Harry Potter y el cáliz de fuego comparte el trabajo gráfico de Jim Kay y el giro hacia un tono más sombrío, mientras Harry Potter y el Misterio del Príncipe prosigue el arco con otro ilustrador.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -53,6 +57,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8caef09c40365104",
-  "origen": "meta-web"
+  "fuente_hash": "01c898ccb28df384",
+  "origen": "gemini-web"
 }

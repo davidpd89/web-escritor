@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de relatos de Stephen King tienen una segunda entrega de sombras entre sueño y vigilia. Una tempestad cada siete años, un juguete aficionado a carne humana y fumadores clandestinos marcan el tono.",
+      "texto": "La colección de quinientas doce páginas de Stephen King, traducida por Bettina Blanch Tyroller, está pensada para quienes prefieren las piezas breves de terror y fantasía antes que una novela larga. El libro admite las lecturas salteadas y sus regresos por tramos.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cada relato enturbia límites entre realidad y horror subyacente, sin una sola trama continua. El miedo nace de objetos, pueblos y organizaciones enfrentadas a poderes antinaturales.",
+      "texto": "Reúne relatos donde lo doméstico se corrompe, desde tempestades periódicas hasta juguetes hostiles o sociedades clandestinas. El conflicto surge al difuminarse el límite entre vigilia y pesadilla.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Todo pasa en Derry reúne cinco novelas ligadas a un pueblo maldito, una inmersión larga frente a relatos sueltos. Casa Negra es thriller de fantasía en colaboración con Peter Straub, mientras aquí manda el cuento sobrenatural.",
+      "texto": "Si te gusta la oscuridad mantiene el formato antológico de doce cuentos de Stephen King, mientras aquí el volumen reúne piezas vinculadas a la serie Pesadillas y alucinaciones. Las cuatro estaciones II: Otoño e invierno se concentra en relatos de mayor aliento, frente al golpe breve y onírico de estas quinientas doce páginas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466390163",
-        "isbn-9788401040290"
+        "isbn-9788497931960",
+        "isbn-9788466378215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9fc36dcf436dcaa7",
-  "origen": "meta-web"
+  "fuente_hash": "5c45eaa243ea805e",
+  "origen": "gemini-web"
 }

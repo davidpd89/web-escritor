@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788417477691",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Los coleccionistas de Sherlock Holmes que quieran sus obras reunidas tienen aquí un volumen de 1692 páginas. Arthur Conan Doyle escribió cuatro novelas y multitud de relatos del detective entre 1867 y 1927.",
+      "evidencias": [
+        "numero_paginas",
+        "afines_catalogo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El formato de 15 x 23 centímetros, la sobrecubierta y el marcapáginas de hilo lo plantean como tomo de consulta y relectura. La traducción es de Benjamin Briggent para esta Colección Oro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escándalo en Bohemia presenta a un caballero enmascarado como conde Von Kramm en el 221b de Baker Street. Obras Completas de Sherlock Holmes amplía ese caso suelto a las cuatro novelas y los relatos del detective.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497944441",
+        "isbn-9791370310066"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "encargo": 2,
+  "fuente_hash": "4aa63fc6afe14f24",
+  "origen": "meta-web"
+}

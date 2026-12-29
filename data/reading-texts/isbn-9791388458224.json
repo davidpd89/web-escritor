@@ -4,22 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Expandirse interesa a lectores de poesía intimista sobre relaciones que siguen influyendo después de una despedida. Noelia A. Jaquero combina recuerdos, deseo y símbolos religiosos para explorar la permanencia de los vínculos. Los poemas relacionan experiencias cotidianas con preguntas sobre la fe, la pérdida y la transformación personal.",
+      "texto": "Poemario de 101 páginas de Noelia A. Jaquero para quienes leen lírica contemporánea centrada en el rastro de los afectos. Sus composiciones caben en una lectura pausada por fragmentos.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El amor y la ausencia aparecen como experiencias que modifican su significado con el paso del tiempo. Los poemas utilizan plegarias, fantasmas y referencias míticas para expresar sentimientos difíciles de definir. La tensión entre recuerdo e imaginación sostiene una lectura centrada en aquello que permanece de una relación cuando su presencia física desaparece.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi soledad también explora amor, memoria, pérdida y silencio desde una perspectiva íntima. Expandirse incorpora además símbolos sagrados y mitológicos para representar vínculos que sobreviven a la ausencia. Agonía Desmedida comparte el tratamiento del deseo y las heridas emocionales, aunque amplía su recorrido hacia la maternidad y otras experiencias personales.",
+      "texto": "Mi soledad comparte el recogimiento ante la pérdida, aunque aquí el tránsito se abre más a lo mítico y lo litúrgico. Agonía Desmedida acentúa el desgarro íntimo frente a la indagación simbólica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -30,9 +25,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: empieza con una fórmula gastada («Propone una lectura»): abre con el dato propio de este libro",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "17b12bbfa6b9de5b",
-  "origen": "copilot-web"
+  "fuente_hash": "98efb9641f590a1a",
+  "origen": "gemini-web"
 }

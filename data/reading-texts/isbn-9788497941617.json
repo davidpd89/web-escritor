@@ -3,32 +3,49 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Desde los 15 años, sirve para quien busque una historia larga de ajuste de cuentas. Alexandre Dumas sitúa la trama tras el mandato de Napoleón I y el reinado de Luis Felipe I en Francia. Esta edición de Edimat Libros se ofrece en tapa dura, tapa blanda y audiolibro.",
+      "evidencias": [
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 15 años son la edad recomendada para acercarse a esta novela de Alexandre Dumas. La historia gira alrededor de la injusticia, el deseo de venganza y las consecuencias morales de castigar a otros. Son conflictos que pueden resultar intensos por su carga emocional, especialmente cuando la búsqueda de reparación entra en tensión con la posibilidad del perdón.",
+      "texto": "Marcada a partir de 15 años, gira en torno a planes de venganza sostenidos durante años. Exige constancia por sus 720 páginas y por el peso moral de los rencores acumulados. Conviene a quien tolere tramas densas de represalia antes que desenlaces rápidos.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La intriga usa el desquite como hilo para medir justicia, castigo y perdón. Es una novela de largo recorrido en tapa dura o blanda, centrada en el desarrollo pausado de la venganza.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los tres mosqueteros comparte con El Conde de Montecristo la aventura clásica asociada a Alexandre Dumas, aunque el título del catálogo es una adaptación gráfica. La dama de las camelias también se relaciona con la tradición narrativa de los Dumas, pero desarrolla un conflicto de carácter sentimental. El Conde de Montecristo concentra su recorrido en la justicia, la venganza y el perdón.",
+      "texto": "A diferencia de Los tres mosqueteros, aquí el motor es la venganza metódica más que el lance juvenil. Frente a La dama de las camelias, amplía el foco hacia la trama política y de largo recorrido.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788497942171",
-        "isbn-9788408286172",
-        "isbn-9788418395574"
+        "isbn-9788469890974",
+        "isbn-9788497942171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "547a9234ca462af0",
-  "origen": "copilot-web"
+  "fuente_hash": "8dc402e87196ebc4",
+  "origen": "gemini-web"
 }

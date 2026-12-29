@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Precious Perez cuenta su historia de fuerza en 112 páginas infantiles de Norton Young Readers, en castellano. Biografías, desarrollo personal y social y lugares y culturas son las clasificaciones de Vision (Vision Spanish Language Edition): Mi historia de fuerza.",
+      "texto": "De 8 a 12 años, este relato autobiográfico ilustrado de Precious Perez acerca la experiencia de la discapacidad a lectores jóvenes. Conecta la vivencia personal con las artes escénicas en un registro accesible. La traducción de Abel Berriz conserva el tono cercano de la serie.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 8 a 12 años y sus 112 páginas lo hacen manejable para lectura autónoma o compartida en tapa blanda y Kindle. El apoyo visual aligera el texto sin restarle dimensión social. Conviene a quienes busquen testimonio real breve antes que ficción larga.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Huracan: Mi historia de resiliencia (I, Witness), de Salvador Gomez-Colon, comparte la historia personal con Vision (Vision Spanish Language Edition): Mi historia de fuerza. Butterflies (Spanish-English): Mariposas (Language Lizard Bilingual Explore), de Kathy Haines, es bilingüe y trata mariposas, frente a la biografía de Precious Perez.",
+      "texto": "Con Huracan, de Salvador Gomez-Colon, comparte el testimonio en primera persona dirigido a lectores jóvenes, aunque aquí el eje es escénico y no una emergencia climática. Frente a Butterflies, prioriza la memoria biográfica sobre el vocabulario bilingüe.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "genero_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781324052708",
         "isbn-9781636858623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef4e69e647157830",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a76e19a1df7d4d3a",
+  "origen": "gemini-web"
 }

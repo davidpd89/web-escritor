@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de terror psicológico que buscan historias centradas en el deterioro mental de sus protagonistas. La estancia de un hombre atormentado en un motel apartado combina una atmósfera de aislamiento con episodios de violencia física, obsesiones y experiencias delirantes.",
+      "texto": "Relato de cuatrocientas doce páginas de Fran Moreno pensada para aficionados al terror psicológico y físico sin concesiones. Exige tolerancia ante el deterioro mental y la crueldad.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El aislamiento del motel convierte una huida nocturna en una experiencia de horror íntimo. La tensión narrativa surge del estado mental del protagonista y de la creciente brutalidad de cuanto experimenta, con especial atención a los vínculos entre sufrimiento y deseo.",
+      "texto": "La huida nocturna de Drévor termina en el Motel Discordia, un desvío apartado que no parece casual y que desata su obsesión. A lo largo de cuatrocientas doce páginas, el conflicto borra la frontera entre deseo, dolor y locura con violencia física y horror psicológico. La novela de Fran Moreno convierte un refugio de carretera en un descenso sin retorno.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Motel Penumbra prolonga el universo narrativo de Motel Discordia mediante un librojuego que también admite una lectura independiente. Ambos comparten su ambientación de terror, aunque la novela desarrolla el descenso psicológico de un personaje y el otro título adopta una estructura interactiva.",
+      "texto": "Motel Penumbra extiende este mismo escenario de Fran Moreno como librojuego independiente, aunque aquí la lectura sigue un hilo narrativo lineal. El horror acecha desplaza el acoso hacia una persecución forestal y una aldea abandonada, lejos del encierro en carretera.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791399246902",
         "isbn-9791399038163"
       ]
     }
@@ -32,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "35c9954a9b278c22",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ffd3510eb79d2d99",
+  "origen": "gemini-web"
 }

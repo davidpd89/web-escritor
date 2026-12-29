@@ -1,60 +1,50 @@
 {
   "id": "isbn-9788492683581",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 9 a 12 años, esta edición de 168 páginas conviene a lectores jóvenes que disfrutan del misterio clásico apoyado en dibujo. Arthur Conan Doyle cuenta con traducción de Esther Tusquets.",
+      "texto": "Interesa a lectores de 9 a 12 años atraídos por los enigmas góticos y la deducción metódica. A partir de un documento leído por el doctor Mortimer, Sherlock Holmes examina muertes familiares ligadas a un sabueso espectral.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Marcada entre 9 y 12 años, incorpora el documento de Hugo Baskerville con alusiones a muertes repentinas y sangrientas. El marco detectivesco ayuda a contener el miedo ante la leyenda.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El manuscrito leído por el doctor Mortimer introduce el temor a lo no explicado frente a la comprobación de hechos. El conflicto avanza entre el relato heredado y la pesquisa racional.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Javier Olivares y la traducción de Esther Tusquets distinguen este tomo en tapa blanda de Nórdica Libros. El diseño prioriza el diálogo visual sobre la extensión enciclopédica.",
+      "texto": "Esta propuesta de Nórdica Libros reúne la traducción de Esther Tusquets con las ilustraciones de Javier Olivares. El componente gráfico acompaña la lectura de la carta de Hugo Baskerville y aporta un contrapunto visual propio del catálogo.",
       "evidencias": [
-        "otros_papeles",
-        "traduccion",
-        "edicion",
         "editorial",
+        "traduccion",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "El tramo de 9 a 12 años encaja con sus 168 páginas, una extensión contenida para sostener un caso de misterio. Está disponible en tapa blanda y en Kindle, lo que facilita alternar lectura en papel o pantalla.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Estudio en Escarlata comparte el sello ilustrado y la figura del detective, pero cambia el origen del caso por un enigma de larga sombra familiar. Frente a Perro de los Baskerville, ofrece un tratamiento gráfico propio.",
+      "texto": "Respecto a Estudio en Escarlata, el cambio para quien lee está en el peso de la leyenda familiar y el páramo frente al arranque de presentación del detective. Ambos comparten el trabajo ilustrado en colección y la resolución racional de un enigma.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415717638",
-        "isbn-9788483087640"
+        "isbn-9788415717638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "093c50560468ce72",
+  "fuente_hash": "8a9a12d6798feca8",
   "origen": "gemini-web"
 }

@@ -3,37 +3,30 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Guía compacta de ciento cuarenta y cuatro páginas para viajeros que preparan una estancia breve por el Nilo, El Cairo, Luxor o el mar Rojo. Galo Martín Aparicio concentra patrimonio faraónico y logística esencial sin lastre enciclopédico.",
-      "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "Estructura el recorrido en cinco bloques —historia, diez paradas de referencia, seis zonas, direcciones y datos prácticos— con plano desplegable de El Cairo. El enfoque reúne rutas urbanas, templos y listas de mesa y alojamiento.",
+      "texto": "Abu Simbel, los Templos de Filé, el Valle de los Reyes y la Necrópolis de Giza marcan los diez lugares señalados. El enfoque combina historia, gastronomía, costumbres, alojamientos, restaurantes e informaciones prácticas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Oporto comparte el formato compacto de Anaya Touring, pero cambia el casco urbano atlántico por templos, oasis y cruceros fluviales. En Cementerios de España el interés se ciñe a necrópolis, lejos del itinerario integral de esta guía.",
+      "texto": "Siempre París es una guía ilustrada y un libro objeto sobre la capital francesa. Egipto es una guía compacta de campo, con rutas por el valle del Nilo, Alejandría, el Sinaí y el Mar Rojo y datos para moverse.",
       "evidencias": [
         "afines_catalogo",
-        "editorial",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491586074"
+        "isbn-9791387761356"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "60db1e9c992d3a92",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "c109e36b5ac13d93",
+  "origen": "meta-web"
 }

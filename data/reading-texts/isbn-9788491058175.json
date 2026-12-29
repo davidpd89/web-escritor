@@ -4,45 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El regreso del príncipe Mishkin a Rusia introduce una novela sobre inocencia enfrentada a intereses económicos y manipulación. Interesa a lectores de ficción psicológica extensa con conflictos morales y sentimentales. Su relación con Rogozhin y Nastasia Filíppovna permite examinar cómo la compasión queda sometida a rivalidades y obsesiones.",
+      "texto": "El príncipe Mishkin permite a Fiódor Dostoievski examinar qué ocurre cuando una persona bondadosa entra en una sociedad dominada por intereses económicos. Interesa a lectores de clásicos psicológicos sobre la inocencia y la manipulación. La relación entre Rogozhin y Nastasia Filíppovna intensifica el conflicto moral.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mishkin abandona un sanatorio suizo y regresa a Rusia para recibir una herencia. Allí encuentra una sociedad donde el dinero y las apariencias condicionan las relaciones personales. Su encuentro con Rogozhin lo introduce en un conflicto sentimental alrededor de Nastasia Filíppovna, mientras su actitud compasiva es puesta a prueba por la manipulación y los intereses económicos.",
+      "texto": "Mishkin regresa a Rusia después de una larga estancia en un sanatorio suizo y se encuentra con un ambiente social marcado por el dinero y las apariencias. Su relación con Rogozhin y Nastasia Filíppovna lo enfrenta a comportamientos que contradicen sus principios. La novela contrapone inocencia y corrupción moral.",
       "evidencias": [
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos publica El idiota dentro de sus Ediciones icónicas, con traducción de José Laín Entralgo y Augusto Vidal. El volumen contiene 792 páginas y se presenta en formato de bolsillo. Esta versión permite identificar una traducción concreta de la novela, distinta de otras disponibles en castellano.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen y castigo también examina conflictos morales y psicológicos, pero sitúa la culpa en el centro de la narración. El idiota contrapone la inocencia de Mishkin con una sociedad dominada por intereses económicos. El jugador aborda otra forma de dependencia y pérdida de control, relacionada con la ruleta y sus consecuencias personales.",
+      "texto": "El idiota comparte con Crimen y castigo el examen de los conflictos morales y la psicología de sus protagonistas. Fiódor Dostoievski desplaza aquí la atención desde la culpa hacia la inocencia de Mishkin y su dificultad para relacionarse con una sociedad interesada en el poder y el dinero.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788491057314",
-        "isbn-9788491057048"
+        "isbn-9788491057314"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: evidencias inexistentes",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ed643a193dae8136",
+  "fuente_hash": "c9afa19c160822fa",
   "origen": "copilot-web"
 }

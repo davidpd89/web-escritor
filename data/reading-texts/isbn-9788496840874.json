@@ -3,29 +3,18 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Conveniente para seguidores de la crónica cortesana interesados en los márgenes de la monarquía española del siglo XX. José María Zavala traza en 440 páginas la vida de Alfonso de Borbón y Battenberg.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "El rechazo paterno, la salida de palacio tras la República y el exilio en Miami articulan un retrato centrado en la fragilidad física y afectiva. Ediciones Áltera edita en tapa blanda una biografía de corte dramático.",
+      "texto": "Su padre Alfonso XIII lo rechazó en el exilio por casarse con la mujer que amaba y le despojó de su rango. Al proclamarse la República salió de palacio en camilla, rechazado también por los monárquicos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En comparación con Bastardos y Borbones, este volumen sigue una trayectoria individual de principio a fin en vez de un mosaico de hijos ocultos. Infantas amplía el foco hacia las mujeres de la casa real.",
+      "texto": "Bastardos y Borbones recorre a los hijos secretos de la dinastía, no la vida de un solo príncipe hemofílico. Infantas sigue a veinte mujeres borbónicas, de la primogénita de Felipe V a la sucesora de Felipe VI.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788499893648",
@@ -33,9 +22,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f1c571dffe68990a",
-  "origen": "gemini-web"
+  "fuente_hash": "9f97b8cebf317d40",
+  "origen": "meta-web"
 }

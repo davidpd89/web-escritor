@@ -1,28 +1,35 @@
 {
   "id": "isbn-9788418483134",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 16 años, España hechizada interesa a quienes investigan las leyendas sobrenaturales españolas. Nekane Flisflisher reúne relatos sobre brujas, magas, vampiras y enclaves asociados a sucesos inexplicables. Su enfoque combina tradiciones mitológicas con casos presentados como misterios reales.",
+      "texto": "A partir de los dieciséis años, los lectores curiosos del folclore sombrío encuentran aquí ciento veintiocho páginas dedicadas a las figuras malditas de su país. Nekane Flisflisher reúne los relatos sobre hechiceras, vampiras y enclaves ocultos.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
         "autores",
-        "genero_amazon"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las brujas y las vampiras de la tradición española articulan un recorrido por criaturas, lugares ocultos y relatos paranormales. Nekane Flisflisher relaciona leyendas mitológicas con casos de misterio situados en España. El enfoque se centra en el componente inquietante de estas historias y en su vinculación con el territorio.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Señalado desde dieciséis años por su atmósfera de terror legendario y criaturas asociadas a maldiciones. La insistencia en casos espeluznantes puede resultar densa para lectores poco acostumbrados al relato macabro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen propone un itinerario por mitos y sucesos paranormales atribuidos a la tradición española. Su conflicto narrativo nace del contraste entre el dato local y el imaginario sobrenatural.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "España embrujada también recorre misterios de la geografía española, pero presta más atención a lugares malditos y relatos de fantasmas. España hechizada concentra su contenido en brujas, magas, vampiras y criaturas mitológicas. Breve viaje por la España de las brujas comparte el asunto de la brujería desde una perspectiva viajera y antropológica.",
+      "texto": "Prolonga el tono de España embrujada, pero focaliza el catálogo en personajes femeninos y seres malditos. Frente a Breve viaje por la España de las brujas, privilegia la estampa ilustrada antes que el ensayo antropológico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3d0a379e3a446ff5",
-  "origen": "copilot-web"
+  "fuente_hash": "d6ccd0b5a6b0f6db",
+  "origen": "gemini-web"
 }

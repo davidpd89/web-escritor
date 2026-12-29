@@ -1,29 +1,36 @@
 {
   "id": "isbn-9788423350841",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores que duden de la fiabilidad de las flores de Bach, la aromaterapia y la acupuntura. El bioquímico J. M. Mulet separa el grano de la paja y ofrece criterios objetivos para saber de qué prácticas fiarse.",
+      "texto": "Para los lectores que dudan entre las flores de Bach, la aromaterapia, la acupuntura o la homeopatía, este libro ofrece sus criterios de valoración. Su autor, el bioquímico J. M. Mulet, examina cuáles de esas prácticas se sostienen y cuáles funcionan como un negocio.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro revisa psicoanálisis, medicinas naturales y homeopatía desde el rigor científico y un lenguaje directo. Su objetivo es separar evidencia y falsas promesas, también con casos conocidos como Steve Jobs.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Transgénicos sin miedo defiende los avances científicos aplicados a nuestra alimentación frente a sus tabúes. Medicina sin engaños ataca el negocio de la homeopatía y del psicoanálisis, con los casos de Steve Jobs y de Jimmy Wales como aviso.",
+      "texto": "Comer mentiras aplica el mismo recelo a los engaños de la nutrición. Medicina sin engaños amplía el foco a las terapias alternativas y a cómo decidir en quién confiar ante un problema de salud.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423352425"
+        "isbn-9788467083095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f61a250510467c6b",
+  "fuente_hash": "8665828b109d5906",
   "origen": "meta-web"
 }
