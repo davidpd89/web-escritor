@@ -1,45 +1,43 @@
 {
   "id": "isbn-9788417430740",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los niños de 8 a 12 años que leen los cuentos de Hans Christian Andersen en sus versiones originales. La selección escoge los más memorables de los cerca de doscientos que escribió el autor.",
+      "texto": "De ocho a doce años, quienes buscan relatos tradicionales con un poso grave tienen aquí una selección de ciento doce páginas. Hans Christian Andersen reúne piezas marcadas por la austeridad y la ausencia de moraleja.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad de 8 a 12 años acompaña unos relatos serios, duros y melancólicos, sin la moraleja de Perrault o de los hermanos Grimm. Raros son sus cuentos con el final feliz, y su pobreza infantil marca las historias.",
+      "modulo": "edad_y_formato",
+      "texto": "Las ciento doce páginas en tapa dura, tapa blanda o Kindle ofrecen una antología breve para la edad de ocho a doce años. Su brevedad permite alternar cuentos sin perder el tono sombrío del conjunto.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Los orígenes humildes de Andersen imprimen a sus relatos el carácter de un personaje de sus propios cuentos. La selección busca los más representativos, no los más dulces de su obra.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La antología La Reina de las Nieves y otros cuentos también reúne relatos de Andersen, veintisiete de naturaleza variadísima. El volumen La sirenita recoge el amor imposible de la sirenita y la sorna del traje nuevo del emperador.",
+      "texto": "Comparte el repertorio del autor con La Reina de las Nieves y otros cuentos, pero concentra aquí una muestra más reducida y selectiva. Frente a La sirenita & other stories, ofrece un panorama variado en lugar de un recorte centrado en títulos concretos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370090784"
+        "isbn-9791370090784",
+        "isbn-9791370311735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bb3ecb7ff15ba426",
-  "origen": "meta-web"
+  "fuente_hash": "1929013c3d949434",
+  "origen": "gemini-web"
 }

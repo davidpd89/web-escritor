@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo quiero ser plantea el deseo de ser algo en Sprout Friends, Book 6, de Rebecca Wilson Schwengber. Con 26 páginas infantiles, se lee como entrega breve de Sprout Friends centrada en esa frase.",
+      "texto": "De 3 a 7 años, las profesiones de Sprout Friends sirven para iniciarse en la lectura en español. Los personajes hablan de sus aspiraciones y presentan oficios como artista, cocinero, carpintero y mecánico. El sexto volumen permite asociar cada profesión con una palabra y conversar sobre lo que significa desempeñar distintos trabajos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Yo quiero ser utiliza 26 páginas para introducir vocabulario profesional entre los 3 y los 7 años. Su estructura parte de las ocupaciones que imaginan los personajes, una situación cercana a las preguntas infantiles sobre el futuro. El formato breve permite trabajar los nombres de los oficios durante una lectura acompañada en español.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Fruta!: Sprout Friends, Book 5, de Rebecca Wilson Schwengber, precede a Yo quiero ser: Sprout Friends, Book 6 dentro de Sprout Friends y concentra su tema en la fruta. Este Book 6, también de Rebecca Wilson Schwengber y con 26 páginas, cambia el alimento por la frase yo quiero ser, así que la elección entre ambos depende de si se busca vocabulario de comida o hablar de lo que cada niño quiere ser.",
+      "texto": "¡Tenemos Mascotas! también pertenece a Sprout Friends y enseña vocabulario mediante personajes conocidos, pero trabaja animales y cantidades. ¡Fruta! utiliza los alimentos y las preferencias de Marisol. Yo quiero ser cambia esos objetos cotidianos por profesiones y permite introducir conversaciones sobre los trabajos que los niños conocen.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781633545137"
+        "isbn-9781633545113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57c7ad84b429db11",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "944578809fcf6b27",
+  "origen": "copilot-web"
 }

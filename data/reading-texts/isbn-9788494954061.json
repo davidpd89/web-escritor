@@ -1,32 +1,44 @@
 {
   "id": "isbn-9788494954061",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 10 años, Historia del arte en cómic interesa a lectores que quieren conocer el arte clásico mediante una aventura ilustrada. Una pandilla guiada por su profesor recorre lugares como Atenas, Roma y Pompeya. Los encuentros con figuras históricas permiten introducir obras, técnicas y debates sobre el patrimonio.",
+      "texto": "Primer volumen de la serie para los lectores desde diez años que quieren acercarse al arte antiguo sin listas académicas: Pedro Cifuentes despliega en noventa y seis páginas un recorrido por Atenas, Roma y sus enclaves.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El mundo clásico se presenta mediante visitas a ciudades, monumentos y obras de arte. La Columna Trajana, Petra y los restos de Hispania romana sirven para explicar conceptos de arquitectura y representación artística. El cómic incorpora humor y personajes históricos para relacionar las obras con sus contextos culturales.",
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como guía de lectura ágil donde los términos técnicos aparecen integrados en bromas, guiños gráficos y viajes con el Profe. Puede servir tanto para repasar en clase como para hojear antes de visitar un museo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Las noventa y seis páginas en tapa dura o Kindle ofrecen un volumen manejable para la edad indicada a partir de diez años. El tono coloquial aligera la densidad de conceptos históricos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Historietas de la historia 1 también utiliza el cómic para explicar acontecimientos del pasado, pero se centra en la historia de España. Historia del arte en cómic dedica su primer volumen al mundo clásico y a sus obras y monumentos. Ambos emplean personajes y situaciones humorísticas para presentar conocimientos históricos mediante imágenes.",
+      "texto": "Continúa su reparto y código humorístico en Historia del arte en comic 2. La edad media, pero cambia el legado grecorromano por el imaginario medieval. Frente a Historietas de la historia 1 - Historias de España, concentra el itinerario en la evolución artística.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788412079838",
         "isbn-9788427253001"
       ]
     }
@@ -34,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6f51588758b8fb8c",
-  "origen": "copilot-web"
+  "fuente_hash": "7a44dff007f646ff",
+  "origen": "gemini-web"
 }

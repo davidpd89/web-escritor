@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navidades trágicas interesa a lectores de misterio clásico que buscan una investigación de Poirot durante las fiestas. La reunión de los Lee en Nochebuena termina con el asesinato del patriarca Simeon. La hostilidad familiar convierte a sus allegados en sospechosos y sitúa el conflicto dentro de una celebración doméstica.",
+      "texto": "Dentro del ciclo de Hercule Poirot, conviene a quienes buscan un crimen de habitación cerrada en ambiente festivo. Esta edición cuenta con traducción de José Mallorquí Figuerola.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Simeon Lee aparece muerto en una habitación durante la reunión familiar de Nochebuena, con una herida mortal en el cuello. Poirot llega a una casa donde los asistentes desconfían unos de otros y parecen guardar resentimientos contra la víctima. La novela utiliza las tensiones familiares para construir un enigma de asesinato con múltiples sospechosos.",
-      "evidencias": [
+        "saga_amazon",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Navidades trágicas y El asesinato de Roger Ackroyd son misterios de Agatha Christie construidos alrededor de una muerte que exige investigación. Navidades trágicas sitúa a Poirot ante una familia reunida en Nochebuena y marcada por antiguos odios; El asesinato de Roger Ackroyd destaca por su planteamiento detectivesco y el tratamiento de la resolución del enigma.",
+      "modulo": "encaje_documentado",
+      "texto": "El asesinato del patriarca Simeon Lee en Nochebuena convierte la reunión de los Lee en un tablero de rencores. Cada pariente aporta un motivo plausible para desconfiar del resto.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El asesinato de Roger Ackroyd comparte el veneno familiar y el giro de sospechosos, pero aquí manda el encierro navideño. Asesinato en el campo de golf abre el foco a un entorno exterior.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083934"
+        "isbn-9788467083934",
+        "isbn-9788467083507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5c53a6d1b3a40b54",
-  "origen": "copilot-web"
+  "fuente_hash": "b565aee6d08ffc68",
+  "origen": "gemini-web"
 }

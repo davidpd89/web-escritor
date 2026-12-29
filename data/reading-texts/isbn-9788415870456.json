@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los 9 y los 12 años, se recomienda a lectores interesados en historias de amistad, adopción y crecimiento personal. La imaginación de Ana Shirley permite conocer la vida rural de la Isla del Príncipe Eduardo desde una perspectiva infantil llena de curiosidad.",
+      "texto": "De 9 a 12 años, Ana Shirley llega a Tejas Verdes para lectoras y lectores de historias familiares. Marilla y Matthew Cuthbert esperaban adoptar un chico y reciben a una niña pelirroja de once años, vivaz e imaginativa.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,23 +12,24 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Las 416 páginas ofrecen una lectura extensa para el público de 9 a 12 años al que se recomienda. Las experiencias cotidianas de Ana Shirley permiten distribuir la lectura en distintas sesiones y acompañar progresivamente su integración en una nueva familia.",
+      "texto": "Entre los 9 y los 12 años encaja esta novela de 416 páginas en tapa blanda, larga para leer por capítulos. La Isla del Príncipe Eduardo, en Canadá, a principios del siglo XX, se recorre a través de los ojos despiertos de Ana.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ana, la de Ingleside permite reencontrarse con la protagonista cuando ya tiene un hogar propio en otro lugar. Ana, la de tejas verdes presenta su infancia y establece los vínculos familiares y afectivos que dan sentido a la evolución posterior del personaje.",
+      "texto": "Ana, la de Ingleside muestra a Ana ya adulta, de visita en Avonlea y con casa en Ingleside. Las aventuras de Enola Holmes 1 - El caso del marqués desaparecido cambia la vida rural por un caso de desaparición con una protagonista juvenil.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411318389"
+        "isbn-9788411318389",
+        "isbn-9788427214613"
       ]
     }
   ],
@@ -36,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c11a44ee69b76d18",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

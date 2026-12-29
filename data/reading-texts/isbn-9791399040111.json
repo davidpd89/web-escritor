@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jean Teule firma La tienda de los suicidas en Libros del Zorro Rojo, con 160 páginas. Novela contemporánea y literaria es su ubicación en Amazon, junto a cómic y novela gráfica en la ficha editorial.",
+      "texto": "El negocio funerario de los Tuvache atraerá a lectores de sátiras que utilizan el humor negro para tratar asuntos incómodos. La presencia constante del suicidio como motivo narrativo aporta una dimensión macabra a una historia que también explora la educación y los vínculos familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "En modo avión (Ficción), de Azafata hipóxica y Cinta Villalobos, comparte ficción contemporánea frente a los manga del entorno. La tienda de los suicidas, de Jean Teule, se distingue por Libros del Zorro Rojo y sus 160 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "El entusiasmo vital de Alan introduce una contradicción en una familia cuya actividad comercial depende de la desesperación ajena. La novela construye su comicidad alrededor de ese choque entre la educación recibida y la disposición del niño a disfrutar de su existencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones de Bea Lozano acompañan el relato y refuerzan visualmente la convivencia entre lo macabro y lo esperanzador. Esta versión incorpora la Traducción de TERESA CLAVEL LLEDO y presenta la sátira en un volumen ilustrado de tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De camino a Maynooth comparte con La tienda de los suicidas el empleo de la sátira para examinar las costumbres de una comunidad. William Carleton centra su mirada en el entorno rural irlandés del siglo XIX, mientras Jean Teulé recurre a una familia dedicada a un negocio macabro.",
+      "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425359927"
+        "isbn-9791399184518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f901f871713d12f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "11f667f1710d8936",
+  "origen": "chatgpt-web"
 }

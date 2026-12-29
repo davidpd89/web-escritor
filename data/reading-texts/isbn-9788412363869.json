@@ -1,33 +1,36 @@
 {
   "id": "isbn-9788412363869",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes siguen sagas femeninas con saltos temporales y atmósfera de época encontrarán aquí un retrato generacional. Inés Ordiz Vizcaíno y Sandra M. Casanova presentan en Editorial Huso sus 164 páginas.",
+      "texto": "Quien disfruta de las sagas de mujeres en la Barcelona de principios del siglo XX tiene aquí a Remei y a su familia. Un telegrama sobre el frente de Marruecos oscurece su casa del barrio alto, entre revueltas, libros y cuplés.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cinco mujeres de varias generaciones sostienen una estructura temporal compleja, entre abuelas, madres, hijas y nietas. El orden y la belleza que intentan conservar chocan con el caos, el miedo y también con el humor y la magia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La gran demencia comparte el retorno a la memoria doméstica y los vínculos entre generaciones, pero Aquellos tiempos robados teje un fresco coral de cinco mujeres. Frente a Desde nuestros corazones, cambia el diario participativo por una ficción con quiebres cronológicos.",
+      "texto": "Agujas de papel sitúa también a una joven en la Barcelona de finales del siglo xix, entre aventuras e intrigas. Aquellos tiempos robados avanza al siglo XX y reparte el peso entre cinco mujeres unidas y separadas por su historia familiar.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412146547",
-        "isbn-9781890047450"
+        "isbn-9788418185168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "73fc29f66f4649b9",
-  "origen": "gemini-web"
+  "fuente_hash": "f5f218bc4b6f541b",
+  "origen": "meta-web"
 }

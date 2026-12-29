@@ -3,26 +3,31 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Estructura en catorce capítulos la lectura del ADN —adenina, citosina, guanina y timina—, el aporte de Watson y Crick y el origen de la enfermedad como amenaza biológica. Carlos López-Otín ancla el recorrido en una vivencia personal compleja y cierra con cinco claves sobre salud y felicidad. En 240 páginas, combina genética básica con reflexión vital.",
+      "modulo": "para_quien",
+      "texto": "La primera entrega de Trilogía de la vida interesa a quienes desean comprender la genética sin partir de conocimientos especializados. Carlos López-Otín relaciona el origen de los seres vivos con el ADN, las enfermedades y la felicidad. Sus catorce capítulos combinan historia de los descubrimientos científicos y reflexión personal.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las cuatro bases del ADN, adenina, citosina, guanina y timina, sirven para explicar el lenguaje genético. López-Otín parte de una experiencia personal difícil y recorre descubrimientos como el de Watson y Crick. El análisis termina relacionando la salud y la enfermedad con cinco claves sobre la felicidad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La eternidad y un día más mantiene la autoría de Carlos López-Otín, pero abandona el ensayo genético por un relato de no ficción. Estuche Trilogía de la vida suma las continuaciones sobre envejecimiento y cáncer.",
+      "texto": "La levedad de las libélulas también relaciona biología y bienestar, pero se centra en una medicina orientada al equilibrio físico y mental. La eternidad y un día más incorpora una forma narrativa de no ficción. La vida en cuatro letras organiza su explicación alrededor del genoma y la relación entre enfermedad y felicidad.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788449346033",
-        "isbn-9788449338779"
+        "isbn-9788449343032"
       ]
     }
   ],
@@ -30,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "81dbb4091d52bf6a",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

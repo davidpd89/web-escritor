@@ -3,29 +3,19 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Indicado para quienes quieren ordenar ahorro e inversión sin llevar contabilidad minuciosa. David Bach plantea un método por reglas fijas, vertido al español por Alejandra Ramos Aragón. Sus 256 páginas priorizan la ejecución automática.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "traduccion",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "Aguilar actualiza esta entrega en tapa blanda con referencias a impuestos, aplicaciones y herramientas actuales. Revisa el planteamiento original del autor para adaptarlo a rutinas digitales.",
+      "texto": "Impuestos, inversiones, tecnología y aplicaciones aparecen actualizados en esta edición revisada. Incorpora además los últimos sistemas de Bach para simplificar el proceso, con traducción de Alejandra Ramos Aragón.",
       "evidencias": [
-        "edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Padre Rico, padre Pobre coincide en el objetivo de ganar autonomía económica, pero este volumen baja a un mecanismo concreto de transferencias y pagos. Frente a El ikigai del dinero, deja de lado el enfoque de propósito para centrarse en la operativa.",
+      "texto": "Padre Rico, padre Pobre explica qué enseñan los ricos a sus hijos sobre el dinero, con un enfoque familiar distinto. El ikigai del dinero une riqueza y propósito, mientras Bach insiste en automatizar sin fuerza de voluntad.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466392747",
@@ -33,9 +23,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9adedaabd082bbd6",
-  "origen": "gemini-web"
+  "fuente_hash": "8ac9a5e5fbbb55f2",
+  "origen": "meta-web"
 }

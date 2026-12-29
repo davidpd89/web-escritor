@@ -1,39 +1,37 @@
 {
   "id": "isbn-9791388573262",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los médicos, las enfermeras y los gestores asistenciales que ya usan modelos de lenguaje en su consulta o en la planta obtienen criterios para auditar las salidas. Ana Zugasti Murillo, Andrea Bonetti y Emilio Soria Olivas estructuran el primer tomo de SanitarIA en torno a los riesgos reales de su trabajo diario.",
+      "texto": "El primer tomo de SanitarIA está pensado para médicos, enfermeras y otros profesionales que utilizan inteligencia artificial en su trabajo. Parte de tareas como redactar informes o consultar evidencia científica y enseña a supervisar los resultados. Su prioridad es mantener el juicio clínico al incorporar estas herramientas.",
       "evidencias": [
-        "autores",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cubre desde la elección de modelo y la redacción de instrucciones hasta la verificación de citas y límites regulatorios en datos de salud. Prioriza listas de comprobación y cautela frente a alucinaciones antes que demostraciones técnicas.",
+      "modulo": "contenido_y_uso",
+      "texto": "La aplicación clínica de los modelos de lenguaje se explica mediante instrucciones, ejemplos y listas de comprobación. El recorrido abarca la consulta, la hospitalización y el seguimiento asistencial. También proporciona criterios para detectar respuestas inventadas, comprobar referencias y proteger los datos sanitarios.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con IA en sanidad comparte el anclaje en entornos asistenciales, pero este primer volumen se concentra en la operación diaria y la prudencia clínica más que en levantar herramientas o proyectos. Frente a Desarrollo Multiplataforma con Inteligencia Artificial, deja de lado la programación multiplataforma para centrarse en gobernanza sanitaria.",
+      "texto": "IA en sanidad: asistentes e investigación continúa el trabajo de los mismos autores, pero se centra en crear herramientas y desarrollar proyectos. Ciencia de Datos comparte el interés por utilizar información para tomar decisiones, aunque introduce el trabajo con Python. Este primer tomo prioriza el uso cotidiano de la IA en la atención sanitaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388573286",
-        "isbn-9786630450613"
+        "isbn-9791388573286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ca6f48923c91de4d",
-  "origen": "gemini-web"
+  "fuente_hash": "34ebe24c9a1f8900",
+  "origen": "copilot-web"
 }

@@ -3,35 +3,31 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Un eco en estos montes interesa a lectores de historia del humanismo y del patrimonio cultural de la Sierra de Aracena. Carlos Sánchez reúne trabajos sobre Benito Arias Montano ante el quinto centenario de su nacimiento en 2027. La relación del pensador con La Peña permite examinar su legado intelectual y su defensa del diálogo.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "La memoria de Benito Arias Montano se estudia desde su vinculación con el paisaje de la Sierra de Aracena. Los trabajos relacionan tolerancia, diálogo y respeto a la naturaleza con problemas contemporáneos como la crispación social y los desafíos ambientales. El enfoque conecta una figura humanista con la vigencia de sus valores.",
+      "texto": "La tolerancia, el diálogo y el amor a la naturaleza se leen desde la crispación y los desafíos medioambientales actuales. Vida, pensamiento y legado se revisan cinco siglos después de su nacimiento.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La mirada de un historiador médico también recupera una figura intelectual poco presente en la memoria colectiva, pero se concentra en Germán Somolinos y la historia de la medicina. Un eco en estos montes examina el legado de Benito Arias Montano desde su relación con la Sierra de Aracena. Ambos vinculan la recuperación histórica con el reconocimiento de una trayectoria intelectual.",
+      "texto": "Los hombres no son islas recorre clásicos de la literatura universal desde John Donne, no un solo humanista de Aracena. Entremeses muestra la visión burlesca de Cervantes en teatro breve, muy lejos del ensayo sobre Montano.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412693591"
+        "isbn-9788437629889",
+        "isbn-9788419036124"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "45537fb0359ea137",
-  "origen": "copilot-web"
+  "fuente_hash": "929b6e8b8fecf80d",
+  "origen": "meta-web"
 }

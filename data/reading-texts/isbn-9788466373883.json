@@ -3,40 +3,33 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Segunda novela de la serie de Toshikazu Kawaguchi para quienes desean volver a la mesa de Funikuri Funikura tras el primer título. Son 240 páginas centradas en cuatro clientes acompañados por Kazu.",
-      "evidencias": [
-        "saga_amazon",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Utiliza la breve ventana temporal del café para que personajes contradictorios encaren sus mayores remordimientos. El conflicto radica en aprender a perdonarse sin quedarse atrapado en lo que no ocurrió.",
+      "texto": "Cuatro historias giran en torno a arrepentimientos y a la posibilidad de perdonarse. El presente gana peso frente a lo que ya ocurrió, con un tono delicado y una atmósfera cuidada.",
       "evidencias": [
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Forma parte del lote recogido en Estuche Antes de que se enfríe el café, aunque aquí se lee como continuación autónoma de cuatro casos. Respecto a El primer café del día, conserva la atmósfera delicada pero se ancla más en el local original.",
+      "texto": "Antes de que se enfríe el café abre la serie con una mesa, un café y una decisión. El primer café del día continúa después en Hakodate, donde Yayoi, Todoroki, Reiko y Reiji afrontan su pasado.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466392136",
         "isbn-9788466379335",
-        "isbn-9788466364041"
+        "isbn-9788466364041",
+        "isbn-9788401032905",
+        "isbn-9788466387859"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "774dc7cad204eb37",
-  "origen": "gemini-web"
+  "fuente_hash": "5b6b9bd469aed1ae",
+  "origen": "meta-web"
 }

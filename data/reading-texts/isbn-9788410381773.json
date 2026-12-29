@@ -4,46 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El comienzo de la trilogía Todo arde interesa a lectores de suspense construido alrededor de una venganza colectiva. La premisa reúne a tres mujeres cuyas pérdidas personales las llevan a desafiar unos obstáculos que, en otras circunstancias, resultarían disuasorios.",
+      "texto": "Abre la trilogía Todo arde para quienes buscan suspense sin freno. Tres mujeres dispuestas a todo protagonizan una revancha que Juan Gómez-Jurado plantea tras el universo de Reina Roja.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La ausencia de miedo modifica las posibilidades de actuación de las protagonistas. El conflicto se construye alrededor de una represalia aparentemente inviable, con la determinación de las tres mujeres como fuerza que impulsa los acontecimientos y cuestiona los límites de sus decisiones.",
+      "texto": "Tres mujeres que ya no tienen miedo ponen en marcha una venganza sin margen de éxito. La propuesta de Juan Gómez-Jurado mezcla crimen internacional, espías y pulso de thriller desde el primer volumen.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "El arranque de Todo arde se publica en una edición limitada de Penguin Bolsillo que conserva una extensión de 600 páginas. El formato compacto permite acceder a la primera parte de la trilogía en un volumen que sigue siendo considerablemente extenso.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon",
         "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todo vuelve constituye la continuación directa de Todo arde dentro de la misma trilogía. La primera novela establece la alianza de las protagonistas y su propósito de venganza; la siguiente ocupa el lugar posterior en el desarrollo de esa historia compartida.",
+      "texto": "Frente a Espía de Dios, este arranque de serie cambia el debut en solitario por un golpe coral de tres mujeres sin miedo. Con Mentira comparte el gusto de Juan Gómez-Jurado por los planes al límite, aunque aquí pesa más la revancha colectiva.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
         "afines_catalogo",
-        "saga_amazon"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788413149745"
+        "isbn-9791388147241"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fce26ab008621b0d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8ef6379e27d0918e",
+  "origen": "gemini-web"
 }

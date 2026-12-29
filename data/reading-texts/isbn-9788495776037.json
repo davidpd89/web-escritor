@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan intriga clásica con armazón detectivesco encuentran aquí un referente de Wilkie Collins. La contraportada subraya el equilibrio entre pesquisa, melodrama y giros medidos, un cruce que ha atraído tanto a lectores de suspense como a autores citados en su recepción.",
+      "texto": "Wilkie Collins interesa a quien lee misterio victoriano entre detectives y melodrama. Jorge Luis Borges repetía que La dama de blanco y La piedra lunar eran las dos grandes novelas de su autor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "genero_amazon",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El ritmo de la trama equilibra la novela de detectives con el melodrama y los desenlaces imprevisibles. La intriga y el suspense se apoyan en una galería de personajes que ha llevado la obra al cine y a la televisión.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Montesinos respalda este ejemplar en tapa blanda dentro de la Biblioteca Wilkie Collins. La contraportada recoge el elogio de escritores y señala su presencia en el cine, el teatro y la televisión como parte de su recorrido.",
+      "texto": "Biblioteca Wilkie Collins reúne esta novela de 544 páginas en tapa blanda de Montesinos. Es la edición para leerla junto a La piedra lunar, las dos grandes novelas que Borges y Eliot elogiaban de Collins.",
       "evidencias": [
-        "edicion",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se emparenta con La Piedra Lunar por el pulso de enigma y el oficio de intriga, aunque desplaza el foco hacia un entramado de secretos más coral. Frente a El legado de Caín, ofrece un recorrido más amplio de su catálogo de suspense.",
+      "texto": "La Piedra Lunar presenta a Collins como amigo de Dickens y creador del género detectivesco. El secreto de Sarah se encierra en la Torre de Porthgenna, mientras aquí el melodrama y los detectives se equilibran en 544 páginas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788491817659",
-        "isbn-9788495776327"
+        "isbn-9788495776617"
       ]
     }
   ],
@@ -39,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4d8b1e906e61164d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

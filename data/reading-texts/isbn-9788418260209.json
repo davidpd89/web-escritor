@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un libro juego de pistas para seguidores de La casa de papel que disfrutan resolviendo cerraduras y códigos. Ivan Tapia y Montse Linde proponen un encargo ligado a Jero Lamarca y el Profesor.",
+      "texto": "Fans de La casa de papel que quieren jugar a abrir cajas fuertes siguen las pistas dejadas a Jero Lamarca. Sergio Marquina, el Profesor, esconde parte del botín tras el robo en la Fábrica Nacional de Moneda y Timbre.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial en tapa dura de 208 páginas concebida como cuaderno de enigmas con marco narrativo. Incluye elementos de la ficción como carta, candado y pajarita para activar la resolución.",
+      "texto": "La edición especial en tapa dura se presenta como el diario del Profesor y como libro interactivo. Tokio, Denver y Lisboa encriptan los códigos que hay que desentrañar para unirse a la banda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de El fútbol es descomplicado, que ofrece crónica deportiva sin pruebas, aquí la lectura exige descifrar claves. Enganchados al fútbol se apoya en el recorrido visual por estadios antes que en un reto interactivo.",
+      "texto": "Ejercicios y juegos de lógica para mantener tu memoria en forma entrena cálculo, lógica y percepción. Este escape book pone esos juegos al servicio de una carta, un cuaderno, un candado y una pajarita roja.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423369447",
-        "isbn-9782489786101"
+        "isbn-9788425362668"
       ]
     }
   ],
@@ -36,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ff0b901f4b3376b5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

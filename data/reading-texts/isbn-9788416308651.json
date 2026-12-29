@@ -1,45 +1,46 @@
 {
   "id": "isbn-9788416308651",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 9 años, se recomienda a lectores de manga que disfrutan de las aventuras escolares sobrenaturales. Este tercer tomo de Rosario to Vampire desarrolla el peligro que supone para Tsukune ocultar su condición humana en un instituto reservado a criaturas sobrenaturales.",
+      "texto": "Desde los 9 años, lectores de shônen sobrenatural llegan al tomo 3 con Tsukune en el Instituto Yôkai. La vampira Moka lo ayuda mientras el comité de seguridad sospecha que es humano.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
-        "titulo",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación parte de los 9 años para una historia escolar de seres sobrenaturales y una vampira. El riesgo central es que se descubra la identidad humana de Tsukune ante el comité de seguridad.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El tercer volumen de una serie de diez tomos presenta 186 páginas en tapa blanda y pertenece al manga shōnen. La edad recomendada comienza a los 9 años y el conflicto incluye personajes vampíricos y amenazas relacionadas con el descubrimiento de una identidad secreta.",
+      "modulo": "encaje_documentado",
+      "texto": "La vida escolar plena de Tsukune se sostiene sobre un secreto: solo se admiten seres sobrenaturales en Yôkai. Kuyô cuestiona su identidad y convierte la convivencia con Moka en una amenaza constante.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edad_recomendada",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crazy Zoo nº 04/05 comparte el componente sobrenatural mediante la maldición que Shiina intenta romper. Rosario to Vampire nº 03/10 desarrolla una amenaza diferente: las sospechas sobre la identidad humana de Tsukune dentro de una comunidad escolar de criaturas sobrenaturales.",
+      "texto": "Unholy Blood mezcla acción sobrenatural y romance en formato webtoon. Rosario to Vampire nº 03 se queda en el instituto, donde el conflicto es ocultar que Tsukune es humano entre monstruos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491747185"
+        "isbn-9788467985139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0c8ff04b07a51fa1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5f11385f7a358f48",
+  "origen": "meta-web"
 }

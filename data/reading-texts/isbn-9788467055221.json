@@ -1,39 +1,37 @@
 {
   "id": "isbn-9788467055221",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores interesados en la tragedia isabelina con aparato crítico tienen en esta edición de William Shakespeare el estudio de Ángel-Luis Pujante. La corte concentra el dilema de la venganza y la duda.",
+      "texto": "Estudiosos de Shakespeare que quieren leer Hamlet con apoyo crítico tienen aquí estudio y guía de lectura. La tragedia se sigue en Elsenor, entre corrupción, desconfianza y la venganza por la muerte del padre.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada personaje simula y el propio Hamlet cambia entre cortesía, reflexión, burla y posible locura. Las lagunas de la pieza mantienen la duda como motor, sin cerrar el sentido de la corte que lo presiona.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Incorpora la traducción y el estudio preliminar de Ángel-Luis Pujante junto con una guía de lectura de Clara Calvo. Ese andamiaje sitúa las ambigüedades del texto antes de pasar a escena.",
+      "texto": "Ángel-Luis Pujante firma la traducción y un estudio previo sobre el carácter incierto de la tragedia. Clara Calvo aporta la guía de lectura, de modo que el volumen acompaña tanto el texto como su interpretación.",
       "evidencias": [
-        "traduccion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina el desdoblamiento, la desconfianza palaciega y la frontera entre cordura y fingimiento en el protagonista. El enfoque subraya las lagunas interpretativas más que una lectura lineal.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Romeo y Julieta, desplaza el conflicto del impulso amoroso juvenil a la parálisis política y el duelo. Con Sueño de noche de verano comparte el taller dramático, pero con un clima claustrofóbico.",
+      "texto": "Sueño de noche de verano resuelve sus enredos amorosos con hadas y una flor encantada. Hamlet cambia el bosque por el castillo de Elsenor y la comedia por una corte hostil donde la venganza exige meditación.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491420217",
         "isbn-9788491058120"
       ]
     }
@@ -41,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ba33f949e8d4b7ec",
-  "origen": "gemini-web"
+  "fuente_hash": "d74e312bed659e55",
+  "origen": "meta-web"
 }

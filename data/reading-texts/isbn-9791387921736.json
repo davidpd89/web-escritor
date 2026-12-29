@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es el tomo 04 y último de la adaptación al manga de The Mandalorian, así que conviene haber leído los anteriores. Mando y el niño vuelven a Nevarro con Greef Karga para enfrentarse al cliente y a sus soldados imperiales.",
+      "texto": "Yusuke Osawa orienta este cuarto tomo a los seguidores del manga de ciencia ficción que acompañan a Mando y al niño. La edición incorpora la traducción de S.L. Daruma Serveis Linguistics.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "saga_amazon",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tras una traición durante el rescate de prisioneros, el regreso a Nevarro junto a Greef Karga precipita el choque final contra el remanente imperial. Funciona como cierre directo de la adaptación.",
+      "evidencias": [
         "sinopsis_editorial",
         "saga_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El Imperio persigue a Mando y al niño mientras una traición complica el asalto a una nave de prisioneros. El regreso a Nevarro con Greef Karga busca zanjar cuentas con el cliente y sus soldados.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. The Mandalorian nº 03 es el paso previo de esta misma adaptación y conviene leerlo antes. Star Wars Thrawn nº 01 cambia de protagonista para contar el origen de un militar temido.",
+      "texto": "Star Wars. The Mandalorian nº 03 prepara el terreno inmediato de este desenlace, mientras Star Wars Thrawn nº 01 desplaza el interés hacia el origen de un mando militar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fd8b92c937407a67",
-  "origen": "meta-web"
+  "fuente_hash": "fb0565f7d07aa2da",
+  "origen": "gemini-web"
 }

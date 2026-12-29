@@ -4,35 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Betsy Tong encuentra un libro familiar de hechizos que transforma su vida cotidiana en una aventura mágica. La novela se dirige a lectores juveniles de fantasía con misterios sobre el origen de los poderes. Anita y Marlon participan en sus experimentos, mientras otra persona intenta apoderarse del volumen y amenaza con revelar un secreto familiar.",
+      "texto": "Novela breve de Anne Aband pensada para lectores juveniles que buscan aventuras mágicas de pandilla sin el compromiso de una serie extensa. Sus ciento cincuenta y seis páginas, disponibles en tapa blanda o Kindle, permiten resolver el misterio de Betsy Tong en pocas sesiones. Encaja con quien prefiere conjuros domésticos y enredos familiares antes que largos viajes épicos.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El descubrimiento de un antiguo recetario mágico permite a Betsy investigar por qué siempre se ha sentido diferente. Las pruebas realizadas con Anita y Marlon provocan consecuencias inesperadas, y la aparición de alguien que busca el libro introduce una amenaza. El conflicto relaciona el aprendizaje de la magia con la protección de su familia y la búsqueda de identidad.",
+      "texto": "El hallazgo de un recetario familiar arrastra a Betsy Tong, Anita y Marlon a probar conjuros con efectos imprevisibles. La persecución de terceros por el volumen amenaza la seguridad del entorno.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Una bruja por Navidad también presenta un legado familiar relacionado con la magia, pero lo desarrolla mediante una comedia romántica adulta ambientada en diciembre. El libro de magia de Betsy Tong convierte ese descubrimiento en una investigación juvenil. La protagonista experimenta con hechizos junto a sus amigos mientras intenta impedir que otra persona consiga el libro.",
-      "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
         "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791387990466"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: no nombra ningún título de afines_catalogo",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "51ec32fa41a35f57",
-  "origen": "copilot-web"
+  "fuente_hash": "cee72e49382d3194",
+  "origen": "gemini-web"
 }

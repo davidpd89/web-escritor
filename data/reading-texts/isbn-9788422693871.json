@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los coleccionistas de Grisham en tapa dura tienen esta edición de Círculo de Lectores. Se ofrece sin desprecintar, con 448 páginas según su descripción de ejemplar. Forma parte del núcleo legal junto a La tapadera y El cliente.",
+      "texto": "La intriga legal es el principal atractivo de El informe Pelícano para lectores adultos de suspense. John Grisham desarrolla una novela vinculada al mundo jurídico. Esta edición de Círculo de Lectores permite acceder a uno de sus thrillers dentro de una línea de ficción criminal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura se sitúa en el thriller legal que el Pack Grisham esencial reúne en tres títulos. Frente a Mitch McDeere, tercero de su promoción en Harvard y asediado por bufetes, este volumen completa el trío. Es compra de fondo de biblioteca más que novedad.",
+      "texto": "El informe Pelícano pertenece a la narrativa de suspense jurídico de John Grisham. Su planteamiento corresponde a una novela de intriga, con el ámbito legal como elemento distintivo. La edición de Círculo de Lectores recoge el texto en un volumen encuadernado en tapa dura.",
       "evidencias": [
+        "titulo",
+        "genero_amazon",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack Grisham esencial junta La tapadera, El cliente y este título en un solo estuche. Elegir este ejemplar suelto conviene a quien ya tenga los otros dos. El parecido es de colección y de género legal, no de trama compartida.",
+      "texto": "El informe Pelícano comparte con La Apelación el interés de John Grisham por los conflictos vinculados al ámbito judicial. Ambas pertenecen a su narrativa de suspense legal. La comparación permite seguir una misma línea temática del autor a través de novelas diferentes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466393720"
+        "isbn-9788467231526"
       ]
     }
   ],
@@ -34,5 +40,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e04eed010391c55b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

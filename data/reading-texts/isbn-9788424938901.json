@@ -4,17 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes de filosofía griega empiezan la obra completa de Platón por sus diálogos de juventud. El volumen reúne Apología de Sócrates, Critón, Eutifrón, Ion, Lisis, Cármides, Laques y Protágoras. Son los textos más cercanos al pensamiento de Sócrates.",
+      "texto": "Resulta útil a estudiantes y lectores de filosofía que quieren empezar por los diálogos tempranos de Platón. El volumen reúne diez textos, de Apología de Sócrates a Protágoras, en 608 páginas. La introducción es de Emilio Lledó Íñigo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los diálogos ponen a Sócrates a conversar sobre política, guerra, amor y otros asuntos humanos. La forma dialogada hace avanzar las ideas mediante preguntas y respuestas. Es una puerta de entrada amplia, no un solo tratado cerrado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El banquete ofrece un solo diálogo de Platón en bolsillo, frente a los diez reunidos aquí. Apología de Sócrates / Menón / Crátilo junta tres piezas sobre los inicios de la filosofía. La república queda para una etapa posterior y más extensa de su obra.",
+      "texto": "El banquete concentra la lectura en un único diálogo platónico, más manejable que este conjunto de diez. Apología de Sócrates / Menón / Crátilo repite un título incluido aquí y añade otros dos. La república ofrece, en cambio, una obra extensa y unitaria.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788420674636",
@@ -27,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "089e60e9180e778e",
+  "fuente_hash": "97121e66ca803d26",
   "origen": "meta-web"
 }

@@ -3,34 +3,31 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Este manual está recomendado para lectores adultos que trabajan como encargados, coordinadores o jefes de turno. Su utilidad reside en la formación sobre selección de personal, resolución de conflictos, motivación de trabajadores y responsabilidades preventivas asociadas a la dirección de equipos.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "contenido_y_uso",
-      "texto": "El caso práctico de Logística Alcora conecta los distintos capítulos mediante situaciones empresariales relacionadas entre sí. Los ejercicios, las pruebas con respuestas, el glosario y las referencias normativas actualizadas a 2026 permiten utilizar el manual tanto para estudiar como para comprobar conocimientos adquiridos.",
+      "texto": "Los capítulos combinan recursos humanos, habilidades de mando y seguridad laboral mediante el caso de Logística Alcora. Incluyen ejercicios prácticos, pruebas de autoevaluación con respuestas y un glosario. La normativa de referencia está actualizada a 2026 y permite consultar obligaciones preventivas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trabajo social y gestión de la calidad estudia las posibilidades de mejorar el funcionamiento de las organizaciones sociales. Gestión de recursos humanos comparte esa preocupación por la eficacia organizativa, aunque aborda específicamente las decisiones sobre personal, las habilidades directivas y la seguridad de los trabajadores.",
+      "texto": "Gestión de recursos humanos comparte con Trabajo social y gestión de la calidad el interés por mejorar el funcionamiento de las organizaciones. Izaskun Sagastume se concentra en mandos intermedios, selección de personal, liderazgo y prevención de riesgos dentro de la empresa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788419755919"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "547e419c59cef94e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d3d72c0579fa22e",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788415866466",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, para quien sigue el tomo 46, con los seis Pain convirtiendo la Villa de la Hoja en campo de batalla. Sin Naruto, todos los ninjas se unen y los sacrificios se suceden.",
+      "texto": "El ataque de los seis Pain convierte el volumen 46 de Naruto en una historia de defensa colectiva. Interesa a quienes siguen las batallas de la Villa de la Hoja y sus consecuencias. Sin Naruto presente, los demás ninjas deben enfrentarse a técnicas desconocidas y asumir pérdidas importantes.",
       "evidencias": [
-        "edad_recomendada",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 9 años, sus 192 páginas muestran la Villa de la Hoja convertida en campo de batalla por los seis Pain, sin Naruto para defenderla. Kakashi agota todo su chakra y aun así debe enfrentarse a Tendô, mientras las técnicas desconocidas provocan un sacrificio tras otro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura se recomienda desde los 9 años, aunque contiene una invasión violenta y sacrificios durante los combates. Los defensores de la Hoja sufren bajas mientras intentan detener a Pain. Kakashi queda especialmente expuesto al agotar su chakra antes de enfrentarse a Tendô.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ausencia de Naruto obliga a los habitantes ninja de la Hoja a organizar su defensa contra seis atacantes. Las habilidades desconocidas del enemigo provocan pérdidas sucesivas. Kakashi afronta una situación crítica cuando sus reservas de chakra se agotan y todavía debe combatir.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 16/72 (Manga Shonen) recuerda otro asalto a la Hoja, culminando su destrucción, con Naruto contra Gaara y Orochimaru contra el tercer Hokage. Naruto nº 06/72: 6 (Manga Shonen) retrocede a una fase temprana, lejos de una villa entera en guerra.",
+      "texto": "Naruto nº 56 también desarrolla combates colectivos, pero los sitúa en un frente de guerra contra enemigos resucitados. Naruto nº 32 se concentra en los problemas de convivencia del equipo de Kakashi. El volumen 46 presenta una amenaza inmediata para toda la Villa de la Hoja.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
-      "enlaces": [
-        "isbn-9788415866169",
-        "isbn-9788415821953"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f3279d9028a7d1f5",
-  "origen": "meta-web"
+  "fuente_hash": "43340679f7adb97e",
+  "origen": "copilot-web"
 }

@@ -1,34 +1,37 @@
 {
   "id": "isbn-9788418425103",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia fotográfica para quien quiere ver literalmente tripas de consolas y ordenadores populares desde principios de los 70. Evan Amos, fotógrafo de sistemas clásicos en Internet, recorre nueve generaciones en 316 páginas en tapa dura.",
+      "texto": "Coleccionistas y nostálgicos de Atari a Xbox pueden mirar las tripas de consolas y ordenadores populares. Evan Amos, fotógrafo e historiador de videojuegos, recorre nueve generaciones desde principios de los años 70.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La historia se cuenta con fotografías literales del interior de las máquinas, no solo de sus carcasas. Ese enfoque visual permite comparar cómo cambiaba el hardware entre generaciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia del FC Barcelona resume club desde 1899 en edición 125 años, deporte frente a máquinas de Atari a Xbox. Anclajes y seguros de escalada enseña nudos y reuniones, manual práctico sin fotografías de consolas.",
+      "texto": "Historia del FC Barcelona recorre un club desde 1899 hasta la actualidad en una edición de 125 años. Consolas de Videojuegos 2.0 aplica la mirada histórica a máquinas concretas y a su interior fotografiado.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498297508"
+        "isbn-9788410043893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "01388c0936e30ab8",
+  "fuente_hash": "da9d5838c333f8e2",
   "origen": "meta-web"
 }

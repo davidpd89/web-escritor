@@ -3,36 +3,30 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "La distinción entre lo que podemos controlar y lo que escapa a nuestra voluntad centra este texto de Epicteto. Interesa a lectores de filosofía estoica que buscan comprender su concepto de libertad. La reflexión relaciona autonomía personal, dominio de los deseos y aceptación de las circunstancias externas.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "Epicteto considera que la libertad depende del gobierno de los propios pensamientos y acciones, no de la posición social. Sus enseñanzas examinan cómo los miedos y las dependencias pueden limitar la autonomía. La autodisciplina aparece como una práctica racional para afrontar situaciones que no podemos modificar.",
+      "texto": "Gobernar pensamientos, deseos y acciones sustituye a la libertad como ausencia de límites. La serenidad nace de aceptar la diferencia entre lo controlable y lo demás. Autodisciplina, razón y dominio de uno mismo liberan de pasiones y dependencias.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enquiridión también resume los principios estoicos de Epicteto y la importancia de distinguir lo controlable de lo externo. Sobre la libertad concentra la reflexión en la autonomía interior. Un manual de vida amplía esa perspectiva hacia la conducta virtuosa y la búsqueda de serenidad cotidiana.",
+      "texto": "El manual Enquiridión: 224 resume los principios esenciales del estoicismo en breve. El texto Sobre la libertad: 236 se concentra en una sola conquista interior, la de ser libre. Uno da el mapa completo; el otro aprieta en un punto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399285000",
-        "isbn-9791399285017",
-        "isbn-9788491057079"
+        "isbn-9791399285000"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "adc321962bdeaff6",
-  "origen": "copilot-web"
+  "fuente_hash": "80849958bf8fcde5",
+  "origen": "meta-web"
 }

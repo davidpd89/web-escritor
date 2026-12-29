@@ -3,48 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "A partir de 18 años, resulta afín a quienes buscan autoficción descarnada y humor corrosivo en formato de diario. Emilia da Silva firma en Aristas Martínez un encierro de casi sesenta días que alcanzó el nº 117 en Ficción epistolar el 26 de diciembre de 2026.",
-      "evidencias": [
-        "edad_recomendada",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
-      ]
-    },
-    {
       "modulo": "edad_y_sensibilidad",
-      "texto": "18 años fija el límite de esta entrega de la colección Pulpas, con presencia en rankings de ficción erótica. La crudeza corporal, los encuentros sexuales y la sátira escatológica forman parte del registro cotidiano de la narradora.",
+      "texto": "Los 18 años marcan el límite indicado para este diario de encierro. El sexo con F, el cuerpo y el deseo aparecen de forma directa, junto a arcadas ante el desayuno compartido.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La convivencia forzada en un piso dispara un registro obsesivo de comidas, música y deseo donde lo real se mezcla con la fabulación. El conflicto gira en torno a la identidad y a la propia escritura bajo presión.",
+      "texto": "Lo real se contrapone a la fabulación mientras ella se pregunta quién es cuando desea. La escritura misma se vuelve tema, con la identidad y la lucha política entrando y saliendo del piso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como El cuarto de atrás, convierte el acto de escribir en espejo de la conciencia, pero aquí domina el encierro doméstico y el desparpajo sexual. Frente a Nosotros matamos a Stella, cambia la inquietud sombría por una sátira más verbal y desordenada.",
+      "texto": "El cuarto de atrás también se pregunta por el misterio de la escritura, entre suspense, memorias y ficción. Cara de susto reflexiona sobre lo que queda a medio decir, sin el encierro de casi sesenta días.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418245886",
-        "isbn-9788412421583"
+        "isbn-9788491298922",
+        "isbn-9788418245886"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "da607c98f1148c1a",
-  "origen": "gemini-web"
+  "fuente_hash": "c6099f463ce330fc",
+  "origen": "meta-web"
 }

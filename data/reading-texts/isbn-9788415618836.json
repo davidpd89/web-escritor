@@ -4,46 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de 12 a 17 años que se acercan a la novela vampírica en su edición ilustrada. En sus 496 páginas, Jonathan Harker viaja al castillo de Transilvania para negociar la adquisición de la mansión en Londres.",
+      "texto": "Entre 12 y 17 años, resulta idóneo para quienes buscan una puerta ilustrada al terror decimonónico. Bram Stoker articula en 496 páginas el desplazamiento de Jonathan Harker desde Londres hacia el castillo del conde.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La franja de los 12 a los 17 años acompaña a la lucha entre el bien y el mal y a la sexualidad del vampiro. La estética victoriana y el despliegue estilístico de Bram Stoker son los elementos a tener en cuenta en su lectura.",
+      "texto": "Pensado para lectores de 12 a 17 años, conserva la atmósfera opresiva y las connotaciones sensuales propias del relato vampírico. La amenaza es más sugestiva y ceremonial que gráfica.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La convocatoria de Harker al castillo para la compra de la mansión en Londres abre el choque entre el bien y el mal. La sexualidad del vampiro y la estética victoriana sostienen los grandes ejes temáticos del subgénero.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El encargo inmobiliario en Transilvania sirve de bisagra para una pugna moral entre la razón burguesa y lo sobrenatural. Es una edición unitaria de 496 páginas con peso escenográfico.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El viaje de Jonathan Harker al castillo de Transilvania abre esta versión ilustrada para los lectores de 12 a 17 años. Drácula: 59 se presenta en cambio desde la biografía de Abraham Stoker, el niño enfermizo nacido en Dublín en 1847 que fue el secretario de Henry Irving.",
+      "texto": "Frente a La Joya de las Siete Estrellas, cambia el enigma arqueológico egipcio por el cerco epistolar y aristocrático del vampiro. Con Drácula: 59 comparte el núcleo clásico, pero este tomo apuesta por el formato ilustrado de Editorial Alma.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788477025122",
-        "isbn-9788497945356"
+        "isbn-9788491042266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b9fe026fef11343a",
-  "origen": "meta-web"
+  "fuente_hash": "01d76cfff4854e87",
+  "origen": "gemini-web"
 }

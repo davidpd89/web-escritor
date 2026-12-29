@@ -1,41 +1,49 @@
 {
   "id": "isbn-9788491534464",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kaido aliado con una criatura monstruosa marca este tomo para seguidores de Luffy desde los 9 años. La tripulación ya ha reunido a los combatientes necesarios y está a punto de lanzarse al ataque, mientras el mundo se tambalea desde las sombras en la búsqueda del gran tesoro, el One Piece.",
+      "texto": "Lectores de 9 a 12 años ya embarcados en One Piece llegan aquí al tomo 95 de Luffy y su tripulación. Kaido formaliza una alianza con una criatura monstruosa justo cuando los combatientes reunidos se preparan para atacar.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Luffy y sus combatientes ocupan 200 páginas pensadas desde los 9 años. El manga shonen exige seguir una alianza previa, la de Kaido, por lo que funciona mejor dentro de la continuidad de One Piece.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Kaido y su aliado monstruoso sitúan la recomendación en los 9 años, dentro del tramo de 9 a 12. La amenaza de una gran batalla y los movimientos desde las sombras pueden inquietar a quienes se afectan con enfrentamientos entre piratas.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La alianza de Kaido convierte este volumen en un tomo de concentración de fuerzas antes del choque. Luffy y los demás ya han reunido combatientes, pero el peligro crece fuera del campo visible y la búsqueda del One Piece queda en segundo plano.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 048: La aventura de Oz sitúa a Luffy y a su banda en Thriller Bark para recuperar las sombras que les ha robado su enemigo. Aquí, en cambio, los combatientes ya están reunidos frente a la alianza de Kaido con una criatura monstruosa.",
+      "texto": "One Piece nº 086 pertenece a una etapa anterior de la misma travesía pirata, mientras One Piece nº 087 también precede a esta alianza de Kaido. Este tomo 95 exige conocer a la tripulación y el conflicto en curso, no funciona como entrada independiente.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471990"
+        "isbn-9788491531722",
+        "isbn-9788491532071"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a58399e6c8abe729",
+  "fuente_hash": "5f258fc04f0158a9",
   "origen": "meta-web"
 }

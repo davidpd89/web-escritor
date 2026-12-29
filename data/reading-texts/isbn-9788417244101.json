@@ -4,48 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco años figuran como umbral comercial, aunque el volumen de setecientas treinta y seis páginas exige lectores adultos o acompañamiento guiado. Miguel de Cervantes ofrece aquí el arranque de su obra mayor en tapa dura.",
+      "texto": "Don Quijote de la Mancha interesa a lectores que desean conocer el texto íntegro de Cervantes y su humor sobre los ideales caballerescos. Las aventuras del hidalgo y Sancho Panza permiten explorar el contraste entre imaginación y realidad, así como los límites de la cordura. El volumen incorpora ilustraciones de Gustavo Doré.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La etiqueta de cinco años choca con la extensión y la densidad verbal de esta edición íntegra. El humor irónico, las caídas y el contraste entre locura y cordura piden mediación si se abre con niños.",
+      "texto": "Aunque la recomendación editorial comienza a los 5 años, esta versión íntegra de Don Quijote de la Mancha exige una capacidad lectora considerable. Sus 736 páginas y el lenguaje de Cervantes plantean dificultades para lectores infantiles. La historia incluye enfrentamientos y situaciones de violencia derivados de las aventuras del protagonista.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela contrapone el idealismo caballeresco de un hidalgo tras Dulcinea con el pragmatismo de Sancho Panza. El conflicto avanza entre episodios de burla y momentos de lucidez que tensan la realidad.",
+      "texto": "Un hidalgo transforma su afición por los relatos de caballerías en una forma de interpretar el mundo. Sus aventuras con Sancho Panza enfrentan constantemente las fantasías heroicas con las circunstancias reales. El humor nace de esos equívocos, mientras la relación entre ambos personajes permite reflexionar sobre la cordura, los ideales y la experiencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Mestas Ediciones reúne este primer tomo en cartoné con el reclamo de edición íntegra. Su rasgo propio son las ilustraciones de Gustavo Doré, que acompañan el contraste visual de la historia.",
+      "texto": "El texto íntegro de Don Quijote de la Mancha se presenta acompañado por ilustraciones de Gustavo Doré. La edición conserva la narración completa de Cervantes, sin reducirla a una selección de episodios. Las imágenes aportan una interpretación visual de los personajes y sus aventuras, manteniendo el formato de lectura de la novela original.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha comparte el texto de Miguel de Cervantes, pero la propuesta de Andrés Trapiello reescribe la lengua al castellano actual. Aquí prima el peso histórico del clásico ilustrado frente a esa actualización.",
+      "texto": "Don Quijote de la Mancha (Selección) ofrece una versión abreviada centrada en los episodios principales. Don Quijote de la Mancha, puesto en castellano actual por Andrés Trapiello, conserva la obra completa con un lenguaje actualizado. Esta edición mantiene el texto original de Cervantes y lo acompaña con ilustraciones de Gustavo Doré.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788467871333",
+        "isbn-9788423365166",
         "isbn-9788423355235"
       ]
     }
@@ -53,6 +51,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "51e1bcc430543bbb",
-  "origen": "gemini-web"
+  "fuente_hash": "1126785cfa7d74cf",
+  "origen": "copilot-web"
 }

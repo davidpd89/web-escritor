@@ -3,25 +3,23 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "La Vela interesa a lectores de terror sobrenatural que disfrutan de las historias contadas dentro de otra historia. En Bulnes, durante una noche de 1902, dos hermanos intentan mantenerse despiertos mientras algo amenaza con entrar en su habitación. Los cuentos de Arabela introducen cementerios, maldiciones y presencias que desdibujan la separación entre imaginación y peligro real.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "La oscuridad de una habitación aislada convierte una situación doméstica en una experiencia de amenaza constante. Arabela utiliza relatos macabros para combatir el sueño, mientras los ruidos del exterior sugieren que el peligro no pertenece únicamente a sus cuentos. La narración añade una dimensión temporal al relacionar aquella noche con consecuencias que persisten cincuenta años después.",
+      "texto": "Aislados a oscuras tras la marcha de Juan y Teresa, Arabela y Xandru enlazan relatos de cementerios y pactos mientras algo insiste en abrir la puerta. Angels Fortune Editions publica en tapa blanda y Kindle este terror sobrenatural de 80 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anda de día, que la noche es mía comparte con La Vela el interés por la muerte y las manifestaciones de aquello que permanece fuera de la experiencia cotidiana. Cthulhu 34 reúne historias orientadas al miedo mediante distintas amenazas. La Vela concentra ese efecto en una habitación cerrada y utiliza los relatos de una niña para aumentar la incertidumbre sobre lo que acecha fuera.",
+      "texto": "En relación con Anda de día, que la noche es mía, concentra el miedo en una sola habitación asediada en vez de repartirlo en piezas sueltas. Con Cthulhu 34 comparte el gusto por lo sobrenatural, pero prioriza la culpa familiar sobre el horror cósmico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788412386684",
@@ -29,9 +27,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: empieza con una fórmula gastada («Encaja con lectores»): abre con el dato propio de este libro",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "975e8a41808efe66",
-  "origen": "copilot-web"
+  "fuente_hash": "192b8bec7e0e9901",
+  "origen": "gemini-web"
 }
