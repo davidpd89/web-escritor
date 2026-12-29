@@ -571,8 +571,12 @@ def repair_normalizar(books, root, today):
 
 
 def obra(book):
-    """Clave de obra del contrato (build.validate, «obra duplicada»): título y autores sin mayúsculas."""
-    autores = book.get('autores') if isinstance(book.get('autores'), list) else []
+    """Clave de obra del contrato (build.validate, «obra duplicada»): título y autores sin mayúsculas.
+
+    Con la grafía de AUTORES_UNIFICADOS: «Drácula» de «Bram Stocker» no podía pasar a «Bram Stoker» porque esa obra ya
+    existía, y seguía publicada aparte con la firma mala (29/12, 7 parejas)."""
+    from reading_intake_core import persona_unica
+    autores = [persona_unica(a) if isinstance(a, str) else a for a in book.get('autores') or []] if isinstance(book.get('autores'), list) else []
     return ((book.get('titulo') or '').strip().casefold(),
             tuple(sorted(a.strip().casefold() for a in autores if isinstance(a, str))))
 

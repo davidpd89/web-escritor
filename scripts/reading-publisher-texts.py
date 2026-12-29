@@ -155,7 +155,7 @@ def pending(data, books, publishers, state=None, out=OUT, today=None):
             continue
         h = source_hash(p)  # solo mira la identidad: montar el payload de cada sello eran 36 minutos del relevo (27/12)
         saved = read_json(out / (p['slug'] + '.json'))
-        if saved and saved.get('fuente_hash') == h and not au.rt.tildes.unaccented_prose(f"{saved.get('intro')} {saved.get('historia')}"):
+        if saved and saved.get('fuente_hash') == h and not au.rt.tildes.algun_campo_sin_tildes(saved.get('intro'), saved.get('historia')):
             revised = saved.get('fecha_revision', '')[:10]
             if revised and (today - datetime.fromisoformat(revised).date()) < timedelta(days=REFRESH_DAYS):
                 continue

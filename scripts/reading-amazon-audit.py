@@ -826,8 +826,6 @@ def apply_ficha(book, record, asins=None):
         return []
     ficha, puestos = ficha_aplicable(book, record), []
     if record.get('audiolibro_ajeno') and drop_foreign_asins(book, [{'libro_id': book['id'], 'asin': record['audiolibro_ajeno']}]):
-        for campo in ('narradores', 'duracion_audiolibro_min'):  # eran de la grabación en otra lengua
-            book.pop(campo, None)
         puestos.append('audiolibro_ajeno')
     if portada_provisional.con_titulo_provisional(book) and record.get('titulo_amazon'):
         book['titulo'] = tidy_title(record['titulo_amazon'])  # «Untitled Sl6101» → el título que la editorial ya anunció
@@ -924,7 +922,8 @@ def apply_ficha_completa(book, record, ficha, asins):
     # diciendo la narradora latina, porque solo se ponía si faltaba. Leída la que hoy enlazamos, su voz y su duración mandan.
     leida = (record.get('amazon') or {}).get('audiolibro')
     suya = bool(leida) and leida in {asin_from_url(o.get('url')) for o in book.get('formatos_compra') or [] if o.get('formato') == 'audiolibro'}
-    narradores = ficha.get('narradores')
+    ajena = bool(leida) and leida in (book.get('asin_ajenos') or [])  # descartada: su voz no vuelve
+    narradores = None if ajena else ficha.get('narradores')
     if isinstance(narradores, list) and narradores and all(isinstance(n, str) and n.strip() for n in narradores):
         narradores = [n.strip() for n in narradores]
         if not book.get('narradores') or suya and set(book['narradores']) != set(narradores):
@@ -932,7 +931,7 @@ def apply_ficha_completa(book, record, ficha, asins):
                 book.pop('duracion_audiolibro_min', None)  # era la de la otra grabación
             book['narradores'] = narradores
             puestos.append('narradores')
-    duracion = ficha.get('duracion_min')
+    duracion = None if ajena else ficha.get('duracion_min')
     if type(duracion) is int and 1 <= duracion <= 6000 and (not book.get('duracion_audiolibro_min') or suya and book['duracion_audiolibro_min'] != duracion):
         book['duracion_audiolibro_min'] = duracion
         puestos.append('duracion_audiolibro')

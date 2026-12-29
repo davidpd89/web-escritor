@@ -39,6 +39,19 @@ class SobreElAutorTests(unittest.TestCase):
         self.assertTrue(tildes.unaccented_prose(frase * 9))
         self.assertFalse(tildes.unaccented_prose(frase))
 
+    def test_campo_corto_de_pelicula_sin_tildes(self):
+        """29/12: la presentación de «El acontecimiento» se publicó así: 340 caracteres, por debajo del límite de 600."""
+        malo = ("El acontecimiento se basa en el relato autobiografico de Annie Ernaux publicado en el ano 2000, titulado en frances "
+                "L'evenement. Su adaptacion cinematografica principal es la pelicula francesa El acontecimiento, dirigida por Audrey "
+                'Diwan y estrenada en 2021.')
+        bueno = 'La película se estrenó en Venecia. ' * 3
+        self.assertTrue(tildes.unaccented_prose(malo))
+        self.assertTrue(tildes.algun_campo_sin_tildes(bueno * 9, malo))
+        self.assertFalse(tildes.algun_campo_sin_tildes(bueno, None, ''))
+        # Sin tildes porque no le tocan: no hay ninguna palabra de la lista.
+        self.assertFalse(tildes.unaccented_prose('Una mujer llega a la casa de su madre y encuentra las cartas de su hermana. ' * 5))
+        self.assertFalse(tildes.unaccented_prose('Frances Hodgson Burnett escribe para lectores de todas las edades y vive en Nueva York. ' * 4))
+
 
 class FuentesDeEditorialTests(unittest.TestCase):
     """27/12, run 52126683796: la ficha del sello cita sus fuentes con el título de la página externa tal como viene."""

@@ -300,6 +300,9 @@ def drop_foreign_asins(book,strays):
     dropped=[o['formato'] for o in options if asin_from_url(o.get('url')) in asins]
     book['formatos_compra']=[o for o in options if asin_from_url(o.get('url')) not in asins]
     book['asin_ajenos']=sorted(set(book.get('asin_ajenos') or [])|asins)
+    if 'audiolibro' in dropped and not any(o['formato']=='audiolibro' for o in book['formatos_compra']):
+        for campo in ('narradores','duracion_audiolibro_min'):  # eran de la grabación que se va
+            book.pop(campo,None)
     return dropped
 
 

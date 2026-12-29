@@ -259,7 +259,7 @@ def pending(data, books, authors, state=None, out=OUT, today=None, buscados=None
         # minutos con los 26.000 autores que ya tienen página (25/12).
         h = source_hash({k: v for k, v in a.items() if v})
         saved = read_json(out / (a['slug'] + '.json'))
-        if saved and saved.get('fuente_hash') == h and not rt.tildes.unaccented_prose(f"{saved.get('intro')} {saved.get('biografia')}"):
+        if saved and saved.get('fuente_hash') == h and not rt.tildes.algun_campo_sin_tildes(saved.get('intro'), saved.get('biografia')):
             revised = saved.get('fecha_revision', '')[:10]
             if revised and (today - datetime.fromisoformat(revised).date()) < timedelta(days=REFRESH_DAYS):
                 continue

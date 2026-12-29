@@ -53,6 +53,19 @@ class ForeignAsinTests(unittest.TestCase):
         self.assertEqual([o['formato'] for o in book['formatos_compra']], ['tapa-blanda'])
         self.assertEqual(book['asin_ajenos'], [STRAY])
 
+    def test_the_voice_leaves_with_its_recording(self):
+        audio = {'formato': 'audiolibro', 'url': f'https://www.amazon.es/dp/{STRAY}?tag=davidporto-21'}
+        voz = {'narradores': ['Alyson Krawchuk'], 'duracion_audiolibro_min': 492}
+        book = {**copy.deepcopy(BOOK), 'formatos_compra': [audio], **voz}
+        self.assertEqual(drop_foreign_asins(book, [{'libro_id': book['id'], 'asin': STRAY}]), ['audiolibro'])
+        self.assertFalse(set(voz) & set(book))
+        # Si se va el Kindle y el audiolibro se queda, la voz también se queda.
+        ebook = {'formato': 'ebook', 'url': f'https://www.amazon.es/dp/{STRAY}'}
+        suyo = {'formato': 'audiolibro', 'url': 'https://www.amazon.es/dp/B0GXC55332'}
+        book = {**copy.deepcopy(BOOK), 'formatos_compra': [ebook, suyo], **voz}
+        self.assertEqual(drop_foreign_asins(book, [{'libro_id': book['id'], 'asin': STRAY}]), ['ebook'])
+        self.assertEqual(book['narradores'], ['Alyson Krawchuk'])
+
     def test_same_book_with_another_subtitle_is_not_a_stray(self):
         strays = []
         select_offers(book_with_ebook(), kindle(title='Coraline (Edición ilustrada)', asin=STRAY), 'davidporto-21', NOW, strays=strays)
