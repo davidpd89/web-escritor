@@ -286,7 +286,7 @@ def recover(root, source, base, latest, skipped=None):
                 now['autores'][i], touched = merged, True
         if touched:
             changed[authors_file] = now
-    for file in ('data/reading-authors-wikidata.json', 'data/reading-author-links.json'):
+    for file in ('data/reading-authors-wikidata.json', 'data/reading-premios.json', 'data/reading-author-links.json'):
         merged = merge3(document(root, base, file, {}), document(root, source, file, None), document(root, latest, file, {}))
         if merged is not None:
             changed[file] = merged

@@ -37,6 +37,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import premios_libros
 import reading_author_links as third_party_links  # noqa: E402
 from author_names import nombre_de_lugar, photo_credit_name  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
@@ -477,6 +478,8 @@ def identifiers(entity: dict) -> dict:
 
 DESCRIPCION = 1  # versión de la búsqueda de descripción: subirla vuelve a mirar a los casados
 LUGAR = 1  # versión de la búsqueda de país y lugar de nacimiento (P27/P19): subirla vuelve a mirar a los casados
+PREMIOS_DIAS = 90  # cada cuánto se vuelve a mirar si un autor ha ganado algún premio
+PREMIOS_POR_PASADA = 2000  # 40 consultas: un cambio en la lista de premios se reparte en unas noches
 PLACE_LANGS = 'es|mul'  # solo nombres en español (o el multilingüe): un «Germany» en la ficha es peor que nada
 
 
@@ -494,16 +497,18 @@ def item_claim(entity: dict, prop: str) -> str | None:
     return best['mainsnak']['datavalue']['value']['id']
 
 
-def place_labels(qids) -> dict:
-    """Nombre en español de cada lugar (o el multilingüe): {QID: nombre}. Los que no lo tienen se quedan fuera."""
+def place_labels(qids, limpia=None, maximo: int = 80) -> dict:
+    """Nombre en español de cada lugar (o el multilingüe): {QID: nombre}. Los que no lo tienen se quedan fuera.
+    Sirve también para títulos de obras, con su propia `limpia`."""
+    limpia = limpia or nombre_de_lugar
     out, qids = {}, sorted(set(qids))
     for i in range(0, len(qids), 50):
         data = get_json(WD, {'action': 'wbgetentities', 'ids': '|'.join(qids[i:i + 50]), 'props': 'labels',
                              'languages': PLACE_LANGS})
         for qid, entity in data.get('entities', {}).items():
             labels = entity.get('labels') or {}
-            name = nombre_de_lugar(re.sub(r'\s+', ' ', (labels.get('es') or labels.get('mul') or {}).get('value', '')).strip())
-            if 2 <= len(name) <= 80 and not re.fullmatch(r'Q\d+', name):
+            name = limpia(re.sub(r'\s+', ' ', (labels.get('es') or labels.get('mul') or {}).get('value', '')).strip())
+            if 2 <= len(name) <= maximo and not re.fullmatch(r'Q\d+', name):
                 out[qid] = name
         time.sleep(PAUSE)
     return out
@@ -538,6 +543,68 @@ def fill_places_by_qid(payload: dict, report: dict, *, only=frozenset(), stop=la
         if entry and entry.get('qid') == author['wikidata']:
             entry['lugar'] = LUGAR
     return filled
+
+
+def premios_de(entity: dict, buscados) -> list[dict]:
+    """Premios (P166) de la lista curada, con año (P585), obra premiada (P1686, aún como QID) y nº de referencias."""
+    def valor(snaks, clave):
+        value = ((snaks or [{}])[0].get('datavalue') or {}).get('value')
+        return value.get(clave) if isinstance(value, dict) else None
+    filas = []
+    for claim in entity.get('claims', {}).get('P166', []):
+        premio = valor([claim['mainsnak']], 'id')
+        if premio not in buscados or claim.get('rank') == 'deprecated':
+            continue
+        detalle = claim.get('qualifiers') or {}
+        anio = re.match(r'\+(\d{4})-', valor(detalle.get('P585'), 'time') or '')
+        filas.append({'premio': premio, 'anio': anio.group(1) if anio else None, 'obra': valor(detalle.get('P1686'), 'id'),
+                      'refs': len(claim.get('references') or [])})
+    return filas
+
+
+def fill_awards_by_qid(payload: dict, report: dict, premios: dict, conf: dict, *, today: dt.date, only=frozenset(),
+                       stop=lambda: False) -> int:
+    """Premios literarios de los autores ya casados con Wikidata, por lotes de 50, en `premios` ({slug: {qid, premios}}).
+    El informe apunta con qué lista y qué día se leyó cada autor: se repasa cada PREMIOS_DIAS, porque un premio se gana
+    cualquier año, y también si la lista cambia. Devuelve cuántos autores cambiaron."""
+    lista = premios_libros.version(conf)
+
+    def leido(slug: str) -> str:
+        return (report.get(slug) or {}).get('premios') or ''
+
+    def toca(slug: str) -> bool:
+        huella, _, fecha = leido(slug).partition(' ')
+        return huella != lista or (today - dt.date.fromisoformat(fecha)).days >= PREMIOS_DIAS
+    cambios = 0
+    qid_de = {a['slug']: a.get('wikidata') for a in payload['autores']}
+    for slug in [s for s, e in premios.items() if e['qid'] != qid_de.get(s)]:  # otra identidad (u homónimo descartado): no son suyos
+        del premios[slug]
+        (report.get(slug) or {}).pop('premios', None)  # la identidad nueva se lee ya, sin esperar al repaso
+        cambios += 1
+    targets = [a for a in payload['autores'] if a.get('wikidata') and (a['slug'] in only if only else True)
+               and (report.get(a['slug']) or {}).get('qid') == a['wikidata'] and toca(a['slug'])]
+    targets.sort(key=lambda a: leido(a['slug']).partition(' ')[2])  # el que lleva más tiempo sin leer, primero
+    targets = targets[:PREMIOS_POR_PASADA]
+    if not targets or stop():
+        return cambios
+    buscados = premios_libros.qids(conf)
+    found = entities(sorted({a['wikidata'] for a in targets}))
+    filas = {a['slug']: premios_de(found[a['wikidata']], buscados) for a in targets if a['wikidata'] in found}
+    titulos = place_labels({f['obra'] for fs in filas.values() for f in fs if f['obra']}, str, 160)
+    for author in targets:
+        slug = author['slug']
+        if slug not in filas:
+            continue  # sin respuesta para su QID: se reintenta en la próxima pasada
+        nuevo = [{**f, 'obra': titulos.get(f['obra'])} for f in filas[slug]]
+        nuevo.sort(key=lambda f: (f['premio'], f['anio'] or '', f['obra'] or ''))
+        antes = premios.get(slug)
+        if nuevo:
+            premios[slug] = {'qid': author['wikidata'], 'premios': nuevo}
+        else:
+            premios.pop(slug, None)
+        cambios += premios.get(slug) != antes
+        report[slug]['premios'] = f'{lista} {today.isoformat()}'
+    return cambios
 
 
 def description(entity: dict) -> str | None:
@@ -732,6 +799,22 @@ def entidad_para_foto(entity: dict) -> dict:
             'claims': {'P18': entity.get('claims', {}).get('P18', [])}}
 
 
+def premios_de_autores(payload: dict, report: dict, root: Path, today: dt.date, only, stop, log) -> int:
+    """fill_awards_by_qid sobre los ficheros de `root`. Wikidata caída no tumba la pasada: quedan los premios que había."""
+    path = root / premios_libros.DATOS
+    if not (root / premios_libros.LISTA).is_file():
+        return 0
+    try:
+        premios = premios_libros.leer(root)
+        cambios = fill_awards_by_qid(payload, report, premios, premios_libros.lista(root), today=today, only=only, stop=stop)
+    except Exception as exc:
+        log(f'Premios: error {type(exc).__name__}: {exc}')
+        return 0
+    if cambios:
+        path.write_text(json.dumps({'autores': premios}, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='')
+    return cambios
+
+
 def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = frozenset(), photos: bool | None = None,
         stop=lambda: False, stop_lotes=None, today: dt.date | None = None, log=print, new_authors: bool = True) -> dict:
     """Una pasada de enriquecimiento. `stop()` se consulta antes de cada lote y de cada autor (plazo de la carga): lo
@@ -790,6 +873,8 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
         except Exception as exc:  # Wikidata caída no tumba la pasada: lo demás se guarda igual
             log(f'Lugares: error {type(exc).__name__}: {exc}')
             return 0
+    premios_antes = [(k, r.get('premios')) for k, r in report.items()]
+    stats['premios'] = premios_de_autores(payload, report, root, today, only, stop, log)
     stats['lugares'] = lugares(lambda: False)  # unas decenas de consultas por lotes de 50: sin plazo, como las fotos de Amazon
     titles = {key: fila['titulos'] for key, fila in catalogo.items()} if photos else {}
     vistos: set[str] = set()
@@ -967,7 +1052,8 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     stats.update(gasto())
     # Los intentos de biografía sin artículo no piden nada a Wikipedia pero sí fechan el informe: también se guardan.
     intentos = (intentos_antes != [(k, r.get('biografia')) for k, r in report.items()]
-                or lugares_antes != [(k, r.get('lugar')) for k, r in report.items()])
+                or lugares_antes != [(k, r.get('lugar')) for k, r in report.items()]
+                or premios_antes != [(k, r.get('premios')) for k, r in report.items()])
     if homonimos or stats['mirados'] or stats['altas'] or stats['actualizados'] or bios.requests or intentos or stats['lugares']:
         save(payload, report, root)
     return stats

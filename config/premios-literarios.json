@@ -1,0 +1,762 @@
+{
+  "_nota": "Premios literarios con página en /recomendaciones/premios/ (scripts/premios_libros.py). Cada QID se comprobó en Wikidata el 29/12/2026. «unico»: una sola persona lo gana cada año; si Wikidata da dos, sobra la que no lleva referencia o ninguna de las dos se publica. «excluidos»: finalistas, premios honoríficos de otra categoría o rechazados que Wikidata anota como ganados (premio, autor, año).",
+  "grupos": [
+    {
+      "id": "trayectoria",
+      "nombre": "A toda una obra"
+    },
+    {
+      "id": "espanol",
+      "nombre": "Novela y ensayo en español"
+    },
+    {
+      "id": "catalan",
+      "nombre": "En catalán"
+    },
+    {
+      "id": "poesia",
+      "nombre": "Poesía"
+    },
+    {
+      "id": "internacional",
+      "nombre": "Internacionales"
+    },
+    {
+      "id": "fantasia",
+      "nombre": "Fantasía, ciencia ficción y terror"
+    },
+    {
+      "id": "negra",
+      "nombre": "Novela negra y romántica"
+    },
+    {
+      "id": "infantil",
+      "nombre": "Infantil, juvenil y cómic"
+    }
+  ],
+  "premios": [
+    {
+      "slug": "nobel-de-literatura",
+      "nombre": "Premio Nobel de Literatura",
+      "grupo": "trayectoria",
+      "qids": [
+        "Q37922"
+      ],
+      "que": "Lo concede la Academia Sueca desde 1901 al conjunto de una obra, no a un libro."
+    },
+    {
+      "slug": "cervantes",
+      "nombre": "Premio Miguel de Cervantes",
+      "grupo": "trayectoria",
+      "qids": [
+        "Q81466"
+      ],
+      "que": "Lo concede el Ministerio de Cultura de España desde 1976 a quien ha escrito su obra en español."
+    },
+    {
+      "slug": "princesa-de-asturias-de-las-letras",
+      "nombre": "Premio Princesa de Asturias de las Letras",
+      "grupo": "trayectoria",
+      "qids": [
+        "Q3332454"
+      ],
+      "que": "Se entrega en Oviedo desde 1981; hasta 2014 se llamó Príncipe de Asturias."
+    },
+    {
+      "slug": "nacional-de-las-letras-espanolas",
+      "nombre": "Premio Nacional de las Letras Españolas",
+      "grupo": "trayectoria",
+      "qids": [
+        "Q2248929"
+      ],
+      "que": "Lo concede el Ministerio de Cultura de España desde 1984 a toda una trayectoria."
+    },
+    {
+      "slug": "fil-de-literatura-en-lenguas-romances",
+      "nombre": "Premio FIL de Literatura en Lenguas Romances",
+      "grupo": "trayectoria",
+      "qids": [
+        "Q1347261"
+      ],
+      "que": "Lo entrega la Feria Internacional del Libro de Guadalajara (México) desde 1991.",
+      "unico": true
+    },
+    {
+      "slug": "jerusalen",
+      "nombre": "Premio Jerusalén",
+      "grupo": "trayectoria",
+      "qids": [
+        "Q277787"
+      ],
+      "que": "Se entrega desde 1963 en la Feria Internacional del Libro de Jerusalén."
+    },
+    {
+      "slug": "georg-buchner",
+      "nombre": "Premio Georg Büchner",
+      "grupo": "trayectoria",
+      "qids": [
+        "Q2640154"
+      ],
+      "que": "Lo concede la Academia Alemana de la Lengua y la Literatura."
+    },
+    {
+      "slug": "estatal-austriaco-de-literatura-europea",
+      "nombre": "Premio Estatal Austriaco de Literatura Europea",
+      "grupo": "trayectoria",
+      "qids": [
+        "Q698647"
+      ],
+      "que": "Lo concede la República de Austria a un autor europeo por el conjunto de su obra."
+    },
+    {
+      "slug": "planeta",
+      "nombre": "Premio Planeta",
+      "grupo": "espanol",
+      "qids": [
+        "Q1630979"
+      ],
+      "que": "Lo convoca la editorial Planeta desde 1952 para una novela inédita y se falla cada octubre en Barcelona.",
+      "unico": true
+    },
+    {
+      "slug": "nadal",
+      "nombre": "Premio Nadal",
+      "grupo": "espanol",
+      "qids": [
+        "Q926015"
+      ],
+      "que": "Lo convoca Ediciones Destino desde 1944 y se falla la noche de Reyes en Barcelona.",
+      "unico": true
+    },
+    {
+      "slug": "alfaguara",
+      "nombre": "Premio Alfaguara de Novela",
+      "grupo": "espanol",
+      "qids": [
+        "Q1280377"
+      ],
+      "que": "Lo convoca la editorial Alfaguara para una novela inédita en español; tuvo una primera etapa en los años sesenta y volvió en 1998."
+    },
+    {
+      "slug": "herralde",
+      "nombre": "Premio Herralde de Novela",
+      "grupo": "espanol",
+      "qids": [
+        "Q9062280"
+      ],
+      "que": "Lo convoca la editorial Anagrama desde 1983."
+    },
+    {
+      "slug": "biblioteca-breve",
+      "nombre": "Premio Biblioteca Breve",
+      "grupo": "espanol",
+      "qids": [
+        "Q1420399"
+      ],
+      "que": "Lo creó Seix Barral en 1958 y, tras años sin convocarse, volvió en 1999.",
+      "unico": true
+    },
+    {
+      "slug": "primavera-de-novela",
+      "nombre": "Premio Primavera de Novela",
+      "grupo": "espanol",
+      "qids": [
+        "Q2387349"
+      ],
+      "que": "Lo convocan la editorial Espasa y Ámbito Cultural de El Corte Inglés.",
+      "unico": true
+    },
+    {
+      "slug": "fernando-lara",
+      "nombre": "Premio Fernando Lara de Novela",
+      "grupo": "espanol",
+      "qids": [
+        "Q693349"
+      ],
+      "que": "Se convoca desde 1996 y lleva el nombre del editor Fernando Lara Bosch.",
+      "unico": true
+    },
+    {
+      "slug": "azorin",
+      "nombre": "Premio Azorín de Novela",
+      "grupo": "espanol",
+      "qids": [
+        "Q586916"
+      ],
+      "que": "Lo convocan la Diputación de Alicante y la editorial Planeta.",
+      "unico": true
+    },
+    {
+      "slug": "ateneo-de-sevilla",
+      "nombre": "Premio de Novela Ateneo de Sevilla",
+      "grupo": "espanol",
+      "qids": [
+        "Q9062234"
+      ],
+      "que": "Lo convoca el Ateneo de Sevilla desde 1969."
+    },
+    {
+      "slug": "cafe-gijon",
+      "nombre": "Premio Café Gijón",
+      "grupo": "espanol",
+      "qids": [
+        "Q4663319"
+      ],
+      "que": "Lleva el nombre del café de Madrid donde nació y lo convoca el Ayuntamiento de Gijón.",
+      "unico": true
+    },
+    {
+      "slug": "nacional-de-narrativa",
+      "nombre": "Premio Nacional de Narrativa",
+      "grupo": "espanol",
+      "qids": [
+        "Q3320346"
+      ],
+      "que": "Lo concede el Ministerio de Cultura de España a un libro ya publicado en cualquiera de las lenguas del país.",
+      "unico": true
+    },
+    {
+      "slug": "nacional-de-ensayo",
+      "nombre": "Premio Nacional de Ensayo",
+      "grupo": "espanol",
+      "qids": [
+        "Q3394366"
+      ],
+      "que": "Lo concede el Ministerio de Cultura de España a un libro de ensayo ya publicado."
+    },
+    {
+      "slug": "critica",
+      "nombre": "Premio de la Crítica",
+      "grupo": "espanol",
+      "qids": [
+        "Q3326922",
+        "Q3395128",
+        "Q9062380",
+        "Q9062378"
+      ],
+      "que": "Lo votan críticos literarios desde 1956 entre los libros publicados el año anterior en España, sin dotación económica."
+    },
+    {
+      "slug": "espasa-de-ensayo",
+      "nombre": "Premio Espasa de Ensayo",
+      "grupo": "espanol",
+      "qids": [
+        "Q5936220"
+      ],
+      "que": "Lo convoca la editorial Espasa desde 1984."
+    },
+    {
+      "slug": "anagrama-de-ensayo",
+      "nombre": "Premio Anagrama de Ensayo",
+      "grupo": "espanol",
+      "qids": [
+        "Q5475056"
+      ],
+      "que": "Lo convoca la editorial Anagrama desde 1973."
+    },
+    {
+      "slug": "romulo-gallegos",
+      "nombre": "Premio Rómulo Gallegos",
+      "grupo": "espanol",
+      "qids": [
+        "Q1088492"
+      ],
+      "que": "Lo creó Venezuela en 1964 para distinguir novelas en español."
+    },
+    {
+      "slug": "sor-juana-ines-de-la-cruz",
+      "nombre": "Premio Sor Juana Inés de la Cruz",
+      "grupo": "espanol",
+      "qids": [
+        "Q1625072"
+      ],
+      "que": "Lo entrega la Feria Internacional del Libro de Guadalajara a una novela en español escrita por una mujer."
+    },
+    {
+      "slug": "xavier-villaurrutia",
+      "nombre": "Premio Xavier Villaurrutia",
+      "grupo": "espanol",
+      "qids": [
+        "Q1169044"
+      ],
+      "que": "Se entrega en México a libros publicados allí y se conoce como el premio «de escritores para escritores»."
+    },
+    {
+      "slug": "ramon-llull",
+      "nombre": "Premio Ramon Llull de novela",
+      "grupo": "catalan",
+      "qids": [
+        "Q1958728"
+      ],
+      "que": "Se convoca desde 1981 para una novela en catalán."
+    },
+    {
+      "slug": "josep-pla",
+      "nombre": "Premio Josep Pla de narrativa",
+      "grupo": "catalan",
+      "qids": [
+        "Q2104917"
+      ],
+      "que": "Lo convoca Ediciones Destino desde 1968 y se falla la misma noche que el Nadal."
+    },
+    {
+      "slug": "sant-jordi",
+      "nombre": "Premio Sant Jordi de novela",
+      "grupo": "catalan",
+      "qids": [
+        "Q2233927"
+      ],
+      "que": "Distingue cada año una novela inédita en catalán."
+    },
+    {
+      "slug": "critica-serra-d-or",
+      "nombre": "Premio Crítica Serra d’Or",
+      "grupo": "catalan",
+      "qids": [
+        "Q2501013"
+      ],
+      "que": "Lo concede desde 1967 la revista «Serra d’Or» a libros publicados en catalán."
+    },
+    {
+      "slug": "reina-sofia-de-poesia-iberoamericana",
+      "nombre": "Premio Reina Sofía de Poesía Iberoamericana",
+      "grupo": "poesia",
+      "qids": [
+        "Q4377193"
+      ],
+      "que": "Lo convocan Patrimonio Nacional y la Universidad de Salamanca para el conjunto de una obra poética."
+    },
+    {
+      "slug": "nacional-de-poesia",
+      "nombre": "Premio Nacional de Poesía",
+      "grupo": "poesia",
+      "qids": [
+        "Q2883115"
+      ],
+      "que": "Lo concede el Ministerio de Cultura de España a un libro de poemas ya publicado."
+    },
+    {
+      "slug": "loewe-de-poesia",
+      "nombre": "Premio Loewe de Poesía",
+      "grupo": "poesia",
+      "qids": [
+        "Q6084572"
+      ],
+      "que": "Lo convoca la Fundación Loewe para un libro de poemas inédito en español."
+    },
+    {
+      "slug": "adonais",
+      "nombre": "Premio Adonáis de Poesía",
+      "grupo": "poesia",
+      "qids": [
+        "Q3888785"
+      ],
+      "que": "Distingue a poetas jóvenes y publica su libro en la colección del mismo nombre."
+    },
+    {
+      "slug": "booker",
+      "nombre": "Premio Booker",
+      "grupo": "internacional",
+      "qids": [
+        "Q160082"
+      ],
+      "que": "Se entrega en el Reino Unido desde 1969 a una novela escrita en inglés."
+    },
+    {
+      "slug": "booker-internacional",
+      "nombre": "Premio Booker Internacional",
+      "grupo": "internacional",
+      "qids": [
+        "Q2052291"
+      ],
+      "que": "Se entrega en el Reino Unido desde 2005; hoy distingue un libro traducido al inglés y reparte la dotación con quien lo tradujo."
+    },
+    {
+      "slug": "pulitzer-de-ficcion",
+      "nombre": "Premio Pulitzer de Ficción",
+      "grupo": "internacional",
+      "qids": [
+        "Q833633",
+        "Q1155483"
+      ],
+      "que": "Se entrega en Estados Unidos desde 1918; hasta 1947 fue el Pulitzer de Novela."
+    },
+    {
+      "slug": "pulitzer-de-no-ficcion",
+      "nombre": "Premio Pulitzer de No Ficción",
+      "grupo": "internacional",
+      "qids": [
+        "Q784589"
+      ],
+      "que": "Distingue en Estados Unidos libros de no ficción que no caben en historia, biografía ni memorias."
+    },
+    {
+      "slug": "james-tait-black",
+      "nombre": "Premio James Tait Black",
+      "grupo": "internacional",
+      "qids": [
+        "Q392586"
+      ],
+      "que": "Lo concede la Universidad de Edimburgo desde 1919: es de los más antiguos del Reino Unido."
+    },
+    {
+      "slug": "goncourt",
+      "nombre": "Premio Goncourt",
+      "grupo": "internacional",
+      "qids": [
+        "Q187300"
+      ],
+      "que": "Lo concede la Academia Goncourt desde 1903 a una obra en prosa en francés."
+    },
+    {
+      "slug": "renaudot",
+      "nombre": "Premio Renaudot",
+      "grupo": "internacional",
+      "qids": [
+        "Q755723"
+      ],
+      "que": "Se entrega en Francia desde 1926, el mismo día que el Goncourt."
+    },
+    {
+      "slug": "medicis-extranjero",
+      "nombre": "Premio Médicis Extranjero",
+      "grupo": "internacional",
+      "qids": [
+        "Q3405076"
+      ],
+      "que": "Se entrega en Francia desde 1970 a un libro traducido al francés."
+    },
+    {
+      "slug": "strega",
+      "nombre": "Premio Strega",
+      "grupo": "internacional",
+      "qids": [
+        "Q731542"
+      ],
+      "que": "Se entrega en Italia desde 1947 a un libro de narrativa en italiano."
+    },
+    {
+      "slug": "campiello",
+      "nombre": "Premio Campiello",
+      "grupo": "internacional",
+      "qids": [
+        "Q2108706"
+      ],
+      "que": "Se entrega en Venecia desde los años sesenta a un libro de narrativa italiana, con un jurado de lectores."
+    },
+    {
+      "slug": "lambda",
+      "nombre": "Premio Literario Lambda",
+      "grupo": "internacional",
+      "qids": [
+        "Q594550"
+      ],
+      "que": "Se entrega en Estados Unidos desde 1989 a libros de temática LGTBIQ+."
+    },
+    {
+      "slug": "hugo-a-la-mejor-novela",
+      "nombre": "Premio Hugo a la mejor novela",
+      "grupo": "fantasia",
+      "qids": [
+        "Q255032"
+      ],
+      "que": "Lo votan desde 1953 los miembros de la Convención Mundial de Ciencia Ficción."
+    },
+    {
+      "slug": "hugo-a-la-mejor-novela-corta",
+      "nombre": "Premio Hugo a la mejor novela corta",
+      "grupo": "fantasia",
+      "qids": [
+        "Q549884"
+      ],
+      "que": "Lo votan desde 1968 los miembros de la Convención Mundial de Ciencia Ficción."
+    },
+    {
+      "slug": "nebula-a-la-mejor-novela",
+      "nombre": "Premio Nébula a la mejor novela",
+      "grupo": "fantasia",
+      "qids": [
+        "Q266012"
+      ],
+      "que": "Lo votan desde 1966 los escritores de la asociación estadounidense de ciencia ficción y fantasía."
+    },
+    {
+      "slug": "locus-a-la-mejor-novela-de-fantasia",
+      "nombre": "Premio Locus a la mejor novela de fantasía",
+      "grupo": "fantasia",
+      "qids": [
+        "Q607354"
+      ],
+      "que": "Lo votan desde 1978 los lectores de la revista «Locus»."
+    },
+    {
+      "slug": "locus-a-la-mejor-novela-de-ciencia-ficcion",
+      "nombre": "Premio Locus a la mejor novela de ciencia ficción",
+      "grupo": "fantasia",
+      "qids": [
+        "Q2576795"
+      ],
+      "que": "Lo votan los lectores de la revista «Locus»."
+    },
+    {
+      "slug": "mundial-de-fantasia",
+      "nombre": "Premio Mundial de Fantasía a la mejor novela",
+      "grupo": "fantasia",
+      "qids": [
+        "Q898527"
+      ],
+      "que": "Se entrega desde 1975 en la Convención Mundial de Fantasía."
+    },
+    {
+      "slug": "bram-stoker",
+      "nombre": "Premio Bram Stoker a la mejor novela",
+      "grupo": "fantasia",
+      "qids": [
+        "Q221178"
+      ],
+      "que": "Lo concede la asociación estadounidense de escritores de terror."
+    },
+    {
+      "slug": "bsfa",
+      "nombre": "Premio BSFA a la mejor novela",
+      "grupo": "fantasia",
+      "qids": [
+        "Q4836602"
+      ],
+      "que": "Lo votan los miembros de la Asociación Británica de Ciencia Ficción."
+    },
+    {
+      "slug": "ignotus",
+      "nombre": "Premio Ignotus a la mejor novela",
+      "grupo": "fantasia",
+      "qids": [
+        "Q6359078"
+      ],
+      "que": "Lo concede desde 1991 la Asociación Española de Fantasía, Ciencia Ficción y Terror."
+    },
+    {
+      "slug": "minotauro",
+      "nombre": "Premio Minotauro",
+      "grupo": "fantasia",
+      "qids": [
+        "Q2884863"
+      ],
+      "que": "Lo convoca la editorial Minotauro para una novela inédita de fantasía, ciencia ficción o terror."
+    },
+    {
+      "slug": "edgar",
+      "nombre": "Premio Edgar",
+      "grupo": "negra",
+      "qids": [
+        "Q833154",
+        "Q113436830"
+      ],
+      "que": "Lo concede desde 1946 la asociación de escritores de misterio de Estados Unidos y se llama así por Edgar Allan Poe."
+    },
+    {
+      "slug": "gold-dagger",
+      "nombre": "Gold Dagger",
+      "grupo": "negra",
+      "qids": [
+        "Q1157223"
+      ],
+      "que": "La «Daga de Oro» la concede desde 1955 la asociación británica de escritores de novela negra."
+    },
+    {
+      "slug": "diamond-dagger",
+      "nombre": "Diamond Dagger",
+      "grupo": "negra",
+      "qids": [
+        "Q1142034"
+      ],
+      "que": "La «Daga de Diamante» distingue desde 1986 toda una carrera en la novela negra; la concede la asociación británica del género."
+    },
+    {
+      "slug": "gran-premio-de-literatura-policiaca",
+      "nombre": "Gran Premio de Literatura Policíaca",
+      "grupo": "negra",
+      "qids": [
+        "Q176441"
+      ],
+      "que": "Se entrega en Francia desde 1948, con una categoría para autores franceses y otra para extranjeros.",
+      "unico": true
+    },
+    {
+      "slug": "mejor-novela-policiaca-sueca",
+      "nombre": "Premio a la mejor novela policíaca sueca",
+      "grupo": "negra",
+      "qids": [
+        "Q27665"
+      ],
+      "que": "Lo concede desde 1982 la Academia Sueca de Novela Policíaca."
+    },
+    {
+      "slug": "rita",
+      "nombre": "Premio RITA de novela romántica",
+      "grupo": "negra",
+      "qids": [
+        "Q3910631"
+      ],
+      "que": "Lo concedió desde 1982 la asociación de escritores de romántica de Estados Unidos."
+    },
+    {
+      "slug": "hans-christian-andersen",
+      "nombre": "Premio Hans Christian Andersen",
+      "grupo": "infantil",
+      "qids": [
+        "Q327154"
+      ],
+      "que": "Lo concede cada dos años la organización internacional IBBY al conjunto de una obra infantil."
+    },
+    {
+      "slug": "nacional-de-literatura-infantil-y-juvenil",
+      "nombre": "Premio Nacional de Literatura Infantil y Juvenil",
+      "grupo": "infantil",
+      "qids": [
+        "Q3324124"
+      ],
+      "que": "Lo concede el Ministerio de Cultura de España a un libro ya publicado."
+    },
+    {
+      "slug": "cervantes-chico",
+      "nombre": "Premio Cervantes Chico",
+      "grupo": "infantil",
+      "qids": [
+        "Q62670513"
+      ],
+      "que": "Se entrega en Alcalá de Henares desde 1992 a quien escribe para niños y jóvenes en español."
+    },
+    {
+      "slug": "el-barco-de-vapor",
+      "nombre": "Premio El Barco de Vapor",
+      "grupo": "infantil",
+      "qids": [
+        "Q6084447"
+      ],
+      "que": "Lo convoca la Fundación SM desde 1978 para un libro infantil inédito."
+    },
+    {
+      "slug": "gran-angular",
+      "nombre": "Premio Gran Angular",
+      "grupo": "infantil",
+      "qids": [
+        "Q6084480"
+      ],
+      "que": "Lo convoca la Fundación SM para una novela juvenil inédita."
+    },
+    {
+      "slug": "edebe",
+      "nombre": "Premio Edebé de Literatura Infantil y Juvenil",
+      "grupo": "infantil",
+      "qids": [
+        "Q6084442"
+      ],
+      "que": "Lo convoca la editorial Edebé desde 1993, con una categoría infantil y otra juvenil."
+    },
+    {
+      "slug": "lazarillo",
+      "nombre": "Premio Lazarillo",
+      "grupo": "infantil",
+      "qids": [
+        "Q9062301"
+      ],
+      "que": "Se convoca desde 1958: es el más antiguo de España dedicado a la literatura infantil."
+    },
+    {
+      "slug": "medalla-carnegie",
+      "nombre": "Medalla Carnegie",
+      "grupo": "infantil",
+      "qids": [
+        "Q1043985"
+      ],
+      "que": "La conceden los bibliotecarios del Reino Unido desde 1936 a un libro infantil o juvenil."
+    },
+    {
+      "slug": "medalla-newbery",
+      "nombre": "Medalla Newbery",
+      "grupo": "infantil",
+      "qids": [
+        "Q622813"
+      ],
+      "que": "La conceden los bibliotecarios de Estados Unidos desde 1922 a un libro infantil."
+    },
+    {
+      "slug": "nacional-del-comic",
+      "nombre": "Premio Nacional del Cómic",
+      "grupo": "infantil",
+      "qids": [
+        "Q3406051"
+      ],
+      "que": "Lo concede el Ministerio de Cultura de España desde 2007."
+    },
+    {
+      "slug": "eisner-al-mejor-guion",
+      "nombre": "Premio Eisner al mejor guionista",
+      "grupo": "infantil",
+      "qids": [
+        "Q96377054"
+      ],
+      "que": "Los Eisner se entregan en Estados Unidos y llevan el nombre del dibujante Will Eisner."
+    },
+    {
+      "slug": "gran-premio-de-angulema",
+      "nombre": "Gran Premio de Angulema",
+      "grupo": "infantil",
+      "qids": [
+        "Q1542772"
+      ],
+      "que": "Lo entrega el festival de cómic de Angulema (Francia) a toda una carrera."
+    },
+    {
+      "slug": "gran-premio-del-comic-de-barcelona",
+      "nombre": "Gran Premio del Salón del Cómic de Barcelona",
+      "grupo": "infantil",
+      "qids": [
+        "Q20104865"
+      ],
+      "que": "Distingue desde 1988 toda una carrera en el cómic español."
+    }
+  ],
+  "excluidos": [
+    [
+      "Q1630979",
+      "cristina-lopez-barrio",
+      "2017"
+    ],
+    [
+      "Q1630979",
+      "care-santos",
+      "2013"
+    ],
+    [
+      "Q1542772",
+      "albert-uderzo",
+      "1999"
+    ],
+    [
+      "Q833154",
+      "jacqueline-winspear",
+      "2004"
+    ],
+    [
+      "Q833154",
+      "john-connolly",
+      "2013"
+    ],
+    [
+      "Q833154",
+      "james-ellroy",
+      "2015"
+    ],
+    [
+      "Q731542",
+      "annie-ernaux",
+      "2016"
+    ],
+    [
+      "Q3320346",
+      "javier-marias",
+      "2012"
+    ]
+  ]
+}
