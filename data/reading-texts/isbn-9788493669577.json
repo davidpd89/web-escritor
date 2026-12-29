@@ -1,37 +1,40 @@
 {
   "id": "isbn-9788493669577",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de Akaki Akákievich Bashmachkin interesa a lectores de narrativa breve centrada en la injusticia social. El relato de Nikolái Gógol se presenta en un volumen de 88 páginas acompañado por las ilustraciones de Noemí Villamuza.",
+      "texto": "Es un clásico ilustrado de 88 páginas para los lectores que aprecian los retratos de humillación cotidiana. Sigue a Akaki Akákievich Bashmachkin, un funcionario modesto de San Petersburgo, acompañado por los dibujos de Noemí Villamuza.",
       "evidencias": [
         "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El capote que necesita el funcionario para soportar el invierno de San Petersburgo adquiere un significado social. Una necesidad material corriente permite examinar la desigualdad económica, la humillación y la indiferencia hacia quienes ocupan posiciones subordinadas.",
+      "modulo": "encaje_documentado",
+      "texto": "Construye su tensión sobre el contraste entre un abrigo ansiado y la frialdad del entorno. La premisa muestra cómo la indiferencia social pesa más que el propio invierno.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cisneros comparte la atención a una figura de condición sencilla y escasa ambición personal. El capote convierte esa modestia en un conflicto de marginación social mediante un personaje ficticio, mientras Cisneros presenta una trayectoria vinculada a la vida religiosa.",
+      "texto": "Comparte la atención a la soledad cotidiana con Animales domésticos, aunque concentra el golpe en un único funcionario y no en viñetas breves. Con El sombrero de tres picos cambia el pulso: allí domina la comedia popular; aquí, el desamparo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399295290"
+        "isbn-9788419981233",
+        "isbn-9788484321187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f011b04da1e3f8e4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "57003d308e4cf709",
+  "origen": "gemini-web"
 }

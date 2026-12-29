@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788491737865",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para aficionados al manga humorístico desde los 9 años, el quinto tomo amplía el peculiar reparto de Dr. Slump. Interesa especialmente a quienes disfrutan de las rivalidades entre inventores, los personajes sobrenaturales cómicos y las consecuencias inesperadas de la tecnología.",
+      "texto": "Los lectores desde los 9 años de Dr. Slump tienen el volumen 5 de 15 con el terrible doctor Mashirito. Su ambición de dominar el mundo encuentra un obstáculo en Arale, la protagonista del manga shonen.",
       "evidencias": [
         "edad_recomendada",
         "titulo",
@@ -12,29 +12,36 @@
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con 240 páginas y una edad recomendada desde los 9 años, este volumen presenta sus aventuras repartidas en dos partes. Esa organización facilita distribuir la lectura en varias sesiones y continuar las peripecias de los habitantes de Villa Pingüino.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 9 años, Chibil Pipi, un diablito que busca su cuota de almas malditas, pone lo más oscuro. El rival Mashirito y su plan de dominar el mundo se cuentan en clave hilarante.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los personajes disparatados rompen la rutina de Villa Pingüino en un volumen dividido en dos partes. Senbei Norimaki es invitado a presentar una de sus creaciones en una cadena de televisión nacional.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dr. Slump nº 01/15 introduce el humor provocado por las capacidades extraordinarias de Arale y las invenciones de Senbei. La quinta entrega conserva esa dinámica, pero incorpora la rivalidad científica de Mashirito y nuevas situaciones relacionadas con personajes sobrenaturales.",
+      "texto": "Dr. Slump nº 04/15 va justo antes, con Senbei improvisando un Papá Noel de fin de año en Villa Pingüino. Dr. Slump nº 14/15 llega al penúltimo volumen, muy lejos de la llegada de Mashirito y Chibil Pipi.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491737827"
+        "isbn-9788491737858",
+        "isbn-9788491737957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ad24f22dc785a935",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c875018e34c426cc",
+  "origen": "meta-web"
 }

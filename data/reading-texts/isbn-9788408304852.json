@@ -3,25 +3,32 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Contraste entre cordura y arrebato sitúa esta novela de Jane Austen cerca de lectores de comedia moral decimonónica. La traducción de Juan Bravo Castillo sigue a Elinor y Marianne Dashwood tras la pérdida de su padre.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "La historia contrapone la contención prudente de una hermana con la entrega impulsiva de la otra en una sociedad restrictiva. Las decisiones de cortejo reflejan límites materiales muy concretos. El conflicto avanza mediante diálogos y silencios.",
+      "texto": "La precariedad económica tras la muerte paterna expone las estrecheces de la mujer en la sociedad de finales del XIX. Las decisiones afectivas de ambas hermanas tensan el relato.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tirada conmemorativa de Austral Editorial por el 250 aniversario de Jane Austen, en tapa dura y con cantos decorados. Conserva la traducción de Juan Bravo Castillo. Ofrece un acabado de biblioteca frente a ediciones de bolsillo.",
+      "texto": "Austral Editorial presenta esta tirada en tapa dura con cantos decorados por el 250 aniversario del nacimiento de Jane Austen, conservando la traducción de Juan Bravo Castillo. Su carácter conmemorativo responde a la efeméride de la autora.",
       "evidencias": [
         "edicion",
-        "editorial",
         "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Orgullo y prejuicio, aquí el centro es el desamparo compartido de dos hermanas sin el contrapunto de una familia numerosa tan coral. Frente a Emma, rebaja la sátira de la protagonista para acentuar el dilema afectivo.",
+      "texto": "Como Orgullo y prejuicio, examina el matrimonio y la clase con ironía, pero aquí el eje es la fractura entre dos hermanas de carácter opuesto. Frente a Emma, rebaja el enredo social de una protagonista acomodada para mostrar el desamparo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,10 +38,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: «quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b2b57c0f115ec890",

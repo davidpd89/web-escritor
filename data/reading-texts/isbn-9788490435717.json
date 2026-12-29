@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, conecta con lectores juveniles que buscan romance ligero atravesado por el duelo. Acompaña a Jessie tras perder a su madre y mudarse a un instituto de L.A., traducido por Ana Alcaina Pérez.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 12 años, el duelo familiar y el choque con compañeros acomodados se tratan en clave de comedia romántica. No hay crudeza explícita, aunque sí fricción por la familia reconstituida.",
+      "texto": "A partir de 12 años, encaja con quien disfruta romances juveniles con misterio. Jessie, recién llegada a un barrio rico de L.A. tras perder a su madre, recibe ayuda de un remitente anónimo por correo.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Articula el conflicto en torno a un correo anónimo que ofrece orientación en un entorno hostil. Sus 320 páginas en tapa blanda equilibran el desconcierto inicial con el misterio del remitente.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, el duelo por la madre muerta y el rechazo como la nueva en la escuela pueden resultar delicados. También pesan la convivencia con la nueva esposa de su padre y el hijo de esta en L.A.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El correo anónimo que recibe Jessie sostiene la intriga sobre la identidad de su remitente y sobre los motivos de su ayuda. Su conflicto se mueve entre la escuela de ropa de marca y batidos orgánicos, su nueva casa en L.A. y la duda de qué pasaría si los dos se conocieran.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con En un mar de recuerdos comparte el cruce entre pérdida y primer amor juvenil, pero aquí el detonante es la correspondencia en un colegio nuevo. Heartstopper 3 apuesta por un romance coral más luminoso.",
+      "texto": "En un mar de recuerdos comparte duelo, familia y primer amor sin spice, con la amistad en primer plano. Heartstopper 3. Un paso adelante también trata vínculos juveniles, pero en cómic y dentro de una serie ya conocida por Netflix.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468383095"
+        "isbn-9788468383095",
+        "isbn-9788408234500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9f35009802fb5014",
-  "origen": "gemini-web"
+  "fuente_hash": "08ac637b1e934fad",
+  "origen": "meta-web"
 }

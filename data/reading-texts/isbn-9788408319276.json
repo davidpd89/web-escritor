@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las lectoras juveniles que disfrutan comentando tropos, rankings y universos de ficción tienen aquí 112 páginas de pasatiempos. Judit Mallol propone crucigramas, tests y diseño de marcapáginas. Es un cuaderno participativo, no una guía crítica.",
+      "texto": "A partir de 14 años, conviene a lectoras con la TBR saturada que disfrutan jugando con tropos, tests y finales alternativos. Judit Mallol reúne aquí un desahogo creativo en 112 páginas.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación parte de los 14 años y gira en torno a bromas de fandom, clichés románticos y finales alternativos. No contiene escenas sensibles ni conflictos dramáticos. El registro es lúdico y desenfadado.",
+      "texto": "Con su franja desde los 14 años, el cuaderno gira en torno a bromas sobre flechazos ficticios y desamores de novela. No hay escenas sensibles más allá del drama lúdico de la afición.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,29 +21,33 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta convierte los hábitos de lectura en retos creativos, listas y espacios para colorear. Funciona como bitácora personal vinculada a las modas de redes. Su valor depende de que la persona quiera escribir y dibujar en el ejemplar.",
+      "texto": "Los crucigramas de tropos, los pasaportes de mundos y las láminas para colorear convierten la afición lectora en un ejercicio participativo. El cuaderno funciona más como una bitácora de juego que como un ensayo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Crossbooks publica este cuaderno en tapa blanda con tests, rankings y diseño de marcapáginas pensados para intervenir sobre el papel. Las propuestas parten del imaginario de lectoras que comentan en redes.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Mi diario de lecturas, enfocado en registrar reseñas de títulos leídos, aquí predominan los tests, crucigramas y juegos sobre tropos. Con La troupe de las sombras comparte la firma de Judit Mallol, pero cambia la fantasía narrativa por el pasatiempo.",
+      "texto": "Frente a Mi diario de lecturas, añade tests de personalidad, crucigramas y dibujo en lugar de limitarse al registro de títulos. Con Cuaderno del jardinero comparte el formato de bitácora temática, pero cambia las plantas por los mundos de ficción.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467981780",
-        "isbn-9788402431530"
+        "isbn-9788402431530",
+        "isbn-9788467084962"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "898280a25683a7cf",

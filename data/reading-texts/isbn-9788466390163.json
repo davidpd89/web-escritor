@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cinco novelas reunidas en este estuche interesan a lectores adultos que quieren explorar las distintas historias de Derry. Stephen King utiliza el pueblo ficticio de Maine como escenario de amenazas sobrenaturales, recuerdos traumáticos y fenómenos temporales. Cada libro desarrolla un conflicto propio.",
+      "texto": "Derry es el nexo de este estuche pensado para lectores adultos que desean explorar el universo narrativo de Stephen King. Reúne It, Un saco de huesos, El cazador de sueños, Insomnia y 22/11/63, cinco novelas que permiten recorrer distintas manifestaciones de lo extraordinario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso a los traumas infantiles, la pérdida de seres queridos y la alteración de la realidad sostienen buena parte de la tensión del conjunto. Las historias abarcan desde amenazas monstruosas y apariciones fantasmales hasta una intervención en el pasado para modificar un acontecimiento histórico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "It presenta el regreso de antiguos amigos para enfrentarse a una amenaza de su infancia. Un saco de huesos sigue a un escritor viudo acosado por presencias, mientras Insomnia relaciona la falta de sueño con percepciones extraordinarias. El cazador de sueños y 22/11/63 amplían el conjunto hacia otros conflictos fantásticos y temporales.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Pesadillas y alucinaciones II comparte la variedad de amenazas sobrenaturales de Stephen King, pero reúne relatos breves independientes. Estuche Todo pasa en Derry ofrece cinco novelas completas conectadas por un mismo escenario. Casa Negra también combina terror y fantasía, aunque pertenece a otra línea narrativa.",
+      "texto": "Desesperación comparte la transformación de una localidad aparentemente corriente en un territorio amenazador. La sangre manda reúne cuatro novelas cortas sobre fuerzas ocultas, mientras que Todo pasa en Derry permite explorar ese imaginario mediante cinco narraciones de mayor desarrollo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466382243",
-        "isbn-9788401040290"
+        "isbn-9788497595896",
+        "isbn-9788401035562"
       ]
     }
   ],
@@ -34,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "ab5aae3a4feb7759",
-  "origen": "copilot-web"
+  "origen": "chatgpt-web"
 }

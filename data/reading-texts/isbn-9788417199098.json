@@ -1,39 +1,40 @@
 {
   "id": "isbn-9788417199098",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo volumen de Pentagrama está pensado para estudiantes de lenguaje musical desde los 5 años. Forma parte de un método de cuatro libros que cubre el Grado Elemental. Sus explicaciones breves, actividades progresivas y grabaciones permiten trabajar los contenidos tanto en clase como durante el estudio individual.",
+      "texto": "El alumnado desde los 5 años del Grado Elemental tiene el segundo volumen de Pentagrama Lenguaje Musical en castellano. Sus diez unidades, cada una con seis apartados, avanzan de forma ordenada, progresiva y práctica.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El aprendizaje del lenguaje musical se organiza mediante teoría y práctica inmediata. Las diez unidades combinan conceptos con actividades, canciones, solfeo y ejercicios de audición. El CD permite escuchar dictados e instrumentos, mientras el cuaderno final refuerza los contenidos mediante una estructura paralela a la del método principal.",
+      "modulo": "edad_y_formato",
+      "texto": "128 páginas en tapa blanda incluyen al final el Cuaderno de ejercicios en diez unidades y un CD con canciones y melodías para solfear. Los dictados y la audición de instrumentos sirven para la escuela y para el estudio individual.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nícolo también es un método de iniciación musical para el nivel elemental, pero concentra el aprendizaje en el violín. Pentagrama Lenguaje Musical Elemental 2 trabaja competencias generales como el solfeo, los dictados y la audición instrumental. Escuela Música según la Practica Moderna ofrece otra aproximación a la teoría musical, desde un tratado del siglo XVIII.",
+      "texto": "Nícolo, de Pablo Cortés, inicia al violín en la primera etapa del nivel elemental, con instrumento y no solo lenguaje. Stradivari Violín vol. 3, de Joan Alfaras, busca alumnos motivados al violín en tres volúmenes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021293732"
+        "isbn-9788480208833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dd9d847a83b7c90e",
-  "origen": "copilot-web"
+  "fuente_hash": "1fe399134355fc4c",
+  "origen": "meta-web"
 }

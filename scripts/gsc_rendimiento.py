@@ -151,7 +151,13 @@ def urls_del_sitemap(root=None, get=_get):
 # Tipo de página por ruta: la indexación se resume por tipo para ver causas propias de cada plantilla.
 TIPOS = (('libro', '/recomendaciones/libros/'), ('autor', '/recomendaciones/autores/'),
          ('editorial', '/recomendaciones/editoriales/'), ('editorial', '/editoriales/'),
-         ('genero', '/recomendaciones/generos/'), ('categoria', '/recomendaciones/categorias/'), ('paginacion', '/recomendaciones/pagina/'))
+         ('genero', '/recomendaciones/generos/'), ('categoria', '/recomendaciones/categorias/'), ('paginacion', '/recomendaciones/pagina/'),
+         ('saga', '/recomendaciones/sagas/'), ('pantalla', '/recomendaciones/en-pantalla/'),
+         ('premio', '/recomendaciones/premios/'), ('persona', '/recomendaciones/actores/'),
+         ('persona', '/recomendaciones/traductores/'), ('persona', '/recomendaciones/narradores/'),
+         ('persona', '/recomendaciones/directores/'), ('persona', '/recomendaciones/ilustradores/'),
+         ('persona', '/recomendaciones/musicos/'), ('atlas', '/atlas-literario/'),
+         ('herramienta', '/herramientas/'), ('articulo', '/cuaderno/'))
 
 
 def tipo_de_pagina(url):

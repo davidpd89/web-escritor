@@ -4,29 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novela de cuatrocientas cuarenta y ocho páginas de Stephen King está pensada para los lectores que buscan un drama carcelario atravesado por lo inexplicable. Su extensión permite desarrollar la convivencia diaria entre los guardias y los reclusos.",
+      "texto": "El corredor de la muerte de Cold Mountain atraerá a lectores adultos interesados en el horror de origen humano e institucional. La ambientación penitenciaria de 1932 permite a Stephen King explorar la violencia y la degradación moral desde un espacio dominado por la ejecución de los condenados.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "En la penitenciaría de Cold Mountain de 1932, la rutina del corredor de la muerte expone la violencia legal y moral del castigo. El conflicto confronta la obediencia al sistema con lo que ocurre entre rejas.",
+      "texto": "La espera de la ejecución determina la tensión narrativa y convierte el castigo en una cuestión central. Los delitos de los presos y la respuesta del sistema judicial forman parte de una misma reflexión sobre los mecanismos que perpetúan la crueldad y la venganza.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de bolsillo de Penguin Bolsillo reúne el texto completo de la novela de Stephen King en su traducción al español. Conserva cuatrocientas cuarenta y ocho páginas en tapa blanda o bolsillo dentro de la campaña de verano. Ajusta el conjunto a un formato de campaña sin recortar la historia de Cold Mountain.",
+      "texto": "La Milla Verde forma parte de una campaña especial de verano con una presentación limitada en formato de bolsillo. Sus 448 páginas reúnen la novela ambientada en la penitenciaría de Cold Mountain, en un formato más compacto que la presentación en tapa blanda.",
       "evidencias": [
+        "titulo",
         "edicion",
-        "editorial",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -34,14 +29,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cadena perpetua comparte el escenario penitenciario y la firma del autor, pero prescinde del elemento sobrenatural de este título. El fugitivo desplaza la condena hacia un espectáculo televisivo.",
+      "texto": "Cadena perpetua comparte el entorno carcelario y la atención a las consecuencias del sistema penal sobre los reclusos. Su conflicto parte de un encarcelamiento injusto y la búsqueda de venganza, mientras que La Milla Verde concentra la tensión en la proximidad de las ejecuciones.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466380997",
-        "isbn-9788497930147"
+        "isbn-9788466380997"
       ]
     }
   ],
@@ -49,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "eb41b60ca43fdc5d",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

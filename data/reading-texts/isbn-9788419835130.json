@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gustará a quien disfruta la comedia de choque cultural con fondo emotivo: Rita Racons se va de au-pair a Atlanta animada por su abuela. Cuidará un año a los tres hijos de unos Bookland intelectuales que exigen mucho a las pequeñas mentes de la casa.",
+      "texto": "Novela coral y cómica de 480 páginas para lectores que buscan enredos de convivencia sin perder un fondo de ternura. Regina Rodríguez Sirvent firma en Suma de Letras esta peripecia, traducida por Andrea Montero Cusset.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La gracia nace del desajuste entre el caos de Rita y una familia que todo lo espera de los libros. Ella no siempre da la talla que piden, pero enseña a los niños a gozar lo que no viene escrito, en un tono locuaz que alterna risa y llanto.",
+      "texto": "El traslado de Rita Racons a la casa de los Bookland enfrenta su improvisación con el afán enciclopédico de los niños. La tensión cómico-dramática surge al medir el afecto real frente a las expectativas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Palomitas de madrugada también convierte lo cotidiano en aventura épica, según su presentación. Las bragas al sol desplaza esa épica doméstica a Estados Unidos, al inglés por aprender y a una casa ajena en Atlanta, con la abuela empujando el viaje.",
+      "texto": "Dialoga con Palomitas de madrugada en el gusto por la réplica rápida y los giros domésticos, aunque aquí el desplazamiento geográfico multiplica los malentendidos. Su extensión de 480 páginas sostiene una comedia de largo recorrido.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788419835864"
@@ -32,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "047988d814e97b1e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores pacientes de Kafka que aceptan un peregrinaje infinito por un pueblo tienen aquí su novela del agrimensor. Joseph K. necesita permiso del castillo antes de empezar el trabajo para el que fue llamado.",
+      "texto": "El intento de un agrimensor por obtener permiso para trabajar sostiene una novela sobre la autoridad inaccesible. Interesa a lectores de ficción que explora la frustración individual ante sistemas administrativos opacos. Joseph K. recorre un pueblo dominado por un castillo cuyas autoridades condicionan cada paso de su cometido.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Joseph K. llega a un pueblo porque ha sido requerido para ejercer como agrimensor, pero necesita la autorización del castillo. La búsqueda de ese permiso se convierte en un recorrido interminable por obstáculos administrativos. Kafka transforma una gestión aparentemente sencilla en un conflicto sobre la dependencia del individuo respecto al poder.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Un encargo sencillo se atasca en aclaraciones con autoridades que señorean el pueblo desde el castillo. La acción es buscar acceso y beneplácito, calle a calle, sin ponerse manos a la obra.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La metamorfosis y otros cuentos concentra en relatos breves familia, dinero y deberes filiales. El castillo estira en cambio la espera ante la autoridad durante 464 páginas de novela.",
+      "texto": "El proceso comparte con El castillo la representación de un individuo enfrentado a una autoridad difícil de comprender. En la primera obra, el conflicto gira alrededor de la culpa y un sistema incomprensible; en la segunda, un agrimensor intenta acceder a quienes deben autorizar su trabajo. Viajes de Gulliver también utiliza la ficción para cuestionar la sociedad, pero desde la sátira.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466397148"
+        "isbn-9788408317036",
+        "isbn-9788420678191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3d4d06ddcb085b7a",
-  "origen": "meta-web"
+  "fuente_hash": "cbcbaed3b94c2e9b",
+  "origen": "copilot-web"
 }

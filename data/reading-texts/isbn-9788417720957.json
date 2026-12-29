@@ -1,40 +1,45 @@
 {
   "id": "isbn-9788417720957",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 5 años, interesa a los niños que preguntan por nuestros antepasados y por dónde habitaron los primeros seres humanos. La colección Mini Larousse lo cuenta en un volumen temático de 40 páginas.",
+      "texto": "Segundo volumen de Mini Larousse, concebido desde los 5 años para primeros lectores con curiosidad por el pasado lejano. Reúne nociones de Larousse Editorial sobre homínidos y vida cotidiana.",
       "evidencias": [
+        "saga_amazon",
         "edad_recomendada",
         "sinopsis_editorial",
-        "saga_amazon",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Su recorrido habla de los hombres de Cro-Magnon y de Neandertal y explica la caza, la pesca y el arte rupestre. También mira qué animales había en aquella época y qué herramientas se utilizaban.",
+      "modulo": "edad_y_formato",
+      "texto": "Enciclopedia breve de 40 páginas en tapa dura, apta desde los 5 años con ilustraciones de Didier Balicevic. La traducción de José María Díaz de Mendívil Pérez adapta el tono a consulta escolar o recreativa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "otros_papeles",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Universo enseña a los más pequeños cómo es el mundo que les rodea, en la misma colección Mini Larousse. La Prehistoria retrocede en el tiempo, a las herramientas y a las cuevas de nuestros antepasados.",
+      "texto": "Comparte con El Universo el formato enciclopédico y el ritmo de consulta rápida, aunque cambia la astronomía por la arqueología. Frente a Mi primer Atlas Larousse, acota el tema a una época en lugar de abarcar la geografía.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417720933"
+        "isbn-9788417720933",
+        "isbn-9788416641307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1c41705d6d9a83b2",
-  "origen": "meta-web"
+  "fuente_hash": "b376f002ba2d49ec",
+  "origen": "gemini-web"
 }

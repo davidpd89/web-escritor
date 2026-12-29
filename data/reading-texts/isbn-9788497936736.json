@@ -1,24 +1,31 @@
 {
   "id": "isbn-9788497936736",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Indicado para quienes disfrutan de novelas corales sobre enredos editoriales, celos y crisis domésticas. Marian Keyes cruza los caminos de Jojo Harvey, Lily y Gemma en 656 páginas.",
+      "texto": "Tres mujeres vinculadas al mundo editorial protagonizan esta novela coral de Marian Keyes. Interesa a lectores de historias contemporáneas donde las relaciones sentimentales afectan al trabajo y la amistad. Jojo, Lily y Gemma afrontan conflictos que se cruzan y revelan versiones distintas de los mismos acontecimientos.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jojo mantiene una relación con su jefe casado, Lily sufre un bloqueo que amenaza su segunda novela y Gemma intenta rehacerse tras una traición sentimental. Sus historias confluyen en el negocio editorial. La narración utiliza las perspectivas de las tres mujeres para cuestionar cuánto cambia una historia según quien la cuenta.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Mi vida: instrucciones de uso, formada por artículos periodísticos, aquí el material se organiza como ficción coral. Con El mejor error de Anna comparte el humor relacional, pero amplía el foco hacia tres trayectorias entrelazadas.",
+      "texto": "La familia y otros líos también desarrolla conflictos personales a partir de secretos que alteran las relaciones familiares. El mejor error de Anna se concentra en un romance de segundas oportunidades. ¿Quién te lo ha contado? amplía el foco a tres protagonistas y entrelaza infidelidades, amistad y dificultades profesionales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788401022586",
         "isbn-9788466379434"
       ]
     }
@@ -26,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "119c2a9de4c1f8cf",
-  "origen": "gemini-web"
+  "fuente_hash": "08ee20376b30544f",
+  "origen": "copilot-web"
 }

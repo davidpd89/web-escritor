@@ -1,47 +1,43 @@
 {
   "id": "isbn-9788487650147",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, a lectores de cuentos clásicos breves les encaja Aurora y su maleficio a los 16 años. Son 28 páginas con las hadas Fauna, Flora y Primavera, el hada maléfica y el Príncipe Felipe, en la versión de Jacob Grimm y Wilhelm Grimm.",
+      "texto": "Edición ilustrada de 28 páginas para quienes buscan el cuento de Aurora con el trazo de Graham Percy. Jacob Grimm y Wilhelm Grimm condensan el maleficio del huso y el despertar en tapa dura, tapa blanda o audiolibro.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada es a partir de 14 años, aunque Aurora recibe el maleficio de morir a los 16 años. El hechizo se suaviza en un sueño profundo hasta el beso de amor del Príncipe Felipe, sin que la historia se detenga en la muerte anunciada.",
+      "modulo": "edad_y_formato",
+      "texto": "Etiquetado desde los 14 años, su brevedad de 28 páginas lo hace inmediato y fácil de recorrer en una sola lectura. La presencia de audiolibro amplía su uso más allá del álbum físico.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Un don incompleto convierte una condena de muerte en una espera dormida, y todo depende de ese beso final. La fiesta de nacimiento, con el Rey Humberto y las hadas, plantea el agravio del hada no invitada que mueve todo el cuento.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Emperatriz de los Etéreos comparte la fantasía, pero allí la aventura es la verdadera amistad en una novela. Aquí el relato se concentra en Aurora dormida por el maleficio y en Felipe enamorado, que la despierta con un beso.",
+      "texto": "Comparte el aire de clásico familiar con Peter Pan, pero reduce el viaje a un solo episodio cortesano sin aventura prolongada. Frente a Aquellas mujercitas, prescinde del retrato realista para quedarse en el prodigio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420410791"
+        "isbn-9788497946711",
+        "isbn-9788484837091"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1d935f610800c3e1",
-  "origen": "meta-web"
+  "fuente_hash": "203c63f39547cc64",
+  "origen": "gemini-web"
 }

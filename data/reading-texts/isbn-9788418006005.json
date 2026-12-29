@@ -1,30 +1,36 @@
 {
   "id": "isbn-9788418006005",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La medicalización de la sociedad interesa a pacientes y profesionales sanitarios preocupados por los intereses que condicionan la medicina. Antonio Sitges-Serra examina cómo el beneficio económico, la tecnología y el prestigio profesional pueden interferir en la atención al enfermo.",
+      "texto": "Los profesionales sanitarios y los lectores interesados en la ética médica encontrarán una reflexión sobre las prioridades asistenciales. El autor cuestiona la transformación de la medicina en una actividad condicionada por los incentivos económicos y la confianza excesiva en los recursos tecnológicos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Desde una perspectiva humanista, el ensayo analiza las tensiones entre la atención al paciente, la búsqueda de prestigio profesional y los intereses comerciales. Su planteamiento abarca tanto los servicios públicos como los privados y examina las consecuencias de estas prioridades sobre la relación asistencial.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No lo llames inflamación comparte con Si puede, no vaya al médico el cuestionamiento de determinadas interpretaciones de la enfermedad. El primero plantea el problema desde los desequilibrios inmunitarios y metabólicos; el segundo analiza las prioridades institucionales de la asistencia sanitaria.",
+      "texto": "La civilización de la memoria de pez comparte la preocupación por la influencia de los intereses económicos sobre las experiencias humanas. Aquel ensayo aborda el mercado de la atención, mientras que este traslada el análisis de la lógica comercial al funcionamiento de la medicina y sus relaciones con los pacientes.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413445199"
+        "isbn-9788491819684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bbc2df5144478032",
+  "fuente_hash": "d607ea08787c7a85",
   "origen": "chatgpt-web"
 }

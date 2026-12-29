@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788411611206",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "One Piece nº 06, en edición 3 en 1, se recomienda desde los 9 años a lectores interesados en el pasado de Tony Tony Chopper. Luffy y sus compañeros quieren incorporarlo a la tripulación. La historia revela un acontecimiento doloroso que explica las dificultades emocionales del reno de nariz azul.",
+      "texto": "Se lo recomendaría al lector de manga shonen que sigue a Luffy en formato 3 en 1 y quiere un tomo grueso. Este número 06 reúne 616 páginas y suma a Tony Tony Chopper, el reno de nariz azul, a la tripulación.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
         "titulo",
-        "saga_amazon"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Los lectores desde los 9 años encuentran 616 páginas de manga reunidas en formato 3 en 1. La recopilación desarrolla la incorporación de Chopper y las consecuencias de una experiencia triste de su pasado. Su extensión permite seguir varios episodios consecutivos de la relación entre el personaje y la tripulación.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 9 años, su aventura pirata es apta para lectoras y lectores de primaria alta acostumbrados al manga. Lo delicado está en el pasado de Chopper: un acontecimiento triste dejó una gran herida en su corazón.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda del gran tesoro se detiene aquí en quién merece entrar en la banda y por qué duele su historia. Luffy y sus compañeros deciden que Chopper sea uno de los suyos pese a esa herida antigua del reno.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 053: La condición de Rey también presenta a Luffy preocupado por el destino de sus compañeros. One Piece nº 06, en formato 3 en 1, se centra en la incorporación de Chopper y sus heridas emocionales. Ambos desarrollan los vínculos de la tripulación, aunque el conflicto de Chopper es principalmente personal.",
+      "texto": "One Piece nº 10 (3 en 1) mantiene el formato triple para avanzar más deprisa en la serie. One Piece nº 087 ya va por una etapa muy posterior de la búsqueda del tesoro; este tomo aún está formando la tripulación.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468472041"
+        "isbn-9788491532071",
+        "isbn-9788411613460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3e58aeb5780e63cb",
-  "origen": "copilot-web"
+  "fuente_hash": "ea2bb5db73dd7706",
+  "origen": "meta-web"
 }

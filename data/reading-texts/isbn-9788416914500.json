@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 5 años conviene a quien quiere conocer a una heroína concreta antes que a todo el equipo. Carol Danvers lidera Alpha Flight y aquí se cuenta cómo consiguió sus poderes.",
+      "texto": "A partir de 5 años, conviene a los primeros lectores atraídos por el origen de Carol Danvers, su papel al frente de Alpha Flight y el choque con Ultrón y sus robots espaciales. Marvel reúne 48 páginas en tapa blanda para Editorial Planeta, dentro de la línea de cuentos de Los Vengadores.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Sus 48 páginas en tapa blanda se leen en una o dos sesiones dentro de la franja de 3 a 5 años, con la edad recomendada a partir de los 5 años. El origen de los poderes de Carol Danvers, su unión a los Vengadores y el enfrentamiento con Ultrón y su ejército de robots espaciales dan un arco cerrado.",
+      "texto": "Sus 48 páginas en tapa blanda sostienen un cuento breve para la franja desde los 5 años, centrado en el ingreso en los Vengadores y el enfrentamiento con Ultrón. Se publica en Editorial Planeta el 12 de febrero de 2019, con un desarrollo ágil para lectura guiada.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "genero_amazon",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Vengadores. El increíble Spider-Hulk fusiona a Spider-Man y Hulk por un fallo técnico, en clave de humor. Este cuento, en cambio, explica el origen de los poderes de Carol Danvers.",
+      "texto": "Frente a Los Vengadores. La hora del Doctor Doom, aquí el foco recae en el nacimiento del personaje y no en una amenaza coral. Con Marvel. 30 cuentos para ir a dormir comparte el formato breve, pero sustituye la unidad argumental por una miscelánea.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416914173"
+        "isbn-9788410362666",
+        "isbn-9788418610363"
       ]
     }
   ],
@@ -37,5 +44,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c5272688c6b368d4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

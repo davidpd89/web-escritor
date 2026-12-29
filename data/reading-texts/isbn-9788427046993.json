@@ -1,48 +1,41 @@
 {
   "id": "isbn-9788427046993",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía directa para adolescentes que prefieren respuestas breves y sin rodeos sobre prácticas, cuerpo y parejas. Platanomelón condensa en 160 páginas dudas frecuentes con un lenguaje cercano.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 13 años, aborda masturbación, besos, ligue y hábitos sexuales habituales con franqueza. Conviene valorar la madurez del lector ante explicaciones explícitas sobre intimidad.",
+      "texto": "Guía breve de 160 páginas, indicada desde los 13 años para quienes buscan respuestas directas y sin rodeos sobre sexo y primeras relaciones. Platanomelón publica en Editorial Planeta con un tono coloquial.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Funciona como un manual de consulta rápida antes que como un recorrido teórico denso. Ordena las nociones básicas de preparación y convivencia afectiva para resolver sus preguntas puntuales.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda prácticas habituales, preparativos básicos y dinámicas de pareja mediante preguntas frecuentes y explicaciones esquemáticas. Su enfoque prioriza la claridad accesible sobre el tratado clínico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diversidades, aquí el recorrido es más panorámico y orientado a la iniciación que a la pluralidad identitaria. Con Deseo: guía para una sexualidad plena coincide en el tono divulgativo de Platanomelón.",
+      "texto": "Comparte con Deseo la divulgación afectiva del sello, pero baja el registro hacia dudas iniciáticas y cotidianas. Frente a Clímax, amplía el abanico hacia el vínculo y el cortejo más que hacia la fisiología del orgasmo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419043306",
-        "isbn-9788419043283"
+        "isbn-9788419043283",
+        "isbn-9788419043276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2f7b38aebd1b7505",
+  "fuente_hash": "5e955910ee7a2f37",
   "origen": "gemini-web"
 }

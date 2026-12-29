@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo libro de La vuelta a casa, indicado para lectores de fantasía densa con múltiples frentes abiertos. Drizzt regresa a Menzoberranzan cuando una amenaza arrasa la Ciudad de las Arañas.",
+      "texto": "El segundo volumen de La vuelta a casa interesa desde los 14 años a quienes siguen a Drizzt en Reinos Olvidados. Vuelve a Menzoberranzan, el lugar que abandonó como joven drow rechazado, no a Mithril Hall.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 14 años en sus 432 páginas, este segundo tomo de La vuelta a casa presenta matanzas demoníacas, la ruina de Menzoberranzan y traiciones calculadas. El alcance del Oscurecimiento y la guerra eleva la dureza del conjunto más allá del combate habitual.",
+      "texto": "Desde los 14 años, la muerte y la destrucción en la Ciudad de las Arañas ponen lo más duro. Demonios, guerra y una Infraoscuridad devastada causan grietas por todo el Norte.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mientras Catti-brie y Gromph buscan su contención en Luskan, Jarlaxle teje sus alianzas precarias frente al despertar de Gauntlgrym. Traducida por Patricia Nunes Martínez, la novela entrelaza la supervivencia y el engaño.",
+      "texto": "Catti-brie y Gromph buscan en la Torre del Arcano de Luskan el poder contra el ser primordial de Gauntlgrym. Jarlaxle manipula a todos, une a viejos enemigos y separa a viejos amigos.",
       "evidencias": [
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Ómnibus El elfo oscuro, aquí el retorno ocurre sobre una ciudad al borde del colapso y no en el aprendizaje juvenil. Frente a La vuelta a casa nº 03/03 Héroe, sostiene el nudo de la catástrofe antes del desenlace.",
+      "texto": "Ómnibus El elfo oscuro es edición especial para fans de Drizzt, más de recopilación que de continuación. Las Dos Espadas cierra Las Espadas del Cazador como novela de Dungeons and Dragons anterior a este regreso.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445014684"
+        "isbn-9788445017241",
+        "isbn-9788445010976",
+        "isbn-9788445010983",
+        "isbn-9788445010990"
       ]
     }
   ],
@@ -44,5 +46,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "224d7f76ad48ede6",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

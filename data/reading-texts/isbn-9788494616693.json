@@ -1,30 +1,37 @@
 {
   "id": "isbn-9788494616693",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los seguidores del Real Madrid interesados en la historia y la identidad del club encontrarán una crónica construida mediante referencias religiosas. La trayectoria de la entidad se interpreta como una sucesión de orígenes, crisis y resurgimientos. El libro también examina la devoción de sus aficionados y la rivalidad que despierta el equipo.",
+      "texto": "Para seguidores del Real Madrid que quieren su historia contada como religión blanca. Bernabéu, Di Stéfano, Florentino Pérez, Zidane y Cristiano Ronaldo ocupan papeles bíblicos en esa crónica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El Real Madrid se explica desde su génesis, su travesía por el desierto y su evangelización universal. Amancio, Camacho, Hierro, Juanito, Raúl y Butragueño forman el Libro de los Reyes del vestuario, frente a Guardiola y el Atlético.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "366 historias del fútbol mundial que deberías conocer comparte el interés por recuperar episodios futbolísticos, pero reparte su atención entre acontecimientos del deporte internacional. La Biblia Blanca concentra su relato en el Real Madrid y utiliza una estructura inspirada en textos religiosos. Su atractivo está en interpretar la historia del club como una mitología compartida por sus seguidores.",
+      "texto": "120 historias del Atlético de Madrid comparte el enfoque de club y afición, pero desde la biblioteca atlética. La Biblia Blanca se queda con el Real Madrid, su camiseta blanca y una misión de trascender mediante la victoria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388429002",
-        "isbn-9788467066005"
+        "isbn-9788419965028",
+        "isbn-9791370093464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ab74ec023271af33",
-  "origen": "copilot-web"
+  "fuente_hash": "2455c29fd0717210",
+  "origen": "meta-web"
 }

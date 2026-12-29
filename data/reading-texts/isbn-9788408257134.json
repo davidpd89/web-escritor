@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores adultos que vienen de la guerra de Feyre y Rhys encuentran un cuarto tomo breve de posguerra. Reconstruyen la Corte Noche ante el solsticio de invierno, con heridas de los amigos aún abiertas.",
+      "texto": "La cuarta entrega de Una corte de rosas y espinas continúa la historia de Feyre y Rhys para lectores desde los 16 años. El relato se centra en la recuperación de la Corte Noche después de la guerra. La llegada del solsticio de invierno permite explorar las relaciones y las heridas pendientes de sus protagonistas.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Dieciséis años es la referencia para cicatrices y sombras del pasado tras una guerra devastadora. Feyre vive su primer solsticio como alta lady y descubre daños que marcarán el futuro de la corte.",
-      "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, esta entrega trata las consecuencias psicológicas de una guerra y los recuerdos que afectan a los supervivientes. El ambiente festivo del solsticio convive con experiencias dolorosas y conflictos personales. La tensión procede principalmente de las relaciones entre los personajes y de su recuperación emocional.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "El solsticio de invierno trae un alivio buscado mientras la Corte Noche se reconstruye tras la guerra. La tensión no viene de un ejército, sino de las heridas íntimas que la atmósfera festiva no consigue detener.",
+      "texto": "Feyre y Rhys participan en la reconstrucción de la Corte Noche mientras preparan la celebración del solsticio. La convivencia revela que sus allegados siguen afectados por los acontecimientos de la guerra. La narración desplaza la atención hacia la memoria, la amistad y las dificultades de recuperar una vida compartida.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una corte de alas y ruina, tercer tomo, pone a Feyre espiando en Corte Primavera. Una corte de rosas y espinas abre la saga con sobrecubierta reversible, frente a este cuarto tomo de reconstrucción.",
+      "texto": "Una corte de alas y ruina desarrolla la guerra que precede a los acontecimientos de Una corte de hielo y estrellas. La cuarta entrega dedica más espacio a la reconstrucción y a las relaciones personales de Feyre y Rhys. Una corte de niebla y furia pertenece a una etapa anterior de la misma secuencia narrativa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408292678"
+        "isbn-9788408257110",
+        "isbn-9788408316954"
       ]
     }
   ],
@@ -42,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "27faecfed941f82d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cada procedimiento explicado con un ejemplo numérico resuelto a mano guía a estudiantes de Medicina y de ciencias de la salud. Se aplican varios paquetes estadísticos con instrucciones para el ordenador e interpretación de resultados.",
+      "texto": "Estudiantes de primero o segundo de Medicina usarán este manual para entender las pruebas estadísticas aplicadas. Miguel Ángel Martínez-González y su equipo mantienen la información central de la asignatura en la parte impresa.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La cuarta edición incorpora nuevos capítulos y el lenguaje R con su equivalencia con STATA, manteniendo los cálculos con Excel para el estudiante. Suma colaboradores de universidades españolas y latinoamericanas junto al mismo grupo de editores.",
+      "texto": "La cuarta edición suma colaboradores de universidades españolas y latinoamericanas e introduce el lenguaje R frente a STATA. Los capítulos básicos van impresos y los más profesionales quedan en línea en la plataforma SC.es.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "La parte impresa recoge los capítulos básicos para estudiantes de los primeros cursos de Medicina. Los capítulos solo online, de mayor complejidad, se dirigen a estudiantes de últimos cursos y a investigadores, con problemas resueltos y casos prácticos.",
+      "texto": "Cada procedimiento se explica con un ejemplo numérico resuelto a mano y con instrucciones para varios paquetes estadísticos. Los problemas resueltos y los casos prácticos de SC.es ayudan a interpretar los resultados.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bioestadística amigable usa ahora Stata en todos los capítulos con sus códigos explicados en detalle. Conceptos de salud pública y estrategias preventivas se dirige a Medicina Preventiva, frente a estos ejemplos numéricos a mano.",
+      "texto": "Conceptos de salud pública y estrategias preventivas ofrece un texto sintético para Medicina Preventiva y Salud Pública. Bioestadística amigable se concentra en los procedimientos estadísticos y en su traslado a R, STATA y Excel.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -40,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5b12287355b39599",
+  "fuente_hash": "3dc7932f65ab2523",
   "origen": "meta-web"
 }

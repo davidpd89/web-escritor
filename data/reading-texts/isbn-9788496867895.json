@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 15 años, Valeria Luiselli escribe dos voces para los lectores de las existencias fantasmales. Una editora del México contemporáneo recuerda su juventud en Nueva York perseguida por Gilberto Owen.",
+      "texto": "Atrae a quien disfruta de novelas breves a dos voces con humor irónico. Valeria Luiselli cruza el presente de una editora en Nueva York con el recuerdo espectral de Gilberto Owen en el Harlem de los años veinte.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad parte de los 15 años y la pérdida irrevocable marca la imposibilidad del encuentro amoroso. Owen, al borde de la muerte, recuerda el Renacimiento de Harlem a finales de los años veinte.",
+      "texto": "El umbral de 15 años responde más a la densidad literaria y a la melancolía por la pérdida que a escenas explícitas. Su ironía amortigua el desgarro, aunque el tono fantasmal puede resultar árido para lectores impacientes.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,26 +21,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El fantasma del poeta perseguía a la narradora por el metro en sus años de editora neoyorquina. Owen participaba en la vida literaria junto a Louis Zukofsky o Federico García Lorca.",
+      "texto": "Propone un cruce de tiempos y ausencias antes que una trama lineal. La persecución en el metro y los ecos de Federico García Lorca o Louis Zukofsky sostienen una reflexión seca sobre el amor imposible.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desierto sonoro sigue a una familia por carretera desde Nueva York hasta la frontera, entre migración y justicia. Los ingravidos se queda entre el metro neoyorquino y el Harlem de los años veinte.",
+      "texto": "Mantiene el pulso crítico de Valeria Luiselli hacia el entorno contemporáneo de Desierto sonoro, pero cambia el viaje por carretera por una deriva espectral. Frente a Principio, medio, fin, comprime el conflicto en 144 páginas de aire más fragmentario.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388111099"
+        "isbn-9791388111099",
+        "isbn-9791388111006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3898dee1374c96a2",
-  "origen": "meta-web"
+  "fuente_hash": "787a3956437cae51",
+  "origen": "gemini-web"
 }

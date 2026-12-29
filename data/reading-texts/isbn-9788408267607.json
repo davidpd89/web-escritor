@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores iniciales desde los 6 años que buscan un caso corto centrado en la avería de una inauguración. Corresponde a la entrega 92 de Geronimo Stilton en 128 páginas, traducidas por Miguel García.",
+      "texto": "Los lectores desde los 6 años que siguen a Geronimo Stilton tienen el número 92 en Ratonia. El día de la inauguración del centro comercial no funcionan las luces, el hilo musical ni las puertas.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "traduccion",
         "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Pensada a partir de 6 años por el planteamiento directo de su avería en el centro comercial de Ratonia, con luces apagadas y puertas bloqueadas. Sus 128 páginas en tapa blanda de Destino Infantil & Juvenil y en Kindle encajan en lecturas cortas. Incluye traducción de Miguel García para la entrega 92.",
+      "texto": "128 páginas en tapa blanda dan una aventura breve para los 6 a 8 años con humor. La traducción de Miguel García acompaña el misterio de un centro comercial que no arranca.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cumpleaños... ¡con misterio!, cambia el festejo familiar por una avería en la inauguración. Con El misterio de la góndola de cristal comparte el enigma ligero, pero aquí el escenario es local.",
+      "texto": "Un amor escalofriante es el número 91 y abre la primera agencia matrimonial de Ratonia con Tenebrosa. Cumpleaños... ¡con misterio! celebra el cumpleaños de Geronimo con toda su familia, sin inauguración averiada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408244387",
-        "isbn-9788408280439"
+        "isbn-9788408265535"
       ]
     }
   ],
@@ -42,5 +39,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "466d11b57a1297d3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

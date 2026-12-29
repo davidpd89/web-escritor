@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Llega a lectores de poesía contemporánea atentos a los vínculos de cuidado y memoria. Claudia Masin presenta aquí su primera edición en castellano con versos que interrogan el daño y la reconstrucción.",
+      "texto": "A partir de 15 años, interesa a lectores de poesía contemporánea que buscan memoria y cuidado en la obra de Claudia Masin. Sus 78 páginas recorren heridas de familia, amistad y pareja.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Pensado desde los 15 años, el poemario toca heridas familiares, fragilidad emocional y rupturas afectivas. No hay giro de trama brusco, pero sí una honestidad cruda sobre el dolor compartido.",
+      "texto": "La franja desde los 15 años acompaña un poemario centrado en el daño emocional y su reconstrucción. No contiene crudeza explícita, aunque exige disposición ante el duelo afectivo.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La figura simbólica de la Mujer Maravilla vertebra un recorrido lírico sobre cómo amar lo dañado sin negarlo. El conflicto nace de sostener el hogar y la palabra tras la fractura.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "En diálogo con Curar y ser curados por su indagación en la herida, aunque aquí el tono se apoya más en la escena doméstica y de pareja. Frente a La materia sensible, su recorrido es más breve y dialogado.",
+      "texto": "Como Curar y ser curados, trabaja la palabra como espacio de reparación, pero aquí se apoya en un motivo mítico continuado. Frente a La materia sensible, abre más el foco hacia el diálogo familiar y amistoso.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788412145809",
@@ -32,10 +39,7 @@
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: empieza con una fórmula gastada («Propone una lectura»): abre con el dato propio de este libro",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8459d7c8432373ac",
