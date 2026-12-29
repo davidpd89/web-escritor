@@ -1,7 +1,11 @@
+import sys
 import unittest
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from panel_catalogo import ID_CASILLA  # noqa: E402
 
 PAGE = Path(__file__).resolve().parents[1] / 'convocatorias-escritores/index.html'
 
@@ -36,6 +40,8 @@ class FragmentTargets(unittest.TestCase):
             target = unquote(u.fragment)
             if target.startswith('estado='):
                 continue  # vista del catálogo («Incluir cerrados»), no un ancla
+            if '=' in target:  # un filtro: lo lee el JS y tiene que haber casilla que marcar
+                target = ID_CASILLA + target
             self.assertIn(target, doc.ids, f'/convocatorias-escritores/: ancla inexistente {href}')
             checked += 1
         self.assertGreater(checked, 0, '/convocatorias-escritores/: no se comprobaron anclas locales')

@@ -26,6 +26,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+from panel_catalogo import ID_CASILLA  # noqa: E402
 from site_shell import inject_shell_auto  # noqa: E402
 
 
@@ -399,7 +400,7 @@ def facet_group(key: str, title: str, options: list[tuple[str, str]], opened: bo
     seen: set[str] = set()
     options = [(v, label) for v, label in options if not (v in seen or seen.add(v))]
     boxes = "".join(
-        f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}">'
+        f'<label class="catalogue-check"><input type="checkbox" id="{ID_CASILLA}{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}">'
         f'<span>{esc(label)}</span><small data-facet-count></small></label>'
         for v, label in options
     )

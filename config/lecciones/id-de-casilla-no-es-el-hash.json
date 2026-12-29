@@ -1,0 +1,9 @@
+{
+  "id": "id-de-casilla-no-es-el-hash",
+  "clase": "Un elemento con un id igual al estado que se guarda en el hash (#tipo=fantasia) se comporta como un ancla y la página salta hasta él",
+  "invariante": "Ninguna casilla de los paneles de filtros lleva como id la pareja filtro=valor de la dirección",
+  "control": [
+    "tests/test_reading_facet_counts.py"
+  ],
+  "estado": "automatica"
+}
