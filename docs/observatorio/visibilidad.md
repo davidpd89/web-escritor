@@ -62,5 +62,5 @@ importador se ha probado con ficheros sintéticos, todavía no con una exportaci
 - [Cloudflare GraphQL Analytics](https://developers.cloudflare.com/analytics/graphql-api/)
 - [Cloudflare: bots verificados](https://developers.cloudflare.com/bots/concepts/bot/verified-bots/)
 - [Bing Webmaster API](https://learn.microsoft.com/en-us/bingwebmaster/)
-- [Rastreadores de OpenAI](https://platform.openai.com/docs/bots)
+- [Rastreadores de OpenAI](https://developers.openai.com/api/docs/bots)
 - [GoatCounter API](https://www.goatcounter.com/help/api)

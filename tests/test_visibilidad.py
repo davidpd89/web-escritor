@@ -73,6 +73,15 @@ class Recogida(unittest.TestCase):
             fuentes = next(iter(json.loads(Path('p.json').read_text(encoding='utf-8'))['semanas'].values()))
         self.assertEqual(set(fuentes), {'gsc', 'sitio'})
 
+    def test_no_escribe_fuera_del_directorio(self):
+        lector = mock.Mock()
+        with tempfile.TemporaryDirectory() as tmp, contextlib.chdir(tmp), mock.patch.dict(v.LECTORES, {'gsc': lector}):
+            for orden in (['--archivo', '../h.json', 'informe'], ['--archivo', 'h.json', 'informe', '--salida', '../i.md'],
+                          ['--archivo', 'h.json', 'recoger', '--fuentes', 'gsc', '--parcial', '../p.json']):
+                with self.subTest(orden=orden), self.assertRaisesRegex(SystemExit, 'dentro del directorio'):
+                    v.main(orden)
+        lector.assert_not_called()
+
     def test_no_pide_a_cloudflare_lo_que_ya_borro(self):
         pedidas = []
         v.recoger(v._vacio(), ['cloudflare'], 10, LUNES,

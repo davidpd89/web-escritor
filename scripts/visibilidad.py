@@ -653,22 +653,25 @@ def informe(h, hoy):
     return '\n'.join(out)
 
 
-def _ruta_escritura(texto):
-    ruta = Path(texto).resolve()
-    if not ruta.is_relative_to(Path.cwd().resolve()):
-        raise argparse.ArgumentTypeError(f'debe quedar dentro del directorio de trabajo: {ruta}')
-    return ruta
+def _ruta_escritura(ruta):
+    """Ruta de argv resuelta, solo dentro del directorio de trabajo (Sonar S8707: ruta de argv sin acotar)."""
+    if ruta is None:
+        return None
+    real = ruta.resolve()
+    if real.is_relative_to(Path.cwd().resolve()):
+        return real
+    raise SystemExit(f'La ruta debe quedar dentro del directorio de trabajo: {real}')
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument('--archivo', type=_ruta_escritura)
+    ap.add_argument('--archivo', type=Path)
     sub = ap.add_subparsers(dest='orden', required=True)
     r = sub.add_parser('recoger')
     r.add_argument('--fuentes', default='gsc,cloudflare,goatcounter')
     r.add_argument('--semanas', type=int, default=4)
     r.add_argument('--rehacer', action='store_true', help='vuelve a medir y sustituye las semanas ya guardadas')
-    r.add_argument('--parcial', type=_ruta_escritura, help='deja lo nuevo en este fichero en vez de guardarlo (job sin escritura)')
+    r.add_argument('--parcial', type=Path, help='deja lo nuevo en este fichero en vez de guardarlo (job sin escritura)')
     r.add_argument('--gsc-json', type=Path, help='salida de gsc_rendimiento.py: añade indexación y páginas publicadas')
     g = sub.add_parser('fundir')
     g.add_argument('parcial', type=Path)
@@ -677,13 +680,15 @@ def main(argv=None):
     i.add_argument('--desde', required=True, type=dt.date.fromisoformat)
     i.add_argument('--hasta', required=True, type=dt.date.fromisoformat)
     f = sub.add_parser('informe')
-    f.add_argument('--salida', type=_ruta_escritura)
+    f.add_argument('--salida', type=Path)
     args = ap.parse_args(argv)
+    archivo = _ruta_escritura(args.archivo)
     hoy = dt.datetime.now(dt.timezone.utc).date()
     if args.orden == 'informe':
-        texto = informe(leer_historico(args.archivo), hoy)
-        if args.salida:
-            args.salida.write_text(texto, encoding='utf-8')
+        texto = informe(leer_historico(archivo), hoy)
+        salida = _ruta_escritura(args.salida)
+        if salida:
+            salida.write_text(texto, encoding='utf-8')
         else:
             sys.stdout.reconfigure(encoding='utf-8')
             print(texto)
@@ -691,7 +696,7 @@ def main(argv=None):
     if args.orden == 'fundir':
         nuevo = json.loads(args.parcial.read_text(encoding='utf-8'))
         if nuevo['semanas']:
-            guardar(nuevo, args.archivo)
+            guardar(nuevo, archivo)
         return 0
     if args.orden == 'importar-bing':
         partes = {}
@@ -701,13 +706,14 @@ def main(argv=None):
         except SinDatos as e:
             print(e, file=sys.stderr)
             return 1
-        guardar({'bing_ia': {f'{args.desde}/{args.hasta}': partes}}, args.archivo)
+        guardar({'bing_ia': {f'{args.desde}/{args.hasta}': partes}}, archivo)
         print('Importado:', ', '.join(f'{k} {v["citas"]} citas' for k, v in partes.items()))
         return 0
     fuentes = [x for x in args.fuentes.split(',') if x]
     if set(fuentes) - set(LECTORES):
         ap.error(f'fuentes válidas: {", ".join(LECTORES)}')
-    nuevo, fallos = recoger(leer_historico(args.archivo), fuentes, args.semanas, hoy, rehacer=args.rehacer)
+    parcial = _ruta_escritura(args.parcial)  # antes de medir: una ruta mala no tira una medición entera
+    nuevo, fallos = recoger(leer_historico(archivo), fuentes, args.semanas, hoy, rehacer=args.rehacer)
     if args.gsc_json and args.gsc_json.is_file():
         semana = semanas_cerradas(hoy, 1, RETRASO['gsc'])[0][0].isoformat()
         dato = json.loads(args.gsc_json.read_text(encoding='utf-8'))
@@ -717,10 +723,10 @@ def main(argv=None):
             urls = []
             fallos.append(f'sitemap: {type(e).__name__}')
         nuevo['semanas'].setdefault(semana, {})['sitio'] = foto_del_sitio(dato.get('inspecciones') or [], urls)
-    if args.parcial:
-        args.parcial.write_text(json.dumps(nuevo, ensure_ascii=False), encoding='utf-8')
+    if parcial:
+        parcial.write_text(json.dumps(nuevo, ensure_ascii=False), encoding='utf-8')
     elif nuevo['semanas']:
-        guardar(nuevo, args.archivo)
+        guardar(nuevo, archivo)
     else:
         print('Nada nuevo que guardar')
     for x in fallos:
