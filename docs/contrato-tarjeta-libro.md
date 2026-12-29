@@ -34,7 +34,7 @@ Cada tarjeta lleva siempre, en este orden (diseño sin caja, maqueta aprobada el
 5. Géneros como texto (`CARD_TAGS` como máximo), sin cajas ni colores.
 6. Descripción.
 7. Cuatro filas de formato: tapa dura, tapa blanda, Kindle y audiolibro, con precio, «Ver precio» (solo el formato de la propia edición, aún sin precio barrido) o «Buscar» en esa sección de Amazon. Un formato hermano sin precio no se enlaza: puede estar agotado o ser otra edición.
-8. Una fila de enlaces: «Ver ficha» y «Comprar en Amazon» (texto, no botón).
+8. Una fila de enlaces: «Ver ficha» y «Comprar en Amazon» (texto, no botón). «Ver ficha» lleva dentro, oculto a la vista, « de <título>»: como el título abre Amazon, es el único enlace de la tarjeta a nuestra ficha y su texto tiene que decir a qué libro lleva. Tarjetas y listas lo pintan con la misma función, `ficha_link`.
 
 Toda la tarjeta abre Amazon: el enlace del título se estira sobre ella (`::after`) y los demás enlaces (autor, editorial, género, formatos, «Ver ficha») quedan por encima y siguen a su destino.
 
@@ -51,6 +51,10 @@ Comprar y la casilla del formato principal usan el mismo enlace de Amazon (`amaz
 - las reglas, sobre casos límite;
 - todas las tarjetas publicadas: título, dos etiquetas como máximo, cuatro filas de formato y «Ver ficha»;
 - todas las fichas publicadas: enlace de compra, portada, autores, ISBN en los datos estructurados y editorial.
+
+`scripts/check-internal-graph.py` recorre todas las páginas y falla (`generic-anchor`) si una enlaza una página nuestra solo con textos como «Ver ficha» o «Leer más». Vale con que otro enlace de esa página al mismo destino sea descriptivo. No cuenta el `aria-label`.
+
+Los clics en «Ver ficha» se miden como `ver-ficha-tarjeta` y `ver-ficha-lista` desde el 29/12/2026.
 
 Las fichas usan las mismas reglas, con `DETAIL_TAGS` en lugar de `CARD_TAGS`.
 

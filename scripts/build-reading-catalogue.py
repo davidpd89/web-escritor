@@ -4638,12 +4638,21 @@ def format_intro(f, current, audio=None):
 CARD_EMPTY_BYLINE = '<p class="catalogue-byline"></p>'
 
 
+def ficha_link(css, href, name, new_tab=True):
+    """Único enlace «Ver ficha» de tarjetas y listas. El nombre va dentro del enlace, en texto para lector de pantalla, y no
+    en aria-label: así el texto del enlace dice a qué ficha lleva (Google lee el texto, no el aria-label) y se oye lo mismo.
+    A la vista sigue poniendo «Ver ficha». Lo vigila scripts/check-internal-graph.py."""
+    tab = ' target="_blank" rel="noopener noreferrer"' if new_tab else ''
+    return (f'<a class="{css}" href="{href}"{tab}>Ver ficha<span class="sr-only"> de {esc(name)}</span>'
+            + (NEW_TAB if new_tab else '') + '</a>')
+
+
 @con_dueno(0)
 def card_box(attrs, cover_link, cover, body, ficha, ficha_label, buy):
     """Caja de tarjeta única (26/12, David: «mismo código» en catálogo, autores y editoriales): portada o retrato con su
     enlace, lo propio de cada tipo y la fila «Ver ficha · botón de Amazon». Un cambio aquí llega a los tres listados."""
     return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}>{cover}</a><div>{body}'
-            f'<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{ficha}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(ficha_label)} (se abre en otra pestaña)">Ver ficha</a>' + buy + '</div></div></li>')
+            f'<div class="catalogue-card__actions">' + ficha_link('catalogue-card__ficha', ficha, ficha_label) + buy + '</div></div></li>')
 
 
 def book_card(b, cats, anchor, lazy=True):
@@ -6917,7 +6926,7 @@ def list_book(b, anchor, metadata, extra='', upcoming=False, new_tab=False):
         label = (suffix[3:] + ' en Amazon' if suffix else 'Comprar en Amazon') + ': «' + display_title(b['titulo']) + '» (otra pestaña)'
     return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(display_title(b['titulo'])) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span></a><p>' + metadata + '</p>' + extra
             + '<p class="catalogue-list-actions"><a class="catalogue-list-buy" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(label) + '">' + text + ' <span aria-hidden="true">↗</span></a>'
-            + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(display_title(b['titulo'])) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
+            + ficha_link('catalogue-list-ficha', url(b), display_title(b['titulo']), new_tab) + '</p></li>')
 
 
 def _book_items(selected, notes=None, anchor=None):

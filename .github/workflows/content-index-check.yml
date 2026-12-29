@@ -69,8 +69,9 @@ jobs:
     environment:
       name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
       deployment: false
-    # 15/12: 50 (antes 40). Sin caché: espera <=4 min al constructor en cola + construir ~15 + chequeos ~15.
-    timeout-minutes: 50
+    # 29/12: 90 (antes 50). Construir en frío ya tarda 19-33 min y con 50 se cancelaban los tres grupos sin
+    # comprobar nada (runs 52519428640, 52519214582 y 52511062603). Mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     # 10/12: los chequeos de un grupo corren a la vez (scripts/ci_fondo.py). El paso «Lanzar chequeos en paralelo»
     # los arranca en segundo plano y este shell hace que cada paso espere y reproduzca su resultado; un paso que no
     # se lanzó corre aquí como con el bash por defecto. El texto de cada `run` no cambia.
