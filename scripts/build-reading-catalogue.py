@@ -8062,7 +8062,7 @@ def premios_autor_html(filas):
         + ' <small>' + f['anio'] + (f', por «{esc(f["obra"])}»' if f['obra'] else '') + '</small></li>' for f in filas) + '</ul>'
 
 
-PREMIOS_FUENTE = ('<p class="catalogue-source">Los premios y los años salen de <a href="https://www.wikidata.org/" rel="noopener" target="_blank">Wikidata</a>; la obra premiada, de ahí o de la cubierta del libro. '
+PREMIOS_FUENTE = ('<p class="catalogue-source">Los premios y los años salen de <a href="https://www.wikidata.org/" rel="noopener" target="_blank">Wikidata<span class="sr-only"> (otra pestaña)</span></a>; la obra premiada, de ahí o de la cubierta del libro. '
                   'Solo figuran los autores con libros en este catálogo: no es el palmarés completo.</p>')
 
 
